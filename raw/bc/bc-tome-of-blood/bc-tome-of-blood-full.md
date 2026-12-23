@@ -1120,11 +1120,11 @@ A Heretic who did not begin play with a Legacy Weapon might form a bond with a f
 
 2: Legacy of Hate: The weapon has been used extensively against despised foes. Each kill has imbued the weapon with that hatred, and with it the Heretic is an unstoppable bringer of death.
 
-When used to kill a target, the user gains +20 on their next ranged attack with the weapon during the same combat. If ever loaded with any sort of non-lethal ammunition, the weapon counts as possessing the Unreliable Quality, regardless of Craftsmanship or other rules.
-
 When used to kill a foe, the Heretic gains +20 on their next melee attack with the weapon during the same combat. The weapon is particularly resistant to any attempts to take an enemy alive, thus Weapon Skill Tests to use the Stun Combat Action are Very Hard (–30).
 
 The weapon gains +2 Damage against targets for which the Heretic has the appropriate Hatred Talent.
+
+When used to kill a target, the user gains +20 on their next ranged attack with the weapon during the same combat. If ever loaded with any sort of non-lethal ammunition, the weapon counts as possessing the Unreliable Quality, regardless of Craftsmanship or other rules.
 
 The weapon adds +1 to its highest Rate of Fire value; if it is single shot only, its RoF becomes S/2/–. Each Round that the character does not wish to attack with his weapon at its highest Rate of Fire, he must pass a Challenging (+0) Willpower Test. 4: Legacy of Betrayal: This weapon’s story is one of treachery and double-cross. It seems to have developed a fondness for such perfidy, as evidenced by the tendency for its wielder to sometimes inexplicably strike his own allies.
 

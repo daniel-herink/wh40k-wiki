@@ -4455,9 +4455,17 @@ Skill Name Type Characteristic Descriptor Acrobatics Advanced Agility Movement A
 
 <!-- page 99 -->
 
-#### Acrobatics (Advanced, Movement) Agility
+#### Skill Descriptions
 
-#### Barter (Basic) Fellowship
+KILL ESCRIPTIONS S D
+
+“Educate men without faith and you make them nothing more than clever devils.”
+
+— Kross Vorgt, Drill Abbot.
+
+Descriptions of both Basic and Advanced Skills follow, presented in alphabetical order.
+
+#### Acrobatics (Advanced, Movement) Agility
 
 The Acrobatics skill encompasses a variety of movement techniques unavailable to less flexible Acolytes. From performing somersaults to tumbling, from flipping through the air to daring leaps and jumps, this Skill expands your movement options.
 
@@ -4479,19 +4487,21 @@ When using Awareness to detect a hidden enemy, the Test is always Opposed. Other
 
 An Awareness Test is usually a Free Action made in reaction to something.
 
-#### Skill Descriptions
-
-KILL ESCRIPTIONS S D
-
-“Educate men without faith and you make them nothing more than clever devils.”
-
-— Kross Vorgt, Drill Abbot.
-
-Descriptions of both Basic and Advanced Skills follow, presented in alphabetical order.
-
-opponents—those that have the same general Characteristics—make a Blather Test as normal, but the GM rolls just one Willpower Test. If you win the Opposed Test, you affect a number of targets equal to your Fellowship Bonus.
+#### Barter (Basic) Fellowship
 
 You can use the Barter skill to negotiate deals and get better prices on goods and services. When dealing with day-to-day affairs, like haggling in a bazaar over the price of a fine set of tarot cards, or trading lho-sticks for food in an arbitrator cell block, a single Test is sufficient. However, for important deals, such as those entailing risk to one side, carried out under dangerous circumstances or involving a large amount of Thrones (negotiating the bounty on the head of a dangerous alien, for instance), the GM may call for an Opposed Test, with both sides using their Barter skill. As a rough guide, a success will reduce the price of an item by 10%, with each additional success reducing it by a further 5%.
+
+A typical Barter Test takes about five minutes, but delicate dealings and intricate negotiations may require more time, as decided by the GM.
+
+#### Blather (Advanced, Interaction) Fellowship
+
+When you make a Blather Test, you stall for time by running off at the mouth, spewing a stream of words and nonsense in an attempt to confuse and distract others. A Blather Test is always Opposed by your target’s Willpower (or Scrutiny). If you succeed and the target fails, the target is distracted by you and can do nothing for one Round, staring dumbfounded and wondering if you are drunk, crazy or both. For every degree of success, you dumbfound the target for an additional Round.
+
+If your target succeeds and you fail, or if you both fail, your attempt at verbal acrobatics fails and the target may act normally. In the case where you both succeed, the character that had the most degrees of success determines the outcome.
+
+You can also use Blather against multiple opponents. For similar
+
+opponents—those that have the same general Characteristics—make a Blather Test as normal, but the GM rolls just one Willpower Test. If you win the Opposed Test, you affect a number of targets equal to your Fellowship Bonus.
 
 NPCs, while confused by your banter, are unaffected by your words if they are in obvious danger or if it is clear there are preparations being made to harm them. The target must understand the language you are speaking or the Test automatically fails—you cannot, for instance, use this Skill against animals.
 
@@ -4501,55 +4511,27 @@ A Blather Test is a Full Action.
 
 Whether consuming the finest amasec brandy or the cheapest stomach-stripping hive juices, you use the Carouse skill to resist the effects of alcohol and narcotics. Experienced carousers can build up quite a tolerance and remain clear-headed and lucid while those around them succumb to the effects of their amusements. Use this Skill whenever you must resist the effects of alcohol or similar intoxicants.
 
-A typical Barter Test takes about five minutes, but delicate dealings and intricate negotiations may require more time, as decided by the GM.
-
-#### Blather (Advanced, Interaction) Fellowship
-
-When you make a Blather Test, you stall for time by running off at the mouth, spewing a stream of words and nonsense in an attempt to confuse and distract others. A Blather Test is always Opposed by your target’s Willpower (or Scrutiny). If you succeed and the target fails, the target is distracted by you and can do nothing for one Round, staring dumbfounded and wondering if you are drunk, crazy or both. For every degree of success, you dumbfound the target for an additional Round.
-
 Each time you take a drink or some other form of intoxicant, make a Carouse Test. Failure indicates you have gained a level of Fatigue. Should you pass out as a result, you become unconscious for a number of hours equal to 1d10 minus your Toughness Bonus (minimum one hour). Your GM may incur further Test penalties as a result of intoxicant use as they see fit.
 
 A Carouse Test is a Free Action. You use this Skill whenever you imbibe.
-
-If your target succeeds and you fail, or if you both fail, your attempt at verbal acrobatics fails and the target may act normally. In the case where you both succeed, the character that had the most degrees of success determines the outcome.
 
 #### Charm (Basic, Interaction) Fellowship
 
 The Charm skill is used to befriend others. You make Charm Tests whenever you want to change the minds of individuals or small groups, to beg, or seduce. You need not make a Charm
 
-You can also use Blather against multiple opponents. For similar
-
 <!-- page 100 -->
 
 Test every time you talk to an NPC; only when you want to change their opinions of you or convince them to do something for you, such as giving you a tip, a dance or a kiss.
 
-are not required to read basic messages but may be necessary to decipher complicated communications or worn or damaged signs.
-
-Acolyte: Used to communicate a private and prearranged code between given members of an Acolyte’s cell. Note that this code is unique to each cell of Acolytes.
-
 A Charm Test can affect a number of targets equal to your Fellowship Bonus and your targets must be able to see and hear you clearly, and understand what you say.
-
-War Cant: Used to convey instructions to troops by means of hand signals, body language or musical code.
 
 A Charm Test typically takes one minute.
 
-Secret Society: Used by members of a given secret society or cult to identify one another and convey simple messages. Note that this code is unique to each secret society.
-
 #### Chem-Use (Advanced, Crafting, Investigation) Intelligence
-
-Occult: Mystical gestures used to focus the mind during incantation, to identify fellow sorcerers and to supplicate or castigate Daemons.
 
 You can use the Chem-Use skill to handle and prepare chemicals safely, especially toxins, poisons and drugs. Chem-Use covers the use and manufacture of toxins and it can also be used to identify a variety of chemicals (Investigation use).
 
-Underworld: Convoluted systems of hand gestures, clothing styles, signs and other such chicanery used by criminal fraternities to communicate key information.
-
 To prepare or apply a chemical, you must succeed at a Chem-Use Test, with modifiers determined by the GM. On a failed test the chemical is wasted. If you fail by five or more degrees, you accidentally poison yourself or overdose. See Chapter V: Armoury for more information on chemicals and their effects.
-
-A Ciphers Test usually takes a Full Action to give or inscribe the sign, and a Free Action to comprehend it.
-
-#### Climb (Basic, Movement) Strength
-
-Use the Climb skill to ascend or descend surfaces described as sheer. Sheer surfaces are walls without handholds, overhangs and other poor climbing conditions. Generally, a successful Test allows you to ascend or descend at half of your Half Move rate. Note that poor climbing conditions may impose a penalty to the Test. See Climbing in Chapter VII: Playing the Game for more details.
 
 When using a toxin wand or administering an antidote, the time taken to do so is halved with a successful Chem-Use Test.
 
@@ -4557,15 +4539,33 @@ A Chem-Use Test to administer a chemical is a Full Action.
 
 Using Chem-Use to manufacture toxins utilises the rules for Crafting items as described on page 96.
 
-A Climb Test is a Half Action.
-
 #### Ciphers (Advanced) Intelligence
-
-#### Command (Basic) Fellowship
 
 Skill Group: Acolyte, War Cant, Secret Society, Occult and Underworld.
 
 The Ciphers skill reflects an understanding of shorthand codes employed by certain groups to confer basic ideas, warnings, and information about a given area. This can be in the form of hand signals or as physical symbols inscribed on a surface, usually in a subtle place. Ciphers are not very sophisticated, mostly used to warn of danger, mark a target or indicate protection. Skill Tests
+
+are not required to read basic messages but may be necessary to decipher complicated communications or worn or damaged signs.
+
+Acolyte: Used to communicate a private and prearranged code between given members of an Acolyte’s cell. Note that this code is unique to each cell of Acolytes.
+
+War Cant: Used to convey instructions to troops by means of hand signals, body language or musical code.
+
+Secret Society: Used by members of a given secret society or cult to identify one another and convey simple messages. Note that this code is unique to each secret society.
+
+Occult: Mystical gestures used to focus the mind during incantation, to identify fellow sorcerers and to supplicate or castigate Daemons.
+
+Underworld: Convoluted systems of hand gestures, clothing styles, signs and other such chicanery used by criminal fraternities to communicate key information.
+
+A Ciphers Test usually takes a Full Action to give or inscribe the sign, and a Free Action to comprehend it.
+
+#### Climb (Basic, Movement) Strength
+
+Use the Climb skill to ascend or descend surfaces described as sheer. Sheer surfaces are walls without handholds, overhangs and other poor climbing conditions. Generally, a successful Test allows you to ascend or descend at half of your Half Move rate. Note that poor climbing conditions may impose a penalty to the Test. See Climbing in Chapter VII: Playing the Game for more details.
+
+A Climb Test is a Half Action.
+
+#### Command (Basic) Fellowship
 
 Command is used to make subordinates follow your orders. You may only use this Skill on those who are under your authority. A successful Command Test indicates that those whom you direct follow your instructions. On a failed Test, they either misinterpret the command or do nothing at all, or if you fail by five or more degrees, contradict your orders entirely.
 
@@ -4593,25 +4593,25 @@ Machine Cult: A general understanding of the symbols and practices of the Mechan
 
 Administratum: Broad knowledge of the inner workings, rules and regulations of the Administratum.
 
-Underworld: Understanding of organised crime and sedition within the Imperium.
-
 Ecclesiarchy: Understanding of the hierarchy of the Cult of the Emperor, its rankings, greetings and general practices.
-
-War: Knowledge of great battles, notable (and notorious) commanders and heroes, as well as famous stratagems.
 
 Imperial Creed: Knowledge of the rites and practices of the Imperial Cult, the most common observances to the Emperor and the most well-known saints.
 
-Using Common Lore takes no time at all. You either know something or you do not.
-
 Imperial Guard: Basic information about the ranking systems, logistics and structure of the Imperial Guard as well as such things as their common practices, both tactical and strategic.
-
-#### Concealment (Basic) Agility
-
-Concealment is used whenever you want to hide from sight. To use this Skill, there must be appropriate terrain (trees, walls, buildings or some other obstacle) or some concealing effect like fog or darkness. Otherwise, the test automatically fails. Concealment is always an Opposed Test, in which you pit your Concealment Test against your opponent’s Awareness Test (or half their Perception if they do not have the Awareness skill). You need not Test Concealment when you hide, only when someone is looking for you. If you succeed, you remain unseen.
 
 Imperium: Knowledge of the sectors, segmentums and most wellknown worlds of the Imperium.
 
 Tech: An understanding of simple litanies and rituals to sooth and appease machine spirits.
+
+Underworld: Understanding of organised crime and sedition within the Imperium.
+
+War: Knowledge of great battles, notable (and notorious) commanders and heroes, as well as famous stratagems.
+
+Using Common Lore takes no time at all. You either know something or you do not.
+
+#### Concealment (Basic) Agility
+
+Concealment is used whenever you want to hide from sight. To use this Skill, there must be appropriate terrain (trees, walls, buildings or some other obstacle) or some concealing effect like fog or darkness. Otherwise, the test automatically fails. Concealment is always an Opposed Test, in which you pit your Concealment Test against your opponent’s Awareness Test (or half their Perception if they do not have the Awareness skill). You need not Test Concealment when you hide, only when someone is looking for you. If you succeed, you remain unseen.
 
 If you remain perfectly still, you gain a +10 bonus to your Test.
 
@@ -4625,17 +4625,9 @@ Escape Bonds Whenever you attempt to slip free from any kind of bonds, you make 
 
 <!-- page 102 -->
 
-#### Demolition (Advanced, Crafting) Intelligence
-
 Escape Grapple When you have been Grappled in combat, you may use the Contortionist skill to escape. Make a Contortionist Test opposed by the grappler’s Strength Test. If you win you break free, otherwise you remain Grappled.
 
-You use the Demolition skill to blow things up without blowing yourself up at the same time! It is used to plant explosive devices and defuse bombs, as well as for the safe handling and manufacture of explosives. Demolition involves explosive devices that are planted or set, rather than those that are simply lobbed at the enemy.
-
 Squeeze through a Tight Space You can make a Contortionist Test to squeeze through a tight space, such as between the bars of your jail cell, past a cave-in blocking your path or through the air vents of a space hulk. The difficulty of the Test is set according to how tight the space is. The GM is well within his rights to rule that a space is simply too narrow to squeeze through, and common sense applies as always. Success allows you to squeeze through unhindered, whereas failure means that the opening is too narrow after all. If you fail by five or more degrees, you become stuck until you can pass a subsequent Contortionist Test or until someone helps you out of your predicament by dragging you out, greasing the passage and so on.
-
-Manufacture Explosives Given enough time and resources you may use the Demolition skill to make an explosive device from scratch, or rig an otherwise normal device to explode. The Difficulty of the Test varies according to what ingredients you have available and how long you have to manufacture it. Rigging a frag grenade to explode when primed is a simple matter, but building a melta bomb from scratch is considerably harder. Generally, manufacturing explosives uses the rules for Crafting items described on page 96.
-
-Planting Explosives Explosive devices such as demolition charges, melta bombs and krak grenades are far more effective when planted on a target. To plant an explosive make a Demolition Test. Success indicates that you have successfully planted the explosive, with a trigger mechanism and condition of your choice. Possible triggers include timers, fuses, proximity sensors or remote controls. Failure indicates that you believe the explosives to be planted properly, but when triggered they fail to go off. If you fail by five or more degrees, you accidentally set the explosives off yourself ! Boom!
 
 Most Contortionist Tests take one minute, with each degree of success reducing this time by ten seconds. Escaping a Grapple is a Full Action attempted during combat.
 
@@ -4643,13 +4635,21 @@ Most Contortionist Tests take one minute, with each degree of success reducing t
 
 The Deceive skill is used to lie and con others. You make Deceive Tests whenever you would convince others of something that is not necessarily true, want to dupe them or otherwise swindle and mislead them. You need not make a Deceive Test every time you lie to an NPC; only when you want to change their opinions of you or convince them of something.
 
-You may voluntarily make the Test more difficult, for example increasing the time to plant a bomb in a more vulnerable location. By doing so, the Damage dealt is increased by +2 for each level of Difficulty increased or additional minute spent setting the explosive.
-
 A Deceive Test can affect a number of targets equal to your Fellowship Bonus and your targets must be able to see and hear you clearly, and understand what you say. Deceive is typically opposed by Scrutiny.
 
-For every degree of success on the Demolition Test, the explosive is harder to detect and to defuse. Note the number of degrees of success down when you
-
 A Deceive Test typically takes one minute.
+
+#### Demolition (Advanced, Crafting) Intelligence
+
+You use the Demolition skill to blow things up without blowing yourself up at the same time! It is used to plant explosive devices and defuse bombs, as well as for the safe handling and manufacture of explosives. Demolition involves explosive devices that are planted or set, rather than those that are simply lobbed at the enemy.
+
+Manufacture Explosives Given enough time and resources you may use the Demolition skill to make an explosive device from scratch, or rig an otherwise normal device to explode. The Difficulty of the Test varies according to what ingredients you have available and how long you have to manufacture it. Rigging a frag grenade to explode when primed is a simple matter, but building a melta bomb from scratch is considerably harder. Generally, manufacturing explosives uses the rules for Crafting items described on page 96.
+
+Planting Explosives Explosive devices such as demolition charges, melta bombs and krak grenades are far more effective when planted on a target. To plant an explosive make a Demolition Test. Success indicates that you have successfully planted the explosive, with a trigger mechanism and condition of your choice. Possible triggers include timers, fuses, proximity sensors or remote controls. Failure indicates that you believe the explosives to be planted properly, but when triggered they fail to go off. If you fail by five or more degrees, you accidentally set the explosives off yourself ! Boom!
+
+You may voluntarily make the Test more difficult, for example increasing the time to plant a bomb in a more vulnerable location. By doing so, the Damage dealt is increased by +2 for each level of Difficulty increased or additional minute spent setting the explosive.
+
+For every degree of success on the Demolition Test, the explosive is harder to detect and to defuse. Note the number of degrees of success down when you
 
 plant an explosive—it will be used in any Opposed Demolition Tests made to defuse or discover the bomb.
 
@@ -4717,27 +4717,27 @@ The Aquila Lander is commonly used by the Imperial Navy to carry dignitaries, of
 
 to warrant termination at the hands of the Inquisition, and a character must tread carefully when revealing such knowledge.
 
+When making a Forbidden Lore Test, you recall basic information about the subject. Each degree of success reveals a bit more information as determined by the GM.
+
+A character that learns the Forbidden Lore skill in play, or who uses it to gain some insight into the mysteries of the galaxy, may also gain a number of Corruption or Insanity Points, depending on the danger the knowledge represents, at the GM’s discretion.
+
+The Black Library: Secret knowledge of the Black Library, its forbidden contents, strange industries and the unspeakable pale, hairless things that toil within its walls.
+
+Cults: Knowledge of the most notorious Imperial Cults and some of their
+
 sub-sects and splinter cabals.
 
 Daemonology: Terrible comprehension of some of the recorded warp entities and their various manifestations.
 
 Heresy: Unpleasant appreciation for those acts and practices deemed heretical by the Imperium.
 
-When making a Forbidden Lore Test, you recall basic information about the subject. Each degree of success reveals a bit more information as determined by the GM.
-
 Inquisition: A general understanding (often based on hearsay and rumour) of that most terrible and secret of organisations known as the Inquisition.
-
-A character that learns the Forbidden Lore skill in play, or who uses it to gain some insight into the mysteries of the galaxy, may also gain a number of Corruption or Insanity Points, depending on the danger the knowledge represents, at the GM’s discretion.
 
 Archeotech: Knowledge of the great tech devices of ancient times and clues to their function and purpose.
 
 Mutants: Covering the study of both stable and unstable mutations and some of their more unfortunate results.
 
-The Black Library: Secret knowledge of the Black Library, its forbidden contents, strange industries and the unspeakable pale, hairless things that toil within its walls.
-
 Ordos: Either Malleus, Hereticus or Xenos and granting some slightly more specialised knowledge of that particular ordo’s practices.
-
-Cults: Knowledge of the most notorious Imperial Cults and some of their
 
 Adeptus Mechanicus: An understanding of the followers of the
 
@@ -4745,29 +4745,17 @@ Adeptus Mechanicus: An understanding of the followers of the
 
 Machine God, including such things as their observances, common beliefs and core philosophies.
 
-higher-quality intelligence with each degree of success.
-
-Inquiry can also be used as an Investigation skill, wherein you might be chasing after a particular fact or secret. For more information on investigation, see Chapter VII: Playing the Game.
-
 Psykers: Skill in identifying the signs of psykers as well as the results of their powers and the extent of their capabilities.
 
 Warp: An understanding of the ways of the warp, especially its interaction with realspace and how its tides and eddies can affect travel between the stars.
 
-Making an Inquiry Test usually represents an hour or so of activity, but may represent a much longer or shorter period as circumstances dictate.
-
 Xenos: Knowledge of the most commonly encountered species of aliens within the Imperium.
-
-#### Interrogation (Advanced, Investigation) Willpower
-
-The key tool in an Inquisitor’s arsenal is interrogation—the ability to extract quality information from an unwilling subject. There is a fine line between interrogation and crude torture. In the case of the latter, subjects tend to reveal whatever their tormenter wishes to hear, but in the case of the former, a skilled interrogator can tease out the darkest secrets by utilising a variety of devices, serums and techniques.
 
 Using Forbidden Lore takes no time at all. You either know something or you do not, although the consequences for knowing such things can last a lifetime….
 
 #### Gamble (Basic) Intelligence
 
 The Gamble skill is used to participate in games of chance, such as card games or crude (and often violent) dice games popular amongst the lower classes. Each participant in a game wagers the same amount and makes an Opposed Gamble Test. The player with the most degrees of success (or fewest degrees of failure) wins the pot. You may, at your option, choose to throw the game, in which case you lose automatically.
-
-Gear, environmental conditions and circumstances can all apply additional modifiers at the GM’s discretion. Make an Opposed Test, pitting your Interrogation skill against your opponent’s Willpower. If you beat your opponent, you get one answer plus one other answer for each degree of success. If your opponent wins the Opposed Test, you get nothing of worth. On a serious failure, you botch the procedure and inflict 1d10 plus your Willpower Bonus in Damage. If you fail by five or more degrees, you deal Damage as before but your subject gains a +30 bonus to Willpower Tests made to resist Interrogation.
 
 You may also opt to use Sleight of Hand instead of Gamble to hide cards up your sleeve or palm dice. Success gives you a +20 bonus to your Gamble Test. However, failing by five or more degrees indicates that your ruse is revealed with predictably unpleasant consequences.
 
@@ -4776,6 +4764,18 @@ Making a Gamble Test can represent anything from controlling a single hand of ca
 #### Inquiry (Basic, Investigation) Fellowship
 
 The Inquiry skill is your ability to pick up rumours, secrets and guarded information by asking questions, buying drinks and generally watching and listening for anything of interest that might bubble up. Inquiry can be used in one of two ways. The first and most common way is to pick up general information about local developments. A successful Test reveals basic information, with additional and
+
+higher-quality intelligence with each degree of success.
+
+Inquiry can also be used as an Investigation skill, wherein you might be chasing after a particular fact or secret. For more information on investigation, see Chapter VII: Playing the Game.
+
+Making an Inquiry Test usually represents an hour or so of activity, but may represent a much longer or shorter period as circumstances dictate.
+
+#### Interrogation (Advanced, Investigation) Willpower
+
+The key tool in an Inquisitor’s arsenal is interrogation—the ability to extract quality information from an unwilling subject. There is a fine line between interrogation and crude torture. In the case of the latter, subjects tend to reveal whatever their tormenter wishes to hear, but in the case of the former, a skilled interrogator can tease out the darkest secrets by utilising a variety of devices, serums and techniques.
+
+Gear, environmental conditions and circumstances can all apply additional modifiers at the GM’s discretion. Make an Opposed Test, pitting your Interrogation skill against your opponent’s Willpower. If you beat your opponent, you get one answer plus one other answer for each degree of success. If your opponent wins the Opposed Test, you get nothing of worth. On a serious failure, you botch the procedure and inflict 1d10 plus your Willpower Bonus in Damage. If you fail by five or more degrees, you deal Damage as before but your subject gains a +30 bonus to Willpower Tests made to resist Interrogation.
 
 Each Interrogation Test inflicts one level of Fatigue on the target. An Interrogation Test consumes 1d5 hours of time.
 
@@ -4825,23 +4825,23 @@ A Logic Test usually takes one minute of pondering and thinking, although especi
 
 #### Medicae (Advanced) Intelligence
 
-For more information on Healing, see Chapter VII: Playing the Game.
-
-Special: The Master Churgeon talent expands your options with the Medicae skill, see page 118.
-
 The Medicae skill is used to treat and repair injuries by closing wounds and restoring the balance of the body’s humors. There are two general methods for using Medicae: First Aid and Extended Care. You can use the former to attend fallen or injured comrades, while the latter serves to hasten the removal of damage.
 
 First Aid Using the Medicae skill to perform First Aid offers a quick fix for injured or dying characters. A successful Medicae Test removes Damage equal to your Intelligence Bonus to Lightly Wounded characters, 1 Damage from Heavily Wounded characters and 1 point of Critical Damage from Critically Wounded characters. On a failure, the patient is not adversely affected and simply removes Damage at the natural healing rate. However, a failure by three or more degrees indicates that Lightly or Heavily Wounded take a point of Damage, whilst a character on 0 Wounds must make a Toughness Test or die.
+
+First Aid may only be applied to each Wound once and is a Full Action by you and your patient.
+
+Extended Care Extended Care speeds the healing process. You can attend a number of patients equal to your Intelligence Bonus. Each patient above this number imposes a cumulative –10 penalty to your Medicae Tests to provide extended care. For Lightly Wounded patients make one Test at the end of each day. For Heavily or Critically Wounded patients, Test once at the end of each week. On a success, your patient removes twice the normal Damage (removing Critical Damage first then normal Damage), plus 1 Damage for each degree of success. On a failure, your patients are not adversely affected, removing Damage at the normal rates. A failure by three or more degrees indicates that all Lightly Wounded or Heavily Wounded characters take 1 Damage—use Sudden Death to resolve Critical Damage. Failing by five or more degrees indicates that all patients take 1d10 Damage—again, use Sudden Death to resolve Critical Damage.
+
+For more information on Healing, see Chapter VII: Playing the Game.
+
+Special: The Master Churgeon talent expands your options with the Medicae skill, see page 118.
 
 #### Navigation (Advanced) Intelligence
 
 Skill Group: Surface, Stellar.
 
-First Aid may only be applied to each Wound once and is a Full Action by you and your patient.
-
 You employ the Navigation skill whenever you want to use maps, technical readouts, innate knowledge and landmarks to chart a proper course and avoid becoming lost. A successful Navigation Test can also estimate travel times based on geography, cosmography, time of year, weather and so on. Under normal circumstances, a single successful Test each day is sufficient to keep you on track, though the GM may call for additional Tests if there are unusual conditions, such as fluctuating landmasses, swirling eddies of plasma or violent storms.
-
-Extended Care Extended Care speeds the healing process. You can attend a number of patients equal to your Intelligence Bonus. Each patient above this number imposes a cumulative –10 penalty to your Medicae Tests to provide extended care. For Lightly Wounded patients make one Test at the end of each day. For Heavily or Critically Wounded patients, Test once at the end of each week. On a success, your patient removes twice the normal Damage (removing Critical Damage first then normal Damage), plus 1 Damage for each degree of success. On a failure, your patients are not adversely affected, removing Damage at the normal rates. A failure by three or more degrees indicates that all Lightly Wounded or Heavily Wounded characters take 1 Damage—use Sudden Death to resolve Critical Damage. Failing by five or more degrees indicates that all patients take 1d10 Damage—again, use Sudden Death to resolve Critical Damage.
 
 Surface Navigation is used to navigate across a planet’s surface, using logi-compasses, map readouts and geographical knowledge.
 
@@ -4853,25 +4853,33 @@ A Navigation Test usually represents several hours of charting courses, consulti
 
 #### Performer (Advanced) Fellowship
 
-flow of the warp and the immaterium. The most common application of this Skill is to detect the presence or absence of Daemons or other psykers. To do so, make a Psyniscience Test. On a success, you extend your senses out to a number of metres equal to your Perception Bonus plus 1d10. Each degree of success allows you to add 1d10+PB metres to your roll.
-
 Skill Group: Dancer, Musician, Singer, Storyteller. Others may be available with the GM’s discretion.
 
 Use the Performer skill to entertain and enthrall crowds of spectators. The Performer skill may be used to earn an income, much as with Trade. In addition, the Performer skill may be substituted for certain Skills under specific circumstances.
 
-You can also Test to detect unusual psychic phenomena, areas where realspace has been “disrupted”, areas where the immaterium seems to be blocked (or shielded against), and so on. The GM may wish to make the Test in secret depending on just what it is that the psyker may detect.
-
 Charming Performance: You may make a Difficult (–10) Performer (Storyteller) or Performer (Singer) Test instead of Charm, to win round your audience, causing them to respond more favourably to you.
 
-The results of any Psyniscience Test are summarised on the following chart:
-
 Enthralling Performance: You may make a Difficult (–10) Performer (Musician) or Performer (Singer) Test instead of Blather, utterly enthralling and distracting your audience for a moment. This use is subject to the normal rules governing the Blather skill.
-
-Degrees of Success Result Standard Awareness that success the immaterium is being disrupted. One General location from where the phenomena emanates. Two+ Exact location of the individual channelling or blocking the immaterium.
 
 A Performer Test can take a variable amount of time, and can represent anything from a short poem or song to an elaborate and long-winded opera.
 
 Pilot (Advanced, Operator) Agility Skill Group: Civilian Craft, Military Craft, Spacecraft.
+
+The Pilot skill is used to fly anything from small atmospheric craft such as ornithopters and landers, all the way up to spaceship-sized vessels. Piloting a ship under normal conditions does not require a Test. However, Tests may be called for when flying in conditions such as storms, going at excessive speed or attempting dangerous manoeuvres.
+
+When chasing another vehicle, you and your opponent make Opposed Pilot Tests.
+
+A Pilot Test is typically a Half Action, but certain manoeuvres may require more or less time.
+
+Psyniscience (Advanced) Perception You can use the Psyniscience skill to become attuned with the ebb and
+
+flow of the warp and the immaterium. The most common application of this Skill is to detect the presence or absence of Daemons or other psykers. To do so, make a Psyniscience Test. On a success, you extend your senses out to a number of metres equal to your Perception Bonus plus 1d10. Each degree of success allows you to add 1d10+PB metres to your roll.
+
+You can also Test to detect unusual psychic phenomena, areas where realspace has been “disrupted”, areas where the immaterium seems to be blocked (or shielded against), and so on. The GM may wish to make the Test in secret depending on just what it is that the psyker may detect.
+
+The results of any Psyniscience Test are summarised on the following chart:
+
+Degrees of Success Result Standard Awareness that success the immaterium is being disrupted. One General location from where the phenomena emanates. Two+ Exact location of the individual channelling or blocking the immaterium.
 
 Using Psyniscience is a Full Action.
 
@@ -4879,17 +4887,9 @@ Using Psyniscience is a Full Action.
 
 Skill Group: Archaic, Astromancy, Beasts, Bureaucracy, Chymistry, Cryptology, Heraldry, Imperial Creed, Judgement, Legend, Numerology, Occult, Philosophy, Tactica Imperialis.
 
-The Pilot skill is used to fly anything from small atmospheric craft such as ornithopters and landers, all the way up to spaceship-sized vessels. Piloting a ship under normal conditions does not require a Test. However, Tests may be called for when flying in conditions such as storms, going at excessive speed or attempting dangerous manoeuvres.
-
 The Scholastic Lore skill grants you knowledge of a particular scholarly subject. A successful Test enables you to recall pertinent facts and—if you have access to the proper facilities or resources—to do research. Scholastic Lore represents a depth of learning far beyond Common Lore and it requires extensive study.
 
-When chasing another vehicle, you and your opponent make Opposed Pilot Tests.
-
-A Pilot Test is typically a Half Action, but certain manoeuvres may require more or less time.
-
 You make Scholastic Lore Tests to identify an object, creature or place that falls under your particular area of expertise. A successful Test about a subject related to your speciality reveals the basic information. Each
-
-Psyniscience (Advanced) Perception You can use the Psyniscience skill to become attuned with the ebb and
 
 degree of success reveals more information as follows:
 
@@ -4913,8 +4913,6 @@ Chymistry: A knowledge of chemicals, their alchemical applications and their use
 
 Cryptology: An understanding of codes, ciphers, secret languages and numerical keys. This may be used to either crack a code, or create one.
 
-#### Search (Basic) Perception
-
 Heraldry: A grasp of the principles of heraldry, as well as a knowledge of the most common liveries, seals and heraldic devices used in the Imperium.
 
 Imperial Creed: An understanding of the rituals of the Ecclesiarchy, the construction of their temples and the finer points of liturgy. May be used to conduct rituals for others.
@@ -4937,13 +4935,27 @@ Use the Scrutiny skill to make assessments about people you encounter, to determ
 
 Note that Scrutiny does not confer telepathy and cannot be used to reveal all the secrets about a target. Rather, this
 
-Administratum: A collection of acronyms, jargon and procedural formalities used by the Administratum. Note that this is an exceedingly longwinded language.
-
 Skill serves to counteract attempts to manipulate you through Interaction skills such as Charm, Deceive and Intimidate.
 
-Ecclesiarchy: An allegorical language of devotion and politics, full of strange metaphors and specialised High Gothic.
+#### Search (Basic) Perception
 
 Use the Search skill whenever you want to examine an area for concealed objects, clues and anything else that might be hidden. Search differs from Awareness in that you Test Awareness passively, Testing whenever some hidden danger might appear or to notice a small detail as you move past it. Search, on the other hand, represents an active effort to check an area.
+
+A single Search Test is sufficient to cover a small room or area. When an object or individual is deliberately hidden, a Search Test is resolved as an Opposed Test, pitting your Search Test against your target’s Concealment Test.
+
+A Search Test takes a minimum of five minutes, dependent on the area being examined.
+
+#### Secret Tongue (Advanced) Intelligence
+
+Skill Group: Acolyte, Administratum, Ecclesiarchy, Gutter, Military, Tech. Other secret tongues may be available at the GM’s discretion.
+
+Secret Tongue is used to speak and comprehend a particularly obscure and arcane language known to only those of a specific profession, organisation or class. Secret tongues are more like codes than real languages. By the use of signifiers, body language and code words, users can speak in one tongue but use a secret language to impart deeper meaning or to relay a lot of information quickly. Under normal circumstances, Skill Tests are unnecessary if all speakers know the secret language. They may be required in adverse conditions such as communicating in a noisy venue, or during the chaos of battle. Groups of Acolytes may develop their own coded language, unique to their cell. This is represented by the Secret Tongue (Acolyte) skill.
+
+Acolyte: A pre-arranged series of code phrases and inflections intelligible only to a fellow cell member. Note that each cell of Acolytes has a unique version of this language.
+
+Administratum: A collection of acronyms, jargon and procedural formalities used by the Administratum. Note that this is an exceedingly longwinded language.
+
+Ecclesiarchy: An allegorical language of devotion and politics, full of strange metaphors and specialised High Gothic.
 
 Gutter: A pidgin version of Low Gothic spoken by the lowest levels of Imperial society, incorporating a mishmash of colourful slang terms.
 
@@ -4951,29 +4963,17 @@ Military: A selection of coded phrases, jargon, references to ancient battles an
 
 Tech: The Lingua Technis of the Adeptus Mechanicus, comprising of jargon, binary and in some cases low or high frequency sound waves.
 
-A single Search Test is sufficient to cover a small room or area. When an object or individual is deliberately hidden, a Search Test is resolved as an Opposed Test, pitting your Search Test against your target’s Concealment Test.
-
 A Secret Tongue Test is usually a Free Action.
-
-A Search Test takes a minimum of five minutes, dependent on the area being examined.
 
 #### Security (Advanced) Agility
 
 You can use the Security skill to bypass locks and other security systems. The Difficulty of the Test depends on the quality of the defence. Generally one Test is sufficient, but more complicated systems may require additional Tests or degrees of success.
 
-#### Secret Tongue (Advanced) Intelligence
-
-Skill Group: Acolyte, Administratum, Ecclesiarchy, Gutter, Military, Tech. Other secret tongues may be available at the GM’s discretion.
-
 A Security Test takes one minute, with each degree of success reducing this time by ten seconds.
-
-Secret Tongue is used to speak and comprehend a particularly obscure and arcane language known to only those of a specific profession, organisation or class. Secret tongues are more like codes than real languages. By the use of signifiers, body language and code words, users can speak in one tongue but use a secret language to impart deeper meaning or to relay a lot of information quickly. Under normal circumstances, Skill Tests are unnecessary if all speakers know the secret language. They may be required in adverse conditions such as communicating in a noisy venue, or during the chaos of battle. Groups of Acolytes may develop their own coded language, unique to their cell. This is represented by the Secret Tongue (Acolyte) skill.
 
 #### Shadowing (Advanced) Agility
 
 The Shadowing skill allows you to follow another creature or vehicle without being seen. Shadowing differs from Concealment in that you are moving while masking your presence, often slipping from one place of cover to another or, if that is not possible, acting as if you are doing something else, such as reading through a data-slate, scrutinizing a wanted poster or anything else that makes you blend in with your environment. A Shadowing Test is always an Opposed Test, pitting your Skill against your opponent’s Awareness skill (or half their Perception if they do not have the Awareness skill).
-
-Acolyte: A pre-arranged series of code phrases and inflections intelligible only to a fellow cell member. Note that each cell of Acolytes has a unique version of this language.
 
 A single Shadowing Test is sufficient to follow your opponent unseen for one minute.
 
@@ -4981,9 +4981,25 @@ A single Shadowing Test is sufficient to follow your opponent unseen for one min
 
 #### Silent Move (Basic) Agility
 
-sometimes even its own language. Under normal circumstances, Tests are unnecessary if all speakers know the language.
-
 Use the Silent Move skill whenever you want to creep about without making a noise. The Difficulty depends on the surface on which you walk—broken glass, twigs, gravel and so on, can all make extra noise. A Silent Move Test is always an Opposed Test, pitting your Skill against your opponent’s Awareness skill (or half their Perception if they do not have the Awareness skill).
+
+A Silent Move Test is usually a Free Action made as part of a Move Action.
+
+#### Sleight of Hand (Advanced) Agility
+
+The Sleight of Hand skill is used to palm objects, pick pockets or perform tricks with small items like coins and cards. The smaller the object, the easier it is to pick up, which is reflected in the task’s Difficulty as set by the GM. In most cases, a Sleight of Hand Test is an Opposed Test, pitting your Skill against your opponent’s Awareness skill (or half their Perception if they do not have the Awareness skill).
+
+You may also opt to use Sleight of Hand instead of Gamble to hide cards up your sleeve or palm dice. See the Gamble skill for more information.
+
+Sleight of Hand is usually a Half Action. You may make a Sleight of Hand Test as a Free Action, but you worsen the Difficulty by –10.
+
+#### Speak Language (Advanced) Intelligence
+
+Skill Group: High Gothic, Hive Dialect, Low Gothic, Ship Dialect, Tribal Dialect. Other languages may be available at the GM’s discretion.
+
+The Speak Language skill is used to communicate with others using a common tongue. Although the people of the Imperium are widely scattered, they are united by an official tongue—that of Low Gothic. However, every world has its own local dialects and peculiarities, and
+
+sometimes even its own language. Under normal circumstances, Tests are unnecessary if all speakers know the language.
 
 High Gothic: The language of nobility, law and Ecclesiarchy liturgy.
 
@@ -4995,27 +5011,11 @@ Ship Dialect: Code, slang and idiom unique to a given vessel.
 
 Tribal Dialect: The rough and primitive tongue spoken by the natives of a particular planet.
 
-A Silent Move Test is usually a Free Action made as part of a Move Action.
-
 A Speak Language Test is usually a Free Action.
-
-#### Sleight of Hand (Advanced) Agility
-
-The Sleight of Hand skill is used to palm objects, pick pockets or perform tricks with small items like coins and cards. The smaller the object, the easier it is to pick up, which is reflected in the task’s Difficulty as set by the GM. In most cases, a Sleight of Hand Test is an Opposed Test, pitting your Skill against your opponent’s Awareness skill (or half their Perception if they do not have the Awareness skill).
 
 #### Communicating Without Language
 
 In a place as vast as the Imperium, player characters are likely to encounter xenos that are not enlightened by the glory of the Emperor and are ignorant of the favoured tongue. Whilst many Acolytes may be inclined to purge the xenos with a well-placed shot from a bolter, there may be times when communication is necessary. In these cases, a character must use pantomime to get his point across. To do so, the character must make a Fellowship Test and the target must make an Intelligence Test. Obviously, phrases such as “he’s behind you” are relatively easy to deliver, whilst more complicated comments might be very difficult, or even impossible to deliver. Each degree of success on the Fellowship Test grants the target a +10 bonus to its Intelligence Test to figure out what the character is saying. A failed Fellowship Test indicates that the message is incomprehensible. A failed Intelligence Test means the wrong message comes across, which may result in unfortunate consequences.
-
-You may also opt to use Sleight of Hand instead of Gamble to hide cards up your sleeve or palm dice. See the Gamble skill for more information.
-
-Sleight of Hand is usually a Half Action. You may make a Sleight of Hand Test as a Free Action, but you worsen the Difficulty by –10.
-
-#### Speak Language (Advanced) Intelligence
-
-Skill Group: High Gothic, Hive Dialect, Low Gothic, Ship Dialect, Tribal Dialect. Other languages may be available at the GM’s discretion.
-
-The Speak Language skill is used to communicate with others using a common tongue. Although the people of the Imperium are widely scattered, they are united by an official tongue—that of Low Gothic. However, every world has its own local dialects and peculiarities, and
 
 #### Survival (Advanced) Intelligence
 
@@ -5057,29 +5057,13 @@ A Tracking Test is a Free Action made as part of a Move Action.
 
 #### Trade (Advanced, Crafting) Various
 
-Tanner: Used to prepare and tan hides.
-
-Technomat: Used to maintain mechanical and tech items, often without any understanding of a machine’s true purpose.
-
 Skill Group: Agri (S), Apothecary (Int), Armourer (S), Artist (Ag), Cartographer (Ag), Cook (Int), Copyist (Int), Embalmer (Int), Mason (Ag), Merchant (Fel), Miner (S), Prospector (S), Scrimshawer (Ag), Smith (S), Soothsayer (Fel) Tanner (S), Technomat (Int), Valet (Fel) and Wright (Int). Others may be available at the GM’s discretion.
 
-Valet: Used to refine the appearance, give droll asides and tend to the needs of superiors in a gentlemanly fashion.
-
-Wright: Used to assess, design and construct buildings, vehicles and the like.
-
-#### Wrangling (Advanced) Intelligence
-
 Having a Trade skill indicates that you know how to practice a trade or craft. With this Skill, you can make a living or create items suited to your trade. You can also make a Trade Test to identify the handiwork of a particular craftsman, or to know something about a particular item. See page 96 for rules on Crafting.
-
-This Skill may be used in order to ride domesticated animals of appropriate size.
-
-The Wrangling skill also allows you to care for and control domesticated animals, like bloodhounds, Spike Pigs, horses, Grox and the like. Routine care and feeding requires no Test. Tests are most commonly made to spot developing illnesses or signs of discomfort, or for special grooming (preparing a mount for a parade, for instance).
 
 A Trade Test normally represents a day’s hard work. A Trade Test made to identify an item or craftsman is usually a Full Action, during which time the tradesman sucks his teeth and sighs before making his prognosis.
 
 Agri: Used to grow, care and harvest crops and animals.
-
-Wrangling can also be used to train animals to perform tricks and obey simple commands. Properly training an animal takes some time. Tests should be made once a week during training. A simple trick can be learned with one successful Test, a moderately difficult trick can be learned with three successful Tests and a difficult trick can be learned with ten successful Tests. Common tricks include guarding, fetching, attacking, and so on.
 
 Apothecary: Used to blend and prepare herbal remedies.
 
@@ -5091,8 +5075,6 @@ Cook: Used to create and identify food.
 
 Copyist: Used to swiftly copy text, illuminate manuscripts and forge written material.
 
-You may also use this Skill to befriend animals. Domestic animals are always friendly to you. Wild animals or those trained to be hostile (like attack dogs) can be calmed with a successful Test. GMs may impose penalties for particularly loyal or ornery animals.
-
 Embalmer: Used to prepare and preserve corpses.
 
 Mason: Used to assess and construct stone buildings.
@@ -5101,17 +5083,35 @@ Merchant: Used to find, bargain and sell trade goods.
 
 Miner: Used to extract minerals, maintain mines and identify common hazards.
 
-Wrangling is of no use against cyberanimals such as familiars, even if they are built to resemble an animal.
-
 Prospector: Used to find and identify valuable materials.
-
-A Wrangling Test takes a variable amount of time, depending on what the character is attempting to accomplish. Training an animal takes at least a week of hard work, whereas attempting to befriend an animal is a Full Action.
 
 Scrimshawer: Used to inscribe patterns, text and imagery onto materials.
 
 Smith: Used to forge metals into shape.
 
 Soothsayer: Used to give the appearance of telling the future.
+
+Tanner: Used to prepare and tan hides.
+
+Technomat: Used to maintain mechanical and tech items, often without any understanding of a machine’s true purpose.
+
+Valet: Used to refine the appearance, give droll asides and tend to the needs of superiors in a gentlemanly fashion.
+
+Wright: Used to assess, design and construct buildings, vehicles and the like.
+
+#### Wrangling (Advanced) Intelligence
+
+This Skill may be used in order to ride domesticated animals of appropriate size.
+
+The Wrangling skill also allows you to care for and control domesticated animals, like bloodhounds, Spike Pigs, horses, Grox and the like. Routine care and feeding requires no Test. Tests are most commonly made to spot developing illnesses or signs of discomfort, or for special grooming (preparing a mount for a parade, for instance).
+
+Wrangling can also be used to train animals to perform tricks and obey simple commands. Properly training an animal takes some time. Tests should be made once a week during training. A simple trick can be learned with one successful Test, a moderately difficult trick can be learned with three successful Tests and a difficult trick can be learned with ten successful Tests. Common tricks include guarding, fetching, attacking, and so on.
+
+You may also use this Skill to befriend animals. Domestic animals are always friendly to you. Wild animals or those trained to be hostile (like attack dogs) can be calmed with a successful Test. GMs may impose penalties for particularly loyal or ornery animals.
+
+Wrangling is of no use against cyberanimals such as familiars, even if they are built to resemble an animal.
+
+A Wrangling Test takes a variable amount of time, depending on what the character is attempting to accomplish. Training an animal takes at least a week of hard work, whereas attempting to befriend an animal is a Full Action.
 
 <!-- page 110 -->
 
@@ -5187,15 +5187,9 @@ Luminen Shock Tech-Priest 1d10+3 Energy Damage Shock. Causes Fatigue. Maglev Gra
 
 #### Air of Authority
 
-move at your Half Move rate as a Free Action. Your opponent may not take the customary free attack.
-
 Prerequisites: Fellowship 30.
 
 You exude a natural aura of command, instilling subservience in all around you. On a successful Command Test, you may affect a number of targets equal to 1d10 plus your Fellowship Bonus. Such is the authority in your voice that even those who are not in your service jump to attention when you speak. You may attempt to get non-servants to follow your commands by making a Command Test with a –10 penalty.
-
-#### Autosanguine
-
-Ancient and blessed technology filters your blood. Handed down from generations past, your implants repair minor injuries. For the purposes of healing, you are always considered to be Lightly Wounded. In addition, you naturally heal at an increased rate, removing 2 points of Damage each day. Your autosanguinators also sooth the minor pains and sores caused by the blessed metal of your implants pressing upon your weak flesh. This has no game effect, but does make you slightly less irritable than before.
 
 #### Ambidextrous
 
@@ -5203,13 +5197,7 @@ Prerequisites: Agility 30.
 
 You can use either hand equally well. You do not take the normal –20 penalty for making attacks with your secondary hand.
 
-#### Basic Weapon Training
-
 Special: If you have the Two-Weapon Wielder talent, the penalty for making attacks with both weapons in the same Turn drops to –10.
-
-Talent Groups: Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP.
-
-You have received Basic Weapon Training in a group of weapons, and can use them without penalty.
 
 #### Armour of Contempt
 
@@ -5217,31 +5205,43 @@ Prerequisites: Willpower 40.
 
 You drape yourself in the armour of scorn and hatred. Whenever you would gain Corruption Points, reduce the amount you would earn by 1. In addition, you may Test Willpower as a Free Action to ignore the effects of your accumulated Corruption for one Round.
 
-#### Battle Rage
-
-Prerequisites: Frenzy talent.
-
-Despite your frenzied nature, you remain in control when engaging in melee. You can spend reactions to Parry while Frenzied.
-
 #### Arms Master
-
-#### Berserk Charge
 
 Prerequisites: Ballistic Skill 30, Basic Weapon Training in at least two groups of weapons.
 
-You hurl yourself at your enemies with reckless abandon, using the force of your Charge to add force to your strikes. When you make a Charge manoeuvre you gain a +20 bonus to Weapon Skill instead of the usual +10.
-
 Such is your skill with a gun that you are able to pick up an unfamiliar weapon and use it as though you had trained with it for years. You can use ranged weapons you do not have training in at –10 rather than –20.
-
-#### Binary Chatter
-
-You are adept at controlling servitors. Gain a +10 bonus to any attempt to instruct, program or question servitors.
 
 #### Assassin Strike
 
 Prerequisites: Agility 40, Acrobatics.
 
 You are like a serene dancer when engaged in combat, leaping and spiralling between dismembered corpses like some butcher ballerina. Whenever you engage an opponent and make a melee attack, you may make an Acrobatics Test to
+
+move at your Half Move rate as a Free Action. Your opponent may not take the customary free attack.
+
+#### Autosanguine
+
+Ancient and blessed technology filters your blood. Handed down from generations past, your implants repair minor injuries. For the purposes of healing, you are always considered to be Lightly Wounded. In addition, you naturally heal at an increased rate, removing 2 points of Damage each day. Your autosanguinators also sooth the minor pains and sores caused by the blessed metal of your implants pressing upon your weak flesh. This has no game effect, but does make you slightly less irritable than before.
+
+#### Basic Weapon Training
+
+Talent Groups: Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP.
+
+You have received Basic Weapon Training in a group of weapons, and can use them without penalty.
+
+#### Battle Rage
+
+Prerequisites: Frenzy talent.
+
+Despite your frenzied nature, you remain in control when engaging in melee. You can spend reactions to Parry while Frenzied.
+
+#### Berserk Charge
+
+You hurl yourself at your enemies with reckless abandon, using the force of your Charge to add force to your strikes. When you make a Charge manoeuvre you gain a +20 bonus to Weapon Skill instead of the usual +10.
+
+#### Binary Chatter
+
+You are adept at controlling servitors. Gain a +10 bonus to any attempt to instruct, program or question servitors.
 
 #### Blademaster
 
@@ -5285,17 +5285,9 @@ Prerequisites: Weapon Skill 30.
 
 Through a combination of reflex and perception you are able to keep many more opponents at bay in melee than a lesser skilled Acolyte might. Opponents fighting you in hand-to-hand gain no bonuses for outnumbering you.
 
-#### Crushing Blow
-
-Prerequisites: Strength 40.
-
 #### Concealed Cavity
 
-#### Dark Soul
-
 You have a small compartment hidden upon your person. This might be a pouch within your flesh, or a chamber fitted into one of your cybernetic implants. You may conceal one small item, no bigger than the palm of your hand, within this cavity. The compartment may be discovered on a Difficult (–10) Search Test. If the searcher employs additional technology, such as a medicae scanner or chem-sniffer, this difficulty is reduced to Ordinary (+10).
-
-#### Deadeye Shot
 
 #### Corpus Conversion
 
@@ -5303,17 +5295,11 @@ Prerequisites: Psy Rating 2.
 
 You can siphon the health of your physical body to fuel your powers. For every 2 points of Damage you voluntarily take, you may add your Willpower Bonus to your Power Roll. Using this Talent is a Free Action.
 
-#### Decadence
-
 #### Counter-attack
 
 Prerequisites: Weapon Skill 40.
 
 You are skilled at switching from defence to attack in the blink of an eye. When you successfully Parry an opponent’s attack, you may immediately make an attack against that opponent using the weapon with which you Parried. This attack takes a –20 penalty to the Test.
-
-#### Deflect Shot
-
-Prerequisites: Agility 50.
 
 #### Crack Shot
 
@@ -5321,25 +5307,53 @@ Prerequisites: Ballistic Skill 40.
 
 You are able to target your shots at the places where they will inflict more harm. When your ranged attack deals Critical Damage, you deal an extra 2 points.
 
-#### Die Hard
-
 #### Crippling Strike
 
 Prerequisites: Weapon Skill 50.
 
 You are able to land your blows in the spot where they will inflict the most harm.
 
-#### Disarm
-
 Whenever you deal Critical Damage to an opponent using a melee weapon, you may deal an additional 1d5–1 points.
+
+#### Crushing Blow
+
+Prerequisites: Strength 40.
+
+Your melee strikes land with force enough to shatter bone. You add +2 to Damage you inflict in melee.
+
+#### Dark Soul
+
+Your soul is darkly stained, making you resilient to the effects of Corruption. Whenever you are called to make a Malignancy Test, you take half the normal penalty. See Chapter VIII: The Game Master, page 238 for details on Corruption.
+
+#### Deadeye Shot
+
+Prerequisites: Ballistic Skill 30.
+
+You always hit an opponent right between the eyes… or wherever else you intended to hit him. When making a Called Shot, you take only a –10 penalty instead of the normal –20.
+
+#### Decadence
+
+Prerequisites: Toughness 30.
+
+Either through mental and physical conditioning or long years of abuse, your body has built up a tolerance to chemicals. When drinking alcohol or similar beverages, you do not pass out until you have failed a number of Toughness Tests equal to twice your Toughness Bonus. You also gain a +10 bonus to tests made to continue using drugs within 24 hours.
+
+#### Deflect Shot
+
+Prerequisites: Agility 50.
+
+You are able to knock aside Thrown weapons and shots fired from Primitive weapons. You may spend a Reaction to Parry an incoming ranged attack so long as the attack is from a Primitive or Thrown weapon.
+
+#### Die Hard
+
+Prerequisites: Willpower 40.
+
+It takes more than most to finish you off. When you suffer from Blood Loss, you may roll twice to avoid death.
+
+#### Disarm
 
 Prerequisites: Agility 30.
 
 You are able to knock your opponent’s weapons from their hands. When engaged with an opponent wielding a melee weapon, you may use a Full Action to disarm your foe by making an Opposed Weapon Skill Test. If you beat your opponent, he drops his weapon to his feet. Should you get three or more degrees of success, you not only disarm him but also take his weapon from him!
-
-Your melee strikes land with force enough to shatter bone. You add +2 to Damage you inflict in melee.
-
-Your soul is darkly stained, making you resilient to the effects of Corruption. Whenever you are called to make a Malignancy Test, you take half the normal penalty. See Chapter VIII: The Game Master, page 238 for details on Corruption.
 
 #### Discipline Focus
 
@@ -5347,53 +5361,29 @@ Talent Groups: Biomancy, Divination, Pyromancy, Telekinetics, Telepathy. Prerequ
 
 You devote a great deal of time and effort into mastering your Discipline. Choose one of your Disciplines. You gain a +2 to Power Rolls made to manifest any powers of this Discipline.
 
-Prerequisites: Ballistic Skill 30.
-
-You always hit an opponent right between the eyes… or wherever else you intended to hit him. When making a Called Shot, you take only a –10 penalty instead of the normal –20.
-
 #### Disturbing Voice
 
 You have a sinister and upsetting voice. This may be due to infrasonic cadences produced by a vox synthesiser, interrogation training or just an inborn air of malice. You gain +10 bonus to all Intimidate or Interrogation Tests when you use your voice. You take a –10 penalty to Fellowship Tests when dealing with persons who are likely to be off put by your manner (psykers, small children, nervous Grox and so on).
-
-Prerequisites: Toughness 30.
-
-Either through mental and physical conditioning or long years of abuse, your body has built up a tolerance to chemicals. When drinking alcohol or similar beverages, you do not pass out until you have failed a number of Toughness Tests equal to twice your Toughness Bonus. You also gain a +10 bonus to tests made to continue using drugs within 24 hours.
 
 #### Double Team
 
 You fight best shoulder to shoulder with a loyal ally. When ganging up on an opponent with an ally, you gain an additional +10 bonus to Weapon Skill Tests. If you both have this Talent you both gain an additional +10 bonus, for a total of +20. This bonus is in addition to the normal bonuses gained from outnumbering an opponent.
 
-You are able to knock aside Thrown weapons and shots fired from Primitive weapons. You may spend a Reaction to Parry an incoming ranged attack so long as the attack is from a Primitive or Thrown weapon.
-
 #### Dual Shot
 
 Prerequisites: Agility 40, Two- Weapon Wielder.
-
-Prerequisites: Willpower 40.
-
-It takes more than most to finish you off. When you suffer from Blood Loss, you may roll twice to avoid death.
 
 You are able to focus the firepower of two guns to maximise the impact. When armed with two pistols, you
 
 <!-- page 116 -->
 
-#### Favoured by the Warp
-
 can fire both simultaneously as a Full Action. Make a single Ballistic Skill Test. On a success, you hit the target with both shots.
-
-Prerequisite: Willpower 35.
-
-Whenever a Power Roll triggers Psychic Phenomena, you may roll two dice on that table and take the more favourable result.
 
 #### Dual Strike
 
 Prerequisites: Agility 40, Two- Weapon Wielder.
 
-#### Fearless
-
 You are able to focus your melee attacks to maximise the impact. When armed with two melee weapons, you can attack with both simultaneously as a Full Action. Make a single Weapon Skill Test. On a success, you hit the target with both weapons.
-
-Whether through fervent loyalty or a derangement of the mind, you are impossible to frighten or unnerve. You are immune to the effects of Fear and Pinning, but to disengage from combat or back down from a fight you must first succeed on a Willpower Test.
 
 #### Electrical Succour
 
@@ -5417,6 +5407,16 @@ Talent Groups: All Exotic Weapons.
 
 You have received Exotic Weapon Training in a single exotic weapon, and can use it without penalty.
 
+#### Favoured by the Warp
+
+Prerequisite: Willpower 35.
+
+Whenever a Power Roll triggers Psychic Phenomena, you may roll two dice on that table and take the more favourable result.
+
+#### Fearless
+
+Whether through fervent loyalty or a derangement of the mind, you are impossible to frighten or unnerve. You are immune to the effects of Fear and Pinning, but to disengage from combat or back down from a fight you must first succeed on a Willpower Test.
+
 #### Feedback Screech
 
 Prerequisites: Tech-Priest (Respirator Unit).
@@ -5426,8 +5426,6 @@ By muttering illogical formulae under your breath, you are able to foment rebell
 <!-- page 117 -->
 
 #### Ferric Lure
-
-#### Flagellant
 
 Prerequisites: Tech-Priest (Electoo inductor/Potentia coil).
 
@@ -5439,15 +5437,27 @@ Prerequisites: Tech-Priest (Electoo inductor/Potentia coil), Ferric Lure.
 
 You can call an unsecured metal object that you can see to your hand. You may summon objects of up to 2 kilograms per point of your Willpower Bonus. The object must be within a 40 metre radius. You must make a Willpower Test and spend a Full Action to enact this rite.
 
+#### Flagellant
+
+You have dedicated your pain to the service of the Emperor. Each day, you must spend twenty minutes praying and inflicting 1 point of Damage upon yourself. You may not treat this Damage or allow it to be healed. Once you have castigated your flesh, you gain a +10 bonus to Willpower Tests made to resist mind control or Malignancy. Additionally, if you have the Frenzy talent, you may enter a frenzied state as a Free Action. Should you fail to flagellate yourself on any given day, you take a –5 penalty to all Tests due to shame and guilt.
+
 #### Foresight
+
+Prerequisites: Intelligence 30.
+
+You are adept at identifying the consequences of any action. If you take some time to consider what you are doing, you can deduce the best action for success. You may spend ten minutes contemplating a problem to gain a +10 bonus to your next relevant Intelligence Test.
 
 #### Frenzy
 
+You can incite yourself into a frothing rage. You must spend one Round psyching yourself up (howling, beating yourself or injecting psychosisinducing drugs). The next round you lose control and go berserk, gaining a +10 bonus to Strength and Willpower but a –10 penalty to Weapon Skill and Intelligence. You must attack the nearest enemy in melee combat and you may not flee, retreat or Parry. When possible, you must use the All- Out Attack Manoeuvre. You remain frenzied for the duration of the combat. Some creatures, particularly certain types of Daemon, do not need to spend a Round inciting the frenzy—they are either permanently Frenzied or can Frenzy at will. Unless you have a Talent that allows you to do so, you may not use Psychic Powers whilst in Frenzy.
+
 #### Furious Assault
 
-Out Attack Manoeuvre, you may spend your Reaction to make an extra attack (this extra attack retains any bonuses or penalties of the original attack).
+Prerequisites: Weapon Skill 35.
 
-You have dedicated your pain to the service of the Emperor. Each day, you must spend twenty minutes praying and inflicting 1 point of Damage upon yourself. You may not treat this Damage or allow it to be healed. Once you have castigated your flesh, you gain a +10 bonus to Willpower Tests made to resist mind control or Malignancy. Additionally, if you have the Frenzy talent, you may enter a frenzied state as a Free Action. Should you fail to flagellate yourself on any given day, you take a –5 penalty to all Tests due to shame and guilt.
+Your blows follow one another in quick succession, raining down on your opponents like fiery bolts. Whenever you hit an opponent whilst using the All-
+
+Out Attack Manoeuvre, you may spend your Reaction to make an extra attack (this extra attack retains any bonuses or penalties of the original attack).
 
 #### Good Reputation
 
@@ -5457,15 +5467,9 @@ You are well respected within your social group or organisation. You gain an add
 
 #### Gun Blessing
 
-Prerequisites: Intelligence 30.
-
 Prerequisites: Tech-Priest (Electoo inductor/Potentia coil).
 
-You are adept at identifying the consequences of any action. If you take some time to consider what you are doing, you can deduce the best action for success. You may spend ten minutes contemplating a problem to gain a +10 bonus to your next relevant Intelligence Test.
-
 With a wave you can unjam a number of guns equal to your Intelligence Bonus. You may bless any weapon in a 10 metre radius. To do so, make an Intelligence Test. A success indicates that you have rallied the spirits of the weapons. This blessing is a Full Action.
-
-You can incite yourself into a frothing rage. You must spend one Round psyching yourself up (howling, beating yourself or injecting psychosisinducing drugs). The next round you lose control and go berserk, gaining a +10 bonus to Strength and Willpower but a –10 penalty to Weapon Skill and Intelligence. You must attack the nearest enemy in melee combat and you may not flee, retreat or Parry. When possible, you must use the All- Out Attack Manoeuvre. You remain frenzied for the duration of the combat. Some creatures, particularly certain types of Daemon, do not need to spend a Round inciting the frenzy—they are either permanently Frenzied or can Frenzy at will. Unless you have a Talent that allows you to do so, you may not use Psychic Powers whilst in Frenzy.
 
 #### Gunslinger
 
@@ -5481,11 +5485,7 @@ The best way to stay alive is to keep on moving, no matter what might come your 
 
 #### Hardy
 
-Prerequisites: Weapon Skill 35.
-
 Prerequisites: Toughness 40.
-
-Your blows follow one another in quick succession, raining down on your opponents like fiery bolts. Whenever you hit an opponent whilst using the All-
 
 For the purposes of removing Damage, you are always considered to be Lightly Wounded.
 
@@ -5493,31 +5493,13 @@ For the purposes of removing Damage, you are always considered to be Lightly Wou
 
 #### Hatred
 
-#### Into the Jaws of Hell
-
 Talent Groups: Criminals, Cult (specific), Daemons, Xeno (specific), Psykers, Heretics, Mutants.
 
-Prerequisites: Iron Discipline.
-
-Such is the fervour and loyalty you inspire in your followers that they would follow you wherever you lead, even in search of the dread Tyrant Star. Whilst you are visible to them, your minions are immune to Fear and Pinning.
-
 You have reason to hate one particular race or organisation, and your malice hones your melee attacks. Choose one race or group from those listed above. When fighting opponents that qualify as members of that group, you gain a +10 bonus to all Weapon Skill Tests made to attack them.
-
-#### Iron Discipline
-
-Prerequisites: Willpower 30, Command.
-
-Not through mercy and kindness but through a stern demeanour and a sense of justice do you inspire loyalty in your followers. So long as you are visible to them, your minions may reroll failed Willpower Tests made to resist Fear and Pinning.
 
 Heavy Weapon Training Talent Groups: Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP.
 
 You know how to use one particular type of heavy weapon, and can use weapons of that type without penalty.
-
-#### Iron Jaw
-
-Prerequisites: Toughness 40.
-
-You are made of sturdy stuff and can weather minor blows. When you become Stunned you may make a Toughness Test to shrug off its effects.
 
 #### Heightened Senses
 
@@ -5525,23 +5507,11 @@ Talent Groups: Sight, Sound, Smell, Taste, Touch.
 
 One of your senses is better than average. When you gain this Talent, select one of the five senses. You gain a +10 bonus to any Tests involving this sense.
 
-#### Jaded
-
-Prerequisites: Willpower 30.
-
-You have seen the worst the galaxy has to throw at you to the point that you are acclimatised to the worst horrors. You never gain Insanity Points from the sight of blood, death or violence, or indeed any mundane horror. Supernatural terrors still affect you as normal, however.
-
 #### Hip Shooting
 
 Prerequisites: Ballistic Skill 40, Agility 40.
 
 You are able to shoot whilst on the move. As a Full Action, you may simultaneously move up to your Full Move rate and make a single attack with a pistol.
-
-#### Leap Up
-
-Prerequisites: Agility 30.
-
-You are hard to keep down. You may stand up as a Free Action.
 
 #### Independent Targeting
 
@@ -5549,15 +5519,45 @@ Prerequisites: Ballistic Skill 40.
 
 You are skilled enough with firearms that you can fire in two directions at once. When firing two weapons at once, you may attack targets that are more than 10 metres apart.
 
+#### Insanely Faithful
+
+You take refuge in your madness. When rolling to determine the effects of Shock, you may roll twice and take the better result.
+
+#### Into the Jaws of Hell
+
+Prerequisites: Iron Discipline.
+
+Such is the fervour and loyalty you inspire in your followers that they would follow you wherever you lead, even in search of the dread Tyrant Star. Whilst you are visible to them, your minions are immune to Fear and Pinning.
+
+#### Iron Discipline
+
+Prerequisites: Willpower 30, Command.
+
+Not through mercy and kindness but through a stern demeanour and a sense of justice do you inspire loyalty in your followers. So long as you are visible to them, your minions may reroll failed Willpower Tests made to resist Fear and Pinning.
+
+#### Iron Jaw
+
+Prerequisites: Toughness 40.
+
+You are made of sturdy stuff and can weather minor blows. When you become Stunned you may make a Toughness Test to shrug off its effects.
+
+#### Jaded
+
+Prerequisites: Willpower 30.
+
+You have seen the worst the galaxy has to throw at you to the point that you are acclimatised to the worst horrors. You never gain Insanity Points from the sight of blood, death or violence, or indeed any mundane horror. Supernatural terrors still affect you as normal, however.
+
+#### Leap Up
+
+Prerequisites: Agility 30.
+
+You are hard to keep down. You may stand up as a Free Action.
+
 #### Light Sleeper
 
 Prerequisites: Perception 30.
 
 You are a light sleeper and remain alert when most would be fast asleep. You are always assumed to be awake, even if you are asleep, for the purposes of making Awareness Tests, being Surprised or getting up in a hurry. The downside is that you often feel tired during the day and as a result are grumpy or distracted.
-
-#### Insanely Faithful
-
-You take refuge in your madness. When rolling to determine the effects of Shock, you may roll twice and take the better result.
 
 #### Lightning Attack
 
@@ -5587,8 +5587,6 @@ With the proper prayer and projection of will, you are able to strike at the ene
 
 <!-- page 119 -->
 
-#### Maglev Grace
-
 direct this energy against a single target within 10 metres. The target takes Energy Damage equal to 1d10 plus your Willpower Bonus.
 
 Each time you use this Talent, you gain a level of Fatigue.
@@ -5601,27 +5599,41 @@ You have learnt how to lend your life force to technology. On a successful Tough
 
 Difficulty Example Ordinary (+10) Chemical battery, glow globe. Challenging (+0) Las gun charge pack,
 
-#### Maglev Transcendence
-
 data-slate, personal heater. Difficult (–10) Overcharge pack, air conditioning unit, servoskull. Hard (–20) Land speeder engine, lascannon charge pack, servitor. Very Hard (–30) Industrial press, cogitator engine, xenos tech.
 
 Note that at the GM’s discretion, some technology is simply too arcane, broken or power-hungry for you to be able to activate. Each time you use this Talent, you gain a level of Fatigue.
 
 #### Luminen Shock
 
-#### Marksman
-
 Prerequisites: Tech-Priest (Electoo inductor/Potentia coil).
 
 By focusing your bio-electrical energy through electoo inductors, you are able to damage your opponents. You must touch your enemy for this ability to work. In combat, you must either make a successful Weapon Skill Test or be Grappling to deliver the blast. Each Luminen Shock deals 1d10+3 points of Energy Damage. Each time you use this Talent, you gain a level of Fatigue.
 
-Prerequisites: Medicae +10.
-
-Tests. If you are treating a Heavily or Critically Wounded patient, a successful Test heals 2 Wounds instead of the normal 1. If this character is in danger of losing a limb from a Critical Hit (see Chapter VII: Playing the Game), you also provide the patient with a +20 bonus to the Toughness Test to resist limb loss.
+#### Maglev Grace
 
 Prerequisites: Tech-Priest (Potentia coil).
 
 By long hours of rote learning, you have mastered one of the miracles of the Omnissiah. By spending a Half Action, you may hover 20–30 centimetres off the ground for a number of minutes equal to 1d10 plus your Toughness Bonus. You may move at your normal walking pace and must employ a Half Action each round to concentrate on maintaining the rite. You may activate this rite whilst falling to slow your rate of descent. Treat all falling Damage as 1d10+3 Impact Damage. Each Maglev Grace exhausts the power stored in your potentia coil, and thus you may only use this rite once in every twelve hour period.
+
+#### Maglev Transcendence
+
+Prerequisites: Tech-Priest (Potentia coil), Maglev Grace.
+
+Devotion to the Machine God has granted you greater knowledge of miracles. As a Half Action, you may hover 20–30 centimetres off the ground for a number of minutes equal to 2d10 plus your Toughness Bonus. You may move at your normal running speed and must employ a Half Action each Round to concentrate on maintaining your rite. You may activate this rite whilst falling to produce a controlled descent. Provided that this rite is active when you reach the ground, then you take no Damage from falling. You may enact this rite twice in every twelve hour period.
+
+#### Marksman
+
+Prerequisites: Ballistic Skill 35.
+
+Distance is no object with a gun in your hand, and you are just as adept at picking off far away targets as those nearby. You suffer no penalties for shooting at Long or Extended range.
+
+#### Master Chirurgeon
+
+Prerequisites: Medicae +10.
+
+You are trained in the most advanced medical techniques known to man. You gain a +10 bonus on all Medicae
+
+Tests. If you are treating a Heavily or Critically Wounded patient, a successful Test heals 2 Wounds instead of the normal 1. If this character is in danger of losing a limb from a Critical Hit (see Chapter VII: Playing the Game), you also provide the patient with a +20 bonus to the Toughness Test to resist limb loss.
 
 #### Master Orator
 
@@ -5635,10 +5647,6 @@ Prerequisites: Tech-Priest (Cyber Mantle/Cranial Circuitry). Talent Groups: Gun,
 
 You have been given the appropriate training, initiation and hypnodoctrination to use a particular type of mechadendrite.
 
-Prerequisites: Tech-Priest (Potentia coil), Maglev Grace.
-
-Devotion to the Machine God has granted you greater knowledge of miracles. As a Half Action, you may hover 20–30 centimetres off the ground for a number of minutes equal to 2d10 plus your Toughness Bonus. You may move at your normal running speed and must employ a Half Action each Round to concentrate on maintaining your rite. You may activate this rite whilst falling to produce a controlled descent. Provided that this rite is active when you reach the ground, then you take no Damage from falling. You may enact this rite twice in every twelve hour period.
-
 #### Meditation
 
 By putting your mind at rest and entering a trance you can repair the hurts of your body. You must succeed on a Willpower Test. If so, for every ten minutes you remain in a trance, you remove one level of Fatigue.
@@ -5649,19 +5657,11 @@ Talent Groups: Primitive, Chain, Shock, Power.
 
 You have received basic training in a group of hand-to-hand weaponry, and can use them without penalty.
 
-Prerequisites: Ballistic Skill 35.
-
-Distance is no object with a gun in your hand, and you are just as adept at picking off far away targets as those nearby. You suffer no penalties for shooting at Long or Extended range.
-
 #### Mental Fortress
 
 Prerequisites: Willpower 50, Strong Minded.
 
 You are trained to aggressively resist psychic attacks. Whenever you are the target of a psychic attack, you force the psyker to make a Willpower Test. On a failure, the psyker takes 1d10 points of Damage plus 1 Damage per point of your Willpower Bonus. This Damage is
-
-#### Master Chirurgeon
-
-You are trained in the most advanced medical techniques known to man. You gain a +10 bonus on all Medicae
 
 <!-- page 120 -->
 
@@ -5683,19 +5683,19 @@ You know how to blast away with a gun to cause the most damage to a target. You 
 
 You have an extraordinary ability to copy another person’s voice patterns. This may be due to implanted vox synthesisers, training or natural Talent. You must have listened to your target for at least one hour in order to study their voice properly. You must also understand their language and be of the same race (a human, for example, cannot convincingly copy an Ork). Listeners must succeed on a Difficult (–10) Scrutiny Test to realise that you are not the person you are mimicking. If you have based your voice patterns on anything other than “live” conversations where you are in the same room as your target (for example vox recordings, or commlink conversations), the Difficulty of this Scrutiny Test is reduced to Challenging (+0). Note this does not make you look like your target; you merely sound like them. If a listener can clearly see you are not the person you are copying, your deception automatically fails.
 
+#### Minor Psychic Power
+
+Talent Groups: All Minor Psychic Powers.
+
+You have acquired an additional psychic ability. You gain one Minor Psychic Power.
+
 #### Nerves of Steel
 
 You are able to remain calm, even when bullets fly past and bombs fall around you. You may re-roll a failed Willpower Test to avoid or recover from Pinning.
 
 #### Orthoproxy
 
-#### Minor Psychic Power
-
-Talent Groups: All Minor Psychic Powers.
-
 You have learnt to draw mental fortitude from a liturgical circuit buried deep within your skull. You may “tune out” mind control attempts by concentrating on the prayers recited by the proxy unit. This grants you
-
-You have acquired an additional psychic ability. You gain one Minor Psychic Power.
 
 a +20 bonus to Willpower Tests made to resist mind control or interrogation.
 
@@ -5707,27 +5707,39 @@ You are always on the look out for danger and secretly know that the galaxy is o
 
 #### Peer
 
+Prerequisites: Fellowship 30. Talent Groups: Academics, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Feral Worlders, Government, Hivers, Inquisition, Middle Classes, Military, Nobility, The Insane, Underworld, Void Born, Workers.
+
+You know how to deal with a particular social group or organisation. You gain a +10 bonus to all Fellowship Tests when interacting with your chosen group.
+
 #### Pistol Training
+
+Talent Groups: Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP.
+
+You have received training in a group of pistols and can use them without penalty.
 
 #### Power Well
 
 Prerequisites: Psy Rating 2.
 
+Power suffuses your being, allowing you to manifest powers more easily. When manifesting powers, you gain a +1 bonus to your Manifesting rolls. You may select this Talent multiple times. Its effects are cumulative.
+
 #### Precise Blow
+
+Prerequisites: Weapon Skill 40, Sure Strike.
+
+You are skilled at making difficult strikes. When making a Called Shot with a melee weapon, you do not incur the normal –20 penalty.
 
 #### Prosanguine
 
 Prerequisites: Autosanguine.
 
-#### Psy Rating 1
+By an act of will, you speed the workings of your autosanguinators. Once every twelve hours you may make a Tech- Use Test. On a success, you remove 1d5 points of Damage. If you roll a 96-100 however, in addition to failing, you overstrain your implants. They cease to function for one week. For that time you are unable to use this Talent, and gain none of the benefits of the Autosanguine talent. Once the week is over, both Talents are restored. Prosanguination takes ten minutes of meditation and ritual incantation to activate.
 
-Prerequisites: Fellowship 30. Talent Groups: Academics, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Feral Worlders, Government, Hivers, Inquisition, Middle Classes, Military, Nobility, The Insane, Underworld, Void Born, Workers.
+#### Psy Rating 1
 
 You have unlocked your Psychic Powers. Select a number of Minor Psychic Powers equal to one-half your Willpower Bonus (round up) from those described in Chapter VI: Psychic Powers. You gain a Psy Rating of 1 and roll one dice and add your Willpower Bonus when manifesting Psychic Powers.
 
 Special: If your Willpower Bonus later increases, you do not retroactively gain additional powers.
-
-You know how to deal with a particular social group or organisation. You gain a +10 bonus to all Fellowship Tests when interacting with your chosen group.
 
 #### Psy Rating 2
 
@@ -5735,13 +5747,7 @@ Prerequisites: Psy Rating 1.
 
 You have advanced knowledge of Psychic Power. Select a number of Minor Psychic Powers equal to half your Willpower Bonus (round up). You now have a Psy Rating of 2 and may roll up to two dice and add your Willpower bonus when manifesting Psychic Powers.
 
-Talent Groups: Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP.
-
-You have received training in a group of pistols and can use them without penalty.
-
 Special: If your Willpower Bonus later increases, you do not retroactively gain additional powers.
-
-Power suffuses your being, allowing you to manifest powers more easily. When manifesting powers, you gain a +1 bonus to your Manifesting rolls. You may select this Talent multiple times. Its effects are cumulative.
 
 #### Psy Rating 3
 
@@ -5749,13 +5755,7 @@ Prerequisites: Psy Rating 2.
 
 Your psychic abilities grow in power and proficiency. Select one Discipline. Gain one power from this Discipline. You also gain a number of Minor Psychic Powers equal to one-half your Willpower Bonus (round up). You now have a Psy Rating of 3 and may roll up to three dice and add your Willpower bonus when manifesting Psychic Powers.
 
-Prerequisites: Weapon Skill 40, Sure Strike.
-
-You are skilled at making difficult strikes. When making a Called Shot with a melee weapon, you do not incur the normal –20 penalty.
-
 Special: If your Willpower Bonus later increases, you do not retroactively gain additional powers.
-
-By an act of will, you speed the workings of your autosanguinators. Once every twelve hours you may make a Tech- Use Test. On a success, you remove 1d5 points of Damage. If you roll a 96-100 however, in addition to failing, you overstrain your implants. They cease to function for one week. For that time you are unable to use this Talent, and gain none of the benefits of the Autosanguine talent. Once the week is over, both Talents are restored. Prosanguination takes ten minutes of meditation and ritual incantation to activate.
 
 #### Psy Rating 4
 
@@ -5765,45 +5765,23 @@ You have distinguished yourself by your skill with psychic energy and the breadt
 
 <!-- page 122 -->
 
-#### Rapid Reaction
-
 Rating of 4 and may roll up to four dice and add your Willpower bonus when manifesting Psychic Powers.
-
-Prerequisites: Agility 40.
 
 Special: If your Willpower Bonus later increases, you do not retroactively gain additional powers.
 
-You have a hair trigger and react to a change in any situation in an instant. When Surprised or ambushed, you may make an Agility Test to act normally.
-
 #### Psy Rating 5
-
-#### Rapid Reload
 
 Prerequisites: Psy Rating 4.
 
 You are among the most powerful psykers in the Imperium. Gain a number of Discipline powers in any Discipline that you know equal to one-half your Willpower Bonus (round up). Alternatively, instead select one new Discipline and gain one power from this Discipline.You now have a Psy Rating of 5 and may roll up to five dice and add your Willpower bonus when manifesting Psychic Powers.
 
-You have spent so long practising weapons drills that you can reload a gun in an instant. All reload times are reduced by half (round down)—so a Half Action reload become a Free Action, a Full Action reload becomes a Half Action and so on.
-
-#### Resistance
-
-Talent Groups: Cold, Fear, Heat, Poisons, Psychic Powers.
-
 Special: If your Willpower Bonus later increases, you do not retroactively gain additional powers.
-
-Whether through past exposure, gruelling physical training or luck of genetics, you are highly resistant to a particular thing. When you pick this Talent select a group to be resistant to. You gain a +10 bonus when making a test to resist or avoid the object of your resistance.
 
 #### Psy Rating 6
 
 Prerequisites: Psy Rating 5.
 
 You have reached perhaps the greatest human potential with psychic powers and few can compare with your mastery. Gain a number of Discipline Powers in any Discipline that you know equal to one-half your Willpower Bonus and the same number of Minor Psychic Powers (round up). Alternatively, instead select one new Discipline and gain one power from this Discipline. You now have a Psy Rating of 6 and may roll up to six dice and add your Willpower bonus when manifesting Psychic Powers.
-
-#### Rite of Awe
-
-Prerequisites: Tech-Priest (Respirator Unit).
-
-You may recite an infrasonic liturgy that causes awe and fear. All humans within a 50 metre radius regardless of their ability to hear, feel a sense of dread and religious guilt. Alongside these emotional effects, all humans take a –10 penalty to their next Skill Test. Characters may make a Willpower Test to shake off these effects. Whilst incanting the rite, you may not talk on any additional frequency. The rite is two minutes long, and it is considered very bad form to break off incantations at any point within the liturgy. Note that humans without auditory implants cannot hear infrasonic sound, and thus will assume you are not speaking.
 
 Special: If your Willpower Bonus later increases, you do not retroactively gain additional powers.
 
@@ -5815,11 +5793,33 @@ You have acquired an additional Psychic Power. You gain one power of any Discipl
 
 #### Quick Draw
 
-#### Rite of Fear
+You are quick to the draw, able to have a weapon in your hand and ready for combat in the blink of an eye. You can Ready as a Free Action.
+
+#### Rapid Reaction
+
+Prerequisites: Agility 40.
+
+You have a hair trigger and react to a change in any situation in an instant. When Surprised or ambushed, you may make an Agility Test to act normally.
+
+#### Rapid Reload
+
+You have spent so long practising weapons drills that you can reload a gun in an instant. All reload times are reduced by half (round down)—so a Half Action reload become a Free Action, a Full Action reload becomes a Half Action and so on.
+
+#### Resistance
+
+Talent Groups: Cold, Fear, Heat, Poisons, Psychic Powers.
+
+Whether through past exposure, gruelling physical training or luck of genetics, you are highly resistant to a particular thing. When you pick this Talent select a group to be resistant to. You gain a +10 bonus when making a test to resist or avoid the object of your resistance.
+
+#### Rite of Awe
 
 Prerequisites: Tech-Priest (Respirator Unit).
 
-You are quick to the draw, able to have a weapon in your hand and ready for combat in the blink of an eye. You can Ready as a Free Action.
+You may recite an infrasonic liturgy that causes awe and fear. All humans within a 50 metre radius regardless of their ability to hear, feel a sense of dread and religious guilt. Alongside these emotional effects, all humans take a –10 penalty to their next Skill Test. Characters may make a Willpower Test to shake off these effects. Whilst incanting the rite, you may not talk on any additional frequency. The rite is two minutes long, and it is considered very bad form to break off incantations at any point within the liturgy. Note that humans without auditory implants cannot hear infrasonic sound, and thus will assume you are not speaking.
+
+#### Rite of Fear
+
+Prerequisites: Tech-Priest (Respirator Unit).
 
 You may recite an infrasonic dirge, which causes terror within the weak.
 
@@ -5853,13 +5853,7 @@ Prerequisites: Agility 40, Dodge.
 
 You are quick at getting out of the way of attacks. You may make an additional Dodge once per Round. In effect this gives a character a second Reaction that may only be used to Dodge, thus allowing them to make two Dodges in a Turn. Note they may still only attempt a single Dodge against any one attack.
 
-#### Talented
-
-Talent Groups: All Skills.
-
 #### Street Fighting
-
-#### Technical Knock
 
 You are a master of dirty tricks such as the low punch and the knife in the gut. When dealing Critical Damage with an unarmed attack or knife, you deal +2 points of Damage.
 
@@ -5869,15 +5863,11 @@ Prerequisites: Willpower 30, Resistance (Psychic Powers).
 
 Your mind is like a fortress guarded against psychic attack. You may reroll failed Willpower Tests to resist any Psychic Powers that affect your mind. Psychic Powers that have a physical effect, such as Telekinesis, are unaffected by this Talent.
 
-#### Thrown Weapon Training
-
 #### Sure Strike
 
 Prerequisites: Weapon Skill 30.
 
 You strike with precision, landing your blows wherever you intend them to hit. When determining where you hit an opponent with a melee attack, you may use the dice as you rolled them or reverse them, choosing the location you prefer. For example, Beam rolls a 37 to hit an Ork. Ordinarily, Beam would strike location 73—the right leg— but because he has the Sure Strike talent, he could choose to hit the alien in location 37—the body.
-
-#### Total Recall
 
 #### Swift Attack
 
@@ -5885,43 +5875,57 @@ Prerequisites: Weapon Skill 35.
 
 As a Full Action, you may make two melee attacks on your Turn.
 
-#### True Grit
-
 #### Takedown
 
 You are skilled at taking an opponent alive. As a Half Action you may declare that you are attempting to Takedown
 
 an opponent before Testing Weapon Skill. If you hit and do at least 1 point of Damage, this damage is ignored and your opponent must make a Toughness Test or be Stunned for one Round.
 
-#### Example
+#### Talented
 
-Drake has the True Grit talent and is shot for 12 points of Damage. He has a TB of 3, 2 points of armour and 3 Wounds remaining. This means that after reduction for TB, armour and Wounds, the Critical Damage he takes (i.e. damage suffered once a character reaches 0 Wounds) is 4 (12-3+2+3=4). Because he has the True Grit talent this Damage is then halved. Drake therefore only takes 2 points of Critical Damage.
+Talent Groups: All Skills.
 
 Choose any one of your Skills. You gain a +10 bonus to Tests when using this Skill.
 
-.
-
-#### Two-Weapon Wielder
+#### Technical Knock
 
 Prerequisites: Intelligence 30.
 
 With a honeyed whisper and ritual motion, you can awaken sleeping gun-spirits into furious action once more. You may unjam any gun as a Half Action. You must touch the gun in question to enact this rite. You may only perform this rite on one weapon per Round—any more would be disrespectful.
 
-Talent Groups: Ballistic, Melee. Prerequisites: Ballistic Skill 35 or Weapon Skill 35, Agility 35.
-
-When armed with two weapons of a particular type, you may spend a Full Action to attack with both on your turn. Each Test made to attack with the weapons takes a –20 penalty (see Chapter VII: Playing the Game, page 197 for more details). You must take Two-Weapon Wielder (Melee) and Two-Weapon Wielder (Ballistic) if you wish to use a gun and hand weapon at the same time.
+#### Thrown Weapon Training
 
 Talent Groups: Primitive, Chain, Shock, Power.
 
 You have received basic training in a group of thrown weaponry, and can use such weapons without penalty.
 
-#### Unremarkable
-
-You have a forgettable face and are able to blend in with a crowd. Attempts to notice you when amongst other people or anyone attempting to describe you or recall details about you incurs a –20 penalty.
+#### Total Recall
 
 Prerequisites: Intelligence 30.
 
 Through long years of mental conditioning and practice, your mind is like an archive, able to record and recall great amounts of information. You can automatically remember any trivial fact or piece of information that you might feasibly have picked up in the past. When trying to recall more detailed or obscure facts, such as the precise layout of a crime scene or a page you read in an ancient grimoire five years ago, the GM may require you to make an Intelligence Test.
+
+#### True Grit
+
+Prerequisites: Toughness 40.
+
+You are able to shrug off wounds that would fell lesser men. Whenever you suffer Critical Damage, halve the result (rounding up).
+
+#### Example
+
+Drake has the True Grit talent and is shot for 12 points of Damage. He has a TB of 3, 2 points of armour and 3 Wounds remaining. This means that after reduction for TB, armour and Wounds, the Critical Damage he takes (i.e. damage suffered once a character reaches 0 Wounds) is 4 (12-3+2+3=4). Because he has the True Grit talent this Damage is then halved. Drake therefore only takes 2 points of Critical Damage.
+
+.
+
+#### Two-Weapon Wielder
+
+Talent Groups: Ballistic, Melee. Prerequisites: Ballistic Skill 35 or Weapon Skill 35, Agility 35.
+
+When armed with two weapons of a particular type, you may spend a Full Action to attack with both on your turn. Each Test made to attack with the weapons takes a –20 penalty (see Chapter VII: Playing the Game, page 197 for more details). You must take Two-Weapon Wielder (Melee) and Two-Weapon Wielder (Ballistic) if you wish to use a gun and hand weapon at the same time.
+
+#### Unremarkable
+
+You have a forgettable face and are able to blend in with a crowd. Attempts to notice you when amongst other people or anyone attempting to describe you or recall details about you incurs a –20 penalty.
 
 #### Unshakeable Faith
 
@@ -5932,10 +5936,6 @@ Your faith that the Emperor will preserve you is so strong that you are unafraid
 Prerequisites: Agility 35.
 
 Your blades are so quick that they form a wall of impenetrable steel. You may make an additional Parry once per Round. In effect, this gives a character a second Reaction that may only be used to Parry, thus allowing them to make two Parries in a Turn. Note they may still only attempt a single Parry against any one attack.
-
-Prerequisites: Toughness 40.
-
-You are able to shrug off wounds that would fell lesser men. Whenever you suffer Critical Damage, halve the result (rounding up).
 
 <!-- page 124 -->
 
@@ -8035,25 +8035,25 @@ Overbleed: If the power has additional effects for exceeding the threshold, it i
 
 ## MINOR POWERS
 
-kinds of vermin. If no such creatures are likely to be in the area, the power has no effect. Under most circumstances, 1d10 such creatures appear after 2d10 minutes have passed. The creatures are not compelled to serve the Psyker; they simply appear and behave as normal for their species.
-
 Minor Psychic Powers are tricks and knacks that those with even a shadow of psychic ability can learn. They are nothing compared to the “true” Disciplines, but are useful nonetheless.
-
-Overbleed: For every 5 points by which you exceed the Threshold, you extend the powers Range by 1km.
 
 #### Call Creatures
 
 Threshold: 9 Focus Time: Full Action Sustained: No Range: 1 km radius You call a number of simple-minded creatures within range to travel to your location. Creatures called depend on the nature of the environment, though the sorts of creatures called may include rats, ash slugs and other
-
-#### Call Item
-
-Threshold: 5 Focus Time: Half Action Sustained: No Range: Unlimited You summon a specially prepared item to instantly appear in your hand. To prepare the object, you must spend one
 
 Table 6–4: Minor Psychic Powers
 
 Name Threshold Focus Time Sustain
 
 Call Creatures 9 Full Action No Call Item 5 Half Action No Chameleon 7 Half Action Yes Déjà vu 8 Half Action No Distort Vision 8 Free Action No Dull Pain 8 Half Action No Fearful Aura 7 Full Action Yes Flash Bang 6 Half Action No Float 8 Half Action Yes Forget Me 6 Half Action No Healer 7 Full Action No Inflict Pain 8 Half Action Yes Inspiring Aura 6 Full Action Yes Knack 7 Half Action No Lucky 6 Half Action No Precognition 6 Half Action Yes Psychic Stench 5 Half Action No Resist Possession 6 Reaction No Sense Presence 7 Half Action Yes Spasm 7 Half Action No Spectral Hands 10 Full Action No Staunch Bleeding 8 Half Action No Torch 5 Half Action Yes Touch of Madness 11 Full Action No Trick 5 Half Action Yes Unnatural Aim 8 Half Action No Wall Walk 8 Half Action Yes Warp Howl 8 Full Action No Weaken Veil 9 Full Action Yes Weapon Jinx 8 Full Action No White Noise 8 Full Action Yes Wither 6 Full Action No
+
+kinds of vermin. If no such creatures are likely to be in the area, the power has no effect. Under most circumstances, 1d10 such creatures appear after 2d10 minutes have passed. The creatures are not compelled to serve the Psyker; they simply appear and behave as normal for their species.
+
+Overbleed: For every 5 points by which you exceed the Threshold, you extend the powers Range by 1km.
+
+#### Call Item
+
+Threshold: 5 Focus Time: Half Action Sustained: No Range: Unlimited You summon a specially prepared item to instantly appear in your hand. To prepare the object, you must spend one
 
 hour in deep meditation, infusing the object with your psychic imprint, and marking it with glyphs and runes. The object must be small and light enough to be carried in one hand. You may only have one prepared item at a time.
 
@@ -8065,29 +8065,39 @@ Threshold: 7 Focus Time: Half Action Sustained: Yes Range: You You cause reality
 
 #### Déjà vu
 
-#### Fearful Aura
-
 Threshold: 8 Focus Time: Half Action Sustained: No Range: 30m You create a brief memory loop in the mind of the target, causing their thoughts to slip back several seconds in time. You must be able to see the target and they must be within the range of the power to be affected. They are also permitted a Willpower Test to resist its effects. If they fail to resist, however, they must repeat the same Action that they took last Round in their next Turn, be it firing a gun at a target that is no longer there, continuing to run from slain enemy, or diving for cover from a grenade that has already gone off. Any action that would obviously be harmful to the target, such as running off a cliff, automatically allows them to resist the power.
-
-#### Flash Bang
 
 #### Distort Vision
 
 Threshold: 8 Focus Time: Free Action Sustained: No Range: You With this power, you disappear and your image reappears in another space no more than 10 metres away. Until the start of your next Turn, you are effectively invisible to all other creatures, defeating even sensory equipment. All attacks against you, should your position be discovered by means of a Psyniscience Test, are Very Hard (–30). Creatures and sensors that do not rely on sight are not affected by this power.
 
-#### Float
-
 #### Dull Pain
 
 Threshold: 8 Focus Time: Half Action Sustained: No Range: 10m You can nullify the pain of any creature, including yourself, within Range. The target of this power reduces their levels of Fatigue by one step.
 
-#### Forget Me
-
 Overbleed: For every 5 points by which you exceed the Threshold, you remove an additional level of Fatigue.
 
-encounters. The target is entitled to an Ordinary (+10) Willpower Test to resist this power. Their memory returns after 1d10 minutes.
+#### Fearful Aura
 
 Threshold: 7 Focus Time: Full Action Sustained: Yes Range: You You twist reality in such a way as to make you appear more sinister and dangerous. You become the source of dread for anyone who looks upon you. Whilst this power is active, you have a Fear Rating of 2. See Chapter VIII: The Game Master, page 232 for details on Fear Ratings.
+
+Overbleed: For every 10 points by which you exceed the Threshold, your Fear Rating increases by 1.
+
+#### Flash Bang
+
+Threshold: 6 Focus Time: Half Action Sustained: No Range: 20m You create a bright flash of light and a deafening bang. Anyone within Range must succeed on a Routine (+20) Willpower Test or become Stunned for 1 Round.
+
+Overbleed: For every 10 points by which you exceed the Threshold, the Difficulty worsens by one step, from Routine (+20) to Ordinary (+10), from Ordinary (+10) to Challenging (+0), and so on.
+
+#### Float
+
+Threshold: 8 Focus Time: Half Action Sustained: Yes Range: You You focus your concentration and slowly begin to lift off the ground. You can only move up and down while under the effects of this power, and you cannot rise higher than 5 metres. You can use this power to stop yourself from falling, but you must succeed on a Difficult (–10) Willpower Test in addition to beating the PT.
+
+#### Forget Me
+
+Threshold: 6 Focus Time: Half Action Sustained: No Range: 10m You become instantly forgettable to a single creature within range. They can’t seem to recall having met you before this very instant and you effectively suppress all memories of your previous
+
+encounters. The target is entitled to an Ordinary (+10) Willpower Test to resist this power. Their memory returns after 1d10 minutes.
 
 Overbleed: For every 5 points by which you exceed the Threshold, you may do any of the following: extend the effects of this power to either one additional target, add an extra 1d10 minutes to the duration, or worsen the Difficulty of the Willpower Test by one step.
 
@@ -8095,37 +8105,15 @@ Overbleed: For every 5 points by which you exceed the Threshold, you may do any 
 
 Threshold: 7 Focus Time: Full Action Sustained: No Range: 10m You channel your power into a single target to knit flesh and mend bones. You may only use this power on a willing target, including yourself. The target of this power removes 1d5 points of Damage (removing Critical Damage first).
 
-Overbleed: For every 10 points by which you exceed the Threshold, your Fear Rating increases by 1.
-
-Threshold: 6 Focus Time: Half Action Sustained: No Range: 20m You create a bright flash of light and a deafening bang. Anyone within Range must succeed on a Routine (+20) Willpower Test or become Stunned for 1 Round.
-
 Repeated uses of this power can be dangerous, however, not to mention painful, and the person’s flesh rebels against the intrusion of warp energy. If a person (including the Psyker) is the subject of this power more than once in a 6 hour period, they must Test Toughness or take 1d5 points of Damage (with no reduction for Toughness Bonus or Armour), rather than being healed.
-
-Overbleed: For every 10 points by which you exceed the Threshold, the Difficulty worsens by one step, from Routine (+20) to Ordinary (+10), from Ordinary (+10) to Challenging (+0), and so on.
-
-Threshold: 8 Focus Time: Half Action Sustained: Yes Range: You You focus your concentration and slowly begin to lift off the ground. You can only move up and down while under the effects of this power, and you cannot rise higher than 5 metres. You can use this power to stop yourself from falling, but you must succeed on a Difficult (–10) Willpower Test in addition to beating the PT.
-
-Threshold: 6 Focus Time: Half Action Sustained: No Range: 10m You become instantly forgettable to a single creature within range. They can’t seem to recall having met you before this very instant and you effectively suppress all memories of your previous
 
 <!-- page 168 -->
 
 #### Inflict Pain
 
-#### Precognition
-
 Threshold: 8 Focus Time: Half Action Sustained: Yes Range: 100m You cause a person to be wracked with agony, filling their minds with unspeakable pain. The target is entitled to a Willpower Test to resist the effects of this power. On a failed Test, the target suffers a –10 to all their Tests as they struggle to control their pain.
 
-Threshold: 6 Focus Time: Half Action Sustained: Yes Range: You You get a fuzzy picture of what will occur a few moments into the future. As you draw nearer to the event, the picture becomes clearer. For as long as this power is active, you gain a +10 bonus to Dodge Tests and to Weapon Skill Tests made to Parry incoming blows.
-
 Overbleed: For every 10 points by which you exceed the Threshold you can extend the effects of this power to affect another target.
-
-#### Psychic Stench
-
-Threshold: 5 Focus Time: Half Action Sustained: No Range: Touch By momentarily handling an item you imbue it with an unnatural psychic smell. Anyone coming within five metres of the tainted item will smell it, regardless of barriers or other smells present. What a person smells when around an item affected by psychic stench depends on what they find most distasteful, so the aroma can vary greatly. As the smell only exists in a person’s mind, it will also affect creatures that do not have a sense of smell or have had their sense of smell impaired. Psychic stench remains in effect for 1d10 days, after which time it dissipates.
-
-#### Resist Possession
-
-Threshold: 6 Focus Time: Reaction Sustained: No Range: You You create mental wards to shield your mind from the malign denizens of the warp. Any time in the next hour you may re-roll any failed Test to resist being possessed by a Daemon.
 
 #### Inspiring Aura
 
@@ -8135,13 +8123,25 @@ Threshold: 6 Focus Time: Full Action Sustained: Yes Range: You You seem to glow 
 
 Threshold: 7 Focus Time: Half Action Sustained: No Range: You You tap into your unconscious to awaken a deeper understanding of your capabilities. Until the end of your next Turn, you may gain a +10 bonus to any one non-combat Test. After this point, your enlightened mood fades.
 
-#### Sense Presence
-
 #### Lucky
 
-Threshold: 7 Focus Time: Half Action Sustained: Yes Range: 50m (see text) Reaching out with your mind, you get a vague inkling of other life forms within range. You automatically detect all living creatures in the area. Walls in excess of 1 metre thick block this power.
-
 Threshold: 6 Focus Time: Half Action Sustained: No Range: You It is said that luck acts strangely around Psykers, no doubt in part to powers like this one. When you manifest this power, any time before the end of your next Turn, you may re-roll any one roll of your dice (including Damage rolls).
+
+#### Precognition
+
+Threshold: 6 Focus Time: Half Action Sustained: Yes Range: You You get a fuzzy picture of what will occur a few moments into the future. As you draw nearer to the event, the picture becomes clearer. For as long as this power is active, you gain a +10 bonus to Dodge Tests and to Weapon Skill Tests made to Parry incoming blows.
+
+#### Psychic Stench
+
+Threshold: 5 Focus Time: Half Action Sustained: No Range: Touch By momentarily handling an item you imbue it with an unnatural psychic smell. Anyone coming within five metres of the tainted item will smell it, regardless of barriers or other smells present. What a person smells when around an item affected by psychic stench depends on what they find most distasteful, so the aroma can vary greatly. As the smell only exists in a person’s mind, it will also affect creatures that do not have a sense of smell or have had their sense of smell impaired. Psychic stench remains in effect for 1d10 days, after which time it dissipates.
+
+#### Resist Possession
+
+Threshold: 6 Focus Time: Reaction Sustained: No Range: You You create mental wards to shield your mind from the malign denizens of the warp. Any time in the next hour you may re-roll any failed Test to resist being possessed by a Daemon.
+
+#### Sense Presence
+
+Threshold: 7 Focus Time: Half Action Sustained: Yes Range: 50m (see text) Reaching out with your mind, you get a vague inkling of other life forms within range. You automatically detect all living creatures in the area. Walls in excess of 1 metre thick block this power.
 
 Overbleed: For every 5 points by which you exceed the Threshold, you extend the Range by an additional 10 metres.
 
@@ -8165,11 +8165,7 @@ Overbleed: For every 5 points by which you exceed the Threshold, you may affect 
 
 #### Torch
 
-#### Unnatural Aim
-
 Threshold: 5 Focus Time: Half Action Sustained: Yes Range: You By burning the very stuff of your thoughts, you create a ball of glowing psy-flame. The light cast by Torch is equivalent to a glow-lamp. The flame may issue from any point on your body. The flame is roughly the size of your palm, and pulses slightly in time with your heartbeat. It may be coloured according to your whim. The light produces no heat.
-
-#### Wall Walk
 
 Overbleed: For every 10 points by which you exceed the Threshold you may double or half the size of the light or cause it to float up to one metre from your body in any direction.
 
@@ -8177,23 +8173,35 @@ Overbleed: For every 10 points by which you exceed the Threshold you may double 
 
 Threshold: 11 Focus Time: Full Action Sustained: No Range: 100m You reach into the mind of a target within Range and force them to believe something that just isn’t true. The target is entitled to a Willpower Test to resist this power. On a failed Test, the target must roll 1d100 and consult Table 8-6 Mental Traumas on page 235.
 
-#### Warp Howl
-
 Overbleed: For every 10 points by which you exceed the Threshold, you affect an additional target.
 
 #### Trick
 
 Threshold 5 Focus Time: Half Action Sustained: Yes Range: You You subtly influence the fields of probability flowing around you, making you especially good at cheating at games of chance. If you do not have the Gamble skill, you gain it at two levels of mastery for as long as the power is sustained. If you have Gamble, you gain an additional +20 bonus to Gamble Tests. If you already have Skill Mastery in Gamble, this power has no effect, as you are already that good.
 
-#### Weaken Veil
-
-#### Weapon Jinx
+#### Unnatural Aim
 
 Threshold: 8 Focus Time: Half Action Sustained: No Range: You You draw upon the power of the warp to guide your aim. Before the end of your next Turn, any ranged attacks you make count as being made at Point Blank Range (+30 to hit).
 
-Threshold: 8 Focus Time: Full Action Sustained: No Range: 50m You reach into nearby machines with your mind to scramble their circuitry. All mechanical devices within range cease to function for 1 Round. In addition, you may Test Willpower to force a single weapon within range to jam. The jammed weapon can be cleared as normal (see page 196). Note that the Adeptus Mechanicus are especially loathing of this kind of ability and tend to take a very dim view of Psykers that employ it.
+#### Wall Walk
 
 Threshold: 8 Focus Time: Half Action Sustained: Yes Range: You You bend gravity to your will. You negate all penalties incurred by low- or high-gravity worlds. In addition, you can walk on walls or ceilings for as long as this power is active. You move across such surfaces at half your normal rate. You must also Test Agility to go between a wall and ceiling and vice versa, unless you take a Full Action to ease yourself onto the new surface.
+
+#### Warp Howl
+
+Threshold: 8 Focus Time: Full Action Sustained: No Range: 50m You send out a long, keening screech throughout the warp that tears through into reality in a cacophonous burst. This power drowns out all sound within Range for 1 Round.
+
+Overbleed: For every 5 points by which you exceed the Threshold, you extend the Range by 10 metres.
+
+#### Weaken Veil
+
+Threshold: 9 Focus Time: Full Action Sustained: Yes Range: 30m You weaken the fabric of space within 30 metres by drawing the immaterium closer. Anyone within Range that uses Psychic Powers gains a +2 bonus on Power Rolls. However, as the veil between worlds is weakened, Psychic Phenomena occur on the roll of an 8, 9 or 10.
+
+Overbleed: For every 5 points by which you exceed the Threshold, you extend the Range by an additional 10 metres.
+
+#### Weapon Jinx
+
+Threshold: 8 Focus Time: Full Action Sustained: No Range: 50m You reach into nearby machines with your mind to scramble their circuitry. All mechanical devices within range cease to function for 1 Round. In addition, you may Test Willpower to force a single weapon within range to jam. The jammed weapon can be cleared as normal (see page 196). Note that the Adeptus Mechanicus are especially loathing of this kind of ability and tend to take a very dim view of Psykers that employ it.
 
 Overbleed: For every 5 points by which you exceed the Threshold, you extend the Range of this power by 10 metres, or you can affect an additional weapon.
 
@@ -8201,19 +8209,11 @@ Overbleed: For every 5 points by which you exceed the Threshold, you extend the 
 
 Threshold: 8 Focus Time: Full Action Sustained: Yes Range: 10m You fill the warp with static, fouling psychic detection and making tech sensors less reliable. While active, any Tests made to detect your presence, as well as that of anyone within range of you, using either psychic or technological means, count as Hard (–20). If the means of detection would not normally require a Test, the user must make an Ordinary (+10) Willpower Test if using psychic means, or an Ordinary (+10) Intelligence Test if they are using technological means.
 
-Threshold: 8 Focus Time: Full Action Sustained: No Range: 50m You send out a long, keening screech throughout the warp that tears through into reality in a cacophonous burst. This power drowns out all sound within Range for 1 Round.
-
-Overbleed: For every 5 points by which you exceed the Threshold, you extend the Range by 10 metres.
-
 Overbleed: For every 5 points by which you exceed the Threshold, you extend the Range of this power by 10 metres.
 
 #### Wither
 
-Threshold: 9 Focus Time: Full Action Sustained: Yes Range: 30m You weaken the fabric of space within 30 metres by drawing the immaterium closer. Anyone within Range that uses Psychic Powers gains a +2 bonus on Power Rolls. However, as the veil between worlds is weakened, Psychic Phenomena occur on the roll of an 8, 9 or 10.
-
 Threshold: 6 Focus Time: Full Action Sustained: No Range: 3d10m You cause a vile wave of invisible pestilence to emerge from your body, extending out to the Range of the power. The wave withers all normal plant life in the area in a matter of moments, leaving the area barren and utterly dead.
-
-Overbleed: For every 5 points by which you exceed the Threshold, you extend the Range by an additional 10 metres.
 
 Overbleed: For every 5 points by which you exceed the Threshold, you extend the Range of this power by 1d10 metres.
 
@@ -8269,15 +8269,11 @@ Unlike most powers, you can manifest this power multiple times. Each time, choos
 
 Threshold: 13 Focus Time: Half Action Sustained: No Range: 10m With a word, thought or gesture, you can command the flesh of your target to sharply contract. The target’s windpipe closes, choking them and cutting off their breath. They begin to Suffocate. (See Suffocation on page 210) Each Round, the target must spend a Full Action to Test Toughness. On a success, they regain control over their body and clear their windpipe. On a failure they continue to suffocate. The target is considered to be engaged in strenuous activity.
 
-#### Regenerate
-
 Overbleed: For every 10 points by which you exceed the Threshold, the Difficulty of the Toughness Test worsens by one step.
 
 #### Enhanced Senses
 
 Threshold: 10 Focus Time: Half Action Sustained: Yes Range: You With a moment’s thought, you force your senses into impossible feats of perception that can only be equalled among humans by the biomechanically augmented. When you manifest this power, choose one of your five senses. You gain a +30 bonus to all Tests made with this sense. The sense organ involved becomes strained as you push it past all normal human limits; the eyes weep and grow hugely dilated, skin flushes red, the nose drips mucus and so on.
-
-#### Seal Wounds
 
 Overbleed: For every 5 points by which you exceed the Threshold, you may enhance an additional sense.
 
@@ -8287,13 +8283,21 @@ Threshold: 15 Focus Time: Full Action Sustained: Yes Range: You Biomancers who h
 
 through their body, phenomenally increasing their fighting capabilities. Your body becomes a lethal engine, capable of shredding flesh and bone as if they were tissue paper. Such power comes at a cost though, for there is no subtlety to the Hammerhand. While this power is in effect, your Strength Bonus is multiplied by 4, and you gain the Natural Weapon trait (see page 330) However, you can wield no weapon save for your bare hands (not that you need any!).
 
+#### Regenerate
+
+Threshold: 23 Focus Time: Full Action Sustained: Yes Range: You One of the pinnacles of a biomancer’s abilities, this power allows you to knit your flesh back together at a phenomenal rate, letting you swiftly overcome any non-fatal injury. This is a hard ability to master, but the rewards are great—Regenerate can eventually regrow lost limbs and organs. Each Round this power is active, you remove 1d5 points of Damage (removing Critical Damage first) and have all levels of Fatigue removed. Once all Damage is removed, you begin to regrow lost organs, limbs, and so on. Limbs and organs replaced by cybernetics do not regrow unless the bionic is first removed.
+
+#### Seal Wounds
+
+Threshold: 10 Focus Time: Half Action Sustained: No Range: 10m You focus your power to repair your damaged flesh or that of any character within Range. Ragged wounds fuse and cuts vanish. Broken bone knits together, and burnt skin sloughs away as fresh tissue grows beneath. The target of this power removes 1d10 points of Damage plus an amount of Damage equal to your Willpower Bonus. This power can remove Critical Damage as well as normal Damage.
+
+Overbleed: For every 5 points by which you exceed the Threshold, you
+
 may achieve any of the following: extend the Range by 10 metres, target an additional character within Range, or remove an additional 1d10+WB Damage from the target.
 
 #### Shape Flesh
 
 Threshold: 19 Focus Time: Full Action Sustained: Yes Range: You Shape Flesh is the point where your flesh and will become indistinguishable—the goal of many a biomancer. Shape Flesh allows you to twist your physical frame in nearly any way you can imagine. Each manifestation of this power produces one of the following effects:
-
-Threshold: 23 Focus Time: Full Action Sustained: Yes Range: You One of the pinnacles of a biomancer’s abilities, this power allows you to knit your flesh back together at a phenomenal rate, letting you swiftly overcome any non-fatal injury. This is a hard ability to master, but the rewards are great—Regenerate can eventually regrow lost limbs and organs. Each Round this power is active, you remove 1d5 points of Damage (removing Critical Damage first) and have all levels of Fatigue removed. Once all Damage is removed, you begin to regrow lost organs, limbs, and so on. Limbs and organs replaced by cybernetics do not regrow unless the bionic is first removed.
 
 • Gain any one of the following traits—Burrower (1), Crawler, Dark Sight, Flier, Hoverer, Natural Armour (2), Natural Weapons or Quadruped. These traits are described in Chapter XII: Aliens, Heretics & Antagonists, page 329.
 
@@ -8303,15 +8307,11 @@ Threshold: 23 Focus Time: Full Action Sustained: Yes Range: You One of the pinna
 
 Unlike most powers, you can manifest this power multiple times. Each time, choose a different effect.
 
-Threshold: 10 Focus Time: Half Action Sustained: No Range: 10m You focus your power to repair your damaged flesh or that of any character within Range. Ragged wounds fuse and cuts vanish. Broken bone knits together, and burnt skin sloughs away as fresh tissue grows beneath. The target of this power removes 1d10 points of Damage plus an amount of Damage equal to your Willpower Bonus. This power can remove Critical Damage as well as normal Damage.
-
 #### Toxic Siphon
 
 Threshold: 11 Focus Time: Half Action Sustained: No Range: Touch (You) You draw poisons from the flesh. This has the same effect as taking a dose of de-tox (see Chapter V: Armoury, page 148) with the exception that the target must lose a Full Action as the toxin expels itself from the body naturally.
 
 Overbleed: For every 5 points by which you exceed the Threshold, you may draw poison from an additional target, who must be touching you or another person being purged by you.
-
-Overbleed: For every 5 points by which you exceed the Threshold, you
 
 <!-- page 172 -->
 
@@ -8335,11 +8335,19 @@ Name Threshold Focus Sustain Time
 
 Divine Shot 15 Free Action No Dowsing 11 Full Action Yes Far Sight 17 Full Action Yes Glimpse 18 Half Action No Precognitive Dodge
 
+11 Free Action No
+
 Precognitive Strike
+
+17 Free Action No
 
 Preternatural Awareness
 
+9 Half Action Yes
+
 Psychometry 16 Full Action Yes Personal Augury
+
+14 Full Action No
 
 Soul Sight 23 Full Action Yes
 
@@ -8359,15 +8367,7 @@ If the Psyker passes the Test, and the subject is within a number of kilometres 
 
 Degrees of Success Result 0 The rough direction of the subject 1 The specific direction of the subject and a roughly how far away it is 2 The specific direction of the subject and exactly how far away it is 4 A visual image of the current location of the subject as well as knowledge of in which direction and how far away it is
 
-11 Free Action No
-
-17 Free Action No
-
 As long as the Psyker sustains this power he can spend a Full Action to gain updated information on the location of the subject (the level of this information remains dependant on his original degrees of success). Thus, a Psyker can follow a person who is actively trying to evade them for instance.
-
-9 Half Action Yes
-
-14 Full Action No
 
 <!-- page 173 -->
 
@@ -8387,29 +8387,29 @@ Threshold: 18 Focus Time: Half Action Sustained: No Range: You You peer into the
 
 #### Precognitive Strike
 
-#### Psychometry
-
 Threshold: 17 Focus Time: Free Action Sustained: No Range: You Like a spider on a web, you are able to sense disturbances to your immediate future. This ability to read possible outcomes lets you anticipate the movement of your opponents. Until the end of your next Turn, you gain a +20 bonus to all Weapon Skill and Ballistic Skill Tests.
-
-Threshold: 16 Focus Time: Full Action Sustained: Yes Range: You (see text) Intense displays of emotion leave a psychic “residue” on objects and places exposed to them. Similarly, anything that has been actively carried or used by an individual for a long time will eventually pick up similar psychic impressions. With this power, you can read the psychic traces that others leave behind, giving you images directly connected to the place or object in question. These traces often take the form of sensory data. For example, a diviner may taste the hot blood-tang of murder, or smell the rank sweat-stench of desperation.
 
 #### Precognitive Dodge
 
 Threshold: 11 Focus Time: Free Action Sustained: No Range: You You may manipulate probability to your own advantage. The threads of your immediate future appear clearly in your mind. You have the power to Dodge projectiles before they’ve been fired. When you manifest this power, you can walk into combat with what appears to be astounding grace (or incredible luck), weaving your way through fields of gunfire without a scratch. Until the end of your next Turn, all Ballistic Skill Tests made to hit you with ranged weapons suffer a –30 penalty.
 
-You may use this power in one of two ways. First, you may use it to divine the impressions of an object, or, second, you may use it to divine psychic impressions in an area. In the case of the former, you must be handling the object. In the case of the latter, you may divine any pertinent details that occurred within a number of metres equal to your Willpower Bonus.
-
-The quality and nature of the information depends on how long you sustain the power. You derive a new piece of information for every ten Rounds you spend handling an object or concentrating on an area.
-
 #### Preternatural Awareness
 
 Threshold: 9 Focus Time: Half Action Sustained: Yes Range: You Casting your perception from the limited vessel of your bodily senses, you gain an unnatural awareness of the world around you. Your eyes roll white within their sockets and your senses roam about you, at once glancing above, behind, before and sideways. You also gain impressions of future events, granting you uncanny accuracy in anticipating them. You gain a +20 bonus on all Awareness Tests. In addition, you add your Willpower Bonus to your Initiative count.
 
+Overbleed: For every 10 points by which you exceed the power’s Threshold, you may add your Willpower bonus to your Initiative again.
+
+#### Psychometry
+
+Threshold: 16 Focus Time: Full Action Sustained: Yes Range: You (see text) Intense displays of emotion leave a psychic “residue” on objects and places exposed to them. Similarly, anything that has been actively carried or used by an individual for a long time will eventually pick up similar psychic impressions. With this power, you can read the psychic traces that others leave behind, giving you images directly connected to the place or object in question. These traces often take the form of sensory data. For example, a diviner may taste the hot blood-tang of murder, or smell the rank sweat-stench of desperation.
+
+You may use this power in one of two ways. First, you may use it to divine the impressions of an object, or, second, you may use it to divine psychic impressions in an area. In the case of the former, you must be handling the object. In the case of the latter, you may divine any pertinent details that occurred within a number of metres equal to your Willpower Bonus.
+
+The quality and nature of the information depends on how long you sustain the power. You derive a new piece of information for every ten Rounds you spend handling an object or concentrating on an area.
+
 Rounds Result
 
 10 You sense the most recent strong emotion associated with the area—love, hated, amusement, fear and so on. 20 You perceive the general features of the person who experienced the emotion. 30 You get a clear image of the features of the person who experienced the emotion. 40 You are able to identify the person’s occupation (e.g. Career and Rank). 50 You are able to discern the name of the person. +10 You discover an additional fact about the person as determined by the GM.
-
-Overbleed: For every 10 points by which you exceed the power’s Threshold, you may add your Willpower bonus to your Initiative again.
 
 Overbleed: For every 10 points by which you exceed the power’s Threshold,
 
@@ -8461,14 +8461,6 @@ Overbleed: For every 10 points by which you exceed the power’s Threshold, you 
 
 Threshold: 10 Focus Time Half Action Sustained: Yes Range: You With intense concentration, you wreathe your hands in waves of shimmering flame. Your unarmed attacks deal 1d10+SB Energy Damage. In addition, your unarmed strikes do not count as having the Primitive special quality.
 
-#### Call Flame
-
-Threshold: 8 Focus Time: Half Action Sustained: Yes Range: You One of the first powers commonly learned in this discipline is to summon fire with thought. This allows you to conjure a small flame (about the size and intensity of a burning torch) into your palm. The primary purpose of this power is not to attack—though it adds 2 points of Damage to your unarmed attacks and makes them Energy attacks—but rather it is used to set things alight or as fuel for other Pyrokinetic powers, such as Sculpt Flame. While this power is in effect, you cannot use your hand for anything else besides holding the flame.
-
-#### Douse Flames
-
-Threshold: 16 Focus Time Half Action Sustained: Yes Range: 5m × Willpower Bonus It takes a potent mind to deny the natural tendency of flames to run out of control. Douse Flames allows you to instantly extinguish all fires within range as well as interfere with fire-based weapons such as flamers, causing them not to function for as long as they are within Range of the power although their fuel may still spray forth, depending on the design of the weapon. Note that chemically flammable substances, such as promethium, that burn continuously once exposed to the air, burst back into flame the moment the power’s effect ends or as soon as the chemical is brought outside of Range.
-
 Table 6–7: Pyromancy Powers
 
 Name Threshold Focus Sustain Time
@@ -8491,23 +8483,25 @@ Incinerate 19 Full Action Yes
 
 Sculpt Flame 13 Half Action Yes
 
-Overbleed: For every 5 points by which you exceed the Threshold, you extend the Range by 5 metres.
-
 Wall of Fire 17 Full Action Yes
+
+#### Call Flame
+
+Threshold: 8 Focus Time: Half Action Sustained: Yes Range: You One of the first powers commonly learned in this discipline is to summon fire with thought. This allows you to conjure a small flame (about the size and intensity of a burning torch) into your palm. The primary purpose of this power is not to attack—though it adds 2 points of Damage to your unarmed attacks and makes them Energy attacks—but rather it is used to set things alight or as fuel for other Pyrokinetic powers, such as Sculpt Flame. While this power is in effect, you cannot use your hand for anything else besides holding the flame.
+
+#### Douse Flames
+
+Threshold: 16 Focus Time Half Action Sustained: Yes Range: 5m × Willpower Bonus It takes a potent mind to deny the natural tendency of flames to run out of control. Douse Flames allows you to instantly extinguish all fires within range as well as interfere with fire-based weapons such as flamers, causing them not to function for as long as they are within Range of the power although their fuel may still spray forth, depending on the design of the weapon. Note that chemically flammable substances, such as promethium, that burn continuously once exposed to the air, burst back into flame the moment the power’s effect ends or as soon as the chemical is brought outside of Range.
+
+Overbleed: For every 5 points by which you exceed the Threshold, you extend the Range by 5 metres.
 
 <!-- page 176 -->
 
 #### Fire Bolt
 
-flames of a Holocaust burn across dimensions, affecting the entities of the immaterium as well as material beings, but the cost is high as the psyker risks losing his own spirit to the fury of the conflagration. The fires of a Holocaust always burn outward from you, dealing 1d10 Energy Damage per point of your Willpower Bonus to all creatures and objects in the area. This Damage bypasses Toughness Bonus and Armour. You take 1d10+1 Energy Damage (ignoring Toughness Bonus and armour) each Round that you sustain this power. There is no immunity to the fires of a Holocaust and Warp Entities, as well as other immaterial creatures, are burned as readily as the fleshbound. Those slain by Holocaust are killed forever.
-
 Threshold: 11 Focus Time: Half Action Sustained: No Range: 100m Fire Bolt allows you to create bolts of flame with your mind and hurl them at your foes. The appearance of these flames is up to you—for example, searing white light or green-black spheres of obscenitymouthing faces. You can direct the bolt at any target you can see within range. Make a Challenging (+0) Willpower Test to strike the target. On a hit, the bolt deals 1d10+5 Energy Damage.
 
 Overbleed: For every 5 points by which the Power Roll exceeds the Threshold, you generate an additional Fire Bolt, which can be directed at any targets within Range. Test Willpower for each separate target.
-
-#### Incinerate
-
-Threshold: 19 Focus Time: Full Action Sustained: Yes Range: 10m Incinerate allows you to generate intense heat as well as flame. By psychically agitating the molecules in a tightly focused area, you create an effect even more devastating than a meltagun. However, Incinerate requires you to concentrate on a single point, making it difficult to use against non-stationary targets. Incinerate has a range of 10 metres and deals 1d10+1 Energy Damage. Each Round, beyond the first, that you use a Full Action concentrating on the target (it must remain in Range and in line of sight) this power deals the Damage of the previous Round plus 1. Damage caused by Incinerate ignores both Armour and Toughness.
 
 #### Fire Storm
 
@@ -8517,9 +8511,15 @@ Overbleed: For every 5 points by which you exceed the Threshold, you deal an add
 
 #### Holocaust
 
-#### Sculpt Flame
-
 Threshold: 23 Focus Time: Full Action Sustained: Yes Range: 6m A legendary ability that few pyrokinetics are strong enough to even wield, much less have the courage to use. Holocaust calls forth a raging white-hot firestorm ignited by the Psyker’s own soul. The
+
+flames of a Holocaust burn across dimensions, affecting the entities of the immaterium as well as material beings, but the cost is high as the psyker risks losing his own spirit to the fury of the conflagration. The fires of a Holocaust always burn outward from you, dealing 1d10 Energy Damage per point of your Willpower Bonus to all creatures and objects in the area. This Damage bypasses Toughness Bonus and Armour. You take 1d10+1 Energy Damage (ignoring Toughness Bonus and armour) each Round that you sustain this power. There is no immunity to the fires of a Holocaust and Warp Entities, as well as other immaterial creatures, are burned as readily as the fleshbound. Those slain by Holocaust are killed forever.
+
+#### Incinerate
+
+Threshold: 19 Focus Time: Full Action Sustained: Yes Range: 10m Incinerate allows you to generate intense heat as well as flame. By psychically agitating the molecules in a tightly focused area, you create an effect even more devastating than a meltagun. However, Incinerate requires you to concentrate on a single point, making it difficult to use against non-stationary targets. Incinerate has a range of 10 metres and deals 1d10+1 Energy Damage. Each Round, beyond the first, that you use a Full Action concentrating on the target (it must remain in Range and in line of sight) this power deals the Damage of the previous Round plus 1. Damage caused by Incinerate ignores both Armour and Toughness.
+
+#### Sculpt Flame
 
 Threshold: 13 Focus Time: Half Action Sustained: Yes Range: 5m×Willpower Bonus You control the shape of the fires burning around you. With this power, you can intensify any flames or shape them to assume any appearance you desire. A successful use of this power allows you to do
 
@@ -8559,17 +8559,41 @@ Threshold: 16 Focus Time: Reaction Sustained: No Range: 1m×Willpower Bonus You 
 
 Threshold: 14 Focus Time: Half Action Sustained: No Range: 10m You can telekinetically lift an unattended object from the ground and fling it at a target. You may lift up to 5 kilograms per point of your Willpower Bonus. You can throw the object a number of metres equal to your Willpower Bonus ×3. To hit a target, Test Willpower. On a success resolve the hit as if your Test was an attack. The object deals 1d10 Impact Damage plus 1 point per 5 kilograms of weight.
 
-Catch Projectiles
-
 Overbleed: For every 5 points by which you exceed the Threshold, you may lift an additional 5 kilograms per point of your Willpower Bonus.
-
-Precision Telekinesis
 
 #### Force Barrage
 
 Threshold: 21 Focus Time: Full Action Sustained: No Range: 10m×Willpower Bonus This power functions as Force Bolt except you create one bolt per point
 
+Table 6–8: Telekinetic Powers
+
+Name Threshold Focus Sustain Time
+
+Catch Projectiles
+
+16 Reaction No
+
+Fling 14 Half Action No
+
+Force Barrage 21 Full Action No
+
+Force Bolt 13 Half Action No
+
+Precision Telekinesis
+
+23 Half Action Yes
+
+Psychic Blade 19 Half Action Yes
+
+Psychic Crush 17 Half Action No
+
+Push 13 Half Action No
+
+Telekinesis 11 Half Action Yes
+
 Telekinetic Shield
+
+17 Half Action Yes
 
 of your Willpower Bonus. You may fire each bolt when you manifest this power.
 
@@ -8585,61 +8609,37 @@ Overbleed: For every 5 points by which you exceed the power’s Threshold, you d
 
 Threshold: 23 Focus Time: Half Action Sustain: Yes Range: 10m If Telekinesis is a sledgehammer, then Precision Telekinesis is a scalpel. This ability allows you to achieve far more subtle effects with telekinetic force. At its most basic, this power can pull the pins on grenades, press buttons, jog triggers, undo latches and direct small projectiles to deadly effect. Essentially, with this power, you can manipulate objects as if you were physically handling them. In any situation where the task would call for a Characteristic Test you substitute your Willpower instead.
 
-Table 6–8: Telekinetic Powers
-
-Name Threshold Focus Sustain Time
-
-16 Reaction No
-
-Fling 14 Half Action No
-
-Force Barrage 21 Full Action No
-
-Force Bolt 13 Half Action No
-
-23 Half Action Yes
-
-Psychic Blade 19 Half Action Yes
-
-Psychic Crush 17 Half Action No
-
-Push 13 Half Action No
-
-Telekinesis 11 Half Action Yes
-
-17 Half Action Yes
-
 <!-- page 178 -->
 
 #### Psychic Blade
 
-#### Push
-
 Threshold: 19 Focus Time: Half Action Sustained: Yes Range: You A phenomenally complicated ability to master, this power allows you to project your will as a blade of psychic force. Because the blade is formed of psychic energy, it can be formed almost impossibly thin, as little as a molecule thick. A Psychic Blade can thus shear through almost any physical object with ease, and is capable of cutting through most forms of armour as if they were made of cloth. The Psychic Blade is a terribly dangerous weapon to use, though, for any stray thoughts can misdirect it with devastating effect.
 
-Threshold: 13 Focus Time: Half Action Sustained: No Range: 10m You gather a ball of telekinetic energy and direct it against any single target within range. Make an Opposed Test, pitting your Willpower against your target’s Strength. If you beat your opponent, you knock them to the ground. For each degree of success, you also deal one level of Fatigue.
-
-Overbleed: For every 5 points by which you exceed the power’s Threshold, you may extend the Range by 10 metres or gain a +10 bonus to your Willpower Test.
-
 Once manifested, treat the Psychic Blade as a sword wielded by the Psyker (though it does not require a free hand) that requires no Melee Training to use, but cannot Parry. To strike with the Psychic Blade, the telekine uses their Willpower Characteristic rather than Weapon Skill. On a successful hit, the weapon deals 1d10 Rending Damage, plus 2 additional points of Damage per point of your Willpower Bonus. In addition, the weapon has Penetration equal to twice your Willpower Bonus.
-
-#### Telekinesis
-
-Threshold: 11 Focus Time: Half Action Sustain: Yes Range: 10m Telekinesis is the ability to use the strength of one’s will to move physical inanimate objects around. You may lift or move any object within Range, whose weight does not exceed 5 kilograms × your Willpower Bonus. You may move the object slowly anywhere within Range of the power. This power cannot affect living creatures. You cannot make attacks with objects you manipulate. Once you cease concentrating on the object, it falls slowly to the ground.
 
 #### Psychic Crush
 
 Threshold: 17 Focus Time: Half Action Sustain: No Range: 10m You can direct your Telekinetic power directly against your opponents, wrapping them in bands of force that constrict and crush the life out of them. Once manifested, you may use this power against any target within Range. Make an Opposed Test, pitting your Willpower against your opponent’s Toughness. If you beat your opponent, you deal 1d10 Impact Damage plus 1 per point of your Willpower Bonus. For each degree of success, you deal an additional 2 points of Damage.
 
-#### Telekinetic Shield
-
-Threshold: 17 Focus Time: Half Action Sustained: Yes Range: You You erect a field of telekinetic energy about you. This field functions as a force shield, granting 1 Armour Point on every location in addition to any other armour you are wearing. By spending a Full Action to activate this Psychic Power, you may opt to cause the Telekinetic Shield to vibrate at a colour frequency of your choosing (golden yellow, skull white, ice blue, and so on). Note that whatever its hue, the shield
-
 Overbleed: For every 5 points by which you exceed the power’s Threshold, you may extend the Range by 10 metres.
+
+#### Push
 
 only produces a gentle shimmer in the air. It is not opaque and cannot block your opponent’s line of sight.
 
+Threshold: 13 Focus Time: Half Action Sustained: No Range: 10m You gather a ball of telekinetic energy and direct it against any single target within range. Make an Opposed Test, pitting your Willpower against your target’s Strength. If you beat your opponent, you knock them to the ground. For each degree of success, you also deal one level of Fatigue.
+
 Overbleed: For every 10 points by which you exceed the power’s Threshold, you increase the Armour Point by 1.
+
+Overbleed: For every 5 points by which you exceed the power’s Threshold, you may extend the Range by 10 metres or gain a +10 bonus to your Willpower Test.
+
+#### Telekinesis
+
+Threshold: 11 Focus Time: Half Action Sustain: Yes Range: 10m Telekinesis is the ability to use the strength of one’s will to move physical inanimate objects around. You may lift or move any object within Range, whose weight does not exceed 5 kilograms × your Willpower Bonus. You may move the object slowly anywhere within Range of the power. This power cannot affect living creatures. You cannot make attacks with objects you manipulate. Once you cease concentrating on the object, it falls slowly to the ground.
+
+#### Telekinetic Shield
+
+Threshold: 17 Focus Time: Half Action Sustained: Yes Range: You You erect a field of telekinetic energy about you. This field functions as a force shield, granting 1 Armour Point on every location in addition to any other armour you are wearing. By spending a Full Action to activate this Psychic Power, you may opt to cause the Telekinetic Shield to vibrate at a colour frequency of your choosing (golden yellow, skull white, ice blue, and so on). Note that whatever its hue, the shield
 
 <!-- page 179 -->
 
@@ -8653,19 +8653,11 @@ The Discipline of Telepathy allows the practitioner to contact and control the m
 
 Threshold: 13 Focus Time: Half Action Sustain: Yes Range: 8m You may stretch out your thoughts to animals, becoming able to perceive their emotions and establish a rudimentary form of communication. The relative simplicity of an animal’s mind allows you to dominate them. Affected animals must follow your every command. When you manifest this power, select one animal within Range. Each Round you sustain the power, you may spend a Reaction to give the animal a command. The command must be simple, such as “come”, “guard”, “flee”, “heel”, “attack” and so on. The animal follows the command to the best of its ability. If the animal feels threatened or is ordered to act in a way that is not suited to its nature, it may make a Willpower Test to break your control. How it acts if it succeeds depends on your treatment of it.
 
-Table 6–9: Telepathic Powers
-
 #### Compel
 
 Threshold: 17 Focus Time: Half Action Sustain: No Range: 8m One of the most direct of all “psyker mind tricks”, Compel allows you to force others into briefly acting against their own will. Compel is a highly versatile power, useful for both subtle and blatant effects. When you manifest this power, make an Opposed Test, pitting your Willpower against the
 
-target’s. If you succeed, the target must follow your command. The nature of the command must be simple and must be able to be taken in a single Round. Good commands include “flee”, “attack that target”, “dance a jig”, and so on. If the command would result in a suicidal act, the target gets a +20 bonus to its Willpower Test.
-
-Overbleed: For every 10 points by which you exceed the power’s Threshold, you gain a +10 bonus on your Opposed Willpower Test.
-
-#### Dominate
-
-Threshold: 24 Focus Time: Half Action Sustain: Yes Range: 8m One of the most infamous of all telepathic abilities, you reach out with your mind to seize control of another’s body. Make an Opposed Test, pitting your Willpower against the target’s. If you succeed, you control your target’s body as if it were a puppet. For as long as the power remains active, you may divide up your Actions between yourself and your target. For example, on your Turn, you might spend a Half Action to fire your laspistol at an Ork and then for your other Half Action, order your puppet to fire his bolter at the Ork. The dominated target uses its own Characteristics, but takes a –10 penalty to all Tests because it is controlled. Any action that could be deemed as suicidal grants the target a new Willpower Test to try and break your hold.
+Table 6–9: Telepathic Powers
 
 Name Threshold Focus Sustain
 
@@ -8687,11 +8679,19 @@ Psychic Shriek 18 Half Action No
 
 See Me Not 14 Half Action Yes
 
-Overbleed: For every 10 points by which you exceed the power’s Threshold, you gain a +10 bonus on your Opposed Willpower Test.
-
 Telepathy 11 Free Action Yes
 
 Terrify 13 Half Action No
+
+target’s. If you succeed, the target must follow your command. The nature of the command must be simple and must be able to be taken in a single Round. Good commands include “flee”, “attack that target”, “dance a jig”, and so on. If the command would result in a suicidal act, the target gets a +20 bonus to its Willpower Test.
+
+Overbleed: For every 10 points by which you exceed the power’s Threshold, you gain a +10 bonus on your Opposed Willpower Test.
+
+#### Dominate
+
+Threshold: 24 Focus Time: Half Action Sustain: Yes Range: 8m One of the most infamous of all telepathic abilities, you reach out with your mind to seize control of another’s body. Make an Opposed Test, pitting your Willpower against the target’s. If you succeed, you control your target’s body as if it were a puppet. For as long as the power remains active, you may divide up your Actions between yourself and your target. For example, on your Turn, you might spend a Half Action to fire your laspistol at an Ork and then for your other Half Action, order your puppet to fire his bolter at the Ork. The dominated target uses its own Characteristics, but takes a –10 penalty to all Tests because it is controlled. Any action that could be deemed as suicidal grants the target a new Willpower Test to try and break your hold.
+
+Overbleed: For every 10 points by which you exceed the power’s Threshold, you gain a +10 bonus on your Opposed Willpower Test.
 
 <!-- page 180 -->
 
@@ -8703,9 +8703,15 @@ Aside from making enemies for himself, the telepath also risks mental contaminat
 
 #### Inspire
 
-and target make Opposed Willpower Tests. If the Psyker succeeds, he may delve deeper into the target’s psyche. Should the target succeed, it indicates that he has managed to thrust the Psyker from his mind, and the Mind Scan power ends.
-
 Threshold: 9 Focus Time: Half Action Sustain: Yes Range: 6m You bolster your comrades by subtly implanting images of great courage, and masking various negative emotional stimuli, allowing them to swiftly shake off fears and doubts. A number of targets equal to your Willpower Bonus immediately overcome the effects of Pinning and Fear, and remain impervious to these effects for as long as they stay within Range and for as long as you sustain the power. Such psychic propaganda is frequently used amongst the Imperial Guard.
+
+#### Mind Scan
+
+Threshold: 23 Focus Time: Extended Action Sustain: No Range: Touch With this power, you can read a target’s mind, probing whatever secrets are hidden therein. You must touch the target for this power to work, which, unless clever methods are employed, means you must successfully Test Weapon Skill. If you manage to touch the target, you may enter a contest of wills in order to pierce your target’s mental barriers and discover all sorts of information.
+
+Mind Scan is a lengthy process, extending over five Rounds. During each of these Rounds the Psyker
+
+and target make Opposed Willpower Tests. If the Psyker succeeds, he may delve deeper into the target’s psyche. Should the target succeed, it indicates that he has managed to thrust the Psyker from his mind, and the Mind Scan power ends.
 
 Each Round that Mind Scan is successfully maintained, the following information is revealed: Round 1 (Contact)
 
@@ -8713,13 +8719,7 @@ Information: The Psyker contacts the target’s mind, learning basic information
 
 Information: The Psyker investigates the thoughts which are uppermost in the target’s mind, such as opinions on the Psyker, immediate fears, conscious lies, a single location, object, event or person which is significant to the target (such as a lover, personal hab block, treasured heirloom or cult initiation). It is not apparent why the significant thing is important—only the emotions associated with it. The target’s Corruption Level is also apparent to the Psyker. Round 3 (Short Term Memory)
 
-#### Mind Scan
-
-Threshold: 23 Focus Time: Extended Action Sustain: No Range: Touch With this power, you can read a target’s mind, probing whatever secrets are hidden therein. You must touch the target for this power to work, which, unless clever methods are employed, means you must successfully Test Weapon Skill. If you manage to touch the target, you may enter a contest of wills in order to pierce your target’s mental barriers and discover all sorts of information.
-
 Information: The Psyker may rifle through the target’s memories over the previous twelve hours, and may uncover two further significant locations, objects, events or persons. Again, it is not apparent why the significant thing is important—only the key emotions associated with it. The Psyker may also dredge up simple passwords and routine
-
-Mind Scan is a lengthy process, extending over five Rounds. During each of these Rounds the Psyker
 
 behaviours from the target’s mind (e.g. hab block entry code, habitual paths to work, bank ident numerals or frequently used Skills, Talents and Characteristics). Round 4 (Subconscious)
 
@@ -8737,13 +8737,19 @@ If the Psyker does not attempt a covert scan, the target is fully aware that his
 
 Threshold: 21 Focus Time: Full Action Sustain: Yes Range: You You can send out your disembodied mind and spirit, allowing you to touch other minds from a great distance away. You project a “mental self ”, which you can shape to look like whatever you choose. The projection can travel at great speed, literally the speed of thought, but it can also be vary dangerous as creatures native to the immaterium and other Psykers may be able to directly attack your mind. Whilst using Projection, you are completely unaware of what is happening with your physical body. This power lets you communicate with any creature you know well (such as a companion or your Inquisitor), and is somewhere within the same solar system. Unwilling targets, or possibly those that do not look kindly at having people invade their thoughts, may make an Opposed Willpower Test with the Psyker to force them back into their bodies. Whilst using this power, your body functions as if it were unconscious.
 
-#### See Me Not
-
 #### Psychic Shriek
 
 Threshold: 18 Focus Time: Half Action Sustain: No Range: 10m A voice’s volume is limited to the realities of vocal capacity and a
 
 listener’s ability to hear. Minds have no such limitations. With this power, you gather your will and launch it as a blast of screaming mental energy designed to overload nervous systems and knock one or more targets unconscious. All creatures within Range that you specify must succeed on a Willpower Test or suffer a number of levels of Fatigue equal to your Willpower Bonus.
+
+Overbleed: For every 10 points by which you exceed the power’s Threshold, you may extend the Range by 10 metres.
+
+#### See Me Not
+
+Threshold: 14 Focus Time: Half Action Sustain: Yes Range: 20m You erase your presence from the minds of others. This power is more than just “invisibility”; targets that this power has been used successfully on literally cannot perceive you at all. While they may suspect that someone else is present, they can only react to the effects of what you do. For example, you could punch a guard while using See Me Not. The guard would know that he had been hit by “something” and would certainly do his best to find the source of the attack, in hopes of stopping a second blow, but he would look “right through you” while he was searching.
+
+Upon manifesting this power, select a number of targets within Range equal to your Willpower Bonus. Each target must succeed on a Willpower Test or they can no longer perceive you for as long as you sustain the power. Lack of perception means they cannot directly
 
 attack you: they cannot see, hear, smell or perceive you in any way.
 
@@ -8753,17 +8759,11 @@ Overbleed: For every 5 points by which you exceed the power’s Threshold, you m
 
 #### Telepathy
 
-Overbleed: For every 10 points by which you exceed the power’s Threshold, you may extend the Range by 10 metres.
-
 Threshold: 11 Focus Time: Free Action Sustain: Yes Range: 1km/Willpower Bonus You can send your thoughts into the minds of those around you. You can choose to send your message to one or more persons in a select group of individuals, which is known as a “placed sending”, or can transmit your thoughts to anyone within Range, an art known as “broadcasting”.
-
-Threshold: 14 Focus Time: Half Action Sustain: Yes Range: 20m You erase your presence from the minds of others. This power is more than just “invisibility”; targets that this power has been used successfully on literally cannot perceive you at all. While they may suspect that someone else is present, they can only react to the effects of what you do. For example, you could punch a guard while using See Me Not. The guard would know that he had been hit by “something” and would certainly do his best to find the source of the attack, in hopes of stopping a second blow, but he would look “right through you” while he was searching.
 
 #### Terrify
 
 Threshold: 13 Focus Time: Half Action Sustain: No Range: 8m You dredge up a person’s worst nightmare and project it directly into their mind, causing them to flee screaming. You may affect a number of targets within Range up to your Willpower Bonus. Each target must pass a Willpower Test or roll on the Shock Table (see page 233).
-
-Upon manifesting this power, select a number of targets within Range equal to your Willpower Bonus. Each target must succeed on a Willpower Test or they can no longer perceive you for as long as you sustain the power. Lack of perception means they cannot directly
 
 Overbleed: For every 5 points by which you exceed the power’s Threshold, the target adds +10 to their roll on the Shock Table.
 
@@ -16439,15 +16439,15 @@ Career Path 24 Adept 24, 44–49 Characteristic Advances 45 Arbitrator 24–25, 
 
 Tech-Priest 27, 88–94 Characteristic Advances 89 Buying an Advance 42–43 Generating 24 Call Creatures 165 Called Shots 198 Call Flame 174 Call Item 165 Carouse 98 Carrying Limits 215 Catch Projectiles 176 Catfall 113 Caves of Steel 17 Cellular Control 169 Chameleon 165 Characteristics 22 Bonuses 183 Damage 200 Generating 23 Tests 183 Unnatural 332 Charge 190 Charmed 21 Charm 98 Chem Geld 113 Chem-Use 99 Cleanse and Purify 113 Climb 99, 213 Combat Master 114 Common Lore 99–100 Compel 178 Concealed Cavity 114 Concealment 100 Constrict 170 Contortionist 100–101 Corpus Conversion 114 Corruption Points 238–239 Malignancies 239 Counter-Attack 114 Cover 199 Crack Shot 114 Craftmanship 126–127 Crawler 329 Crippling Strike 114 Crushing Blow 114 Cyphers 99 D
 
-Deceive 101 Defensive Stance 190 Deflect Shot 114 Degrees of Success 184 Déjà Vu 166 Delay 192 Demolition 101 Die Hard 114 Difficult Terrain 198 Disarm 114 Discipline Focus 114 Disengage 192 Disguise 101 Dispositions 230 Distort Vision 166 Disturbing Voice 114 Divine Shot 171 Dodge 101, 193 Dominate 178 Double Team 114 Douse Flames 174 Dowsing 171 Drive 102 Dual Shot 114 Dual Strike 115 Dull Pain 166 E Electrical Succour 115 Electro Graft Use 115 Elite Advances 229 Energy Cache 115 Enhanced Senses 170 Evaluate 102 Excessive Drug Use 148 Exotic Weapon Training 115 Experience 228–229 Starting 29 Explosive Mishaps 137 Extended Tests 184 F
-
 E
 
 F
 
-Far Sight 172 Fate Points 28, 185, 229 Burning 185 Starting 28 Using 185 Fatigue 200 Fatigued 198 Removing Fatigue 200 Favoured by the Warp 115 Fear 232–233, 329 Fearful Aura 166 Fearless 115 Feedback Screech 115 Feint 190 Feral World Careers 14 Ferric Lure 116 Ferric Summons 116 Fire Bolt 175 Fire Storm 175 Flagellant 116 Flashbang 166 Fleeing 192 Fling 176 Float 166 Flyer 330 Flying 216
-
 Daemonhosts 355–358 Daemonic 329 Damage 195 Blood Loss 211 Critical 201, 202–209, 211 Dealing 195 Falling 210 Fire 210 Heavy 211 Light 211 Permanent Effects 201 Sudden Death 201 Suffocation 210 Types 200 Vaccuum 210 Darkness 198 Dark Pacts 241–244 Dark Sight 329 Dark Soul 114 Deadeye Shot 114 Decadence 114
+
+Deceive 101 Defensive Stance 190 Deflect Shot 114 Degrees of Success 184 Déjà Vu 166 Delay 192 Demolition 101 Die Hard 114 Difficult Terrain 198 Disarm 114 Discipline Focus 114 Disengage 192 Disguise 101 Dispositions 230 Distort Vision 166 Disturbing Voice 114 Divine Shot 171 Dodge 101, 193 Dominate 178 Double Team 114 Douse Flames 174 Dowsing 171 Drive 102 Dual Shot 114 Dual Strike 115 Dull Pain 166 E Electrical Succour 115 Electro Graft Use 115 Elite Advances 229 Energy Cache 115 Enhanced Senses 170 Evaluate 102 Excessive Drug Use 148 Exotic Weapon Training 115 Experience 228–229 Starting 29 Explosive Mishaps 137 Extended Tests 184 F
+
+Far Sight 172 Fate Points 28, 185, 229 Burning 185 Starting 28 Using 185 Fatigue 200 Fatigued 198 Removing Fatigue 200 Favoured by the Warp 115 Fear 232–233, 329 Fearful Aura 166 Fearless 115 Feedback Screech 115 Feint 190 Feral World Careers 14 Ferric Lure 116 Ferric Summons 116 Fire Bolt 175 Fire Storm 175 Flagellant 116 Flashbang 166 Fleeing 192 Fling 176 Float 166 Flyer 330 Flying 216
 
 <!-- page 394 -->
 
@@ -16471,8 +16471,6 @@ Major Mutations (Table 12–4) 335 Male Names (Table 1–19) 36 Malignancies (Ta
 
 <!-- page 395 -->
 
-M
-
 Hatred 117 Healer 166 Heavy Weapon Training 117 Heightened Senses 117 Helpless Targets 199 Higher Ground 199 Hip Shooting 117 Hit Locations 194 Hivebound 17 Hiveworld Careers 16 Holocaust 175 Hoverer 330 I
 
 I
@@ -16495,19 +16493,13 @@ L
 
 Leap 192, 214 Leap Up 117 Lighting 216 Lightning Attack 117 Lightning Reflexes 117 Light Sleeper 117 Lip Reading 104 Litany of Hate 117 Literacy 104 Liturgical Familiarity 19 Logic 104 Logis Implant 117 Lucky 167 Luminen Blast 117 Luminen Charge 118
 
-Luminen Shock 118 M
+M
 
-Prosanguine 120 Psychic Blade 177 Psychic Crush 177 Psychic Powers 158–180 Biomancy 169–170 Discipline Mastery 164 Divination 171–173 Minor Psychic Powers 164–168 Overbleed 164 Perils of the Warp 163 Psychic Phenomena 161–162 Psychic Power (Trait) 121 Pyromancy 174–175 Starting 26 Sustaining Psychic Powers 164 Telekinetics 176–177 Telepathy 178–180 Psychic Shriek 180 Psychic Stench 167 Psyniscience 105 Psy Rating 1, 2, 3, 4 120 Psy Rating 5, 6, 121 Psychometry 172 Push 177 Q
+Luminen Shock 118 M
 
 Machine 330 Maglev Grace 118 Maglev Transcendence 118 Manoeuvre 192 Marksman 118 Master Chirurgeon 118 Master Orator 118 Mechadendrite Use 118 Mechanicus Implants 27 Medicae 104 Medical Attention 211 Meditation 118 Melee Attacks 194 Melee Weapon Training 118 Mental Fortress 118 Mental Rage 119 Mighty Shot 119 Mimic 119 Mindscan 179 Minor Psychic Power 119 Mount 192 Move 192 Movement 212–216 Environment 213 Narrative 212–213 Starting 28 Multiple Arms 330 Multiple Attacks 190 Mutations 334–335 N
 
 Q
-
-Quadruped 331 Quick Draw 121 R
-
-R
-
-Ranged Attacks 195 Extreme Range 198 Long Range 199 Point Blank Range 199 Short Range 199 Rapid Reaction 121 Rapid Reload 121 Ready 193 Recharging Power Packs 132 Regenerate 170 Regeneration 332 Reload 193 Resistance 121 Resist Possession 167 Righteous Fury 195 Rite of Awe 121 Rite of Fear 121 Rite of Passage 15 Rite of Pure Thought 121 Run 192 S
 
 Natural Armour 330 Natural Weapons 330 Navigation 104 Nerves of Steel 119 O
 
@@ -16517,29 +16509,37 @@ Paranoia 119 Parry 193 Peer 120 Performer 105 Personal Augury 173 Phase 331 Pilo
 
 S
 
+Prosanguine 120 Psychic Blade 177 Psychic Crush 177 Psychic Powers 158–180 Biomancy 169–170 Discipline Mastery 164 Divination 171–173 Minor Psychic Powers 164–168 Overbleed 164 Perils of the Warp 163 Psychic Phenomena 161–162 Psychic Power (Trait) 121 Pyromancy 174–175 Starting 26 Sustaining Psychic Powers 164 Telekinetics 176–177 Telepathy 178–180 Psychic Shriek 180 Psychic Stench 167 Psyniscience 105 Psy Rating 1, 2, 3, 4 120 Psy Rating 5, 6, 121 Psychometry 172 Push 177 Q
+
+Quadruped 331 Quick Draw 121 R
+
+R
+
+Ranged Attacks 195 Extreme Range 198 Long Range 199 Point Blank Range 199 Short Range 199 Rapid Reaction 121 Rapid Reload 121 Ready 193 Recharging Power Packs 132 Regenerate 170 Regeneration 332 Reload 193 Resistance 121 Resist Possession 167 Righteous Fury 195 Rite of Awe 121 Rite of Fear 121 Rite of Passage 15 Rite of Pure Thought 121 Run 192 S
+
 Sanctioned Psyker 26 Scatter 196 Scholastic Lore 105–106 Scrutiny 106 Sculpt Flame 175 Seal Wounds 170 Search 106 Secret Tongue 106 Security 106 See Me Not 180 Semi-Auto Burst 191, 198 Sense Presence 167 Shipwise 22 Shadowing 106 Shape Flesh 170
 
 <!-- page 396 -->
 
 Sharpshooter 121 Shooting into Melee 196, 199 Silent Move 107 Size 332 Skills 96–108 Advanced 96 Basic 96 Crafting 96 Interaction 97, 230 Investigation 186 Skill Mastery 96 Tests 182 Sleight of Hand 107 Sonar Sense 332 Soul-Bound 332 Soul Sight 173 Sound Constitution 121 Spasm 167 Speak Language 107 Spectral Hands 167 Sprint 121 Stampede 332 Stand 192 Standard Attack 191 Staunch Bleeding 167 Step Aside 122 Strange Physiology 332 Street Fighting 122 Strong Minded 122 Stun 191, 199, 200 Sturdy 332 Superior Origins 19 Suppressing Fire 191 Sure Strike 122 Surprise! 187 Survival 107 Swift Attack 122 Swim 107, 214 T
 
-Talents 110–122 Technical Knock 122 Tech-Use 108 Telekinesis 177 Telekinetic Shield 177 Telepathy 180 Terrify 180 Tests 182–185 Assistance 184 Difficulty 185 The Stuff of Nightmares 332 Threat Rating 330 Throwing 215 Grenades 136 Thrown Weapon Training 122 Torch 168 Total Recall 122 Touch of Madness 168 Toxic 332 Toxic Syphon 170 Tracking 108 Trade 108 Traits 15, 17, 19, 21–22, 328–333 Trick 168 True Grit 122 Two-Weapon Fighting 197 Two-Weapon Wielder 122 U
-
 U
-
-Unarmed Combat 197, 199 Unaware Targets 199 Unnatural Aim 168 Unnatural Characteristic 332 Unnatural Senses 333 Unnatural Speed 333 Unremarkable 122 Unshakeable Faith 122 Using Weapons without a Talent 130 V
-
-V
 
 T
 
 Tactical Advance 192 Takedown 122 Talented 122
 
-Void Born Accustomed 22 Void Born Careers 21
-
 #### Thanks to our Playtesters:
 
 W
+
+Talents 110–122 Technical Knock 122 Tech-Use 108 Telekinesis 177 Telekinetic Shield 177 Telepathy 180 Terrify 180 Tests 182–185 Assistance 184 Difficulty 185 The Stuff of Nightmares 332 Threat Rating 330 Throwing 215 Grenades 136 Thrown Weapon Training 122 Torch 168 Total Recall 122 Touch of Madness 168 Toxic 332 Toxic Syphon 170 Tracking 108 Trade 108 Traits 15, 17, 19, 21–22, 328–333 Trick 168 True Grit 122 Two-Weapon Fighting 197 Two-Weapon Wielder 122 U
+
+Unarmed Combat 197, 199 Unaware Targets 199 Unnatural Aim 168 Unnatural Characteristic 332 Unnatural Senses 333 Unnatural Speed 333 Unremarkable 122 Unshakeable Faith 122 Using Weapons without a Talent 130 V
+
+V
+
+Void Born Accustomed 22 Void Born Careers 21
 
 W
 

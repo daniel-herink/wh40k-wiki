@@ -347,7 +347,52 @@ def render_table(t: dict) -> str:
     return "\n".join(out)
 
 
-def reading_order(blocks: list[dict], width: float) -> list[dict]:
+def narrow_columns(blocks: list[dict], width: float, least: int = 3) -> list[float]:
+    """Left edges of the columns of a page set in narrow columns, three or more to the page (DH1 core skills, talents
+    and psychic powers), else []. least=2: for a page beside such a page, where art can fill the third column's place
+    (DH1 core p121)."""
+    edges: list[list[float]] = []          # [left edge, lines]
+    for b in sorted((b for b in blocks if b.get("lines")), key=lambda b: b["bbox"][0]):
+        x0, _, x1, _ = b["bbox"]
+        if not 0.15 * width < x1 - x0 < 0.32 * width:
+            continue
+        if edges and x0 - edges[-1][0] < 0.05 * width:
+            edges[-1][1] += len(b["lines"])
+        else:
+            edges.append([x0, len(b["lines"])])
+    cols = [x for x, n in edges if n >= 8]
+    # three columns stand about a quarter of the page apart; ordinary two-column pages nearly half
+    if len(cols) < least or any(not 0.2 * width < b - a < 0.34 * width for a, b in zip(cols, cols[1:])):
+        return []
+    # body text only: character sheets and indexes also have narrow columns, but of short separate entries
+    text = [b for b in blocks if b.get("lines")]
+    if sum(bool(re.search(r"_{6}|(?:\bo ){3}|\uf06f|photocopy", l)) for b in text for l in b["lines"]) >= 3:
+        return []
+    prose = [b for b in text if len(b["lines"]) >= 3 and 0.2 * width < b["bbox"][2] - b["bbox"][0] < 0.32 * width]
+    if sum(len(b["lines"]) for b in prose) < 0.55 * sum(len(b["lines"]) for b in text):
+        return []
+    return cols
+
+
+def reading_order(blocks: list[dict], width: float, cols3: list[float] = ()) -> list[dict]:
+    """cols3: the page's narrow_columns(), if it has any."""
+    if cols3:
+        def span(b):
+            """(first column, last column) the block stands in"""
+            x0, _, x1, _ = b["bbox"]
+            first = max((i for i, c in enumerate(cols3) if x0 >= c - 12), default=0)
+            return first, max([first] + [i for i, c in enumerate(cols3) if x1 > c + 20])
+        out, top = [], -1e9
+        wide = sorted((b for b in blocks if span(b)[1] - span(b)[0] >= len(cols3) - 1), key=lambda b: b["bbox"][1])
+        rest = [b for b in blocks if not any(b is w for w in wide)]
+        for cut in wide + [None]:
+            bottom = cut["bbox"][1] if cut else 1e9
+            band = [b for b in rest if top <= b["bbox"][1] < bottom]
+            out += sorted(band, key=lambda b: (span(b)[0], b["bbox"][1], b["bbox"][0]))
+            if cut:
+                out.append(cut)
+                top = cut["bbox"][1]
+        return out
     mid = width / 2
     def kind(b):
         x0, _, x1, _ = b["bbox"]
@@ -763,8 +808,11 @@ def extract_book(job: dict) -> dict:
                     for w in re.findall(r"[A-Za-z’']+", ln):
                         wc[w.lower()] = wc.get(w.lower(), 0) + 1
         vocab = {w for w, c in wc.items() if c >= 3}
+        three = [narrow_columns(blocks, p.rect.width) for p, blocks, _ in all_blocks]
+        cols = [c or (narrow_columns(blocks, p.rect.width, 2) if any(three[max(i - 1, 0):i + 2]) else [])
+                for i, (c, (p, blocks, _)) in enumerate(zip(three, all_blocks))]
         for i, (p, blocks, page_tables) in enumerate(all_blocks, 1):
-            ordered = reading_order(blocks, p.rect.width)
+            ordered = reading_order(blocks, p.rect.width, cols[i - 1])
             totals["drop_caps"] += fix_drop_caps(ordered, body, vocab)
             for b in ordered:       # a drop cap alone on its line leaves an empty line behind
                 if b.get("lines") and any(not ln for ln in b["lines"]):

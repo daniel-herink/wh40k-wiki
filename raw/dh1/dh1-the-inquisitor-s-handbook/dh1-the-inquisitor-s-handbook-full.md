@@ -7723,19 +7723,11 @@ While these pursuit rules are somewhat abstracted, actual distance is covered. F
 
 terrain or through an area containing an obstacle, you may make an Acrobatics Test in place of an Agility Test to avoid falling Prone. You may also attempt an Acrobatics Test as a Free Action prior to moving at your normal rate through treacherous environments (but not environments made treacherous because of poor visibility).
 
-#### GM Note: Using Awareness
-
-Given Awareness’s importance to an Acolyte’s mission, requiring characters lacking this Skill to Test at half their Perception may be too excessive, unduly penalising the player for a poor choice of Skills or slowing game play as the Acolytes fruitlessly scour the same area in search of that elusive clue. Rather than requiring all characters to Test Awareness, just have characters Test Perception. Those with the Awareness skill should face a lower Difficulty (usually two-steps) than those without.
-
 #### Tumbling Evasion
 
 When engaged with an opponent, you may Test Acrobatics to disengage as a Half Action instead of a Full Action. A successful Test allows you to move as if you had taken a Half Move Action without granting your opponent a free attack (see Fleeing in Dark Heresy on page 192). A failed Test means you still move, but your opponent gets a free attack with a +10 bonus.
 
-#### Barter (Basic) Fellowship
-
 #### Awareness (Basic) Perception
-
-Whether conducting menial chores in the marketplace before setting off on a mission, bribing guards to let you slip in the backdoor unnoticed, or negotiating for a choice piece of information, the Barter skill is always handy for minimising the impact to an Inquisitor’s cred-stick.
 
 Easily one of the most important Skills to an investigator, as without this Skill, he is doomed to forever stumble into ambushes and traps, and to overlook vital clues.
 
@@ -7743,13 +7735,21 @@ Easily one of the most important Skills to an investigator, as without this Skil
 
 Particularly perceptive Acolytes are trained to take in every aspect of a scene with just a quick scan, later recalling the subtlest of details that turn out to be critical to the investigation. Awareness cannot be used as an Investigation Skill in its own right, but it can be used to assist an Investigation Skill. When examining a crime scene, you may make an Awareness Test to attempt to notice any clues. Every degree of success reduces the Difficulty of a subsequent investigation Test by one-step.
 
-#### Bribery
-
-By first making a Barter Test, you can increase your chances of success with a subsequent Interaction Test by offering goods, services or cold, hard Thrones. A successful Barter Test and each degree of success beyond, grants you a +5 bonus on your next Interaction Test against your target made within a number of days equal to your Fellowship Bonus. The Difficulty of the Barter Test depends on the nature of the bribe as determined by the GM, who take in account the value of the bribe and the target’s honesty and motivations.
-
 #### Example
 
 Mattheus takes a quick look around the scene of a grisly ritual murder, but does not have time to carry out a lengthy investigation as his companions need him elsewhere. He makes an Awareness Test to notice any clues, getting two degrees of success. Later he comes to make an Inquiry Test, and recalls clues he spotted earlier, reducing the Difficulty of the Test by two-steps to Ordinary.
+
+#### GM Note: Using Awareness
+
+Given Awareness’s importance to an Acolyte’s mission, requiring characters lacking this Skill to Test at half their Perception may be too excessive, unduly penalising the player for a poor choice of Skills or slowing game play as the Acolytes fruitlessly scour the same area in search of that elusive clue. Rather than requiring all characters to Test Awareness, just have characters Test Perception. Those with the Awareness skill should face a lower Difficulty (usually two-steps) than those without.
+
+#### Barter (Basic) Fellowship
+
+Whether conducting menial chores in the marketplace before setting off on a mission, bribing guards to let you slip in the backdoor unnoticed, or negotiating for a choice piece of information, the Barter skill is always handy for minimising the impact to an Inquisitor’s cred-stick.
+
+#### Bribery
+
+By first making a Barter Test, you can increase your chances of success with a subsequent Interaction Test by offering goods, services or cold, hard Thrones. A successful Barter Test and each degree of success beyond, grants you a +5 bonus on your next Interaction Test against your target made within a number of days equal to your Fellowship Bonus. The Difficulty of the Barter Test depends on the nature of the bribe as determined by the GM, who take in account the value of the bribe and the target’s honesty and motivations.
 
 Blather (Advanced, Interaction)
 
@@ -7793,11 +7793,17 @@ You can convince a target to do something they otherwise might not do by laying 
 
 target does as you ask, but afterwards he is entitled to an Intelligence Test to realise he has been used. If he succeeds, his Disposition worsens by three steps. On a failed Charm Test to compel, the target’s Disposition drops by one-step.
 
-resort to cowardly tactics in the forms of poisons, toxins and other vile substances to confuse, injure or kill their enemies. Chem-Use, then, can serve as the first line of defence against these vile weapons, while also giving the Acolyte the tools to concoct filthy brews of his own.
-
 #### First Impressions
 
 First impressions last, as the old Imperial adage goes, and it will do you well to keep this in mind as you make your way through the universe. When you first encounter a character, you may make a Charm Test to leave them with a positive impression, making subsequent Interaction Skill Tests onestep easier until you fail a Skill Test or commit some breach of etiquette or social blunder. Of course, if you fail this Test your attempt has the opposite effect, making Interaction Skill Tests one-step more difficult.
+
+Chem-Use (Advanced, Investigation)
+
+#### Intelligence
+
+The life of an Acolyte is one fraught with peril, with hidden dangers everywhere as enemies of the Imperium do their best to survive under the oppressive weight of the Inquisition. Since many foes lack the firepower to mount significant opposition against the agents of the Inquisition, many
+
+resort to cowardly tactics in the forms of poisons, toxins and other vile substances to confuse, injure or kill their enemies. Chem-Use, then, can serve as the first line of defence against these vile weapons, while also giving the Acolyte the tools to concoct filthy brews of his own.
 
 #### Alien Toxins
 
@@ -7807,17 +7813,19 @@ From the unholy cocktails imbued with the warp by Chaos cultists to the strange 
 
 Whenever you want to introduce a toxin into a target’s food, drink or air and want to conceal your activity, you may make a Difficult (–10) Chem-Use Test to administer the chemical in a way the victim may not detect. On a success, you apply the poison normally. However, for each degree of success, you worsen the Difficulty of the Chem- Use Test made later to identify the toxin from the victim’s remains.
 
-Chem-Use (Advanced, Investigation)
-
-#### Intelligence
-
-The life of an Acolyte is one fraught with peril, with hidden dangers everywhere as enemies of the Imperium do their best to survive under the oppressive weight of the Inquisition. Since many foes lack the firepower to mount significant opposition against the agents of the Inquisition, many
-
 <!-- page 228 -->
 
 #### Detecting Poisons
 
 You may use Chem-Use when analysing the remains of a victim to detect toxins and chemicals buried in the flesh. Provided you have a toxinwand or a chymistry lab, a successful Chem-Use Test reveals the absence or presence of such a substance. Each degree of success reveals one more component of the substance, including such things as what it is, its method of delivery, and the most likely places where it can be procured. If you lack proper equipment, you take a –20 penalty on your Chem- Use Test. Other factors can modify the Difficulty, including the quality of the remains, attempts to mask the substance chemically, or even the nature of the substance itself.
+
+#### Ciphers (Advanced) Intelligence
+
+Skill Group: Acolyte, Occult, Secret Society, Underworld and War Cant. Ciphers is the ability to communicate in a specific code, a language developed by a group to conceal the contents of their conversations. Many Inquisitors develop their own Ciphers to communicate their instructions to their Acolytes, while also giving a vital tool for use between their servants while on missions. Whilst the Skill Groups for this Skill are quite broad, you can make them more specific, effectively creating sub-groups for each sub-skill. When using the Ciphers skill to discern or translate the meaning of the code of which you do not actually know, but is within a Skill Group for which you are trained, you may Test Ciphers normally, but at a –20 penalty.
+
+#### Countermeasures
+
+When a cipher is cracked by the enemy, it usually means bad news for those groups who rely on it, leading to misinformation and signs laid by the enemy that lead them into traps. If you suspect that your cipher has been cracked or that someone is using it to feed you bad information, you may make a Cipher Test opposed by your opponent’s Cipher Test. Success indicates that you have worked out that something is wrong, giving you the
 
 opportunity to turn the tables on your opponent. Failure indicates that you are none the wiser to the subterfuge. The GM always rolls both sides of the Opposed Test in secret to avoid tipping you off that something is up.
 
@@ -7825,17 +7833,9 @@ opportunity to turn the tables on your opponent. Failure indicates that you are 
 
 Once you have identified a cipher, the meaning remains hidden unless it can first be deciphered. The easiest way to decipher a cipher is to capture someone who already knows its meaning and then persuade them to reveal its secrets. Otherwise, the task becomes a lot harder, requiring days of painstaking code cracking and number crunching, and even then you may only be able to decipher this particular message and not crack the entire cipher. Cracking a cipher is an Investigation Test with a Hard benchmark, meaning that Tests to overcome it are at a –20 penalty. The process takes one month. You may use raw Intelligence, or your Logic or Scholastic Lore (Cryptology) as the Investigation Skill. Successfully interrogating or bribing someone who knows the code may reduce the benchmark of the investigation or negate the need for a roll at all.
 
-#### Ciphers (Advanced) Intelligence
-
-Skill Group: Acolyte, Occult, Secret Society, Underworld and War Cant. Ciphers is the ability to communicate in a specific code, a language developed by a group to conceal the contents of their conversations. Many Inquisitors develop their own Ciphers to communicate their instructions to their Acolytes, while also giving a vital tool for use between their servants while on missions. Whilst the Skill Groups for this Skill are quite broad, you can make them more specific, effectively creating sub-groups for each sub-skill. When using the Ciphers skill to discern or translate the meaning of the code of which you do not actually know, but is within a Skill Group for which you are trained, you may Test Ciphers normally, but at a –20 penalty.
-
 #### Climb (Basic, Movement) Strength
 
 Whether breaking into a cultist stronghold, clambering up scaffolding to find a good place for sniping at your enemies, or scrambling up a tree to escape from the snapping jaws of some alien beast, Climb is a useful Skill to have.
-
-#### Countermeasures
-
-When a cipher is cracked by the enemy, it usually means bad news for those groups who rely on it, leading to misinformation and signs laid by the enemy that lead them into traps. If you suspect that your cipher has been cracked or that someone is using it to feed you bad information, you may make a Cipher Test opposed by your opponent’s Cipher Test. Success indicates that you have worked out that something is wrong, giving you the
 
 #### Abseiling
 
@@ -7877,8 +7877,6 @@ The greater the respect that your minions have for you, the greater your influen
 
 Skill Group: Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperial Guard, Imperium, Machine Cult, Tech, Underworld and War. Other Common Lores may be available at the GMs discretion. Much as its name suggests, the Common Lore skill is possessed by every Acolyte in some capacity, representing the little snippets of local knowledge and information picked up when growing up in a place or inside an organisation. Such knowledge, whilst overshadowed by more scholarly Skills, should never be underestimated, as knowing just the right thing to say, place to hide or contact to meet can be the difference between success and failure, life and death.
 
-#### Example
-
 #### Famous Stratagems
 
 Whenever you would be called upon to make a Scholastic Lore (Tactica Imperialis) Test, you may instead make a Common Lore (Imperial Guard or War) Test, but at a –20 penalty, so long as the Test relates to famous battles or strategies.
@@ -7887,10 +7885,6 @@ Whenever you would be called upon to make a Scholastic Lore (Tactica Imperialis)
 
 For all a navigator’s charts and maps, sometimes nothing beats local knowledge. You may make a Common Lore (Imperium, or other related lore) to see if you know anything useful about the local area. If successful you gain a +10 bonus to the next Navigation or Survival Test made in the same locale.
 
-#### Concealment (Basic) Agility
-
-Sometimes there’s no better option than to just hide from your enemies, whether it be from a rampaging Chaos Titan, a unit of corrupt Arbitraitors, or the guards of a townhouse that you have just violated. A successful Concealment Test may allow you to slip away, unseen and unnoticed, to continue your service to the God-Emperor.
-
 #### Practices and Procedures
 
 A little knowledge about an organisation’s practises and procedures goes a long way to smoothing things over when dealing with them. You may make a relevant Common Lore Test prior to dealing with members of an organisation. If successful, you gain a +10 bonus to Interaction Tests made when dealing with them.
@@ -7898,6 +7892,14 @@ A little knowledge about an organisation’s practises and procedures goes a lon
 #### Red Tape
 
 Knowledge of the inside workings of the Administratum can give you the means to cut through endless layers of bureaucracy. When requesting information or assistance from the Administratum as part of an investigation, you may make a Common Lore (Administratum) or Scholastic Lore (Bureaucracy) Test. If successful, you may reduce the time taken by a further two hours for every degree of success. Alternatively, you can attempt to delay an attempt to get information by an enemy, increasing the time taken by two hours for every degree of success. On a failed Test, you increase the time taken by two hours plus two hours for every degree of failure, or if delaying an enemy, decrease the time taken by two hours plus two hours for every degree of failure.
+
+#### Example
+
+In the effort to track down a bit of elusive information, you research in the depths of an Administratum building, requesting data-slates on various suspects. As normal, you Test Scholastic Lore. Since the investigation counts as Drudging, it normally takes 24 hours. However, you succeeded on the Test, roll a 2 on your 1d10 and add your Intelligence Bonus of 5 for a total of 7. The investigation now takes 17 hours. But, you are in a bit of a hurry so try to cut through the red tape. You make a Common Lore (Administratum) Test and get two degrees of success. The investigation is further reduced by four hours, to 13 hours. Still a long night, but not as long now that the bureaucrats are on your side.
+
+#### Concealment (Basic) Agility
+
+Sometimes there’s no better option than to just hide from your enemies, whether it be from a rampaging Chaos Titan, a unit of corrupt Arbitraitors, or the guards of a townhouse that you have just violated. A successful Concealment Test may allow you to slip away, unseen and unnoticed, to continue your service to the God-Emperor.
 
 #### Camouflage
 
@@ -7910,8 +7912,6 @@ Whenever you attack an enemy while successfully hidden, you automatically reveal
 #### Taking Time to Hide
 
 Normally a Concealment Test is a Half Action, representing you ducking behind cover or out of sight. However, if you take longer to conceal yourself, you have a better chance of remaining hidden. For every additional five minutes you take to hide yourself (or another), you gain a +10 bonus to the Concealment Test, to a maximum of +30 for taking 15 minutes to hide.
-
-In the effort to track down a bit of elusive information, you research in the depths of an Administratum building, requesting data-slates on various suspects. As normal, you Test Scholastic Lore. Since the investigation counts as Drudging, it normally takes 24 hours. However, you succeeded on the Test, roll a 2 on your 1d10 and add your Intelligence Bonus of 5 for a total of 7. The investigation now takes 17 hours. But, you are in a bit of a hurry so try to cut through the red tape. You make a Common Lore (Administratum) Test and get two degrees of success. The investigation is further reduced by four hours, to 13 hours. Still a long night, but not as long now that the bureaucrats are on your side.
 
 #### Contortionist (Basic, Combat) Agility
 
@@ -7927,37 +7927,19 @@ You may make a Contortionist Test in place of a Concealment Test if you use the 
 
 The contortionist’s life is made all the more easier with the help of grease, helping him to slip out of hitherto impossible bonds. If you can first grease your body in some way, such as with oil, you gain a +10 bonus to all Contortionist Tests.
 
-opponent’s Scrutiny Test, you gain a +10 bonus on Interaction Tests against that target for a number of minutes equal to your Fellowship Bonus.
-
-#### Demolition (Advanced, Crafting) Intelligence
-
-Despite the constant drilling to be cautious and subtle by their masters, most Acolytes love to blow things up. The Demolition skill is useful for making sure it’s not themselves.
-
 Deceive (Basic, Interaction)
 
 #### Fellowship
 
 Unlike the quick-fire distraction of Blather, Deceit is far subtler and more useful in the long term. It can be used to convince an enemy that you are there to help, a guard that you really have just found the corpse in the room, or a merchant to invest his hard-earned Thrones into your “scheme”.
 
-#### Booby-Traps
-
-A booby-trap is an explosive device intended as a trap. It is planted as a normal explosive, but typically with a proximity trigger designed to go off when a door or package is opened. An Awareness Test Opposed by the Demolition Test to plant the booby-trap may be made to notice it before it goes off.
-
 #### Acting
 
 When pretending to be someone other than who you are, such as when you use the Disguise skill, you may Test Deceive to enhance your disguise. A successful Test Opposed by your opponent’s Scrutiny grants you a +10 bonus to all Disguise Tests made for a number of minutes equal to your Fellowship Bonus. You may only use this feature if you are communicating with someone and you must make a successful Deceive Test before Testing Disguise.
 
-#### Detecting Explosives
-
-Normally an explosive device is located using the Awareness skill (to physically notice the device) or Security skill (to detect it using sensors). You may use the Demolition skill to find an explosive device (if you are using your own knowledge of planting explosives to find the most logical place where it could be placed). In all cases, the Test to detect the explosive is Opposed by the Demolition Test made to plant the explosive.
-
 #### Compel
 
 This expanded function works just like the Charm function except it applies to Deceive Tests. For details, see Charm.
-
-#### Explosive Entry
-
-Sometimes, when there isn’t enough time to bypass a lock manually or a doorway proves too much of an obstacle, only a well-placed explosive charge will do. If you have a small amount of explosive, either in the form of a shaped charge or a carefully placed grenade, you may make a Demolition Test instead of a Security Test to bypass a lock. Success indicates that the lock or door is destroyed, allowing access but probably alerting any guards. Failure indicates that the lock is destroyed but the door remains sealed, the explosives failed to detonate, or that the explosion emanates outwards instead of inwards, catching anyone nearby in the blast.
 
 #### The Con
 
@@ -7966,6 +7948,24 @@ The Deceive skill can be used to “con” a victim. When conning—that is, mis
 #### Soothing Platitudes
 
 Not all lies are bad, and sometimes a tactful white lie here or there can smooth the way. You may make a Deceive Test to convince another character of some falsehood, whether in the form of a compliment or a plain deception. If you succeed on an Opposed Deceive Test against your
+
+opponent’s Scrutiny Test, you gain a +10 bonus on Interaction Tests against that target for a number of minutes equal to your Fellowship Bonus.
+
+#### Demolition (Advanced, Crafting) Intelligence
+
+Despite the constant drilling to be cautious and subtle by their masters, most Acolytes love to blow things up. The Demolition skill is useful for making sure it’s not themselves.
+
+#### Booby-Traps
+
+A booby-trap is an explosive device intended as a trap. It is planted as a normal explosive, but typically with a proximity trigger designed to go off when a door or package is opened. An Awareness Test Opposed by the Demolition Test to plant the booby-trap may be made to notice it before it goes off.
+
+#### Detecting Explosives
+
+Normally an explosive device is located using the Awareness skill (to physically notice the device) or Security skill (to detect it using sensors). You may use the Demolition skill to find an explosive device (if you are using your own knowledge of planting explosives to find the most logical place where it could be placed). In all cases, the Test to detect the explosive is Opposed by the Demolition Test made to plant the explosive.
+
+#### Explosive Entry
+
+Sometimes, when there isn’t enough time to bypass a lock manually or a doorway proves too much of an obstacle, only a well-placed explosive charge will do. If you have a small amount of explosive, either in the form of a shaped charge or a carefully placed grenade, you may make a Demolition Test instead of a Security Test to bypass a lock. Success indicates that the lock or door is destroyed, allowing access but probably alerting any guards. Failure indicates that the lock is destroyed but the door remains sealed, the explosives failed to detonate, or that the explosion emanates outwards instead of inwards, catching anyone nearby in the blast.
 
 #### Repurpose Explosive
 
@@ -7977,25 +7977,25 @@ Whenever you successfully locate a bomb or some other explosive device, you can 
 
 Whether pretending to be the servant of a corrupt noble, infiltrating a sinister cult or lying low in a vile dive, the Disguise skill is handy for helping you be someone you’re not. Of course there is more to a good disguise than appearances, but this Skill goes a long way to giving you the best possible chance of remaining undetected.
 
-#### Impersonation
-
 #### Disguise Voice
 
 You can use the Disguise skill to alter your voice so that you sound like someone else. If you simply want to change the tone of your voice in a way that you are unrecognisable, simply Test Disguise as normal. If you want to alter your voice so that it matches someone else, you must spend at least a week (minus your Intelligence Bonus in days) training your voice by listening to and replicating recordings of the specific voice. Impersonating a voice is always a Difficult (–10) Test or Hard (–20) if the person is particularly well known.
+
+#### Impersonation
+
+Generally, a Disguise Test allows you to pretend to be a nameless, faceless individual, someone that may fit with expectations for a particular location or area. Such anonymity is useful in getting into places where ordinarily you couldn’t, but sometimes even a good disguise is not enough. Sometimes you must become someone else. You may use Disguise to impersonate another person. You must have prosthetics, a pict or holo-pict of the person’s likeness, and other useful tools. Impersonating a specific person is always a Hard (–20) Test or Very Hard (–30) if the person is particularly famous.
+
+#### Look the Part
+
+With an appropriate disguise, you can make your lies easier to digest, such as disguising yourself as a messenger when trying to bluff your way past the guards on the front door. If you make a successful Disguise Test you may gain a +10 bonus to any related Deceive Tests, so long as the disguise makes the deceit all the more believable.
 
 #### Dodge (Basic, Combat) Agility
 
 Who doesn’t like to be able to leap out of the way of lasfire or flying punches? Since Dodge enables you to avoid injury, negating attacks of just about any sort, it is a vital Skill for your survival.
 
-Generally, a Disguise Test allows you to pretend to be a nameless, faceless individual, someone that may fit with expectations for a particular location or area. Such anonymity is useful in getting into places where ordinarily you couldn’t, but sometimes even a good disguise is not enough. Sometimes you must become someone else. You may use Disguise to impersonate another person. You must have prosthetics, a pict or holo-pict of the person’s likeness, and other useful tools. Impersonating a specific person is always a Hard (–20) Test or Very Hard (–30) if the person is particularly famous.
-
 #### Dive for Cover
 
 Whenever you are allowed to make a Dodge Test to negate an attack, you may instead make a Difficult (–10) Dodge Test to dive behind cover. To use this feature, the cover must be within two metres of you. If the Test succeeds, you not only negate the attack, but also move behind the covering obstacle.
-
-#### Look the Part
-
-With an appropriate disguise, you can make your lies easier to digest, such as disguising yourself as a messenger when trying to bluff your way past the guards on the front door. If you make a successful Disguise Test you may gain a +10 bonus to any related Deceive Tests, so long as the disguise makes the deceit all the more believable.
 
 #### Protect Ally
 
@@ -8005,23 +8005,31 @@ You may also use Dodge to put yourself in the path of an attack made against an 
 
 #### Drive (Advanced, Operator) Agility
 
-#### Forbidden Lore (Advanced, Investigation) Intelligence
-
 Skill Group: Ground Vehicle, Hover Vehicle and Walker. Only those Acolytes from the most technologically backward of worlds are incapable of driving a vehicle, but those with the skills to drive under pressure are altogether rarer. But the ability to shake off pursuers through traffic or give chase in a speeder through dangerously built-up streets comes in very handy indeed.
-
-Skill Group: Adeptus Mechanicus, Archeotech, The Black Library, Cults, Daemonology, Heresy, Inquisition, Mutants, Ordos, Psykers, Warp and Xenos. For all an Inquisitor might try to school his Acolytes in treating Forbidden Lore with fear and caution, few listen and often find out more than they probably should. The wariest of Acolytes keep this knowledge safe for times of great need—the more foolhardy are likely to find themselves in trouble indeed.
 
 #### Hiding in Traffic
 
 Sometimes, when you’re being pursued in a vehicle, the easiest place to lose pursuers is to hide in plain sight—in traffic. So long as there are lots of other similar vehicles to hide amongst, you may make a Drive Test in place of a Concealment Test to Oppose your pursuers’ Awareness Test to spot you, driving casually and blending in with the traffic.
 
-#### Forbidden Goods
-
-You may make a Forbidden Lore Test instead of an Evaluate Test, to calculate the (often priceless) value of a forbidden artefact or try to learn something about its history or purpose. Of course, peddling forbidden artefacts is often treated as a worse crime than simply possessing them, usually ending in execution... or worse.
-
 #### Forcing a Vehicle to a Halt
 
 If you are close to another vehicle that is the same size or smaller, and you are both going at the same speed, you may make an Opposed Drive Test to force the other vehicle to a halt. If you succeed, the other driver must brake to avoid hitting you, is forced off the road or brought to a halt by virtue of colliding with your own vehicle. This may inflict Damage on one or both vehicles, but either way the vehicle is stopped. If you fail, it is your vehicle that is brought to sudden halt, letting the other vehicle escape unhindered.
+
+#### Evaluate (Basic, Investigation) Intelligence
+
+Knowing the true worth of an item puts an Acolyte at an advantage when bartering for goods or services.
+
+#### Bartering
+
+If you first successfully Evaluate an item, every degree of success grants you a +10 bonus on a subsequent Barter Test made to acquire or sell that item.
+
+#### Forbidden Lore (Advanced, Investigation) Intelligence
+
+Skill Group: Adeptus Mechanicus, Archeotech, The Black Library, Cults, Daemonology, Heresy, Inquisition, Mutants, Ordos, Psykers, Warp and Xenos. For all an Inquisitor might try to school his Acolytes in treating Forbidden Lore with fear and caution, few listen and often find out more than they probably should. The wariest of Acolytes keep this knowledge safe for times of great need—the more foolhardy are likely to find themselves in trouble indeed.
+
+#### Forbidden Goods
+
+You may make a Forbidden Lore Test instead of an Evaluate Test, to calculate the (often priceless) value of a forbidden artefact or try to learn something about its history or purpose. Of course, peddling forbidden artefacts is often treated as a worse crime than simply possessing them, usually ending in execution... or worse.
 
 #### Forbidden Procedures
 
@@ -8031,17 +8039,9 @@ A little knowledge can be a dangerous thing when dealing with forbidden lore, bu
 
 Whilst most Inquisitors would view playing cards as a waste of time, others concede it can be a great way to get in with the right circles, to say nothing of passing the time between missions.
 
-#### Evaluate (Basic, Investigation) Intelligence
-
-Knowing the true worth of an item puts an Acolyte at an advantage when bartering for goods or services.
-
 #### Baleful Consequences
 
 Sometimes being big or carrying a large stick can be useful for more than just getting people to do what you want— sometimes you can convince them that there are far worse consequences than losing money if they don’t let you win. Before making a Gamble Test, you may
-
-#### Bartering
-
-If you first successfully Evaluate an item, every degree of success grants you a +10 bonus on a subsequent Barter Test made to acquire or sell that item.
 
 first make a Difficult (–10) Intimidation Test. On a success, you gain a +5 bonus on related Gamble Tests. On a failure, you take a –5 penalty on these Tests.
 
@@ -8067,8 +8067,6 @@ Just as you rely on rumours to find answers, so to can you plant false rumours t
 
 <!-- page 233 -->
 
-#### Scare Factor
-
 discover. A successful Test increases the Difficulty of your opponent’s Inquiry Test by one plus one-step for each degree of success.
 
 #### Lines of Inquiry
@@ -8091,21 +8089,13 @@ You may make an Intimidation Test, coupled with liberal displays of authority an
 
 Normally, using Intimidate is a Full Action, but sometimes you need to cow your opponent quickly to keep the target in place while attending to a more significant threat. You may Test Intimidate as a Half Action, but the Difficulty worsens by one-step. Furthermore, if you succeed, the effects of the Test last for just 1 Round.
 
-#### Lip Reading (Advanced) Perception
-
-#### Lip Speaking
+#### Scare Factor
 
 Whilst Intimidate normally requires you to be able to make yourself understood, you can attempt to scare or cow a group of people or creatures who do not speak your language (or any language) by the power of gesture and shouting alone. Using Intimidate in this way requires at least a Difficult (–10) Test.
-
-You may use your Lip Reading skill to communicate discretely with another person in your line of sight, either hiding coded messages in regular conversation or mouthing a message to them. You only need to make a Lip Reading Test to hide words in normal conversation, not to simply mouth a message, but the recipient must make a Lip Reading Test either way to successfully interpret the message. If either Test is failed then the message is not conveyed properly.
 
 #### Obey My Command!
 
 You may abandon the tactfulness of command and resort to fear to ensure that your underlings obey. If you succeed on a Difficult (–10) Intimidate Test, you get a +5 bonus on all Command Tests against targets you intimidated for a number of minutes equal to your Strength Bonus. A failed Test indicates that you take a –5 penalty on such Tests.
-
-#### Example
-
-Mattheus and Ruthe are undercover at the Governor’s ball. Mattheus is trying to mouth the words “get out, they’ve spotted you” to his colleague across the other side of the room. If he mouths the words to Ruthe, only Ruthe needs to make a Lip Reading Test. However, this might prove to be a bit obvious, so whilst in conversation with the Governor’s wife, he may try to include the message in his conversation for Ruthe to see, in which case both Mattheus and Ruthe must make a Lip Reading Test. Both pass the Test and Ruthe gets out just in time!
 
 #### Invocation (Advanced) Willpower
 
@@ -8115,6 +8105,18 @@ Whilst it is not always possible to take the time to properly focus a Psychic Po
 
 You may use Invocation to draw psychic wards and sigils about you, summon up your mental energies and fortify your will against attack. Doing so requires an Invocation Test, and if successful you gain a +10 bonus for every degree of success to the next Willpower Test made to resist a Psychic Power. A failure by three or more degrees indicates you have botched the wards in a significant way, imposing a –10 penalty to your next Test instead. For every degree of failure above three, the penalty worsens by an additional –10.
 
+#### Lip Reading (Advanced) Perception
+
+Although far less technical than a surveillance auspex, the Lip Reading skill is a relatively foolproof way of “listening” in to the conversations of others, useful for undercover Acolytes or those caught unprepared.
+
+#### Lip Speaking
+
+You may use your Lip Reading skill to communicate discretely with another person in your line of sight, either hiding coded messages in regular conversation or mouthing a message to them. You only need to make a Lip Reading Test to hide words in normal conversation, not to simply mouth a message, but the recipient must make a Lip Reading Test either way to successfully interpret the message. If either Test is failed then the message is not conveyed properly.
+
+#### Example
+
+Mattheus and Ruthe are undercover at the Governor’s ball. Mattheus is trying to mouth the words “get out, they’ve spotted you” to his colleague across the other side of the room. If he mouths the words to Ruthe, only Ruthe needs to make a Lip Reading Test. However, this might prove to be a bit obvious, so whilst in conversation with the Governor’s wife, he may try to include the message in his conversation for Ruthe to see, in which case both Mattheus and Ruthe must make a Lip Reading Test. Both pass the Test and Ruthe gets out just in time!
+
 #### Literacy (Advanced) Intelligence
 
 Literacy is another vital tool for those in service of the Inquisition, since any investigation that requires research into ancient texts, communication by discrete means or even reading instructions left by the Inquisitor, makes Literacy more than just a quaint option but a requirement for the job.
@@ -8123,27 +8125,15 @@ Literacy is another vital tool for those in service of the Inquisition, since an
 
 Sometimes you might not have the luxury of time to spend an hour flicking through a tome to find the proper warding rituals. In such hurried cases, you may make a Difficult (–10) Literacy Test to skim through the text to find what you are looking for, allowing you to read a page of text in a Round. However, you are unable to get more than a sense of meaning or find a specific phrase or section by doing this.
 
-Although far less technical than a surveillance auspex, the Lip Reading skill is a relatively foolproof way of “listening” in to the conversations of others, useful for undercover Acolytes or those caught unprepared.
-
 <!-- page 234 -->
 
 #### Logic (Basic) Intelligence
 
-you may make a Difficult (–10) Logic Test to coax the machine-spirit into behaving itself. If the Test is successful, the weapon does not Jam or the piece of equipment does not malfunction.
-
 Inquisitors value servants with the ability to crack mathematical formulae, codes and other puzzles, and those with extensive training in Logic can rise far, provided they keep their keen minds where they belong and do not dabble into the forbidden.
-
-#### Medicae (Advanced) Intelligence
-
-Injury comes with the job of being an Acolyte and, for this reason, most teams include at least one member with some familiarity with Medicae, or at least have access to someone who does. Medicae enables you to patch up comrades, pull an ally from the brink of death, administer drugs and point out the best place to stick a needle to cause optimum pain.
 
 #### Analysing Clues
 
 Late in an investigation, once the clues are all in place, you may use your Logic skill to try to put it all together and bring the investigation to a conclusion. You may use Logic as an Investigation Skill, making a Logic Test alongside another Investigation Skill Test. If both are successful, you may roll an additional 1d10 and subtract the roll from the amount of time taken to carry out the investigation.
-
-#### Diagnose
-
-You can diagnose what’s wrong with a patient by succeeding on a Medicae Test. The GM rolls for you in secret. A success reveals the most basic trouble, with each degree of success revealing an additional useful fact. A failure reveals nothing, while a failure by three or more degrees results in a misdiagnosis with often spectacularly awful results if the physician is allowed to treat the patient. Examples include poisoning, lopping off the incorrect limb, replacing organs unnecessarily and so on.
 
 #### Code Cracking
 
@@ -8153,21 +8143,31 @@ You may use Logic as an Investigation Skill when attempting to decipher a cipher
 
 Once per game session, when you are stumped at an impasse or otherwise confronted with a problem you can’t quite overcome, you may make a Very Hard (–30) Logic Test to conjure up an idea from the depths of your mind. On a success, the GM may grant you a hint, nudge you in the right direction or offer some other previously overlooked clue to aid you in your investigation.
 
-#### First Aid
-
-As described in Dark Heresy, First Aid is one of the most common uses of the Medicae skill in that it allows you to treat an injured companion quickly, by staunching his wounds and getting him back on his feet. The amount of Damage removed with a First Aid Test depends on the Injury Level of the patient as shown on the following table:
-
 #### Mathemechanica Rituals
 
 Tech-priests know the mathemechanical formulae to coax a machine-spirit into behaving itself. You may make a Logic Test to recall the correct rituals and incantations, and, if successful, gain +10 to a Tech-Use Test made at the same time. Alternatively, you may use your Logic to assist another Acolyte’s Tech-Use skill.
 
-Injury Level Damage Removed Light Intelligence Bonus Heavy 1 point Critical 1 point
-
-Generally, a Medicae Test to provide First Aid is Challenging (+0), but the severity as well as the type of injury can also have an effect. As an optional rule, you can use the following Difficulties for performing First Aid on injured characters. This method requires players to keep track of the type of Damage
-
 #### Sooth Machine-Spirits
 
 You know the rites and rituals to placate an angry machine-spirit, coaxing it to cooperate. In the event of a weapon or equipment malfunction or Jamming,
+
+you may make a Difficult (–10) Logic Test to coax the machine-spirit into behaving itself. If the Test is successful, the weapon does not Jam or the piece of equipment does not malfunction.
+
+#### Medicae (Advanced) Intelligence
+
+Injury comes with the job of being an Acolyte and, for this reason, most teams include at least one member with some familiarity with Medicae, or at least have access to someone who does. Medicae enables you to patch up comrades, pull an ally from the brink of death, administer drugs and point out the best place to stick a needle to cause optimum pain.
+
+#### Diagnose
+
+You can diagnose what’s wrong with a patient by succeeding on a Medicae Test. The GM rolls for you in secret. A success reveals the most basic trouble, with each degree of success revealing an additional useful fact. A failure reveals nothing, while a failure by three or more degrees results in a misdiagnosis with often spectacularly awful results if the physician is allowed to treat the patient. Examples include poisoning, lopping off the incorrect limb, replacing organs unnecessarily and so on.
+
+#### First Aid
+
+As described in Dark Heresy, First Aid is one of the most common uses of the Medicae skill in that it allows you to treat an injured companion quickly, by staunching his wounds and getting him back on his feet. The amount of Damage removed with a First Aid Test depends on the Injury Level of the patient as shown on the following table:
+
+Injury Level Damage Removed Light Intelligence Bonus Heavy 1 point Critical 1 point
+
+Generally, a Medicae Test to provide First Aid is Challenging (+0), but the severity as well as the type of injury can also have an effect. As an optional rule, you can use the following Difficulties for performing First Aid on injured characters. This method requires players to keep track of the type of Damage
 
 they’ve taken. As well, a Medicae Test is made to repair a specific set of injuries, each Test attending to a particular type of injuries. The Injury Level applies to total Damage taken, so even if the target only took 1 point of Energy Damage and 6 points of Explosive Damage, that same target would still count as Heavily Injured.
 
@@ -8235,33 +8235,17 @@ Type Difficulty Energy Challenging (+0) Explosive Difficult (–10) Impact Chall
 
 <!-- page 236 -->
 
-#### Performer (Advanced) Fellowship
-
 #### Example
 
 Doctor Phelps attends four patients. His Intelligence Bonus is 3, so he takes a –10 penalty to his Medicae Tests to treat these patients from the start. Two patients have Energy Damage, so his Tests to provide extended care are at the base –10 penalty. One patient has Explosive Damage, so Doctor Phelps must succeed on a Hard (–20) Medicae Test to provide extended care to this poor soul. The worst-off patient took Energy, Impact and Rending Damage, the most of which was Rending. He’s at –10 to start, –10 for Rending, and –20 for two additional Damage types for a total of –40. It doesn’t look good for this soldier.
-
-Skill Group: Dancer, Musician, Singer and Storyteller. Others may be available with the GMs discretion. As useful as the Performer skill is to entertaining fellow Acolytes on lengthy space voyages, it is perhaps more useful in distracting opponents or providing a useful cover story when undercover.
-
-#### Innuendo
-
-You may convey secret messages in your stories and songs. You may make a Difficult (–10) Performer (Singer or Storyteller) Test instead of a Cipher or Secret Tongue Test. The recipient of the message must have the correct Skill to comprehend the meaning as normal.
 
 #### Pharmacy
 
 When administering a drug or treating a poison with Chem-Use, you may first make a Difficult (–10) Medicae Test to bring to bear your Medicae knowledge. On a success, you gain a +5 bonus to the Chem-Use Test. On a failure by three or more degrees you take a –5 penalty instead.
 
-#### Pilot (Advanced, Operator) Agility
-
-Skill Group: Civilian Craft, Military Craft and Spacecraft. Whether snaking a lander through a hail of lasfire, or expertly piloting a guncutter in pursuit of a renegade ship, a skilled pilot is a vital component of nearly every Inquisitor’s retinue.
-
 #### Navigation (Advanced) Intelligence
 
 Skill Group: Surface, Stellar Whether using a simple map and archeocompass, an innate knowledge of the landscape or the stars themselves, an Acolyte with the Navigation skill is rarely lost.
-
-#### Shake Down
-
-A popular manoeuvre for when a ship has unwelcome intruders onboard is for the pilot to jolt or jar the craft in such a way as to force all unsecured passengers to lose their footing. If the defenders can be forewarned somehow, this can give them an advantage in a fight. You make a Pilot Test, opposed by an Agility Test by everyone caught unawares. If successful, the hapless victim is knocked over and must spend his next Round getting up again.
 
 #### Throwing off Pursuers
 
@@ -8270,6 +8254,22 @@ Knowledge of the landscape coupled with careful planning allows you to plot a ro
 #### Tracking in Space
 
 By using stellar cartography, calculating ship velocity and headings, and analysing recent disturbances, you can attempt to track the movements of a spacecraft. You may make a Difficult (–10) Navigation (Stellar) Test to track a spacecraft in the same way you would use the Tracking skill to track a creature over land.
+
+#### Performer (Advanced) Fellowship
+
+Skill Group: Dancer, Musician, Singer and Storyteller. Others may be available with the GMs discretion. As useful as the Performer skill is to entertaining fellow Acolytes on lengthy space voyages, it is perhaps more useful in distracting opponents or providing a useful cover story when undercover.
+
+#### Innuendo
+
+You may convey secret messages in your stories and songs. You may make a Difficult (–10) Performer (Singer or Storyteller) Test instead of a Cipher or Secret Tongue Test. The recipient of the message must have the correct Skill to comprehend the meaning as normal.
+
+#### Pilot (Advanced, Operator) Agility
+
+Skill Group: Civilian Craft, Military Craft and Spacecraft. Whether snaking a lander through a hail of lasfire, or expertly piloting a guncutter in pursuit of a renegade ship, a skilled pilot is a vital component of nearly every Inquisitor’s retinue.
+
+#### Shake Down
+
+A popular manoeuvre for when a ship has unwelcome intruders onboard is for the pilot to jolt or jar the craft in such a way as to force all unsecured passengers to lose their footing. If the defenders can be forewarned somehow, this can give them an advantage in a fight. You make a Pilot Test, opposed by an Agility Test by everyone caught unawares. If successful, the hapless victim is knocked over and must spend his next Round getting up again.
 
 #### Shadowing in a Vehicle
 
@@ -8303,15 +8303,11 @@ Every living creature leaves a psychic signature in the warp, and careful use of
 
 Skill Group: Archaic, Astromancy, Beasts, Bureaucracy, Chymistry, Cryptology, Heraldry, Imperial Creed, Judgement, Legend, Numerology, Occult, Philosophy and Tactica Imperialis. Many Acolytes spend a great deal of their life studying and researching, becoming experts in their field, from psykers with their knowledge of the occult and the warp, arbitrators with their fanatical knowledge of Imperial justice, and officers with their understanding of the minutiae of the Tactica Imperialis. It is precisely for this expertise that Inquisitors surround themselves with such adept Acolytes.
 
-#### Search (Basic) Perception
-
 #### Practical Knowledge
 
 Whilst Scholastic Lore mainly concerns the theoretical, quite often it is applicable to more practical pursuits. You may make a Scholastic Lore Test to gain a +10 bonus to a related Skill Test, or to assist another Acolyte using a related Skill. However, doing so greatly increases the time taken to carry out the Skill Test as no scholarly knowledge is recalled hurriedly. The related Skill Test increases in time from Rounds to minutes, minutes to hours and hours to days. If the time taken is already in days, then this is increased by a further 1d10 days.
 
 Scholastic Lore Related Skill Astromancy Navigation Beasts Survival & Wrangling Chymistry Chem-Use Cryptology Cipher Imperial Creed Invocation Judgement Intimidate & Interrogate Numerology Barter, Evaluate, & Logic Occult Invocation Tactica Imperialis Command
-
-#### Secret Tongue (Advanced) Intelligence
 
 #### Scrutiny (Basic) Perception
 
@@ -8319,37 +8315,43 @@ Whilst some would argue that an Inquisitor’s default frame of mind is to be su
 
 with the Scrutiny skill are better able to judge when a suspect genuinely warrants that suspicion.
 
-Just as with a cipher, many Acolytes use of Secret Tongues to quickly and discretely convey messages between one another. An Inquisitorial team who all know the same tongue are able to speak freely during battle or in other open situations without fear of being overheard or understood.
-
 #### Empathy
 
 A successful Scrutiny Test allows you to discern a target’s disposition. This Test is Opposed by the target’s Deceive Test if he has something to hide.
-
-#### Ciphers
-
-Although much of the meaning of a secret tongue requires body language and verbal intonations, it can be conveyed as part of a crude cipher. You may make a Difficult (–10) Secret Tongue Test instead of a Cipher Test. Alternatively, if you first make a Secret Tongue Test you gain +10 to a subsequent related Cipher Test, representing the multiple layers of meaning and code hidden within the message.
 
 #### Lying
 
 You may use your knowledge of lying to help make your own lies all the more difficult to detect. If you first make a successful Scrutiny Test you gain a +10 bonus to a subsequent Deceive Test.
 
+#### Search (Basic) Perception
+
 Search is a useful Skill for Acolytes conducting investigations, helping turn up valuable clues or hidden evidence. Search differs from Awareness in that it involves a great deal of exploration, turning over items, opening doors and letting your instincts guide you as you toss a room.
-
-#### Security (Advanced) Agility
-
-Many an Acolyte has saved himself the indignity of breaking down a door with judicious use of the Security skill. Security is used to bypass locks of all types and circumvent tough security systems to get into well-protected locations. You can also use Security to take control of security systems so they work for you instead of the original owner.
 
 #### Lengthy Searches
 
 You may opt to take longer over a search, meticulously going over every square metre to find what you are looking for. For every additional five minutes you spend searching an area, you gain a +10 bonus on your Search Test (to a maximum of +30).
 
-#### Hiding from Sensors
-
-Sometimes it won’t be a person looking for you, but a sensor, such as an auspex. Unless the sensor relies on physical input, the Concealment skill is of no use. Instead you may use the Security skill in place of Concealment, if you have the means to disrupt or deceive the sensor.
-
 #### Searching for Clues
 
 Search cannot be used as an Investigation Skill in its own right, but it can be used to assist an Investigation Skill. When investigating a crime scene, you may make a Search Test to attempt to notice any clues. Every degree of success reduces the Difficulty of a subsequent Investigation Test by one-step.
+
+#### Secret Tongue (Advanced) Intelligence
+
+Skill Group: Acolyte, Administratum, Ecclesiarchy, Gutter, Military and Tech. Other Secret Languages may be available at the GMs discretion.
+
+Just as with a cipher, many Acolytes use of Secret Tongues to quickly and discretely convey messages between one another. An Inquisitorial team who all know the same tongue are able to speak freely during battle or in other open situations without fear of being overheard or understood.
+
+#### Ciphers
+
+Although much of the meaning of a secret tongue requires body language and verbal intonations, it can be conveyed as part of a crude cipher. You may make a Difficult (–10) Secret Tongue Test instead of a Cipher Test. Alternatively, if you first make a Secret Tongue Test you gain +10 to a subsequent related Cipher Test, representing the multiple layers of meaning and code hidden within the message.
+
+#### Security (Advanced) Agility
+
+Many an Acolyte has saved himself the indignity of breaking down a door with judicious use of the Security skill. Security is used to bypass locks of all types and circumvent tough security systems to get into well-protected locations. You can also use Security to take control of security systems so they work for you instead of the original owner.
+
+#### Hiding from Sensors
+
+Sometimes it won’t be a person looking for you, but a sensor, such as an auspex. Unless the sensor relies on physical input, the Concealment skill is of no use. Instead you may use the Security skill in place of Concealment, if you have the means to disrupt or deceive the sensor.
 
 #### Security Rigging
 
@@ -8358,8 +8360,6 @@ You can make a Security Test to set up and install a security system. Each degre
 #### Security Surveillance
 
 When using handheld scanners or larger security monitors, you may use Security instead of Awareness.
-
-Skill Group: Acolyte, Administratum, Ecclesiarchy, Gutter, Military and Tech. Other Secret Languages may be available at the GMs discretion.
 
 <!-- page 238 -->
 
@@ -8421,21 +8421,9 @@ You can use the Survival skill to construct simple snares and traps to catch ani
 
 Opportunities for swimming in the 41st Millennium are often rare, but on occasion, this is a useful Skill to have, especially when exploring water worlds, tramping through sewers or escaping a wreck that landed in a large body of water.
 
-#### Cyber Wrangling
-
-You may use your Tech-Use instead of Wrangling, but only when dealing with machines designed to look and act like beasts, such as a cyber-mastiff.
-
-#### Technical Support
-
-When another character’s Skill Test involves a piece of equipment, you may assist them using your Tech- Use skill, even if they are using a different Skill.
-
 #### Aquatic Combat
 
 Whenever you fight while submerged in water, all Weapon Skill and Ballistic Skill Tests take a –20 penalty. As well, you must succeed on a Swim Test to move in this environment. When you Test your Swim skill, and you get two or more degrees of success, you reduce the Difficulty of your attack Tests to Difficult (–10).
-
-#### Example
-
-Mattheus struggles with the controls of the Inquisitor’s guncutter during a rough landing and must make a Pilot Test. Ruthe does not have the Pilot skill so cannot normally assist, but because he is in the engine room placating the machine-spirit of the ship, he may assist using his Tech-Use skill instead.
 
 #### Hiding Underwater
 
@@ -8445,13 +8433,25 @@ You can hide from a pursuer on land by diving into a body of water and waiting b
 
 When another character gets into trouble in the water, you can dive in to help him out. If you reach the struggling character, you can pull him to safety by succeeding on a Swim Test, but the Difficulty worsens by one-step for the added bulk.
 
-#### Tracking (Advanced) Intelligence
-
-Tracking can be a handy skill to have in a wide variety of situations, whether chasing an escaped cultist through the sewers, working out the number of intruders at a crime scene, or hunting a wild beast in the wilderness.
-
 #### Tech-Use (Advanced) Intelligence
 
 Gear and equipment in the 41st Millennium is tricky to use, the machinespirits unruly and restless. Tech-Use allows you to placate these entities and make them more cooperative when working with devices of all kinds.
+
+#### Cyber Wrangling
+
+You may use your Tech-Use instead of Wrangling, but only when dealing with machines designed to look and act like beasts, such as a cyber-mastiff.
+
+#### Technical Support
+
+When another character’s Skill Test involves a piece of equipment, you may assist them using your Tech- Use skill, even if they are using a different Skill.
+
+#### Example
+
+Mattheus struggles with the controls of the Inquisitor’s guncutter during a rough landing and must make a Pilot Test. Ruthe does not have the Pilot skill so cannot normally assist, but because he is in the engine room placating the machine-spirit of the ship, he may assist using his Tech-Use skill instead.
+
+#### Tracking (Advanced) Intelligence
+
+Tracking can be a handy skill to have in a wide variety of situations, whether chasing an escaped cultist through the sewers, working out the number of intruders at a crime scene, or hunting a wild beast in the wilderness.
 
 #### Escaping Pursuit
 
@@ -8465,9 +8465,9 @@ You may use the Tracking skill as an Investigation Skill in situations where it 
 
 #### Trade (Advanced, Crafting) Various
 
-#### Trade (Agri) (Advanced, Crafting) Strength
-
 Skill Group: Agri (S), Apothecary (Int), Armourer (S), Artist (Ag), Cartographer (Ag), Cook (Int), Copyist (Int), Embalmer (Int), Mason (Ag), Merchant (Fel), Miner (S), Prospector (S), Scrimshawer (Ag), Smith (S), Soothsayer (Fel) Tanner (S), Technomat (Int), Valet (Fel) and Wright (Int). Others may be available at the GMs discretion. Many Acolytes possess exceptional skills, either acquired before their service to the Inquisition or picked up during their employment. Of these, Trade skills are some of the most fascinating. If they possess the appropriate Skill, they can create unique gear and equipment, anything from a customised speeder to an illuminated manuscript, as well as countless other items far more interesting than a simple entry from the equipment lists. After all, would your players prefer to have infra-red goggles or enhanced “phaeton-pattern multi-goggles” that combine the abilities of the basic item plus that of a photo-visor? While the answer should be obvious, these items have a price in labour and cost, even to the trained tech-priest. Trade Skills do far more than allow for simple Skill Tests; they represent the skill set necessary to modify or create things. If an Acolyte wants an armoured body glove, a longrange vox-caster or a two-handed shock mace, he needs the appropriate Trade Skill, or the Thrones to pay someone who does. Players use the Crafting rules found later in this chapter to create these kinds of items. Possession of these Skills also grants other advantages. An Acolyte with Trade skills is considered a member of the Trading Class for purposes of determining monthly income (Table 124: Income and Social Class in Dark Heresy). This status may allow for interaction with citizens of a social status far beyond—or below—their means, along with the gratitude or ill-will that goes along with it! Cunning GMs can use these Skills as springboards for entire campaigns or as short, one-off adventures.
+
+#### Trade (Agri) (Advanced, Crafting) Strength
 
 While the odds of your Acolyte settling down to become an agriworker is not high, there may be instances where this Skill comes into play during the campaign, whether to start an ornamental garden in your quarters as a hobby or to cultivate a rare xenos flower essential to the treatment of an uncommon disease. This Skill can also be used for the identification and classification of unknown plants. When using this Skill to grow a crop, be it medicinal, ornamental or foodstuff, the end Craftsmanship of the task determines the quality of the harvest. Poor: The plant yields only half of the expected result, or the potency is only half that foreseen. Common: The growth of the plants is average or as anticipated. Good: Careful tending has produced plants with 150% of the results of a normal crop, either in quantity or influence. Best: Attentive cultivation results in plants with twice the properties or yield of the standard variety.
 
@@ -8475,9 +8475,9 @@ While the odds of your Acolyte settling down to become an agriworker is not high
 
 As a capable apothecary, you can do far more than just hand out anti-tox pills. You can develop new compounds from medicinal plants or chemicals and warn against the dangerous side effects of drug combinations. Your skills enable you to oversee the longterm reactions resultant from the most
 
-beneficial or destructive substances in the Imperium. You can recreate substances when provided a small sample and the proper equipment, and can determine new uses for existing substances by combining them in new ways. For example, you may be able to determine that combining spook and obscura in certain proportions actually creates a mind-warping hallucinogen—or a deadly poison. While the Chem-Use skill covers the typical use and simple manufacture of toxins, poisons and drugs, the Trade (Apothecary) skill allows you to formulate more advanced compounds, identify particularly complex mixtures and anticipate the interaction between different medicines or toxins, particularly ones requiring substantial time to develop. This Skill can also be used to recall the origin, derivation or manufacture of even complex or obscure substances, such as remembering that the primary ingredient of Slaught can be created from glands found in soldier-hornets. The result of the roll determines the amount of information revealed according to Table 9-3: Trade Skill Lore. Of course, you must first obtain all the necessary ingredients, components and equipment before attempting to create a compound. Acquiring the proper substances for specialised or restricted formulae may be quite difficult or illegal, or form the basis of an entire adventure. The creation of complex compounds utilise the Crafting rules described on page 245. Research into the nature or interaction of an unknown substance follows the Using Investigation Skills section on page 186 of Dark Heresy.
-
 Table 9-3: Trade Skill Lore. Degrees Trade Lore of Success Standard success Basic facts about an item, its name and properties. One degree Process and materials used to create the item, its classification or group, or stellar region where created. Two degrees Origin of components used in construction, detailed information about its characteristics, or planet of creation. Three degrees Substitutes for the item, means of amplifying its effects, or more or name of its creator.
+
+beneficial or destructive substances in the Imperium. You can recreate substances when provided a small sample and the proper equipment, and can determine new uses for existing substances by combining them in new ways. For example, you may be able to determine that combining spook and obscura in certain proportions actually creates a mind-warping hallucinogen—or a deadly poison. While the Chem-Use skill covers the typical use and simple manufacture of toxins, poisons and drugs, the Trade (Apothecary) skill allows you to formulate more advanced compounds, identify particularly complex mixtures and anticipate the interaction between different medicines or toxins, particularly ones requiring substantial time to develop. This Skill can also be used to recall the origin, derivation or manufacture of even complex or obscure substances, such as remembering that the primary ingredient of Slaught can be created from glands found in soldier-hornets. The result of the roll determines the amount of information revealed according to Table 9-3: Trade Skill Lore. Of course, you must first obtain all the necessary ingredients, components and equipment before attempting to create a compound. Acquiring the proper substances for specialised or restricted formulae may be quite difficult or illegal, or form the basis of an entire adventure. The creation of complex compounds utilise the Crafting rules described on page 245. Research into the nature or interaction of an unknown substance follows the Using Investigation Skills section on page 186 of Dark Heresy.
 
 <!-- page 241 -->
 
@@ -8489,11 +8489,11 @@ Table 9-4: Armourer Test Difficulty
 
 of success on the Skill Test. If you have found a weapon used to murder a local Imperial official, it may be useful to know that it is Stygies VII-Pattern and engraved by the renowned master armourer Weland Tudela. Use Table 9-3: Trade Skill Lore for identification.
 
-ways, including inspiration, sadness, anger and others. If the artist wants his work to affect the audience in a particular way, this should be defined in Step One: Defining the Task of the Crafting rules. The GM assigns a different Difficulty to creating a mural that inspires a positive reaction to the Adeptus Mechanicus than one without additional effects. Keep in mind, however, that these are moderate effects. While the viewer may feel inspired by the art, it will not cause him to change or act against firmly held beliefs. The creation of an inspirational art piece is Hard (–20) for concepts coinciding with local culture, such as veneration of the Emperor within the Imperium, but is Very Hard (–30) for anything going against such conventions, such as fostering a more positive reaction to xenos when viewed in the Imperium.
-
 #### Trade (Artist) (Advanced, Crafting) Agility (Intelligence)
 
 An artist can produce objects or experiences of profound beauty or emotion, inspiring the senses, mind and spirit. The Performer Skill Group covers the execution of many art forms— dance, recital or storytelling—but Trade (Artist) deals with the creation of the material performed— the poem, play or song. The Skill also covers the composition of physical art: sculpture, paintings and hololiths. Agility is the default characteristic for the Trade (artist) skill, but GMs may optionally allow the player to use Intelligence for the creation of more scholarly works, such as plays, music, poems and novels. This Skill also gives the Acolyte the ability to observe works of art and potentially recall information about the school or style of the piece, and possibly even the name of the artist. The Craftsmanship of a piece of art can make its performance easier or harder. A play or poem of Poor Craftsmanship would impose a –10 penalty to its performance. A song of Good Craftsmanship would impart a +10 bonus to the Test of the performer, and a tale of Best Craftsmanship grants a +20 bonus to its presentation. These bonuses also apply to the Charming Performance and Enthralling Performance rules. Inspirational Art: Art can affect the mood of those observing it in many
+
+ways, including inspiration, sadness, anger and others. If the artist wants his work to affect the audience in a particular way, this should be defined in Step One: Defining the Task of the Crafting rules. The GM assigns a different Difficulty to creating a mural that inspires a positive reaction to the Adeptus Mechanicus than one without additional effects. Keep in mind, however, that these are moderate effects. While the viewer may feel inspired by the art, it will not cause him to change or act against firmly held beliefs. The creation of an inspirational art piece is Hard (–20) for concepts coinciding with local culture, such as veneration of the Emperor within the Imperium, but is Very Hard (–30) for anything going against such conventions, such as fostering a more positive reaction to xenos when viewed in the Imperium.
 
 #### Trade (Cartographer) (Advanced, Crafting) Agility
 
@@ -8505,19 +8505,19 @@ Difficulty Example Easy (+30) Engraving an aquila into a weapon or armour; repai
 
 When creating maps from research, existing sources or second-hand information, the final Craftsmanship of the map can be no greater than that of the source material, no matter how good your rolls during the Crafting process.
 
-only be read in certain types of light, ones that disappear after a specific period of time, or types capable of marking or etching pages of metal, ceramic or hide. Pigments of this variety allow for very advanced codes and provide a +10 bonus to Cipher Tests when using written materials. Each Trade (Copyist) Skill Mastery confers an additional bonus equal to the level of mastery. Copyists can also create paper—as well as other writing mediums—and bindings. Pages can consist of sources as exotic as woven metal or alien animal hide, but could also be as simple as compressed plant fibre.
-
 #### Trade (Cook) (Advanced, Crafting) Intelligence
 
 An Acolyte with this Skill can create meals not only pleasing to the palate, but also ones of desired nutritional content—or lack thereof. The results of this Skill can also be combined with Carouse, Chem-Use or Trade (Apothecary) in making drinks or medicines that taste better, or the creation of foods that mask certain flavours from those ingesting them. The GM should set the Difficulty of the task in accordance with the traits desired. Creating a simple but nutritious meal for fellow Acolytes might be Ordinary (+10); cooking a dish to mask a bland-tasting drug for a noble’s entourage would be Difficult (–10); or devising a meal nutritious for a xenos creature could be Very Hard (–30). Acolytes can also use this Skill to determine the ingredients or origins of foods they consume, or notice out of the ordinary tastes, using Table 9-3: Trade Skill Lore. They can also make an Opposed Skill Test against the subject’s Perception to either hide or reveal hidden substances within a dish or drink. Meals or drinks of exceptional quality can affect Blather or Charm Tests. Refreshments of Poor Craftsmanship result in a penalty of –10 to these Tests, but a banquet of Good quality gives a +10 bonus and those of Best Craftsmanship grant a +20 bonus.
 
-#### Trade (Embalmer) (Advanced, Crafting) Intelligence
-
-An Acolyte with the Trade (Embalmer) skill can preserve the deceased, as well as almost any organic material, animal or plant, though some things require more elaborate treatments and chemicals than others. This Skill also allows you to reconstruct recently dead plants, animals or persons into a semblance of their unblemished living appearance. The process often requires chemicals and fluids with noxious odours, resulting in a somewhat negative public opinion of the trade. In extreme cases, the reconstructive aspect of this Skill allows insight into the appearance of living things from even partial, damaged, decomposed or even skeletal remains. The Difficulty for the Test depends upon its condition. When used in this manner, utilise the Using Investigation Skills section on page 186 of Dark Heresy. The degrees of success determine the information deduced about the living creature or plant according to the following table:
-
 #### Trade (Copyist) (Advanced, Crafting) Intelligence
 
 Copyists in the 41st Millennium are far more than mindless scribes scratching out data sheets with an electro-quill. Though certainly capable of this task, an Acolyte with the Copyist skill creates illuminated manuscripts of great beauty, containing anything from family histories to epic ballads. In addition to penning words, copyists can create ink and other writing implements, including pigments that can
+
+only be read in certain types of light, ones that disappear after a specific period of time, or types capable of marking or etching pages of metal, ceramic or hide. Pigments of this variety allow for very advanced codes and provide a +10 bonus to Cipher Tests when using written materials. Each Trade (Copyist) Skill Mastery confers an additional bonus equal to the level of mastery. Copyists can also create paper—as well as other writing mediums—and bindings. Pages can consist of sources as exotic as woven metal or alien animal hide, but could also be as simple as compressed plant fibre.
+
+#### Trade (Embalmer) (Advanced, Crafting) Intelligence
+
+An Acolyte with the Trade (Embalmer) skill can preserve the deceased, as well as almost any organic material, animal or plant, though some things require more elaborate treatments and chemicals than others. This Skill also allows you to reconstruct recently dead plants, animals or persons into a semblance of their unblemished living appearance. The process often requires chemicals and fluids with noxious odours, resulting in a somewhat negative public opinion of the trade. In extreme cases, the reconstructive aspect of this Skill allows insight into the appearance of living things from even partial, damaged, decomposed or even skeletal remains. The Difficulty for the Test depends upon its condition. When used in this manner, utilise the Using Investigation Skills section on page 186 of Dark Heresy. The degrees of success determine the information deduced about the living creature or plant according to the following table:
 
 Degrees Information Gained of Success Standard success Basic or unconfirmed information concerning the subject. One degree Complete general knowledge on the topic. Two degrees Broad knowledge on the matter, with some specific details. Three degrees Complete detailed or more information.
 
@@ -8541,15 +8541,15 @@ You are skilled in extracting stone, ore, gems or even promethium from the groun
 
 Acolytes with the Trade (Prospector) skill can survey an area to determine if it contains potentially valuable resources. Note that they will only be able to
 
-#### Trade (Scrimshawer) (Advanced, Crafting) Agility
-
 determine if those materials might be present and not their exact quantity, nor will they discover things far removed from the subject of their search. When the Acolyte and GM look at Step One: Define the Task of the Crafting rules, they should carefully delineate the search, ensuring it is not too broad in scope. Thus, searching ten square kilometres for evidence of underground Promethium is perfectly acceptable, while prospecting “the plains” for “any valuable ores” would only be satisfactory if the Acolyte were armed with extensive testing apparatus and an army of assistants. Simply searching for “any resource” is right out. However, because the search for one material may very well give evidence of another, additional degrees of success may provide additional discoveries. Keep in mind Acolytes receive this additional information regardless of the existence of the material for which they originally searched.
-
-You have the ability to inscribe artwork and text onto ivory, bone and similar substances. Typically done with a needle and ink, much in the same way as a tattoo, hunters have often created artwork on the bones of their trophies. However, this ability has broader applications, allowing you to permanently mark many other materials utilising inks or acids suitable to each medium. It is rumoured that a few zealous Chapters of the mighty Space Marines practise this art upon their own living bones to memorialise fallen comrades. At its most basic level, you use this Skill to determine if a material is suitable for scrimshaw, and to identify the proper “ink” for the process. Some only practise this art upon a hunting trophy, and some search for years to find a specific material for their work. As with the Trade (Apothecary) skill, the search for rare ivories or ingredients for inks can form entire adventures of their own. This Skill interacts with a number of the other Crafting Skills: Trade (Apothecary) could assist in the creation of unique inks; Trade (Artist) might allow you to create a work of great beauty; Trade (Cartographer) may give assistance in engraving a map; Trade (Embalmer) can allow you to preserve your works from the ravages of time and decay. The GM should allow an appropriate bonus for creative Skill combinations.
 
 Degrees Information Gained of Success
 
 Standard No additional information. Success One If present at the location, Degree the Acolyte discovers evidence of related resources, though not their exact nature. For example, a search for platinum ore would reveal the existence of another valuable ore in the area, but not its type. Two The Acolyte finds one other Degrees material related to the search or incomplete information on one find only partially related to it. Thus, prospecting for industrial crystal formations might reveal evidence of emeralds or the possible existence of promethium pockets. Three In addition to the results of or more the original search, the Acolyte Degrees discovers facts about another resource in the area. So, for example, while positively verifying that an area contains no water, the Acolyte also discovers sounding echoes from a system of oddly regular subterranean caverns.
+
+#### Trade (Scrimshawer) (Advanced, Crafting) Agility
+
+You have the ability to inscribe artwork and text onto ivory, bone and similar substances. Typically done with a needle and ink, much in the same way as a tattoo, hunters have often created artwork on the bones of their trophies. However, this ability has broader applications, allowing you to permanently mark many other materials utilising inks or acids suitable to each medium. It is rumoured that a few zealous Chapters of the mighty Space Marines practise this art upon their own living bones to memorialise fallen comrades. At its most basic level, you use this Skill to determine if a material is suitable for scrimshaw, and to identify the proper “ink” for the process. Some only practise this art upon a hunting trophy, and some search for years to find a specific material for their work. As with the Trade (Apothecary) skill, the search for rare ivories or ingredients for inks can form entire adventures of their own. This Skill interacts with a number of the other Crafting Skills: Trade (Apothecary) could assist in the creation of unique inks; Trade (Artist) might allow you to create a work of great beauty; Trade (Cartographer) may give assistance in engraving a map; Trade (Embalmer) can allow you to preserve your works from the ravages of time and decay. The GM should allow an appropriate bonus for creative Skill combinations.
 
 #### Trade (Smith) (Advanced, Crafting) Strength
 
@@ -8559,15 +8559,15 @@ A character with the Trade (Smith) skill can shape or reshape metal, smelt alloy
 
 workshop and miniature tools, the power hammers required for largescale projects—or harder metals such as adamantium—can weigh upwards of 100 tonnes. Forges can vary in size from that of a ration box to the legendary Titan-works on Mars. Suitably equipped, and using more advanced alloys than iron or steel, an Acolyte can create armours and blades without the Primitive quality as a Difficult (–10) Crafting task. Smiths often work alongside those with the Trade (Armourer) or Trade (Wright) skill to create special items or armour. For example, while a smith could certainly create a suit of feral plate armour, in conjunction with an armourer he might integrate less primitive elements. Likewise, alongside a wright, he can build structural components or armoured plate for vehicles or fortifications. Acolytes with the Trade (Smith) skill can also recognise the work of other masters in the field, using Table 9-3: Trade Skill Lore as a guide.
 
+#### Trade (Soothsayer) (Advanced, Crafting) Fellowship
+
+It is important to distinguish the Trade (Soothsayer) skill, which gives the appearance of telling the future, from psykers using warp-powered divination. Certain “gifted” fortune tellers combine these Skills, but generally speaking, psychology and intuition power this Skill rather than the warp. Soothsayers are observant and perceptive individuals, adept at piecing together minute elements of information about an individual and spinning a tale of the future tailored to what their mark wants to hear. They use many of the same trappings as true psykers, including the Emperor’s Tarot and fetishes, but these trapping are without any real power besides a keen intellect. Trade (Soothsayer) works much in the same way as the Charm skill, influencing future actions of the individual whose fortune is being told. However, it acts over longer periods of time and allows for changes in the subject’s planned actions in addition to their opinions.
+
 A successful Skill Test convinces the subject of the authenticity of the soothsayer’s skills. After this, the player and GM should discuss the time frame and desired outcome of the fortunetelling sessions using the Crafting rules on page 245.
 
 #### Trade (Tanner) (Advanced, Crafting) Strength
 
 An Acolyte with the Trade (Tanner) skill treats animal hides to create supple, durable leathers used for clothing, armour or equipment. From semi-rigid armour cured from carnodon
-
-#### Trade (Soothsayer) (Advanced, Crafting) Fellowship
-
-It is important to distinguish the Trade (Soothsayer) skill, which gives the appearance of telling the future, from psykers using warp-powered divination. Certain “gifted” fortune tellers combine these Skills, but generally speaking, psychology and intuition power this Skill rather than the warp. Soothsayers are observant and perceptive individuals, adept at piecing together minute elements of information about an individual and spinning a tale of the future tailored to what their mark wants to hear. They use many of the same trappings as true psykers, including the Emperor’s Tarot and fetishes, but these trapping are without any real power besides a keen intellect. Trade (Soothsayer) works much in the same way as the Charm skill, influencing future actions of the individual whose fortune is being told. However, it acts over longer periods of time and allows for changes in the subject’s planned actions in addition to their opinions.
 
 hide to soft and durable boots stitched from b’llek skin to a cape made from a crotalid pelt, tanners can fabricate all manner of equipment with their trade. Use of this Skill also encompasses the long-term care of leathers to prevent decay, cracking and other adverse effects of age. Different animal hides necessitate different tanning methods, in both method and duration of the process. Generally, the more thick, tough or durable the skin, the more steps are necessary for treatment. Tanners require suitable chemicals for each step of the process, which due to their noxious smell often banish the trade to
 
@@ -8585,15 +8585,15 @@ You have the ability to shrewdly provide for the needs of another for a range of
 
 a meeting with an Imperial Governor or picking a suitable refreshment for a Clan Lord of Tallarn. Successful use of this Skill grants a +10 bonus on a single Interaction Skill Test for either the valet or host, representing the favourable impression generated by these thoughtful touches. It may not be immediately apparent how to reconcile this Skill with the Crafting rules, but there are a number of Extended Tests that qualify: • Maintaining a schedule of appointments and duties for a lengthy period of time. • Assembling a proper wardrobe for a specific culture or Imperial region. • Making arrangements for a large conclave of Inquisitorial representatives. For these long-term Tests, the resultant Craftsmanship may impart certain bonuses at the GMs discretion.
 
+#### Trade (Wright) (Advanced, Crafting) Intelligence
+
+Acolytes use the Trade (Wright) skill for large-scale design and construction Tests. Buildings, bridges, monuments, vehicles and even void-capable starcraft fall under this broad expertise. While this Skill grants you the ability to design structures and vehicular systems, an Acolyte will rarely have all the tools and equipment necessary to realise his designs without significant outside assistance. It’s all well and good to design a 200 metre marble arch celebrating the victory of Imperial forces over the Overfiend of Octarius, but quite another to actually build it! Acolytes use the Crafting rules to formulate their design, determining appropriate modifiers for scale and complexity. After completion of the design, the construction is a separate Crafting task, using the appropriate Trade Skills, such as Trade (Mason) for a bunker or Trade (Smith) for armour plating on a battle bike. Wrights must usually enlist the help of others to realise their plans. Many masons, smiths and artists must all join skills to raise your Imperial victory arch. For large or complex jobs, you may wish to utilise the Cooperation rules or split a job into smaller sub-tasks using
+
 the Dividing Tasks section to reduce the overall time necessary for completion. It might take one Wright a decade to design an entire hive city hab-unit, but he might complete the plans for the superstructure in a fraction of that time while others focus on different portions of the project. You may also use the Trade (Wright) skill to gain information about the constructs or fabrications of others, such as the STC design upon which a speeder was based or the school of design for a bridge. Use Table 9-3: Trade Skill Lore as a guide to determine the information gained.
 
 #### Wrangling (Advanced) Intelligence
 
 Despite the technological advancements of the Imperium, many worlds still rely on beasts of burden to carry them about. An Acolyte who is as comfortable on a horse as he is on a bike will rarely be left without a mode of transport.
-
-#### Trade (Wright) (Advanced, Crafting) Intelligence
-
-Acolytes use the Trade (Wright) skill for large-scale design and construction Tests. Buildings, bridges, monuments, vehicles and even void-capable starcraft fall under this broad expertise. While this Skill grants you the ability to design structures and vehicular systems, an Acolyte will rarely have all the tools and equipment necessary to realise his designs without significant outside assistance. It’s all well and good to design a 200 metre marble arch celebrating the victory of Imperial forces over the Overfiend of Octarius, but quite another to actually build it! Acolytes use the Crafting rules to formulate their design, determining appropriate modifiers for scale and complexity. After completion of the design, the construction is a separate Crafting task, using the appropriate Trade Skills, such as Trade (Mason) for a bunker or Trade (Smith) for armour plating on a battle bike. Wrights must usually enlist the help of others to realise their plans. Many masons, smiths and artists must all join skills to raise your Imperial victory arch. For large or complex jobs, you may wish to utilise the Cooperation rules or split a job into smaller sub-tasks using
 
 #### Riding Animals
 
