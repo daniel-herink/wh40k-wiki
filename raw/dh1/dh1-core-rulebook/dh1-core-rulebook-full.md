@@ -461,7 +461,7 @@ On a final note, it must be pointed out that Dark Heresy deals with mature theme
 
 ## Chapter 1:
 
-## : hapter C I haracter C reation C
+## : hapter C I haracter Creation C
 
 ## Character
 
@@ -1241,7 +1241,7 @@ Starting Rank: Dreg—turn to page 82 for more details on this Career Path.
 
 Adept Manuel. Tech-Priests are the guardians of machine-spirits and the preserver of the traditions of tech. They tend to incredibly arcane machines and learn many mysteries, such as the rites of ignition and the art of maintenance. As they learn of ancient science, they seek out lost technology, and also replace their frail flesh with gleaming steel or chattering circuitry.
 
-Starting Skills: Speak Language (Low Gothic) (Int), Tech- Use (Int), Literacy (Int), Secret Tongue (Tech) (Int), Trade (Scrimshawer) (Ag) or Trade (Copyist) (Int).
+Starting Skills: Speak Language (Low Gothic) (Int), Tech-Use (Int), Literacy (Int), Secret Tongue (Tech) (Int), Trade (Scrimshawer) (Ag) or Trade (Copyist) (Int).
 
 Starting Talents: Melee Weapon Training (Primitive), Basic Weapon Training (Las), Pistol Training (Las), Electro Graft Use.
 
@@ -2833,7 +2833,7 @@ A Freeblade is an infiltrator, skilled in disguise and deception. His tactics in
 
 A Nihilator takes the philosophy of the Death Adept a step further, embracing the act of murder, the almost religious moment when they wrest the life from their victims. Only the extinguishing of another’s life fills the Nihilator with purpose, stirring his spirit and touching his soul.
 
-#### Imperator- Mortis Advances
+#### Imperator-Mortis Advances
 
 “I am death incarnate.”
 
@@ -3125,7 +3125,7 @@ The Exorcist learns of the forbidden, the corrupt and the Daemonic in order to b
 
 #### Bishop Advances
 
-“Heed the teachings of the God- Emperor, and your death will not be in vain.”
+“Heed the teachings of the God-Emperor, and your death will not be in vain.”
 
 The Bishop is a sage and charismatic leader, advisor and champion of the Ecclesiarchy. Close ties with the Administratum brings knowledge and power to the Bishop, and therefore, the Ecclesiarchy.
 
@@ -3657,7 +3657,7 @@ Having proven themselves stable and humble, the Aspirant studies his future opti
 
 ¥ You may take this Talent up to four times at this Rank.
 
-#### Savant- Warrant Advances
+#### Savant-Warrant Advances
 
 “I’ve seen some terrifying things in my time but none quite so chilling as the way a battle psyker kills his foes.”
 
@@ -3693,7 +3693,7 @@ Advance Cost Type Prerequisites Awareness +20 100 S Awareness +10 Barter 100 S �
 
 As a full initiate of the Scholastica Psykana, the Scholar Materium studies the foundations of being, essence and immutable form.
 
-#### Lieutenant- Savant Advances
+#### Lieutenant-Savant Advances
 
 “They call them officers, but I’ll be damned if I ever take an order from one.”
 
@@ -3745,7 +3745,7 @@ Advance Cost Type Prerequisites Blather +20 100 S Blather +10 Common Lore (Tech)
 
 <!-- page 82 -->
 
-#### Preceptor- Savant Advances
+#### Preceptor-Savant Advances
 
 “You know how Commissars are strict? Well that ain’t nothing to a Preceptor. Shoot his men as soon as blink—and a good job too.”
 
@@ -4101,7 +4101,7 @@ Advance Cost Type Prerequisites Blather +20 100 S Blather +10 Carouse +20 100 S 
 
 #### Tech-Priest
 
-ech- riest T P
+ech-riest T P
 
 “Bzzttt… our alliance must terminate here—your objectives are no longer compatible with mine.”
 
@@ -4155,7 +4155,7 @@ Whilst the abilities of Tech-Priests are a complicated blend of technology, mumm
 
 As far as Player Characters are concerned, Tech-Priest powers are expressed in a very simple way. In Dark Heresy, each character in the Tech-Priest career starts play with the Mechanicus Implants trait. This represents the various augmentations that have been fitted inside the character. (See page 27 for the full details on each of these implants.) By spending Experience Points on various Talents, the character learns to use these implants to generate all sorts of effects, from bolts of bio-electrical energy to powerful magnetic fields.
 
-The augmentations described in the Mechanicus Implants trait are so closely intertwined with the Tech-Priest’s body they are not considered to be equipment. They are indistinguishable from his mortal flesh. These implants are such an integral part of a Tech-Priest that he would not survive their wholesale removal—or even want to. Life without them is no life at all. To all intents and purposes, a Tech-Priest’s Wounds represent damage to both his soft tissue and these trait-specific augmentations. As a Tech- Priest heals damage, he is considered to be repairing any damage to this machinery as well as to his body.
+The augmentations described in the Mechanicus Implants trait are so closely intertwined with the Tech-Priest’s body they are not considered to be equipment. They are indistinguishable from his mortal flesh. These implants are such an integral part of a Tech-Priest that he would not survive their wholesale removal—or even want to. Life without them is no life at all. To all intents and purposes, a Tech-Priest’s Wounds represent damage to both his soft tissue and these trait-specific augmentations. As a Tech-Priest heals damage, he is considered to be repairing any damage to this machinery as well as to his body.
 
 In addition to these “free” augmentations, Tech-Priest Player Characters can also purchase other cybernetic implants, such as auger arrays, mechadendrites and bionic limbs. Unlike the augmentations granted by the Mechanicus Implants trait, these are treated just like any other cybernetic implant. They can be targeted, damaged, removed, or improved—see Bionic Replacement Limbs & Body Parts on page 153 for more details.
 
@@ -4181,7 +4181,7 @@ Advance Cost Type Prerequisites Common Lore (Machine Cult) 100 S — Common Lore
 
 Mech-Wrights learn the properties of metal, plasteel and many other materials. They conduct heavy repairs and tend dangerous manufactorum processes.
 
-#### Electro- Priest Advance Scheme
+#### Electro-Priest Advance Scheme
 
 “Dunno what he said but this red light started blinking under the electro-priest’s hood, then it touched him, and Throne blind me if he didn’t fly back across the room with an almighty thump! I knew there was a reason they guarded the generator-temple!”
 
@@ -4249,7 +4249,7 @@ Enginseers draw together their knowledge of form, energy and material components
 
 “He stood before the fan cyclers barefoot and humble. In the language of the Tech-Priests he bid the engines start, that the hive breathe easy. He struck the sacred rune, donned his boots once more, and lo! The fans began.”
 
-Tech-Priests are initiated into the deeper mysteries of technology, and know many rites of maintenance, ignition and restarting. From simple door mechanisms to ancient tech dug from mouldering ruins, Tech- Priests seek out the many forms of the Omnissiah, to add yet more knowledge to the data crypts of the Adeptus Mechanicus.
+Tech-Priests are initiated into the deeper mysteries of technology, and know many rites of maintenance, ignition and restarting. From simple door mechanisms to ancient tech dug from mouldering ruins, Tech-Priests seek out the many forms of the Omnissiah, to add yet more knowledge to the data crypts of the Adeptus Mechanicus.
 
 Advance Cost Type Prerequisites Chem-Use 100 S — Common Lore (Machine Cult) +20 100 S Common Lore (Machine Cult) +10 Common Lore (War) 100 S — Demolition +10 100 S Demolition Drive (Hover Vehicle) +10 100 S Drive (Hover Vehicle) Drive (Walker) +20 100 S Drive (Walker) +10 Evaluate +10 100 S Evaluate Navigation (Stellar) 100 S — Navigation (Surface) 100 S — Pilot (Military Craft) 100 S — Scholastic Lore (Astromancy) 100 S — Scholastic Lore (Chymistry) +10 100 S Scholastic Lore (Chymistry) Scholastic Lore (Numerology) +10 100 S Scholastic Lore (Numerology) Trade (Technomat) +10 100 S Trade (Technomat) Trade (Wright) +10 100 S Trade (Wright) Ambidextrous 100 T Ag 30 Basic Weapon Training (Flame) 100 T — Concealed Cavity 100 T — Crippling Strike 100 T WS 50 Ferric Lure 100 T — Heavy Weapons Training (SP) 100 T — Heightened Senses (Smell) 100 T — Mechadendrite Use (Manipulator) 100 T Tech-Priest Mechadendrite Use (Optical) 100 T Tech-Priest Pistol Training (Flame) 100 T — Resistance (Poisons) 100 T — Total Recall 100 T Int 30 Two-Weapon Wielder (Ballistic) 100 T BS 35, Ag 35 Two-Weapon Wielder (Melee) 100 T WS 35, Ag 35 Awareness 200 S — Common Lore (Imperial Guard) 200 S — Secret Tongue (Acolyte) +10 200 S Secret Tongue (Acolyte) Melee Weapon Training (Chain) 200 T — Resistance (Fear) 200 T — Sound Constitution 200 T —
 
@@ -4435,7 +4435,7 @@ Some Skills are flagged with special descriptors such as combat, crafting, inter
 
 #### Crafting Skills
 
-Certain Skills enable you to create items from parts and materials. To do so, you must have the materials, as determined by the GM, available. You then test the appropriate Skill (e.g. Chem- Use or Trade (any)) applying any bonuses or penalties due to the quality of materials, environmental factors and anything else as determined by the GM. On a success, you generate the item. Note that the quality/finish/usefulness of the item improves for each degree of success gained. Failing by three degrees indicates you have ruined some of the materials. Failing by five or more
+Certain Skills enable you to create items from parts and materials. To do so, you must have the materials, as determined by the GM, available. You then test the appropriate Skill (e.g. Chem-Use or Trade (any)) applying any bonuses or penalties due to the quality of materials, environmental factors and anything else as determined by the GM. On a success, you generate the item. Note that the quality/finish/usefulness of the item improves for each degree of success gained. Failing by three degrees indicates you have ruined some of the materials. Failing by five or more
 
 <!-- page 98 -->
 
@@ -5139,7 +5139,7 @@ A
 
 An Acolyte’s duties will see him performing all sorts of deeds in the name of the Inquisition. From fighting debased mutants to investigating ancient xenos ruins, Acolytes will need a wide array of abilities to survive in the 41st Millennium.
 
-Just like Skills, Talents represent some of the things your character can do. These are often things your character has learnt through training, such as running faster or being able to shrug off near-fatal wounds. Sometimes they are special or unique powers, such as Psychic Talents, or miraculous Tech- Priest abilities. Unlike Skills, you usually don’t need to test against Talents to activate them. Most are always active. In fact, there are many Talents that will give you bonuses to your Skill Tests, or even allow you to use Skills in different ways.
+Just like Skills, Talents represent some of the things your character can do. These are often things your character has learnt through training, such as running faster or being able to shrug off near-fatal wounds. Sometimes they are special or unique powers, such as Psychic Talents, or miraculous Tech-Priest abilities. Unlike Skills, you usually don’t need to test against Talents to activate them. Most are always active. In fact, there are many Talents that will give you bonuses to your Skill Tests, or even allow you to use Skills in different ways.
 
 Deciding which Talents you would like to give your character is an enjoyable process, but it can be very hard to choose. Fortunately, the advancement schemes in Chapter II: Career Paths provide plenty of help.
 
@@ -5375,7 +5375,7 @@ You fight best shoulder to shoulder with a loyal ally. When ganging up on an opp
 
 #### Dual Shot
 
-Prerequisites: Agility 40, Two- Weapon Wielder.
+Prerequisites: Agility 40, Two-Weapon Wielder.
 
 You are able to focus the firepower of two guns to maximise the impact. When armed with two pistols, you
 
@@ -5385,7 +5385,7 @@ can fire both simultaneously as a Full Action. Make a single Ballistic Skill Tes
 
 #### Dual Strike
 
-Prerequisites: Agility 40, Two- Weapon Wielder.
+Prerequisites: Agility 40, Two-Weapon Wielder.
 
 You are able to focus your melee attacks to maximise the impact. When armed with two melee weapons, you can attack with both simultaneously as a Full Action. Make a single Weapon Skill Test. On a success, you hit the target with both weapons.
 
@@ -5453,7 +5453,7 @@ You are adept at identifying the consequences of any action. If you take some ti
 
 #### Frenzy
 
-You can incite yourself into a frothing rage. You must spend one Round psyching yourself up (howling, beating yourself or injecting psychosisinducing drugs). The next round you lose control and go berserk, gaining a +10 bonus to Strength and Willpower but a –10 penalty to Weapon Skill and Intelligence. You must attack the nearest enemy in melee combat and you may not flee, retreat or Parry. When possible, you must use the All- Out Attack Manoeuvre. You remain frenzied for the duration of the combat. Some creatures, particularly certain types of Daemon, do not need to spend a Round inciting the frenzy—they are either permanently Frenzied or can Frenzy at will. Unless you have a Talent that allows you to do so, you may not use Psychic Powers whilst in Frenzy.
+You can incite yourself into a frothing rage. You must spend one Round psyching yourself up (howling, beating yourself or injecting psychosisinducing drugs). The next round you lose control and go berserk, gaining a +10 bonus to Strength and Willpower but a –10 penalty to Weapon Skill and Intelligence. You must attack the nearest enemy in melee combat and you may not flee, retreat or Parry. When possible, you must use the All-Out Attack Manoeuvre. You remain frenzied for the duration of the combat. Some creatures, particularly certain types of Daemon, do not need to spend a Round inciting the frenzy—they are either permanently Frenzied or can Frenzy at will. Unless you have a Talent that allows you to do so, you may not use Psychic Powers whilst in Frenzy.
 
 #### Furious Assault
 
@@ -5479,7 +5479,7 @@ With a wave you can unjam a number of guns equal to your Intelligence Bonus. You
 
 #### Gunslinger
 
-Prerequisites: Ballistic Skill 40, Two- Weapon Wielder.
+Prerequisites: Ballistic Skill 40, Two-Weapon Wielder.
 
 You are ready for anything when you have a pistol in each hand. When so armed, you reduce the penalty for fighting with two weapons by –10. If you have the Ambidextrous talent, you take no penalty when firing both weapons.
 
@@ -5745,7 +5745,7 @@ You are skilled at making difficult strikes. When making a Called Shot with a me
 
 Prerequisites: Autosanguine.
 
-By an act of will, you speed the workings of your autosanguinators. Once every twelve hours you may make a Tech- Use Test. On a success, you remove 1d5 points of Damage. If you roll a 96-100 however, in addition to failing, you overstrain your implants. They cease to function for one week. For that time you are unable to use this Talent, and gain none of the benefits of the Autosanguine talent. Once the week is over, both Talents are restored. Prosanguination takes ten minutes of meditation and ritual incantation to activate.
+By an act of will, you speed the workings of your autosanguinators. Once every twelve hours you may make a Tech-Use Test. On a success, you remove 1d5 points of Damage. If you roll a 96-100 however, in addition to failing, you overstrain your implants. They cease to function for one week. For that time you are unable to use this Talent, and gain none of the benefits of the Autosanguine talent. Once the week is over, both Talents are restored. Prosanguination takes ten minutes of meditation and ritual incantation to activate.
 
 #### Psy Rating 1
 
@@ -6043,19 +6043,19 @@ Having the money does not always guarantee the desired goods or services are at 
 
 Characters searching for a particular item or service must make a successful Inquiry Test modified by the Availability of the item, Table 5-3: Consequences of Availability on page 126 provides a baseline modifier for Inquiry Tests to find an item in a community of 1,000 people or less. For communities larger than 1,000 people, reduce the Difficulty for finding an object by one step for communities of 10,000 or less, or two steps for communities of 10,000 or more. If the community has 100 people or less, increase the Difficulty by one step. Table 5-4: Availability by Population, page 126 shows how the Difficulty changes based on population size.
 
-## Calixian C urrencies
+## Calixian Currencies
 
-hile Thrones are a com mon term throughout the se ctor, most citizens continu e to use l W ocal names for currency. These can vary wid ely from one
+hile Thrones are a com mon term throughout the sector, most citizens continue to use l W ocal names for currency. These can vary widely from one
 
-planet to the next and may even differ within a w orld itself. Some of the mo re prominent terms for Thr ones within the Calixis Se ctor include: Scints, Scolds and S cabs—These are all terms used in the hives of Scinti lla, and have become synon yms with the most valuable denominations of the Thrones, based in no small part on that world’'s excessive levels of wealth.
+planet to the next and may even differ within a w orld itself. Some of the mo re prominent terms for Thr ones within the Calixis Sector include: Scints, Scolds and S cabs—These are all terms used in the hives of Scintilla, and have become synon yms with the most valuable denominations of the Thrones, based in no small part on that world’'s excessive levels of wealth.
 
-Soules—On the w ar world of Iocanthos man y believe that their money is forever stained by the blood of mercenaries, giving rise to the idea of trading in the souls of fallen w arriors.
+Soules—On the w ar world of Iocanthos man y believe that their money is forever stained by the blood of mercenaries, giving rise to the idea of trading in the souls of fallen warriors.
 
-Rounds—Used i n the depths of Gunmetal C ity, where actual bullets ar e sometimes used as curren cy. Chips or Lumps— In the mines and villages of Sepheris Secundus, life revolves around endless m ining, to the point where ch ips and lumps of ore are synonymous with Thrones.
+Rounds—Used i n the depths of Gunmetal C ity, where actual bullets ar e sometimes used as currency. Chips or Lumps— In the mines and villages of Sepheris Secundus, life revolves around endless mining, to the point where ch ips and lumps of ore are synonymous with Thrones.
 
-Lords and Ladie s—On the medieval back water of Acreage, each no ble is responsible for mintin g his own coins, with the v alue of each make of coin being directly tied to the fortunes of the lord or lady whose likeness it be ars.
+Lords and Ladies—On the medieval back water of Acreage, each no ble is responsible for mintin g his own coins, with the value of each make of coin being directly tied to the fortunes of the lord or lady whose likeness it be ars.
 
-Scales or Fins—O n the water world of Spec toris, fish are found in all aspects of life, to the point where being particularly flu sh with cash is often referred to as having a shoal of fins or looking a bit scaly.
+Scales or Fins—O n the water world of Spectoris, fish are found in all aspects of life, to the point where being particularly flush with cash is often referred to as having a shoal of fins or looking a bit scaly.
 
 <!-- page 127 -->
 
@@ -6668,7 +6668,7 @@ Krak grenades have powerful concentrated explosives designed to punch holes in a
 
 #### Blind
 
-Blind grenades explode with a burst of dense smoke, IR bafflers and broadband EM- spectrum chaff, all of which is designed to block detection through the cloud. Sensors and vision that would pierce normal smoke cannot see through haze created by a blind grenade. In calm conditions the cloud of smoke is roughly 3m wide and 2m tall and lasts 3 Rounds. In high winds this may be reduced.
+Blind grenades explode with a burst of dense smoke, IR bafflers and broadband EM-spectrum chaff, all of which is designed to block detection through the cloud. Sensors and vision that would pierce normal smoke cannot see through haze created by a blind grenade. In calm conditions the cloud of smoke is roughly 3m wide and 2m tall and lasts 3 Rounds. In high winds this may be reduced.
 
 #### Blindness
 
@@ -7713,7 +7713,7 @@ Good systems function as a full auspex but also allow rerolls on all Perception 
 
 #### Ballistic Mechadendrite
 
-This solid, shoulder-mounted mechadendrite is designed for selfdefence. This two metre limb is mounted with a sleek-looking laspistol of Adeptus Mechanicus design. This weapon counts as a laspistol with the Compact upgrade. As a reaction, the Tech- Priest may use this mechadendrite as if it were his off-hand, but suffers no penalties to hit. Note that this weapon has no optical targeting facilities built in. You must have the appropriate Mechadendrite Use talent to operate this implant.
+This solid, shoulder-mounted mechadendrite is designed for selfdefence. This two metre limb is mounted with a sleek-looking laspistol of Adeptus Mechanicus design. This weapon counts as a laspistol with the Compact upgrade. As a reaction, the Tech-Priest may use this mechadendrite as if it were his off-hand, but suffers no penalties to hit. Note that this weapon has no optical targeting facilities built in. You must have the appropriate Mechadendrite Use talent to operate this implant.
 
 #### Mechadendrite, Ballistic
 
@@ -8915,7 +8915,7 @@ Measuring degrees of success and failure is straightforward. Compare the result 
 
 #### Example
 
-Father Horst is boasting, none too truthfully, of his success in smiting mutants. He makes a Deceive Test. Since Deceive is a Fellowship-based skill, Father Horst must roll beneath his Fellowship Characteristic to successfully convince the drill-abbots that his actions were indeed “like the Imperial heroes of old”. Horst rolls 12 against a Fellowship of 44. Not only does he succeed, he beats his target by 3 degrees of success (44–12 = 32). The Drill- Abbots completely believe his tale and decide that, as Horst is such a hero, he is best employed at the front line of a local war.
+Father Horst is boasting, none too truthfully, of his success in smiting mutants. He makes a Deceive Test. Since Deceive is a Fellowship-based skill, Father Horst must roll beneath his Fellowship Characteristic to successfully convince the drill-abbots that his actions were indeed “like the Imperial heroes of old”. Horst rolls 12 against a Fellowship of 44. Not only does he succeed, he beats his target by 3 degrees of success (44–12 = 32). The Drill-Abbots completely believe his tale and decide that, as Horst is such a hero, he is best employed at the front line of a local war.
 
 ## Extended Tests
 
@@ -9403,7 +9403,7 @@ You may use a Skill. This usually involves making a Skill Test. This can be an E
 
 Vos is still battling the ill-tempered Grox. He has scored an Initiative of 7 while the Grox has an Initiative of 4, meaning Vos goes first. In his turn he spends a Half Action to Aim with his chain axe and then his remaining Half Action to attack. Unfortunately, Vos misses, despite the bonus for Aiming.
 
-It is now the Grox’s Turn. Angered by the large hairy creature trying to kill it, the Grox uses a Full Action to make an All- Out Attack, though fortunately for Vos it also misses. As a Free Action the Grox lets out a whining bray calling for help from the herd. Since there are no more combatants, the Round ends.
+It is now the Grox’s Turn. Angered by the large hairy creature trying to kill it, the Grox uses a Full Action to make an All-Out Attack, though fortunately for Vos it also misses. As a Free Action the Grox lets out a whining bray calling for help from the herd. Since there are no more combatants, the Round ends.
 
 As the new Round begins, a Bull-Grox appears from the forest in answer to its fellow’s cry for aid. The GM rolls Initiative for the new combatant and determines that the Bull-Grox can act before Vos. The Bull-Grox Charges (a Full Action) and hits the feral warrior inflicting a nasty wound. Now it is Vos’ Turn again. Wisely, he decides that two Grox is a Grox too many and beats a hasty retreat using a Disengage Action.
 
@@ -11711,19 +11711,19 @@ Medrengard
 
 Ruins of Caliban
 
-O c u l a r i s
+Ocularis
 
 T e r r i b u s
 
 Cadia
 
-S e g m e n t u m
+Segmentum
 
-S e g m e n t u m
+Segmentum
 
-P a c i f i c u s
+Pacificus
 
-S o l a r
+Solar
 
 Chiros Joura
 
@@ -11751,9 +11751,9 @@ Mordian
 
 Nemesis Tessera
 
-S e g m e n t u m
+Segmentum
 
-O b s c u r u s
+Obscurus
 
 Valhalla
 
@@ -11769,13 +11769,13 @@ Octarius
 
 Tarsis Ultra
 
-S e g m e n t u m
+Segmentum
 
-T e m p e s t u s
+Tempestus
 
-H e l l - S t a r s o f t h e
+Hell - S t a r s o f t h e
 
-G a r o n N e b u l a
+G a r o n Nebula
 
 Scarus
 
@@ -11805,7 +11805,7 @@ G a t e s o f V a r l
 
 Baal
 
-U l t i m a S e g m e n t u m
+Ultima Segmentum
 
 Maelstrom
 
@@ -11821,13 +11821,13 @@ Gryphone IV
 
 Fra Safrane, 5th aide to Navigator Da’el. Comment made prior to the departure of the second mission to search for the missing freighter ‘Pride of Angelus’.
 
-D o m i n i o n o f S t o r m s
+D o m i n i o n o f Storms
 
 Attila
 
 M o r d a n t
 
-Z o n e
+Zone
 
 “The Revered Houses of the Navis Nobilite are one of the bastions upon which the Imperium is founded and the institution claims it can trace its ancestry back to the birth of our Great Empire.
 
@@ -12075,19 +12075,19 @@ The ways in which the Emperor is worshipped are multitudinous. To some He is rev
 
 The worship of the Emperor is, in the main, highly organised. Cathedral complexes can be found in the capitals of all worlds of any meaningful populations. On the densely populated, teeming hive worlds, these can occupy entire spires. The graceful structure of the Emperor Triumphant, constructed after the Second Armageddon war at Hive Primus on Armageddon, climbs delicately skyward, its main tower nearly a full kilometre in height. The statue of the Emperor at the top brushes the troposphere,
 
-## Prea chers & C onfes sors
+## Preachers & C onfes sors
 
-he Ecclesia rchy presides o ver the souls o f the Imperium ’s citizen T s, dividing its countless diocese into
+he Ecclesiarchy presides o ver the souls o f the Imperium ’s citizen T s, dividing its countless diocese into
 
-parishes, s ome of which are centred upo n a particular planet, others focused to tendin g to a particul locale or holy ar shrine. Each parish is minis tered by a prea cher, seeing to the well-being and purity of h is flock’s
+parishes, s ome of which are centred upo n a particular planet, others focused to tending to a particul locale or holy ar shrine. Each parish is minis tered by a preacher, seeing to the well-being and purity of h is flock’s
 
-souls. It is their duty to w atch for devia ncy and ensure that heretical belief is purged wherever foun d.
+souls. It is their duty to watch for devia ncy and ensure that heretical belief is purged wherever foun d.
 
-A truly pio us preacher ma y rise to becom e a pontifex, w hose authority extends over several parishes preachers. and The responsibil ities of a pontifex are diverse and can encom pass the protec tion and minis routes o tration off pilgrimage, t he consideratio n of beatitudes and recommen dation of cano nisation to the holy synods.
+A truly pious preacher ma y rise to become a pontifex, w hose authority extends over several parishes preachers. and The responsibilities of a pontifex are diverse and can encompass the protection and minis routes o tration off pilgrimage, t he consideration of beatitudes and recommendation of cano nisation to the holy synods.
 
-Confessors ar e the booming v oices of the Ec clesiarchy, exa lting the faithful to deeds of p enitence, fervou righteousness r and . Confessors ar e not charged with the minist rations of a di ocese, but rathe r roam the Im perium
+Confessors ar e the booming v oices of the Ecclesiarchy, exa lting the faithful to deeds of p enitence, fervou righteousness r and . Confessors ar e not charged with the ministrations of a diocese, but rather roam the Im perium
 
-wherever the hand of the G od-Emperor calls them. Un der the spell of a confessor a city can burn a hands t the of its own citiz ens, armies m ay jubilantly th row themselves into the waiti ng guns of an and enemies’ hands heretics shrin k fearing their holy wrath.
+wherever the hand of the G od-Emperor calls them. Un der the spell of a confessor a city can burn a hands t the of its own citizens, armies m ay jubilantly th row themselves into the waiting guns of an and enemies’ hands heretics shrin k fearing their holy wrath.
 
 looking benignly down upon the seething, polluted world below. Most towns will have a church or temple to the Emperor and even the crudest village of the most primitive tribesman will sport a sacred cave or grove dedicated to his name.
 
@@ -12207,19 +12207,19 @@ Whilst the chain of command amongst the ranks of the Inquisitors is obscure at b
 
 ## Excom munica tion
 
-An Inquisitor has the powe r to declare a n individual, o r sometimes a n organisatio n or whole planet, as “E xcommunica te Traitoris” . This declara tion excommunica tes the accuse d from the h uman race an d is
+An Inquisitor has the powe r to declare a n individual, o r sometimes a n organisation or whole planet, as “E xcommunica te Traitoris” . This declaration excommunica tes the accuse d from the human race an d is
 
-an indicatio n to other In quisitors and Adepta tha t the
+an indication to other Inquisitors and Adepta tha t the
 
-excommuni cate party sh ould be hunted down and k illed for the good of the Imperi um. Inquisit orial gatherin gs are often t he venue for declaring exc ommunication s and,
+excommunicate party sh ould be hunted down and k illed for the good of the Imperi um. Inquisitorial gatherings are often t he venue for declaring excommunication s and,
 
-in extrem e circumstan ces, even a fe llow Inquisit or can
+in extreme circumstances, even a fellow Inquisit or can
 
-be labelled Ex communicat e Traitoris. E xcommunica tion
+be labelled Ex communicate Traitoris. E xcommunica tion
 
 is never don e lightly but is a principal weapon of th e
 
-Inquisition and one of the ways its authority can be used to pro tect the Impe rium.
+Inquisition and one of the ways its authority can be used to protect the Impe rium.
 
 <!-- page 269 -->
 
@@ -12269,7 +12269,7 @@ In spite of their skill and dedication, the Inquisitors of the Ordo Malleus are 
 
 One Radical concept is the idea that the warp is a source of immense power that, if it could be harnessed, could usher forth a golden age for the human race. Some Radicals therefore search for ways in which Daemons can be controlled, binding them with complex forbidden rituals or entering into bargains with them in the belief that an Inquisitor’s willpower and knowledge will allow him to cheat the damnation that is sure to follow. Some Inquisitors research the warp-spawned sorcery that disciples of the Dark gods have in turn learned from Daemons, hoping to use the warp’s own magic against the Emperor’s foes. Still other Radicals seek to employ Daemonic weapons or other items of power, believing that it is the will of the user, and not the Daemons bound into the items themselves, that determine whether they are used for good or ill. For every Radical purged from the ranks of the Ordo Malleus, another dares to read a forbidden tome instead of burning it, or takes up a mighty Daemon weapon instead of destroying it. It is a cruel irony that while knowledge is essential for the Ordo Malleus to fight the Daemon, that same knowledge can become the Dark gods’ most dangerous weapon of all.
 
-“Daemon s cannot nor mally exist outside th e warp. The y must be b rought thro ugh either by cultists enacting ancient ri tuals to the Dark god s or by poss essing unguarded psykers. D aemons are cunning an d deceitful and many humans ser ve them will ingly at first, foolishly believing th eir lies of power. Howe ver, once a Daemon is called in to realspac e it can do untold damage. A Daemon i s not just a destructiv e force, although I have know n of some t hat can lay waste to whole cit ies and even worlds. Th eir real da nger lies in their c orruptive p owers. Even the strongminded can be dri ven mad by a Daemon’ s powers, be coming no more th an a slave to the Daem on’s whims. Cultists may act in helping i t call forth more of its kind from the w arp, or eve n attempt to build an e mpire from among the Imperiu m’s unguar ded worlds. The result is al ways damna tion—the worst exce sses of the Ord o Malleus a re as nothi ng compare d to the eterna l woe that a waits all th e servants of the Dark god s. The serva nts of the D aemon, as well as the Daemon itself, are justifiable targets for our wrath.” — Daem onhunter A hmazzi
+“Daemon s cannot normally exist outside th e warp. The y must be brought thro ugh either by cultists enacting ancient rituals to the Dark god s or by possessing unguarded psykers. Daemons are cunning an d deceitful and many humans ser ve them willingly at first, foolishly believing th eir lies of power. However, once a Daemon is called in to realspace it can do untold damage. A Daemon i s not just a destructive force, although I have know n of some t hat can lay waste to whole cities and even worlds. Th eir real da nger lies in their corruptive p owers. Even the strongminded can be driven mad by a Daemon’s powers, be coming no more th an a slave to the Daem on’s whims. Cultists may act in helping i t call forth more of its kind from the w arp, or eve n attempt to build an empire from among the Imperiu m’s unguar ded worlds. The result is al ways damnation—the worst excesses of the Ord o Malleus a re as nothing compare d to the eternal woe that a waits all th e servants of the Dark god s. The servants of the Daemon, as well as the Daemon itself, are justifiable targets for our wrath.” — Daemonhunter A hmazzi
 
 <!-- page 273 -->
 
@@ -12561,69 +12561,69 @@ superstitious group.
 
 <!-- page 283 -->
 
-## The S cintill an Di ctates
+## The S cintill an Dictates
 
-ome centuries past, legendary Inqu S isitor Heraclion Theos issu ed a series of lett ers
+ome centuries past, legendary Inqu S isitor Heraclion Theos issued a series of letters
 
-that have now become commo n teaching for A colytes of the C alixian Conclave . Originally inte nded for investi gators stationed on the capital pla net of Scintilla, later
+that have now become common teaching for A colytes of the Calixian Conclave . Originally inte nded for investigators stationed on the capital pla net of Scintilla, later
 
-generations of scholars have re ad many deeper levels of meanin g and interpretat ion into
+generations of scholars have re ad many deeper levels of meaning and interpretation into
 
-what, on the face of it, seem very simple instr uctions.
+what, on the face of it, seem very simple instructions.
 
 Thy master’s will shalt be the whole of t he law.
 
-This is loos ely translated t o mean that A colytes should not be held bac k by local
+This is loosely translated t o mean that A colytes should not be held bac k by local
 
-custom and law. In the s ervice of the In quisition, even the darkest of illegal acts are sometim es justified.
+custom and law. In the service of the Inquisition, even the darkest of illegal acts are sometimes justified.
 
 Thou shalt know thy du ties.
 
-Broadly speaki ng, Acolytes sho uld know their re mit and dutifully follow their instr uctions. This dictat is al so interpreted to m ean that Acolyt es should not sta nd by and allow heresy
+Broadly speaking, Acolytes sho uld know their remit and dutifully follow their instructions. This dictat is al so interpreted to mean that Acolytes should not sta nd by and allow heresy
 
-and other trans gressions to go un punished even if their Inquisitor seems unaware o f them.
+and other transgressions to go un punished even if their Inquisitor seems unaware o f them.
 
-Thou shalt n ot over-esteem thine own im portance.
+Thou shalt n ot over-esteem thine own importance.
 
-This dictat ca uses some confu sion amongst sch olars. It is gene rally agreed to b e an admonishmen t to remember th at each Acolyte is but a small p art of a larger p icture, which only th e Inquisitor has access to. Some believe it to be a reminder that s acrifice, even of one's o wn life, is a nec essary part of th e Inquisition’s w ork.
+This dictat ca uses some confusion amongst scholars. It is gene rally agreed to b e an admonishmen t to remember th at each Acolyte is but a small p art of a larger picture, which only th e Inquisitor has access to. Some believe it to be a reminder that sacrifice, even of one's o wn life, is a necessary part of th e Inquisition’s w ork.
 
 Thou shalt n ot make imprope r use of thy ma ster’s purse, nor his seal, nor his name either.
 
-Perhaps the c learest of the dic tates, this is alm ost universally h eld to be a warn ing
+Perhaps the c learest of the dictates, this is almost universally h eld to be a warn ing
 
-against abus ing the incredibl e resources an I nquisitor can cal l upon. Most als o believe
+against abus ing the incredible resources an I nquisitor can cal l upon. Most als o believe
 
-that it is a c ommandment to be subtle in one ’s work, invokin g the Inquisition only
+that it is a c ommandment to be subtle in one ’s work, invoking the Inquisition only
 
-when absolu tely necessary. S ome Acolytes ta ke this dictat to extremes, living in penury and n ever speaking th e name of their m aster, lest they draw his wrath.
+when absolutely necessary. S ome Acolytes ta ke this dictat to extremes, living in penury and n ever speaking th e name of their m aster, lest they draw his wrath.
 
-Thou shalt se ek no reward but the satisf action of thy master.
+Thou shalt se ek no reward but the satisfaction of thy master.
 
-Commonly b elieved to be a w arning against profiteering fro m investigations , this dictat
+Commonly believed to be a warning against profiteering fro m investigations , this dictat
 
-has perhaps the widest leew ay attached to i t. Some Inquisi tors closely wat ch their Acolytes an d their possessio ns to ensure th at they are not b ecoming too lux uriant. Others seldo m bother lookin g into their serv ants’ dealings. M ost ensure tha t Acolytes
+has perhaps the widest leeway attached to i t. Some Inquisitors closely watch their Acolytes an d their possessions to ensure th at they are not becoming too lux uriant. Others seldom bother looking into their serv ants’ dealings. M ost ensure tha t Acolytes
 
-do not disp lay their status too openly, know ing that the tem ptation to show off,
+do not display their status too openly, know ing that the temptation to show off,
 
-impress attract ive strangers, cl aim recognition, free drinks or n otoriety can all too
+impress attract ive strangers, cl aim recognition, free drinks or notoriety can all too
 
-easily lead to disaster or corru ption.
+easily lead to disaster or corruption.
 
-Thou shalt be glad of thy master’s punishmen t, for it is deserved and it impr oves thee.
+Thou shalt be glad of thy master’s punishment, for it is deserved and it improves thee.
 
-Opinions va ry wildly about this dictat, depen ding mostly, it se ems, upon the na ture of the
+Opinions va ry wildly about this dictat, depending mostly, it seems, upon the na ture of the
 
 person doing the interpretation. So me flagellants ho ld that “deserved punishment” is an
 
 Acolyte’s lot, as a poor and stum bling vessel of th e Emperor’s will. Meanwhile, som e point
 
-to the concept of constant improve ment implied in the dictat as proo f that Acolyteho od is
+to the concept of constant improve ment implied in the dictat as proof that Acolyteho od is
 
 but a crucible, in tended to burn aw ay impurity and forge a strong a nd powerful Inq uisitor
 
 from what was once humble clay . Some, admitted ly more cynical i n nature, hold th at the
 
-true essence of t his dictat is a co mmandment to r ejoice, for even w hilst being punish ed, the lot of an Acoly te is far, far bette r than that of th e average citizen.
+true essence of t his dictat is a co mmandment to r ejoice, for even whilst being punish ed, the lot of an Acolyte is far, far better than that of th e average citizen.
 
 282 282
 
@@ -12985,15 +12985,15 @@ The most extraordinary feature of the Wilderness is the ruin of Hive Tenebra. Th
 
 ## Guns o f Gun metal A
 
-i few of the g uns produced by Gunmetal C ity are famous, ei ther through t heir iconic natu re or exceptio nal performan ce. These gun s are status
+i few of the g uns produced by Gunmetal C ity are famous, either through t heir iconic nature or exceptional performance. These gun s are status
 
-symbols, e specially for th e Infernis gan gers, and
+symbols, e specially for th e Infernis gangers, and
 
 are carried by officers of the Scintillan army as
 
-side arms. Th e Thollos Serv ice Autopisto l, or the “Tholl ”, is an autopisto l that sacrifice s capacity for stopping pow er and is mu ch coveted by M agistratum officers in pa rticular. The S calptaker on the other hand ,
+side arms. Th e Thollos Serv ice Autopistol, or the “Tholl ”, is an autopistol that sacrifice s capacity for stopping pow er and is mu ch coveted by Magistratum officers in particular. The S calptaker on the other hand ,
 
-is a very sol idly built and e xtremely unco mplicated slug
+is a very sol idly built and extremely unco mplicated slug
 
 pistol design ed for use by just about any one. It is such
 
@@ -13001,17 +13001,17 @@ a common weapon that a ny self-respec ting ganger
 
 will try to upgrade his S calptaker, even though it is a
 
-very easily maintained w eapon designe d to survive th e
+very easily maintained w eapon designed to survive th e
 
 rigours of the Infernis. The Fykos Fo rge Nomad
 
-Hunting Instr ument is one of the most pr ecise and
+Hunting Instrument is one of the most precise and
 
-well-calibrated weapons pro duced in Gunm etal City, and is the rifle of choice for hunters who s talk big game in Sci ntilla’s wastela nds. Procuri ng a “Noma d” costs an enor mous amount of money and involves a fiv e-
+well-calibrated weapons produced in Gunmetal City, and is the rifle of choice for hunters who s talk big game in Sci ntilla’s wastelands. Procuri ng a “Nomad” costs an enormous amount of money and involves a fiv e-
 
 year waiting list. Finally, t he Blackhamm er Defence
 
-Shotgun is a brutal, massi ve-bore shotgu n that can blast holes in doors and shr ed opponents. Its limited range and sin gle-shot capa city do little to diminish its value as a weapon of int imidation in th e hands of hardened crim inals and enfo rcers.
+Shotgun is a brutal, massi ve-bore shotgun that can blast holes in doors and shr ed opponents. Its limited range and sin gle-shot capacity do little to diminish its value as a weapon of intimidation in th e hands of hardened criminals and enforcers.
 
 <!-- page 301 -->
 
@@ -13317,7 +13317,7 @@ The members of the Machenko Dynasty have turned etiquette into an art form and h
 
 ## THE SKAELEN-HAR HEGEMONY
 
-Skaelen-Har is a massive corporation founded on a set of comprehensive philosophical principles known as the Concordium. The Skaelen- Har Hegemony is a very powerful and efficient heavy manufacturing corporation with concerns across the Calixis Sector, including hundreds of factoria in Hive Sibellus and Gunmetal City. One of its major products is spaceship parts and the Battlefleet Calixis in particular
+Skaelen-Har is a massive corporation founded on a set of comprehensive philosophical principles known as the Concordium. The Skaelen-Har Hegemony is a very powerful and efficient heavy manufacturing corporation with concerns across the Calixis Sector, including hundreds of factoria in Hive Sibellus and Gunmetal City. One of its major products is spaceship parts and the Battlefleet Calixis in particular
 
 <!-- page 316 -->
 
@@ -15103,37 +15103,37 @@ B
 
 <!-- page 364 -->
 
-Ref: Inq/045678499/B I Author: Inquisitor Tyburn Graves Subject: Mission Brie fing Name: Iocanthos Location: Segmentu m Obscurus Sector: Calixis (Scintillan Sub) Tithe Grade: Exact us Median Notes: ref—Ghostfire Pollen
+Ref: Inq/045678499/B I Author: Inquisitor Tyburn Graves Subject: Mission Briefing Name: Iocanthos Location: Segmentum Obscurus Sector: Calixis (Scintillan Sub) Tithe Grade: Exact us Median Notes: ref—Ghostfire Pollen
 
-Mission Details: Th e Inquisition offices on S cintilla have been forma lly issued with a request for assistance from the settlement of Stern
+Mission Details: Th e Inquisition offices on Scintilla have been formally issued with a request for assistance from the settlement of Stern
 
-Hope on Iocanthos. T he report, while vague, suggests suspicious distu rbances, possibly psych ic or warp-based, occurri ng in the area of a new cathedral raised to honour Saint Drusus. Th e cathedral lies at the he art of the remote outpost and its successful comp letion will do much to further the Imperial faith on this tro ubled world, a laudable g oal and one that the Ho ly Ordos shares. You are requeste d and required to procee d to the planet Iocantho s where you will assist a Senior Inquisitorial Agen t, Aristarchus the Seer,
+Hope on Iocanthos. T he report, while vague, suggests suspicious disturbances, possibly psychic or warp-based, occurring in the area of a new cathedral raised to honour Saint Drusus. Th e cathedral lies at the he art of the remote outpost and its successful completion will do much to further the Imperial faith on this troubled world, a laudable goal and one that the Ho ly Ordos shares. You are requested and required to proceed to the planet Iocanthos where you will assist a Senior Inquisitorial Agent, Aristarchus the Seer,
 
-in investigating th e incidents and ensuring that the consecration of the cathedral goes as pla nned. Your princpal task s are to gather data about any phenomen a encountered and, whe re needed, eliminate any threats that you find. Fo r the duration of the miss ion, Aristarchus has the honour of comm and over you in my na me. Assist him and affo rd him the same loyalty as you would give me, in the God- Emperor’s name. Passage for you has been arranged on t he trade-hauler Brazen S ky for immediate depa rture to Iocanthos. Mak e yourself known and
+in investigating th e incidents and ensuring that the consecration of the cathedral goes as planned. Your princpal task s are to gather data about any phenomena encountered and, whe re needed, eliminate any threats that you find. Fo r the duration of the miss ion, Aristarchus has the honour of comm and over you in my na me. Assist him and afford him the same loyalty as you would give me, in the God-Emperor’s name. Passage for you has been arranged on t he trade-hauler Brazen Sky for immediate departure to Iocanthos. Mak e yourself known and
 
-familiarise yoursel f with your fellow Acolyt es on board using the co des you have learned du ring your training. Landing close to the site of the incident is imprac tical due to its geograph ical location in a mounta in range and the potentia l hostility of the
+familiarise yourself with your fellow Acolytes on board using the co des you have learned du ring your training. Landing close to the site of the incident is impractical due to its geograph ical location in a mountain range and the potentia l hostility of the
 
-natives. Instead you will make planetfall at Port S uffering (Iocanthos’ prim ary Imperial outpost) an d meet Aristarchus ther e. From Port Suffering arrangeme nts have been made for your journey to Stern H ope. Addendum 1: Th e Cathedral Mission Missionary-Abbot O rland Skae successfully p etitioned for the first Ioc anthan cathedral to be b uilt in the settlement Ste rn Hope two years
+natives. Instead you will make planetfall at Port Suffering (Iocanthos’ primary Imperial outpost) an d meet Aristarchus ther e. From Port Suffering arrangements have been made for your journey to Stern H ope. Addendum 1: Th e Cathedral Mission Missionary-Abbot O rland Skae successfully petitioned for the first Ioc anthan cathedral to be built in the settlement Ste rn Hope two years
 
-ago, and since then r eports indicate that he h as gathered a sizeable c ongregation of native co nverts and worthy off-w orld pilgrims to his cause. Skae himself, a very distant scion of Scin tillan nobility, has manag ed to garner both off-w orld donations and consi derable local support to his missio n, so far succeeding wh ere others have failed. Addendum 2: Re ported Phenomena As the cathedral stru cture has neared comp letion, unusual phenom ena have been evidence d both at the site and in the surrounding
+ago, and since then reports indicate that he h as gathered a sizeable congregation of native converts and worthy off-w orld pilgrims to his cause. Skae himself, a very distant scion of Scintillan nobility, has managed to garner both off-w orld donations and considerable local support to his mission, so far succeeding wh ere others have failed. Addendum 2: Reported Phenomena As the cathedral structure has neared completion, unusual phenomena have been evidence d both at the site and in the surrounding
 
-area. These include st range lights in the hills, animal attacks, missing p ersons, an upsurge in ac cidents and unexplaine d deaths. These incidents have c ulminated recently in mo re serious and obviousl y unnatural events such as manifestations of pha ntom sounds, walls weeping blood, tele kinetic disturbances and other such phantasmago ria. Addendum 3: Pla netary Briefing Society: Iocanthos is an anarchic pseudo-feu dal society, where all p ower-relationships are b ased on violence or its threat. A war-torn
+area. These include st range lights in the hills, animal attacks, missing persons, an upsurge in accidents and unexplained deaths. These incidents have c ulminated recently in mo re serious and obviously unnatural events such as manifestations of phantom sounds, walls weeping blood, telekinetic disturbances and other such phantasmago ria. Addendum 3: Planetary Briefing Society: Iocanthos is an anarchic pseudo-feu dal society, where all p ower-relationships are based on violence or its threat. A war-torn
 
-and brutal world, the control of the planet re sts with various warlord and clan factions that c ompete to harvest or st eal the planet’s only tithed mate rial, Ghostfire pollen, in o rder to turn it over to th e Imperium in exchang e for supplies. The most powerful warlord is currently King Verva i Skull who is currently ac knowledged as Iocantho s’s de facto planetary go vernor. Iocanthos boasts a single fortified Administratum-controll ed spaceport settlement , Port Suffering, where th e tithe is collected and t rans-shipped. Founding: Iocanthos was taken by General (S aint) Drusus’s 2nd Arm y Group during the first great crusades through the sector. As the
+and brutal world, the control of the planet re sts with various warlord and clan factions that compete to harvest or steal the planet’s only tithed mate rial, Ghostfire pollen, in o rder to turn it over to th e Imperium in exchange for supplies. The most powerful warlord is currently King Verva i Skull who is currently acknowledged as Iocantho s’s de facto planetary governor. Iocanthos boasts a single fortified Administratum-controll ed spaceport settlement , Port Suffering, where th e tithe is collected and t rans-shipped. Founding: Iocanthos was taken by General (S aint) Drusus’s 2nd Arm y Group during the first great crusades through the sector. As the
 
-planet lacked any sign ificant technology, Drus us’s forces defeated the indigenous people, kno wn as the Ashleen, in a single week of bloody fighting. Drusus later remarked in his memoirs that the on ly memorable aspect of the planet was the vast fields of wild flowers which resembled “S himmering fields of rippl ing explosions, caught a t that fleeting moment b etween beauty and dest ruction” [Ref. pg. 526—Breaching the Da rkness]. As ever, the gen eral was perceptive as th e Ghostfire would beco me central to the world’ s future. Additional Notes: In times past, Iocanthos s erved as a penal dumpin g ground for undesirab les that the Scintillan aut horities for various
+planet lacked any significant technology, Drus us’s forces defeated the indigenous people, kno wn as the Ashleen, in a single week of bloody fighting. Drusus later remarked in his memoirs that the on ly memorable aspect of the planet was the vast fields of wild flowers which resembled “Shimmering fields of rippl ing explosions, caught a t that fleeting moment between beauty and destruction” [Ref. pg. 526—Breaching the Darkness]. As ever, the gen eral was perceptive as th e Ghostfire would become central to the world’s future. Additional Notes: In times past, Iocanthos served as a penal dumpin g ground for undesirab les that the Scintillan authorities for various
 
-reasons didn’t wish to execute or expatriate further afield. Such exile s were given minimal s upplies and allowed to thrive or falter without further in terference. The current p opulation is largely a mi xture of their descendan ts and the native Ashleen . Imperial xeno-botanist Mogren Thunt was the person who discovered that the pollen of the nat ive Ghostfire flowers con tained powerful
+reasons didn’t wish to execute or expatriate further afield. Such exile s were given minimal supplies and allowed to thrive or falter without further interference. The current population is largely a mixture of their descendants and the native Ashleen . Imperial xeno-botanist Mogren Thunt was the person who discovered that the pollen of the nat ive Ghostfire flowers contained powerful
 
-psychoactive properties and refined their use. After being graced w ith a powerful vision tellin g her to build a temple, “Where the flowers burn ”, Sister Semberle of the Adeptus Sororitas
+psychoactive properties and refined their use. After being graced w ith a powerful vision telling her to build a temple, “Where the flowers burn ”, Sister Semberle of the Adeptus Sororitas
 
-came to the world and ordered the building of the Abbey of the Dawn in one of Iocanthos’s flin t mountain ranges. The S ororitas facility is forbidden to ou tsiders. Ref—Ghostfire Pollen : Iocanthos’s sole tithe. It is a powerful psycho active substance used a s the base for a conside rable number of
+came to the world and ordered the building of the Abbey of the Dawn in one of Iocanthos’s flint mountain ranges. The Sororitas facility is forbidden to outsiders. Ref—Ghostfire Pollen : Iocanthos’s sole tithe. It is a powerful psycho active substance used a s the base for a considerable number of
 
-combat drugs used by t he Imperial Guard’s pen al legions throughout the Segmentum Obscurus. Past Inquisitorial Inv olvement: To the average Iocanthan, the Inquisitio n is merely another halflegendary power from b eyond their world,
+combat drugs used by t he Imperial Guard’s pen al legions throughout the Segmentum Obscurus. Past Inquisitorial Involvement: To the average Iocanthan, the Inquisition is merely another halflegendary power from b eyond their world,
 
-and while there are re cords of several Inquisito rial missions to Iocantho s in the past, they are all classified beyond your cl earance rating. I have reviewed t hem and judge none to be currently relevant to y our mission. The planet historically r egisters a slightly higher per capita level of psyke r birth, but not significan tly so. The Sisters of the A bbey of the Dawn regul arly report any unusual h eretical activity to the Co nclave. Other than this, t he Holy Ordos retain
+and while there are re cords of several Inquisito rial missions to Iocanthos in the past, they are all classified beyond your clearance rating. I have reviewed t hem and judge none to be currently relevant to y our mission. The planet historically r egisters a slightly higher per capita level of psyker birth, but not significantly so. The Sisters of the A bbey of the Dawn regularly report any unusual heretical activity to the Conclave. Other than this, t he Holy Ordos retain
 
-no standing presen ce on Iocanthos.
+no standing presence on Iocanthos.
 
 Player Handout 1
 
@@ -15847,13 +15847,13 @@ The Acolytes have about an hour to prepare themselves and maybe conduct a few la
 
 As they approach, Abbot Skae and two other minor clerics come out to greet them wearing white chasubles over their robes. The abbot asks after Aristarchus and nods sagely once his absence is explained. He then leads them inside to a place of honour in the front benches to the right of the altar, smiling proudly at the Acolytes’ reactions as they step into the nave of the building and get what is probably their first real look at the interior (see Location 1).
 
-After a time the abbot departs, and returns leading in the veiled woman escorted by the still-heavily armed Kos’ke and his men to a place opposite the Acolytes. The warriors are looking very uncomfortable. At the last moment, Aristarchus slips in and slides quickly over to stand next to the Acolytes. The organ music swells, voices are raised in praise to the God- Emperor and the ceremony begins:
+After a time the abbot departs, and returns leading in the veiled woman escorted by the still-heavily armed Kos’ke and his men to a place opposite the Acolytes. The warriors are looking very uncomfortable. At the last moment, Aristarchus slips in and slides quickly over to stand next to the Acolytes. The organ music swells, voices are raised in praise to the God-Emperor and the ceremony begins:
 
 <!-- page 382 -->
 
 At the height of the plainsong ceremony, Abbot Skae, every inch the commanding servant of the God-Emperor, moves to the altar flanked by Brothers Lamask and Severus who are holding aloft burning braziers. The music falls silent and the abbot begins his sermon.
 
-“On this day, brothers and sisters, the God- Emperor of humanity casts His eye to this world so distant from His Golden Throne. On this day, He acknowledges your great faith and blesses our endeavours. I know you have long fought in the darkness, thinking to see no dawn. Behold! It is upon you at last, and today shall live in history forever and we shall be witness to a great miracle!”
+“On this day, brothers and sisters, the God-Emperor of humanity casts His eye to this world so distant from His Golden Throne. On this day, He acknowledges your great faith and blesses our endeavours. I know you have long fought in the darkness, thinking to see no dawn. Behold! It is upon you at last, and today shall live in history forever and we shall be witness to a great miracle!”
 
 Skae pauses to let his words sink in and in the stillness, you hear the alarm bells of the wall towers begin to ring as the clatter of gunfire and the high zip-crack of lasfire echo about the cathedral. The abbot looks about in surprise, but his gaze swiftly hardens. He turns and looks towards you pronouncing loudly, “For blood is the sacrament of the Imperium.”
 

@@ -269,7 +269,7 @@ You have spent your entire life socialising with both the bottom rungs and upper
 
 ## FORTRESS WORLD
 
-“With the Imperium in a constant state of war, some worlds are designated as Fortress worlds to act as bastions against the enemies of the God- Emperor. You are part of that defence, keeping the evil outside the gates from breaking through. This has made you part of the glory of the Imperium’s mighty forces of war.”
+“With the Imperium in a constant state of war, some worlds are designated as Fortress worlds to act as bastions against the enemies of the God-Emperor. You are part of that defence, keeping the evil outside the gates from breaking through. This has made you part of the glory of the Imperium’s mighty forces of war.”
 
 There are few sectors within the Imperium of Man free from
 
@@ -465,15 +465,15 @@ to make use of these resources (providing the GM rules they are available) to ma
 
 ## iel
 
-Malez m. On this bleak and Real Winterscale’s xpanse called he Koronus E the area of t leziel exists in world of Ma The penal ly puts out any light, bare nd dying sun net’ s ancient a e, and the pla s the landscap ds howl acros orld harsh win desolate w y-habitable state. The eratel lanet in a mod ar keeps the p t out by the st h radiation pu ilig ht . The hig l in eternal tw casting al
+Malez m. On this bleak and Real Winterscale’s xpanse called he Koronus E the area of t leziel exists in world of Ma The penal ly puts out any light, bare nd dying sun net’s ancient a e, and the pla s the landscap ds howl acros orld harsh win desolate w y-habitable state. The eratel lanet in a mod ar keeps the p t out by the st h radiation pu ilig ht . The hig l in eternal tw casting al
 
 has a single ains and rock ld of scrub pl tery. This wor ewhat of a mys remains som a prison world tablis hment as planet’s es
 
-iel, a prison of the Malez is the remains s centre. This starship at it crash- landed e, rusting, and with a massiv settlement
+iel, a prison of the Malez is the remains s centre. This starship at it crash-landed e, rusting, and with a massiv settlement
 
 ost of the me in M32. M -storm someti a furious warp off course in eing blown far surface after b rashed on the ship that c tes, and crew. Aside inma 0,000 guards, ginally some 1 survivors, ori s of the ship’s are descendant ’s inhabitants settlement ssive reddish-browng ma h it resemblin d blows throug ns as the win reaks and moa tructure that c usting supers from the r ago. The figurehead ages ived the crash all that surv figurehead is re, the vessel’s g-dead creatu bs of some lon coloured ri
 
-culation and of much spe , is the source n supplication the heavens i gel looking to ble a male an lpted to resem itself, scu t no one really knows ie, bu is about to d enever a world rehead weep wh es of the figu er that the ey n. Some whisp superstitio . erious activity for this myst the reason of scrub and stunted a flat plain and sits upon ound its hulk s grown up ar or the ship, ha also named f A settlement, over the inmates rder ought to keep o ds and crew s urviving guar here that the s eaks. It was ed by craggy p trees surround e impractical and ecam but this soon b s of the hulk, hin the remain new prison wit established a he crash. They who survived t
+culation and of much spe , is the source n supplication the heavens i gel looking to ble a male an lpted to resem itself, scu t no one really knows ie, bu is about to d enever a world rehead weep wh es of the figu er that the ey n. Some whisp superstitio . erious activity for this myst the reason of scrub and stunted a flat plain and sits upon ound its hulk s grown up ar or the ship, ha also named f A settlement, over the inmates rder ought to keep o ds and crew surviving guar here that the s eaks. It was ed by craggy p trees surround e impractical and ecam but this soon b s of the hulk, hin the remain new prison wit established a he crash. They who survived t
 
 t on the As time wen lies or rescue. le hope of supp world with litt on a strange were stranded ised that they both sides real h is on the verge whic l thieves’ den, ent is a virtua ay, the settlem ook shape. Tod range culture t ised and a st groups homogen
 
@@ -483,7 +483,7 @@ flux of ng a steady in r; thus ensuri ith cheap labou their holds w or to replen
 
 mineral ding whatever crew, or by tra in able-bodied se shipments el pays for the had; Malezi upplies can be by which new s nd quarries. arious mines a up from the v wealth is dug
 
-6f late, there have been reports o f mysterious xenos scouts with crested h elms spotted on the fringes of the settlement. These may well be Eldar Corsairs, although what they wa nt on this forgotten world
+6f late, there have been reports o f mysterious xenos scouts with crested helms spotted on the fringes of the settlement. These may well be Eldar Corsairs, although what they wa nt on this forgotten world
 
 remains a mystery.
 
@@ -643,7 +643,7 @@ The industry of man leaves entire worlds choking on acrid fumes and drowning in 
 
 #### False-Man
 
-Your life is not your own. It is the product of an arcane science only barely understood by those that wield it, who seek to emulate the Emperor’s mastery of genetics. Your form and your nature are manufactured, the result of tampering by those who seek to make men more able to perform certain tasks. You are a rarity in the Imperium and beyond it, a human being wrought by artificial means, and whether you embrace the purpose of your creation or deny it, the fact that you may not be entirely human is still weighs heavily upon you. One thing you do know is that you are still human in part—their science cannot create new life, it can only change that which already exists. However small a comfort that may be, even if it provides only solace through hatred, it is something. Cost: 300xp Effects: Gain the Ambidextrous, Autosanguine and Chem- Geld Talents. Additionally, select two characteristics: They are both increased by +3. However, select one characteristic and reduce it by –3, and either gain 2d10 Insanity Points or lose one Fate Point permanently.
+Your life is not your own. It is the product of an arcane science only barely understood by those that wield it, who seek to emulate the Emperor’s mastery of genetics. Your form and your nature are manufactured, the result of tampering by those who seek to make men more able to perform certain tasks. You are a rarity in the Imperium and beyond it, a human being wrought by artificial means, and whether you embrace the purpose of your creation or deny it, the fact that you may not be entirely human is still weighs heavily upon you. One thing you do know is that you are still human in part—their science cannot create new life, it can only change that which already exists. However small a comfort that may be, even if it provides only solace through hatred, it is something. Cost: 300xp Effects: Gain the Ambidextrous, Autosanguine and Chem-Geld Talents. Additionally, select two characteristics: They are both increased by +3. However, select one characteristic and reduce it by –3, and either gain 2d10 Insanity Points or lose one Fate Point permanently.
 
 #### Tainted by the Warp
 
@@ -785,7 +785,7 @@ There’s a secret you carry with you that, if known by others, could destroy yo
 
 #### A PRODUCT OF UPBRINGING
 
-A character may select A Product of Upbringing instead of the Press- Ganged or Ship Lorn entries on the standard Origin Path table. There are many different types of nobility within the Imperium. Some might be part of the Commercia Houses, others are Imperial Officers, and still others are members of the Rogue Trader Dynasties and clans. It’s a confusing and often tangled web of intrigue and fealty. Only the High Lords of Terra can declare a family line to be nobility, but planetary lords, Imperial Commanders, and sector Governors can all declare lesser vassals to be raised in status under them. Some families are given titles as a reward for service to the Golden Throne; these family members are often looked down upon as upstarts until they have proven themselves over the course of many generations.
+A character may select A Product of Upbringing instead of the Press-Ganged or Ship Lorn entries on the standard Origin Path table. There are many different types of nobility within the Imperium. Some might be part of the Commercia Houses, others are Imperial Officers, and still others are members of the Rogue Trader Dynasties and clans. It’s a confusing and often tangled web of intrigue and fealty. Only the High Lords of Terra can declare a family line to be nobility, but planetary lords, Imperial Commanders, and sector Governors can all declare lesser vassals to be raised in status under them. Some families are given titles as a reward for service to the Golden Throne; these family members are often looked down upon as upstarts until they have proven themselves over the course of many generations.
 
 Of course, noble families are always trying to gain the
 
@@ -987,9 +987,9 @@ Your formative years were spent in the presence of many tutors, learning the his
 
 Scholastic Lore (Legend) as an untrained Basic Skill.
 
-### 9emembe r Your Fo rebears
+### 9emembe r Your Forebears
 
-Though I ha ve no doubt that your stu dies have give n you a thor ough knowled ge of the hist ory of our fam ily, it would be remiss of me to make light the expl oits of my pr edecessors. 6 ne can never dism iss the experie nces of those who have com e before, for in their triump hs and failur es can be found th e most crucia l of details. I will never fo rget the lesso ns taught to me by the ta les of your great-g randmother / elen Armen garde, whose instincts for spotting attem pts upon her life failed her only once. /er w ary manner a nd cunning w ere an inspir ation to me, a nd I have si nce weathered no fewer tha n fourteen ass assination at tempts thanks to her exam ple. Consider deeply the legacy left behind by your ancestor s; it would b e foolish to ig nore them.
+Though I ha ve no doubt that your studies have give n you a thor ough knowledge of the history of our family, it would be remiss of me to make light the exploits of my predecessors. 6 ne can never dismiss the experiences of those who have com e before, for in their triumphs and failures can be found th e most crucial of details. I will never forget the lessons taught to me by the ta les of your great-g randmother / elen Armen garde, whose instincts for spotting attempts upon her life failed her only once. /er w ary manner a nd cunning w ere an inspiration to me, a nd I have si nce weathered no fewer tha n fourteen assassination at tempts thanks to her example. Consider deeply the legacy left behind by your ancestor s; it would b e foolish to ig nore them.
 
 © A. A.
 
@@ -1813,7 +1813,7 @@ Starting Skills: Awareness, Concealment, Dodge, Silent Move, Speak Language (Kro
 
 knowledge that they are serving a higher purpose, Kroot fight solely for reward. This philosophy means that Kroot mercenaries fight harder and more tenaciously for greater payments, so their battlefield discipline is unpredictable at best. Many individuals in the Koronus Expanse who disobey Imperial prohibitions on xenos contact and would otherwise deal with xenos species will avoid arrangements with the Kroot for this very reason.
 
-However, the vast wealth and resources of a Rogue Trader are a perfect fit for the Kroot Mercenary’s approach, and more than a few Rogue Traders who operate in the Koronus Expanse, such as the famous Madam Charabelle, are known to employ Kroot amongst their armsmen. Some particularly cunning or resourceful Kroot take their place amongst a Rogue Trader’ s closest confidantes and advisors. In this
+However, the vast wealth and resources of a Rogue Trader are a perfect fit for the Kroot Mercenary’s approach, and more than a few Rogue Traders who operate in the Koronus Expanse, such as the famous Madam Charabelle, are known to employ Kroot amongst their armsmen. Some particularly cunning or resourceful Kroot take their place amongst a Rogue Trader’s closest confidantes and advisors. In this
 
 capacity, Kroot serve as a bodyguard or chief warrior whilst
 
@@ -2329,7 +2329,7 @@ and scavenged
 
 #### STARTING SKILLS, TALENTS, TRAITS & GEAR
 
-Starting Skills: Awareness (Per), Barter (Fel), Carouse (T), Common Lore (War) (Int), Speak Language (Low Gothic) Starting Talents: Basic Weapon Training (Primitive, SP), Melee Weapon Training (Universal), Peer (Own Klan), Pistol Weapon Training (Primitive, SP) Starting Traits: ‘Ard, Made Fer Fightin’, Make It Work, Might Makes Right, Mob Rule Starting Gear: Common-Craftsmanship Shoota, or Good-Craftsmanship Slugga, plus one Best- Craftsmanship Choppa or Good-Craftsmanship Big Choppa. Ork style void suit, Squig-hide Coat and Squig-hide Leggings. Helmet or skull taken from fallen foe. 1d5 Teef.
+Starting Skills: Awareness (Per), Barter (Fel), Carouse (T), Common Lore (War) (Int), Speak Language (Low Gothic) Starting Talents: Basic Weapon Training (Primitive, SP), Melee Weapon Training (Universal), Peer (Own Klan), Pistol Weapon Training (Primitive, SP) Starting Traits: ‘Ard, Made Fer Fightin’, Make It Work, Might Makes Right, Mob Rule Starting Gear: Common-Craftsmanship Shoota, or Good-Craftsmanship Slugga, plus one Best-Craftsmanship Choppa or Good-Craftsmanship Big Choppa. Ork style void suit, Squig-hide Coat and Squig-hide Leggings. Helmet or skull taken from fallen foe. 1d5 Teef.
 
 armour plates that Orks typically wear. Their melee weapons tend to skew towards “bigger is better” weapons, capable of disabling an enemy in one decisive crushing blow. Ranged weapons follow a similar trend, the louder the weapon the better. Orks often describe this phenomenon as “shootier” or “more dakka”.
 
@@ -2403,7 +2403,7 @@ Advance Cost Type Prerequisites Awareness +20 200 Skill Awareness +10 Dodge +10 
 
 Rank 6 Ork Freebooter Advances
 
-Advance Cost Type Prerequisites Climb 200 Skill Double Team 200 Talent Sound Constitution (x2) 200 Talent Talented (Choose One) 200 Talent Common Lore (Imperium) +10 300 Skill Common Lore (Imperium) Forbidden Lore (Xenos) +20 300 Skill Forbidden Lore (Xenos) Pilot (Flyer) +10 300 Skill Pilot (Flyer) Pilot (Spacecraft) 300 Skill Cleanse and Purify 500 Talent Flame Weapon Training (Universal) Combat Master 500 Talent WS 30 Flame Weapon Training (Universal) 500 Talent Gunslinger 500 Talent BS 40 , Two- Weapon Wielder (Ballistic) Hip Shooting 500 Talent BS 40, Ag 40 Iron Discipline 500 Talent WP 30, Command Mighty Shot 500 Talent BS 40 More fer Me! 500 Talent Ork, Weapon Skill 40 Runtz 500 Talent Sure Strike 500 Talent WS 30 Unnatural Strength x2 800 Trait Hulking
+Advance Cost Type Prerequisites Climb 200 Skill Double Team 200 Talent Sound Constitution (x2) 200 Talent Talented (Choose One) 200 Talent Common Lore (Imperium) +10 300 Skill Common Lore (Imperium) Forbidden Lore (Xenos) +20 300 Skill Forbidden Lore (Xenos) Pilot (Flyer) +10 300 Skill Pilot (Flyer) Pilot (Spacecraft) 300 Skill Cleanse and Purify 500 Talent Flame Weapon Training (Universal) Combat Master 500 Talent WS 30 Flame Weapon Training (Universal) 500 Talent Gunslinger 500 Talent BS 40 , Two-Weapon Wielder (Ballistic) Hip Shooting 500 Talent BS 40, Ag 40 Iron Discipline 500 Talent WP 30, Command Mighty Shot 500 Talent BS 40 More fer Me! 500 Talent Ork, Weapon Skill 40 Runtz 500 Talent Sure Strike 500 Talent WS 30 Unnatural Strength x2 800 Trait Hulking
 
 Rank 7 Ork Freebooter Advances
 
@@ -2487,7 +2487,7 @@ Kantarine the Missionary, once Torchbearer, will be travelling to a developing h
 
 –Pontius Forbrex, chief advisor to the Kelvin Dynasty
 
-Everything has a price. Of all a Rogue Trader’s allies, none understand this principal better than the Seneschal. While most weigh an item’s worth in terms of coinage, a rare few look beyond the limitations of money and legitimate commerce, measuring value in terms of blood, lies, and human lives. These rare Seneschals ascribe to the view that in the realm of business, the only sin is not to buy or sell. They become Acquisitionists, driven to ensure that their Rogue Trader has every advantage— political, financial, and material. Acquisitionists direct networks of spies, thugs, thieves, and assassins. What cannot be purchased with money, an Acquisitionist takes by deception and force. Less a factotum and more of an underworld kingpin, an Acquisitionist hides a criminal mind behind the face of a well- mannered businessman. When an Imperial authority needs to be bribed, an
+Everything has a price. Of all a Rogue Trader’s allies, none understand this principal better than the Seneschal. While most weigh an item’s worth in terms of coinage, a rare few look beyond the limitations of money and legitimate commerce, measuring value in terms of blood, lies, and human lives. These rare Seneschals ascribe to the view that in the realm of business, the only sin is not to buy or sell. They become Acquisitionists, driven to ensure that their Rogue Trader has every advantage— political, financial, and material. Acquisitionists direct networks of spies, thugs, thieves, and assassins. What cannot be purchased with money, an Acquisitionist takes by deception and force. Less a factotum and more of an underworld kingpin, an Acquisitionist hides a criminal mind behind the face of a well-mannered businessman. When an Imperial authority needs to be bribed, an
 
 Acquisitionist can quote his price down
 
@@ -2525,7 +2525,7 @@ Acquisitionist bloody his hands with
 
 the grim necess it ies of cut -throat dealings
 
-than his master’s reputation become stained. What an Arch- Militant cannot accomplish with an army, an Acquisitionist can accomplish with a small party of heavies or a single killing strike from the shadows.
+than his master’s reputation become stained. What an Arch-Militant cannot accomplish with an army, an Acquisitionist can accomplish with a small party of heavies or a single killing strike from the shadows.
 
 Acquisitionists have their uses off ship as well. When putting into port, Acquisitionists see to it that the proper authorities are bribed, reticent informants shaken down, and the best local vices supplied to the crew. When goods must be liberated from a warehouse or stasis block, the Acquisitionist is there, leading a cadre of hired muscle. When a Rogue Trader attends a gala event, his Acquisitionist can be seen lurking in the background, spreading the right rumours and cutting the right deals. Provided, of course, that the Acquisitionist wishes to be seen.
 
@@ -2587,11 +2587,11 @@ Acquisitionist Advances
 
 Advance Cost Type Prerequisite Ciphers (Underworld) 100 Skill Common Lore (Underworld) +10 100 Skill Common Lore (Underworld) Drive (Skimmer) 200 Skill Forbidden Lore (Pirates) 200 Skill Gamble +10 200 Skill Gamble Interrogation 200 Skill Intimidate 200 Skill Secret Tongue (Underdecks) 200 Skill Interrogation +10 500 Skill Interrogation Decadence 100 Talent T 30 Disturbing Voice 200 Talent Hatred (Criminals, Pirates, or Rogue Trader) 200 Talents Peer (Hivers) 200 Talent Peer (Underworld) 200 Talent Peer (Workers) 200 Talent Bloodtracker 300 Talent Concealed Cavity 300 Talent Paranoia 300 Talent Paranoia Crippling Strike 500 Talent WS 50 Good Reputation (Choose one) 500 Talent Fel 50, Peer
 
-¨Entrusted ab oard the void clipper 9utius Vulpex, enroute to Port Wand er from Corpse-For tune, 02.814.M41.
+¨Entrusted aboard the void clipper 9utius Vulpex, enroute to Port Wand er from Corpse-For tune, 02.814.M41.
 
-To Lady Igrain e Armengarde, my daughter and heir, A Warrant of Tr ade confers two thin gs upon its bearer! t he power to profit, a nd a host of enemies . I was reminded of t his fact several days journey out of Foot fall, when 9ubius C arlon, my esteemed seneschal, stor med unannounced in to my stateroom and deposited a young man’s severed head upon the amberwood writing desk where I now Xuill this mis sive. The griaaly tr ophy, 9ubius inform ed me, belonged to what had been a m ind-cleansed agent o f one of our dynast y’s many rivals. T he poor dupe had app arently been smuggl ed aboard with the n ew ratings we took on at Footfall. Th e agent’s mind had b een engramically im printed with orders to sabotage the Ba nsidhe’s secondary plasma furnace . Carlon, a savant rumoured to have a thousand eyes acr oss the Expanse, ca ught wind of the plot and captured the un fortunate drone in th e act of dismantling an essential drive pla te. 9ubius learned m uch from the wouldbe saboteur, though how he interrogated a mind-cleansed sla ve without psyker aid remains a mystery. W hen it comes to me n such as Carlon, it is perhaps best not to inXuire about metho dology. My senesch al did swear, on the saboteur’s liberated h ead, that the party responsible wo uld be met with appr opriate reprisal. I p ity all who draw C arlon’s ire, for exper ience has taught me t hat when he makes such a pledge, he pu rsues it with the ten acity of a Maleaiel pit leech. I will not speculate upon the i dentity of the sabot eur’s master, but suf fice to say that if yo u see Lord-Captain W ilhelm Shrake at c ourt, please inXuire as to how his plasm a burns have healed.
+To Lady Igrain e Armengarde, my daughter and heir, A Warrant of Tr ade confers two thin gs upon its bearer! t he power to profit, a nd a host of enemies . I was reminded of t his fact several days journey out of Foot fall, when 9ubius C arlon, my esteemed seneschal, stor med unannounced in to my stateroom and deposited a young man’s severed head upon the amberwood writing desk where I now Xuill this mis sive. The griaaly trophy, 9ubius inform ed me, belonged to what had been a m ind-cleansed agent o f one of our dynast y’s many rivals. T he poor dupe had apparently been smuggled aboard with the n ew ratings we took on at Footfall. Th e agent’s mind had b een engramically im printed with orders to sabotage the Ba nsidhe’s secondary plasma furnace . Carlon, a savant rumoured to have a thousand eyes across the Expanse, ca ught wind of the plot and captured the un fortunate drone in th e act of dismantling an essential drive pla te. 9ubius learned m uch from the wouldbe saboteur, though how he interrogated a mind-cleansed slave without psyker aid remains a mystery. W hen it comes to me n such as Carlon, it is perhaps best not to inXuire about methodology. My seneschal did swear, on the saboteur’s liberated h ead, that the party responsible wo uld be met with appropriate reprisal. I p ity all who draw C arlon’s ire, for experience has taught me t hat when he makes such a pledge, he pursues it with the tenacity of a Maleaiel pit leech. I will not speculate upon the i dentity of the sabot eur’s master, but suffice to say that if yo u see Lord-Captain W ilhelm Shrake at court, please inXuire as to how his plasma burns have healed.
 
-Your devoted m other, Lord-Captain A oife Armengarde Bearer of the Ar mengarde Warrant and master of the cr uiser Bansidhe
+Your devoted m other, Lord-Captain A oife Armengarde Bearer of the Armengarde Warrant and master of the cruiser Bansidhe
 
 <!-- page 75 -->
 
@@ -2713,7 +2713,7 @@ oted mother, Your dev engarde n Aoife Arm Lord-Captai ansidhe the cruiser B nd m
 
 In the distant reaches of the Koronus Expanse, where Imperial authority is weak or non-existent, where the laws of the Empire hold no sway, there is often little distinction between the activities of legitimate merchants and brutal pirates, pioneers and the rapacious architects of pocket empires, explorers and smugglers of ill-gotten treasure. Thankfully, a Calixian Privateer knows where he stands on all counts, in both the eyes of his peers and the law. Bound to the power blocks of the Calixis Sector by special clauses, known as Letters of Marque, buried deep within the punctilious language of their Warrants of Trade, these select Rogue Traders are empowered to prey upon the interests and ventures of their patron’s rivals in the Expanse.
 
-Calixian Privateers are not the snarling lapdogs of their patrons, and take any such assertion as a grave insult and a call to duel. Rather, Privateers protect their benefactors’ interests in the Expanse in exchange for a safe port of call, the political capital that comes from friends in high places, and a certain amount of legal dispensation for their more questionable activities. Officially, a Calixian Privateer’ s mission is to protect and defend. The trade routes, outposts, and colonies of the Expanse are all vulnerable to the predations of Freebooterz, pirate fleets, and unscrupulous merchants. However, most Privateers are loath to sit back and wait for these threats to strike. Instead, they forge deep into the Expanse, actively seeking out potential foes and destroying them wherever they are found. Any salvage and treasure claimed in these forays is carried back to the Privateer’s patron, registered as the spoils of war, and unloaded at a hefty profit. The fact that most Privateers consider the convoys and outposts of their patron’s rivals to be threats
+Calixian Privateers are not the snarling lapdogs of their patrons, and take any such assertion as a grave insult and a call to duel. Rather, Privateers protect their benefactors’ interests in the Expanse in exchange for a safe port of call, the political capital that comes from friends in high places, and a certain amount of legal dispensation for their more questionable activities. Officially, a Calixian Privateer’s mission is to protect and defend. The trade routes, outposts, and colonies of the Expanse are all vulnerable to the predations of Freebooterz, pirate fleets, and unscrupulous merchants. However, most Privateers are loath to sit back and wait for these threats to strike. Instead, they forge deep into the Expanse, actively seeking out potential foes and destroying them wherever they are found. Any salvage and treasure claimed in these forays is carried back to the Privateer’s patron, registered as the spoils of war, and unloaded at a hefty profit. The fact that most Privateers consider the convoys and outposts of their patron’s rivals to be threats
 
 worthy of dispatch is not
 
@@ -2961,7 +2961,7 @@ Genetors are scholars into matters genetic and biological. Sometimes referred to
 
 Priesthood, possessing access to knowledge and resources far beyond that of the lesser Enginseers and Lexmechanics. A Genetor’s field of study makes him distinct from the majority of Tech-Priests, their professional obsession with organic life often making them seem strange to their more mechanicallyinclined brethren.
 
-For the most part, Genetors differ little from other Tech- Priests—they bear the same manner of implants, venerate information and understanding as the manifestation of divinity, and engage upon the Quest for Knowledge in much the same way. The difference is that they are not so quick to judge flesh and blood as inferior to steel and plasma, seeing living creatures as extremely complex and adaptable machines. Where some are content to make this observation distantly, others embrace it, seeking to improve their forms not with steel, but with better flesh and better blood. To an unknowing observer, a Genetor may appear little different to any other Tech-Priest when swathed in their robes. However, where most Tech- Priests’ mass is derived from steel reinforcement and implanted armour plate, a Genetor may have augmented himself with vatmuscle, toughened skin, and organic-reinforced bones instead.
+For the most part, Genetors differ little from other Tech-Priests—they bear the same manner of implants, venerate information and understanding as the manifestation of divinity, and engage upon the Quest for Knowledge in much the same way. The difference is that they are not so quick to judge flesh and blood as inferior to steel and plasma, seeing living creatures as extremely complex and adaptable machines. Where some are content to make this observation distantly, others embrace it, seeking to improve their forms not with steel, but with better flesh and better blood. To an unknowing observer, a Genetor may appear little different to any other Tech-Priest when swathed in their robes. However, where most Tech-Priests’ mass is derived from steel reinforcement and implanted armour plate, a Genetor may have augmented himself with vatmuscle, toughened skin, and organic-reinforced bones instead.
 
 Their interest in the organic is not merely limited to their own forms, or even to that of humans. The study of alien genetics, to understand how they function so as to slay them the better, is a common field of study for Genetors, this subsect collectively known as Xenobiologists. Such knowledge is dangerous, and many Genetors have been condemned as heretics for claiming the superiority of a particular xenos’ biology to that of humans. Regardless, the presence of a Genetor, particularly a Xenobiologist, is seen as an asset by Explorator Fleets and Rogue Traders alike, as their knowledge of human and inhuman forms allows them to discern the nature of a newly-encountered Xenos or indiginous species,
 
@@ -3395,33 +3395,33 @@ Career, it does not re-list the Navigator’s starting Skills and
 
 Talents. All Skills and Talents listed here are in addition to the Navigator’s starting Skills and Talents.
 
-¨Entru sted abo ard the Naval scout V igilo Umbra , en-rou te to P ort Wa 0 .81 nder fr .M41. om 9it ammero n,
+¨Entrusted abo ard the Naval scout V igilo Umbra , en-rou te to P ort Wa 0 .81 nder fr .M41. om 9it ammero n,
 
-To my faithful daughte r and h eir, th e Lady Igrai ne Arm engarde ,
+To my faithful daughter and h eir, th e Lady Igrai ne Arm engarde ,
 
-It is m y regre ttable d uty to i nform y ou that our dynasty ’s senior Naviga tor, M ondrova x Brom ,
+It is m y regre ttable duty to i nform y ou that our dynasty ’s senior Navigator, M ondrova x Brom ,
 
 has take n his pl ace at th e foot o f the .olden Thro ne. Tho ugh you knew h im only as a jov ial old man
 
-with b oney kn ees, I s hall fore ver reme mber him as a sage, explorer , confida nte, and friend. No one can
+with b oney knees, I s hall fore ver remember him as a sage, explorer , confida nte, and friend. No one can
 
-replace him in my hea rt. But someon e m ust replace him abo ard the Bansid he. For this rea son the
+replace him in my heart. But someone m ust replace him abo ard the Bansid he. For this rea son the
 
-Bansid he rend eavoused with th e Splen dour Unknow ing, a h ighliner mainta ined by /ouse A leene. It
+Bansid he rend eavoused with th e Splendour Unknow ing, a h ighliner maintained by /ouse A leene. It
 
 was abo ard this stately craft tha t I had the pleasure meeting Mondo vus .ra l.
 
-Expectin g to de al with /ouse f unctiona ries, it came as a sur prise w hen a ch arming young n avigato r
+Expecting to de al with /ouse f unctiona ries, it came as a surprise w hen a ch arming young n avigato r
 
-greeted me at the mai n airloc k. Thou gh his third ey e was e vident, h e exhib ited not hing in the way
+greeted me at the mai n airlock. Thou gh his third ey e was evident, h e exhibited not hing in the way
 
-of obv ious mu tation. T hough he was unnaturally pale fo r one so young, he nev ertheless possess ed
+of obvious mu tation. T hough he was unnaturally pale fo r one so young, he nevertheless possess ed
 
-striking ly hands ome fea tures an d charm to match. W e spent m uch of t he eveni ng discu ssing M ondrova x
+striking ly hands ome features an d charm to match. W e spent m uch of t he evening discussing M ondrova x
 
-with ob vious fondnes s in our voices. Mondo vus, as it happ ened, is a Mondr nd had ovax’s m many a aterna tale to t l nephew ell abou , t his unc le’s expl oits befo re his se rvice to ban the Arm tered lon engard g into t e dynast he night y. We , and ra ised man y a toas t to wel l-remem bered M In the ondrov midst o ax. f that n ight of fond re miniscen ces, we manage d to ne A gotiate rmengar a contra de dyna ct betw sty and een the /ous e Aleen e. A s kilful na vigator once a throu gain gu gh the tu ides the rbulent Bansid routes o he f the Ex panse. W hat a pity tha t it could not be Mondo vus.
+with obvious fondnes s in our voices. Mondo vus, as it happened, is a Mondr nd had ovax’s m many a aterna tale to t l nephew ell abou , t his unc le’s exploits before his service to ban the Arm tered lon engard g into t e dynast he night y. We , and ra ised man y a toas t to wel l-remem bered M In the ondrov midst o ax. f that n ight of fond re miniscen ces, we manage d to ne A gotiate rmengar a contra de dyna ct betw sty and een the /ous e Aleen e. A skilful navigator once a throu gain gu gh the tu ides the rbulent Bansid routes o he f the Expanse. W hat a pity tha t it could not be Mondo vus.
 
-Yours in mour ning, Lord-C aptain A oife A rmenga rde Bearer of the A rmenda rde Wa rrant an d maste r of the cruiser B ansidh e
+Yours in mour ning, Lord-C aptain A oife A rmenga rde Bearer of the A rmenda rde Warrant an d master of the cruiser B ansidh e
 
 <!-- page 93 -->
 
@@ -3501,7 +3501,7 @@ As with many Ork “professions,” Kommandos are created by equal parts instinc
 
 Without Mekboyz, Orks would be unable to voyage from world to world. They would have no guns but those they stole from enemies, no vehicles, no “bionik” upgrades to make Orks stronger or faster or able to breathe underwater. In short, it is because of Mekboyz that Orks are the threat they are, for from the minds and genetic instincts of Mekboyz, comes all Ork technology.
 
-As with much of Ork knowledge, the technical skill possessed by Mekboyz is innate, found within their genetics, more an instinctive talent than a learned skill. In spite of this, or perhaps because of it, Ork technology at its peak—normally when Mekboyz are at their most inspired and erratic—is able to accomplish things that human science struggles to achieve. The ramshackle appearance and unstable mechanisms used in the most sophisticated of Ork devices—which are normally used by Mekboyz as well, as few other Orks have the patience or inclination to figure out how such things work—seem not to hinder their function, yet when examined by the Tech- Priests of the Adeptus Mechanicus, are built in such a way that while the science behind their creation is sound, the device should not function at all due to a variety of crucial flaws and defects.
+As with much of Ork knowledge, the technical skill possessed by Mekboyz is innate, found within their genetics, more an instinctive talent than a learned skill. In spite of this, or perhaps because of it, Ork technology at its peak—normally when Mekboyz are at their most inspired and erratic—is able to accomplish things that human science struggles to achieve. The ramshackle appearance and unstable mechanisms used in the most sophisticated of Ork devices—which are normally used by Mekboyz as well, as few other Orks have the patience or inclination to figure out how such things work—seem not to hinder their function, yet when examined by the Tech-Priests of the Adeptus Mechanicus, are built in such a way that while the science behind their creation is sound, the device should not function at all due to a variety of crucial flaws and defects.
 
 Mekboyz are considered to be a strange but vital part of Ork society, their preoccupation with machinery distancing them from other Orks, but the undeniable usefulness of their creations make highly valued by other Orks, who hand over vast quantities of Teef to obtain the latest, biggest, noisiest and most destructive creations, be they weapons, a new type of bomb, some kind of vehicle, or—in the most impressive of cases—a Gargant (a massive Ork war engine, equal in size and destructive power to an Imperial Titan) or starship. Given the intermittently unreliable nature of such devices, Meks soon after receive additional payment as their creations have broken down or exploded and need either repairing or replacing.
 
@@ -3543,7 +3543,7 @@ The Ork has an innate and instinctive skill with machinery, allowing him to perf
 
 things all lead towards a young Ork eventually realising his fate and taking up spanner and oil squig to become a Mekboy. Trial and error—usually lots of error, but Orks are tough enough not to care too much—hone the Ork’s skill with machinery, and failed experiments are routinely sold to gullible Orks.
 
-Required Career: Ork Freebooter Alternate Rank: Rank 4 or Higher (13,000 xp) Other Requirements: You must have an Intelligence of 30 or higher. In addition, you must be trained in the Tech- Use Skill, and have at least two Exotic Weapon Proficiency Talents.
+Required Career: Ork Freebooter Alternate Rank: Rank 4 or Higher (13,000 xp) Other Requirements: You must have an Intelligence of 30 or higher. In addition, you must be trained in the Tech-Use Skill, and have at least two Exotic Weapon Proficiency Talents.
 
 <!-- page 97 -->
 
@@ -3703,7 +3703,7 @@ Red Wastelands
 
 The Missionaries operating in the Expanse are a breed apart from those who serve the Emperor’s Will in the civilised space of Calixis, for they encounter terrors and wonders undreamed of by their brethren ministering to the sector. Travelling from world to world in these lawless systems and bringing the Holy Creed to those who have lost the Emperor’s light is a Missionary’s sacred duty. However, some of the roughest and most dangerous worlds in the Expanse have primitive human cultures that predate the Imperium. These heathen worlds have never heard of the God-Emperor or the Imperium of Man, and are likely to violently resist the word of the Ministorum. In these cases, a typical Missionary has little chance of converting a populace, and the Ministorum relies on the talents of the Missionaries known very informally as Torchbearers.
 
-Torchbearers are sent to human cultures far from the Emperor’s light, who may worship dark and savage gods. On these worlds, where feral nomads rule and primitive weapons are the height of development, it requires a strength of body and willingness to devote years or decades to the struggle to save the inhabitants’ souls from the shadows. Too few possess the fortitude to survive in such environments let alone carry on their blessed duties; to be a Torch-bearer is to bear aloft the fire of the Imperium with which to light the way, while the spirit of the God- Emperor burns within, sustaining the Missionary in his travails.
+Torchbearers are sent to human cultures far from the Emperor’s light, who may worship dark and savage gods. On these worlds, where feral nomads rule and primitive weapons are the height of development, it requires a strength of body and willingness to devote years or decades to the struggle to save the inhabitants’ souls from the shadows. Too few possess the fortitude to survive in such environments let alone carry on their blessed duties; to be a Torch-bearer is to bear aloft the fire of the Imperium with which to light the way, while the spirit of the God-Emperor burns within, sustaining the Missionary in his travails.
 
 While all Missionaries who travel through the Expanse are expected to operate independently for long periods, a Torchbearer might find himself planted on a desolate and unforgiving world with no contact for years at a time, stranded due to severe Warp-storms
 
@@ -3713,7 +3713,7 @@ Prerequisites: Toughness (40)
 
 The Torchbearer’s ability to thrive in the most inhospitable and desolate areas allows him to continue his holy mission where others would fall. Be it endless desert dunes, rainforests of entangling fauna, barren mountain ranges, or even hideous death worlds, he can persevere. The character may re-roll all failed Survival, Tracking, and Wrangling Skill Tests, although each check can only be re-rolled once.
 
-or perhaps simply forgotten for decades at a time. As such, they are experts in survival, and are expected to endure the predations of both nature and man. When they arrive on a new world they may know nothing other than the fragmentary reports of passing explorers who mentioned the unprofitable natives encountered and little else. Other planets may provide nothing but a Ministorum beacon designed to attract their attention, left behind by ancient Missionaria Galaxia probes. So Torchbearers learn to travel light with a wide range of essential gear, building and creating whatever else they need—for their skills are great and their needs are few. In little time they can fashion permanent missions where the newly faithful may learn to properly worship their God- Emperor.
+or perhaps simply forgotten for decades at a time. As such, they are experts in survival, and are expected to endure the predations of both nature and man. When they arrive on a new world they may know nothing other than the fragmentary reports of passing explorers who mentioned the unprofitable natives encountered and little else. Other planets may provide nothing but a Ministorum beacon designed to attract their attention, left behind by ancient Missionaria Galaxia probes. So Torchbearers learn to travel light with a wide range of essential gear, building and creating whatever else they need—for their skills are great and their needs are few. In little time they can fashion permanent missions where the newly faithful may learn to properly worship their God-Emperor.
 
 Torchbearers go into their new worlds knowing they may never be recovered, given the vagaries of Warp travel. Many say their farewells to their shipmates and comrades on
 
@@ -3745,7 +3745,7 @@ his homeship Aurum Veneratus
 
 returned, and the landing party
 
-was ambushed as their craft was overrun by hordes of fanatical natives now lead by their All- Father Karthom the Beneficent.
+was ambushed as their craft was overrun by hordes of fanatical natives now lead by their All-Father Karthom the Beneficent.
 
 His mind twisted by the long
 
@@ -3927,7 +3927,7 @@ Elite Advance Package use is optional, and because they modify and can potential
 
 ## AGENT OF THE THRONE
 
-“You may speak with His voice in this Throne-forsaken place, Lord- Captain, but I am His eyes and ears, and it may serve you well not to utter such blasphemies where He can hear...”
+“You may speak with His voice in this Throne-forsaken place, Lord-Captain, but I am His eyes and ears, and it may serve you well not to utter such blasphemies where He can hear...”
 
 –Confessor Aidus Hevaille, Pontifex-Auditor of Synod Calixis
 
@@ -4085,7 +4085,7 @@ Your brain is joined by another, allowing you to share intellect and knowledge s
 
 Duplessence with Magos Abimelech Tharizon
 
-The Adeptus Mechanicus are willing to go to almost any lengths to further their understanding of the arcane sciences they study. For many Tech-Priests, the flesh is a weakness, a soft and feeble container for the brain, and the brain itself is only useful as a tool for the storage and comprehension of knowledge. The ritual and methodical replacement of organic tissue with bionic equivalents, and the cold scorn heaped upon those who succumb to emotions and other weaknesses of the flesh (including, but not limited to, eating, drinking and sleeping) are all indicative of this belief, and most Tech- Priests eager to discard the flesh that causes such weakness and replace it with the purity of steel and electricity.
+The Adeptus Mechanicus are willing to go to almost any lengths to further their understanding of the arcane sciences they study. For many Tech-Priests, the flesh is a weakness, a soft and feeble container for the brain, and the brain itself is only useful as a tool for the storage and comprehension of knowledge. The ritual and methodical replacement of organic tissue with bionic equivalents, and the cold scorn heaped upon those who succumb to emotions and other weaknesses of the flesh (including, but not limited to, eating, drinking and sleeping) are all indicative of this belief, and most Tech-Priests eager to discard the flesh that causes such weakness and replace it with the purity of steel and electricity.
 
 In the most extreme cases, some of the oldest Arch-Magi
 
@@ -4101,7 +4101,7 @@ comprehend and willingly locked within a
 
 steel prison of their own design for centuries. For men such as these, the pursuit of knowledge is something worth paying any price for, and such a disembodied existence, basking in the purity of absolute and incalculable knowledge unfettered by the weaknesses of the flesh, is something that more than a few Tech-Priests aspire to.
 
-To discard all but the brain in the pursuit of knowledge is not as uncommon as it might seem. This is especially common amongst the most respected Magos of the Lathes, some of whom are many centuries old. In several other cases amongst Mechanicus agents working in the Expanse, two Tech-Priests working upon the same project have been known to enter into the deepest of collaborations, a process known to the Disciples of Thule as the Rite of Duplessence. This procedure requires that one of the two Tech-Priests shed his flesh and most of his implants to become a disembodied brain, which is then implanted into the body of the other Tech-Priest, their brains linked together so that they can work together more closely. To undertake this rite is looked upon favourably by many Tech- Priests, who particularly applaud the one who willingly takes on the burden of remaining clothed in flesh so that another can be freed of it.
+To discard all but the brain in the pursuit of knowledge is not as uncommon as it might seem. This is especially common amongst the most respected Magos of the Lathes, some of whom are many centuries old. In several other cases amongst Mechanicus agents working in the Expanse, two Tech-Priests working upon the same project have been known to enter into the deepest of collaborations, a process known to the Disciples of Thule as the Rite of Duplessence. This procedure requires that one of the two Tech-Priests shed his flesh and most of his implants to become a disembodied brain, which is then implanted into the body of the other Tech-Priest, their brains linked together so that they can work together more closely. To undertake this rite is looked upon favourably by many Tech-Priests, who particularly applaud the one who willingly takes on the burden of remaining clothed in flesh so that another can be freed of it.
 
 #### TwoMinds with a Single Purpose
 
@@ -4111,7 +4111,7 @@ To undertake the Rite of Duplessence is a sacrifice and a boon in equal measure.
 
 willing to sacrifice your own selfish desires in exchange for a greater benefit to others—in essence, you have demonstrated yourself willing to be a cog in a far greater machine. To take on the mind of another into your body is the greatest of boons because knowledge can be shared so swiftly and fully, without the burdensome need for language.
 
-The union of a Binary Cortex—as the resulting symbiosis of two brains is called—is not always an easy one, however. Each mind within the union is still an independent, freewilled entity possessed of its own memories, experiences, opinions and beliefs. While the Rite of Duplessence is seldom performed on two Tech-Priests of radically differing perspectives, differences of opinion can arise, particularly as both Tech-Priests have no way to be distanced from one another. Even the purest-minded and most logical Tech- Priests are sometimes prone to becoming irritated by such close proximity with a colleague.
+The union of a Binary Cortex—as the resulting symbiosis of two brains is called—is not always an easy one, however. Each mind within the union is still an independent, freewilled entity possessed of its own memories, experiences, opinions and beliefs. While the Rite of Duplessence is seldom performed on two Tech-Priests of radically differing perspectives, differences of opinion can arise, particularly as both Tech-Priests have no way to be distanced from one another. Even the purest-minded and most logical Tech-Priests are sometimes prone to becoming irritated by such close proximity with a colleague.
 
 The benefits, however, are vast. When working perfectly in synch with one another, the two Tech-Priests can collaborate on tasks with impossible speed, completing research and solving technical problems faster and more efficiently than either of them could have done alone, able to receive an alternate opinion on their theories instantaneously.
 
@@ -4211,9 +4211,9 @@ Restrictions: Only xenos characters require Sanctioning in this manner. To be Sa
 
 You have been vouched for and deemed sufficiently valuable to the works and cause of the Imperium that you may live on within Imperial space for as long as you remain in the service of your employer and the Imperium of Man. You are now permitted to set foot on Imperial worlds, so long as your mark is clearly shown and your employer is present to vouch for your Sanctioning. Because of this, and because you have acquired greater familiarity with the Imperium in your travels than most of your kind, you eliminate any penalty on Interaction or Fellowship tests from being non-human (such as that from Speak Not Unto The Alien), so long as the person to whom you are speaking is aware of and understands the nature of your Sanctioning.
 
-### 9ogue T raders an d the InX uisition
+### 9ogue Traders an d the InX uisition
 
-6ne must be ever mind ful of those w ho watch yo ur every mov e. Few can match those who bear a W arrant of Trade on e Xual terms in all respects© but InXuisit ors do, and t heir resources are both insi dious and far -reaching. 6ur kind is of great inter est to them, fo r we encount er things that typically fall within their d omain, and w here we are ambitiou s and eager t o see the secre ts the void p ossesses, they are wary of such things, s wift to conde mn and swift to p unish perceive d wrongdoin gs. This is the case in the m ost general of terms. For p ractical purpo ses, they are as diverse as w e, each an in dividual of uniXue driv e and distinct motive. Thei r duties to the Imperium a re far differen t to ours, and while their p owers are theoretically limitless, they are bound by their focus on the persecuti on of the enem ies of Man© something no t always a concern for Warrant-bea rers. Their p ower alone is reason to be wary of them ; an InXuisi tor can bring to bear the resour ces of worlds if it suits their purposes, an d where our p ower diminish es where the Adeptus Ter ra rules, an InXuisitor ’s authority do es not, and in fact becomes all the more formidable wh en surrounded by such resou rces. Never cross an InXuisito r if you can h elp it, and to be discrete an d cunning wh en it cannot be avoided. W e are the Emperor’s V oice in parts beyond the I mperium, bu t they wield / is authority in all places , and are all the more dangerous for the ruthlessn ess and guile that is necessa ry to wield s uch power.
+6ne must be ever mind ful of those w ho watch yo ur every move. Few can match those who bear a Warrant of Trade on e Xual terms in all respects© but InXuisit ors do, and t heir resources are both insidious and far -reaching. 6ur kind is of great inter est to them, fo r we encounter things that typically fall within their domain, and w here we are ambitious and eager t o see the secrets the void possesses, they are wary of such things, swift to condemn and swift to punish perceive d wrongdoin gs. This is the case in the m ost general of terms. For practical purposes, they are as diverse as w e, each an individual of uniXue drive and distinct motive. Thei r duties to the Imperium a re far different to ours, and while their p owers are theoretically limitless, they are bound by their focus on the persecution of the enem ies of Man© something no t always a concern for Warrant-bea rers. Their p ower alone is reason to be wary of them ; an InXuisi tor can bring to bear the resources of worlds if it suits their purposes, an d where our p ower diminish es where the Adeptus Ter ra rules, an InXuisitor ’s authority do es not, and in fact becomes all the more formidable wh en surrounded by such resources. Never cross an InXuisito r if you can help it, and to be discrete an d cunning wh en it cannot be avoided. W e are the Emperor’s V oice in parts beyond the I mperium, bu t they wield / is authority in all places , and are all the more dangerous for the ruthlessness and guile that is necessary to wield s uch power.
 
 © A. A .
 
@@ -4500,7 +4500,7 @@ Mortars and similar Launcher weapons are often fired in a suppression mode, wher
 
 explode with a strong blast effect and also suppress enemy fire as the targets are forced to dive for protective cover. Many are operated in teams, with one manning the weapon whilst the other acts as a spotter to provide targeting information and often communicating the data in via voxlink.
 
-The profile for both Mortars lists the damage and blast radius for frag rounds. Mortars can fire other types of rounds, however. These include Minefield Rounds, Scatter Rounds, Starflare Rounds, Blind Rounds, Smoke Rounds, and Anti- Plant Rounds (the last three are found in the ROGUE TRADER Core Rulebook). The range for these rounds is the same as for the frag rounds. Mortars may fire any other unusual ammo designed to be used with mortars.
+The profile for both Mortars lists the damage and blast radius for frag rounds. Mortars can fire other types of rounds, however. These include Minefield Rounds, Scatter Rounds, Starflare Rounds, Blind Rounds, Smoke Rounds, and Anti-Plant Rounds (the last three are found in the ROGUE TRADER Core Rulebook). The range for these rounds is the same as for the frag rounds. Mortars may fire any other unusual ammo designed to be used with mortars.
 
 #### MOLE MORTAR
 
@@ -5569,7 +5569,7 @@ One of the sacred duties entrusted to all Rogue Trader expeditions into the unkn
 
 #### BLOODLOCK BOLT
 
-Rogue Traders by their very nature deal with the extremely valuable and impossibly precious, items of irreplaceable worth beyond the dreams of mere planetary governors or Imperial warlords. Such things are of course to be guarded heavily, for between the time of taking possession to the time they are sold there could be many opportunities for others to steal them away. To keep such prizes safe, some explorers use the famed bloodlock bolt, a special chest combining stasis technology with sophisticated auspex medicae sensors. Once the chest is secured, the combination lock is set by dripping the user’ s blood into the lock portal which sequences not only the exact blood makeup and gene-patterns, but also any other chemicals in the blood such as alcohol levels, drug types, and the like. By carefully dosing himself with an exact set of liquids and chemicals, the user essentially sets the exact combination to open the chest back up—for it will take not only his exact blood but also the exact combination of drugs and consumables as well. The stasis field, set within the chest, ensures that until the lock is properly opened the contents remain safe—if the lock is simply blown apart, the field collapses and destroys the contents.
+Rogue Traders by their very nature deal with the extremely valuable and impossibly precious, items of irreplaceable worth beyond the dreams of mere planetary governors or Imperial warlords. Such things are of course to be guarded heavily, for between the time of taking possession to the time they are sold there could be many opportunities for others to steal them away. To keep such prizes safe, some explorers use the famed bloodlock bolt, a special chest combining stasis technology with sophisticated auspex medicae sensors. Once the chest is secured, the combination lock is set by dripping the user’s blood into the lock portal which sequences not only the exact blood makeup and gene-patterns, but also any other chemicals in the blood such as alcohol levels, drug types, and the like. By carefully dosing himself with an exact set of liquids and chemicals, the user essentially sets the exact combination to open the chest back up—for it will take not only his exact blood but also the exact combination of drugs and consumables as well. The stasis field, set within the chest, ensures that until the lock is properly opened the contents remain safe—if the lock is simply blown apart, the field collapses and destroys the contents.
 
 #### BOMB SPRAY
 
@@ -5643,7 +5643,7 @@ A Common Craftsmanship Modular Hab Base includes: one barracks for up to 40 peop
 
 Useful to diplomats and explorers, a Lingua-Vox Servitor is a specially designed servo-skull equipped with an advanced linguistic cogitation engine. The Lingua-Vox hovers just over the shoulder of its master, aiding him in translating and understanding unfamiliar tongues. An Explorer with an active Lingui-Vox Servitor treats all Speak Language Skills as Basic Skills. Best Craftsmanship Linqua-Vox drones are capable of deciphering Secret Tongues.
 
-#### LOCKE-PATTERN LONG- RANGE AUSPEX
+#### LOCKE-PATTERN LONG-RANGE AUSPEX
 
 This is a larger and more powerful version of the hand-held auspex devices used by Imperial agents, usually mounted on a large, transportable chassis for added stability. Though bulky, it can scan huge areas of terrain as well as the sky above and the ground below to detect movement patterns, vox signals, seismic disturbances, and other programmed criteria. Its onboard cogitators analyse and
 
@@ -6776,7 +6776,7 @@ remain amongst an asteroid field for decades, accumulating a vast wealth in mine
 
 #### Astropathic Choir-chambers
 
-Though all ships have a specific area set aside for the use of their Astropathic Choir, some ships have vast chambers specifically designed to amplify astropathic signals and boost the power and effectiveness of the ship’s Astropath Transcendent. Psy- locus: When performing Astro- telepathy in this Component, an Astropath gains a +10 bonus to his Focus Power Test. While occupying this Component during Space Combat, any psychic powers the Astropath uses have their range increased by 5 VUs.
+Though all ships have a specific area set aside for the use of their Astropathic Choir, some ships have vast chambers specifically designed to amplify astropathic signals and boost the power and effectiveness of the ship’s Astropath Transcendent. Psy-locus: When performing Astro-telepathy in this Component, an Astropath gains a +10 bonus to his Focus Power Test. While occupying this Component during Space Combat, any psychic powers the Astropath uses have their range increased by 5 VUs.
 
 <!-- page 162 -->
 
@@ -6794,7 +6794,7 @@ Some of the oldest Imperial vessels are blessed with “Castellan” class void 
 
 #### Castellan Shield Array
 
-Only a very few Imperial ships are blessed with “Castellan” class void shields, and even fewer are ships of the line. These shields’ multiple banks of fail-safe circuit breakers take up a great deal of room, but mean they can remain up under even more stress than a single Castellan Shield. Void Shields: This Component counts as a ship’s Void Shields, giving the ship two void shields.† Fail- safes: Once per Strategic Round, during one opponent ’s Strategic Turn, the ship’s Enginseer Prime may make a Difficult (-10) Tech-Use Test. This does not count as the Enginseer’s Extended Action. If he succeeds, the ship doubles its number of Void Shields for the duration of a single opponent’s Strategic Turn. †This must be used as a ship’s Void Shield.
+Only a very few Imperial ships are blessed with “Castellan” class void shields, and even fewer are ships of the line. These shields’ multiple banks of fail-safe circuit breakers take up a great deal of room, but mean they can remain up under even more stress than a single Castellan Shield. Void Shields: This Component counts as a ship’s Void Shields, giving the ship two void shields.† Fail-safes: Once per Strategic Round, during one opponent ’s Strategic Turn, the ship’s Enginseer Prime may make a Difficult (-10) Tech-Use Test. This does not count as the Enginseer’s Extended Action. If he succeeds, the ship doubles its number of Void Shields for the duration of a single opponent’s Strategic Turn. †This must be used as a ship’s Void Shield.
 
 #### Cogitator Interlink
 
@@ -7822,7 +7822,7 @@ Ground Vehicle: This vehicle follows all rules for ground vehicles. Reliable: An
 
 #### SCOUT BIKE
 
-In the Adeptus Astartes, Space Marine Scouts use this lightly armed and armoured vehicle to aid in long range reconnaissance and hitand- run raids. The Scout Bike is a tough and robust machine, able to traverse almost any terrain and easy to repair and maintain. It is also armed with twin-linked bolters or a grenade launcher and targeter arrays allowing the weapons to be fired on the move—granting the rider impressive firepower. These traits make them popular amongst Explorers with enough influence to acquire them. Type: Ground vehicle Tactical Speed: 18 m Cruising Speed: 90 kph Manoeuvrability: +8 Structural Integrity: 10 Size: Hulking Armour: Front 16, Side 12, Rear 12 Crew: Driver Carrying Capacity: Personal gear in side-mounted saddlebags.
+In the Adeptus Astartes, Space Marine Scouts use this lightly armed and armoured vehicle to aid in long range reconnaissance and hitand-run raids. The Scout Bike is a tough and robust machine, able to traverse almost any terrain and easy to repair and maintain. It is also armed with twin-linked bolters or a grenade launcher and targeter arrays allowing the weapons to be fired on the move—granting the rider impressive firepower. These traits make them popular amongst Explorers with enough influence to acquire them. Type: Ground vehicle Tactical Speed: 18 m Cruising Speed: 90 kph Manoeuvrability: +8 Structural Integrity: 10 Size: Hulking Armour: Front 16, Side 12, Rear 12 Crew: Driver Carrying Capacity: Personal gear in side-mounted saddlebags.
 
 #### Weapons
 
@@ -8486,7 +8486,7 @@ aths r Astrop the othe her and has made cause, it ever the e. What Bansidh ds of
 
 ody arved blo r Choir c ers of he o memb e that tw orted to m she rep days ago t, several . In fac rd uneasy on boa
 
-the istol from n auto p ed with a abscond n©they ly fashio n unseem iring in a efore exp ir ´esh b s into the symbol
+the istol from n auto p ed with a abscond n©they ly fashion unseem iring in a efore exp ir ´esh b s into the symbol
 
 ith it selves w illed them ers and k rms lock ship’s a
 
@@ -8500,7 +8500,7 @@ rms ter-At-A the Mas nd had ncident, a e of the i o the tim ing up t tions lead 
 
 thout vault wi ut of the ade it o ow they m y idea h have an seemed to No one diligence. lack of ed for his punish
 
-to be o seems gator als ief Navi s. 6ur ch hemselve secrate t em to de drove th or what guards, past the getting
+to be o seems gator als ief Navis. 6ur ch hemselve secrate t em to de drove th or what guards, past the getting
 
 al. than usu stranger ons seem s his acti his make ing and t h someth upied wit preocc
 
@@ -8912,7 +8912,7 @@ Themes: Exploration Once the stars are charted and relatively reliable Warp rout
 
 <!-- page 218 -->
 
-There is life in SH-01-0151, but not a lot of it. There are roughly a dozen worlds of human habitation centred around two systems. The inhabitants have sub-stellar space technology, but little evidence of Warp capable ships. There is no indication that these people are aware of the existence of the God- Emperor, and many of the planets seem to at war with one another. There also seems to be seems to be a large, organised force of naval ships preying on both planetary warships and shipping that give every appearance of being corsairs.
+There is life in SH-01-0151, but not a lot of it. There are roughly a dozen worlds of human habitation centred around two systems. The inhabitants have sub-stellar space technology, but little evidence of Warp capable ships. There is no indication that these people are aware of the existence of the God-Emperor, and many of the planets seem to at war with one another. There also seems to be seems to be a large, organised force of naval ships preying on both planetary warships and shipping that give every appearance of being corsairs.
 
 #### Objective 3: Make Contact with Human Planets
 
@@ -9020,7 +9020,7 @@ Themes: Trade, Creed The Explorers should have no problem finding willing missio
 
 #### Objective 2: Purge Heretics
 
-Themes: Military, Creed Once the conversion is in full swing, the good news of the God- Emperor spreads like wildfire throughout the cluster. There is one world that refuses to see the light, with a particularly stubborn planetary government whose state religion is still the cult of utopia that Simkin and his followers carried here all those millennia ago. After a number of conversion attempts and riots, the planetary security forces rounded up all the missionaries and had them executed, returning their mutilated bodies to the Ecclesiarchy pilgrim ship in orbit. The Explorers, now the lead representatives of the Ecclesiarchy in the
+Themes: Military, Creed Once the conversion is in full swing, the good news of the God-Emperor spreads like wildfire throughout the cluster. There is one world that refuses to see the light, with a particularly stubborn planetary government whose state religion is still the cult of utopia that Simkin and his followers carried here all those millennia ago. After a number of conversion attempts and riots, the planetary security forces rounded up all the missionaries and had them executed, returning their mutilated bodies to the Ecclesiarchy pilgrim ship in orbit. The Explorers, now the lead representatives of the Ecclesiarchy in the
 
 <!-- page 221 -->
 
@@ -9208,7 +9208,7 @@ Roles are selected by the players at the beginning of the campaign. They should 
 
 Unlike most entries in this book, Roles are organised according to rank, not alphabetically. These ranks should be taken as guidelines for ships operating in the Calixis Sector and Koronus Expanse, not as hard and fast military ranks (and players should not use them as an excuse to try and give orders to other players), but they can be used to delineate hierarchy.
 
-It is important to note, Ship Roles should not automatically be used to determine who performs what Actions in Space Combat. For example, if a ship has an Explorer as Lord- Captain and an NPC as Master Helmsman, it is perfectly acceptable for the Explorer to be performing Manoeuvre Actions, especially if he is better than the NPC (which is likely!). Such situations can be roleplayed by assuming the Explorer is directing the actions of the subordinate NPC closely, lending his weighty expertise in important manners.
+It is important to note, Ship Roles should not automatically be used to determine who performs what Actions in Space Combat. For example, if a ship has an Explorer as Lord-Captain and an NPC as Master Helmsman, it is perfectly acceptable for the Explorer to be performing Manoeuvre Actions, especially if he is better than the NPC (which is likely!). Such situations can be roleplayed by assuming the Explorer is directing the actions of the subordinate NPC closely, lending his weighty expertise in important manners.
 
 ## RANK ONE
 
@@ -9248,7 +9248,7 @@ This rank includes the Lord-Captain’s immediate seconds and senior command cre
 
 #### FIRST OFFICER
 
-Though a Lord-Captain’s power is absolute, his time and energy are finite. Someone must stand at his right hand, acting as his voice and serving as an instrument of his will. The First Officer speaks and acts with the full authority of his Lord- Captain, ever prepared to assume the mantle of leadership should his Lord become indisposed.
+Though a Lord-Captain’s power is absolute, his time and energy are finite. Someone must stand at his right hand, acting as his voice and serving as an instrument of his will. The First Officer speaks and acts with the full authority of his Lord-Captain, ever prepared to assume the mantle of leadership should his Lord become indisposed.
 
 #### Career Preferences
 
@@ -9422,7 +9422,7 @@ The Chief Chirurgeon gains a +10 bonus to the Triage Extended Action (see ROGUE 
 
 #### MASTER OF WHISPERS
 
-Men and women are wilful creatures, given to secrets, deceit, disloyalty, and subterfuge. The Master of Whispers inhabits this realm; he seeks out and purge the crooked timbers and weak spars in the Rogue Trader’s crew. His agents hunt for the very same elements in rival Rogue Trader missions—but for the purpose of advantage and deception. Spies pledged to the Master of Whispers roam far beyond the void-ship’s bulkheads in search of precious knowledge, untended resources, and hidden weaknesses that can benefit the Lord- Captain’s mission.
+Men and women are wilful creatures, given to secrets, deceit, disloyalty, and subterfuge. The Master of Whispers inhabits this realm; he seeks out and purge the crooked timbers and weak spars in the Rogue Trader’s crew. His agents hunt for the very same elements in rival Rogue Trader missions—but for the purpose of advantage and deception. Spies pledged to the Master of Whispers roam far beyond the void-ship’s bulkheads in search of precious knowledge, untended resources, and hidden weaknesses that can benefit the Lord-Captain’s mission.
 
 #### Career Preference
 
@@ -9820,7 +9820,7 @@ One of main spires reaching above the central axis of the station houses Port Wa
 
 #### Communication Stations
 
-For those requiring in-system communications between ships and the port on commercial business, the Vox Centre Office will route messages as needed for a nominal fee, usually included with routine docking charges. For longer-range messages outside the system, the port’s Astropathic Choir- Sanctum can provide psychic communications—though since they are servants of the Navy, they may not give such requests priority without reciprocation in Thrones or favours.
+For those requiring in-system communications between ships and the port on commercial business, the Vox Centre Office will route messages as needed for a nominal fee, usually included with routine docking charges. For longer-range messages outside the system, the port’s Astropathic Choir-Sanctum can provide psychic communications—though since they are servants of the Navy, they may not give such requests priority without reciprocation in Thrones or favours.
 
 #### Medicae
 
@@ -10166,7 +10166,7 @@ Regardless, her followers strongly outnumber her detractors and she exercises a 
 
 #### MARSHAL DHORIN
 
-Port Wander is a troublesome place for those in authority. It provides a great deal of power and influence, positioned as it is on the one safe path to the Koronus Expanse. However, this location makes it a perfect stepping off point for those recalcitrant elements of Imperial society wishing to make their escape into unpatrolled space. It was the latter that first drew the vigilant Marshal Dhorin to the Port. As a Judge of the Adeptus Arbites, Dhorin was responsible for tracking down and apprehending fugitives of the Imperial Law, criminals responsible for he inous crimes beyond the scope of planetary enforcers.
+Port Wander is a troublesome place for those in authority. It provides a great deal of power and influence, positioned as it is on the one safe path to the Koronus Expanse. However, this location makes it a perfect stepping off point for those recalcitrant elements of Imperial society wishing to make their escape into unpatrolled space. It was the latter that first drew the vigilant Marshal Dhorin to the Port. As a Judge of the Adeptus Arbites, Dhorin was responsible for tracking down and apprehending fugitives of the Imperial Law, criminals responsible for heinous crimes beyond the scope of planetary enforcers.
 
 One such criminal, Chiros Artaemos, whose crimes included over a dozen murders of Imperial officers and officials through three systems, had eluded Dhorin for three years. In the final weeks of the man hunt, Dhorin tracked Artaemos to Port Wander before he escaped further into the Expanse. While on station, the Arbites Judge was foiled time and again by what he perceived as the mismanagement of the Arbitrators assigned to the port. After a wearisome investigation and a desperate confrontation Dhorin cornered and eventually executed the assassin. His duty done, the Arbites agent turned his attention to the Proctors managing the station’s precinct. In a ruthless move he had the leading arbitrators demoted and reassigned throughout the system, and assumed control of the precinct himself.
 
@@ -10314,7 +10314,7 @@ Far closer to Rubycon II is a single small, rocky, and tidelocked planet, scorch
 
 Farther beyond Thamos in highly elliptical orbits are three small planets of frozen gas and ice. Kaiki, Apeli, and Skiri slowly travel along orbital paths that take hundreds of years. These orbits carry them far beyond Ruby’s light and into the system’s Oort Cloud. This makes them difficult to reach, though several expeditions have been mounted to chart and explore Kaiki and Apeli. Cursory examinations revealed nothing of interest, yet legends and myths abound in the port about buried treasures and secret xenos cities below the planets’ icy exteriors.
 
-The furthest planet, Skiri, has been more thoroughly explored by the Priesthood of the Adeptus Mechanicus. For unknown reasons, the tech-priests decided to establish a research facility there: Altar-Templum-Calixis-Ext-3, which keeps a constant gaze on the Maw to detect signs of instability. Through that dark portal it communes with its younger brother station at Footfall, Altar- Templum-Calixis-Ext-17, and only their tech-priest masters are privy to the secrets they share. Non-Mechanicus ships that stray too close to the dark and icy world are warned to stand clear, and several ships have vanished after disregarding the warnings.
+The furthest planet, Skiri, has been more thoroughly explored by the Priesthood of the Adeptus Mechanicus. For unknown reasons, the tech-priests decided to establish a research facility there: Altar-Templum-Calixis-Ext-3, which keeps a constant gaze on the Maw to detect signs of instability. Through that dark portal it communes with its younger brother station at Footfall, Altar-Templum-Calixis-Ext-17, and only their tech-priest masters are privy to the secrets they share. Non-Mechanicus ships that stray too close to the dark and icy world are warned to stand clear, and several ships have vanished after disregarding the warnings.
 
 #### RUBY’S BELT
 

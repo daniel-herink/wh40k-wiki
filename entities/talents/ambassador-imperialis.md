@@ -20,7 +20,7 @@ sources:
 
 ## Rules text
 
-Whether from serving in the fleet of a Rogue Trader or dealing with xenos mercenaries on frontier worlds, the Acolyte is experienced in dealing with alien and the most divergent of non- Imperial cultures, able to avoid the subtle faux pas that can so easily cause a negotiation to deteriorate into bloodshed.
+Whether from serving in the fleet of a Rogue Trader or dealing with xenos mercenaries on frontier worlds, the Acolyte is experienced in dealing with alien and the most divergent of non-Imperial cultures, able to avoid the subtle faux pas that can so easily cause a negotiation to deteriorate into bloodshed.
 
 The character reduces any penalty to Interaction skill tests for dealing with xenos or non-Imperial NPCs by 20. In addition, once per encounter, he can reroll a failed Interaction skill test when interacting with such an NPC.
 

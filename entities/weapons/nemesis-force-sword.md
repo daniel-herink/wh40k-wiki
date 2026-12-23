@@ -21,7 +21,7 @@ class: ["Melee"]
 
 ## Description
 
-A lighter version, of the force halberd, a force sword can take many forms. Force swords are crafted using arcane magicks and complex scientif ic formulae and incorporates a powerf ield like all Nemesis Force Weapons. Their balanced grips and nearly indestructible construction makes them perfect for parrying even the attacks of even the most powerful daemonic foe. If the bearer has a Force Field, the Nemesis Force Sword adds +10 to the Field Rating.
+A lighter version, of the force halberd, a force sword can take many forms. Force swords are crafted using arcane magicks and complex scientific formulae and incorporates a powerfield like all Nemesis Force Weapons. Their balanced grips and nearly indestructible construction makes them perfect for parrying even the attacks of even the most powerful daemonic foe. If the bearer has a Force Field, the Nemesis Force Sword adds +10 to the Field Rating.
 
 _Source: DH1 Daemon Hunter, p. 132_
 

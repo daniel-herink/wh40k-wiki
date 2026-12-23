@@ -25,7 +25,7 @@ class: ["Heavy"]
 
 ## Description
 
-Surprisingly light given their size, Splinter Cannons are potent support weapons capable of unleashing lethal hails of toxic, razor- sharp crystalline barbs that tear through flesh and light armour. While their light weight comes partially from their alien construction, there is other trickery at work, manipulating gravity to make these weapons easier to wield on the move.
+Surprisingly light given their size, Splinter Cannons are potent support weapons capable of unleashing lethal hails of toxic, razor-sharp crystalline barbs that tear through flesh and light armour. While their light weight comes partially from their alien construction, there is other trickery at work, manipulating gravity to make these weapons easier to wield on the move.
 
 _Source: RT hostileacquisitions, p. 54 (described under “Dark Eldar Splinter Cannon”)_
 

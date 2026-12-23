@@ -40,7 +40,7 @@ _Source: BC Core Rulebook, p. 158_
 
 **Melta Weapons** (BC Core Rulebook, p. 158): Melta weapons emit devastatingly intense but short-ranged blasts of heat which can melt through almost any material. Also known as cookers or melters, most types of melta induce highly-pressurised gases from an ammunition canister into an unstable sub-molecular state and direct the resulting energies down the barrel. Melta usage is accompanied by a distinctive hissing sound as the beam boils away the water in the air, then a roaring blast as the beam reduces the target to charred scraps or molten slag, hardly recognisable as remains.
 
-**Legion Meltagun** (BC Core Rulebook, p. 158): The Chaos Space Marines make good use of meltaguns, though they favour a larger version that can put more heat on a target, dealing greater Damage. Legion meltaguns count as Legion weapons, and thus follow the rules concerning non- Legionaires wielding Traitor Legion weapons.
+**Legion Meltagun** (BC Core Rulebook, p. 158): The Chaos Space Marines make good use of meltaguns, though they favour a larger version that can put more heat on a target, dealing greater Damage. Legion meltaguns count as Legion weapons, and thus follow the rules concerning non-Legionaires wielding Traitor Legion weapons.
 
 ## Man's Reach Exceeds His Grasp
 

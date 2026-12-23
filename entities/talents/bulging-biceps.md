@@ -36,7 +36,7 @@ _Source: DH1 Core Rulebook, p. 114_
 
 ### Rogue Trader
 
-Whereas a weaker man would be sent flying when using powerful weapons, the Explorer’s strong physique allows him to remain standing. He can fire heavy weapons using Semi- Auto Burst or Full Auto Burst without bracing, and he does not suffer the -30 penalty for failing to brace.
+Whereas a weaker man would be sent flying when using powerful weapons, the Explorer’s strong physique allows him to remain standing. He can fire heavy weapons using Semi-Auto Burst or Full Auto Burst without bracing, and he does not suffer the -30 penalty for failing to brace.
 
 _Source: RT Core Rulebook, p. 96_
 
@@ -52,6 +52,6 @@ Same text in: OW Core Rulebook p. 142.
 
 ### Dark Heresy (2nd ed.)
 
-Whereas a weaker man might be sent flying by the recoil of a heavy weapon, this Acolyte’s strong physique allows him to remain standing. He can fire a heavy weapon using Semi- Auto Burst or Full Auto Burst without bracing the weapon, and does not suffer the –30 penalty for failing to brace it. In addition, whenever he uses the Heft special use of the Athletics skill (see page 98) he can add +20 to his Athletics skill test to reflect his powerful musculature.
+Whereas a weaker man might be sent flying by the recoil of a heavy weapon, this Acolyte’s strong physique allows him to remain standing. He can fire a heavy weapon using Semi-Auto Burst or Full Auto Burst without bracing the weapon, and does not suffer the –30 penalty for failing to brace it. In addition, whenever he uses the Heft special use of the Athletics skill (see page 98) he can add +20 to his Athletics skill test to reflect his powerful musculature.
 
 _Source: DH2 Core Rulebook, p. 124_

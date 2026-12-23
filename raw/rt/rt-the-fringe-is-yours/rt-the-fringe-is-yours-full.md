@@ -133,7 +133,7 @@ Darkness, light, and the shadows in between – each Harlequin specializes in a 
 
 #### LIGHT
 
-As light moves with great speed, so do these heroic protagonists strike in a storm of color, dazzling enemy perceptions before flickering out of view. Travelers: The Harlequin improves ONE of the following Characteristic Bonuses by 5: Agility, Willpower, Fellowship Blaze of Light: When the Harlequin is targeted by a ranged attacks greater than 30m away, the enemy Ballistic Skill test is considered a failure if it scores one or fewer Degrees of Success on the test. This is improved to two or fewer Degrees of Success at Rank 5 and above. Furthermore, the Harlequin retains bonuses to Ballistic Skill tests after performing Movement actions as part of Full-Auto and Semi- Auto Ranged Attack actions. Player of the Light: When the Harlequin performs the Charge action, he gains the Unnatural Strength (x2) trait, and may perform an extra attack in melee combat, stacking with talents that grant additional attacks, until the start of his next round. Capricious Reflections: When the Harlequin is the subject of a Charge action, or said enemy decides to
+As light moves with great speed, so do these heroic protagonists strike in a storm of color, dazzling enemy perceptions before flickering out of view. Travelers: The Harlequin improves ONE of the following Characteristic Bonuses by 5: Agility, Willpower, Fellowship Blaze of Light: When the Harlequin is targeted by a ranged attacks greater than 30m away, the enemy Ballistic Skill test is considered a failure if it scores one or fewer Degrees of Success on the test. This is improved to two or fewer Degrees of Success at Rank 5 and above. Furthermore, the Harlequin retains bonuses to Ballistic Skill tests after performing Movement actions as part of Full-Auto and Semi-Auto Ranged Attack actions. Player of the Light: When the Harlequin performs the Charge action, he gains the Unnatural Strength (x2) trait, and may perform an extra attack in melee combat, stacking with talents that grant additional attacks, until the start of his next round. Capricious Reflections: When the Harlequin is the subject of a Charge action, or said enemy decides to
 
 be cute and WALK into melee, the Harlequin may spend a Fate Point. If they do so, they may immediately perform a Full Move action as a Reaction. If this brings the Harlequin out of the enemy’s Charge range, the enemy must then select a new target of their Charge action, with the action failing if there are no valid targets left.
 
@@ -653,7 +653,7 @@ Starting Skills: Forbidden Lore (Psykers), Invocation, Psyniscience, Scholastic 
 
 Starting Talents: Pistol Weapon Training (Primitive), Melee Weapon Training (Primitive), Enemy (Necrons), Psy Rating (2)
 
-Starting Traits: Aquatic, Cold-Blooded, Scrawny, Scaly Skin, Contemplations, Non- Imperial, Speak Not Unto The Alien
+Starting Traits: Aquatic, Cold-Blooded, Scrawny, Scaly Skin, Contemplations, Non-Imperial, Speak Not Unto The Alien
 
 Starting Gear: Good-Quality Club OR Common Quality Sword, 3 Common Quality Javelin, Common Quality Quilted Vest, Divining Rod (Psy Focus)
 
@@ -855,7 +855,7 @@ Characteristic Bonus: +5 Fellowship Talent: Air of Authority Coordinated Fire Ar
 
 Home of the greatest and most aggressive warriors of the Fire Caste. Students of Vior’la academies have broken countless xenos in open battle.
 
-Characteristic Bonus: +5 Ballistic Skill Talent: Marksman Strike Fast: During the first round of battle, the character retains bonuses to Semi-Auto and Full- Auto ranged attacks when moving, and may move an additional distance equal to their Agility bonus. Hot-Blooded: The Character may spend a Fate Point. If he does so, ranged attacks gain the Vengeful (X) quality, where X is equal to 7 if the the attack was a single-shot ranged attack, 8 if the attack was a semiauto burst, or 9 if the attack was a full-auto burst or other type of ranged attack until the start of the character's next turn.
+Characteristic Bonus: +5 Ballistic Skill Talent: Marksman Strike Fast: During the first round of battle, the character retains bonuses to Semi-Auto and Full-Auto ranged attacks when moving, and may move an additional distance equal to their Agility bonus. Hot-Blooded: The Character may spend a Fate Point. If he does so, ranged attacks gain the Vengeful (X) quality, where X is equal to 7 if the the attack was a single-shot ranged attack, 8 if the attack was a semiauto burst, or 9 if the attack was a full-auto burst or other type of ranged attack until the start of the character's next turn.
 
 #### SA'CEA SEPT
 
@@ -1207,7 +1207,7 @@ The T’au feature a number of careers for both the careers in Fear and Loathing
 
 techniques of the Wych Cults into artistic beauty. Even the Orks, a perpetual fan favorite, are finally represented, allowing Orks to vent their frustration at the anarchy that surrounds them by becoming Stormboyz, or take up the role they were born to be - Warboss.
 
-However, it is not just the Xenos that get good things this time. Agents of the Mechanicum, the followers of the Machine God, also make their appearance in this book. Players can now take their Explorators down the route of the Magos Dominus, and study the arcane and feared field of Cybernetica, or even make a play for power and become an Arch- Magos, selecting a field of study that can augment both himself and his allies to hitherto unknown heights.
+However, it is not just the Xenos that get good things this time. Agents of the Mechanicum, the followers of the Machine God, also make their appearance in this book. Players can now take their Explorators down the route of the Magos Dominus, and study the arcane and feared field of Cybernetica, or even make a play for power and become an Arch-Magos, selecting a field of study that can augment both himself and his allies to hitherto unknown heights.
 
 Players should discuss with their GMs any plans they have of taking Alternate Ranks, since they are not all as simple as “Yo ima replace Rank 4.” Some have separate requirements or tasks that must be performed before entry. Make sure that you fulfill all requirements of Alternate Ranks before embarking on them.
 
@@ -1739,7 +1739,7 @@ My Lords, the orks just…stopped. They looked around, confused at first. Then t
 
 What did y’all see?
 
-I saw…I saw fuzzy shapes in the sky, my Lords. One looked like a man, but he had a great three-pronged sword and a third eye, like our most beneficent Navigators. But my heart chilled when I saw him. I couldn’t see his opponent, until the orks got louder and louder in their cheers. I swear upon the God- Emperor, Lord Inquisitor, that the image got clearer the more the orks yelled. Opposite him, we could finally see a metal giant, burning with a green fire, wielding a sword that looked like a repurposed gun. I thought it was wearing a coat of some sort, but that may have been my bionics acting up.
+I saw…I saw fuzzy shapes in the sky, my Lords. One looked like a man, but he had a great three-pronged sword and a third eye, like our most beneficent Navigators. But my heart chilled when I saw him. I couldn’t see his opponent, until the orks got louder and louder in their cheers. I swear upon the God-Emperor, Lord Inquisitor, that the image got clearer the more the orks yelled. Opposite him, we could finally see a metal giant, burning with a green fire, wielding a sword that looked like a repurposed gun. I thought it was wearing a coat of some sort, but that may have been my bionics acting up.
 
 What did it do?
 
@@ -2203,7 +2203,7 @@ Frame Type Cerastus Frame
 
 #### Weapons
 
-1 Arm-Mounted Reaper Chainfist with built in Twin- Linked Heavy Bolter 1 Arm-Mounted Acheron Flame Cannon
+1 Arm-Mounted Reaper Chainfist with built in Twin-Linked Heavy Bolter 1 Arm-Mounted Acheron Flame Cannon
 
 Availability: Unique
 
@@ -2773,7 +2773,7 @@ A pattern of missile dedicated to anti-air duty, the Helios Defense Missile Pod 
 
 #### LAS-IMPULSOR
 
-A short-ranged heavy ordnance weapon, the Las- Impulsor builds up charge in capacitor shrines, and
+A short-ranged heavy ordnance weapon, the Las-Impulsor builds up charge in capacitor shrines, and
 
 <!-- page 101 -->
 
@@ -2987,7 +2987,7 @@ Renowned for his prowess on a score of battlefields, the Knight lives for battle
 
 Prerequisite: Knight Questoris
 
-So experienced is the character that the Magi of Mars entrust him with the finest artifice. The character selects a single weapon on his Knight – this weapon gains +2 damage, and +10 to Ballistic Skill or Weapon Skill tests to fire it. The weapon is considered Master- Crafted Quality.
+So experienced is the character that the Magi of Mars entrust him with the finest artifice. The character selects a single weapon on his Knight – this weapon gains +2 damage, and +10 to Ballistic Skill or Weapon Skill tests to fire it. The weapon is considered Master-Crafted Quality.
 
 #### INDOMITABLE (TALENT)
 
@@ -3425,7 +3425,7 @@ Vultarax WS BS S T Ag Int Per WP Fel 35 45 45 50 30 30 30 40 - Movement: 15/30/4
 
 The Battle Automata of the Legio Cybernetica wield a number of rare and powerful weaponry. Care should be taken that they are pointed at the enemy, and well maintained with prayer and sacred unguents. Battle Automata, however, are quite modular, sharing components with other Imperial technology like Dreadnoughts, and their armaments can often be switched out by well prepared Magi. While a Battle Automata, when bought, comes with its default weaponry and gear, additional gear may be purchased and outfitted separately. Battle Automata are automatically proficient in any weapon equipped to them.
 
-Scyllax Guardian Automata are often customizable by those they are designed to protect, and can mount weapons from the following list in place of their standard Scyllax Bolters: Rotor Cannon, Flamer, Volkite Charger, Meltagun, Graviton Gun, Rad- Cleanser, Plasma Gun. Alternatively, the Scyllax may be purchased with an Mechadendrite Combat Array Enhancement instead of a Scyllax Bolter at no change to availability, granting the Scyllax the Swift Attack Talent.
+Scyllax Guardian Automata are often customizable by those they are designed to protect, and can mount weapons from the following list in place of their standard Scyllax Bolters: Rotor Cannon, Flamer, Volkite Charger, Meltagun, Graviton Gun, Rad-Cleanser, Plasma Gun. Alternatively, the Scyllax may be purchased with an Mechadendrite Combat Array Enhancement instead of a Scyllax Bolter at no change to availability, granting the Scyllax the Swift Attack Talent.
 
 Vorax Battle Automata, being fast and “light” scout automata, can mount Irad Cleansers in place of their Lightning Gun.
 
@@ -4003,7 +4003,7 @@ Displaying the Iron Halo grants a +10 bonus to Interaction skill tests with memb
 
 A status symbol amongst the Mechanicum, Abeyants range from full body enclosures trailing cords and tentacles to great hovering pulpits. From atop this great throne, the Magos keeps his pimp hand strong.
 
-An Abeyant grants the following bonuses to its user: +5 Wounds, the Hover (6), Size (Enormous), and Regeneration (Unmodified TB) Traits, the Vac- Sealed Armor Upgrade. An Abeyant cannot be used unless the user has the Mechanicus Implants trait.
+An Abeyant grants the following bonuses to its user: +5 Wounds, the Hover (6), Size (Enormous), and Regeneration (Unmodified TB) Traits, the Vac-Sealed Armor Upgrade. An Abeyant cannot be used unless the user has the Mechanicus Implants trait.
 
 #### CYBER-FAMILIAR
 
@@ -5073,7 +5073,7 @@ During the Great Crusade, the threat of Phosphex to destroy a world or cleanse a
 
 is easily enough to deal a deathblow to an enemy vessel.
 
-Phosphex Bombardment: This weapon doubles the amount of Crew and Morale damage inflicted upon the target. Fire! Critical results that this weapon generates can only be put out by exposing the component to the void. If hit at least once in a barrage, the target reduces its Armor value by 1d5 after resolving all Phosphex Web-Projector hits. Core Architecture: This weapon Component is always revealed by successful Active Augury – it is too large to be concealed. Party Time: If this component is damaged, the vessel suffers one hit from the Phosphex Web- Projector, inflicting 2d5+3 hull integrity damage. If this component is destroyed, the vessel instead suffers 1d5 hits, and automatically inflicts a Fire! Critical result that can only be put out by exposing the component to the void. Nova Cannon Ships: Cruisers Power: 5 Space: 8 SP: 5 Str: 1d5 Dam: 2d5+3 Crit: 10 Range: 6-30
+Phosphex Bombardment: This weapon doubles the amount of Crew and Morale damage inflicted upon the target. Fire! Critical results that this weapon generates can only be put out by exposing the component to the void. If hit at least once in a barrage, the target reduces its Armor value by 1d5 after resolving all Phosphex Web-Projector hits. Core Architecture: This weapon Component is always revealed by successful Active Augury – it is too large to be concealed. Party Time: If this component is damaged, the vessel suffers one hit from the Phosphex Web-Projector, inflicting 2d5+3 hull integrity damage. If this component is destroyed, the vessel instead suffers 1d5 hits, and automatically inflicts a Fire! Critical result that can only be put out by exposing the component to the void. Nova Cannon Ships: Cruisers Power: 5 Space: 8 SP: 5 Str: 1d5 Dam: 2d5+3 Crit: 10 Range: 6-30
 
 <!-- page 158 -->
 
@@ -5137,7 +5137,7 @@ Voidships may have special qualities that set them apart, such as the agility an
 
 ### EXAMPLE
 
-Rockfist Fearengine, former Squat Engineer’s Guildmaster, sits in his chair, musing over the forging of the Squat Second- Generation Forge Dreadnought, the Iron Spire.
+Rockfist Fearengine, former Squat Engineer’s Guildmaster, sits in his chair, musing over the forging of the Squat Second-Generation Forge Dreadnought, the Iron Spire.
 
 The Iron Spire was primarily designed as a factory ship, so uses the Transport category for most stats. It’s slow, like most squats, so its Speed is only 2. It was not designed as a battleship, and its maneuver suffers at -10. Squat Augurs are only average, and so the vessel has a Detection score of +7. Where the vessel shines, however, is in its legendary Squat fortitude. The Iron Spire packs an improved 50 Hull Integrity and 15 Armor, the upper limits of the categories, as well as a Turret Rating of 2. The Squats carefully organized the interior, granting it 45 Space for gear and components. If caught out, it can defend itself with its Port and Starboard Macrocannons and Dorsal Mining Laser, an augmented Lance weapon used for mining duty.
 

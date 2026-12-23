@@ -577,7 +577,7 @@ Governing Characteristic: Agility Stealth is the ability to remain unseen or hid
 
 #### Tech-Use
 
-Governing Characteristic: Intelligence A character can use Tech-Use to repair mechanical items or figure out how unusual technical artefacts work. A Tech- Use Skill Test can take anywhere from a minute to an hour, depending on the complexity of the task. Extra degrees of success on a test can reduce the necessary time.
+Governing Characteristic: Intelligence A character can use Tech-Use to repair mechanical items or figure out how unusual technical artefacts work. A Tech-Use Skill Test can take anywhere from a minute to an hour, depending on the complexity of the task. Extra degrees of success on a test can reduce the necessary time.
 
 ## Tests
 
@@ -1179,7 +1179,7 @@ The murder servitors should be of little real danger to the combined power of th
 
 free to ignore this new danger, but if they do then Crane will have a powerful card to play when they try to take the bridge. Getting into the Gun Decks is not easy and they need to climb the shell lift through poor atmosphere and hazardous conditions. This requires a successful Athletics Skill Test from one member of the group—who can then lower a rope or power cable to the others. Halfway up the ascent (when the characters have re-grouped on a mid-level ledge), the GM can have a swarm of Murder Servitors attack. A number equal to the group +1 attacks. Half appear at the onset, then one per round until all have arrived. The Heretics are at a disadvantage fighting on the ledges and footholds of the shaft and suffer a -10 to all Weapon Skill and Ballistic Skill tests.
 
-On the Gun Deck, four Alpha Acolytes, including a Tech- Priest (he will be armed with a hotshot lasgun, as may other Acolytes depending on how many Chaos Space Marines there are in the group), are trying to get to the Servitor Workshop to reawaken the machine spirit of its command cogitator and use it to control the servitors.
+On the Gun Deck, four Alpha Acolytes, including a Tech-Priest (he will be armed with a hotshot lasgun, as may other Acolytes depending on how many Chaos Space Marines there are in the group), are trying to get to the Servitor Workshop to reawaken the machine spirit of its command cogitator and use it to control the servitors.
 
 The Heretics can use stealth to get the drop on the Acolytes, but they have to be careful. The GM should make it clear to the players that this deck is crawling with murder servitors; shadows can be seen in the distance while scratching and skittering can be heard echoing from afar. Crossing the deck and reaching the Servitor Workshop is all about being quiet.
 
@@ -1313,7 +1313,7 @@ Crane was once the right hand of Inquisitor Renthor and served loyally for many 
 
 <!-- page 30 -->
 
-hunting down heretics and dragging them bloody and broken before Renthor for judgement. Having risen from the Scintillan underhive, Crane viewed the brutality with which he undertook his job as his due for hard work and devoted service to the God- Emperor. This ruthless attitude and determination is likely why he was the only ranking member of the ship’s crew to survive. When Zul sabotaged the ship’s warp drive and cast them adrift, Crane fought alongside Renthor in trying to suppress the inmate uprisings. When Zul arrived and slew his master, he saw the hopelessness of the situation and made plans to ensure his survival, though not before trapping the daemonhost in the armoury. Even as the ship fell into chaos and its crew were slaughtered, Crane and a handpicked group of acolytes sealed themselves in the bridge and placed themselves in stasis. Crane figured when the ship finally returned to real space, most of the prisoners would be dead and he could reclaim the vessel in the name of the God-Emperor.
+hunting down heretics and dragging them bloody and broken before Renthor for judgement. Having risen from the Scintillan underhive, Crane viewed the brutality with which he undertook his job as his due for hard work and devoted service to the God-Emperor. This ruthless attitude and determination is likely why he was the only ranking member of the ship’s crew to survive. When Zul sabotaged the ship’s warp drive and cast them adrift, Crane fought alongside Renthor in trying to suppress the inmate uprisings. When Zul arrived and slew his master, he saw the hopelessness of the situation and made plans to ensure his survival, though not before trapping the daemonhost in the armoury. Even as the ship fell into chaos and its crew were slaughtered, Crane and a handpicked group of acolytes sealed themselves in the bridge and placed themselves in stasis. Crane figured when the ship finally returned to real space, most of the prisoners would be dead and he could reclaim the vessel in the name of the God-Emperor.
 
 #### Interrogator Crane
 

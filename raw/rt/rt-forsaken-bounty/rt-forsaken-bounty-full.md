@@ -233,7 +233,7 @@ used once every 1d10 hours to conduct research in a proper environment (a librar
 
 Search Type: Basic Governing Characteristic: Perception Search is used when a character is trying to find something, or when he is examining an area for concealed objects, clues, or anything else that might be hidden. Search differs from Awareness in that Search is a deliberate activity. A single Search Skill Test is sufficient to cover a small room or the equivalent and usually takes several minutes. Larger areas may require multiple Search Tests and much longer periods of time at the GM’s discretion.
 
-Tech-Use Type: Advanced Governing Characteristic: Intelligence A character can use Tech-Use to repair mechanical items or figure out how unusual technical artefacts work. A Tech- Use Skill Test can take anywhere from a minute to an hour, depending on the complexity of the task. Extra degrees of success on a Test can reduce the necessary time.
+Tech-Use Type: Advanced Governing Characteristic: Intelligence A character can use Tech-Use to repair mechanical items or figure out how unusual technical artefacts work. A Tech-Use Skill Test can take anywhere from a minute to an hour, depending on the complexity of the task. Extra degrees of success on a Test can reduce the necessary time.
 
 ## TESTS
 
@@ -277,7 +277,7 @@ Explorers are unusual people—individuals with abilities, backgrounds, and expe
 
 ## COMBAT
 
-Combat is usually resolved using structured time divided into Rounds, Turns, and Actions. Each character, including Non- Player Characters, takes one Turn each Round. The order in which Turns are resolved depends on Initiative Order.
+Combat is usually resolved using structured time divided into Rounds, Turns, and Actions. Each character, including Non-Player Characters, takes one Turn each Round. The order in which Turns are resolved depends on Initiative Order.
 
 #### COMBAT OVERVIEW
 

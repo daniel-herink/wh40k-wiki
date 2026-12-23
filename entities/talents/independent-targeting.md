@@ -50,6 +50,6 @@ _Source: OW Core Rulebook, p. 147_
 
 ### Dark Heresy (2nd ed.)
 
-The Acolyte has developed his situational awareness to a point where he can fire in two directions within a split second. When firing two weapons as part of a single action (using the Two- Weapon Fighting talent, for example), the character does not need his targets to be within 10 metres of each other.
+The Acolyte has developed his situational awareness to a point where he can fire in two directions within a split second. When firing two weapons as part of a single action (using the Two-Weapon Fighting talent, for example), the character does not need his targets to be within 10 metres of each other.
 
 _Source: DH2 Core Rulebook, p. 129_

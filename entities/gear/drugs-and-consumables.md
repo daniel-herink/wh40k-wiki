@@ -820,7 +820,7 @@ _Source: DH1 Book of Judgement, p. 71_
 
 ### Description
 
-Despite the name, this drug doesn’t change eye colour. It gets it’s name from the Ogryn of Karrik, who some say, have the ability to see the heat of tanks from miles away. The drug does allow the user to see slightly more into the infra-red spectrum than normal humans. They are able to detect heat signatures from departed vehicles for example or notice which door a suspect is hiding behind. Users gain +20 to Awareness tests to detect heat-based images for 1d5 hours. Overuse though dims eyesight, and users will require excessive light to see properly. If used more than once per day a Difficult (-10) Toughness Test is required to inf lict -20 to all vision-based tests for that day.
+Despite the name, this drug doesn’t change eye colour. It gets it’s name from the Ogryn of Karrik, who some say, have the ability to see the heat of tanks from miles away. The drug does allow the user to see slightly more into the infra-red spectrum than normal humans. They are able to detect heat signatures from departed vehicles for example or notice which door a suspect is hiding behind. Users gain +20 to Awareness tests to detect heat-based images for 1d5 hours. Overuse though dims eyesight, and users will require excessive light to see properly. If used more than once per day a Difficult (-10) Toughness Test is required to inflict -20 to all vision-based tests for that day.
 
 _Source: DH1 Book of Judgement, p. 71_
 
@@ -1457,7 +1457,7 @@ _Source: DH1 Book of Judgement, p. 72_
 
 ### Description
 
-Scintilla is known for many grand things, but also for its seedy underbelly. Scraper-Ripper is crafted from rare blind fish found in the underhive lakes of Hive Sibellus. The pallid flesh is rendered down into a paste, and once dried can be injected or inhaled. Ripper is relatively common there, and has slowly spread across the sector by nobles who have dared visit its underhives in search of thrills. Scraper- Ripper speeds up reaction times but does not speed up corresponding thinking, so while the user can move away from sword strikes or duck away from incoming fire, they are also liable to leap at unknown noises or even attack a friend who surprises them. Ripper grants +30 to all Agility-based tests for 1d5 hours, but users must pass a Hard (-20) Willpower Test to avoid reacting violently when surprised by any stimuli.
+Scintilla is known for many grand things, but also for its seedy underbelly. Scraper-Ripper is crafted from rare blind fish found in the underhive lakes of Hive Sibellus. The pallid flesh is rendered down into a paste, and once dried can be injected or inhaled. Ripper is relatively common there, and has slowly spread across the sector by nobles who have dared visit its underhives in search of thrills. Scraper-Ripper speeds up reaction times but does not speed up corresponding thinking, so while the user can move away from sword strikes or duck away from incoming fire, they are also liable to leap at unknown noises or even attack a friend who surprises them. Ripper grants +30 to all Agility-based tests for 1d5 hours, but users must pass a Hard (-20) Willpower Test to avoid reacting violently when surprised by any stimuli.
 
 _Source: DH1 Book of Judgement, p. 72_
 

@@ -18,7 +18,7 @@ sources:
 
 | Source | Page | Prerequisites |
 |---|---|---|
-| DH1 Core Rulebook | 115 | Agility 40, Two- Weapon Wielder |
+| DH1 Core Rulebook | 115 | Agility 40, Two-Weapon Wielder |
 | RT Core Rulebook | 98 | Agility 40, Two-Weapon Wielder (Ballistic) |
 | DW Core Rulebook | 117 | Agility 40, Two-Weapon Wielder |
 

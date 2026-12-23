@@ -3,7 +3,7 @@ title: "Raffir ‘Pax Factorem' Rifle"
 slug: raffir-pax-factorem-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,6 @@ class: ["Basic"]
 
 ## Description
 
-Both Assassins and the Enforcers in Gunmetal city make use of sharpshooter teams, snipers who ensconce themselves among the gargoyles, heating ducts, and gantries of the great hives, the better to watch over every aspect of the lives of the fearful citizens below, and, when needed, to bring death. A variety of local-pattern sniper rif les are used for this purpose, including long-las and needler weapons. However, many skilled rif lemen rely upon more traditional solid projectile weapons, such as the Raffir ‘Pax Factorem’, a large calibre semi-automatic rifle of sturdy construction common amongst the weapons made in Gunmetal City.
+Both Assassins and the Enforcers in Gunmetal city make use of sharpshooter teams, snipers who ensconce themselves among the gargoyles, heating ducts, and gantries of the great hives, the better to watch over every aspect of the lives of the fearful citizens below, and, when needed, to bring death. A variety of local-pattern sniper rifles are used for this purpose, including long-las and needler weapons. However, many skilled riflemen rely upon more traditional solid projectile weapons, such as the Raffir ‘Pax Factorem’, a large calibre semi-automatic rifle of sturdy construction common amongst the weapons made in Gunmetal City.
 
 _Source: DH1 Book of Judgement, p. 64_

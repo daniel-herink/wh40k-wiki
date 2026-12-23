@@ -113,7 +113,7 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 Introduction What’s in this book?...............................................6
 
-#### Chapter I: D arkness Visible
+#### Chapter I: Darkness Visible
 
 The Assassin’s Tale..................................................8 The Fate of Saldon................................................12 Misery IX................................................................17
 
@@ -127,7 +127,7 @@ Recongregators......................................................75 Xanthites
 
 The Radical Path and the Calixian Conclave....77 Istvaanians..............................................................78 Recongregators .....................................................84 Xanthites.................................................................92 Libricar....................................................................98 The Ocularians .................................................. 104 Oblationists......................................................... 111 Phaenonites......................................................... 117 Radicals Minoris................................................. 124 The Tenebrae Collegium................................... 125 Seculos Attendous............................................... 126 Inquisitor Whitlock’s Endeavour...................... 127 The Condemnation of House Vipus................. 127 The Lost Acolytes of Inquisitor Chalan.......... 127 Revelation and Conspiracy................................ 128 Xenos Hybris...................................................... 128 Polypsykana........................................................ 128
 
-#### Chapter IV: T he S hadow W ar
+#### Chapter IV: T he Shadow W ar
 
 Consorting with the Unclean............................ 132 Resources............................................................. 132 Resource Tests—Who or What........................ 132 Price of Admission............................................. 132 Modifiers.............................................................. 133 Timing.................................................................. 133 Unwanted Observation...................................... 133 Never the Thrones.............................................. 134 Blasphemous Allies............................................. 140 Beasts................................................................... 140 Expanded Wrangling......................................... 140 Beasts of the Calixis Sector............................... 141 Shadow Tactics .................................................. 142 Expanded Skills and Talents............................. 142 Psychic Powers.................................................... 148 Shadow Gear....................................................... 151 Ranged Weapons................................................ 151 Melee Weapons................................................... 152 Weapon Upgrades.............................................. 153 Armour................................................................. 154 Armour Upgrades............................................... 154 Gear...................................................................... 156 Drugs.................................................................... 159
 
@@ -141,11 +141,11 @@ Chaos Rituals...................................................... 162 Maletek 
 
 Xenos Technology.............................................. 199 Acquiring Xenos Technology........................... 199 Using Xenos Equipment.................................... 199 Ranged Weapons................................................ 200 Melee Weapons................................................... 200 Armour................................................................. 201 Tools..................................................................... 202 Xenos Lore.......................................................... 205 Dealing with the Xenos..................................... 205 Xenos Interaction Gear...................................... 206 Truths................................................................... 206 Lies....................................................................... 207 Conjecture........................................................... 207 Xenos Sites.......................................................... 209 Where the Knowledge is Buried...................... 209 Library of Knowing........................................... 209 Vault of Remnants.............................................. 209 Librarium Mundi................................................ 209 Lythea Haarlock’s Tomb.................................... 209 Beneath the Dust of Designate–228–18......... 210 Seedworld AFG:218.......................................... 212 Those Who Delve............................................... 214
 
-#### Chapter VII: T he R adical C ampaign
+#### Chapter VII: T he Radical Campaign
 
 Shades of Radicalism......................................... 216 The Fall to Radicalism....................................... 217 Radical Inquisitor, Puritanical Acolytes........... 217 Puritanical Inquisitor, Radical Acolytes........... 218 Radical and Puritanical Acolytes...................... 218 Themes in a Radical Campaign........................ 219 The End Justifies the Means.............................. 219 Arrogance ........................................................... 219 Hubris.................................................................. 220 Naivety ................................................................ 220 Better the Devil You Know............................... 221 Building Blocks of a Campaign........................ 221 Temptation.......................................................... 221 Revelation............................................................ 221 Madness............................................................... 221 Corruption........................................................... 221 How Far is Too Far?.......................................... 222 Antagonists.......................................................... 222 Puritans................................................................ 222 Fellow Radicals................................................... 222 The Enemy.......................................................... 222 Radical Missions................................................. 222 Cultists................................................................. 222 Daemons.............................................................. 224 Xenos................................................................... 224 Inquisitorial Infighting...................................... 224 Covert Operations within the Imperium......... 224 The Fate of the Radical..................................... 225 Denunciation....................................................... 225 Excommunication............................................... 225 Inquisition War................................................... 226
 
-#### Chapter VIII: C alixian R adicals
+#### Chapter VIII: Calixian Radicals
 
 Friend or Foe....................................................... 230 Radicals as Villains............................................. 230 Inquisitor Felroth Gelt....................................... 231 Inquisitor Arcturos.............................................. 232 Hettesh Kane....................................................... 233 Seraph.................................................................. 234 Natius Osrinn...................................................... 235 Cyrrik Scayl......................................................... 236 Index.................................................................... 237
 
@@ -215,11 +215,11 @@ Misery IX
 
 +++EXTRACT ARCHIVE – COLLEGIUM AUTHORISATION RRK/090022+++ Subject: KXK-99 (nomen: Nwana Zhankis) Status: Active Handler: [DELETED] Holding: Facility 9k/Archaos Dissemination: Limited/Tenebrae Collegium Sub Cell 7/Sleeper Alpha-Omega +++BEGIN TRANSCRIPT+++ Handler: [UNDECIPHERABLE] …afford another failure. Deactivating psyoccular loop. Feedback stabilising…stand by. Subject: [UNDECIPHERABLE]…[SCREAMING: 17 MINUTES, 45 SECONDS] Handler: Do you hear me? Subject: I… Handler: Answer me, girl. Do you hear me? Subject: I…hear. Handler: Who are you? Subject: I…I am…I am what you order. My…lord. Handler: Good. You are Nwana Zhankis, Reaper of the Seventh Tier. Do you remember now? Subject: I am Nwana Zhankis. I am Reaper. I am Moritat. Handler: Good [PAUSE: 2 MINUTES, 28 SECONDS] Who am I, girl? Subject: You? You are…my master. That is all I know. Handler: Good. That is all you need recall. +++END TRANSCRIPT+++ Commit to file YXX/Tenab/23873030/xn
 
-Lord Inqu isitor Zerb e, Thes e files and datas lates w ere uneart hed i n the Tric orn’s sealed vaul t, num ber 4 54-Alp ha. M y Lo rd, th is da ta req uires your immed iate a ttenti on.
+Lord Inqu isitor Zerbe, Thes e files and dataslates w ere unearthed i n the Tric orn’s sealed vaul t, num ber 4 54-Alp ha. M y Lo rd, th is da ta requires your immediate a ttenti on.
 
-#### Ad ept S aldo n
+#### Adept S aldo n
 
-Arti fex A enigm atum
+Artifex A enigm atum
 
 <!-- page 10 -->
 
@@ -323,33 +323,33 @@ Alternative Corruption Rules
 
 <!-- page 21 -->
 
-rifting biolume s cast flickering sh adows about the cha mber, the dark vau lts above lost Dbeyond clouds of drifting in cense. Into a circ le of sickly light st epped a power-armo ured figure, the tread of iron-shod boots filling the chamber.
+rifting biolume s cast flickering shadows about the cha mber, the dark vaults above lost Dbeyond clouds of drifting incense. Into a circle of sickly light stepped a power-armo ured figure, the tread of iron-shod boots filling the chamber.
 
-The figure halt ed in the centre o f the light. He r aised his head to t ake in the tiered galleries before him .
+The figure halt ed in the centre o f the light. He raised his head to t ake in the tiered galleries before him .
 
 ### ‘I come to this pla ce of my own volit ion. I would hear of what crimes I am accused.’
 
-The words echoe d around the chamb er, before a voice from the highest gall ery answered.
+The words echoed around the chamber, before a voice from the highest gall ery answered.
 
-‘You stand ac cused of consorting with the daemon, w ith taking up the weapons of the curs ed, and of self-aggran disement. You will answer these char ges, to the satisfact ion of your peers, and you will submit yo urself to whatever censure is apportion ed.’
+‘You stand accused of consorting with the daemon, w ith taking up the weapons of the cursed, and of self-aggran disement. You will answer these charges, to the satisfaction of your peers, and you will submit yourself to whatever censure is apportion ed.’
 
-The silence that fo llowed was laced w ith tension. The figure drew himself t o his full height an d scanned the da rkened galleries, as if looking not just into the shadows, but into the very s ouls of those bearing d own upon him.
+The silence that fo llowed was laced w ith tension. The figure drew himself t o his full height an d scanned the darkened galleries, as if looking not just into the shadows, but into the very souls of those bearing d own upon him.
 
-### ‘I see here non e with the authorit y to judge me.’
+### ‘I see here non e with the authority to judge me.’
 
-### A ripple of dis approval spread thro ughout the galleries.
+### A ripple of dis approval spread throughout the galleries.
 
 ### ‘Order! I will h ave silence this inst ant!’
 
-The accused turn ed to face the sha dow that was the s peaker. ‘I know you. Garrak. Lo rd Garrak, no less. So, this is your d oing, eh? Paymen t for Fenksworl d? Still bruised a fter Luggnum?’ Silen ce was his only ans wer. ‘Klybo. Tha t’s it, isn’t it?’
+The accused turn ed to face the sha dow that was the speaker. ‘I know you. Garrak. Lo rd Garrak, no less. So, this is your doing, eh? Payment for Fenksworld? Still bruised a fter Luggnum?’ Silence was his only ans wer. ‘Klybo. Tha t’s it, isn’t it?’
 
-‘What you retr ieved at Klybo sho uld have been destr oyed!’ The angry shout filled the cha mber, drawing a wry s mile across the face of the accused. ‘N ow, you will make amends for your arrogance, or you will face the conse quences.’
+‘What you retrieved at Klybo sho uld have been destroyed!’ The angry shout filled the cha mber, drawing a wry s mile across the face of the accused. ‘N ow, you will make amends for your arrogance, or you will face the consequences.’
 
-‘And if I will no t? What then, G arrak? What if I refuse to submit t o the petty vengean ce of this… concla ve?’
+‘And if I will no t? What then, G arrak? What if I refuse to submit t o the petty vengeance of this… conclave?’
 
 ‘Then, you will pay for your folly, Radical, and be ca st out, beyond the l ight of the Emper or, for all time.’
 
-‘And what,’ t he accused asked, ‘ if I do not recogn ise the right of thi s conclave to excommunicate me thus?’
+‘And what,’ t he accused asked, ‘ if I do not recognise the right of thi s conclave to excommunicate me thus?’
 
 ### ‘Then, you will no t leave this place. The choice is yours .’
 
@@ -1984,7 +1984,7 @@ The core belief that informs all Recongregator Inquisitors is that the Imperium,
 
 <!-- page 86 -->
 
-running out, the hope of the future slipping away like the hand of a drowning man beneath the surging water. If the Imperium is allowed to continue as it is, it will stagnate to the point where it will fall apart—and then circling predators will come to feast, and mankind will be nothing but burnt flesh and blackened bones. To Recongregator Inquisitors, there is only one choice: the Imperium must be changed. That change may not be accepted, understood, or desired, but it must happen lest all be lost. Those who rule mankind with the worn wisdom of the past must be replaced by those with those of vision and fresh ideals. The great dead structures of power and control, perpetuating only stagnation and decline, must be torn apart and made anew. The future can only be saved by the Radical and will only be destroyed by the conventions of the present. Ensuring that change will come is the scared duty of Recongregators, for the domain and subjects of the God- Emperor of mankind must be saved. All that threatens the Imperium pales in significance when compared to the stagnation that pervades the Imperium and the minds of its servants. This torpor makes loyal citizens, soldiers, and rulers vulnerable to the corrupting whispers of the warp and the lies of the alien. This vulnerability will only deepen with time until mankind can no longer raise its wasted limbs to defend itself. To the Recongregators, the persecutions of all other threats are subservient to promoting and enabling change amongst the mind and body of the Imperium. This is not to say that Recongregators are unconcerned by the malign predations of daemons or the conspiracies of xenos,
+running out, the hope of the future slipping away like the hand of a drowning man beneath the surging water. If the Imperium is allowed to continue as it is, it will stagnate to the point where it will fall apart—and then circling predators will come to feast, and mankind will be nothing but burnt flesh and blackened bones. To Recongregator Inquisitors, there is only one choice: the Imperium must be changed. That change may not be accepted, understood, or desired, but it must happen lest all be lost. Those who rule mankind with the worn wisdom of the past must be replaced by those with those of vision and fresh ideals. The great dead structures of power and control, perpetuating only stagnation and decline, must be torn apart and made anew. The future can only be saved by the Radical and will only be destroyed by the conventions of the present. Ensuring that change will come is the scared duty of Recongregators, for the domain and subjects of the God-Emperor of mankind must be saved. All that threatens the Imperium pales in significance when compared to the stagnation that pervades the Imperium and the minds of its servants. This torpor makes loyal citizens, soldiers, and rulers vulnerable to the corrupting whispers of the warp and the lies of the alien. This vulnerability will only deepen with time until mankind can no longer raise its wasted limbs to defend itself. To the Recongregators, the persecutions of all other threats are subservient to promoting and enabling change amongst the mind and body of the Imperium. This is not to say that Recongregators are unconcerned by the malign predations of daemons or the conspiracies of xenos,
 
 #### The Doctrine of Mind, Flesh, and Iron
 
@@ -2396,7 +2396,7 @@ Born in the fires of the “War of Brass” that wracked the Calixis sector in l
 
 ## Pure Yet Damned
 
-At the core of the Oblationist creed is the total conviction that the power of the warp is corrupting without exception or degree: all touched by it are damned. Yet these powers are the most powerful weapon against the enemies that conspire to consume mankind. The Oblationist sees the decision to wield daemon weapons, bind unhallowed servants, and learn the arts of the sorcerer—or abstaining from such methods—as a choice between damnation and the sacred duty to the God- Emperor. To this choice there are two possible responses: to withhold one’s hands from the weapons of the enemy and remain pure and impotent, or to damn oneself by taking up those weapons. To the Oblationist, this is no choice at all; their own purity is nothing but a tool to be used or sacrificed in the service of the Emperor. A pure servant of the Emperor, who offers his very soul in His cause, may bend the weapons of Chaos to serve Mankind. Oblationists believe that others should not use Chaos, and that only those who sacrifice their purity to wield Chaos against itself in the knowledge that they are damned can truly serve the Emperor.
+At the core of the Oblationist creed is the total conviction that the power of the warp is corrupting without exception or degree: all touched by it are damned. Yet these powers are the most powerful weapon against the enemies that conspire to consume mankind. The Oblationist sees the decision to wield daemon weapons, bind unhallowed servants, and learn the arts of the sorcerer—or abstaining from such methods—as a choice between damnation and the sacred duty to the God-Emperor. To this choice there are two possible responses: to withhold one’s hands from the weapons of the enemy and remain pure and impotent, or to damn oneself by taking up those weapons. To the Oblationist, this is no choice at all; their own purity is nothing but a tool to be used or sacrificed in the service of the Emperor. A pure servant of the Emperor, who offers his very soul in His cause, may bend the weapons of Chaos to serve Mankind. Oblationists believe that others should not use Chaos, and that only those who sacrifice their purity to wield Chaos against itself in the knowledge that they are damned can truly serve the Emperor.
 
 #### The Annihilation of Self
 
@@ -2642,13 +2642,13 @@ Seculos Attendos is a young faction, born within the Calixis Sector. It has just
 
 ## Carta E xtremi s: Ery a Nephth ys
 
-y the power and g race of the God-E mperor of Mank ind, and the autho rity and majesty of BHis Holy Inquisitio n, I call thee, E rya Nephthys, diab olus and lay on you r soul the crimes witnessed in this carta: tha t you did forsake your vows to protec t the realms and v assals of the Golden Thron e, that you did con sult the Dismal T exts, did wield th e knowledge you fou nd there, that you did ta ke up the tools of t he damned and tha t by your hand the y were turned on your brothers.
+y the power and g race of the God-E mperor of Mankind, and the authority and majesty of BHis Holy Inquisition, I call thee, E rya Nephthys, diab olus and lay on you r soul the crimes witnessed in this carta: tha t you did forsake your vows to protect the realms and vassals of the Golden Throne, that you did con sult the Dismal Texts, did wield th e knowledge you fou nd there, that you did ta ke up the tools of t he damned and tha t by your hand the y were turned on your brothers.
 
-By the judgement of your peers and beneath the eyes of the Golden Thr one you are called t o account for your crimes, and in th at account be submit ted to the possibility of condemnation. And, if being condemned, the faces of your brothe rs will be turned from you, and you w ill be reclined to s uch punishment as is right whe n all is weighed in the balance. Thy soul is beneath the hammer, thy body b eneath the axe, and thy ey es at the point of the sword. May a ll be weighed by th e wisdom of Him who is most great and might y, the Emperor o n Terra who prote cts all.
+By the judgement of your peers and beneath the eyes of the Golden Thr one you are called t o account for your crimes, and in th at account be submit ted to the possibility of condemnation. And, if being condemned, the faces of your brothers will be turned from you, and you w ill be reclined to s uch punishment as is right whe n all is weighed in the balance. Thy soul is beneath the hammer, thy body beneath the axe, and thy ey es at the point of the sword. May a ll be weighed by th e wisdom of Him who is most great and might y, the Emperor o n Terra who protects all.
 
 #### Aegult Constantinid es Caidin
 
-### Lord Inquisito r, Convenor of th e Calixian Concla ve, Protector of the Haletic Expan ses
+### Lord Inquisito r, Convenor of th e Calixian Conclave, Protector of the Haletic Expan ses
 
 5385777.M41
 
@@ -3068,7 +3068,7 @@ While Acolytes can certainly employ their skills for the Emperor’s work, some 
 
 #### Disarm
 
-You are able to convince others of your honesty and sincerity, paving the way for later lies and betrayal. Various forms of deception become easier after captivating an audience with your charms. A successful Charm Test reduces the Test Difficulty of a subsequent Deceive or Disguise Test by one level. Failure on the roll increases the difficulty by one level. As with Compel from page 226 of The Inquisitor’s Handbook, you may attempt to gain a reduction of two levels by accepting a –20 modifier to your Charm test, but with an appropriate GM- dictated outrage if they discover the deception.
+You are able to convince others of your honesty and sincerity, paving the way for later lies and betrayal. Various forms of deception become easier after captivating an audience with your charms. A successful Charm Test reduces the Test Difficulty of a subsequent Deceive or Disguise Test by one level. Failure on the roll increases the difficulty by one level. As with Compel from page 226 of The Inquisitor’s Handbook, you may attempt to gain a reduction of two levels by accepting a –20 modifier to your Charm test, but with an appropriate GM-dictated outrage if they discover the deception.
 
 #### Chem-Use
 
@@ -4428,7 +4428,7 @@ lore, but her name now attends it. Other hereteks practice it yet, harvesting th
 
 #### Using the Psy-Engine
 
-A militant warded against psychic overspill carries the director wand, whilst a servitor or expendable menial bears the weight of the psy-engine. When the militant triggers the psy-engine to attack, the maddened psykers within are goaded to strike at the closest target indicated by the wand (note that the Psy- Engine effectively never runs out of ammunition and never needs to be “reloaded”). When the wielder activates the Psy- Engine, roll on the following table:
+A militant warded against psychic overspill carries the director wand, whilst a servitor or expendable menial bears the weight of the psy-engine. When the militant triggers the psy-engine to attack, the maddened psykers within are goaded to strike at the closest target indicated by the wand (note that the Psy-Engine effectively never runs out of ammunition and never needs to be “reloaded”). When the wielder activates the Psy-Engine, roll on the following table:
 
 Roll Effect
 
@@ -5081,7 +5081,7 @@ It is entirely possible that as an Inquisitor falls to Radicalism, his Acolytes 
 
 #### The Well of Souls
 
-Within the Tricorn Palace on Scintilla, deep beneath the shaded plazas and ornate walkways, lies an oftforgotten chamber, forever cast in gloom and guarded by tier upon tier of silent, grotesque stone sentries. This is the Well of Souls, and within its depths the pleas and accusations of the most despicable, treacherous—or so posterity would have it—Inquisitors are heard. The accused is bound within the bottom of the well itself, and a jury of his peers sits upon the tiered galleries looking down on him. The floor of the well is paved with red Iocanthan marble, all the better to hide the bloodstain of the executed. It was here that the arch- Radical Bompus Sept was finally brought to justice and executed for his sins against humanity. But it was also here that the trial of the heretical Inquisitor Vilnius Habib took place, whereupon he broke free of his bindings and unleashed a bound daemon upon his peers, slaying 99 Inquisitors and escaping into the warp, never to be seen again.
+Within the Tricorn Palace on Scintilla, deep beneath the shaded plazas and ornate walkways, lies an oftforgotten chamber, forever cast in gloom and guarded by tier upon tier of silent, grotesque stone sentries. This is the Well of Souls, and within its depths the pleas and accusations of the most despicable, treacherous—or so posterity would have it—Inquisitors are heard. The accused is bound within the bottom of the well itself, and a jury of his peers sits upon the tiered galleries looking down on him. The floor of the well is paved with red Iocanthan marble, all the better to hide the bloodstain of the executed. It was here that the arch-Radical Bompus Sept was finally brought to justice and executed for his sins against humanity. But it was also here that the trial of the heretical Inquisitor Vilnius Habib took place, whereupon he broke free of his bindings and unleashed a bound daemon upon his peers, slaying 99 Inquisitors and escaping into the warp, never to be seen again.
 
 <!-- page 219 -->
 

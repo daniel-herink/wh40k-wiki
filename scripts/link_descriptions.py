@@ -39,6 +39,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import repair_spaces  # noqa: E402
+
 PAGE_RE = re.compile(r"^<!-- page (\d+) -->$", re.M)
 STAT_RE = re.compile(r"\b\d*d\d+\s*(?:[+–-]\s*\d+)?\s*[IREX]\b|\bS/[\d–-]*/[\d–-]*|\b\d+(?:\.\d+)?\s?kg\b")
 QUOTE_MAP = str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"', "–": "-", "—": "-"})
@@ -689,6 +692,15 @@ def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None,
                 c = e["categories"][0]
                 e.update(category_heading=c["heading"], category_page=c["page"], category_text=c["text"])
             out.append(e)
+    # words broken over a paragraph or page break ("razor-" / "sharp") meet only here
+    vocab = repair_spaces.cached_vocabulary(d.parent.parent)
+    for e in out:
+        for part in [e] + e["categories"]:
+            for k in ("text", "category_text"):
+                if part.get(k):
+                    part[k] = repair_spaces.repair_text(part[k], vocab)[0]
+        if e.get("text"):
+            e["chars"] = len(e["text"])
     (d / "tables" / f"{rec['slug']}-descriptions.json").write_text(
         json.dumps({"slug": rec["slug"], "line": rec["line"], "descriptions": out}, indent=1, ensure_ascii=False) + "\n")
     used = {(e["page"], compact(e.get("heading") or "")) for e in out if e["match"]}

@@ -239,7 +239,7 @@ Today, I have been greatly honoured by the Departmento Munitorum. I have been pr
 
 Regiments of the Imperial Guard vary widely from one world to the next. Civilization, training, and technology levels are wildly varied from one culture to the next within the Imperium, resulting in forces mounted on horseback and carrying spears next to elite troops bearing advanced grav-chutes deploying from Valkyrie Assault Carriers. Within these parameters, large formations of mechanised infantry are very uncommon within the Imperial Guard.
 
-The reason for this rarity is because the resources required to equip and maintain vast numbers of armoured vehicles are difficult to acquire, even for such personages as Imperial Commanders and Planetary Governors. Typically, gathering so many war machines also requires a pact or agreement with the Adeptus Mechanicus, for it is the Tech- Priests and Enginseers of Mars who ensure that these vehicles can operate (and be repaired should they suffer damage) in the heat of battle.
+The reason for this rarity is because the resources required to equip and maintain vast numbers of armoured vehicles are difficult to acquire, even for such personages as Imperial Commanders and Planetary Governors. Typically, gathering so many war machines also requires a pact or agreement with the Adeptus Mechanicus, for it is the Tech-Priests and Enginseers of Mars who ensure that these vehicles can operate (and be repaired should they suffer damage) in the heat of battle.
 
 The most well-known and renowned of the rare few mechanised infantry regiments in the Imperium are those founded upon the Hive World of Armageddon. Whilst some Imperial Guard formations rely upon horses or other such conventional steeds, the Steel Legions of Armageddon ride into battle as mounted infantry within the hulls of their trusted Chimera Armoured Transports. The high numbers of Chimeras amongst the Steel Legion regiments is due to the highly industrialised nature of their home world.
 
@@ -429,7 +429,7 @@ humour.” scribe to have a sense of not expect an ink-handed “Very well. I di
 
 te 4754a to the Calixis Supply Rou econdary Chronicler of -Cellivar Gehan, S orces on Cepyrsk Imperial Guard f
 
-h p site soon thereafter. Thoug egiments arrived at the dro ne of the Imperial Guard r The commander of o d seen members of the prou nted warriors before, I had mber of the Emperor’s anoi I had never met a me s. and their formation flawles ive, their colours resplendent ade across a portion of the h Scintillan Fusiliers par
+h p site soon thereafter. Thoug egiments arrived at the drone of the Imperial Guard r The commander of o d seen members of the prou nted warriors before, I had mber of the Emperor’s anoi I had never met a me s. and their formation flawles ive, their colours resplendent ade across a portion of the h Scintillan Fusiliers par
 
 d was not at all what I ha ttilan 264th on Cepyrsk lun, the leader of the A Commander Khutu he rupedal riding beasts. T approached on large, quad small cadre of her elite expected. She and a a es, carrying herself with approached one of the crat ally from her steed and Commander slid casu a e drew a long knife from Scintillans’ formality. Sh ce utterly devoid of the casual air of confiden e then hefted the lid. Insid ngs on one of the crates, nd slashed open the bindi scabbard at her belt a k. could not help but step bac ded on me harshly, and I Dropping the lid, she roun were rows of lasguns.
 
@@ -911,9 +911,9 @@ Despite their reputation for avoiding the most brutal of conflicts in favour of 
 
 –Colonel-Commissar Ibram Gaunt
 
-If the Imperial Guard is the so-called “Hammer of the Emperor,” the infamous regiment known as “Gaunt’s Ghosts” finds more in common with the medical scalpel: small, fragile, but incredibly deadly when employed correctly. Its Founding coincides with the complete destruction of the forest-world of Tanith, and this single regiment and its men contain the last living memories and traces of their world. Highly skilled in special operations, the Tanith First-and- Only display exemplary small-unit tactics, brilliant leadership, precise marksmanship, and uncanny stealth skills. All of these abilities were integral to their many achievements during their time of service as part of the Sabbat Crusade, a hard-fought effort to reclaim the worlds that bear that Saint’s name from the forces of Chaos.
+If the Imperial Guard is the so-called “Hammer of the Emperor,” the infamous regiment known as “Gaunt’s Ghosts” finds more in common with the medical scalpel: small, fragile, but incredibly deadly when employed correctly. Its Founding coincides with the complete destruction of the forest-world of Tanith, and this single regiment and its men contain the last living memories and traces of their world. Highly skilled in special operations, the Tanith First-and-Only display exemplary small-unit tactics, brilliant leadership, precise marksmanship, and uncanny stealth skills. All of these abilities were integral to their many achievements during their time of service as part of the Sabbat Crusade, a hard-fought effort to reclaim the worlds that bear that Saint’s name from the forces of Chaos.
 
-Until the events that forged the Tanith First-and- Only, the forest-world of Tanith most notably exported the exceptional “nalwood,” and otherwise went unnoticed amongst the numberless planets of the Imperium. Colonel-Commissar Gaunt arrived to take charge of his troops just in time for disaster to strike Tanith. A splinter Chaos fleet, fleeing from an Imperial victory, descended upon Tanith. Faced with a horrible choice of deploying his unseasoned troops in a hopeless defence of their home world or salvaging what he could, Gaunt chose to withdraw, and the new regiment escaped with just enough time to watch the Chaos ships utterly annihilate their planet.
+Until the events that forged the Tanith First-and-Only, the forest-world of Tanith most notably exported the exceptional “nalwood,” and otherwise went unnoticed amongst the numberless planets of the Imperium. Colonel-Commissar Gaunt arrived to take charge of his troops just in time for disaster to strike Tanith. A splinter Chaos fleet, fleeing from an Imperial victory, descended upon Tanith. Faced with a horrible choice of deploying his unseasoned troops in a hopeless defence of their home world or salvaging what he could, Gaunt chose to withdraw, and the new regiment escaped with just enough time to watch the Chaos ships utterly annihilate their planet.
 
 Despite the trauma of losing their entire home world, the Tanith very quickly saw their first action on the fields of war. The Tanith were tested on brutal battlefields on Blackshard, Becephalon, Fortis Binary, and other worlds. Each time, they acquitted themselves well despite terrible foes and staggering odds, using their specialist skills to pull victories from the jaws of apparent defeat on numerous occasions.
 
@@ -1011,7 +1011,7 @@ Unlike the other two elements of the Ghosts, the Belladon are not united by a sh
 
 #### Creating the Belladon
 
-The simplest mechanical option is to treat members of the former Belladon 81st as members of the Tanith First-and- Only, using all of its rules. However, if the players and the Game Master wish to do so, they can instead treat the Belladon 81st as part of a Mixed Regiment (see page 48) with the Tanith First-and-Only and the Verhastites. In that case, the Tanith count as the Core Regiment and the Belladon use the rules below: Home World: Imperial World Commanding Officer: Maverick Regiment Type: Guerrilla Regiment Doctrines: Chameleoline, Survivalists (Forest) Drawback: Scarred of Loss Total Cost: 12
+The simplest mechanical option is to treat members of the former Belladon 81st as members of the Tanith First-and-Only, using all of its rules. However, if the players and the Game Master wish to do so, they can instead treat the Belladon 81st as part of a Mixed Regiment (see page 48) with the Tanith First-and-Only and the Verhastites. In that case, the Tanith count as the Core Regiment and the Belladon use the rules below: Home World: Imperial World Commanding Officer: Maverick Regiment Type: Guerrilla Regiment Doctrines: Chameleoline, Survivalists (Forest) Drawback: Scarred of Loss Total Cost: 12
 
 <!-- page 33 -->
 
@@ -1363,7 +1363,7 @@ This regiment suffered a humiliating defeat or otherwise had its reputation tarn
 
 #### Doomed
 
-Luck is a fickle mistress, and for some unknown reason she seems to have turned her back on this regiment. Nothing ever seems to go right for these hard-luck troopers, and they are the very definition of the old military aphorism, “Every plan is a good plan until first contact with the God- Emperor’s foes.” Much needed materiel and reinforcements arrive late, incorrect, or not at all, orders are incomplete, intelligence is nearly always wrong and battlefield conditions are worse than expected, and there are a higher number of accidents and foul-ups while in the field. Regiment Points: 7 Dead Soldiers Walking: Members of this regiment cannot Burn Fate Points to survive fatal injuries (see Burning Fate on page 33 of the Only War Core Rulebook). In addition, members of the regiment suffer a –10 penalty on Logistics Tests, and whenever the Squad rolls on Table 6–5: Random Issue Gear (see page 167 of the Only War Core Rulebook), they apply a –20 penalty to the roll. The Game Master should also take this Regimental Drawback into account when designing missions, and he should plan the number of Complications that spring up during the execution of the mission accordingly.
+Luck is a fickle mistress, and for some unknown reason she seems to have turned her back on this regiment. Nothing ever seems to go right for these hard-luck troopers, and they are the very definition of the old military aphorism, “Every plan is a good plan until first contact with the God-Emperor’s foes.” Much needed materiel and reinforcements arrive late, incorrect, or not at all, orders are incomplete, intelligence is nearly always wrong and battlefield conditions are worse than expected, and there are a higher number of accidents and foul-ups while in the field. Regiment Points: 7 Dead Soldiers Walking: Members of this regiment cannot Burn Fate Points to survive fatal injuries (see Burning Fate on page 33 of the Only War Core Rulebook). In addition, members of the regiment suffer a –10 penalty on Logistics Tests, and whenever the Squad rolls on Table 6–5: Random Issue Gear (see page 167 of the Only War Core Rulebook), they apply a –20 penalty to the roll. The Game Master should also take this Regimental Drawback into account when designing missions, and he should plan the number of Complications that spring up during the execution of the mission accordingly.
 
 #### Honour Bound
 
@@ -1609,7 +1609,7 @@ rategy pon her st he leans u s much as analyses a ld tactical Krahe’s co n Maj
 
 ny it. if some de oles, even nks and r an their ra re more th d women a ese men an ership. Th bastic lead and bom
 
-y l will appl y disposa I have at m the data draw with sion I can no conclu mined that ave deter ps that Since I h f anecdotes, scra her a set o ght to gat nstead sou , I have i uardsman d every G to each an accurately
+y l will apply disposa I have at m the data draw with sion I can no conclu mined that ave deter ps that Since I h f anecdotes, scra her a set o ght to gat nstead sou , I have i uardsman d every G to each an accurately
 
 by ered to me tales utt ed sundry ave record facts. I h rave sure cannot eng tatistics ht where s give insig
 
@@ -1617,9 +1617,9 @@ tation nt documen any releva compiling o taken to I have als he Krieg. cently, b
 
 iding tifully avo smen (du rial Guard s of Impe the action regarding could find hip that I r scholars and othe
 
-f course). ssified,” o rked “Cla d to be ma at happene rmation th any info
+f course). ssified,” o rked “Clad to be ma at happene rmation th any info
 
-d- Rough Ri Attilan 4a to the Route 475 s Supply of Calixi hronicler econdary C Gehan, S -Cellivar
+d-Rough Ri Attilan 4a to the Route 475 s Supply of Calixi hronicler econdary C Gehan, S -Cellivar
 
 Cepyrsk 81st on of Krieg th Riders and Dea ers 264th
 
@@ -1807,7 +1807,7 @@ of explosive surprises for
 
 their foes.
 
-M a n y Imperial
+Many Imperial
 
 Guard breachers are first and foremost line troopers, albeit ones
 
@@ -2189,17 +2189,17 @@ Type: Order (Full Action) Cost: 300 xp Effect: The Master of Ordinance’s Comra
 
 Type: Order (Full Action) Cost: 600 xp Effect: The Master of Ordinance can attempt to access ranged support fire from local artillery or even from mighty vessels in orbit, ordering his Comrade to fire a specific flare from his mortar to signal a strike. Once per encounter, so long as his Comrade is equipped with a weapon with the Indirect Quality and the Squad is in a place where an ordinance barrage is possible, the Master of Ordinance may have him fire one of these flares. The Master of Ordinance makes a Challenging (+0) Command Test in place of a Ballistic Skill Test for the attack. 1d5+5 Rounds later, minus one Round per Degree of Success he scored on the Command Test (to a minimum of 1 Round), an artillery strike with the following profile lands on the flare: 3d10+10 X; Pen 16; Blast (2d10+5), Concussive (3). The Master of Ordinance’s Comrade must be out of Cohesion to enact this Order. The Master of Ordinance cannot undertake any Actions with the Attack Subtype during any Turn in which he uses this Order.
 
-Message Sta tus: Highly Clas sified
+Message Sta tus: Highly Classified
 
-To: [Data Lost] From: Advance Operative Veer Report Topic: Confirmation of Redemption Message Conte nt: Target, Sev eran Dominate G eneral Pharthis (known heretic, suspected wi tch), formerly en trenched upon pl anetoid Karcalli a 17/f2/Epsilon, h as been eliminate d as ordered. Ac companying eleme nts requisitioned from the Elysian 233rd assailed the fortress-pla netoid as ordere d, attempting to flush out the target for de livery due justi ce.
+To: [Data Lost] From: Advance Operative Veer Report Topic: Confirmation of Redemption Message Content: Target, Severan Dominate General Pharthis (known heretic, suspected witch), formerly entrenched upon planetoid Karcalli a 17/f2/Epsilon, h as been eliminate d as ordered. Accompanying elements requisitioned from the Elysian 233rd assailed the fortress-pla netoid as ordere d, attempting to flush out the target for de livery due justice.
 
-Following procedure, supp orting forces launched disru ptive, untarget ed bombardments followed by mob ile assaults. In itial assaults p roved unable to breach the defen ces of the Seve ran Dominate for ces, who fought with unnatural resilience. [Data Lost] phen omenon could no t be confirmed. The first wave o f Elysian forces, unable to use their mobility once inside the compound, were routed. One squad survived, including one Se rgeant Raddon.
+Following procedure, supporting forces launched disruptive, untarget ed bombardments followed by mob ile assaults. Initial assaults proved unable to breach the defences of the Seve ran Dominate for ces, who fought with unnatural resilience. [Data Lost] phenomenon could no t be confirmed. The first wave o f Elysian forces, unable to use their mobility once inside the compound, were routed. One squad survived, including one Sergeant Raddon.
 
-22 minutes later , as the second assault began, a transmission ca me from within the fortress using a scrambl ing cipher. Once unscrambled by Tech-Priest Dare t Felliron, the m essage revealed a number of pre cise coordinates and trajectory data to coll apse portions of the planetoid w ith an artillery bombardment so as to expose a di rect path to the General. In abs ence of artiller y, requisitioned a lance strike t o open the path.
+22 minutes later , as the second assault began, a transmission ca me from within the fortress using a scrambl ing cipher. Once unscrambled by Tech-Priest Dare t Felliron, the message revealed a number of precise coordinates and trajectory data to collapse portions of the planetoid w ith an artillery bombardment so as to expose a direct path to the General. In absence of artillery, requisitioned a lance strike t o open the path.
 
-Upon entry into the base, adva nce operatives e ncountered Serge ant Raddon, who had gathered the data and sen t the encoded tr ansmission at th e cost of his squ ad and his arm. R addon’s conditio n was critical.
+Upon entry into the base, advance operatives encountered Sergeant Raddon, who had gathered the data and sen t the encoded transmission at th e cost of his squad and his arm. R addon’s condition was critical.
 
-Confirmed “red emption” of Gene ral Pharthis pers onally. Possible status as a witc h remains unverifie d. Sergeant Raddo n has been taken i nto custody of ad vance operatives and recommen ded for “posthum ous” promotion for his service t o the God-Empero r. Sergeant Raddon to be assessed as a potential co ntinuing asset.
+Confirmed “redemption” of Gene ral Pharthis personally. Possible status as a witch remains unverifie d. Sergeant Raddo n has been taken i nto custody of ad vance operatives and recommended for “posthum ous” promotion for his service t o the God-Empero r. Sergeant Raddon to be assessed as a potential continuing asset.
 
 <!-- page 73 -->
 
@@ -2507,7 +2507,7 @@ other weapon
 
 #### Aptitudes and Equipment
 
-New Aptitudes: Agility, Ballistic Skill, Fellowship, Finesse, Offence, Perception New Talents: Either Heightened Senses (Sight) and Deadeye Shot or Lasgun Volley. Specialist Equipment: Good Craftsmanship Triplex- Pattern lasgun or Good Craftsmanship long-las or Good Craftsmanship missile launcher with 4 krak missiles.
+New Aptitudes: Agility, Ballistic Skill, Fellowship, Finesse, Offence, Perception New Talents: Either Heightened Senses (Sight) and Deadeye Shot or Lasgun Volley. Specialist Equipment: Good Craftsmanship Triplex-Pattern lasgun or Good Craftsmanship long-las or Good Craftsmanship missile launcher with 4 krak missiles.
 
 systems. While every sharpshooter has his favourite weapon, all are well able to use a wide range of different systems, from missile launchers to sniper rifles. Regardless of the weapon being used, the sharpshooter displays a keen ability to locate an enemy, draw a bead on him, and to unleash the killing round at the most opportune moment. The sharpshooter is a master of the doctrine of “one shot, one kill” and can be relied upon to send a single round, bolt or blast towards the heart of an enemy where hundreds, even thousands of rapid fire weapons have missed their mark. When confronted with such a foe, any unit commander worth his commission knows which of his troopers is best suited to
 
@@ -4038,7 +4038,7 @@ A Hesh-pattern Bolt Pistol gains the Unreliable Quality when fired as part of a 
 
 ## FLAME WEAPONS
 
-Nothing quite expresses one’s fanatical piety to the God- Emperor of Mankind quite like bathing his foes in ignited prometheum, their echoing screams the last penance they can pay for their transgressions. As such, many representatives of the Adeptus Ministorum, including the Priests who serve alongside some regiments of the Imperial Guard, make frequent use of these weapons. Flame weapons are also particularly valuable for combat in close quarters, such as in dense jungles and urban environments. To use the flame weapon listed here, a character must have the Weapon Training (Flame) Talent.
+Nothing quite expresses one’s fanatical piety to the God-Emperor of Mankind quite like bathing his foes in ignited prometheum, their echoing screams the last penance they can pay for their transgressions. As such, many representatives of the Adeptus Ministorum, including the Priests who serve alongside some regiments of the Imperial Guard, make frequent use of these weapons. Flame weapons are also particularly valuable for combat in close quarters, such as in dense jungles and urban environments. To use the flame weapon listed here, a character must have the Weapon Training (Flame) Talent.
 
 #### Hades-pattern MkIII Assault Flamer
 
@@ -4464,7 +4464,7 @@ A gun shield provides 4 APs of Cover to the gunner and up to one other individua
 
 Reserved only for elite forces, these archeotech miracles contain sophisticated spoor-sniffers and micro-cogitators linked directly to the attached weapon. These systems inhibit the gun from firing when pointed directly at someone recognised by the micro-cogitators as an ally, making it nigh impossible for the user to shoot his comrades in the swirling confusion of combat, barring an unfortunate ricochet. Spoor targeters are particularly valuable when dealing with close-quarters fire fights, and are rarely assigned to anyone deemed more expendable than the ancient and irreplaceable technology of the targeter itself.
 
-Through an esoteric arcane rite, a spoor targeter can be imprinted with the bio-profiles of up to 10 individuals, a process that takes 10 minutes and a Routine (+20) Tech- Use Test. Once an ally’s signature has been implanted into the targeter, it prevents the attached weapon from triggering so long as there is a risk of hitting that ally. Even if pointed directly at the ally, the weapon’s spirit loyally refuses to fire. A character with a spoor targeter can shoot into melee involving anyone whose bio-profile is loaded into the targeter with no penalty and never hits such individuals when doing so.
+Through an esoteric arcane rite, a spoor targeter can be imprinted with the bio-profiles of up to 10 individuals, a process that takes 10 minutes and a Routine (+20) Tech-Use Test. Once an ally’s signature has been implanted into the targeter, it prevents the attached weapon from triggering so long as there is a risk of hitting that ally. Even if pointed directly at the ally, the weapon’s spirit loyally refuses to fire. A character with a spoor targeter can shoot into melee involving anyone whose bio-profile is loaded into the targeter with no penalty and never hits such individuals when doing so.
 
 Attaching a spoor targeter to a weapon takes one hour and requires a Difficult (–10) Tech-Use Test. Upgrades: Any Pistol, Basic, or Heavy weapon that does not have the Blast or Spray Quality, or any other Quality that would cause it to affect an area rather than a single target. A spoor targeter counts as a sight, and a gun can have only one sight.
 
@@ -4637,7 +4637,7 @@ Though not authorised for such use, a narthecium may be used in melee with the p
 
 Often used by veterans and snipers to defend forward firing positions, and typically deployed in groups, snare mines are simply grenades connected to proximity detonators.
 
-Placing a snare mine requires a Routine (+20) Tech- Use Test and requires one grenade (or other explosive). When a creature of Size (3) or larger approaches within a predetermined distance metres of a snare mine, the grenade detonates with its usual effect. The proximity detonator can be adjusted to trigger at a distance of 1, 2, or 3 metres and can be set with a delay from 0 to 5 Rounds.
+Placing a snare mine requires a Routine (+20) Tech-Use Test and requires one grenade (or other explosive). When a creature of Size (3) or larger approaches within a predetermined distance metres of a snare mine, the grenade detonates with its usual effect. The proximity detonator can be adjusted to trigger at a distance of 1, 2, or 3 metres and can be set with a delay from 0 to 5 Rounds.
 
 Detecting a planted snare mine (before triggering it) requires a Challenging (+0) Awareness Test with a –10 penalty for every Degree of Success the user scored on his Tech-Use Test to plant it.
 
@@ -4912,7 +4912,7 @@ Brittle: Whenever the attacker fails a Weapon Skill Test by a number of Degrees 
 
 –Captain Yonast d’Lancier, 77th Mordian Light Patrol
 
-Since the days of ancient Terra, the cavalry charge has been one of the most impressive displays of battlefield power available to humankind. Be they oddly armed mercenaries on barely trained horses, or ranks of gleaming knights atop sturdy thoroughbreds, the ancient warriors of old could smash through infantry like a melta charge through hull plating, and the sheer psychological effect of such a charge could end battles as quickly as the damage it inflicted. In the endless wars of the 41st Millennium, where tanks and God- Machines stride the battlefield and ships with thousands of crew hang in orbit unleashing megatons of explosive death, the cavalryman and his trusted steed still have a vital role to play.
+Since the days of ancient Terra, the cavalry charge has been one of the most impressive displays of battlefield power available to humankind. Be they oddly armed mercenaries on barely trained horses, or ranks of gleaming knights atop sturdy thoroughbreds, the ancient warriors of old could smash through infantry like a melta charge through hull plating, and the sheer psychological effect of such a charge could end battles as quickly as the damage it inflicted. In the endless wars of the 41st Millennium, where tanks and God-Machines stride the battlefield and ships with thousands of crew hang in orbit unleashing megatons of explosive death, the cavalryman and his trusted steed still have a vital role to play.
 
 ## RIDING UNTO BATTLE
 
@@ -5272,9 +5272,9 @@ WS BS S T Ag Int Per WP Fel
 
 Movement: 8/16/24/48 Wounds: 20 Armour: Toughened hide (3) Total TB: 6 Skills: Awareness (Per). Talents: Iron Jaw, Hardy, Resistance (Heat). Traits: Bestial, Enduring, Natural Armour (3), Natural Weapons, Placid, Quadruped, Size (6), Sturdy, Terrain Master (desert terrain only), Unnatural Strength (2), Unnatural Toughness (2). Weapons: Hooves (Melee; 1d10+7 I; Pen 0; Primitive [7]). Availability: Rare.
 
-Mukaal i Battle field Ro le: Beast of Burden, Combat M ount Associ ated Reg iments: Tallarn Desert Ra iders
+Mukaali Battle field Ro le: Beast of Burden, Combat Mount Associated Regiments: Tallarn Desert Raiders
 
-Diet: He rbivore Safety N otes: Des pite thei r size, Mu kaali are naturall y docile and even skitt ish in ba ttle. Bec ause of t heir size, ex treme cau tion is a dvised fo an r y infantr y units fighting a longside these creature s.
+Diet: He rbivore Safety Notes: Despite thei r size, Mukaali are naturally docile and even skitt ish in ba ttle. Because of t heir size, extreme caution is a dvised fo an r y infantry units fighting a longside these creature s.
 
 <!-- page 142 -->
 
@@ -5378,7 +5378,7 @@ FANTASY FLIGHT GAMES ®
 
 ®
 
-w w w . F a n t a s y F l i g h t g a m e s . c o m
+w w w . Fantasy F l i g h t g a m e s . c o m
 
 <!-- page 145 -->
 

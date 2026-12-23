@@ -45,7 +45,7 @@ _Source: DH1 Core Rulebook, p. 123_
 
 ### Rogue Trader
 
-Years of training allow the Explorer to use a weapon in each hand when needed. When armed with two weapons of the same type, he may spend a Full Action to attack with both. Both tests made to attack with the weapons suffer a –20 penalty (see Chapter IX: Playing the Game for more details on fighting with two weapons). He must possess Two- Weapon Wielder (Melee) and Two-Weapon Wielder (Ballistic) if he wishes to use a gun and hand weapon with this Talent.
+Years of training allow the Explorer to use a weapon in each hand when needed. When armed with two weapons of the same type, he may spend a Full Action to attack with both. Both tests made to attack with the weapons suffer a –20 penalty (see Chapter IX: Playing the Game for more details on fighting with two weapons). He must possess Two-Weapon Wielder (Melee) and Two-Weapon Wielder (Ballistic) if he wishes to use a gun and hand weapon with this Talent.
 
 _Source: RT Core Rulebook, p. 108_
 

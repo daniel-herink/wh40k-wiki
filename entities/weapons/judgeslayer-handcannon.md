@@ -3,7 +3,7 @@ title: "“Judgeslayer” Handcannon"
 slug: judgeslayer-handcannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,6 @@ class: ["Pistol"]
 
 ## Description
 
-All miscreants and lawbreakers fear their nefarious activities coming to the attention of either the Arbites or the local Enforcers. The more desperate among these scum take precautions against such discovery, seeking out Hereteks or backstreet killsmiths and demanding weapons capable of stopping a carapace-armoured Arbitrator in his tracks. Thousands of different conf iscated “Judgeslayer” designs
+All miscreants and lawbreakers fear their nefarious activities coming to the attention of either the Arbites or the local Enforcers. The more desperate among these scum take precautions against such discovery, seeking out Hereteks or backstreet killsmiths and demanding weapons capable of stopping a carapace-armoured Arbitrator in his tracks. Thousands of different confiscated “Judgeslayer” designs
 
 _Source: DH1 Book of Judgement, p. 64_

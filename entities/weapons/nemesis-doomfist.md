@@ -21,7 +21,7 @@ class: ["Melee"]
 
 ## Description
 
-A variants of the Astartes powerf ists found on Dreadnoughts, the Nemesis Doomfist is a massive weapon easily able to crush a man in its grip. Nemesis Doomf ists are only found as part of the Dreadknight battle suit (see page 132). The Nemesis Doomfist adds 1 to the user’s Unnatural Strength modifier for the purposes of calculating damage.
+A variants of the Astartes powerfists found on Dreadnoughts, the Nemesis Doomfist is a massive weapon easily able to crush a man in its grip. Nemesis Doomfists are only found as part of the Dreadknight battle suit (see page 132). The Nemesis Doomfist adds 1 to the user’s Unnatural Strength modifier for the purposes of calculating damage.
 
 _Source: DH1 Daemon Hunter, p. 132_
 

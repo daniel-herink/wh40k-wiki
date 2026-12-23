@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-The Acolyte has mastered the ability to channel his will through the Potentia Coil into a powerful blast of energy that brings the fury of the Omnissiah to all who might stand in his path. On a successful Ballistic Skill Test, he may direct this energy at a single target within 20 metres The attack deals 1d10 plus his Willpower Bonus in Energy Damage, and has the Blast (X) Quality, where X equals the Acolyte’s Willpower Bonus. This counts as a Half Action, and each time the Acolyte uses this Talent, he must first pass a Challenging (+0) Toughness Test or gain a level of Fatigue. Luminen Flare is available to Tech-Priests Rank 5 (Tech- Priest) and above and costs 300 xp.
+The Acolyte has mastered the ability to channel his will through the Potentia Coil into a powerful blast of energy that brings the fury of the Omnissiah to all who might stand in his path. On a successful Ballistic Skill Test, he may direct this energy at a single target within 20 metres The attack deals 1d10 plus his Willpower Bonus in Energy Damage, and has the Blast (X) Quality, where X equals the Acolyte’s Willpower Bonus. This counts as a Half Action, and each time the Acolyte uses this Talent, he must first pass a Challenging (+0) Toughness Test or gain a level of Fatigue. Luminen Flare is available to Tech-Priests Rank 5 (Tech-Priest) and above and costs 300 xp.
 
 _Source: DH1 The Lathe Worlds, p. 58_

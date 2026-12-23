@@ -135,7 +135,7 @@ Capacity (shots): 10 Dam: 1d10+25E Pen: 5 Wt: 16kg Cost: 350 Availability: Very 
 
 A large armoured generator typically configured as a backpack, the man-portable lasgenerator contains kW batteries, capacitor couplings and hardened power cables that plug into an MP Lascannon, providing the massive power it needs to fire. MP Lasgenerators can be recharged, but only by plugging into an Imperial standard power system. While wearing an MP Lasgenerator backpack, a character suffers a -20 penalty to all Agility tests.
 
-#### Multi- Lasgenerator (MP)
+#### Multi-Lasgenerator (MP)
 
 Capacity (shots): 200 Dam: 1d10+3E Pen: 1 Wt: 16kg Cost: 350 Availability: Very Rare A large armoured generator typically configured as a backpack, the man-portable multi-lasgenerator contains kW batteries, capacitor couplings and hardened power cables that plug into an MP multi-laser, providing the massive power it needs to fire. MP Multi-Lasgenerators can be recharged, but only by plugging into an Imperial standard power system. While wearing an MP Multi-Lasgenerator backpack, a character suffers a -20 penalty to all Agility tests.
 
@@ -215,4 +215,4 @@ Cost: 285 Availability: Very Rare Catachan Mk.4 Lascarbine Class: Basic Range: 6
 
 #### References
 
-Much of the ‘fluff’ text taken from; http://wh40k.lexicanum.com/wiki/Las_Weapons#La scannon Much detail taken from discussions found here; http://www.fantasyflightgames.com/ffgforums/posts /list/12946.page Images found here; http://fr.gamesworkshop.com/40k/gardeImperiale/img/lasgun.jpg http://i21.photobucket.com/albums/b272/flyinggoldfish/LasgunMk3a.jpg http://uk.gamesworkshop.com/imperialguard/reference/images/imp erial-guard-vignette.jpg http://i35.photobucket.com/albums/d166/RobinHat/c hem.gif Thanks to TorogTarkdacil for the Kantrael and Lucius Pattern specific weapons; http://www.fantasyflightgames.com/ffgforums/posts /list/0/13694.page#262556
+Much of the ‘fluff’ text taken from; http://wh40k.lexicanum.com/wiki/Las_Weapons#Lascannon Much detail taken from discussions found here; http://www.fantasyflightgames.com/ffgforums/posts /list/12946.page Images found here; http://fr.gamesworkshop.com/40k/gardeImperiale/img/lasgun.jpg http://i21.photobucket.com/albums/b272/flyinggoldfish/LasgunMk3a.jpg http://uk.gamesworkshop.com/imperialguard/reference/images/imp erial-guard-vignette.jpg http://i35.photobucket.com/albums/d166/RobinHat/c hem.gif Thanks to TorogTarkdacil for the Kantrael and Lucius Pattern specific weapons; http://www.fantasyflightgames.com/ffgforums/posts /list/0/13694.page#262556

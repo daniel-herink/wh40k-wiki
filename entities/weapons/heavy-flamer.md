@@ -48,7 +48,7 @@ _Source: DH1 Blood of Martyrs, p. 116_
 
 #### Black Crusade
 
-The heavy flamer is a larger and more c u m b e r s o m e version of the flamer. It is often mounted on vehicles, though it is just reasonable enough in size to be carried by an individual trooper. Any lack of accuracy is more than offset by the wide gout of burning promethium that is almost impossible to dodge. Heavy flamers must be fuelled by backpack fuel canisters— the weight is already part of the weapon profile, but again, the canister must be worn on the user’s back.
+The heavy flamer is a larger and more cumbersome version of the flamer. It is often mounted on vehicles, though it is just reasonable enough in size to be carried by an individual trooper. Any lack of accuracy is more than offset by the wide gout of burning promethium that is almost impossible to dodge. Heavy flamers must be fuelled by backpack fuel canisters— the weight is already part of the weapon profile, but again, the canister must be worn on the user’s back.
 
 _Source: BC Core Rulebook, p. 159_
 

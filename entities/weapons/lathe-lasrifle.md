@@ -23,7 +23,7 @@ class: ["Basic"]
 
 ## Description
 
-Originally derived from an ancient archeotech design, the Integrated Lathe-Lasrifle packs a greater punch than regular Lasguns. The standard weapon of the Crimson Guard, Lathe- Lasrifles are fast becoming a more and more common sight throughout the Calixis Sector.
+Originally derived from an ancient archeotech design, the Integrated Lathe-Lasrifle packs a greater punch than regular Lasguns. The standard weapon of the Crimson Guard, Lathe-Lasrifles are fast becoming a more and more common sight throughout the Calixis Sector.
 
 _Source: DH1 The Lathe Worlds, p. 60 (described under “Integrated Lathe-Lasrifle”)_
 

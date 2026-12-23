@@ -299,7 +299,7 @@ furthest from the gas giant’s surface and thus the reach of the Whisperer, rem
 
 #### Appearance
 
-In appearance, the Whisperers are just like normal Imperial citizens—perfect copies of their previous selves, now completely and irrevocably under the control of the Whisperer. Only when driven to violence and rage do the Whisperers become easy to spot—their eyes turn black as they are filled with Yu’vath Dark- Energy. Otherwise, Whisperers are only detectable by psychic means. Psychic powers that can detect Corruption Points or that can view either a subject’s soul or connection to the warp will work. This means that an Explorer could hold a conversation with a Whisperer, even asking him detailed questions about his life, and he wouldn’t be able to tell he was not interrogating an ordinary Imperial citizen. Whisperers will also never reveal their nature under torture, though they may break and tell their questioners everything about their lives—including any recent seditious activities. It then remains up to the torturer to decide if this is indication of a Whisperer or just a malcontent.
+In appearance, the Whisperers are just like normal Imperial citizens—perfect copies of their previous selves, now completely and irrevocably under the control of the Whisperer. Only when driven to violence and rage do the Whisperers become easy to spot—their eyes turn black as they are filled with Yu’vath Dark-Energy. Otherwise, Whisperers are only detectable by psychic means. Psychic powers that can detect Corruption Points or that can view either a subject’s soul or connection to the warp will work. This means that an Explorer could hold a conversation with a Whisperer, even asking him detailed questions about his life, and he wouldn’t be able to tell he was not interrogating an ordinary Imperial citizen. Whisperers will also never reveal their nature under torture, though they may break and tell their questioners everything about their lives—including any recent seditious activities. It then remains up to the torturer to decide if this is indication of a Whisperer or just a malcontent.
 
 #### GM GUIDANCE: RUNNING
 
@@ -499,7 +499,7 @@ bloody bodies. The Lament will try at least
 
 ")
 
-one major attack against the Explorers however, creating an avalanche of books and scrolls and then sending in a pair of hulking animated spiral pillars. Use the profiles for Dark- Energy statues above. However, increase its Strength by 10 and its Agility by 30. Because of the waist-deep layers of paper and tomes, the Explorers will have their movement halved until they can defeat the snakelike pillars or free themselves from the area. Using flame weapons here is also a very, very bad idea. If the piles of papers ignite and the Explorers do not work quickly to extinguish them, the room becomes engulfed in flame in less than a minute (see page 260 of the ROGUE TRADER Rulebook for the rules of catching on fire).
+one major attack against the Explorers however, creating an avalanche of books and scrolls and then sending in a pair of hulking animated spiral pillars. Use the profiles for Dark-Energy statues above. However, increase its Strength by 10 and its Agility by 30. Because of the waist-deep layers of paper and tomes, the Explorers will have their movement halved until they can defeat the snakelike pillars or free themselves from the area. Using flame weapons here is also a very, very bad idea. If the piles of papers ignite and the Explorers do not work quickly to extinguish them, the room becomes engulfed in flame in less than a minute (see page 260 of the ROGUE TRADER Rulebook for the rules of catching on fire).
 
 #### SCULPTORS NAVE
 
@@ -527,7 +527,7 @@ On learning of the fate of Silence, Speaker Tal will offer a bounty for the retu
 
 #### YU’VATH DARK-ENERGY CONSTRUCTS
 
-Of far greater danger to the Explorers than the hordes of Whisperers infesting Svard are the Yu’vath Dark- Energy Constructs. These are the forgotten weapons of the ancient war that raged across the Expanse during the time of Saint Drusus and the Angevin Crusade. Of these, the Whisperer is the most powerful, an alien battleship shaped from warp energy and dark technology. However, there are others scattered across the system. These include the Dark Lament; a complex warp energy web that the Yu’vath would lay over ground or structures to turn the very environment against their attackers and the Void Wasps; Yu’vath interceptors. For more details on the Yu’vath, refer to page 359 of the ROGUE TRADER Rulebook.
+Of far greater danger to the Explorers than the hordes of Whisperers infesting Svard are the Yu’vath Dark-Energy Constructs. These are the forgotten weapons of the ancient war that raged across the Expanse during the time of Saint Drusus and the Angevin Crusade. Of these, the Whisperer is the most powerful, an alien battleship shaped from warp energy and dark technology. However, there are others scattered across the system. These include the Dark Lament; a complex warp energy web that the Yu’vath would lay over ground or structures to turn the very environment against their attackers and the Void Wasps; Yu’vath interceptors. For more details on the Yu’vath, refer to page 359 of the ROGUE TRADER Rulebook.
 
 ## CoX: TYe :ndfstcial
 

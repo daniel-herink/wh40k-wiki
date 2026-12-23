@@ -22,6 +22,6 @@ sources:
 
 The Tau take much of their military strength from their everadapting technology, and use improvements and innovations to gain an edge on the battlefield.
 
-Once per game session, this character may work to enhance a single piece of technology by making a Hard (–20) Tech- Use Test. If he succeeds, he permanently improves the Craftsmanship of the item from Poor to Common, Common to Good, or Good to Best. The amount of time this upgrade process takes varies by item, based on the GM’s discretion (as obviously, modifying a plasma pistol is a smaller undertaking than completely reengineering a plasma drive).
+Once per game session, this character may work to enhance a single piece of technology by making a Hard (–20) Tech-Use Test. If he succeeds, he permanently improves the Craftsmanship of the item from Poor to Common, Common to Good, or Good to Best. The amount of time this upgrade process takes varies by item, based on the GM’s discretion (as obviously, modifying a plasma pistol is a smaller undertaking than completely reengineering a plasma drive).
 
 _Source: RT taucharacterguide, p. 11_

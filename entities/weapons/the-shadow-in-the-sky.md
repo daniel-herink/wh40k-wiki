@@ -21,6 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-An ancient weapon of the Chapter, the Shadow in the Sky is a long, curved power sword like the talon of a bird. Perfectly balanced and with a razor’s edge, it seems to move with a mind of its own when in the hands of a Raven Guard Battle- Brother. A Battle-Brother that wields the Shadow in the Sky gains the Precise Blow Talent unless he already has it, and a +10 on all Parry Tests (in addition to the +10 for the weapon’s Balanced special quality).
+An ancient weapon of the Chapter, the Shadow in the Sky is a long, curved power sword like the talon of a bird. Perfectly balanced and with a razor’s edge, it seems to move with a mind of its own when in the hands of a Raven Guard Battle-Brother. A Battle-Brother that wields the Shadow in the Sky gains the Precise Blow Talent unless he already has it, and a +10 on all Parry Tests (in addition to the +10 for the weapon’s Balanced special quality).
 
 _Source: DW firstfounding, p. 101 (described under “the Shadow In the Sky (Raven Guard)”)_

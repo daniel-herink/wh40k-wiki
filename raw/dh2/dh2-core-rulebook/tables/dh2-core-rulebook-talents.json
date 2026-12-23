@@ -272,7 +272,7 @@
    "name": "bulging biCePs",
    "page": 124,
    "text": [
-    "Whereas a weaker man might be sent flying by the recoil of a heavy weapon, this Acolyte’s strong physique allows him to remain standing. He can fire a heavy weapon using Semi- Auto Burst or Full Auto Burst without bracing the weapon, and does not suffer the –30 penalty for failing to brace it. In addition, whenever he uses the Heft special use of the Athletics skill (see page 98) he can add +20 to his Athletics skill test to reflect his powerful musculature."
+    "Whereas a weaker man might be sent flying by the recoil of a heavy weapon, this Acolyte’s strong physique allows him to remain standing. He can fire a heavy weapon using Semi-Auto Burst or Full Auto Burst without bracing the weapon, and does not suffer the –30 penalty for failing to brace it. In addition, whenever he uses the Heft special use of the Athletics skill (see page 98) he can add +20 to his Athletics skill test to reflect his powerful musculature."
    ],
    "tier": "2",
    "prerequisites": "Strength 45",
@@ -597,7 +597,7 @@
    "name": "indePendent targeting",
    "page": 129,
    "text": [
-    "The Acolyte has developed his situational awareness to a point where he can fire in two directions within a split second. When firing two weapons as part of a single action (using the Two- Weapon Fighting talent, for example), the character does not need his targets to be within 10 metres of each other."
+    "The Acolyte has developed his situational awareness to a point where he can fire in two directions within a split second. When firing two weapons as part of a single action (using the Two-Weapon Fighting talent, for example), the character does not need his targets to be within 10 metres of each other."
    ],
    "tier": "2",
    "prerequisites": "Ballistic Skill 40",

@@ -261,7 +261,7 @@
     "You are able to focus the firepower of two guns to maximise the impact. When armed with two pistols, you",
     "can fire both simultaneously as a Full Action. Make a single Ballistic Skill Test. On a success, you hit the target with both shots."
    ],
-   "prerequisites": "Agility 40, Two- Weapon Wielder."
+   "prerequisites": "Agility 40, Two-Weapon Wielder."
   },
   {
    "name": "Dual Strike",
@@ -269,7 +269,7 @@
    "text": [
     "You are able to focus your melee attacks to maximise the impact. When armed with two melee weapons, you can attack with both simultaneously as a Full Action. Make a single Weapon Skill Test. On a success, you hit the target with both weapons."
    ],
-   "prerequisites": "Agility 40, Two- Weapon Wielder."
+   "prerequisites": "Agility 40, Two-Weapon Wielder."
   },
   {
    "name": "Electrical Succour",
@@ -360,7 +360,7 @@
    "name": "Frenzy",
    "page": 117,
    "text": [
-    "You can incite yourself into a frothing rage. You must spend one Round psyching yourself up (howling, beating yourself or injecting psychosisinducing drugs). The next round you lose control and go berserk, gaining a +10 bonus to Strength and Willpower but a –10 penalty to Weapon Skill and Intelligence. You must attack the nearest enemy in melee combat and you may not flee, retreat or Parry. When possible, you must use the All- Out Attack Manoeuvre. You remain frenzied for the duration of the combat. Some creatures, particularly certain types of Daemon, do not need to spend a Round inciting the frenzy—they are either permanently Frenzied or can Frenzy at will. Unless you have a Talent that allows you to do so, you may not use Psychic Powers whilst in Frenzy."
+    "You can incite yourself into a frothing rage. You must spend one Round psyching yourself up (howling, beating yourself or injecting psychosisinducing drugs). The next round you lose control and go berserk, gaining a +10 bonus to Strength and Willpower but a –10 penalty to Weapon Skill and Intelligence. You must attack the nearest enemy in melee combat and you may not flee, retreat or Parry. When possible, you must use the All-Out Attack Manoeuvre. You remain frenzied for the duration of the combat. Some creatures, particularly certain types of Daemon, do not need to spend a Round inciting the frenzy—they are either permanently Frenzied or can Frenzy at will. Unless you have a Talent that allows you to do so, you may not use Psychic Powers whilst in Frenzy."
    ]
   },
   {
@@ -395,7 +395,7 @@
    "text": [
     "You are ready for anything when you have a pistol in each hand. When so armed, you reduce the penalty for fighting with two weapons by –10. If you have the Ambidextrous talent, you take no penalty when firing both weapons."
    ],
-   "prerequisites": "Ballistic Skill 40, Two- Weapon Wielder."
+   "prerequisites": "Ballistic Skill 40, Two-Weapon Wielder."
   },
   {
    "name": "Hard Target",
@@ -730,7 +730,7 @@
    "name": "Prosanguine",
    "page": 121,
    "text": [
-    "By an act of will, you speed the workings of your autosanguinators. Once every twelve hours you may make a Tech- Use Test. On a success, you remove 1d5 points of Damage. If you roll a 96-100 however, in addition to failing, you overstrain your implants. They cease to function for one week. For that time you are unable to use this Talent, and gain none of the benefits of the Autosanguine talent. Once the week is over, both Talents are restored. Prosanguination takes ten minutes of meditation and ritual incantation to activate."
+    "By an act of will, you speed the workings of your autosanguinators. Once every twelve hours you may make a Tech-Use Test. On a success, you remove 1d5 points of Damage. If you roll a 96-100 however, in addition to failing, you overstrain your implants. They cease to function for one week. For that time you are unable to use this Talent, and gain none of the benefits of the Autosanguine talent. Once the week is over, both Talents are restored. Prosanguination takes ten minutes of meditation and ritual incantation to activate."
    ],
    "prerequisites": "Autosanguine."
   },

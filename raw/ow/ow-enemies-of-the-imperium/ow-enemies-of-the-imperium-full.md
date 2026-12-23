@@ -187,7 +187,7 @@ es and cowardly fo many pernicious erial Guard face diers of the Imp The loyal s
 
 to be submitted document should regarding this s or comments Any question r of authority fo priate figures or other appro tal Commissars one’s regimen y. ion of your quer horough evaluat succinct and t
 
-If you’ve been given th is guidebook, it probabl y means that I’ve smok ed my last lho. But th at’s good news for you. I left some notes and “corre ctions” in here. Maybe it’ll even help you surv ive. Hopefully you’ll get something more out of this guide than paper to roll lhos. Though it is pretty goo d for that.
+If you’ve been given th is guidebook, it probably means that I’ve smok ed my last lho. But th at’s good news for you. I left some notes and “corre ctions” in here. Maybe it’ll even help you survive. Hopefully you’ll get something more out of this guide than paper to roll lhos. Though it is pretty goo d for that.
 
 That was a joke. Do n’t let the Commissar catch you doing that.
 
@@ -209,21 +209,21 @@ That was a joke. Do n’t let the Commissar catch you doing that.
 
 <!-- page 7 -->
 
-The Infantryman’s G uide to the Spinward F ront Chapter IV , Section I (The Severan Dominate), Sub-Sectio n I (Introdu ction)
+The Infantryman’s Guide to the Spinward Front Chapter IV , Section I (The Severan Dominate), Sub-Sectio n I (Introduction)
 
-The Charge of H umanity
+The Charge of Humanity
 
-Only throug h the providenc e of the Immorta l Emperor may M ankind continue to flourish among the galax y’s vast stars. The wise and the fearful know t o trust in His g uidance and protection , and those who embrace His lit anies and guida nce are certain to stand strong agains t the powers of darkness.
+Only throug h the providence of the Immortal Emperor may M ankind continue to flourish among the galax y’s vast stars. The wise and the fearful know t o trust in His guidance and protection , and those who embrace His litanies and guidance are certain to stand strong against the powers of darkness.
 
 Traitors to th e Emperor
 
-Yet, even as t hose in the Imp erial Guard stand true in His name, there remain some among humanit y’s children wh o have turned from his li ght. Many of t hese fools are overcome by the sin of pri de. They choose to ignore the e vidence, compil ed over the millennia, th at the only tr ue path for salvation is within the p rotection of the God-Emp eror. By the p ower of their ignorance, they proclaim a new path, damning their souls as they forsake the obligations an d responsibiliti es that come with the bles sing of life und er His grace.
+Yet, even as t hose in the Imp erial Guard stand true in His name, there remain some among humanit y’s children wh o have turned from his li ght. Many of t hese fools are overcome by the sin of pride. They choose to ignore the evidence, compiled over the millennia, th at the only tr ue path for salvation is within the protection of the God-Emp eror. By the p ower of their ignorance, they proclaim a new path, damning their souls as they forsake the obligations an d responsibilities that come with the blessing of life und er His grace.
 
-There is no h ope of salvatio n for those who have turned their backs in t his way. Without His guidance, t he traitors are certain to fall to the t emptations that lurk within every shadow. As they damn th eir souls, the misguided al so create a weak ness within the very fabric of the Imperiu m. Unless their heretical ways are quickly term inated, the heresy might s pread to neighbo uring worlds with horrifyin g speed. Soon, vast swaths of the Imperium might be susc eptible to the unholy, lea ding to widespre ad collapse.
+There is no h ope of salvation for those who have turned their backs in t his way. Without His guidance, t he traitors are certain to fall to the temptations that lurk within every shadow. As they damn th eir souls, the misguided al so create a weak ness within the very fabric of the Imperiu m. Unless their heretical ways are quickly term inated, the heresy might spread to neighbouring worlds with horrifying speed. Soon, vast swaths of the Imperium might be susceptible to the unholy, lea ding to widespread collapse.
 
-It is the sacred duty of the Imp erial Guard to return ligh t to shadows cre ated in this way. Our mig hty hammer mus t smite the enemy, so tha t the worlds of the galaxy may once more k now His light. Those who lurk in the darkness remain ever rea dy to exert their influence upon even the most zealous of His childr en, and only b y perpetually shining His light and follo wing His word may we hope to protect ours elves.
+It is the sacred duty of the Imp erial Guard to return light to shadows created in this way. Our mighty hammer mus t smite the enemy, so tha t the worlds of the galaxy may once more k now His light. Those who lurk in the darkness remain ever rea dy to exert their influence upon even the most zealous of His children, and only b y perpetually shining His light and following His word may we hope to protect ours elves.
 
-Yet even as we fight the fallen, we must be aware that thei r very presence may exert a corrupting in fluence upon ou r souls. Look not upon the ir emblems or their banners, for they may contain dark s ymbols, lurking among the scri pt or cleverly concealed within their i conography. Ins tead, employ your weapons mercilessly, and destroy any traces that t he heretic might leave behind. Rather than watching the actions of thy foe, instead foc us upon your com rades. Know that any of you r fellows might fall prey to these influenc es at any time. Be prepared to ignore the bonds of frien dship, for any so corrupted would not hesi tate to exploit such mispl aced loyalty. A solitary stain upon the soul might spread amongst thy brethren like a hideous plagu e. The first sign of corru ption must ever be the last.
+Yet even as we fight the fallen, we must be aware that thei r very presence may exert a corrupting influence upon ou r souls. Look not upon the ir emblems or their banners, for they may contain dark symbols, lurking among the script or cleverly concealed within their i conography. Instead, employ your weapons mercilessly, and destroy any traces that t he heretic might leave behind. Rather than watching the actions of thy foe, instead focus upon your comrades. Know that any of you r fellows might fall prey to these influences at any time. Be prepared to ignore the bonds of friendship, for any so corrupted would not hesitate to exploit such misplaced loyalty. A solitary stain upon the soul might spread amongst thy brethren like a hideous plague. The first sign of corruption must ever be the last.
 
 <!-- page 8 -->
 
@@ -239,7 +239,7 @@ eward The Traitor’s R
 
 path of d turn from the that they shoul was not enough an Dominate, it Among the Sever ctions, ead, by their a al Emperor. Inst ht of the Immort n under the lig eternal salvatio dagger that ing it into a ector, transform the Calixis S to damn all of they sought developed um. For as they e of the Imperi ughout the whol lly extend thro might eventua st devout e Imperium’s mo provided by th sings and grace using the bles their worlds, th those es that came wi d responsibiliti l the duties an failed to fulfiservants, they perium, yalty to the Im pretence of lo maintained the . Even as they most holy gifts number and worlds grew in dings. As their e of their hol resented the siz they misrep s that the eport the succes rlds failed to r f the Severan wo he inhabitants o population, t l support demand additiona hey continued to ered. Instead, t mperium had garn gifts of the I uld have g, when they sho they had sprun erium from which ures of the Imp from the struct ection. s under His prot th of other world support the grow r fair share to been paying thei
 
-rials that e provided mate eir tithes, som t did fulfil th hose worlds tha Even among t r Calixis to the greate goods sent back . Some of the ly contaminated were hopeless sector, deep into the sent such goods f xenos. They wn the touch o sector had kno perium— izens of the Im the unwary cit to contact with y might come in hoping that the themselves hope to defend e who could not ur elderly. Thos ur youths and o including o ey shirked test risk. As th nes at the grea aint were the o against such a t effectively t had two hidden axe tha at us with a traitors struck ibilities, the their respons us from at could prevent and another th us from within, t could corrupt heads: one tha tor had the Calixis Sec ble leaders of he sacred and no elsewhere. If t safely growing have become e threat might iest stages, th ery in its earl sed this treach not recogni ions taken pay for the act st be made to the traitors mu rnicious. Now, even more pe r actions consequences fo must learn the lies. Now, they riends and fami against our f nts. ost loyal serva the Imperium’s m taken against
+rials that e provided mate eir tithes, som t did fulfil th hose worlds tha Even among t r Calixis to the greate goods sent back . Some of the ly contaminated were hopeless sector, deep into the sent such goods f xenos. They wn the touch o sector had kno perium— izens of the Im the unwary cit to contact with y might come in hoping that the themselves hope to defend e who could not ur elderly. Thos ur youths and o including o ey shirked test risk. As th nes at the grea aint were the o against such a t effectively t had two hidden axe tha at us with a traitors struck ibilities, the their respons us from at could prevent and another th us from within, t could corrupt heads: one tha tor had the Calixis Sec ble leaders of he sacred and no elsewhere. If t safely growing have become e threat mightiest stages, th ery in its earl sed this treach not recogni ions taken pay for the act st be made to the traitors mu rnicious. Now, even more pe r actions consequences fo must learn the lies. Now, they riends and fami against our f nts. ost loyal serva the Imperium’s m taken against
 
 rk, and y an obvious ma not always carr the soul does a blemish upon Know well that cal sign of not be a physi eous. There need ceive the right ver seeks to de the enemy e when they n more powerful retic can be eve enos and the he tion, for the x their corrup guises of e access to dis . Some even hav ngly human face dden by a seemi are subtly hi and true us. Be stalwart e as the righteo might masquerad n, so that they Imperial origi e could tion His guidanc he time to ques or even taking t to His truth, f in your loyalty one’s will. ance to corrupt the traitor a ch by permitting path of heresy, lead to the then their re to survive, for if they a these traitors, no mercy for There can be ps beyond. ector and perha of the Calixis S humanity in all certain to doom sacrilege is
 
@@ -707,7 +707,7 @@ Other efforts to obtain raw materials have met with significantly lesser degrees
 
 #### Manufactured Goods
 
-The Severan Dominate has a limited capacity for manufacture. All of it is dependent upon the cooperation of representatives of the Machine Cult. For the most part, the Adeptus Mechanicus have withdrawn their support of the secessionists. In a few cases, manufactorums had to be shut down when key components were destroyed or hidden. In many other cases, unskilled labourers continue to toil in the vast manufactorums without the oversight of the Tech- Priests. Many workers have already lost their lives due to malfunctions caused by negligence and misuse.
+The Severan Dominate has a limited capacity for manufacture. All of it is dependent upon the cooperation of representatives of the Machine Cult. For the most part, the Adeptus Mechanicus have withdrawn their support of the secessionists. In a few cases, manufactorums had to be shut down when key components were destroyed or hidden. In many other cases, unskilled labourers continue to toil in the vast manufactorums without the oversight of the Tech-Priests. Many workers have already lost their lives due to malfunctions caused by negligence and misuse.
 
 To overcome this, the Duke and his advisors have worked to identify individuals who have parted ways with the Adeptus Mechanicus. In many instances, this has left the secessionists dependent upon madmen, who are far more concerned with their own experimentation than the revolution. As the traitors continue to deplete their initial reserve of manufactured goods, they have had to utilise more and more equipment that was assembled without expert oversight. Unless something changes soon, the secessionists might have to find alternative sources for
 
@@ -967,7 +967,7 @@ WS BS S T Ag Int Per WP Fel
 
 40 40 33 36 39 37 38 40 38
 
-Movement: 3/6/9/18 Wounds: 18 Armour: Flak armour (All 4) Total TB: 3 Skills: Athletics (S), Awareness (Per) +10, Command (Fel) +20, Common Lore (Spinward Front, War) (Int), Dodge (Ag), Linguistics (Low Gothic), Navigate (Surface) (Ag), Parry (WS) +10, Scholastic Lore (Tactica Imperialis) (Int) +10, Security (Int), Stealth (Ag), Survival (Per). Talents: Deadeye Shot, Lightning Reflexes, Nerves of Steel, Rapid Reload, Sidearm, Street Fighting, Takedown, Two- Weapon Wielder (Melee, Ranged). Traits: Touched by the Fates (1). Weapons: Bolt pistol (Pistol; 30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Reload Full; Tearing), chainsword (Melee; 1d10+5 R; Pen 2; Balanced, Tearing), 3 Frag Grenades (Thrown; 9m; S/–/–; 2d10 X; Pen 0; Clip 1; Reload –; Blast [3]). Gear: Severan Dominate uniform, basic toolkit, dataslate, 3 reloads for bolt pistol, Severan Soldier’s Guide to Battle, home world memento, standard regimental kit.
+Movement: 3/6/9/18 Wounds: 18 Armour: Flak armour (All 4) Total TB: 3 Skills: Athletics (S), Awareness (Per) +10, Command (Fel) +20, Common Lore (Spinward Front, War) (Int), Dodge (Ag), Linguistics (Low Gothic), Navigate (Surface) (Ag), Parry (WS) +10, Scholastic Lore (Tactica Imperialis) (Int) +10, Security (Int), Stealth (Ag), Survival (Per). Talents: Deadeye Shot, Lightning Reflexes, Nerves of Steel, Rapid Reload, Sidearm, Street Fighting, Takedown, Two-Weapon Wielder (Melee, Ranged). Traits: Touched by the Fates (1). Weapons: Bolt pistol (Pistol; 30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Reload Full; Tearing), chainsword (Melee; 1d10+5 R; Pen 2; Balanced, Tearing), 3 Frag Grenades (Thrown; 9m; S/–/–; 2d10 X; Pen 0; Clip 1; Reload –; Blast [3]). Gear: Severan Dominate uniform, basic toolkit, dataslate, 3 reloads for bolt pistol, Severan Soldier’s Guide to Battle, home world memento, standard regimental kit.
 
 <!-- page 32 -->
 
@@ -1079,31 +1079,31 @@ ades. er frag gren . But I pref reat weapon Belief is a g
 
 <!-- page 36 -->
 
-The Ram paging M enace
+The Rampaging Menace
 
 Even th ough Ork s pose little d anger t o disci besti plined I al and mperial thoughtl Guard t ess sav roopers agery ma , their kes the in m danger dividua ous to ls, who untraine are of d civil weaker w ians. Su ill and ch constit the Im ution t perial han the Guard, a stalwar re in c t soldie onstant rs of danger Ork of fall s will s ing to laughter these s and de lavering vour any hordes civilia . n they creature can over s, for run. Fee they fee l no pit l none f y for t or the hese innocent s they w ould sl ay!
 
 Killing the Ork
 
-Though they ca n be fe lled by mighty weapons extr such a emely re s the n sistant oble la to har sgun, O m. Exper rks are t xenol c ogists ause of have deb their i ated wh ncredibl ether t e clums his is t iness or he a resu aside, lt of it their , but s blasphe uch acad mous ph emic co ysiology ncerns makes mis them di shapen b fficult odies a to kil re vastl l. Thou y inferi gh thei or to th r e perfec image, t form o it is so f humani strange ty as cr and al eated in ien that His their As s organs a uch, me re not w lee atta here on cks are e would an ext expect. remely s b low met e avoide hod for d excep killing t in eme Orks, rgencie and shou s. Furth ld er, tha nervou nks to t s syste heir wo m, they efully u do not nderdeve feel pai loped n the w que ay other stion wh specie ether t s do. In hey feel fact, pain a it is i t all. W n hen Orks limb fr are wo om limb unded, u or other nless th wise ki ey are lled out rent right, t hein hey can ous woun regener ds quick ate from ly. Tho even t roughnes he most s and d c edicatio an save n in pu the life tting su of a c ch beas ivilian, ts to re another st troope r, or ev en a Com missar!
+Though they ca n be fe lled by mighty weapons extr such a emely re s the n sistant oble la to har sgun, O m. Exper rks are t xenol c ogists ause of have deb their i ated wh ncredibl ether t e clums his is t iness or he a resu aside, lt of it their , but s blasphe uch acad mous ph emic co ysiology ncerns makes mis them di shapen b fficult odies a to kil re vastl l. Thou y inferi gh thei or to th r e perfec image, t form o it is so f humani strange ty as cr and al eated in ien that His their As s organs a uch, me re not w lee atta here on cks are e would an ext expect. remely s b low met e avoide hod for d excep killing t in eme Orks, rgencie and shou s. Furth ld er, tha nervou nks to t s syste heir wo m, they efully u do not nderdeve feel pai loped n the w que ay other stion wh specie ether t s do. In hey feel fact, pain a it is i t all. W n hen Orks limb fr are wo om limb unded, u or other nless th wise ki ey are lled out rent right, t hein hey can ous woun regener ds quick ate from ly. Tho even t roughnes he most s and d c edicatio an save n in pu the life tting su of a c ch beas ivilian, ts to re another st trooper, or ev en a Commissar!
 
-Final N otes on the Gre enskinne d Xenos
+Final Notes on the Gre enskinne d Xenos
 
-Saw one fighting without a head today. Guess the guide is righ t this time.
+Saw one fighting without a head today. Guess the guide is right this time.
 
 The Ork s have no cult ure tha t one c ould re gala cognise xy. They in the build n civilis o great ed parts cities, of the make no n art, te o monume ll no st nts, an ories, p d produc lay no m e nothin usic, ra g of val ise ue. Thei be cal r blasph led tha emous re t, is si ligion, milar to if it ca the anc n even estor wo th rship fo e popula und on i ce has f solated orgotte backwat n the li ers, whe ght and re glory o f the Go d-Empero r.
 
-The Gre enskins have no priests, no house s of wor or ship, an litanies d no reco . How t gnisabl hey wors e rites, hip the rituals ir “gods , ” with is beyon no hiera d the un rchy an derstand d no adm ing of inistra the most tion learned These and ex foul cr pansive eatures minds of must si the Im mply be perium. written ar off as e thoug heathen ht of at s and he all. O retics, rks liv when th e in sq ey ualor, i “clans. n wretc ” Ork c hed trib lans ap es they pear to refer be spli to as t along a s cultura pecific l lines, kind of with e brute ach one with un home to ique tr d aits an issolut d instin e groups cts. Wi , as in thin th all othe ese ragt r aspect ag, s of Or the b koid “cu iggest a lture,” nd most might ma savage O kes rig rks rise ht, and to the bi top of t ggest, s heir ric trongest kety pow , and m er stru ost brut cture. T ish of t he he Gree the top nskins i and dec n any tr lares hi ibe qui mself “b ckly ris oss,” an es to ascensi viol on typi ence an cally ex d fratri pedited cide, w through hich is mindless little a more tha nd vici n we ca ous crea n expect tures. from s uch deba sed
+The Greenskins have no priests, no house s of wor or ship, an litanies d no reco . How t gnisabl hey worse rites, hip the rituals ir “gods , ” with is beyon no hiera d the un rchy an derstand d no adm ing of inistra the most tion learned These and ex foul cr pansive eatures minds of must si the Im mply be perium. written ar off as e thoug heathen ht of at s and he all. O retics, rks liv when th e in sq ey ualor, i “clans. n wretc ” Ork c hed trib lans ap es they pear to refer be spli to as t along a s cultura pecific l lines, kind of with e brute ach one with un home to ique tr d aits an issolut d instin e groups cts. Wi , as in thin th all othe ese ragt r aspect ag, s of Or the b koid “cu iggest a lture,” nd most might ma savage O kes rig rks rise ht, and to the bi top of t ggest, s heir ric trongest kety pow , and m er stru ost brut cture. T ish of t he he Gree the top nskins i and dec n any tr lares hi ibe qui mself “b ckly ris oss,” an es to ascensi viol on typi ence an cally ex d fratri pedited cide, w through hich is mindless little a more tha nd vici n we ca ous crea n expect tures. from s uch debased
 
-Despite their o bvious s hortcomi ngs, th ese crea rudim tures h entary ave some understa how com nding o e to po f milit ssess a ary tech re nology, lics fro likely m the I through mperium theft of Manki of sacr nd. The ed learned no wisd adepts om as t of the o how t Machine his stra Cult off nge stat er up e of aff Orks airs ca posses me about s the a , but it bility t is cert o opera ain tha te and m t odify ( fortific if not t ations, ruly co armour, nstruct) weapons ramsha , and ev ckle en vehic les.
+Despite their obvious s hortcomi ngs, th ese crea rudim tures h entary ave some understa how com nding o e to po f milit ssess a ary tech re nology, lics fro likely m the I through mperium theft of Manki of sacr nd. The ed learned no wisd adepts om as t of the o how t Machine his stra Cult off nge stat er up e of aff Orks airs ca posses me about s the a , but it bility t is cert o opera ain tha te and m t odify ( fortific if not t ations, ruly co armour, nstruct) weapons ramsha , and ev ckle en vehicles.
 
-Regretta bly, Ork s are en demic t o many w orlds in haras the Spi sing lo nward Fr yal popu ont, inf lations esting t left vul hem and nerable Se by the veran D spiteful ominate. and fut It is t ile acti he Imper ons of t ial Guar he d’s sacr wherev ed charg er they e to dis encounte patch th r them, ese cre driving atures both th of ese bea the many sts and innocen the Seve t worlds ran Dom that th inate of ey have f invaded is a wo . Every rld that world fr can co eed from ntribute these x to cas enos ting ou behin t the be d Duke trayers Severus and her the Trai etics r tor and allying returni ng the Spinward Front to the e verlasti ng
+Regretta bly, Ork s are endemic t o many w orlds in haras the Spi sing lo nward Fr yal popu ont, inf lations esting t left vul hem and nerable Se by the veran D spiteful ominate. and fut It is t ile acti he Imper ons of t ial Guar he d’s sacr wherev ed charg er they e to dis encounte patch th r them, ese cre driving atures both th of ese bea the many sts and innocen the Seve t worlds ran Dom that th inate of ey have f invaded is a wo . Every rld that world fr can co eed from ntribute these x to cas enos ting ou behin t the be d Duke trayers Severus and her the Trai etics r tor and allying returning the Spinward Front to the e verlasti ng
 
-peace a nd prosp erity th at it o nce enjo yed as p art of the Impe rium of Mankind .
+peace a nd prosperity th at it o nce enjoyed as p art of the Impe rium of Mankind .
 
-Commissa riat Memo MXXVII to Troopers in the Spinw ard Front:
+Commissariat Memo MXXVII to Troopers in the Spinward Front:
 
-The primit ive technolog y of the Ork s is largely stolen from s uperior forc es (including theft or s even the Im ecurity laps perial Guar es). Orks ine d, usually d vitably defac ue to e and befou l any machi ne with whic contra h they inter ptions const act. Do not ructed, modi attempt to o fied, or in cl perate any ose proximit y to these br utes, lest the lash depraved an out and cau d tormented se spiritual machine sp harm or exp irits within losive death . Report any individual C tampering w ommissar an ith such dev d Departm ices to the r ento Munito egimental rum represe ntative for d iscretionary punishmen t and/or rei nforcement r equisition fo rms.
+The primitive technology of the Ork s is largely stolen from superior forces (including theft or s even the Im ecurity laps perial Guar es). Orks ine d, usually d vitably defac ue to e and befou l any machine with whic contra h they inter ptions const act. Do not ructed, modi attempt to o fied, or in cl perate any ose proximity to these br utes, lest the lash depraved an out and cau d tormented se spiritual machine sp harm or exp irits within losive death . Report any individual C tampering w ommissar an ith such dev d Departm ices to the r ento Munito egimental rum representative for d iscretionary punishment and/or reinforcement requisition fo rms.
 
 Save your arm. Don’t touch it.
 
@@ -1117,7 +1117,7 @@ Save your arm. Don’t touch it.
 
 –Col. Christoff, 526th Valhallan Ice Warriors
 
-The following chapter expands on information presented in the Only War Core Rulebook regarding the great Waaagh! led by Warlord Grimtoof the Git- Slaver. This chapter contains a list of some of the worlds currently under the thrall of the Git-Slaver, detailed outlines of the relations between the Greenskins and the various power factions within this region of the Periphery (all of them defined by violence), and a discussion of the long-term goals, strategies, and battlefield tactics used by the Waaagh! in this particular theatre of war. Waaagh! Grimtoof is one of the most dangerous foes for the Imperial Guard in the Spinward Front, and this chapter is designed to help the Game Master present the rampaging Greenskins in all their brutal glory.
+The following chapter expands on information presented in the Only War Core Rulebook regarding the great Waaagh! led by Warlord Grimtoof the Git-Slaver. This chapter contains a list of some of the worlds currently under the thrall of the Git-Slaver, detailed outlines of the relations between the Greenskins and the various power factions within this region of the Periphery (all of them defined by violence), and a discussion of the long-term goals, strategies, and battlefield tactics used by the Waaagh! in this particular theatre of war. Waaagh! Grimtoof is one of the most dangerous foes for the Imperial Guard in the Spinward Front, and this chapter is designed to help the Game Master present the rampaging Greenskins in all their brutal glory.
 
 At the end of the chapter is a list of new Ork NPCs, including the powerful Warboss and the mechanically gifted Mekboy, as well as a listing of the various Ork clans. This information is provided for Game Masters and players to add a further layer of detail to the dangerous region of space they inhabit, to flesh out worlds they might visit, and to give their enemies distinct traits and personalities.
 
@@ -2779,7 +2779,7 @@ WS BS S T Ag Int Per WP Fel
 
 9 47 49 35 37 66 33 34 33 39
 
-Movement: 9/18/27/54 Wounds: 12 Armour: Wych suit (3 All). Total TB: 3 Skills: Acrobatics (Ag) +10, Awareness (Per), Dodge (Ag), Parry (WS), Operate (Surface) +20, Tech-Use (Int) +10. Talents: Ambidextrous, Catfall, Hard Target, Nerves of Steel, Rapid Reaction. Traits: Dark Sight, Unnatural Agility (3). Weapons: Jetbike blade-vanes (Melee; 1d10+7 R; Pen 4; Unwieldy, Hit-and-Run Only†), jetbike-mounted splinter rifle (Front-Facing; 100m; S/3/5; 1d10+2 R; Pen 3; Clip 200; Reload 2 Full; Toxic [2]) or jetbike-mounted blaster (Front- Facing; 75m; S/–/–; 3d10+7 E; Pen 4; Clip –; Reload –; Lance), Wych Knife (Melee; 1d5+5 R; Pen 0; Balanced). †Hit-and Run-Only: This weapon is mounted on the Reaver jetbike itself, and can only be used as part of the Hit and Run vehicle action (see page 273 of the Only War Core Rulebook). Gear: Reaver jetbike (see pages 361–362 of the Only War Core Rulebook), grisly trophies.
+Movement: 9/18/27/54 Wounds: 12 Armour: Wych suit (3 All). Total TB: 3 Skills: Acrobatics (Ag) +10, Awareness (Per), Dodge (Ag), Parry (WS), Operate (Surface) +20, Tech-Use (Int) +10. Talents: Ambidextrous, Catfall, Hard Target, Nerves of Steel, Rapid Reaction. Traits: Dark Sight, Unnatural Agility (3). Weapons: Jetbike blade-vanes (Melee; 1d10+7 R; Pen 4; Unwieldy, Hit-and-Run Only†), jetbike-mounted splinter rifle (Front-Facing; 100m; S/3/5; 1d10+2 R; Pen 3; Clip 200; Reload 2 Full; Toxic [2]) or jetbike-mounted blaster (Front-Facing; 75m; S/–/–; 3d10+7 E; Pen 4; Clip –; Reload –; Lance), Wych Knife (Melee; 1d5+5 R; Pen 0; Balanced). †Hit-and Run-Only: This weapon is mounted on the Reaver jetbike itself, and can only be used as part of the Hit and Run vehicle action (see page 273 of the Only War Core Rulebook). Gear: Reaver jetbike (see pages 361–362 of the Only War Core Rulebook), grisly trophies.
 
 <!-- page 93 -->
 
@@ -2833,29 +2833,29 @@ Though more fragile than other vehicles of its scale, its speed and agility make
 
 <!-- page 95 -->
 
-The Infantryman’s Guide to the Spinward Front Chapter V , Section VI II (Other Pe rnicious Xeno s), Sub-Secti on II (The K root)
+The Infantryman’s Guide to the Spinward Front Chapter V , Section VI II (Other Pernicious Xeno s), Sub-Secti on II (The K root)
 
-Commissariat M emo MCCXXVIII to Troopers in the Spinwa rd Front:
+Commissariat M emo MCCXXVIII to Troopers in the Spinward Front:
 
-Kroot are notoriou s scavengers, of both fle sh and metal, and often seek to steal the advanc ed weaponry of superior forces, such as the Imperial Guard. Kroot often carr y arms with complex ar cano-mechanisms and m achine spirits well beyo nd their primal ken. Such contraptions, no matte r how potent or useful th ey might seem, must be relinquished to one’s reg imental Enginseers for ritua l purification and dism antling. Any Guardsma n possessing or in excess ive proximity to such de vices will be subject to execution and/or punishment for tech-heresy at the discre tion of the regiment’s En ginseers.
+Kroot are notorious scavengers, of both fle sh and metal, and often seek to steal the advanced weaponry of superior forces, such as the Imperial Guard. Kroot often carry arms with complex ar cano-mechanisms and machine spirits well beyond their primal ken. Such contraptions, no matte r how potent or useful th ey might seem, must be relinquished to one’s regimental Enginseers for ritual purification and dism antling. Any Guardsman possessing or in excess ive proximity to such de vices will be subject to execution and/or punishment for tech-heresy at the discretion of the regiment’s Enginseers.
 
 Identifying t he Kroot
 
-Recognisable by their wiry, emaci ated frames, sic kly brownish-gre en hides, and the spiny quills sprouti ng from their ug ly, beaked heads , the Kroot see m on the surface little more than beas ts. However, thi s bestial appear ance belies thei r depraved intel ligence. The most rep ulsive aspect of these xenos is their ghoulish habit of eating the dead, devouring t he flesh of th eir foes. Imper ial xenologists theorise that this vile custom is fuelle d by the primal superstitions o f the Kroot, whi ch erroneously s uggest that they can steal the essence o f their foes by co nsuming their fle sh and organs. Fortunat ely, this practice makes the Kroot e asy to identify b y the stench fr om the rotting flesh they so greedily con sume.
+Recognisable by their wiry, emaciated frames, sickly brownish-gre en hides, and the spiny quills sprouti ng from their ug ly, beaked heads , the Kroot see m on the surface little more than beasts. However, thi s bestial appear ance belies thei r depraved intelligence. The most repulsive aspect of these xenos is their ghoulish habit of eating the dead, devouring t he flesh of th eir foes. Imper ial xenologists theorise that this vile custom is fuelled by the primal superstitions o f the Kroot, whi ch erroneously suggest that they can steal the essence o f their foes by consuming their fle sh and organs. Fortunately, this practice makes the Kroot easy to identify b y the stench fr om the rotting flesh they so greedily consume.
 
 They seem to have a strong sense of smell. Attacking from downwind is a bad idea.
 
-Telltale Sign s of Kroot in the F ield
+Telltale Sign s of Kroot in the Field
 
-As bestial car rion feeders, the Kroot rely on su rprise rather than a ny real strength of arms or stalwart cour age. Fortunately, there are five o bvious and unmis takable signs of a Kroot infestation or impending amb ush, as listed here :
+As bestial carrion feeders, the Kroot rely on surprise rather than a ny real strength of arms or stalwart courage. Fortunately, there are five obvious and unmistakable signs of a Kroot infestation or impending ambush, as listed here :
 
-This scribe has never be en in the fie ld, let alone hunted Kroot. Igno re these “sig ns.” Just liste n for scream ing.
+This scribe has never be en in the field, let alone hunted Kroot. Ignore these “signs.” Just listen for scream ing.
 
--The stench of t he carcasses the y devour -Shed quills (p ossibly toxic, do not touch) -Beak marks i n nearby foliage -Caches of g nawed bones and sundry offal -Pungent sp oor
+-The stench of t he carcasses the y devour -Shed quills (possibly toxic, do not touch) -Beak marks i n nearby foliage -Caches of g nawed bones and sundry offal -Pungent spoor
 
-Dispatching Kro ot in the Empero r’s Name
+Dispatching Kroot in the Empero r’s Name
 
-Should a Kroot force ambush you in spite of you r precautions, d o not panic or flee. Kroot c an smell fear, a nd are driven i nto a bloodlust by it. Instead, hold firm and fire your weapo n at them. Loud recitation of the Litanies of Duty and Smiting can also help to d rive Kroot back , as they are kno wn to be afraid of loud noises. If you are blesse d with artiller y support, the v ery sound of its righteous thun der can often d rive the Kroot a way like panick ed Grox. Be cau tious not to let your desire to spill their foul xeno s blood up close with your own hands overwhe lm you, however, as the Emperor ’s holy shells are liable to obl iterate you as well as the xeno s if called down too near your o wn position.
+Should a Kroot force ambush you in spite of you r precautions, d o not panic or flee. Kroot c an smell fear, a nd are driven i nto a bloodlust by it. Instead, hold firm and fire your weapon at them. Loud recitation of the Litanies of Duty and Smiting can also help to drive Kroot back , as they are kno wn to be afraid of loud noises. If you are blessed with artillery support, the v ery sound of its righteous thunder can often drive the Kroot a way like panicked Grox. Be cautious not to let your desire to spill their foul xeno s blood up close with your own hands overwhelm you, however, as the Emperor ’s holy shells are liable to obliterate you as well as the xeno s if called down too near your o wn position.
 
 Kroot are wiry, but they’re much stronger than they look. Their beaks are also very sharp. Watch out for the beak.
 
@@ -4153,7 +4153,7 @@ Until the end of its next Turn, members of the Formation ignore the penalties fo
 
 Action: Half Subtype: Concentration Description: The Kroot are masters of adaptability and of reading the changing tides of battle, and Kroot Shapers embody this flexibility above even the rest of their kindred.
 
-Once per encounter, the Overseer of a Kroot Mercenary Formation may choose a single Talent, Trait, or Faction- Specific Command of any enemy or ally whose flesh they have tasted (including the Faction-Specific Commands of opposing forces) and make a Challenging (+0) Survival Test. If the Overseer succeeds, each member of the Formation gains access to this Talent, Trait, or Faction- Specific Command until the end of the encounter.
+Once per encounter, the Overseer of a Kroot Mercenary Formation may choose a single Talent, Trait, or Faction-Specific Command of any enemy or ally whose flesh they have tasted (including the Faction-Specific Commands of opposing forces) and make a Challenging (+0) Survival Test. If the Overseer succeeds, each member of the Formation gains access to this Talent, Trait, or Faction-Specific Command until the end of the encounter.
 
 <!-- page 135 -->
 
@@ -4247,7 +4247,7 @@ Although Veteran Talents are broken down by the specific foes against whom they 
 
 Table 4-1: Tier 2 Veteran Talents
 
-Talent Prerequisites Aptitude 1 Aptitude 2 Benefit Armour- Breaker
+Talent Prerequisites Aptitude 1 Aptitude 2 Benefit Armour-Breaker
 
 BS 35, Common Inflict +2 Critical Damage when firing Ballistic Skill Finesse Lore (Tech) upon Vehicles. Battlefield Awareness
 

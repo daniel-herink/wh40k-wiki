@@ -137,7 +137,7 @@ Nasi ignored him and the auspex. Her eyes followed the beam in search of targets
 
 Their initial search of the lavish state room had uncovered only a pair of eviscerated servants amidst torn furniture; after what the trio had witnessed earlier, no one batted an eye at the corpses. The room itself seemed just as dead, unlit like the rest of this level of Hive Desoleum and quiet save for the soft liquid sounds of a silverfall curtain along one wall.
 
-Sophronia turned, though, and glared at the red-robed Tech- Priest. “As much as can be,” she snarled, golden fire quickly forming a corona around her grey-haired head. “The Warp doesn’t allow for the precious ‘certainty’ you worship.” She caught herself, and gave a long sigh. “My apologies, Isen,” she said, pulling the flames back within her. “It’s been a trying day.”
+Sophronia turned, though, and glared at the red-robed Tech-Priest. “As much as can be,” she snarled, golden fire quickly forming a corona around her grey-haired head. “The Warp doesn’t allow for the precious ‘certainty’ you worship.” She caught herself, and gave a long sigh. “My apologies, Isen,” she said, pulling the flames back within her. “It’s been a trying day.”
 
 That was an understatement, Nasi thought, but kept silent. They were all in bad shape after fighting through a hive gone mad.
 
@@ -255,9 +255,9 @@ On the other hand, the breach can be as small as a single mind. Human psykers cr
 
 ### Inquisitor Quixos
 
-The tale of Inquisitor Quixos is the quintess ential tragedy of Inquisition, the fall of a great hero into the trap of hubris, corruption, treac hery, and damnation. A great champion and protector of humanity in his prime, it was Q uixos’ cursed fate to be wounded by a Daemon that left a fragment of itself near his heart, slowly twisting him from within. Quix os did not resist the change but chos e to embrace it, foolish ly believing that he could channel and master the power leak ing into him.
+The tale of Inquisitor Quixos is the quintess ential tragedy of Inquisition, the fall of a great hero into the trap of hubris, corruption, treachery, and damnation. A great champion and protector of humanity in his prime, it was Q uixos’ cursed fate to be wounded by a Daemon that left a fragment of itself near his heart, slowly twisting him from within. Quix os did not resist the change but chose to embrace it, foolish ly believing that he could channel and master the power leak ing into him.
 
-By the time Inq uisitor Gregor Eisenhor n tracked him to his lair, Quixos w as corrupted beyond physical recognition, surrounded by insane psykers and pet abom inations he had bound into Daemon hosts and even into th e sword he carried. He had lost all s ight of his calling, spr eading treachery within the Inquisition and co mmitting atrocities su ch as the Spatian Gate disaster to fu rther his aim of accum ulating psykers and Warp-tainted artefacts. And yet even at the moment of his execution, Quixos in sisted to Inquisitor Eise nhorn that he alone was on the right p ath, able to turn the W arp back on itself and save the Imperium.
+By the time Inq uisitor Gregor Eisenhor n tracked him to his lair, Quixos w as corrupted beyond physical recognition, surrounded by insane psykers and pet abominations he had bound into Daemon hosts and even into th e sword he carried. He had lost all s ight of his calling, spreading treachery within the Inquisition and committing atrocities su ch as the Spatian Gate disaster to further his aim of accum ulating psykers and Warp-tainted artefacts. And yet even at the moment of his execution, Quixos insisted to Inquisitor Eise nhorn that he alone was on the right p ath, able to turn the W arp back on itself and save the Imperium.
 
 <!-- page 9 -->
 
@@ -327,15 +327,15 @@ When knowledge is power, the short step from acquiring such lore to using it see
 
 ### Gregor Eis enhorn
 
-One of the most famous Inquisitors curre ntly active and one of t he most controversial, Eis enhorn began his career in the Ordo Xenos until his encounter with the alien Warpgrimoire known as the Necroteuch brou ght him onto the trail of the corrupted Inquis itor Quixos. Eisenhorn pu rsued and unmasked th e deranged Inquisitor, finally killing the traitor in single combat .
+One of the most famous Inquisitors currently active and one of t he most controversial, Eis enhorn began his career in the Ordo Xenos until his encounter with the alien Warpgrimoire known as the Necroteuch brought him onto the trail of the corrupted Inquis itor Quixos. Eisenhorn pursued and unmasked th e deranged Inquisitor, finally killing the traitor in single combat .
 
-That was many years ago, however. O nce respected, even lionised, Gregor E isenhorn has himself drifted into Radicalism within the Ordo Malleus, and exists onl y in the fringes of Impe rial society. He is know n to consort freely w ith the Daemonhost Cherubael, an ent ity he once considered a mortal enemy, and is believed to have added Warpcraft to his alread y formidable psychic gifts. His fellow Inq uisitors now wonder if his agenda, whatever it may now be, is leading him to become every bit the danger t hat Quixos once was. .
+That was many years ago, however. O nce respected, even lionised, Gregor E isenhorn has himself drifted into Radicalism within the Ordo Malleus, and exists onl y in the fringes of Impe rial society. He is know n to consort freely w ith the Daemonhost Cherubael, an ent ity he once considered a mortal enemy, and is believed to have added Warpcraft to his already formidable psychic gifts. His fellow Inquisitors now wonder if his agenda, whatever it may now be, is leading him to become every bit the danger t hat Quixos once was. .
 
 <!-- page 12 -->
 
 ### Gideon Raveno r
 
-A former Acolyte of Gregor Eisenhorn, Ravenor’s body was all but destroyed in the Spatian Gate a trocity that was the catalyst for Eisenhorn’s pursuit of Quixos. While his phy sical self was reduced to a husk of flesh cocooned in a sop histicated life-support chair, Ravenor’s brilliant mind and pow erful psychic gifts were untouched. He went on to a long career as an active Inquisitor, battling both daemonic manifestations and cabals of human traitors, and also became known as a philosopher, scholar, a nd poet. Despite his many distinctions, Ravenor has never q uite escaped the shadow of his former master. While it appe ars that the two have parted ways and have even clashed over their growing differences, Ravenor is widely believed to still be in contac t, and possibly in league, with Eisenhorn, and the deepening suspicions conc erning Eisenhorn are starting to spread to his protégé as wel l.
+A former Acolyte of Gregor Eisenhorn, Ravenor’s body was all but destroyed in the Spatian Gate a trocity that was the catalyst for Eisenhorn’s pursuit of Quixos. While his physical self was reduced to a husk of flesh cocooned in a sophisticated life-support chair, Ravenor’s brilliant mind and powerful psychic gifts were untouched. He went on to a long career as an active Inquisitor, battling both daemonic manifestations and cabals of human traitors, and also became known as a philosopher, scholar, a nd poet. Despite his many distinctions, Ravenor has never quite escaped the shadow of his former master. While it appears that the two have parted ways and have even clashed over their growing differences, Ravenor is widely believed to still be in contact, and possibly in league, with Eisenhorn, and the deepening suspicions concerning Eisenhorn are starting to spread to his protégé as well.
 
 After abstract knowledge comes concrete practices and forbidden artefacts. While Inquisitors of the Ordo Malleus and their Acolytes diligently study how to obliterate the creations of the Warp, inanimate as well as “living,” many artefacts come into their hands that for whatever reason they cannot simply destroy. Some are made so powerfully that it is beyond the Inquisition’s abilities to unmake them, while some are too dangerous to destroy—there are cases on record of such efforts going horribly wrong, freeing bound Daemons or creating rifts into the Immaterium. Such items must be kept safely sealed away. But just as with knowledge, such things eat at the memory, becoming a source of fascination. From burning books and sealing away artefacts, an Inquisitor starts to rationalise sparing Warp-tainted trappings from destruction, then keeping them for study, then secretly hiding them from his colleagues, and then adding items to his Warp-touched collections by increasingly foul means.
 
@@ -403,7 +403,7 @@ Only two decades after the first such marriage, the entire region was turned on 
 
 ### Torquema da Cotea z
 
-This infamous Inqui sitor trusts no authorit y or judgement but his own, using his rank, ruthless will, and fearsome intelligence to build a sector-spanni ng army of military fo rces, spy rings, and material resources all personally loyal on ly to himself. Coteaz is a notoriously stern Pu ritan who burned his m aster for the most superficial researches into Warp manipulat ion, but what no one knows is that ev en his adamantine reso lve has started to weak en. His shadowy private empire has been the wo rk of a lifetime, and some worry that even Coteaz might be tempted with unnatura l means to extend his life and service, no matter the cost to his soul.
+This infamous Inqui sitor trusts no authority or judgement but his own, using his rank, ruthless will, and fearsome intelligence to build a sector-spanni ng army of military forces, spy rings, and material resources all personally loyal on ly to himself. Coteaz is a notoriously stern Puritan who burned his m aster for the most superficial researches into Warp manipulation, but what no one knows is that ev en his adamantine resolve has started to weak en. His shadowy private empire has been the wo rk of a lifetime, and some worry that even Coteaz might be tempted with unnatural means to extend his life and service, no matter the cost to his soul.
 
 <!-- page 16 -->
 
@@ -453,7 +453,7 @@ C
 
 ### The Grey Knights
 
-These Space Ma rines of the Ordo Mall eus’ Chamber Militant are amongst the mightiest soldiers, and deadliest psykers, that humanity has produced. So puissant are the Grey Knights that they mo re commonly operate not in companies but in in dividual squads. The Chapter only masses in greater strength to m eet the direst calamity, such as the Daem on Primarch Angron’s manifestation in the F irst Armageddon War. Th e Grey Knights are the swiftest spear and the keenest sword at a n Inquisitor’s call. Alt hough the vainer amon g the Ordo Malleus mig ht tell themselves they h ave this Chapter at their command, the truth is that they are extending invitations to the knights of Ti tan, not issuing summo ns.
+These Space Marines of the Ordo Mall eus’ Chamber Militant are amongst the mightiest soldiers, and deadliest psykers, that humanity has produced. So puissant are the Grey Knights that they mo re commonly operate not in companies but in individual squads. The Chapter only masses in greater strength to meet the direst calamity, such as the Daemon Primarch Angron’s manifestation in the First Armageddon War. Th e Grey Knights are the swiftest spear and the keenest sword at a n Inquisitor’s call. Although the vainer among the Ordo Malleus might tell themselves they h ave this Chapter at their command, the truth is that they are extending invitations to the knights of Ti tan, not issuing summons.
 
 The forms that the enemies of the Ordo Malleus of the Askellon Sector take are manifold and their sins as varied and numerous as the Daemons of the Warp. The end result should any of their heresies ever reach fruition is invariably the same, however, and the journey each takes towards such an end depends greatly upon which of the four great powers of the Immaterium the cult chooses to beseech for the power to achieve its invariably deluded goals. While entire forbidden libraries of past, present, and even future heresies exist, their essential characteristics boil down to which of the four Ruinous Powers is the source.
 
@@ -525,9 +525,9 @@ Slaanesh is the Ruinous Power associated with excess, transgression, and depravi
 
 But it is not only the bored scions of the lords and ladies of Askellon who find their souls ensnared by the Dark Prince. Those who seek perfection in their craft or trade might also fall victim to Slaanesh in what amounts to a faint echo of the long-passed doom of the Eldar species. Artists are often driven souls, and the most obsessive can be tempted to seek ever greater expression and thereby find themselves exploring paths no sane mind can comprehend. Warriors too can find themselves so entrapped, a fate said to have befallen so lauded a class as the III Legiones Astartes—the Emperor’s Children—during the Horus Heresy. Across the sector, countless warrior confraternities hone their martial skills, seeking unattainable heights of perfection. From savage feral worlders to the duelling clans of the high-hive aristocracy, warrior classes gather, often in secret, to master their calling, invariably driven to attain perfection in the quest to defeat their foes. Inevitably, this crosses the line into obsession, following which the mores of normality are cast aside and all barriers are torn down. In the grips of transgression, the damned soul is already dedicated to Slaanesh, whether he knows it or not.
 
-### Inquisit or Co venant
+### Inquisit or Covenant
 
-The driven and charismat ic Covenant is the foremost of a movement of young firebrand Inquisitors em erging from t he Ordo Malleu s conclaves of the galactic So uth, focused no t on the broad Imper ium but upon t he ranks of the Inquisition itsel f. Initially dismi ssed as over-zea lous novices p romoted too ea rly, Covenant a nd his colleagu es have answere d this cynicism with brutal purges o f their brethren. Rumour has it that their crusa de through their own corridors of power is a reaction to a s eries of betrayals along the sout hern rim, where Inquisitors gave in to despair in the depths of the Second Tyranni c War and turn ed to forbidden arts to comba t the menace of Hive Fleet Kr aken. There are even claims of a se cret pact where in the young an d hot-blooded Inquisitors swor e to punish the crimes of the old and misgui ded, and that C ovenant renamed himself for tha t pact to honour it. B ut he and his fe llows refuse to discuss their pas ts, only the wor k they have yet to do and the justice they hav e yet to mete out.
+The driven and charismatic Covenant is the foremost of a movement of young firebrand Inquisitors emerging from t he Ordo Malleus conclaves of the galactic So uth, focused no t on the broad Imper ium but upon t he ranks of the Inquisition itself. Initially dismissed as over-zea lous novices promoted too ea rly, Covenant a nd his colleagues have answered this cynicism with brutal purges o f their brethren. Rumour has it that their crusade through their own corridors of power is a reaction to a series of betrayals along the southern rim, where Inquisitors gave in to despair in the depths of the Second Tyrannic War and turn ed to forbidden arts to combat the menace of Hive Fleet Kraken. There are even claims of a secret pact where in the young an d hot-blooded Inquisitors swore to punish the crimes of the old and misguided, and that Covenant renamed himself for tha t pact to honour it. B ut he and his fellows refuse to discuss their pas ts, only the wor k they have yet to do and the justice they hav e yet to mete out.
 
 <!-- page 22 -->
 
@@ -1007,7 +1007,7 @@ What defines a Crusader is his dedication to battling the unholy. Consequently, 
 
 Sergeant Cassara Novia served for many years as an armswoman aboard the Navy cruiser Unyielding Triumph. During this time, she pitted her shock maul and suppression shield against pirates, alien raiders, and even Chaos reavers. In each battle, she fought with courage and skill, leading her squad to hold the corridors of the vessel against boarders, or leading attacking forces to take enemy ships. Her greatest test, however, came with the most feared of events that might befall a voidship—a Gellar field failure. As Daemons of the Warp swarmed the ship, many of the crew succumbed to madness and mutation even before falling to the unholy claws and blades of the attackers.
 
-Most of the Unyielding Triumph’s crew were helpless against the daemonic onslaught. Yet Novia’s faith held firm, and she rallied her armsmen to defend the ship’s enginarium as Enginseers and Tech-Adepts frantically beseeched the Omnissiah to restore the protective Gellar Field. Novia held the line against the unholy creatures long enough for a strange group of passengers to reach the enginarium, powerful individuals who were able to hold back the daemonic tide with esoteric weapons and abilities as the Tech- Priests completed their work. In the aftermath, many of the crew faced mind-wiping or execution for what they had seen, but the intimidating leader of the mysterious group offered Novia another path. Now, she travels the sector, pitting her faith and shield against the Daemon wherever it may be found.
+Most of the Unyielding Triumph’s crew were helpless against the daemonic onslaught. Yet Novia’s faith held firm, and she rallied her armsmen to defend the ship’s enginarium as Enginseers and Tech-Adepts frantically beseeched the Omnissiah to restore the protective Gellar Field. Novia held the line against the unholy creatures long enough for a strange group of passengers to reach the enginarium, powerful individuals who were able to hold back the daemonic tide with esoteric weapons and abilities as the Tech-Priests completed their work. In the aftermath, many of the crew faced mind-wiping or execution for what they had seen, but the intimidating leader of the mysterious group offered Novia another path. Now, she travels the sector, pitting her faith and shield against the Daemon wherever it may be found.
 
 For many Crusaders, the only way to properly serve the Emperor is to seek out and smite Daemons and witches at every opportunity. This especially holds true whenever single combat is possible, as here a Crusader can pit himself and his skills against the foulest of Mankind’s enemies. To create such a character, the player should look to advancing the Crusader’s martial skills, but also ensure the character knows the dangers his enemy poses and can withstand the terrifying nature of these foes.
 
@@ -1239,13 +1239,13 @@ Ifl
 
 86-00
 
-Half 5 Full 10 Charge 15 Run 30 Threat 31 Class Melee F i s t s
+Half 5 Full 10 Charge 15 Run 30 Threat 31 Class Melee Fists
 
 SB Rng — RoF — Dmg 1d10+6 (I)
 
 Pen 0 Clip — Rld — Wt — Avl — Special: Life Drain
 
-P s y k-O u t G r e n a d e (3) Class Thrown Rng 18m
+Psyk-O u t Grenade (3) Class Thrown Rng 18m
 
 sbx3 RoF S/–/– Dmg 1d10 (X)
 
@@ -1269,7 +1269,7 @@ Psychic Abomination: A Culexus Assassin is an Untouchable (see page 91 of the Da
 
 • Culexus Psyocculum: This scanner allows the assassin to detect that which is obscured by psychic powers, and grants a +20 bonus to Awareness and Scrutiny tests used to locate a psychically hidden individual or object. • Arcane Eye: The Animus Speculum can be used to fire a deadly beam of negative Warp energy, designed to eradicate creatures connected to the Immaterium. This blast of potent negative energy inflicts terrible damage on psykers, Daemons, and other psychically active entities, but causes no harm to other targets. It draws energy from psykers, becoming more powerful with every nearby Warp-connected creature. Against targets with the Psyker or Daemonic trait, the Arcane Eye fires with the following weapon profile:
 
-Class Pistol A r c a n e E y e
+Class Pistol Arcane E y e
 
 Rng 50m RoF S/–/† Dmg 1d10+6 (E)
 
@@ -1341,7 +1341,7 @@ Ifl
 
 71-85
 
-Half 2 Full 4 Charge 6 Run 12 Threat 37 C l a w s Class Melee
+Half 2 Full 4 Charge 6 Run 12 Threat 37 Claws Class Melee
 
 4+SB Rng — RoF — Dmg 1d10+13 (R)
 
@@ -2166,7 +2166,7 @@ Prerequisite: Psy raging 4
 
 Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: When a character is set on fire by this power, the damage he suffers from the flames counts as having the Sanctified quality.
 
-Psychic Bolt C l e a n s i n g F l a m e
+Psychic Bolt Cleansing Flame
 
 Rng 5m x PR Dmg 1d10+PR+WPB (E) Pen 0
 
@@ -2290,7 +2290,7 @@ Prerequisite: Psy rating 5
 
 Action: Full Action Focus Power: Hard (–20) Willpower test Range: Self Sustained: Full Action Subtype: Attack, Concentration Effect: Each round the psyker sustains Holocaust, he emits a psychic blast centred on himself. He is not affected by the blast, but each turn the psyker sustains the power he suffers 1d10+psy rating Energy damage, ignoring armour and Toughness bonus.
 
-Psychic Blast H o l o c a u s t
+Psychic Blast Holocaust
 
 Rng Self Dmg 1d10xPR (E) Pen 0
 
@@ -2350,7 +2350,7 @@ Prerequisite: 10 Corruption points
 
 Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: Any character who suffers damage from Dark Flame must succeed at an Easy (+30) Willpower test or gain 1 Corruption point for each degree of failure.
 
-Psychic Bolt D a r k F l a m e
+Psychic Bolt Dark Flame
 
 Rng 5m x PR Dmg 1d10+PR+CB (E) Pen CB
 
@@ -3010,7 +3010,7 @@ Maximum Binding Strength
 
 There are two primary ways to utilise Daemonhosts created by the warband: as NPCs or as Reinforcement Characters. An NPC Daemonhost might accompany the warband on its missions, likely remaining in hiding until such time as its powers are needed. A Reinforcement Character Daemonhost would likewise probably remain in a secluded, even shielded, spot except in direst circumstances. Having a Daemonhost nearby can cause many problems, as such creatures are almost never subtle. Utilising a Daemonhost marks the Acolytes as heretics and enemies of the Imperium in the eyes of most Inquisitors and others who know of such abominations, such as the Grey Knights.
 
-Daemonhosts make for uneasy allies. The GM should keep in mind that the Daemonhost likely harbours nothing but ill will towards the Acolytes, and seeks to intentionally misinterpret orders to the greatest extent it can. It might alternatively be bemused as it has foreseen the horrible fate that awaits its “masters” as a result of his actions. The lesser its degree of binding, the more latitude a Daemonhost has in its behaviour and idiosyncrasies; this applies both to acting on orders and to voicing its own thoughts. A Thrice- Bound Daemonhost might be stoically silent and act only when ordered to, while a Once-Bound Daemonhost might cajole or taunt the Acolytes and take the initiative in situations—either to the warband’s relief or detriment.
+Daemonhosts make for uneasy allies. The GM should keep in mind that the Daemonhost likely harbours nothing but ill will towards the Acolytes, and seeks to intentionally misinterpret orders to the greatest extent it can. It might alternatively be bemused as it has foreseen the horrible fate that awaits its “masters” as a result of his actions. The lesser its degree of binding, the more latitude a Daemonhost has in its behaviour and idiosyncrasies; this applies both to acting on orders and to voicing its own thoughts. A Thrice-Bound Daemonhost might be stoically silent and act only when ordered to, while a Once-Bound Daemonhost might cajole or taunt the Acolytes and take the initiative in situations—either to the warband’s relief or detriment.
 
 #### Daemonhost Reinforcement Characters
 
@@ -3580,7 +3580,7 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 6 H a n d-L a s l o c k Class Pistol
+Half 3 Full 6 Charge 9 Run 18 Threat 6 Hand-Laslock Class Pistol
 
 Rng 25m RoF S/–/– Dmg 1d10+4 (E)
 
@@ -3652,7 +3652,7 @@ Ifl
 
 71-85
 
-Half 3 Full 6 Charge 9 Run 18 Threat 10 C l a w s a n d T e e t h Class Melee
+Half 3 Full 6 Charge 9 Run 18 Threat 10 C l a w s a n d Teeth Class Melee
 
 SB Rng — RoF — Dmg 1d10+3 (R)
 
@@ -3826,7 +3826,7 @@ Nexum is dominated by the vast prison-fortresses which define its value to the I
 
 Most prisons on Nexum are effectively work camps, where prisoners live in cells or dormitories during their brief rest periods. They don crude, repeatedly-patched, and unreliable breather suits and are herded (usually at a run) towards the surface of the world where they hack raw minerals from the bare rock.
 
-There are about thirty prisons of various sizes on Nexum. Each is like a city, with its own internal culture, society, and purpose. The largest are the six main confinement and processing work camps adjacent to the planet’s meagre central starport. Operated directly by the Nexum Combine, tens of thousands of prisoners are brought to these largely subterranean facilities for assessment as candidates for more specialist gaols every month, each operated by various sinister Imperial agencies. Such facilities include Processing Centre Theta-Kappa 686, an Adeptus Mechanicus structure which actively seeks out physically healthy but mentally infirm prisoners, with the purpose of converting them into more useful servitors through a series of operations designed to remove higher brain functions and integrate the prisoner into specialist mining equipment. Theta- Kappa's "product" is then returned to work, newly efficient; this is humanity reduced to its bare functionality, a Mechanicum ideal, and the facility is widely respected and emulated throughout the Askellian Adeptus Mechanicus. Prisoners fear relocation to the facility above all else, and commit the vilest and basest acts to ensure that others transfer in their place.
+There are about thirty prisons of various sizes on Nexum. Each is like a city, with its own internal culture, society, and purpose. The largest are the six main confinement and processing work camps adjacent to the planet’s meagre central starport. Operated directly by the Nexum Combine, tens of thousands of prisoners are brought to these largely subterranean facilities for assessment as candidates for more specialist gaols every month, each operated by various sinister Imperial agencies. Such facilities include Processing Centre Theta-Kappa 686, an Adeptus Mechanicus structure which actively seeks out physically healthy but mentally infirm prisoners, with the purpose of converting them into more useful servitors through a series of operations designed to remove higher brain functions and integrate the prisoner into specialist mining equipment. Theta-Kappa's "product" is then returned to work, newly efficient; this is humanity reduced to its bare functionality, a Mechanicum ideal, and the facility is widely respected and emulated throughout the Askellian Adeptus Mechanicus. Prisoners fear relocation to the facility above all else, and commit the vilest and basest acts to ensure that others transfer in their place.
 
 Other notorious prisons include “the Pit,” a gigantic open cast mine seven kilometres across and two kilometres deep, bordered by a broad, spiraling ramp which lazily circles into the steaming heart of the mine. Along this ramp creeps “the Beast,” a mobile ore-processing facility crudely repurposed into a nightmarish prison by the use of dozens of cell-trailers dragged behind it on vast carraiges. With a dozen tracks the size of battle tanks, the Beast is an ancient wonder—a filthy, stained, priceless treasure from humanity’s technological past. Every work cycle, thousands of prisoners are routed from within their cages by use of shockchain flails, handed picks, and propelled past the Beast into the heart of the pit, there to hack away at the face of the excavation until their hearts give out.
 
@@ -3908,7 +3908,7 @@ Ifl
 
 71-85
 
-Half 3 Full 6 Charge 9 Run 18 Threat 3 Class Melee S h i v
+Half 3 Full 6 Charge 9 Run 18 Threat 3 Class Melee Shiv
 
 SB Rng — RoF — Dmg 1d10+3 (R)
 
@@ -3974,7 +3974,7 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 6 S t u b R e v o l v e r Class Pistol
+Half 3 Full 6 Charge 9 Run 18 Threat 6 Stub Revolver Class Pistol
 
 Rng 25m RoF S/–/– Dmg 1d10+3 (I)
 
@@ -4046,13 +4046,13 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 6 H a n d C a n n o n R e v o l v e r Class Pistol
+Half 3 Full 6 Charge 9 Run 18 Threat 6 Hand Cannon Revolver Class Pistol
 
 Rng 30m RoF S/–/– Dmg 1d10+e (I)
 
 Pen 2 Clip 6 Rld 1 Full Wt 3.5 Kg Avl SC Special: Reliable
 
-S h o c k-C h a i n F l a i l Class Melee 2+SB Rng 3m RoF — Dmg 1d10+5 (R)
+Shock-Chain Flail Class Melee 2+SB Rng 3m RoF — Dmg 1d10+5 (R)
 
 Pen 0 Clip — Rld — Wt 4 Kg Avl RA
 
@@ -4116,7 +4116,7 @@ Ossuar is governed by the Creed of Remembrance, the world’s Adeptus Ministorum
 
 As the seat of power in the Thule Sub-Sector, Ossuar is a critically important world for the Adeptus Ministorum. From here, the Ecclesiarchy coordinates the activities of the diocese across this region. As befits such an important world, Ossuar is spectacularly appointed with grand cathedrals, triumphal arches, colossal statues, gleaming bell towers, and a hundred other splendours to celebrate the glory of the Emperor and Askellon’s saints.
 
-Life on Ossuar revolves around the honouring of Askellon’s past. From the grand statues of generals and clerics to the tombs of the saints, reminders of history are everywhere. The cathedrals and basilicas of Ossuar house numberless relics, collected from across the sector throughout its history. The surface cannot contain them all, and so there are also oribiting necropoli and hollowedout asteroids to display the remains of the sanctified dead and treasures from earlier eras. Likewise, the past is often the topic of the sermons of Arch-Cardinal Konseig and the world’s many priests, who exhort the world’s citizens and visitors to emulate the heroes and saints of old in these troubled times. The Arch- Cardinal’s sermons are vox-cast across the planet, in order that all of Ossuar’s citizens and pilgrims might hear his words and draw inspiration from them.
+Life on Ossuar revolves around the honouring of Askellon’s past. From the grand statues of generals and clerics to the tombs of the saints, reminders of history are everywhere. The cathedrals and basilicas of Ossuar house numberless relics, collected from across the sector throughout its history. The surface cannot contain them all, and so there are also oribiting necropoli and hollowedout asteroids to display the remains of the sanctified dead and treasures from earlier eras. Likewise, the past is often the topic of the sermons of Arch-Cardinal Konseig and the world’s many priests, who exhort the world’s citizens and visitors to emulate the heroes and saints of old in these troubled times. The Arch-Cardinal’s sermons are vox-cast across the planet, in order that all of Ossuar’s citizens and pilgrims might hear his words and draw inspiration from them.
 
 ### Home World:
 
@@ -4300,7 +4300,7 @@ Ifl
 
 71-85
 
-Half 3 Full 6 Charge 9 Run 18 Threat 66 Class Melee C l a w e d F i s t s
+Half 3 Full 6 Charge 9 Run 18 Threat 66 Class Melee Clawed Fists
 
 SB Rng — RoF — Dmg 1d10+8 (R)
 
@@ -4412,7 +4412,7 @@ Ifl
 
 71-85
 
-Half 3 Full 6 Charge 9 Run 18 Threat 8 C o m p a c t L a s p i s t o l Class Pistol
+Half 3 Full 6 Charge 9 Run 18 Threat 8 Compact Laspistol Class Pistol
 
 Rng 20m RoF S/2/– Dmg 1d10+1(E)
 
@@ -4568,13 +4568,13 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 14 C u s t o m L a s p i s t o l Class Pistol
+Half 3 Full 6 Charge 9 Run 18 Threat 14 Custom Laspistol Class Pistol
 
 Rng 20m RoF S/3/– Dmg 1d10+3 (E)
 
 Pen 2 Clip 30 Rld Half Wt 2 Kg Avl VR Special: Reliable
 
-F o r c e S t a f f Class Melee PR+SB Rng 3m RoF — Dmg 1d10+5 (E)
+Force Staff Class Melee PR+SB Rng 3m RoF — Dmg 1d10+5 (E)
 
 2+PR Pen 5 Clip — Rld — Wt 2 Kg Avl ER
 
@@ -4782,7 +4782,7 @@ Ifl
 
 71-85
 
-Half 5 Full 10 Charge 15 Run 30 Threat 100 H e l l f o r g e d B l a d e Class Melee
+Half 5 Full 10 Charge 15 Run 30 Threat 100 H e l l f o r g e d Blade Class Melee
 
 8+SB Rng — RoF — Dmg 1d10+19 (R)
 
@@ -4974,7 +4974,7 @@ Ifl
 
 71-85
 
-Half 5 Full 10 Charge 15 Run 30 Threat 19 H e l l b l a d e Class Melee
+Half 5 Full 10 Charge 15 Run 30 Threat 19 Hellblade Class Melee
 
 9+SB Rng — RoF — Dmg 1d10+16 (R)
 
@@ -5044,7 +5044,7 @@ Ifl
 
 71-85
 
-Half 5 Full 10 Charge 15 Run 30 Threat 25 H e l l b l a d e Class Melee
+Half 5 Full 10 Charge 15 Run 30 Threat 25 Hellblade Class Melee
 
 9+SB Rng — RoF — Dmg 1d10+17 (R)
 
@@ -5152,7 +5152,7 @@ Ifl
 
 71-85
 
-Half 8 Full 16 Charge 24 Run 48 Threat 18 T e e t h a n d C l a w s Class Melee
+Half 8 Full 16 Charge 24 Run 48 Threat 18 T e e t h a n d Claws Class Melee
 
 2+SB Rng — RoF — Dmg 1d10+10 (R)
 
@@ -5230,7 +5230,7 @@ Ifl
 
 71-85
 
-Half 6 Full 12 Charge 18 Run 36 Threat 20 H o r n s a n d H o o v e s Class Melee
+Half 6 Full 12 Charge 18 Run 36 Threat 20 H o r n s a n d Hooves Class Melee
 
 SB Rng — RoF — Dmg 1d10+10 (I)
 
@@ -5332,13 +5332,13 @@ Ifl
 
 86-00
 
-Half 8 Full 16 Charge 24 Run 48 Threat 98 G r e a t A x e o f K h o r n e Class Melee
+Half 8 Full 16 Charge 24 Run 48 Threat 98 Great A x e o f Khorne Class Melee
 
 15+SB Rng — RoF — Dmg 3d10+36 (R)
 
 Pen 12 Clip — Rld — Wt 32 Kg Avl UN Special: Power Field, Proven (4), Unbalanced
 
-A x e o f K h o r n e Class Melee
+A x e o f Khorne Class Melee
 
 5+SB Rng — RoF — Dmg 2d10+26 (R)
 
@@ -5354,7 +5354,7 @@ Pen 4 Clip — Rld — Wt 8 Kg Avl UN
 
 Special: Blast (3), Concussive (4), Flexible, Inaccurate
 
-L a s h o f K h o r n e Class Melee
+L a s h o f Khorne Class Melee
 
 4+SB Rng 16m RoF — Dmg 1d10+25 (R)
 
@@ -5548,7 +5548,7 @@ Ifl
 
 71-85
 
-Half 5 Full 10 Charge 15 Run 30 Threat 18 C l a w s Class Melee
+Half 5 Full 10 Charge 15 Run 30 Threat 18 Claws Class Melee
 
 2+SB Rng — RoF — Dmg 1d10+6 (R)
 
@@ -5620,7 +5620,7 @@ Ifl
 
 71-85
 
-Half 5 Full 10 Charge 15 Run 30 Threat 28 C l a w s Class Melee
+Half 5 Full 10 Charge 15 Run 30 Threat 28 Claws Class Melee
 
 2+SB Rng — RoF — Dmg 1d10+7 (R)
 
@@ -5688,13 +5688,13 @@ Ifl
 
 86-00
 
-Half 4 Full 8 Charge 12 Run 24 Threat 22 Class Basic W a r p f l a m e
+Half 4 Full 8 Charge 12 Run 24 Threat 22 Class Basic Warpflame
 
 Rng 20m RoF –/–/6 Dmg 1d10+3 (E)
 
 Pen 4 Clip — Rld — Wt — Avl — Special: Flame, Spray, Warp Weapon
 
-F i e r y C l a w s Class Melee SB Rng — RoF — Dmg 1d10+4 (R)
+Fiery Claws Class Melee SB Rng — RoF — Dmg 1d10+4 (R)
 
 Pen 1 Clip — Rld — Wt — Avl —
 
@@ -5782,7 +5782,7 @@ Ifl
 
 71-85
 
-Half 8 Full 16 Charge 24 Run 48 Threat 25 W a r p J a w s Class Melee
+Half 8 Full 16 Charge 24 Run 48 Threat 25 Warp Jaws Class Melee
 
 6+SB Rng — RoF — Dmg 1d10+10 (R)
 
@@ -5860,7 +5860,7 @@ Ifl
 
 71-85
 
-Half 9 Full 18 Charge 27 Run 54 Threat 100 S t a f f o f C h a n g e Class Melee
+Half 9 Full 18 Charge 27 Run 54 Threat 100 S t a f f o f Change Class Melee
 
 SB Rng — RoF — Dmg 2d10+12 (E)
 
@@ -5992,13 +5992,13 @@ Ifl
 
 86-00
 
-Half 4 Full 8 Charge 12 Run 24 Threat 13 C l a w s Class Melee
+Half 4 Full 8 Charge 12 Run 24 Threat 13 Claws Class Melee
 
 SB Rng — RoF — Dmg 1d10+5 (R)
 
 Pen — Clip — Rld — Wt — Avl — Special: Toxic (3)
 
-T e n t a c l e s Class Melee 5+SB Rng 3m RoF — Dmg 1d10+10 (I)
+Tentacles Class Melee 5+SB Rng 3m RoF — Dmg 1d10+10 (I)
 
 Pen 0 Clip — Rld — Wt — Avl —
 
@@ -6070,7 +6070,7 @@ Ifl
 
 71-85
 
-Half 6 Full 12 Charge 18 Run 36 Threat 18 Class Melee P l a g u e S w o r d
+Half 6 Full 12 Charge 18 Run 36 Threat 18 Class Melee Plague Sword
 
 7+SB Rng — RoF — Dmg 1d10+13 (R)
 
@@ -6136,13 +6136,13 @@ Ifl
 
 86-00
 
-Half 4 Full 8 Charge 12 Run 24 Threat 31 V o m i t A t t a c k Class Pistol
+Half 4 Full 8 Charge 12 Run 24 Threat 31 Vomit Attack Class Pistol
 
 Rng 5m RoF S/–/– Dmg 1d10+2 (E)
 
 Pen 4 Clip — Rld — Wt — Avl — Special: Corrosive, Spray, Toxic (3)
 
-V i r u l e n t P l a g u e S w o r d Class Melee 7+SB Rng — RoF — Dmg 1d10+15 (R)
+Virulent Plague Sword Class Melee 7+SB Rng — RoF — Dmg 1d10+15 (R)
 
 Pen 0 Clip — Rld — Wt 7 Kg Avl UN
 
@@ -6206,7 +6206,7 @@ Ifl
 
 71-85
 
-Half 5 Full 10 Charge 15 Run 30 Threat 79 G r e a t P l a g u e S w o r d Class Melee
+Half 5 Full 10 Charge 15 Run 30 Threat 79 Great Plague Sword Class Melee
 
 7+SB Rng — RoF — Dmg 2d10+17 (R)
 
@@ -6370,7 +6370,7 @@ Ifl
 
 71-85
 
-Half 5 Full 10 Charge 15 Run 30 Threat 17 P i n c e r C l a w s Class Melee
+Half 5 Full 10 Charge 15 Run 30 Threat 17 Pincer Claws Class Melee
 
 4+SB Rng — RoF — Dmg 1d10+8 (R)
 
@@ -6506,7 +6506,7 @@ Ifl
 
 71-85
 
-Half 6 Full 12 Charge 18 Run 36 Threat 30 P i n c e r C l a w s Class Melee
+Half 6 Full 12 Charge 18 Run 36 Threat 30 Pincer Claws Class Melee
 
 4+SB Rng — RoF — Dmg 1d10+9 (R)
 
@@ -6530,7 +6530,7 @@ psychic power on that foe.
 
 71-85
 
-Half 9 Full 27 Charge 27 Run 54 Threat 24 P i n c e r C l a w s Class Melee
+Half 9 Full 27 Charge 27 Run 54 Threat 24 Pincer Claws Class Melee
 
 4+SB Rng — RoF — Dmg 1d10+8 (R)
 
@@ -6604,13 +6604,13 @@ Ifl
 
 86-00
 
-Half 16 Full 32 Charge 48 Run 96 Threat 22 P i n c e r C l a w s Class Melee
+Half 16 Full 32 Charge 48 Run 96 Threat 22 Pincer Claws Class Melee
 
 SB Rng — RoF — Dmg 1d10+5 (R)
 
 Pen 3 Clip — Rld — Wt — Avl — Special: Razor Sharp
 
-T a i l S t i n g e r Class Melee
+Tail Stinger Class Melee
 
 SB Rng — RoF — Dmg 1d10+5 (R)
 
@@ -6618,7 +6618,7 @@ Pen 1 Clip — Rld — Wt — Avl —
 
 Special: Toxic (4)
 
-T o n g u e L a s h Class Melee
+Tongue Lash Class Melee
 
 SB Rng — RoF — Dmg 1d10+5 (I)
 
@@ -6694,7 +6694,7 @@ Half 10 Full 20 Charge 30 Run 60 Threat 85 Class Melee Æ t h e r b l a d e
 
 Pen 4 Clip — Rld — Wt — Avl — Special: Flexible, Lance, Power Field
 
-P i n c e r C l a w s Class Melee 4+SB Rng — RoF — Dmg 1d10+14 (R)
+Pincer Claws Class Melee 4+SB Rng — RoF — Dmg 1d10+14 (R)
 
 Pen 6 Clip — Rld — Wt — Avl — Special: Crippling (6), Hallucinogenic (3), Razor Sharp, Tearing
 
@@ -6820,13 +6820,13 @@ Ifl
 
 86-00
 
-† Half 5 Full 10 Charge 15 Run 30 Threat 60 Class Thrown H u r l e d W a r p f i r e
+† Half 5 Full 10 Charge 15 Run 30 Threat 60 Class Thrown Hurled Warpfire
 
 3xSB Rng 33m RoF S/–/– Dmg 1d10+12 (E)
 
 Pen 3 Clip — Rld — Wt — Avl — Special: Blast (3), Flame
 
-H e l l f o r g e d B l a d e Class Melee 8+SB Rng — RoF — Dmg 1d10+19 (R)
+H e l l f o r g e d Blade Class Melee 8+SB Rng — RoF — Dmg 1d10+19 (R)
 
 Pen 5 Clip — Rld — Wt 15 Kg Avl UN
 
@@ -6840,7 +6840,7 @@ Pen 5 Clip — Rld — Wt 15 Kg Avl UN
 
 Those Daemon Princes elevated by Khorne are warriors beyond compare, but they revel in the immediate butchery of melee combat over more distant death and scorn the coward’s path of sorcery above all else. These Daemon Princes gain +15 Weapon Skill, +10 Strength, the Frenzy and Deny the Witch talents, and the Brutal Charge (5) trait. They also gain the new traits Berserk Charge and Blood for the Blood God (see page 105).
 
-In addition, when Daemon Princes of Khorne wield a Hellforged Blade, the weapon gains the Felling (4) and Razor- Sharp qualities, and any Critical damage it causes is increased by +3. However, Daemon Princes of Khorne lose the Hurled Warpfire attack on the basic Daemon Prince profile.
+In addition, when Daemon Princes of Khorne wield a Hellforged Blade, the weapon gains the Felling (4) and Razor-Sharp qualities, and any Critical damage it causes is increased by +3. However, Daemon Princes of Khorne lose the Hurled Warpfire attack on the basic Daemon Prince profile.
 
 #### Tzeentch
 

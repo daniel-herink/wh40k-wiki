@@ -479,7 +479,7 @@ Prerequisites: Scholastic Lore (Tau Empire) +10 , Tech-Use +20
 
 The Tau take much of their military strength from their everadapting technology, and use improvements and innovations to gain an edge on the battlefield.
 
-Once per game session, this character may work to enhance a single piece of technology by making a Hard (–20) Tech- Use Test. If he succeeds, he permanently improves the Craftsmanship of the item from Poor to Common, Common to Good, or Good to Best. The amount of time this upgrade process takes varies by item, based on the GM’s discretion (as obviously, modifying a plasma pistol is a smaller undertaking than completely reengineering a plasma drive).
+Once per game session, this character may work to enhance a single piece of technology by making a Hard (–20) Tech-Use Test. If he succeeds, he permanently improves the Craftsmanship of the item from Poor to Common, Common to Good, or Good to Best. The amount of time this upgrade process takes varies by item, based on the GM’s discretion (as obviously, modifying a plasma pistol is a smaller undertaking than completely reengineering a plasma drive).
 
 #### Through Unity, Devastation
 
@@ -765,7 +765,7 @@ The first letters designate the broad series to which the armour belongs—the s
 
 The secondary numerical designation, such as the “5” within the XV15 and XV25 Stealth Suits reflects the specific functionality of the machine. When I inquired with their forge-masters as to what each of these means, they explained that the “5” means that it is a stealth variant.
 
-Finally, some suits of armour seem to possess a tertiary numerical designation, reflecting that the machine is a particularly purpose-driven variant of a common pattern. For instance, the XV8-05 “Enforcer” Crisis Suit piloted by Sub- Commander Nightfire is larger than the standard XV8, likely to denote the Sub-Commander’s rank and status.
+Finally, some suits of armour seem to possess a tertiary numerical designation, reflecting that the machine is a particularly purpose-driven variant of a common pattern. For instance, the XV8-05 “Enforcer” Crisis Suit piloted by Sub-Commander Nightfire is larger than the standard XV8, likely to denote the Sub-Commander’s rank and status.
 
 Incomprehensibly, they show a strong preference toward more recently produced armour. Even stranger, their poor equivalent to Enginseers speak often of future “innovations” to “improve” upon the existing templates rather than properly venerating the ancient machines that served them in aeons past. I cannot see how such foolish actions could lead to anything less than the total and utter ruin of their species, but it is not my place to question the Lord-Captain’s choice of allies...
 
@@ -875,7 +875,7 @@ Tau weaponry, wargear, and other accoutrements are extremely difficult to come b
 
 A character with a drone controller is typically also assigned one or more drones (see page 27), which must remain within 50 metres of the drone controller to stay properly attuned to its signals. These drones follow the character with the controller and obey simple orders (such as using the Move Action to keep up with him, shielding him from harm with the Guardian Talent, and making Attack Actions against targets he designates). Rather than having their own Initiative, drones act immediately after their controller’s Turn in Structured Time.
 
-Once per Round, as a Half Action or Reaction, a character with a drone controller may make a Routine (+20) Tech- Use Test to assume personal control over one drone. Until the end of the Round, that drone uses its handler’s Ballistic Skill instead of its own.
+Once per Round, as a Half Action or Reaction, a character with a drone controller may make a Routine (+20) Tech-Use Test to assume personal control over one drone. Until the end of the Round, that drone uses its handler’s Ballistic Skill instead of its own.
 
 #### Gravity Wave Projector
 

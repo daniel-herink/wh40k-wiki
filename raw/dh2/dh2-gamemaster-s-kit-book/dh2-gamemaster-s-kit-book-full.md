@@ -471,7 +471,7 @@ Flensing Pits: Once the bodies have been drained, a series of thrashers strip aw
 
 ### Walking into a Trap
 
-If the Acolytes have been unsubtle in their investigation, or any of the cultists escaped from the ambush, then the cult is probably ready for them when they reach the Mortuarius. They might lay a trap, allowing the warband to get deep into the heart of the plant before surrounding and trying to capture them. If the Acolytes put up too much resistance, however, they do not hesitate to attempt to kill them. Their favoured spot for such an ambush is the lower section of the Blood- Wash, striking while the Acolytes cross the sluice-gates and are slowed in the waist-deep waters. From here, they can fire down from the gantries and walkways while the Acolytes have little cover and are slowed. Alternatively, the cultists might use the
+If the Acolytes have been unsubtle in their investigation, or any of the cultists escaped from the ambush, then the cult is probably ready for them when they reach the Mortuarius. They might lay a trap, allowing the warband to get deep into the heart of the plant before surrounding and trying to capture them. If the Acolytes put up too much resistance, however, they do not hesitate to attempt to kill them. Their favoured spot for such an ambush is the lower section of the Blood-Wash, striking while the Acolytes cross the sluice-gates and are slowed in the waist-deep waters. From here, they can fire down from the gantries and walkways while the Acolytes have little cover and are slowed. Alternatively, the cultists might use the
 
 machinery against the Acolytes, as detailed in A Miserable
 
@@ -497,7 +497,7 @@ While the Acolytes are in the Mortuarius, the GM should consider anyone they enc
 
 The GM should have a very challenging group of cultists here, using the threat rating guidelines from page 382 of the Dark Heresy Core Rulebook, probably at least twice as many cultists as there are Acolytes. There can also be as many cult sympathisers as needed to get in the way, close or open doors, or operate machinery should the Acolytes be careless enough to try working their way down the conveyors. These sympathisers are effectively non-combatants, and run from any show of force but do blend in with the hundreds of normal workers. The Acolytes can gun down everyone they see, caring little for innocence, but this should result in them running out of ammunition before the real cultists attack. The cultists only move openly against the warband if the Acolytes attack them, try to get into the Overseer’s Office, or have already learned for whom the cultists really work. Equally, if any of the assassins survived to report their actions, the Acolytes are deemed dangerous enough to warrant traps.
 
-If a fight breaks out in the Mortuarius, the cultists are sure to use their greater knowledge of the factorum to their advantage, and try to turn the environment against the Acolytes. The cultists only engage in combat for a few rounds before falling back to a new position. This generally means the fight either starts in the Blood- Wash and travels to the Bone Grinder (in the case of a trap or a frontal attack by the Acolytes), or starts in the Bone Grinder and falls back to the Blood-Wash, if the Acolytes attempt to force their way into the Overseer’s Office. Each location should have a group of enemies to fight, and their size means even if they are cleansed it can take two rounds just to race across each, especially if cultists are shooting at them. The GM can use the following guidelines for fighting in the Mortuarius:
+If a fight breaks out in the Mortuarius, the cultists are sure to use their greater knowledge of the factorum to their advantage, and try to turn the environment against the Acolytes. The cultists only engage in combat for a few rounds before falling back to a new position. This generally means the fight either starts in the Blood-Wash and travels to the Bone Grinder (in the case of a trap or a frontal attack by the Acolytes), or starts in the Bone Grinder and falls back to the Blood-Wash, if the Acolytes attempt to force their way into the Overseer’s Office. Each location should have a group of enemies to fight, and their size means even if they are cleansed it can take two rounds just to race across each, especially if cultists are shooting at them. The GM can use the following guidelines for fighting in the Mortuarius:
 
 Gates and Locks: As the cultists move about, sympathisers close the seals between the Mortuarius levels and raise gantries behind them. This means unless the Acolytes are right on the heels of a cultist (and even then, his friends might close a thick, rusted door on him), they might want to find another way around. Opening these requires a Difficult (–10) Security test to pick a lock, or an Acolyte can force it open with a Hard (–20) Athletics test. Each of the heavily sealed doors counts as having 5 Armour points (see page 229 of the Dark Heresy Core Rulebook for rules on damaging cover).
 
@@ -699,7 +699,7 @@ The fog limits vision to about 10m, and makes sounds indistinct and hard to pinp
 
 ### Replacement Player Characters
 
-It is possible not all of the PCs survive the attack, or will survive the final battle to follow. Gantry, however, can make for a suitable location for new characters. New PCs could perhaps be Red Walk gangers looking for revenge, fallen Tech- Priests or Chirurgeons exiled for suspect experimentations, dissolute nobles, psykers who escaped their duties above (or even Black Ship capture), Imperial Guardsmen who fled downhive after a battle in Desoleum’s wastelands, or undercover Sanctionaries. The GM should allow any new
+It is possible not all of the PCs survive the attack, or will survive the final battle to follow. Gantry, however, can make for a suitable location for new characters. New PCs could perhaps be Red Walk gangers looking for revenge, fallen Tech-Priests or Chirurgeons exiled for suspect experimentations, dissolute nobles, psykers who escaped their duties above (or even Black Ship capture), Imperial Guardsmen who fled downhive after a battle in Desoleum’s wastelands, or undercover Sanctionaries. The GM should allow any new
 
 characters extensive knowledge of the Underhive, making
 
@@ -733,7 +733,7 @@ Unfriendly Faces: There are many people in Gantry who would pick a fight with th
 
 Light Fingers: Many within Gantry, especially its youth, make their living by picking pockets or looting the dead. One of the Acolytes can make an Opposed Awareness versus Stealth test to catch a pickpocket before he runs off. This could lead to a mad chase down the Rust Raceway, especially if the item stolen was a pistol or even the pendant.
 
-Rough Games: Corpse Cards, Pin-Finger, and Fire- Gut are all common games in Gantry, and the Acolytes can engage in gambling if they wish. The GM can use Opposed Logic tests to win scrip (good only in Gantry), trade goods, or even information. The GM should bear in mind the locals are not above cheating or starting a fight if they are losing.
+Rough Games: Corpse Cards, Pin-Finger, and Fire-Gut are all common games in Gantry, and the Acolytes can engage in gambling if they wish. The GM can use Opposed Logic tests to win scrip (good only in Gantry), trade goods, or even information. The GM should bear in mind the locals are not above cheating or starting a fight if they are losing.
 
 <!-- page 20 -->
 
@@ -907,13 +907,13 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 30 S t u b R e v o l v e r Class Pistol
+Half 3 Full 6 Charge 9 Run 18 Threat 30 Stub Revolver Class Pistol
 
 Rng 30m RoF S/–/– Dmg 1d10+3 (I)
 
 Pen 0 Clip 6 Rld 2 Full Wt 1.5 Kg Avl PL Special: Reliable
 
-Class Melee F o r c e S t a f f
+Class Melee Force Staff
 
 PR+SB Rng — RoF — Dmg 1d10+7 (E)
 
@@ -987,7 +987,7 @@ Ifl
 
 71-85
 
-Half 2 Full 4 Charge 6 Run 12 Threat 3 R u s t e d B l a d e s Class Melee
+Half 2 Full 4 Charge 6 Run 12 Threat 3 Rusted Blades Class Melee
 
 SB Rng — RoF — Dmg 1d5+3 (R)
 
@@ -1057,13 +1057,13 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 12 S h o t g u n Class Basic
+Half 3 Full 6 Charge 9 Run 18 Threat 12 Shotgun Class Basic
 
 Rng 30m RoF S/–/– Dmg 1d10+4 (I)
 
 Pen 0 Clip 8 Rld 2 Full Wt 5 Kg Avl AV Special: Scatter
 
-S h o c k M a u l Class Melee
+Shock Maul Class Melee
 
 3+SB Rng — RoF — Dmg 1d10+6 (I)
 
@@ -1139,13 +1139,13 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 11 B o l t P i s t o l Class Pistol
+Half 3 Full 6 Charge 9 Run 18 Threat 11 Bolt Pistol Class Pistol
 
 Rng 30m RoF S/2/– Dmg 1d10+5 (X)
 
 Pen 4 Clip 8 Rld 1 Full Wt 3.5 Kg Avl VR Special: Tearing
 
-P o w e r S w o r d Class Melee
+Power Sword Class Melee
 
 5+SB Rng — RoF — Dmg 1d10+8 (E)
 
@@ -1217,7 +1217,7 @@ Ifl
 
 71-85
 
-Half 3 Full 6 Charge 9 Run 18 Threat 6 S w o r d Class Melee
+Half 3 Full 6 Charge 9 Run 18 Threat 6 Sword Class Melee
 
 SB Rng — RoF — Dmg 1d10+3 (R)
 
@@ -1291,7 +1291,7 @@ Ifl
 
 71-85
 
-Half 4 Full 8 Charge 12 Run 24 Threat 43 Class Melee B o n e C l u b
+Half 4 Full 8 Charge 12 Run 24 Threat 43 Class Melee Bone Club
 
 9+SB Rng — RoF — Dmg 1d10+17 (I)
 
@@ -1479,7 +1479,7 @@ Several prominent planetary governors and major Administratum officials are in o
 
 <!-- page 32 -->
 
-T h e E s s e n t i a l GM’ s R e f e r e n c e t o D a r k H e r e s y
+T h e Essential GM’ s R e f e r e n c e t o Dark Heresy
 
 #### A trail of corpses and forbidden xenos artefacts leads into the lawless depths far below Hive Desoleum. Vicious gangers and heretical cultists are out for blood, while the vile forces of Chaos are eager to devour fresh souls. Ready your bolter
 

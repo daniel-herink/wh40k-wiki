@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-The Adept has spent years studying a single subject, and knows minutia that would baff le even other scholars. So skilled is the Verispex Adepts at memorization of facts that he adds half his Unaugmented Intelligence Bonus (rounding up) to the Degrees of Success of any successful Scholastic Lore Test.
+The Adept has spent years studying a single subject, and knows minutia that would baffle even other scholars. So skilled is the Verispex Adepts at memorization of facts that he adds half his Unaugmented Intelligence Bonus (rounding up) to the Degrees of Success of any successful Scholastic Lore Test.
 
 _Source: DH1 Book of Judgement, p. 56_

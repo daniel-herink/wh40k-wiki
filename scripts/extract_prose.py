@@ -950,6 +950,16 @@ def main() -> int:
                 st["ligature_repairs"] = sum(fixed.values())
                 Path(j["out_stats"]).write_text(json.dumps(st, indent=1) + "\n")
                 print(f"  ligature repair {j['slug']}: {sum(fixed.values())} words", flush=True)
+    # stray spaces inside words ("benef icial", "Battle- Brother"), by the vocabulary of all books
+    import repair_spaces
+    vocab, n = repair_spaces.vocabulary(args.output_dir), 0
+    for j in jobs:
+        p = Path(j["out_md"])
+        if p.exists():
+            text, done = repair_spaces.repair_text(p.read_text(), vocab)
+            p.write_text(text)
+            n += sum(done.values())
+    print(f"  stray spaces repaired: {n}", flush=True)
     return 1 if failures else 0
 
 

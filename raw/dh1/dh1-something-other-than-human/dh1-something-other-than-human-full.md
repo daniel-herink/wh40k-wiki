@@ -29,7 +29,7 @@ Ogryns are commonly „trained‟ to serve alongside the Imperial Guard, making 
 
 Scum
 
-Ogryn scum comprise most other Ogryn characters, be they labourers or merely shiftless outcasts. Lacking in subtlety, charisma or ambition, they tend to act as enforcers and thugs for those who take them in, or simply roam around beating people up for food and money. Even then, Ogryns take quickly to the Imperial Creed, and are intolerant of those who turn against the Imperium, meaning that they rarely serve anti- Imperial cults unless deceived about their employer‟s nature.
+Ogryn scum comprise most other Ogryn characters, be they labourers or merely shiftless outcasts. Lacking in subtlety, charisma or ambition, they tend to act as enforcers and thugs for those who take them in, or simply roam around beating people up for food and money. Even then, Ogryns take quickly to the Imperial Creed, and are intolerant of those who turn against the Imperium, meaning that they rarely serve anti-Imperial cults unless deceived about their employer‟s nature.
 
 ### Version II
 

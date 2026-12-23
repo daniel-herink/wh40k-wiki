@@ -18,7 +18,7 @@ sources:
 
 | Source | Page | Prerequisites |
 |---|---|---|
-| DH1 Core Rulebook | 116 | Agility 40, Two- Weapon Wielder |
+| DH1 Core Rulebook | 116 | Agility 40, Two-Weapon Wielder |
 | RT Core Rulebook | 98 | Agility 40, Two-Weapon Wielder (Melee) |
 | DW Core Rulebook | 117 | Agility 40, Two-Weapon Wielder |
 

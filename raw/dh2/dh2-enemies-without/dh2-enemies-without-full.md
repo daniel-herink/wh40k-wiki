@@ -289,7 +289,7 @@ Such threats are everywhere. Far to the galactic South, upstart alien empires se
 
 ### Bronislaw Czevak
 
-Czevak has becom e arguably the Imperi um’s foremost expert o n the Eldar, culminating a long lifetime’s study w ith an extended period living aboard a craftworld and becoming o ne of a handful of hum ans admitted to the Black Library by the enigmatic Harlequins . That achievement made hi m a target of the Chao s sorcerer Ahriman, wh o captured the agei ng Inquisitor to wring the Library’s location from him. Czevak’s fate is n ot known for sure, but tales are surfacing of a strangely rejuvenate d Czevak reappearing to his former Acolytes fr om the Eldar webwa y, which he can someho w navigate and from wh ich he continues his machin ations against Chaos an d Eldar both.
+Czevak has become arguably the Imperi um’s foremost expert o n the Eldar, culminating a long lifetime’s study w ith an extended period living aboard a craftworld and becoming o ne of a handful of hum ans admitted to the Black Library by the enigmatic Harlequins . That achievement made hi m a target of the Chaos sorcerer Ahriman, wh o captured the agei ng Inquisitor to wring the Library’s location from him. Czevak’s fate is n ot known for sure, but tales are surfacing of a strangely rejuvenate d Czevak reappearing to his former Acolytes fr om the Eldar webway, which he can somehow navigate and from wh ich he continues his machinations against Chaos an d Eldar both.
 
 trade routes, slipping their contagions into the fleets that provide each sector’s lifeblood, corrupting whole worlds as surely as their biology corrupts the beauty of the human form. Other alien, more insidious migrations flit through inhabited systems like a swarm of bad dreams, leaving insanity in their wake.
 
@@ -373,7 +373,7 @@ The most troubling of all human wrongdoing in the Ordo Xenos’ remit are xenoph
 
 ### Inquisitor Kryptman
 
-Kryptman has been the Imperium’s staunc hest defender against th e Tyranid Hive Fleets sin ce he discovered the v ery first accounts of their arrival on Tyra n itself and became one of the great heroes of the Tyrannic Wa rs. Many say the arriva l of Hive Fleet Leviath an pushed Kryptman to the point of madness. The tipping point for many of his fello w Inquisitors came wh en Kryptman attempte d to cripple Hive Flee t Leviathan’s advance by using repeated Exterminatus orders to scorch away any sou rce of sustenance from the swarm’s path , costing scores of wor lds and untold billions of Imperial lives. For th is he was expelled from the Inquisition and vanished, although rumour says he contin ues his struggle with th e Tyranids outside the Im perium and in secret.
+Kryptman has been the Imperium’s staunc hest defender against th e Tyranid Hive Fleets sin ce he discovered the v ery first accounts of their arrival on Tyra n itself and became one of the great heroes of the Tyrannic Wa rs. Many say the arrival of Hive Fleet Leviathan pushed Kryptman to the point of madness. The tipping point for many of his fellow Inquisitors came wh en Kryptman attempted to cripple Hive Flee t Leviathan’s advance by using repeated Exterminatus orders to scorch away any source of sustenance from the swarm’s path , costing scores of worlds and untold billions of Imperial lives. For th is he was expelled from the Inquisition and vanished, although rumour says he continues his struggle with th e Tyranids outside the Im perium and in secret.
 
 ### Illuminating the Truth
 
@@ -425,7 +425,7 @@ The Tech-Priests and others sanctioned adepts from the Adeptus Mechanicus are of
 
 ### Emil Dark hammer
 
-Inquisitor Darkhammer is a Puritan of the dou rest Monodominant stripe, a zealot intent on scouring every scra p of alien life from the stars by the blun test and most brutal m ethods possible. He h as over thirty Exterminat us orders to his name, leading to horrified denunciations of Da rkhammer as being mor e dangerous to humanit y than the aliens he fights. Most recent ly he burned the world of Cavlock to deny a xe notech artefact to his riv al Helynna Valeria, an action that finally earned him an Excom municate Traitoris decr ee at her hand. Darkham mer pursues his calling undaunted, insisting that destroying the alien vindicates any num ber of human deaths.
+Inquisitor Darkhammer is a Puritan of the dou rest Monodominant stripe, a zealot intent on scouring every scrap of alien life from the stars by the blun test and most brutal methods possible. He h as over thirty Exterminatus orders to his name, leading to horrified denunciations of Da rkhammer as being mor e dangerous to humanity than the aliens he fights. Most recent ly he burned the world of Cavlock to deny a xenotech artefact to his rival Helynna Valeria, an action that finally earned him an Excommunicate Traitoris decree at her hand. Darkham mer pursues his calling undaunted, insisting that destroying the alien vindicates any num ber of human deaths.
 
 More easily recruitable are often the scribes and scholars of the Imperium’s surveying fleets and datavaults, where previously gathered lore concerning the alien might reside. Such Acolytes can bring a wider scope of expertise, often with direct experience across many worlds.
 
@@ -449,7 +449,7 @@ Despite what the preachers tell the masses, however, contact between humanity an
 
 ### Helynna Valeria
 
-Valeria is a Radical Inquisitor throu gh and through, for whom there is no line that cannot be crossed if she judges it necessary to her work. Her lifelong devotion to acquiring xenos lore and technology was to have culminated in the recovery of the ancient device known as the Dimensional Forge from beneath the Imperial world of Cavlock, until her Puritanic al enemy Emil Darkhammer subjected the world to Exterminatus to deny h er the prize. Valeria has excommunicated and condemned Dark hammer, and now pursues her vendetta against him across th e Imperium, her higher calling collapsing into the simple desire for revenge .
+Valeria is a Radical Inquisitor throu gh and through, for whom there is no line that cannot be crossed if she judges it necessary to her work. Her lifelong devotion to acquiring xenos lore and technology was to have culminated in the recovery of the ancient device known as the Dimensional Forge from beneath the Imperial world of Cavlock, until her Puritanical enemy Emil Darkhammer subjected the world to Exterminatus to deny h er the prize. Valeria has excommunicated and condemned Dark hammer, and now pursues her vendetta against him across th e Imperium, her higher calling collapsing into the simple desire for revenge .
 
 There are also some who exist on the very edge of sectors who have always looked not towards distant capitals or even towards the impossibly far away Terra, but whose faces are turned outwards toward the black voids. On frontier worlds and outcast enclaves, those only dimly aware of the rule of Terra and its vassals or who wilfully deny such authority coexist with all manner of minor xenos filth, often simply to survive. To merely know of such alien trading is often to invite death at the hands of the Inquisition, or others. To dare to know even greater details of the many alien interactions within the Imperium is beyond the ken of most humans.
 
@@ -549,7 +549,7 @@ Inevitably, such invasions bring the Orks into Imperial space, triggering calami
 
 The majority of the Ork invasions that have struck the Askellon Sector over the millennia have emanated from the unexplored Wilderness Space to the Trailing of the sector beyond the Rubicon and Thule Sub-Sectors. It has long been surmised that a substantial Ork empire must lie somewhere in the intersector void, for it is from that direction that many invasions have descended, following the very same Warp routes that Port Lokhart was established to protect. The Imperial Navy squadrons of the Askellon Station Command have struggled to hold back numerous Ork attacks in their history, from small raids to huge migrations, but when aided by the fleets of the Surena Dynasty, they have just about managed to do so. The smaller attacks are thought to represent individual Ork warleaders flexing their muscles or testing the sector’s defences. It has been suggested that the largest attacks actually represent Orks being displaced or even fleeing some foe that is feeding on them out in the darkness. If true, the scale and nature of that enemy cannot be imagined, and many amongst the Ordo Xenos dismiss such theories out of hand.
 
-While the squadrons based at Port Lokhart have been largely successful in repelling Ork attacks on the verges of the Thule Sub- Sector, in other areas the situation is very different. The Askellon Sector accounts for an enormous volume of space; it is estimated that over the years, several dozen frontier worlds have been entirely lost to Ork invasion. On the world of Myros Kappa in the Stygies Sub-Sector, however, they simply cannot be eradicated. For some reason that no xenos-savant has yet been able to explain, the Orks keep returning to Myros Kappa, intent upon tearing down its defences and claiming it for themselves. Myros Kappa occupies a strategically important Warp juncture and has secondary value in the form of substantial mineral resources, and so the Imperium has fought tooth and nail to retain control of the world, never once ceding defeat even in the face of alien invasion of unprecedented scale. And yet, each time the Orks are eradicated, they return due to their unique method of reproduction, a means known only to the highest levels of the Imperium’s command. Invariably, the first Orks spawned are primitive beasts ignorant of their ancestry, but the surface of Myros Kappa is so strewn with wreckage that they instinctively arm themselves for war with the weapons dropped by their forebears, and the cycle continues anew.
+While the squadrons based at Port Lokhart have been largely successful in repelling Ork attacks on the verges of the Thule Sub-Sector, in other areas the situation is very different. The Askellon Sector accounts for an enormous volume of space; it is estimated that over the years, several dozen frontier worlds have been entirely lost to Ork invasion. On the world of Myros Kappa in the Stygies Sub-Sector, however, they simply cannot be eradicated. For some reason that no xenos-savant has yet been able to explain, the Orks keep returning to Myros Kappa, intent upon tearing down its defences and claiming it for themselves. Myros Kappa occupies a strategically important Warp juncture and has secondary value in the form of substantial mineral resources, and so the Imperium has fought tooth and nail to retain control of the world, never once ceding defeat even in the face of alien invasion of unprecedented scale. And yet, each time the Orks are eradicated, they return due to their unique method of reproduction, a means known only to the highest levels of the Imperium’s command. Invariably, the first Orks spawned are primitive beasts ignorant of their ancestry, but the surface of Myros Kappa is so strewn with wreckage that they instinctively arm themselves for war with the weapons dropped by their forebears, and the cycle continues anew.
 
 With the slowly worsening strategic situation in the Askellon Sector, the region’s high commanders are now considering
 
@@ -675,7 +675,7 @@ The most notable of the events that followed the terrible event are known in the
 
 ### Inquisito r Lichtenste in
 
-Lichtenstein’s deeds during the ferocious c ivil war between Inquistors on K aris Cephalon have seen him branded Excommunicate Traitor is, heretically Radical if not outright insane. An open seek er and user of daemon ic lore, Lichtenstein believes that only by utilising the tools of the Warp can he save humanity from the de ath-worshipping machin e-race whose rise he has long been st udying, and whose thre at he is convinced he alone understand s. Whether he will have the chance to confront this enemy before h e himself is destroyed by vengeful Witch Hunters remains to be seen.
+Lichtenstein’s deeds during the ferocious civil war between Inquistors on K aris Cephalon have seen him branded Excommunicate Traitor is, heretically Radical if not outright insane. An open seek er and user of daemon ic lore, Lichtenstein believes that only by utilising the tools of the Warp can he save humanity from the de ath-worshipping machin e-race whose rise he has long been studying, and whose thre at he is convinced he alone understand s. Whether he will have the chance to confront this enemy before h e himself is destroyed by vengeful Witch Hunters remains to be seen.
 
 ### The Portal Raids
 
@@ -957,7 +957,7 @@ While the Machine Cult and the Imperial Guard both have significant numbers on m
 
 #### Sample Research Station: Delta-Beta-Tau-3
 
-Delta-Beta-Tau-3 is a mobile station located in the Thule Sub- Sector. Nominally, it is a jointly run facility of the Navis Nobilite and the Adeptus Astronomica, officially tasked with studying the Pandemonium and the Warp routes of Askellon. Since its inception, no one other than the Navigator houses and those of the Adeptus Astronomica have been allowed aboard, but numerous unmarked ships have been seen providing cargo of some sort to the station outside of the usual supply drops. Attempts to follow these craft have resulted in numerous missing ships and fatal accidents for the pursuers.
+Delta-Beta-Tau-3 is a mobile station located in the Thule Sub-Sector. Nominally, it is a jointly run facility of the Navis Nobilite and the Adeptus Astronomica, officially tasked with studying the Pandemonium and the Warp routes of Askellon. Since its inception, no one other than the Navigator houses and those of the Adeptus Astronomica have been allowed aboard, but numerous unmarked ships have been seen providing cargo of some sort to the station outside of the usual supply drops. Attempts to follow these craft have resulted in numerous missing ships and fatal accidents for the pursuers.
 
 <!-- page 34 -->
 
@@ -1351,13 +1351,13 @@ Ifl
 
 86-00
 
-Half 6 Full 12 Charge 18 Run 36 Threat 31 N e u r a l S h r e d d e r Class Pistol
+Half 6 Full 12 Charge 18 Run 36 Threat 31 Neural Shredder Class Pistol
 
 † Rng 20m RoF S/–/– Dmg 2d10+5 (E)
 
 Pen 0 Clip 8 Rld 1 Full Wt 3 Kg Avl NU Special: Reliable, Shocking, Spray
 
-P o i s o n B l a d e s Class Melee
+Poison Blades Class Melee
 
 SB Rng 18m RoF — Dmg 1d10+6 (R)
 
@@ -1365,7 +1365,7 @@ Pen 1 Clip — Rld — Wt .5 Kg Avl VR
 
 Special: Razor Sharp, Toxic (4)
 
-P h a s e S w o r d Class Melee
+Phase Sword Class Melee
 
 4+SB Rng — RoF — Dmg 1d10+10 (R)
 
@@ -1373,7 +1373,7 @@ Pen †† Clip — Rld — Wt 2 Kg Avl NU
 
 Special: Balanced, Felling (4), Proven (5)
 
-Skills: Acrobatics (Ag) +10, Athletics (S) +10, Awareness (Per) +20, Charm (Fel) +20, Deceive (Fel) +20, Dodge (Ag) +20, Intimidate (S) +10, Parry (WS) +10, Security (Int) +20, Stealth (Ag) +20, Survival (Per) +10, Trade (Chymist) (Int) +20 Talents: Ambidextrous, Assassin Strike, Blademaster, Catfall, Combat Master, Constant Vigilance, Counter Attack, Cover-Up, Deathdealer (Melee), Deny the Witch, Exotic Weapon Training (Neural Shredder, Phase Sword), Face in a Crowd, Killing Strike, Temple Assassin, Two-Weapon Master (Melee, Ranged), Two- Weapon Wielder (Melee, Ranged), Unarmed Specialist Temple Assassin: A Callidus Assassin has supreme physical and martial training, allowing her to re-roll any Acrobatics or Athletics tests. Additionally, she has a number of additional Reactions each round equal to her Agility bonus (6) that can only be used to make Evasion tests. She can still only attempt to Evade a given attack once. At the GM’s discretion, this talent also allows her to attempt Evasion tests when they might not otherwise be possible, letting her Dodge massive explosions, a descending Warlord Titan’s foot, or an invisible psychic attack. Traits: From Beyond, Unnatural Strength (2), Unnatural Toughness (2) Gear: Callidus helmet (includes preysense goggles, micro-bead, rebreather, and respirator), 4 doses of polymorphine, 4 reloads for neural shredder, magnoculars, personal medi-kit, pict-recorder, synskin bodyglove, vox-caster Fate Points: 2
+Skills: Acrobatics (Ag) +10, Athletics (S) +10, Awareness (Per) +20, Charm (Fel) +20, Deceive (Fel) +20, Dodge (Ag) +20, Intimidate (S) +10, Parry (WS) +10, Security (Int) +20, Stealth (Ag) +20, Survival (Per) +10, Trade (Chymist) (Int) +20 Talents: Ambidextrous, Assassin Strike, Blademaster, Catfall, Combat Master, Constant Vigilance, Counter Attack, Cover-Up, Deathdealer (Melee), Deny the Witch, Exotic Weapon Training (Neural Shredder, Phase Sword), Face in a Crowd, Killing Strike, Temple Assassin, Two-Weapon Master (Melee, Ranged), Two-Weapon Wielder (Melee, Ranged), Unarmed Specialist Temple Assassin: A Callidus Assassin has supreme physical and martial training, allowing her to re-roll any Acrobatics or Athletics tests. Additionally, she has a number of additional Reactions each round equal to her Agility bonus (6) that can only be used to make Evasion tests. She can still only attempt to Evade a given attack once. At the GM’s discretion, this talent also allows her to attempt Evasion tests when they might not otherwise be possible, letting her Dodge massive explosions, a descending Warlord Titan’s foot, or an invisible psychic attack. Traits: From Beyond, Unnatural Strength (2), Unnatural Toughness (2) Gear: Callidus helmet (includes preysense goggles, micro-bead, rebreather, and respirator), 4 doses of polymorphine, 4 reloads for neural shredder, magnoculars, personal medi-kit, pict-recorder, synskin bodyglove, vox-caster Fate Points: 2
 
 <!-- page 43 -->
 
@@ -2072,7 +2072,7 @@ Vehicle Traits: Bike, Rugged, Wheeled
 
 Modular Design: Although normally designed to carry both the driver and two passengers, the Aelurus’ design allows for alternate configurations, enhancing the vehicle’s flexibility. Some trikes remove the two passenger seats to carry an extra 200kg of cargo (three times the norm), others replace the cargo area completely with a third passenger seat, and those operating in dangerous areas even add light weapons such as pintle-mounted linked autoguns.
 
-Class Basic T w i n-A u t o g u n s
+Class Basic Twin-Autoguns
 
 Rng 100m RoF S/3/10 Dmg 1d10 + 3 (I)
 
@@ -2096,7 +2096,7 @@ Carrying Capacity: 10 Integrity: 25 Threat: 25 Crew: Pilot Vehicle Traits: Enclo
 
 Weapons An Aquila Lander has one of the following hull-mounted weapons:
 
-A u t o c a n n o n Class Heavy
+Autocannon Class Heavy
 
 Rng 300m RoF S/3/– Dmg 3d10 + 8 (I)
 
@@ -2104,7 +2104,7 @@ Pen 6 Clip 48 Rld 2 full Wt 40 Kg Avl VR
 
 #### Special: Reliable
 
-H e a v y B o l t e r Class Heavy
+Heavy Bolter Class Heavy
 
 Rng 150m RoF –/–/6 Dmg 1d10 + 8 (X)
 
@@ -2112,7 +2112,7 @@ Pen 5 Clip 120 Rld 2 full Wt 40 Kg Avl VR
 
 #### Special: Tearing
 
-M u l t i-L a s e r Class Heavy
+Multi-Laser Class Heavy
 
 Rng 150m RoF –/–/5 Dmg 2d10 + 10 (E)
 
@@ -2154,7 +2154,7 @@ Carrying Capacity: 0 Integrity: 20 Threat: 18 Crew: Driver Vehicle Traits: Enhan
 
 A Sentinel can be equipped with one of the following hullmounted weapons:
 
-P o w e r l i f t e r Class Melee
+Powerlifter Class Melee
 
 Rng — RoF — Dmg 2d10 + 8 (I)
 
@@ -2162,7 +2162,7 @@ Pen 4 Clip — Rld — Wt 45 Kg Avl SC
 
 Special: Concussive (2), Primitive (8), Unwieldy
 
-A u t o c a n n o n Class Heavy
+Autocannon Class Heavy
 
 Rng 300m RoF S/3/– Dmg 3d10 + 8 (I)
 
@@ -2170,7 +2170,7 @@ Pen 6 Clip 30 Rld 2 full Wt 40 Kg Avl VR
 
 #### Special: Reliable
 
-H e a v y F l a m e r Class Heavy
+Heavy Flamer Class Heavy
 
 Rng 30m RoF S/–/– Dmg 1d10 + 5 (E)
 
@@ -2178,7 +2178,7 @@ Pen 4 Clip 10 Rld 2 full Wt 45 Kg Avl RA
 
 #### Special: Flame, Spray
 
-L a s c a n n o n Class Heavy
+Lascannon Class Heavy
 
 Rng 300m RoF S/–/– Dmg 5d10 + 10 (E)
 
@@ -2210,13 +2210,13 @@ Manoeuvrability: –30 Size: Titanic Avl: CM
 
 Carrying Capacity: 50 Integrity: 45 Threat: 2
 
-Crew: Drivers (3), Combine Operators (10+), Enginseer, Tech- Adepts (3), attendant and implanted servitors (10+)
+Crew: Drivers (3), Combine Operators (10+), Enginseer, Tech-Adepts (3), attendant and implanted servitors (10+)
 
 Vehicle Traits: Damage Control, Walker
 
 Weapons Harvesters mount a single ventral combine harvester array:
 
-C o m b i n e H a r v e s t e r A r r a y Class Melee
+Combine Harvester Array Class Melee
 
 Rng — RoF — Dmg 8d10 + 8 (R)
 
@@ -2226,7 +2226,7 @@ Special: Felling (8), Inaccurate, Razor Sharp, Unwieldy
 
 Earthmovers come with two digging shears:
 
-D i g g i n g S h e a r Class Melee
+Digging Shear Class Melee
 
 Rng — RoF — Dmg 6d10 + 4 (R)
 
@@ -2250,7 +2250,7 @@ Carrying Capacity: 0 Integrity: 15 Threat: 18 Crew: Driver, Gunner Vehicle Trait
 
 Weapons One hull-mounted autogun with a forward facing arc:
 
-A u t o g u n Class Basic
+Autogun Class Basic
 
 Rng 100m RoF S/3/10 Dmg 1d10 + 3 (I)
 
@@ -2260,7 +2260,7 @@ Pen 0 Clip 60 Rld Full Wt 5 Kg Avl AV
 
 One pintle-mount with one of the following:
 
-H e a v y S t u b b e r Class Heavy
+Heavy Stubber Class Heavy
 
 Rng 100m RoF –/–/8 Dmg 1d10 + 4 (I)
 
@@ -2268,7 +2268,7 @@ Pen 3 Clip 80 Rld 2 Full Wt 30 Kg Avl RA
 
 #### Special: —
 
-F l e c h e t t e C a n n o n Class Heavy
+Flechette Cannon Class Heavy
 
 Rng 60m RoF S/2/– Dmg 1d10 + 2 (R)
 
@@ -2300,7 +2300,7 @@ Each hour of use counts as 24 hours of complete rest. However, when the characte
 
 Despite numerous data purges, many know Imperial Compliance was not as peaceful as official histories record. One name scrubbed from history is that of General Alreen, who led a coalition of worlds with unsurpassed adeptness, though if these forces were fighting for or against the nascent Imperium is still debated. After Alreen’s defeat, the burgeoning Cult of the Machine in Askellon discovered that her forces coordinated their attacks across the vastness of space through the use of crystalline xenos devices that allowed instantaneous communication to every other crystal.
 
-Testing also found that each time one of these small, roughly spherical items was used, every other crystal broadcast its location as a small burst of indecipherable static. To their horror, the Tech- Priests discovered that there were many more crystals than first thought, and that some were broadcasting as far away as the dreaded Halo Stars. Worse, repeated activations showed the signals getting closer and closer.
+Testing also found that each time one of these small, roughly spherical items was used, every other crystal broadcast its location as a small burst of indecipherable static. To their horror, the Tech-Priests discovered that there were many more crystals than first thought, and that some were broadcasting as far away as the dreaded Halo Stars. Worse, repeated activations showed the signals getting closer and closer.
 
 Hunting for the Relic A small coalition of Askellian Tech-Priests and Ordo Xenos Inquisitors now sift through any rumours that may lead to undiscovered crystals, but they dare not use the diamond-like items in their possession to locate any others for fear of who (or what) might control the crystals located outside the sector. In the millennia since Askellian Tech-Priests first identified the crystals, any they failed to collect have scattered across the sector. Faceless Traders place a high value on the crystals, as their actions are far easier without the need for astropathic choirs.
 
@@ -2426,7 +2426,7 @@ Prerequisites: Fellowship 35, Intelligence 35
 
 Aptitudes: Perception, Social
 
-Whether from serving in the fleet of a Rogue Trader or dealing with xenos mercenaries on frontier worlds, the Acolyte is experienced in dealing with alien and the most divergent of non- Imperial cultures, able to avoid the subtle faux pas that can so easily cause a negotiation to deteriorate into bloodshed.
+Whether from serving in the fleet of a Rogue Trader or dealing with xenos mercenaries on frontier worlds, the Acolyte is experienced in dealing with alien and the most divergent of non-Imperial cultures, able to avoid the subtle faux pas that can so easily cause a negotiation to deteriorate into bloodshed.
 
 The character reduces any penalty to Interaction skill tests for dealing with xenos or non-Imperial NPCs by 20. In addition, once per encounter, he can reroll a failed Interaction skill test when interacting with such an NPC.
 
@@ -2860,7 +2860,7 @@ is unique. Some specialise in the
 
 technology of a particular Askellian
 
-alien species, living or dead, while others delve into whatever items of exotic provenance they can acquire. Some are outcasts from the Martian Priesthood, or even Tech-Priests conducting secret experimentations behind closed doors. Others are self-taught, or arrivals from non- Askellian—or even non-Imperial—space.
+alien species, living or dead, while others delve into whatever items of exotic provenance they can acquire. Some are outcasts from the Martian Priesthood, or even Tech-Priests conducting secret experimentations behind closed doors. Others are self-taught, or arrivals from non-Askellian—or even non-Imperial—space.
 
 Acolytes are likely to seek an exotek out with a specific task in mind, such as identifying the
 
@@ -2974,7 +2974,7 @@ An Acolyte is even more vulnerable. At the very least, exposure as a Radical is 
 
 For many groups, the decision of whether or not to utilise these services or work with alien allies could be a major focus of gameplay. It is a contentious issue, blasphemous throughout the Imperium, and it is unlikely that all members of the warband hold the same views on the matter. Some Acolytes might need to convince others of the necessity of such a course of action, and such discussions could be quite tense if any of the Acolytes are of a more traditional mind set.
 
-It is also possible that an Acolyte in an otherwise- Puritan warband might take it upon himself to engage in Radical actions, whether for his own benefit or to further the warband’s aims. Concealing his actions from the rest of the warband could provide an interesting challenge for the character and twist in the narrative, although the consequences for discovery could be dire. As long as all players are comfortable with such intra-party conflict, secrets and confrontations between Acolytes can add exciting drama and challenges to a campaign.
+It is also possible that an Acolyte in an otherwise-Puritan warband might take it upon himself to engage in Radical actions, whether for his own benefit or to further the warband’s aims. Concealing his actions from the rest of the warband could provide an interesting challenge for the character and twist in the narrative, although the consequences for discovery could be dire. As long as all players are comfortable with such intra-party conflict, secrets and confrontations between Acolytes can add exciting drama and challenges to a campaign.
 
 #### Radicalism and Subtlety
 
@@ -3154,7 +3154,7 @@ Ifl
 
 71-85
 
-Half 8 Full 16 Charge 32 Run 48 Threat 7 Class Melee C l a w s
+Half 8 Full 16 Charge 32 Run 48 Threat 7 Class Melee Claws
 
 SB Rng — RoF — Dmg 2d10+5 (R)
 
@@ -3224,7 +3224,7 @@ Ifl
 
 71-85
 
-Half 3 Full 3 Charge 9 Run 18 Threat 3 Class Pistol C o n c e a l e d L a s p i s t o l
+Half 3 Full 3 Charge 9 Run 18 Threat 3 Class Pistol Concealed Laspistol
 
 Rng 30m RoF S/2/– Dmg 1d10+2 (E)
 
@@ -3334,7 +3334,7 @@ The complex the Adeptus Mechanicus installed is a pre-fab base of a type dropped
 
 The base comprises three primary areas: the research labs, the habitat section, and the equipment storage facilities. The labs are the largest of the three sections and are heavily guarded by sentry guns crewed with integrated combat servitors; the Tech-Priests are well aware of the spies in their midst, and go to great lengths to conceal what they have found until they can determine its value.
 
-While most of the research areas consist of standard rote data collection stations, repair altars, and Omnissian shrines, there are several facilities devoted to esoteric branches of study. Here, Tech- Priests immerse themselves in specialised quests some would deem skirting the bounds of tech-heresy, or delve into areas forbidden on more established forges.
+While most of the research areas consist of standard rote data collection stations, repair altars, and Omnissian shrines, there are several facilities devoted to esoteric branches of study. Here, Tech-Priests immerse themselves in specialised quests some would deem skirting the bounds of tech-heresy, or delve into areas forbidden on more established forges.
 
 ### Home World:
 
@@ -3404,11 +3404,11 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 20 Class Pistol P l a s m a P i s t o l
+Half 3 Full 6 Charge 9 Run 18 Threat 20 Class Pistol Plasma Pistol
 
 Rng 30m RoF S/2/– Dmg 1d10+6 (E) Pen 6 Clip 10 Rld 3 full Wt 3 kg Avl VR Special: Maximal, Overheats
 
-O m n i s s i a n A x e Class Melee 4+SB Rng — RoF — Dmg 2d10+7 (E)
+Omnissian A x e Class Melee 4+SB Rng — RoF — Dmg 2d10+7 (E)
 
 Pen 6 Clip — Rld — Wt 8 kg Avl ER
 
@@ -3538,7 +3538,7 @@ Ifl
 
 71-85
 
-Half 3 Full 3 Charge 9 Run 18 Threat 35 C l a w e d T e n t a c l e s Class Melee
+Half 3 Full 3 Charge 9 Run 18 Threat 35 Clawed Tentacles Class Melee
 
 2+SB Rng — RoF — Dmg 1d10+9 (I)
 
@@ -3702,7 +3702,7 @@ Ifl
 
 86-00
 
-Half 2 Full 4 Charge 8 Run 12 Threat 10 S h o o t a Class Basic
+Half 2 Full 4 Charge 8 Run 12 Threat 10 Shoota Class Basic
 
 Rng 60m RoF S/3/– Dmg 1d10+4 (I) Pen 0 Clip 30 Rld 1 Full Wt 4 kg Avl RA Special: Inaccurate, Unreliable
 
@@ -3780,13 +3780,13 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 15 S l u g g a Class Pistol
+Half 3 Full 6 Charge 9 Run 18 Threat 15 Slugga Class Pistol
 
 Rng 20m RoF S/3/– Dmg 1d10+4 (I)
 
 Pen 0 Clip 18 Rld 1 Full Wt 2 Kg Avl RA Special: Inaccurate, Unreliable
 
-C h o p p a Class Melee
+Choppa Class Melee
 
 1+SB Rng — RoF — Dmg 1d10+7 (R)
 
@@ -3794,7 +3794,7 @@ Pen 2 Clip — Rld — Wt 1 Kg Avl RA
 
 #### Special: Unbalanced
 
-S t i k k b o m b (4) Class Thrown
+Stikkbomb (4) Class Thrown
 
 3xSB Rng 18m RoF S/–/– Dmg 2d10+5 (X)
 
@@ -3868,11 +3868,11 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 14 S a w n- o f f S n a z z g u n Class Basic
+Half 3 Full 6 Charge 9 Run 18 Threat 14 Sawn-o f f Snazzgun Class Basic
 
 Rng 50m RoF S/4/8 Dmg 2d10+2 (X) Pen 1d5 Clip 40 Rld 2 Full Wt 10 kg Avl VR Special: Gitfinda (photo sight), Inaccurate, Overheats, Unreliable
 
-K u s t o m C h o p p a Class Melee 1+SB Rng — RoF — Dmg 1d10+6 (R)
+Kustom Choppa Class Melee 1+SB Rng — RoF — Dmg 1d10+6 (R)
 
 Pen 2 Clip — Rld — Wt 1 Kg Avl VR
 
@@ -3956,7 +3956,7 @@ Half 3 Full 6 Charge 9 Run 18 Threat 8 N a s h a r n B o w Class Basic
 
 Rng 40m RoF S/–/– Dmg 1d10+1 (R) Pen 1 Clip 1 Rld Half Wt 2.5 kg Avl SC Special: —
 
-N a s h a r n S p e a r Class Melee 1+SB Rng — RoF — Dmg 1d10+5 (R)
+N a s h a r n Spear Class Melee 1+SB Rng — RoF — Dmg 1d10+5 (R)
 
 Pen 0 Clip — Rld — Wt 2.5 Kg Avl SC
 
@@ -4032,7 +4032,7 @@ Ifl
 
 71-85
 
-Half 10 Full 20 Charge 30 Run 60 Threat 14 C r u s h i n g B i t e Class Melee
+Half 10 Full 20 Charge 30 Run 60 Threat 14 Crushing Bite Class Melee
 
 SB Rng — RoF — Dmg 1d10+6 (I)
 
@@ -4090,7 +4090,7 @@ Possible Complications:
 
 –Lapidariax Aeliana Septima IX
 
-Vouxis Prime is a world as much a benefactor as it is a victim of the unpredictable Pandaemonium. Now sitting along the Grand Processional, it has become a valuable location for many of the passages between the Rubicon and Cyclopia Sub- Sectors. Most know it, though, for the massive statuary; its surface is covered with towering sculptures, while its people live in endless subterranean cities that cut deeper into the crust with each passing generation. Famed across Askellon and beyond for the exquisite craftsmanship of its people, it is a world that saw terrible conflicts and devastation mould its populace.
+Vouxis Prime is a world as much a benefactor as it is a victim of the unpredictable Pandaemonium. Now sitting along the Grand Processional, it has become a valuable location for many of the passages between the Rubicon and Cyclopia Sub-Sectors. Most know it, though, for the massive statuary; its surface is covered with towering sculptures, while its people live in endless subterranean cities that cut deeper into the crust with each passing generation. Famed across Askellon and beyond for the exquisite craftsmanship of its people, it is a world that saw terrible conflicts and devastation mould its populace.
 
 #### A Minor Beauty
 
@@ -4208,11 +4208,11 @@ Ifl
 
 86-00
 
-Half 4 Full 8 Charge 12 Run 24 Threat 8 Class Pistol L a s p i s t o l
+Half 4 Full 8 Charge 12 Run 24 Threat 8 Class Pistol Laspistol
 
 Rng 30m RoF S/2/– Dmg 1d10+2 (E) Pen 0 Clip 30 Rld Half Wt 1.5 kg Avl CM Special: Reliable
 
-S i l v e r S h i e l d Class Melee 1+SB Rng — RoF — Dmg 1d5+4 (I)
+Silver Shield Class Melee 1+SB Rng — RoF — Dmg 1d5+4 (I)
 
 Pen 1 Clip — Rld — Wt 5 kg Avl ER
 
@@ -4322,7 +4322,7 @@ Ifl
 
 71-85
 
-Half 2 Full 4 Charge 8 Run 12 Threat 10 H u g e C h o p p a Class Melee
+Half 2 Full 4 Charge 8 Run 12 Threat 10 Huge Choppa Class Melee
 
 3+SB Rng — RoF — Dmg 1d10+8 (I)
 
@@ -4396,13 +4396,13 @@ Ifl
 
 86-00
 
-Half 4 Full 8 Charge 12 Run 24 Threat 22 S l u g g a Class Pistol
+Half 4 Full 8 Charge 12 Run 24 Threat 22 Slugga Class Pistol
 
 Rng 30m RoF S/3/– Dmg 1d10+4 (I)
 
 Pen 0 Clip 18 Rld 1 Full Wt 2 Kg Avl RA Special: Inaccurate, Unreliable
 
-C h o p p a Class Melee 1+SB Rng — RoF — Dmg 1d10+8 (R)
+Choppa Class Melee 1+SB Rng — RoF — Dmg 1d10+8 (R)
 
 Pen 2 Clip — Rld — Wt 1 Kg Avl RA
 
@@ -4478,7 +4478,7 @@ Ifl
 
 71-85
 
-Half 8 Full 16 Charge 24 Run 48 Threat 16 Class Melee R e n d i n g C l a w s
+Half 8 Full 16 Charge 24 Run 48 Threat 16 Class Melee Rending Claws
 
 8+SB Rng — RoF — Dmg 1d10+16 (R)
 
@@ -4550,13 +4550,13 @@ Ifl
 
 86-00
 
-Half 12 Full 24 Charge 72 Run 72 Threat 55 R e n d i n g C l a w s Class Melee
+Half 12 Full 24 Charge 72 Run 72 Threat 55 Rending Claws Class Melee
 
 8+SB Rng — RoF — Dmg 1d10+18 (R)
 
 Pen 5 Clip — Rld — Wt — Avl — Special: Razor Sharp, Toxic (2)
 
-S c y t h i n g T a l o n s Class Melee 2+SB Rng — RoF — Dmg 1d10+14 (R)
+Scything Talons Class Melee 2+SB Rng — RoF — Dmg 1d10+14 (R)
 
 Pen 3 Clip — Rld — Wt — Avl —
 
@@ -4690,7 +4690,7 @@ Ifl
 
 71-85
 
-Half 16 Full 32 Charge 48 Run 96 Threat 25 R a z o r e d C l a w s Class Melee
+Half 16 Full 32 Charge 48 Run 96 Threat 25 Razored Claws Class Melee
 
 2+2+SB Rng — RoF — Dmg 2d10+12 (I)
 
@@ -4762,13 +4762,13 @@ Ifl
 
 86-00
 
-Half 16 Full 32 Charge 96 Run 96 Threat 19 Class Basic W e b B l a s t s
+Half 16 Full 32 Charge 96 Run 96 Threat 19 Class Basic W e b Blasts
 
 Rng 20m RoF S/–/– Dmg 1d10 (I)
 
 Pen 0 Clip — Rld — Wt — Avl — Special: Snare (1)
 
-M a n d i b l e s Class Melee SB Rng — RoF — Dmg 1d10+4 (R)
+Mandibles Class Melee SB Rng — RoF — Dmg 1d10+4 (R)
 
 Pen 1 Clip — Rld — Wt — Avl —
 
@@ -4846,7 +4846,7 @@ Ifl
 
 71-85
 
-Half 10 Full 20 Charge 60 Run 60 Threat 25 S l i c i n g C l a w s Class Melee
+Half 10 Full 20 Charge 60 Run 60 Threat 25 Slicing Claws Class Melee
 
 3+SB Rng — RoF — Dmg 1d10+5 (I)
 
@@ -5074,13 +5074,13 @@ Ifl
 
 86-00
 
-Half 5 Full 10 Charge 15 Run 30 Threat 14 K r o o t R i f l e Class Basic
+Half 5 Full 10 Charge 15 Run 30 Threat 14 Kroot Rifle Class Basic
 
 Rng 110m RoF S/2/– Dmg 1d10+5 (E)
 
 Pen 1 Clip 6 Rld 2 Full Wt 6 Kg Avl VR Special: —
 
-#### B e a k
+#### Beak
 
 Class Melee SB Rng — RoF — Dmg 1d5+6 (R)
 
@@ -5092,13 +5092,13 @@ Special: Primitive (7)
 
 86-00
 
-Half 5 Full 10 Charge 15 Run 30 Threat 14 K r o o t R i f l e Class Basic
+Half 5 Full 10 Charge 15 Run 30 Threat 14 Kroot Rifle Class Basic
 
 Rng 110m RoF S/2/– Dmg 1d10+5 (E)
 
 Pen 1 Clip 6 Rld 2 Full Wt 6 Kg Avl VR Special: —
 
-#### B e a k
+#### Beak
 
 Class Melee SB Rng — RoF — Dmg 1d5+6 (R)
 
@@ -5302,13 +5302,13 @@ Ifl
 
 86-00
 
-Half 7 Full 14 Charge 21 Run 42 Threat 16 S h u r i k e n P i s t o l Class Pistol
+Half 7 Full 14 Charge 21 Run 42 Threat 16 Shuriken Pistol Class Pistol
 
 Rng 30m RoF S/3/– Dmg 1d10+4 (R)
 
 Pen 3 Clip 60 Rld 1 Full Wt 1.2 Kg Avl VR Special: Razor Sharp, Reliable
 
-Class Pistol M a n d i b l a s t e r s
+Class Pistol Mandiblasters
 
 Rng 3m RoF S/4/– Dmg 1d10+2 (E)
 
@@ -5316,7 +5316,7 @@ Pen 3 Clip 40 Rld — Wt — Avl ER
 
 #### Special: Reliable, Shocking, Twin-Linked
 
-S c o r p i o n C h a i n s w o r d Class Melee
+Scorpion Chainsword Class Melee
 
 4+SB Rng — RoF — Dmg 1d10+8 (R)
 
@@ -5390,13 +5390,13 @@ Ifl
 
 86-00
 
-Half 7 Full 14 Charge 21 Run 42 Threat 9 S h u r i k e n P i s t o l Class Pistol
+Half 7 Full 14 Charge 21 Run 42 Threat 9 Shuriken Pistol Class Pistol
 
 Rng 30m RoF S/3/– Dmg 1d10+4 (R)
 
 Pen 3 Clip 60 Rld 1 Full Wt 1.2 Kg Avl VR Special: Razor Sharp, Reliable
 
-E l d a r S w o r d Class Melee 1+SB Rng — RoF — Dmg 1d10+4 (R)
+Eldar Sword Class Melee 1+SB Rng — RoF — Dmg 1d10+4 (R)
 
 Pen 1 Clip — Rld — Wt 3 Kg Avl VR
 
@@ -5422,7 +5422,7 @@ Vehicle Traits: Bike, Enhanced Motive Systems, Skimmer
 
 Weapons One Hull-mounted, forward facing twin-linked shuriken catapult:
 
-T w i n-S h u r i k e n C a t a p u l t Class Basic
+Twin-Shuriken Catapult Class Basic
 
 Rng 80m RoF S/3/10 Dmg 1d10 + 3 (I)
 
@@ -5504,13 +5504,13 @@ Ifl
 
 86-00
 
-Half 7 Full 14 Charge 21 Run 42 Threat 18 S h u r i k e n P i s t o l Class Pistol
+Half 7 Full 14 Charge 21 Run 42 Threat 18 Shuriken Pistol Class Pistol
 
 Rng 30m RoF S/3/– Dmg 1d10+4 (R)
 
 Pen 3 Clip 60 Rld 1 Full Wt 1.2 Kg Avl VR Special: Razor Sharp, Reliable
 
-W i t c h S t a f f Class Melee 2+PR+SB Rng — RoF — Dmg 1d10+11 (R)
+Witch Staff Class Melee 2+PR+SB Rng — RoF — Dmg 1d10+11 (R)
 
 2+PR Pen 8 Clip — Rld — Wt 5 Kg Avl UN
 
@@ -5576,7 +5576,7 @@ Ifl
 
 86-00
 
-Half 4 Full 8 Charge 12 Run 24 Threat 22 W r a i t h c a n n o n Class Heavy
+Half 4 Full 8 Charge 12 Run 24 Threat 22 Wraithcannon Class Heavy
 
 Rng 45m RoF S/–/– Dmg 5d10 (E)
 
@@ -5784,13 +5784,13 @@ Ifl
 
 86-00
 
-Half 9 Full 18 Charge 27 Run 54 Threat 30 B l a s t P i s t o l Class Pistol
+Half 9 Full 18 Charge 27 Run 54 Threat 30 Blast Pistol Class Pistol
 
 Rng 20m RoF S/–/– Dmg 2d10+7 (E)
 
 Pen 4 Clip 6 Rld 3 Full Wt 1.5 Kg Avl ER Special: Lance
 
-V e n o m b l a d e Class Melee
+Venomblade Class Melee
 
 8+SB Rng — RoF — Dmg 1d10+12 (E)
 
@@ -5798,7 +5798,7 @@ Pen 2 Clip — Rld — Wt 3 Kg Avl ER
 
 Special: Felling (2), Toxic (2)
 
-E l d a r P l a s m a G r e n a d e Class Thrown
+Eldar Plasma Grenade Class Thrown
 
 3xSB Rng 12m RoF — Dmg 1d10+8 (E)
 
@@ -5874,13 +5874,13 @@ Ifl
 
 86-00
 
-Half 10 Full 20 Charge 30 Run 60 Threat 25 S h a r d n e t Class Melee
+Half 10 Full 20 Charge 30 Run 60 Threat 25 Shardnet Class Melee
 
 5+SB Rng — RoF — Dmg 1d10+9 (R)
 
 Pen 0 Clip — Rld — Wt 4 Kg Avl ER Special: Snare (2)
 
-I m p a l e r Class Melee
+Impaler Class Melee
 
 5+SB Rng — RoF — Dmg 1d10+9 (R)
 
@@ -5888,7 +5888,7 @@ Pen 2 Clip — Rld — Wt 3 Kg Avl ER
 
 Special: Toxic (2)
 
-E l d a r P l a s m a G r e n a d e Class Thrown
+Eldar Plasma Grenade Class Thrown
 
 3xSB Rng 12m RoF — Dmg 1d10+8 (E)
 
@@ -5982,13 +5982,13 @@ Ifl
 
 86-00
 
-Half 4 Full 8 Charge 12 Run 24 Threat 30 S t i n g e r P i s t o l Class Pistol
+Half 4 Full 8 Charge 12 Run 24 Threat 30 Stinger Pistol Class Pistol
 
 Rng 30m RoF S/–/– Dmg 1d10+1 (R)
 
 Pen 3 Clip 4 Rld 2 Full Wt 1.5 Kg Avl NU Special: Felling (4), Razor Sharp, Toxic (4)
 
-F l e s h G a u n t l e t Class Melee 6+SB Rng — RoF — Dmg 1d10+9 (R)
+Flesh Gauntlet Class Melee 6+SB Rng — RoF — Dmg 1d10+9 (R)
 
 Pen 0 Clip — Rld — Wt 2 Kg Avl NU
 
@@ -6058,13 +6058,13 @@ Ifl
 
 86-00
 
-Half 4 Full 8 Charge 12 Run 24 Threat 15 L i q u i f i e r G u n Class Basic
+Half 4 Full 8 Charge 12 Run 24 Threat 15 Liquifier G u n Class Basic
 
 Rng 20m RoF S/–/– Dmg 1d10+2 (E)
 
 Pen 2d5 Clip 6 Rld 2 Full Wt 5 Kg Avl VR Special: Spray, Corrosive
 
-P o i s o n e d B l a d e Class Melee 3+SB Rng — RoF — Dmg 1d10+6 (R)
+Poisoned Blade Class Melee 3+SB Rng — RoF — Dmg 1d10+6 (R)
 
 Pen 2 Clip — Rld — Wt 1 Kg Avl RA
 
@@ -6136,13 +6136,13 @@ Ifl
 
 86-00
 
-Half 4 Full 8 Charge 12 Run 24 Threat 20 Class Basic L i q u i f i e r G u n
+Half 4 Full 8 Charge 12 Run 24 Threat 20 Class Basic Liquifier G u n
 
 Rng 20m RoF S/–/– Dmg 1d10+2 (E)
 
 Pen 2d5 Clip 6 Rld 2 Full Wt 5 Kg Avl VR Special: Spray, Corrosive
 
-I m p l a n t e d B l a d e Class Melee 8+SB Rng — RoF — Dmg 1d10+15 (R)
+Implanted Blade Class Melee 8+SB Rng — RoF — Dmg 1d10+15 (R)
 
 Pen 3 Clip — Rld — Wt 6 Kg Avl RA
 
@@ -6212,7 +6212,7 @@ Ifl
 
 71-85
 
-Half 8 Full 16 Charge 24 Run 48 Threat 11 K l a i v e Class Melee
+Half 8 Full 16 Charge 24 Run 48 Threat 11 Klaive Class Melee
 
 12+SB Rng — RoF — Dmg 1d10+16 (E)
 
@@ -6286,7 +6286,7 @@ Ifl
 
 71-85
 
-Half 8 Full 16 Charge 24 Run 48 Threat 10 M a n d r a k e B l a d e Class Melee
+Half 8 Full 16 Charge 24 Run 48 Threat 10 Mandrake Blade Class Melee
 
 7+SB Rng — RoF — Dmg 1d10+14 (R)
 
@@ -6366,7 +6366,7 @@ Ifl
 
 71-85
 
-Half 8 Full 16 Charge 24 Run 48 Threat 8 S p l i n t e r R i f l e Class Basic
+Half 8 Full 16 Charge 24 Run 48 Threat 8 Splinter Rifle Class Basic
 
 Rng 80m RoF S/3/5 Dmg 1d10+2 (R)
 
@@ -6390,7 +6390,7 @@ Carrying Capacity: 10 Integrity: 35 Threat: 15 Crew: Pilot, Gunner Vehicle Trait
 
 Weapons One turret-mounted dark lance:
 
-Class Basic D a r k L a n c e
+Class Basic Dark Lance
 
 Rng 200m RoF S/–/– Dmg 2d10 + 14 (E)
 
@@ -6476,13 +6476,13 @@ Ifl
 
 86-00
 
-Half 8 Full 16 Charge 24 Run 48 Threat 10 R a z o r f l a i l (P a i r) Class Melee
+Half 8 Full 16 Charge 24 Run 48 Threat 10 Razorflail (Pair) Class Melee
 
 6+SB Rng — RoF — Dmg 1d10+11 (R)
 
 Pen 2 Clip — Rld — Wt 2 Kg Avl VR Special: Flexible
 
-H y d r a G a u n t l e t (P a i r) Class Melee 4+SB Rng — RoF — Dmg 1d10+9 (R)
+Hydra Gauntlet (Pair) Class Melee 4+SB Rng — RoF — Dmg 1d10+9 (R)
 
 Pen 0 Clip — Rld — Wt 2 Kg Avl VR
 
@@ -6490,7 +6490,7 @@ Pen 0 Clip — Rld — Wt 2 Kg Avl VR
 
 <!-- page 121 -->
 
-Skills: Acrobatics (Ag) +10, Athletics (S) +10, Awareness (Per) +10, Dodge (Ag) +10, Intimidate (S), Parry (WS) +10, Sleight of Hand (Ag), Stealth (Ag) +10 Talents: Ambidextrous, Assassin Strike, Leap Up, Sprint, Two- Weapon Wielder (Melee) Traits: Unnatural Agility (3) Gear: 4 doses of combat drugs, bodysuit Stylish Death: A Wych gains a +10 bonus to Weapon Skill tests against any enemy she has not attacked since the beginning of her last turn.
+Skills: Acrobatics (Ag) +10, Athletics (S) +10, Awareness (Per) +10, Dodge (Ag) +10, Intimidate (S), Parry (WS) +10, Sleight of Hand (Ag), Stealth (Ag) +10 Talents: Ambidextrous, Assassin Strike, Leap Up, Sprint, Two-Weapon Wielder (Melee) Traits: Unnatural Agility (3) Gear: 4 doses of combat drugs, bodysuit Stylish Death: A Wych gains a +10 bonus to Weapon Skill tests against any enemy she has not attacked since the beginning of her last turn.
 
 #### Scourges
 
@@ -6554,13 +6554,13 @@ Ifl
 
 86-00
 
-Half 8 Full 16 Charge 24 Run 48 Threat 14 S h a r d c a r b i n e Class Basic
+Half 8 Full 16 Charge 24 Run 48 Threat 14 Shardcarbine Class Basic
 
 Rng 60m RoF S/3/5 Dmg 1d10+2 (R)
 
 Pen 3 Clip 150 Rld 2 Full Wt 3 Kg Avl ER Special: Storm, Toxic (1)
 
-P o i s o n e d B l a d e Class Melee 3+SB Rng — RoF — Dmg 1d5+8 (R)
+Poisoned Blade Class Melee 3+SB Rng — RoF — Dmg 1d5+8 (R)
 
 Pen 2 Clip — Rld — Wt 1 Kg Avl RA
 
@@ -6632,13 +6632,13 @@ Ifl
 
 86-00
 
-Half 9 Full 18 Charge 27 Run 54 Threat 15 S p l i n t e r P i s t o l Class Pistol
+Half 9 Full 18 Charge 27 Run 54 Threat 15 Splinter Pistol Class Pistol
 
 Rng 30m RoF S/3/– Dmg 1d10+2 (R)
 
 Pen 3 Clip 120 Rld 2 Full Wt 2 Kg Avl VR Special: Toxic (1)
 
-P o i s o n e d B l a d e Class Melee 3+SB Rng — RoF — Dmg 1d5+6 (R)
+Poisoned Blade Class Melee 3+SB Rng — RoF — Dmg 1d5+6 (R)
 
 Pen 2 Clip — Rld — Wt 1 Kg Avl RA
 
@@ -6664,7 +6664,7 @@ Vehicle Traits: Bike, Enhanced Motive Systems, Skimmer
 
 Weapons One Hull-mounted splinter rifle with a forward facing arc:
 
-Class Basic S p l i n t e r R i f l e
+Class Basic Splinter Rifle
 
 Rng 80m RoF S/3/5 Dmg 1d10 + 2 (R)
 
@@ -6674,7 +6674,7 @@ Special: Toxic (2)
 
 Blade-Vanes: Reaver Jetbikes are armed with deadly curved vanes that function as a Melee weapon when making Hit & Run Attacks. Due to the nature of this weapon, the rider does not add his Strength Bonus to the damage when making these attacks.
 
-B l a d e-V a n e s Class Melee
+Blade-Vanes Class Melee
 
 Rng — RoF — Dmg 1d10 + 7 (R)
 
@@ -6742,13 +6742,13 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 12 S h a r d c a r b i n e Class Basic
+Half 3 Full 6 Charge 9 Run 18 Threat 12 Shardcarbine Class Basic
 
 Rng 60m RoF S/3/5 Dmg 1d10+2 (R)
 
 Pen 3 Clip 150 Rld 2 Full Wt 3 Kg Avl ER Special: Storm, Toxic (1)
 
-S p l i n t e r P i s t o l Class Pistol
+Splinter Pistol Class Pistol
 
 Rng 30m RoF S/3/– Dmg 1d10+2 (R)
 
@@ -6756,7 +6756,7 @@ Pen 3 Clip 120 Rld 2 Full Wt 2 Kg Avl VR
 
 Special: Toxic (1)
 
-X e n o s B l a d e Class Melee
+Xenos Blade Class Melee
 
 9+SB Rng — RoF — Dmg 1d10+14 (R)
 
@@ -6894,13 +6894,13 @@ Ifl
 
 86-00
 
-Half 8 Full 16 Charge 24 Run 48 Threat 14 Class Pistol S h u r i k e n P i s t o l
+Half 8 Full 16 Charge 24 Run 48 Threat 14 Class Pistol Shuriken Pistol
 
 Rng 30m RoF S/3/– Dmg 1d10+4 (R)
 
 Pen 3 Clip 60 Rld 1 Full Wt 1.2 Kg Avl VR Special: Razor Sharp, Reliable
 
-Class Melee H a r l e q u i n’ s K i s s Rng — RoF — Dmg 1d10+8 (R)
+Class Melee H a r l e q u i n’s Kiss Rng — RoF — Dmg 1d10+8 (R)
 
 Pen 10 Clip — Rld — Wt 1 Kg Avl ER
 
@@ -6966,13 +6966,13 @@ Ifl
 
 86-00
 
-Half 8 Full 16 Charge 24 Run 48 Threat 19 Class Pistol S h u r i k e n P i s t o l
+Half 8 Full 16 Charge 24 Run 48 Threat 19 Class Pistol Shuriken Pistol
 
 Rng 30m RoF S/3/– Dmg 1d10+4 (R)
 
 Pen 3 Clip 60 Rld 1 Full Wt 1.2 Kg Avl VR Special: Razor Sharp, Reliable
 
-E l d a r P o w e r S w o r d Class Melee 5+SB Rng — RoF — Dmg 1d10+8 (E)
+Eldar Power Sword Class Melee 5+SB Rng — RoF — Dmg 1d10+8 (E)
 
 Pen 5 Clip — Rld — Wt 3 Kg Avl ER
 
@@ -7066,13 +7066,13 @@ Ifl
 
 86-00
 
-Half 8 Full 16 Charge 24 Run 48 Threat 17 S h r i e k e r C a n n o n Class Heavy
+Half 8 Full 16 Charge 24 Run 48 Threat 17 Shrieker Cannon Class Heavy
 
 Rng 150m RoF S/–/8 Dmg 1d10+5 (R)
 
 Pen 4 Clip 160 Rld 1 Full Wt 14 Kg Avl ER Special: Reliable, Toxic (3)
 
-Class Melee H a r l e q u i n’ s K i s s Rng — RoF — Dmg 1d10+8 (R)
+Class Melee H a r l e q u i n’s Kiss Rng — RoF — Dmg 1d10+8 (R)
 
 Pen 10 Clip — Rld — Wt 1 Kg Avl ER
 
@@ -7150,13 +7150,13 @@ Ifl
 
 86-00
 
-Half 8 Full 16 Charge 24 Run 48 Threat 38 S h u r i k e n P i s t o l Class Pistol
+Half 8 Full 16 Charge 24 Run 48 Threat 38 Shuriken Pistol Class Pistol
 
 Rng 30m RoF S/3/– Dmg 1d10+4 (R)
 
 Pen 3 Clip 60 Rld 1 Full Wt 1.2 Kg Avl VR Special: Razor Sharp, Reliable
 
-G r e n a d e H a r n e s s Class Basic
+Grenade Harness Class Basic
 
 Rng 15m RoF S/3/– Dmg —
 
@@ -7164,7 +7164,7 @@ Pen 0 Clip 6 Rld 2 Full Wt 3.5 Kg Avl ER
 
 Special: Blast (6), Hallucinogenic
 
-F o r c e S t a f f Class Melee
+Force Staff Class Melee
 
 PR+SB Rng — RoF — Dmg 1d10+9 (I)
 
@@ -7256,13 +7256,13 @@ Ifl
 
 86-00
 
-Half 9 Full 18 Charge 27 Run 54 Threat 38 S h u r i k e n P i s t o l Class Pistol
+Half 9 Full 18 Charge 27 Run 54 Threat 38 Shuriken Pistol Class Pistol
 
 Rng 30m RoF S/3/– Dmg 1d10+4 (R)
 
 Pen 3 Clip 60 Rld 1 Full Wt 1.2 Kg Avl VR Special: Razor Sharp, Reliable
 
-P o w e r S w o r d Class Melee
+Power Sword Class Melee
 
 5+SB Rng — RoF — Dmg 1d10+8 (E)
 
@@ -7270,7 +7270,7 @@ Pen 5 Clip — Rld — Wt 3 Kg Avl ER
 
 #### Special: Balanced, Power Field
 
-H a r l e q u i n’ s K i s s Class Melee
+H a r l e q u i n’s Kiss Class Melee
 
 Rng — RoF — Dmg 1d10+8 (R)
 

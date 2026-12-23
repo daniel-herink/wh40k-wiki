@@ -22,7 +22,7 @@ sources:
 
 ## Rules text
 
-The Battle-Brother has survived many wars, seen much, and been favoured with the experience of his chapter’s most ancient warriors. Within their mind and soul, they hold the well of knowledge that stretches back far before they were raised to become one of the Adeptus Astartes. The Battle- Brother may spend a Fate Point during a combat to get insight on a situation. This is represented by the player asking the GM a question about the immediate situation the Battle- Brothers faces, which the GM should answer as helpfully as possible. For example when trapped in a genestealer-infested space hulk, the question might be, “What is the most likely route to the main reactor?”
+The Battle-Brother has survived many wars, seen much, and been favoured with the experience of his chapter’s most ancient warriors. Within their mind and soul, they hold the well of knowledge that stretches back far before they were raised to become one of the Adeptus Astartes. The Battle-Brother may spend a Fate Point during a combat to get insight on a situation. This is represented by the player asking the GM a question about the immediate situation the Battle-Brothers faces, which the GM should answer as helpfully as possible. For example when trapped in a genestealer-infested space hulk, the question might be, “What is the most likely route to the main reactor?”
 
 _Source: DW Core Rulebook, p. 130_
 

@@ -363,7 +363,7 @@ _Source: DH1 Core Rulebook, p. 148_
 
 #### Only War
 
-Sometimes used to ensure cooperation from the most unruly of penal legionnaires, an explosive collar leaves the Guardsman with little choice. Fitted around the penal legionnaire’s neck, an explosive collar detonates when triggered remotely, or should it be tampered with. The small, directed charge is more than enough to remove the insubordinate’s head, but inflicts only minor collateral damage. The range of the remote trigger is typically up to 10 km, though conditions can sometimes limit this. When the collar explodes, it instantly kills the wearer and inflicts 1d10 Explosive Damage to anyone within three metres. The remote trigger can also be used to disarm and remove the collar. Removing the collar without the trigger requires a Hard (–20) Tech- Use Test; if the character attempting to remove it fails by three or more Degrees of Failure, the collar explodes.
+Sometimes used to ensure cooperation from the most unruly of penal legionnaires, an explosive collar leaves the Guardsman with little choice. Fitted around the penal legionnaire’s neck, an explosive collar detonates when triggered remotely, or should it be tampered with. The small, directed charge is more than enough to remove the insubordinate’s head, but inflicts only minor collateral damage. The range of the remote trigger is typically up to 10 km, though conditions can sometimes limit this. When the collar explodes, it instantly kills the wearer and inflicts 1d10 Explosive Damage to anyone within three metres. The remote trigger can also be used to disarm and remove the collar. Removing the collar without the trigger requires a Hard (–20) Tech-Use Test; if the character attempting to remove it fails by three or more Degrees of Failure, the collar explodes.
 
 _Source: OW Hammer of The Emperor, p. 125_
 
@@ -477,7 +477,7 @@ _Source: DH1 Core Rulebook, p. 148_
 
 ### Description
 
-Common devotional items in the Calixis Sector, these small portable shrines take the form of a triptych wooden or flakboard box that can be closed into a case for carrying. Traditionally, mantle-shrines feature three hand-painted icons, the central being one of the aspects of the God- Emperor and at his right hand Saint Drusus, and at the left, an image or saint determined by the painter. The base unfolds to hold candles, an incense burner or a tack for votive papers. Most of these mantle-shrines are crafted in the pilgrim shantytowns of Hive Tarsus and exported by the Ecclesiarchy across the sector. One can find mantle-shrines even in the homes of the very poor on many worlds—indeed families often club together to buy them as wedding gifts. Many hive scummers, intent on robbery, also know that a locked mantle shrine is a favoured hiding place for many a poor stack-family’s few coins, if they dare desecrate it.
+Common devotional items in the Calixis Sector, these small portable shrines take the form of a triptych wooden or flakboard box that can be closed into a case for carrying. Traditionally, mantle-shrines feature three hand-painted icons, the central being one of the aspects of the God-Emperor and at his right hand Saint Drusus, and at the left, an image or saint determined by the painter. The base unfolds to hold candles, an incense burner or a tack for votive papers. Most of these mantle-shrines are crafted in the pilgrim shantytowns of Hive Tarsus and exported by the Ecclesiarchy across the sector. One can find mantle-shrines even in the homes of the very poor on many worlds—indeed families often club together to buy them as wedding gifts. Many hive scummers, intent on robbery, also know that a locked mantle shrine is a favoured hiding place for many a poor stack-family’s few coins, if they dare desecrate it.
 
 _Source: DH1 The Inquisitor's Handbook, p. 128_
 
@@ -531,7 +531,7 @@ _Source: BC Core Rulebook, p. 181_
 
 #### Only War
 
-These advanced lenses are designed to enhance low-level light so that even in the darkest nights users can see almost as well as in daylight. Characters wearing these gain the Dark- Sight Trait (see page 155). Good Craftsmanship visors also dampen the effects of photon flash grenades, making the wearer immune to their effects.
+These advanced lenses are designed to enhance low-level light so that even in the darkest nights users can see almost as well as in daylight. Characters wearing these gain the Dark-Sight Trait (see page 155). Good Craftsmanship visors also dampen the effects of photon flash grenades, making the wearer immune to their effects.
 
 _Source: OW Core Rulebook, p. 198_
 

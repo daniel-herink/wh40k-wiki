@@ -373,7 +373,7 @@ Acolytes might decide to seek out witnesses to question. Indeed, this tactic can
 
 #### Picking up the Trail
 
-Once the Acolytes finish examining the crime scene, they should have several potential leads to follow—a trail of blood, dirty prints, or the invisible trail of Warp emanations, in addition to the damaged crates and missing contents. They can gain additional clues by examining the corpses at the mortuarium, but if the Acolytes decide that time is of the essence, they can set off straight away in pursuit—see Following the Trail on page 13. If the Acolytes do not have a clear idea as to their next step, Oath- Captain Nils suggests examining the bodies. She also points out the clearly ransacked crates and mentions that her Sanctionaries did not remove any such items except the personal effects of the dead.
+Once the Acolytes finish examining the crime scene, they should have several potential leads to follow—a trail of blood, dirty prints, or the invisible trail of Warp emanations, in addition to the damaged crates and missing contents. They can gain additional clues by examining the corpses at the mortuarium, but if the Acolytes decide that time is of the essence, they can set off straight away in pursuit—see Following the Trail on page 13. If the Acolytes do not have a clear idea as to their next step, Oath-Captain Nils suggests examining the bodies. She also points out the clearly ransacked crates and mentions that her Sanctionaries did not remove any such items except the personal effects of the dead.
 
 It should be clear to the Acolytes that at least one person survived the fight, and that this person can provide answers. It should also be clear that xenos artefacts were a factor in the fight. If the Acolytes decide to contact their Inquisitor, he can tell them that the trade of xenos materials in Hive Desoleum is a dire problem, and tracing the artefacts here should be their top priority.
 
@@ -381,13 +381,13 @@ It should be clear to the Acolytes that at least one person survived the fight, 
 
 ### The Mortuarium
 
-When the Acolytes arrive at the scene of the fight between the cultists and the smugglers, the Sanctionaries have already taken away the corpses. If the Acolytes request it, Oath-Captain Nils can take them to the mortuarium, where the bodies are awaiting autopsy. The mortuarium is a cold—though less than completely sterile—facility located beneath the precinct house. Sanctionary- Medicae Scarun Tomas is in charge of the mortuarium, assisted by several poorly maintained servitors. Harsh, bright glow-globes illuminate the room, and drains are set in the floor at numerous spots. The mortuarium is equipped to store more than a hundred corpses at a time and is usually over capacity. This is despite the fact that only “questionable” deaths are routed to it; dead gangers and dregs typically go straight to the Mortuarian Houses of the Gallowsway for processing. Sanctionary-Medicae Tomas is preparing to begin the autopsy when the Acolytes arrive, setting out various wicked-looking blades, saws, and clamps on a tray, while wearing a blood-stained, white smock. He has also prepared a vox-corder to record his observations. The first body is laid out on a cold steel table which has been tarnished by years of use, with permanent dark stains surrounding the drains on the floor beneath. Three additional bodies sit on gurneys, covered by tarps and awaiting their turn, with the other five in cold storage.
+When the Acolytes arrive at the scene of the fight between the cultists and the smugglers, the Sanctionaries have already taken away the corpses. If the Acolytes request it, Oath-Captain Nils can take them to the mortuarium, where the bodies are awaiting autopsy. The mortuarium is a cold—though less than completely sterile—facility located beneath the precinct house. Sanctionary-Medicae Scarun Tomas is in charge of the mortuarium, assisted by several poorly maintained servitors. Harsh, bright glow-globes illuminate the room, and drains are set in the floor at numerous spots. The mortuarium is equipped to store more than a hundred corpses at a time and is usually over capacity. This is despite the fact that only “questionable” deaths are routed to it; dead gangers and dregs typically go straight to the Mortuarian Houses of the Gallowsway for processing. Sanctionary-Medicae Tomas is preparing to begin the autopsy when the Acolytes arrive, setting out various wicked-looking blades, saws, and clamps on a tray, while wearing a blood-stained, white smock. He has also prepared a vox-corder to record his observations. The first body is laid out on a cold steel table which has been tarnished by years of use, with permanent dark stains surrounding the drains on the floor beneath. Three additional bodies sit on gurneys, covered by tarps and awaiting their turn, with the other five in cold storage.
 
 #### The Autopsy
 
-This encounter offers a wonderful opportunity for Acolytes knowledgeable in medicae matters to really shine. In fact, a skilled Acolyte could very well spot details that the Sanctionary- Medicae overlooks. If one of the Acolytes wishes to participate in the autopsy, the Sanctionary-Medicae can be convinced with a Routine (+20) Charm test (though, depending on the situation, other skills such as Command, Intimidate, or Deceive could also be used). An Acolyte participating in the autopsy should attempt an Ordinary (+10) Medicae test. If successful, the Acolyte is able to detect physical details at roughly the same time as Sanctionary- Medicae Tomas does; with two or more degrees of success the Acolyte notices them before Tomas. Even if none of the Acolytes are participating “hands-on” in the autopsy, any character observing can attempt a Difficult (–10) Medicae test. If he succeeds, the character also notices details in the same manner as above. If desired, an Acolyte can voice his observations or perhaps correct the Sanctionary-Medicae, thereby frustrating Tomas.
+This encounter offers a wonderful opportunity for Acolytes knowledgeable in medicae matters to really shine. In fact, a skilled Acolyte could very well spot details that the Sanctionary-Medicae overlooks. If one of the Acolytes wishes to participate in the autopsy, the Sanctionary-Medicae can be convinced with a Routine (+20) Charm test (though, depending on the situation, other skills such as Command, Intimidate, or Deceive could also be used). An Acolyte participating in the autopsy should attempt an Ordinary (+10) Medicae test. If successful, the Acolyte is able to detect physical details at roughly the same time as Sanctionary-Medicae Tomas does; with two or more degrees of success the Acolyte notices them before Tomas. Even if none of the Acolytes are participating “hands-on” in the autopsy, any character observing can attempt a Difficult (–10) Medicae test. If he succeeds, the character also notices details in the same manner as above. If desired, an Acolyte can voice his observations or perhaps correct the Sanctionary-Medicae, thereby frustrating Tomas.
 
-The corpses have been stripped and their possessions stashed prior to the Acolytes arrival. If they request it, the Sanctionary- Medicae (or any other Sanctionary present) can have the possessions retrieved. Of the nine corpses, four had been wearing tattered and filthy robes and two were wearing typical downhive workers’ garb; these were members of the Callers of Sorrow cult, including the corpse readied for autopsy. Three other corpses have odd facial scars, light armour, and rugged clothing; these were Sable Trade smugglers. The cultists had the following possessions: one rusty cleaver, three stub revolvers, two autoguns, several grisly trophies including a shrunken human head, several sheets of filth-smeared parchment written with unholy prayers, and a rusted iron talisman depicting three circles in a triangular formation. A character can attempt an Easy (+30) Forbidden Lore (Daemonology) test to identify this as the symbol of the Chaos God Nurgle.
+The corpses have been stripped and their possessions stashed prior to the Acolytes arrival. If they request it, the Sanctionary-Medicae (or any other Sanctionary present) can have the possessions retrieved. Of the nine corpses, four had been wearing tattered and filthy robes and two were wearing typical downhive workers’ garb; these were members of the Callers of Sorrow cult, including the corpse readied for autopsy. Three other corpses have odd facial scars, light armour, and rugged clothing; these were Sable Trade smugglers. The cultists had the following possessions: one rusty cleaver, three stub revolvers, two autoguns, several grisly trophies including a shrunken human head, several sheets of filth-smeared parchment written with unholy prayers, and a rusted iron talisman depicting three circles in a triangular formation. A character can attempt an Easy (+30) Forbidden Lore (Daemonology) test to identify this as the symbol of the Chaos God Nurgle.
 
 ### Sactionary-
 
@@ -719,7 +719,7 @@ When a psyker first comes into close proximity with any of these artefacts, he m
 
 #### Securitas Station Lambda-XC-19
 
-As with all of the official entrances or exits to the ancient hive, the access to this doorway features a security checkpoint station garrisoned by units of Sanctionaries. Securitas Station Lambda- XC-19 features a small gatehouse with room and enough supplies for five personnel. The heavily armoured gatehouse includes a battlement, and there is usually a Sanctionary posted atop it with a heavy stubber. From inside the gatehouse, a mechanism operates the massive blast shutter that can be lowered to seal off the tunnel mouth. When activated, warning klaxons blare and yellow lights strobe. The shutter is usually lowered only when a severe storm threatens, and it takes almost a full minute for it to fall into place.
+As with all of the official entrances or exits to the ancient hive, the access to this doorway features a security checkpoint station garrisoned by units of Sanctionaries. Securitas Station Lambda-XC-19 features a small gatehouse with room and enough supplies for five personnel. The heavily armoured gatehouse includes a battlement, and there is usually a Sanctionary posted atop it with a heavy stubber. From inside the gatehouse, a mechanism operates the massive blast shutter that can be lowered to seal off the tunnel mouth. When activated, warning klaxons blare and yellow lights strobe. The shutter is usually lowered only when a severe storm threatens, and it takes almost a full minute for it to fall into place.
 
 The smugglers’ falsified papers and oath-cogs would usually be enough to get them through the gate, but because of the commotion caused by their run-in with the cultists, the checkpoint is operating at a heightened level of security. The smugglers might or might not be aware that their latest job got the Sanctionaries’ attention. A simple way to determine this is to roll a Challenging (+0) Awareness test for the leader of the smugglers, Jarrik Tyrnel. Alternatively, if the GM prefers for this to hinge on the PCs’ actions, make a Subtlety test for the Acolytes. If the warband fails, it indicates that Tyrnel not only knows the Sanctionaries were tipped off, but also that someone is following him. If the test is failed by three or more degrees, Tyrnel knows that Acolytes of an Inquisitor are after him, which makes him extremely desperate and prone to reckless violence. In this latter case, Tyrnel approaches the checkpoint with his men and opens fire immediately on the Sanctionaries. If Tyrnel does not know of the Inquisition involvement but does know either that he is being followed or that the Sanctionaries are investigating, he attempts to sneak through the checkpoint, but first establishes an action plan with his group should any trouble arise. If Tyrnel thinks the Sanctionaries are suspicious, he quickly throws a hallucinogen grenade to sow confusion while he and his men don their respirators and open fire, intending to shoot their way to freedom.
 
@@ -1265,7 +1265,7 @@ Closest to the base of the port, the inhabitants of the work camps have set up g
 
 “The Long-Hauls” is the name Gyre’s workers and load-crews have given to the massive freight elevators that descend from the port’s upper levels to the ground below. These lifts are on the exterior of the structure, and it is unclear if they are a part of its original construction or were added later. Likewise, it is unclear if the successful use of the lifts is the reason that the deep tunnels were abandoned by respectable users, or if the lifts were perhaps added as an alternative to the lawless and dangerous deep tunnels. In either event, for traders too poor to use the vacuum transittubes or hire a lighter, the lifts are the only reliable way to reach the desert floor beneath the port. From there, traders set out across the wastes, bringing supplies to the nomads, or take the main road to reach the other hives. The lifts are also the primary method by which the inhabitants of the work camps reach the top of the port.
 
-At the top of each lift is a checkpoint station garrisoned by Sanctionaries who check the oath-cogs and work permits of those passing through, watching for smugglers or other criminals. If the Acolytes pass openly in their true guise through one of these checkpoints, their Subtlety decreases by 1d5–1. If more detail is needed, the checkpoints are similar to Securitas Station Lambda- XC-19 (see page 22).
+At the top of each lift is a checkpoint station garrisoned by Sanctionaries who check the oath-cogs and work permits of those passing through, watching for smugglers or other criminals. If the Acolytes pass openly in their true guise through one of these checkpoints, their Subtlety decreases by 1d5–1. If more detail is needed, the checkpoints are similar to Securitas Station Lambda-XC-19 (see page 22).
 
 #### Entering the Port
 
@@ -1323,11 +1323,11 @@ Depending on their actions with these groups and the GM’s discretion, the Acol
 
 The wastelands of Desoleum are unforgiving, and not all Acolytes may have survived them. New characters can be generated using Hive Desoleum as a new home world (see page 7), or using the standard hive world rules. Alternatively, players can develop new characters from the many NPCs and locations in the chapter, such as smugglers, Involute Cadremen, Adeptus Arbites, Sanctionaries, underhivers, wasteland nomads, port officials and dockworkers, gangers, and others.
 
-### Hand out 1: The S muggle r’s No te
+### Hand out 1: The Smuggle r’s No te
 
-We have secured p assage ab oard the ship, w hich is o nce again making its journ ey to the Inheritors ’ world. As usual, o ur arrang ements with th e cargo st eward are unknown to the ve ssel’s capt ain and t here will be no reco rd of our passage.
+We have secured passage aboard the ship, w hich is o nce again making its journ ey to the Inheritors ’ world. As usual, o ur arrangements with th e cargo st eward are unknown to the ve ssel’s capt ain and t here will be no reco rd of our passage.
 
-Have Tyr nel and t he Inherit ors bring the mer chandise and meet us at Gyre pla tform Om icron-7- 2a. The shuttle is set to dep art before the next day is o ut, so ma ke sure th ey don’t waste tim e.
+Have Tyr nel and t he Inherit ors bring the merchandise and meet us at Gyre platform Om icron-7- 2a. The shuttle is set to dep art before the next day is o ut, so ma ke sure th ey don’t waste tim e.
 
 #### Adventure Seeds
 
@@ -1467,13 +1467,13 @@ Lr Ll —
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 13 H a n d C a n n o n Class Pistol
+Half 3 Full 6 Charge 9 Run 18 Threat 13 Hand Cannon Class Pistol
 
 Rng 35m RoF S/–/– Dmg 1d10+4 (I)
 
 Pen 2 Clip 5 Rld 2 Full Wt 3 Kg Avl SC Special:
 
-S h o c k M a u l Class Melee
+Shock Maul Class Melee
 
 3+SB Rng — RoF — Dmg 1d10+6 (I)
 
@@ -1495,7 +1495,7 @@ Like most of his colleagues, Kleyne is a jaded man who nevertheless can be surpr
 
 71-85
 
-Half 3 Full 6 Charge 9 Run 18 Threat 5 S h o t g u n Class Basic
+Half 3 Full 6 Charge 9 Run 18 Threat 5 Shotgun Class Basic
 
 Rng 30m RoF S/–/– Dmg 1d10+4 (I)
 
@@ -1567,13 +1567,13 @@ Ifl
 
 86-00
 
-Half 4 Full 8 Charge 12 Run 24 Threat 14 H o t- s h o t L a s p i s t o l Class Pistol
+Half 4 Full 8 Charge 12 Run 24 Threat 14 H o t-shot Laspistol Class Pistol
 
 Rng 10m RoF S/2/– Dmg 1d10+4 (E)
 
 Pen 7 Clip 20 Rld 2 Full Wt 2 Kg Avl RA Special: Compact (built into weapon profile)
 
-L u g N u t M a c e Class Melee
+L u g N u t Mace Class Melee
 
 SB Rng — RoF — Dmg 1d10+2 (I)
 
@@ -1639,13 +1639,13 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 12 B o l t P i s t o l Class Pistol
+Half 3 Full 6 Charge 9 Run 18 Threat 12 Bolt Pistol Class Pistol
 
 Rng 30m RoF S/2/– Dmg 1d10+5 (X)
 
 Pen 4 Clip 8 Rld 1 Full Wt 3.5 Kg Avl VR Special: Tearing
 
-Class Melee P o w e r S w o r d
+Class Melee Power Sword
 
 5+SB Rng — RoF — Dmg 1d10+8 (E)
 
@@ -1715,7 +1715,7 @@ Ifl
 
 71-85
 
-Half 3 Full 6 Charge 9 Run 18 Threat 10 C u s t o m i s e d S w o r d Class Melee
+Half 3 Full 6 Charge 9 Run 18 Threat 10 Customised Sword Class Melee
 
 SB Rng — RoF — Dmg 1d10+3 (R)
 
@@ -1781,7 +1781,7 @@ Ifl
 
 71-85
 
-Half 3 Full 6 Charge 9 Run 18 Threat 6 S w o r d Class Melee
+Half 3 Full 6 Charge 9 Run 18 Threat 6 Sword Class Melee
 
 SB Rng — RoF — Dmg 1d10+3 (R)
 
@@ -1849,7 +1849,7 @@ Ifl
 
 71-85
 
-Half 3 Full 6 Charge 9 Run 18 Threat 8 H e a v y K h o p e s h B l a d e Class Melee
+Half 3 Full 6 Charge 9 Run 18 Threat 8 Heavy Khopesh Blade Class Melee
 
 SB Rng — RoF — Dmg 2d10+6 (R)
 
@@ -1919,7 +1919,7 @@ Ifl
 
 71-85
 
-Half 4 Full 8 Charge 12 Run 24 Threat 10 C u s t o m i s e d L a s p i s t o l Class Pistol
+Half 4 Full 8 Charge 12 Run 24 Threat 10 Customised Laspistol Class Pistol
 
 Rng 30m RoF S/2/– Dmg 1d10+3 (E)
 
@@ -1945,7 +1945,7 @@ Touched by the Gods: The Sand-Lynx is well-known across the Wastes, and most Nom
 
 Weapons A single pintle-mounted boltgun on the roof.
 
-B o l t g u n Class Basic
+Boltgun Class Basic
 
 Rng 100m RoF S/3/– Dmg 1d10+5 (X)
 
@@ -1977,7 +1977,7 @@ All-Terrain: The vehicle ignores negative modifiers up to –15 for operation ac
 
 The Taurox can carry a twin-linked autocannon, either fixed to the hull or mounted on the turret:
 
-A u t o c a n n o n Class Heavy
+Autocannon Class Heavy
 
 Rng 300m RoF S/3/– Dmg 3d10+8 (I)
 
@@ -1987,7 +1987,7 @@ Pen 6 Clip 40 Rld 2 full Wt 40 Kg Avl VR
 
 It can also take one Pintle-mounted weapon atop the turret (choose one of the following):
 
-S t o r m B o l t e r Class Basic
+Storm Bolter Class Basic
 
 Rng 90m RoF S/2/4 Dmg 1d10+5 (X)
 
@@ -1995,7 +1995,7 @@ Pen 4 Clip 60 Rld Full Wt 9 Kg Avl ER
 
 #### Special: Storm, Tearing
 
-Class Heavy H e a v y S t u b b e r
+Class Heavy Heavy Stubber
 
 Rng 100m RoF –/–/8 Dmg 1d10+4 (I)
 
@@ -2063,13 +2063,13 @@ Special:
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 8 H a n d F l a m e r Class Pistol
+Half 3 Full 6 Charge 9 Run 18 Threat 8 Hand Flamer Class Pistol
 
 Rng 10m RoF S/–/– Dmg 1d10+4 (E)
 
 Pen 2 Clip 2 Rld 2 Full Wt 3.5 Kg Avl RA Special: Flame, Spray
 
-E l e c t r o-F l a i l Class Melee
+Electro-Flail Class Melee
 
 2+SB Rng — RoF — Dmg 1d10+5 (I)
 
@@ -2173,13 +2173,13 @@ Ifl
 
 86-00
 
-Half 8 Full 16 Charge 24 Run 48 Threat 18 B o n e S p u r s Class Melee
+Half 8 Full 16 Charge 24 Run 48 Threat 18 Bone Spurs Class Melee
 
 Rng — RoF — Dmg 1d10+6 (I)
 
 Pen 2 Clip — Rld — Wt — Avl — Special: Tearing
 
-B a r b e d T a i l Class Melee
+Barbed Tail Class Melee
 
 Rng — RoF — Dmg 1d10+8 (I)
 
@@ -2249,13 +2249,13 @@ Ifl
 
 86-00
 
-Half 4 Full 8 Charge 12 Run 24 Threat 26 S h a r d H a n d C a n n o n Class Pistol
+Half 4 Full 8 Charge 12 Run 24 Threat 26 Shard Hand Cannon Class Pistol
 
 Rng 60m RoF S/–/– Dmg 1d10+8 (R)
 
 Pen 2 Clip 4 Rld 2 Full Wt 3 Kg Avl VR Special: Tearing
 
-X e n o s B l a d e Class Melee
+Xenos Blade Class Melee
 
 2+SB Rng — RoF — Dmg 1d10+6 (R)
 
@@ -2327,13 +2327,13 @@ Ifl
 
 86-00
 
-Half 4 Full 8 Charge 12 Run 24 Threat 9 H a n d C a n n o n Class Pistol
+Half 4 Full 8 Charge 12 Run 24 Threat 9 Hand Cannon Class Pistol
 
 Rng 35m RoF S/–/– Dmg 1d10+4 (I)
 
 Pen 2 Clip 5 Rld 2 Full Wt 3 Kg Avl SC Special: Tearing
 
-X e n o s K n i f e Class Melee
+Xenos Knife Class Melee
 
 SB Rng — RoF — Dmg 1d10+3 (R)
 
@@ -2405,7 +2405,7 @@ Ifl
 
 71-85
 
-Half 3 Full 6 Charge 9 Run 18 Threat 9 Class Basic X e n o s L o n g k n i f e
+Half 3 Full 6 Charge 9 Run 18 Threat 9 Class Basic Xenos Longknife
 
 1+SB Rng — RoF — Dmg 1d10+4 (R)
 
@@ -2475,13 +2475,13 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 5 A u t o g u n Class Basic
+Half 3 Full 6 Charge 9 Run 18 Threat 5 Autogun Class Basic
 
 Rng 100m RoF S/3/10 Dmg 1d10+3 (I)
 
 Pen 0 Clip 30 Rld 1 Full Wt 5 Kg Avl AV Special:
 
-X e n o s K n i f e Class Melee
+Xenos Knife Class Melee
 
 SB Rng — RoF — Dmg 1d10+3 (R)
 
@@ -2511,7 +2511,7 @@ The Power of the Wind: If the power system of the Black Reaver is damaged, the v
 
 Four shard cannons on modified sponson mounts on either side of the vehicle. Each of the forward pair can fire into either the front or its respective side facing, while each of the rear pair can fire into the rear or its respective side facing.
 
-S h a r d C a n n o n Class Heavy
+Shard Cannon Class Heavy
 
 Rng 200m RoF S/–/– Dmg 1d10+10 (R)
 
@@ -2521,7 +2521,7 @@ Special: Innacurate, Recharge, Tearing, Unreliable
 
 Two hull-mounted heavy stubbers fired from the command deck:
 
-H e a v y S t u b b e r Class Heavy
+Heavy Stubber Class Heavy
 
 Rng 200m RoF –/–/8 Dmg 1d10+4 (I)
 
@@ -2591,7 +2591,7 @@ Ifl
 
 71-85
 
-Half 3 Full 6 Charge 9 Run 18 Threat 7 Class Melee C e r e m o n i a l C r o z i u s
+Half 3 Full 6 Charge 9 Run 18 Threat 7 Class Melee Ceremonial Crozius
 
 1+SB Rng — RoF — Dmg 1d10+4 (I)
 
@@ -2683,13 +2683,13 @@ Ifl
 
 86-00
 
-Half 4 Full 8 Charge 12 Run 24 Threat 20 P l a s m a P i s t o l Class Pistol
+Half 4 Full 8 Charge 12 Run 24 Threat 20 Plasma Pistol Class Pistol
 
 Rng 30m RoF S/2/– Dmg 1d10+6 (E)
 
 Pen 6 Clip 10 Rld 3 Full Wt 4 Kg Avl VR Special: Maximal, Overheat
 
-C h a i n s w o r d Class Melee
+Chainsword Class Melee
 
 2+SB Rng — RoF — Dmg 1d10+5 (R)
 
@@ -2759,13 +2759,13 @@ Ifl
 
 86-00
 
-Half 4 Full 8 Charge 12 Run 24 Threat 12 B o l t P i s t o l Class Pistol
+Half 4 Full 8 Charge 12 Run 24 Threat 12 Bolt Pistol Class Pistol
 
 Rng 30m RoF S/2/– Dmg 1d10+6 (E)
 
 Pen 6 Clip 10 Rld 3 Full Wt 4 Kg Avl VR Special: Tearing
 
-H a l l u c i n o g e n G r e n a d e Class Thrown
+Hallucinogen Grenade Class Thrown
 
 Dmg — Pen 0 Wt 0.5 Kg Avl SC
 
@@ -2833,13 +2833,13 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 8 Class Pistol L a s p i s t o l
+Half 3 Full 6 Charge 9 Run 18 Threat 8 Class Pistol Laspistol
 
 Rng 30m RoF S/2/– Dmg 1d10+2 (E)
 
 Pen 0 Clip 30 Rld Half Wt 1.5 Kg Avl CM Special: Reliable
 
-S h o c k M a u l Class Melee
+Shock Maul Class Melee
 
 3+SB Rng — RoF — Dmg 1d10+6 (I)
 
@@ -2867,7 +2867,7 @@ Vehicle Traits: Enclosed, Rugged, Wheeled
 
 Weapons One of the following can be chosen as a Pintle-mounted weapon:
 
-Class Heavy A u t o c a n n o n
+Class Heavy Autocannon
 
 Rng 300m RoF S/3/– Dmg 3d10+8 (I)
 
@@ -2875,7 +2875,7 @@ Pen 6 Clip 40 Rld 2 full Wt 40 Kg Avl VR
 
 #### Special: Reliable
 
-B o l t e r Class Heavy
+Bolter Class Heavy
 
 Rng 100m RoF –/3/– Dmg 1d10+5 (X)
 
@@ -2883,7 +2883,7 @@ Pen 4 Clip 24 Rld 1 full Wt 7 Kg Avl VR
 
 #### Special: Tearing
 
-Class Heavy H e a v y S t u b b e r
+Class Heavy Heavy Stubber
 
 Rng 100m RoF –/–/8 Dmg 1d10+4 (I)
 
@@ -2951,13 +2951,13 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 5 A u t o p i s t o l Class Pistol
+Half 3 Full 6 Charge 9 Run 18 Threat 5 Autopistol Class Pistol
 
 Rng 30m RoF S/–/6 Dmg 1d10+2 (I)
 
 Pen 0 Clip 18 Rld 1 Full Wt 1.5 Kg Avl AV Special:
 
-R i t u a l K n i f e Class Melee
+Ritual Knife Class Melee
 
 1+SB Rng — RoF — Dmg 1d10+4 (I)
 
@@ -3021,13 +3021,13 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 10 I n f e r n o P i s t o l Class Pistol
+Half 3 Full 6 Charge 9 Run 18 Threat 10 Inferno Pistol Class Pistol
 
 Rng 10m RoF S/–/– Dmg 2d10+10 (E)
 
 Pen 12 Clip 3 Rld 1 Full Wt 3 Kg Avl NU Special:
 
-S h o c k S t a v e Class Melee
+Shock Stave Class Melee
 
 4+SB Rng — RoF — Dmg 1d10+7 (I)
 
@@ -3675,7 +3675,7 @@ The armsmen are used to hearing lies and excuses from recalcitrant crew and stow
 
 Unless the Acolytes immediately offer violent resistance, Armsmen Commander Jyrgan Hessiial arrives to speak with them before any decisions are made as to their fate. He has overall responsibility for the armsmen’s actions, and has the authority to bring the Acolytes before the Rogue Trader. Hessiial is not pleased with the events of the mob. He has a Confident Personality and his Disposition begins at 30; see page 104 for his full profile.
 
-If the Acolytes resist violently or fail grievously on Interaction skill tests, a fight might very well break out with the armsmen. While this is certainly a regrettable outcome, it does not necessarily prevent future cooperation with Anzaforr. It does, however, require the Acolytes to reveal their true identities to have any hope of gaining the Rogue Trader’s cooperation, as he can only forgive someone as important as the trusted servant of an Inquisitor for causing injury to his servants. See A Dinner with the Lord- Captain on page 86 for details of what happens should the Acolytes convince the armsmen to take them before Anzaforr.
+If the Acolytes resist violently or fail grievously on Interaction skill tests, a fight might very well break out with the armsmen. While this is certainly a regrettable outcome, it does not necessarily prevent future cooperation with Anzaforr. It does, however, require the Acolytes to reveal their true identities to have any hope of gaining the Rogue Trader’s cooperation, as he can only forgive someone as important as the trusted servant of an Inquisitor for causing injury to his servants. See A Dinner with the Lord-Captain on page 86 for details of what happens should the Acolytes convince the armsmen to take them before Anzaforr.
 
 #### The Basilica Unspoken
 
@@ -3839,7 +3839,7 @@ Ghorace Malk is typical of the merchants in the Drunnels, and GMs can simply ins
 
 In the course of a typical trade, Malk ended up receiving an item with no obvious value other than as a curio. The object, which he was told came from Thaur, was like a shard of pottery, but cold and oily to the touch. Neither Malk nor the person from whom he acquired the shard seemed to place much value on it, but a short time before the Acolytes arrived (either hours or days, depending on how long they have been aboard), an unusual man in black robes purchased the item from Malk for a king’s ransom
 
-in Thaurian bone- chips. Normally, Malk would have insisted on
+in Thaurian bone-chips. Normally, Malk would have insisted on
 
 a proper haggle, but the amount the stranger
 
@@ -4051,7 +4051,7 @@ rogue psyker. Chanting crowds gather,
 
 eager for the fire to bring death to a hated mutant, and the entire area soon falls into anarchy as other suspects are found and readied to also be burned at the torch. Armsmen and senior crew attempt to regain control before the ship is damaged, but nothing it seems can stop the overwhelming terror and paranoia that has gripped the crowd.
 
-The wyrd could be a poor unfortunate caught up by the fearful mob, or an actual psyker if desired. In the latter case, the Warp- Caller profile from page 409 of the Dark Heresy Core Rulebook can be used. If rescued, he could become a valuable ally; alternatively, if the Acolytes execute him themselves they could gain respect from the crowds as well as from the armsmen for cleanly dealing with the situation.
+The wyrd could be a poor unfortunate caught up by the fearful mob, or an actual psyker if desired. In the latter case, the Warp-Caller profile from page 409 of the Dark Heresy Core Rulebook can be used. If rescued, he could become a valuable ally; alternatively, if the Acolytes execute him themselves they could gain respect from the crowds as well as from the armsmen for cleanly dealing with the situation.
 
 <!-- page 87 -->
 
@@ -4063,7 +4063,7 @@ The wyrd could be a poor unfortunate caught up by the fearful mob, or an actual 
 
 At some point during the events of this chapter, the Acolytes are all but certain to encounter Rogue Trader Anzaforr. If they do not meet him sooner, then this occurs when they fight off the cultists and save the Oath Unspoken, as Anzaforr is on the bridge at that time, even if he is unaware of the plot. It is very likely, however, that the Acolytes encounter Anzaforr prior to the dramatic conclusion of the chapter. The two most probable ways for this to happen are either for the Acolytes to seek an audience with the Lord-Captain, or for him to become aware of the Acolytes’ presence on board and request a meeting with them.
 
-In either case, the Rogue Trader arranges for the Acolytes to meet with him at a formal banquet. While Anzaforr presents this as a purely benevolent gesture, the event is actually both to put the Acolytes at ease and to reinforce Anzaforr’s position—they are his dinner guests, just as they are guests aboard his ship. Anzaforr spares no expense; on a small level, presenting such a lavish meal serves to establish the guests as recipients of a gift from the Lord- Captain. This in effect means they already owe him a favour in his eyes, before any discussion has even occurred.
+In either case, the Rogue Trader arranges for the Acolytes to meet with him at a formal banquet. While Anzaforr presents this as a purely benevolent gesture, the event is actually both to put the Acolytes at ease and to reinforce Anzaforr’s position—they are his dinner guests, just as they are guests aboard his ship. Anzaforr spares no expense; on a small level, presenting such a lavish meal serves to establish the guests as recipients of a gift from the Lord-Captain. This in effect means they already owe him a favour in his eyes, before any discussion has even occurred.
 
 There are a number of possibilities for how the Acolytes might receive the invitation to dine with the Lord-Captain. Should the Acolytes seek out the Rogue Trader, they encounter only his servants, who explain that he is unavailable, and that they will pass on the message. A time later, a servant finds the Acolytes to formally invite them to dine with the Lord-Captain. If the Acolytes’ actions reveal their presence aboard the ship, the Rogue Trader likewise sends a servant to deliver his invitation.
 
@@ -4141,7 +4141,7 @@ What exactly the Acolytes gain from their meeting with Rogue Trader Anzaforr dep
 
 The Acolytes might request that Anzaforr keep their presence and mission a secret, using an Opposed Routine (+20) Charm, Deceive, or even Intimidate test, against his own Ordinary (+10) Willpower test. Alternatively, GM can simply perform a Disposition test for him, which if successful counts as the Acolytes winning the Opposed test.
 
-If the Acolytes win, he attempts to comply with the Acolytes’ request, at least for the most part. In this case, the Acolytes lose 1d5–1 Subtlety, as the Rogue Trader speaks with his senior officers and even drops hints to some of his more noteworthy guests. If the Acolytes do not specifically ask for the Rogue Trader’s discretion or he wins the test, reduce the warband’s Subtlety by 1d5+2, as Anzaforr makes proclamations to his crew and entreats his other guests for assistance with the warband’s mission. However, if it is known to the crew that the Acolytes have the favour of the Lord- Captain, the PCs gain a +20 bonus to all Influence tests for the duration of their stay on his ship.
+If the Acolytes win, he attempts to comply with the Acolytes’ request, at least for the most part. In this case, the Acolytes lose 1d5–1 Subtlety, as the Rogue Trader speaks with his senior officers and even drops hints to some of his more noteworthy guests. If the Acolytes do not specifically ask for the Rogue Trader’s discretion or he wins the test, reduce the warband’s Subtlety by 1d5+2, as Anzaforr makes proclamations to his crew and entreats his other guests for assistance with the warband’s mission. However, if it is known to the crew that the Acolytes have the favour of the Lord-Captain, the PCs gain a +20 bonus to all Influence tests for the duration of their stay on his ship.
 
 Whether or not they ask for his discretion, or even if they request that he not interfere in their business, Anzaforr inserts himself into their investigations, attempting to assist them by whatever means he can. This includes contacting them frequently to offer assistance, providing information both true and false, and directing his crew to assist them. This “assistance” can and should occur at the most inopportune times, disrupting the warband’s investigations or other activities.
 
@@ -4219,7 +4219,7 @@ If the Acolytes have in their possession one of the xenos artefacts, they can us
 
 <!-- page 93 -->
 
-The Acolytes might decide to simply search the Corpse- Holds for signs of their quarry. The GM can resolve this with one or more extended tests. The most likely skills are Awareness or Survival, to look for signs of life or of clues that individuals have recently passed a certain area. While the Corpse-Holds are crowded with bodies, there are few living ones to found other than vermin. If the Acolytes have an auspex or other scanner, they can use it to scan for signs of biological life in the vicinity. The base modifier for using any of the preceding skill uses, or any others the players suggest and the GM deems appropriate, is Difficult (–10). Once the Acolytes score a cumulative total of 6 degrees of success on these tests, they find the Sable Traders’ location. The GM should keep track of the degrees of success, so that he can interrupt the skill tests to resolve the various encounters detailed under Encounters in the Corpse-Holds.
+The Acolytes might decide to simply search the Corpse-Holds for signs of their quarry. The GM can resolve this with one or more extended tests. The most likely skills are Awareness or Survival, to look for signs of life or of clues that individuals have recently passed a certain area. While the Corpse-Holds are crowded with bodies, there are few living ones to found other than vermin. If the Acolytes have an auspex or other scanner, they can use it to scan for signs of biological life in the vicinity. The base modifier for using any of the preceding skill uses, or any others the players suggest and the GM deems appropriate, is Difficult (–10). Once the Acolytes score a cumulative total of 6 degrees of success on these tests, they find the Sable Traders’ location. The GM should keep track of the degrees of success, so that he can interrupt the skill tests to resolve the various encounters detailed under Encounters in the Corpse-Holds.
 
 #### Encounters in the Corpse-Holds
 
@@ -4363,7 +4363,7 @@ Parathas Hayne and his followers attack shortly after the Oath Unspoken exits th
 
 The bridge of the Oath Unspoken is a large chamber, approximately 45 metres across at its widest point, and its roof rising to a height of 20 metres from the primary deck. Additionally, the terraced crew stations descend another five metres. The dominant features of the bridge are the Lord-Captain’s command throne, the Navigator’s seclusion blister, the ornate arches and which support the domed ceiling, and the massive vista panels at the front of the room. Statues depicting winged, robed figures grasping swords adorn the walls and several of the larger console banks. Numerous other features crowd the bridge, including many console terminals, cogitator banks, viewscreens on articulated brass armatures, and thousands of wires, cables, pipes, and data-bundles linking the various tech-devices, as well as many members of the crew.
 
-Excluding the Navigator’s blister, there are two entrances to the bridge, both located on the rear wall. One bulkhead door exits to the corridor beyond, and another door leads to the Lord- Captain’s ready room. See the map on page 99 for a representation of the main locations and their arrangement.
+Excluding the Navigator’s blister, there are two entrances to the bridge, both located on the rear wall. One bulkhead door exits to the corridor beyond, and another door leads to the Lord-Captain’s ready room. See the map on page 99 for a representation of the main locations and their arrangement.
 
 #### Proper Precautions
 
@@ -4539,7 +4539,7 @@ Alongside the ritual scroll, Acolytes searching Parathas Hayne (or another dead 
 
 A flickering image appears on the data-slate’s screen, showing close shot of a dimly-lit robed figure. Beneath a red hood stitched with the cog and skull of the Adeptus Mechanicus, a grotesque, lipless mouth opens, with a thin tongue wetting the numerous needle-like fangs before the creature speaks. The gleam of what can only be a bionic eye shines from the shadows beneath the cowl. In a writhing mechadendrite, it is holding a vial of a viscous, purple fluid flecked with luminescent motes of something decidedly unnatural. In a rasping, hissing voice, the creature speaks: “Salutations, Arch-Rector. By now, you will have received the data-logs I promised about refining the artefacts, and I have received the package you prepared for me. The delivery of this information concludes our business. I am confident that, in tandem with all else I have given you, it shall allow you to draw forth the Awakened One. By the process I have provided, you can create a liquid from the artefacts—the Blood of Izumat. Blood calls to blood, after all. If, of course, you can find sufficient sacrifices. But there should be no shortage on Thaur. I shall be well away from the Bone-World at that time, but I anticipate that the experience will meet the parameters you have set forth.”
 
-The speaker in the recording is none other than the Arch- Heretek Somnius Halbrel, who the Acolytes might have previously encountered in Dark Pursuits. If so, they immediately recognise him, but give the players a moment to reach this conclusion for themselves before making the announcement. If the players did not complete that adventure, allow Acolytes to make a Routine (+20) Common Lore (Adeptus Mechanicus) or Very Hard (–30) Awareness test; any with Peer (Adeptus Mechanicus) or other relevant talents gain a +20 bonus. An Acolyte who passes the test realises that the speaker in the recording is Somnius Halbrel, a former Tech-Priest excommunicated from the Priesthood of Mars for his heretical experiments in the field of xenology. The Adeptus Mechanicus carefully guards knowledge of such treacherous Tech- Priests, and even knowing such information can be dangerous.
+The speaker in the recording is none other than the Arch-Heretek Somnius Halbrel, who the Acolytes might have previously encountered in Dark Pursuits. If so, they immediately recognise him, but give the players a moment to reach this conclusion for themselves before making the announcement. If the players did not complete that adventure, allow Acolytes to make a Routine (+20) Common Lore (Adeptus Mechanicus) or Very Hard (–30) Awareness test; any with Peer (Adeptus Mechanicus) or other relevant talents gain a +20 bonus. An Acolyte who passes the test realises that the speaker in the recording is Somnius Halbrel, a former Tech-Priest excommunicated from the Priesthood of Mars for his heretical experiments in the field of xenology. The Adeptus Mechanicus carefully guards knowledge of such treacherous Tech-Priests, and even knowing such information can be dangerous.
 
 If the Acolytes halted Halbrel’s attempt to obtain the Daemonhost Suvfaeras in Dark Pursuits, additionally read aloud or paraphrase the following:
 
@@ -4631,13 +4631,13 @@ Ifl
 
 86-00
 
-Half 4 Full 8 Charge 12 Run 24 Threat 25 H e i r l o o m H a n d C a n n o n Class Pistol
+Half 4 Full 8 Charge 12 Run 24 Threat 25 Heirloom Hand Cannon Class Pistol
 
 Rng 30m RoF S/2/– Dmg 1d10+5 (R)
 
 Pen 3 Clip 6 Rld 1 Full Wt 3 Kg Avl NU Special: Tearing
 
-Class Melee P o w e r S a b r e
+Class Melee Power Sabre
 
 5+SB Rng — RoF — Dmg 1d10+8 (E)
 
@@ -4715,13 +4715,13 @@ Ifl
 
 86-00
 
-Half 4 Full 8 Charge 12 Run 24 Threat 15 N a v a l H a n d C a n n o n Class Pistol
+Half 4 Full 8 Charge 12 Run 24 Threat 15 Naval Hand Cannon Class Pistol
 
 Rng 20m RoF S/–/– Dmg 1d10+5 (I)
 
 Pen 2 Clip 6 Rld 2 Full Wt 3 Kg Avl SC Special:
 
-P o w e r S a b r e Class Melee
+Power Sabre Class Melee
 
 5+SB Rng — RoF — Dmg 1d10+9 (E)
 
@@ -4791,13 +4791,13 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 7 C o m b a t S h o t g u n Class Basic
+Half 3 Full 6 Charge 9 Run 18 Threat 7 Combat Shotgun Class Basic
 
 Rng 30m RoF S/3/– Dmg 1d10+4 (I)
 
 Pen 0 Clip 18 Rld 1 Full Wt 6.5 Kg Avl SC Special: Scatter
 
-S t u n G r e n a d e (2) Class Thrown
+Stun Grenade (2) Class Thrown
 
 Dmg — Pen 0 Wt 0.5 Kg Avl CM
 
@@ -4877,13 +4877,13 @@ Ifl
 
 86-00
 
-Half 7 Full 14 Charge 21 Run 42 Threat 8 Class Basic E l d a r L o n g R i f l e
+Half 7 Full 14 Charge 21 Run 42 Threat 8 Class Basic Eldar Long Rifle
 
 Rng 250m RoF S/–/– Dmg 1d10+12 (E)
 
 Pen 2 Clip 18 Rld 1 Full Wt 4 Kg Avl NU Special: Accurate, Felling (2), Reliable
 
-S h u r i k e n P i s t o l Class Pistol
+Shuriken Pistol Class Pistol
 
 Rng 30m RoF S/3/– Dmg 1d10+4 (R)
 
@@ -4975,13 +4975,13 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 8 H o l d o u t L a s p i s t o l Class Pistol
+Half 3 Full 6 Charge 9 Run 18 Threat 8 Holdout Laspistol Class Pistol
 
 Rng 20m RoF S/–/– Dmg 1d10+3 (E)
 
 Pen 0 Clip 8 Rld Half Wt 1 Kg Avl PL Special:
 
-S h o c k C a n e Class Melee
+Shock Cane Class Melee
 
 SB Rng — RoF — Dmg 1d10+3 (E)
 
@@ -5053,7 +5053,7 @@ Ifl
 
 71-85
 
-Half 3 Full 6 Charge 9 Run 18 Threat 6 Class Melee S t a f f
+Half 3 Full 6 Charge 9 Run 18 Threat 6 Class Melee Staff
 
 SB Rng — RoF — Dmg 1d10+2 (I)
 
@@ -5123,7 +5123,7 @@ Ifl
 
 71-85
 
-Half 4 Full 8 Charge 12 Run 24 Threat 12 Class Melee C e r e m o n i a l C r o z i u s
+Half 4 Full 8 Charge 12 Run 24 Threat 12 Class Melee Ceremonial Crozius
 
 3+SB Rng — RoF — Dmg 1d10+7 (I)
 
@@ -5191,7 +5191,7 @@ Ifl
 
 71-85
 
-Half 4 Full 8 Charge 12 Run 24 Threat 16 Class Melee I n h e r i t o r F o r c e S t a f f
+Half 4 Full 8 Charge 12 Run 24 Threat 16 Class Melee Inheritor Force Staff
 
 PR+SB Rng — RoF — Dmg 1d10+7 (E)
 
@@ -5261,13 +5261,13 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 9 Class Pistol S t u b R e v o l v e r
+Half 3 Full 6 Charge 9 Run 18 Threat 9 Class Pistol Stub Revolver
 
 Rng 20m RoF S/–/– Dmg 1d10+4 (I)
 
 Pen 1 Clip 6 Rld 2 Full Wt 1.5 Kg Avl PL Special: Reliable, Expander Rounds (built into profile)
 
-C h a i n s w o r d Class Melee
+Chainsword Class Melee
 
 2+SB Rng — RoF — Dmg 1d10+5 (R)
 
@@ -5349,7 +5349,7 @@ Though Thaur has no major exports, wood from its great forests is in high demand
 
 #### The Great Ossuaria
 
-Thaur is home to many elaborate and unusual crypts, tombs, and sepulchres across and below its surface, but none are as wellknown as the Great Ossuaria. Also known as the Great Bone- Tombs, it is only a few leagues’ travel from the Palace of the Wake, home to the Cathedral of the Wake and the habitation of the Lord of the Wake, and thus making for a desirable location. Over the millennia, its ossuaries have grown larger, taller, and broader, built up with the bones of lesser individuals. For those who cannot afford their own tombs or even burial plots on Thaur, to have their skeletal remains used in the construction of the Great Ossuaria is a highly desirable honour. Though not firmly delineated, it covers an area of many kilometres, petering out some fifteen kilometres from the highest and most grandiose structures.
+Thaur is home to many elaborate and unusual crypts, tombs, and sepulchres across and below its surface, but none are as wellknown as the Great Ossuaria. Also known as the Great Bone-Tombs, it is only a few leagues’ travel from the Palace of the Wake, home to the Cathedral of the Wake and the habitation of the Lord of the Wake, and thus making for a desirable location. Over the millennia, its ossuaries have grown larger, taller, and broader, built up with the bones of lesser individuals. For those who cannot afford their own tombs or even burial plots on Thaur, to have their skeletal remains used in the construction of the Great Ossuaria is a highly desirable honour. Though not firmly delineated, it covers an area of many kilometres, petering out some fifteen kilometres from the highest and most grandiose structures.
 
 The crypts and tombs of the Great Ossuaria descend for some distance below ground. Over the millennia, many of these structures have delved deeper and deeper as succeeding generations of the sector’s wealthiest noble families come to their final rest. As a result, the ossuarian crypts have run up against or broken through into the truly ancient catacombs of Thaur, some many millennia old.
 
@@ -5371,7 +5371,7 @@ Thaur has seemingly been a holy world as long as humans have lived upon it or ev
 
 #### Unrecorded History
 
-As with other worlds of Askellon, the true history of Thaur’s pre- Imperial past is known to only a few of those individuals most steeped in forbidden lore, and even then only a fraction of the truth is known. When Mankind first settled Thaur, it was already a tomb. Perhaps not an intentional one, but nonetheless it was the resting place of an ancient xenos culture that had fallen to the veneration of Ruinous Powers and destroyed itself. Perhaps something of this solemn tragedy spoke to the early colonists, but generations of subtle manipulation by elegant alien hands guided the human inhabitants to make it a burial world. Thaur became a place for the nearby planets of what would one day become the Askellon Sector to bury their treasured dead.
+As with other worlds of Askellon, the true history of Thaur’s pre-Imperial past is known to only a few of those individuals most steeped in forbidden lore, and even then only a fraction of the truth is known. When Mankind first settled Thaur, it was already a tomb. Perhaps not an intentional one, but nonetheless it was the resting place of an ancient xenos culture that had fallen to the veneration of Ruinous Powers and destroyed itself. Perhaps something of this solemn tragedy spoke to the early colonists, but generations of subtle manipulation by elegant alien hands guided the human inhabitants to make it a burial world. Thaur became a place for the nearby planets of what would one day become the Askellon Sector to bury their treasured dead.
 
 <!-- page 112 -->
 
@@ -6121,7 +6121,7 @@ While the Acolytes might feel a suitable celebration to be in order (and Lord-Ca
 
 The following represent only some of the possible aftermath areas; there are undoubtedly others that might arise during the adventure based on how each Acolyte warband tackles its investigations and combats. Note that these do not replace the adventure seeds offered in each chapter. Adventure seeds are typically focused on allowing the Acolytes to perform peripheral inquiries tangential to the events in that chapter, or follow up on other clues that were not immediately pressing in relation to their main pursuits. Thus, many of the adventure seeds can be mixed into the aftermath narratives that follow, allowing for even more diversity in constructing new heresies and threats for the Acolytes.
 
-Perhaps the most obvious area that has been impacted is Thaur itself. It is very much a world in shock. A significant number of dead might be strewn around the Great Ossuaria. Carolus Renthear, second in renown only to Lord Pyre himself, has been revealed to be a heretic ready to slaughter the entire world in his insane scheme. The emergence of the Daemon Prince was a horrific psychic event, and likely ignited untold latent psykers on the planet or in orbit. It could also taint native life, perhaps altering corpse-crawler biology into producing a new mindshade strain with psychic side effects. Many other Thaurians, especially those who survived the ritual, might be driven to start new cults of their own to again call forth beings of such terrible magnificence. Whispers of what occurred will leak across the Cyclopea Sub- Sector and beyond, threatening Thaur’s role as a pre-eminent burial site. It could be many decades before Thaur recovers. Its populace is also almost certainly to be overly suspicious of outsiders or any not properly conforming to native customs, thus making any new investigations there much more difficult.
+Perhaps the most obvious area that has been impacted is Thaur itself. It is very much a world in shock. A significant number of dead might be strewn around the Great Ossuaria. Carolus Renthear, second in renown only to Lord Pyre himself, has been revealed to be a heretic ready to slaughter the entire world in his insane scheme. The emergence of the Daemon Prince was a horrific psychic event, and likely ignited untold latent psykers on the planet or in orbit. It could also taint native life, perhaps altering corpse-crawler biology into producing a new mindshade strain with psychic side effects. Many other Thaurians, especially those who survived the ritual, might be driven to start new cults of their own to again call forth beings of such terrible magnificence. Whispers of what occurred will leak across the Cyclopea Sub-Sector and beyond, threatening Thaur’s role as a pre-eminent burial site. It could be many decades before Thaur recovers. Its populace is also almost certainly to be overly suspicious of outsiders or any not properly conforming to native customs, thus making any new investigations there much more difficult.
 
 Though the Children of the Inheritance was dealt a huge blow, there are undoubtedly survivors on Thaur and perhaps on the Oath Unspoken or other worlds, all eager for revenge or to reattempt their unholy resurrection. Tormus Fayne, the powerful cult leader, could use them to strengthen his forces away from Desoleum and grow the Callers of Sorrow. Fayne sees the crippling of the Inheritors as a major victory for himself as well as the God of Decay, and views this as a sign to increase his efforts. This could lead to greater cult activity across Desoleum and the sub-sector, even as far away as Juno itself.
 
@@ -6199,13 +6199,13 @@ Ifl
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 25 A r c h a e o t e c h L a s p i s t o l Class Pistol
+Half 3 Full 6 Charge 9 Run 18 Threat 25 Archaeotech Laspistol Class Pistol
 
 Rng 40m RoF S/3/– Dmg 1d10+5 (E)
 
 Pen 3 Clip 30 Rld 1 Full Wt 2 Kg Avl UN Special: Reliable, Tearing
 
-C e r e m o n i a l C a n e Class Melee
+Ceremonial Cane Class Melee
 
 3+SB Rng — RoF — Dmg 1d10+6 (E)
 
@@ -6283,7 +6283,7 @@ Rng 30m RoF S/–/– Dmg 1d10+4 (E)
 
 Pen 1 Clip 10 Rld 1 Full Wt 5 Kg Avl RA Special: Concussive (2), Shocking
 
-S h o c k M a u l Class Melee
+Shock Maul Class Melee
 
 3+SB Rng — RoF — Dmg 1d10+8 (I)
 
@@ -6291,7 +6291,7 @@ Pen 0 Clip — Rld — Wt 2.5 Kg Avl SC
 
 #### Special: Balanced, Power Field
 
-F r a g G r e n a d e s (2) Class Thrown
+Frag Grenades (2) Class Thrown
 
 Dmg 2d10 (X) Pen 0 Wt .5 Kg Avl CM
 
@@ -6365,7 +6365,7 @@ Rng 30m RoF S/–/– Dmg 1d10+4 (E)
 
 Pen 1 Clip 10 Rld 1 Full Wt 5 Kg Avl RA Special: Concussive (2), Shocking
 
-C o m b a t T r u n c h e o n Class Melee
+Combat Truncheon Class Melee
 
 SB Rng — RoF — Dmg 1d10+3 (I)
 
@@ -6373,7 +6373,7 @@ Pen 0 Clip — Rld — Wt 2.5 Kg Avl CM
 
 Special:
 
-S t u n G r e n a d e s (2) Class Thrown
+Stun Grenades (2) Class Thrown
 
 Dmg — Pen 0 Wt .5 Kg Avl CM
 
@@ -6459,7 +6459,7 @@ Skills: Awareness (Per) +20, Inquiry (Fel) +10, Navigate (Surface) (Int), Tech U
 
 #### Arch-Rector Legatarius Carolus Renthear, Overpraesul of the Children of the Inheritance
 
-While outwardly holding one of the highest positions within the Eulogus Askelline outside that of Lord of the Wake, Arch- Rector Legatarius, Carolus Renthear is also the overall leader of the Children of the Inheritance, known as the Overpraesul to his heretical disciples. He is fanatically dedicated to the Inheritor cult, and fully willing to lay down his life for his heretical beliefs. While Renthear might proselytise to the Acolytes even as they engage in combat, he never entertains the idea of surrender.
+While outwardly holding one of the highest positions within the Eulogus Askelline outside that of Lord of the Wake, Arch-Rector Legatarius, Carolus Renthear is also the overall leader of the Children of the Inheritance, known as the Overpraesul to his heretical disciples. He is fanatically dedicated to the Inheritor cult, and fully willing to lay down his life for his heretical beliefs. While Renthear might proselytise to the Acolytes even as they engage in combat, he never entertains the idea of surrender.
 
 Arch-rector Carolus Renthear (Master) 20
 
@@ -6517,13 +6517,13 @@ Lr Ll —
 
 86-00
 
-Half 3 Full 6 Charge 9 Run 18 Threat 32 A u t o p i s t o l Class Pistol
+Half 3 Full 6 Charge 9 Run 18 Threat 32 Autopistol Class Pistol
 
 Rng 30m RoF S/–/6 Dmg 1d10+2 (I)
 
 Pen 3 Clip 18 Rld 1 Full Wt 1.5 Kg Avl AV Special: Man Stopper Bullets (included in profile)
 
-F o r c e S w o r d Class Melee
+Force Sword Class Melee
 
 1+PR+SB Rng — RoF — Dmg 1d10+9 (E)
 
@@ -6595,7 +6595,7 @@ Ifl
 
 71-85
 
-Half 6 Full 12 Charge 18 Run 36 Threat 53 W a r p T a l o n s Class Melee
+Half 6 Full 12 Charge 18 Run 36 Threat 53 Warp Talons Class Melee
 
 3+SB Rng — RoF — Dmg 1d10+10 (E)
 

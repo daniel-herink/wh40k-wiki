@@ -131,7 +131,7 @@ d100 Roll Description Male Female
 
 ### Age
 
-d100 Agri- Feudal Frontier Roll World World World
+d100 Agri-Feudal Frontier Roll World World World
 
 Seedling Childe Kid 01–10 (15+1d10) (20+1d10) (15+1d10)
 
@@ -197,7 +197,7 @@ d100 Roll Skin Hair Eyes
 
 ### Physical Quirks
 
-d100 Agri- Feudal Frontier Roll World World World
+d100 Agri-Feudal Frontier Roll World World World
 
 Weathered 01–06 Bald Spot Wide Nose Skin
 

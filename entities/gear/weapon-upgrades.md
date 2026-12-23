@@ -822,7 +822,7 @@ _Source: BC Core Rulebook, p. 171_
 
 #### Only War
 
-Mono weapons have specially fashioned blades with superfine edges that can easily cut through armour and never lose their edge. Mono weapons no longer count as Primitive and add a +2 bonus to their Penetration. The mono upgrade can be applied to a power weapon, but it has no effect whilst the power field is active. If the power field is ever lost or deactivated, the mono upgrade’s bonuses then apply. Note: The mono upgrade may be applied to any Low- Tech Melee weapon, but when applied to close-combat weapons that do not use an edge (e.g., hammers, mauls, etc.), it is treated differently. Game Masters are encouraged to come up with interesting definitions for non-edged weapons with the mono upgrade. For example, a hammer with the mono upgrade could be defined as having a pneumo-shock enhancement. The in-game effects remain the same. Upgrades: Any Low-Tech Melee weapon.
+Mono weapons have specially fashioned blades with superfine edges that can easily cut through armour and never lose their edge. Mono weapons no longer count as Primitive and add a +2 bonus to their Penetration. The mono upgrade can be applied to a power weapon, but it has no effect whilst the power field is active. If the power field is ever lost or deactivated, the mono upgrade’s bonuses then apply. Note: The mono upgrade may be applied to any Low-Tech Melee weapon, but when applied to close-combat weapons that do not use an edge (e.g., hammers, mauls, etc.), it is treated differently. Game Masters are encouraged to come up with interesting definitions for non-edged weapons with the mono upgrade. For example, a hammer with the mono upgrade could be defined as having a pneumo-shock enhancement. The in-game effects remain the same. Upgrades: Any Low-Tech Melee weapon.
 
 _Source: OW Core Rulebook, p. 189_
 
@@ -961,7 +961,7 @@ _Source: BC Core Rulebook, p. 171_
 
 #### Only War
 
-This is a weapon sight that enhances ambient light levels, improving the user’s vision and ability to see in the dark. A character using a photo sight suffers no penalties due to darkness. Upgrades: Any Basic ranged Las, Solid Projectile, Bolt, Low- Tech, or Plasma weapon. A gun may only have one sight.
+This is a weapon sight that enhances ambient light levels, improving the user’s vision and ability to see in the dark. A character using a photo sight suffers no penalties due to darkness. Upgrades: Any Basic ranged Las, Solid Projectile, Bolt, Low-Tech, or Plasma weapon. A gun may only have one sight.
 
 _Source: OW Core Rulebook, p. 190_
 
@@ -1025,7 +1025,7 @@ _Source: DW Core Rulebook, p. 158_
 
 #### Only War
 
-This is a weapon sight that shows thermal images and reveals the hiding places of enemies who lurk in the darkness. A character using a preysense sight suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception Tests in the dark. Upgrades: Any Basic ranged Las, Solid Projectile, Bolt, Low- Tech, or Plasma weapon. A gun can only have one sight.
+This is a weapon sight that shows thermal images and reveals the hiding places of enemies who lurk in the darkness. A character using a preysense sight suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception Tests in the dark. Upgrades: Any Basic ranged Las, Solid Projectile, Bolt, Low-Tech, or Plasma weapon. A gun can only have one sight.
 
 _Source: OW Core Rulebook, p. 190_
 

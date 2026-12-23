@@ -849,8 +849,8 @@
    "chapter": 5,
    "page": 137,
    "heading": "Blind",
-   "text": "Blind grenades explode with a burst of dense smoke, IR bafflers and broadband EM- spectrum chaff, all of which is designed to block detection through the cloud. Sensors and vision that would pierce normal smoke cannot see through haze created by a blind grenade. In calm conditions the cloud of smoke is roughly 3m wide and 2m tall and lasts 3 Rounds. In high winds this may be reduced.",
-   "chars": 386,
+   "text": "Blind grenades explode with a burst of dense smoke, IR bafflers and broadband EM-spectrum chaff, all of which is designed to block detection through the cloud. Sensors and vision that would pierce normal smoke cannot see through haze created by a blind grenade. In calm conditions the cloud of smoke is roughly 3m wide and 2m tall and lasts 3 Rounds. In high winds this may be reduced.",
+   "chars": 385,
    "categories": [
     {
      "heading": "LAUNCHERS AND GRENADES",
@@ -3236,8 +3236,8 @@
    "chapter": 5,
    "page": 155,
    "heading": "Ballistic Mechadendrite",
-   "text": "This solid, shoulder-mounted mechadendrite is designed for selfdefence. This two metre limb is mounted with a sleek-looking laspistol of Adeptus Mechanicus design. This weapon counts as a laspistol with the Compact upgrade. As a reaction, the Tech- Priest may use this mechadendrite as if it were his off-hand, but suffers no penalties to hit. Note that this weapon has no optical targeting facilities built in. You must have the appropriate Mechadendrite Use talent to operate this implant.",
-   "chars": 491,
+   "text": "This solid, shoulder-mounted mechadendrite is designed for selfdefence. This two metre limb is mounted with a sleek-looking laspistol of Adeptus Mechanicus design. This weapon counts as a laspistol with the Compact upgrade. As a reaction, the Tech-Priest may use this mechadendrite as if it were his off-hand, but suffers no penalties to hit. Note that this weapon has no optical targeting facilities built in. You must have the appropriate Mechadendrite Use talent to operate this implant.",
+   "chars": 490,
    "categories": []
   },
   {

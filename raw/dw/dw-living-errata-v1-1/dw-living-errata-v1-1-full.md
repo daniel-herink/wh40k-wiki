@@ -31,7 +31,7 @@ Space Wolves Characters (page 49): “Bonus Talent” should instead read “Bon
 
 ## CHAPTER 2: Specialities
 
-General Space Marine Advances (page 63): Add the Two- Weapon Wielder Talent (Ballistic) Talent and the Two-Weapon Wielder (Melee) Talent at Rank 7 for a cost of 800 xp each. Add Pilot (Personal) at Rank 1 for a cost of 100 xp.
+General Space Marine Advances (page 63): Add the Two-Weapon Wielder Talent (Ballistic) Talent and the Two-Weapon Wielder (Melee) Talent at Rank 7 for a cost of 800 xp each. Add Pilot (Personal) at Rank 1 for a cost of 100 xp.
 
 Space Wolves Chapter Advances (page 67): Add the following Advance to Space Wolves Chapter Advances: Flesh Render (500 xp).
 
@@ -93,7 +93,7 @@ Cybernetics (page 176): add the following sentence: “If two or more implants a
 
 ## CHAPTER 6: PSYCHIC POWERS
 
-Example (page 185): This example should read: “Brother- Librarian Varis is using his Smite power on a particularly unlucky Ork. Because he wishes to make sure that the foul creature is destroyed, he chooses to Push the power, adding +3 to his PR of 4. He makes a Focus Power Test (a Challenging (+0) Willpower Test further modified as per Smite power description by range, lighting, enemy talents, etc.) to manifest the power, he works out the power’s effects (such as the range and damage) using his adjusted PR of 7. Because he is using the Push power level, he will also have to roll on Table 6-1: Psychic Phenomena to determine what manner of warp disturbances his brutal slaying of the Ork has conjured.”
+Example (page 185): This example should read: “Brother-Librarian Varis is using his Smite power on a particularly unlucky Ork. Because he wishes to make sure that the foul creature is destroyed, he chooses to Push the power, adding +3 to his PR of 4. He makes a Focus Power Test (a Challenging (+0) Willpower Test further modified as per Smite power description by range, lighting, enemy talents, etc.) to manifest the power, he works out the power’s effects (such as the range and damage) using his adjusted PR of 7. Because he is using the Push power level, he will also have to roll on Table 6-1: Psychic Phenomena to determine what manner of warp disturbances his brutal slaying of the Ork has conjured.”
 
 Focus Power Test (page 185): The sentence saying “A Focus Power test is a Willpower Test that determines whether a functions successful” should change to “A Focus Power test is a Challenging (+0) Willpower Test that determines whether a psychic power functions successfully.” The sentence saying “In these cases, the Opposed Test is also the Focus Power Test, and even if the psyker scores better than his opponent but does not roll under his Willpower, the power will still fail” should change to “If the Focus Power Test is an Opposed Test, the psyker must successfully pass the Test and gain more Degrees of Success than at least one of his opponents to activate the power. Note that even if the psyker gathers less Degrees of Success than his opponent and does not activate the power, he still can generate a disturbance in the Warp if using the power at Unfettered or Push level.”
 
@@ -123,7 +123,7 @@ Recovering Lost Cohesion (page 212): Add the following sentence to the descripti
 
 Changing Modes (page 214): Add the following sentence at the end of this section: “Entering Squad Mode is an action that effects the group, not just an individual. If a Battle-Brother successfully enters Squad Mode all other Kill-team members within Support Range may (if they choose) immediately enter Squad Mode without using Full Action or passing a Cohesion Challenge.” Add the following sentence to the end of the description: “If the Kill-team becomes separated during the Mission its members may form multiple Squads for the purpose of Squad Mode abilities so long as all the requirements of entering Squad Mode are met and the Support Ranges of the multiple squads do not overlap.”
 
-Maintaining Squad Mode (page 214): Add the following sentence after “Squad Mode can be maintained as long as the Battle- Brother’s Kill-team has at least 1 point of Cohesion”: “A squad may continue to be in Squad Mode and sustain abilities between combat encounters as long as its members remain in Support Range and the Kill-team has at least 1 point of Cohesion.”
+Maintaining Squad Mode (page 214): Add the following sentence after “Squad Mode can be maintained as long as the Battle-Brother’s Kill-team has at least 1 point of Cohesion”: “A squad may continue to be in Squad Mode and sustain abilities between combat encounters as long as its members remain in Support Range and the Kill-team has at least 1 point of Cohesion.”
 
 Burst of Speed (page 216): Burst of Speed ability is a Free Action that can be activated at the start of a turn.
 
@@ -205,7 +205,7 @@ Hordes Attacking, Ranged (page 360): Add the following sentence at the end of th
 
 Daemon Prince (page 362): Change the Trait Daemonic to Daemonic (TB 8) as per Trait description (see page 130). Add the following sentence at the end of Aura of Despair and Death section: “Cohesion Damage caused by Aura of Despair and Death does not replace the Willpower Test caused by the Daemon Prince’s Fear rating, but is in addition to it.”
 
-Tau Commander (Master) (page 365-366): Add the Two- Weapon Wielder (ranged) Talent and the Touched by the Fates (2) Trait to the Tau Commander Talents and Traits on page 365-366. Remove the Dual Shot Talent from this section.
+Tau Commander (Master) (page 365-366): Add the Two-Weapon Wielder (ranged) Talent and the Touched by the Fates (2) Trait to the Tau Commander Talents and Traits on page 365-366. Remove the Dual Shot Talent from this section.
 
 <!-- page 7 -->
 

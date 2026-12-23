@@ -3,7 +3,7 @@ title: "Sting-Blunt"
 slug: sting-blunt
 type: weapon
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-22
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -21,6 +21,6 @@ class: ["Pistol"]
 
 ## Description
 
-Most commonly found throughout the Malfian Sub, Sting- Blunts are popular with Malfian Bloodsworn undertaking a warrant that requires their target be taken alive. Low calibre pistols, Sting-Blunts are a fusion of technologies, requiring a power pack as well as specially created ammunition. After being loaded into the gun, the circuitry-traced bullets are given an electro-static charge. This results in the characteristic high-pitched whining crack of the Sting-Blunt, and causes those hit to be given an electric shock together with the impact of the bullet. Ammunition for the Sting-Blunt costs 50 Thrones per magazine.
+Most commonly found throughout the Malfian Sub, Sting-Blunts are popular with Malfian Bloodsworn undertaking a warrant that requires their target be taken alive. Low calibre pistols, Sting-Blunts are a fusion of technologies, requiring a power pack as well as specially created ammunition. After being loaded into the gun, the circuitry-traced bullets are given an electro-static charge. This results in the characteristic high-pitched whining crack of the Sting-Blunt, and causes those hit to be given an electric shock together with the impact of the bullet. Ammunition for the Sting-Blunt costs 50 Thrones per magazine.
 
 _Source: DH1 Daemon Hunter, p. 68_

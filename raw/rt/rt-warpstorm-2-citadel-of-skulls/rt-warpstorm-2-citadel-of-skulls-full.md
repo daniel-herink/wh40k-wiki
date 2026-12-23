@@ -193,7 +193,7 @@ Rising like a dark cathedral in the mountains far to the south of Skarrsdelve, K
 
 The following pirates, heretics, and malcontents are merely a few of the countless warring factions who lay claim to Iniquity. CHILDREN OF THE PATTERN
 
-Led by a Heretek known as Master Balthus, the Children control a significant portion of Iniquity’s manufactoria. The largest consumer of slaves and raw materials on the planet, this faction is more industrial concern than pirate rabble. When not keeping a tight grip on his numerous interests, Balthus can be found aboard his ship, the debased Lathe-class Monitor- Cruiser Mechanus Ex in which he scours the Expanse for heretical xenos and ancient human tech. CRIMSON SKULLS
+Led by a Heretek known as Master Balthus, the Children control a significant portion of Iniquity’s manufactoria. The largest consumer of slaves and raw materials on the planet, this faction is more industrial concern than pirate rabble. When not keeping a tight grip on his numerous interests, Balthus can be found aboard his ship, the debased Lathe-class Monitor-Cruiser Mechanus Ex in which he scours the Expanse for heretical xenos and ancient human tech. CRIMSON SKULLS
 
 A ring of slavers and human traffickers, the Crimson Skulls are one of the larger groups who claim control of the Slave Quarter. Their leader is a former slave, a cruel-eyed scarecrow of a woman named Narine Pox. Her small fleet of slavers operate mostly in Winterscale’s Realm and the Cauldron, and excel at lightning strikes against ships and space stations. THE COVENANT OUTRIDERS
 
@@ -903,7 +903,7 @@ As mentioned previously, the stacks and piles make drawing line of sight difficu
 
 #### CORE COGITATORS
 
-Just what is a core cogitator? A core cogitator is, in essence, the “brain” of the ship. It controls the environmental systems, the gravity, the life–sustainers, the lights, the targeting arrays, the output of the plasma drives, the Gellar Field, and just about everything else. Granted, much of what the core cogitator does is overseen by servitors hardwired into its systems, and isolated Tech- Priests who pray to the plasma reactors—but without it, the ship’s systems have to be brought online manually, if at all. It’s the core cogitator that calculates the proper angle the ship’s macrocannons should be aimed to strike a target moving at relative speeds. It’s the core cogitator that routes the energy to the void shield projectors that protect the ship; and without the core cogitator the protective Gellar Field could never be raised—thus dooming a ship in the warp, or preventing it from ever entering the Immaterium. The GM should make sure to emphasise to the Explorers that the core cogitator is an extremely valuable find, containing a massive wealth of lore. This is Karrad Vall’s greatest treasure, and it is what they have come here to find!
+Just what is a core cogitator? A core cogitator is, in essence, the “brain” of the ship. It controls the environmental systems, the gravity, the life–sustainers, the lights, the targeting arrays, the output of the plasma drives, the Gellar Field, and just about everything else. Granted, much of what the core cogitator does is overseen by servitors hardwired into its systems, and isolated Tech-Priests who pray to the plasma reactors—but without it, the ship’s systems have to be brought online manually, if at all. It’s the core cogitator that calculates the proper angle the ship’s macrocannons should be aimed to strike a target moving at relative speeds. It’s the core cogitator that routes the energy to the void shield projectors that protect the ship; and without the core cogitator the protective Gellar Field could never be raised—thus dooming a ship in the warp, or preventing it from ever entering the Immaterium. The GM should make sure to emphasise to the Explorers that the core cogitator is an extremely valuable find, containing a massive wealth of lore. This is Karrad Vall’s greatest treasure, and it is what they have come here to find!
 
 ## ESCAPE AND THE FINAL BATTLE
 
@@ -1147,7 +1147,7 @@ The brothers Felthan are a pair of heavily-augmented identical twins from a fera
 
 50 50 45 50 35 20 25 30 20
 
-Movement: 3/6/9/18 Wounds: 20 Skills: Awareness (Per), Climb (S), Command (Fel), Demolition (Int) +10, Dodge (Ag) +10, Forbidden Lore (Chaos), Intimidate (S) +20, Search (Per) +10, Security (Ag), Speak Language (Low Gothic) (Int), Survival (Int) +10, Tech- Use (Int).
+Movement: 3/6/9/18 Wounds: 20 Skills: Awareness (Per), Climb (S), Command (Fel), Demolition (Int) +10, Dodge (Ag) +10, Forbidden Lore (Chaos), Intimidate (S) +20, Search (Per) +10, Security (Ag), Speak Language (Low Gothic) (Int), Survival (Int) +10, Tech-Use (Int).
 
 <!-- page 58 -->
 
@@ -1319,7 +1319,7 @@ Among the legion of Chaos followers on Iniquity are quite a few fallen members o
 
 30 30 35 30 35 45 40 35 20
 
-Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Carouse (T), Chem-Use (Int), Climb (S), Common Lore (Tech) (Int), Deceive (Fel), Evaluate (Int), Forbidden Lore (Adeptus Mechanicus, Archaeotech, Heresy) (Int), Intimidate (S), Medicae (Int) +10, Scholastic Lore (Chymistry, Judgement) (Int) +10, Secret Tongue (Tech) (Int), Speak Language (Low Gothic, Explorator Binary, Techna- Lingua), Tech-Use (Int) +20, Trade (Technomat, Armourer, or Explorator). Talents: Basic Weapon Training (Universal), Luminen Blast (10m; 1d10+3; Causes Fatigue), Master Chiurgeon, Master Enginseer, Melee Weapon Training (Universal), Pistol Weapon Training (Universal), Rite of Awe, Rite of Fear, Technical Knock, The Flesh is Weak. Traits: Machine (2). Armour: None (All 2).
+Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Carouse (T), Chem-Use (Int), Climb (S), Common Lore (Tech) (Int), Deceive (Fel), Evaluate (Int), Forbidden Lore (Adeptus Mechanicus, Archaeotech, Heresy) (Int), Intimidate (S), Medicae (Int) +10, Scholastic Lore (Chymistry, Judgement) (Int) +10, Secret Tongue (Tech) (Int), Speak Language (Low Gothic, Explorator Binary, Techna-Lingua), Tech-Use (Int) +20, Trade (Technomat, Armourer, or Explorator). Talents: Basic Weapon Training (Universal), Luminen Blast (10m; 1d10+3; Causes Fatigue), Master Chiurgeon, Master Enginseer, Melee Weapon Training (Universal), Pistol Weapon Training (Universal), Rite of Awe, Rite of Fear, Technical Knock, The Flesh is Weak. Traits: Machine (2). Armour: None (All 2).
 
 <!-- page 63 -->
 

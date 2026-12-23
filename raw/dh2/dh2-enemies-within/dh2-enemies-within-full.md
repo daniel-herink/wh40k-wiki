@@ -157,7 +157,7 @@ None can say for certain what specific incident, if any, prompted the Emperor to
 
 ### gideon lo rr
 
-Inquisitor Lorr has an uncompromising and simple directive t owards any who display ps ychic abilities: death. Across the Segmentu m Pacificus, he has o verseen the execution o f countless psykers, inclu ding Sanctioned Astropaths and even Navigators i n his quest to eradicate any who even remo tely utilise the Warp. L orr has witnessed first-h and the terrors of d aemonic incursion, and would rather see all p sykers dead than allow a sin gle Daemon access to re al space. Often describe d as the ultimate P uritan, many suspect h is actions are sure to bring retribution from other Inquisitors, as his purg e could possibly cripple interstellar travel an d communications withi n the Imperium.
+Inquisitor Lorr has an uncompromising and simple directive towards any who display psychic abilities: death. Across the Segmentum Pacificus, he has overseen the execution o f countless psykers, including Sanctioned Astropaths and even Navigators i n his quest to eradicate any who even remotely utilise the Warp. L orr has witnessed first-h and the terrors of daemonic incursion, and would rather see all psykers dead than allow a single Daemon access to re al space. Often describe d as the ultimate Puritan, many suspect h is actions are sure to bring retribution from other Inquisitors, as his purge could possibly cripple interstellar travel an d communications withi n the Imperium.
 
 Perhaps nothing in Imperial history illustrates this internal threat as well as the period known as the Age of Apostasy. During this time, the ideological and political struggle between the Ecclesiarchy and the Administratum weakened both to the point where Goge Vandire, a delusional and power-mad High Lord of the Imperium, was able to seize near-absolute control of both organisations. Through a series of covert dealings, political manoeuvrings, and assassinations, he became both High Lord and Ecclesiarch, combining the authority of both in one man— and it was nearly the ruin of the Imperium. Those who dare ponder such things believe that the Ordo Hereticus came into being as a protection against actions and malign influences such as those of Vandire. Mankind must always guard against the rise of these treacherous individuals and their hidden agendas, lest horrors such as those from the Age of Apostasy succeed in toppling the Imperium from within. This intensely-maintained ignorance of the past can carry through even for Inquisitors and servants of the Ordo Hereticus itself. Inquisitors are formidable foes, trained to resist probing and torture of an intensity that would shatter lesser minds. Yet they know that no will save the Emperor’s is unbreakable, and thus these Inquisitors avoid learning about their own history, knowing that any knowledge they may be forced to give up could ultimately be used to undo all their solemn work. The lesser Acolytes who serve these Inquisitors are, of course, much weaker than their masters, and it is incredibly rare for Inquisitors to trust an Acolyte with any meaningful or dangerous information. These Inquisitors prefer instead to keep their servants’ knowledge limited to the details of the actions and duties they are expected to perform in service to their Lords’ missions. Many Acolytes might not even be aware of the existence of Ordos, let alone the one that their Inquisitor follows. A mind free of the burden of knowledge is less likely to wander and to question, and thus is better able to serve.
 
@@ -235,7 +235,7 @@ How many Inquisitors of the Ordo Hereticus have laid down their lives to uncover
 
 ### inquisitor tyrus
 
-One of the most fervent followers of the Monodominant faction , Tyrus’ power-arm oured form has left u ntold thousands burnin g in his wake. The Inqui sitor particularly abhor s witches of any type. This includes alie n psykers, and he read ily attacks xenos forces if he suspects they use W arp-powers, or any he s uspects of harbouring such deviant beings . Tyrus is fond of anci ent trials and ordeals to establish guilt, believing that it is the Emperor that brings i nal judgement on his cap tives. He also actively watches over his fellow Inquisitors, and ca n be as terrifying to th ose he inds to be heret ic as he is to any witch h e captures.
+One of the most fervent followers of the Monodominant faction , Tyrus’ power-arm oured form has left untold thousands burning in his wake. The Inqui sitor particularly abhor s witches of any type. This includes alien psykers, and he read ily attacks xenos forces if he suspects they use W arp-powers, or any he suspects of harbouring such deviant beings . Tyrus is fond of ancient trials and ordeals to establish guilt, believing that it is the Emperor that brings i nal judgement on his captives. He also actively watches over his fellow Inquisitors, and ca n be as terrifying to th ose he inds to be heretic as he is to any witch h e captures.
 
 #### the lost epistles of sAint vAlerius
 
@@ -479,7 +479,7 @@ Despite these limitations, feudal worlders are capable of great feats of enginee
 
 Feudal worlders can range from peasants expert at raising crops, to artisans and masons responsible for providing shelter, to martial defenders of the realms, and more. Following their hereditary paths, few stray from what their forefathers have done for generations before them, or would even think of that possibility. One thing they all have in common, though, is an ingrained trust in the obligations and allegiances that tie together all levels of their culture. Such strong cultural backgrounds make them ideal for adoption into service to the Imperium, which operates along similar structures on a galactic scale.
 
-Most feudal worlds owe minor agricultural or mineral tithes, with raw manpower their most important Imperial offering. Feudal worlds often experience culture shock when the Imperium contacts them; once this is overcome and the threats humanity faces are translated into forms the natives can understand, they can become strong sources for Imperial Guard recruitment. Mounted feudal warriors, used in combat on steeds ranging from near- Terran equines, reptilian lizards, or huge, lightless avians, provide for some of the most famous shock troops in the Imperium. Feudal worlders often venerate personal combat and honour, and some of their planets might become recruiting grounds or even fortress-monasteries for Chapters of the Adeptus Astartes. War is not the only area feudal worlders might excel at, for without advanced technologies, their reliance on memorisation and mental organisation can make for strong fittings within the Adeptus Administratum. Many turn their devotion to the newlyrevealed Imperial Creed, displaying veneration sufficient to join the Ecclesiarchy or even possibly the Adepta Sororitas. Despite unauthorised pogroms and burnings, witches are still captured as per Imperial dictate. Those brought to the Black Ships, though, might go on to serve their Emperor directly, or provide aid against the very forces that spawned their unholy and unwelcome powers.
+Most feudal worlds owe minor agricultural or mineral tithes, with raw manpower their most important Imperial offering. Feudal worlds often experience culture shock when the Imperium contacts them; once this is overcome and the threats humanity faces are translated into forms the natives can understand, they can become strong sources for Imperial Guard recruitment. Mounted feudal warriors, used in combat on steeds ranging from near-Terran equines, reptilian lizards, or huge, lightless avians, provide for some of the most famous shock troops in the Imperium. Feudal worlders often venerate personal combat and honour, and some of their planets might become recruiting grounds or even fortress-monasteries for Chapters of the Adeptus Astartes. War is not the only area feudal worlders might excel at, for without advanced technologies, their reliance on memorisation and mental organisation can make for strong fittings within the Adeptus Administratum. Many turn their devotion to the newlyrevealed Imperial Creed, displaying veneration sufficient to join the Ecclesiarchy or even possibly the Adepta Sororitas. Despite unauthorised pogroms and burnings, witches are still captured as per Imperial dictate. Those brought to the Black Ships, though, might go on to serve their Emperor directly, or provide aid against the very forces that spawned their unholy and unwelcome powers.
 
 #### sAmple feudAl world: Adderoth
 
@@ -2450,7 +2450,7 @@ Ifl
 
 71-85
 
-Half 4 full 8 CHarge 12 run 24 THreaT 30 P r o f A n e d g r e A T A x e Class Melee
+Half 4 full 8 CHarge 12 run 24 THreaT 30 Prof A n e d g r e A T A x e Class Melee
 
 SB+pR rng — rof — Dmg 2d10+7 (R)
 
@@ -2874,7 +2874,7 @@ Ifl
 
 86-00
 
-Half 4 full 8 CHarge 12 run 24 THreaT 8 I m P l A n T e d m o n o-T A l o n S Class Melee
+Half 4 full 8 CHarge 12 run 24 THreaT 8 I m P l A n T e d m o n o-T A lon S Class Melee
 
 3+SB rng — rof — Dmg 1d10+9 (R) Pen 2 CliP — rlD — WT 6 kg avl RA special:
 
@@ -3002,7 +3002,7 @@ Half 3 full 6 CHarge 9 run 18 THreaT 20 C H A I n A x e Class Melee
 
 Pen 2 CliP — rlD — WT 13 kg avl SC special: Tearing, Unbalanced
 
-I m B e d d e d B o n e W e e d W H I P Class Melee 1+SB rng 3M rof — Dmg 1d10+5 (R)
+I m B e d d e d Bone Weed W H I P Class Melee 1+SB rng 3M rof — Dmg 1d10+5 (R)
 
 Pen 0 CliP — rlD — WT 2 kg avl SC
 
@@ -3012,7 +3012,7 @@ Skills: Athletics (S), Command (Fel) +10, Intimidate (S) +10, Parry (WS) +10, Su
 
 ### forge pAellus
 
-Forge Paellus is a massive fortified structure buried beneath the crumbling remains of an abandoned pre- Imperial city, and which now serves as the mechanical heart of Adeptus Mechanicus activity on Kalto. Beyond its colossal gates, the massive Skerab harvesters that trundle across the golden ields are born, and through these same gates the newest initiates of the cult of the Omnissiah disappear. There are also rumours of other, more unsavoury practices and research being carried out inside these towering walls. The increasing laxity of the ruling Magos and his attendants has only served to perpetuate such idle speculation. Many have also observed a decrease in their interactions with outsiders, as well as a disturbing trend of eliminating their external vox implants and biological speech organs through gruesome and crude surgical techniques.
+Forge Paellus is a massive fortified structure buried beneath the crumbling remains of an abandoned pre-Imperial city, and which now serves as the mechanical heart of Adeptus Mechanicus activity on Kalto. Beyond its colossal gates, the massive Skerab harvesters that trundle across the golden ields are born, and through these same gates the newest initiates of the cult of the Omnissiah disappear. There are also rumours of other, more unsavoury practices and research being carried out inside these towering walls. The increasing laxity of the ruling Magos and his attendants has only served to perpetuate such idle speculation. Many have also observed a decrease in their interactions with outsiders, as well as a disturbing trend of eliminating their external vox implants and biological speech organs through gruesome and crude surgical techniques.
 
 <!-- page 90 -->
 
@@ -3126,7 +3126,7 @@ rng 75M rof S/2/– Dmg 1d10+3 (e)
 
 Pen 0 CliP 60 rlD HAlF WT 2.5 kg avl CM special: reliable
 
-S T u d d e d I r o n C l u B Class Melee 1+SB rng — rof — Dmg 1d10+4 (i)
+S T u d d e d Iron C l u B Class Melee 1+SB rng — rof — Dmg 1d10+4 (i)
 
 Pen 0 CliP — rlD — WT 3 kg avl SC
 
@@ -3192,13 +3192,13 @@ Ifl
 
 86-00
 
-Half 4 full 8 CHarge 12 run 24 THreaT 7 f e m u r S P u r Class BASiC
+Half 4 full 8 CHarge 12 run 24 THreaT 7 femur S P u r Class BASiC
 
 2+SB rng — rof — Dmg 1d10+6 (R) Pen 0 CliP — rlD — WT 3 kg avl SC
 
 special: primiTive (8), Unbalanced
 
-T u m o r o u S H o r n S Class Melee SB rng — rof — Dmg 1d10+4 (i)
+T u m o r o u S Horn S Class Melee SB rng — rof — Dmg 1d10+4 (i)
 
 Pen 0 CliP — rlD — WT 2 kg avl SC
 
@@ -3522,11 +3522,11 @@ Ifl
 
 86-00
 
-Half 3 full 6 CHarge 9 run 18 THreaT 7 H o T- S H o T l A S P I S T o l Class piStol
+Half 3 full 6 CHarge 9 run 18 THreaT 7 H o T-S H o T l A S P I S T o l Class piStol
 
 rng 20M rof S/2/– Dmg 1d10+4 (e) Pen 7 CliP 40 rlD 2 Full WT 1.5 kg avl Av special: —
 
-m o n o S A B r e Class Melee 1+SB rng — rof — Dmg 1d10+4 (R)
+mono S A B r e Class Melee 1+SB rng — rof — Dmg 1d10+4 (R)
 
 Pen 2 CliP — rlD — WT 3 kg avl SC
 
@@ -3888,11 +3888,11 @@ Ifl
 
 86-00
 
-Half 3 full 6 CHarge 9 run 18 THreaT 15 P l A S m A g u n Class BASiC
+Half 3 full 6 CHarge 9 run 18 THreaT 15 P l A S m A gun Class BASiC
 
 rng 90M rof S/2/– Dmg 1d10+7 (e) Pen 6 CliP 40 rlD 5 Full WT 18 kg avl vR special: maximal, overheaTS
 
-H e A V y I r o n- B o u n d T o m e S Class Melee SB rng — rof — Dmg 1d10+3 (i)
+H e A V y Iron-Bound Tome S Class Melee SB rng — rof — Dmg 1d10+3 (i)
 
 Pen 0 CliP — rlD — WT 2 kg avl pl
 
@@ -4080,7 +4080,7 @@ Ifl
 
 86-00
 
-Half 3 full 6 CHarge 9 run 18 THreaT 15 S e n T I n e l P l A S m A r I f l e Class BASiC
+Half 3 full 6 CHarge 9 run 18 THreaT 15 S e n T I nel P l A S m A r I fle Class BASiC
 
 rng 120M rof S/5/10 Dmg 1d10+5 (e) Pen 3 CliP 40 rlD 1 Full WT 20 kg avl eR special: reliable
 
@@ -4144,7 +4144,7 @@ Half 4 full 8 CHarge 12 run 24 THreaT 4 B I n A r y l A S P I S T o l Class piSt
 
 rng 30M rof S/2/– Dmg 1d10+2 (e) Pen 0 CliP 30 rlD HAlF WT 2.5 kg avl vR special: reliable, Twin linked
 
-P o W e r S W o r d Class Melee 5+SB rng — rof — Dmg 1d10+9 (e)
+P o W e r S Word Class Melee 5+SB rng — rof — Dmg 1d10+9 (e)
 
 Pen 5 CliP — rlD — WT 3 kg avl vR
 
@@ -4488,7 +4488,7 @@ Half 4 full 8 CHarge 12 run 24 THreaT 7 A u T o P I S T o l Class piStol
 
 rng 15M rof S/–/6 Dmg 1d10+1 (i) Pen 0 CliP 9 rlD 1 Full WT 1.5 kg avl Av special: compacT, reliable, Silencer
 
-e x C A V A T I o n C H A r g e Class tHRowN 3XSB iNtB rng 9M rof — Dmg 2d10+3 (X)
+e x C A V A T I o n C H A rge Class tHRowN 3XSB iNtB rng 9M rof — Dmg 2d10+3 (X)
 
 Pen 0 CliP 1 rlD — WT 1 kg avl Av
 
@@ -4610,7 +4610,7 @@ Half 4 full 8 CHarge 12 run 24 THreaT 28 B o l T P I S T o l Class piStol
 
 rng 30M rof S/2/– Dmg 1d10+5 (X) Pen 4 CliP 8 rlD 1 Full WT 3.5 kg avl vR special: Tearing
 
-C H A I n S W o r d Class Melee 2+SB rng — rof — Dmg 1d10+5 (R)
+C H A I n S Word Class Melee 2+SB rng — rof — Dmg 1d10+5 (R)
 
 Pen 2 CliP — rlD — WT 6 kg avl Av
 
@@ -4722,7 +4722,7 @@ Half 3 full 6 CHarge 9 run 18 THreaT 6 S H o T g u n Class BASiC
 
 rng 30M rof S/–/– Dmg 1d10+4 (i) Pen 0 CliP 8 rlD 2 Full WT 5 kg avl Av special: ScaTTer
 
-H A n d f l A m e r Class piStol rng 10M rof S/–/– Dmg 1d10+4 (e)
+H A n d f l A mer Class piStol rng 10M rof S/–/– Dmg 1d10+4 (e)
 
 Pen 2 CliP 2 rlD 2 Full WT 3.5 kg avl RA
 
@@ -4794,7 +4794,7 @@ Half 4 full 8 CHarge 12 run 24 THreaT 8 Class piStol H e A V y S T u B r e V o l
 
 rng 30M rof S/–/– Dmg 1d10+4 (i) Pen 0 CliP 4 rlD 2 Full WT 2.5 kg avl SC special: —
 
-S P o r e B o m B (2) Class tHRowN 3XSB rng 12M rof 1 Dmg —
+S Pore B o m B (2) Class tHRowN 3XSB rng 12M rof 1 Dmg —
 
 Pen 0 CliP 1 rlD — WT 2 kg avl vR
 
@@ -5088,13 +5088,13 @@ As with the all the sub-plots presented later, the Game Master may simply choose
 
 The Acolytes’ mission is jeopardised when an 1 old enemy strikes. Roll on Table 3–11: Reprisal Sub-Plots on page 134.
 
-Unexpected lines of inquiry uncover a mystery 2 to be solved. Roll on Table 3–12: Investigation Sub- Plots on page 134.
+Unexpected lines of inquiry uncover a mystery 2 to be solved. Roll on Table 3–12: Investigation Sub-Plots on page 134.
 
 A secondary objective manifests—it must 3 be captured at all costs. Roll on Table 3–13: Acquisition Sub-Plots on page 135.
 
 The heresy runs deep; the Acolytes must use 4 all their guile to expose it. Roll on Table 3–14: Infiltration Sub-Plots on page 135.
 
-All else has failed, and the Acolytes must fight 5 for their lives! Roll on Table 3–15: Combat Sub- Plots on page 136.
+All else has failed, and the Acolytes must fight 5 for their lives! Roll on Table 3–15: Combat Sub-Plots on page 136.
 
 Once a threat type has been determined, roll on the corresponding table or, if desired, choose a corresponding sub-plot from one of those listed.
 
@@ -5230,7 +5230,7 @@ Riot!: The Acolytes’ covert operation is in tatters when they end up caught in
 
 EXAMPLE
 
-The Acolytes are determined to follow up a seemingly innocuous lead, which takes them deep into the dangerous underhive of Desoleum. Their investigation of the various gangs, and masterful use of subterfuge, leads the GM to believe that their thoroughness and creativity deserves more than an investigatory dead end, and so he decides to keep the game flowing by rolling on the Sub- Plot tables to see what new heresy they unearth. Rolling a 4 on Table 3–10: Threat Type, followed with a roll of 5 on Table 3–14 Infiltration Sub-Plots, the GM generates “No One is Above Suspicion.” He has the Acolytes catch sight of one of their suspect’s hunch-backed servants, running from a long-abandoned Adeptus Arbites station. There, they find that the old panoptical vid-capt devices have been accessed by unauthorised personnel, and the databanks are in the process of being erased. Saving the last scrap of vid-data, they discover footage of a hooded figure meeting with their prime suspect—a figure who, on closer inspection, wears the personal sigil of a supposed ally, Cardinal Varyon, about his neck. When they learn that the Cardinal left the hive only a day ago to visit the shrine world of Ossuar, they know that the race is on to either condemn the Cardinal, or clear his name.
+The Acolytes are determined to follow up a seemingly innocuous lead, which takes them deep into the dangerous underhive of Desoleum. Their investigation of the various gangs, and masterful use of subterfuge, leads the GM to believe that their thoroughness and creativity deserves more than an investigatory dead end, and so he decides to keep the game flowing by rolling on the Sub-Plot tables to see what new heresy they unearth. Rolling a 4 on Table 3–10: Threat Type, followed with a roll of 5 on Table 3–14 Infiltration Sub-Plots, the GM generates “No One is Above Suspicion.” He has the Acolytes catch sight of one of their suspect’s hunch-backed servants, running from a long-abandoned Adeptus Arbites station. There, they find that the old panoptical vid-capt devices have been accessed by unauthorised personnel, and the databanks are in the process of being erased. Saving the last scrap of vid-data, they discover footage of a hooded figure meeting with their prime suspect—a figure who, on closer inspection, wears the personal sigil of a supposed ally, Cardinal Varyon, about his neck. When they learn that the Cardinal left the hive only a day ago to visit the shrine world of Ossuar, they know that the race is on to either condemn the Cardinal, or clear his name.
 
 #### step 3: Add A twist
 
@@ -5418,7 +5418,7 @@ Subtlety does not stop playing a role in DARK HERESY adventures just because the
 
 #### the shAdow wAr
 
-When warbands with high Subtlety prepare to confront their foes, they cannot easily rely on outside help. Gathering additional allies or resources risks alerting their foes to the impending assault, and they likely lack the necessary inroads for access to support in any case. They may be able to call in a Reinforcement Character if matters are truly desperate (though this will depress their Subtlety), but more likely they are in the final battle by themselves. Despite these considerations, there are advantages to a high- Subtlety assault. If the Acolytes have been doing their work properly, the enemy is unlikely to be prepared. Whatever cults or conspiracies they target may not even be aware of the Acolytes’ attention, and if they are, they are unlikely to be able to anticipate their moves. If warbands have maintained a high Subtlety value throughout their investigation, especially if they did so at the cost of other resources, the GM should reflect this in preparing the final confrontation. Guards should be less alert and/or less numerous overall, for example, allowing a devastating surprise attack.
+When warbands with high Subtlety prepare to confront their foes, they cannot easily rely on outside help. Gathering additional allies or resources risks alerting their foes to the impending assault, and they likely lack the necessary inroads for access to support in any case. They may be able to call in a Reinforcement Character if matters are truly desperate (though this will depress their Subtlety), but more likely they are in the final battle by themselves. Despite these considerations, there are advantages to a high-Subtlety assault. If the Acolytes have been doing their work properly, the enemy is unlikely to be prepared. Whatever cults or conspiracies they target may not even be aware of the Acolytes’ attention, and if they are, they are unlikely to be able to anticipate their moves. If warbands have maintained a high Subtlety value throughout their investigation, especially if they did so at the cost of other resources, the GM should reflect this in preparing the final confrontation. Guards should be less alert and/or less numerous overall, for example, allowing a devastating surprise attack.
 
 #### by Any meAns neCessAry
 

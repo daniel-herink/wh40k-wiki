@@ -271,8 +271,8 @@
    "chapter": 3,
    "page": 98,
    "heading": "Lightning Gauntlets, Acreage",
-   "text": "Class: Exotic (Lightning Gauntlets) Made from the same metal alloys as the Acreage lightning chain, the gauntlets are much rarer as they require far more skill to create. As the gauntlets cannot be swung as fast as the lightning chain, the kinetic effe ct is lessened. Still, being struck in the face by a lightning gauntlet is likely to do some serious damage or even kill the unfortunate on the end of the punch. A layer of the same hides used by lightning chain wielders can be found inside the gauntlets affording the same kind of protection.",
-   "chars": 546,
+   "text": "Class: Exotic (Lightning Gauntlets) Made from the same metal alloys as the Acreage lightning chain, the gauntlets are much rarer as they require far more skill to create. As the gauntlets cannot be swung as fast as the lightning chain, the kinetic effect is lessened. Still, being struck in the face by a lightning gauntlet is likely to do some serious damage or even kill the unfortunate on the end of the punch. A layer of the same hides used by lightning chain wielders can be found inside the gauntlets affording the same kind of protection.",
+   "chars": 545,
    "categories": []
   },
   {
@@ -1114,8 +1114,8 @@
    "chapter": 4,
    "page": 112,
    "heading": "Cadence Promethium “Destroyer” Incineration Device",
-   "text": "Class: Pistol (Flame) A weapon produced only to order by special commission by the artisan-masters of Cadence, the Destroyer is a highly advanced pattern of hand flamer that uses force-compression technology similar to that of a plasma weapon to create a superheated thermal-incandescent blast that burns far hotter and with greater fuel efficiency than that of a usual flamer. If the stories are to be believed, the first commissioner of this weapon was none other than the legendary Ordo Xenos Inquisitor Ark- Ashten, although this is likely to be apocryphal.",
-   "chars": 561,
+   "text": "Class: Pistol (Flame) A weapon produced only to order by special commission by the artisan-masters of Cadence, the Destroyer is a highly advanced pattern of hand flamer that uses force-compression technology similar to that of a plasma weapon to create a superheated thermal-incandescent blast that burns far hotter and with greater fuel efficiency than that of a usual flamer. If the stories are to be believed, the first commissioner of this weapon was none other than the legendary Ordo Xenos Inquisitor Ark-Ashten, although this is likely to be apocryphal.",
+   "chars": 560,
    "categories": []
   },
   {
@@ -1264,8 +1264,8 @@
    "chapter": 4,
    "page": 114,
    "heading": "Sollex Pattern-VII “Steel Burner” Heavy Laspistol",
-   "text": "Class: Pistol (Las) Produced by the enigmatic Cult Mechanicus sect of Sollex, this hugely powerful pattern of laspistol (described by some as a “lashand cannon”) has rapidly garnered a lethal reputation beyond its origins on Fenksworld where it’s the chosen sidearm of the guild retainers of Magnagorsk. Although offered for small-scale trade on Fenksworld, Sollex weapons are almost impossible to obtain otherwise despite the efforts of many including Belasco, Skaelen- Har and Takara to duplicate the weapon—all have failed. Sollex weapons use standard power packs. However, owing to their more powerful charge, they get commensurately fewer shots from them. It is possible to hotshot or overcharge Sollex weapons but dangerous. If this is done they become subject to the Overheats rule. Sollex weapons have Scarce Availability in Magnogorsk and are Very Rare elsewhere.",
-   "chars": 872,
+   "text": "Class: Pistol (Las) Produced by the enigmatic Cult Mechanicus sect of Sollex, this hugely powerful pattern of laspistol (described by some as a “lashand cannon”) has rapidly garnered a lethal reputation beyond its origins on Fenksworld where it’s the chosen sidearm of the guild retainers of Magnagorsk. Although offered for small-scale trade on Fenksworld, Sollex weapons are almost impossible to obtain otherwise despite the efforts of many including Belasco, Skaelen-Har and Takara to duplicate the weapon—all have failed. Sollex weapons use standard power packs. However, owing to their more powerful charge, they get commensurately fewer shots from them. It is possible to hotshot or overcharge Sollex weapons but dangerous. If this is done they become subject to the Overheats rule. Sollex weapons have Scarce Availability in Magnogorsk and are Very Rare elsewhere.",
+   "chars": 871,
    "categories": []
   },
   {
@@ -2084,8 +2084,8 @@
    "chapter": 4,
    "page": 128,
    "heading": "Mantle-Shrine",
-   "text": "Common devotional items in the Calixis Sector, these small portable shrines take the form of a triptych wooden or flakboard box that can be closed into a case for carrying. Traditionally, mantle-shrines feature three hand-painted icons, the central being one of the aspects of the God- Emperor and at his right hand Saint Drusus, and at the left, an image or saint determined by the painter. The base unfolds to hold candles, an incense burner or a tack for votive papers. Most of these mantle-shrines are crafted in the pilgrim shantytowns of Hive Tarsus and exported by the Ecclesiarchy across the sector. One can find mantle-shrines even in the homes of the very poor on many worlds—indeed families often club together to buy them as wedding gifts. Many hive scummers, intent on robbery, also know that a locked mantle shrine is a favoured hiding place for many a poor stack-family’s few coins, if they dare desecrate it.",
-   "chars": 924,
+   "text": "Common devotional items in the Calixis Sector, these small portable shrines take the form of a triptych wooden or flakboard box that can be closed into a case for carrying. Traditionally, mantle-shrines feature three hand-painted icons, the central being one of the aspects of the God-Emperor and at his right hand Saint Drusus, and at the left, an image or saint determined by the painter. The base unfolds to hold candles, an incense burner or a tack for votive papers. Most of these mantle-shrines are crafted in the pilgrim shantytowns of Hive Tarsus and exported by the Ecclesiarchy across the sector. One can find mantle-shrines even in the homes of the very poor on many worlds—indeed families often club together to buy them as wedding gifts. Many hive scummers, intent on robbery, also know that a locked mantle shrine is a favoured hiding place for many a poor stack-family’s few coins, if they dare desecrate it.",
+   "chars": 923,
    "categories": []
   },
   {
@@ -2496,12 +2496,12 @@
     {
      "heading": "Solid Projectile Weapons",
      "page": 135,
-     "text": "Panoptic 0-5 Automata Pistol Class: Pistol (SP) The construction of these weapons is, by ancient tradition, one of the tests of craft that each would-be tech- priest armourer must undertake under the tutelage of the Myrmidon Warsmiths of the Panopticon Orbital in the Lathe System. Aspirants are given a complex and randomly incomplete pattern for the weapon, and through skill and divination must produce a working gun to their master’s satisfaction. The successful finished articles are then offered up to the Omnissiah as a sacrifice, and vaporised on the plasma-fire altars of the Machine God. It is quite common for the tech-priests who have studied at the Panopticon to continue to make these pistols in this ritualistic way as a form of mediation and to hone their skills, either using them as personal armaments or giving them as gifts to favoured servants, or more rarely offering them for sale. These intricate automata-guns feature two separate ammunition cylinders and count as being fitted with a Fire Selector (see Dark Heresy page 142)."
+     "text": "Panoptic 0-5 Automata Pistol Class: Pistol (SP) The construction of these weapons is, by ancient tradition, one of the tests of craft that each would-be tech-priest armourer must undertake under the tutelage of the Myrmidon Warsmiths of the Panopticon Orbital in the Lathe System. Aspirants are given a complex and randomly incomplete pattern for the weapon, and through skill and divination must produce a working gun to their master’s satisfaction. The successful finished articles are then offered up to the Omnissiah as a sacrifice, and vaporised on the plasma-fire altars of the Machine God. It is quite common for the tech-priests who have studied at the Panopticon to continue to make these pistols in this ritualistic way as a form of mediation and to hone their skills, either using them as personal armaments or giving them as gifts to favoured servants, or more rarely offering them for sale. These intricate automata-guns feature two separate ammunition cylinders and count as being fitted with a Fire Selector (see Dark Heresy page 142)."
     }
    ],
    "category_heading": "Solid Projectile Weapons",
    "category_page": 135,
-   "category_text": "Panoptic 0-5 Automata Pistol Class: Pistol (SP) The construction of these weapons is, by ancient tradition, one of the tests of craft that each would-be tech- priest armourer must undertake under the tutelage of the Myrmidon Warsmiths of the Panopticon Orbital in the Lathe System. Aspirants are given a complex and randomly incomplete pattern for the weapon, and through skill and divination must produce a working gun to their master’s satisfaction. The successful finished articles are then offered up to the Omnissiah as a sacrifice, and vaporised on the plasma-fire altars of the Machine God. It is quite common for the tech-priests who have studied at the Panopticon to continue to make these pistols in this ritualistic way as a form of mediation and to hone their skills, either using them as personal armaments or giving them as gifts to favoured servants, or more rarely offering them for sale. These intricate automata-guns feature two separate ammunition cylinders and count as being fitted with a Fire Selector (see Dark Heresy page 142)."
+   "category_text": "Panoptic 0-5 Automata Pistol Class: Pistol (SP) The construction of these weapons is, by ancient tradition, one of the tests of craft that each would-be tech-priest armourer must undertake under the tutelage of the Myrmidon Warsmiths of the Panopticon Orbital in the Lathe System. Aspirants are given a complex and randomly incomplete pattern for the weapon, and through skill and divination must produce a working gun to their master’s satisfaction. The successful finished articles are then offered up to the Omnissiah as a sacrifice, and vaporised on the plasma-fire altars of the Machine God. It is quite common for the tech-priests who have studied at the Panopticon to continue to make these pistols in this ritualistic way as a form of mediation and to hone their skills, either using them as personal armaments or giving them as gifts to favoured servants, or more rarely offering them for sale. These intricate automata-guns feature two separate ammunition cylinders and count as being fitted with a Fire Selector (see Dark Heresy page 142)."
   },
   {
    "table": 26,
@@ -5224,8 +5224,8 @@
    "chapter": 7,
    "page": 191,
    "heading": "Blessed Ammunition and Sanctified Weapons",
-   "text": "The prayers and blessing of those of true faith in the God- Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons. Sanctified Weapon",
-   "chars": 759,
+   "text": "The prayers and blessing of those of true faith in the God-Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons. Sanctified Weapon",
+   "chars": 758,
    "categories": []
   },
   {
@@ -5324,8 +5324,8 @@
    "chapter": 7,
    "page": 191,
    "heading": "Blessed Ammunition and Sanctified Weapons",
-   "text": "The prayers and blessing of those of true faith in the God- Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons. Sanctified Weapon",
-   "chars": 759,
+   "text": "The prayers and blessing of those of true faith in the God-Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons. Sanctified Weapon",
+   "chars": 758,
    "categories": []
   },
   {

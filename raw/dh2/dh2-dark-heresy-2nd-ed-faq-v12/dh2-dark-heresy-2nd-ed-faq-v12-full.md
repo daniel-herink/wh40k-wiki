@@ -109,7 +109,7 @@ Glassteed (page 190): Replace the Traits entry with: “Natural Weapons (Dagger 
 
 Chimera tank (page 191): The heavy flamer weapon profiles should be replaced with the following:
 
-H e a v y F l a m e r Class Heavy
+Heavy Flamer Class Heavy
 
 Rng 30m RoF S/–/– Dmg 1d10 + 5 (E)
 
@@ -197,7 +197,7 @@ Ifl
 
 71-85
 
-Half 8 Full 16 Charge 24 Run 48 Threat 20 H o r n s a n d C l a w s Class Melee
+Half 8 Full 16 Charge 24 Run 48 Threat 20 H o r n s a n d Claws Class Melee
 
 SB Rng — RoF — Dmg 2d10+5 (I)
 
@@ -433,7 +433,7 @@ Special: Crippling (1), Flexible, Primitive (6)
 
 <!-- page 7 -->
 
-Provosian Adjucator (page 117): Replace the Poisoned Mono- Stilleto profile with the following:
+Provosian Adjucator (page 117): Replace the Poisoned Mono-Stilleto profile with the following:
 
 Poisoned Mono-Stiletto Class Melee
 

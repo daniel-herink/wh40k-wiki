@@ -984,7 +984,7 @@
    "name": "SIGNATURE WARGEAR",
    "page": 127,
    "text": [
-    "A tool of war has served the Battle-Brother in countless victories, and is always at his side. Select one item from the Armoury (excluding unusual ammunition) with a Requisition cost of 20 or less. This Requisition limit may include Upgrades and/or Craftsmanship modifiers in its calculation. (For example, a Master-Crafted Flamer.) This item is permanently in the Battle-Brother’s possession without the need to Requisition it, effectively becoming standard issue for him. He must meet any Renown requirement for the item. A Battle-Brother may purchase this Talent multiple times in accordance with his Career Advances. Each time, note the item it applies to such as Signature Wargear (Master- Crafted Flamer)."
+    "A tool of war has served the Battle-Brother in countless victories, and is always at his side. Select one item from the Armoury (excluding unusual ammunition) with a Requisition cost of 20 or less. This Requisition limit may include Upgrades and/or Craftsmanship modifiers in its calculation. (For example, a Master-Crafted Flamer.) This item is permanently in the Battle-Brother’s possession without the need to Requisition it, effectively becoming standard issue for him. He must meet any Renown requirement for the item. A Battle-Brother may purchase this Talent multiple times in accordance with his Career Advances. Each time, note the item it applies to such as Signature Wargear (Master-Crafted Flamer)."
    ]
   },
   {
@@ -1052,7 +1052,7 @@
    "name": "STORM OF IRON",
    "page": 128,
    "text": [
-    "When facing massed enemy, the Battle-Brother’s firepower is laid down in precise patterns and well trained rhythm, so that they create a storm of iron that kills and maims many. By such discipline, the Battle-Brother has faced enemies many times his number and emerged victorious. When using a flamer or firing a Semi or Full Auto Burst against an enemy with the Horde trait, the Battle-Brother doubles any Damage that he deals to the Horde’s Magnitude. For example, if the Battle- Brother’s attacks would reduce the Horde’s Magnitude by 5, this amount is doubled to 10."
+    "When facing massed enemy, the Battle-Brother’s firepower is laid down in precise patterns and well trained rhythm, so that they create a storm of iron that kills and maims many. By such discipline, the Battle-Brother has faced enemies many times his number and emerged victorious. When using a flamer or firing a Semi or Full Auto Burst against an enemy with the Horde trait, the Battle-Brother doubles any Damage that he deals to the Horde’s Magnitude. For example, if the Battle-Brother’s attacks would reduce the Horde’s Magnitude by 5, this amount is doubled to 10."
    ],
    "prerequisites": "Adeptus Astartes"
   },
@@ -1123,7 +1123,7 @@
    "name": "THUNDER CHARGE",
    "page": 129,
    "text": [
-    "The Battle-Brother charges into combat using his armoured body as an additional weapon. Driven by his armour and the Battle-Brother’s enhanced muscle, the impact of such a charge is like being struck by a thunderbolt. When the Battle- Brother makes a Charge Action, first make an unarmed attack (see page 245 for more details) against every opponent he is charging. This represents slamming into the enemy with the character’s armoured bulk. This attack automatically also has the potential to knock the opponent down in the same way as if the Battle-Brother had used the Knock Down Action see page 241 for more details). Once this attack has been resolved, the Battle-Brother may make his normal Charge Attack as normal. If the Battle-Brother charges a Horde, he may make d5+1 unarmed attacks against the Horde."
+    "The Battle-Brother charges into combat using his armoured body as an additional weapon. Driven by his armour and the Battle-Brother’s enhanced muscle, the impact of such a charge is like being struck by a thunderbolt. When the Battle-Brother makes a Charge Action, first make an unarmed attack (see page 245 for more details) against every opponent he is charging. This represents slamming into the enemy with the character’s armoured bulk. This attack automatically also has the potential to knock the opponent down in the same way as if the Battle-Brother had used the Knock Down Action see page 241 for more details). Once this attack has been resolved, the Battle-Brother may make his normal Charge Attack as normal. If the Battle-Brother charges a Horde, he may make d5+1 unarmed attacks against the Horde."
    ],
    "prerequisites": "Adeptus Astartes"
   },
@@ -1243,7 +1243,7 @@
    "name": "WISDOM OF THE ANCIENTS",
    "page": 130,
    "text": [
-    "The Battle-Brother has survived many wars, seen much, and been favoured with the experience of his chapter’s most ancient warriors. Within their mind and soul, they hold the well of knowledge that stretches back far before they were raised to become one of the Adeptus Astartes. The Battle- Brother may spend a Fate Point during a combat to get insight on a situation. This is represented by the player asking the GM a question about the immediate situation the Battle- Brothers faces, which the GM should answer as helpfully as possible. For example when trapped in a genestealer-infested space hulk, the question might be, “What is the most likely route to the main reactor?”"
+    "The Battle-Brother has survived many wars, seen much, and been favoured with the experience of his chapter’s most ancient warriors. Within their mind and soul, they hold the well of knowledge that stretches back far before they were raised to become one of the Adeptus Astartes. The Battle-Brother may spend a Fate Point during a combat to get insight on a situation. This is represented by the player asking the GM a question about the immediate situation the Battle-Brothers faces, which the GM should answer as helpfully as possible. For example when trapped in a genestealer-infested space hulk, the question might be, “What is the most likely route to the main reactor?”"
    ],
    "prerequisites": "Adeptus Astartes, Intelligence 40"
   }

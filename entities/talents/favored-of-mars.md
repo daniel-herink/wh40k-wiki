@@ -21,6 +21,6 @@ sources:
 
 ## Rules text
 
-So experienced is the character that the Magi of Mars entrust him with the finest artifice. The character selects a single weapon on his Knight – this weapon gains +2 damage, and +10 to Ballistic Skill or Weapon Skill tests to fire it. The weapon is considered Master- Crafted Quality.
+So experienced is the character that the Magi of Mars entrust him with the finest artifice. The character selects a single weapon on his Knight – this weapon gains +2 damage, and +10 to Ballistic Skill or Weapon Skill tests to fire it. The weapon is considered Master-Crafted Quality.
 
 _Source: RT The Fringe is Yours, p. 105_

@@ -173,7 +173,7 @@ forge world Homeworld Origin is a great starting point for any Acolyte who wishe
 
 Players select forge world Origins in the same manner as selecting any of the other Homeworld Origins from the Dark Heresy Core Rulebook. This is usually as simple as declaring the choice during character creation, but players should check with the GM to ensure the changes do not disrupt the upcoming campaign.
 
-A forge world Homeworld Origin can only be taken by Adepts, Assassins, Guardsmen, Scum and, of course, Tech- Priests. Arbitrators, Battle Sisters, Clerics and especially Imperial Psykers are forbidden from selecting a forge world as their Homeworld Origin unless their GM otherwise permits.
+A forge world Homeworld Origin can only be taken by Adepts, Assassins, Guardsmen, Scum and, of course, Tech-Priests. Arbitrators, Battle Sisters, Clerics and especially Imperial Psykers are forbidden from selecting a forge world as their Homeworld Origin unless their GM otherwise permits.
 
 #### Forge World Origin Rules
 
@@ -453,7 +453,7 @@ While most within the Mechanicus look to replace weak flesh with strong machiner
 
 #### Synthmuscle Graft
 
-This dense vat-grown muscle tissue is augmented with flakweave and once implanted into existing muscle tissue increases the user’s strength substantially. Users gain a +1 to their Strength Bonus for a normal implantation. Good- Craftsmanship grafts grant the Unnatural Strength (x2) Trait, but also impose a –10 penalty to any Agility Tests the user attempts to make due to the misshapen nature of his body.
+This dense vat-grown muscle tissue is augmented with flakweave and once implanted into existing muscle tissue increases the user’s strength substantially. Users gain a +1 to their Strength Bonus for a normal implantation. Good-Craftsmanship grafts grant the Unnatural Strength (x2) Trait, but also impose a –10 penalty to any Agility Tests the user attempts to make due to the misshapen nature of his body.
 
 Table 1-4: Gear and Cybernetics
 
@@ -481,7 +481,7 @@ Voidbane Generators can be set to activate the moment a voidship enters the Warp
 
 <!-- page 12 -->
 
-## Altar-Templum- Calixis-Est-3
+## Altar-Templum-Calixis-Est-3
 
 “That station? Just another cogboy den. Emperor knows that they do out here in Ruby’s Clouds; everyone knows the real action is on the other side of the Maw.”
 
@@ -517,7 +517,7 @@ The station is just one of many in the area. Footfall, the dark reflection of Po
 
 Tech-Priests operating on Skiri and some of the outer comets have tuned and layered their augmentations to withstand the intense cold, becoming as one with their surroundings. These Cryon Tech-Priests are now so accustomed to these temperatures that few can exist outside of them, their cybernetics unable to function in anything but the bitterest of cold.
 
-Cryons stride the frozen wastelands of Skiri with ease, ignoring the unimaginable cold. Their systems do not require normal amounts of oxygen, so few carry large breathing tanks, preferring instead to simply scoop up the frozen gas and ladle it into consumption hoppers. The Lathes have adopted this augmentation-pattern for other regions, and it is now a not uncommon site to witness these outwardly unprotected Tech- Priests wading through frozen methane slurries or sliding across sheets of iced nitrogen. On Skiri, though, they serve to monitor the Passage, and it is likely that should anything threatening the Calixis Sector emerge, they will see it first.
+Cryons stride the frozen wastelands of Skiri with ease, ignoring the unimaginable cold. Their systems do not require normal amounts of oxygen, so few carry large breathing tanks, preferring instead to simply scoop up the frozen gas and ladle it into consumption hoppers. The Lathes have adopted this augmentation-pattern for other regions, and it is now a not uncommon site to witness these outwardly unprotected Tech-Priests wading through frozen methane slurries or sliding across sheets of iced nitrogen. On Skiri, though, they serve to monitor the Passage, and it is likely that should anything threatening the Calixis Sector emerge, they will see it first.
 
 #### Cryon Tech-Priest
 
@@ -525,7 +525,7 @@ Cryons stride the frozen wastelands of Skiri with ease, ignoring the unimaginabl
 
 (8) 24 31 36 46 31 48 42 44 25
 
-Movement: 3/6/9/18 Wounds: 15 Skills: Awareness (Per) +20, Common Lore (Machine Cult, Tech) (Int) +10, Dodge (Ag), Forbidden Lore (Archeotech, Xenos Tech) (Int) +10, Intimidate (S), Literacy (Int), Logic (Int) +10, Search (Per) +10, Secret Tongue (Tech) (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int) +10. Talents: At One with the Ice†, Binary Chatter, Chem Geld, Luminern Charge, Mechadendrite Use, Strong Minded, Technical Knock, The Flesh is Weak (3), Unnatural Toughness (x2). †At One with the Ice: Cryons are immune to any degree of cold, and benefit from the Resistance (Cold) Talent no matter the temperature. If in a warmer environment (such that an unprotected human would be comfortable), they must pass a Difficult (−10) Toughness Test every other Round or gains one level of Fatigue. Armour: Cybernetic Augmentations (3 All). Weapons: Harpoon Needler (Pistol; 30m; S/2/–; 1d10+2 R; Pen 3; Clip 6; Reload Full; Reliable, Toxic), Skirian Ice- Axe (Melee; 2d5+8 E; Pen 8; Power Field, Unwieldy). Gear: Cerebral Plugs, Data-Slate, MIU, Personal Auspex, Lathes Mechadendrite Stabiliser, Utility Mechadendrite.
+Movement: 3/6/9/18 Wounds: 15 Skills: Awareness (Per) +20, Common Lore (Machine Cult, Tech) (Int) +10, Dodge (Ag), Forbidden Lore (Archeotech, Xenos Tech) (Int) +10, Intimidate (S), Literacy (Int), Logic (Int) +10, Search (Per) +10, Secret Tongue (Tech) (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int) +10. Talents: At One with the Ice†, Binary Chatter, Chem Geld, Luminern Charge, Mechadendrite Use, Strong Minded, Technical Knock, The Flesh is Weak (3), Unnatural Toughness (x2). †At One with the Ice: Cryons are immune to any degree of cold, and benefit from the Resistance (Cold) Talent no matter the temperature. If in a warmer environment (such that an unprotected human would be comfortable), they must pass a Difficult (−10) Toughness Test every other Round or gains one level of Fatigue. Armour: Cybernetic Augmentations (3 All). Weapons: Harpoon Needler (Pistol; 30m; S/2/–; 1d10+2 R; Pen 3; Clip 6; Reload Full; Reliable, Toxic), Skirian Ice-Axe (Melee; 2d5+8 E; Pen 8; Power Field, Unwieldy). Gear: Cerebral Plugs, Data-Slate, MIU, Personal Auspex, Lathes Mechadendrite Stabiliser, Utility Mechadendrite.
 
 #### Adventure Seeds
 

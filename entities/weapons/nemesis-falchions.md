@@ -21,7 +21,7 @@ class: ["Melee"]
 
 ## Description
 
-Always used in a pair, the Nemesis Falchions can be carried by a Grey Knight with a Storm Bolter thanks to the Storm Bolter’s wrist mounting. The falchions contain monof ilament circuitry that greatly enhance the speed at which they can be brought to bear. Opponents attempting to Dodge or Parry an attack from a Nemesis Falchion suffer a –10 penalty to the attempt.
+Always used in a pair, the Nemesis Falchions can be carried by a Grey Knight with a Storm Bolter thanks to the Storm Bolter’s wrist mounting. The falchions contain monofilament circuitry that greatly enhance the speed at which they can be brought to bear. Opponents attempting to Dodge or Parry an attack from a Nemesis Falchion suffer a –10 penalty to the attempt.
 
 _Source: DH1 Daemon Hunter, p. 132_
 

@@ -21,6 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-Reputed to have its origins from the mountain tribes of Chogoris, the Duelling Tulwar is a White Scars ritual weapon. Its short, curved blade makes it ideal for quick, short cuts, allowing the wielder greater speed in combat, switching between defensive and offensive stances with a flick of his wrist. The Duelling Tulwar allows a Battle- Brother to make a single Standard Attack as a Free Action with the weapon when he uses the Defensive Stance Action (see Deathwatch page 238).
+Reputed to have its origins from the mountain tribes of Chogoris, the Duelling Tulwar is a White Scars ritual weapon. Its short, curved blade makes it ideal for quick, short cuts, allowing the wielder greater speed in combat, switching between defensive and offensive stances with a flick of his wrist. The Duelling Tulwar allows a Battle-Brother to make a single Standard Attack as a Free Action with the weapon when he uses the Defensive Stance Action (see Deathwatch page 238).
 
 _Source: DW firstfounding, p. 100 (described under “Duelling Tulwar (White Scars)”)_

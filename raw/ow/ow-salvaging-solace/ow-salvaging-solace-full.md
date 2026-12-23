@@ -135,7 +135,7 @@ Before this portent appears, the Heretics must infiltrate Solace and rally the w
 
 After centuries lost in the Warp, the Ardent Crown has returned in a degrading orbit around the world of Solace. This vessel vanished carrying a number of important relics, and in this Deathwatch adventure, a Kill-team has been assembled to board the derelict as it drifts toward the world of Solace, secure the sacred artefacts, and extract from the voidship.
 
-However, the Battle-Brothers are not alone in their ambitions aboard the Ardent Crown. An Eldar Farseer also has designs for a particular relic, and leads an elite team of her allies in her quest to take it back. And while the Eldar are powerful and duplicitous foes, something even more terrible lurks aboard the Ardent Crown, stirring after aeons of cold slumber as footsteps fall once again on the long-abandoned decks. The Battle- Brothers of the Deathwatch must face these enemies, cast them down in the name of the Emperor, and escape the Ardent Crown before it plummets to its demise. The fate of the sector and the honour of the Deathwatch alike hang in the balance.
+However, the Battle-Brothers are not alone in their ambitions aboard the Ardent Crown. An Eldar Farseer also has designs for a particular relic, and leads an elite team of her allies in her quest to take it back. And while the Eldar are powerful and duplicitous foes, something even more terrible lurks aboard the Ardent Crown, stirring after aeons of cold slumber as footsteps fall once again on the long-abandoned decks. The Battle-Brothers of the Deathwatch must face these enemies, cast them down in the name of the Emperor, and escape the Ardent Crown before it plummets to its demise. The fate of the sector and the honour of the Deathwatch alike hang in the balance.
 
 ## SHEDDING LIGHT
 
@@ -591,13 +591,13 @@ Clip —; Reload
 
 Squad D esignat ion:
 
-Logist ics Ra ting: 1 5
+Logistics Ra ting: 1 5
 
 Regime nt Name : Cadia n 99th
 
-Informa tion:
+Information:
 
-Name Status Demean our Cause of Dea th
+Name Status Demeanour Cause of Dea th
 
 Permission granted to photocopy for personal use only. © Games Workshop Ltd 2014.
 

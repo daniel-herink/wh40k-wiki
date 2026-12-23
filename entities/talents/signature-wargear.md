@@ -27,7 +27,7 @@ aliases: ["Signature Wargear (Hero)", "Signature Wargear (Master)"]
 
 ## Rules text
 
-A tool of war has served the Battle-Brother in countless victories, and is always at his side. Select one item from the Armoury (excluding unusual ammunition) with a Requisition cost of 20 or less. This Requisition limit may include Upgrades and/or Craftsmanship modifiers in its calculation. (For example, a Master-Crafted Flamer.) This item is permanently in the Battle-Brother’s possession without the need to Requisition it, effectively becoming standard issue for him. He must meet any Renown requirement for the item. A Battle-Brother may purchase this Talent multiple times in accordance with his Career Advances. Each time, note the item it applies to such as Signature Wargear (Master- Crafted Flamer).
+A tool of war has served the Battle-Brother in countless victories, and is always at his side. Select one item from the Armoury (excluding unusual ammunition) with a Requisition cost of 20 or less. This Requisition limit may include Upgrades and/or Craftsmanship modifiers in its calculation. (For example, a Master-Crafted Flamer.) This item is permanently in the Battle-Brother’s possession without the need to Requisition it, effectively becoming standard issue for him. He must meet any Renown requirement for the item. A Battle-Brother may purchase this Talent multiple times in accordance with his Career Advances. Each time, note the item it applies to such as Signature Wargear (Master-Crafted Flamer).
 
 _Source: DW Core Rulebook, p. 127_
 

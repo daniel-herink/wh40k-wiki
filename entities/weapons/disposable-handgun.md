@@ -21,7 +21,7 @@ class: ["Pistol"]
 
 ## Description
 
-Many shipboard survival kits contain one of these inexpensive weapons—essentially an extremely stripped- down autopistol with a small clip. The made by a wide variety of manufacturers, ‘disposable handguns’ are one of the most easily obtainable firearms in the Expanse, at the expense of shoddy craftsmanship and poor performance. Though not technically disposible, seasoned warriors joke that when the clip runs out, someone is better off throwing the gun at an opponent than trying to reload. However, many of the destitute cannot afford a better weapon. This weapon may not be equipped with any unusual ammo.
+Many shipboard survival kits contain one of these inexpensive weapons—essentially an extremely stripped-down autopistol with a small clip. The made by a wide variety of manufacturers, ‘disposable handguns’ are one of the most easily obtainable firearms in the Expanse, at the expense of shoddy craftsmanship and poor performance. Though not technically disposible, seasoned warriors joke that when the clip runs out, someone is better off throwing the gun at an opponent than trying to reload. However, many of the destitute cannot afford a better weapon. This weapon may not be equipped with any unusual ammo.
 
 _Source: RT intothestorm, p. 112_
 

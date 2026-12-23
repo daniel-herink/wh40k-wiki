@@ -20,6 +20,6 @@ sources:
 
 ## Rules text
 
-The Ravenwing are required to possess absolute strength of character, unclouded by doubt or disloyalty and untroubled by spiritual turmoil or corruption. Each and every Battle- Brother of the Ravenwing must have exceptional mental fortitude, even by the high standards of the Astartes. The Battle-Brother gains a +20 bonus on all Tests to resist gaining Corruption or Insanity Points, and on all Tests to resist any mind-influencing effects (including but not limited to psychic powers) that would subvert, cloud, alter, or control his mind.
+The Ravenwing are required to possess absolute strength of character, unclouded by doubt or disloyalty and untroubled by spiritual turmoil or corruption. Each and every Battle-Brother of the Ravenwing must have exceptional mental fortitude, even by the high standards of the Astartes. The Battle-Brother gains a +20 bonus on all Tests to resist gaining Corruption or Insanity Points, and on all Tests to resist any mind-influencing effects (including but not limited to psychic powers) that would subvert, cloud, alter, or control his mind.
 
 _Source: DW firstfounding, p. 50_

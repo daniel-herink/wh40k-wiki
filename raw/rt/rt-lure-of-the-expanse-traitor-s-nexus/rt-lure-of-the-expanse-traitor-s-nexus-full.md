@@ -67,7 +67,7 @@ Special Thanks “Dispensing Orbital Justice” Jordan Goldfarb with David
 
 Rosenberg, Emily Aiken, Rachel Fisher, Kristine Beskin,
 
-and Caitlyn “Cashew” Klein. “You Bid Babies?!” Jordan “Milly” Millward with Keri Harthoorn, Kyle Harthoorn- Burton, Kieren Smith, and Julia Smith. “Forged in Death”
+and Caitlyn “Cashew” Klein. “You Bid Babies?!” Jordan “Milly” Millward with Keri Harthoorn, Kyle Harthoorn-Burton, Kieren Smith, and Julia Smith. “Forged in Death”
 
 Aric Weider with Dawn Wildfong, Chris Doyscher, Janna Imergoot, Jeremy D. Bullock, Amber J. Colby, and Kathryn Shannon. “The Crew of Our Father’s Mercy” William Thrasher
 

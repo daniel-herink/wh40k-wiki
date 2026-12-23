@@ -573,7 +573,7 @@ Criminality in Sinophia Magna and its environs is controlled by the Undertow, a 
 
 #### Hesul
 
-Hesul was raised in the slums of Sinophia Magna’s District XIII and has since fought her way up to control the Undertow baronies of the southern city. A former torturer for hire and assassin, she has the darkest reputation of any of the Rag- Queens and serves as the Rag Court’s chief enforcer. Also known as Red, some whisper she is a witch in league with daemons; this is untrue, she is merely evil, cold-blooded, and inventively sadistic in a way most people can barely begin to imagine. Alone among the Rag Court, Hesul harbours serious doubts about the murders and whether the nobility or the Enforcers are truly to blame. She has her own trusted agents and intermediaries looking into the matter covertly, agents whose paths are likely to cross with the Acolytes in turn.
+Hesul was raised in the slums of Sinophia Magna’s District XIII and has since fought her way up to control the Undertow baronies of the southern city. A former torturer for hire and assassin, she has the darkest reputation of any of the Rag-Queens and serves as the Rag Court’s chief enforcer. Also known as Red, some whisper she is a witch in league with daemons; this is untrue, she is merely evil, cold-blooded, and inventively sadistic in a way most people can barely begin to imagine. Alone among the Rag Court, Hesul harbours serious doubts about the murders and whether the nobility or the Enforcers are truly to blame. She has her own trusted agents and intermediaries looking into the matter covertly, agents whose paths are likely to cross with the Acolytes in turn.
 
 #### Tiber
 
@@ -603,7 +603,7 @@ Cell 17 has been tasked with first observing, then if necessary, eliminating the
 
 #### The Shattered Mirror
 
-The thirteen fragments of shattered mirror together make up the whole, and if re-assembled facing its twin, the artefact will free the daemon trapped there by Erasmus Haarlock. These thirteen fragments were taken from Haarlock’s Folly after the disappearance of Haarlock himself when the tower was looted at the behest of the Sinophian nobility. Valued for the “wondrous things they reflect,” these warp-touched fragments have changed hands amongst the criminal class and dissolute aristocracy of Sinophia for many years, and in some cases they are now merely regarded as precious and rare objects. Others treat them rightly as blasphemous artefacts, and hide them away f r o m prying eyes.
+The thirteen fragments of shattered mirror together make up the whole, and if re-assembled facing its twin, the artefact will free the daemon trapped there by Erasmus Haarlock. These thirteen fragments were taken from Haarlock’s Folly after the disappearance of Haarlock himself when the tower was looted at the behest of the Sinophian nobility. Valued for the “wondrous things they reflect,” these warp-touched fragments have changed hands amongst the criminal class and dissolute aristocracy of Sinophia for many years, and in some cases they are now merely regarded as precious and rare objects. Others treat them rightly as blasphemous artefacts, and hide them away from prying eyes.
 
 ## Who Has the Mirror Fragments?
 
@@ -1271,7 +1271,7 @@ Xiabius Khan is a former bounty hunter and the current head of the Enforcers of 
 
 Movement: 4/8/12/24 Wounds: 17 Skills: Awareness (Per) +10, Common Lore (Imperium) (Int), Concealment (Ag), Dodge (Ag), Drive (Ground Vehicle) (Ag), Inquiry (Fel), Interrogation (WP) +10, Intimidate (S) +20, Medicae (Int), Security (Ag), Shadowing (Ag), Silent Move (Ag), Speak Language (Low Gothic) (Int), Tracking (Int). Talents: Basic Weapon Training (Bolt, Las, SP), Disarm, Hip Shooting, Melee Weapon Training (Chain, Primitive, Shock), Nerves of Steel, Pistol Training (Bolt, Las, SP), Rapid Reaction. Armour: Enforcer light carapace (Head 5, Arms 5, Body 5, Legs 5). Weapons: Bolt pistol (30m; S/2/—; 1d10+4 X; Pen 4; Clip 12; Reload Full), chainsword (1d10+5 R; Pen 2; Balanced, Tearing), hand cannon (35m; S/—/—; 1d10+4 I; Pen 2; Clip 5; Reload 2 Full), shock maul (1d10+3 I; Shocking). Gear: Dress uniform overcoat, medals and gorget of office, 3 bolt pistol clips, 3 hand cannon clips, photo-visor, respirator, manacles, override ward accessor.
 
-#### Hesul, Tiber, and Scorn: The Rag- Kings of Sinophia Magna
+#### Hesul, Tiber, and Scorn: The Rag-Kings of Sinophia Magna
 
 The so-called ‘Kings in Rags’ are Sinophia’s brutal criminal underworld masters. One does not run into one of the Kings unless they wish it—and if you do, no doubt they mean to turn you to their favour, or lead you to an early grave. Each has a kingdom of drinking dens, lost warehouses of smuggled goods, brothels, and streets which owe them protection. All constantly move from place to place in their kingdoms accompanied by their most trusted muscle and clad in muddy and tattered remnants. The three most powerful Rag-Kings are Hesul, Tibre, and Scorn, who together make up the ruling Rag Court which holds sway over the lesser kings and their criminal vassals.
 
@@ -1405,7 +1405,7 @@ Lo-tan is a product of the Templar Calix of the Scholastia Psykana and is a warr
 
 41 23 38 34 51 30 27 48 23
 
-Movement: 5/10/15/30 Wounds: 14 Skills: Acrobatics (Ag) +20, Awareness (Per), Ciphers (Tenebrae Collegium) (Int) +10, Deceive (Fel) +10, Dodge (Ag) +20, Forbidden Lore (the Inquisition) (Int) +10, Forbidden Lore (Psykers) (Int) +10, Literacy (Int), Secret Tongue (Temple Calix) (Int), Secret Tongue (Tenebrae Collegium) (Int) +20. Talents: Assassin’s Strike, Blademaster, Blind Fighting, Combat Master, Labyrinth Conditioning, Melee Weapon Training (Primitive, Power), Pistol Training (Las, SP), Psy- Rating 3, Resistance (Fear, Psychic Powers), Sure Strike, Strong Minded, Swift Attack. Psychic Powers: Distort Vision, Fire Bolt, Float, Flash Bang, Sense Presence, Spasm, Wall Walk, Weapon Jinx. Armour: Hardened body glove and mesh cowl (Head 3, Arms 3, Body 3, Legs 3).
+Movement: 5/10/15/30 Wounds: 14 Skills: Acrobatics (Ag) +20, Awareness (Per), Ciphers (Tenebrae Collegium) (Int) +10, Deceive (Fel) +10, Dodge (Ag) +20, Forbidden Lore (the Inquisition) (Int) +10, Forbidden Lore (Psykers) (Int) +10, Literacy (Int), Secret Tongue (Temple Calix) (Int), Secret Tongue (Tenebrae Collegium) (Int) +20. Talents: Assassin’s Strike, Blademaster, Blind Fighting, Combat Master, Labyrinth Conditioning, Melee Weapon Training (Primitive, Power), Pistol Training (Las, SP), Psy-Rating 3, Resistance (Fear, Psychic Powers), Sure Strike, Strong Minded, Swift Attack. Psychic Powers: Distort Vision, Fire Bolt, Float, Flash Bang, Sense Presence, Spasm, Wall Walk, Weapon Jinx. Armour: Hardened body glove and mesh cowl (Head 3, Arms 3, Body 3, Legs 3).
 
 <!-- page 64 -->
 

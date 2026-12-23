@@ -13,7 +13,7 @@
    "name": "WHISPER OF SAMADHI",
    "page": 31,
    "text": [
-    "Acuitor Mech-Assassins are consummate infiltrators, and while they have little trouble passing as normal Tech- Priests when dealing with commoners across the Sector, their targets are hardly limited to those outside of the Adeptus Mechanicus. Part of the ancient data tracks of Samadhi helps them to overcome this problem, however. When dealing with other Tech-Priests, an Acuitor may lace portions of the Secret Archive of Samadhi into his binaric cant, subtly scrambling the judgement of the listener. As such, when dealing with other Tech-Priests, Acuitor Mech-Assassins may use their Intelligence Characteristic instead of their Fellowship when using the Deceive Skill, and may use the Mimic Talent to copy the subtleties of the vocal codes and ciphers of any Tech-Priest they impersonate with it."
+    "Acuitor Mech-Assassins are consummate infiltrators, and while they have little trouble passing as normal Tech-Priests when dealing with commoners across the Sector, their targets are hardly limited to those outside of the Adeptus Mechanicus. Part of the ancient data tracks of Samadhi helps them to overcome this problem, however. When dealing with other Tech-Priests, an Acuitor may lace portions of the Secret Archive of Samadhi into his binaric cant, subtly scrambling the judgement of the listener. As such, when dealing with other Tech-Priests, Acuitor Mech-Assassins may use their Intelligence Characteristic instead of their Fellowship when using the Deceive Skill, and may use the Mimic Talent to copy the subtleties of the vocal codes and ciphers of any Tech-Priest they impersonate with it."
    ],
    "prerequisites": "Int 35, Mimic, Deceive"
   },
@@ -99,7 +99,7 @@
    "name": "LUMINEN FLARE",
    "page": 58,
    "text": [
-    "The Acolyte has mastered the ability to channel his will through the Potentia Coil into a powerful blast of energy that brings the fury of the Omnissiah to all who might stand in his path. On a successful Ballistic Skill Test, he may direct this energy at a single target within 20 metres The attack deals 1d10 plus his Willpower Bonus in Energy Damage, and has the Blast (X) Quality, where X equals the Acolyte’s Willpower Bonus. This counts as a Half Action, and each time the Acolyte uses this Talent, he must first pass a Challenging (+0) Toughness Test or gain a level of Fatigue. Luminen Flare is available to Tech-Priests Rank 5 (Tech- Priest) and above and costs 300 xp."
+    "The Acolyte has mastered the ability to channel his will through the Potentia Coil into a powerful blast of energy that brings the fury of the Omnissiah to all who might stand in his path. On a successful Ballistic Skill Test, he may direct this energy at a single target within 20 metres The attack deals 1d10 plus his Willpower Bonus in Energy Damage, and has the Blast (X) Quality, where X equals the Acolyte’s Willpower Bonus. This counts as a Half Action, and each time the Acolyte uses this Talent, he must first pass a Challenging (+0) Toughness Test or gain a level of Fatigue. Luminen Flare is available to Tech-Priests Rank 5 (Tech-Priest) and above and costs 300 xp."
    ],
    "prerequisites": "Luminen Blast, Electoo Inductors, Potentia Coil."
   },

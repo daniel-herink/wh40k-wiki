@@ -1543,7 +1543,7 @@ This drone is meant for assisting in technical matters. It is not equipped with 
 
 #### GUN DRONE
 
-The basic combat drone model, the Gun Drone is equipped with a twin-linked pulse carbine system without underslung grenade launcher (Basic, 60m, S/-/3, 2d10+2E Pen 4, Mag 24, Rld Full, Gyro- Stabilized, Twin-Link).
+The basic combat drone model, the Gun Drone is equipped with a twin-linked pulse carbine system without underslung grenade launcher (Basic, 60m, S/-/3, 2d10+2E Pen 4, Mag 24, Rld Full, Gyro-Stabilized, Twin-Link).
 
 #### MV-52 SHIELD DRONE
 
@@ -1935,7 +1935,7 @@ Battlesuits contain slots for numerous enhancements and upgrades. Some can be fo
 
 This allows the bearer to pick out key targets in the heat of battle. Called Shots no longer suffer a -20 penalty.
 
-#### COMMAND / CONTROL NODE AND MULTI- SPECTRUM SENSOR SUITE
+#### COMMAND / CONTROL NODE AND MULTI-SPECTRUM SENSOR SUITE
 
 These two systems work to grant the bearer unprecedented tactical awareness on battlefield situations. The bearer may spend a Full Action to grant an Ally an additional Full Action and Reaction, which must be used before the bearer's next turn. This takes TWO slots.
 
@@ -2845,7 +2845,7 @@ Ground Vehicle Reliable Reinforced Hull Availability: Rare Deep Strike: The Term
 
 ### WEAPONS
 
-The STC recovered by the Deathwatch provided schematics and plans for a number of new vehicle mounted weapons. Some weapons, like the SAAM Semi-Active Air-to-air Missle, exist, but cannot be fired since the radar-guided firing mechanisms no longer exist. It is known that there were other, even more powerful, weapons, such as the MPBM Multi- Purpose Burst Missile and the SWBM Shockwave Ballistic Missile, but their secrets were lost when the wielder of the only surviving patterns fell to Chaos, his aircraft destroyed by a legendary Deathwatch Kill Team.
+The STC recovered by the Deathwatch provided schematics and plans for a number of new vehicle mounted weapons. Some weapons, like the SAAM Semi-Active Air-to-air Missle, exist, but cannot be fired since the radar-guided firing mechanisms no longer exist. It is known that there were other, even more powerful, weapons, such as the MPBM Multi-Purpose Burst Missile and the SWBM Shockwave Ballistic Missile, but their secrets were lost when the wielder of the only surviving patterns fell to Chaos, his aircraft destroyed by a legendary Deathwatch Kill Team.
 
 Missile: The weapon may be swapped in place of the normal missiles of an Aircraft or Spacecraft. Alternatively, they may be loaded onto an Aircraft or Spacecraft with a Difficult (-10) Tech Use test in addition to the vehicle’s normal weapons. It is up to the GM how many missiles fit this way.
 
@@ -2903,11 +2903,11 @@ Developed by the kroot shaper Dr. Angkor Thrax, noted toxicologist and licensed 
 
 #### XLAA
 
-The cogitators of the Advanced Long-ranged Air-to- Air Missile sacrifice tracking power for quantity. The XLAA cannot target ground units, but up to 4 can be fired at a single time. The firer selects how many missiles go to which targets.
+The cogitators of the Advanced Long-ranged Air-to-Air Missile sacrifice tracking power for quantity. The XLAA cannot target ground units, but up to 4 can be fired at a single time. The firer selects how many missiles go to which targets.
 
 Remember your codes, pilot, you’re in the big leagues now!
 
-FOX 1: Air-to-air semi-active radar-guided missile FOX 2: Air-to-air infraredguided missile FOX 3: Air-to-air active radarguided missile GUN: Air-to-Air or Air-to- Surface cannon fire
+FOX 1: Air-to-air semi-active radar-guided missile FOX 2: Air-to-air infraredguided missile FOX 3: Air-to-air active radarguided missile GUN: Air-to-Air or Air-to-Surface cannon fire
 
 -AWACS Walrus
 

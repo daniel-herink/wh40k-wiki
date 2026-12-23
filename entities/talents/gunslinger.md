@@ -20,7 +20,7 @@ sources:
 
 | Source | Page | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|
-| DH1 Core Rulebook | 117 | — | Ballistic Skill 40, Two- Weapon Wielder | — |
+| DH1 Core Rulebook | 117 | — | Ballistic Skill 40, Two-Weapon Wielder | — |
 | RT Core Rulebook | 100 | — | Ballistic Skill 40, Two-Weapon Wielder | — |
 | DW Core Rulebook | 120 | — | Ballistic Skill 40, Two-Weapon Wielder | — |
 | BC Core Rulebook | 126 | 3 | Ballistic Skill 40, Two-Weapon Wielder | — |

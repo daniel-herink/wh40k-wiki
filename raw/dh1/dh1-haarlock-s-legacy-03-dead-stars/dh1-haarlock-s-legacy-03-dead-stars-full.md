@@ -911,15 +911,15 @@ One
 
 Dire ctional controls, in what appear to be four dimensions , show individual heavy areas of warp activity all around, as well as several areas of calm, and one spiralling ‘void’ with no activity at all. These areas are not far off in spat ial terms, but seem very hard to define exactly where they are. (GM: Note this is the shadow of the Door to Darkness, the entrance of the Blind Tesseract. If the characters are following the pattern themselves, they are struck with a sudden in sight of its location and how to get there, and if mentioned to Nostromo, he can do the same)
 
-Two- Three
+Two-Three
 
 Four
 
-Some of the data flows and scanning parameters have been set up in regards to very long range co-ordinates in other star systems far beyond Mara. More detail can be revealed with an an Ordinary (+10) Navigation (Stellar) Test or a Hard (–20) Intelligence Test , which tentatively identifies these locations as including Solomon, Dusk, Quaddis and others, some appearing to be in the Halo Stars beyond the Calixis Sector (the Koron us Expanse).
+Some of the data flows and scanning parameters have been set up in regards to very long range co-ordinates in other star systems far beyond Mara. More detail can be revealed with an an Ordinary (+10) Navigation (Stellar) Test or a Hard (–20) Intelligence Test , which tentatively identifies these locations as including Solomon, Dusk, Quaddis and others, some appearing to be in the Halo Stars beyond the Calixis Sector (the Koronus Expanse).
 
 Sudden insight into the machine reveals that it has no discernible means of obtaining the information it conveys, nor any power source, and is in fact a jumble of connected parts that has no logical right to function or exist. A sudden vision enters the Acolyte’s mind of a dark lean figure of terrifying presence forging cogs and gears, quenching them in the blood of still living xenos creatures, and fitting them together in intricate and insane patterns whilst caged daemons scream in outrage. The character must take a Fear (2) Warp Shock Test. Should he remain lucid, the Acolyte gains all the previous information listed on this table and the certain conviction that this device was built and modified by Erasmus Haarlock to chart his course through this place.
 
-Fi ve or more
+Five or more
 
 round and round…the messengers of the Traveller approach,” can be discerned. As the Acolytes approach the figure suddenly turns around and reveals that it has no face, only a deep red and wet void in the hollow skull of its head. An unnatural scream fills the room, and from the thing’s yawning maw, it vomits a mass of thick black vapour that separates and curdles into dark figures that resemble distorted shadows of congealed blood and darkness. The figure in rags is a Dispayre (see page 352 of the DARK HERESY Rulebook) and the shadow-like figures are a trio of Splinter Shades (see page 66) and an Astral Spectre (see page 350 of the DARK HERESY Rulebook). The Splinter Shades attack bodily while the Dispayre and Astral Spectre unleash psychic powers against the Acolytes and scream in guttural voices, “He shall not return!” After a round of combat, the Astral Spectre attempts to possess a member of the Acolytes’ party (see the Possession rules on page 331 of the DARK HERESY Rulebook, not forgetting that the –10 to Willpower tests caused by the entity’s Daemonic Presence apply to the attempt to resist possession).
 
@@ -1131,7 +1131,7 @@ Table 3– 1 Stiles’ Tale
 
 Degree of Success Result
 
-“Came in on a refu gee ship from Baraspine. Fallen into heresy, damned all of them, damned apo states , turned their backs on the God Emperor and whis peri ng to shadows, whole world gone over now . Started slow, war, rumour of wars , stars dying, lights going out.”
+“Came in on a refu gee ship from Baraspine. Fallen into heresy, damned all of them, damned apostates , turned their backs on the God Emperor and whis peri ng to shadows, whole world gone over now . Started slow, war, rumour of wars , stars dying, lights going out.”
 
 One
 
@@ -1139,7 +1139,7 @@ One
 
 Two
 
-“They beat me, tortured me and showed me their true faces, but I wouldn’t fo rsake my faith; they couldn’ t make me a traitor. Branded me with their mark but I burned it away. I shall not die ap osta te! The Emperor protects !”
+“They beat me, tortured me and showed me their true faces, but I wouldn’t forsake my faith; they couldn’ t make me a traitor. Branded me with their mark but I burned it away. I shall not die ap osta te! The Emperor protects !”
 
 Three
 
@@ -1333,7 +1333,7 @@ Darkly Hand is an assassin who has no life beyond the execution of his craft and
 
 55 38 38 41 53 41 49 59 15
 
-Movement: 5/10/15/30 Wounds: 15 Traits: Untouchable (see page 28 in DISCIPLES OF THE DARK GODS). Skills: Acrobatics (Ag) +20, Awareness (Per) +20, Ciphers (Acolyte) (Int ), Climb (S) +20, Common Lore (Imperium) (Int) +10, Concealment (Ag) +20, Dodge (Ag) +20, Deceive (Fel) +20, Literacy (Int), Security (Ag) +20, Shadowing (Ag) +20, Silent Move (Ag)+20, Secret Tongue (Acolyte) (Int), Speak Language (Low Gothic and High Gothic) (Int), Tech- Use (Int), Tracking (Int) +10. Talents: Assassin Strike, Basic Weapon Training (Las, SP, Primitive), Blade Master, Fearless, Combat Master, Disarm, Heightened Senses (Sight, Sound, Smell, Touch and Hearing), Leap Up, Lightening Attack, Melee Weapon Training (Chain, Primitive, Power, Shock), Pistol Training (Bolt, Las, SP, Primitive), Step Aside, Swift Attack, Unremarkable. Armour: Synskin coated Xeno mesh (Head 6, Body 6, Arms 6, Legs 6). Weapons: Two Power Swords (1d10+8 E; Pen 6; Balanced, Power Field), Custom Needle Pistol (30m; S/–/–; 1d10 R; Pen 4; Clip 7; Reload Full; Accurate, Toxic). Gear: Clip Harness, Multikey, Rebreather, Photo-Visor, 2x Needle Clips.
+Movement: 5/10/15/30 Wounds: 15 Traits: Untouchable (see page 28 in DISCIPLES OF THE DARK GODS). Skills: Acrobatics (Ag) +20, Awareness (Per) +20, Ciphers (Acolyte) (Int ), Climb (S) +20, Common Lore (Imperium) (Int) +10, Concealment (Ag) +20, Dodge (Ag) +20, Deceive (Fel) +20, Literacy (Int), Security (Ag) +20, Shadowing (Ag) +20, Silent Move (Ag)+20, Secret Tongue (Acolyte) (Int), Speak Language (Low Gothic and High Gothic) (Int), Tech-Use (Int), Tracking (Int) +10. Talents: Assassin Strike, Basic Weapon Training (Las, SP, Primitive), Blade Master, Fearless, Combat Master, Disarm, Heightened Senses (Sight, Sound, Smell, Touch and Hearing), Leap Up, Lightening Attack, Melee Weapon Training (Chain, Primitive, Power, Shock), Pistol Training (Bolt, Las, SP, Primitive), Step Aside, Swift Attack, Unremarkable. Armour: Synskin coated Xeno mesh (Head 6, Body 6, Arms 6, Legs 6). Weapons: Two Power Swords (1d10+8 E; Pen 6; Balanced, Power Field), Custom Needle Pistol (30m; S/–/–; 1d10 R; Pen 4; Clip 7; Reload Full; Accurate, Toxic). Gear: Clip Harness, Multikey, Rebreather, Photo-Visor, 2x Needle Clips.
 
 #### SERGEANTS CHILDRES AND MAKRADE
 
@@ -1349,7 +1349,7 @@ Movement: 3/6/9/18 Wounds: 14 Skills: Awareness (Per) +10, Ciphers (War Cant) (I
 
 <!-- page 62 -->
 
-Talents: Basic Weapon Training (Bolt, Las, SP), Insanely Faithful, Iron Discipline*, Into the Jaws of Hell*, Melee Weapon Training (Primitive), Nerves of Steel, Pistol Training (Bolt, Las, Plasma, SP), Resistance (Cold, Heat, Fear) Armour: Storm Trooper Carapace (Head 6, Arms 6, Body 6, Legs 6) Weapons: Sollex “Death Light” Lasgun (80m; S/3/–; 1d10+5 E; Pen 2; Clip 18; Reload Full), Autopistol (30m; S/–/6; 1d10+2 I; Pen 0; Clip 18; Reload Full), Plasma Pistol (30m; S/–/–; 1d10+6 E; Pen 6; Clip 10; Reload 4 Full; Recharge, Overheats ), Mono-Sword (1d10+3 R; Pen 2, Balanced), 2x Frag Grenades (9m; S/–/–; 2d10 X; Pen 0; Clip 1; Blast (4)), 1x Photon Flash Grenade (9m; S/–/–; Special; Pen 0; Clip 1) Gear: Uniform, 2 spare Lasgun Clips, 1 Plasma Flask, Micro- Bead, Respirator, Photo-Visor *The effects of Childres and Makrade’s Iron Discipline and Into the Jaws of Hell talents only apply to Maccabian Janissaries under their command.
+Talents: Basic Weapon Training (Bolt, Las, SP), Insanely Faithful, Iron Discipline*, Into the Jaws of Hell*, Melee Weapon Training (Primitive), Nerves of Steel, Pistol Training (Bolt, Las, Plasma, SP), Resistance (Cold, Heat, Fear) Armour: Storm Trooper Carapace (Head 6, Arms 6, Body 6, Legs 6) Weapons: Sollex “Death Light” Lasgun (80m; S/3/–; 1d10+5 E; Pen 2; Clip 18; Reload Full), Autopistol (30m; S/–/6; 1d10+2 I; Pen 0; Clip 18; Reload Full), Plasma Pistol (30m; S/–/–; 1d10+6 E; Pen 6; Clip 10; Reload 4 Full; Recharge, Overheats ), Mono-Sword (1d10+3 R; Pen 2, Balanced), 2x Frag Grenades (9m; S/–/–; 2d10 X; Pen 0; Clip 1; Blast (4)), 1x Photon Flash Grenade (9m; S/–/–; Special; Pen 0; Clip 1) Gear: Uniform, 2 spare Lasgun Clips, 1 Plasma Flask, Micro-Bead, Respirator, Photo-Visor *The effects of Childres and Makrade’s Iron Discipline and Into the Jaws of Hell talents only apply to Maccabian Janissaries under their command.
 
 #### ASTROPATH SILINUS
 
@@ -1409,7 +1409,7 @@ Aedrik is a raider captain; a human renegade that has thrown his lot in with the
 
 46 42 38 35 35 31 35 42 23
 
-Movement: 3/6/9/18 Wounds: 17 Skills: Awareness (Per) +10, Barter (Fel) +10, Command (Fel) +10, Ciphers (Free Trader) (Int), Carouse (T) +10, Common Lore (Imperium, Tech, Mercantile, Hazeroth Abyss) (Int), Deceive (Fel) +10, Forbidden Lore (Xenos) (Int), Gamble (Int), Interrogation (WP), Inquiry (Int), Literacy (Int), Navigation (Stellar) (Int), Pilot (Ag) (Civil Craft, Spacecraft) +10, Speak Language (Low Gothic, Trade Cant, Ship Cant) (Int), Tech- Use (Int), Trade (Merchant Captain) (Int), Survival (Int). Talents: Basic Weapon Training (SP, Las, Bolt), Disarm, Jaded, Melee Weapon Training (Primitive, Power, Chain), Pistol Training (SP, Las, Bolt, Plasma), Nerves of Steel. Armour: Carapace and Mesh (Head 5, Arms 4, Body 6, Legs 5). Weapons: Bolt pistol (30m; S/2/–; 1d10+5 X; Pen 4; Clip 12; Rld Full, Tearing), compact laspistol (15, S/–/–; 1d10+1 E; Shots 15; Rld Full; Reliable), Power Fist (2d10+7 Power Field, Unwieldy). Gear: Respirator, personal encrypted vox bead, 2 bolt clips, 2 las clip, environmental bodyglove, lander codekey.
+Movement: 3/6/9/18 Wounds: 17 Skills: Awareness (Per) +10, Barter (Fel) +10, Command (Fel) +10, Ciphers (Free Trader) (Int), Carouse (T) +10, Common Lore (Imperium, Tech, Mercantile, Hazeroth Abyss) (Int), Deceive (Fel) +10, Forbidden Lore (Xenos) (Int), Gamble (Int), Interrogation (WP), Inquiry (Int), Literacy (Int), Navigation (Stellar) (Int), Pilot (Ag) (Civil Craft, Spacecraft) +10, Speak Language (Low Gothic, Trade Cant, Ship Cant) (Int), Tech-Use (Int), Trade (Merchant Captain) (Int), Survival (Int). Talents: Basic Weapon Training (SP, Las, Bolt), Disarm, Jaded, Melee Weapon Training (Primitive, Power, Chain), Pistol Training (SP, Las, Bolt, Plasma), Nerves of Steel. Armour: Carapace and Mesh (Head 5, Arms 4, Body 6, Legs 5). Weapons: Bolt pistol (30m; S/2/–; 1d10+5 X; Pen 4; Clip 12; Rld Full, Tearing), compact laspistol (15, S/–/–; 1d10+1 E; Shots 15; Rld Full; Reliable), Power Fist (2d10+7 Power Field, Unwieldy). Gear: Respirator, personal encrypted vox bead, 2 bolt clips, 2 las clip, environmental bodyglove, lander codekey.
 
 #### KORT LUTHER
 
@@ -1611,17 +1611,17 @@ Final Transmission from Prison Colony
 
 ## Loyal Acolytes ,
 
-You are requ ested and requi red forthwith u nder the autho rity of the G od- Emperor of Mankind to submit to thi s writ and ord er and serve t he most Ho ly Ordos of H is Inquisit ion, by my wri t and the codic il of the most h onoured Caidin, L ord Inquisitor -General of t he Conclave C alixis.
+You are requested and required forthwith u nder the authority of the G od-Emperor of Mankind to submit to thi s writ and ord er and serve t he most Ho ly Ordos of H is Inquisit ion, by my writ and the codic il of the most honoured Caidin, L ord Inquisitor -General of t he Conclave C alixis.
 
-Firstly I congratulate y ou. By the d int of your fait h, ability and w ill to survive, you ha ve brought unt o our attention a most perfidio us threat to th e future safely of the I mperium of M an. The even ts of the H aarlock Legacy , of which you have been a part, I belie ve poses as gr ave a risk as the Holy Or dos has seen in the C alixis Sector in many years. It is only by your blood an d skill that a greater trag edy has not com e to pass.
+Firstly I congratulate y ou. By the d int of your faith, ability and w ill to survive, you ha ve brought unto our attention a most perfidio us threat to th e future safely of the I mperium of M an. The even ts of the Haarlock Legacy , of which you have been a part, I belie ve poses as gr ave a risk as the Holy Or dos has seen in the C alixis Sector in many years. It is only by your blood an d skill that a greater tragedy has not com e to pass.
 
-Proceed n ow to Mara and finish this matter. The world is forbidd en and perilous, but s omewhere benea th the haunted corridors and chambers of th e forsaken penitentiary m ine you may find the Blind Tesseract (S ee Addendum) , the ancient door by which it now seems certain Ha arlock left and will soon retur n. Stop him, and prevent others from tak ing his secrets for their own .
+Proceed n ow to Mara and finish this matter. The world is forbidden and perilous, but somewhere beneath the haunted corridors and chambers of th e forsaken penitentiary m ine you may find the Blind Tesseract (S ee Addendum) , the ancient door by which it now seems certain Haarlock left and will soon return. Stop him, and prevent others from tak ing his secrets for their own .
 
-You must go s wiftly, and act with conviction . My agents inform me that others who seek th e Legacy are now also awar e of the truth and a strong possibility exists that the Holy Or dos’ own numb ers have been compromised ove r this matter, although from within or wi thout remains y et to be seen.
+You must go swiftly, and act with conviction . My agents inform me that others who seek th e Legacy are now also aware of the truth and a strong possibility exists that the Holy Or dos’ own numb ers have been compromised ove r this matter, although from within or without remains y et to be seen.
 
-Go in the L ight of the G olden Throne , serve us hon ourably and ret urn in victory from th e darkness.
+Go in the L ight of the Golden Throne , serve us hon ourably and return in victory from th e darkness.
 
-## Inquisitor S ilas Marr
+## Inquisitor Silas Marr
 
 <!-- page 71 -->
 

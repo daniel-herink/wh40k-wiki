@@ -265,7 +265,7 @@ Table 2- 1: Inquiries in Coscarla
 
 #### Test Result Information
 
-“Since the Combine sold off so many indentures and the blackout fires, the whole district’s gone to ruin! Now I can barely keep clothes on my back and food in my childr en’s mou ths! I don ’t know where we ’d be without the Alms House some weeks.” Or “This used to be a good place, but now, it ’s as if the Emperor has forgotten us. I don’t know, perhaps we sinned and are being pu nished.” Or “This place is dying and the carrion rats have come to feed on the carcass. The narcogangs, the scum at the Worker’s Union, the dregs, scavs and reclaimators too… no insult intended. It’s the way of the hive I know, but I wished I hadn ’t been here to see it.”
+“Since the Combine sold off so many indentures and the blackout fires, the whole district’s gone to ruin! Now I can barely keep clothes on my back and food in my childr en’s mou ths! I don ’t know where we ’d be without the Alms House some weeks.” Or “This used to be a good place, but now, it ’s as if the Emperor has forgotten us. I don’t know, perhaps we sinned and are being punished.” Or “This place is dying and the carrion rats have come to feed on the carcass. The narcogangs, the scum at the Worker’s Union, the dregs, scavs and reclaimators too… no insult intended. It’s the way of the hive I know, but I wished I hadn ’t been here to see it.”
 
 Standard Success
 
@@ -363,7 +363,7 @@ This crumbling tenement building of knocked through dwellings is marked by the c
 
 <!-- page 21 -->
 
-hostel’s proprietor is a bulbousheaded, sickly looking man with large bloodshot eyes and pale clammy skin, perpetually drenched with sweat, who calls himself Maxus Drayelok. Despite his fawning pretensions of grandeur, his only workforce consists of his seemingly mute, witheredlooking wife—a minor mutant with a skeletally thin build and a badly malformed right hand. Drayelok offers his twelve double rooms at a rate of a half- Throne a night—“light and bedding generously included”— and at the moment, save for the occasional overspill from the Workers’ Union, he gets very little trade, which is perhaps just as well. Drayelok is addicted to spiral black, a particularly potent variant of obscura. Drayelok is in debt to Luntz at the Workers’ Union and he will inform the gang boss of anything he can find out about his guests, the Acolytes included. Drayelok has developed one particularly unpleasant sideline however, and in league with several of the area’s vilest and most fargone dregs, he has taken to murdering any guests that his paranoid mind takes issue with and robbing them to fund his drug habit. If the Acolytes’ stay in the hostel for more than one night, it’s likely they will have some unwelcome callers (see Room Service at the Coscarla Hostel). Acolytes with an enforcer, Arbites or criminal background can make an Ordinary (+10) Scrutiny Test to realise, with certainty, from his appearance and mannerisms that Drayelok is a drug addict, and far on along the path to ruin.
+hostel’s proprietor is a bulbousheaded, sickly looking man with large bloodshot eyes and pale clammy skin, perpetually drenched with sweat, who calls himself Maxus Drayelok. Despite his fawning pretensions of grandeur, his only workforce consists of his seemingly mute, witheredlooking wife—a minor mutant with a skeletally thin build and a badly malformed right hand. Drayelok offers his twelve double rooms at a rate of a half-Throne a night—“light and bedding generously included”— and at the moment, save for the occasional overspill from the Workers’ Union, he gets very little trade, which is perhaps just as well. Drayelok is addicted to spiral black, a particularly potent variant of obscura. Drayelok is in debt to Luntz at the Workers’ Union and he will inform the gang boss of anything he can find out about his guests, the Acolytes included. Drayelok has developed one particularly unpleasant sideline however, and in league with several of the area’s vilest and most fargone dregs, he has taken to murdering any guests that his paranoid mind takes issue with and robbing them to fund his drug habit. If the Acolytes’ stay in the hostel for more than one night, it’s likely they will have some unwelcome callers (see Room Service at the Coscarla Hostel). Acolytes with an enforcer, Arbites or criminal background can make an Ordinary (+10) Scrutiny Test to realise, with certainty, from his appearance and mannerisms that Drayelok is a drug addict, and far on along the path to ruin.
 
 What Drayelok Knows In his capacities as informant, addict, trafficker with dregs and nocturnal murderer, Drayelok knows a surprising amount about what’s really going on. He will volunteer none of it unless forcibly interrogated or pleading for his worthless life (a Routine (+20) Intimidation or Deceive Test in this circumstance). A success gleans the following information:
 
@@ -455,7 +455,7 @@ One Success
 
 Two Successes
 
-“There it stands, the Alms House. They all go dru dging in and out, me ek as cattle . Ever sees it once the black comes? Pale lights burning in the dark up high and I’ve seen the long shadows them inside cast . A downhiver like me learns to read shadows as good as an adept reads script , sees what’ s coming round the corner by it. No, I’ll have spent my last round before any o’ ‘em dr ags me to that place.”
+“There it stands, the Alms House. They all go dru dging in and out, me ek as cattle . Ever sees it once the black comes? Pale lights burning in the dark up high and I’ve seen the long shadows them inside cast . A downhiver like me learns to read shadows as good as an adept reads script , sees what’s coming round the corner by it. No, I’ll have spent my last round before any o’ ‘em dr ags me to that place.”
 
 Three or more Successes
 
@@ -669,7 +669,7 @@ A measure of skill at hand to hand fighting.
 
 Ballistic Skill (BS)
 
-A measure of skill with ra nged weaponry (guns etc .)
+A measure of skill with ranged weaponry (guns etc .)
 
 A measure of how physically Strength (S) powerful a character is.
 
@@ -681,13 +681,13 @@ Intelligence (Int)
 
 A measure of general intelligence, reason ing and erud ition.
 
-P e r c e p t i o n (Per)
+Perception (Per)
 
 A measure of sensory awareness and perceptiveness.
 
-W i l l p o w e r (WP)
+Willpower (WP)
 
-A measure of mental and spir itual fortitude.
+A measure of mental and spiritual fortitude.
 
 Fellowship (Fel) A measure of social ability.
 
@@ -771,7 +771,7 @@ Charge: You can run directly at an opponent moving at your charge move rate and 
 
 Charge
 
-Run/ Evade: You can run at your full running speed (but take no other Actions). Until your next turn, ra nged attacks against you suffer a –20 penalty.
+Run/ Evade: You can run at your full running speed (but take no other Actions). Until your next turn, ranged attacks against you suffer a –20 penalty.
 
 Run/ Evade
 
@@ -783,7 +783,7 @@ You can get on or off your feet or dive into cover and move your standard move r
 
 Stand up /Get in to cover ect.
 
-Other Actions: You may attempt to make any other Actions your GM allows you in a combat turn, be aring in mind this represents only a few sec on ds of “real” time, co mplex actions may take several turns to perform.
+Other Actions: You may attempt to make any other Actions your GM allows you in a combat turn, be aring in mind this represents only a few sec on ds of “real” time, complex actions may take several turns to perform.
 
 Other Actions
 
@@ -795,7 +795,7 @@ Table 4-3: Gunplay
 
 #### Term Description
 
-Shooting a weapon against a target that is less than half the weapon’ s listed range away adds a +10 bonus to hit.
+Shooting a weapon against a target that is less than half the weapon’s listed range away adds a +10 bonus to hit.
 
 Short Range
 
@@ -807,7 +807,7 @@ Shooting a weapon at a target up to three metres away (unless they are in close 
 
 Point Blank
 
-Some weapons are capable of firi ng several shots in rapid succession or a burst of fire as their attack Action if the shooter wishes (this must be declared before firing the gun).
+Some weapons are capable of firing several shots in rapid succession or a burst of fire as their attack Action if the shooter wishes (this must be declared before firing the gun).
 
 Semi-Automatic and Full Auto Weapons
 

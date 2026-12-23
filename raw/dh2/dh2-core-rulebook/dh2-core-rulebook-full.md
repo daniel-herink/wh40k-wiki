@@ -1261,7 +1261,7 @@ the Adeptus Mechanicus itself. Every major Imperial organisation is oath-bound t
 
 #### adePtus meChaniCus CharaCters
 
-From the depths of the Imperium’s greatest cities to the engine rooms of its grand interstellar navy, it is the duty of the Adeptus Mechanicus to preserve and maintain the great technological works of man. Once a Tech-Priest has been trained and taken his oaths to the Omnissiah, he is dispatched to tend to some part of these great works, spending his years intoning the sacred prayers and rituals that keep a machine’s spirit alive and functioning. Some move beyond these simple processes of maintenance, rising in the ranks of the order to take on more responsibility or expertise. Others aid war efforts directly as Enginseers for the Imperial Guard. They may rule one of the many forge worlds, vital to feeding the Imperium’s insatiable appetite for war machines and other materiel. They could also serve as part of an Explorator Fleet in the holy quest for legendary Standard Template Constructs dating to the pre-Imperial Dark Age of Technology. Equally, they might engage in xenos research on the foes of the Imperium, such as the voracious Tyranids or the brutal Orks. A few might command their own outposts and stations, becoming lords of their own domains and devoting their long lives to the personal pursuit of technological mastery. Others, such as forge labourers or adept minions, have lesser functions. Most aspire to one day join the Tech- Priesthood, so that they may better serve the Omnissiah. Rarely, some might reject the Machine God and seek lives elsewhere, but still retain more skills and familiarity with technology than almost anyone else in the Imperium. Many within the Cult Mechanicus aspire to become as close to the Machine God as possible, slowly enhancing their bodies with mechanical components until they are more metal than flesh. This can make them devoid of emotion, as they embrace the cold logic of the Machine God they serve, and sometimes put them at odds with others around them. Just as it relies on psykers, the Imperium could not function without the presence of the Adeptus Mechanicus, and whether its citizens favour a servant of the Omnissiah or merely tolerate him, they could not survive without his knowledge and skills.
+From the depths of the Imperium’s greatest cities to the engine rooms of its grand interstellar navy, it is the duty of the Adeptus Mechanicus to preserve and maintain the great technological works of man. Once a Tech-Priest has been trained and taken his oaths to the Omnissiah, he is dispatched to tend to some part of these great works, spending his years intoning the sacred prayers and rituals that keep a machine’s spirit alive and functioning. Some move beyond these simple processes of maintenance, rising in the ranks of the order to take on more responsibility or expertise. Others aid war efforts directly as Enginseers for the Imperial Guard. They may rule one of the many forge worlds, vital to feeding the Imperium’s insatiable appetite for war machines and other materiel. They could also serve as part of an Explorator Fleet in the holy quest for legendary Standard Template Constructs dating to the pre-Imperial Dark Age of Technology. Equally, they might engage in xenos research on the foes of the Imperium, such as the voracious Tyranids or the brutal Orks. A few might command their own outposts and stations, becoming lords of their own domains and devoting their long lives to the personal pursuit of technological mastery. Others, such as forge labourers or adept minions, have lesser functions. Most aspire to one day join the Tech-Priesthood, so that they may better serve the Omnissiah. Rarely, some might reject the Machine God and seek lives elsewhere, but still retain more skills and familiarity with technology than almost anyone else in the Imperium. Many within the Cult Mechanicus aspire to become as close to the Machine God as possible, slowly enhancing their bodies with mechanical components until they are more metal than flesh. This can make them devoid of emotion, as they embrace the cold logic of the Machine God they serve, and sometimes put them at odds with others around them. Just as it relies on psykers, the Imperium could not function without the presence of the Adeptus Mechanicus, and whether its citizens favour a servant of the Omnissiah or merely tolerate him, they could not survive without his knowledge and skills.
 
 #### samPle adePtus meChaniCus baCkground: CeriX magnus regimen affirmator
 
@@ -1607,7 +1607,7 @@ The unforgiving fringes of society out of reach of the law reward those who are 
 
 #### reCommended advanCes:
 
-Characteristics: Agility, Ballistic Skill, Toughness Skills: Acrobatics, Dodge, Operate, Stealth Talents: Ambidextrous, Double Tap, Hard Target, Hip Shooting, Leap Up, Quick Draw, Two-Weapon Master, Two- Weapon Wielder, Weapon Training (any Ranged)
+Characteristics: Agility, Ballistic Skill, Toughness Skills: Acrobatics, Dodge, Operate, Stealth Talents: Ambidextrous, Double Tap, Hard Target, Hip Shooting, Leap Up, Quick Draw, Two-Weapon Master, Two-Weapon Wielder, Weapon Training (any Ranged)
 
 ### desPerado samPle Paths
 
@@ -1885,7 +1885,7 @@ Virtually anything can be used as a weapon. In this character’s eyes, those wh
 
 #### reCommended advanCes:
 
-Characteristics: Weapon Skill, Ballistic Skill, Intelligence Skills: Dodge, Operate (Surface), Tech-Use, Trade (Armourer, Technomat) Talents: Armour-Monger, Double-Team, Mighty Shot, Nowhere to Hide, Quick Draw, Technical Knock, Weapon- Tech, Weapon Training (Pick One Ranged)
+Characteristics: Weapon Skill, Ballistic Skill, Intelligence Skills: Dodge, Operate (Surface), Tech-Use, Trade (Armourer, Technomat) Talents: Armour-Monger, Double-Team, Mighty Shot, Nowhere to Hide, Quick Draw, Technical Knock, Weapon-Tech, Weapon Training (Pick One Ranged)
 
 <!-- page 79 -->
 
@@ -2629,7 +2629,7 @@ Acolyte’s origins and info (see Chapter II) Characteristics and number of adva
 
 JANNASI “NASI” KAN EOLINE KATE
 
-PLAYER NAME GENDER COMPLEXION D a r k H e r e s y QUIRKS SUPERSTITIONS
+PLAYER NAME GENDER COMPLEXION Dark Heresy QUIRKS SUPERSTITIONS
 
 CHARACTER NAME HOME WORLD BACKGROUND ROLE ELITE ADVANCES DIVINATION
 
@@ -3245,7 +3245,7 @@ In combat, a character capable of acrobatics can more easily avoid foes or retre
 
 A well-trained acrobat excels at jumping, leaping, and lessening the effect of falls by folding his body as he hits the ground. When jumping or leaping (see page 222), a character may use the Acrobatics skill in the place of Agility and Strength tests. When determining Falling damage, a character can make an Acrobatics skill test to reduce the effective distance fallen by a number of metres equal to his Agility bonus.
 
-or cartwheel away from foes, twisting his body out of reach of his enemy or slipping past foes in a blur of motion. Often, characters develop a knack for Acrobatics as part of their training in another field. A courier or thief might learn these knacks as part of travel through densely populated areas. Gladiators, survivalists, and dancers need to be able to perform acrobatic motions as part of their daily routines. Even a Tech- Adept accustomed to working in particularly confined quarters devotes his daily flesh-exhortations to improving flexibility, so that he might more effectively work within narrow ductwork. The GM can call on a player to use the Acrobatics skill when: • He must keep his balance or avoid falling in unstable ground. • He wishes to jump down from a height and land well. • He wants to move over or around a foe or obstacle in his path without breaking his stride.
+or cartwheel away from foes, twisting his body out of reach of his enemy or slipping past foes in a blur of motion. Often, characters develop a knack for Acrobatics as part of their training in another field. A courier or thief might learn these knacks as part of travel through densely populated areas. Gladiators, survivalists, and dancers need to be able to perform acrobatic motions as part of their daily routines. Even a Tech-Adept accustomed to working in particularly confined quarters devotes his daily flesh-exhortations to improving flexibility, so that he might more effectively work within narrow ductwork. The GM can call on a player to use the Acrobatics skill when: • He must keep his balance or avoid falling in unstable ground. • He wishes to jump down from a height and land well. • He wants to move over or around a foe or obstacle in his path without breaking his stride.
 
 ACROBATICS EXAMPLE MODIFIERS
 
@@ -4193,7 +4193,7 @@ Prerequisite: Strength 45
 
 Aptitudes: Strength, Offence
 
-Whereas a weaker man might be sent flying by the recoil of a heavy weapon, this Acolyte’s strong physique allows him to remain standing. He can fire a heavy weapon using Semi- Auto Burst or Full Auto Burst without bracing the weapon, and does not suffer the –30 penalty for failing to brace it. In addition, whenever he uses the Heft special use of the Athletics skill (see page 98) he can add +20 to his Athletics skill test to reflect his powerful musculature.
+Whereas a weaker man might be sent flying by the recoil of a heavy weapon, this Acolyte’s strong physique allows him to remain standing. He can fire a heavy weapon using Semi-Auto Burst or Full Auto Burst without bracing the weapon, and does not suffer the –30 penalty for failing to brace it. In addition, whenever he uses the Heft special use of the Athletics skill (see page 98) he can add +20 to his Athletics skill test to reflect his powerful musculature.
 
 <!-- page 125 -->
 
@@ -4537,7 +4537,7 @@ Prerequisite: Ballistic Skill 40
 
 Aptitudes: Ballistic Skill, Finesse
 
-The Acolyte has developed his situational awareness to a point where he can fire in two directions within a split second. When firing two weapons as part of a single action (using the Two- Weapon Fighting talent, for example), the character does not need his targets to be within 10 metres of each other.
+The Acolyte has developed his situational awareness to a point where he can fire in two directions within a split second. When firing two weapons as part of a single action (using the Two-Weapon Fighting talent, for example), the character does not need his targets to be within 10 metres of each other.
 
 #### inesCaPable attaCk
 
@@ -7301,7 +7301,7 @@ Often consisting of highly flexible, snake-like tubing, this contains pict-captu
 
 #### utility
 
-The most common type of mechadendrite, these are tipped with a variety of mechanisms for the repair and succour of blessed technologies. It counts as a combi-tool, granting a +10 bonus to all Tech-Use tests. The limb also houses six injector pistons, each of which may be filled with one dose of a sacred unguent. In addition to this, the limb contains an electrically-powered censer, which can gust incense fumes over troublesome faults. Unless the censer is deactivated, all Perception tests made to detect the Tech- Priest that rely on a sense of smell gain a +10 bonus. As a Half Action, the censer can create one “blast” of smoke every fifteen minutes, which imposes a –5 penalty to Weapon Skill tests made by all living creatures within a two-metre radius for one round. Once per round, the character can also utilise this mechadendrite as a weapon by spending a Half Action or a Reaction to make a Standard Attack action. It counts as a melee weapon with the Defensive quality that inflicts 1d5 Rending damage, Pen 2.
+The most common type of mechadendrite, these are tipped with a variety of mechanisms for the repair and succour of blessed technologies. It counts as a combi-tool, granting a +10 bonus to all Tech-Use tests. The limb also houses six injector pistons, each of which may be filled with one dose of a sacred unguent. In addition to this, the limb contains an electrically-powered censer, which can gust incense fumes over troublesome faults. Unless the censer is deactivated, all Perception tests made to detect the Tech-Priest that rely on a sense of smell gain a +10 bonus. As a Half Action, the censer can create one “blast” of smoke every fifteen minutes, which imposes a –5 penalty to Weapon Skill tests made by all living creatures within a two-metre radius for one round. Once per round, the character can also utilise this mechadendrite as a weapon by spending a Half Action or a Reaction to make a Standard Attack action. It counts as a melee weapon with the Defensive quality that inflicts 1d5 Rending damage, Pen 2.
 
 ### bioniCs and CraftsmanshiP
 
@@ -7429,11 +7429,11 @@ Some vehicles, such as drop pods, are deployed via types of motive systems that 
 
 #### living
 
-This vehicle is a flesh and blood creature (or at the very least incorporates such a being into its chassis) which is used as a steed or conveyance. It has the standard set of characteristics, but follows the rules for other vehicles in many other ways. It takes damage in the same way as a vehicle, but the Game Master should modify the way some effects occur, especially for Critical damage results. For instance, if a steed suffers a hit to its “motive systems” location, it might suffer a vicious gash in its leg rather than having a tyre explode. Explosive or Fire effects might similarly be translated into terrible disembowelments or skeletal destruction. Rather than needing promethium to keep it functional and repairs to restore lost function, a steed would require feed and rest to continue carrying its rider, and time and care to recover from injury. Living vehicles can sometimes be repaired with the Tech- Use skill if they have cybernetic components. For fully organic creatures, however, the GM should treat wounds and critical wounds as normal for the purposes of healing like other living creatures, which can occur via natural healing (see page 244) or with use of the Medicae skill. Vehicles with this trait can have a variety of traits like other creatures (commonly Flyer or Quadruped), along with other vehicle traits where applicable such as Walker. A character can ride any Living mount with a Size trait larger than his own Size trait unless the mount’s specific traits or abilities say otherwise. Riding a mount uses the Wrangling special use of the Survival skill (as per page 116). Simply riding most steeds under normal conditions does not usually require a test, but when performing vehicle actions that would require the rider to make an Operate test, he makes a Survival test instead. Living vehicles use profiles much like standard NPCs, and follow many of the same rules that they do when in combat. See Chapter XII: NPCs and Adversaries for more information on NPC types and rules.
+This vehicle is a flesh and blood creature (or at the very least incorporates such a being into its chassis) which is used as a steed or conveyance. It has the standard set of characteristics, but follows the rules for other vehicles in many other ways. It takes damage in the same way as a vehicle, but the Game Master should modify the way some effects occur, especially for Critical damage results. For instance, if a steed suffers a hit to its “motive systems” location, it might suffer a vicious gash in its leg rather than having a tyre explode. Explosive or Fire effects might similarly be translated into terrible disembowelments or skeletal destruction. Rather than needing promethium to keep it functional and repairs to restore lost function, a steed would require feed and rest to continue carrying its rider, and time and care to recover from injury. Living vehicles can sometimes be repaired with the Tech-Use skill if they have cybernetic components. For fully organic creatures, however, the GM should treat wounds and critical wounds as normal for the purposes of healing like other living creatures, which can occur via natural healing (see page 244) or with use of the Medicae skill. Vehicles with this trait can have a variety of traits like other creatures (commonly Flyer or Quadruped), along with other vehicle traits where applicable such as Walker. A character can ride any Living mount with a Size trait larger than his own Size trait unless the mount’s specific traits or abilities say otherwise. Riding a mount uses the Wrangling special use of the Survival skill (as per page 116). Simply riding most steeds under normal conditions does not usually require a test, but when performing vehicle actions that would require the rider to make an Operate test, he makes a Survival test instead. Living vehicles use profiles much like standard NPCs, and follow many of the same rules that they do when in combat. See Chapter XII: NPCs and Adversaries for more information on NPC types and rules.
 
 #### oPen-toPPed
 
-The vehicle’s passenger or crew compartments are not sealed and are instead exposed to the open air around them. This limits their protection, but it does allow transported troops to fire their own weapons as the vehicle moves. Crew and passengers mounted on an Open-topped vehicle can be specifically targeted by those outside the vehicle via the use of the Called Shot action. Additionally, passengers mounted in Open- Topped vehicles are struck by any Blast or Spray attacks of which they are in range. Crew and passengers within an Open-topped can attack targets with their own personal weaponry.
+The vehicle’s passenger or crew compartments are not sealed and are instead exposed to the open air around them. This limits their protection, but it does allow transported troops to fire their own weapons as the vehicle moves. Crew and passengers mounted on an Open-topped vehicle can be specifically targeted by those outside the vehicle via the use of the Called Shot action. Additionally, passengers mounted in Open-Topped vehicles are struck by any Blast or Spray attacks of which they are in range. Crew and passengers within an Open-topped can attack targets with their own personal weaponry.
 
 <!-- page 190 -->
 
@@ -7571,7 +7571,7 @@ Carrying CapaCiTy: 0 inTegriTy: 10 ThreaT: 4 Crew: Driver
 
 Passenger: A Veloxic can also carry 1 passenger, but while doing so the Manoeuvrability is decreased to +10. Armed Bikers: Converted Veloxic bikes found in lower levels can mount a single autogun that can fire in the forward arc. This alters the Availability to Scarce.
 
-Class BAsic A u t o g u n
+Class BAsic Autogun
 
 rng 100m roF s/3/– dMg 1d10 + 3 (i)
 
@@ -7605,7 +7605,7 @@ pen 2 Clip 100 rld 2 full WT 35 Kg avl Vr
 
 #### speCial: reliaBle
 
-h e A v y B o l t e r Class hEAVy
+h e A v y Bolter Class hEAVy
 
 rng 150m roF –/–/6 dMg 1d10 + 8 (X)
 
@@ -7631,7 +7631,7 @@ pen 4 Clip 20 rld 2 full WT 45 Kg avl rA
 
 One hull-mounted weapon (choose one of the following):
 
-h e A v y B o l t e r Class hEAVy
+h e A v y Bolter Class hEAVy
 
 rng 150m roF –/–/6 dMg 1d10 + 8 (X)
 
@@ -7649,7 +7649,7 @@ pen 4 Clip 20 rld 2 full WT 45 Kg avl rA
 
 The Chimera may take one Pintle-mounted weapon mounted atop the turret (choose one of the following):
 
-S t o r M B o l t e r Class BAsic
+Stor M Bolter Class BAsic
 
 rng 90m roF s/2/4 dMg 1d10 + 5 (X)
 
@@ -8455,7 +8455,7 @@ Attack the target at range with an explosion of fire
 
 Range: 10 metres x psy rating Sustained: No Subtype: Attack, Concentration
 
-psyChiC blasT I n f e r n o
+psyChiC blasT Inferno
 
 rng 10m X pr dMg 2d10+3Xpr (E) pen 0
 
@@ -8479,7 +8479,7 @@ Prerequisite: Psy rating 4
 
 Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Attack
 
-psyChiC bolT M o l t e n B e A M
+psyChiC bolT Molten B e A M
 
 rng 5m X pr dMg 1d10+5+3Xpr (E) pen 2Xpr
 
@@ -8627,7 +8627,7 @@ Action: Half Action Focus Power: Challenging (+0) Willpower test Range: Self
 
 Sustained: No Subtype: Attack, Concentration Effect: Each character in the area of effect (other than the psyker) suffers the damage below. He is also pushed directly away from the psyker a number of metres equal to the psyker’s psy rating.
 
-psyChiC blasT S h o c k W A v e
+psyChiC blasT Shock W A v e
 
 rng (sElf) dMg 1d10+pr (X) pen 0
 
@@ -10763,7 +10763,7 @@ Skill Requirements: Essential Repair skill Repair Difficulty: Challenging (+0). 
 
 #### heavily damaged
 
-Skill Requirements: Essential Repair skill Repair Difficulty: Arduous (–40). Hard (–20) if the character has Trade (Technomat). Challenging (+0) if the character has Tech- Use or Trade (Armourer). Repair Time: Varies/4 hour per point of integrity repaired. Heavily Damaged vehicles take a substantial amount of time and effort to repair, and become greater liabilities the longer they go without repairs. If a vehicle has suffered more damage than half its total integrity (rounding up), but has not yet suffered any Critical damage (other than those caused by Righteous Fury), it is said to be Heavily Damaged. Heavily Damaged vehicles suffer a –10 penalty to all Operate tests in addition to any other penalties or bonuses it may already have.
+Skill Requirements: Essential Repair skill Repair Difficulty: Arduous (–40). Hard (–20) if the character has Trade (Technomat). Challenging (+0) if the character has Tech-Use or Trade (Armourer). Repair Time: Varies/4 hour per point of integrity repaired. Heavily Damaged vehicles take a substantial amount of time and effort to repair, and become greater liabilities the longer they go without repairs. If a vehicle has suffered more damage than half its total integrity (rounding up), but has not yet suffered any Critical damage (other than those caused by Righteous Fury), it is said to be Heavily Damaged. Heavily Damaged vehicles suffer a –10 penalty to all Operate tests in addition to any other penalties or bonuses it may already have.
 
 ### Table 7–35: Repair Location & Conditions
 
@@ -11901,7 +11901,7 @@ Ifl
 
 86-00
 
-halF 4 Full 8 Charge 12 run 24 ThreaT 28 B o l t g u n Class BAsic
+halF 4 Full 8 Charge 12 run 24 ThreaT 28 Boltgun Class BAsic
 
 rng 100m roF s/3/– dMg 1d10+5 (X)
 
@@ -11983,7 +11983,7 @@ Ifl
 
 86-00
 
-halF 5 Full 10 Charge 15 run 30 ThreaT 30 A S t A r t e S B o l t P I S t o l Class pisTol
+halF 5 Full 10 Charge 15 run 30 ThreaT 30 A S t A r t e S Bolt P I S t o l Class pisTol
 
 rng 30m roF s/2/– dMg 1d10+9 (X)
 
@@ -12067,7 +12067,7 @@ Ifl
 
 86-00
 
-halF 5 Full 10 Charge 15 run 30 ThreaT 33 e x e c u t o r P I S t o l (B o l t) Class pisTol
+halF 5 Full 10 Charge 15 run 30 ThreaT 33 executor P I S t o l (Bolt) Class pisTol
 
 rng 30m roF s/2/– dMg 1d10+5 (X)
 
@@ -12081,7 +12081,7 @@ pen 0 Clip 6 rld 1 full WT — avl —
 
 speCial: accurate, Felling (1), toxic (5)
 
-n e u r o-g A u n t l e t Class mElEE
+neuro-g A u n t l e t Class mElEE
 
 rng — roF — dMg 1d10+10 (r)
 
@@ -12097,7 +12097,7 @@ pen 6 Clip — rld — WT 3 Kg avl Vr
 
 #### speCial: BalanceD, poWer FielD
 
-M e l t A B o M B S (3) Class EXplosiVE
+Melt A B o M B S (3) Class EXplosiVE
 
 dMg 6d10 (E) pen 12 WT 12 Kg avl Vr
 
@@ -12105,7 +12105,7 @@ speCial: Blast (2), Flame, melta
 
 Skills: Athletics (S) +30, Awareness (Per) +20, Dodge (Ag) +20, Operate (Ag) +20, Security (Int) +20, Stealth (Ag) +20, Tech-Use (Int) +20
 
-Talents: Deathdealer (Melee), Constant Vigilance, Temple Assassin, Unarmed Specialist, Two-Weapon Master (Melee, Ranged), Two- Weapon Wielder (Melee, Ranged), Weapon Training (Exotic [Executor Pistol], Power) Temple Assassin: An Imperial Assassin has supreme physical and martial training, allowing him to re-roll on any Acrobatics or Athletics tests. Additionally, he has a number of additional Reactions each round equal to his Agility bonus (5) that can only be used to make Evasion tests. He can still only attempt to Evade a given attack once. At the GM’s discretion, this talent also allows him to attempt Evasion tests when they might not otherwise be possible, letting him Dodge massive explosions, a descending Warlord Titan’s foot, or an invisible psychic attack. Traits: Fear (2), From Beyond, Unnatural Strength (3), Unnatural Toughness (3) Gear: Eversor helmet (preysense goggles, micro-bead, rebreather, and respirator), 4 reloads for Executor Pistol (two of each ammo † †† type), Eversor combat drugs, sentinel array, magnoculars, personal medi-kit, pict-recorder, vox-caster, synskin bodyglove Fate Points: 2 †Eversor Combat Drugs: The Eversor has autorig injectors filled with potent combat drugs designed to boost his performance. These injectors use minute amounts of extremely potent drugs (meaning he does not run out of drugs unless cut offfrom supplies for months). If he is ever killed, his body explodes from the biotoxins erupting from his metabolism, inflicting 2d10+5 Energy damage with the Blast (5) and Toxic qualities. At the beginning of each of his turns, he may choose one of the following effects: • Hyper-metabolics: The Eversor can perform one additional Full Action (or two additional Half Actions) this turn. He can still only perform one action with the Attack subtype this turn. • Berserker-Slaught: The Eversor gains the Brutal Charge (3) trait until the end of his turn. Until the end of his turn, whenever he uses the Charge action, he inflicts 1 additional hit on a target in range per degree of success after the first on the Weapon Skill test. • Auto-coagulants: He makes a Challenging (+0) Toughness test. If he succeeds, he immediately removes 4 damage. • Shock-stims: The Eversor ignores all penalties from Fatigue, Critical Effects, or being Heavily Damaged until the end of the turn. ††Sentinel Array: This highly advanced sensor pack is tied directly into the Eversor’s brain, and combines motion trackers, heat sensors, and other target acquisition systems. While active, the user gains +30 to Awareness tests and the Unnatural Senses (50m) trait, can “see” in all directions, and can detect targets through walls, undergrowth, trees, or other obstructions. Solid walls at least one metre thick (and without openings) block the array. The user may also use the array to “lock on” to a specific target as a Half Action (or he may load a specific bio-metric readout into the array beforehand, in which case the array locks on automatically). The array can track that target up to 100m away, and always distinguishes between it and other targets. Due to the mental strain caused by this invasive device, when activated, the user must immediately make an Ordinary (+10) Willpower test. Should he fail, he suffers 1 level of Fatigue.
+Talents: Deathdealer (Melee), Constant Vigilance, Temple Assassin, Unarmed Specialist, Two-Weapon Master (Melee, Ranged), Two-Weapon Wielder (Melee, Ranged), Weapon Training (Exotic [Executor Pistol], Power) Temple Assassin: An Imperial Assassin has supreme physical and martial training, allowing him to re-roll on any Acrobatics or Athletics tests. Additionally, he has a number of additional Reactions each round equal to his Agility bonus (5) that can only be used to make Evasion tests. He can still only attempt to Evade a given attack once. At the GM’s discretion, this talent also allows him to attempt Evasion tests when they might not otherwise be possible, letting him Dodge massive explosions, a descending Warlord Titan’s foot, or an invisible psychic attack. Traits: Fear (2), From Beyond, Unnatural Strength (3), Unnatural Toughness (3) Gear: Eversor helmet (preysense goggles, micro-bead, rebreather, and respirator), 4 reloads for Executor Pistol (two of each ammo † †† type), Eversor combat drugs, sentinel array, magnoculars, personal medi-kit, pict-recorder, vox-caster, synskin bodyglove Fate Points: 2 †Eversor Combat Drugs: The Eversor has autorig injectors filled with potent combat drugs designed to boost his performance. These injectors use minute amounts of extremely potent drugs (meaning he does not run out of drugs unless cut offfrom supplies for months). If he is ever killed, his body explodes from the biotoxins erupting from his metabolism, inflicting 2d10+5 Energy damage with the Blast (5) and Toxic qualities. At the beginning of each of his turns, he may choose one of the following effects: • Hyper-metabolics: The Eversor can perform one additional Full Action (or two additional Half Actions) this turn. He can still only perform one action with the Attack subtype this turn. • Berserker-Slaught: The Eversor gains the Brutal Charge (3) trait until the end of his turn. Until the end of his turn, whenever he uses the Charge action, he inflicts 1 additional hit on a target in range per degree of success after the first on the Weapon Skill test. • Auto-coagulants: He makes a Challenging (+0) Toughness test. If he succeeds, he immediately removes 4 damage. • Shock-stims: The Eversor ignores all penalties from Fatigue, Critical Effects, or being Heavily Damaged until the end of the turn. ††Sentinel Array: This highly advanced sensor pack is tied directly into the Eversor’s brain, and combines motion trackers, heat sensors, and other target acquisition systems. While active, the user gains +30 to Awareness tests and the Unnatural Senses (50m) trait, can “see” in all directions, and can detect targets through walls, undergrowth, trees, or other obstructions. Solid walls at least one metre thick (and without openings) block the array. The user may also use the array to “lock on” to a specific target as a Half Action (or he may load a specific bio-metric readout into the array beforehand, in which case the array locks on automatically). The array can track that target up to 100m away, and always distinguishes between it and other targets. Due to the mental strain caused by this invasive device, when activated, the user must immediately make an Ordinary (+10) Willpower test. Should he fail, he suffers 1 level of Fatigue.
 
 <!-- page 300 -->
 
@@ -12163,7 +12163,7 @@ Ifl
 
 86-00
 
-halF 3 Full 6 Charge 9 run 18 ThreaT 39 Class BAsic A S t A r t e S S t o r M B o l t e r
+halF 3 Full 6 Charge 9 run 18 ThreaT 39 Class BAsic A S t A r t e S Stor M Bolter
 
 rng 100m roF s/2/4 dMg 1d10+9 (X)
 
@@ -12179,7 +12179,7 @@ speCial: Force, sanctiFieD, tearing (WHen useD tWo-HanDeD)
 
 Skills: Athletics (S) +10, Awareness (Per) +10, Common Lore (War) (Int), Forbidden Lore (Adeptus Astartes) (Int) +10, Intimidate (S) +20, Linguistics (Chapter Runes, High Gothic) (Int), Parry (WS) +20, Psyniscience (Per) +20
 
-Talents: Adamantium Faith, Bulging Biceps, Hatred (Daemons, Chaos Space Marines), Heightened Senses (Hearing, Sight), Peer (Adeptus Astartes, Inquisition), Quick Draw, Resistance (Cold, Heat, Poisons, Psychic Powers), Swift Attack, True Grit, Two- Weapon Wielder (Melee, Ranged), Unarmed Specialist, Weapon Training (Bolter, Force) † Traits: Amphibious, Psyker (PR 2), Size (5), Unnatural Strength (4), Unnatural Toughness (4) Psychic Powers: Dominate, Erasure, Foreboding, Hammerhand, Psychic Shriek, Telepathic Link, Terrify, and Warp Perception Hammerhand: The psyker hardens his muscles and brings down the wrath of the God-Emperor of Mankind in powerful strikes with his melee weapon. Action: Half Action Focus Power: Challenging (+0) Willpower test Range: Self Sustained: Free Subtype: Concentration Effect: While active, this power adds 4 to the Unnatural Strength trait of all Grey Knights within 10 metres. †† Gear: 5 storm bolter clips, holy texts, Astartes Terminator Armour
+Talents: Adamantium Faith, Bulging Biceps, Hatred (Daemons, Chaos Space Marines), Heightened Senses (Hearing, Sight), Peer (Adeptus Astartes, Inquisition), Quick Draw, Resistance (Cold, Heat, Poisons, Psychic Powers), Swift Attack, True Grit, Two-Weapon Wielder (Melee, Ranged), Unarmed Specialist, Weapon Training (Bolter, Force) † Traits: Amphibious, Psyker (PR 2), Size (5), Unnatural Strength (4), Unnatural Toughness (4) Psychic Powers: Dominate, Erasure, Foreboding, Hammerhand, Psychic Shriek, Telepathic Link, Terrify, and Warp Perception Hammerhand: The psyker hardens his muscles and brings down the wrath of the God-Emperor of Mankind in powerful strikes with his melee weapon. Action: Half Action Focus Power: Challenging (+0) Willpower test Range: Self Sustained: Free Subtype: Concentration Effect: While active, this power adds 4 to the Unnatural Strength trait of all Grey Knights within 10 metres. †† Gear: 5 storm bolter clips, holy texts, Astartes Terminator Armour
 
 †Due to the Black Carapace linked to his armour, enemies do not gain any bonus to hit due to his Size trait. ††Characters in Terminator Armour cannot Run or Dodge. This power armour includes a Best quality force field (Field Rating 35). All characteristic modifiers from the armour are included in profile.
 
@@ -12375,9 +12375,9 @@ Mankind’s planets are impossibly varied, in terms of environment, culture, tec
 
 Some planets have never discovered technology, or have regressed to a lowly state, and are categorised as feral worlds. Many are marked by prolonged seclusion from the Imperium due to Warp storm activity, war, natural disaster, or perhaps wilful isolationism. Over many generations, society fails, laws break down, technology grows silent, and coarse brutality claims the world. Invariably, the psyker cull is neglected. Where psykers are allowed to prosper, it is inevitable that possession follows, and in its wake, daemonic incursion. A world overrun by Daemons is lost, and if the incursion is drastic enough it may even be transformed permanently and irrevocably into a Daemon world. Far less common are those planets classed as death worlds. Such planets are possessed of life forms and environments so predatory or otherwise hazardous that only the most foolish or desperate would attempt to explore or settle them. Some, however, are host to such valuable or unique resources that the Imperium still attempts to establish a presence there, seeking to extract or harvest the treasure no matter the cost. Some death worlds appear so inimical to intrusion that it is as if every life form on their surface is driven by a single, indomitable will, its singular intent to expel offworlders. Still more classes exist in the archaic data-archives of the Administratum. Forge worlds are vast planets entirely turned over to the production of technological materials, most destined for the endless wars of Mankind. Many worlds are subsumed into warzones, their original classifications long lost as generations-long battles absorb every facet of their existence. Dead worlds perhaps once thrived, but have long since been scoured of life by war or some other calamity. Shrine worlds are devoted to worship, venerating the many saints and fallen whose blood has ensured the Imperium survives another day. Those designated as quarantined are rarely spoken of; covered with xenos relics or the burnt husks of worlds that have undergone Exterminatus, they are anathema to the Imperium. These and countless other classes of world make up the glorious domains of the Emperor. Each is unique, though the legions of scribes strive yet to impose some order on the riotous variety that is the Imperium of Man. Despite the staggering range of differences, the peoples of each are united in their devotion to the Master of Terra and stand together in the battle for the very soul of humanity.
 
-### a thou sand thousa nd tongue s
+### a thou sand thousand tongue s
 
-Most of the millions of Imperial worlds have ex isted for countless millennia and are h ost not to a single soci ety, but to many sub-groups. As such, every planet and culture has its own set of languages, some with common roots with th ose of old Terra, others entirely novel. Most people never hear a n off-world tongue nor have any need to learn one. There exists a common I mperial tongue of sorts, th ough it is spoken with great vari ation across the galaxy. Th is is Low Gothic, the language of ships ’ crews and other menials . The professional FODVVHVVXFKDVWKH $GHSWVRIWHQVSHDNDPR UHUDUHoHGQREOH tongue called High G othic, the language of wo rship and of law. Needless to say, cou ntless specialised tongues are also spoken, from the techna-linqu a of the Tech-Priests to t he secret codes of sector-wide crime synd icates.
+Most of the millions of Imperial worlds have existed for countless millennia and are h ost not to a single society, but to many sub-groups. As such, every planet and culture has its own set of languages, some with common roots with th ose of old Terra, others entirely novel. Most people never hear a n off-world tongue nor have any need to learn one. There exists a common I mperial tongue of sorts, th ough it is spoken with great variation across the galaxy. Th is is Low Gothic, the language of ships ’ crews and other menials . The professional FODVVHVVXFKDVWKH $GHSWVRIWHQVSHDNDPR UHUDUHoHGQREOH tongue called High Gothic, the language of worship and of law. Needless to say, countless specialised tongues are also spoken, from the techna-linqu a of the Tech-Priests to t he secret codes of sector-wide crime synd icates.
 
 <!-- page 306 -->
 
@@ -12467,15 +12467,15 @@ The Imperium is ever expanding—as one world, system, or region is lost to the 
 
 ### the adePtus meChaniCus
 
-st With progress a thing of the dim and distant past in the 41 Millennium, what relics of the superior science Mankind once possessed that remain are guarded jealously by the Priesthood of Mars—the Tech-Priests of the Adeptus Mechanicus. The vast majority of the technological wonders that propelled Mankind’s very first wave of expansion into every corner of the galaxy are all but lost, and those that remain are understood by a vanishingly small number. Technological understanding has long ago given way to superstition, and learning to ritual. Much technology has been lost in Mankind’s incessant wars for survival, strewn across the million worlds of the Imperium and the ruins of a million more. Advancement is regarded with supreme distrust and innovation is all but unknown, leaving each world with its own unique mix of surviving technology. Some worlds harbour ancient atmospheric processors that filter out poisonous elements, but the populace employs no tool more advanced that a flint-tipped arrow. On others, advanced weaponry is commonplace, but must be used to hunt local wildlife or else the population starves because of some irreparable failing in food processing systems. The Adeptus Mechanicus is a religious order devoted to technology, and exists as an almost autonomous segment of Imperial society. The servants of the Cult Mechanicus worship the Machine God they designate as the Omnissiah, although many hold that this being is simply one facet of the Emperor Himself. The Adeptus Mechanicus is ruled from Mars, the oldest and greatest of humanity’s many forge worlds, where the Fabricator- General, the titular head of the order, resides. As one of the very first planets settled by Man upon exploring outwards from ancient Terra, the red planet is strewn with the ruins of many thousands of years of industry, and incredible secrets are said to reside beneath its shifting, rust-coloured deserts. Aside from Mars, the Adeptus Mechanicus controls numerous forge worlds as an empire within the Imperium, manufactorums operating on planetary scales. Each churns out an endless stream of technological goods to sustain the Imperium’s endless appetite for materiel, and in return receives a steady stream of raw materials, foodstuffs, and other forms of payment. Though each forge world is—in theory at least—subservient to Mars, many guard their own secrets, and occasionally war breaks out between rivals. Many hold a particular expertise in one or another technology, and most employ their own subtle (yet to the experienced eye, distinctive) variations of common designs, so it is possible to identify a plasma gun as the work of one specific world, for example, or a tank as the work of another. In addition to furnishing the Imperium with the fruits of its forge worlds’ industrial output, the Mechanicum sends its servants to every corner of the Imperium to aid in the operation and maintenance of all forms of technology. The common soldier might be entrusted to change the power pack in a standard-issue lasgun (so long as he recites the correct litanies), but he can scarcely be expected to repair a faulty field-cogitator. Thus, the Tech-Priests of the Cult Mechanicus are to be found wherever Mankind—and more importantly, Mankind’s technology—goes, conducting the rites of operation and repair over the war machines of the Imperium, assisted by legions of cybernetic servitors and lesser menials.
+st With progress a thing of the dim and distant past in the 41 Millennium, what relics of the superior science Mankind once possessed that remain are guarded jealously by the Priesthood of Mars—the Tech-Priests of the Adeptus Mechanicus. The vast majority of the technological wonders that propelled Mankind’s very first wave of expansion into every corner of the galaxy are all but lost, and those that remain are understood by a vanishingly small number. Technological understanding has long ago given way to superstition, and learning to ritual. Much technology has been lost in Mankind’s incessant wars for survival, strewn across the million worlds of the Imperium and the ruins of a million more. Advancement is regarded with supreme distrust and innovation is all but unknown, leaving each world with its own unique mix of surviving technology. Some worlds harbour ancient atmospheric processors that filter out poisonous elements, but the populace employs no tool more advanced that a flint-tipped arrow. On others, advanced weaponry is commonplace, but must be used to hunt local wildlife or else the population starves because of some irreparable failing in food processing systems. The Adeptus Mechanicus is a religious order devoted to technology, and exists as an almost autonomous segment of Imperial society. The servants of the Cult Mechanicus worship the Machine God they designate as the Omnissiah, although many hold that this being is simply one facet of the Emperor Himself. The Adeptus Mechanicus is ruled from Mars, the oldest and greatest of humanity’s many forge worlds, where the Fabricator-General, the titular head of the order, resides. As one of the very first planets settled by Man upon exploring outwards from ancient Terra, the red planet is strewn with the ruins of many thousands of years of industry, and incredible secrets are said to reside beneath its shifting, rust-coloured deserts. Aside from Mars, the Adeptus Mechanicus controls numerous forge worlds as an empire within the Imperium, manufactorums operating on planetary scales. Each churns out an endless stream of technological goods to sustain the Imperium’s endless appetite for materiel, and in return receives a steady stream of raw materials, foodstuffs, and other forms of payment. Though each forge world is—in theory at least—subservient to Mars, many guard their own secrets, and occasionally war breaks out between rivals. Many hold a particular expertise in one or another technology, and most employ their own subtle (yet to the experienced eye, distinctive) variations of common designs, so it is possible to identify a plasma gun as the work of one specific world, for example, or a tank as the work of another. In addition to furnishing the Imperium with the fruits of its forge worlds’ industrial output, the Mechanicum sends its servants to every corner of the Imperium to aid in the operation and maintenance of all forms of technology. The common soldier might be entrusted to change the power pack in a standard-issue lasgun (so long as he recites the correct litanies), but he can scarcely be expected to repair a faulty field-cogitator. Thus, the Tech-Priests of the Cult Mechanicus are to be found wherever Mankind—and more importantly, Mankind’s technology—goes, conducting the rites of operation and repair over the war machines of the Imperium, assisted by legions of cybernetic servitors and lesser menials.
 
 <!-- page 311 -->
 
 The Mechanicum also includes the mighty war machines of the Collegia Titanica, and has ancient bonds of trade and technological assistance to many of the Knight worlds, where nobles rule from within powerful, one-man Titans. These and other powerful forces ensure that few can withstand the Titan Legions when they march to war. The servants of the Omnissiah are consumed by the drive to acquire knowledge. The ultimate expression of this is the hunt for lost examples of human technology, but some amongst their ranks see fit to study the works of the alien as well, perhaps in the hope of learning some underlying and unifying truth. Such deviations in outlook often lead to doctrinal strife between the countless sects and sub-groups within the Cult Mechanicus, causing some to be cast out from the order entirely. For those denied access to the greater truth embodied by the Machine God, only the worship of other, darker beings awaits, as does the damnation of what remains of their shrivelled souls.
 
-### standard temPlate ConstruC t systems
+### standard temPlate ConstruCt systems
 
-:KHQ0DQNLQGoUVWYR\ DJHGWRWKHVWDUVLWZHQ WHTXLSSHGIRUDQ\ HYHQWXDOLW\.QRZLQJWKDW ZKHQDFRORQ\pHHWHYH QWXDOO\DUULYHGDWLWV GHVWLQDWLRQ WKH VHWWOHUV P LJKW oQG WKHPVHOYHV FX W RII IURP DLG DQG unable to obtain certain n atural resources, many took with them the nigh mythical Standard Templ ate Construct (STC) sys tems. These marvels of technology held detail s of every single advance ment Mankind had ever made, from the tind erbox to the means to re-ignite cold stars. Wherever a colony might be founded, it could be sure that its STC system would provide it w ith instructions and the means to create the WRROVQHFHVVDU\WRVXUYLYH WKHUH6KRXOGDSRSXODWLRQ oQGLWVHOIZLWKRXWD certain metal, the STC w ould furnish it with the m eans to manufacture items from some other, lo cally available resource, m eaning, even at the height of the Age of Tech nology, planets varied enor mously in the levels of technological advancem ent displayed. Sadly, no complete STC systems are know n to have survived WKHFRXQWOHVVZDUVDQGG LVDVWHUVWKDWKDYHEHIDOOHQ PDQVLQFHoUVWKH went to the stars. At the most, the only trace of the STC systems are transcriptions of hard -copies, or surviving blue prints and manuals intended to instruct the u sers in their operation. T o obtain an actual STC system, even one lo ng dead, is the dream of every servant of the Machine God. Entire crus ades have been fought and worlds have burned upon the mere s uspicion that some newly -discovered planet contain ed such a device. F rom time to time, traces of some STC design a re located, and these studied in impossible de tail to ensure they are pu re and free of corrup tion. If and when declare d so, such designs enter t he canon of the Ad eptus Mechanicus as re-d iscovered wonders from t he far-distant past. S uch discoveries are rare, however, and just as like ly to describe an item of farming equipment a s a mighty weapon of war . In many ways, it is th e search for lost devices c ollectively known as archaeotech that d rives much of the Imperiu m’s expansion. The Adept us Mechanicus opera tes numerous Explorator F leets, which plunge into t he darkness beyond and within the Imperium’ s borders in search of ev en a trace of such v enerated technology. The same is true of the Rog ue 7UDGHUVZKRFRQV WDQWO\VHDUFKIRUQHZVRXU FHVRISURoWDQGSRZHU) DU beyond the gaze o f Holy Terra, the two fa ctions often come to blow s over even a rumou r of a Standard Template Construct system. 310
+:KHQ0DQNLQGoUVWYR\ DJHGWRWKHVWDUVLWZHQ WHTXLSSHGIRUDQ\ HYHQWXDOLW\.QRZLQJWKDW ZKHQDFRORQ\pHHWHYH QWXDOO\DUULYHGDWLWV GHVWLQDWLRQ WKH VHWWOHUV P LJKW oQG WKHPVHOYHV FX W RII IURP DLG DQG unable to obtain certain natural resources, many took with them the nigh mythical Standard Template Construct (STC) systems. These marvels of technology held detail s of every single advance ment Mankind had ever made, from the tind erbox to the means to re-ignite cold stars. Wherever a colony might be founded, it could be sure that its STC system would provide it w ith instructions and the means to create the WRROVQHFHVVDU\WRVXUYLYH WKHUH6KRXOGDSRSXODWLRQ oQGLWVHOIZLWKRXWD certain metal, the STC w ould furnish it with the means to manufacture items from some other, lo cally available resource, meaning, even at the height of the Age of Technology, planets varied enormously in the levels of technological advancement displayed. Sadly, no complete STC systems are know n to have survived WKHFRXQWOHVVZDUVDQGG LVDVWHUVWKDWKDYHEHIDOOHQ PDQVLQFHoUVWKH went to the stars. At the most, the only trace of the STC systems are transcriptions of hard -copies, or surviving blue prints and manuals intended to instruct the users in their operation. T o obtain an actual STC system, even one lo ng dead, is the dream of every servant of the Machine God. Entire crusades have been fought and worlds have burned upon the mere suspicion that some newly -discovered planet contain ed such a device. F rom time to time, traces of some STC design a re located, and these studied in impossible de tail to ensure they are pu re and free of corrup tion. If and when declare d so, such designs enter t he canon of the Adeptus Mechanicus as re-d iscovered wonders from t he far-distant past. S uch discoveries are rare, however, and just as like ly to describe an item of farming equipment a s a mighty weapon of war . In many ways, it is th e search for lost devices collectively known as archaeotech that drives much of the Imperiu m’s expansion. The Adept us Mechanicus opera tes numerous Explorator Fleets, which plunge into t he darkness beyond and within the Imperium’s borders in search of ev en a trace of such venerated technology. The same is true of the Rog ue 7UDGHUVZKRFRQV WDQWO\VHDUFKIRUQHZVRXU FHVRISURoWDQGSRZHU) DU beyond the gaze o f Holy Terra, the two factions often come to blow s over even a rumour of a Standard Template Construct system. 310
 
 ### the adePtus ministorum
 
@@ -12573,7 +12573,7 @@ On the surface, the doctrines of the Isstvanians appear similar to those of the 
 
 ### his mas ter’s viCe
 
-Inquisitors employ the services o f many and varied indi viduals, a sm all number of whom mig ht eventuall y be drawn into their inner circle and perhaps, if they surviv e long enou gh, serve a t the side o f an Inquis itor themselves . In the ma in, Inquisit ors care ver y little for the beliefs and opinions o f their servan ts, demand ing only tha t they obey their directi ves. Most Acol ytes are ent irely unawa re of their master’s fac tional leanin gs, being igno rant that su ch things even exist amongst th e ranks of the Inquisition. None save another Inq uisitor can judge an Inq uisitor, tho ugh few Inquisi tors would accept any j udgement, e ven from th eir peers. Eventually , however, a n Acolyte m ight come to learn of h is master’s factional b eliefs and t o be drawn into an e ntirely new— and proba bly XQZHOFRPH UHDOPRIUL YDOU\DQGFR QpLFW(YHQ WKHQWKHH[ DFWOR\DOWLHV RI the master might remai n unclear be yond the br oadest categ ory of Puri tan and Radical . It is only when an ind ividual is j udged worth y of ascens ion to the rank of Inquis itor himsel f that the matter bec omes releva nt. It is unlike ly, for exa mple, that a Puritan Inquisitor w ould spon sor the ascensio n of an A colyte who se beliefs might lead him towa rds Radicalism, and neither is he likely to support a peer seek ing to elev ate such a wou ld-be Inquis itor himsel f. Thus, it is likely th at master a nd servant will be in broad concord in matters of factional do ctrine, even if the serva nt is not a ware of the fact for som e time to come.
+Inquisitors employ the services o f many and varied individuals, a sm all number of whom might eventually be drawn into their inner circle and perhaps, if they survive long enou gh, serve a t the side o f an Inquis itor themselves . In the ma in, Inquisit ors care ver y little for the beliefs and opinions o f their servants, demand ing only tha t they obey their directives. Most Acolytes are entirely unaware of their master’s factional leanings, being ignorant that su ch things even exist amongst th e ranks of the Inquisition. None save another Inq uisitor can judge an Inq uisitor, tho ugh few Inquisitors would accept any judgement, e ven from th eir peers. Eventually , however, a n Acolyte m ight come to learn of h is master’s factional beliefs and t o be drawn into an entirely new— and probably XQZHOFRPH UHDOPRIUL YDOU\DQGFR QpLFW(YHQ WKHQWKHH[ DFWOR\DOWLHV RI the master might remain unclear be yond the br oadest category of Puritan and Radical . It is only when an individual is judged worth y of ascension to the rank of Inquis itor himself that the matter becomes relevant. It is unlike ly, for example, that a Puritan Inquisitor w ould sponsor the ascension of an A colyte who se beliefs might lead him towards Radicalism, and neither is he likely to support a peer seek ing to elevate such a wou ld-be Inquis itor himself. Thus, it is likely th at master a nd servant will be in broad concord in matters of factional doctrine, even if the servant is not a ware of the fact for som e time to come.
 
 <!-- page 319 -->
 
@@ -12673,7 +12673,7 @@ r
 
 <!-- page 324 -->
 
-## Stygie s C luster S ub-S
+## Stygie s Cluster S ub-S
 
 laran 9k (munitorum WorlD)
 
@@ -12711,9 +12711,9 @@ selvanus Brinary (Forge WorlD) gregorn (Feral WorlD) port aquilla (voiD station)
 
 Numerous Warp routes cross the Askellon Sector, the most important of which is the Grand Processional. It is easily the most widely-used and reliable route, and in many ways it is the lifeblood that sustains the sector. Lesser routes branch away from its way, diverting into ever-fragmenting paths that line Askellon like some mad tattoo. The settled worlds of the sector are connected via these routes, with the stability of a route often determining its influence. The handful of systems where the Grand Processional visits are known as the Grand Worlds, though not all are the most powerful of Askellon. The Tributary Worlds are greater in number, and though only linked via lesser routes, they are perhaps the sector’s mainstay systems and ruled through a complex web of aristocracy bound together with chains of fealty, marriage, and other, less obvious, ties. Only tenuous and hazardous routes reach the Low Worlds, though they are still very much part of the sector’s rule. The Lost Worlds, however, exist only in rumour and legend; lacking charted routes (or at least routes not kept as jealously guarded secrets), they are hidden and abandoned—sometimes by design. There are seven Grand Worlds of Askellon along the Processional: the sector capital Juno; Desoleum, perhaps the oldest of Askellon’s many hive worlds; the dark, feral world of Enkidu; Kalto, the bountiful agri-world; the foetid swamp-world of Orinoca; Pellenne, the enormous mining planet; and Vouxis Prime, home of continent-spanning cities. The Grand Processional is not itself an eternal pathway, and decaying parchments from millennia ago show other worlds along its trail than those currently listed. Legend has it that Juno and Desoleum have, as best can be told, always been Grand Worlds, and such is their power that none gainsay this. Should the Processional change its path, there could be new Grand Worlds, something many Tributary Worlds eagerly pray for.
 
-## the a skel lian sub- seCto rs
+## the a skel lian sub-seCto rs
 
-Like most sectors in the Imperiu m, Askellon is divided into a number of adminis trative regio ns called su b-sectors. E ach of these sm aller region s has its own ruler o ften called a Sub- Praefect As kelline, an adept of the Priesthood of Terra ch arged with coo rdinating in teractions b etween the worlds un der his purview. He has no dire ct power ov er the plane tary comma nders of those w orlds, exce pt in areas pertaining t o the paym ent of tithes an d the culling of psyker populations. The sub-se ctors of Askellon ar e the Stygie s Cluster, C yclopia, the Asphodel D eeps, Thule, an d Rubicon, all regions mapped ou t according to the pRZRI VKLSSLQJDO RQJWKHPD MRU:DUSU RXWHVRIWK HVHFWRU Currently, Thule is wit hout a Sub -Praefect, th e prior incu mbent having be en assassin ated by a p reviously un known psy ker cult calling itsel f the Brothe rs of Celest ial Enlighte nment. 324
+Like most sectors in the Imperiu m, Askellon is divided into a number of administrative regions called su b-sectors. E ach of these smaller region s has its own ruler often called a Sub-Praefect Askelline, an adept of the Priesthood of Terra charged with coordinating interactions between the worlds un der his purview. He has no dire ct power ov er the planetary commanders of those w orlds, except in areas pertaining t o the payment of tithes an d the culling of psyker populations. The sub-se ctors of Askellon ar e the Stygie s Cluster, Cyclopia, the Asphodel Deeps, Thule, an d Rubicon, all regions mapped ou t according to the pRZRI VKLSSLQJDO RQJWKHPD MRU:DUSU RXWHVRIWK HVHFWRU Currently, Thule is without a Sub -Praefect, th e prior incu mbent having be en assassin ated by a previously un known psyker cult calling itself the Brothers of Celestial Enlightenment. 324
 
 ### Worlds of the ProCessional
 
@@ -12741,7 +12741,7 @@ of inheritance within the Askellian nobility, but its fulfilment has always been
 
 ### the blaCk fleets
 
-The Black Ships of the Adeptus As tra Telepathica ply the space lanes of the Imperium in an end less circuit, laying over at its worlds to collect those psykers swept up in the regular culls every planetary governor is required by most sol emn obligation to enact. None can say how many Black Sh ips exist, and none can predict when one will next arrive in any given volu me of space. At times when a world’s psyker population gro ws so unmanageable the authorities are threatened with being overwhelmed, a governor may order a pogrom. This is a risky gamble ind eed, for should the Black Ships DUULYHDQGoQGQRSV\NHUVUH QGHUHGXSWKHJRYHUQRUPLJKWIRUIHLW his life as punishment. This has not stopped many of Askellon’s worlds from lethally culling suspected psykers, for in recent times their numbers have JURZQWRGDQJHURXVOHYHOVDQGRYHU pRZHGWKHLURQFHOOVFXVWRPDULO\ used in Askellon for impriso nment. Some worlds have not been YLVLWHGIRUVHYHUDOJHQHUDWLRQVFXWRII DV:DUSURXWHVLQ$VNHOORQ dry up or change paths; unche cked psyker populations can only cause the Immaterium to grow ever mo re turbulent and give the Ruinous Powers easier access to re ality.
+The Black Ships of the Adeptus As tra Telepathica ply the space lanes of the Imperium in an end less circuit, laying over at its worlds to collect those psykers swept up in the regular culls every planetary governor is required by most solemn obligation to enact. None can say how many Black Ships exist, and none can predict when one will next arrive in any given volume of space. At times when a world’s psyker population grows so unmanageable the authorities are threatened with being overwhelmed, a governor may order a pogrom. This is a risky gamble ind eed, for should the Black Ships DUULYHDQGoQGQRSV\NHUVUH QGHUHGXSWKHJRYHUQRUPLJKWIRUIHLW his life as punishment. This has not stopped many of Askellon’s worlds from lethally culling suspected psykers, for in recent times their numbers have JURZQWRGDQJHURXVOHYHOVDQGRYHU pRZHGWKHLURQFHOOVFXVWRPDULO\ used in Askellon for imprisonment. Some worlds have not been YLVLWHGIRUVHYHUDOJHQHUDWLRQVFXWRII DV:DUSURXWHVLQ$VNHOORQ dry up or change paths; unchecked psyker populations can only cause the Immaterium to grow ever mo re turbulent and give the Ruinous Powers easier access to reality.
 
 #### vesuna regis
 
@@ -12755,7 +12755,7 @@ The centre of the Imperial Creed on Juno, and indeed in the sector, is the Basil
 
 #### adePtus terra PresenCe on Juno
 
-As the capital world of an entire sector, Juno is host to the missions and holdings of a wide range of the Imperium’s countless institutions. Many have been allowed to become reduced or degraded, with senior officials caring less for even the appearance of control. Some offices have been vacant for many years, awaiting replacements that may never arrive due to garbled or lost astropathic transmissions. The Adeptus Arbites maintain several formidable Bastion- Precincts on Juno. The majority of these are located in and around Vesuna Regis, the headquarters located in the notorious Bastion- Precinct Omega. This is also the seat of power of Arbiter Lord Wilhelm, High Marshal of the Askellon Grand Precinct, the most senior officer in the region. His life extended by juvenat treatments, Wilhelm is well into his second century, but the mind and body of this once much-feared officer have degraded drastically in recent years. As the situation in Askellon has grown ever darker and Wilhelm’s mind has slipped further into the depths of decrepitude, he has become ever more strident and extreme in his pursuit of the sin, conspiracy, and damnation he sees in every shadow. He has unleashed countless purges upon the sector, often with no shred of evidence of any wrongdoing. Nonetheless, Wilhelm holds firmly to the notion that the execution of one recidivist is worth the incidental suffering of thousands of the supposedly innocent, a state he holds to be at best temporary in any case. Vesuna Regis is also the home of the sector’s principle astropathic choir, housed in an ancient complex on the very edge of the city, overlooking a ragged coastline of noxious swamp. Its master Astropath died in the course of his duties a decade ago, his mind ravaged by Daemons during an unexpected surge in the Pandaemonium. No successor has yet been named, and so the task of directing the mind voices rotates amongst the senior members, resulting in erratic communication to and from the capital. Only those messages coded with the highest levels of priority and clearance gain the choir’s full attention and power, but even then there are difficulties. Some claim their messages have been twisted out of all recognition, and blame fell powers intent upon seeding anarchy and madness across the domains of Askellon. The single largest division of the Adeptus Terra present on Juno is the Adeptus Administratum, its headquarters located at the mighty Regis Chancellery near the centre of Vesuna Regis. This and numerous subsidiary locations house many millions of scribes, factors, and overseers, many of whom live out their lifetimes within a few metres of their ink-stained desks. Lord High Comptroller-General Avak Numinor leads the mission, and is responsible for cataloguing the sector’s resources so that proper tithe levels can be maintained for each world. It is said that the staffof the Regis Chancellery never cease in their efforts to record every possible detail of the sector’s holdings, and given the massive datavaults that litter the planet and other worlds in the Juno system, this is likely true. While it has been dutifully transmitting tithedata to Terra, there have been few responses in recent years, and the Chancellery grows ever more worried the tithe-levels are now generations out of date. The atmosphere within its basalt walls is one of fear and desperation, as the countless sub-divisions and bureaus slip ever further from their targets of agglomerated tithedata. All are terrified that emissaries from distant Terra might arrive at any moment and demand explanations, determined to execute any they deem to have failed in this sacred duty.
+As the capital world of an entire sector, Juno is host to the missions and holdings of a wide range of the Imperium’s countless institutions. Many have been allowed to become reduced or degraded, with senior officials caring less for even the appearance of control. Some offices have been vacant for many years, awaiting replacements that may never arrive due to garbled or lost astropathic transmissions. The Adeptus Arbites maintain several formidable Bastion-Precincts on Juno. The majority of these are located in and around Vesuna Regis, the headquarters located in the notorious Bastion-Precinct Omega. This is also the seat of power of Arbiter Lord Wilhelm, High Marshal of the Askellon Grand Precinct, the most senior officer in the region. His life extended by juvenat treatments, Wilhelm is well into his second century, but the mind and body of this once much-feared officer have degraded drastically in recent years. As the situation in Askellon has grown ever darker and Wilhelm’s mind has slipped further into the depths of decrepitude, he has become ever more strident and extreme in his pursuit of the sin, conspiracy, and damnation he sees in every shadow. He has unleashed countless purges upon the sector, often with no shred of evidence of any wrongdoing. Nonetheless, Wilhelm holds firmly to the notion that the execution of one recidivist is worth the incidental suffering of thousands of the supposedly innocent, a state he holds to be at best temporary in any case. Vesuna Regis is also the home of the sector’s principle astropathic choir, housed in an ancient complex on the very edge of the city, overlooking a ragged coastline of noxious swamp. Its master Astropath died in the course of his duties a decade ago, his mind ravaged by Daemons during an unexpected surge in the Pandaemonium. No successor has yet been named, and so the task of directing the mind voices rotates amongst the senior members, resulting in erratic communication to and from the capital. Only those messages coded with the highest levels of priority and clearance gain the choir’s full attention and power, but even then there are difficulties. Some claim their messages have been twisted out of all recognition, and blame fell powers intent upon seeding anarchy and madness across the domains of Askellon. The single largest division of the Adeptus Terra present on Juno is the Adeptus Administratum, its headquarters located at the mighty Regis Chancellery near the centre of Vesuna Regis. This and numerous subsidiary locations house many millions of scribes, factors, and overseers, many of whom live out their lifetimes within a few metres of their ink-stained desks. Lord High Comptroller-General Avak Numinor leads the mission, and is responsible for cataloguing the sector’s resources so that proper tithe levels can be maintained for each world. It is said that the staffof the Regis Chancellery never cease in their efforts to record every possible detail of the sector’s holdings, and given the massive datavaults that litter the planet and other worlds in the Juno system, this is likely true. While it has been dutifully transmitting tithedata to Terra, there have been few responses in recent years, and the Chancellery grows ever more worried the tithe-levels are now generations out of date. The atmosphere within its basalt walls is one of fear and desperation, as the countless sub-divisions and bureaus slip ever further from their targets of agglomerated tithedata. All are terrified that emissaries from distant Terra might arrive at any moment and demand explanations, determined to execute any they deem to have failed in this sacred duty.
 
 The numerous other pillars of the Imperium maintain holdings on Juno, but not always in plain sight. Such huge divisions as the Departmento Munitorum tend to be headquartered in other areas of the sector, though they maintain missions on Juno for ease of interacting with the sector’s highest authorities as well as the numerous other bodies. Some, like the Adeptus Mechanicus, distrust and are in turn are distrusted by the many planetary and sector authorities, and choose to remain aloof and apart, even if their presence is vital to the administration of the region. Such tensions only serve to hasten and multiply the effects of the growing Pandaemonium and bring the collapse of the entire sector one day closer.
 
@@ -12777,7 +12777,7 @@ While official census enumerations list the population of Juno at approximately 
 
 ### the bleak Pits of Juno
 
-The so-called Bleak Pits are a series of gaping depress ions carved into the surface of Juno during ancient prom ethium mining RSHUDWLRQV :LWK UHJXODU FHOOV RIWHQ RYHUpRZLQJ EHWZH HQ %ODFN Ship visitations, these have been repurposed to hous e the world’s ever-increasing population of p sykers, literally casting them into the pits along with the coun tless thousands of others fou nd suspect RU XQGHVLUDEOH :LWK SV\NHU UDWHV DW XQSUHFHGHQ WHG OHYHOV WKH pits have become so over populated that the very air overhead burns with unrestrained psychic force, and the sleep of all within dozens of miles is haunted by the insanity that boils within them. 8QFRQWUROOHG:DUSHQHUJ \GLVFKDUJHVDUHFRPPRQLQW KHVHHWKLQJ SLWVIRUFLQJWKHJXDU GVWRSXUJHWKHPZLWKoUHZ KHQWKHWHUURUV of the beyond threaten to burst through. None can im agine the stark horror of even a single day of existence in th e Bleak Pits, nor the doom that might bef all Juno should their occupan ts ever 328 break out in force.
+The so-called Bleak Pits are a series of gaping depress ions carved into the surface of Juno during ancient promethium mining RSHUDWLRQV :LWK UHJXODU FHOOV RIWHQ RYHUpRZLQJ EHWZH HQ %ODFN Ship visitations, these have been repurposed to house the world’s ever-increasing population of psykers, literally casting them into the pits along with the countless thousands of others fou nd suspect RU XQGHVLUDEOH :LWK SV\NHU UDWHV DW XQSUHFHGHQ WHG OHYHOV WKH pits have become so over populated that the very air overhead burns with unrestrained psychic force, and the sleep of all within dozens of miles is haunted by the insanity that boils within them. 8QFRQWUROOHG:DUSHQHUJ \GLVFKDUJHVDUHFRPPRQLQW KHVHHWKLQJ SLWVIRUFLQJWKHJXDU GVWRSXUJHWKHPZLWKoUHZ KHQWKHWHUURUV of the beyond threaten to burst through. None can imagine the stark horror of even a single day of existence in th e Bleak Pits, nor the doom that might bef all Juno should their occupants ever 328 break out in force.
 
 #### desoleum
 
@@ -12857,7 +12857,7 @@ The mark of the Ignaius Arms plant on a lasgun is known as a stamp of quality th
 
 #### the Jade foundry
 
-Control and maintenance of manufactorum plants is typically the responsibility of sponsoring noble houses from the hive spires. However, some plants produce technology too rare, unique, or advanced to be left in the hands of technological laypersons, and are placed in the direct supervision of the Adeptus Mechanicus. The Jade Foundry (so-called for the vivid emerald hue of the display screens on the equipment produced there) is one such plant. Advanced auto-fabricators in the care of the senior Tech- Priests assemble capacious components into sensorium arrays for voidships. The auto-fabricators are a technological wonder beyond the capability of current Magi to reproduce, and can assemble a full sensorium array in a scant few months with sufficient materials—barely the blink of an eye compared to the normal pace of voidship construction. Unfortunately, certain lower-ranking Tech-Priests in the techshrines of Desoleum have grown envious of overseers of the Jade Foundry, and crave stewardship over the revered auto-fabricator units. Reports are filtering up to the highest Magi in the Askellon Sector that the Jade Foundry has been poorly maintained and that its caretakers have neglected crucial maintenance rites. If an inquiry is launched, it could shut down production for decades.
+Control and maintenance of manufactorum plants is typically the responsibility of sponsoring noble houses from the hive spires. However, some plants produce technology too rare, unique, or advanced to be left in the hands of technological laypersons, and are placed in the direct supervision of the Adeptus Mechanicus. The Jade Foundry (so-called for the vivid emerald hue of the display screens on the equipment produced there) is one such plant. Advanced auto-fabricators in the care of the senior Tech-Priests assemble capacious components into sensorium arrays for voidships. The auto-fabricators are a technological wonder beyond the capability of current Magi to reproduce, and can assemble a full sensorium array in a scant few months with sufficient materials—barely the blink of an eye compared to the normal pace of voidship construction. Unfortunately, certain lower-ranking Tech-Priests in the techshrines of Desoleum have grown envious of overseers of the Jade Foundry, and crave stewardship over the revered auto-fabricator units. Reports are filtering up to the highest Magi in the Askellon Sector that the Jade Foundry has been poorly maintained and that its caretakers have neglected crucial maintenance rites. If an inquiry is launched, it could shut down production for decades.
 
 #### the grand shrine of the oath
 
@@ -12889,7 +12889,7 @@ Unfortunately for this proud if somewhat distasteful tradition, recent leaders o
 
 #### the shattered foundry
 
-The manufactorum formally titled “Work Plant Zero-Zero-Alpha- Five” on the official documents of Desoleum has earned another name among those who walk by its towering walls—the Shattered Foundry. Its machinery and its halls are wholly intact and free of damage, but repeated incidents of malfunction and disaster have claimed many lives over recent years, building a superstitious dread for the place among the locals. The Adeptus Mechanicus closed the plant down nearly two decades ago, only adding to its dark reputation across many hive levels. The Tech-Priests have found nothing to indicate the repeated accidents were anything but random chance, and are likely to pronounce it once again safe to operate. If they do, it is likely that whatever work crews are assigned there would riot rather than pass through its gates; the punishments of the courts pale compared to the grim legends that have built up around the Shattered Foundry.
+The manufactorum formally titled “Work Plant Zero-Zero-Alpha-Five” on the official documents of Desoleum has earned another name among those who walk by its towering walls—the Shattered Foundry. Its machinery and its halls are wholly intact and free of damage, but repeated incidents of malfunction and disaster have claimed many lives over recent years, building a superstitious dread for the place among the locals. The Adeptus Mechanicus closed the plant down nearly two decades ago, only adding to its dark reputation across many hive levels. The Tech-Priests have found nothing to indicate the repeated accidents were anything but random chance, and are likely to pronounce it once again safe to operate. If they do, it is likely that whatever work crews are assigned there would riot rather than pass through its gates; the punishments of the courts pale compared to the grim legends that have built up around the Shattered Foundry.
 
 #### gangs of desoleum
 
@@ -13037,7 +13037,7 @@ Beyond the Grand Worlds and the Tributaries are those planets categorised as the
 
 #### angel kZ-8
 
-Very little is known of the Angel KZ-8 system. The only solid descriptions are those logged by the Auriga Navigator Clan, which fled the Askellon Sector five centuries ago, and though scouts from the Surena Dynasty briefly examined this system for exploitation, the notes were sparse and interspersed with madness. Most hold the existing information to be unreliable at best, and the product of broken minds and shattered ambitions at worst. What reports appear to agree on is that somewhere about the system’s star there circles a black armoured fortress bristling with weaponry, its cliff- like slabs encrusted with statues, surmounted by ebon gargoyles and etched with kilometre after kilometre of spidery text. The fortress appears studded with augur pylons covered with sensors and probes, all trained intently upon the seemingly empty voids trailing the sector. What those silent sentinels might be keeping watch for remains a mystery, as do the identity of the fortresses’ builders and what might trigger their eventual return. Accounts claim that the fortress is empty, though the machine spirits guiding its countless weapons turrets remain vigilant. Silent vacuum gates await the arrival, or perhaps return, of its masters.
+Very little is known of the Angel KZ-8 system. The only solid descriptions are those logged by the Auriga Navigator Clan, which fled the Askellon Sector five centuries ago, and though scouts from the Surena Dynasty briefly examined this system for exploitation, the notes were sparse and interspersed with madness. Most hold the existing information to be unreliable at best, and the product of broken minds and shattered ambitions at worst. What reports appear to agree on is that somewhere about the system’s star there circles a black armoured fortress bristling with weaponry, its cliff-like slabs encrusted with statues, surmounted by ebon gargoyles and etched with kilometre after kilometre of spidery text. The fortress appears studded with augur pylons covered with sensors and probes, all trained intently upon the seemingly empty voids trailing the sector. What those silent sentinels might be keeping watch for remains a mystery, as do the identity of the fortresses’ builders and what might trigger their eventual return. Accounts claim that the fortress is empty, though the machine spirits guiding its countless weapons turrets remain vigilant. Silent vacuum gates await the arrival, or perhaps return, of its masters.
 
 #### far draConis
 
@@ -13117,7 +13117,7 @@ Many players want to see their characters as the focus of the game. They might c
 
 Some players find a thrill in taking on tough enemies in mortal combat, and defeating their character’s opposition in the most visceral way possible. GMs looking to accommodate this desire should make sure to include such foes in their plans, and to develop new tactical challenges in combats. An Acolyte who has mastered close combat can be challenged by elusive and mobile enemies, while a master marksman might be interested by foes who make good use of defensible positions in cover. If this type of challenge does not appeal to the entire group, the GM must both be sure that the tougher enemies do not simply destroy lessspecialised PCs on the way to the best fighter, as well as balance the session between combat and narrative encounters.
 
-#### investigation- foCused games
+#### investigation-foCused games
 
 Some players enjoy the thrill of discovery and ferreting out secrets to solve a mystery. Fortunately, this is a style to which DARK HERESY lends itself extremely well. Many of the enemies that Acolytes encounter as servants of the Inquisition prefer to shroud themselves and their machinations in secrecy, and so it can be easy to develop a cunning adversary or devious plot from the existing threats. The GM must take extra care to engage mysteryloving players who are familiar with the Warhammer 40,000 setting, so as not to make things too obvious. On the other hand, not everyone enjoys guesswork or investigation, so the GM needs to ensure there are always a few clear leads to keep other players from getting frustrated, and to move the plot along if they are passing over subtler clues.
 
@@ -13337,7 +13337,7 @@ The paired resources of Influence and Subtlety available to Acolytes are excelle
 
 #### influenCe
 
-A character’s Influence score is more than just a resource to be used in accomplishing a goal. It represents his standing in Imperial society at large, and his pull within major organisations and power blocs throughout Askellon (or potentially, even beyond). A character with a high Influence score is a major mover and shaker that the informed, the cautious, and the powerful recognise whenever he does not take steps to conceal his presence. Conversely, those who see themselves as operating on a higher level might dismiss those with low Influence scores as insignificant pawns. This can colour the reaction an Acolyte receives from NPCs, possibly influencing their initial dispositions, or even making the NPCs more or less likely to interact with them in the first place. The naturally sycophantic may gravitate towards high-Influence characters, just as the independently-minded avoid them as they jealously guard the little freedom they are allowed. Similarly, low- Influence characters might find the rich and powerful have shut many doors to them, or haughty nobles and elite marshals might not take them seriously.
+A character’s Influence score is more than just a resource to be used in accomplishing a goal. It represents his standing in Imperial society at large, and his pull within major organisations and power blocs throughout Askellon (or potentially, even beyond). A character with a high Influence score is a major mover and shaker that the informed, the cautious, and the powerful recognise whenever he does not take steps to conceal his presence. Conversely, those who see themselves as operating on a higher level might dismiss those with low Influence scores as insignificant pawns. This can colour the reaction an Acolyte receives from NPCs, possibly influencing their initial dispositions, or even making the NPCs more or less likely to interact with them in the first place. The naturally sycophantic may gravitate towards high-Influence characters, just as the independently-minded avoid them as they jealously guard the little freedom they are allowed. Similarly, low-Influence characters might find the rich and powerful have shut many doors to them, or haughty nobles and elite marshals might not take them seriously.
 
 The GM can represent this phenomenon either actively or reactively, by having NPCs recognise and respond to the Acolyte’s Influence, or by allowing the players to dictate when they draw on their reputation to awe and impress. In most cases, it is best to use a combination of these methods. The GM should allow the Acolytes to use their Influence as a tool, usually by employing it for tests in social or investigative encounters to influence others, but should also play it up as a factor when not in direct use. The Acolytes do not stop being important figures, though, simply because it would not be convenient at a given moment, perhaps disrupting their planned efforts. Power-hungry nobles, for example, might eagerly seek them out to increase their own local authority and upset undercover operations, or a Faceless Trade operative might decide to make a name for himself through arranging the deaths of well-feared Acolytes.
 
@@ -13645,7 +13645,7 @@ When planning for a game of DARK HERESY, whether for a brief adventure or a leng
 
 treaChery is everyWhere
 
-A mythic betrayal marked the birth of the Imperium and laid low its architect, and countless more have followed over the millennia. Treacherous acts litter its history, be they from individuals sincerely believing they were acting in the best interests of humanity or those brutally acting only for their own selfish benefit. Factional strife plagues all levels of the Imperium and its many agencies, each certain of its correctness and holding others as suspect. Inquisitors, the final defenders of Mankind, trust no one—especially not each other. Those GMs who wish to emphasise this theme can do so by playing up previous allegiances and also rivalries from the Acolytes’ backgrounds. A fiery arch-deacon of the Ecclesiarchy and a venerated Adeptus Mechanicus Tech- Priest, as a frequently
+A mythic betrayal marked the birth of the Imperium and laid low its architect, and countless more have followed over the millennia. Treacherous acts litter its history, be they from individuals sincerely believing they were acting in the best interests of humanity or those brutally acting only for their own selfish benefit. Factional strife plagues all levels of the Imperium and its many agencies, each certain of its correctness and holding others as suspect. Inquisitors, the final defenders of Mankind, trust no one—especially not each other. Those GMs who wish to emphasise this theme can do so by playing up previous allegiances and also rivalries from the Acolytes’ backgrounds. A fiery arch-deacon of the Ecclesiarchy and a venerated Adeptus Mechanicus Tech-Priest, as a frequently
 
 seen example, might constantly clash over religious matters with increasing tension whenever the warband deals with either organisation. NPCs might appeal to the Acolytes’ loyalty to those from their earlier lives, or an Acolyte might seek to gain control over an NPC through displaying devotion to their shared service. All these and more can not only develop strife within the warband, but also open up areas for betrayal and treachery as the Acolytes delve deeper into Imperial factions. A character might find his respected ex-commander is hiding a cabal of xenos-worshippers, or that his birth world is now concealing psykers from the Black Ships. Other unrelated NPCs might profess to loyalty, but actually serve as alien thralls, profane cultists, or simply agents of their own ruthless ambitions. These NPCs should be difficult to spot, with their malice perhaps indistinguishable on the surface from the petty rivalry and obstruction the Acolytes find enclosing them on all sides. By the same token, the Acolytes should be lucky enough to occasionally find an NPC who is worthy of their respect. Without other characters they can value, the Acolytes might find themselves questioning the worthiness of their task. Including characters of integrity amidst the sea of self-interest and treachery goes a long way to keeping the Acolytes on task, but the GM must take care not to undermine the more general themes of the campaign. After all, treachery is most reviled and devastating when it comes from an unexpected quarter. This theme works in plots focused around the Enemy Within, where the opponent works inside the Imperium and undermines it using its own tools. Such plots do not even need to focus on outright treason, but can revolve around internal rivalry or obstruction grown to an unmanageable scale.
 
@@ -14043,7 +14043,7 @@ rng — roF — sB dMg 2d10+5 (r)
 
 pen 0 Clip — rld — WT 7 Kg a vl sc speCial: unBalanceD
 
-Skills: Athletics (S) +20, S urvival (Per) +10 Talents: Crushing Blow, Ir on Jaw Traits: Size (5) Gear: Scavenged flak armo ur, gruesome trophies Smash to the Ground: Wh enever a malatant strikes wi th an attack, the target also suffers 1d5+ 5 Agility damage.
+Skills: Athletics (S) +20, Survival (Per) +10 Talents: Crushing Blow, Ir on Jaw Traits: Size (5) Gear: Scavenged flak armour, gruesome trophies Smash to the Ground: Whenever a malatant strikes wi th an attack, the target also suffers 1d5+ 5 Agility damage.
 
 8
 
@@ -14201,13 +14201,13 @@ Ifl
 
 86-00
 
-halF 3 Full 6 Charge 9 run 18 ThreaT 8 S h o t g u n Class BAsic
+halF 3 Full 6 Charge 9 run 18 ThreaT 8 Shotgun Class BAsic
 
 rng 30m roF s/–/– dMg 1d10+4 (i)
 
 pen 0 Clip 8 rld 2 full WT 5 Kg avl AV speCial: scatter
 
-S h o c k M A u l Class mElEE
+Shock M A u l Class mElEE
 
 3+sB rng — roF — dMg 1d10+6 (i)
 
@@ -14337,7 +14337,7 @@ Ifl
 
 71-85
 
-halF 3 Full 6 Charge 9 run 18 ThreaT 5 A u t o P I S t o l Class pisTol
+halF 3 Full 6 Charge 9 run 18 ThreaT 5 Auto P I S t o l Class pisTol
 
 rng 30m roF s/–/6 dMg 1d10+2 (i)
 
@@ -14399,7 +14399,7 @@ Ifl
 
 86-00
 
-halF 2 Full 4 Charge 6 run 12 ThreaT 17 B o l t P I S t o l Class pisTol
+halF 2 Full 4 Charge 6 run 12 ThreaT 17 Bolt P I S t o l Class pisTol
 
 rng 30m roF s/2/– dMg 1d10+5 (X)
 
@@ -14635,7 +14635,7 @@ Ifl
 
 86-00
 
-halF 4 Full 8 Charge 12 run 24 ThreaT 7 A u t o P I S t o l Class pisTol
+halF 4 Full 8 Charge 12 run 24 ThreaT 7 Auto P I S t o l Class pisTol
 
 rng 30m roF s/–/6 dMg 1d10+2 (i)
 
@@ -14873,7 +14873,7 @@ Ifl
 
 71-85
 
-halF 3 Full 6 Charge 15 run 18 ThreaT 5 e v I S c e r A t o r Class mElEE
+halF 3 Full 6 Charge 15 run 18 ThreaT 5 e v I S c e r A tor Class mElEE
 
 sB rng — roF — dMg 2d10+3 (i)
 
@@ -15289,7 +15289,7 @@ rng 3m roF s/–/– dMg 1d10+3 (E)
 
 pen 1 Clip 8 rld 2 full WT 3 Kg avl cm speCial: —
 
-h e A v y W r e n c h Class mElEE
+h e A v y Wrench Class mElEE
 
 sB rng — roF — dMg 1d10+4 (i)
 
@@ -15349,7 +15349,7 @@ Ifl
 
 71-85
 
-halF 4 Full 8 Charge 12 run 24 ThreaT 4 A u t o P I S t o l Class pisTol
+halF 4 Full 8 Charge 12 run 24 ThreaT 4 Auto P I S t o l Class pisTol
 
 rng 30m roF s/–/6 dMg 1d10+2 (i)
 
@@ -15549,7 +15549,7 @@ Skills: Athletics (S), Command (Fel) +20, Navigate (Surface) (Int), Parry (WS) +
 
 #### teCh-Priest
 
-For hive worlds such as Desoleum, the ministrations of the Tech- Priests are vital for survival. It is an enclosed city of metal, and for it to sustain life, the ancient air-scrubbers, aquafiltration systems, and heating and cooling systems must be maintained. Without these life-sustaining systems, it would swiftly become a tomb of billions. Tech-Priests and their servitor retinues roam the hive, overseeing these and other, more arcane technologies, serving the Omnissiah and keeping Hive Desoleum alive.
+For hive worlds such as Desoleum, the ministrations of the Tech-Priests are vital for survival. It is an enclosed city of metal, and for it to sustain life, the ancient air-scrubbers, aquafiltration systems, and heating and cooling systems must be maintained. Without these life-sustaining systems, it would swiftly become a tomb of billions. Tech-Priests and their servitor retinues roam the hive, overseeing these and other, more arcane technologies, serving the Omnissiah and keeping Hive Desoleum alive.
 
 TeCH-priesT (eliTe) 14
 
@@ -15595,7 +15595,7 @@ Ifl
 
 86-00
 
-halF 3 Full 6 Charge 9 run 18 ThreaT 10 I n f e r n o P I S t o l Class pisTol
+halF 3 Full 6 Charge 9 run 18 ThreaT 10 Inferno P I S t o l Class pisTol
 
 rng 10m roF s/–/– dMg 2d10+10 (E)
 
@@ -15661,7 +15661,7 @@ Ifl
 
 71-85
 
-halF 2 Full 4 Charge 8 run 12 ThreaT 3 I M P l A n t e D S e r v o-f I S t Class mElEE
+halF 2 Full 4 Charge 8 run 12 ThreaT 3 I M P l Ante D Servo-f I S t Class mElEE
 
 3+sB rng — roF — dMg 1d10+8 (i)
 
@@ -15721,13 +15721,13 @@ Ifl
 
 86-00
 
-halF 2 Full 4 Charge 6 run 12 ThreaT 8 I M P l A n t e D h e A v y S t u B B e r Class hEAVy
+halF 2 Full 4 Charge 6 run 12 ThreaT 8 I M P l Ante D h e A v y S t u B B e r Class hEAVy
 
 rng 100m roF –/–/8 dMg 1d10+4 (i)
 
 pen 3 Clip 400 rld 2 full WT 30 Kg avl rA speCial: reliaBle
 
-I M P l A n t e D c h A I n A x e Class mElEE
+I M P l Ante D c h A I n A x e Class mElEE
 
 4+sB rng — roF — dMg 1d10+10 (r)
 
@@ -15791,13 +15791,13 @@ Ifl
 
 86-00
 
-halF 2 Full 4 Charge 6 run 12 ThreaT 3 I M P l A n t e D l A S c u t t e r Class hEAVy
+halF 2 Full 4 Charge 6 run 12 ThreaT 3 I M P l Ante D l A S c u t t e r Class hEAVy
 
 rng 2m roF s/–/– dMg 2d10+16 (E)
 
 pen 10 Clip 5 rld 2 full WT 15 Kg avl rA speCial: can only Be useD on stationary targets
 
-I M P l A n t e D S e r v o-f I S t Class mElEE
+I M P l Ante D Servo-f I S t Class mElEE
 
 3+sB rng — roF — dMg 1d10+9 (r)
 
@@ -15859,7 +15859,7 @@ Ifl
 
 71-85
 
-halF 3 Full 6 Charge 9 run 18 ThreaT 8 B o l t P I S t o l Class pisTol
+halF 3 Full 6 Charge 9 run 18 ThreaT 8 Bolt P I S t o l Class pisTol
 
 rng 30m roF s/2/– dMg 1d10+5 (X)
 
@@ -16047,7 +16047,7 @@ Ifl
 
 71-85
 
-halF 3 Full 6 Charge 9 run 18 ThreaT 8 B o l t P I S t o l Class pisTol
+halF 3 Full 6 Charge 9 run 18 ThreaT 8 Bolt P I S t o l Class pisTol
 
 rng 30m roF s/2/– dMg 1d10+5 (X)
 
@@ -16111,7 +16111,7 @@ rng 30m roF s/2/– dMg 1d10+6 (E)
 
 pen 6 Clip 10 rld 3 full WT 3 Kg avl Vr speCial: maximal, overHeats
 
-x e n o S B l A D e Class mElEE
+xeno S B l A D e Class mElEE
 
 5+sB rng — roF — dMg 1d10+8 (E)
 
@@ -16123,7 +16123,7 @@ Skills: Charm (Fel) +30, Commerce (Int) +20, Command (Fel) +20, Forbidden Lore (
 
 ### lady-CaPtain hesiah luftius
 
-Rogue Trader Hesiah Luftius is a frequent visitor to Hive Desoleum. In expectation of a visitation by th e Lady-Captain, speculation becomes a popular pastime among st the nobility, primarily as to the wondrous artefacts that are a hallmark of Luftius’ return. She maintains a number of holdi ngs in the Apex, and business arrangements with many Consor tium members. Luftius additionally has a number of allies am ongst the Apex nobility, and is no stranger to Lady Desoleum’ s court. Nor is she out of place, for Hesiah Luftius makes eve ry effort in her appearance, always presenting a noble and well -coiffed bearing. Despite the time she spends exploring Wildernes s Space beyond the bounds of the sector, she never fails to d isplay the most incredible and impressive styles on her return. Desoleum is one of the most productive manufacturing worlds in the sector, yet some question that th is is enough to draw such attention from a Rogue Trader. Th ough most are content to point to Desoleum’s age and the L uftius Dynasty’s ancient holdings on the world, some senior Arbitrators and Inquisitors suspect a darker motive, perhaps co nnected to the ancient xenos ruins to be found in the planet’s d esolate wastes.
+Rogue Trader Hesiah Luftius is a frequent visitor to Hive Desoleum. In expectation of a visitation by th e Lady-Captain, speculation becomes a popular pastime among st the nobility, primarily as to the wondrous artefacts that are a hallmark of Luftius’ return. She maintains a number of holdings in the Apex, and business arrangements with many Consortium members. Luftius additionally has a number of allies amongst the Apex nobility, and is no stranger to Lady Desoleum’s court. Nor is she out of place, for Hesiah Luftius makes eve ry effort in her appearance, always presenting a noble and well -coiffed bearing. Despite the time she spends exploring Wilderness Space beyond the bounds of the sector, she never fails to display the most incredible and impressive styles on her return. Desoleum is one of the most productive manufacturing worlds in the sector, yet some question that th is is enough to draw such attention from a Rogue Trader. Th ough most are content to point to Desoleum’s age and the L uftius Dynasty’s ancient holdings on the world, some senior Arbitrators and Inquisitors suspect a darker motive, perhaps connected to the ancient xenos ruins to be found in the planet’s desolate wastes.
 
 <!-- page 401 -->
 
@@ -16257,7 +16257,7 @@ Ifl
 
 71-85
 
-halF 5 Full 10 Charge 15 run 30 ThreaT 5 h o r n S A n D c l A W S Class mElEE
+halF 5 Full 10 Charge 15 run 30 ThreaT 5 horn S A n D c l A W S Class mElEE
 
 sB rng — roF — dMg 2d10+5 (i)
 
@@ -16383,7 +16383,7 @@ Ifl
 
 71-85
 
-halF 3 Full 6 Charge 9 run 18 ThreaT 5 M e c h A n I S e D c l A W S Class mElEE
+halF 3 Full 6 Charge 9 run 18 ThreaT 5 Mech A n I S e D c l A W S Class mElEE
 
 sB rng — roF — dMg 1d10+2 (i)
 
@@ -16533,7 +16533,7 @@ Ifl
 
 71-85
 
-halF 2 Full 4 Charge 6 run 12 ThreaT 29 B o l t g u n Class BAsic
+halF 2 Full 4 Charge 6 run 12 ThreaT 29 Boltgun Class BAsic
 
 rng 100m roF s/3/– dMg 1d10+5 (X)
 
@@ -16589,7 +16589,7 @@ Ifl
 
 71-85
 
-halF 3 Full 6 Charge 9 run 18 ThreaT 30 f o r c e S W o r D Class mElEE
+halF 3 Full 6 Charge 9 run 18 ThreaT 30 force S W o r D Class mElEE
 
 1+pr+sB rng — roF — dMg 1d10+7 (E)
 
@@ -16775,7 +16775,7 @@ Ifl
 
 71-85
 
-halF 4 Full 8 Charge 12 run 24 ThreaT 6 A u t o g u n Class BAsic
+halF 4 Full 8 Charge 12 run 24 ThreaT 6 Autogun Class BAsic
 
 rng 100m roF s/3/– dMg 1d10+3 (i)
 
@@ -16899,7 +16899,7 @@ Ifl
 
 71-85
 
-halF 3 Full 6 Charge 9 run 18 ThreaT 7 S h o t g u n Class BAsic
+halF 3 Full 6 Charge 9 run 18 ThreaT 7 Shotgun Class BAsic
 
 rng 30m roF s/–/– dMg 1d10+4 (i)
 
@@ -17011,7 +17011,7 @@ Ifl
 
 71-85
 
-halF 5 Full 10 Charge 15 run 30 ThreaT 10 c l e A v e r Class mElEE
+halF 5 Full 10 Charge 15 run 30 ThreaT 10 c l e A ver Class mElEE
 
 sB rng — roF — dMg 1d10+4 (r)
 
@@ -17181,7 +17181,7 @@ Ifl
 
 71-85
 
-halF 4 Full 8 Charge 12 run 24 ThreaT 12 f o r c e S t A f f Class mElEE
+halF 4 Full 8 Charge 12 run 24 ThreaT 12 force S t A f f Class mElEE
 
 pr+sB rng — roF — dMg 1d10+8 (E)
 
@@ -17239,7 +17239,7 @@ Ifl
 
 71-85
 
-halF AB Full 2AB Charge 3AB run 6AB ThreaT 11 c l A W e D t e n t A c l e S Class mElEE
+halF AB Full 2AB Charge 3AB run 6AB ThreaT 11 c l A W e D t e n t A cle S Class mElEE
 
 sB rng 2m roF — dMg 1d10+† (i)
 
@@ -17321,7 +17321,7 @@ Ifl
 
 71-85
 
-halF 6 Full 12 Charge 18 run 36 ThreaT 7 Class BAsic S h u r I k e n c A t A P u l t
+halF 6 Full 12 Charge 18 run 36 ThreaT 7 Class BAsic S h u r I k e n c A t A Pult
 
 rng 80m roF s/3/10 dMg 1d10+4 (r)
 
@@ -17381,7 +17381,7 @@ Ifl
 
 86-00
 
-halF 7 Full 14 Charge 21 run 42 ThreaT 8 S h u r I k e n c A t A P u l t Class BAsic
+halF 7 Full 14 Charge 21 run 42 ThreaT 8 S h u r I k e n c A t A Pult Class BAsic
 
 rng 80m roF s/3/10 dMg 1d10+4 (r)
 
@@ -17449,7 +17449,7 @@ Ifl
 
 71-85
 
-halF 7 Full 14 Charge 21 run 42 ThreaT 14 e l D A r l o n g r I f l e Class BAsic
+halF 7 Full 14 Charge 21 run 42 ThreaT 14 e l D A r l o n g r I fle Class BAsic
 
 rng 250m roF s/–/– dMg 1d10+12 (E)
 
@@ -17507,7 +17507,7 @@ Ifl
 
 71-85
 
-halF 7 Full 14 Charge 21 run 42 ThreaT 17 e l D A r l o n g r I f l e Class BAsic
+halF 7 Full 14 Charge 21 run 42 ThreaT 17 e l D A r l o n g r I fle Class BAsic
 
 rng 250m roF s/–/– dMg 1d10+12 (E)
 
@@ -17639,13 +17639,13 @@ Ifl
 
 86-00
 
-halF 7 Full 14 Charge 21 run 42 ThreaT 35 S h u r I k e n P I S t o l Class BAsic
+halF 7 Full 14 Charge 21 run 42 ThreaT 35 S h u r I ken P I S t o l Class BAsic
 
 rng 30m roF s/3/– dMg 1d10+4 (r)
 
 pen 3 Clip 50 rld 1 full WT 1.2 Kg avl Er speCial: razor sHarp, reliaBle
 
-W I t c h B l A D e Class mElEE
+W Itch B l A D e Class mElEE
 
 1+pr+sB rng — roF — dMg 1d10+10 (r)
 
@@ -17741,7 +17741,7 @@ rng 5m roF s/–/– dMg 1d10+2 (E)
 
 pen 2 Clip — rld — WT — avl — speCial: corrosive, spray, toxic (2)
 
-P l A g u e S W o r D Class mElEE
+P l Ague S W o r D Class mElEE
 
 7+sB rng — roF — dMg 1d10+13 (r)
 
@@ -17865,7 +17865,7 @@ Ifl
 
 71-85
 
-halF 4 Full 8 Charge 12 run 24 ThreaT 50 r o t g I f t e r S W o r D Class mElEE
+halF 4 Full 8 Charge 12 run 24 ThreaT 50 r o t g I fter S W o r D Class mElEE
 
 7+sB rng — roF — dMg 1d10+15 (i)
 
@@ -18217,7 +18217,7 @@ When the Acolytes arrive at the scene of the crash, they find the dead smugglers
 
 #### 341 beta-sky
 
-Examining the Arvus Lighter reveals important clues, some of which can lead to future adventures. The Acolytes are likely to get a chance to search the shuttle only after it has been severely damaged, either from being shot down or sabotaged by Somnius Halbrel. A handful of xenos relics survived the crash relatively intact, including small talismans of Eldar make, easily identifiable to an Acolyte with the Forbidden Lore (Xenos-Eldar) skill. Cargo also includes three stone tablets engraved with xenos writing— these are shattered into pieces if the shuttle crashes or explodes. If the Arvus was shot down, its cogitator systems are damaged but not completely inoperable. A Difficult (–10) Tech- Use test is required to commune with the shuttle’s machine spirit and convince it to reveal its secrets. If successful, the Acolytes can examine the navigation cogitator’s records to determine that the Beta-Sky’s point of origin was the Kappex Orbital Station. The Acolytes might be able to (correctly) surmise from this that whatever ship brought the cargo into the sector first transferred it to the station in order to confound any attempts to trace it.
+Examining the Arvus Lighter reveals important clues, some of which can lead to future adventures. The Acolytes are likely to get a chance to search the shuttle only after it has been severely damaged, either from being shot down or sabotaged by Somnius Halbrel. A handful of xenos relics survived the crash relatively intact, including small talismans of Eldar make, easily identifiable to an Acolyte with the Forbidden Lore (Xenos-Eldar) skill. Cargo also includes three stone tablets engraved with xenos writing— these are shattered into pieces if the shuttle crashes or explodes. If the Arvus was shot down, its cogitator systems are damaged but not completely inoperable. A Difficult (–10) Tech-Use test is required to commune with the shuttle’s machine spirit and convince it to reveal its secrets. If successful, the Acolytes can examine the navigation cogitator’s records to determine that the Beta-Sky’s point of origin was the Kappex Orbital Station. The Acolytes might be able to (correctly) surmise from this that whatever ship brought the cargo into the sector first transferred it to the station in order to confound any attempts to trace it.
 
 <!-- page 433 -->
 
@@ -18301,7 +18301,7 @@ If Suvfaeras escapes, it is likely to hunt down those who bound it in order to t
 
 #### the heretek
 
-Whether he is able to abscond with the Daemonhost or not, it is important that Somnius Halbrel survives the adventure and escapes from the Acolytes. The GM can have him give a suitably irritated farewell to them as he disappears into the darkness, offto plot his next actions. If the Daemonhost is destroyed, it leaves the Acolytes in a difficult position, deciding whether to pursue the heretek or trace the origin of the Daemonhost, beginning with 341 Beta- Sky. If Halbrel achieves his goal of binding Suvfaeras, pursuing him and stopping his plans, whatever they may be, should be the Acolytes’ priority. Halbrel is a highly resourceful opponent, and tracking him is not easy. The Acolytes should encounter numerous challenges, but the search for Halbrel can lead to future published DARK HERESY adventures. On the other hand, if Halbrel burned Fate threshold in order to survive, the Acolytes might believe him dead, making his appearance in future adventures an unexpected twist. He might even try to sway them to his side, having found them to be worthy individuals.
+Whether he is able to abscond with the Daemonhost or not, it is important that Somnius Halbrel survives the adventure and escapes from the Acolytes. The GM can have him give a suitably irritated farewell to them as he disappears into the darkness, offto plot his next actions. If the Daemonhost is destroyed, it leaves the Acolytes in a difficult position, deciding whether to pursue the heretek or trace the origin of the Daemonhost, beginning with 341 Beta-Sky. If Halbrel achieves his goal of binding Suvfaeras, pursuing him and stopping his plans, whatever they may be, should be the Acolytes’ priority. Halbrel is a highly resourceful opponent, and tracking him is not easy. The Acolytes should encounter numerous challenges, but the search for Halbrel can lead to future published DARK HERESY adventures. On the other hand, if Halbrel burned Fate threshold in order to survive, the Acolytes might believe him dead, making his appearance in future adventures an unexpected twist. He might even try to sway them to his side, having found them to be worthy individuals.
 
 #### idle hands
 
@@ -18493,13 +18493,13 @@ Ifl
 
 86-00
 
-halF 4 Full 8 Charge 12 run 24 ThreaT 20 Class pisTol B o l t P I S t o l
+halF 4 Full 8 Charge 12 run 24 ThreaT 20 Class pisTol Bolt P I S t o l
 
 rng 30m roF s/2/– dMg 1d10+6 (X)
 
 pen 5 Clip 8 rld 1 full WT 3.5 Kg avl Vr speCial: tearing
 
-A u t o P I S t o l Class pisTol
+Auto P I S t o l Class pisTol
 
 rng 30m roF s/–/6 dMg 1d10+2 (i)
 
@@ -18507,7 +18507,7 @@ pen 0 Clip 18 rld 1 full WT 1.5 Kg avl AV
 
 #### speCial: —
 
-Skills: Awareness (Per), Dodge (Ag) +10 Talents: Independent Targeting, Quick Draw, Rapid Reload, Two- Weapon Wielder Gear: Flak armour under leather tunic, 2 extra clips for bolt pistol, 2 extra clips of expander shells (already included in the autopistol profile above), injector and 3 doses of stimm, multi-key, photo-contacts, portable vox, red-dot sight (attached to the bolt pistol) Expert Pistolier: When attacking with two pistols, Holthane may swap the results of the Ballistic Skill tests before applying the attack results.
+Skills: Awareness (Per), Dodge (Ag) +10 Talents: Independent Targeting, Quick Draw, Rapid Reload, Two-Weapon Wielder Gear: Flak armour under leather tunic, 2 extra clips for bolt pistol, 2 extra clips of expander shells (already included in the autopistol profile above), injector and 3 doses of stimm, multi-key, photo-contacts, portable vox, red-dot sight (attached to the bolt pistol) Expert Pistolier: When attacking with two pistols, Holthane may swap the results of the Ballistic Skill tests before applying the attack results.
 
 #### skinner (eldriC havofast), babyfaCe gang leader
 
@@ -18557,7 +18557,7 @@ Ifl
 
 86-00
 
-halF 4 Full 8 Charge 12 run 24 ThreaT 10 A u t o P I S t o l Class pisTol
+halF 4 Full 8 Charge 12 run 24 ThreaT 10 Auto P I S t o l Class pisTol
 
 rng 30m roF s/–/6 dMg 1d10+2 (i)
 
@@ -18623,7 +18623,7 @@ Ifl
 
 86-00
 
-halF 3 Full 6 Charge 9 run 18 ThreaT 5 A u t o P I S t o l Class pisTol
+halF 3 Full 6 Charge 9 run 18 ThreaT 5 Auto P I S t o l Class pisTol
 
 rng 30m roF s/–/6 dMg 1d10+2 (i)
 
@@ -18895,7 +18895,7 @@ Warrior (Role) ............................................76 Weapons ..........
 
 CHARACTER NAME HOME WORLD BACKGROUND ROLE ELITE ADVANCES DIVINATION
 
-PLAYER NAME GENDER COMPLEXION QUIRKS D a r k H e r e s y SUPERSTITIONS
+PLAYER NAME GENDER COMPLEXION QUIRKS Dark Heresy SUPERSTITIONS
 
 AGE BUILD
 

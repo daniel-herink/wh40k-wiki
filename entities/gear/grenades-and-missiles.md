@@ -482,7 +482,7 @@ _Source: BC Core Rulebook, p. 160_
 
 ### Description
 
-Blind grenades explode with a burst of dense smoke, IR bafflers and broadband EM- spectrum chaff, all of which is designed to block detection through the cloud. Sensors and vision that would pierce normal smoke cannot see through haze created by a blind grenade. In calm conditions the cloud of smoke is roughly 3m wide and 2m tall and lasts 3 Rounds. In high winds this may be reduced.
+Blind grenades explode with a burst of dense smoke, IR bafflers and broadband EM-spectrum chaff, all of which is designed to block detection through the cloud. Sensors and vision that would pierce normal smoke cannot see through haze created by a blind grenade. In calm conditions the cloud of smoke is roughly 3m wide and 2m tall and lasts 3 Rounds. In high winds this may be reduced.
 
 _Source: DH1 Core Rulebook, p. 137_
 

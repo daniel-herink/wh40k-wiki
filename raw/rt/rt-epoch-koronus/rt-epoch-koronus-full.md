@@ -23,25 +23,25 @@ body_font_size: 10.0
 
 –from The Lost Imperial Past by Sejanus Morn, 789.M41
 
-Be ing a n acc ount of th e val iant and might y dee ds, w orks , and stran ge fa tes o f tho se fa med R ogue Trad ers who have writ the histor y of Kor onus, in b rief.
+Be ing a n account of th e val iant and might y deeds, w orks , and strange fa tes o f tho se fa med R ogue Trad ers who have writ the history of Koronus, in brief.
 
-What fo llows i s the c hronicle of sign ificant events that m ark th e select ed hist ory of the
+What follows i s the c hronicle of significant events that m ark th e select ed history of the
 
-Koronu s Ex panse, a s it is generally known and a greed up on by sc holars w ithin t he Imp erium,
+Koronus Expanse, a s it is generally known and a greed up on by scholars w ithin t he Imperium,
 
-with pa rticular referen ce to t he deed s of the Rogu e Trad ers that have forged i t. Withi n are
+with particular reference to t he deed s of the Rogue Trad ers that have forged i t. Withi n are
 
-accounts and re cords of the ex ploration of the Koronu s Ex panse, a nd the s trange and won drous
+accounts and re cords of the exploration of the Koronus Expanse, a nd the strange and wondrous
 
-worlds found be yond th e Em peror’s Light. Few, howeve r, who compile the chr onicles o f the
+worlds found be yond th e Em peror’s Light. Few, however, who compile the chr onicles o f the
 
-Expan se have ever v entured there, and thu s they r ely on the acco unts of others. The so urces
+Expanse have ever ventured there, and thus they r ely on the accounts of others. The sources
 
-used by most s cholars are th e record s kept by R ogue Tr aders and the ir asso ciates. Such
+used by most scholars are th e record s kept by R ogue Traders and the ir associates. Such
 
-record s are p rone to inconsis tency, e mbellish ment, or outrigh t falsification, a nd so c laims as to the
+record s are prone to inconsis tency, e mbellish ment, or outright falsification, a nd so claims as to the
 
-## complete ness or accurac y of an y chron icle are best tr eated w ith susp icion.
+## complete ness or accuracy of an y chron icle are best treated w ith suspicion.
 
 <!-- page 3 -->
 
@@ -183,7 +183,7 @@ Of course, none explain how anything can be known of a place from which no one r
 
 794.M41 The barbed vessels of the Chaos renegade Karrad Vall emerge from the Maw and bombard Footfall. The renegades are finally driven off by the fleet of Calligos Winterscale, but not before their boarding parties and surface raiders capture hundreds of souls. Their fate is to said to provide a libation of blood to the Dark Gods in thanks for safe passage through the Great Warp Storms for the infamous Vall, said to have last plagued the Imperium a millennia before.
 
-795.M41 A congregation of the Astral Knives comes to Footfall in the wake of their persecution by the Inquisition in the Calixis Sector. As well as serving at times as killers for hire, the Astral Knives’ see themselves as true servants of the God Emperor whose creed is to ritually assassinate those whom omens and the tarot indicate to be corrupt, so as to preserve the God- Emperor’s protection on those who must brave the warp. Since its coming to Footfall the cult has quietly flourished, and has gained a shadowy reputation as a faction both dangerous and powerful.
+795.M41 A congregation of the Astral Knives comes to Footfall in the wake of their persecution by the Inquisition in the Calixis Sector. As well as serving at times as killers for hire, the Astral Knives’ see themselves as true servants of the God Emperor whose creed is to ritually assassinate those whom omens and the tarot indicate to be corrupt, so as to preserve the God-Emperor’s protection on those who must brave the warp. Since its coming to Footfall the cult has quietly flourished, and has gained a shadowy reputation as a faction both dangerous and powerful.
 
 796.M41 The grand cruiser Gaunt Triumph is found drifting around a nameless world in the Unbeholden Reaches. The few survivors onboard the wreck speak of a vast and pale structure drifting through the void like the carcass of a creature picked clean by eyeless things in the depths of lightless water. They whimper of the glow of the thing’s deathly light and the voices of the dead wailing in your mind like the scratching of talons on the inside of a coffin lid. Some claim to have set foot within the thing, and tell of “echoes that sing” and “silver trees that weep blood.”
 
