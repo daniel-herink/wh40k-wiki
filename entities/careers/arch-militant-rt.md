@@ -1,0 +1,277 @@
+---
+title: "Arch-militant (RT)"
+slug: arch-militant-rt
+type: career
+created: 2026-12-23
+updated: 2026-12-23
+lines: [rt]
+tags: [career, career-path, line-rt]
+sources:
+  - "rt/rt-corerulebook p45"
+  - "rt/rt-corerulebook p46"
+  - "rt/rt-corerulebook p47"
+  - "rt/rt-corerulebook p48"
+  - "rt/rt-corerulebook p73"
+---
+
+# Arch-militant (RT)
+
+## Description
+
+“Man is a total weapon. The mind sees the target, the heart hates the foe, the will commands the muscles to aim and fire. Mankind united in war has greater purpose than man united in peace.”
+
+–Tannen Mortaber, Bounty Hunter
+
+The 41st Millennium is an age of total war, an age of bloodshed and toil into which every human being, from the lowliest hive-serf to the highest scion of nobility, is born. No life is untouched by the incessant wars that plague the Imperium, and countless lives are shed each year to hold at bay the forces of the traitor, the heretic, and the alien. From amongst the uncounted ranks of warriors step those for whom a life of bloodshed and war is not a death sentence, but rather a calling. Such men and women are sometimes called Arch-militants, for they have faced death over and over and have mastered every terror the savage galaxy has to offer. Myriad are the roots of the Arch-militant. Many have served amongst the ranks of the Imperial Guard, and somehow survived against all the odds battles and campaigns that have claimed the lives of their entire regiments. Others have risen up from the native stock of hellish death worlds or are the survivors of catastrophes too terrible to contemplate. For every last stand and total defeat, it always appears that one of a handful of warriors will somehow prevail. These are the men and women whose broken but still breathing bodies are recovered from the rubble, who have dug themselves out from beneath a mound of corpses to fight again, those few who the war zone no matter how terrible fails to break but, instead, re-forges into killers without peer. Invariably, they are reassigned to other units, where their invaluable skills, or simply their luck, it is hoped will serve their new compatriots. In time, such individuals may attain the notice of higher commands and become detached “special units” to undertake do or die missions against the deadliest of foes, while others may “go rogue” and disappear. Some even come to serve on the personal staff of such worthies as Lord Militants or Inquisitors, and occasionally, alongside influential Rogue Traders as their own personal agents of destruction. The Arch-militant is an expert in every form of combat. It is no idle boast that there is no weapon they cannot kill with or strip and reassemble in the field. Each has an unerring ability to master even the most exotic of wargear with little or no practice, and fears death little and pain less. But it is not just expertise at arms that sees the Arch-militant succeed where others fail; they are marked with an the inborn gift to sense danger, to anticipate an enemy’s actions, and to overcome any foe they might face as if it was meant to be so. An Archmilitant worth the name can extricate himself and his companions from even the most seemingly hopeless of situations by a combination of cold professionalism, masterful skill at arms, and sheer bloody-mindedness and luck. Out beyond the fringes of Imperial space, men and women gifted with such abilities are priceless, and very few Rogue Traders would set foot upon an alien world without a heavily armed Arch-militant or two by their side if possible.
+
+_Source: RT Core Rulebook, p. 45_
+
+## Starting package
+
+**Starting Skills:** Common Lore (War) (Int), Dodge (Ag), Intimidate (S), Scholastic Lore (Tactica Imperialis) (Int), Secret Tongue (Military) (Int), Speak Language (Low Gothic) (Int).
+
+**Starting Talents:** Basic Weapon Training (Universal), Pistol Weapon Training (Universal), Melee Weapon Training (Universal), Thrown Weapon Training (Universal), Sound Constitution.
+
+**Starting Gear:** Good-Craftsmanship hellgun or best-Craftsmanship hunting rifle or two bolt pistols, plus one good-Craftsmanship primitive melee weapon of choice with the mono upgrade. Micro-bead, void suit, enforcer light carapace armour, bolt shell keepsake, medikit, manacles. Data-slate full of wanted bounties or arms coffer or 3 doses of stimm.
+
+_Source: RT Core Rulebook, p. 46_
+
+## Special abilities
+
+Weapon Master: Choose one (and only one!) class of weapon. The Arch-militant gains a +10% bonus to hit, +2 to damage, and +2 initiative when using a weapon of his chosen class in Combat.
+
+_Source: RT Core Rulebook, p. 73_
+
+## Characteristic advances
+
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 250 | 500 | 750 | 1,000 |
+| Ballistic Skill | 100 | 250 | 500 | 750 |
+| Strength | 100 | 250 | 500 | 750 |
+| Toughness | 250 | 500 | 750 | 1,000 |
+| Agility | 100 | 250 | 500 | 750 |
+| Intelligence | 500 | 750 | 1,000 | 2,500 |
+| Perception | 500 | 750 | 1,000 | 2,500 |
+| Willpower | 500 | 750 | 1,000 | 2,500 |
+| Fellowship | 250 | 500 | 750 | 1,000 |
+
+## Ranks
+
+### Rank 1
+
+Rank 1, 5,000–6,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Awareness | 100 | Skill | — |
+| Common Lore (Imperial Guard) | 100 | Skill | — |
+| Common Lore (War) | 100 | Skill | — |
+| Dodge | 100 | Skill | — |
+| Intimidate | 100 | Skill | — |
+| Forbidden Lore (Pirates) | 100 | Skill | — |
+| Literacy | 100 | Skill | — |
+| Scholastic Lore (Tactica Imperialis) | 100 | Skill | — |
+| Secret Tongue (Military) | 100 | Skill | — |
+| Secret Tongue (Rogue Trader) | 100 | Skill | — |
+| [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | Ag 30 |
+| [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |
+| Medicae | 200 | Skill | — |
+| [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 200 | Talent | — |
+| [Basic Weapon Training (Universal)](../talents/basic-weapon-training.md) | 500 | Talent | — |
+| [Bloodtracker](../talents/bloodtracker.md) | 500 | Talent | — |
+| [Guardian](../talents/guardian.md) | 500 | Talent | Ag 40 |
+| [Pistol Weapon Training (Universal)](../talents/pistol-weapon-training.md) | 500 | Talent | — |
+| [Melee Weapon Training (Universal)](../talents/melee-weapon-training.md) | 500 | Talent | — |
+| [Thrown Weapon Training (Universal)](../talents/thrown-weapon-training.md) | 500 | Talent | — |
+
+### Rank 2
+
+Rank 2, 7,000–9,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Acrobatics | 200 | Skill | — |
+| Awareness +10 | 200 | Skill | Awareness |
+| Common Lore (War) +10 | 200 | Skill | Common Lore (War) |
+| Dodge +10 | 200 | Skill | Dodge |
+| Intimidate +10 | 200 | Skill | Intimidate |
+| Scholastic Lore (Tactica Imperialis) +10 | 200 | Skill | Scholastic Lore (Tactica Imperialis) |
+| Tracking | 200 | Skill | — |
+| [Basic Weapon Training (Primitive)](../talents/basic-weapon-training.md) | 100 | Talent | — |
+| [Pistol Weapon Training (Primitive)](../talents/pistol-weapon-training.md) | 100 | Talent | — |
+| [Thrown Weapon Training (Primitive)](../talents/thrown-weapon-training.md) | 100 | Talent | — |
+| [Catfall](../talents/catfall.md) | 200 | Talent | Ag 30 |
+| [Leap Up](../talents/leap-up.md) | 200 | Talent | Ag 30 |
+| [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
+| [Sound Constitution (x3)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Takedown](../talents/takedown.md) | 200 | Talent | — |
+| [Two-Weapon Wielder (Ballistic)](../talents/two-weapon-wielder.md) | 200 | Talent | BS 35, Ag 35 |
+| [True Grit](../talents/true-grit.md) | 200 | Talent | T 40 |
+| [Combat Formation](../talents/combat-formation.md) | 500 | Talent | Int 40 |
+| [Crushing Blow](../talents/crushing-blow.md) | 500 | Talent | S 40 |
+| [Flame Weapon Training (Universal)](../talents/flame-weapon-training.md) | 500 | Talent | — |
+
+### Rank 3
+
+Rank 3, 10,000–12,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Acrobatics +10 | 200 | Skill | Acrobatics |
+| Awareness +20 | 200 | Skill | Awareness +10 |
+| Command | 200 | Skill | — |
+| Common Lore (Imperial Navy) | 200 | Skill | — |
+| Common Lore (War) +20 | 300 | Skill | Common Lore (War) +10 |
+| Dodge +20 | 300 | Skill | Dodge +10 |
+| Drive (Ground Vehicles) | 200 | Skill | — |
+| Interrogation | 200 | Skill | — |
+| Intimidate +20 | 200 | Skill | Intimidate +10 |
+| Scholastic Lore (Tactica Imperialis) +20 | 300 | Skill | Scholastic Lore (Tactica Imperialis) +10 |
+| Tracking +10 | 200 | Skill | Tracking |
+| [Die Hard](../talents/die-hard.md) | 200 | Talent | WP 40 |
+| [Double Team](../talents/double-team.md) | 200 | Talent | — |
+| [Hatred (Pirates)](../talents/hatred.md) | 200 | Talent | — |
+| [Rapid Reaction](../talents/rapid-reaction.md) | 200 | Talent | Ag 40 |
+| [Sound Constitution (x3)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Crack Shot](../talents/crack-shot.md) | 500 | Talent | BS 40 |
+| [Frenzy](../talents/frenzy.md) | 500 | Talent | — |
+| [Furious Assault](../talents/furious-assault.md) | 500 | Talent | WS 35 |
+| [Sure Strike](../talents/sure-strike.md) | 500 | Talent | WS 30 |
+
+### Rank 4
+
+Rank 4, 13,000–16,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Acrobatics +20 | 200 | Skill | Acrobatics +10 |
+| Carouse | 200 | Skill | — |
+| Ciphers (Mercenary Cant) | 200 | Skill | — |
+| Command +10 | 200 | Skill | Command |
+| Common Lore (Imperial Guard) +10 | 200 | Skill | Common Lore (Imperial Guard) |
+| Concealment | 200 | Skill | — |
+| Demolition | 200 | Skill | — |
+| Drive (Ground Vehicles) +10 | 300 | Skill | Drive (Ground Vehicles) |
+| Interrogation +10 | 200 | Skill | Intrerrogation |
+| Security | 200 | Skill | — |
+| [Blind Fighting](../talents/blind-fighting.md) | 200 | Talent | Per 30 |
+| [Deadeye Shot](../talents/deadeye-shot.md) | 200 | Talent | BS 30 |
+| [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
+| [Heavy Weapon Training (Choose One) (x2)](../talents/heavy-weapon-training.md) | 200 | Talent | — |
+| [Hip Shooting](../talents/hip-shooting.md) | 200 | Talent | BS 40, Ag 40 |
+| [Light Sleeper](../talents/light-sleeper.md) | 200 | Talent | Per 30 |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Battle Rage](../talents/battle-rage.md) | 500 | Talent | Frenzy |
+| [Bulging Biceps](../talents/bulging-biceps.md) | 500 | Talent | S 45 |
+| [Dual Shot](../talents/dual-shot.md) | 500 | Talent | Ag 40, Two-Weapon Wielder (Ballistic) |
+
+### Rank 5
+
+Rank 5, 17,000–20,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Carouse +10 | 200 | Skill | Carouse |
+| Climb | 200 | Skill | — |
+| Command +20 | 200 | Skill | Command +10 |
+| Concealment +10 | 200 | Skill | Concealment |
+| Demolition +10 | 200 | Skill | Demolition |
+| Drive (Ground Vehicles) +20 | 200 | Skill | Drive (Ground Vehicles) +10 |
+| Interrogation +20 | 200 | Skill | Interrogation +10 |
+| Shadowing | 200 | Skill | — |
+| [Nerves of Steel](../talents/nerves-of-steel.md) | 200 | Talent | — |
+| [Paranoia](../talents/paranoia.md) | 200 | Talent | — |
+| [Resistance (Fear)](../talents/resistance.md) | 200 | Talent | — |
+| [Berserk Charge](../talents/berserk-charge.md) | 500 | Talent | — |
+| [Combat Master](../talents/combat-master.md) | 500 | Talent | WS 30 |
+| [Gunslinger](../talents/gunslinger.md) | 500 | Talent | BS 40, Two-Weapon Wielder (Ballistic) |
+| [Hardy](../talents/hardy.md) | 200 | Talent | T 40 |
+| [Independent Targeting](../talents/independent-targeting.md) | 500 | Talent | BS 40 |
+| [Jaded](../talents/jaded.md) | 500 | Talent | WP 30 |
+| [Marksman](../talents/marksman.md) | 500 | Talent | BS 35 |
+| [Mighty Shot](../talents/mighty-shot.md) | 500 | Talent | BS 40 |
+| [Unarmed Warrior](../talents/unarmed-warrior.md) | 500 | Talent | WS 35, Ag 35 |
+
+### Rank 6
+
+Rank 6, 21,000–24,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Concealment +20 | 200 | Skill | Concealment +10 |
+| Contortionist | 200 | Skill | — |
+| Climb +10 | 200 | Skill | Climb |
+| Demolition +20 | 200 | Skill | Demolition +10 |
+| Forbidden Lore (Pirates) +10 | 200 | Skill | Forbidden Lore (Pirates) |
+| Search | 200 | Skill | — |
+| Shadowing +10 | 200 | Skill | Shadowing |
+| Silent Move | 200 | Skill | — |
+| Survival | 200 | Skill | — |
+| Wrangling | 200 | Skill | — |
+| [Air of Authority](../talents/air-of-authority.md) | 200 | Talent | Fel 30 |
+| [Concealed Cavity](../talents/concealed-cavity.md) | 200 | Talent | — |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Talented (Choose One)](../talents/talented.md) | 200 | Talent | — |
+| [Cleanse and Purify](../talents/cleanse-and-purify.md) | 500 | Talent | Flame Weapons Training (Universal) |
+| [Duty Unto Death](../talents/duty-unto-death.md) | 500 | Talent | WP 45 |
+| [Heightened Senses (Sight)](../talents/heightened-senses.md) | 500 | Talent | — |
+| [Iron Jaw](../talents/iron-jaw.md) | 500 | Talent | T 40 |
+| [Sharpshooter](../talents/sharpshooter.md) | 500 | Talent | BS 40, Deadeye Shot |
+| [Sprint](../talents/sprint.md) | 500 | Talent | — |
+
+### Rank 7
+
+Rank 7, 25,000–29,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Contortionist +10 | 200 | Skill | Contortionist |
+| Forbidden Lore (Pirates) +20 | 200 | Skill | Forbidden Lore (Pirates) +10 |
+| Search +10 | 200 | Skill | Search |
+| Shadowing +20 | 200 | Skill | Shadowing +10 |
+| Silent Move +10 | 200 | Skill | Silent Move |
+| Survival +10 | 200 | Skill | Survival |
+| Tech-Use | 200 | Skill | — |
+| Trade (Armourer) | 200 | Skill | — |
+| [Armour of Contempt](../talents/armour-of-contempt.md) | 200 | Talent | WP 40 |
+| [Hard Target](../talents/hard-target.md) | 200 | Talent | Ag 40 |
+| [Peer (Imperial Guard)](../talents/peer.md) | 200 | Talent | Fel 30 |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Assassin Strike](../talents/assassin-strike.md) | 500 | Talent | Ag 40, Acrobatic |
+| [Combat Sense](../talents/combat-sense.md) | 500 | Talent | Per 40 |
+| [Last Man Standing](../talents/last-man-standing.md) | 500 | Talent | Nerves of Steel |
+| [Iron Discipline](../talents/iron-discipline.md) | 500 | Talent | WP 30, Command |
+| [Lightningl Reflexes](../talents/lightning-reflexes.md) | 500 | Talent | — |
+| [Logis Implant](../talents/logis-implant.md) | 500 | Talent | — |
+| [Precise Blow](../talents/precise-blow.md) | 500 | Talent | WS 40 Sure Strike , |
+| [Step Aside](../talents/step-aside.md) | 500 | Talent | Ag 40, Dodge |
+
+### Rank 8
+
+Rank 8, 30,000–34,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Contortionist +20 | 200 | Skill | Contortionist +10 |
+| Search +20 | 200 | Skill | Search +10 |
+| Silent Move +20 | 200 | Skill | Silent Move +10 |
+| Survival +20 | 200 | Skill | Survival +10 |
+| Wrangling +10 | 200 | Skill | Wrangling |
+| [Crippling Strike](../talents/crippling-strike.md) | 200 | Talent | WS 50 |
+| [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
+| [Orthoproxy](../talents/orthoproxy.md) | 200 | Talent | — |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Blademaster](../talents/blademaster.md) | 500 | Talent | WS 30, Melee Weapon Training (any) |
+| [Counter Attack](../talents/counter-attack.md) | 500 | Talent | WS 40 |
+| [Dark Soul](../talents/dark-soul.md) | 500 | Talent | — |
+| [Dual Strike](../talents/dual-strike.md) | 500 | Talent | Ag 40, Two-Weapon Wielder (Melee) |
+| [Fearless](../talents/fearless.md) | 500 | Talent | — |
+| [Good Reputation (Imperial Guard)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer (Imperial Guard) |
+| [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md) | 500 | Talent | Iron Discipline |
+| [Swift Attack](../talents/swift-attack.md) | 500 | Talent | WS 35 |
+| [Unarmed Master](../talents/unarmed-master.md) | 500 | Talent | WS 45, Ag 40, Unarmed Warrior |
+| [Void Tactician](../talents/void-tactician.md) | 500 | Talent | Int 35 |
+| [Wall of Steel](../talents/wall-of-steel.md) | 500 | Talent | Ag 35 |
+
+_Source: RT Core Rulebook, p. 46–48_

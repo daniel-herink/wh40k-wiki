@@ -1,0 +1,277 @@
+---
+title: "Astropath Transcendent (RT)"
+slug: astropath-transcendent-rt
+type: career
+created: 2026-12-23
+updated: 2026-12-23
+lines: [rt]
+tags: [career, career-path, line-rt]
+sources:
+  - "rt/rt-corerulebook p49"
+  - "rt/rt-corerulebook p50"
+  - "rt/rt-corerulebook p51"
+  - "rt/rt-corerulebook p52"
+  - "rt/rt-corerulebook p73"
+---
+
+# Astropath Transcendent (RT)
+
+## Description
+
+“I am soul-bound to the Emperor, and through His grace, I speak across the voids.”
+
+–Arradin Vykis, Astropath
+
+The Astropath Transcendent is a rare individual, indeed. He is a psyker whose powers and very essence has been touched by the light of the God-Emperor himself and who is able to form a lifeline of communication across the limitless gulfs of space, his soul armoured against the gnawing taint of the warp beyond. Each year, uncounted millions of psykers are born across the vast breadth of the Imperium. Most are detected and interred until collected by one of the fearsome Black Ships of the Adeptus Astra Telepathica. These vessels travel the galaxy in great circuits, their stygian holds inexorably filling with nascent psykers with each stop they make. The fate of the vast majority of the psykers is to fuel the insatiable fires of the Astronomican so that the Imperium might be held together for another day. Of those allowed to live, a tiny fraction are judged strong enough to undergo tutorage and go on to serve the Imperium in a staggering array of capacities, from Inquisitor to Battle Psyker. Those chosen to become Astropaths undergo the ritual of Soul Binding, in which the body and soul are scoured clean of the taint of the warp by the searing purity of the Emperor’s beneficence. After months of fasting, prayer, and ritual preparation, the psykers are brought into the very depths of the Emperor’s Palace in processions of a hundred at a time, there to undergo a ritual that will kill them, drive them insane, or bind them for all eternity to the Emperor. So intense is the ritual that the supplicants’ sensory organs are almost totally overloaded—leaving them blinded by the experience—with many suffering further nerve damage, incurring loss of smell, touch, or hearing. Relying as heavily as the Imperium does on the warp for galactic communication, it has a great demand for Astropaths, and each newly created Astropath who survives the Soul Binding is inducted into the ranks of the Adeptus Astra Telepathica. There he learns to send his thoughts singing across the galaxy via the medium of the warp, adding his psychic voice to entire choirs of his fellows, and communicating with others of his kind on planets light years distant. It is a rare Astropath indeed who rises beyond his given duties and responsibilities in the ranks of the psychic choirs. Of those few who do so, most are placed in charge of Astropathic facilities and relay stations dotted across Imperial space. Those with the sharpest wits become itinerant emissaries or officials of the Adeptus Astra Telepathica itself or serve on the staff of Inquisitors or Lord Militants. Some of the most self-aware and strong-willed of their kind serve their vigils alongside Rogue Traders, casting their thoughts out far beyond the realms of Man into the great voids beyond the Emperor’s Domains. It takes a special type of Astropath to serve on the fringes of what is known, and such Astropaths must be both hard-hearted and savvy individualists if they are to persevere. Though the experiences vary wildly from one Astropath to the next, many are driven slowly mad by what they describe as cold, alien thoughts echoing in the black gulfs at the edges of the galaxy, while others find themselves growing increasingly alone the further out they travel, as the psychic voices of their fellows recede into the celestial distance. Those few that can endure these rigours are granted the title of Astropath Transcendent, and are both respected and a little feared by their contemporaries The duties of the Astropath Transcendent are a microcosm of those performed by the more established and ordinary psychic choirs of the Adeptus Astra Telepathica. Most Rogue Trader fleets are accompanied by little more than a handful of Astropaths, with perhaps only one being stationed on each vessel, and so their position is one of grave responsibility. They provide the only means of viable communication between widely scattered vessels, not to mention across interstellar distances, and as a consequence are highly valued members of the Rogue Trader’s inner circle. Many Rogue Traders would not even consider setting foot on the soil of a new world without an Astropath Transcendent at their side, ready to summon aid at a moment’s notice should disaster strike.
+
+_Source: RT Core Rulebook, p. 49_
+
+## Starting package
+
+**Starting Skills:** Awareness (Per), Common Lore (Adeptus Astra Telepathica) (Int), Forbidden Lore (Psykers) (Int), Invocation (WP), Psyniscience (Per), Scholastic Lore (Cryptology) (Int), Speak Language (High Gothic, Low Gothic) (Int).
+
+**Starting Talents:** Pistol Weapon Training (Universal), Heightened Senses (Sound), Psy Rating 2.
+
+**Starting Gear:** Best-Craftsmanship laspistol or best-Craftsmanship stub automatic. Best-Craftsmanship mono-sword or common-Craftsmanship shock staff. Guard flak armour. Charm, void suit, micro-bead, psy-focus.
+
+_Source: RT Core Rulebook, p. 50_
+
+## Special abilities
+
+Soul-Bound to the Emperor: An Astropath Transcendent is soul-bound to the Emperor during a complex ritual on Terra. An Astropath Transcendent gains +20 to his Willpower when resisting Possession, in any opposed Willpower Test against a daemon, or whenever making a Willpower Test to resist any Talent, Psychic Power, special ability, or other effect originating from a daemon. An Astropath Transcendent rolls an additional d10 when rolling on the Perils of the Warp table and may discard any one d10 for a more favourable result. Psychic Powers: An Astropath Transcendent begins play with access to techniques from the Telepathic Discipline. Astropath Transcendent characters also begin play with the technique Astral Telepathy (see page 162) and may select two additional techniques from the Telepathic Discipline. Astropaths Transcendent begin with a Psy Rating of 2. See Without Eyes: An Astropath Transcendent is blind yet at the same time has a strange ability to perceive without using his physical senses. An Astropath Transcendent is functionally treated as if he can see normally (including seeing colours and being limited by walls, etc.). However, Astropaths Transcendent are not affected by effects that target their vision, such as blind grenades and cameleoline. They are, however, completely incapable of seeing Untouchables (see page 156).
+
+_Source: RT Core Rulebook, p. 73_
+
+## Characteristic advances
+
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 500 | 750 | 1,000 | 2,500 |
+| Ballistic Skill | 500 | 750 | 1,000 | 2,500 |
+| Strength | 250 | 500 | 750 | 1,000 |
+| Toughness | 250 | 500 | 750 | 1,000 |
+| Agility | 250 | 500 | 750 | 1,000 |
+| Intelligence | 100 | 250 | 500 | 750 |
+| Perception | 250 | 500 | 750 | 1,000 |
+| Willpower | 100 | 250 | 500 | 750 |
+| Fellowship | 500 | 750 | 1,000 | 2,500 |
+
+## Ranks
+
+### Rank 1
+
+Rank 1, 5,000–6,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Awareness | 100 | Skill | — |
+| Ciphers (Astropath Sign) | 100 | Skill | — |
+| Common Lore (Administratum) | 100 | Skill | — |
+| Common Lore (Adeptus Astra Telepathica) | 100 | Skill | — |
+| Forbidden Lore (Psykers) | 100 | Skill | — |
+| Forbidden Lore (Warp) | 100 | Skill | — |
+| Invocation | 100 | Skill | — |
+| Literacy | 100 | Skill | — |
+| Psyniscience | 100 | Skill | — |
+| Scholastic Lore (Cryptology) | 100 | Skill | — |
+| Scholastic Lore (Occult) | 100 | Skill | — |
+| Secret Tongue (Rogue Trader) | 100 | Skill | — |
+| [Psychic Technique (x2)](../talents/psychic-technique.md) | 100 | Talent | — |
+| Dodge | 200 | Skill | — |
+| [Heightened Senses (Sound)](../talents/heightened-senses.md) | 200 | Talent | — |
+| [Psy Rating 2](../talents/psy-rating.md) | 200 | Talent | — |
+| [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 200 | Talent | — |
+| [Pistol Weapon Training (Universal)](../talents/pistol-weapon-training.md) | 500 | Talent | — |
+| [Rite of Sanctioning](../talents/rite-of-sanctioning.md) | 500 | Talent | Psy Rating, Special |
+| [Warp Affinity](../talents/warp-affinity.md) | 500 | Talent | Psy Rating, Special |
+
+### Rank 2
+
+Rank 2, 7,000–9,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Awareness +10 | 200 | Skill | Awareness |
+| Ciphers (Astropath Sign) +10 | 200 | Skill | Ciphers (Astropath Sign) |
+| Common Lore (Administratum) +10 | 200 | Skill | Common Lore (Administratum) |
+| Common Lore (Adeptus Astra Telepathica) +10 | 200 | Skill | Common Lore (Adeptus Astra Telepathica) |
+| Forbidden Lore (Psykers) +10 | 200 | Skill | Forbidden Lore (Psykers) |
+| Invocation +10 | 200 | Skill | Invocation |
+| Psyniscience +10 | 200 | Skill | Psyniscience |
+| Scholastic Lore (Cryptology) +10 | 200 | Skill | Scholastic Lore (Cryptology) |
+| Scholastic Lore (Occult) +10 | 200 | Skill | Scholastic Lore (Occult) |
+| Scrutiny | 200 | Skill | — |
+| [Blind Fighting](../talents/blind-fighting.md) | 200 | Talent | Per 30 |
+| [Combat Sense](../talents/combat-sense.md) | 200 | Talent | Per 40 |
+| [Psychic Technique (x2)](../talents/psychic-technique.md) | 200 | Talent | — |
+| [Dark Soul](../talents/dark-soul.md) | 200 | Talent | — |
+| [Foresight](../talents/foresight.md) | 200 | Talent | Int 30 |
+| [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 200 | Talent | — |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Totall Recall](../talents/total-recall.md) | 200 | Talent | — |
+| [Psy Rating 3](../talents/psy-rating.md) | 300 | Talent | Psy Rating 2 |
+| [Resistance (Psychic Powers)](../talents/resistance.md) | 300 | Talent | — |
+
+### Rank 3
+
+Rank 3, 10,000–12,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Awareness +20 | 200 | Skill | Awareness +10 |
+| Ciphers (Astropath Sign) +10 | 200 | Skill | Ciphers (Astropath Sign) |
+| Common Lore (Administratum) +20 | 200 | Skill | Common Lore (Administratum) +10 |
+| Common Lore (Adeptus Astra Telepathica) +20 | 200 | Skill | Common Lore (Adeptus Astra Telepathica) +10 |
+| Common Lore (Imperial Guard) | 200 | Skill | — |
+| Common Lore (Imperial Navy) | 200 | Skill | — |
+| Deceive | 200 | Skill | — |
+| Forbidden Lore (Psykers) +20 | 200 | Skill | Forbidden Lore (Psykers) +10 |
+| Forbidden Lore (Warp) +10 | 200 | Skill | Forbidden Lore (Warp) |
+| Invocation +20 | 200 | Skill | Invocation +10 |
+| Psyniscience +20 | 200 | Skill | Psyniscience +10 |
+| Scholastic Lore (Cryptology) +20 | 200 | Skill | Scholastic Lore (Cryptology) +10 |
+| Scholastic Lore (Occult) +20 | 200 | Skill | Scholastic Lore (Occult) +10 |
+| Scrutiny +10 | 200 | Skill | Scrutiny |
+| [Chem Geld](../talents/chem-geld.md) | 200 | Talent | — |
+| [Peer (Astropaths)](../talents/peer.md) | 200 | Talent | Fel 30 |
+| [Psy Rating 4](../talents/psy-rating.md) | 200 | Talent | Psy Rating 3 |
+| [Psychic Technique (x2)](../talents/psychic-technique.md) | 200 | Talent | — |
+| [Melee Weapon Training (Universal)](../talents/melee-weapon-training.md) | 500 | Talent | — |
+| [Psychic Discipline](../talents/psychic-discipline.md) | 500 | Talent | — |
+
+### Rank 4
+
+Rank 4, 13,000–16,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Blather | 200 | Skill | — |
+| Ciphers (Astropath Sign) +20 | 200 | Skill | Ciphers (Astropath Sign) +10 |
+| Common Lore (Imperial Guard) +10 | 200 | Skill | Common Lore (Imperial Guard) |
+| Common Lore (Imperial Navy) +10 | 200 | Skill | Common Lore (Imperial Navy) |
+| Common Lore (Imperium) | 200 | Skill | — |
+| Deceive +10 | 200 | Skill | Deceive |
+| Scholastic Lore (Heraldry) | 200 | Skill | — |
+| Scrutiny +20 | 200 | Skill | Scrutiny +10 |
+| Secret Tongue (Administratum) | 200 | Skill | — |
+| [Armour of Contempt](../talents/armour-of-contempt.md) | 200 | Talent | WP 40 |
+| [Orthoproxy](../talents/orthoproxy.md) | 200 | Talent | — |
+| [Paranoia](../talents/paranoia.md) | 200 | Talent | — |
+| [Hatred (Daemons)](../talents/hatred.md) | 200 | Talent | — |
+| [Heightened Senses (Touch)](../talents/heightened-senses.md) | 200 | Talent | — |
+| [Light Sleeper](../talents/light-sleeper.md) | 200 | Talent | Per 30 |
+| [Meditation](../talents/meditation.md) | 200 | Talent | — |
+| [Psy Rating 5](../talents/psy-rating.md) | 200 | Talent | Psy Rating 4 |
+| [Psychic Technique (x2)](../talents/psychic-technique.md) | 200 | Talent | — |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Strong Minded](../talents/strong-minded.md) | 500 | Talent | WP 30, Resistance (Psychic Techniques) |
+
+### Rank 5
+
+Rank 5, 17,000–20,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Charm | 200 | Skill | — |
+| Common Lore (Imperial Guard) +20 | 200 | Skill | Common Lore (Imperial Guard) +10 |
+| Common Lore (Imperial Navy) +20 | 200 | Skill | Common Lore (Imperial Navy) +10 |
+| Common Lore (Imperium) +10 | 200 | Skill | Common Lore (Imperium) |
+| Deceive +20 | 200 | Skill | Deceive +10 |
+| Forbidden Lore (Warp) +20 | 200 | Skill | Forbidden Lore (Warp) +10 |
+| Logic | 200 | Skill | — |
+| Scholastic Lore (Heraldry) +10 | 200 | Skill | Scholastic Lore (Heraldry) |
+| [Good Reputation (Astropaths)](../talents/good-reputation.md) | 200 | Talent | Fel 50, Peer (Astropaths) |
+| [Heightened Senses (Taste)](../talents/heightened-senses.md) | 200 | Talent | — |
+| [Peer (Imperial Guard)](../talents/peer.md) | 200 | Talent | Fel 30 |
+| [Psy Rating 6](../talents/psy-rating.md) | 200 | Talent | Psy Rating 5 |
+| [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Talented (Choose One)](../talents/talented.md) | 200 | Talent | — |
+| [Unshakeable Faith](../talents/unshakeable-faith.md) | 200 | Talent | — |
+| [Psychic Technique (x2)](../talents/psychic-technique.md) | 300 | Talent | — |
+| [Infused Knowledge](../talents/infused-knowledge.md) | 500 | Talent | Int 40 |
+| [Warp Sense](../talents/warp-sense.md) | 500 | Talent | Navigator or Psy Rating, Psyniscience Skill, Per 30 |
+| [Favoured by the Warp](../talents/favoured-by-the-warp.md) | 500 | Talent | WP 35 |
+
+### Rank 6
+
+Rank 6, 21,000–24,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Charm +10 | 200 | Skill | Charm |
+| Command | 200 | Skill | — |
+| Common Lore (Imperium) +20 | 200 | Skill | Common Lore (Imperium) +10 |
+| Evaluate | 200 | Skill | — |
+| Intimidate | 200 | Skill | — |
+| Logic +10 | 200 | Skill | Logic |
+| Scholastic Lore (Heraldry) +20 | 200 | Skill | Scholastic Lore (Heraldry) +10 |
+| [Ambidextrous](../talents/ambidextrous.md) | 200 | Talent | Ag 30 |
+| [Heightened Senses (Smell)](../talents/heightened-senses.md) | 200 | Talent | — |
+| [Jaded](../talents/jaded.md) | 200 | Talent | WP 30 |
+| [Peer (Imperial Navy)](../talents/peer.md) | 200 | Talent | Fel 30 |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Sure Strike](../talents/sure-strike.md) | 200 | Talent | WS 30 |
+| [Psychic Technique (x2)](../talents/psychic-technique.md) | 300 | Talent | — |
+| [Basic Weapon Training (Universal)](../talents/basic-weapon-training.md) | 500 | Talent | — |
+| [Bastion of Iron Will](../talents/bastion-of-iron-will.md) | 500 | Talent | Psy Rating, Strong Minded, WP 40 |
+| [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
+| [Improved Warp Sense](../talents/improved-warp-sense.md) | 500 | Talent | Warp Sense |
+| [Psychic Discipline](../talents/psychic-discipline.md) | 500 | Talent | — |
+| [Thrown Weapon Training (Universal)](../talents/thrown-weapon-training.md) | 500 | Talent | — |
+
+### Rank 7
+
+Rank 7, 25,000–29,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Blather +10 | 200 | Skill | Blather |
+| Charm +20 | 200 | Skill | Charm +10 |
+| Chem-Use | 200 | Skill | — |
+| Command +10 | 200 | Skill | Command |
+| Evaluate +10 | 200 | Skill | Evaluate |
+| Intimidate +10 | 200 | Skill | Intimidate |
+| Logic +20 | 200 | Skill | Logic +10 |
+| Scholastic Lore (Legend) | 200 | Skill | — |
+| [Air of Authority](../talents/air-of-authority.md) | 200 | Talent | Fel 30 |
+| [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |
+| [Rapid Reaction](../talents/rapid-reaction.md) | 200 | Talent | Ag 40 |
+| [Sound Constitution (x2)](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Talented (Choose One)](../talents/talented.md) | 200 | Talent | — |
+| [Psychic Technique (x2)](../talents/psychic-technique.md) | 500 | Talent | — |
+| [Infused Knowledge](../talents/infused-knowledge.md) | 500 | Talent | Int 40 |
+| [Mighty Shot](../talents/mighty-shot.md) | 500 | Talent | BS 40 |
+| [Polyglot](../talents/polyglot.md) | 500 | Talent | Int 30, Fel 30 |
+| [Psy Rating 7](../talents/psy-rating.md) | 500 | Talent | Psy Rating 6 |
+| [Deadeye Shot](../talents/deadeye-shot.md) | 500 | Talent | BS 30 |
+| [Warp Conduit](../talents/warp-conduit.md) | 500 | Talent | Psy Rating, Strong Minded, WP 50 |
+
+### Rank 8
+
+Rank 8, 30,000–34,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Blather +20 | 200 | Skill | Blather +10 |
+| Chem-Use +10 | 200 | Skill | Chem-Use |
+| Command +20 | 200 | Skill | Command +10 |
+| Intimidate +20 | 200 | Skill | Intimidate +10 |
+| Scholastic Lore (Legend) +10 | 200 | Skill | Scholastic Lore (Legend) |
+| [Good Reputation (Imperial Guard)](../talents/good-reputation.md) | 200 | Talent | Fel 50, Peer (Imperial Guard) |
+| [Good Reputation (Imperial Navy)](../talents/good-reputation.md) | 200 | Talent | Fel 50, Peer (Imperial Navy) |
+| [Crack Shot](../talents/crack-shot.md) | 500 | Talent | BS 40 |
+| [Duty Unto Death](../talents/duty-unto-death.md) | 500 | Talent | WP 45 |
+| [Fearless](../talents/fearless.md) | 500 | Talent | — |
+| [Hard Target](../talents/hard-target.md) | 500 | Talent | Ag 40 |
+| [Iron Discipline](../talents/iron-discipline.md) | 500 | Talent | WP 30, Command |
+| [Lightningl Reflexes](../talents/lightning-reflexes.md) | 500 | Talent | — |
+| [Litany of Hate](../talents/litany-of-hate.md) | 500 | Talent | Hatred |
+| [Precise Blow](../talents/precise-blow.md) | 500 | Talent | WS 40 Sure Strike , |
+| [Psy Rating 8](../talents/psy-rating.md) | 500 | Talent | Psy Rating 7 |
+| [Psychic Technique (x2)](../talents/psychic-technique.md) | 500 | Talent | — |
+| [Sprint](../talents/sprint.md) | 500 | Talent | — |
+| [Swift Attack](../talents/swift-attack.md) | 500 | Talent | WS 35 |
+| [Two-Weapon Wielder (Ballistic)](../talents/two-weapon-wielder.md) | 500 | Talent | BS 35, Ag 35 |
+
+_Source: RT Core Rulebook, p. 50–52_

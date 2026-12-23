@@ -1,0 +1,391 @@
+---
+title: "Adept (DH1)"
+slug: adept-dh1
+type: career
+created: 2026-12-23
+updated: 2026-12-23
+lines: [dh1]
+tags: [career, career-path, line-dh1]
+sources:
+  - "dh1/dh1-core-rulebook p25"
+  - "dh1/dh1-core-rulebook p45"
+  - "dh1/dh1-core-rulebook p46"
+  - "dh1/dh1-core-rulebook p47"
+  - "dh1/dh1-core-rulebook p48"
+  - "dh1/dh1-core-rulebook p49"
+  - "dh1/dh1-core-rulebook p50"
+---
+
+# Adept (DH1)
+
+## Description
+
+“It’s simple really. If we place the signifier here in this position, the rest of the cipher solves itself.”
+
+— Scholar Gabel Troken, Librarium Centris, Scintilla.
+
+The Administratum is a vast, monolithic organisation and the largest, most powerful of all the divisions that make up the Adeptus Terra. It is said the Adeptus Terra is the cogs and gears that drive the Imperium, and the Administratum is the grease and oil that smooths and coats the machinery. Without the Administratum, the gears of the Adeptus Terra would grind to a halt and the Imperium would fail.
+
+Billions staff the Administratum, the majority of which are adepts of varying grades and specialties. Many are in hereditary positions, the titles passed down from generation to generation. Such is the immense size of the Administratum, it has been known for whole departments to become lost in a sea of complex bureaucracy only to resurface centuries later. Entire divisions have been founded and dogmatically continue to exist, even after their original intent has long since expired.
+
+Most adepts labouring within the gargantuan vaults, forgotten archive halls or sitting at ancient, parchment-reading, logic engines are considered to be learned by Imperial standards. They range from studious librarians, who have spent their entire lives within the dusty confines of manuscript-filled archives, to younger, knowledge-hungry scholars ambitious to climb the multitudinous ranks of the Administratum.
+
+Inquisitors and their agents frequently have need of such academics, archivists, curators, scribes, logisters, translators, and all manner of specialists in lore. Adepts become involved with an Inquisitor in many ways: some may already be in service within the Inquisition, others may unwittingly cross paths during an Inquisitor’s investigation, but the majority of adepts are seconded from the Administratum. For an ageing scholar, used to a rigid and dogmatic routine, entering the employ of an Inquisitor is an intimidating experience. Some are reluctant, but see it as an important duty that must be fulfilled. Others can become resentful, making it clear they are only in service out of fear and loss of status rather than any idealist sense of saving the Imperium. Not all react negatively: Some, often younger, adepts see it as an opportunity, a rare chance to leave the overbearing structures of the Administratum and quench their thirst for curiosity, and study forbidden knowledge.
+
+In the field, adepts are rarely armed with anything more than an autopistol; firepower is someone else’s job. They are present to give sage tactical advice, unlock codes, confirm the existence of STC data or brief on local customs and rituals. Their role may not be in the forefront of a firefight but it is no less pivotal or dangerous. Whilst other Acolytes can secure a heavily defended data-crypt with firepower and psychic force, someone needs to download and decipher the data from the terminal in the midst of the combat.
+
+Adepts may be thought of as meek when compared to other Acolytes, but they have access to one of the most powerful weapons in the 41st Millennium—knowledge.
+
+_Source: DH1 Core Rulebook, p. 45_
+
+## Starting package
+
+**Starting Skills:** Speak Language (Low Gothic) (Int), Literacy (Int), Trade (Copyist) (Int) or Trade (Valet) (Fel), Common Lore (Imperium) (Int), Scholastic Lore (Legend) (Int) or Common Lore (Tech) (Int).
+
+**Starting Talents:** Melee Weapon Training (Primitive) or Pistol Training (SP), Light Sleeper or Resistance (Cold), Sprint or Unremarkable.
+
+**Starting Gear:** Stub revolver and 6 bullets or staff, Administratum robes (Common Quality Clothing), auto-quill or writing kit, chrono or hour glass, data-slate or illuminated tome, backpack.
+
+_Source: DH1 Core Rulebook, p. 25_
+
+## Characteristic advances
+
+| Characteristic | Simple | Intermediate | Trained | Expert |
+|---|---|---|---|---|
+| Weapon Skill | 500 | 750 | 1,000 | 2,500 |
+| Ballistic Skill | 250 | 500 | 750 | 1,000 |
+| Strength | 500 | 750 | 1,000 | 2,500 |
+| Toughness | 500 | 750 | 1,000 | 2,500 |
+| Agility | 250 | 500 | 750 | 1,000 |
+| Intelligence | 100 | 250 | 500 | 500 |
+| Perception | 100 | 250 | 500 | 750 |
+| Willpower | 100 | 250 | 500 | 750 |
+| Fellowship | 250 | 500 | 750 | 1,000 |
+
+## Ranks
+
+| Rank | XP | Name |
+|---|---|---|
+| 1 | 0–499 | Archivist |
+| 2 | 500–999 | Scrivener |
+| 3 | 1,000–1,999 | Scribe |
+| 4 | 2,000–2,999 | Inditor or Chirurgeon |
+| 5 | 3,000–5,999 | Scholar |
+| 6 | 6,000–7,999 | Lexographer or Comptroller |
+| 7 | 8,000–9,999 | Loremaster or Logister |
+| 8 | 10,000–14,999 | Magister or Sage |
+
+### Archivist
+
+Rank 1, 0–499 xp. Leads to Scrivener.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Drive (Ground Vehicle) | 100 | Skill | — |
+| Drive (Hover Vehicle) | 100 | Skill | — |
+| Pilot (Civilian Craft) | 100 | Skill | — |
+| Scholastic Lore (Legend) | 100 | Skill | — |
+| Trade (Cook) | 100 | Skill | — |
+| Trade (Valet) | 100 | Skill | — |
+| [Resistance (Cold)](../talents/resistance.md) | 100 | Talent | — |
+| [Sound Constitution](../talents/sound-constitution.md) | 100 | Talent | — |
+| [Sprint](../talents/sprint.md) | 100 | Talent | — |
+| [Unremarkable](../talents/unremarkable.md) | 100 | Talent | — |
+| Swim | 200 | Skill | — |
+| [Melee Weapon Training (Primitive)](../talents/melee-weapon-training.md) | 200 | Talent | — |
+| [Pistol Training (Primitive)](../talents/pistol-training.md) | 200 | Talent | — |
+| [Pistol Training (Las)](../talents/pistol-training.md) | 200 | Talent | — |
+| [Pistol Training (SP)](../talents/pistol-training.md) | 200 | Talent | — |
+| [Thrown Weapon Training (Primitive)](../talents/thrown-weapon-training.md) | 200 | Talent | — |
+
+### Scrivener
+
+Rank 2, 500–999 xp. Leads to Scribe.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Awareness | 100 | Skill | — |
+| Common Lore (Administratum) | 100 | Skill | — |
+| Common Lore (Imperium) +10 | 100 | Skill | Common Lore (Imperium) |
+| Drive (Ground Vehicle) +10 | 100 | Skill | Drive (Ground Vehicle) |
+| Drive (Hover Vehicle) +10 | 100 | Skill | Drive (Hover Vehicle) |
+| Forbidden Lore (Cults) | 100 | Skill | — |
+| Inquiry | 100 | Skill | — |
+| Literacy +10 | 100 | Skill | Literacy |
+| Logic | 100 | Skill | — |
+| Pilot (Civilian Craft) +10 | 100 | Skill | Pilot (Civilian Craft) |
+| Scholastic Lore (Legend) +10 | 100 | Skill | Scholastic Lore (Legend) |
+| Speak Language (High Gothic) | 100 | Skill | — |
+| Trade (Artist) | 100 | Skill | — |
+| Trade (Cartographer) | 100 | Skill | — |
+| Trade (Copyist) | 100 | Skill | — |
+| [Basic Weapon Training (Primitive)](../talents/basic-weapon-training.md) | 100 | Talent | — |
+| [Peer (Academics)](../talents/peer.md) | 100 | Talent | Fel 30 |
+| Blather | 200 | Skill | — |
+| [Peer (Administratum)](../talents/peer.md) | 200 | Talent | Fel 30 |
+
+### Scribe
+
+Rank 3, 1,000–1,999 xp. Leads to Inditor or Chirurgeon.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Awareness +10 | 100 | Skill | Awareness |
+| Common Lore (Administratum) +10 | 100 | Skill | Common Lore (Administratum) |
+| Common Lore (Ecclesiarchy) | 100 | Skill | — |
+| Common Lore (Imperium) +20 | 100 | Skill | Common Lore (Imperium) +10 |
+| Common Lore (Tech) | 100 | Skill | — |
+| Drive (Ground Vehicle) +20 | 100 | Skill | Drive (Ground Vehicle) +10 |
+| Drive (Hover Vehicle) +20 | 100 | Skill | Drive (Hover Vehicle) +10 |
+| Forbidden Lore (Cults) +10 | 100 | Skill | Forbidden Lore (Cults) |
+| Forbidden Lore (Heresy) | 100 | Skill | — |
+| Literacy +20 | 100 | Skill | Literacy +10 |
+| Pilot (Civilian Craft) +20 | 100 | Skill | Pilot (Civilian Craft) +10 |
+| Scholastic Lore (Bureaucracy) | 100 | Skill | — |
+| Scholastic Lore (Legend) +20 | 100 | Skill | Scholastic Lore (Legend) +10 |
+| Scholastic Lore (Occult) | 100 | Skill | — |
+| Secret Tongue (Administratum) | 100 | Skill | — |
+| [Basic Weapon Training (Las)](../talents/basic-weapon-training.md) | 100 | Talent | — |
+| [Basic Weapon Training (SP)](../talents/basic-weapon-training.md) | 100 | Talent | — |
+| [Flagellant](../talents/flagellant.md) | 100 | Talent | — |
+| [Resistance (Poisons)](../talents/resistance.md) | 100 | Talent | — |
+| Blather +10 | 200 | Skill | Blather |
+| [Electro Graft Use](../talents/electro-graft-use.md) | 200 | Talent | — |
+| [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Ambidextrous](../talents/ambidextrous.md) | 300 | Talent | Ag 30 |
+
+### Inditor
+
+Rank 4, 2,000–2,999 xp. Leads to Scholar.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Awareness +20 | 100 | Skill | Awareness +10 |
+| Common Lore (Tech) +10 | 100 | Skill | Common Lore (Tech) |
+| Common Lore (Machine Cult) | 100 | Skill | — |
+| Evaluate | 100 | Skill | — |
+| Forbidden Lore (Mutants) | 100 | Skill | — |
+| Forbidden Lore (Inquisition) | 100 | Skill | — |
+| Inquiry +10 | 100 | Skill | Inquiry |
+| Logic +10 | 100 | Skill | Logic |
+| Scholastic Lore (Chymistry) | 100 | Skill | — |
+| Scholastic Lore (Numerology) | 100 | Skill | — |
+| Scholastic Lore (Occult) +10 | 100 | Skill | Scholastic Lore (Occult) |
+| Secret Tongue (Administratum) +10 | 100 | Skill | Secret Tongue (Administratum) |
+| Tech-Use | 100 | Skill | — |
+| [Total Recall](../talents/total-recall.md) | 100 | Talent | Int 30 |
+| [Swift Attack](../talents/swift-attack.md) | 100 | Talent | WS 35 |
+| Barter | 200 | Skill | — |
+| Blather +20 | 200 | Skill | Blather +10 |
+| Navigation (Stellar) | 200 | Skill | — |
+| [Melee Weapon Training (Shock)](../talents/melee-weapon-training.md) | 200 | Talent | — |
+| [Arms Master](../talents/arms-master.md) | 200 | Talent | BS 30 Basic Weapon Training (any two) |
+| [Marksman](../talents/marksman.md) | 300 | Talent | BS 35 |
+
+### Chirurgeon
+
+Rank 4, 2,000–2,999 xp. Leads to Scholar.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Awareness +20 | 100 | Skill | Awareness +10 |
+| Common Lore (Imperial Creed) | 100 | Skill | — |
+| Deceive | 100 | Skill | — |
+| Forbidden Lore (Mutants) | 100 | Skill | — |
+| Forbidden Lore (Inquisition) | 100 | Skill | — |
+| Inquiry +10 | 100 | Skill | Inquiry |
+| Medicae | 100 | Skill | — |
+| Medicae +10 | 100 | Skill | Medicae |
+| [Master Chirurgeon](../talents/master-chirurgeon.md) | 100 | Talent | Medicae +10 |
+| [Talented (Blather)](../talents/talented.md) | 100 | Talent | Blather |
+| [Talented (Medicae)](../talents/talented.md) | 100 | Talent | Medicae |
+| [Peer (the Insane)](../talents/peer.md) | 100 | Talent | Fel 30 |
+| Carouse | 200 | Skill | — |
+| Carouse +10 | 200 | Skill | Carouse |
+| [Decadence](../talents/decadence.md) | 200 | Talent | T 30 |
+| [Heightened Senses (Sight)](../talents/heightened-senses.md) | 200 | Talent | — |
+| [Heightened Senses (Smell)](../talents/heightened-senses.md) | 200 | Talent | — |
+| [Heightened Senses (Touch)](../talents/heightened-senses.md) | 200 | Talent | — |
+| [Melee Weapon Training (Chain)](../talents/melee-weapon-training.md) | 200 | Talent | — |
+| Charm | 300 | Skill | — |
+| Sleight of Hand | 300 | Skill | — |
+
+### Scholar
+
+Rank 5, 3,000–5,999 xp. Leads to Lexographer or Comptroller.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Common Lore (Adeptus Arbites) | 100 | Skill | — |
+| Common Lore (Administratum) +20 | 100 | Skill | Common Lore (Administratum) +10 |
+| Common Lore (Ecclesiarchy) +10 | 100 | Skill | Common Lore (Ecclesiarchy) |
+| Common Lore (Tech) +20 | 100 | Skill | Common Lore (Tech) +10 |
+| Deceive | 100 | Skill | — |
+| Dodge | 100 | Skill | — |
+| Drive (Walker) | 100 | Skill | — |
+| Forbidden Lore (Heresy) +10 | 100 | Skill | Forbidden Lore (Heresy) |
+| Forbidden Lore (Inquisition) +10 | 100 | Skill | Forbidden Lore (Inquisition) |
+| Forbidden Lore (Mutants) +10 | 100 | Skill | Forbidden Lore (Mutants) |
+| Scholastic Lore (Astromancy) | 100 | Skill | — |
+| Scholastic Lore (Bureaucracy) +10 | 100 | Skill | Scholastic Lore (Bureaucracy) |
+| Scholastic Lore (Heraldry) | 100 | Skill | — |
+| Scholastic Lore (Imperial Creed) | 100 | Skill | — |
+| Scrutiny | 100 | Skill | — |
+| Speak Language (High Gothic) +10 | 100 | Skill | — |
+| [Armour of Contempt](../talents/armour-of-contempt.md) | 100 | Talent | WP 40 |
+| [Binary Chatter](../talents/binary-chatter.md) | 100 | Talent | — |
+| Navigation (Stellar) +10 | 200 | Skill | Navigation (Stellar) |
+| [Basic Weapon Training (Bolt)](../talents/basic-weapon-training.md) | 200 | Talent | — |
+| [Die Hard](../talents/die-hard.md) | 200 | Talent | WP 40 |
+| [Pistol Training (Bolt)](../talents/pistol-training.md) | 200 | Talent | — |
+| [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Step Aside](../talents/step-aside.md) | 200 | Talent | Ag 40, Dodge |
+
+### Lexographer
+
+Rank 6, 6,000–7,999 xp. Leads to Loremaster.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Forbidden Lore (Cults) +20 | 100 | Skill | Forbidden Lore (Cults) +10 |
+| Forbidden Lore (Heresy) +20 | 100 | Skill | Forbidden Lore (Heresy) +10 |
+| Forbidden Lore (Inquisition) +20 | 100 | Skill | Forbidden Lore (Inquisition) +10 |
+| Forbidden Lore (Mutants) +20 | 100 | Skill | Forbidden Lore (Mutants) +10 |
+| Speak Language (High Gothic) +20 | 100 | Skill | Speak Language (High Gothic) +10 |
+| [Resistance (Fear)](../talents/resistance.md) | 100 | Talent | — |
+| [Paranoia](../talents/paranoia.md) | 100 | Talent | — |
+| [Blind Fighting](../talents/blind-fighting.md) | 200 | Talent | Per 30 |
+| [Pistol Training (Flame)](../talents/pistol-training.md) | 200 | Talent | — |
+| [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |
+| Lip Reading | 300 | Skill | — |
+
+### Comptroller
+
+Rank 6, 6,000–7,999 xp. Leads to Logister.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Command | 100 | Skill | — |
+| Common Lore (Machine Cult) | 100 | Skill | — |
+| Common Lore (Machine Cult) +10 | 100 | Skill | Common Lore (Machine Cult) |
+| Deceive +10 | 100 | Skill | Deceive |
+| Evaluate | 100 | Skill | — |
+| Evaluate +10 | 100 | Skill | Evaluate |
+| Inquiry +20 | 100 | Skill | Inquiry +10 |
+| Scholastic Lore (Astromancy) +10 | 100 | Skill | Scholastic Lore (Astromancy) |
+| Scholastic Lore (Bureaucracy) +20 | 100 | Skill | Scholastic Lore (Bureaucracy) |
+| Scholastic Lore (Chymistry) | 100 | Skill | — |
+| Scholastic Lore (Chymistry) +10 | 100 | Skill | Scholastic Lore (Chymistry) |
+| Scholastic Lore (Cryptology) | 100 | Skill | — |
+| Scholastic Lore (Heraldry) +10 | 100 | Skill | Scholastic Lore (Heraldry) |
+| Scholastic Lore (Imperial Creed) +10 | 100 | Skill | Scholastic Lore (Imperial Creed) |
+| Scholastic Lore (Judgement) | 100 | Skill | — |
+| Scholastic Lore (Numerology) | 100 | Skill | — |
+| Scholastic Lore (Numerology) +10 | 100 | Skill | Scholastic Lore (Numerology) |
+| Scholastic Lore (Tactica Imperialis) | 100 | Skill | — |
+| Search | 100 | Skill | — |
+| Secret Tongue (Administratum) +10 | 100 | Skill | Secret Tongue (Administratum) |
+| Secret Tongue (Administratum) +20 | 100 | Skill | Secret Tongue (Administratum) +10 |
+| [Chem Geld](../talents/chem-geld.md) | 100 | Talent | — |
+| [Disturbing Voice](../talents/disturbing-voice.md) | 100 | Talent | — |
+| [Resistance (Psychic Powers)](../talents/resistance.md) | 100 | Talent | — |
+| Interrogation | 200 | Skill | — |
+| Tech-Use | 200 | Skill | — |
+| Tech-Use +10 | 200 | Skill | Tech-Use |
+| [Blind Fighting](../talents/blind-fighting.md) | 200 | Talent | Per 30 |
+| [Deadeye Shot](../talents/deadeye-shot.md) | 200 | Talent | BS 30 |
+| [Jaded](../talents/jaded.md) | 300 | Talent | WP 30 |
+
+### Loremaster
+
+Rank 7, 8,000–9,999 xp. Leads to Magister.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Scholastic Lore (Occult) +10 | 100 | Skill | Scholastic Lore (Occult) |
+| Lip Reading +10 | 200 | Skill | Lip Reading |
+| [Minor Psychic Power](../talents/minor-psychic-power.md) | 200 | Talent | — |
+| [Peer (Astropaths)](../talents/peer.md) | 200 | Talent | Fel 30 |
+| [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
+| [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
+| Psyniscience | 300 | Skill | Psy Rating 1 |
+| [Exotic Weapon Training (Needle Pistol)](../talents/exotic-weapon-training.md) | 300 | Talent | — |
+| [Psy Rating 1](../talents/psy-rating.md) | 300 | Talent | — |
+| [Unshakeable Faith](../talents/unshakeable-faith.md) | 300 | Talent | — |
+| [Pistol Training (Plasma)](../talents/pistol-training.md) | 400 | Talent | — |
+
+### Logister
+
+Rank 7, 8,000–9,999 xp. Leads to Sage.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Common Lore (Adeptus Arbites) +10 | 100 | Skill | Common Lore (Adeptus Arbites) |
+| Common Lore (Ecclesiarchy) +20 | 100 | Skill | Common Lore (Ecclesiarchy) +10 |
+| Logic +10 | 100 | Skill | Logic |
+| Logic +20 | 100 | Skill | Logic +10 |
+| Scholastic Lore (Cryptology) +10 | 100 | Skill | Scholastic Lore (Cryptology) |
+| Scholastic Lore (Imperial Creed) +20 | 100 | Skill | Scholastic Lore (Imperial Creed) +10 |
+| Scholastic Lore (Judgement) +10 | 100 | Skill | Scholastic Lore (Judgement) |
+| Scholastic Lore (Tactica Imperialis) +10 | 100 | Skill | Scholastic Lore (Tactica Imperialis) |
+| Search +10 | 100 | Skill | Search |
+| [Air of Authority](../talents/air-of-authority.md) | 100 | Talent | Fel 30 |
+| [Orthoproxy](../talents/orthoproxy.md) | 100 | Talent | — |
+| [Peer (Government)](../talents/peer.md) | 100 | Talent | Fel 30 |
+| [Pistol Training (Flame)](../talents/pistol-training.md) | 100 | Talent | — |
+| [Resistance (Fear)](../talents/resistance.md) | 100 | Talent | — |
+| [Strong Minded](../talents/strong-minded.md) | 100 | Talent | WP 30, Resistance (Psychic Powers) |
+| [Talented (Logic)](../talents/talented.md) | 100 | Talent | Logic |
+| Command +10 | 200 | Skill | Command |
+| Interrogation +10 | 200 | Skill | Interrogation |
+| Tech-Use +20 | 200 | Skill | Tech-Use +10 |
+| Forbidden Lore (Archeotech) | 300 | Skill | Tech-Use +20 |
+| [Nerves of Steel](../talents/nerves-of-steel.md) | 300 | Talent | — |
+| [Peer (Adeptus Mechanicus)](../talents/peer.md) | 300 | Talent | Fel 30 |
+| [Peer (Ecclesiarchy)](../talents/peer.md) | 300 | Talent | Fel 30 |
+| [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
+
+### Magister
+
+Rank 8, 10,000–14,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| [Catfall](../talents/catfall.md) | 100 | Talent | Ag 30 |
+| Interrogation | 200 | Skill | — |
+| Psyniscience +10 | 200 | Skill | Psyniscience |
+| Tech-Use +10 | 200 | Skill | Tech-Use |
+| [Exotic Weapon Training (Needle Rifle)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
+| [Minor Psychic Power](../talents/minor-psychic-power.md) | 200 | Talent | — |
+| [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
+| [Psy Rating 2](../talents/psy-rating.md) | 300 | Talent | Psy Rating 1 |
+| [Melee Weapon Training (Power)](../talents/melee-weapon-training.md) | 400 | Talent | — |
+| [Pistol Training (Melta)](../talents/pistol-training.md) | 400 | Talent | — |
+| [Psy Rating 3](../talents/psy-rating.md) | 500 | Talent | Psy Rating 2 |
+
+### Sage
+
+Rank 8, 10,000–14,999 xp.
+
+| Advance | Cost | Type | Prerequisites |
+|---|---|---|---|
+| Common Lore (Adeptus Arbites) +20 | 100 | Skill | Common Lore (Adeptus Arbites) +20 |
+| Forbidden Lore (Cults) +20 | 100 | Skill | Forbidden Lore (Cults) +10 |
+| Forbidden Lore (Heresy) +20 | 100 | Skill | Forbidden Lore (Heresy) +10 |
+| Forbidden Lore (Inquisition) +20 | 100 | Skill | Forbidden Lore (Inquisition) +10 |
+| Forbidden Lore (Mutants) +20 | 100 | Skill | Forbidden Lore (Mutants) +10 |
+| Scholastic Lore (Tactica Imperialis) +20 | 100 | Skill | Scholastic Lore (Tactica Imperialis) +10 |
+| [Mental Fortress](../talents/mental-fortress.md) | 100 | Talent | WP 50, Strong Minded |
+| [Peer (Nobility)](../talents/peer.md) | 100 | Talent | Fel 30 |
+| Command +20 | 200 | Skill | Command +10 |
+| [Exotic Weapon Training (Web Pistol)](../talents/exotic-weapon-training.md) | 200 | Talent | — |
+| [Quick Draw](../talents/quick-draw.md) | 200 | Talent | — |
+| [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
+| [Talented (Command)](../talents/talented.md) | 200 | Talent | Command |
+| Concealment | 300 | Skill | — |
+| Forbidden Lore (Archeotech) +10 | 300 | Skill | Forbidden Lore (Archeotech) |
+| [Peer (Adeptus Arbites)](../talents/peer.md) | 300 | Talent | Fel 30 |
+| [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
+| Unnatural Intelligence | 500 | — | — |
+
+_Source: DH1 Core Rulebook, p. 46–50_

@@ -2411,9 +2411,8 @@
     {
      "Advance": "Secret Tongue (Administratum)",
      "Cost": "300",
-     "Type": "Common Lore (Administratum), S",
-     "Prerequisites": "Peer (Government)",
-     "check": true
+     "Type": "S",
+     "Prerequisites": "Common Lore (Administratum), Peer (Government)"
     },
     {
      "Advance": "Counter Attack",
@@ -4267,7 +4266,7 @@
   {
    "page": 61,
    "kind": "advances",
-   "title": "Imperator- Advances",
+   "title": "Imperator-Mortis Advances",
    "rows": [
     {
      "Advance": "Acrobatics +20",
@@ -4340,7 +4339,7 @@
   {
    "page": 62,
    "kind": "advances",
-   "title": "Assassin Advances",
+   "title": "Assassin at Marque Advances",
    "rows": [
     {
      "Advance": "Search +20",
@@ -4437,7 +4436,7 @@
   {
    "page": 62,
    "kind": "advances",
-   "title": "Assassin Advances",
+   "title": "Assassin Palatine Advances",
    "rows": [
     {
      "Advance": "Disguise +20",
@@ -4707,7 +4706,7 @@
   {
    "page": 64,
    "kind": "advances",
-   "title": "Advances",
+   "title": "Initiate Advances",
    "rows": [
     {
      "Advance": "Barter",
@@ -7221,7 +7220,7 @@
   {
    "page": 73,
    "kind": "advances",
-   "title": "Advances",
+   "title": "Marksman Advances",
    "rows": [
     {
      "Advance": "Survival +20",
@@ -7982,7 +7981,7 @@
   {
    "page": 77,
    "kind": "advances",
-   "title": "Savant- Advances",
+   "title": "Savant-Warrant Advances",
    "rows": [
     {
      "Advance": "Carouse +10",
@@ -8368,7 +8367,7 @@
   {
    "page": 78,
    "kind": "advances",
-   "title": "Scholar Advances",
+   "title": "Scholar Medicae Advances",
    "rows": [
     {
      "Advance": "Awareness +20",
@@ -8561,7 +8560,7 @@
   {
    "page": 79,
    "kind": "advances",
-   "title": "Scholar Advances",
+   "title": "Scholar Materium Advances",
    "rows": [
     {
      "Advance": "Chem-Use +10",
@@ -8736,7 +8735,7 @@
   {
    "page": 79,
    "kind": "advances",
-   "title": "Lieutenant- Advances",
+   "title": "Lieutenant-Savant Advances",
    "rows": [
     {
      "Advance": "Barter +10",
@@ -8947,7 +8946,7 @@
   {
    "page": 80,
    "kind": "advances",
-   "title": "Scholar Advances",
+   "title": "Scholar Arcanum Advances",
    "rows": [
     {
      "Advance": "Blather +10",
@@ -9297,7 +9296,7 @@
   {
    "page": 81,
    "kind": "advances",
-   "title": "Scholar Advances",
+   "title": "Scholar Obscurus Advances",
    "rows": [
     {
      "Advance": "Ciphers (Occult) +20",
@@ -9466,7 +9465,7 @@
   {
    "page": 81,
    "kind": "advances",
-   "title": "Scholar Advances",
+   "title": "Scholar Empyrean Advances",
    "rows": [
     {
      "Advance": "Blather +20",
@@ -9665,7 +9664,7 @@
   {
    "page": 82,
    "kind": "advances",
-   "title": "Preceptor- Advances",
+   "title": "Preceptor-Savant Advances",
    "rows": [
     {
      "Advance": "Ciphers (War Cant) +20",
@@ -11660,7 +11659,7 @@
   {
    "page": 91,
    "kind": "advances",
-   "title": "Mech-Wright Advance Scheme",
+   "title": "Mech-Wright Advances",
    "rows": [
     {
      "Advance": "Common Lore (Tech) +10",
@@ -11799,7 +11798,7 @@
   {
    "page": 91,
    "kind": "advances",
-   "title": "Electro-Priest Advance Scheme",
+   "title": "Electro-Priest Advances",
    "rows": [
     {
      "Advance": "Common Lore (Machine Cult) +10",
