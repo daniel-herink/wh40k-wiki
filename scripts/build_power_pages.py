@@ -1,0 +1,347 @@
+#!/usr/bin/env python3
+"""build_power_pages.py -- entities/psychic-powers/SLUG.md (one page per psychic power, all game lines on it) and
+entities/psychic-disciplines/SLUG.md (one index page per discipline).
+
+DISCIPLINES says where each book prints a discipline. A power is a heading followed by its stat line. Tables that the page
+layout tore apart are typed in data/power_tables.json; the torn pieces are skipped (JUNK, SKIP).
+
+Usage: python scripts/build_power_pages.py --manifest data/extraction_manifest.json --raw-dir raw --out entities
+"""
+import argparse
+import datetime as dt
+import json
+import re
+import shutil
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build_item_pages import LINE_NAMES, LINE_ORDER, LINE_SHORT, md_cell, slugify, source_label  # noqa: E402
+from build_talent_pages import key, title as nice, whole_sentences  # noqa: E402
+from page_io import snapshot, write_page  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+# discipline -> [(book, first page, heading it starts at, last page, heading it ends before)]
+DISCIPLINES = {
+    "Telepathy": [("dh1-core-rulebook", 179, "telepathy", 181, None),
+                  ("rt-corerulebook", 163, "thetelepathydiscipline", 168, None),
+                  ("dw-corerulebook", 191, "telepathypowers", 192, None),
+                  ("bc-core-rulebook", 224, "telepathy", 226, "telekinesis"),
+                  ("ow-core-rulebook", 238, "telepathy", 239, None),
+                  ("dh2-core-rulebook", 213, "telepathy", 215, None)],
+}
+# where a book describes the discipline, if not under the heading above: (page, heading)
+ABOUT = {("dw-corerulebook", "Telepathy"): (190, "telepathydiscipline")}
+# who may take the powers: (book, discipline or None for all) -> text. Taken from the book's own psychic powers chapter.
+ACCESS = {
+    "dh1-core-rulebook": "Psykers who know the {d} Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (p. 122).",
+    "rt-corerulebook": "Psykers with the {d} Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (p. 160).",
+    "dw-corerulebook": "Librarians of any Chapter (p. 190).",
+    "bc-core-rulebook": "Any psyker, whatever his species or allegiance (p. 213).",
+    "ow-core-rulebook": "Sanctioned Psykers only (p. 224).",
+    "dh2-core-rulebook": "Any character with a psy rating of 1 or higher who can reach the power in the {d} tree (p. 200).",
+}
+ACCESS_POWER = {("rt-corerulebook", "Astral Telepathy"): "Astropaths only (soul-bound to the Emperor); free (p. 163)."}
+# paragraphs that belong to no power: pieces of tables and of the DH2 discipline tree
+JUNK = re.compile(r"Table \d+\s*[–-]\s*\d+:|<!--|Name (?:Threshold|Focus)|Time$|[A-Z][\w ]+ \d+ (?:Half|Full|Free) Action (?:Yes|No)$|Rounds of Contact|"
+                  r"Degrees of Effect|Astrotelepathy Range$|psyChiC bolT|rng |speCial:")
+SKIP = {
+    "rt-corerulebook": {164: ["† ††", "Instant Orbit", "† This is", "†† This", "effect this."],
+                        165: ["The psyker makes initial", "Round ", "Now the psyker", "The psyker can now", "The psyker now gains", "The psyker may plunder"],
+                        167: ["The psyker can shroud", "The psyker can now", "4 (Sculpt", "In addition to his other"]},
+    "bc-core-rulebook": {224: ["The psyker makes initial", "The psyker can now sense", "The psyker can now sort", "Three –", "Four –", "The psyker gains detailed",
+                               "The psyker may plunder"]},
+}
+# a page with a drawn tree: only these paragraphs are text
+ONLY = {("dh2-core-rulebook", 214): ["#### PsyChiC shriek", "Drawing a deep", "Prerequisite: Psy rating 3", "Action: Half Action", "Focus Power: Challenging"]}
+# a paragraph printed under the wrong heading: (book, page, start) -> heading it belongs to
+MOVE = {("rt-corerulebook", 164, "Astropathic relays are"): "astropathicrelays"}
+RENAME = {"Basic Technique: Thought Sending": "Thought Sending", "Special Power: Astral Telepathy": "Astral Telepathy"}
+LABELS = [("alias", r"Alternate Names?"), ("value", r"Value"), ("prerequisites", r"Prerequisites?"), ("threshold", r"Threshold"),
+          ("action", r"Focus Time|Activation Time|Action"), ("test", r"Focus Power Test|Focus Power"), ("opposed", r"Opposed"),
+          ("range", r"Range"), ("sustained", r"Sustained|Sustain|Maintainable"), ("subtype", r"Subtype"), ("scale", r"Power Scale"),
+          ("trees", r"Technique Trees"), ("text", r"Description|Effects?")]
+LABEL_RE = re.compile(r"(?<![\w])(?:" + "|".join(f"(?P<{n}>{p})" for n, p in LABELS) + r"):\s*")
+# the value of the last label runs into the text: what a value can look like
+LAST = {"range": r"(?:You|Self|Touch|\d+ ?k?m(?:/Willpower Bonus)?(?: x Psy Rating)?)(?=\s+[A-Z])", "test": r"(?:None|No|(?:Opposed )?Willpower)(?=\s+[A-Z])",
+        "action": r"(?:Half|Full|Free) Action", "sustained": r"(?:Yes|No)"}
+
+
+def paragraphs(raw, rec):
+    md = (raw / rec["line"] / rec["slug"] / f"{rec['slug']}-full.md").read_text()
+    return [(int(p), x.strip()) for p, b in re.findall(r"(?s)<!-- page (\d+) -->(.*?)(?=<!-- page \d+ -->|\Z)", md) for x in b.split("\n\n") if x.strip()]
+
+
+def section(paras, slug, first, start, last, stop):
+    """The discipline's paragraphs, junk and torn tables taken out, misplaced paragraphs moved."""
+    out, on, moved = [], False, []
+    for p, x in paras:
+        if p < first or p > last:
+            continue
+        head = key(x) if x.startswith("#") else None
+        if not on:
+            on = head == start
+            if not on:
+                continue
+        elif stop and head == stop:
+            break
+        only = ONLY.get((slug, p))
+        if only is not None and not any(x.startswith(s) for s in only) or JUNK.match(x) or x.startswith("|") \
+                or any(x.startswith(s) for s in SKIP.get(slug, {}).get(p, [])):
+            continue
+        to = next((h for (b, q, s), h in MOVE.items() if (b, q) == (slug, p) and x.startswith(s)), None)
+        moved.append((to, p, x)) if to else out.append((p, x))
+    for to, p, x in moved:
+        n = next(n for n, (_, y) in enumerate(out) if y.startswith("#") and key(y) == to)
+        out.insert(n + 1, (p, x))
+    return out
+
+
+def parse(body):
+    """(fields, [text paragraphs]) of one entry, or None if there is no stat line in it."""
+    fields, text = {}, []
+    for x in body:
+        ms = [m for m in LABEL_RE.finditer(x)]
+        if "text" in fields or not ms or not fields and not re.search(r"(?i)(?:range|sustain\w*|focus power(?: test)?|value|action):", x):
+            text.append(x)
+            continue
+        if "range" in fields and ms[0].start() > 0:           # a colon inside the running text
+            text.append(x)
+            continue
+        names = [m.lastgroup for m in ms]                     # a label that comes twice is running text the second time
+        ms = ms[:next((i for i, n in enumerate(names) if n in names[:i]), len(ms))]
+        if ms[0].start() > 0:                                 # DH2: a sentence of colour, then "Value: 200 xp"
+            text.append(x[:ms[0].start()].strip())
+        for m, n in zip(ms, ms[1:] + [None]):
+            name, v = m.lastgroup, x[m.end():n.start() if n else len(x)].strip()
+            if name == "text":
+                text.append(x[m.end():].strip())
+                fields["text"] = True
+                break
+            if n is None and name in LAST:
+                k = re.match(LAST[name], v)
+                if k and v[k.end():].strip():
+                    text.append(v[k.end():].strip())
+                    v = k[0]
+            fields[name] = v.rstrip(".").strip()
+    return ({k: v for k, v in fields.items() if k != "text"}, text) if len(set(fields) - {"text"}) >= 2 else None
+
+
+# a list the two-column layout ran together: (book, heading) -> its text
+RETYPED = {("dw-corerulebook", "Starting Psychic Powers"): [
+    "A Rank 1 Librarian begins play with any three Psychic Powers chosen from the following list:", "- Augury", "- Avenger", "- Inspire", "- Iron Arm", "- Reading",
+    "- Short-Range Telepathy", "- Smite", "These powers are gained as part of character creation and do not the cost the Librarian any Experience Points to acquire."]}
+# DH2 prints which power opens which only as a drawing
+TREE_NOTE = {"dh2-core-rulebook": "The book draws the {d} tree as a picture (p. {p}). Its connecting lines are not transcribed here, so check the book for which power opens which."}
+TREE_PAGE = {("dh2-core-rulebook", "Telepathy"): 214}
+
+
+def spaced(text):
+    """Blank line after each paragraph, none between list items."""
+    out = []
+    for n, t in enumerate(text):
+        out.append(t)
+        if not (t.startswith("- ") and n + 1 < len(text) and text[n + 1].startswith("- ")):
+            out.append("")
+    return out
+
+
+def rounds(text):
+    """'Round 1 (Contact) Information: ...', '• Thought Reading: ...', 'One Success: ...' on lines of their own."""
+    out = []
+    for t in text:
+        t = re.sub(r"\s*(Round \d) \(([^)]*)\)\s*(?:Information: )?", r"\n- **\1 (\2):** ", t)
+        t = re.sub(r"\s*• ([A-Z][\w ]+): ", r"\n- **\1:** ", t)
+        t = re.sub(r"\s*((?:One|Two|Three|Four or More) Success(?:es)?): ", r"\n- **\1:** ", t)
+        t = re.sub(r"^(Overbleed|Major Reprogramming):", r"**\1:**", t)
+        t = re.sub(r" (The Danger of Paradox):", r"\n\n**\1:**", t)
+        out += [z.strip() for z in t.split("\n") if z.strip()]
+    return out
+
+
+def collect(args, meta, tables):
+    powers, about, extra, seen_tables = {}, {}, {}, set()
+    for disc, books in DISCIPLINES.items():
+        for slug, first, start, last, stop in books:
+            rec = meta[slug]
+            paras = paragraphs(args.raw_dir, rec)
+            sec = section(paras, slug, first, start, last, stop)
+            heads = [n for n, (_, x) in enumerate(sec) if x.startswith("#")] + [len(sec)]
+            basic = None
+            for a, b in zip(heads, heads[1:]):
+                page, name = sec[a][0], nice(RENAME.get(sec[a][1].lstrip("# "), sec[a][1].lstrip("# ")))
+                name = RENAME.get(name, name)
+                body = [x for _, x in sec[a + 1:b]]
+                got = parse(whole(body)) if a else None
+                if a == 0 or key(name) == key(disc) and key(sec[a][1]) == start and not got:
+                    if slug == "rt-corerulebook":              # the discipline's own stat line is that of its basic technique
+                        basic = parse(body)[0]
+                    elif body:
+                        about.setdefault(disc, []).append((slug, page, whole(body)))
+                    continue
+                if name == "Thought Sending" and basic:
+                    got = ({k: v for k, v in basic.items() if k != "trees"}, whole(body))
+                    got[1].append("**Power Scale:** " + got[0].pop("scale") + ".")
+                    got[0]["value"] = "with the Discipline"
+                if not got:
+                    if body:
+                        extra.setdefault(disc, []).append((slug, page, name, RETYPED.get((slug, name)) or rounds(whole(body))))
+                    continue
+                f, text = got
+                app = {"line": rec["line"], "slug": slug, "page": page, "authority": rec["authority"], "priority": rec["priority"], "printed": name,
+                       "discipline": disc, "text": rounds(whole_sentences(text)), "tables": [], **f}
+                for k, t in tables.items():
+                    if k == f"{slug}|{name}":
+                        seen_tables.add(k)
+                        app["tables"] = t
+                powers.setdefault(key(name), {"name": name, "apps": []})["apps"].append(app)
+            for (b2, d2), (page, h) in ABOUT.items():
+                if (b2, d2) == (slug, disc):
+                    n = next(n for n, (p, x) in enumerate(paras) if p == page and x.startswith("#") and key(x) == h)
+                    about.setdefault(disc, []).append((slug, page, [paras[n + 1][1]]))
+    left = {k for k in tables if k != "_comment" and "|" in k and not k.endswith("|*")} - seen_tables
+    if left:
+        raise SystemExit(f"power_tables.json: no such power: {sorted(left)}")
+    return powers, about, extra
+
+
+def whole(body):
+    """Rejoin sentences cut by a column or page break; label lines stay apart."""
+    out = []
+    for x in body:
+        if out and not re.search(r"[.!?:;)”’\"|]$", out[-1]) and not LABEL_RE.match(x) and not LABEL_RE.match(out[-1]):
+            out[-1] += " " + x
+        elif out and not re.search(r"[.!?:;)”’\"|]$", out[-1]) and re.match(r"[a-z]", x):
+            out[-1] += " " + x
+        else:
+            out.append(x)
+    return out
+
+
+def fill(app, facts):
+    """Values a book prints in its overview table and not in the entry."""
+    for k, v in facts.get(f"{app['slug']}|{app['printed']}", {}).items():
+        app.setdefault(k, v)
+
+
+def table_md(t):
+    return [f"**{t['caption']}**", "", "| " + " | ".join(t["header"]) + " |", "|" + "---|" * len(t["header"])] \
+        + ["| " + " | ".join(r) + " |" for r in t["rows"]] + [""] + [x for n in t.get("notes", []) for x in (n, "")]
+
+
+class Linker:
+    def __init__(self, out, powers):
+        self.t = {}
+        for f in sorted((out / "talents").glob("*.md")):
+            self.t[key(json.loads(re.search(r"(?m)^title: (.*)$", f.read_text())[1]))] = f"../talents/{f.name}"
+        self.t |= {k: f"{p['slug']}.md" for k, p in powers.items()}
+
+    def __call__(self, v):
+        def one(s):
+            for k in (key(s), key(re.sub(r"\s*\(.*", "", s))):
+                if k in self.t and not re.search(r"\d", s):
+                    return f"[{s}]({self.t[k]})"
+            return s
+        return ", ".join(one(x.strip()) for x in v.split(",")) if v else "—"
+
+
+def test_of(a):
+    if a.get("threshold"):
+        return f"Threshold {a['threshold']}"
+    if a.get("opposed"):
+        return {"Yes": "Opposed", "No": "Not opposed"}[a["opposed"]]
+    return re.sub(r"\b(Test|test)\b", "", a.get("test", "—")).strip() or "—"
+
+
+def cost_of(a):
+    v = re.sub(r"\s*xp$", "", a.get("value", ""), flags=re.I)
+    return v.split(" (")[0] if v else "—"
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--manifest", type=Path, required=True)
+    ap.add_argument("--raw-dir", type=Path, required=True)
+    ap.add_argument("--out", type=Path, required=True)
+    args = ap.parse_args()
+    meta = {r["slug"]: r for r in json.loads(args.manifest.read_text())}
+    data = json.loads((ROOT / "data/power_tables.json").read_text())
+    tables, facts = data["tables"], data["facts"]
+    powers, about, extra = collect(args, meta, tables)
+    dirs = [args.out / "psychic-powers", args.out / "psychic-disciplines"]
+    previous = snapshot(dirs)
+    for d in dirs:
+        shutil.rmtree(d, ignore_errors=True)
+    taken = {f.stem for f in args.out.rglob("*.md")} | {slugify(d) for d in DISCIPLINES}
+    today = dt.date.today().isoformat()
+    for p in powers.values():
+        p["slug"] = slugify(p["name"]) + ("-power" if slugify(p["name"]) in taken else "")
+        for a in p["apps"]:
+            fill(a, facts)
+        p["apps"].sort(key=lambda a: (LINE_ORDER.index(a["line"]), a["priority"], a["page"]))
+    link = Linker(args.out, powers)
+    lab = lambda a: source_label(a, meta)                                                   # noqa: E731
+    access = lambda a: ACCESS_POWER.get((a["slug"], a["printed"])) or ACCESS[a["slug"]].format(d=a["discipline"])      # noqa: E731
+    for p in powers.values():
+        apps = p["apps"]
+        lines = [x for x in LINE_ORDER if any(a["line"] == x for a in apps)]
+        discs = list(dict.fromkeys(a["discipline"] for a in apps))
+        alias = list(dict.fromkeys(n.strip() for a in apps for n in a.get("alias", "").split(",") if n.strip()))
+        out = ["---", f"title: {json.dumps(p['name'], ensure_ascii=False)}", f"slug: {p['slug']}", "type: psychic-power", f"created: {today}", f"updated: {today}",
+               f"lines: [{', '.join(lines)}]", f"tags: [{', '.join(['psychic-power'] + [slugify(d) for d in discs] + ['line-' + x for x in lines])}]", "sources:"]
+        out += [f'  - "{a["line"]}/{a["slug"]} p{a["page"]}"' for a in apps]
+        if alias:
+            out.append("aliases: [" + ", ".join(json.dumps(x, ensure_ascii=False) for x in alias) + "]")
+        out += ["---", "", f"# {p['name']}", "", "Discipline: " + ", ".join(f"[{d}](../psychic-disciplines/{slugify(d)}.md)" for d in discs), ""]
+        out += ["## Stats by game line", "", "| Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |", "|" + "---|" * 10]
+        for a in apps:
+            cells = [lab(a), str(a["page"]), a["authority"], cost_of(a), link(re.sub(r"^None$", "", a.get("prerequisites", ""))), a.get("action", "—"), test_of(a),
+                     a.get("range", "—"), a.get("sustained", "—"), a.get("subtype", "—")]
+            out.append("| " + " | ".join(md_cell(c) for c in cells) + " |")
+        out += ["", "## Who can take it", ""] + [f"- **{LINE_SHORT[a['line']]}:** {access(a)}" for a in apps] + ["", "## Rules text", ""]
+        for a in apps:
+            out += [f"### {LINE_NAMES[a['line']]}", ""]
+            out += spaced(a["text"])
+            for t in a["tables"]:
+                out += table_md(t)
+            if a.get("alias"):
+                out += [f"Also known as: {a['alias']}.", ""]
+            out += [f"_Source: {lab(a)}, p. {a['page']}_", ""]
+        f = dirs[0] / f"{p['slug']}.md"
+        write_page(f, "\n".join(out).rstrip() + "\n", previous.get(f))
+    for disc, books in DISCIPLINES.items():
+        mine = sorted((p for p in powers.values() if any(a["discipline"] == disc for a in p["apps"])), key=lambda p: p["name"])
+        lines = [x for x in LINE_ORDER if any(a["line"] == x for p in mine for a in p["apps"])]
+        slug = slugify(disc)
+        out = ["---", f"title: {json.dumps(disc)}", f"slug: {slug}", "type: psychic-discipline", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]",
+               f"tags: [{', '.join(['psychic-discipline'] + ['line-' + x for x in lines])}]", "sources:"] + [f'  - "{meta[b[0]]["line"]}/{b[0]} p{b[1]}"' for b in books]
+        out += ["---", "", f"# {disc}", "", f"{len(mine)} powers in {len(lines)} game lines. A number is the xp cost; DH1 has no cost per power, so its column gives the Threshold (T).", "",
+                "## Powers", "", "| Power | " + " | ".join(LINE_SHORT[x] for x in lines) + " |", "|" + "---|" * (len(lines) + 1)]
+        for p in mine:
+            row = []
+            for x in lines:
+                a = next((a for a in p["apps"] if a["line"] == x), None)
+                row.append("" if not a else f"T {a['threshold']}" if a.get("threshold") else cost_of(a) if cost_of(a)[0].isdigit() else {"with the Discipline": "basic"}.get(a["value"], cost_of(a).lower()))
+            out.append(f"| [{p['name']}](../psychic-powers/{p['slug']}.md) | " + " | ".join(row) + " |")
+        out += ["", "## Who can take them", ""] + [f"- **{LINE_SHORT[meta[b[0]]['line']]}:** {ACCESS[b[0]].format(d=disc)}" for b in books] + [""]
+        for (b2, d2), q in TREE_PAGE.items():
+            if d2 == disc:
+                out += [TREE_NOTE[b2].format(d=disc, p=q), ""]
+        out += ["## Description by game line", ""]
+        last = None
+        for slug2, page, body in sorted(about.get(disc, []), key=lambda t: (LINE_ORDER.index(meta[t[0]]["line"]), t[1])):
+            out += ([] if slug2 == last else [f"### {LINE_NAMES[meta[slug2]['line']]}", ""]) + [z for t in body for z in (t, "")] + [f"_Source: {lab({'slug': slug2, 'line': meta[slug2]['line']})}, p. {page}_", ""]
+            last = slug2
+        for slug2, page, name, body in extra.get(disc, []):
+            out += [f"## {name} ({LINE_SHORT[meta[slug2]['line']]})", ""] + spaced(body)
+            for t in tables.get(f"{slug2}|{name}|*", []):
+                out += table_md(t)
+            out += [f"_Source: {lab({'slug': slug2, 'line': meta[slug2]['line']})}, p. {page}_", ""]
+        f = dirs[1] / f"{slug}.md"
+        write_page(f, "\n".join(out).rstrip() + "\n", previous.get(f))
+    print(f"{len(powers)} power pages from {sum(len(p['apps']) for p in powers.values())} entries, {len(DISCIPLINES)} discipline pages")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,425 @@
+{
+ "_comment": "For scripts/build_power_pages.py. tables: tables the page layout tore apart, 'BOOK|Power' ('BOOK|Heading|*' for a discipline page). facts: values printed only in a book's overview table.",
+ "tables": {
+  "rt-corerulebook|Astral Telepathy": [
+   {
+    "caption": "Table 6–5: Astrotelepathic Signals",
+    "header": [
+     "Time",
+     "Distance",
+     "Required Psy Rating†",
+     "Base Difficulty††"
+    ],
+    "rows": [
+     [
+      "Instant",
+      "Orbit",
+      "2",
+      "Routine (+20)"
+     ],
+     [
+      "1d5 Rounds",
+      "Nearby Solar",
+      "2",
+      "Ordinary (+10)"
+     ],
+     [
+      "1d10 Rounds",
+      "Distant Solar",
+      "3",
+      "Challenging (+0)"
+     ],
+     [
+      "1d10 Minutes",
+      "Nearby System",
+      "6",
+      "Difficult (–10)"
+     ],
+     [
+      "1d5 Hours",
+      "Sub Sector",
+      "10",
+      "Hard (–20)"
+     ],
+     [
+      "1d5 Weeks",
+      "Sector",
+      "15",
+      "Very Hard (–30)"
+     ],
+     [
+      "1d5 Months",
+      "Segmentum",
+      "18",
+      "Very Hard (–30)"
+     ]
+    ],
+    "notes": [
+     "† This is the minimum Psy Rating required to send a signal this distance, including any boosting effect for the presence of an Astropathic Choir, etc.",
+     "†† This is the basic difficulty for a test needed to transmit or receive a message at this distance; prevailing difficulties such as Warp Storms can adversely effect this."
+    ]
+   }
+  ],
+  "rt-corerulebook|Mind Probe": [
+   {
+    "caption": "Table 6–6: Mind Probe",
+    "header": [
+     "Round",
+     "Information"
+    ],
+    "rows": [
+     [
+      "Round One (Contact)",
+      "The psyker makes initial contact, and learns basic information about the target such as his name, mood, Insanity level, and the state of his physical health."
+     ],
+     [
+      "Round Two (Surface Thoughts)",
+      "Now the psyker can sense the thoughts uppermost in the target’s mind, such as immediate fears/concerns, conscious lies, etc. The target’s Corruption level is also now known to the psyker."
+     ],
+     [
+      "Round Three (Short Term Memory)",
+      "The psyker can now sort through the target’s memories over the last 12 hours. Less casual information the subject may keep as secrets—such as simple passwords or recent experiences he might wish to hide—may also be available at this level."
+     ],
+     [
+      "Round Four (Subconscious)",
+      "The psyker now gains detailed information about people, places, or objects that the target considers as important and how they relate to each other. The target’s beliefs, motivations and personal goals are known, as any contacts or complicated hidden ciphers. The psyker is also aware of the pivotal moments in the target’s life."
+     ],
+     [
+      "Round Five (Broken)",
+      "The psyker may plunder the target’s mind at will. Any information contained in the target’s psyche is an open book for the psyker. The psyker can also use this technique to identify implanted memories or personalities."
+     ]
+    ]
+   }
+  ],
+  "rt-corerulebook|Reprogram": [
+   {
+    "caption": "Table 6–8: Reprogram",
+    "header": [
+     "Degrees of Success",
+     "Effect"
+    ],
+    "rows": [
+     [
+      "1 (Sow Confusion)",
+      "The psyker can shroud a single event or memory in the subject’s mind in doubt and mental fog, inflicting a –20 penalty to his recall of facts concerning it."
+     ],
+     [
+      "2 (Implant Falsehood)",
+      "The psyker can now implant simple information like a false face on a killer in a witness’s mind, a false pass code, or any other single sentence’s worth of knowledge the subject will now recall as fact."
+     ],
+     [
+      "3 (Rewritten History)",
+      "The psyker can now alter a single event or series of events in the subject’s recent memories to his specification. The subject will now earnestly believe this ‘new’ version of events to be the truth."
+     ],
+     [
+      "4 (Sculpt Synapses)",
+      "The psyker can now supplant a single major long term memory or obliterate it entirely, affecting potentially the perception of an entire sequence of events in the subject’s lives, and perhaps influencing the subject’s personality in the process. This also inflicts 1D5 Insanity Points on the subject."
+     ],
+     [
+      "5+ (Psychic Block)",
+      "In addition to his other workings, the psyker can put in place a basic psychic block that grants the target a +10 bonus to his Willpower Test when resisting Mind Probes. This also conceals the psyker’s tampering."
+     ]
+    ]
+   }
+  ],
+  "bc-core-rulebook|Mind Probe": [
+   {
+    "caption": "Table 6–4: Mind Probe",
+    "header": [
+     "Rounds of Contact",
+     "Information Learned"
+    ],
+    "rows": [
+     [
+      "One – Initial Contact",
+      "The psyker makes initial contact, and learns basic information about the target, such as his name, mood, and his approximate state of physical and mental health."
+     ],
+     [
+      "Two – Surface Thoughts",
+      "The psyker can now sense the thoughts foremost in the target’s mind, such as immediate fears and concerns, conscious lies, and so forth. The target’s Corruption level is also now known to the psyker."
+     ],
+     [
+      "Three – Short Term Memory",
+      "The psyker can now sort through the target’s most recent memories, covering the last twelve hours or since the target last slept. Less casual information the target may be keeping secrets—such as simple passwords or recent experiences he might wish to hide—may also be found at this level. The target’s Infamy characteristic, if any, is also now known to the psyker."
+     ],
+     [
+      "Four – Subconscious",
+      "The psyker gains detailed knowledge of people, places and/or objects that the target considers as important and how they relate to each other. The target’s beliefs, motivations and personal goals are revealed, as are any contacts or complicated hidden ciphers. The psyker is also aware of the pivotal moments in the target’s life."
+     ],
+     [
+      "Five – Broken Mind",
+      "The psyker may plunder the target’s mind at will. Any information contained in the target’s psyche is an open book for the psyker. The psyker can also identify implanted memories or personalities."
+     ]
+    ]
+   }
+  ],
+  "dh2-core-rulebook|Psychic Shriek": [
+   {
+    "caption": "Psychic Bolt: Psychic Shriek",
+    "header": [
+     "Range",
+     "Damage",
+     "Pen",
+     "Special"
+    ],
+    "rows": [
+     [
+      "10m x PR",
+      "1d10+2+2xPR (X)",
+      "0",
+      "Concussive (1)"
+     ]
+    ]
+   }
+  ],
+  "dw-corerulebook|Astrotelepathy": [
+   {
+    "caption": "Astrotelepathy Range",
+    "header": [
+     "Psy Rating",
+     "Result"
+    ],
+    "rows": [
+     [
+      "Psy Rating 1–3",
+      "The message can reach out to a recipient in the same system."
+     ],
+     [
+      "Psy Rating 4–6",
+      "The message can reach out to a recipient in the same sub-sector."
+     ],
+     [
+      "Psy Rating 7–9",
+      "The message can reach out to a recipient in the same sector."
+     ],
+     [
+      "Psy Rating 10+",
+      "The message can reach out to a recipient in an adjacent sector."
+     ]
+    ]
+   }
+  ],
+  "dw-corerulebook|Mind Probe": [
+   {
+    "caption": "Table 6–4: Mind Probe",
+    "header": [
+     "PR",
+     "Results"
+    ],
+    "rows": [
+     [
+      "1–3",
+      "The psyker makes initial contact and learns basic information about the target such as his name, mood, Insanity level, and the state of his physical health."
+     ],
+     [
+      "4–5",
+      "As above, plus the psyker can sense the thoughts uppermost in the target’s mind such as immediate fears/concerns, conscious lies, etc. The psyker also learns the target’s Corruption Level."
+     ],
+     [
+      "6–7",
+      "As all the above, plus the psyker can sort through the target’s memories over the last 12 hours. The psyker can also glean less casual information that the subject hides, such as simple passwords or recent secret experiences."
+     ],
+     [
+      "8–9",
+      "As all the above, plus the psyker gains detailed information about people, places or objects that the target considers important, as well as how these all relate to each other. The psyker learns about the target’s beliefs, motivations, and personal goals, as well as any contacts or complicated hidden ciphers the target might know about. The psyker also becomes aware of the pivotal moments in the target’s life."
+     ],
+     [
+      "10+",
+      "As all the above, plus the psyker may plunder the target’s mind at will. Any information contained in the target’s psyche is an open book for the psyker. The psyker can also use this technique to break down implanted memories or personalities within the"
+     ]
+    ],
+    "notes": [
+     "The last sentence stops at \"within the\" in the printed book."
+    ]
+   }
+  ],
+  "dw-corerulebook|Mind Scan": [
+   {
+    "caption": "Table 6–5: Mind Scan",
+    "header": [
+     "PR",
+     "Results"
+    ],
+    "rows": [
+     [
+      "1–2",
+      "The psyker gains a crude impression of the number of conscious minds within range of the power, and their general position in relation to him."
+     ],
+     [
+      "3–4",
+      "As above, plus the psyker knows the number, general location, and relative strength of conscious minds within range of the power, and can determine if these minds have any psychic ability."
+     ],
+     [
+      "5–7",
+      "As all the above, plus the psyker may attempt to initiate telepathic communication with any of the minds he has discerned."
+     ],
+     [
+      "8+",
+      "As all the above, plus the psyker may attempt to carry out a Mind Probe on one of the minds he has contacted."
+     ]
+    ]
+   }
+  ],
+  "rt-corerulebook|Astropathic Relays|*": [
+   {
+    "caption": "Table 6–5: Astrotelepathic Signals",
+    "header": [
+     "Time",
+     "Distance",
+     "Required Psy Rating†",
+     "Base Difficulty††"
+    ],
+    "rows": [
+     [
+      "Instant",
+      "Orbit",
+      "2",
+      "Routine (+20)"
+     ],
+     [
+      "1d5 Rounds",
+      "Nearby Solar",
+      "2",
+      "Ordinary (+10)"
+     ],
+     [
+      "1d10 Rounds",
+      "Distant Solar",
+      "3",
+      "Challenging (+0)"
+     ],
+     [
+      "1d10 Minutes",
+      "Nearby System",
+      "6",
+      "Difficult (–10)"
+     ],
+     [
+      "1d5 Hours",
+      "Sub Sector",
+      "10",
+      "Hard (–20)"
+     ],
+     [
+      "1d5 Weeks",
+      "Sector",
+      "15",
+      "Very Hard (–30)"
+     ],
+     [
+      "1d5 Months",
+      "Segmentum",
+      "18",
+      "Very Hard (–30)"
+     ]
+    ],
+    "notes": [
+     "† This is the minimum Psy Rating required to send a signal this distance, including any boosting effect for the presence of an Astropathic Choir, etc.",
+     "†† This is the basic difficulty for a test needed to transmit or receive a message at this distance; prevailing difficulties such as Warp Storms can adversely effect this."
+    ]
+   }
+  ]
+ },
+ "facts": {
+  "rt-corerulebook|Astral Telepathy": {
+   "action": "Varies",
+   "sustained": "No"
+  },
+  "rt-corerulebook|Short Range Telepathy": {
+   "action": "Half Action",
+   "sustained": "Yes"
+  },
+  "rt-corerulebook|Mind's Eye": {
+   "action": "N/A",
+   "sustained": "N/A"
+  },
+  "rt-corerulebook|Mind Link": {
+   "action": "Full Action",
+   "sustained": "Yes"
+  },
+  "rt-corerulebook|Mind Probe": {
+   "action": "Full Action",
+   "sustained": "Yes"
+  },
+  "rt-corerulebook|Terrify": {
+   "action": "Full Action",
+   "sustained": "Yes"
+  },
+  "rt-corerulebook|Mind Scan": {
+   "action": "Full Action",
+   "sustained": "Yes"
+  },
+  "rt-corerulebook|Mental Bond": {
+   "action": "N/A",
+   "sustained": "N/A"
+  },
+  "rt-corerulebook|Psychic Scream": {
+   "action": "Half Action",
+   "sustained": "No"
+  },
+  "rt-corerulebook|Inspire": {
+   "action": "Half Action",
+   "sustained": "Yes"
+  },
+  "rt-corerulebook|Delude": {
+   "action": "Half Action",
+   "sustained": "Yes"
+  },
+  "rt-corerulebook|Beastmaster": {
+   "action": "Half Action",
+   "sustained": "Yes"
+  },
+  "rt-corerulebook|Compel": {
+   "action": "Half Action",
+   "sustained": "No"
+  },
+  "rt-corerulebook|Sensory Deprivation": {
+   "action": "Half Action",
+   "sustained": "Yes"
+  },
+  "rt-corerulebook|Dominate": {
+   "action": "Half Action",
+   "sustained": "Yes"
+  },
+  "rt-corerulebook|Puppet Master": {
+   "action": "Full Action",
+   "sustained": "Yes"
+  },
+  "rt-corerulebook|Reprogram": {
+   "action": "Full Action",
+   "sustained": "Yes"
+  },
+  "dw-corerulebook|Astrotelepathy": {
+   "value": "500",
+   "prerequisites": "One or more Telepathic powers"
+  },
+  "dw-corerulebook|Compel": {
+   "value": "1000",
+   "prerequisites": "WP 40+"
+  },
+  "dw-corerulebook|Dominate": {
+   "value": "1000",
+   "prerequisites": "Compel, WP 50+"
+  },
+  "dw-corerulebook|Inspire": {
+   "value": "500",
+   "prerequisites": ""
+  },
+  "dw-corerulebook|Long-Range Telepathy": {
+   "value": "750",
+   "prerequisites": "WP 40+"
+  },
+  "dw-corerulebook|Mind Probe": {
+   "value": "750",
+   "prerequisites": "Mind Scan"
+  },
+  "dw-corerulebook|Mind Scan": {
+   "value": "500",
+   "prerequisites": "Long-range Telepathy"
+  },
+  "dw-corerulebook|Short-Range Telepathy": {
+   "value": "500",
+   "prerequisites": ""
+  }
+ }
+}
