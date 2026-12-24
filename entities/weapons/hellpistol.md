@@ -3,7 +3,7 @@ title: "Hellpistol"
 slug: hellpistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -60,7 +60,7 @@ _Source: OW Core Rulebook, p. 177_
 
 #### Dark Heresy (2nd ed.)
 
-Specialised variants of the standard las weapon design, hotshot weapons use stronger power packs that provide extra energy for each shot. High ranking military officers and elite forces such as the Militarum Tempestus use them frequently, but other Imperial agencies with sufficient means also favour the extra stopping power they provide against heretics and other threats. Hot-shot weapons use a 10 kg backpack power source rather than a standard plug-in pack, even for the smaller hot-shot pistol. Larger packs mean greater power behind each shot, but make reloading more impractical, which is a trade-offmost are willing to make. Hot-shot weapons can also be linked to larger backpacks for additional ammunition (see page 162). Hot-shot weapons do not benefit from the Las Weapon Variable Setting rules.
+Specialised variants of the standard las weapon design, hotshot weapons use stronger power packs that provide extra energy for each shot. High ranking military officers and elite forces such as the Militarum Tempestus use them frequently, but other Imperial agencies with sufficient means also favour the extra stopping power they provide against heretics and other threats. Hot-shot weapons use a 10 kg backpack power source rather than a standard plug-in pack, even for the smaller hot-shot pistol. Larger packs mean greater power behind each shot, but make reloading more impractical, which is a trade-off most are willing to make. Hot-shot weapons can also be linked to larger backpacks for additional ammunition (see page 162). Hot-shot weapons do not benefit from the Las Weapon Variable Setting rules.
 
 _Source: DH2 Core Rulebook, p. 155_
 

@@ -209,7 +209,7 @@ A forge world character starts with either the [Technical Knock](../talents/tech
 
 ### Life and background
 
-Skilled with machinery and commonly using the most advanced forms of technology known to the Imperium; surrounded ZLWK VDQFWLoHG WHFKQRORJ\ DQG RIWHQ JUDQWHG F\EHUQHWLFDOO\ augmented bodies, they manifest the Omnissiah's blessings.
+Skilled with machinery and commonly using the most advanced forms of technology known to the Imperium; surrounded with sanctified technology and often granted cybernetically augmented bodies, they manifest the Omnissiah's blessings.
 
 “Cease. You dishonour the machine spirit. Speak the litany first, and only then strike the siding so.”
 

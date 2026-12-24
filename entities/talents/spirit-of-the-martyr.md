@@ -3,7 +3,7 @@ title: "Spirit of the Martyr"
 slug: spirit-of-the-martyr
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, dh2]
 tags: [talent, faith-talent, line-dh1, line-dh2]
 sources:
@@ -30,7 +30,7 @@ _Source: DH1 Blood of Martyrs, p. 105_
 
 ### Dark Heresy (2nd ed.)
 
-The Battle Sister asks for the protection of the Emperor, that she might shrug of hideous strikes long enough to bring down justice on His foes. Even this brief prayer can grant seemingly miraculous resistance, as bullets ricochet of of her armour and mortal blows fall just short.
+The Battle Sister asks for the protection of the Emperor, that she might shrug off hideous strikes long enough to bring down justice on His foes. Even this brief prayer can grant seemingly miraculous resistance, as bullets ricochet off of her armour and mortal blows fall just short.
 
 Effect: As a free action, this character may spend a Fate point to gain additional Armour points on all locations equal to her Insanity bonus until the end of her next turn.
 

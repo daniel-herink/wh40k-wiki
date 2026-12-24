@@ -52,8 +52,16 @@ def columbus_gid_to_unicode(gid: int) -> str | None:
     return None
 
 
+# Caslon Antique (DH2 Core: summaries and captions on 16 pages): unicode - 29, and the two ligatures. Read off the pages.
+CASLON_FONT_RE = re.compile(r"^CaslonAntique(-Bold|-Italic)?$")
+
+
+def caslon_gid_to_unicode(gid: int) -> str | None:
+    return {0x6F: "ﬁ", 0x70: "ﬂ", 0x8B: "—"}.get(gid) or (chr(gid + 29) if 3 <= gid <= 97 else None)
+
+
 # (span font-name pattern, glyph id -> unicode)
-REPAIRS = [(TNR_FONT_RE, tnr_gid_to_unicode), (COLUMBUS_FONT_RE, columbus_gid_to_unicode)]
+REPAIRS = [(TNR_FONT_RE, tnr_gid_to_unicode), (COLUMBUS_FONT_RE, columbus_gid_to_unicode), (CASLON_FONT_RE, caslon_gid_to_unicode)]
 
 
 def _repair_for(font: str):
@@ -71,7 +79,34 @@ def _page_has_repairable_type0(page) -> bool:
     return False
 
 
+# DH2 Enemies Within: a ligature glyph is mapped to its last letter only ("fight" -> "ight"), but keeps its width. Widths
+# in units of the font size, measured over the book: i 0.23, fi 0.45, ffi 0.70; l 0.21, fl 0.46, ffl 0.70; f 0.25, ff 0.49.
+WIDE_FONT_RE = re.compile(r"^Berylium-Regular$")      # the body font only: heading fonts have other widths
+WIDE = {"i": ((0.60, "ﬃ"), (0.37, "ﬁ")), "l": ((0.60, "ﬄ"), (0.37, "ﬂ")), "f": ((0.40, "ﬀ"),)}
+
+
+def _restore_wide_ligatures(raw: dict) -> None:
+    for b in raw["blocks"]:
+        for l in b.get("lines", []):
+            for s in l["spans"]:
+                if not WIDE_FONT_RE.match(s["font"]) or abs(l["dir"][1]) > 0.01:
+                    continue
+                cs = s["chars"]
+                for c, n in zip(cs, cs[1:] + [None]):
+                    if c["c"] not in WIDE or n and n["bbox"][2] - n["bbox"][0] < 0.01:      # other books: the rest follows with no width
+                        continue
+                    w = (c["bbox"][2] - c["bbox"][0]) / s["size"]
+                    c["c"] = next((lig for least, lig in WIDE[c["c"]] if w >= least), c["c"])
+
+
 def page_rawdict(page, flags: int = fitz.TEXTFLAGS_TEXT) -> dict:
+    """The page's text with both repairs: unmapped glyph ids, and ligatures mapped to one letter."""
+    raw = _mapped_rawdict(page, flags)
+    _restore_wide_ligatures(raw)
+    return raw
+
+
+def _mapped_rawdict(page, flags: int) -> dict:
     """page.get_text("rawdict", flags) with unmapped glyph ids of known fonts translated (see docstring)."""
     raw = page.get_text("rawdict", flags=flags)
     if not (flags & fitz.TEXT_CID_FOR_UNKNOWN_UNICODE) or not _page_has_repairable_type0(page):

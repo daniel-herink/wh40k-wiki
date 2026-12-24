@@ -3,7 +3,7 @@ title: "Ammunition"
 slug: gear/ammunition
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, ammunition] 
 sources:
@@ -2312,7 +2312,7 @@ _Source: DW Core Rulebook, p. 161_
 
 ### Description
 
-Although rare on feudal worlds, armoured vehicles are common throughout the Imperium. This ammunition attempts to solve the inefectiveness of low-tech weapons against armour by itting small melta charges and magnetic clamps to the front of crossbow bolts. The results are dangerous anti-tank rounds, but ones that suffer from inaccuracy due to weight. Effect: A weapon using thermal bolts loses the Primitive and Accurate qualities (if it has them), but gains +1d10 Energy damage, penetration 6, and the Melta and Inaccurate qualities. These bolts weigh twice as much as regular crossbow bolts. Used With: Crossbows.
+Although rare on feudal worlds, armoured vehicles are common throughout the Imperium. This ammunition attempts to solve the ineffectiveness of low-tech weapons against armour by fitting small melta charges and magnetic clamps to the front of crossbow bolts. The results are dangerous anti-tank rounds, but ones that suffer from inaccuracy due to weight. Effect: A weapon using thermal bolts loses the Primitive and Accurate qualities (if it has them), but gains +1d10 Energy damage, penetration 6, and the Melta and Inaccurate qualities. These bolts weigh twice as much as regular crossbow bolts. Used With: Crossbows.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 47_
 
@@ -2336,6 +2336,6 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
 
 ### Description
 
-These ungainly shells and arrowheads are illed with promethium or other highly incendiary materials, and ignite with immolating ire on impact. Few heretics can withstand this fury of the righteous made manifest. Effect: A weapon using this ammunition gains the Flame and Unreliable qualities, and loses the Blast quality (if it had it). Used With: Bows, Crossbows, Shotguns.
+These ungainly shells and arrowheads are filled with promethium or other highly incendiary materials, and ignite with immolating fire on impact. Few heretics can withstand this fury of the righteous made manifest. Effect: A weapon using this ammunition gains the Flame and Unreliable qualities, and loses the Blast quality (if it had it). Used With: Bows, Crossbows, Shotguns.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_

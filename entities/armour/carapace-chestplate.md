@@ -3,7 +3,7 @@ title: "Carapace Chestplate"
 slug: carapace-chestplate
 type: armour
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [armour, line-dh1, line-rt, line-bc, line-ow, line-dh2, no-description]
 sources:
@@ -39,4 +39,4 @@ _No description in source._
 
 **Carapace Armour** (BC Core Rulebook, p. 175): Made of layered plates of armaplas, ceramite or other highly durable material, carapace armour is effective but generally heavy to wear. The stiff plates cannot easily cover flexible areas such as joints but offer significantly better protection than lighter kinds of armour.
 
-**Carapace Armour** (DH2 Core Rulebook, p. 169): Made from moulded plates of plasteel or ceramite, carapace armour is often a sign of status amongst Imperial officers and Acolytes. Elite warriors from the Militarum Tempsetus and Adeptus Arbites wear full body suits of the material, but it is more commonly used for chest protection, or woven into flak suits as modular plates which can be removed and replaced when damaged. Carapace comes in levels of protection, with the associated trade-offbetween effectiveness and weight.
+**Carapace Armour** (DH2 Core Rulebook, p. 169): Made from moulded plates of plasteel or ceramite, carapace armour is often a sign of status amongst Imperial officers and Acolytes. Elite warriors from the Militarum Tempsetus and Adeptus Arbites wear full body suits of the material, but it is more commonly used for chest protection, or woven into flak suits as modular plates which can be removed and replaced when damaged. Carapace comes in levels of protection, with the associated trade-off between effectiveness and weight.

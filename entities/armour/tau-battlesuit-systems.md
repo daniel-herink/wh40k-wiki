@@ -2,8 +2,8 @@
 title: "Tau Battlesuit Systems"
 slug: tau-battlesuit-systems
 type: rules
-created: 2026-12-23
-updated: 2026-12-23
+created: 2026-12-24
+updated: 2026-12-24
 lines: [rt]
 tags: [rules, battlesuit, tau, line-rt]
 sources:

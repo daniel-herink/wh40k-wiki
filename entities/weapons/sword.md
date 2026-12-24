@@ -3,7 +3,7 @@ title: "Sword"
 slug: sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -45,7 +45,7 @@ _Source: BC Core Rulebook, p. 169_
 
 ### Dark Heresy (2nd ed.)
 
-Swords use sharp, bladed edges to cut and stab, and can be found everywhere from underhive gangs to spire nobility. They come in endless styles—from stiffblades to flexible foils, with edges on one side or both—each of which has millennia of fighting techniques and schools devoted to proper form.
+Swords use sharp, bladed edges to cut and stab, and can be found everywhere from underhive gangs to spire nobility. They come in endless styles—from stiff blades to flexible foils, with edges on one side or both—each of which has millennia of fighting techniques and schools devoted to proper form.
 
 _Source: DH2 Core Rulebook, p. 161_
 

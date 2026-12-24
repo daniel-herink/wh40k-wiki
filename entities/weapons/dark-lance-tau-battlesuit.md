@@ -3,7 +3,7 @@ title: "Dark Lance (Tau Battlesuit)"
 slug: dark-lance-tau-battlesuit
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan

@@ -3,7 +3,7 @@ title: "Grenades, Missiles and Explosives"
 slug: gear/grenades-and-missiles
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, grenades-and-missiles] 
 sources:
@@ -1658,7 +1658,7 @@ _Source: BC Tome of Decay, p. 45_
 
 #### Dark Heresy (2nd ed.)
 
-Difficult to ind or manufacture, rad grenades contain radioactive particles that blink out of existence within a second of release. Despite their short-term effects, the damage caused is often enough to leave the toughest of foes gasping as radiation saps their vitality. When a character is struck by an attack from this weapon (whether or not he suffers damage), he must immediately make a Hard (–20) Toughness test or suffer 2d10 Toughness damage.
+Difficult to find or manufacture, rad grenades contain radioactive particles that blink out of existence within a second of release. Despite their short-term effects, the damage caused is often enough to leave the toughest of foes gasping as radiation saps their vitality. When a character is struck by an attack from this weapon (whether or not he suffers damage), he must immediately make a Hard (–20) Toughness test or suffer 2d10 Toughness damage.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
 
@@ -1934,7 +1934,7 @@ _Source: OW Core Rulebook, p. 185_
 
 #### Dark Heresy (2nd ed.)
 
-Using a combination of loud noise and brilliant light, these grenades can incapacitate targets long enough for assault forces to apply non-lethal restraints, or to finish offthe now-disabled foes with ease.
+Using a combination of loud noise and brilliant light, these grenades can incapacitate targets long enough for assault forces to apply non-lethal restraints, or to finish off the now-disabled foes with ease.
 
 _Source: DH2 Core Rulebook, p. 159_
 
@@ -2102,7 +2102,7 @@ _Source: RT hostileacquisitions, p. 53 (described under “Web”)_
 
 ### Description
 
-Whiteire is a terrifying substance that burns exposed flesh more quickly than promethium. It also creates a caustic smoke that both obscures vision and poisons the air. Used throughout the Askellon Sector for both crowd control and to quickly eliminate massed hordes of foul mutants, this grenade has built up a reputation as a weapon of divine retribution. Whenever a character begins his turn in the cloud of smoke created by the Smoke quality of the grenade, he suffers a single automatic hit that inflicts 1d10 Impact damage with the Corrosive and Toxic (2) qualities and must test for suffocation (see page 243 of the DARK HERESY Core Rulebook).
+Whitefire is a terrifying substance that burns exposed flesh more quickly than promethium. It also creates a caustic smoke that both obscures vision and poisons the air. Used throughout the Askellon Sector for both crowd control and to quickly eliminate massed hordes of foul mutants, this grenade has built up a reputation as a weapon of divine retribution. Whenever a character begins his turn in the cloud of smoke created by the Smoke quality of the grenade, he suffers a single automatic hit that inflicts 1d10 Impact damage with the Corrosive and Toxic (2) qualities and must test for suffocation (see page 243 of the DARK HERESY Core Rulebook).
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
 

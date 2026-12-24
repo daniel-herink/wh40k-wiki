@@ -3,7 +3,7 @@ title: "Shockwave"
 slug: shockwave
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [ow, dh2]
 tags: [psychic-power, telekinesis, line-ow, line-dh2]
 sources:
@@ -37,7 +37,7 @@ _Source: OW Core Rulebook, p. 236_
 
 ### Dark Heresy (2nd ed.)
 
-The psyker uses his unnatural control of the physical world to amplify a sound to impossible levels. From clapping his hands together, stamping on a hab floor, or even shouting, the psyker creates a sound that transforms into a powerful shockwave, bursting eardrums and knocking people offtheir feet.
+The psyker uses his unnatural control of the physical world to amplify a sound to impossible levels. From clapping his hands together, stamping on a hab floor, or even shouting, the psyker creates a sound that transforms into a powerful shockwave, bursting eardrums and knocking people off their feet.
 
 Each character in the area of effect (other than the psyker) suffers the damage below. He is also pushed directly away from the psyker a number of metres equal to the psyker’s psy rating.
 

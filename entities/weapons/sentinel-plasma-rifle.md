@@ -3,7 +3,7 @@ title: "Sentinel Plasma Rifle"
 slug: sentinel-plasma-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -21,6 +21,6 @@ class: ["Basic"]
 
 ## Description
 
-A Cerix Magnus design perfected by the dogmatic scrutiny of Selvanus Binary, the Sentinel pulse rile eliminates the usual drawbacks of plasma weaponry by changing the nature of the energy discharge, through smaller pulses rather than large bolts. This pattern also includes a higher rate of ire and a better targeting system. Designed in tandem with the Praetor Armour of the Ebon Guard, Askellian collectors go to great lengths to acquire one.
+A Cerix Magnus design perfected by the dogmatic scrutiny of Selvanus Binary, the Sentinel pulse rifle eliminates the usual drawbacks of plasma weaponry by changing the nature of the energy discharge, through smaller pulses rather than large bolts. This pattern also includes a higher rate of fire and a better targeting system. Designed in tandem with the Praetor Armour of the Ebon Guard, Askellian collectors go to great lengths to acquire one.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45 (described under “Selvanus-pattern “Sentinel” Plasma Rifle”)_

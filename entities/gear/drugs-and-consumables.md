@@ -3,7 +3,7 @@ title: "Drugs and Consumables"
 slug: gear/drugs-and-consumables
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, drugs-and-consumables] 
 sources:
@@ -1224,7 +1224,7 @@ Same text in: RT Core Rulebook p. 143.
 
 #### Dark Heresy (2nd ed.)
 
-These small pouches contain concentrated or dehydrated foodstuffs suitable for one complete meal, and also include vitamin supplements, water puri-tabs, a protein bar, and heating pellets. Well-made packs are actually quite palatable, but even a master Ratling chef would have difficulty with the poor ingredients used in cheaper packs. Besides the benefits of holding offstarvation, ration packs can help to keep an Acolyte effective in the field. Eating one or more ration packs (or other, comparable meals) during a period of rest of at least two hours removes one additional level of Fatigue.
+These small pouches contain concentrated or dehydrated foodstuffs suitable for one complete meal, and also include vitamin supplements, water puri-tabs, a protein bar, and heating pellets. Well-made packs are actually quite palatable, but even a master Ratling chef would have difficulty with the poor ingredients used in cheaper packs. Besides the benefits of holding off starvation, ration packs can help to keep an Acolyte effective in the field. Eating one or more ration packs (or other, comparable meals) during a period of rest of at least two hours removes one additional level of Fatigue.
 
 _Source: DH2 Core Rulebook, p. 174_
 

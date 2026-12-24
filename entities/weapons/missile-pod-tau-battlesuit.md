@@ -3,7 +3,7 @@ title: "Missile Pod (Tau Battlesuit)"
 slug: missile-pod-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt, dw]
 tags: [weapon, line-rt, line-dw]
 sources:

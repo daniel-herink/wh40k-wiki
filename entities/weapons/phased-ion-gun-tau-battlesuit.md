@@ -3,7 +3,7 @@ title: "Phased Ion Gun (Tau Battlesuit)"
 slug: phased-ion-gun-tau-battlesuit
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [weapon, line-rt]
 sources:

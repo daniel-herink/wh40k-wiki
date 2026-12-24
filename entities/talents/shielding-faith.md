@@ -3,7 +3,7 @@ title: "Shielding Faith"
 slug: shielding-faith
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -20,7 +20,7 @@ sources:
 
 ## Rules text
 
-The warriors of the Adepta Sororitas are well-known for being warded against the power of the witch, for their faith in the Emperor blasts through sorcery just as their holy bolters pierce flesh and bone. Sisters of Battle have been known to walk through gouts of sorcerous flame and come out untouched by the unholy ire, and to brush aside even the most beguiling illusions of the foul denizens of the Warp.
+The warriors of the Adepta Sororitas are well-known for being warded against the power of the witch, for their faith in the Emperor blasts through sorcery just as their holy bolters pierce flesh and bone. Sisters of Battle have been known to walk through gouts of sorcerous flame and come out untouched by the unholy fire, and to brush aside even the most beguiling illusions of the foul denizens of the Warp.
 
 Effect: When using the Deny the Witch talent to make an Evasion reaction against a psychic power, this character may spend a Fate point to automatically pass the test with a number of degrees of success equal to her Willpower bonus. If she does so, the psyker must make a Fear test against a Fear rating of 1.
 

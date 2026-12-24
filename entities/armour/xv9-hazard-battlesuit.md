@@ -3,7 +3,7 @@ title: "XV9 Hazard Battlesuit"
 slug: xv9-hazard-battlesuit
 type: armour
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [armour, battlesuit, tau, line-rt]
 sources:

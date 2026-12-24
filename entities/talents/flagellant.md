@@ -3,7 +3,7 @@ title: "Flagellant"
 slug: flagellant
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [dh1, rt, dh2]
 tags: [talent, line-dh1, line-rt, line-dh2]
 sources:
@@ -32,6 +32,6 @@ Same text in: RT intothestorm, p. 28.
 
 ### Dark Heresy (2nd ed.)
 
-The Acolyte knows that pain is cleansing, and regularly mortiies his own flesh to atone for his sins. As a Full Action, the character can inflict some suitable punishment on his own body, suffering 1d5–2 levels of Fatigue (to a minimum of 1). He then gains a +10 bonus on Willpower tests to resist Fear, Pinning, psychic powers, or suffering Corruption, for one hour or until the end of the current encounter. If the Acolyte also possesses the Frenzy talent, he can enter a Frenzied state as a Free Action while under the effects of this talent.
+The Acolyte knows that pain is cleansing, and regularly mortifies his own flesh to atone for his sins. As a Full Action, the character can inflict some suitable punishment on his own body, suffering 1d5–2 levels of Fatigue (to a minimum of 1). He then gains a +10 bonus on Willpower tests to resist Fear, Pinning, psychic powers, or suffering Corruption, for one hour or until the end of the current encounter. If the Acolyte also possesses the Frenzy talent, he can enter a Frenzied state as a Free Action while under the effects of this talent.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 58_

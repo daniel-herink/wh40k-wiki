@@ -3,7 +3,7 @@ title: "Fire Gauntlets"
 slug: fire-gauntlets
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -21,6 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-More commonly known as Judgement’s Grasp or the Hands of the Emperor, Magnus-Pattern Fire Gauntlets are a peculiar matching set of metallic gloves linked to small forearm-mounted promethium chambers. By extending his fingers, a priest can safely coat his hands in a nimbus of ire, awing gathered crowds and frightening mutants. As a Free Action, the user can ignite the gauntlets, granting a +20 bonus to Intimidate tests. They always come in pairs, and the reservoir lasts until the end of the encounter (or 2d10 minutes outside of structured time).
+More commonly known as Judgement’s Grasp or the Hands of the Emperor, Magnus-Pattern Fire Gauntlets are a peculiar matching set of metallic gloves linked to small forearm-mounted promethium chambers. By extending his fingers, a priest can safely coat his hands in a nimbus of fire, awing gathered crowds and frightening mutants. As a Free Action, the user can ignite the gauntlets, granting a +20 bonus to Intimidate tests. They always come in pairs, and the reservoir lasts until the end of the encounter (or 2d10 minutes outside of structured time).
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 47 (described under “Magnus-pattern Fire Gauntlets”)_

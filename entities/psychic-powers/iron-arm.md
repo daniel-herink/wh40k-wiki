@@ -3,7 +3,7 @@ title: "Iron Arm"
 slug: iron-arm
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw, ow, dh2]
 tags: [psychic-power, codex-powers, biomancy, line-dw, line-ow, line-dh2]
 sources:
@@ -46,7 +46,7 @@ _Source: OW Core Rulebook, p. 231_
 
 ### Dark Heresy (2nd ed.)
 
-The psyker’s flesh transforms, hardening into a slick, living metal, weighing him down but also rendering him incredibly resistant. His new form allows him to shrug offsmall arms fire and crush his enemies with his bare hands.
+The psyker’s flesh transforms, hardening into a slick, living metal, weighing him down but also rendering him incredibly resistant. His new form allows him to shrug off small arms fire and crush his enemies with his bare hands.
 
 While this power is in effect, the psyker gains the Unnatural Toughness and Unnatural Strength traits with ratings equal to half his psy rating, rounded up. However, his flesh’s sturdier form weighs the psyker down, causing him to suffer a –10 penalty to his Agility characteristic while the power is in effect.
 

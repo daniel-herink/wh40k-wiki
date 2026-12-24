@@ -3,7 +3,7 @@ title: "Warp Lock"
 slug: warp-lock
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [bc, ow, dh2]
 tags: [talent, line-bc, line-ow, line-dh2]
 sources:
@@ -36,6 +36,6 @@ _Source: OW Core Rulebook, p. 154_
 
 ### Dark Heresy (2nd ed.)
 
-The Acolyte has learned to swiftly cut himself offfrom the Warp to protect himself from harm. Once per game session, he may ignore the Psychic Phenomena he has rolled (including the Perils of the Warp result on Table 6–2: Psychic Phenomena, see page 196), completely negating its effects. Such rapid dislocation from the Warp, though, is stressful and traumatic to his mind. He suffers 1d5 Energy damage to the Head location (not reduced by Armour or Toughness) as a result, and cannot make any Focus Power tests or sustain other psychic powers until the beginning of his next turn.
+The Acolyte has learned to swiftly cut himself off from the Warp to protect himself from harm. Once per game session, he may ignore the Psychic Phenomena he has rolled (including the Perils of the Warp result on Table 6–2: Psychic Phenomena, see page 196), completely negating its effects. Such rapid dislocation from the Warp, though, is stressful and traumatic to his mind. He suffers 1d5 Energy damage to the Head location (not reduced by Armour or Toughness) as a result, and cannot make any Focus Power tests or sustain other psychic powers until the beginning of his next turn.
 
 _Source: DH2 Core Rulebook, p. 134_

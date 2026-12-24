@@ -5,7 +5,7 @@
    "name": "blessed mArtyrdom",
    "page": 39,
    "text": [
-    "Battle Sisters ight with the irm conviction that their souls are secure, protected eternally by the Emperor. Emboldened by this knowledge, they can stride forward without fear, trusting that no fleshly wounds can lay their spirits low. Many wondrous miracles have been recorded at times when faithful champions of the Adepta Sororitas have been struck down, only to rise again or perform an even greater miracle in their death throes. Those who witness these blood-stained miracles are invariably illed with holy awe.",
+    "Battle Sisters fight with the firm conviction that their souls are secure, protected eternally by the Emperor. Emboldened by this knowledge, they can stride forward without fear, trusting that no fleshly wounds can lay their spirits low. Many wondrous miracles have been recorded at times when faithful champions of the Adepta Sororitas have been struck down, only to rise again or perform an even greater miracle in their death throes. Those who witness these blood-stained miracles are invariably filled with holy awe.",
     "Effect: Whenever this character burns Fate threshold to survive a mortal blow, each other friendly character who witnesses her miraculous survival regains 1 spent Fate point. When this character dies in battle, each other friendly character who witnesses her glorious demise regains all spent Fate points."
    ],
    "tier": "2",
@@ -16,7 +16,7 @@
    "name": "CeAseless CrusAder",
    "page": 39,
    "text": [
-    "When faced with the enemies of the Imperium, the Sisters of Battle have been known to display inhuman endurance, pursuing their enemies tirelessly. Those who witness their miraculous stamina on the battlefield are often illed with zeal of their own to rejoin the battle in spite of fatigue and injuries.",
+    "When faced with the enemies of the Imperium, the Sisters of Battle have been known to display inhuman endurance, pursuing their enemies tirelessly. Those who witness their miraculous stamina on the battlefield are often filled with zeal of their own to rejoin the battle in spite of fatigue and injuries.",
     "Effect: As a free action, this character may spend a Fate point to ignore the effects of Fatigue until the end of the encounter. When she does so, each other friendly character within 30 metres removes 1 level of Fatigue."
    ],
    "tier": "1",
@@ -38,7 +38,7 @@
    "name": "divine vengeAnCe",
    "page": 39,
    "text": [
-    "Members of the Adepta Sororitas are illed with the light of the Emperor, inspired by His presence, and on the battlefield they shine brightly indeed. To the Sisters of Battle, wars of faith are religious expressions as significant and irreplaceable as prayer. To slay the Emperor’s foes is an act of worship, and for their piety, Battle Sisters are rewarded with the Emperor’s grace.",
+    "Members of the Adepta Sororitas are filled with the light of the Emperor, inspired by His presence, and on the battlefield they shine brightly indeed. To the Sisters of Battle, wars of faith are religious expressions as significant and irreplaceable as prayer. To slay the Emperor’s foes is an act of worship, and for their piety, Battle Sisters are rewarded with the Emperor’s grace.",
     "Effect: The first time in each combat that this character inflicts Righteous Fury upon an enemy, she regains 1 spent Fate point."
    ],
    "tier": "2",
@@ -71,7 +71,7 @@
    "name": "spirit of the mArtyr",
    "page": 40,
    "text": [
-    "The Battle Sister asks for the protection of the Emperor, that she might shrug of hideous strikes long enough to bring down justice on His foes. Even this brief prayer can grant seemingly miraculous resistance, as bullets ricochet of of her armour and mortal blows fall just short.",
+    "The Battle Sister asks for the protection of the Emperor, that she might shrug off hideous strikes long enough to bring down justice on His foes. Even this brief prayer can grant seemingly miraculous resistance, as bullets ricochet off of her armour and mortal blows fall just short.",
     "Effect: As a free action, this character may spend a Fate point to gain additional Armour points on all locations equal to her Insanity bonus until the end of her next turn."
    ],
    "tier": "2",
@@ -82,7 +82,7 @@
    "name": "shielding fAith",
    "page": 40,
    "text": [
-    "The warriors of the Adepta Sororitas are well-known for being warded against the power of the witch, for their faith in the Emperor blasts through sorcery just as their holy bolters pierce flesh and bone. Sisters of Battle have been known to walk through gouts of sorcerous flame and come out untouched by the unholy ire, and to brush aside even the most beguiling illusions of the foul denizens of the Warp.",
+    "The warriors of the Adepta Sororitas are well-known for being warded against the power of the witch, for their faith in the Emperor blasts through sorcery just as their holy bolters pierce flesh and bone. Sisters of Battle have been known to walk through gouts of sorcerous flame and come out untouched by the unholy fire, and to brush aside even the most beguiling illusions of the foul denizens of the Warp.",
     "Effect: When using the Deny the Witch talent to make an Evasion reaction against a psychic power, this character may spend a Fate point to automatically pass the test with a number of degrees of success equal to her Willpower bonus. If she does so, the psyker must make a Fear test against a Fear rating of 1."
    ],
    "tier": "1",
@@ -93,7 +93,7 @@
    "name": "zeAlot’s pAssion",
    "page": 40,
    "text": [
-    "As they are illed with mercy for the Emperor’s chosen, the Sisters of Battle hold in equal measure hatred for His foes. The wrathful oratory of a member of the Adepta Sororitas is something to behold, and few can stand before her fury.",
+    "As they are filled with mercy for the Emperor’s chosen, the Sisters of Battle hold in equal measure hatred for His foes. The wrathful oratory of a member of the Adepta Sororitas is something to behold, and few can stand before her fury.",
     "Effect: As a Free Action, this character may spend a Fate point and choose a foe. Until the end of the encounter, she and each of her allies within ten times her Willpower bonus in metres count as possessing the Hatred talent against that kind of enemy."
    ],
    "tier": "3",
@@ -114,7 +114,7 @@
    "name": "divine proteCtion",
    "page": 58,
    "text": [
-    "Those who hunt the witch and mutant often prefer to use cleansing ire to purify their unclean enemies. As if to further demonstrate the cleansing power of flame, some such blessed warriors even use flamers and similar weapons when their allies are in the line of ire, yet miraculously leave them unaffected. If a supposed ally does succumb to the flames, surely that is only evidence of concealed heresy. When the Acolyte attacks using a weapon with the Spray quality, it only strikes enemies within the area of effect; the attack does not harm allies."
+    "Those who hunt the witch and mutant often prefer to use cleansing fire to purify their unclean enemies. As if to further demonstrate the cleansing power of flame, some such blessed warriors even use flamers and similar weapons when their allies are in the line of fire, yet miraculously leave them unaffected. If a supposed ally does succumb to the flames, surely that is only evidence of concealed heresy. When the Acolyte attacks using a weapon with the Spray quality, it only strikes enemies within the area of effect; the attack does not harm allies."
    ],
    "tier": "3",
    "prerequisites": "Ballistic Skill 45, Willpower 35",
@@ -124,7 +124,7 @@
    "name": "flAgellAnt",
    "page": 58,
    "text": [
-    "The Acolyte knows that pain is cleansing, and regularly mortiies his own flesh to atone for his sins. As a Full Action, the character can inflict some suitable punishment on his own body, suffering 1d5–2 levels of Fatigue (to a minimum of 1). He then gains a +10 bonus on Willpower tests to resist Fear, Pinning, psychic powers, or suffering Corruption, for one hour or until the end of the current encounter. If the Acolyte also possesses the Frenzy talent, he can enter a Frenzied state as a Free Action while under the effects of this talent."
+    "The Acolyte knows that pain is cleansing, and regularly mortifies his own flesh to atone for his sins. As a Full Action, the character can inflict some suitable punishment on his own body, suffering 1d5–2 levels of Fatigue (to a minimum of 1). He then gains a +10 bonus on Willpower tests to resist Fear, Pinning, psychic powers, or suffering Corruption, for one hour or until the end of the current encounter. If the Acolyte also possesses the Frenzy talent, he can enter a Frenzied state as a Free Action while under the effects of this talent."
    ],
    "tier": "1",
    "prerequisites": "Willpower 30",
@@ -134,7 +134,7 @@
    "name": "into the JAws of hell",
    "page": 58,
    "text": [
-    "The Inquisitor’s strength of conviction and faith in the Emperor— or perhaps the fear of his retribution—inspire those at his side to ight on, even in the face of overwhelming odds and the terrors of the galaxy. Servants and allies within 10 metres can subtract the Inquisitor’s Fellowship bonus from their degrees of failure on a failed Fear or Pinning test, so long as the Inquisitor passes the test. If this reduces the degrees of failure to 0 or less, a character counts as having passed the test with 1 degree of success. The effects of this talent apply to Acolytes in the Inquisitor’s warband and to other servants of the Imperium fighting under the Inquisitor’s orders, as well as others at the GM’s discretion."
+    "The Inquisitor’s strength of conviction and faith in the Emperor— or perhaps the fear of his retribution—inspire those at his side to fight on, even in the face of overwhelming odds and the terrors of the galaxy. Servants and allies within 10 metres can subtract the Inquisitor’s Fellowship bonus from their degrees of failure on a failed Fear or Pinning test, so long as the Inquisitor passes the test. If this reduces the degrees of failure to 0 or less, a character counts as having passed the test with 1 degree of success. The effects of this talent apply to Acolytes in the Inquisitor’s warband and to other servants of the Imperium fighting under the Inquisitor’s orders, as well as others at the GM’s discretion."
    ],
    "tier": "3",
    "prerequisites": "Adamantium Faith, Halo of Command, Will of the Inquisitor",

@@ -1309,10 +1309,6 @@
     "stop": "shrine World",
     "typed": {
      "Random home world": "45–69 on d100 (p. 32)."
-    },
-    "fix": {
-     "offfrom": "off from",
-     "offthe": "off the"
     }
    }
   ],

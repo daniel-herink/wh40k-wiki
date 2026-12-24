@@ -3,7 +3,7 @@ title: "Meson Bomb Launcher (Tau Battlesuit)"
 slug: meson-bomb-launcher-tau-battlesuit
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan

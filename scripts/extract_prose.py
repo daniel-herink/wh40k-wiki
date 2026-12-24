@@ -45,7 +45,8 @@ DUP_TOL = 0.5          # points; ghost layers are drawn at the identical positio
 SPACE_GAP = 0.18       # fraction of font size; a gap wider than this between glyphs is a space
 TAB_GAP = 0.6          # on lines that have real space glyphs, only gaps this wide (table cells) add a space
 LIGATURES = {"ﬁ": "fi", "ﬂ": "fl", "ﬀ": "ff", "ﬃ": "ffi", "ﬄ": "ffl", "ﬅ": "st", "ﬆ": "st"}
-LIG_SPACE_RE = re.compile(r"(?<!\bMal)(ﬁ|ﬂ|ﬀ|ﬃ|ﬄ|ﬅ|ﬆ) (?=[a-z])")
+# ... but the space after a word that ends in ff is real ("off the", "staff or"), unless a word ending follows ("eff ects", "off icially")
+LIG_SPACE_RE = re.compile(r"(?<!\bMal)(ﬁ|ﬂ|ﬃ|ﬄ|ﬅ|ﬆ|(?<!\b[Oo])(?<!\b(?:[Ss]tu|[Ss]ta|[Ss]ti|[Ss]ni|[Cc]li|[Bb]lu))(?<!\b[Pp]u)(?<!\b[Rr]uno)(?<!\b[Cc]asto)ﬀ|ﬀ(?= ici)) (?=[a-z])")
 # Fonts whose ToUnicode maps the ligature glyph to plain "fi"/"fl" still leave the phantom gap after it
 # ("fi led", "defl ects"). English words don't end in fi/fl, so join when a lowercase word follows.
 # (Deliberately not "ff": "off the", "staff of" are real.)

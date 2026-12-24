@@ -3,7 +3,7 @@ title: "Electro-Flail"
 slug: electro-flail
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-dh2]
 sources:
@@ -48,7 +48,7 @@ _Source: BC Core Rulebook, p. 168_
 
 ### Dark Heresy (2nd ed.)
 
-An electro-flail uses groups of long, electrically-charged wire lashes, each attached to a short staff or handle. While lacking the reach of a whip, it can hit with greater impact. A popular weapon when lethal force is not desired, an electrolail has brought down many heretics and witches for further interrogation before their eventual fate is decreed.
+An electro-flail uses groups of long, electrically-charged wire lashes, each attached to a short staff or handle. While lacking the reach of a whip, it can hit with greater impact. A popular weapon when lethal force is not desired, an electroflail has brought down many heretics and witches for further interrogation before their eventual fate is decreed.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
 

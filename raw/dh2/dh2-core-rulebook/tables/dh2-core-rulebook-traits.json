@@ -401,7 +401,7 @@
    "name": "environmentally sealed",
    "page": 189,
    "text": [
-    "The vehicle is sealed offfrom the outside world completely, allowing it to function in almost any environment. It will also have its own life support system. Vehicles that become exposed due to Critical damage results lose this ability until their armour is repaired. Passengers and crew cannot fire their own personal weaponry from a vehicle with the Environmentally Sealed trait without first breaching those seals (or if they were already breached due to vehicle damage)."
+    "The vehicle is sealed off from the outside world completely, allowing it to function in almost any environment. It will also have its own life support system. Vehicles that become exposed due to Critical damage results lose this ability until their armour is repaired. Passengers and crew cannot fire their own personal weaponry from a vehicle with the Environmentally Sealed trait without first breaching those seals (or if they were already breached due to vehicle damage)."
    ],
    "kind": "vehicle"
   },

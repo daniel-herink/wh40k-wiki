@@ -3,7 +3,7 @@ title: "Armour Upgrades"
 slug: gear/armour-upgrades
 type: gear-category
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, dh2]
 tags: [gear, armour-upgrades] 
 sources:
@@ -112,7 +112,7 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
 ### Description
 
-A common item among Ecclesiarchy priests, Sisters of Battle, and devoted Inquisitors of the Ordo Hereticus, braziers serve little practical purpose, but act as beacons of inspiration for the faithful. Most Askellian braziers include the iconography of Saint Roberto—a martyred priest said to have faced down an army of mutants with nothing but a knife and his faith—and feature either his holy seal or a representation of his blade. Effect: A brazier must be affixed to a backpack, helmet, or similarly worn item. Setting it aflame requires a Half Action and it can burn for 2 hours. Whilst alight, it acts as a glow-globe and grants a +30 bonus to all Charm and Command tests, a +10 bonus to Intimidate tests, and a –40 penalty to all Stealth tests. If the wearer is ever knocked Prone while it is lit, he must pass an Ordinary (+10) Agility test to avoid setting himself on ire. Used With: Any armour, helmet, or backpack.
+A common item among Ecclesiarchy priests, Sisters of Battle, and devoted Inquisitors of the Ordo Hereticus, braziers serve little practical purpose, but act as beacons of inspiration for the faithful. Most Askellian braziers include the iconography of Saint Roberto—a martyred priest said to have faced down an army of mutants with nothing but a knife and his faith—and feature either his holy seal or a representation of his blade. Effect: A brazier must be affixed to a backpack, helmet, or similarly worn item. Setting it aflame requires a Half Action and it can burn for 2 hours. Whilst alight, it acts as a glow-globe and grants a +30 bonus to all Charm and Command tests, a +10 bonus to Intimidate tests, and a –40 penalty to all Stealth tests. If the wearer is ever knocked Prone while it is lit, he must pass an Ordinary (+10) Agility test to avoid setting himself on fire. Used With: Any armour, helmet, or backpack.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
@@ -136,7 +136,7 @@ _Source: BC Core Rulebook, p. 178_
 
 ### Description
 
-Ceramite protects against heat-based attacks, granting the wearer greater levels of protection against those who would turn ire against him. Effect: Armour upgraded with ceramite plating provides an additional 3 Armour points of protection against attacks with the Flame or Melta qualities and other heat-based attacks. Used With: Carapace and power armour.
+Ceramite protects against heat-based attacks, granting the wearer greater levels of protection against those who would turn fire against him. Effect: Armour upgraded with ceramite plating provides an additional 3 Armour points of protection against attacks with the Flame or Melta qualities and other heat-based attacks. Used With: Carapace and power armour.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 

@@ -3,7 +3,7 @@ title: "Carapace Greaves"
 slug: carapace-greaves
 type: armour
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, bc, ow, dh2]
 tags: [armour, line-dh1, line-bc, line-ow, line-dh2, no-description]
 sources:
@@ -36,4 +36,4 @@ _No description in source._
 
 **Carapace Armour** (OW Core Rulebook, p. 197): Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit.
 
-**Carapace Armour** (DH2 Core Rulebook, p. 169): Made from moulded plates of plasteel or ceramite, carapace armour is often a sign of status amongst Imperial officers and Acolytes. Elite warriors from the Militarum Tempsetus and Adeptus Arbites wear full body suits of the material, but it is more commonly used for chest protection, or woven into flak suits as modular plates which can be removed and replaced when damaged. Carapace comes in levels of protection, with the associated trade-offbetween effectiveness and weight.
+**Carapace Armour** (DH2 Core Rulebook, p. 169): Made from moulded plates of plasteel or ceramite, carapace armour is often a sign of status amongst Imperial officers and Acolytes. Elite warriors from the Militarum Tempsetus and Adeptus Arbites wear full body suits of the material, but it is more commonly used for chest protection, or woven into flak suits as modular plates which can be removed and replaced when damaged. Carapace comes in levels of protection, with the associated trade-off between effectiveness and weight.

@@ -3,7 +3,7 @@ title: "Longflame"
 slug: longflame
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -21,6 +21,6 @@ class: ["Heavy"]
 
 ## Description
 
-The Longlame is a primitive rocket launcher capable of sending a single warhead a significant distance, but without a great deal of accuracy. The heavy warhead explodes with considerable force, and leaves a lasting inferno to disrupt enemy movement. This rocket is a single use item and cannot be reloaded.
+The Longflame is a primitive rocket launcher capable of sending a single warhead a significant distance, but without a great deal of accuracy. The heavy warhead explodes with considerable force, and leaves a lasting inferno to disrupt enemy movement. This rocket is a single use item and cannot be reloaded.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 43 (described under ““Longflame” Launcher”)_

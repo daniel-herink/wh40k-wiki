@@ -3,7 +3,7 @@ title: "Snapper Repeating Rifle"
 slug: snapper-repeating-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -21,6 +21,6 @@ class: ["Basic"]
 
 ## Description
 
-Found only on a few Askellian worlds, the Snapper Repeating Rile represents the pinnacle of black powder engineering. Functionally similar to a musket, the Snapper features a rotating cylinder that holds eight individual shots to lessen the need for reloading. If a Snapper’s wielder uses it as an improvised melee weapon and scores two or more degrees of failure on the Weapon Skill test, its mechanisms snap and it is damaged.
+Found only on a few Askellian worlds, the Snapper Repeating Rifle represents the pinnacle of black powder engineering. Functionally similar to a musket, the Snapper features a rotating cylinder that holds eight individual shots to lessen the need for reloading. If a Snapper’s wielder uses it as an improvised melee weapon and scores two or more degrees of failure on the Weapon Skill test, its mechanisms snap and it is damaged.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_

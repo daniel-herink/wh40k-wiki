@@ -3,7 +3,7 @@ title: "True Grit"
 slug: true-grit
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -56,10 +56,4 @@ The character is able to shrug off wounds that would fell lesser men. Whenever t
 
 _Source: BC Core Rulebook, p. 133_
 
-Same text in: OW Core Rulebook, p. 153.
-
-### Dark Heresy (2nd ed.)
-
-The Acolyte is able to shrug offwounds that would fell lesser men. Whenever he suffers Critical damage (after reduction for Armour and Toughness), reduce the amount by his Toughness bonus (to a minimum of 1 damage).
-
-_Source: DH2 Core Rulebook, p. 133_
+Same text in: OW Core Rulebook, p. 153; DH2 Core Rulebook, p. 133.

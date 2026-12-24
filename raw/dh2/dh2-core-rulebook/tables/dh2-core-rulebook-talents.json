@@ -93,7 +93,7 @@
    "name": "Will of the inquisitor",
    "page": 90,
    "text": [
-    "Perhaps the single most defining mark of an Inquisitor is his strength of will. Often it seems he can bend probabilities or shrug offlethal blows through sheer concentration, without the aid of arcane powers or ancient devices. For those who cannot accept defeat, surely anything is possible.",
+    "Perhaps the single most defining mark of an Inquisitor is his strength of will. Often it seems he can bend probabilities or shrug off lethal blows through sheer concentration, without the aid of arcane powers or ancient devices. For those who cannot accept defeat, surely anything is possible.",
     "Effect: Before rolling the d100 when making a test, the character may spend one Fate point to count as having rolled a result of 01 on that roll."
    ],
    "tier": "3",
@@ -159,7 +159,7 @@
    "name": "WarP anathema",
    "page": 93,
    "text": [
-    "Some Untouchables darken the Immaterium so strongly that psykers reel from them in pain. Those who draw their powers from the Warp can even be reduced to normal mortals, cut offfrom access to the Sea of Souls by a being without a soul.",
+    "Some Untouchables darken the Immaterium so strongly that psykers reel from them in pain. Those who draw their powers from the Warp can even be reduced to normal mortals, cut off from access to the Sea of Souls by a being without a soul.",
     "Effect: Characters affected by Warp Disruption reduce their psy rating by 2, instead of the normal amount. This talent can be purchased multiple times; each time a character purchases it the reduction in psy rating increases by 1. If purchased 3 times, for example, the reduction would be 4."
    ],
    "tier": "3",
@@ -526,7 +526,7 @@
    "name": "frenZy",
    "page": 128,
    "text": [
-    "The Acolyte’s temper and passion boil just below the surface of his psyche, mostly held in check by his rational mind, but easily released when needed. If he spends one full round fuelling his anger—by flagellation, drugs, or other means—on the next round, he goes into an uncontrolled rage, gaining a +10 bonus to Weapon Skill, Strength, Toughness, and Willpower, but suffering a –20 penalty to Ballistic Skill, Intelligence, and Fellowship. Note that characteristic penalties are different from characteristic damage (see page 188), and cannot reduce a characteristic below 1. While Frenzied, the character must attack the nearest enemy in melee combat if possible. If he is not engaged with the nearest enemy, he must move towards that enemy and engage it if possible. He will not take obviously suicidal actions such as leaping offa building in order to engage someone on the ground, but he will take any actions that offer a reasonable opportunity to engage in melee with the nearest enemy. While Frenzied, he is immune to Fear, Pinning, Stunning effects, and the effects of Fatigue; he cannot Parry, retreat, or flee. He remains Frenzied for the duration of the combat, and cannot use psychic powers while Frenzied. After combat ends, or if there are no more eligible enemy targets for the character to attack, he can make a Willpower test to snap out of his Frenzy. If he fails, he must continue to attack, favouring NPCs over PCs. Each successive round, however, he can make another Willpower test, with a cumulative +10 bonus to return to a stable state of mind and come out of Frenzy. After Frenzying, he cannot Frenzy again for at least an hour, as he recovers his mental and physical strength."
+    "The Acolyte’s temper and passion boil just below the surface of his psyche, mostly held in check by his rational mind, but easily released when needed. If he spends one full round fuelling his anger—by flagellation, drugs, or other means—on the next round, he goes into an uncontrolled rage, gaining a +10 bonus to Weapon Skill, Strength, Toughness, and Willpower, but suffering a –20 penalty to Ballistic Skill, Intelligence, and Fellowship. Note that characteristic penalties are different from characteristic damage (see page 188), and cannot reduce a characteristic below 1. While Frenzied, the character must attack the nearest enemy in melee combat if possible. If he is not engaged with the nearest enemy, he must move towards that enemy and engage it if possible. He will not take obviously suicidal actions such as leaping off a building in order to engage someone on the ground, but he will take any actions that offer a reasonable opportunity to engage in melee with the nearest enemy. While Frenzied, he is immune to Fear, Pinning, Stunning effects, and the effects of Fatigue; he cannot Parry, retreat, or flee. He remains Frenzied for the duration of the combat, and cannot use psychic powers while Frenzied. After combat ends, or if there are no more eligible enemy targets for the character to attack, he can make a Willpower test to snap out of his Frenzy. If he fails, he must continue to attack, favouring NPCs over PCs. Each successive round, however, he can make another Willpower test, with a cumulative +10 bonus to return to a stable state of mind and come out of Frenzy. After Frenzying, he cannot Frenzy again for at least an hour, as he recovers his mental and physical strength."
    ],
    "tier": "1",
    "prerequisites": "None",
@@ -953,7 +953,7 @@
    "name": "true grit",
    "page": 133,
    "text": [
-    "The Acolyte is able to shrug offwounds that would fell lesser men. Whenever he suffers Critical damage (after reduction for Armour and Toughness), reduce the amount by his Toughness bonus (to a minimum of 1 damage)."
+    "The Acolyte is able to shrug off wounds that would fell lesser men. Whenever he suffers Critical damage (after reduction for Armour and Toughness), reduce the amount by his Toughness bonus (to a minimum of 1 damage)."
    ],
    "tier": "3",
    "prerequisites": "Toughness 40",
@@ -1004,7 +1004,7 @@
    "name": "WarP loCk",
    "page": 134,
    "text": [
-    "The Acolyte has learned to swiftly cut himself offfrom the Warp to protect himself from harm. Once per game session, he may ignore the Psychic Phenomena he has rolled (including the Perils of the Warp result on Table 6–2: Psychic Phenomena, see page 196), completely negating its effects. Such rapid dislocation from the Warp, though, is stressful and traumatic to his mind. He suffers 1d5 Energy damage to the Head location (not reduced by Armour or Toughness) as a result, and cannot make any Focus Power tests or sustain other psychic powers until the beginning of his next turn."
+    "The Acolyte has learned to swiftly cut himself off from the Warp to protect himself from harm. Once per game session, he may ignore the Psychic Phenomena he has rolled (including the Perils of the Warp result on Table 6–2: Psychic Phenomena, see page 196), completely negating its effects. Such rapid dislocation from the Warp, though, is stressful and traumatic to his mind. He suffers 1d5 Energy damage to the Head location (not reduced by Armour or Toughness) as a result, and cannot make any Focus Power tests or sustain other psychic powers until the beginning of his next turn."
    ],
    "tier": "3",
    "prerequisites": "Psy rating, Strong Minded, Willpower 50",

@@ -123,8 +123,8 @@
    "chapter": 2,
    "page": 43,
    "heading": "mAgnus-pAttern “hydrA” flAmer ArrAy",
-   "text": "The Magnus-Pattern Flamer Array is not a single weapon, but in fact several flamers strapped to each forearm with tubes leading to a high-pressure fuel canister. Usually worn under heavy robes, the Hydra allows its user to wave his arms back and forth spewing an unrelenting torrent of ire. The effect is nothing short of terrifying, and the Hydra has a prized reputation for breaking up crowds of cultists, seditionists, and other would-be heretics. When a character fires a Hydra Flamer Array, he gains the Fear (1) trait until the end of the encounter. The Hydra’s Spray quality affects a 90° cone, rather than the usual 30° arc for weapons with this quality Its weight includes the backpack fuel supply.",
-   "chars": 707,
+   "text": "The Magnus-Pattern Flamer Array is not a single weapon, but in fact several flamers strapped to each forearm with tubes leading to a high-pressure fuel canister. Usually worn under heavy robes, the Hydra allows its user to wave his arms back and forth spewing an unrelenting torrent of fire. The effect is nothing short of terrifying, and the Hydra has a prized reputation for breaking up crowds of cultists, seditionists, and other would-be heretics. When a character fires a Hydra Flamer Array, he gains the Fear (1) trait until the end of the encounter. The Hydra’s Spray quality affects a 90° cone, rather than the usual 30° arc for weapons with this quality Its weight includes the backpack fuel supply.",
+   "chars": 708,
    "categories": []
   },
   {
@@ -138,8 +138,8 @@
    "chapter": 2,
    "page": 43,
    "heading": "Arquebus",
-   "text": "A weapon that exemplifies the brute force approach of most black powder weapons, the arquebus is the most common firearm found on Askellian feudal worlds. It can knock a man in full plate of his feet with a single shot, but the recoil, smoke, and reload time make the weapon impractical in the heat of melee fighting. If a character with a Strength bonus of 3 or less uses this weapon, it counts as a Heavy weapon instead of Basic weapon. When fired, an arquebus also creates a cloud with the Smoke (1) quality centred on the firer that lasts for 1d5-1 rounds.",
-   "chars": 560,
+   "text": "A weapon that exemplifies the brute force approach of most black powder weapons, the arquebus is the most common firearm found on Askellian feudal worlds. It can knock a man in full plate off his feet with a single shot, but the recoil, smoke, and reload time make the weapon impractical in the heat of melee fighting. If a character with a Strength bonus of 3 or less uses this weapon, it counts as a Heavy weapon instead of Basic weapon. When fired, an arquebus also creates a cloud with the Smoke (1) quality centred on the firer that lasts for 1d5-1 rounds.",
+   "chars": 561,
    "categories": []
   },
   {
@@ -168,8 +168,8 @@
    "chapter": 2,
    "page": 43,
    "heading": "“deliverAnCe” light Crossbow",
-   "text": "Manufactured in small quantities across a number of Askellian feudal worlds, the Deliverance is a peculiar weapon that sacrifices the punch of regular crossbows for a faster reload time. Usable in one hand or even as a wrist-mount, the Deliverance is a quiet and easily-concealed weapon. If given a forearm weapon mounting, the Deliverance’s range is not reduced. Tests to ind a concealed Deliverance suffer a –20 penalty, and it counts as having a built-in silencer (see page 164 of the DARK HERESY Core Rulebook).",
-   "chars": 515,
+   "text": "Manufactured in small quantities across a number of Askellian feudal worlds, the Deliverance is a peculiar weapon that sacrifices the punch of regular crossbows for a faster reload time. Usable in one hand or even as a wrist-mount, the Deliverance is a quiet and easily-concealed weapon. If given a forearm weapon mounting, the Deliverance’s range is not reduced. Tests to find a concealed Deliverance suffer a –20 penalty, and it counts as having a built-in silencer (see page 164 of the DARK HERESY Core Rulebook).",
+   "chars": 516,
    "categories": []
   },
   {
@@ -198,8 +198,8 @@
    "chapter": 2,
    "page": 43,
    "heading": "flintloCk pistol",
-   "text": "Exceptionally basic in both construction and operation, lintlocks are surprisingly common throughout the Imperium due the level of prestige attached to them. Finely-crafted lintlocks pass through Askellian generations as heirlooms, and some fetch enormous prices among high nobles and Rogue Traders alike. This pistol counts as a truncheon when used in melee combat.",
-   "chars": 366,
+   "text": "Exceptionally basic in both construction and operation, flintlocks are surprisingly common throughout the Imperium due the level of prestige attached to them. Finely-crafted flintlocks pass through Askellian generations as heirlooms, and some fetch enormous prices among high nobles and Rogue Traders alike. This pistol counts as a truncheon when used in melee combat.",
+   "chars": 368,
    "categories": []
   },
   {
@@ -213,8 +213,8 @@
    "chapter": 2,
    "page": 43,
    "heading": "“longflAme” lAunCher",
-   "text": "The Longlame is a primitive rocket launcher capable of sending a single warhead a significant distance, but without a great deal of accuracy. The heavy warhead explodes with considerable force, and leaves a lasting inferno to disrupt enemy movement. This rocket is a single use item and cannot be reloaded.",
-   "chars": 306,
+   "text": "The Longflame is a primitive rocket launcher capable of sending a single warhead a significant distance, but without a great deal of accuracy. The heavy warhead explodes with considerable force, and leaves a lasting inferno to disrupt enemy movement. This rocket is a single use item and cannot be reloaded.",
+   "chars": 307,
    "categories": []
   },
   {
@@ -243,8 +243,8 @@
    "chapter": 2,
    "page": 45,
    "heading": "“snApper” repeAting rifle",
-   "text": "Found only on a few Askellian worlds, the Snapper Repeating Rile represents the pinnacle of black powder engineering. Functionally similar to a musket, the Snapper features a rotating cylinder that holds eight individual shots to lessen the need for reloading. If a Snapper’s wielder uses it as an improvised melee weapon and scores two or more degrees of failure on the Weapon Skill test, its mechanisms snap and it is damaged.",
-   "chars": 428,
+   "text": "Found only on a few Askellian worlds, the Snapper Repeating Rifle represents the pinnacle of black powder engineering. Functionally similar to a musket, the Snapper features a rotating cylinder that holds eight individual shots to lessen the need for reloading. If a Snapper’s wielder uses it as an improvised melee weapon and scores two or more degrees of failure on the Weapon Skill test, its mechanisms snap and it is damaged.",
+   "chars": 429,
    "categories": []
   },
   {
@@ -258,8 +258,8 @@
    "chapter": 2,
    "page": 45,
    "heading": "selvAnus-pAttern “sentinel” plAsmA rifle",
-   "text": "A Cerix Magnus design perfected by the dogmatic scrutiny of Selvanus Binary, the Sentinel pulse rile eliminates the usual drawbacks of plasma weaponry by changing the nature of the energy discharge, through smaller pulses rather than large bolts. This pattern also includes a higher rate of ire and a better targeting system. Designed in tandem with the Praetor Armour of the Ebon Guard, Askellian collectors go to great lengths to acquire one.",
-   "chars": 444,
+   "text": "A Cerix Magnus design perfected by the dogmatic scrutiny of Selvanus Binary, the Sentinel pulse rifle eliminates the usual drawbacks of plasma weaponry by changing the nature of the energy discharge, through smaller pulses rather than large bolts. This pattern also includes a higher rate of fire and a better targeting system. Designed in tandem with the Praetor Armour of the Ebon Guard, Askellian collectors go to great lengths to acquire one.",
+   "chars": 446,
    "categories": []
   },
   {
@@ -333,8 +333,8 @@
    "chapter": 2,
    "page": 45,
    "heading": "rAd grenAde",
-   "text": "Difficult to ind or manufacture, rad grenades contain radioactive particles that blink out of existence within a second of release. Despite their short-term effects, the damage caused is often enough to leave the toughest of foes gasping as radiation saps their vitality. When a character is struck by an attack from this weapon (whether or not he suffers damage), he must immediately make a Hard (–20) Toughness test or suffer 2d10 Toughness damage.",
-   "chars": 450,
+   "text": "Difficult to find or manufacture, rad grenades contain radioactive particles that blink out of existence within a second of release. Despite their short-term effects, the damage caused is often enough to leave the toughest of foes gasping as radiation saps their vitality. When a character is struck by an attack from this weapon (whether or not he suffers damage), he must immediately make a Hard (–20) Toughness test or suffer 2d10 Toughness damage.",
+   "chars": 451,
    "categories": []
   },
   {
@@ -378,8 +378,8 @@
    "chapter": 2,
    "page": 46,
    "heading": "whitefire grenAde",
-   "text": "Whiteire is a terrifying substance that burns exposed flesh more quickly than promethium. It also creates a caustic smoke that both obscures vision and poisons the air. Used throughout the Askellon Sector for both crowd control and to quickly eliminate massed hordes of foul mutants, this grenade has built up a reputation as a weapon of divine retribution. Whenever a character begins his turn in the cloud of smoke created by the Smoke quality of the grenade, he suffers a single automatic hit that inflicts 1d10 Impact damage with the Corrosive and Toxic (2) qualities and must test for suffocation (see page 243 of the DARK HERESY Core Rulebook).",
-   "chars": 650,
+   "text": "Whitefire is a terrifying substance that burns exposed flesh more quickly than promethium. It also creates a caustic smoke that both obscures vision and poisons the air. Used throughout the Askellon Sector for both crowd control and to quickly eliminate massed hordes of foul mutants, this grenade has built up a reputation as a weapon of divine retribution. Whenever a character begins his turn in the cloud of smoke created by the Smoke quality of the grenade, he suffers a single automatic hit that inflicts 1d10 Impact damage with the Corrosive and Toxic (2) qualities and must test for suffocation (see page 243 of the DARK HERESY Core Rulebook).",
+   "chars": 651,
    "categories": []
   },
   {
@@ -393,8 +393,8 @@
    "chapter": 2,
    "page": 46,
    "heading": "brAzier of holy fire",
-   "text": "A versatile weapon in the hands of a skilled user, the Brazier of Holy Fire works as a devastating melee weapon, an inspirational icon, and, in times of need, a deadly lamethrower to incinerate heretics and witches. Any character who can draw line of sight to an ally wielding an active Brazier of Holy Fire gains a +10 bonus to his Willpower tests. Additionally, it can be used as a heavy flamer with a clip size of 1. Once fired, it loses the Flame quality in melee until it is reloaded, a process that takes roughly 20 minutes and involves several special hymns.",
-   "chars": 565,
+   "text": "A versatile weapon in the hands of a skilled user, the Brazier of Holy Fire works as a devastating melee weapon, an inspirational icon, and, in times of need, a deadly flamethrower to incinerate heretics and witches. Any character who can draw line of sight to an ally wielding an active Brazier of Holy Fire gains a +10 bonus to his Willpower tests. Additionally, it can be used as a heavy flamer with a clip size of 1. Once fired, it loses the Flame quality in melee until it is reloaded, a process that takes roughly 20 minutes and involves several special hymns.",
+   "chars": 566,
    "categories": []
   },
   {
@@ -408,8 +408,8 @@
    "chapter": 2,
    "page": 47,
    "heading": "mAgnus-pAttern fire gAuntlets",
-   "text": "More commonly known as Judgement’s Grasp or the Hands of the Emperor, Magnus-Pattern Fire Gauntlets are a peculiar matching set of metallic gloves linked to small forearm-mounted promethium chambers. By extending his fingers, a priest can safely coat his hands in a nimbus of ire, awing gathered crowds and frightening mutants. As a Free Action, the user can ignite the gauntlets, granting a +20 bonus to Intimidate tests. They always come in pairs, and the reservoir lasts until the end of the encounter (or 2d10 minutes outside of structured time).",
-   "chars": 550,
+   "text": "More commonly known as Judgement’s Grasp or the Hands of the Emperor, Magnus-Pattern Fire Gauntlets are a peculiar matching set of metallic gloves linked to small forearm-mounted promethium chambers. By extending his fingers, a priest can safely coat his hands in a nimbus of fire, awing gathered crowds and frightening mutants. As a Free Action, the user can ignite the gauntlets, granting a +20 bonus to Intimidate tests. They always come in pairs, and the reservoir lasts until the end of the encounter (or 2d10 minutes outside of structured time).",
+   "chars": 551,
    "categories": []
   },
   {
@@ -453,8 +453,8 @@
    "chapter": 2,
    "page": 47,
    "heading": "mAn-CAtCher",
-   "text": "The man-catcher features a spring-loaded claw atop a long pole that snaps shut on the user’s activation. Rarely used to kill, its purpose is to restrain and immobilise rioters and other heretics. This is a two-handed weapon, and the user must spend a Half Action each round in order to maintain a hold of his victim. The Best craftsmanship version is itted with electrical wiring and gains the Shocking quality.",
-   "chars": 411,
+   "text": "The man-catcher features a spring-loaded claw atop a long pole that snaps shut on the user’s activation. Rarely used to kill, its purpose is to restrain and immobilise rioters and other heretics. This is a two-handed weapon, and the user must spend a Half Action each round in order to maintain a hold of his victim. The Best craftsmanship version is fitted with electrical wiring and gains the Shocking quality.",
+   "chars": 412,
    "categories": []
   },
   {
@@ -498,8 +498,8 @@
    "chapter": 2,
    "page": 46,
    "heading": "eleCtro-flAil",
-   "text": "An electro-flail uses groups of long, electrically-charged wire lashes, each attached to a short staff or handle. While lacking the reach of a whip, it can hit with greater impact. A popular weapon when lethal force is not desired, an electrolail has brought down many heretics and witches for further interrogation before their eventual fate is decreed.",
-   "chars": 354,
+   "text": "An electro-flail uses groups of long, electrically-charged wire lashes, each attached to a short staff or handle. While lacking the reach of a whip, it can hit with greater impact. A popular weapon when lethal force is not desired, an electroflail has brought down many heretics and witches for further interrogation before their eventual fate is decreed.",
+   "chars": 355,
    "categories": []
   },
   {
@@ -513,8 +513,8 @@
    "chapter": 2,
    "page": 47,
    "heading": "“emperor’s light” thermAl bolts",
-   "text": "Although rare on feudal worlds, armoured vehicles are common throughout the Imperium. This ammunition attempts to solve the inefectiveness of low-tech weapons against armour by itting small melta charges and magnetic clamps to the front of crossbow bolts. The results are dangerous anti-tank rounds, but ones that suffer from inaccuracy due to weight. Effect: A weapon using thermal bolts loses the Primitive and Accurate qualities (if it has them), but gains +1d10 Energy damage, penetration 6, and the Melta and Inaccurate qualities. These bolts weigh twice as much as regular crossbow bolts. Used With: Crossbows.",
-   "chars": 616,
+   "text": "Although rare on feudal worlds, armoured vehicles are common throughout the Imperium. This ammunition attempts to solve the ineffectiveness of low-tech weapons against armour by fitting small melta charges and magnetic clamps to the front of crossbow bolts. The results are dangerous anti-tank rounds, but ones that suffer from inaccuracy due to weight. Effect: A weapon using thermal bolts loses the Primitive and Accurate qualities (if it has them), but gains +1d10 Energy damage, penetration 6, and the Melta and Inaccurate qualities. These bolts weigh twice as much as regular crossbow bolts. Used With: Crossbows.",
+   "chars": 618,
    "categories": []
   },
   {
@@ -543,8 +543,8 @@
    "chapter": 2,
    "page": 48,
    "heading": "“heretiC’s mAtCh” inCendiAry rounds",
-   "text": "These ungainly shells and arrowheads are illed with promethium or other highly incendiary materials, and ignite with immolating ire on impact. Few heretics can withstand this fury of the righteous made manifest. Effect: A weapon using this ammunition gains the Flame and Unreliable qualities, and loses the Blast quality (if it had it). Used With: Bows, Crossbows, Shotguns.",
-   "chars": 374,
+   "text": "These ungainly shells and arrowheads are filled with promethium or other highly incendiary materials, and ignite with immolating fire on impact. Few heretics can withstand this fury of the righteous made manifest. Effect: A weapon using this ammunition gains the Flame and Unreliable qualities, and loses the Blast quality (if it had it). Used With: Bows, Crossbows, Shotguns.",
+   "chars": 376,
    "categories": []
   },
   {
@@ -663,8 +663,8 @@
    "chapter": 2,
    "page": 49,
    "heading": "mouldsuit",
-   "text": "An adaptation of the standard Askellian environmental suit, the so-called mouldsuits of Temperance contain a triple-redundant filtration system designed to protect the wearer from the deadly mind-mould. Absolutely vital in dealing with spore infestations, the mouldsuit’s robust design makes it useful in many other situations, and the few that leave the planet fetch a good price. A character wearing a mouldsuit is completely immune to the effects of mind-mould (and thus spore bombs), unless he has the Psyker trait, in which case the spores affect him normally. The filtration system grants a +40 bonus to any Toughness test made to resist the effects of harmful gasses, as well as a +10 bonus to tests for resisting extreme temperatures and being set on ire. Each contains a separate rebreather unit that lasts for 5 hours before requiring replacement. It is not designed for battle, and offers no combat protection though it can be worn over armour. If the wearer takes more than 5 points of damage in a single round, the suit becomes damaged and ceases to provide filtering benefits until repaired.",
-   "chars": 1105,
+   "text": "An adaptation of the standard Askellian environmental suit, the so-called mouldsuits of Temperance contain a triple-redundant filtration system designed to protect the wearer from the deadly mind-mould. Absolutely vital in dealing with spore infestations, the mouldsuit’s robust design makes it useful in many other situations, and the few that leave the planet fetch a good price. A character wearing a mouldsuit is completely immune to the effects of mind-mould (and thus spore bombs), unless he has the Psyker trait, in which case the spores affect him normally. The filtration system grants a +40 bonus to any Toughness test made to resist the effects of harmful gasses, as well as a +10 bonus to tests for resisting extreme temperatures and being set on fire. Each contains a separate rebreather unit that lasts for 5 hours before requiring replacement. It is not designed for battle, and offers no combat protection though it can be worn over armour. If the wearer takes more than 5 points of damage in a single round, the suit becomes damaged and ceases to provide filtering benefits until repaired.",
+   "chars": 1106,
    "categories": []
   },
   {
@@ -678,8 +678,8 @@
    "chapter": 2,
    "page": 50,
    "heading": "prAetor Armour",
-   "text": "One of Selvanus Binary’s seminal creations, Praetor Armour protects its Ebon Sentinels from harm as they guard the vitally important forge world. Capable of fluid and articulated movement, the armour is resilient enough to withstand most small arms ire and close-ranged combat. Occasionally, suits appear on the open market, where they fetch extravagant prices before the Adeptus Mechanicus moves quickly to reclaim them. Praetor Armour contains an integral respirator, commlink, photo-visor, targeter, and recoil suppression sleeves, as well as a magnetic harness on the back capable of holding a single basic weapon. Any Acolyte without the Adeptus Mechanicus background gains the Enemy (Adeptus Mechanicus) talent while openly wearing or displaying Praetor Armour.",
-   "chars": 767,
+   "text": "One of Selvanus Binary’s seminal creations, Praetor Armour protects its Ebon Sentinels from harm as they guard the vitally important forge world. Capable of fluid and articulated movement, the armour is resilient enough to withstand most small arms fire and close-ranged combat. Occasionally, suits appear on the open market, where they fetch extravagant prices before the Adeptus Mechanicus moves quickly to reclaim them. Praetor Armour contains an integral respirator, commlink, photo-visor, targeter, and recoil suppression sleeves, as well as a magnetic harness on the back capable of holding a single basic weapon. Any Acolyte without the Adeptus Mechanicus background gains the Enemy (Adeptus Mechanicus) talent while openly wearing or displaying Praetor Armour.",
+   "chars": 768,
    "categories": []
   },
   {
@@ -708,8 +708,8 @@
    "chapter": 2,
    "page": 50,
    "heading": "rosArius",
-   "text": "Equal parts force field, devotional icon, and badge of oice, the rosarius is a conversion field commonly used by the Ecclesiarchy and its allies. Allies who can draw a line of sight to a character with a rosarius gain a +10 bonus to Fear and Pinning tests; this is lost if the wearer dies or suffers any Critical damage. It is only available to Acolytes with the Adeptus Ministorum or Adepta Sororitas backgrounds, or who have taken the Inquisitor elite advance. Acolytes without these backgrounds must provide a rationale to their GM when attempting to Acquire this item.",
-   "chars": 572,
+   "text": "Equal parts force field, devotional icon, and badge of office, the rosarius is a conversion field commonly used by the Ecclesiarchy and its allies. Allies who can draw a line of sight to a character with a rosarius gain a +10 bonus to Fear and Pinning tests; this is lost if the wearer dies or suffers any Critical damage. It is only available to Acolytes with the Adeptus Ministorum or Adepta Sororitas backgrounds, or who have taken the Inquisitor elite advance. Acolytes without these backgrounds must provide a rationale to their GM when attempting to Acquire this item.",
+   "chars": 574,
    "categories": []
   },
   {
@@ -753,8 +753,8 @@
    "chapter": 2,
    "page": 50,
    "heading": "brAzier of sAint roberto",
-   "text": "A common item among Ecclesiarchy priests, Sisters of Battle, and devoted Inquisitors of the Ordo Hereticus, braziers serve little practical purpose, but act as beacons of inspiration for the faithful. Most Askellian braziers include the iconography of Saint Roberto—a martyred priest said to have faced down an army of mutants with nothing but a knife and his faith—and feature either his holy seal or a representation of his blade. Effect: A brazier must be affixed to a backpack, helmet, or similarly worn item. Setting it aflame requires a Half Action and it can burn for 2 hours. Whilst alight, it acts as a glow-globe and grants a +30 bonus to all Charm and Command tests, a +10 bonus to Intimidate tests, and a –40 penalty to all Stealth tests. If the wearer is ever knocked Prone while it is lit, he must pass an Ordinary (+10) Agility test to avoid setting himself on ire. Used With: Any armour, helmet, or backpack.",
-   "chars": 924,
+   "text": "A common item among Ecclesiarchy priests, Sisters of Battle, and devoted Inquisitors of the Ordo Hereticus, braziers serve little practical purpose, but act as beacons of inspiration for the faithful. Most Askellian braziers include the iconography of Saint Roberto—a martyred priest said to have faced down an army of mutants with nothing but a knife and his faith—and feature either his holy seal or a representation of his blade. Effect: A brazier must be affixed to a backpack, helmet, or similarly worn item. Setting it aflame requires a Half Action and it can burn for 2 hours. Whilst alight, it acts as a glow-globe and grants a +30 bonus to all Charm and Command tests, a +10 bonus to Intimidate tests, and a –40 penalty to all Stealth tests. If the wearer is ever knocked Prone while it is lit, he must pass an Ordinary (+10) Agility test to avoid setting himself on fire. Used With: Any armour, helmet, or backpack.",
+   "chars": 925,
    "categories": []
   },
   {
@@ -768,8 +768,8 @@
    "chapter": 2,
    "page": 50,
    "heading": "CerAmite plAting",
-   "text": "Ceramite protects against heat-based attacks, granting the wearer greater levels of protection against those who would turn ire against him. Effect: Armour upgraded with ceramite plating provides an additional 3 Armour points of protection against attacks with the Flame or Melta qualities and other heat-based attacks. Used With: Carapace and power armour.",
-   "chars": 357,
+   "text": "Ceramite protects against heat-based attacks, granting the wearer greater levels of protection against those who would turn fire against him. Effect: Armour upgraded with ceramite plating provides an additional 3 Armour points of protection against attacks with the Flame or Melta qualities and other heat-based attacks. Used With: Carapace and power armour.",
+   "chars": 358,
    "categories": []
   },
   {

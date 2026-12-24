@@ -3,7 +3,7 @@ title: "Omnissian Axe"
 slug: omnissian-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dw, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-ow, line-dh2]
 sources:
@@ -51,7 +51,7 @@ _Source: OW Core Rulebook, p. 187_
 
 #### Dark Heresy (2nd ed.)
 
-Granted to suitably-devoted followers of the Omnissiah, this weapon has a long staff-like body tipped with half of the circular Adeptus Mechanicus skull and cog icon. The symbol forms a blade, and is sheathed in a power field. Covered with inscribed circuitry designs indicating its sacred nature, many a foe has realised far too late that what appeared to be a religious walking staffwas really a deadly weapon. An Omnissian axe also functions as a combi-tool and is a two-handed melee weapon.
+Granted to suitably-devoted followers of the Omnissiah, this weapon has a long staff-like body tipped with half of the circular Adeptus Mechanicus skull and cog icon. The symbol forms a blade, and is sheathed in a power field. Covered with inscribed circuitry designs indicating its sacred nature, many a foe has realised far too late that what appeared to be a religious walking staff was really a deadly weapon. An Omnissian axe also functions as a combi-tool and is a two-handed melee weapon.
 
 _Source: DH2 Core Rulebook, p. 162_
 

@@ -3,7 +3,7 @@ title: "Blessed Martyrdom"
 slug: blessed-martyrdom
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -20,7 +20,7 @@ sources:
 
 ## Rules text
 
-Battle Sisters ight with the irm conviction that their souls are secure, protected eternally by the Emperor. Emboldened by this knowledge, they can stride forward without fear, trusting that no fleshly wounds can lay their spirits low. Many wondrous miracles have been recorded at times when faithful champions of the Adepta Sororitas have been struck down, only to rise again or perform an even greater miracle in their death throes. Those who witness these blood-stained miracles are invariably illed with holy awe.
+Battle Sisters fight with the firm conviction that their souls are secure, protected eternally by the Emperor. Emboldened by this knowledge, they can stride forward without fear, trusting that no fleshly wounds can lay their spirits low. Many wondrous miracles have been recorded at times when faithful champions of the Adepta Sororitas have been struck down, only to rise again or perform an even greater miracle in their death throes. Those who witness these blood-stained miracles are invariably filled with holy awe.
 
 Effect: Whenever this character burns Fate threshold to survive a mortal blow, each other friendly character who witnesses her miraculous survival regains 1 spent Fate point. When this character dies in battle, each other friendly character who witnesses her glorious demise regains all spent Fate points.
 

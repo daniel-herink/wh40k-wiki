@@ -3,7 +3,7 @@ title: "Flintlock Pistol"
 slug: flintlock-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -45,7 +45,7 @@ _Source: BC Core Rulebook, p. 156_
 
 ### Dark Heresy (2nd ed.)
 
-Exceptionally basic in both construction and operation, lintlocks are surprisingly common throughout the Imperium due the level of prestige attached to them. Finely-crafted lintlocks pass through Askellian generations as heirlooms, and some fetch enormous prices among high nobles and Rogue Traders alike. This pistol counts as a truncheon when used in melee combat.
+Exceptionally basic in both construction and operation, flintlocks are surprisingly common throughout the Imperium due the level of prestige attached to them. Finely-crafted flintlocks pass through Askellian generations as heirlooms, and some fetch enormous prices among high nobles and Rogue Traders alike. This pistol counts as a truncheon when used in melee combat.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 43_
 

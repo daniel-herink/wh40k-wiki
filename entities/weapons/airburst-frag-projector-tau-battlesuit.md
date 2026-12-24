@@ -3,7 +3,7 @@ title: "Airburst Frag Projector (Tau Battlesuit)"
 slug: airburst-frag-projector-tau-battlesuit
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [weapon, line-rt, fan-made]
 authority: fan
