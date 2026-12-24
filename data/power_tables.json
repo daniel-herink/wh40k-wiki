@@ -153,25 +153,6 @@
     ]
    }
   ],
-  "dh2-core-rulebook|Psychic Shriek": [
-   {
-    "caption": "Psychic Bolt: Psychic Shriek",
-    "header": [
-     "Range",
-     "Damage",
-     "Pen",
-     "Special"
-    ],
-    "rows": [
-     [
-      "10m x PR",
-      "1d10+2+2xPR (X)",
-      "0",
-      "Concussive (1)"
-     ]
-    ]
-   }
-  ],
   "dw-corerulebook|Astrotelepathy": [
    {
     "caption": "Astrotelepathy Range",
@@ -318,6 +299,342 @@
      "†† This is the basic difficulty for a test needed to transmit or receive a message at this distance; prevailing difficulties such as Warp Storms can adversely effect this."
     ]
    }
+  ],
+  "dh1-core-rulebook|Dowsing": [
+   {
+    "caption": "Dowsing results",
+    "header": [
+     "Degrees of Success",
+     "Result"
+    ],
+    "rows": [
+     [
+      "0",
+      "The rough direction of the subject"
+     ],
+     [
+      "1",
+      "The specific direction of the subject and a roughly how far away it is"
+     ],
+     [
+      "2",
+      "The specific direction of the subject and exactly how far away it is"
+     ],
+     [
+      "4",
+      "A visual image of the current location of the subject as well as knowledge of in which direction and how far away it is"
+     ]
+    ]
+   }
+  ],
+  "dh1-core-rulebook|Psychometry": [
+   {
+    "caption": "Psychometry results",
+    "header": [
+     "Rounds",
+     "Result"
+    ],
+    "rows": [
+     [
+      "10",
+      "You sense the most recent strong emotion associated with the area—love, hated, amusement, fear and so on."
+     ],
+     [
+      "20",
+      "You perceive the general features of the person who experienced the emotion."
+     ],
+     [
+      "30",
+      "You get a clear image of the features of the person who experienced the emotion."
+     ],
+     [
+      "40",
+      "You are able to identify the person’s occupation (e.g. Career and Rank)."
+     ],
+     [
+      "50",
+      "You are able to discern the name of the person."
+     ],
+     [
+      "+10",
+      "You discover an additional fact about the person as determined by the GM."
+     ]
+    ]
+   }
+  ],
+  "dh1-core-rulebook|Soul Sight": [
+   {
+    "caption": "Soul Sight results",
+    "header": [
+     "Degrees of Success",
+     "Result"
+    ],
+    "rows": [
+     [
+      "0",
+      "Hue. You focus on the dominant colours in the target’s aura. This allows you to detect the strongest three emotions they are currently experiencing. You are also able to detect their race, and if they have any Psychic Discipline Powers (though not what they are). From the brightness and consistency of the aura, you are also able to gain a rough idea of the target’s physical and mental health. This does not tell you their exact Wounds or Insanity Points, but rather grants a loose impression (good, poor, slightly weak, and so on). Finally, you may tell whether the target is an Untouchable."
+     ],
+     [
+      "1",
+      "Flow. You gain all the impressions of the previous result, and also gain a greater understanding of their emotional state. You can read all of the target’s current feelings. You also gain an insight into the target’s nature and their habitual tides of sentiment (depressive, misanthrope, optimist etc). These perceptions grant you +10 to all Fellowship Tests made against the target whilst this power is active. In addition to this, you can see undercurrents of emotion caused by biological feedback, such as hunger, desire, fatigue, intoxication and pain. You may determine the target’s current Wounds and Fatigue levels. Finally, if the target has any Psychic Discipline Powers, you may tell which Disciplines these powers originate from (though not which specific powers these are)."
+     ],
+     [
+      "2",
+      "Shape. You gain all the impressions of the previous result, and gain a greater understanding of the target’s longstanding emotions and emotional states. The aura’s connection to the warp around it reveals if the target has any Corruption Points (though not how many). Ripples in the aura reveal the three major emotions experienced by the target over the past twelve hours. You may determine the target’s Insanity Points and any madness or addictions they are currently suffering from. If the target has any Psychic Disciplines, you may infer their precise Psy Rating."
+     ],
+     [
+      "3",
+      "Pattern. You gain all the impressions of the previous result, and gain a full appreciation of the target’s aura. You may determine the exact Corruption Points of the target. You may also detect if the target has any Minor Psychic Powers (though not what they are). Finally, you may tell if the projected aura is genuine, or has been produced by some unnatural means (Psychic Power, Daemonic ability, technological means etc). Note that you cannot divine what the target’s genuine aura should be; only that it is artificial."
+     ]
+    ]
+   }
+  ],
+  "dh1-core-rulebook|Personal Augury": [
+   {
+    "caption": "Personal Augury results",
+    "header": [
+     "Degrees of Success",
+     "Result"
+    ],
+    "rows": [
+     [
+      "0",
+      "Doom: The diviner receives a symbolic warning of the greatest peril or obstacle faced by the client with regards to the question. This is a vague hint at what is to come."
+     ],
+     [
+      "1",
+      "Malign Influences: The diviner gains intuition of the client’s doom, and a further two negative influences that the client will face."
+     ],
+     [
+      "2",
+      "Benign Factors: The diviner gains an additional impression of the greatest advantage or weapon the client has in their possession."
+     ],
+     [
+      "3+",
+      "Fate: The diviner is aware of all of the previous effects, and may also offer a single sentence of mystical advice to the client."
+     ]
+    ]
+   }
+  ],
+  "rt-corerulebook|Aura Reading": [
+   {
+    "caption": "Table 6–10: Aura Reading",
+    "header": [
+     "Degrees of Success",
+     "Result"
+    ],
+    "rows": [
+     [
+      "0",
+      "The psyker gains superficial impressions about the target person. This includes the three strongest emotions the target is currently experiencing, his race, whether or not he has any psychic powers, and a rough idea of his state of mental and physical health (No numbers, just good, poor, weak, etc.). Lastly, it determines if the target is an untouchable–naturally, in this case, the psyker receives no further information, including the effects from this technique!"
+     ],
+     [
+      "1",
+      "The psyker gets all of the information above, plus he gets a deeper insight in to all of the target’s feelings, granting a +10 to all Fellowship Tests made against the target while Divination is active. The psyker also gets a better idea about the target’s well-being, including current Wounds and Fatigue levels. Finally, if the target is also a psyker, he can sense the target’s Psy Rating."
+     ],
+     [
+      "2",
+      "The psyker gets all of the above results, plus he can now determine the target’s Insanity Points, as well as which addictions or madness he might be suffering from. If the target is a psyker, he can determine which Discipline(s) and Techniques the target possesses."
+     ],
+     [
+      "3",
+      "The psyker gets all of the above information, and now he can determine how many Corruption Points the target might have accumulated. Also, the psyker can determine if the aura is genuine, or has been produced by some other means—technologically, psychically, daemonically, etc."
+     ]
+    ]
+   }
+  ],
+  "rt-corerulebook|Augury": [
+   {
+    "caption": "Table 6–11: Augury",
+    "header": [
+     "Degrees of Success",
+     "Result"
+    ],
+    "rows": [
+     [
+      "0",
+      "Opposition: The psyker can determine the greatest opposition that the subject will face."
+     ],
+     [
+      "2",
+      "Fears: The psyker also can determine other negative forces that may be in play—the number of these is equal to the Psy Rating used in this power."
+     ],
+     [
+      "4",
+      "Hopes: The psyker can now determine the greatest advantage or tool the subject has at hand."
+     ],
+     [
+      "6+",
+      "Outcome: The psyker may offer a single sentence of advice to the subject about the clearest path to his answer."
+     ]
+    ]
+   }
+  ],
+  "rt-corerulebook|Divining the Future": [
+   {
+    "caption": "Table 6–12: Divining The Future",
+    "header": [
+     "Degrees of Success",
+     "Result"
+    ],
+    "rows": [
+     [
+      "0",
+      "Opposition: The psyker can determine the greatest opposition that the subject will face."
+     ],
+     [
+      "2",
+      "Fears: The psyker also can determine other negative forces that may be in play—the number of these is equal to the Psy Rating used in this power."
+     ],
+     [
+      "4",
+      "Hopes: The psyker can now determine the greatest advantage or tool the subject has at hand."
+     ],
+     [
+      "6+",
+      "Outcome: The psyker may offer two sentences of advice to the subject about the clearest path to their answer. This grants the subject a +10 bonus on a number of Tests equal to the psyker’s Psy Rating for the next month or until the question is resolved, whichever occurs first."
+     ]
+    ]
+   }
+  ],
+  "rt-corerulebook|Psycholocation": [
+   {
+    "caption": "Table 6–13: Psycholocation",
+    "header": [
+     "Degrees of Success",
+     "Result"
+    ],
+    "rows": [
+     [
+      "0",
+      "The psyker knows the rough direction of the subject."
+     ],
+     [
+      "2",
+      "The psyker knows the specific direction of the subject, and roughly how far away it is."
+     ],
+     [
+      "4",
+      "The psyker knows the specific direction of the subject, and exactly how far away it is."
+     ]
+    ]
+   }
+  ],
+  "rt-corerulebook|Psychometry": [
+   {
+    "caption": "Table 6–14: Psychometry",
+    "header": [
+     "Rounds",
+     "Result"
+    ],
+    "rows": [
+     [
+      "10",
+      "The psyker can detect the strongest emotion associated with the area or object."
+     ],
+     [
+      "20",
+      "The psyker can see the general features of the person who experienced the emotion"
+     ],
+     [
+      "30",
+      "The psyker gets a clear image of the person who experienced the emotion"
+     ],
+     [
+      "40",
+      "The psyker is able to identify the person’s occupation (e.g. Career and Rank)"
+     ],
+     [
+      "50",
+      "The psyker can now determine the name of the person"
+     ],
+     [
+      "+10",
+      "The psyker discovers an additional fact about the person as determined by the GM."
+     ]
+    ]
+   }
+  ],
+  "bc-core-rulebook|Personal Augury": [
+   {
+    "caption": "Table 6–5: Personal Augury Results",
+    "header": [
+     "Degrees of Success",
+     "Result"
+    ],
+    "rows": [
+     [
+      "1",
+      "Doom: The psyker receives a symbolic warning of the greatest peril or obstacle faced by the target in question. This is a vague hint about what is to come."
+     ],
+     [
+      "2",
+      "Malign Influences: The psyker gains intuition of the target’s doom, and a further two negative influences that the target will face."
+     ],
+     [
+      "3",
+      "Benign Factors: The psyker gains an additional impression of the greatest advantage or weapon the target has in their possession."
+     ],
+     [
+      "4+",
+      "Fate: The psyker is aware of all the previous effects, and may also offer a single sentence of cryptic advice to the target."
+     ]
+    ]
+   }
+  ],
+  "ow-core-rulebook|Scrier's Gaze": [
+   {
+    "caption": "Table 7–4: Scrier’s Gaze Results",
+    "header": [
+     "Degrees of Success",
+     "Result"
+    ],
+    "rows": [
+     [
+      "1",
+      "Single Threat: The psyker manages to focus his view on a single key manoeuvre the enemy is either planning, or currently enacting. This could be an ambush, an all out assault, or a flanking manoeuvre, but regardless of its nature, it is a key manoeuvre to the enemy’s plans."
+     ],
+     [
+      "2",
+      "Troop Movements: The psyker’s visions stretches over the entire battlefield, able to see the movement of all allied and enemy troops. However, he is unable to focus his vision enough to see the exact number and makeup of each unit."
+     ],
+     [
+      "3",
+      "Troop Numbers: The psyker controls the focus of his vision, he is aware of all previous effects and is also able to discern the number and makeup of each individual unit."
+     ],
+     [
+      "4+",
+      "Commander’s Plans: The psyker breaks through the veil of time, seeing the battle and its countless different outcomes. He is aware of all previous effects, and also knows details of the enemy commanders’ battle plans."
+     ]
+    ]
+   }
+  ],
+  "dh2-core-rulebook|Scrier's Gaze": [
+   {
+    "caption": "Table 6–4: Scrier’s Gaze Results",
+    "header": [
+     "Degrees of Success",
+     "Result"
+    ],
+    "rows": [
+     [
+      "1",
+      "Single Threat: The psyker manages to focus his view on a single key action his foe is either planning or currently enacting. This could be launching an ambush, hiding a heretical tome, or enacting a bloodsoaked sacrifice."
+     ],
+     [
+      "2",
+      "Enemy Movements: The psyker's visions stretches over a wide area, able to see all activity within an entire battlefield or hive level. However, he is unable to focus his vision enough to see the exact details at an individual level."
+     ],
+     [
+      "3",
+      "Enemy Numbers: The psyker controls the focus of his vision. He is aware of all previous effects and is also able to discern details as to individual activities and exact enemy numbers."
+     ],
+     [
+      "4+",
+      "Enemy Plans: The psyker breaks through the veil of time, seeing an area and the countless possible outcomes of conflicts within it. He is aware of all previous effects, and also knows details of the plots any enemy leaders are planning."
+     ]
+    ]
+   }
   ]
  },
  "facts": {
@@ -389,37 +706,65 @@
    "action": "Full Action",
    "sustained": "Yes"
   },
-  "dw-corerulebook|Astrotelepathy": {
-   "value": "500",
-   "prerequisites": "One or more Telepathic powers"
+  "rt-corerulebook|Psycholocation": {
+   "action": "Half Action",
+   "sustained": "Yes"
   },
-  "dw-corerulebook|Compel": {
-   "value": "1000",
-   "prerequisites": "WP 40+"
+  "rt-corerulebook|Foreshadow": {
+   "action": "Half Action",
+   "sustained": "No"
   },
-  "dw-corerulebook|Dominate": {
-   "value": "1000",
-   "prerequisites": "Compel, WP 50+"
+  "rt-corerulebook|In Harm's Way": {
+   "action": "Free Action",
+   "sustained": "No"
   },
-  "dw-corerulebook|Inspire": {
-   "value": "500",
-   "prerequisites": ""
+  "rt-corerulebook|Augury": {
+   "action": "Half Action",
+   "sustained": "Yes"
   },
-  "dw-corerulebook|Long-Range Telepathy": {
-   "value": "750",
-   "prerequisites": "WP 40+"
+  "rt-corerulebook|Psychometry": {
+   "action": "Half Action",
+   "sustained": "Yes"
   },
-  "dw-corerulebook|Mind Probe": {
-   "value": "750",
-   "prerequisites": "Mind Scan"
+  "rt-corerulebook|Divining the Future": {
+   "action": "Full Action",
+   "sustained": "Yes"
   },
-  "dw-corerulebook|Mind Scan": {
-   "value": "500",
-   "prerequisites": "Long-range Telepathy"
+  "rt-corerulebook|Walking the Path": {
+   "action": "Free Action",
+   "sustained": "Yes"
   },
-  "dw-corerulebook|Short-Range Telepathy": {
-   "value": "500",
-   "prerequisites": ""
+  "rt-corerulebook|Blessed by the Emperor": {
+   "action": "Free Action",
+   "sustained": "Yes"
+  },
+  "rt-corerulebook|Precision Telekinesis": {
+   "action": "Half Action",
+   "sustained": "Yes"
+  },
+  "rt-corerulebook|Force Bolt": {
+   "action": "Half Action",
+   "sustained": "No"
+  },
+  "rt-corerulebook|Telekinetic Crush": {
+   "action": "Half Action",
+   "sustained": "No"
+  },
+  "rt-corerulebook|Telekinetic Weapon": {
+   "action": "Half Action",
+   "sustained": "Yes"
+  },
+  "rt-corerulebook|Telekinetic Shield": {
+   "action": "Half Action",
+   "sustained": "Yes"
+  },
+  "rt-corerulebook|Force Shards": {
+   "action": "Half Action",
+   "sustained": "Yes"
+  },
+  "rt-corerulebook|Storm of Force": {
+   "action": "Full Action",
+   "sustained": "Yes"
   }
  }
 }

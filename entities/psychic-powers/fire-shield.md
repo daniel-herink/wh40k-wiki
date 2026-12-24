@@ -1,0 +1,50 @@
+---
+title: "Fire Shield"
+slug: fire-shield
+type: psychic-power
+created: 2026-12-23
+updated: 2026-12-23
+lines: [ow, dh2]
+tags: [psychic-power, pyromancy, line-ow, line-dh2]
+sources:
+  - "ow/ow-core-rulebook p234"
+  - "dh2/dh2-core-rulebook p207"
+---
+
+# Fire Shield
+
+Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md)
+
+## Stats by game line
+
+| Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
+|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 234 | official | 300 | — | Half Action | Challenging (+0) Willpower | 20 metres x Psy Rating | Free Action | Concentration |
+| DH2 Core Rulebook | 207 | official | 300 | Agility 40; [Manipulate Flame](manipulate-flame.md) | Half Action | Challenging (+0) Willpower | 20 metres x psy rating | Free Action | Concentration |
+
+## Who can take it
+
+- **OW:** Sanctioned Psykers only (OW Core Rulebook, p. 224).
+- **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Pyromancy tree (DH2 Core Rulebook, p. 200).
+
+## Rules text
+
+### Only War
+
+With a sweep of his hand, the psyker surrounds himself with a wall of writhing flame. The living fire lashes out at his attackers, sending tendrils of flame lashing at any foolish enough to take him on. While this power is in effect, any creatures in range and line of sight that successfully hit the Psyker with an Attack immediately suffer Energy Damage equal to the psyker’s Psy Rating, this Damage is not reduced by Armour or Toughness.
+
+_Source: OW Core Rulebook, p. 234_
+
+### Dark Heresy (2nd ed.)
+
+With but a gesture, the psyker summons a wall of shimmering, unnatural fire in the air before him. Any who would strike the pyromancer must contend with fiery retribution, as flames leap outward, travelling in reverse down the path of the bullet or lasbolt to strike the psyker’s assailant.
+
+While this power is in effect, any character in range and line of sight that successfully strikes the psyker with an attack immediately suffers Energy damage equal to the psyker’s psy rating. The degrees of success on this attack are equal to those from the Focus Power test, and the inflicted damage is not reduced by Armour or Toughness bonus.
+
+**Psychic Bolt**
+
+| Range | Damage | Pen | Special |
+|---|---|---|---|
+| 20m x PR | PR (E) | 0 | Flame |
+
+_Source: DH2 Core Rulebook, p. 207_

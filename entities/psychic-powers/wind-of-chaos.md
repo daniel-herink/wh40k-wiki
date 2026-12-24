@@ -1,0 +1,38 @@
+---
+title: "Wind of Chaos"
+slug: wind-of-chaos
+type: psychic-power
+created: 2026-12-23
+updated: 2026-12-23
+lines: [bc]
+tags: [psychic-power, unaligned-powers, line-bc]
+sources:
+  - "bc/bc-core-rulebook p215"
+aliases: ["Stream of Corruption", "Scintillating Cascade", "Blue Fire of Tzeentch", "Whirlwind of Fangs"]
+---
+
+# Wind of Chaos
+
+Discipline: [Unaligned Powers](../psychic-disciplines/unaligned-powers.md)
+
+## Stats by game line
+
+| Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
+|---|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 215 | official | 300 | Corruption 30+ | Half Action | Opposed Challenging (+0) Corruption | 5 metres x Psy Rating | No | Attack, Concentration |
+
+## Who can take it
+
+- **BC:** Any Chaos sorcerer, aligned to a god or not (BC Core Rulebook, p. 213).
+
+## Rules text
+
+### Black Crusade
+
+Reaching deep into the corruption within his soul, the Sorcerer unleashes a wave of energy that leaves devastation in its wake. Depending upon the devotions of the Sorcerer, the nature of this outpouring of corrupt power varies—those devoted to Nurgle produce a stream of bilious filth, while a rain of hypnotic luminescence or glittering golden light characterises the powers of a Slaanesh Sorcerer. Every Sorcerer’s Wind of Chaos is subtly different, coloured by their own prejudices and insanity. The Sorcerer produces a torrent of foul energy in a 30-degree cone out to the power’s range, similar to a weapon with the Spray quality. Creatures caught within the spray may oppose the Focus Power Test with an Agility Test. Any creature that does not successfully avoid the power’s effects suffers 2d10 + Psy Rating Energy Damage with the Felling (2), Tainted, and Warp Weapon Qualities, plus a single additional Quality determined by the Sorcerer’s alignment. If used by a Tzeentch Sorcerer, Wind of Chaos gains the Flame quality. If used by a Slaanesh Sorcerer, Wind of Chaos gains the Shocking quality. If used by a Nurgle Sorcerer, Wind of Chaos gains the Toxic quality. If used by an unaligned Sorcerer, Wind of Chaos gains the Tearing quality. Psychic Phenomena: The psychic residue of the power’s effects lingers on every surface for a few moments longer, whether ablaze with guttering azure flame, spattered in filth, or coated in a fine glittering dust imbued with the echoes of sensation. Until the start of the Sorcerer’s next turn, every creature within 3d10 metres of the Sorcerer suffers a –10 penalty on all Willpower Tests due to the disconcerting and disruptive aftereffects of the Wind of Chaos. This is in addition to any normal Psychic Phenomena that might be manifested.
+
+The book marks this power [Corruption].
+
+Also known as: Stream of Corruption, Scintillating Cascade, Blue Fire of Tzeentch, Whirlwind of Fangs.
+
+_Source: BC Core Rulebook, p. 215_

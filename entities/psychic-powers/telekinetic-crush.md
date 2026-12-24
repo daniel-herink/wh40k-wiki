@@ -1,0 +1,33 @@
+---
+title: "Telekinetic Crush"
+slug: telekinetic-crush
+type: psychic-power
+created: 2026-12-23
+updated: 2026-12-23
+lines: [rt]
+tags: [psychic-power, telekinesis, line-rt]
+sources:
+  - "rt/rt-corerulebook p172"
+---
+
+# Telekinetic Crush
+
+Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
+
+## Stats by game line
+
+| Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
+|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 172 | official | 200 | — | Half Action | Opposed Willpower | 10m x Psy Rating | No | — |
+
+## Who can take it
+
+- **RT:** Psykers with the Telekinesis Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
+
+## Rules text
+
+### Rogue Trader
+
+The psyker can wrap a target in crushing bands of force. Make an Opposed Test, pitting the psyker’s Willpower against the target’s Toughness. If the psyker wins, he may inflict 1d10 Impact Damage with a bonus of +1 Damage per Psy Rating. The psyker may also Grapple the opponent (see page 240), substituting his Willpower bonus for his Strength bonus.
+
+_Source: RT Core Rulebook, p. 172_

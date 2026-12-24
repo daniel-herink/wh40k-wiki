@@ -1,0 +1,54 @@
+---
+title: "Precision Telekinesis"
+slug: precision-telekinesis
+type: psychic-power
+created: 2026-12-23
+updated: 2026-12-23
+lines: [dh1, rt, bc]
+tags: [psychic-power, telekinesis, line-dh1, line-rt, line-bc]
+sources:
+  - "dh1/dh1-core-rulebook p177"
+  - "rt/rt-corerulebook p172"
+  - "bc/bc-core-rulebook p227"
+aliases: ["Subtle Will", "Geisthand", "Iridescent Grasp of Edriané"]
+---
+
+# Precision Telekinesis
+
+Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
+
+## Stats by game line
+
+| Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 177 | official | — | — | Half Action | Threshold 23 | 10m | Yes | — |
+| RT Core Rulebook | 172 | official | 100 | — | Half Action | Willpower | 5m x Psy Rating | Yes | — |
+| BC Core Rulebook | 227 | official | 100 | [Mind over Matter](mind-over-matter.md) | Half Action | Challenging (+0) Willpower | 5 metres per Psy Rating | Half Action | Concentration |
+
+## Who can take it
+
+- **DH1:** Psykers who know the Telekinesis Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
+- **RT:** Psykers with the Telekinesis Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
+- **BC:** Any psyker, whatever his species or allegiance (BC Core Rulebook, p. 213).
+
+## Rules text
+
+### Dark Heresy (1st ed.)
+
+If Telekinesis is a sledgehammer, then Precision Telekinesis is a scalpel. This ability allows you to achieve far more subtle effects with telekinetic force. At its most basic, this power can pull the pins on grenades, press buttons, jog triggers, undo latches and direct small projectiles to deadly effect. Essentially, with this power, you can manipulate objects as if you were physically handling them. In any situation where the task would call for a Characteristic Test you substitute your Willpower instead.
+
+_Source: DH1 Core Rulebook, p. 177_
+
+### Rogue Trader
+
+Unlike the first gross manipulations of Telekinesis, this allows the psyker to fine tune his ability until he can do anything at range that he could do with his bare hands. In any situation where the task in question would require a Characteristic Test, the psyker substitutes Willpower instead. The psyker’s Psy Rating substitutes for his Strength Bonus when using this technique.
+
+_Source: RT Core Rulebook, p. 172_
+
+### Black Crusade
+
+The true Telekine does not just manipulate large objects with clumsy force. Precision and care are essential for the more complex applications of telekinetic force. Adeptus Astra Telepathica Savants speak of the subtle will as a state of calm determination, while Eldar legend tells of the seeress Edriané, whose gifts produced a psychic touch of peerless dexterity. This power allows the psyker to perform any task he could accomplish with his bare hands, such as operating complex controls, picking a pocket, wielding a weapon or grabbing an adversary. In any situation where the task in question would require a Characteristic Test, the psyker substitutes his Willpower instead. The psyker’s Psy Rating substitutes for his Strength Bonus while using this power.
+
+Also known as: Subtle Will, Geisthand, Iridescent Grasp of Edriané,.
+
+_Source: BC Core Rulebook, p. 227_

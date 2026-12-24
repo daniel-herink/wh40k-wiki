@@ -1,0 +1,51 @@
+---
+title: "Tzeentch Powers"
+slug: tzeentch-powers
+type: psychic-discipline
+created: 2026-12-23
+updated: 2026-12-23
+lines: [bc]
+tags: [psychic-discipline, line-bc]
+sources:
+  - "bc/bc-core-rulebook p219"
+---
+
+# Tzeentch Powers
+
+9 powers in 1 game line. A number is the xp cost.
+
+## Powers
+
+| Power | BC |
+|---|---|
+| [Bolt of Change](../psychic-powers/bolt-of-change.md) | 500 |
+| [Boon of Tzeentch](../psychic-powers/boon-of-tzeentch.md) | 300 |
+| [Flicker](../psychic-powers/flicker.md) | 400 |
+| [Gholam Curse](../psychic-powers/gholam-curse.md) | 300 |
+| [Mantle of Lies](../psychic-powers/mantle-of-lies.md) | 200 |
+| [Mindscourge](../psychic-powers/mindscourge.md) | 300 |
+| [Protean Form](../psychic-powers/protean-form.md) | 500 |
+| [Psyphon](../psychic-powers/psyphon.md) | 200 |
+| [Vile Revelation](../psychic-powers/vile-revelation.md) | 300 |
+
+## Who can take them
+
+- **BC:** Heretics Aligned to Tzeentch; a psyker who stops being Aligned keeps the power but cannot use it (BC Core Rulebook, p. 213).
+
+## What each book says
+
+### BC Core Rulebook
+
+The Lord of Deceit and Sorcery blesses and patronises many sorcerers, granting them great powers of change and desolation. Tzeentch sorcerers revel in the death they create, for the change from alive to dead is amongst the greatest of changes a mortal being can cause or suffer.
+
+_Source: BC Core Rulebook, p. 213_
+
+These nine powers are linked to Tzeentch, and selecting them will take a Sorcerer further down the path of Tzeentch-worship.
+
+_Source: BC Core Rulebook, p. 219_
+
+#### Aligned Powers
+
+Certain powers, Nurgle, Slaanesh, and Tzeentch Powers, are Aligned with that god. This has several effects. First, taking one of these powers counts as an Advancement that furthers a Heretic’s alignment with that God. Someone Aligned to Nurgle taking Nurgle’s Rot increases his Alignment to Nurgle by 1. Secondly, Aligned Powers may only be used if the psyker in question is Aligned to that specific God. For example, if a Nurgle sorcerer with Nurgle’s Rot later becomes unaligned, he may no longer use that Psychic Power. Note that the psyker does not “lose” the power, he just cannot use it. If he later returns to be Aligned to Nurgle, he can again use Nurgle’s Rot. He does not have to purchase the power a second time. In a similar fashion, Exalted Powers can only be used by psykers who are unaligned.
+
+_Source: BC Core Rulebook, p. 213_

@@ -81,14 +81,14 @@
    ],
    [
     "Prescience",
-    "Scrier’s Gaze"
+    "Scrier's Gaze"
    ],
    [
-    "Scrier’s Gaze",
+    "Scrier's Gaze",
     "Winding Fate"
    ],
    [
-    "Scrier’s Gaze",
+    "Scrier's Gaze",
     "Precognition"
    ]
   ],
@@ -97,7 +97,7 @@
    "Misfortune": 179,
    "Prescience": 202,
    "Foreboding": 216,
-   "Scrier’s Gaze": 309,
+   "Scrier's Gaze": 309,
    "Forewarning": 327,
    "Winding Fate": 407,
    "Precognition": 418,
@@ -274,7 +274,7 @@
    "Puppet Master": 356
   }
  },
- "Sanctic": {
+ "Sanctic Daemonology": {
   "book": "dh2-enemies-beyond",
   "page": 56,
   "top": "Psychic Communion",
@@ -328,7 +328,7 @@
    "Holocaust": 431
   }
  },
- "Malefic": {
+ "Malefic Daemonology": {
   "book": "dh2-enemies-beyond",
   "page": 59,
   "top": "Summoning",

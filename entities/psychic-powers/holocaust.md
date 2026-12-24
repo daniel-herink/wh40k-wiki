@@ -1,0 +1,50 @@
+---
+title: "Holocaust"
+slug: holocaust
+type: psychic-power
+created: 2026-12-23
+updated: 2026-12-23
+lines: [dh1, dh2]
+tags: [psychic-power, pyromancy, sanctic-daemonology, line-dh1, line-dh2]
+sources:
+  - "dh1/dh1-core-rulebook p176"
+  - "dh2/dh2-enemies-beyond p57"
+---
+
+# Holocaust
+
+Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md), [Sanctic Daemonology](../psychic-disciplines/sanctic-daemonology.md)
+
+## Stats by game line
+
+| Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 176 | official | — | — | Full Action | Threshold 23 | 6m | Yes | — |
+| DH2 Enemies Beyond | 57 | official | 500 | Psy rating 5; one of: [Sanctuary](sanctuary.md), [Cleansing Flame](cleansing-flame.md) | Full Action | Hard (–20) Willpower | Self | Full Action | Attack, Concentration |
+
+## Who can take it
+
+- **DH1:** Psykers who know the Pyromancy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
+- **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Sanctic Daemonology tree (DH2 Enemies Beyond, p. 55).
+
+## Rules text
+
+### Dark Heresy (1st ed.)
+
+A legendary ability that few pyrokinetics are strong enough to even wield, much less have the courage to use. Holocaust calls forth a raging white-hot firestorm ignited by the Psyker’s own soul. The flames of a Holocaust burn across dimensions, affecting the entities of the immaterium as well as material beings, but the cost is high as the psyker risks losing his own spirit to the fury of the conflagration. The fires of a Holocaust always burn outward from you, dealing 1d10 Energy Damage per point of your Willpower Bonus to all creatures and objects in the area. This Damage bypasses Toughness Bonus and Armour. You take 1d10+1 Energy Damage (ignoring Toughness Bonus and armour) each Round that you sustain this power. There is no immunity to the fires of a Holocaust and Warp Entities, as well as other immaterial creatures, are burned as readily as the fleshbound. Those slain by Holocaust are killed forever.
+
+_Source: DH1 Core Rulebook, p. 176_
+
+### Dark Heresy (2nd ed.)
+
+The psyker ignites his very soul in a devastating conflagration that washes out from him in all directions. It is said that the flames of this power burn not only flesh, but the very souls of the psyker’s enemies, destroying them utterly—and that the psyker risks consuming his own soul in the process.
+
+Each round the psyker sustains Holocaust, he emits a psychic blast centred on himself. He is not affected by the blast, but each turn the psyker sustains the power he suffers 1d10+psy rating Energy damage, ignoring armour and Toughness bonus.
+
+**Psychic Blast**
+
+| Range | Damage | Pen | Special |
+|---|---|---|---|
+| Self | 1d10 x PR (E) | 0 | Blast (PR), Flame, Warp Weapon |
+
+_Source: DH2 Enemies Beyond, p. 57_

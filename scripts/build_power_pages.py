@@ -13,6 +13,7 @@ import json
 import re
 import shutil
 import sys
+import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -29,9 +30,49 @@ DISCIPLINES = {
                   ("bc-core-rulebook", 224, "telepathy", 226, "telekinesis"),
                   ("ow-core-rulebook", 238, "telepathy", 239, None),
                   ("dh2-core-rulebook", 213, "telepathy", 215, None)],
+    "Biomancy": [("dh1-core-rulebook", 170, "biomancy", 171, None),
+                 ("ow-core-rulebook", 231, "biomancy", 232, "divination"),
+                 ("dh2-core-rulebook", 201, "biomancy", 203, None)],
+    "Divination": [("dh1-core-rulebook", 172, "divination", 174, None),
+                   ("rt-corerulebook", 169, "thedivinationdiscipline", 171, None),
+                   ("dw-corerulebook", 193, "divinationpowers", 194, None),
+                   ("bc-core-rulebook", 227, "divination", 229, "ritesandrituals"),
+                   ("ow-core-rulebook", 232, "divination", 234, "pyromancy"),
+                   ("dh2-core-rulebook", 204, "divination", 206, None)],
+    "Pyromancy": [("dh1-core-rulebook", 175, "pyromancy", 176, None),
+                  ("ow-core-rulebook", 234, "pyromancy", 235, "telekinesis"),
+                  ("dh2-core-rulebook", 207, "pyromancy", 209, None)],
+    "Telekinesis": [("dh1-core-rulebook", 177, "telekinetics", 178, None),
+                    ("rt-corerulebook", 172, "thetelekinesisdiscipline", 173, None),
+                    ("bc-core-rulebook", 226, "telekinesis", 227, "divination"),
+                    ("ow-core-rulebook", 235, "telekinesis", 237, None),
+                    ("dh2-core-rulebook", 210, "telekinesis", 212, None)],
+    "Minor Psychic Powers": [("dh1-core-rulebook", 166, "minorpowers", 169, None)],
+    "Codex Powers": [("dw-corerulebook", 195, "codexpowers", 196, None)],
+    "Blood Angels Powers": [("dw-corerulebook", 197, "bloodangelspowers", 197, None)],
+    "Dark Angels Powers": [("dw-corerulebook", 198, "darkangelspowers", 198, None)],
+    "Space Wolves Powers": [("dw-corerulebook", 199, "spacewolvespowers", 199, None)],
+    "Storm Wardens Powers": [("dw-corerulebook", 200, "stormwardenspowers", 200, None)],
+    "Ultramarines Powers": [("dw-corerulebook", 201, "ultramarinespowers", 201, None)],
+    "Unaligned Powers": [("bc-core-rulebook", 214, "unalignedpowers", 216, "nurglepowers")],
+    "Nurgle Powers": [("bc-core-rulebook", 216, "nurglepowers", 217, None)],
+    "Slaanesh Powers": [("bc-core-rulebook", 218, "slaaneshpowers", 219, "tzeentchpowers")],
+    "Tzeentch Powers": [("bc-core-rulebook", 219, "tzeentchpowers", 221, "exaltedpowers")],
+    "Exalted Powers": [("bc-core-rulebook", 221, "exaltedpowers", 222, None)],
+    "Sanctic Daemonology": [("dh2-enemies-beyond", 55, "sancticdaemonology", 57, None)],
+    "Malefic Daemonology": [("dh2-enemies-beyond", 58, "maleficdaemonology", 59, None)],
 }
-# where a book describes the discipline, if not under the heading above: (page, heading)
-ABOUT = {("dw-corerulebook", "Telepathy"): (190, "telepathydiscipline")}
+CHAPTERS = ("Blood Angels", "Dark Angels", "Space Wolves", "Storm Wardens", "Ultramarines")
+GODS = ("Nurgle", "Slaanesh", "Tzeentch")
+# where a book describes the discipline elsewhere than under the heading above: [(page, heading, name to print or None)]
+ABOUT = {("dw-corerulebook", "Telepathy"): [(190, "telepathydiscipline", None)],
+         ("dw-corerulebook", "Divination"): [(190, "divinationdiscipline", None)],
+         ("dw-corerulebook", "Codex Powers"): [(190, "codexdiscipline", None)],
+         **{("dw-corerulebook", f"{c} Powers"): [(190, "chapterdisciplines", None)] for c in CHAPTERS},
+         **{("bc-core-rulebook", d): [(213, key(d), None)] for d in ("Telepathy", "Telekinesis", "Divination", "Unaligned Powers", "Exalted Powers")},
+         **{("bc-core-rulebook", f"{g} Powers"): [(213, f"{g.lower()}powers", None), (213, "alignedpowers", "Aligned Powers")] for g in GODS},
+         ("dh2-enemies-beyond", "Sanctic Daemonology"): [(55, "thedaemonologydisciplines", None)],
+         ("dh2-enemies-beyond", "Malefic Daemonology"): [(55, "thedaemonologydisciplines", None), (55, "toinvitecorruption", "To Invite Corruption")]}
 # who may take the powers: (book, discipline or None for all) -> text. Taken from the book's own psychic powers chapter.
 ACCESS = {
     "dh1-core-rulebook": "Psykers who know the {d} Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (p. 122).",
@@ -41,35 +82,102 @@ ACCESS = {
     "ow-core-rulebook": "Sanctioned Psykers only (p. 224).",
     "dh2-core-rulebook": "Any character with a psy rating of 1 or higher who can reach the power in the {d} tree (p. 200).",
 }
+ACCESS |= {
+    ("dh1-core-rulebook", "Minor Psychic Powers"): "Any Psyker. Each [Minor Psychic Power](../talents/minor-psychic-power.md) advance gives one minor power (p. 165).",
+    **{("dw-corerulebook", f"{c} Powers"): f"{c} Librarians only (p. {p})." for c, p in zip(CHAPTERS, range(197, 202))},
+    ("dw-corerulebook", "Space Wolves Powers"): "Space Wolves Librarians (Rune Priests) only (p. 199).",
+    ("bc-core-rulebook", "Unaligned Powers"): "Any Chaos sorcerer, aligned to a god or not (p. 213).",
+    ("bc-core-rulebook", "Exalted Powers"): "Heretics who are not aligned to any Chaos God (p. 221).",
+    **{("bc-core-rulebook", f"{g} Powers"): f"Heretics Aligned to {g}; a psyker who stops being Aligned keeps the power but cannot use it (p. 213)." for g in GODS},
+    ("dh2-enemies-beyond", "Sanctic Daemonology"): "Any character with a psy rating of 1 or higher who can reach the power in the {d} tree (p. 55).",
+    ("dh2-enemies-beyond", "Malefic Daemonology"): "Any character with a psy rating of 1 or higher who can reach the power in the {d} tree, with an in-game reason for knowing it: "
+                                                   "to the Imperium it is the gravest heresy (p. 55).",
+}
 ACCESS_POWER = {("rt-corerulebook", "Astral Telepathy"): "Astropaths only (soul-bound to the Emperor); free (p. 163)."}
 # paragraphs that belong to no power: pieces of tables and of the DH2 discipline tree
-JUNK = re.compile(r"Table \d+\s*[–-]\s*\d+:|<!--|Name (?:Threshold|Focus)|Time$|[A-Z][\w ]+ \d+ (?:Half|Full|Free) Action (?:Yes|No)$|Rounds of Contact|"
-                  r"Degrees of Effect|Astrotelepathy Range$|psyChiC bolT|rng |speCial:")
+JUNK = re.compile(r"(?:#+ )?Table \d+\s*[–-]\s*\d+\s*:|<!--|Name (?:Threshold|Focus)|Time$|[\w’' -]*?\d+ (?:(?:Half|Full|Free) Action|Reaction) (?:Yes|No)\b|Name Focus|Rounds of Contact|"
+                  r"Degrees of Effect|Astrotelepathy Range$|Degrees? of Success Result|Rounds Result|(?i:DoS Result)$|\d+\+?$")
 SKIP = {
-    "rt-corerulebook": {164: ["† ††", "Instant Orbit", "† This is", "†† This", "effect this."],
+    "dh1-core-rulebook": {172: ["Precognitive", "Preternatural"], 173: ["10 You sense"], 174: ["dominant colours", "tides of", "impressions of", "0 Doom"],
+                          177: ["Catch Projectiles", "Precision Telekinesis", "Telekinetic Shield"]},
+    "ow-core-rulebook": {234: ["Single Threat", "Troop ", "Commander’s Plans"]},
+    "dh2-core-rulebook": {205: ["Single Threat", "Enemy "]},
+    "rt-corerulebook": {169: ["The psyker gains", "The psyker gets"],
+                        170: ["Opposition:", "Fears:", "negative forces", "number of these", "Hopes:", "greatest advantage", "Outcome:", "sentence of", "0 Opposition", "the Psy Rating used",
+                              "4 Hopes"],
+                        171: ["The psyker knows", "The psyker can", "The psyker gets", "The psyker is able", "The psyker discovers"],
+                        173: ["#### PsYchIc", "Rogue TRadeR", "The psychic powers rules presented here"],      # sidebar on mixing RT and DH1 psychic rules
+                        164: ["† ††", "Instant Orbit", "† This is", "†† This", "effect this."],
                         165: ["The psyker makes initial", "Round ", "Now the psyker", "The psyker can now", "The psyker now gains", "The psyker may plunder"],
                         167: ["The psyker can shroud", "The psyker can now", "4 (Sculpt", "In addition to his other"]},
-    "bc-core-rulebook": {224: ["The psyker makes initial", "The psyker can now sense", "The psyker can now sort", "Three –", "Four –", "The psyker gains detailed",
+    "bc-core-rulebook": {215: ["#### PSY RATING", "Unless specifically"],                      # sidebar on Psy Rating
+                         227: ["Doom:", "Malign Influences:", "Benign Factors:", "Fate:"],
+                         228: ["Roll Effect", "Mocked:", "Struck Down:", "Weapon Quality.", "Assailed:", "warp entity", "91-100", "was to summon", "Possessed:", "attempts to overthrow",
+                               "101-120", "Devoured:"],
+                         224: ["The psyker makes initial", "The psyker can now sense", "The psyker can now sort", "Three –", "Four –", "The psyker gains detailed",
                                "The psyker may plunder"]},
 }
 # a page with a drawn tree: only these paragraphs are text
-ONLY = {("dh2-core-rulebook", 214): ["#### PsyChiC shriek", "Drawing a deep", "Prerequisite: Psy rating 3", "Action: Half Action", "Focus Power: Challenging"]}
+ONLY = {("dh2-core-rulebook", 214): ["#### PsyChiC shriek", "Drawing a deep", "Prerequisite: Psy rating 3", "Action: Half Action", "Focus Power: Challenging"],
+        ("dh2-core-rulebook", 202): ["#### life leeCh", "The psyker latches", "Prerequisite:", "Action:", "Effect:"],
+        ("dh2-core-rulebook", 206): ["#### Winding fate", "By touching", "Prerequisite:", "Action:", "Focus Power:"],
+        ("dh2-core-rulebook", 208): ["#### inferno", "Focussing his", "Prerequisite:", "Action:", "Range:"],
+        ("dh2-core-rulebook", 211): ["#### shoCkWave", "The psyker uses", "Prerequisite:", "Action:", "Sustained:"],
+        ("dh2-enemies-beyond", 56): ["#### Exorcism", "Many psykers", "Prerequisite:", "Action:", "#### Hammerhand", "Imbuing his"],
+        ("dh2-enemies-beyond", 59): ["#### Sacrifice", "The psyker uses", "Prerequisite:", "Action:", "#### Summoning", "Drawing on his"]}
 # a paragraph printed under the wrong heading: (book, page, start) -> heading it belongs to
-MOVE = {("rt-corerulebook", 164, "Astropathic relays are"): "astropathicrelays"}
-RENAME = {"Basic Technique: Thought Sending": "Thought Sending", "Special Power: Astral Telepathy": "Astral Telepathy"}
+MOVE = {("rt-corerulebook", 164, "Astropathic relays are"): "astropathicrelays",
+        ("rt-corerulebook", 173, "This technique is an elegant"): "forceshards",
+        ("dw-corerulebook", 193, "As with all forms of divination"): "augury",
+        ("dw-corerulebook", 193, "The majority of the powers"): "npcandenemypsykers",
+        ("dh1-core-rulebook", 174, "you cut the time"): "psychometry",
+        ("dh1-core-rulebook", 174, "When this power is manifested"): "soulsight",
+        ("dh1-core-rulebook", 178, "only produces a gentle"): "telekineticshield",
+        ("dh1-core-rulebook", 178, "Overbleed: For every 10 points by which you exceed the power’s Threshold, you increase the Armour"): "telekineticshield"}
+RENAME = {"Basic Technique: Thought Sending": "Thought Sending", "Special Power: Astral Telepathy": "Astral Telepathy",
+          "Basic Technique: Aura Reading": "Aura Reading", "basic Technique: Mind over Matter": "Mind over Matter", "THE GATE OF INFINITY": "Gate of Infinity"}
 LABELS = [("alias", r"Alternate Names?"), ("value", r"Value"), ("prerequisites", r"Prerequisites?"), ("threshold", r"Threshold"),
           ("action", r"Focus Time|Activation Time|Action"), ("test", r"Focus Power Test|Focus Power"), ("opposed", r"Opposed"),
           ("range", r"Range"), ("sustained", r"Sustained|Sustain|Maintainable"), ("subtype", r"Subtype"), ("scale", r"Power Scale"),
           ("trees", r"Technique Trees"), ("text", r"Description|Effects?")]
 LABEL_RE = re.compile(r"(?<![\w])(?:" + "|".join(f"(?P<{n}>{p})" for n, p in LABELS) + r"):\s*")
 # the value of the last label runs into the text: what a value can look like
-LAST = {"range": r"(?:You|Self|Touch|\d+ ?k?m(?:/Willpower Bonus)?(?: x Psy Rating)?)(?=\s+[A-Z])", "test": r"(?:None|No|(?:Opposed )?Willpower)(?=\s+[A-Z])",
+LAST = {"range": r"(?:You|Self|Unlimited|Personal|Touch|(?:up to )?\d+(?:d10)? ?k?m(?: radius)?(?:\s*[/×x]\s*(?:Willpower Bonus|Psy Rating))?(?: radius)?)"
+                 r"(?: \((?:see text|You|1m x Psy Rating)\))?(?=\s+[A-Z])", "test": r"(?:None|No|(?:Opposed )?Willpower)(?=\s+[A-Z])",
         "action": r"(?:Half|Full|Free) Action", "sustained": r"(?:Yes|No)"}
+
+
+PROFILE_RE = re.compile(r"(?i)^psychic (bolt|barrage|blast|storm) ")
+
+
+def profiles(paras):
+    """DH2 attack boxes ("psyChiC bolT ... / rng ... dMg ... pen ... / speCial: ...") -> one paragraph holding a table."""
+    out, n = [], 0
+    while n < len(paras):
+        p, x = paras[n]
+        m = PROFILE_RE.match(x)
+        v = n + 1 < len(paras) and re.match(r"(?i)rng (.+?) dmg (.+?) pen (.+)$", paras[n + 1][1])
+        if not m or not v:
+            out.append((p, x))
+            n += 1
+            continue
+        sp = re.match(r"(?i)#* ?special: ?(.+)$", paras[n + 2][1])
+        fix = lambda t: re.sub(r"(?i)\bself\b", "Self", re.sub(r"(?i)(?<=[\dm])\s*x\s*pr\b", " x PR", re.sub(r"(?i)\bpr\b(?!\w)", "PR", t))).replace("(i)", "(I)")      # noqa: E731
+        cells = [fix(v[1]), fix(v[2]), fix(v[3]), fix(sp[1])]
+        cells[3] = re.sub(r"†.*", "† Pen = current vortex radius", cells[3])
+        cells[3] = ", ".join(t[:1].upper() + t[1:] for t in cells[3].split(", "))
+        name = "Explosion" if "e x P l o" in x else ""
+        out.append((p, f"**Psychic {m[1].capitalize()}{' (' + name + ')' if name else ''}**\n\n| Range | Damage | Pen | Special |\n|---|---|---|---|\n| " + " | ".join(cells) + " |"))
+        n += 3
+    return out
 
 
 def paragraphs(raw, rec):
     md = (raw / rec["line"] / rec["slug"] / f"{rec['slug']}-full.md").read_text()
-    return [(int(p), x.strip()) for p, b in re.findall(r"(?s)<!-- page (\d+) -->(.*?)(?=<!-- page \d+ -->|\Z)", md) for x in b.split("\n\n") if x.strip()]
+    out = [(int(p), x.strip()) for p, b in re.findall(r"(?s)<!-- page (\d+) -->(.*?)(?=<!-- page \d+ -->|\Z)", md) for x in b.split("\n\n") if x.strip()]
+    if rec["slug"] == "dh1-core-rulebook":                    # colons missing in print
+        out = [(p, re.sub(r"\bFocus Time (?=Half|Full)", "Focus Time: ", re.sub(r"^Threshold (?=\d)", "Threshold: ", x))) for p, x in out]
+    return profiles(out)
 
 
 def section(paras, slug, first, start, last, stop):
@@ -86,14 +194,15 @@ def section(paras, slug, first, start, last, stop):
         elif stop and head == stop:
             break
         only = ONLY.get((slug, p))
-        if only is not None and not any(x.startswith(s) for s in only) or JUNK.match(x) or x.startswith("|") \
+        if only is not None and not any(x.startswith(s) for s in only) and not x.startswith("**Psychic ") or JUNK.match(x) or x.startswith("|") \
                 or any(x.startswith(s) for s in SKIP.get(slug, {}).get(p, [])):
             continue
         to = next((h for (b, q, s), h in MOVE.items() if (b, q) == (slug, p) and x.startswith(s)), None)
         moved.append((to, p, x)) if to else out.append((p, x))
     for to, p, x in moved:
         n = next(n for n, (_, y) in enumerate(out) if y.startswith("#") and key(y) == to)
-        out.insert(n + 1, (p, x))
+        n = next((k for k in range(n + 1, len(out)) if out[k][1].startswith("#")), len(out))
+        out.insert(n, (p, x))
     return out
 
 
@@ -123,7 +232,7 @@ def parse(body):
                 if k and v[k.end():].strip():
                     text.append(v[k.end():].strip())
                     v = k[0]
-            fields[name] = v.rstrip(".").strip()
+            fields[name] = v.rstrip(".").strip().replace("Psy raging", "Psy rating").replace("Willpoower", "Willpower")       # misprints
     return ({k: v for k, v in fields.items() if k != "text"}, text) if len(set(fields) - {"text"}) >= 2 else None
 
 
@@ -132,7 +241,7 @@ RETYPED = {("dw-corerulebook", "Starting Psychic Powers"): [
     "A Rank 1 Librarian begins play with any three Psychic Powers chosen from the following list:", "- Augury", "- Avenger", "- Inspire", "- Iron Arm", "- Reading",
     "- Short-Range Telepathy", "- Smite", "These powers are gained as part of character creation and do not the cost the Librarian any Experience Points to acquire."]}
 # powers with a similar name and purpose that keep pages of their own (user decision 2026-12-23)
-SEE_ALSO = [("Astral Telepathy", "Astrotelepathy"), ("Psychic Scream", "Psychic Shriek")]
+SEE_ALSO = [("Astral Telepathy", "Astrotelepathy"), ("Psychic Scream", "Psychic Shriek"), ("Telekinetic Shield", "Telekine Shield")]
 
 
 def opened_by(tree, name):
@@ -164,10 +273,16 @@ def rounds(text):
     """'Round 1 (Contact) Information: ...', '• Thought Reading: ...', 'One Success: ...' on lines of their own."""
     out = []
     for t in text:
+        if t.startswith("**Psychic "):
+            out.append(t)
+            continue
+        t = re.sub(r"(?<=[–-]\d0) (?=If the [Pp]syker (?:passes|successfully))", "\n", t)
         t = re.sub(r"\s*(Round \d) \(([^)]*)\)\s*(?:Information: )?", r"\n- **\1 (\2):** ", t)
-        t = re.sub(r"\s*• ([A-Z][\w ]+): ", r"\n- **\1:** ", t)
+        t = re.sub(r"\s*• ?([A-Z][\w ]+): (?![+–-])", r"\n- **\1:** ", t)
+        t = re.sub(r"\s*• ?(?=[A-Z])", "\n- ", t)               # any other bullet
+        t = re.sub(r"(?<=\.) (?=If the psyker fails the Willpower [Tt]est to sustain the vortex)", "\n", t)     # text after the list
         t = re.sub(r"\s*((?:One|Two|Three|Four or More) Success(?:es)?): ", r"\n- **\1:** ", t)
-        t = re.sub(r"^(Overbleed|Major Reprogramming):", r"**\1:**", t)
+        t = re.sub(r"^(Overbleed|Major Reprogramming|Psychic Phenomena):", r"**\1:**", t)
         t = re.sub(r" (The Danger of Paradox):", r"\n\n**\1:**", t)
         t = re.sub(r" (?=Untouchables, mindless creatures)", "\n", t) if "\n- **" in t else t      # RT Mind Scan: general text after the list
         for z in (z.strip() for z in t.split("\n")):
@@ -176,6 +291,23 @@ def rounds(text):
             elif z:
                 out.append(z)
     return out
+
+
+def dw_tables(paras, first, last):
+    """DW Core: ({power: xp cost and prerequisites}, {power: results table}) from the tables on the discipline's pages."""
+    facts, results, caption = {}, {}, ""
+    for p, x in paras:
+        if not first <= p <= last:
+            continue
+        if x.startswith("Table "):
+            caption = x
+        elif x.startswith("|"):
+            rows = [[c.strip() for c in r.strip().strip("|").split("|")] for r in x.split("\n")]
+            if rows[0][0] == "Power":
+                facts |= {re.sub("^the", "", key(r[0])): {"value": r[1], "prerequisites": r[2].replace("—", "")} for r in rows[2:]}
+            else:
+                results[key(caption.split(":", 1)[-1])] = {"caption": caption, "header": rows[0], "rows": rows[2:]}
+    return facts, results
 
 
 def collect(args, meta, tables):
@@ -187,18 +319,20 @@ def collect(args, meta, tables):
             sec = section(paras, slug, first, start, last, stop)
             heads = [n for n, (_, x) in enumerate(sec) if x.startswith("#")] + [len(sec)]
             basic = None
+            facts_dw, tables_dw = dw_tables(paras, first, last) if slug == "dw-corerulebook" else ({}, {})
             for a, b in zip(heads, heads[1:]):
                 page, name = sec[a][0], nice(RENAME.get(sec[a][1].lstrip("# "), sec[a][1].lstrip("# ")))
                 name = RENAME.get(name, name)
                 body = [x for _, x in sec[a + 1:b]]
+                name, tag = re.subn(r"\s*\[corruption\]", "", name, flags=re.I)
                 got = parse(whole(body)) if a else None
-                if a == 0 or key(name) == key(disc) and key(sec[a][1]) == start and not got:
+                if a == 0 or key(sec[a][1]) == start and not got:
                     if slug == "rt-corerulebook":              # the discipline's own stat line is that of its basic technique
                         basic = parse(body)[0]
                     elif body:
                         about.setdefault(disc, []).append((slug, page, whole(body)))
                     continue
-                if name == "Thought Sending" and basic:
+                if sec[a][1].lstrip("# ").lower().startswith("basic technique:"):
                     got = ({k: v for k, v in basic.items() if k != "trees"}, whole(body))
                     got[1].append("**Power Scale:** " + got[0].pop("scale") + ".")
                     got[0]["value"] = "with the Discipline"
@@ -207,17 +341,28 @@ def collect(args, meta, tables):
                         extra.setdefault(disc, []).append((slug, page, name, RETYPED.get((slug, name)) or rounds(whole(body))))
                     continue
                 f, text = got
+                if tag:
+                    text.append("The book marks this power [Corruption].")
+                f |= {k: v for k, v in facts_dw.get(re.sub("^the", "", key(name)), {}).items() if v}
                 app = {"line": rec["line"], "slug": slug, "page": page, "authority": rec["authority"], "priority": rec["priority"], "printed": name,
                        "discipline": disc, "text": rounds(whole_sentences(text)), "tables": [], **f}
                 for k, t in tables.items():
                     if k == f"{slug}|{name}":
                         seen_tables.add(k)
                         app["tables"] = t
+                if not app["tables"] and key(name) in tables_dw:
+                    app["tables"] = [tables_dw[key(name)]]
                 powers.setdefault(key(name), {"name": name, "apps": []})["apps"].append(app)
-            for (b2, d2), (page, h) in ABOUT.items():
-                if (b2, d2) == (slug, disc):
-                    n = next(n for n, (p, x) in enumerate(paras) if p == page and x.startswith("#") and key(x) == h)
-                    about.setdefault(disc, []).append((slug, page, [paras[n + 1][1]]))
+            for page, h, shown in ABOUT.get((slug, disc), []):
+                n = next(n for n, (p, x) in enumerate(paras) if p == page and x.startswith("#") and key(x) == h)
+                body = []
+                while n + 1 < len(paras) and not paras[n + 1][1].startswith("#"):
+                    n += 1
+                    body.append(paras[n][1])
+                if shown:
+                    extra.setdefault(disc, []).append((slug, page, shown, whole(body)))
+                else:
+                    about.setdefault(disc, []).append((slug, page, whole(body)))
     left = {k for k in tables if k != "_comment" and "|" in k and not k.endswith("|*")} - seen_tables
     if left:
         raise SystemExit(f"power_tables.json: no such power: {sorted(left)}")
@@ -228,9 +373,12 @@ def whole(body):
     """Rejoin sentences cut by a column or page break; label lines stay apart."""
     out = []
     for x in body:
+        if x.startswith("**Psychic "):
+            out.append(x)
+            continue
         if out and not re.search(r"[.!?:;)”’\"|]$", out[-1]) and not LABEL_RE.match(x) and not LABEL_RE.match(out[-1]):
             out[-1] += " " + x
-        elif out and not re.search(r"[.!?:;)”’\"|]$", out[-1]) and re.match(r"[a-z]", x):
+        elif out and not re.search(r"[.!?:;)|]$", out[-1]) and re.match(r"[a-z]", x):
             out[-1] += " " + x
         else:
             out.append(x)
@@ -269,7 +417,7 @@ def test_of(a):
         return f"Threshold {a['threshold']}"
     if a.get("opposed"):
         return {"Yes": "Opposed", "No": "Not opposed"}[a["opposed"]]
-    return re.sub(r"\b(Test|test)\b", "", a.get("test", "—")).strip() or "—"
+    return re.sub(r"\b(Test|test)\b", "", a.get("test", "—")).replace(" ;", ";").strip() or "—"
 
 
 def cost_of(a):
@@ -295,14 +443,15 @@ def main() -> int:
     taken = {f.stem for f in args.out.rglob("*.md")} | {slugify(d) for d in DISCIPLINES}
     today = dt.date.today().isoformat()
     for p in powers.values():
-        p["slug"] = slugify(p["name"]) + ("-power" if slugify(p["name"]) in taken else "")
+        plain = slugify(unicodedata.normalize("NFKD", p["name"]).encode("ascii", "ignore").decode())       # Déjà Vu -> deja-vu
+        p["slug"] = plain + ("-power" if plain in taken else "")
         for a in p["apps"]:
             fill(a, facts)
         p["apps"].sort(key=lambda a: (LINE_ORDER.index(a["line"]), a["priority"], a["page"]))
     link = Linker(args.out, powers)
     lab = lambda a: source_label(a, meta)                                                   # noqa: E731
     book = lambda t, slug: re.sub(r"\((p\. \d+)\)", lambda m: f"({lab({'slug': slug, 'line': meta[slug]['line']})}, {m[1]})", t)      # noqa: E731
-    access = lambda a: book(ACCESS_POWER.get((a["slug"], a["printed"])) or ACCESS[a["slug"]].format(d=a["discipline"]), a["slug"])      # noqa: E731
+    access = lambda a: book(ACCESS_POWER.get((a["slug"], a["printed"])) or ACCESS.get((a["slug"], a["discipline"]), ACCESS.get(a["slug"], "")).format(d=a["discipline"]), a["slug"])      # noqa: E731
     page_of = lambda n: f"[{n}]({powers[key(n)]['slug']}.md)"                                # noqa: E731
 
     def needs(a):
@@ -349,19 +498,20 @@ def main() -> int:
         write_page(f, "\n".join(out).rstrip() + "\n", previous.get(f))
     for disc, books in DISCIPLINES.items():
         mine = sorted((p for p in powers.values() if any(a["discipline"] == disc for a in p["apps"])), key=lambda p: p["name"])
-        lines = [x for x in LINE_ORDER if any(a["line"] == x for p in mine for a in p["apps"])]
+        lines = [x for x in LINE_ORDER if any(a["line"] == x and a["discipline"] == disc for p in mine for a in p["apps"])]
         slug = slugify(disc)
         out = ["---", f"title: {json.dumps(disc)}", f"slug: {slug}", "type: psychic-discipline", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]",
                f"tags: [{', '.join(['psychic-discipline'] + ['line-' + x for x in lines])}]", "sources:"] + [f'  - "{meta[b[0]]["line"]}/{b[0]} p{b[1]}"' for b in books]
-        out += ["---", "", f"# {disc}", "", f"{len(mine)} powers in {len(lines)} game lines. A number is the xp cost; DH1 has no cost per power, so its column gives the Threshold (T).", "",
+        out += ["---", "", f"# {disc}", "", f"{len(mine)} powers in {len(lines)} game line{'s' if len(lines) > 1 else ''}."
+                + (" A number is the xp cost." if lines != ["dh1"] else "") + (" DH1 has no cost per power, so its column gives the Threshold (T)." if "dh1" in lines else ""), "",
                 "## Powers", "", "| Power | " + " | ".join(LINE_SHORT[x] for x in lines) + " |", "|" + "---|" * (len(lines) + 1)]
         for p in mine:
             row = []
             for x in lines:
-                a = next((a for a in p["apps"] if a["line"] == x), None)
-                row.append("" if not a else f"T {a['threshold']}" if a.get("threshold") else cost_of(a) if cost_of(a)[0].isdigit() else {"with the Discipline": "basic"}.get(a["value"], cost_of(a).lower()))
+                a = next((a for a in p["apps"] if a["line"] == x and a["discipline"] == disc), None)
+                row.append("" if not a else f"T {a['threshold']}" if a.get("threshold") else cost_of(a) if cost_of(a)[0].isdigit() else {"with the Discipline": "basic"}.get(a.get("value"), cost_of(a).lower()))
             out.append(f"| [{p['name']}](../psychic-powers/{p['slug']}.md) | " + " | ".join(row) + " |")
-        out += ["", "## Who can take them", ""] + [f"- **{LINE_SHORT[meta[b[0]]['line']]}:** {book(ACCESS[b[0]].format(d=disc), b[0])}" for b in books] + [""]
+        out += ["", "## Who can take them", ""] + [f"- **{LINE_SHORT[meta[b[0]]['line']]}:** {book(ACCESS.get((b[0], disc), ACCESS.get(b[0], "")).format(d=disc), b[0])}" for b in books] + [""]
         tree = trees.get(disc)
         if tree and any(b[0] == tree["book"] for b in books):
             src = lab({"slug": tree["book"], "line": meta[tree["book"]]["line"]})

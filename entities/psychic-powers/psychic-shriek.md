@@ -50,11 +50,11 @@ _Source: OW Core Rulebook, p. 238_
 
 Drawing a deep soul-breath, the psyker unleashes a rippling Warp tide that sears the souls and blasts the minds of those in its path. The violent psychic wave is enough to overwhelm and shut down the minds of those it strikes, while those not slain outright are left reeling and dazed.
 
-**Psychic Bolt: Psychic Shriek**
+**Psychic Bolt**
 
 | Range | Damage | Pen | Special |
 |---|---|---|---|
-| 10m x PR | 1d10+2+2xPR (X) | 0 | Concussive (1) |
+| 10m x PR | 1d10+2+2 x PR (X) | 0 | Concussive (1) |
 
 _Source: DH2 Core Rulebook, p. 214_
 

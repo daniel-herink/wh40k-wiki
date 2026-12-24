@@ -17,7 +17,7 @@ sources:
 
 # Telepathy
 
-29 powers in 6 game lines. A number is the xp cost; DH1 has no cost per power, so its column gives the Threshold (T).
+29 powers in 6 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
 
 ## Powers
 
@@ -147,6 +147,10 @@ These powers are gained as part of character creation and do not the cost the Li
 _Source: DW Core Rulebook, p. 191_
 
 ### BC Core Rulebook
+
+For a psyker, the mind is a powerful tool, a device to be feared and respected. Able to reach into the minds of others to steal away thoughts and influence instincts, a skilled telepath can cause havoc if he chooses to do so.
+
+_Source: BC Core Rulebook, p. 213_
 
 Telepaths are able to contact and control the minds of others. From outright mental domination to subtle tricks of perception, telepaths can mould and shape thoughts with little more than a whim. However, to be able to hear the minds of all those around them, to feel the overflowing emotions of mortal creatures and remain sane requires great discipline, and many telepaths are incapable of completely blocking out the perpetual chatter of other minds. Many telepaths develop a loathing for others as a result, while others lose sight of their own self, overwhelmed by quirks of personality and beliefs that lodge in their minds over many years of telepathic contact. Only a few have the strength of will and certainty of belief to resist such fates. The depth and potency of a telepath’s powers are determined by his Psy Rating. At Psy Rating 1-2, the psyker can only send and receive messages equivalent to verbal communication. At Psy Rating 3-4, the psyker can send and receive visual communications as well, though these are only in black and white, and will often have a dreamlike quality or otherwise be somewhat indistinct. At Psy Rating 5-6, any images will be crisp, clear, in colour and accompanied by other sensory input—sound, taste, etc.—as appropriate. At Psy Rating 7 or higher, the psyker sends so powerfully that any communication at higher than the Fettered power level comes across as “shouting” unless used carefully.
 
