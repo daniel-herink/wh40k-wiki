@@ -183,8 +183,16 @@ def abilities(paras):
     return out
 
 
+# "Gun Drone Certification": permission to use an item, sold as an advance (user decision 2026-12-23: link the item)
+CERTIFIED = {"Command Link Drone": "Command-Link Drone", "Shield Drone": "MV-52 Shield Drone", "XV-15 Stealth Suit": "XV-15 Stealth Armor",
+             "XV-22": "XV-22-05 Commander Armor"}
+
+
 class Talents:
     def __init__(self, out):
+        self.gear = {key(h): f"gear/{f.name}#{slugify(h)}" for f in sorted((out / "gear").glob("*.md"))
+                     for h in re.findall(r"(?m)^## (.+)$", f.read_text())}
+        self.gear |= {key(json.loads(re.search(r"(?m)^title: (.*)$", f.read_text())[1])): f"armour/{f.name}" for f in sorted((out / "armour").glob("*.md"))}
         self.at, self.missing = {}, {}
         self.traits = {key(json.loads(re.search(r"(?m)^title: (.*)$", f.read_text())[1])): f.name
                        for f in sorted((out / "traits").glob("*.md"))}
@@ -200,6 +208,9 @@ class Talents:
                       for d in ("traits", "talents") for f in (out / d).glob("*.md")}
 
     def link(self, name, where):
+        cert = re.match(r"(.+?) Certification\b", name)
+        if cert and key(CERTIFIED.get(cert[1], cert[1])) in self.gear:
+            return f"[{md_cell(name)}](../{self.gear[key(CERTIFIED.get(cert[1], cert[1]))]})"
         plain = re.sub(r"\s*(\+ ?\d+|\(?x ?\d+\)?|[†‡*]+|\b\d+)\s*$", "", name).strip()
         base = re.sub(r"\s*\(.*", "", plain)
         for n in (name, plain, base, f"{base} (Ascension)", MISSPELT.get(plain, ""), MISSPELT.get(base, "")):
@@ -221,7 +232,7 @@ def advance_table(t, talents, where):
     for r in t["rows"]:
         r["Advance"] = RENAMED.get(r["Advance"], r["Advance"])
         kind = TYPES.get(r.get("Type", ""), r.get("Type", ""))
-        name = talents.link(r["Advance"], where) if re.search("Talent|Trait", kind) else md_cell(r["Advance"])
+        name = talents.link(r["Advance"], where) if re.search("Talent|Trait", kind) or " Certification" in r["Advance"] else md_cell(r["Advance"])
         out.append(f"| {name} | {md_cell(r['Cost'])} | {md_cell(kind) or '—'} | {md_cell(r.get('Prerequisites') or '') or '—'} |")
     return out + ([""] + [t["note"]] if t.get("note") else [])
 

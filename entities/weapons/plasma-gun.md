@@ -15,6 +15,8 @@ sources:
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
+  - "dh1/dh1-40k-wepons-compilation p2"
+  - "rt/rt-the-fringe-is-yours p124"
 aliases: ["Asandre Plasma Gun", "Mark III Sunfury", "Mars-pattern Mark III Sunfury Assault Plasma Gun", "Plasma Gun (Mezoa)", "Ryza-pattern Plasma Gun"]
 ---
 
@@ -42,12 +44,14 @@ _Source: DH1 Ascension, p. 141_
 
 ## Plasma Gun
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | official | Basic | 90m | S/2/– | 1d10+6 E | 6 | 20 | 8 Full | Recharge, Overheats | 11 kg | 3,000 | Very Rare |
-| BC Core Rulebook | 156 | official | Basic | 90m | S/2/– | 1d10+8E | 10 | 20 | 5 Full | Maximal, Overheats | 18 kg | — | Very Rare |
-| OW Core Rulebook | 175 | official | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheat | 18 kg | — | Very Rare |
-| DH2 Core Rulebook | 154 | official | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheats | 18 kg | — | Very Rare |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | — | Basic | 90m | S/2/– | 1d10+6 E | 6 | 20 | 8 Full | Recharge, Overheats | 11 kg | 3,000 | Very Rare |
+| BC Core Rulebook | 156 | official | — | Basic | 90m | S/2/– | 1d10+8E | 10 | 20 | 5 Full | Maximal, Overheats | 18 kg | — | Very Rare |
+| OW Core Rulebook | 175 | official | — | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheat | 18 kg | — | Very Rare |
+| DH2 Core Rulebook | 154 | official | — | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheats | 18 kg | — | Very Rare |
+| DH1 40K Wepons Compilation | 2 | fan | — | Basic | 90m | S/2/- | 1d10+6 E | 6 | 20 | 8 Full | Recharge, Overheats | 11 kg | 3000 | Very Rare |
+| RT The Fringe is Yours | 124 | fan | – | Basic | 90m | S/2/- | 1d10+8E | 10 | 20 | 5 Full | Overheats, Maximal | — | — | Very Rare |
 
 ### Description
 
@@ -72,6 +76,12 @@ _Source: OW Core Rulebook, p. 181_
 Many plasma guns date back centuries or even millennia, and it is common for an ally to recover one rather than rescue its fallen user if there is no time for both. Despite the hazards a plasma gun can pose, those who carry one know it is a special honour few others can comprehend.
 
 _Source: DH2 Core Rulebook, p. 156_
+
+#### Rogue Trader – The Fringe is Yours (fan)
+
+For when heavy infantry really needs to die, the Plasma Gun is a poweful standby against most mansized targets.
+
+_Source: RT The Fringe is Yours, p. 121 (fan)_
 
 ## Plasma Gun (Mezoa)
 

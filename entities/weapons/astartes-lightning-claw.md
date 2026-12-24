@@ -4,23 +4,27 @@ slug: astartes-lightning-claw
 type: weapon
 created: 2026-12-18
 updated: 2026-12-23
-lines: [dw, bc]
-tags: [weapon, line-dw, line-bc]
+lines: [dh1, dw, bc]
+tags: [weapon, line-dh1, line-dw, line-bc]
 sources:
   - "dw/dw-corerulebook p155"
   - "bc/bc-core-rulebook p165"
+  - "dh1/dh1-40k-weapons-and-ammo-descriptions p2"
+  - "dh1/dh1-40k-wepons-compilation p3"
 aliases: ["Lightning Claw"]
-class: ["Melee"]
+class: ["Exotic", "Melee"]
 ---
 
 # Astartes Lightning Claw
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW Core Rulebook | 155 | official | Melee | — | 1d10+6 E | 8 | Power Field, Special, Tearing | 30 kg | — | 30/45 | Distinguished |
-| BC Core Rulebook (as “Lightning Claw”) | 165 | official | Melee | — | 1d10+6 E | 8 | Power Field, Proven (4), Special | 30 kg | Extremely Rare | — | — |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 155 | official | Melee | — | 1d10+6 E | 8 | Power Field, Special, Tearing | 30 kg | — | — | 30/45 | Distinguished |
+| BC Core Rulebook (as “Lightning Claw”) | 165 | official | Melee | — | 1d10+6 E | 8 | Power Field, Proven (4), Special | 30 kg | — | Extremely Rare | — | — |
+| DH1 40k Weapons and Ammo Descriptions (as “Lightning Claw”) | 2 | fan | — | — | — | — | — | — | — | — | — | — |
+| DH1 40K Wepons Compilation (as “Lightning Claw”) | 3 | fan | Exotic | – | 1d10+5 E | 8 | Power Field, Tearing | 7 kg | 3250 | Very Rare | — | — |
 
 ## Description
 
@@ -33,6 +37,12 @@ _Source: DW Core Rulebook, p. 155_
 Lightning Claws are a variant of power fist technology most commonly used with Terminator armour, trading sheer crushing power for several razor-sharp blades that extend from the armoured glove. Each blade would be lethal even without their power field enclosure, but when activated, the claws can slice apart almost any material with ease. Early models of Terminator Armour featured a single claw, allowing the warrior to carry a ranged weapon in the other gauntlet. Later configurations would specialise in dual claw-usage, but many still prefer the single claw for greater tactical flexibility. This variant of Lightning Claw requires power armour to use, but can be used by Legionnaires or humans. Lightning Claws do an additional point of Damage per Degree of Success on the Attack roll. When used as a pair, they instead do 2 additional points of Damage per Degree of Success. Each is very bulky, and cannot be used for any but the most basic manipulative tasks (for example, one could not use a weapon or pick up a quill, but may be able to manipulate a heavy iron girder). This is a one-handed melee weapon.
 
 _Source: BC Core Rulebook, p. 164_
+
+### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
+
+A Lightning Claw is a specialized type of power weapon, based on the design of the Powerfist. A Lightning Claw consists of a powered gauntlet, fitted with three or four blades. A matter-disrupting energy field is projected around the blades, allowing them to cut through armour and flesh with minimal effort.
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 2 (fan)_
 
 ## Category notes
 

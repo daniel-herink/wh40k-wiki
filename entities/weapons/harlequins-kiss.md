@@ -10,6 +10,7 @@ sources:
   - "rt/rt-corerulebook p132"
   - "dh2/dh2-enemies-without p48"
   - "rt/rt-eldar-character-guide p54"
+  - "rt/rt-the-fringe-is-yours p133"
 class: ["Melee"]
 ---
 
@@ -22,6 +23,7 @@ class: ["Melee"]
 | RT Core Rulebook | 132 | official | Melee | — | — | 1d10+8R†† | 10 | — | — | Tearing | 1 kg | Extremely Rare |
 | DH2 Enemies Without | 48 | official | Melee | – | – | 1d10+8 R† | 10 | – | – | Felling (4), Tearing | 1 kg | Extremely Rare |
 | RT Eldar Character Guide | 54 | fan | Melee | — | — | 1d10+8 R | 10 | — | — | Tearing, Special | 1 kg | Extremely Rare |
+| RT The Fringe is Yours | 133 | fan | Melee | – | – | 1d10+8R | 10 | – | – | Tearing, Murderous Strike | — | Extremely Rare |
 
 ## Description
 
@@ -36,6 +38,12 @@ Same text in: RT Eldar Character Guide p. 49 (fan).
 Very few within the Askellon Sector have witnessed the horrifyingly destructive power of the Harlequin’s Kiss, but the weapon’s reputation is well-known. The signature weapon of the inscrutable Harlequins, the weapon takes the form of a long tube protruding from the forearm. When struck against a target it expels a strand of monofilament that quickly finds any exposed flesh or armour breach. Once it penetrates the flesh, the alien filament unspools, liquefying organs and shredding internal machinery in seconds. Rare by Eldar standards, let alone the Imperium’s, it is a weapon of high prestige, even among those that frown upon the use of xenos technology.
 
 _Source: DH2 Enemies Without, p. 47_
+
+### Rogue Trader – The Fringe is Yours (fan)
+
+A sharpened tube containing high-tensile monofilament wire, the Harlequin’s Kiss penetrates armor and uncoils within the victim, lacerating their internal organs, before retracting and usually causing immediate death.
+
+_Source: RT The Fringe is Yours, p. 132 (fan)_
 
 ## Category notes
 

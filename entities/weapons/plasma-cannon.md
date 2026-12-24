@@ -13,6 +13,7 @@ sources:
   - "dw/dw-corerulebook p146"
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p175"
+  - "dh1/dh1-40k-wepons-compilation p2"
 aliases: ["Astartes Plasma Cannon", "M31 Plasma Cannon", "Plasma Cannon (Ryza)"]
 ---
 
@@ -37,6 +38,7 @@ aliases: ["Astartes Plasma Cannon", "M31 Plasma Cannon", "Plasma Cannon (Ryza)"]
 | DW Core Rulebook (as “Astartes Plasma Cannon”) | 146 | official | Heavy | 150m | S/–/– | 2d10+11 E | 10 | 16 | 5 Full | Blast (1), Volatile | 70 kg | — | — | 30 | Distinguished |
 | BC Core Rulebook | 156 | official | Heavy | 150m | S/–/– | 2d10+12E | 10 | 16 | 5 Full | Blast (3), Maximal, Overheats | 40 kg | — | Very Rare | — | — |
 | OW Core Rulebook | 175 | official | Heavy | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5 Full | Blast (1), Maximal, Overheat | 40 kg | — | Extremely Rare | — | — |
+| DH1 40K Wepons Compilation | 2 | fan | Heavy | 160m | S/-/- | 2d10+6 E | 6 | 10 | 12 Full | Recharge, Overheats, Blast (3) | 50 kg | 7000 | Very Rare | — | — |
 
 ### Description
 

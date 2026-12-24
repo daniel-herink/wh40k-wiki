@@ -13,6 +13,8 @@ sources:
   - "rt/rt-corerulebook p119"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p153"
+  - "dh1/dh1-40k-wepons-compilation p1"
+  - "dh1/dh1-40k-weapons-and-ammo-descriptions p1"
 aliases: ["D'laku Hellgun", "Hellgun (Lucius)", "Hot-shot Lasgun"]
 ---
 
@@ -34,6 +36,8 @@ aliases: ["D'laku Hellgun", "Hellgun (Lucius)", "Hot-shot Lasgun"]
 | DH1 The Inquisitor's Handbook | 178 | official | Basic | 110m | S/3/– | 1d10+4 E | 3 | 40 | 3 Full | — | 6kg† | 180 | Rare |
 | OW Core Rulebook (as “Hot-shot Lasgun”) | 175 | official | Basic | 60m | S/3/– | 1d10+4 E | 7 | 30 | 2 Full | — | 6 kg | — | Rare |
 | DH2 Core Rulebook (as “Hot-shot Lasgun”) | 153 | official | Basic | 60m | S/3/– | 1d10+4 E | 7 | 30 | 2 Full | — | 6 kg | — | Rare |
+| DH1 40K Wepons Compilation | 1 | fan | Basic | 100m | S/3/- | 1d10+3 E | 4 | 60 | Full | – | 6 kg | 400 | Scarce |
+| DH1 40k Weapons and Ammo Descriptions | 1 | fan | — | — | — | — | — | — | — | — | — | — | — |
 
 ### Description
 
@@ -60,6 +64,12 @@ _Source: OW Core Rulebook, p. 177_
 Specialised variants of the standard las weapon design, hotshot weapons use stronger power packs that provide extra energy for each shot. High ranking military officers and elite forces such as the Militarum Tempestus use them frequently, but other Imperial agencies with sufficient means also favour the extra stopping power they provide against heretics and other threats. Hot-shot weapons use a 10 kg backpack power source rather than a standard plug-in pack, even for the smaller hot-shot pistol. Larger packs mean greater power behind each shot, but make reloading more impractical, which is a trade-offmost are willing to make. Hot-shot weapons can also be linked to larger backpacks for additional ammunition (see page 162). Hot-shot weapons do not benefit from the Las Weapon Variable Setting rules.
 
 _Source: DH2 Core Rulebook, p. 155_
+
+#### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
+
+A hellgun is an upgraded lasgun which fires a substantially more focused beam, using a series of high quality focusing lenses and a completely revamped power feed to give it a far greater armor-penetration factor compared the typical lasgun. However, the higher power consumption requires superior quality power cells or a backpack power supply to keep maintained, and the complex gun system requires more time and resources to manufacture and repair - as well as more training to get the most out of. This makes it more costly to field, so it is not generally issued to the average Imperial Guardsman. However, Storm Troopers and Grenadiers are always equipped with a hellgun as standard to take full advantage of their superior training and weapons expertise. Often, hellguns are often equipped with underslung grenade launchers, such as used by the 50th Royal Volpone. A hellgun uses high power specialized charge pack which costs three times that of a normal charge pack. A Hellgun may use a normal charge pack as well but it lasts only half as long as normal. A normal Lasgun may use this normal charge pack as well, which lasts twice as long then a normal charge pack when used in this way. Alternately, a hellgun may use a back-stored charge pack which is linked to the weapon via a hardline. This pack costs 100 thrones, weighs 6 kg, and quadruples the clip size.
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 1 (fan)_
 
 ### Table notes
 

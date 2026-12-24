@@ -9,6 +9,7 @@ tags: [weapon, line-dh1, line-ow]
 sources:
   - "dh1/dh1-core-rulebook p140"
   - "ow/ow-hammer-of-the-emperor p120"
+  - "dh1/dh1-40k-wepons-compilation p3"
 class: ["Melee"]
 ---
 
@@ -20,6 +21,7 @@ class: ["Melee"]
 |---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | official | Melee | — | 1d10+2 I | 0 | Flexible, Primitive | 4 kg | 20 | Scarce |
 | OW Hammer of The Emperor | 120 | official | Melee | — | 1d10+1 I ※ | 0 | Flexible, Ogryn-Proof, Primitive (7) | 8.5 kg | — | Scarce |
+| DH1 40K Wepons Compilation | 3 | fan | Melee | – | 1d10+2 I | 0 | Fleible, Primitive | 4 kg | 20 | Scarce |
 
 _※ OW Hammer of The Emperor p. 120: Dam printed as “1d10 I+1”, corrected to “1d10+1 I” (printing error)._
 

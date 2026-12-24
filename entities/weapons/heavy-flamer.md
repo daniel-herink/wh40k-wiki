@@ -13,6 +13,9 @@ sources:
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p176"
   - "dh2/dh2-core-rulebook p153"
+  - "dh1/dh1-40k-weapons-and-ammo-descriptions p1"
+  - "dh1/dh1-40k-wepons-compilation p2"
+  - "rt/rt-the-fringe-is-yours p95"
 aliases: ["Heavy Flamer (Locke)"]
 ---
 
@@ -32,13 +35,16 @@ aliases: ["Heavy Flamer (Locke)"]
 
 ## Heavy Flamer
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Blood of Martyrs | 115 | official | Heavy | 30m | S/—/— | 2d10+4 E | 4 | 10 | 2 Full | Flame | 45 kg | 1,000 | Rare |
-| DH1 The Inquisitor's Handbook | 178 | official | Heavy | 30m | S/–/– | 2d10+4 E | 4 | 10 | 2 Full | Flame | 45 kg | 1,000 | Rare |
-| BC Core Rulebook | 156 | official | Heavy | 30m | S/–/– | 1d10+8E | 5 | 10 | 2 Full | Flame, Spray | 20 kg | — | Rare |
-| OW Core Rulebook | 176 | official | Heavy | 30m | S/–/– | 1d10+5 E | 4 | 10 | 2 Full | Flame, Spray | 45 kg | — | Rare |
-| DH2 Core Rulebook | 153 | official | Heavy | 30m | S/–/– | 1d10+5 E | 4 | 10 | 2 Full | Flame, Spray | 45 kg | — | Rare |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Blood of Martyrs | 115 | official | — | Heavy | 30m | S/—/— | 2d10+4 E | 4 | 10 | 2 Full | Flame | 45 kg | 1,000 | Rare |
+| DH1 The Inquisitor's Handbook | 178 | official | — | Heavy | 30m | S/–/– | 2d10+4 E | 4 | 10 | 2 Full | Flame | 45 kg | 1,000 | Rare |
+| BC Core Rulebook | 156 | official | — | Heavy | 30m | S/–/– | 1d10+8E | 5 | 10 | 2 Full | Flame, Spray | 20 kg | — | Rare |
+| OW Core Rulebook | 176 | official | — | Heavy | 30m | S/–/– | 1d10+5 E | 4 | 10 | 2 Full | Flame, Spray | 45 kg | — | Rare |
+| DH2 Core Rulebook | 153 | official | — | Heavy | 30m | S/–/– | 1d10+5 E | 4 | 10 | 2 Full | Flame, Spray | 45 kg | — | Rare |
+| DH1 40k Weapons and Ammo Descriptions | 1 | fan | — | — | — | — | — | — | — | — | — | — | — | — |
+| DH1 40K Wepons Compilation | 2 | fan | — | Heavy | 40m | S/-/- | 1d10+6 E | 4 | 5 | 2 Full | Flame | 12 kg | 750 | Scarce |
+| RT The Fringe is Yours | 95 | fan | – | Heavy | 30m | S/-/- | 1d10+8E | 5 | — | — | Flame, Spray | — | — | Rare |
 
 ### Description
 
@@ -63,6 +69,18 @@ _Source: OW Core Rulebook, p. 182_
 Large and terrifying, heavy flamers use two muzzles to create huge blasts of fire that can incinerate entire swaths of enemies in a single shot. Only the strongest can carry the weapon as well as the massive backpack of fuel it requires, but its presence has turned the tide against many a heretical attack.
 
 _Source: DH2 Core Rulebook, p. 153_
+
+#### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
+
+Heavy flamers are larger, more powerful versions of the standard flamer, projecting hotter and denser flames. Heavy flamers are often used by specialists in dense conditions, such as jungle warfare, urban warfare and close-quarter combat. As an infantry weapon, they are not as common as flamers due to their larger size. A heavy flamer fuel canister costs 20 Thrones and holds a full five shots.
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 1 (fan)_
+
+#### Rogue Trader – The Fringe is Yours (fan)
+
+Fire burns things. Lots of fire burns lots of things. Proper application of sacred prometheum can supplement a good, wholesome purge.
+
+_Source: RT The Fringe is Yours, p. 97 (fan)_
 
 ## Heavy Flamer (Locke)
 

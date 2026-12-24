@@ -14,6 +14,7 @@ sources:
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
+  - "dh1/dh1-40k-wepons-compilation p1"
 aliases: ["Alcher Mark IV", "Alcher Mark IV Combat Autogun"]
 ---
 
@@ -35,14 +36,15 @@ aliases: ["Alcher Mark IV", "Alcher Mark IV Combat Autogun"]
 
 ## Autogun
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | official | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 3.5 kg | 100 | Average | — | — |
-| RT Core Rulebook | 119 | official | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | 2 Full | – | 3.5 kg | — | Average | — | — |
-| DW Core Rulebook | 146 | official | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | 2 Full | – | 3.5 kg | — | — | N/A | – |
-| BC Core Rulebook | 155 | official | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — | — |
-| OW Core Rulebook | 175 | official | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — | — |
-| DH2 Core Rulebook | 154 | official | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — | — |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | — | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 3.5 kg | 100 | Average | — | — |
+| RT Core Rulebook | 119 | official | — | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | 2 Full | – | 3.5 kg | — | Average | — | — |
+| DW Core Rulebook | 146 | official | — | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | 2 Full | – | 3.5 kg | — | — | N/A | – |
+| BC Core Rulebook | 155 | official | — | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — | — |
+| OW Core Rulebook | 175 | official | — | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — | — |
+| DH2 Core Rulebook | 154 | official | — | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — | — |
+| DH1 40K Wepons Compilation | 1 | fan | – | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | – | 3.5 kg | 100 | Average | — | — |
 
 ### Description
 

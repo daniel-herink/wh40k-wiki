@@ -13,6 +13,8 @@ sources:
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p153"
   - "dh2/dh2-enemies-within p44"
+  - "dh1/dh1-40k-wepons-compilation p1"
+  - "dh1/dh1-40k-weapons-and-ammo-descriptions p4"
 aliases: ["Godwyn-De'az Storm Bolter", "Ryza-pattern Storm Bolter", "Storm Bolter (Mars)"]
 ---
 
@@ -32,10 +34,12 @@ aliases: ["Godwyn-De'az Storm Bolter", "Ryza-pattern Storm Bolter", "Storm Bolte
 
 ## Storm Bolter
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing | 9 kg | Extremely Rare |
-| DH2 Core Rulebook | 153 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing | 9 kg | Extremely Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 175 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing | 9 kg | — | Extremely Rare |
+| DH2 Core Rulebook | 153 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing | 9 kg | — | Extremely Rare |
+| DH1 40K Wepons Compilation | 1 | fan | Basic | 90m | -/4/8 | 1d10+5 X | 4 | 60 | Full | – | 12 kg | 750 | Very Rare |
+| DH1 40k Weapons and Ammo Descriptions | 4 | fan | — | — | — | — | — | — | — | — | — | — | — |
 
 ### Description
 
@@ -48,6 +52,12 @@ _Source: OW Core Rulebook, p. 180_
 Storm bolters combine the firing power of two boltguns into one compact weapon. They fire an unstoppable hail of metal that can tear apart groups of enemies in a single salvo, and can bring a furious charge to a dead halt in moments.
 
 _Source: DH2 Core Rulebook, p. 152_
+
+#### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
+
+The storm bolter is a double-barreled version of the bolter. As it is designed for brutal assault, and consumes more ammunition than a normal bolter, they are not normally utilized by Space Marines in regular power amour. However, they are standard issue for Space Marine Terminator , and are often a tank's pintle weapon. Like boltguns, Imperial Guard veterans and officers sometimes carry a storm bolter. The Sisters of Battle will sometimes designate a member of a squad to carry a storm bolter as a special weapon. Due to high munitions consumption, and the lack of manual dexterity in Tactical Dreadnought Armor, most Storm Bolters are fed from a large box magazine, carrying approximately 60-150 rounds depending on the size and style. When the weapon is used without Tactical Dreadnought Armour, it usually has a more conventional magazine containing sixty rounds, which, given the double barrels and firing mechanism, gives you thirty shots. These rounds are identical to those fired from bolt pistols and boltguns.
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 4 (fan)_
 
 ## Storm Bolter (Mars)
 

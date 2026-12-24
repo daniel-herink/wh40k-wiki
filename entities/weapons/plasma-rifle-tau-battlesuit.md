@@ -10,19 +10,21 @@ sources:
   - "rt/rt-taucharacterguide p36"
   - "rt/rt-twilight-crusade p77"
   - "dw/dw-corerulebook p367"
+  - "rt/rt-fear-and-loathing-1-5-2 p81"
 aliases: ["Plasma Rifle"]
-class: ["Basic", "Heavy"]
+class: ["Basic", "Crisis, Riptide Secondary", "Heavy"]
 ---
 
 # Plasma Rifle (Tau Battlesuit)
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Plasma Rifle”) | 36 | official | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | 15 kg | Extremely Rare |
-| RT Twilight Crusade (as “Plasma Rifle”) | 77 | official | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | — | — |
-| DW Core Rulebook (as “Plasma Rifle”) | 367 | official | Basic | 90m | S/2/– | 2d10+9 E | 8 | — | — | Tearing, Mounted | — | — |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Plasma Rifle”) | 36 | official | — | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | 15 kg | Extremely Rare |
+| RT Twilight Crusade (as “Plasma Rifle”) | 77 | official | — | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | — | — |
+| DW Core Rulebook (as “Plasma Rifle”) | 367 | official | — | Basic | 90m | S/2/– | 2d10+9 E | 8 | — | — | Tearing, Mounted | — | — |
+| RT Fear and Loathing 1.5.2 (as “Plasma Rifle”) | 81 | fan | – | Crisis, Riptide Secondary | 90m | S/2/- | 2d10+9E | 10 | — | — | Tearing | — | Extremely Rare |
 
 ## Mounted on
 
@@ -42,6 +44,12 @@ Using similar principles to Imperial plasma weapons, a Tau plasma rifle uses a c
 _Source: RT taucharacterguide, p. 37_
 
 Same text in: RT Twilight Crusade p. 77.
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+Crisis, Riptide Secondary
+
+_Source: RT Fear and Loathing 1.5.2, p. 81 (fan)_
 
 ## Category notes
 

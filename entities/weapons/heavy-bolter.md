@@ -13,6 +13,8 @@ sources:
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p153"
   - "dh2/dh2-enemies-within p44"
+  - "dh1/dh1-40k-wepons-compilation p1"
+  - "rt/rt-the-fringe-is-yours p95"
 aliases: ["Godwyn-De'az Heavy Bolter", "Heavy Bolter (Solar)"]
 ---
 
@@ -34,12 +36,14 @@ aliases: ["Godwyn-De'az Heavy Bolter", "Heavy Bolter (Solar)"]
 
 ## Heavy Bolter
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | official | Heavy | 120m | –/–/10 | 2d10 X | 5 | 60 | 2 Full | — | 40 kg | 2,000 | Very Rare |
-| BC Core Rulebook | 155 | official | Heavy | 150m | –/–/6 | 1d10+8X | 5 | 60 | Full | Tearing | 40 kg | — | Very Rare |
-| OW Core Rulebook | 175 | official | Heavy | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing | 40 kg | — | Very Rare |
-| DH2 Core Rulebook | 153 | official | Heavy | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing | 40 kg | — | Very Rare |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | — | Heavy | 120m | –/–/10 | 2d10 X | 5 | 60 | 2 Full | — | 40 kg | 2,000 | Very Rare |
+| BC Core Rulebook | 155 | official | — | Heavy | 150m | –/–/6 | 1d10+8X | 5 | 60 | Full | Tearing | 40 kg | — | Very Rare |
+| OW Core Rulebook | 175 | official | — | Heavy | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing | 40 kg | — | Very Rare |
+| DH2 Core Rulebook | 153 | official | — | Heavy | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing | 40 kg | — | Very Rare |
+| DH1 40K Wepons Compilation | 1 | fan | — | Heavy | 120m | -/-/10 | 2d10 X | 5 | 60 | 2 Full | – | 40 kg | 2000 | Very Rare |
+| RT The Fringe is Yours | 95 | fan | – | Heavy | 150m | -/-/6 | 1d10+8X | 5 | — | — | Tearing | — | — | Very Rare |
 
 ### Description
 
@@ -60,6 +64,12 @@ _Source: BC Core Rulebook, p. 158_
 This huge weapon is rarely used outside of military forces, but sometimes is all that stands against some of the terrors of the Ruinous Powers. The larger shells carry additional propellant and stronger explosive charges, making them deadly against armoured foes at long ranges.
 
 _Source: DH2 Core Rulebook, p. 152_
+
+#### Rogue Trader – The Fringe is Yours (fan)
+
+Firing fist-sized explosive bolts at high speeds, the Heavy Bolter is generally used in an anti-infantry support role.
+
+_Source: RT The Fringe is Yours, p. 98 (fan)_
 
 ## Heavy Bolter (Solar)
 

@@ -1213,5 +1213,1105 @@
   "heading": "LEAPER MINE",
   "display": "Leaper Mine",
   "note": "same item (user decision): the p148 table says Hopper Mine, the text Leaper Mine"
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "XV-8 Crisis Armor",
+  "page": 77,
+  "heading": "XV-8 CRISIS BATTLESUIT"
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "XV-9 Hazard Armor",
+  "page": 77,
+  "heading": "XV-9 HAZARD BATTLESUIT",
+  "also": [
+   [
+    78,
+    "Jetpack granting Flyer 12"
+   ]
+  ]
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "XV-104 Riptide Armor",
+  "page": 78,
+  "heading": "XV-104 RIPTIDE BATTLESUIT"
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Focus Rifle",
+  "page": 73,
+  "heading": "FOCUS BLASTER"
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Flechette Rifle",
+  "page": 73,
+  "heading": "FLECHETTE LAUNCHER"
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Fusion Blade",
+  "page": 80,
+  "heading": "FUSION BLASTER"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Standard-Pattern RF Battle Cannon",
+  "page": 98,
+  "heading": "STANDARD-PATTERN RAPID FIRE BATTLE CANNON"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Questoris-Pattern RF Battle Cannon",
+  "page": 98,
+  "heading": "QUESTORIS-PATTERN RAPID FIRE BATTLE CANNON"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Karacnos Mortar Battery",
+  "page": 99,
+  "heading": "KARACNOS MORTAR CANNON"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Blast Pistol",
+  "page": 127,
+  "heading": "LAS WEAPONRY"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Auxilia Lasrifle",
+  "page": 127,
+  "heading": "LAS WEAPONRY"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Laslock",
+  "page": 127,
+  "heading": "LAS WEAPONRY"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Mitralock",
+  "page": 127,
+  "heading": "LAS WEAPONRY"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Maxim Bolter",
+  "page": 127,
+  "heading": "MECHANICUM BOLTER WEAPONRY"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Photon Gauntlet",
+  "page": 128,
+  "heading": "PHOTON WEAPONRY"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Photon Thruster",
+  "page": 128,
+  "heading": "PHOTON WEAPONRY"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Volkite Serpenta",
+  "page": 128,
+  "heading": "VOLKITE WEAPONS"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Volkite Caliver",
+  "page": 128,
+  "heading": "VOLKITE WEAPONS"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Volkite Culverin",
+  "page": 128,
+  "heading": "VOLKITE WEAPONS"
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Abyssal Staff",
+  "page": 96,
+  "between": [
+   "An Abyssal Staff emits a ",
+   " Nightmare Shroud "
+  ]
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Nightmare Shroud",
+  "page": 96,
+  "between": [
+   "When this small, black ca",
+   " Veil of Darkness "
+  ]
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Veil of Darkness",
+  "page": 96,
+  "between": [
+   "Using a Veil of Darkness ",
+   ""
+  ]
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Eldritch Lance",
+  "page": 97,
+  "between": [
+   "An Eldritch Lance, its po",
+   " Gaze of Flame "
+  ]
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Gaze of Flame",
+  "page": 97,
+  "between": [
+   "When in battle, the eyes ",
+   " Solar Pulse "
+  ]
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Solar Pulse",
+  "page": 97,
+  "between": [
+   "Often incorporated into a",
+   " HARBINGER OF ETERNITY "
+  ]
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Aeonstave",
+  "page": 97,
+  "between": [
+   "A character struck by an ",
+   " Chronometron "
+  ]
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Chronometron",
+  "page": 97,
+  "between": [
+   "The bearer of this arcane",
+   " Timesplinter Cloak "
+  ]
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Timesplinter Cloak",
+  "page": 97,
+  "between": [
+   "A Timesplinter Cloak is a",
+   ""
+  ]
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Ether Crystal",
+  "page": 98,
+  "between": [
+   "An Ether Crystal can cont",
+   " Lightning Field "
+  ]
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Lightning Field",
+  "page": 98,
+  "between": [
+   "A Cryptek equipped with a",
+   " Voltaic Staff "
+  ]
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Harp of Dissonance",
+  "page": 98,
+  "between": [
+   "An irregularly shaped met",
+   " Seismic Crucible "
+  ]
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Seismic Crucible",
+  "page": 98,
+  "between": [
+   "As a Half Action Attack, ",
+   " Tremorstave "
+  ]
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Tremorstave",
+  "page": 98,
+  "between": [
+   "When a Cryptek drives the",
+   ""
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Pistol Sabot Rack",
+  "page": 6,
+  "between": [
+   "The pistol sabot rack is",
+   " #### Heavy Pistol Laspack"
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Needle Pistol Laspack",
+  "page": 7,
+  "between": [
+   "A needle pistol laspack",
+   " #### Needle Laspack"
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Sabot Rack",
+  "page": 7,
+  "between": [
+   "The sabot rack is",
+   " #### Heavy Laspack"
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Heavy Sabot Rack",
+  "page": 7,
+  "between": [
+   "The heavy sabot rack is",
+   " #### Lasgenerator"
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Catachan Mk.4 Lascarbine",
+  "page": 11,
+  "between": [
+   "The Catachan Mk.4",
+   " #### References"
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Heavy Pistol Sabot Rack",
+  "page": 6,
+  "between": [
+   "The heavy pistol sabot rack is",
+   ""
+  ],
+  "also": [
+   [
+    7,
+    "six times. Power is drawn"
+   ]
+  ]
+ },
+ {
+  "slug": "dh1-power-armour3",
+  "name": "Replacement Power Cell Rack (Power Armour)",
+  "page": 7,
+  "between": [
+   "A replacement power ",
+   " Sonar auspex emitter Cost:"
+  ]
+ },
+ {
+  "slug": "dh1-power-armour3",
+  "name": "Sonar Auspex Emitter (Power Armour)",
+  "page": 7,
+  "between": [
+   "The suit auto-senses",
+   " - 7 -"
+  ]
+ },
+ {
+  "slug": "dh1-power-armour3",
+  "name": "Drug Injector Unit (Power Armour)",
+  "page": 7,
+  "between": [
+   "The suit has an inbu",
+   " Lamp Cost:"
+  ]
+ },
+ {
+  "slug": "dh1-power-armour3",
+  "name": "Lamp (Power Armour)",
+  "page": 7,
+  "between": [
+   "The suit has a mount",
+   " Vox caster Cost:"
+  ]
+ },
+ {
+  "slug": "dh1-power-armour3",
+  "name": "Vox Caster (Power Armour)",
+  "page": 7,
+  "between": [
+   "The suit has an inte",
+   " Void Thrusters Cost:"
+  ]
+ },
+ {
+  "slug": "dh1-power-armour3",
+  "name": "Void Thrusters (Power Armour)",
+  "page": 7,
+  "between": [
+   "The suit incorporate",
+   " Magnetic boots Cost:"
+  ]
+ },
+ {
+  "slug": "dh1-power-armour3",
+  "name": "Magnetic Boots (Power Armour)",
+  "page": 7,
+  "between": [
+   "The suit is upgraded",
+   ""
+  ]
+ },
+ {
+  "slug": "dh1-humanity-s-shield-5-6-17",
+  "name": "Triplex Pattern Lasgun",
+  "page": 59,
+  "between": [
+   "A highly refined variant",
+   " Ripper Gun Class:"
+  ]
+ },
+ {
+  "slug": "dh1-humanity-s-shield-5-6-17",
+  "name": "Ripper Gun",
+  "page": 59,
+  "between": [
+   "Designed to accommodate",
+   ""
+  ]
+ },
+ {
+  "slug": "dh1-humanity-s-shield-5-6-17",
+  "name": "Grav Chute",
+  "page": 63,
+  "between": [
+   "A smaller version of a jump pack",
+   " Availability: Rare"
+  ]
+ },
+ {
+  "slug": "dh1-something-other-than-human",
+  "name": "Ogryn Ripper Gun",
+  "page": 6,
+  "between": [
+   "The Ogryn Ripper Gun is",
+   " #### Bionic"
+  ]
+ },
+ {
+  "slug": "dh1-something-other-than-human",
+  "name": "BONE Enhancement",
+  "page": 6,
+  "between": [
+   "Bionic Ogryn Neural Enhancement, also",
+   " VI"
+  ]
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Voltaic Staff",
+  "page": 98,
+  "between": [
+   "Energy continuously crackles",
+   " HARBINGER OF TRANS"
+  ]
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Lucifex",
+  "page": 126,
+  "heading": "IRAD PROJECTORS"
+ },
+ {
+  "slug": "rt-the-fringe-is-yours",
+  "name": "Irad Engine",
+  "page": 126,
+  "heading": "IRAD PROJECTORS"
+ },
+ {
+  "slug": "rt-fear-and-loathing-1-5-2",
+  "name": "Eldar Melta Bomb",
+  "page": 89,
+  "heading": "MELTA BOMB"
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Digital Laser",
+  "page": 3,
+  "between": [
+   "The digital laser is a very rare",
+   ""
+  ],
+  "also": [
+   [
+    4,
+    "ostentatious jewellery"
+   ]
+  ]
+ },
+ {
+  "slug": "dh1-humanity-s-shield-5-6-17",
+  "name": "Carbine",
+  "page": 60,
+  "between": [
+   "Some Guardsmen prefer a lighter, more ma",
+   " Deactivate Safety Features Th"
+  ]
+ },
+ {
+  "slug": "dh1-humanity-s-shield-5-6-17",
+  "name": "Custom Grip",
+  "page": 60,
+  "between": [
+   "The weapon’s hilt, under-barrel grip, or",
+   " Some Guardsmen prefer a light"
+  ]
+ },
+ {
+  "slug": "dh1-humanity-s-shield-5-6-17",
+  "name": "Deactivate Safety Features",
+  "page": 60,
+  "between": [
+   "The weapon has been modified so that its",
+   " Extended Barrel While the Dep"
+  ]
+ },
+ {
+  "slug": "dh1-humanity-s-shield-5-6-17",
+  "name": "Extended Barrel",
+  "page": 60,
+  "between": [
+   "While the Departmento Munitorum issues l",
+   ""
+  ]
+ },
+ {
+  "slug": "dh1-humanity-s-shield-5-6-17",
+  "name": "Fluid Action",
+  "page": 61,
+  "between": [
+   "The weapon’s internal mechanisms have be",
+   " Home Materials Some of the we"
+  ]
+ },
+ {
+  "slug": "dh1-humanity-s-shield-5-6-17",
+  "name": "Home Materials",
+  "page": 61,
+  "between": [
+   "Some of the weapon’s components— typical",
+   " Manual Operation Expert marks"
+  ]
+ },
+ {
+  "slug": "dh1-humanity-s-shield-5-6-17",
+  "name": "Manual Operation",
+  "page": 61,
+  "between": [
+   "Expert marksmen sometimes disdain the us",
+   " Modified Stock: When the char"
+  ]
+ },
+ {
+  "slug": "dh1-humanity-s-shield-5-6-17",
+  "name": "Modified Stock",
+  "page": 61,
+  "between": [
+   "When the character holds a weapon with a",
+   " Quick Release The mechanism f"
+  ]
+ },
+ {
+  "slug": "dh1-humanity-s-shield-5-6-17",
+  "name": "Quick Release",
+  "page": 61,
+  "between": [
+   "The mechanism for removing a magazine is",
+   " Reduced Weight This customisa"
+  ]
+ },
+ {
+  "slug": "dh1-humanity-s-shield-5-6-17",
+  "name": "Reduced Weight",
+  "page": 61,
+  "between": [
+   "This customisation involves shaving off ",
+   ""
+  ]
+ },
+ {
+  "slug": "dh1-humanity-s-shield-5-6-17",
+  "name": "Reinforced",
+  "page": 62,
+  "between": [
+   "Additional support brackets are affixed ",
+   " Sacred Inscription The charac"
+  ]
+ },
+ {
+  "slug": "dh1-humanity-s-shield-5-6-17",
+  "name": "Sacred Inscription",
+  "page": 62,
+  "between": [
+   "The character inscribes a sacred script ",
+   " Sawn-Off While most often app"
+  ]
+ },
+ {
+  "slug": "dh1-humanity-s-shield-5-6-17",
+  "name": "Trigger Adjustment",
+  "page": 62,
+  "between": [
+   "Through precise adjustments, the weapon ",
+   ""
+  ]
+ },
+ {
+  "slug": "dh1-humanity-s-shield-5-6-17",
+  "name": "Sawn-Off",
+  "page": 62,
+  "between": [
+   "While most often applied to shotguns, ot",
+   " Trigger Adjustment Through pr"
+  ]
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Dense Core Bolt (0.75)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Kraken Penetrator (0.75)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Inferno Round (0.75)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Hellfire Round (0.75)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Stalker Round (0.75)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Metal Storm Round (0.75)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Dense Core Bolt (1.00)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Kraken Penetrator (1.00)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Inferno Round (1.00)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Hellfire Round (1.00)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Stalker Round (1.00)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Metal Storm Round (1.00)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Bolt Pistol (Mk.I Crow Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Bolt Pistol (Mk.III Garm Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Bolt Revolver Mk.I Reason-Hyrus Pattern",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Bolt Pistol (Mk.III Sacristan Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Bolt Pistol (Mk.III Mauler Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Bolt Pistol (Mk.I Astartes Ultima Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Micro Bolt Pistol Mk.IV Duke Pattern",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Boltgun (Mk.XIX Avenger BX Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Boltgun Carabine Mk.I Phandaal Pattern",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Boltgun (Mk.I Crusade Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Boltgun (Mk.III Crusade Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Boltgun (Mk.II Mars Scourge Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Boltgun (Mk.III Godwyn Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Boltgun (Mk.IV Astartes Ultima Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Boltgun (Mk.IV Godwyn-Deaz Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Boltgun (Mk.VII Nostra Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Storm Bolter (Mk.III Triplex Phall Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Storm Bolter (Mk.IV Triplex Phall Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Storm Bolter (Mk.VII Terminatus Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Combi Bolter Mk.I Conquest Pattern",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Angelus Bolt Carabine",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Bolt Sniper Rifle (Mk.I Axefield E Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Bolt Sniper Rifle (Mk.IV Surgeon Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Bolt Sniper Rifle (Mk.VII Astartes Pattern)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Scout Heavy Bolter Mk.I Godwyn Pattern",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Imperial Guard Heavy Bolter Mk.III Godwyn Pattern",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Heavy Bolter Mk.IVa Astartes Pattern",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Marine Heavy Bolter Mk.IVc Astartes Pattern",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Straight Bolter Magazine",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Straight Bolt Pistol Magazine",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Sickle Bolter Magazine",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Sickle Bolt Pistol Magazine",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Drum Bolter Magazine",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Multi-feed Drum Magazine",
+  "page": 10,
+  "between": [
+   "This drum incorporates thee",
+   ""
+  ]
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Bolt Belt Magazine (disintegrating)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Belt Magazine Hopper",
+  "page": 11,
+  "between": [
+   "Typically a polymer backpack",
+   " Capacity: holds 200 rounds Wt"
+  ]
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Belt Magazine Bulk-Hopper",
+  "page": 11,
+  "between": [
+   "A large-capacity armoured polymer",
+   " Capacity: holds 450 rounds Wt"
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Laspistol",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Heavy Laspistol (Hellpistol)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Mini-laspistol (Derringer)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Laspistol (Needler)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Multi-Laspistol",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Lascarbine",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Lasgun",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Long-Las",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Jezzail-Las",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Heavy Lasgun (Hellgun)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Lasgun (Twin-barrel)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Lasgun (Needler)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Multi-Lascarbine",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Multi-Lasgun",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Lascannon (Man-portable)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Multi-laser (Man-portable)",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Lascannon",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Multi-laser",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Pistol Laspack",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Heavy Pistol Laspack",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Mini-Pistol Laspack",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Laspack",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Heavy Laspack",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Lucius pattern no.98a lasgun",
+  "no_text": true
+ },
+ {
+  "slug": "dh1-power-armour3",
+  "name": "Infra-Red Optic Overlays (Power Armour)",
+  "page": 7,
+  "between": [
+   "The suit auto-senses gain the effects of IR",
+   " Drug injector unit Cost: 125 "
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Laspistol (Scum-rigged)",
+  "page": 4,
+  "between": [
+   "Scum-rigged weapons are, ancient",
+   " Lasguns Lascarbine Class: Bas"
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Lasgun (Scum-rigged)",
+  "page": 5,
+  "between": [
+   "Scum-rigged weapons are, ancient",
+   " Long-Las Class: Basic Range: "
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Blaser (Lasblaster)",
+  "page": 5,
+  "between": [
+   "The Blaser or Lasblaster incorporates",
+   " #### Lasgun (Needler) Class: "
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Needle Laspack",
+  "page": 7,
+  "between": [
+   "A needle laspack contains",
+   " #### Laspack Capacity (shots)"
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Lasgenerator (MP)",
+  "page": 8,
+  "between": [
+   "A large armoured generator typically configured as a backpack, the man-portable lasgenerator",
+   " #### Multi-Lasgenerator (MP) "
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Multi-Lasgenerator (MP)",
+  "page": 8,
+  "between": [
+   "A large armoured generator typically configured as a backpack, the man-portable multi-lasgenerator",
+   " #### Heavy Lasgenerator Capac"
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Heavy Lasgenerator",
+  "page": 8,
+  "between": [
+   "A large armoured generator typically configured as a chest to be carried by two men. The heavy lasgenerator",
+   " - 8 - #### Heavy Multi-Lasgen"
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Heavy Multi-Lasgenerator",
+  "page": 8,
+  "between": [
+   "A large armoured generator typically configured as a chest to be carried by two men. The heavy multi-lasgenerator",
+   " #### Recharging Las Magazines"
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Kantrael Amp4.2 Short Pattern Laspistol",
+  "page": 10,
+  "between": [
+   "The quintessential Cadian",
+   " - 10 - #### Kantrael Amp7 Hel"
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Kantrael Amp7 Hellpistol",
+  "page": 10,
+  "between": [
+   "Popular among the Cadian shock",
+   " #### Kantrael Mk.III Short Pa"
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Kantrael Mk.III Short Pattern Lascarbine",
+  "page": 10,
+  "between": [
+   "The standard short pattern lascarbine",
+   ""
+  ],
+  "also": [
+   [
+    11,
+    "The pragmatic Cadians hold"
+   ]
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Lucius Pattern No.98 Lasgun",
+  "page": 11,
+  "between": [
+   "The No.98 originating",
+   " Lucius pattern no.98a lasgun "
+  ]
+ },
+ {
+  "slug": "dh1-las-weapons3",
+  "name": "Recharge Rack",
+  "page": 8,
+  "between": [
+   "The recharge rack will plug",
+   " Direct power outlet linkage M"
+  ]
+ },
+ {
+  "slug": "dh1-bolters-v2-2",
+  "name": "Heavy Bolter Tripod",
+  "page": 14,
+  "between": [
+   "The weapon must be deployed on a tripod",
+   " Wt: 24kg Cost: 185 Availabili"
+  ]
  }
 ]

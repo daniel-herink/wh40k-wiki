@@ -9,7 +9,8 @@ tags: [armour, line-rt]
 sources:
   - "rt/rt-the-navis-primer p125"
   - "rt/rt-eldar-character-guide p54"
-aliases: ["Eldar Rune Armor"]
+  - "rt/rt-fear-and-loathing-1-5-2 p88"
+aliases: ["Eldar Rune Armor", "Rune Armor"]
 ---
 
 # Eldar Rune Armour
@@ -20,6 +21,7 @@ aliases: ["Eldar Rune Armor"]
 |---|---|---|---|---|---|---|
 | RT The Navis Primer | 125 | official | All | 6 | 6 kg | Near Unique |
 | RT Eldar Character Guide (as “Eldar Rune Armor”) | 54 | fan | All | 6 | 6 kg | Near Unique |
+| RT Fear and Loathing 1.5.2 (as “Rune Armor”) | 88 | fan | All | 6 | — | Near Unique |
 
 ## Description
 
@@ -28,6 +30,12 @@ The armour of a Farseer is etched with arcane runes of protection and provides i
 _Source: RT The Navis Primer, p. 125_
 
 Same text in: RT Eldar Character Guide p. 51 (fan).
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+Rune Armor provides innate psychic defenses to its wearers. When struck by an attack, the wearer may make a Very Hard (-30) Focus Power test as a free action. Success reduces the damage by Psy Rating + DoS on Focus Power test. If the Focus Power test result is below the Psy Rating, the attack is negated entirely.
+
+_Source: RT Fear and Loathing 1.5.2, p. 88 (fan)_
 
 ## Table notes
 

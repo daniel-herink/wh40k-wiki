@@ -12,6 +12,7 @@ sources:
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
+  - "dh1/dh1-40k-wepons-compilation p1"
 class: ["Pistol"]
 ---
 
@@ -19,13 +20,14 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | official | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | 65 | Average |
-| RT Core Rulebook | 119 | official | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | – | 3 kg | — | Average |
-| BC Core Rulebook | 155 | official | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | — | Scarce |
-| OW Core Rulebook | 175 | official | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | — | Scarce |
-| DH2 Core Rulebook | 154 | official | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | — | Scarce |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | — | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | 65 | Average |
+| RT Core Rulebook | 119 | official | — | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | – | 3 kg | — | Average |
+| BC Core Rulebook | 155 | official | — | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | — | Scarce |
+| OW Core Rulebook | 175 | official | — | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | — | Scarce |
+| DH2 Core Rulebook | 154 | official | — | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | — | Scarce |
+| DH1 40K Wepons Compilation | 1 | fan | – | Pistol | 35m | S/-/- | 1d10+4 I | 2 | 5 | 2 Full | – | 3 kg | 65 | Average |
 
 ## Description
 

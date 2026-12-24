@@ -4,12 +4,13 @@ slug: laslock
 type: weapon
 created: 2026-12-18
 updated: 2026-12-23
-lines: [dh1, ow, dh2]
-tags: [weapon, line-dh1, line-ow, line-dh2]
+lines: [dh1, rt, ow, dh2]
+tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p178"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p153"
+  - "rt/rt-the-fringe-is-yours p129"
 class: ["Basic"]
 ---
 
@@ -17,11 +18,12 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | official | Basic | 70m | S/–/– | 1d10+4 E | 0 | 1 | Full | Unreliable | 4 kg | 40 | Plentiful |
-| OW Core Rulebook | 175 | official | Basic | 70m | S/–/ | 1d10+4 E | 0 | 1 | Half | Unreliable | 4 kg | — | Plentiful |
-| DH2 Core Rulebook | 153 | official | Basic | 70m | S/–/ | 1d10+4 E | 0 | 1 | Half | Unreliable | 4 kg | — | Plentiful |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 178 | official | — | Basic | 70m | S/–/– | 1d10+4 E | 0 | 1 | Full | Unreliable | 4 kg | 40 | Plentiful |
+| OW Core Rulebook | 175 | official | — | Basic | 70m | S/–/ | 1d10+4 E | 0 | 1 | Half | Unreliable | 4 kg | — | Plentiful |
+| DH2 Core Rulebook | 153 | official | — | Basic | 70m | S/–/ | 1d10+4 E | 0 | 1 | Half | Unreliable | 4 kg | — | Plentiful |
+| RT The Fringe is Yours | 129 | fan | – | Basic | 60m | S/-/- | 1d10+6E | 2 | – | – | Integrated | — | — | Scarce |
 
 ## Description
 
@@ -42,6 +44,12 @@ _Source: OW Core Rulebook, p. 177_
 On worlds where the standard power pack pattern has been lost, laslocks are commonly used in place of lasguns. Often found in the hands of desperate and poorly equipped insurgents or renegades, laslocks might be scratch-built or modifications of antique or damaged las rifles brought back into service by scav-workshops and heretek forges. A laslock’s jury-rigged cells are temperamental things at best, but still potent, firing a more powerful discharge than that of a standard lasgun. Laslocks do not benefit from the Las Weapon Variable Setting rules.
 
 _Source: DH2 Core Rulebook, p. 154_
+
+### Rogue Trader – The Fringe is Yours (fan)
+
+The standard weapon of the Astra Militarum for its ruggedness, reliability, and ease of resupply, the Lasgun fires a beam of light that can strike the target with a large amount of energy. These weapons can vaporize unarmored surfaces, and even pierce armor when sufficiently overcharged. Older patterns of Las-weaponry could attach Collimators and Blast Chargers, turning the humble lasgun into a siege weapon, at the risk of weapon damage. Collimator shots use two shots of ammunition per shot, modified further by Lasgun Variable Settings (LVS) multiplicatively, while the Blast Charger uses 12 shots of ammunition per shot. The Laslocks and Mitralocks of the Mechanicum could support higher damage over range and rate of fire, and are often given to their disposable Adsecularis forces. The Las Weaponry group requires Basic Weapon Training (Las/Universal), and includes the Blast Pistol and Auxilia Lasrifle. The Laslock and Mitralock require Exotic Proficiency (Integrated). Listed Availabilites for the Auxilia rifle increase the more upgrades are placed on it – acquiring an Auxilia Lasrifle with Blast Charger also includes a Collimator, while acquiring an Auxilia Lasrifle with Collimator only includes the Collimator. Laslocks and Mitralocks may mount Induction Chargers, increasing their RoF to S/-/2, but increasing Availability by one difficulty step. Charger Burnout: If a 96-100 is rolled when firing the Blast Charger mode, the Blast Charger component melts, becoming useless until repaired with a Hard (-20) Trade (Armourer) test.
+
+_Source: RT The Fringe is Yours, p. 127 (fan)_
 
 ## Category notes
 

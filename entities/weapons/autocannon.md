@@ -12,6 +12,9 @@ sources:
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
+  - "dh1/dh1-40k-wepons-compilation p1"
+  - "dh1/dh1-40k-weapons-and-ammo-descriptions p1"
+  - "rt/rt-the-fringe-is-yours p95"
 aliases: ["M34 Autocannon"]
 ---
 
@@ -29,11 +32,14 @@ aliases: ["M34 Autocannon"]
 
 ## Autocannon
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 178 | official | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 20 | 2 Full | — | 55 kg | 1,000 | Scarce |
-| RT faithandcoin | 82 | official | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Reliable | 40 kg | — | Very Rare |
-| DH2 Core Rulebook | 154 | official | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 24 | 2 Full | Reliable | 40 kg | — | Very Rare |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 178 | official | — | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 20 | 2 Full | — | 55 kg | 1,000 | Scarce |
+| RT faithandcoin | 82 | official | — | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Reliable | 40 kg | — | Very Rare |
+| DH2 Core Rulebook | 154 | official | — | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 24 | 2 Full | Reliable | 40 kg | — | Very Rare |
+| DH1 40K Wepons Compilation | 1 | fan | – | Heavy | 180m | -/-/6 | 2D10+6 I | 5 | 120 | 3 Full | – | 45 kg | 3000 | Rare |
+| DH1 40k Weapons and Ammo Descriptions | 1 | fan | — | — | — | — | — | — | — | — | — | — | — | — |
+| RT The Fringe is Yours | 95 | fan | – | Heavy | 300m | S/3/- | 3d10+8I | 6 | — | — | Reliable | — | — | Very Rare |
 
 ### Description
 
@@ -54,6 +60,18 @@ _Source: RT faithandcoin, p. 83_
 Autocannons are heavy, powerful weapons that can devastate light vehicles and armoured foes alike with long ranged firepower. They are commonly mounted on tanks or crewed with infantry teams in Imperial armies, but can also be found in the unclean hands of insurrectionists and heretical forces.
 
 _Source: DH2 Core Rulebook, p. 156_
+
+#### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
+
+Usually two-man weapons, Autocannons are widely used by Imperial Guard and larger Planetary Defense Forces for use against heavy infantry and light vehicles. It is also sometimes used for vehicle such as the Chimera APC or Sentinel scout.
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 1 (fan)_
+
+#### Rogue Trader – The Fringe is Yours (fan)
+
+A self-loading solid-projectile weapon that fires heavy slugs, the Autocannon is effective against both infantry and light vehicles.
+
+_Source: RT The Fringe is Yours, p. 98 (fan)_
 
 ## M34 Autocannon
 

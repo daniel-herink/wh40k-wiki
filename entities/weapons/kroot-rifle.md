@@ -4,12 +4,14 @@ slug: kroot-rifle
 type: weapon
 created: 2026-12-18
 updated: 2026-12-23
-lines: [rt, dw, dh2]
-tags: [weapon, line-rt, line-dw, line-dh2]
+lines: [dh1, rt, dw, dh2]
+tags: [weapon, line-dh1, line-rt, line-dw, line-dh2]
 sources:
   - "rt/rt-corerulebook p129"
   - "dw/dw-markofthexenos p11"
   - "dh2/dh2-enemies-without p51"
+  - "dh1/dh1-40k-wepons-compilation p1"
+  - "dh1/dh1-40k-weapons-and-ammo-descriptions p2"
 aliases: ["Kroot Rifle (Melee)", "Kroot Rifle (Pulse Round)", "Kroot Rifle (Sniper Round)"]
 class: ["Basic", "Melee", "\u2014"]
 ---
@@ -18,15 +20,17 @@ class: ["Basic", "Melee", "\u2014"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 129 | official | — | Basic | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | — | 6 kg | Extremely Rare |
-| RT Core Rulebook | 129 | official | Melee | Melee | — | — | 1d10 R | 0 | — | — | Balanced | — | — |
-| DW markofthexenos | 11 | official | — | Basic | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | — | — | — |
-| DW markofthexenos | 11 | official | Melee | Melee | — | — | 1d10 R | 0 | — | — | Balanced | — | — |
-| DH2 Enemies Without | 51 | official | — | Basic | 110m | † | † | † | † | † | – | 6 kg | Very Rare |
-| DH2 Enemies Without | 51 | official | Pulse round | — | — | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | – | – | — |
-| DH2 Enemies Without | 51 | official | Sniper round | — | — | S/–/– | 1d10+7 R | 5 | 1 | Half | Accurate | – | — |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 129 | official | — | Basic | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | — | 6 kg | — | Extremely Rare |
+| RT Core Rulebook | 129 | official | Melee | Melee | — | — | 1d10 R | 0 | — | — | Balanced | — | — | — |
+| DW markofthexenos | 11 | official | — | Basic | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | — | — | — | — |
+| DW markofthexenos | 11 | official | Melee | Melee | — | — | 1d10 R | 0 | — | — | Balanced | — | — | — |
+| DH2 Enemies Without | 51 | official | — | Basic | 110m | † | † | † | † | † | – | 6 kg | — | Very Rare |
+| DH2 Enemies Without | 51 | official | Pulse round | — | — | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | – | – | — | — |
+| DH2 Enemies Without | 51 | official | Sniper round | — | — | S/–/– | 1d10+7 R | 5 | 1 | Half | Accurate | – | — | — |
+| DH1 40K Wepons Compilation | 1 | fan | – | Basic | 100m | S/-/- | 1d10+5 E | 2 | 5 | Full | – | 5 kg | 100 | Common |
+| DH1 40k Weapons and Ammo Descriptions | 2 | fan | — | — | — | — | — | — | — | — | — | — | — | — |
 
 ## Description
 
@@ -39,6 +43,12 @@ _Source: RT Core Rulebook, p. 129_
 This rifle, perhaps the signature weapon of the entire race, does little more but add to the mystery of just how advanced the Kroot really are as a species. In stark contrast to other weaponry the Kroot use, it seems almost primitive—a simple device festooned with totems and fetishes that also doubles as a bladed staff. The rifle’s ammunition is anything but, however, and fires bolts of plasma (or in some cases, high-density sniper rounds) over long distances. Easily the most common Kroot weapon in the Askellon Sector, a Kroot rifle still fetches a good price for traders. A Kroot rifle counts as a staff with the Mono weapon upgrade when used in melee combat.
 
 _Source: DH2 Enemies Without, p. 51_
+
+### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
+
+Originally designed to use chemical propellant and solid ammunition, when the Kroot were absorbed into the Tau Empire, their weapons were upgraded to utilize the charged pulse rounds favored by the Tau. Standard Kroot Rifles are also fitted with blades near the barrel and stock, a throwback to fighting staves used by primitive Kroot. Although firing a charged pulse round, the Kroot Rifle is similar enough to most solid projectile weapons to be treated as one, rather then a Pulse weapon. A Kroot Rifle may use a standard round instead of charged pulse rounds, dealing 1d10+3 I damage with no AP. Treat these as standard slugs in terms of cost. Note: The weapon profile is for use by a Kroot warrior, if being used by an Imperial citizen it would be significantly more expensive as well as Rare.
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 2 (fan)_
 
 ## Category notes
 

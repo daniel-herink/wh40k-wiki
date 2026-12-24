@@ -11,6 +11,7 @@ sources:
   - "rt/rt-corerulebook p129"
   - "ow/ow-core-rulebook p185"
   - "dh2/dh2-core-rulebook p154"
+  - "dh1/dh1-40k-wepons-compilation p3"
 class: ["Basic"]
 ---
 
@@ -24,6 +25,7 @@ class: ["Basic"]
 | RT Core Rulebook | 129 | official | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Toxic | 2 kg | — | Very Rare |
 | OW Core Rulebook | 185 | official | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Toxic (5), Felling (1) | 2 kg | — | Very Rare |
 | DH2 Core Rulebook | 154 | official | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Felling (1), Toxic (5) | 2 kg | — | Very Rare |
+| DH1 40K Wepons Compilation | 3 | fan | Basic | 180m | S/-/- | 1d10 R | 0 | 6 | 2 Full | Accurate, Toxic | 2 kg | 1000 | Very Rare |
 
 ## Description
 

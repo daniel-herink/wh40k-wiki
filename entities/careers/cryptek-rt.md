@@ -234,7 +234,7 @@ Rank 8, 30,000–34,999 xp.
 | [Marksman](../talents/marksman.md) | 600 | Talent | BS 35 |
 | [Void Tactician](../talents/void-tactician.md) | 600 | Talent | Int 35 |
 | [Enhanced Bionic Frame](../talents/enhanced-bionic-frame.md) | 800 | Talent | — |
-| Mindshackle Scarabs Certification | 800 | Talent | — |
+| [Mindshackle Scarabs Certification](../gear/other-gear.md#mindshackle-scarabs) | 800 | Talent | — |
 | [Unnatural Intelligence x3](../traits/unnatural-characteristic.md) | 1000 | Talent | — |
 
 _Source: RT Fear and Loathing 1.5.2, p. 43–45_

@@ -4,10 +4,11 @@ slug: markerlight
 type: weapon
 created: 2026-12-18
 updated: 2026-12-23
-lines: [dw]
-tags: [weapon, line-dw]
+lines: [rt, dw]
+tags: [weapon, line-rt, line-dw]
 sources:
   - "dw/dw-markofthexenos p11"
+  - "rt/rt-fear-and-loathing-1-5-2 p74"
 class: ["Heavy"]
 ---
 
@@ -15,9 +16,10 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
-|---|---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos | 11 | official | Heavy | 150m | S/–/– | — | — | — | — | Mounted |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW markofthexenos | 11 | official | Heavy | 150m | S/–/– | — | — | — | — | Mounted | — |
+| RT Fear and Loathing 1.5.2 | 74 | fan | Heavy | 150m | S/-/- | – | – | – | – | – | Very Rare |
 
 ## Description
 
@@ -27,3 +29,9 @@ Markerlights are laser designator devices, used to “paint” a target for othe
 - A seeker missile may be fired at the target with an effective Ballistic Skill of 80 (note that normally, seeker missiles may not be fired at targets that have not been hit by a markerlight) A Markerlight hit remains in effect for one full round, or until the target is moved out of sight from the Markerlight beam (for instance, if the Space Marine hit by a Markerlight were to fall prone into a trench). Markerlights do no damage and are considered to have unlimited ammunition. To avoid a Markerlight hit, the target must succeed at a Hard (–20) Awareness Test instead of a Dodge Test. Under conditions that include smoke or fog, this test becomes much easier, typically Challenging (+0) or Ordinary (+10). If the test is successful, the target is aware that he has being designated and avoids the hit.
 
 _Source: DW markofthexenos, p. 11 (described under “Tau Markerlights”)_
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+A small red beam usually attached to another weapon that marks enemies. Units in the same group who subsequently fire upon the target can select from the following bonuses.  +10 to all Ballistic Skill Tests to hit the target (these bonuses are cumulative)  A seeker missile may be fired at the target with an effective Ballistic Skill of 80  Reduction of Cover Armor Value by 4 per Markerlight A Markerlight hit remains in effect for one full round, or until the target is moved out of sight from the Markerlight beam. Markerlights do no damage and are considered to have unlimited ammunition. To avoid a Markerlight hit, the target must succeed at a Hard (–20) Awareness Test instead of a Dodge Test. Under conditions that include smoke or fog, this test becomes much easier, typically Challenging (+0) or Ordinary (+10). If the test is successful, the target is aware that he has being designated and avoids the hit.
+
+_Source: RT Fear and Loathing 1.5.2, p. 73 (fan)_

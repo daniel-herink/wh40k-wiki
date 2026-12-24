@@ -12,6 +12,8 @@ sources:
   - "rt/rt-faithandcoin p90"
   - "ow/ow-core-rulebook p186"
   - "dh2/dh2-core-rulebook p160"
+  - "dh1/dh1-40k-weapons-and-ammo-descriptions p1"
+  - "dh1/dh1-40k-wepons-compilation p3"
 class: ["Melee"]
 ---
 
@@ -26,6 +28,8 @@ class: ["Melee"]
 | RT faithandcoin | 90 | official | Melee | — | 2d10+3 R | 5 | Tearing, Unwieldy | 12 kg | — | Very Rare |
 | OW Core Rulebook | 186 | official | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | — | Very Rare |
 | DH2 Core Rulebook | 160 | official | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | — | Very Rare |
+| DH1 40k Weapons and Ammo Descriptions | 1 | fan | — | — | — | — | — | — | — | — |
+| DH1 40K Wepons Compilation | 3 | fan | Melee | – | 2d10+6 R | 12 | Tearing, Unwieldy, Heavy | 22 kg | 1100 | Very Rare |
 
 ## Description
 
@@ -58,6 +62,12 @@ _Source: OW Core Rulebook, p. 186_
 One of the largest chain weapons, the eviscerator is a huge chainsword, often double-edged, that requires both hands to use. The priests of the Adeptus Ministorum often wield them with unrestrained fury against heretics, caring little if they themselves are injured in each wild swing. If an attack made with an eviscerator triggers Righteous Fury (see page 227), the wielder adds +1 to the resulting roll on the appropriate Rending Critical Effects Table. This is a two-handed melee weapon.
 
 _Source: DH2 Core Rulebook, p. 160_
+
+### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
+
+A larger version of the chainsword known as the eviscerator, is usually seen in the hands of religious fanatics such as penitent Sisters of Battle or the zealous and fiery Redemptionists; it is also used by Imperial Guard priests. Eviscerators closely resemble conventional chainswords, but being large two-handed weapons are generally powerful enough to have similar effects to the chainfists frequently seen carried by Terminators. Eviscerators feature a special quality called Heavy. This allows the wielder to add double his Strength bonus to damage, but the wielder may not use the Defensive Stance, Feint, or Guarded Attack actions due to the weight of the weapon. Heavy weapons are usually also Unwieldy
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 1 (fan)_
 
 ## Category notes
 

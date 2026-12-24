@@ -13,12 +13,16 @@ sources:
   - "bc/bc-tome-of-decay"
   - "bc/bc-tome-of-excess"
   - "bc/bc-tome-of-fate"
+  - "dh1/dh1-40k-ammunitions-and-upgrades"
   - "dh1/dh1-ascension"
   - "dh1/dh1-blood-of-martyrs"
+  - "dh1/dh1-bolters-v2-2"
   - "dh1/dh1-book-of-judgement"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-disciples-of-the-dark-gods"
   - "dh1/dh1-heresy-begets-retribution-ascension-and-blood-of-martyrs-companion"
+  - "dh1/dh1-humanity-s-shield-5-6-17"
+  - "dh1/dh1-las-weapons3"
   - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh1/dh1-the-lathe-worlds"
   - "dh1/dh1-the-radical-s-handbook"
@@ -37,9 +41,11 @@ sources:
   - "rt/rt-corerulebook"
   - "rt/rt-eldar-character-guide"
   - "rt/rt-faithandcoin"
+  - "rt/rt-fear-and-loathing-1-5-2"
   - "rt/rt-intothestorm"
   - "rt/rt-stars-of-inequity"
   - "rt/rt-taucharacterguide"
+  - "rt/rt-the-fringe-is-yours"
   - "rt/rt-the-navis-primer"
   - "rt/rt-the-soul-reaver"
 ---
@@ -49,9 +55,12 @@ sources:
 | Item | Lines |
 |---|---|
 | [9-70 Entrenching Tool](#9-70-entrenching-tool) | DH1, OW |
+| [Abeyant](#abeyant) | RT |
 | [Adamantine Mantle](#adamantine-mantle) | DW |
 | [Adaptive Logis-Engine](#adaptive-logis-engine) | DH2 |
 | [Advanced Helmet Systems](#advanced-helmet-systems) | RT |
+| [Advanced Targeting System](#advanced-targeting-system) | RT |
+| [Aetheroscope](#aetheroscope) | RT |
 | [Alatus-Pattern Jump Pack](#alatus-pattern-jump-pack) | DH1, OW |
 | [Aleynikov's Star Chart](#aleynikovs-star-chart) | RT |
 | [Almace's Tactica](#almaces-tactica) | RT |
@@ -80,6 +89,7 @@ sources:
 | [Beguiling Gem](#beguiling-gem) | BC |
 | [Bigga Barrel](#bigga-barrel) | RT |
 | [Bigga Klip](#bigga-klip) | RT |
+| [Bio-Corrosive Rounds](#bio-corrosive-rounds) | RT |
 | [Black Grimoire](#black-grimoire) | DH1 |
 | [Blacklight Projector](#blacklight-projector) | RT |
 | [Blacksnow Charm](#blacksnow-charm) | DW |
@@ -87,6 +97,7 @@ sources:
 | [Bladed Skull](#bladed-skull) | DW |
 | [Blasphemous Texts](#blasphemous-texts) | BC |
 | [Blazer Shotgun Shells](#blazer-shotgun-shells) | DH1 |
+| [Blessed Autosimulacra](#blessed-autosimulacra) | RT |
 | [Blessing A Melee Weapon](#blessing-a-melee-weapon) | DH1 |
 | [Blessing A Ranged Weapon](#blessing-a-ranged-weapon) | DH1 |
 | [Blessing An Individual](#blessing-an-individual) | DH1 |
@@ -102,12 +113,14 @@ sources:
 | [Braid Cloak](#braid-cloak) | DH1 |
 | [Bypass Spike](#bypass-spike) | RT |
 | [C.A.T.](#c-a-t) | DH1 |
+| [C/C Node and MSSS](#c-c-node-and-msss) | RT |
 | [Caged Songbird](#caged-songbird) | RT |
 | [Calligraphus Servitor](#calligraphus-servitor) | DH1 |
 | [Caltrop](#caltrop) | DH1 |
 | [Capsican Trap](#capsican-trap) | DH1 |
 | [Carnelian Sievestone](#carnelian-sievestone) | RT |
 | [Castirian Soul Cage](#castirian-soul-cage) | BC |
+| [Catacomb Command Barge](#catacomb-command-barge) | RT |
 | [Catechism of Saint Drusus](#catechism-of-saint-drusus) | RT |
 | [Cerebral Plug](#cerebral-plug) | DH1 |
 | [Chain of Zeal](#chain-of-zeal) | DW |
@@ -115,6 +128,7 @@ sources:
 | [Cherubim](#cherubim) | DH1 |
 | [Chirurgeon's Tools](#chirurgeons-tools) | RT |
 | [Chronal Energizer](#chronal-energizer) | RT |
+| [Chronometron](#chronometron) | RT |
 | [Civilian Relief Rations](#civilian-relief-rations) | DH1 |
 | [Clip Harness/Drop Harness](#clip-harness-drop-harness) | RT |
 | [Clone Field](#clone-field) | DH2, RT |
@@ -127,18 +141,24 @@ sources:
 | [Collar of Khorne](#collar-of-khorne) | BC |
 | [Combat Ration Pack](#combat-ration-pack) | DH1 |
 | [Combat Webbing Harness](#combat-webbing-harness) | BC |
+| [Command-Link Drone](#command-link-drone) | RT |
 | [Compass/Orienting Device](#compass-orienting-device) | DH1 |
 | [Confession](#confession) | DH1 |
 | [Confessions of Kobras Aquairre](#confessions-of-kobras-aquairre) | RT |
 | [Contego-pattern Bomb Disposal Servitor](#contego-pattern-bomb-disposal-servitor) | DH1 |
+| [Core Drill](#core-drill) | RT |
 | [Core-Gel](#core-gel) | DH1 |
 | [Correction of Flesh](#correction-of-flesh) | DW |
+| [Corsair Jetpack](#corsair-jetpack) | RT |
 | [Cortex (Skill Implant)](#cortex-skill-implant) | DH1 |
 | [Cortex (Talent Implant)](#cortex-talent-implant) | DH1 |
+| [Cortex Controller](#cortex-controller) | RT |
 | [Council of the Under-spire Aerie](#council-of-the-under-spire-aerie) | DW |
+| [Counterfire Defense System](#counterfire-defense-system) | RT |
 | [Crimson Bestiary](#crimson-bestiary) | DH1 |
 | [Crown of Prospero](#crown-of-prospero) | BC |
 | [Crystal Stack Treatise ZX-129](#crystal-stack-treatise-zx-129) | DW |
+| [Cyber Familiar](#cyber-familiar) | RT |
 | [Cyber-Creature Upgrade](#cyber-creature-upgrade) | DH1 |
 | [Cyber-Creature Upgrade (Fearless)](#cyber-creature-upgrade-fearless) | DH1 |
 | [Cyber-Creature Upgrade (Machine +1)](#cyber-creature-upgrade-machine-1) | DH1 |
@@ -155,13 +175,20 @@ sources:
 | [Distilled Petals (dose)](#distilled-petals-dose) | DH1 |
 | [Divination Focus (Greater)](#divination-focus-greater) | DH1 |
 | [Divination Focus (Lesser)](#divination-focus-lesser) | DH1 |
+| [Djinn Skein](#djinn-skein) | RT |
 | [Dog Tags](#dog-tags) | DH1 |
+| [Dootguy-Pattern Servitor](#dootguy-pattern-servitor) | RT |
 | [Drone Controller](#drone-controller) | RT |
 | [Drusine Incense](#drusine-incense) | DH1, RT |
 | [Dubious Object](#dubious-object) | DH1 |
 | [Dumdum Bullets](#dumdum-bullets) | DH1, DH2, RT, BC, OW |
 | [Duty's End](#dutys-end) | DW |
+| [DX-1 Translator Drone](#dx-1-translator-drone) | RT |
+| [DX-4 Technical Drone](#dx-4-technical-drone) | RT |
+| [DX-W Warscaper Drone](#dx-w-warscaper-drone) | RT |
+| [Early Warning Override](#early-warning-override) | RT |
 | [Ecclesiarchy Overlay](#ecclesiarchy-overlay) | DH1 |
+| [Eldar Jetbike](#eldar-jetbike) | RT |
 | [Eldar Medkit](#eldar-medkit) | RT |
 | [Eldar Medkit (Advanced)](#eldar-medkit-advanced) | RT |
 | [Eldar Scanner](#eldar-scanner) | RT |
@@ -170,7 +197,9 @@ sources:
 | [Empyrean Brain Mine](#empyrean-brain-mine) | DH2 |
 | [Enfeeble](#enfeeble) | BC |
 | [Enhanced Potentia Coil](#enhanced-potentia-coil) | DH1 |
+| [Enhanced Targeting Array](#enhanced-targeting-array) | RT |
 | [Eternity Gate Boltgun](#eternity-gate-boltgun) | DW |
+| [Ether Crystal](#ether-crystal) | RT |
 | [Excruciator](#excruciator) | DH1, RT |
 | [Exploration Mechadendrite](#exploration-mechadendrite) | RT |
 | [Explosive Arrows](#explosive-arrows) | BC |
@@ -180,9 +209,11 @@ sources:
 | [Fetish Pouch](#fetish-pouch) | RT |
 | [Feudal Healer's Kit](#feudal-healers-kit) | DH1 |
 | [First Company Relic](#first-company-relic) | DW |
-| [Flare Shield](#flare-shield) | DH2 |
+| [Flare Shield](#flare-shield) | DH2, RT |
+| [Flensing Scarabs](#flensing-scarabs) | RT |
 | [Fra'al Glass Knife](#fraal-glass-knife) | DH1 |
 | [Frostheart's Brass Tears](#frosthearts-brass-tears) | DW |
+| [Gaze of Flame](#gaze-of-flame) | RT |
 | [Gene Printer](#gene-printer) | DH1 |
 | [Gil Filter](#gil-filter) | DH1 |
 | [Glimmerstone](#glimmerstone) | BC |
@@ -191,14 +222,21 @@ sources:
 | [Gown](#gown) | DH1 |
 | [Grapplewhip](#grapplewhip) | RT |
 | [Grav Chute](#grav-chute) | DH1, DH2, RT, BC, OW |
+| [Grav Inhibitor Drone](#grav-inhibitor-drone) | RT |
+| [Grav Wave Generator](#grav-wave-generator) | RT |
+| [Graviton Data Codec](#graviton-data-codec) | RT |
+| [Gravity Distortion Pack](#gravity-distortion-pack) | RT |
 | [Gravity Wave Projector](#gravity-wave-projector) | RT |
 | [Greater](#greater) | DH1 |
 | [Grey Device](#grey-device) | DH1 |
 | [Guard](#guard) | DH1 |
 | [Guide](#guide) | DH1 |
+| [Gun Drone](#gun-drone) | RT |
 | [Harrier-Skull](#harrier-skull) | DH1 |
 | [Hawk Wings](#hawk-wings) | DW |
+| [Heavy Bolter Tripod](#heavy-bolter-tripod) | DH1 |
 | [Hellfire Bolt Rounds](#hellfire-bolt-rounds) | BC |
+| [Helm of the Nameless Warrior](#helm-of-the-nameless-warrior) | RT |
 | [Helm of Varthion](#helm-of-varthion) | DW |
 | [Helmet Augmentations](#helmet-augmentations) | BC |
 | [High Explosive Shell](#high-explosive-shell) | OW |
@@ -221,8 +259,11 @@ sources:
 | [Infantry Lamp Pack](#infantry-lamp-pack) | DH1 |
 | [Inferno Shell](#inferno-shell) | DH1, DH2, RT, BC, OW |
 | [Infernus Shell](#infernus-shell) | OW |
+| [Infravisor](#infravisor) | RT |
 | [Integrated Weapon Components](#integrated-weapon-components) | DH1, OW |
 | [Intrusion Spirit](#intrusion-spirit) | DH1 |
+| [Iridium Armor](#iridium-armor) | RT |
+| [Iron Halo](#iron-halo) | RT |
 | [Isotropic Fuel Rods](#isotropic-fuel-rods) | DH1 |
 | [Ixion's Potentia Coil](#ixions-potentia-coil) | DW |
 | [Janus Simulacra](#janus-simulacra) | DH1 |
@@ -239,10 +280,12 @@ sources:
 | [Lesser](#lesser) | DH1 |
 | [Libris Anomalus](#libris-anomalus) | DW |
 | [Light-bringer Torch](#light-bringer-torch) | RT |
+| [Lightning Field](#lightning-field) | RT |
 | [Lightning Heart](#lightning-heart) | DW |
 | [Line Ascender](#line-ascender) | DH1 |
 | [Lion's Mane](#lions-mane) | DW |
 | [Lock-Punch](#lock-punch) | DH1 |
+| [Logarithmic Horizon Database](#logarithmic-horizon-database) | RT |
 | [Long Duration Ration Pack](#long-duration-ration-pack) | DH1 |
 | [Lord Marshal Goreman's Carta Sanguine](#lord-marshal-goremans-carta-sanguine) | DH1 |
 | [Loudener](#loudener) | RT |
@@ -253,9 +296,12 @@ sources:
 | [Malfi-Pattern Eliminator-Mastiff](#malfi-pattern-eliminator-mastiff) | DH1 |
 | [Man-Stopper Bullets](#man-stopper-bullets) | DH1, DH2, RT, BC, OW |
 | [Mantle of Ophelia](#mantle-of-ophelia) | DH1 |
+| [Mark of the Omnissiah](#mark-of-the-omnissiah) | RT |
+| [Marker Drone](#marker-drone) | RT |
 | [Markerlight](#markerlight) | RT |
 | [Masking Screen](#masking-screen) | DW |
 | [Maxims of Marquette](#maxims-of-marquette) | RT |
+| [Mechanicum Protectiva](#mechanicum-protectiva) | RT |
 | [Medicae, Feral](#medicae-feral) | DH1 |
 | [Medicae, Feudal](#medicae-feudal) | DH1 |
 | [Melta Gel](#melta-gel) | DH1 |
@@ -265,13 +311,20 @@ sources:
 | [Mess Kit](#mess-kit) | DH1 |
 | [Metal Storm Rounds](#metal-storm-rounds) | DW, BC |
 | [Mezoa-pattern Long-Distance Extendable Retraction Rod](#mezoa-pattern-long-distance-extendable-retraction-rod) | RT |
+| [Mindshackle Scarabs](#mindshackle-scarabs) | RT |
 | [Ministorum Choir Drone](#ministorum-choir-drone) | DH1 |
+| [Missile Drone](#missile-drone) | RT |
 | [More Shooty](#more-shooty) | RT |
+| [MV-52 Shield Drone](#mv-52-shield-drone) | RT |
 | [Navis Prima](#navis-prima) | DH1, RT |
+| [Neuroweb System Jammer](#neuroweb-system-jammer) | RT |
 | [Night Cloak](#night-cloak) | RT |
 | [Nightmare Choir](#nightmare-choir) | BC |
+| [Nightmare Shroud](#nightmare-shroud) | RT |
 | [Notarikon of the Seven](#notarikon-of-the-seven) | RT |
+| [Null Field Generator](#null-field-generator) | RT |
 | [Nurgle's Breath](#nurgles-breath) | BC |
+| [Occular Augmentics](#occular-augmentics) | RT |
 | [Opus Machina](#opus-machina) | DH1 |
 | [Opus Machina (Greater)](#opus-machina-greater) | DH1 |
 | [Orphean Key](#orphean-key) | DW |
@@ -282,6 +335,8 @@ sources:
 | [Penitent Engine](#penitent-engine) | DH1 |
 | [Perinetus-Pattern Servo-Harness](#perinetus-pattern-servo-harness) | DH1 |
 | [Personal Grooming Kit](#personal-grooming-kit) | DH1 |
+| [Phase Shifter](#phase-shifter) | RT |
+| [Phylactery](#phylactery) | RT |
 | [Pict Fly](#pict-fly) | DH1 |
 | [Pinner](#pinner) | DH1 |
 | [Planetary Codex](#planetary-codex) | RT |
@@ -295,20 +350,27 @@ sources:
 | [Promethean's Blessing](#prometheans-blessing) | DW |
 | [Protean Laurel](#protean-laurel) | DW |
 | [Provenanced Curio](#provenanced-curio) | DH1 |
+| [Psi Jammer](#psi-jammer) | RT |
 | [Psyber-Creature Upgrade](#psyber-creature-upgrade) | DH1 |
 | [Psyber-Lure (Implant)](#psyber-lure-implant) | DH1 |
 | [Psybernetics](#psybernetics) | DH1 |
 | [Psychic Hood](#psychic-hood) | BC, OW |
 | [Pulse Accelerator](#pulse-accelerator) | RT |
+| [Pulse Accelerator Drone](#pulse-accelerator-drone) | RT |
 | [Purified Plasma](#purified-plasma) | BC |
 | [Q'Sal Crystal Spire](#qsal-crystal-spire) | BC |
+| [Rad Furnace](#rad-furnace) | RT |
 | [Ran-Thawll's Gaze](#ran-thawlls-gaze) | DW |
 | [Rapturous Standard](#rapturous-standard) | BC |
+| [Reaper Rangefinder](#reaper-rangefinder) | RT |
+| [Recharge Rack](#recharge-rack) | DH1 |
+| [Recon Drone](#recon-drone) | RT |
 | [Record of Oblivion](#record-of-oblivion) | DW |
 | [Red Light](#red-light) | RT |
 | [Reliquary of Spite](#reliquary-of-spite) | DW |
 | [Remembrance Shield](#remembrance-shield) | DW |
 | [Remidium-Pattern Servitor](#remidium-pattern-servitor) | DH1 |
+| [Resurrection Orb](#resurrection-orb) | RT |
 | [Resusatrix (Single Use)](#resusatrix-single-use) | DH1 |
 | [Resusatrix Chamber](#resusatrix-chamber) | DH1 |
 | [Ritual Kit](#ritual-kit) | BC |
@@ -316,13 +378,17 @@ sources:
 | [Runes of Witnessing](#runes-of-witnessing) | RT |
 | [Saboteur's Supplies](#saboteurs-supplies) | RT |
 | [Sanctifying A Weapon](#sanctifying-a-weapon) | DH1 |
+| [Sanctuary](#sanctuary) | RT |
 | [Sandbags](#sandbags) | DH1 |
 | [Scatter-Caster](#scatter-caster) | DH1 |
 | [Scroll of Unutterable Names](#scroll-of-unutterable-names) | BC |
 | [Seal of Achilus](#seal-of-achilus) | DW |
+| [Searchlight](#searchlight) | RT |
+| [Seismic Crucible](#seismic-crucible) | RT |
 | [Selenite Void Suit](#selenite-void-suit) | DH1 |
 | [Selenite Void Suit (with Impellor)](#selenite-void-suit-with-impellor) | DH1 |
 | [Self-Flagellants](#self-flagellants) | DH1 |
+| [Sempiternal Weave](#sempiternal-weave) | RT |
 | [Sentinel Array](#sentinel-array) | DH1 |
 | [Servitor (Battle)](#servitor-battle) | DW |
 | [Servitor (Monotask)](#servitor-monotask) | DW |
@@ -330,6 +396,9 @@ sources:
 | [Servo-Hunter](#servo-hunter) | DH1 |
 | [Servo-skull](#servo-skull) | RT, DW |
 | [Shadow Field](#shadow-field) | RT |
+| [Shadow Stone](#shadow-stone) | RT |
+| [Shield Generator](#shield-generator) | RT |
+| [Shielded Missile Drone](#shielded-missile-drone) | RT |
 | [Shifting Fabric](#shifting-fabric) | RT |
 | [Shimmershield](#shimmershield) | DH1, DH2 |
 | [Shock Collar](#shock-collar) | RT |
@@ -344,14 +413,18 @@ sources:
 | [Skull Mask of Ang'grath](#skull-mask-of-anggrath) | BC |
 | [Skull of Brantor](#skull-of-brantor) | DW |
 | [Skull Totem](#skull-totem) | BC |
+| [Skyriver Interface Unit](#skyriver-interface-unit) | RT |
 | [Sleep Dust](#sleep-dust) | DH1 |
 | [Smoke Flare](#smoke-flare) | DH1 |
 | [Smoke Shell](#smoke-shell) | OW |
+| [Solar Pulse](#solar-pulse) | RT |
 | [Soul Mask](#soul-mask) | DH1 |
 | [Sour Mud](#sour-mud) | DH1 |
 | [Spark Rocks (2)](#spark-rocks-2) | DH1 |
 | [Sparky Knobz](#sparky-knobz) | RT |
 | [Spatha-Pattern Servitor](#spatha-pattern-servitor) | DH1 |
+| [Spectre Data Jammer](#spectre-data-jammer) | RT |
+| [Spectre Holofield](#spectre-holofield) | RT |
 | [Spectre Jetpack](#spectre-jetpack) | RT |
 | [Spider Pads](#spider-pads) | DH1 |
 | [Spikey Bitz](#spikey-bitz) | RT |
@@ -360,7 +433,9 @@ sources:
 | [Spoor Targeter](#spoor-targeter) | DH1, OW |
 | [Stalker Bolt Rounds](#stalker-bolt-rounds) | BC |
 | [Standard of Fortitude](#standard-of-fortitude) | DW |
+| [Starmist Raiment](#starmist-raiment) | RT |
 | [Stasis Cage](#stasis-cage) | DH2 |
+| [Stimulant Injector](#stimulant-injector) | RT |
 | [Stink Bomb](#stink-bomb) | DH1 |
 | [Stone God of Rheelas](#stone-god-of-rheelas) | DW |
 | [Strait Cape](#strait-cape) | DH1, RT |
@@ -371,6 +446,7 @@ sources:
 | [Subrique-Pattern “Bullpup” Cyber-mastiff](#subrique-pattern-bullpup-cyber-mastiff) | DH1 |
 | [Sulla's Unkindness](#sullas-unkindness) | DW |
 | [Suppression Stabiliser](#suppression-stabiliser) | DW |
+| [Swooping Hawk Grenade Pack](#swooping-hawk-grenade-pack) | RT |
 | [Swooping Hawk Wings](#swooping-hawk-wings) | RT |
 | [Syckle Oil](#syckle-oil) | DH1 |
 | [Synford-pattern Rapid Deployment Shelter](#synford-pattern-rapid-deployment-shelter) | RT |
@@ -386,29 +462,38 @@ sources:
 | [The Contriver's Signet](#the-contrivers-signet) | RT |
 | [The Emperor's Tarot](#the-emperors-tarot) | RT |
 | [The Folio Languor](#the-folio-languor) | RT |
+| [The Ghoulmask](#the-ghoulmask) | RT |
 | [The Glorious Standard](#the-glorious-standard) | DW |
 | [The Halo of the Devoted](#the-halo-of-the-devoted) | RT |
 | [The Heart of Iron](#the-heart-of-iron) | DW |
 | [The Imperial Infantryman's Uplifting Primer](#the-imperial-infantrymans-uplifting-primer) | DH1 |
+| [The Laughing God's Eye](#the-laughing-gods-eye) | RT |
 | [The Levin Shield](#the-levin-shield) | DW |
 | [The Magnir Runes](#the-magnir-runes) | DW |
 | [The Mask of the Watcher](#the-mask-of-the-watcher) | DW |
 | [The Pleician Tome](#the-pleician-tome) | DW |
+| [The Suit of Hidden Knives](#the-suit-of-hidden-knives) | RT |
 | [The Tears of the Dragon](#the-tears-of-the-dragon) | DH1 |
 | [Thorian Missal](#thorian-missal) | RT |
 | [Thurible](#thurible) | DH1 |
+| [Timesplinter Cloak](#timesplinter-cloak) | RT |
 | [Tool Kit](#tool-kit) | DH1 |
 | [Torpor (Drug)](#torpor-drug) | DH1 |
 | [Totem](#totem) | RT |
 | [Totem of Subetai](#totem-of-subetai) | DW |
 | [Tox Rounds](#tox-rounds) | DH2, BC |
 | [Tracking Device](#tracking-device) | DH1 |
+| [Tremorstave](#tremorstave) | RT |
+| [Triarch Stalker](#triarch-stalker) | RT |
 | [Trophy Maker](#trophy-maker) | DH1 |
 | [Tulius' Insight](#tulius-insight) | DW |
 | [Undead Heart](#undead-heart) | BC |
 | [Uniform](#uniform) | DH1 |
 | [Unique Antiquity](#unique-antiquity) | DH1 |
 | [Van Heuring's Compendium](#van-heurings-compendium) | RT |
+| [Vectorer Retrothrusters](#vectorer-retrothrusters) | RT |
+| [Veil of Darkness](#veil-of-darkness) | RT |
+| [Velocity Tracker](#velocity-tracker) | RT |
 | [Velox-Pattern Servitor](#velox-pattern-servitor) | DH1 |
 | [Venic Noose](#venic-noose) | BC |
 | [Vertical Spindle Set](#vertical-spindle-set) | DH1 |
@@ -417,6 +502,7 @@ sources:
 | [Vindicare Stealth Suit](#vindicare-stealth-suit) | DH1 |
 | [Vision Cowl](#vision-cowl) | DH1 |
 | [Void Abacus](#void-abacus) | RT |
+| [Void Armor](#void-armor) | RT |
 | [Void Coffer](#void-coffer) | RT |
 | [Void Gear](#void-gear) | RT |
 | [Void Rounds](#void-rounds) | DH1, RT |
@@ -459,6 +545,20 @@ A key component of the standard kit of the Imperial Guard, the 9-70 entrenching 
 
 _Source: OW Hammer of The Emperor, p. 126_
 
+## Abeyant
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 131 | fan | Near Unique |
+
+### Description
+
+A status symbol amongst the Mechanicum, Abeyants range from full body enclosures trailing cords and tentacles to great hovering pulpits. From atop this great throne, the Magos keeps his pimp hand strong. An Abeyant grants the following bonuses to its user: +5 Wounds, the Hover (6), Size (Enormous), and Regeneration (Unmodified TB) Traits, the Vac-Sealed Armor Upgrade. An Abeyant cannot be used unless the user has the Mechanicus Implants trait.
+
+_Source: RT The Fringe is Yours, p. 130 (fan)_
+
 ## Adamantine Mantle
 
 | Source | Page | Authority | Wt | Req | Renown |
@@ -498,6 +598,34 @@ Most personal armour includes a helmet of some sort, and some provide sensory ca
 - **Preysense:** Grants the user the Dark Sight trait; at the best Craftsmanship level, also grants the user the ability to always make an Awareness roll against a hidden target as a free action.
 
 _Source: RT Core Rulebook, p. 139_
+
+## Advanced Targeting System
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 83 | fan | Very Rare |
+
+### Description
+
+This allows the bearer to pick out key targets in the heat of battle. Called Shots no longer suffer a -20 penalty.
+
+_Source: RT Fear and Loathing 1.5.2, p. 82 (fan)_
+
+## Aetheroscope
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 96 | fan | Rare |
+
+### Description
+
+The Necrons are cut off from the Warp, but this does not mean they cannot see and control it. The Aetheroscope grants the Psyniscience skill to the bearer, but all tests are one step harder in difficulty.
+
+_Source: RT Fear and Loathing 1.5.2, p. 94 (fan)_
 
 ## Alatus-Pattern Jump Pack
 
@@ -791,17 +919,20 @@ _Source: DH2 Enemies Beyond, p. 48_
 
 ## Banshee Mask
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in RT Eldar Character Guide.
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2 and RT Eldar Character Guide.
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
 | RT Eldar Character Guide | 54 | fan | 2 kg | Near Unique |
+| RT Fear and Loathing 1.5.2 | 90 | fan | — | Near Unique |
 
 ### Description
 
 When a Howling Banshee makes a Charge Action, she may choose to activate her mask as part of that action. The object of the Howling Banshee’s charge must pass a Difficult (–10) Willpower Test or count as Surprised (even if possessing the Rapid Reaction Talent) and suffer 1 wound for every two Degrees of Failure; targets with Resistance (Psychic Techniques) may use this talent against the attack. Wounds received in this way ignore all armour except fully-enclosed helms with auto-senses. In addition, while the Howling Banshee wears her helmet, she gains the Disturbing Voice Talent.
 
 _Source: RT Eldar Character Guide, p. 52 (fan)_
+
+Same text in: RT Fear and Loathing 1.5.2 p. 89 (fan).
 
 ## Baptism
 
@@ -874,6 +1005,27 @@ _Source: RT intothestorm, p. 145_
 Somehow, room for additional ammunition has been added to the weapon, often in the form of additional clips or dangling ammo belts, doubling the weapon’s Clip size. Upgrades: Any Ranged weapon.
 
 _Source: RT intothestorm, p. 145_
+
+## Bio-Corrosive Rounds
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 103 | fan | Extremely Rare |
+| RT The Fringe is Yours | 125 | fan | Extremely Rare |
+
+### Description
+
+Upgrading the rounds of a Heavy Stubber with biocorrosive acids greatly increase their lethality. Heavy Stubbers on the Knight armor gain the Toxic and Corrosive quality, but halve the range of the weapon.
+
+_Source: RT The Fringe is Yours, p. 103 (fan)_
+
+#### Rogue Trader – The Fringe is Yours (fan)
+
+Rotor Cannons are capable of great rates of fire, but often sacrifice stopping power. Bio-corrosive rounds seek to fix that, allowing a way to strike at heavy armor. This upgrade may be applied to a Vorax’s Rotor Cannons. Vorax Rotor Cannons gain the Toxic and Corrosive quality, but halve the range of the weapon.
+
+_Source: RT The Fringe is Yours, p. 125 (fan)_
 
 ## Black Grimoire
 
@@ -962,6 +1114,27 @@ _Source: DH1 The Inquisitor's Handbook, p. 165 (described under “Blazer Shells
 ### Table notes
 
 - † Cost is for a single round, bottle or tube. (DH1 The Inquisitor's Handbook, p. 166)
+
+## Blessed Autosimulacra
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 103 | fan | Near Unique |
+| RT The Fringe is Yours | 148 | fan | Near Unique |
+
+### Description
+
+Knights belonging to houses of the Mechanicum or who work closely with the maniples and taghmatas are often gifted additional defensive systems for their knights, allowing the walkers to recover and selfrepair minor damage. At the end of the character’s turn, roll a 1d10. On a 9+, the character’s Knight recovers a number of lost structural integrity equal to the character’s unmodified Intelligence bonus.
+
+_Source: RT The Fringe is Yours, p. 103 (fan)_
+
+#### Rogue Trader – The Fringe is Yours (fan)
+
+Automated repair systems keep a vehicle functioning, repairing the damage of the battle slowly but surely. At the end of the driver’s turn, roll a 1d10. On a 9+, the vehicle recovers a number of lost structural integrity equal to the character’s unmodified Intelligence bonus.
+
+_Source: RT The Fringe is Yours, p. 148 (fan)_
 
 ## Blessing A Melee Weapon
 
@@ -1143,6 +1316,20 @@ A wondrous invention that stretches back into the earliest days of Mankind’s e
 
 _Source: DH1 The Lathe Worlds, p. 69 (described under “C.A.T. (Cyber Altered Task) Unit”)_
 
+## C/C Node and MSSS
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 83 | fan | Near Unique |
+
+### Description
+
+Near Unique Counterfire Defense Very Rare System Very Rare Early Warning Override
+
+_Source: RT Fear and Loathing 1.5.2, p. 83 (fan)_
+
 ## Caged Songbird
 
 | Source | Page | Authority | Wt | Availability |
@@ -1214,6 +1401,20 @@ _Source: RT intothestorm, p. 140_
 Known throughout the Screaming Vortex for their expertise in the construction of Daemon Engines, the Dark Magi of Forge Castir have created a truly disturbing device—the Castirian Soul Cage—that they use to trap and hold daemonic entities before they are bound to their new metal prison. A Heretic can use a Cage as part of any Ritual in which his intent is to summon a daemon. This can include summoning a daemon that will eventually inhabit a Daemon Weapon or Daemon Engine, or even a Ritual that is used to summon a daemon directly into the material realm. The Soul Cage makes all Tests involved in summoning the daemon two levels easier. At the end of the Ritual the daemon will be contained within the Soul Cage as long as the Heretic that trapped the daemon is able to maintain control (via an Opposed Daemonic Mastery Test taken every hour the daemon is contained). A trapped daemon can be freed intentionally and the Soul Cage can be used to channel the daemon towards its original purpose (such as creating a Daemon Weapon). Heretics should be careful though, as daemons tend not to like being imprisoned against their will.
 
 _Source: BC Tome of Fate, p. 42_
+
+## Catacomb Command Barge
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 96 | fan | Unique |
+
+### Description
+
+Catacomb Command Barges are used by Necron royalty as personal skimmers and displays of dynastic power, kind of like that asshole you know who drives his Maserati RIGHT in front of your house real slowlike, so he’s SURE you can see it. Command Barges grant the driver complete control of the battlefield, augmenting his attacks from a higher position and providing a safe platform to personally take to the field. Type: Skimmer Tactical Speed: 25m Cruising Speed: 245 kph Maneuverability: +25 Structural Integrity: 30 Size: Enormous Armour: Front 28, Side 28, Rear 28 Crew: Two Operators, who don’t matter Carrying Capacity: Whoever’s controlling the thing
+
+_Source: RT Fear and Loathing 1.5.2, p. 95 (fan)_
 
 ## Catechism of Saint Drusus
 
@@ -1298,6 +1499,20 @@ _Source: RT faithandcoin, p. 99_
 It is uncertain if these incredibly rare devices are of ancient human design or the work of the unclean xenos, but many collectors of the rare and arcane spend many years in search of one. Most take the form of small black tetrahedrons covered with what could be unfathomable runes, circuitry designs of dark green, or perhaps both. When the top is twisted, a temporal warp develops around the device to envelop the user. The surrounding world takes on an eldritch, emerald glow as outside motion slows to a crawl. Those viewing the user perceive him as a blurred image, barely discernible as his body vibrates out of tune with the materium. As the top slowly moves back into its starting position, the effect wears off and the user returns to the passage of normal time. Dark stories abound of desperate users who have stretched time too long and were never seen again; possibly scattered into other dimensions, or trapped in a terrible flux state, alive but unable to interact with the real world. When used, the user may take two Full Actions in a single Round, (and may take two Combat Actions instead of one). During the subsequent Round, he may take no actions, and suffers 1 level of Fatigue. This item’s benefit does not stack with any other powers that grant similar effects.
 
 _Source: RT intothestorm, p. 140_
+
+## Chronometron
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 97 | fan |
+
+### Description
+
+The bearer of this arcane device exists slightly outside the flow of time. As a result, all attacks against the Chronomancer are made at –10. In addition, the Cryptek’s attacks gain +10 to hit, and it can reroll one test each Turn. Finally, the Cryptek adds both its Intelligence and Perception Bonuses to its Initiative roll.
+
+_Source: RT Fear and Loathing 1.5.2, p. 97 (fan)_
 
 ## Civilian Relief Rations
 
@@ -1454,6 +1669,20 @@ Designed to be worn over outer clothing, these allow a warrior ready access to c
 
 _Source: BC Core Rulebook, p. 188_
 
+## Command-Link Drone
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 75 | fan |
+
+### Description
+
+Built to enhance a commander’s natural ability to command, this drone allows TWO Sweeping Orders to be cast, and remain active. In addition, once per encounter, the bearer of the drone can grant a reroll to a failed attack of a member of his team. This drone is not armed with a weapon.
+
+_Source: RT Fear and Loathing 1.5.2, p. 75 (fan)_
+
 ## Compass/Orienting Device
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -1502,6 +1731,20 @@ The Contego-Pattern servitor is optimised for the analysis and defusing of suspe
 
 _Source: DH1 Book of Judgement, p. 76_
 
+## Core Drill
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 103 | fan | Special |
+
+### Description
+
+Special
+
+_Source: RT The Fringe is Yours, p. 103 (fan)_
+
 ## Core-Gel
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -1525,6 +1768,20 @@ _Source: DH1 The Lathe Worlds, p. 66_
 The Apothecaries of the Red Scorpions are zealous adherents to the sanctity of the human form and the need to keep it pure, and to this end, the most learned of their number created a set of advanced medical tools to treat the superhuman flesh of Space Marines. These tools, collectively known as the Correction of Flesh, surpass the efficacy of a standard narthecium, and can treat unenhanced humans or warriors of the Adeptus Astartes with but minor alterations to the dosage. The Correction of Flesh replaces a standard narthecium when requisitioned, and grants +30 to Medicae Tests to treat Space Marines and humans alike. The user can re-roll failed Medicae Tests, and heals one additional Wound with each use of First Aid.
 
 _Source: DW honourthechapter, p. 127 (described under “Correction of Flesh (Red Scorpions)”)_
+
+## Corsair Jetpack
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 90 | fan | Very Rare |
+
+### Description
+
+The Corsair Jetpack augments the Corsair Void Armor’s wing jets to provide the Flyer (12) trait in all situations for up to a minute at a time before needing a minute to recharge.
+
+_Source: RT Fear and Loathing 1.5.2, p. 89 (fan)_
 
 ## Cortex (Skill Implant)
 
@@ -1554,6 +1811,20 @@ _No description in source._
 
 - †† Only appropriate Basic Skills and Talents can be installed in cyber (DH1 The Inquisitor's Handbook, p. 146)
 
+## Cortex Controller
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 131 | fan | Extremely Rare |
+
+### Description
+
+The Cortex Controller is a cybernetic that allows the bearer to command and control Battle Automata of the Legio Cybernetica, seeing what they see and experiencing what they experience. Only the greatest of adepts can hope to interpret the storm of data Battle Automata produce. The bearer of a Cortex Controller may control up to three Scyllax, OR two Vorax, OR one Castellax, OR one Domitar / Arlatax, OR one Thanatar variant. As a Half Action, the bearer may allow controlled Battle Automata within 30m to enact their own two Half actions as normal, without being subject to the Programmed Behavior rule. This half action counts as an attack, so the bearer may not perform Attack actions himself. Without spending this Half Action, Battle Automata are limited to a single half action on the bearer’s turn.
+
+_Source: RT The Fringe is Yours, p. 131 (fan)_
+
 ## Council of the Under-spire Aerie
 
 | Source | Page | Authority | Wt | Req | Renown |
@@ -1565,6 +1836,20 @@ _No description in source._
 The veneration of those who have come before is a routine practice in the Imperium of Man. As the archeotech of ages past is a superior form of technology to those utilised throughout the galaxy of the 41st millennium, those men and women who lived through the history of mankind are intrinsically superior to their present descendants. Regarded as paragons of human history, many venerated ancestors have become near mythical figures in their own right. Amongst the Battle-Brothers of the Space Marines, such veneration is particularly vigourous. As each Space Marine owes his inherited wargear to a fellow Battle-Brother in service to his Chapter, the history of such objects takes on heightened significance. Even the genetic enhancements that define a Battle-Brother of the Adeptus Astartes can be traced through the generations of Battle-Brothers who served before him, back to the Primarchs themselves. It is no wonder that the Space Marines devote truly super-human levels of reverence and devotion to those who served the Imperium in ages past. For this reason, even after death, it is believed that a citizen of the Imperium can serve still. The grand halls of Imperial governance and power fairly hum with the sound of minute repulsor-lift engines and the creaking flap of mechanical wings, each bearing aloft the countless servo-skulls that facilitate life in the 41st millennium. These servo-skulls act as messengers, scribes, pict-recorders and vox-thieves, auspex augurs, and infinite other sundry roles, taking the weight of minutia off the shoulders of those whose attention is in great demand. To the Battle-Brothers of Watch Fortress Erioch, this notion of honouring the dead by animating them through the arcane science of the Deathwatch Techmarines is a means of utilising their collected wisdom and experience. Located at the bottom of one of the stalactite-like under-spires of the Watch Fortress, their lies a grand ossuaerie of servo-skulls, each built from the remains of a venerated, veteran Battle-Brother. Given that the Deathwatch has existed in the Jericho Reach for many millennia, the number of servo-skulls residing within the Under-spire Aerie is staggering. It is not unheard of for veteran Battle-Brothers of the Jericho Deathwatch to seek the aid of their fallen Brothers in the form of servoskulls from the Under-spire Aerie. As there are quite literally thousands of servo-skulls residing there, a Battle-Brother of any sort can find aid from one revered ancestor or another. When a Kill-team with access to the Emperor’s Hand Heroic Legacy Package undertakes a mission, the Game Master is encouraged to give them access to the Council of the Underspire Aerie. After swearing their Oath of Legacy, each Battle-Brother can choose one servo-skull from the Aerie to aid them in the mission to come. At this time, each Battle-Brother can choose any one Characteristic. Once per session, during the mission, a player can spend a Fate Point to automatically succeed at any one Characteristic or Skill Test associated with the chosen Characteristic. Doing so means that the Test is resolved in the minimum time required and the Battle-Brother gains a number of Degrees of Success on this Test equal to his Characteristic Bonus in the chosen Characteristic. This ability is granted directly by the aid the servo-skull provides—for example, the Devastator Battle-Brother of a player who chose Ballistic Skill might have chosen a servo-skull equipped with exceptional targeting arrays and prey-augurs, while a Librarian Battle-Brother whose player chose Willpower might have chosen a servo-skull laced with psychometric circuitry and a psy-resonant crystal matrix. The GM has final say on whether or not the servo-skull can provide aid to a particular Test. If a Battle-Brother has, for any reason, been separated from his chosen servo-skull, he cannot gain the benefits of the Council of the Under-spire Aerie.
 
 _Source: DW emperorschosen, p. 99 (described under “The Council of the Under-spire Aerie”)_
+
+## Counterfire Defense System
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 83 | fan | Very Rare |
+
+### Description
+
+Logic circuitry added to the battlesuit allows for accurate fire against incoming enemies. The bearer may make a Supressive Fire or Single standard attack at enemy declaring charge. These attacks are at -10 instead of their usual penalties.
+
+_Source: RT Fear and Loathing 1.5.2, p. 82 (fan)_
 
 ## Crimson Bestiary
 
@@ -1603,6 +1888,20 @@ _Source: BC Tome of Fate, p. 42_
 The Techmarine Brother Nodens was a prodigiously skilled practitioner of the rites of the machine, as well as a highly accomplished warrior. It was this combination of traits that allowed him to defeat his first alien enemy, the overlord of the Cumbro Huth, and earn him the attention of members of the Ordo Xenos. Brother Nodens combated his enemies by a combination of skill at arms and the wielding of technology, attacking them on both fronts at once. Typically, Nodens sought to render the weapons of his enemy useless, opening up a weak spot that he and his Battle-Brothers could exploit. Over the course of many years, Brother Nodens compiled his experiences in countering the technologies of numerous xenos foes into a series of treatises, ensuring that many of the Techmarines now serving at Watch Fortress Erioch have gained the benefit of his teachings. Though in theory the teachings of Brother Nodens could be transcribed onto any suitable data repository, the words of this venerated hero of the Forge are so valued they are instead stored within a series of crystal data stacks, each wrought into the form of the cog symbol of the Cult Mechanicus. Those judged worthy are allowed to study the contents of these data crystals, and if considered especially strong of mind and soul allowed to carry them into battle. These relics have long exceeded their original function as repositories of knowledge and become holy in their own right, devotional objects carried in the fires of war in the memory of one of the greatest Techmarines to ever stand a vigil in the Jericho Reach. Due to the nature of the media on which this information is recorded, Crystal Stack Treatise ZX-129 can only be requisitioned by a Deathwatch Techmarine. So long as a Techmarine bears this relic, all weapons borne by xenos adversaries suffer a Weapon Jam on an unmodified Ballistic Skill result of 91-00. In addition, once per encounter, so long as the Techmarine bearing this curious Treatise is filling a Defensive Role in an active Heroic Legacy, he can spend a Fate Point to make a Challenging (+0) Tech-use Test as a Free Action to safeguard himself and his allies against the attacks of xenos enemies. If successful, all attacks made with xenostech weaponry targeting the Techmarine or one of his allies within Support Range of him have their Damage and Penetration values reduced by a number equal to the Techmarine’s Intelligence Bonus. This ability lasts for the duration of the encounter, as determined by the Game Master
 
 _Source: DW emperorschosen, p. 72_
+
+## Cyber Familiar
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 131 | fan | Extremely Rare |
+
+### Description
+
+A Cyber-Familiar is a miniscule construct that assists its master in power distribution and defense. They operate as a mere extension of their owner’s will. A Cyber-Familiar is a cybernetic that increases the potency of any protective fields the user has by +15 (to a maximum of 60), or if the user has no protective field, grants them a PR20 Field (Overload 1-10). In addition, they allow their user to reroll failed Exploration and Crafting skills.
+
+_Source: RT The Fringe is Yours, p. 130 (fan)_
 
 ## Cyber-Creature Upgrade
 
@@ -1803,6 +2102,20 @@ The diviner’s arts are strange and esoteric, even in comparison with many othe
 
 _Source: DH1 The Radical's Handbook, p. 49 (described under “New Equipment: Divination Foci”)_
 
+## Djinn Skein
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 131 | fan | Very Rare |
+
+### Description
+
+At the center of a vast web of information lies the Djinn Skein, allowing the bearer to coordinate his allies in combat perfectly. As a free action, at the start of the bearer’s turn, the bearer maymake a Challenging (+0) Tech Use test. If he succeeds, he may grant an ally within 15m a bonus of +10 to a Ballistic Skill test, or he may draw line of sight from an ally within 15m for firing Indirect weapons. A Djinn Skein cannot be used unless the user has the Mechanicus Implants trait.
+
+_Source: RT The Fringe is Yours, p. 130 (fan)_
+
 ## Dog Tags
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -1814,6 +2127,20 @@ _Source: DH1 The Radical's Handbook, p. 49 (described under “New Equipment: Di
 Dog tags are issued to all Imperial soldiers and often serve as the only means of identifying their remains. The more heretical renegades collect them as souvenirs.
 
 _Source: DH1 The Inquisitor's Handbook, p. 183_
+
+## Dootguy-Pattern Servitor
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 103 | fan | Very Rare |
+
+### Description
+
+These special servitors are tethered to and float within view of the knight, dooting their horns to announce the Knight, and encourage the Knight to engage in combat at full tilt. A Dootguy-Pattern Servitor allows the character’s Knight to charge at four times his tactical speed rather than three.
+
+_Source: RT The Fringe is Yours, p. 103 (fan)_
 
 ## Drone Controller
 
@@ -1902,6 +2229,62 @@ Brother Sergeant Artor and his squad were posted on the world of Deepcut IX, gua
 
 _Source: DW ritesofbattle, p. 158 (described under “Duty’s End (Imperial Fists)”)_
 
+## DX-1 Translator Drone
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 137 | fan | Scarce |
+
+### Description
+
+A small drone used almost exclusively by the Water Caste, the Translator Drone contains a full database on alien customs, languages, and etiquette to better allow the Water Caste Ambassador to better negotiate with any races he meets. The DX-1 Translator Drone grants its bearer the Polyglot talent. If the bearer already has the Polyglot talent, or acquires the talent later, then all Language tests made with the Polyglot talent no longer suffer a -10 penalty. In addition, all Interaction skill tests are one step easier in difficulty. The DX-1 Translator Drone is armed with a twinlinked Pulse Pistol (Pistol, 40m, S/2/-, 2d10+2E Pen 4, Mag 16, Rld Half, Gyrostabilized, Twin-Linked)
+
+_Source: RT The Fringe is Yours, p. 137 (fan)_
+
+## DX-4 Technical Drone
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 74 | fan |
+
+### Description
+
+This drone is meant for assisting in technical matters. It is not equipped with weapons, but incorporates a chrono, advanced medkit, combi-tool, lamp pack, pict-recorder, multikey, voxcaster, and long-range auspex. It also performs the same functions as a medicae mechadendrite and optical mechadendrite.
+
+_Source: RT Fear and Loathing 1.5.2, p. 74 (fan)_
+
+## DX-W Warscaper Drone
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 137 | fan | Extremely Rare |
+
+### Description
+
+Turning the environment against a foe is the role of the Warscaper Drone, normally found amongst the Farsight Enclaves. Of course, money talks, and a few of the strange drones have found their way into the sector. Warscaper Drones allow the bearer and all allies within 10m to treat all difficult and dangerous terrain as open terrain, and reroll failed Tech-Use tests to use Auspexes. The Warscaper drone is not armed with a weapon, but it does contain an Auspex, Magnoculars, and a Seismic Fibrillator Node. Seismic Fibrillator Node: A master of the battlefield can shape it to his liking. As a Full Action, the owner of the Warscaper Drone may make a Challenging (+0) Tech Use test. Success means all terrain within 150m becomes dangerous – enemy attempts to Move, Run, or Charge require a Hard (-20) Agility test. If this test is failed, then the enemy immediately falls prone and takes 1d5 wounds ignoring armour and toughness. This rapid terraforming may be maintained with a Difficult (-10) Tech Use test as a full action, the difficulty increasing by one step each turn (-10 becomes -20 the following round, and so on). Once the test is failed, the ground returns to normal, and the Seismic Fibrillator node cannot be used again unless maintained and recharged for a day somewhere safe (like the players’ ship). This field may be dismissed at any time by the drone’s owner.
+
+_Source: RT The Fringe is Yours, p. 137 (fan)_
+
+## Early Warning Override
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 83 | fan | Very Rare |
+
+### Description
+
+The Battlesuit’s sensors can lock onto foes before they can react. The bearer may make an immediate Standard Attack as a free action against foes who suddenly appear, such as by teleportation or warp jump pack. The enemy counts as Surprised.
+
+_Source: RT Fear and Loathing 1.5.2, p. 82 (fan)_
+
 ## Ecclesiarchy Overlay
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -1913,6 +2296,20 @@ _Source: DW ritesofbattle, p. 158 (described under “Duty’s End (Imperial Fis
 Comprised from the extensive Ministorumapproved iconography, engraved prayers, mottos, and purity seals, an Overlay can be applied to any normal suit of armour. Aside from marking the wearer as a devout follower of the God-Emperor, it also grants +10 bonus to Command and Fellowship Tests when the character seeks to inspire, lead, and rally the faithful.
 
 _Source: DH1 Blood of Martyrs, p. 118_
+
+## Eldar Jetbike
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 90 | fan | Near Unique |
+
+### Description
+
+The Eldar Jetbike is used by Craftworld Guardians and Warlocks to zip from trouble spot to trouble spot on the battlefield, providing psychic and mobile fire support. While often seen individually, sometimes bike-mounted Warlocks can form into the amorphous Jetseer Council, which causes anal annihilation across the galaxy when encountered by enemy commanders. Type: Skimmer Tactical Speed: 50m Cruising Speed: 400 kph Maneuverability: +30 Structural Integrity: 10 Size: Hulking Armour: Front 15, Side 12, Rear 10 Crew: Pilot Carrying Capacity: None.
+
+_Source: RT Fear and Loathing 1.5.2, p. 90 (fan)_
 
 ## Eldar Medkit
 
@@ -2031,6 +2428,20 @@ Designed as a more heavy-duty replacement for standard internal power units, the
 
 _Source: DH1 The Lathe Worlds, p. 67_
 
+## Enhanced Targeting Array
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 125 | fan | Near Unique |
+
+### Description
+
+Containing advanced cogitators to assist the Battle Automata’s already prodigious targeting systems, The Enhanced Targeting Array will turn the Automata every shot into a devastating hit. An Enhanced Targeting Array reduces the dificulty of Ballistic Skill tests by one step, adds two degrees of success to each successful Ballistic Skill test, and counts the value of cover enemies are in as 4 lower.
+
+_Source: RT The Fringe is Yours, p. 125 (fan)_
+
 ## Eternity Gate Boltgun
 
 | Source | Page | Authority | Req | Renown |
@@ -2042,6 +2453,20 @@ _Source: DH1 The Lathe Worlds, p. 67_
 The Omega Vault holds countless secrets for the Deathwatch, its contents and their purpose as much a mystery to the Watch Captains of Erioch now as they were when the vault first opened its heavy doors. Some of the contents of the vault have no discernible purpose, such as scraps of blank parchment, broken unrecognisable machines, and devices or xenos objects with no apparent function, while others are clearly useful, like an ancient power blade or baroque suit of armour, though why they have been stored away remains unknown. Among these latter items there have been numerous weapons recovered from the Vault, often falling into the hands of the Inquisition or the Deathwatch commanders for further study where they find a home in trophy chambers and personal armouries. The Dead Cabal also has its share of such ancient weapons, counted among them an Adeptus Astartes boltgun of rare and exquisite construction thought to date back to the time of the Horus Heresy and the great battle for Terra ten thousand years in the past. This gilt bolter is thought to have belonged to a loyalist Space Marine during the battle, an intricate engraving on its casing showing the deeds of its original owner as he fought against the Great Traitor’s legion before the Eternity Gate. The sight of this boltgun is enough to stir a Battle-Brother’s loyalties, something deep inside his psyche triggered by its appearance and the weight of age and duty which seems to cling to it even after centuries held in stasis within the Omega Vault. Even though it cannot be said with certainty that the boltgun was present at the Battle of Terra, the aura stubbornly remains and a Battle-Brother wielding it in combat can still inspire those around him, the weapon’s distinct golden casing flashing in the light as the engraving of the loyalists holding back the traitors seems to come alive with faded screams and the muted crack of gunfire. A Battle-Brother carrying the Eternity Gate Boltgun into battle will inspire those around him, reminding them of their ancient duty to the Emperor and the bond all Space Marine’s share. The relic counts as a Master-crafted Adeptus Astartes Boltgun (see the DEATHWATCH Core Rulebook page 145). In addition, if the Battle-Brother is the Squad Leader of his Kill-team, he will increase the Cohesion of his squad by an extra amount equal to his Fellowship Bonus (this is in addition to any other bonuses). The bolter will also make other loyalist Space Marines react more favourably to the Battle-Brother, and he gains a +10 on Fellowship Tests when dealing with these NPCs, whether they are part of the Deathwatch or other Adeptus Astartes Chapters. Finally, the sight of the bolter can have an adverse effect on the enemies of the Imperium, most notably Traitor Legion Space Marines, who will be reminded of the fall of their warmaster and gain the Hatred Talent focused on the Battle-Brother if they do not already have it.
 
 _Source: DW outerreach, p. 36_
+
+## Ether Crystal
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 98 | fan |
+
+### Description
+
+An Ether Crystal can control the fundamental forces of nature, summoning storms from tranquility and lightning from clear skies. The storm inflicts a –20 penalty on all ranged and melee attacks, and a –30 (or more, at the GM’s discretion) on Perception-based Tests, and forces characters to move as if in a treacherous environment with a corresponding test difficulty of Ordinary (+10). The Ethermancer using the Crystal sits in the eye of the storm, unaffected by the surrounding chaos. Each Round the storm is sustained, on a successful Willpower Test, the Cryptek may choose a target, plus an additional target for each Degree of Success, to be struck by a bolt of overcharged lightning. Unless the target successfully Dodges, it is struck for 3d10 Energy Damage with the Shocking and Haywire (1) Qualities. Sustaining the storm requires a Full Action each Round, including the first. The storm takes 1d5 Rounds to dissipate.
+
+_Source: RT Fear and Loathing 1.5.2, p. 98 (fan)_
 
 ## Excruciator
 
@@ -2163,12 +2588,33 @@ _Source: DW firstfounding, p. 103 (described under “First Company Relic (Ultra
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
 | DH2 Enemies Without | 46 | official | 3 kg | Extremely Rare |
+| RT The Fringe is Yours | 148 | fan | — | Near Unique |
 
 ### Description
 
 Well known for its force fields, Cerix Magnus retains many templates from before the Compliance. The flare shield, originally designed to protect the forge world’s vehicles, is one such device, and Inquisitors with strong ties to the Tech-Magi of that planet sometimes gain access to this excellent form of protection. A flare shield has a protection rating of 25, which is doubled against weapons with the Blast or Spray qualities. If the shield overloads, it inflicts 1d10 Energy damage to the wearer that ignores Toughness bonus and Armour.
 
 _Source: DH2 Enemies Without, p. 45 (described under “Flare Shield (Magnus-Pattern)”)_
+
+#### Rogue Trader – The Fringe is Yours (fan)
+
+The Flare Shield is a special protective field that, instead of offering a protection rating, weakens enemy attacks before they reach the vehicle’s armor. Enemy ranged attacks against the vehicle’s Front facing roll one less damage die for damage. Enemy ranged attacks with the Blast or Spray rule are reduced by a further damage die. For example, a Lascannon shot against a Flare Shield would be reduced from 5d10+10 Pen 10 to 4d10+10 Pen 10. This has no effect on attacks made in melee, point blank explosives such as melta bombs, Haywire attacks, or extremely powerful destroyer weapons such as the Volcano Cannon.
+
+_Source: RT The Fringe is Yours, p. 148 (fan)_
+
+## Flensing Scarabs
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 96 | fan | Near Unique |
+
+### Description
+
+These tiny scarabs surge over a melee weapon in battle, adding to the weapon’s ability to rend flesh and tear through enemies. When the bearer has Flensing Scarabs, his melee weapons gain the Tearing quality. If the weapon already has Tearing, then the bearer gains the Flesh Render talent. They also have the curious tendency to gift their owner with murder presents, such as small rodents or birds, collected when the owner isn’t looking.
+
+_Source: RT Fear and Loathing 1.5.2, p. 95 (fan)_
 
 ## Fra'al Glass Knife
 
@@ -2193,6 +2639,20 @@ _Source: DH1 Disciples of The Dark Gods, p. 74_
 Brother Frostheart is unusual in that he did not leave a single relic by which he is remembered, but many. As a Long Fang of the Space Wolves Chapter, Brother Frostheart was adept at providing overwhelming heavy weapon fire support for his Battle-Brothers, a role he continued throughout his vigil of the Long Watch. Brother Frostheart’s weapon of choice was a heavy bolter, but a very special one indeed. Frostheart’s weapon was created upon the Forge World of Tartarus Serial, a bastion of the Adeptus Mechanicus that fell to alien invasion at some point midway through M33. Very few examples of wargear created by the master weaponsmiths of Tartarus Serial exist, and it is believed that Brother Frostheart’s heavy bolter was the last remaining example of such a weapon hailing from that world. Sadly, Brother Frostheart’s weapon was lost with the Space Wolf himself, and another irreplaceable example of an ancient Standard Template Construct pattern was denied to mankind. With Brother Frostheart’s Tartarus Serial pattern heavy bolter gone, it is not the weapon itself that is hailed as a relic of its bearer, but the shell casings discarded across the blasted ground of the Andronicus Prime drop zone. When the battle site was scoured for any sign of Epistolary Sabazius and his companions in the aftermath of the defeat of the Darkling, hundreds of shell casings were recovered, later identified as coming from Brother Frostheart’s heavy bolter. In time, these items came to be regarded as small relics in themselves, tokens or charms of the memory of Brother Frostheart. To this day, the casings are utilised as symbols of honour granted to Battle-Brothers based at Watch Station Andronicus in recognition of some great deed fought against the unnamed things that lurk in the void and crave the doom of mankind. Around three hundred of the casings have been awarded over the millennia, and most of them have been returned upon the death of the recipient or upon his return to his parent Chapter. At least another three hundred more remain, held in a stasis-locked reliquary in the very core of the armouries of Watch Station Andronicus. Under normal circumstances, Frostheart’s Brass Tears function exactly like a Charm—see page 171 of the DEATHWATCH Core Rulebook—removing the Battle-Brother bearing one or more of them from the pool of characters when randomly determining the target of a negative event or circumstance. Furthermore, once per session, provided the Battle-Brother bearing Frostheart’s Brass Tears is filling a Defensive Role in an active Heroic Legacy, he can choose to ignore all damage and effects from any one attack against him. The Battle-Brother can choose to activate this ability as a Free Action, after the attack has been made, but before Damage is determined. When this ability is used, the attack is considered to have hit, but the Battle-Brother suffers no damage and no effect whatsoever.
 
 _Source: DW emperorschosen, p. 51_
+
+## Gaze of Flame
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 97 | fan |
+
+### Description
+
+When in battle, the eyes of a Cryptek who has granted himself the Gaze of Flame burn with an unnatural, ghostly fire. In addition to granting the Cryptek Fear (2), each round that a character spends engaged in Melee with the Cryptek he must pass a Challenging (+0) Agility Test or catch fire. The emerald flames function as Fire, except that damage counts as having the Felling (1) Quality.
+
+_Source: RT Fear and Loathing 1.5.2, p. 97 (fan)_
 
 ## Gene Printer
 
@@ -2282,13 +2742,14 @@ _Source: RT Stars of Inequity, p. 96_
 
 ## Grav Chute
 
-| Source | Page | Authority | Wt | Availability |
-|---|---|---|---|---|
-| DH1 Ascension | 146 | official | 20 kg | Scarce |
-| RT Core Rulebook | 144 | official | 15 kg | Rare |
-| BC Core Rulebook | 189 | official | 15 kg | Rare |
-| OW Core Rulebook | 202 | official | 15 kg | Rare |
-| DH2 Core Rulebook | 179 | official | 15 kg | Rare |
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Ascension | 146 | official | 20 kg | — | Scarce |
+| RT Core Rulebook | 144 | official | 15 kg | — | Rare |
+| BC Core Rulebook | 189 | official | 15 kg | — | Rare |
+| OW Core Rulebook | 202 | official | 15 kg | — | Rare |
+| DH2 Core Rulebook | 179 | official | 15 kg | — | Rare |
+| DH1 Humanity's Shield (5-6-17) | 63 | fan | — | 250 | Rare |
 
 ### Description
 
@@ -2319,6 +2780,68 @@ _Source: OW Core Rulebook, p. 202_
 Used by the Imperial Guard to drop onto the battlefield from the air, grav chutes use anti-grav fields to slow a rapid fall into a controlled (and safe) descent, with small attitude jets allowing for extra braking and directional finesse. Unlike jump packs, grav chutes are only useful for safe landings and cannot be used for bounding or aerial leaps. If the character passes a Challenging (+0) Agility test or Routine (+20) Operate (Aeronautica) test, the grav chute allows for a safe, guided fall from any height; otherwise the character counts as having fallen two metres for each degree of failure (see Falling on page 243 in Chapter VII: Combat).
 
 _Source: DH2 Core Rulebook, p. 177_
+
+#### Dark Heresy (1st ed.) – Humanity's Shield (5-6-17) (fan)
+
+A smaller version of a jump pack, these rely on suspensor fields to counter gravity to slow descent. Two small jets on either side above the shoulders offer extra braking as well. Unlike a jetpack, Grav Chutes are designed only to allow the user to land safely from a long fall —such as combat drop from a transport—rather than leap into the air. If the character passes a Challenging (+0) Agility Test or Routine (+20) Pilot (Military Craft) Test, the grav chute allows for a safe, guided fall from any height, otherwise the character counts as having fallen two metres for each Degree of Failure.
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 63 (fan)_
+
+## Grav Inhibitor Drone
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 75 | fan |
+
+### Description
+
+If the owner of a Grav Inhibitor Drone is charged, the charging enemy must make a Very Hard (-30) Agility test. They suffer a penalty to the charge distance equal to the degrees of failure on the test. This can theoretically stop a charge if the roll is poor enough. This drone is not armed with a weapon.
+
+_Source: RT Fear and Loathing 1.5.2, p. 75 (fan)_
+
+## Grav Wave Generator
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 131 | fan | Extremely Rare |
+
+### Description
+
+Often found in pre-imperial wrecks, the Grav Wave Generators project pulses of force a few meters away from the generator. While it is often not enough to stop an assault fully, it is often enough to rob it of its impetus. If the owner of a Grav Wave Generator is charged, the charging enemy must make a Very Hard (-30) Agility test. They suffer a penalty to the charge distance equal to the degrees of failure on the test.
+
+_Source: RT The Fringe is Yours, p. 131 (fan)_
+
+## Graviton Data Codec
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 75 | fan | – |
+
+### Description
+
+Utilizing the House datanet established throughout the sector, operatives can contact their handlers or commanders from across the sector. The Graviton Data Codec acts as a tiny earpiece that fits within a helmet and acts as a Microbead / Voxcaster with a range of the entire sector. Furthermore, it can hold within it up to ten frequencies for other Graviton Data Codecs, which allow untraceable audio and visual communication with the frequency of choice. A Graviton Data Codec has an availability of Near Unique.
+
+_Source: RT Fear and Loathing 1.5.2, p. 75 (fan)_
+
+## Gravity Distortion Pack
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 96 | fan | Near Unique |
+
+### Description
+
+The Gravity Distortion pack is a ringlike hood used by the Triarch Praetorians that can disregard gravity. It grants the Flyer (12) trait indefinitely.
+
+_Source: RT Fear and Loathing 1.5.2, p. 94 (fan)_
 
 ## Gravity Wave Projector
 
@@ -2382,6 +2905,20 @@ Whether a cunning huntsman, streetwise link-boy or turncoat tribesman, a guide i
 
 _Source: DH1 The Inquisitor's Handbook, p. 107_
 
+## Gun Drone
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 74 | fan |
+
+### Description
+
+The basic combat drone model, the Gun Drone is equipped with a twin-linked pulse carbine system without underslung grenade launcher (Basic, 60m, S/-/3, 2d10+2E Pen 4, Mag 24, Rld Full, Gyro-Stabilized, Twin-Link).
+
+_Source: RT Fear and Loathing 1.5.2, p. 74 (fan)_
+
 ## Harrier-Skull
 
 | Source | Page | Authority | Cost | Availability |
@@ -2406,6 +2943,20 @@ The Hawk Lords Chapter has long emphasised aerial superiority and rapid deployme
 
 _Source: DW honourthechapter, p. 129 (described under “Hawk Wings (Hawk Lords)”)_
 
+## Heavy Bolter Tripod
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 14 | fan | 24 kg | 185 | Rare |
+
+### Description
+
+The weapon must be deployed on a tripod and set up, using a two man crew (gunner and loader) before it can be fired. It takes 4 full rounds to limber or unlimber the tripod setup.
+
+_Source: DH1 Bolters v2.2, p. 14 (fan)_
+
 ## Hellfire Bolt Rounds
 
 | Source | Page | Authority | Can Upgrade | Availability |
@@ -2417,6 +2968,20 @@ _Source: DW honourthechapter, p. 129 (described under “Hawk Wings (Hawk Lords)
 Originally created by the Imperium to combat the Tyranid threat, these bolt rounds contain a powerful mutagenic acid that eats through living material with horrific speed. Several Chaos Space Marine warbands in the Vortex have taken these rounds from the bodies of Loyalist Space Marines and used them in turn. The weapon gains the Toxic (3) Quality and inflicts Zealous Hatred on a 9 or 10 when used against living targets. When used with a Heavy Bolter, these rounds change the weapon’s RoF to S/–/– and add the Blast (3) Quality. When used against a Horde, each Hit from a Hellfire Round deals 1 additional damage to the Horde’s Magnitude.
 
 _Source: BC Core Rulebook, p. 173_
+
+## Helm of the Nameless Warrior
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 103 | fan | Special |
+
+### Description
+
+An ancient faceplate whose origins are lost to history, equipping the Helm of the Nameless Warrior allows the Noble to make one more attack than normal as part of the Swift or Lightning Attack actions. For example, a Lightning Attack action would consist of four attacks instead of three.
+
+_Source: RT The Fringe is Yours, p. 103 (fan) (described under “Helm of the Nameless Warrior (Relic)”)_
 
 ## Helm of Varthion
 
@@ -2688,6 +3253,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 183_
 | BC Core Rulebook (as “Inferno Shells”) | 173 | official | Any Solid Projectile Pistol or Basic weapon | — | Scarce |
 | OW Core Rulebook | 194 | official | — | — | Rare |
 | DH2 Core Rulebook (as “Inferno Shells”) | 167 | official | — | — | Rare |
+| DH1 40k Ammunitions and Upgrades (as “Inferno Shells”) | 1 | fan | — | 18/1 | Rare |
 
 ### Description
 
@@ -2731,6 +3297,20 @@ These shells replace the standard high explosive contents of a normal artillery 
 
 _Source: OW Core Rulebook, p. 195_
 
+## Infravisor
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 125 | fan | Rare |
+
+### Description
+
+Allowing the Automata to see in multiple spectra of light, nothing can hide from them. The Infravisor grants the Dark Sight trait and +30 to vision-based Perception tests in darkness, but the test to avoid blindness from Photon Flash Grenades is Arduous (- 40) instead of Challenging (+0).
+
+_Source: RT The Fringe is Yours, p. 125 (fan)_
+
 ## Integrated Weapon Components
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -2755,6 +3335,34 @@ _Source: DH1 The Lathe Worlds, p. 59 (described under “Integrated Weapons”)_
 This simple machine spirit, typically residing in a special dataslate isolated from all other possible means of escape, can defeat many security systems if plugged into an appropriate data port. These devices burn themselves out after essentially devouring the system into which they’ve been placed. An Intrusion Spirit grants a one-time +30 bonus to a Security or Tech-Use Test to beat a lock or security system with a data port. Keep in mind that most systems have intrusion gates that limit the damage of these kinds of incursions to the local area, so the spirit might unlock a single door or disable the pictcaster on the opposite side, but it would not open all the doors to the west wing of a merchant household. The Mechanicus are divided about the use of Intrusion Spirits, finding them either highly useful or an objectionable abuse of their sacred craft.
 
 _Source: DH1 The Radical's Handbook, p. 158_
+
+## Iridium Armor
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 83 | fan | Extremely Rare |
+
+### Description
+
+Extremely Rare Logarithmic Horizon Unique Database Near Unique Neuroweb System Jammer
+
+_Source: RT Fear and Loathing 1.5.2, p. 83 (fan)_
+
+## Iron Halo
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 131 | fan | Very Rare |
+
+### Description
+
+Granted only to legendary commanders and honored champions, Iron Halos project a barrier of force in all directions to deflect impacts and energy discharges. Displaying the Iron Halo grants a +10 bonus to Interaction skill tests with members of the Astra Militarum. They grant a PR45 field.
+
+_Source: RT The Fringe is Yours, p. 130 (fan)_
 
 ## Isotropic Fuel Rods
 
@@ -2964,6 +3572,20 @@ Imposing, ornate devices, Light-bringer Torches are pieces of archeotech first r
 
 _Source: RT Stars of Inequity, p. 95_
 
+## Lightning Field
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 98 | fan |
+
+### Description
+
+A Cryptek equipped with a Lightning Field is surrounded by crackling, incandescent electricity that arcs across his body and any nearby Necrons. The Lightning Field is treated as a Force Field in most respects, but works differently against melee and ranged attacks. Against melee attacks, it is treated as a Field with a Rating of 75 and an Overload Roll of 01-05, except that a successful roll, rather than stopping an attack, inflicts 2d10+7 Energy Damage with the Shocking and Devastating (1) Qualities against the attacker’s Body Location. Against ranged attacks, the Lightning Field functions as a Field with a Rating of 45 and an Overload Roll of 01-05, plus makes a spectacular light show when struck. All friendly Necrons within 5 meters also benefit from the Lightning Field.
+
+_Source: RT Fear and Loathing 1.5.2, p. 98 (fan)_
+
 ## Lightning Heart
 
 | Source | Page | Authority | Wt | Req | Renown |
@@ -3011,6 +3633,20 @@ _Source: DW honourthechapter, p. 130 (described under “the Lion’s Mane (Disc
 A simple two-handed cylinder with a salvaged grav-plate generator built in, the lock-punch is designed to quickly disable door locks. The user presses the cylinder against the lock and triggers the plate, which generates a localized maelstrom of gravitic energies that tear the lock (or occasionally the entire door) apart. The user must be wary, however, as the temperamental mechanism may backfire and throw the user across a room—or into the ceiling. The most common form of the lock-punch is crafted from stolen grav-plating found in long forgotten corridors of Hive Subrique. It is rumoured that the entire Hive was built on the remnants of a Rogue Trader’s vessel, but more level heads point to deep sea pressures as a reason to install grav-plates deep within the Hive’s infrastructure. Using the lock-punch is a Full Round Action. The user must press the device’s barrel against the lock and make a Challenging (+0) Tech-Use Test. Success destroys a lock on a standard door of AP 16 or less (this usually includes thin rockcrete, iron, and steel). Particularly flimsy doors, such as wooden ones, are blown apart in their entirity. Tough doors such as adamantium hatches or ceramite vault doors cannot be affected by the lock-punch. If the user rolls 4 or more Degrees of Failure, the device misfires and it throws him 2d10 metres away. This deals damage as if he had fallen from the same height, and may have other adverse environmental effects as well (such as if the user is standing on a ledge!). Good and Best Craftsmanship versions throw the user on 5 and 6 Degrees of Failure, respectively. Poor Craftsmanship versions impose a –10 on Tech-Use Tests.
 
 _Source: DH1 Book of Judgement, p. 68_
+
+## Logarithmic Horizon Database
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 83 | fan | Unique |
+
+### Description
+
+Lacking access to the Puretide Engram Neurochip, the House of Korst’la needed to…improvise. The bearer MAY select one of the following Talents / Traits at the start of their turn. The trait applies until the beginning of the bearer's next turn. The bearer may apply the trait to themselves or an ally as a half action. Perfect Shot: Spend a Fate Point to turn a 1 into a 10. This CAN Fury as if confirmed. Plasma Mastery: +2 Damage per 2 DoS on BS Test when firing a Plasma Rifle or Disintegrator Fusion Mastery: +2 Pen per 2 DoS on BS Test when firing a Fusion Blaster or Dark Lance Raider’s Eye: Autoconfirm any Fury this turn
+
+_Source: RT Fear and Loathing 1.5.2, p. 82 (fan)_
 
 ## Long Duration Ration Pack
 
@@ -3138,6 +3774,7 @@ _Source: DH1 Book of Judgement, p. 75_
 | BC Core Rulebook | 173 | official | Any Solid Projectile Pistol or Basic weapon | — | Scarce |
 | OW Core Rulebook | 194 | official | — | — | Scarce |
 | DH2 Core Rulebook | 167 | official | — | — | Scarce |
+| DH1 40k Ammunitions and Upgrades | 1 | fan | — | 5/6 | Scarce |
 
 ### Description
 
@@ -3181,6 +3818,34 @@ This badge of office for high ranking Sisters of Battle has sacred powers of pro
 
 _Source: DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion), p. 10_
 
+## Mark of the Omnissiah
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 103 | fan | Special |
+
+### Description
+
+A small unassuming sigil of the Cog Mechanicum, the Mark of the Omnissiah allows for limited selfrepair of the Knight frame. At the end of the character’s turn, roll a 1d10. On a 7+, the character’s Knight recovers a number of lost structural integrity equal to the character’s unmodified Intelligence bonus. This does not stack with the Indomitable talent.
+
+_Source: RT The Fringe is Yours, p. 103 (fan) (described under “Mark of the Omnissiah (Relic)”)_
+
+## Marker Drone
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 75 | fan |
+
+### Description
+
+Used to boost efficacy of a team’s weaponry, the Marker drone is built with a Markerlight.
+
+_Source: RT Fear and Loathing 1.5.2, p. 75 (fan)_
+
 ## Markerlight
 
 | Source | Page | Authority | Wt | Availability |
@@ -3216,6 +3881,20 @@ _Source: DW Core Rulebook, p. 166_
 Penned during his passage through the Maw aboard the destroyer Boundless Valour, Jollus Marquette’s journals were published posthumously and provide deep insight into the missionary’s philosophies and methods. Combined with some of his later writings, these journals have come to be known as the Maxims of Marquette, in reference to the many sagely aphorisms scattered throughout. Though many of Marquette’s ideas were not entirely original, he eschewed the normal devotional platitudes common to most missionaries and provided subtle advice and counsel in methods to influence others and sway them to a cause. An Explorer in possession of this item gains a +10 bonus to Barter and Charm Tests made to the faithful of the Imperial Creed. Additionally Jollus Marquette seeded various hints about the true extent of his operations into this volume— including the arcane code-words that organisations such as the Choir of the Betrayed on Humility still use.
 
 _Source: RT faithandcoin, p. 101_
+
+## Mechanicum Protectiva
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 131 | fan | Very Rare |
+
+### Description
+
+Mechanicum Protectiva are protective energy fields used by high ranking priests of the Mechanicum to defend against the dangers of the battlefield and attacks by rivals. The frequency and modulation of each protectiva is known only to the owner. Displaying the Mechanicum Protectiva grants a +10 bonus to Interaction skill tests with members of the Mechanicum. They grant a PR45 field.
+
+_Source: RT The Fringe is Yours, p. 130 (fan)_
 
 ## Medicae, Feral
 
@@ -3388,6 +4067,20 @@ Amongst those who regularly wander into ancient ruins, time-lost cities, and oth
 
 _Source: RT Stars of Inequity, p. 95_
 
+## Mindshackle Scarabs
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 96 | fan | Near Unique |
+
+### Description
+
+Tiny Scarabs are sent out to control an enfleshed lackey to enact the controller’s command. The bearer first designates a target, and commands the Scarabs to seek them out. Once the Scarabs have found the objective, the target must make a Challenging (+0) Toughness test. Failure of this test means the scarabs have made their way to the target’s brain and started the house party. From there, the controller can activate the scarabs one of two ways – subtly, or overtly. For a subtle command, the victim makes a Hard (-20) WP test, and if they fail, they can be commanded to do things that seem reasonable, such as opening a certain door or unloading all the weapons in an armory. Success means the command is resisted, and 3+ DoS means the victim is aware of the scarabs in his mind. Any amound of subtle commands may be given. For an overt command, the victim makes a Challenging (+0) WP test, and if they fail, they are completely under the controller’s command and must do anything ordered, like attacking comrades or killing themselves. This, regrettably, burns out the Scarabs after 1d10 minutes, which frees the victim but inflicts 1d10 Fatigues.
+
+_Source: RT Fear and Loathing 1.5.2, p. 94 (fan)_
+
 ## Ministorum Choir Drone
 
 | Source | Page | Authority | Cost | Availability |
@@ -3399,6 +4092,20 @@ _Source: RT Stars of Inequity, p. 95_
 A light-weight form of servitor drone, choir drones are found in cathedrals and Shrine Worlds across the Imperium. Most are configured to sing (in some extreme cases only a single note) and then gathered into choirs numbering anywhere from a few dozen to a thousand or more. Other Ministorum drones may be set to repeat a sacred chant or prayer over and over, swing incense censers, turn prayer wheels, wave prayer flags, or play an instrument (such as blowing a sacred horn or beating on a drum).
 
 _Source: DH1 Blood of Martyrs, p. 124 (described under “Ministorum Choir Drone”)_
+
+## Missile Drone
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 75 | fan |
+
+### Description
+
+Unlike the Imperium, the Tau use drones extensively, and the House of Korst’la is no different. Operatives become skilled in numerous drones as required by individual conditions and mission requirements. Indeed, one of the most lethal operatives in House employ is a drone itself, the DX-84i Stealth Combat Platform with advanced self-aware AI that calls itself Nan’sha’is. Drones cannot be bought, but are acquired through the Certification talents in certain Tau careers. Drones act as NPCs with their own Reaction, and follow their owner closely. A drone hovers within 1m of the owner as a Free Action unless otherwise commanded (in which case it would take a Move Action as normal). The Drone does not need to maintain hovering in place with an Action. Drones act on their owner’s initiative, and the owner must split his actions between the Drone and himself unless the character has the Drone Controller. Drones may reload their own weapons as normal, and are Extremely Rare Melee - - 1d10+5E 6 - - Power Field, Balanced, High Frequency Near Unique considered to have three reloads in their disk. They do not benefit from MIU cybernetics.
+
+_Source: RT Fear and Loathing 1.5.2, p. 74 (fan) (described under “Drones”)_
 
 ## More Shooty
 
@@ -3412,6 +4119,20 @@ A slightly more complicated firing mechanism and a longer barrel make this weapo
 
 _Source: RT intothestorm, p. 146_
 
+## MV-52 Shield Drone
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 74 | fan |
+
+### Description
+
+Providing the greatest defense possible in a drone, the MV-52 shield drone incorporates a powerful Shield Projector (PR60, Overload 1-5, extends out to a radius of 2m, only affects attacks outside 2m).
+
+_Source: RT Fear and Loathing 1.5.2, p. 74 (fan)_
+
 ## Navis Prima
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -3424,6 +4145,20 @@ _Source: RT intothestorm, p. 146_
 These are perhaps some of the most valuable items an Explorer can possess, as they outline safe routes through the warp, or at least as safe as warp travel can get. Some cover jump locations and travel times known to many, but others can reveal translation timetable plots known only to a few who guard their secrets with their lives. Even rarer are those maps presumed lost, describing jump passages thought forgotten or only known as hearsay or legend. These are all items that can spur decades-long quests, either establishing new fortunes and houses or wrecking them utterly. These items are exceptionally rare and can be the goals of lifelong pursuits to chase down even the faintest rumour of such a map. Common-Craftsmanship examples of this item grant no bonus, but Good-Craftsmanship primas grant a +10 to Navigation (Stellar) Tests. Best-Craftsmanship primas increase this bonus to +20.
 
 _Source: RT Core Rulebook, p. 147_
+
+## Neuroweb System Jammer
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 83 | fan | Near Unique |
+
+### Description
+
+A jamming system that interferes with enemy weapons has been added to the battlesuit. Enemy Ranged weapons (organic or technical) within 20m of the bearer gain Overheats.
+
+_Source: RT Fear and Loathing 1.5.2, p. 82 (fan)_
 
 ## Night Cloak
 
@@ -3449,6 +4184,20 @@ A strange melding of Warp-spawned technology and arcane Slaanesh lore, the Night
 
 _Source: BC Tome of Excess, p. 41_
 
+## Nightmare Shroud
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 96 | fan |
+
+### Description
+
+When this small, black cask is opened as a Half Action, all characters within 50m, except those with the Machine Trait, are affected as if confronted by a creature with Fear (4). Characters suffer the full effects of Fear each time the Nightmare Shroud is used.
+
+_Source: RT Fear and Loathing 1.5.2, p. 96 (fan)_
+
 ## Notarikon of the Seven
 
 | Source | Page | Authority | Wt | Availability |
@@ -3461,6 +4210,20 @@ Allegedly penned by the infamous Seven Witches of Footfall, the Notarikon contai
 
 _Source: RT faithandcoin, p. 101_
 
+## Null Field Generator
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 96 | fan | Extremely Rare |
+
+### Description
+
+The Necrons learned the perfect ways to fight the psychic might of the Old Ones through various ancient weapons, such as the Aeonic Forges or Sigma Harmonics. One “humble” technology, the Null Field Generator, was a constant and reliable way to shut down psykers. All Focus Power tests and Warp Instability tests within 30m suffer a -20 penalty. In addition, the NFG provides a PR 50 Force Field, Overload 1-5, which only protects against psychic powers, attacks from Daemons / creatures with Warp Instability, and the Warp Weapon quality.
+
+_Source: RT Fear and Loathing 1.5.2, p. 94 (fan)_
+
 ## Nurgle's Breath
 
 | Source | Page | Authority | Availability |
@@ -3472,6 +4235,20 @@ _Source: RT faithandcoin, p. 101_
 Sometimes seen as a boon, Nurgle’s Breath is popular among many Plague Cults for its ability to propagate quickly. However, those who understand the infection know that death lurks around the corner each time the afflicted use this most contagious “gift.” Effects: A character infected by Nurgle’s Breath gains a new attack with the following profile: (Pistol; 10m; S/–/–; Dam 2d10 E; Pen 2; Corrosive, Spray, Toxic [2]). This attack cannot Jam, but if the character ever rolls two results of 7 on the Damage dice, he immediately explodes in a disgusting shower of pus and slimy gore. Obviously, he dies, and each character within 3d10 metres suffers an immediate hit from the weapon. Any character who fails a Toughness Test to resist the Toxic Quality from Nurgle’s Breath contracts the Disease. Characters dedicated to Nurgle suffer the effects of this Disease as normal, though they rarely view it as “suffering.” Treatment: Curing Nurgle’s Rot requires constant rest for at least two weeks and a successful Hard (–20) Medicae Check on the part of the character or a healer.
 
 _Source: BC Tome of Decay, p. 48_
+
+## Occular Augmentics
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 103 | fan | Extremely Rare |
+
+### Description
+
+Augmenting the Knight Auspexes, Occular Augmentics allow for a Noble to see through most spectra and interference, as well as highlighting weak spots on enemy vehicles. The Knight confers the Dark Sight trait on its Noble, and Vehicle critical hit results of 1 may be rerolled on targets within 30m.
+
+_Source: RT The Fringe is Yours, p. 103 (fan)_
 
 ## Opus Machina
 
@@ -3592,6 +4369,34 @@ _Source: DH1 The Lathe Worlds, p. 67_
 These kits include shaving gear, soap, dental care items and other things as deemed appropriate by the regimental commander, such as anti-fungal and parasite powders.
 
 _Source: DH1 The Inquisitor's Handbook, p. 183_
+
+## Phase Shifter
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 96 | fan | Extremely Rare |
+
+### Description
+
+An upgrade to the bearer’s form that grants them the ability to phase in and out of realspace. This has the effect of granting the bearer a Force Field with a Protection Rating of 45 that never Overloads. Additionally, if the bearer scores three or more Degrees of Success when rolling to hit with a melee attack, the attack cannot be Parried and Damage from the attack is not reduced by the target’s Armour. Protective fields act as normal.
+
+_Source: RT Fear and Loathing 1.5.2, p. 94 (fan)_
+
+## Phylactery
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 96 | fan | Very Rare |
+
+### Description
+
+Very Rare Resurrection Orb Extremely Rare Phase Shifter Extremely Rare Sempiternal Weave Very Rare Aetheroscope Rare Null Field Generator Extremely Rare Mindshackle Scarabs Near Unique Flensing Scarabs Near Unique Catacomb Command Unique Barge
+
+_Source: RT Fear and Loathing 1.5.2, p. 96 (fan)_
 
 ## Pict Fly
 
@@ -3762,6 +4567,20 @@ _No description in source._
 
 **Xeno Art and Other Curiosities** (DH1 Disciples of The Dark Gods, p. 74): Works of art and antiquities--statuary, trinkets, mosaic shards, graven tablets, broken devices, strange jewellery, and the like purporting to be of nonhuman origin--are perhaps the most common (and easily faked) staple of the Cold Trade. Most are simply sold under the banner of “made by unknown hands,” which is vague enough to pique interest but non-specific enough to not require proof. Others come with convoluted stories or dubious provenances to increase their potential value. However, the “real thing”—fragments of Eldar wraithbone, Moliochin Fire Hearts, or the disturbing chthonic idols unearthed from dead worlds in the Hazeroth Abyss—can fetch enormously high prices and carry dangers of their own.
 
+## Psi Jammer
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 131 | fan | Extremely Rare |
+
+### Description
+
+Often prohibited and misunderstood technology, sometimes even xenos tech, Psi Jammers generate a field which inhibits psychic energy and hides the owner’s mind from telepathic contact. This has the side effect of making psykers think the bearer is mindless, but I’m sure that’s not such a big deal. A Psi Jammer grants immunity to psychic powers used to cloud, control, or delude the bearer’s mind. The jamming field extends out in a 3m radius from the bearer.
+
+_Source: RT The Fringe is Yours, p. 131 (fan)_
+
 ## Psyber-Creature Upgrade
 
 | Source | Page | Authority | Cost | Availability |
@@ -3837,6 +4656,20 @@ This device can be attached to any standard Pulse weapon (carbine, pistol, or ri
 
 _Source: RT taucharacterguide, p. 28_
 
+## Pulse Accelerator Drone
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 75 | fan |
+
+### Description
+
+A new experimental drone, this drone possesses the Pulse Accelerator (increasing all Pulse and Darklight weapon ranges in 10m of the drone by +30m). This drone is not armed with a weapon.
+
+_Source: RT Fear and Loathing 1.5.2, p. 75 (fan)_
+
 ## Purified Plasma
 
 | Source | Page | Authority | Can Upgrade | Availability |
@@ -3861,6 +4694,20 @@ No more than a metre high, a Q’Sal Crystal Spire consists of a pointed shard o
 
 _Source: BC Tome of Fate, p. 42_
 
+## Rad Furnace
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 131 | fan | Very Rare |
+
+### Description
+
+In the same vein as the Scyllax, some Magos contain within them a burning Irad furnace that can weaken friend and foe alike. Allies and enemies in the same melee as the bearer of the Rad Furnace suffer -1 to their base Toughness Bonus. This can reduce Unnatural Toughness according to the modifier (for example, TB4 Unnatural x2 for TB8 will become TB3 Unnatural x2 for TB6). Only other bearers of a Rad Furnace are immune to this effect. In addition, the bearer of a Rad Furnace gains a +30 bonus to Toughness tests caused by weapons with the Toxic or Rad-Phage Qualities.
+
+_Source: RT The Fringe is Yours, p. 131 (fan)_
+
 ## Ran-Thawll's Gaze
 
 | Source | Page | Authority | Wt | Req | Renown |
@@ -3884,6 +4731,48 @@ _Source: DW honourthechapter, p. 132 (described under “Ran-thawll’s Gaze (Me
 Infused with the essence of thousands of followers of Slaanesh who died in blissful slaughter, the Rapturous Standard overwhelms nearby allies with feelings of invincibility, steeling their resolve against all opponents. Though forms vary, a Rapturous Standard is often a large banner that must be carried in one hand or affixed to a sturdy backpack. When aloft, all those dedicated to Slaanesh who can draw line of sight to the standard can re-roll all failed Willpower Tests and reduce all Damage received by 1 (to a minimum of 1). A Rapturous Standard only functions when carried by a character dedicated to Slaanesh.
 
 _Source: BC Tome of Excess, p. 41_
+
+## Reaper Rangefinder
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 90 | fan | Near Unique |
+
+### Description
+
+A weapon with a Reaper Rangefinder will unerringly hit even the fastest or most obscured targets. A weapon equipped with a Reaper Rangefinder will ignore all penalties to hit enemies from speed (such as Running or the Hard Target talent) or stealth (such as stealth fields, cameoline cloaks, holofields, etc.). A Reaper Rangefinder counts as a sight for a weapon.
+
+_Source: RT Fear and Loathing 1.5.2, p. 89 (fan)_
+
+## Recharge Rack
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 Las weapons3 | 8 | fan | 12 kg | 85 | Common |
+
+### Description
+
+The recharge rack will plug into any standard Imperial power socket. The rack receives up to 40 Laspacks at a time and will recharge those packs at a rate of 5 shots per minute.
+
+_Source: DH1 Las weapons3, p. 8 (fan)_
+
+## Recon Drone
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 75 | fan |
+
+### Description
+
+The Recon Drone is a robust drone, larger than others. It contains a number of recon systems, such as an auspex, pict-recorder, multicompass, stummer system, grapnel, multikey, and voxcaster. In addition, it is armed with a Homing Beacon and Positional Relay (allowing for Ammo and Heavy Ordnance Drops from an allied transport), and Burst Cannon (Basic, 60m, -/-/10, 1d10+12E Pen 4, Mag 100, Rld 2 Full).
+
+_Source: RT Fear and Loathing 1.5.2, p. 75 (fan) (described under “Recon Drone (+15 Wounds)”)_
 
 ## Record of Oblivion
 
@@ -3945,6 +4834,20 @@ One of a number of patterns used throughout the Calixis Sector, the Remidium-pat
 
 _Source: DH1 The Lathe Worlds, p. 68 (described under “Remidium-Pattern Medicae Servitor”)_
 
+## Resurrection Orb
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 96 | fan | Extremely Rare |
+
+### Description
+
+A glowing green sphere that assists in the reconstruction damaged troops, the Resurrection Orb allows all the minions or soldiers of the bearer within 50m of a Resurrection Orb to re-roll all failed Toughness Tests. If the targets have the Ever-Living talent, the Resurrection Protocols test becomes Challenging (+0) instead of Hard (-20).
+
+_Source: RT Fear and Loathing 1.5.2, p. 94 (fan)_
+
 ## Resusatrix (Single Use)
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -3987,6 +4890,7 @@ _Source: BC Tome of Excess, p. 41_
 |---|---|---|---|---|
 | RT The Navis Primer | 125 | official | 0.5 kg | Extremely Rare |
 | RT Eldar Character Guide (as “Rune of Warding”) | 54 | fan | 0.5 kg | Extremely Rare |
+| RT Fear and Loathing 1.5.2 | 90 | fan | — | Extremely Rare |
 
 ### Description
 
@@ -4000,12 +4904,19 @@ Farseers often embellish their equipment with defensive runes that interfere wit
 
 _Source: RT Eldar Character Guide, p. 52 (fan)_
 
+#### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+Eldar psykers utilize these runes to interfere with enemy psykers. Enemy Psykers within the bearer’s Perception Bonus in meters add +10 to all rolls made on the Psychic Phenomena and Perils of the Warp tables.
+
+_Source: RT Fear and Loathing 1.5.2, p. 90 (fan)_
+
 ## Runes of Witnessing
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
 | RT The Navis Primer | 125 | official | 0.5 kg | Extremely Rare |
 | RT Eldar Character Guide (as “Rune of Witnessing”) | 54 | fan | 0.5 kg | Extremely Rare |
+| RT Fear and Loathing 1.5.2 | 90 | fan | — | Extremely Rare |
 
 ### Description
 
@@ -4018,6 +4929,12 @@ _Source: RT The Navis Primer, p. 125_
 Farseers carry countless trinkets, esoteric devices, and runes to assist in their divinations and panoply of other rituals and powers. Runes of witnessing are designed to help lead the Farseer to the destinies he chooses, without becoming lost in the ineffable web of fate. Once per Round, a character with Runes of Witnessing may choose to reduce—or increase—the result of a roll that he has made on either Table 6–3: Psychic Phenomena and Table 6–4: Perils of the Warp (see pages 160-161 of the Rogue Trader Core Rulebook) by a number equal to his Perception Bonus.
 
 _Source: RT Eldar Character Guide, p. 53 (fan)_
+
+#### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+These runes are used to hopefully guide a seer towards a desired future. Hope is, of course, the first step on the road to disappointment. Once per round, the bearer may choose to reduce (or increase) the result of a roll made on the Psychic Phenomena or Perils of the Warp tables by a number equal to his perception bonus.
+
+_Source: RT Fear and Loathing 1.5.2, p. 90 (fan)_
 
 ## Saboteur's Supplies
 
@@ -4042,6 +4959,20 @@ _Source: RT faithandcoin, p. 101_
 This ritual combines the baptism and blessing of a melee weapon of Good or better quality craftsmanship with an extended series of prayers and similar rites. The result is a weapon or ammunition capable of harming daemons and denizens of the warp. Thus, the damage caused by these weapons is considered “Holy”, and has certain effects on some Daemonic and warp entities (as will be noted in their description). With ranged weapons, one doesn’t sanctify the weapon itself, but the ammunition it uses. This can be done for Bolt Weapons, Flamers, and Solid Projectile Weapons. The result is the same as for a Sanctified Melee Weapon. Each performance of this service sanctifies a single reload worth of ammunition. This process can only be accomplished by high-ranking members of the Ecclesiarchy (a Rank 6 or higher Cleric). Material Cost Availability Difficulty
 
 _Source: DH1 Blood of Martyrs, p. 127_
+
+## Sanctuary
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 103 | fan | Special |
+
+### Description
+
+Special Helm of the Nameless Special Warrior Mark of the Special Omnissiah
+
+_Source: RT The Fringe is Yours, p. 103 (fan)_
 
 ## Sandbags
 
@@ -4091,6 +5022,34 @@ Warmaster Tiber Achilus, for whom the Achilus Crusade is named, was the father o
 
 _Source: DW outerreach, p. 37_
 
+## Searchlight
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 125 | fan | Plentiful |
+
+### Description
+
+For all those times you need to shed a little light on a subject, the simple Searchlight is the answer. The bearer may make a Challenging (+0) Perception test to focus the searchlight on a target. As long as the target is illuminated, attacks made against the target suffer no penalties to darkness.
+
+_Source: RT The Fringe is Yours, p. 125 (fan)_
+
+## Seismic Crucible
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 98 | fan |
+
+### Description
+
+As a Half Action Attack, the Harbinger of Transmogrification may precipitate a powerful, localized quake. The chosen epicenter must be within 50m of the Cryptek, though not necessarily in line of sight. The Cryptek chooses a radius of 5 to 15 meters for the quake, within which all creatures (except those flying or hovering) must immediately pass a Very Hard (–30) Agility Test or be knocked prone. In addition, affected characters must pass a Challenging (+0) Toughness Test, increased to Hard (–20) for characters who failed the Agility Test, or be Stunned for one Round. The tremors continue for 1d5 Rounds, during which the affected area is a treacherous environment.
+
+_Source: RT Fear and Loathing 1.5.2, p. 98 (fan)_
+
 ## Selenite Void Suit
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -4126,6 +5085,20 @@ _Source: DH1 The Inquisitor's Handbook, p. 166_
 A Cherubim variant, Self-Flagellants are designed to inflict constant corporal mortification on an individual. Normally, this is accomplished through the use of Scoriada, but a particular Self-Flagellant may be programmed to take a character’s food away, interrupt his sleep, howl constantly, tug at his clothes and hair, or otherwise engage in nonstop acts of annoyance. In extreme cases, the Self-Flagellant has been set to inflict actual physical harm, usually by cutting the targeted individual with a small knife or replacing the Scoriada with a Excoriare. However, the Ecclesiarchy takes a dim view of such practices. A variant Self-Flagellant consists of a harness worn on the character’s back. Attached to this harness are one or more arms, each driven by a simple geared mechanism and a power cell, that lash the character with Scoriada. The harness can also act as a cilice if desired.
 
 _Source: DH1 Blood of Martyrs, p. 125_
+
+## Sempiternal Weave
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 96 | fan | Very Rare |
+
+### Description
+
+Threads of Adamantium and rare metals strengthen the bearer’s body. This increases the bearer’s Machine Trait by 1, and grants the Sturdy trait. This upgrade may be taken multiple times, each time increasing the availability by one step (The second purchase would be Extremely Rare, the third Near Unique, the fourth and final Unique) as rarer and rarer metals are needed. Sempternal Weave may only be bought one step at a time – you cannot buy 20 sets at once and stack the upgrades!
+
+_Source: RT Fear and Loathing 1.5.2, p. 94 (fan)_
 
 ## Sentinel Array
 
@@ -4218,6 +5191,48 @@ _Source: RT Core Rulebook, p. 148_
 A shadow field is an arcane Dark Eldar device that creates a defence that is virtually impossible to pierce. Projecting a dark miasma of energy around the wearer, the field is proof against almost any attack, and the warrior within cannot be easily targeted. However, should one manage to penetrate this miasmic aura, the field’s instability causes it to collapse almost immediately. A shadow field is a force field with a Protection Rating of 80. However, should any roll against that Protection Rating be higher than the Protection Rating, the field immediately fails and does not provide any further protection until repaired. Repairing the field requires delicate calibrations, and it cannot be used again until the user or another character spends at least an hour working on it and succeeds at a Very Hard (–30) Tech-Use Test outside of combat.
 
 _Source: RT The Soul Reaver, p. 116_
+
+## Shadow Stone
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Notes |
+|---|---|---|---|
+| RT The Fringe is Yours | 135 | fan | Wargear |
+
+### Description
+
+Wargear - - - - - - -
+
+_Source: RT The Fringe is Yours, p. 135 (fan)_
+
+## Shield Generator
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 83 | fan | Extremely Rare |
+
+### Description
+
+This generator produces a cohesive energy field that protects from anti-tank fire and heavy ordnance. Grants a PR50 Force Field (Overload 1-5). This can only be taken for the Crisis or Hazard Suit.
+
+_Source: RT Fear and Loathing 1.5.2, p. 82 (fan)_
+
+## Shielded Missile Drone
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 83 | fan | Extremely Rare |
+
+### Description
+
+Extremely Rare Shield Generator Extremely Rare Skyriver Interface Unit Near Unique Spectre Data Jammer Near Unique Stimulant Injector Extremely Rare Vectorer Retrothrusters Very Rare
+
+_Source: RT Fear and Loathing 1.5.2, p. 83 (fan)_
 
 ## Shifting Fabric
 
@@ -4401,6 +5416,20 @@ Skull Totems are the works of dedicated blood-cults across the Vortex, usually c
 
 _Source: BC Tome of Blood, p. 46_
 
+## Skyriver Interface Unit
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 83 | fan | Near Unique |
+
+### Description
+
+The leaders of the House of Korst’la personally designed this system to allow the more agile members of their organization to better utilize Battlesuits in emergencies. The SIU is an MIU that allows the bearer to use their own Agility score (and any unnatural modifiers) instead of the Battlesuit Agility Score for any relevant tests.
+
+_Source: RT Fear and Loathing 1.5.2, p. 83 (fan)_
+
 ## Sleep Dust
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -4436,6 +5465,20 @@ _Source: DH1 The Inquisitor's Handbook, p. 105 (described under “Smoke Flares,
 While most Imperial vehicles are equipped with short range smoke launchers, sometimes a tank commander wishes to shut down visibility some distance away from the vehicle. For such circumstances, these shells, loaded with thermal smoke and electromagnetic chaff, are ideal for eliminating visibility within a region for several minutes. Effects: Smoke shells do no Damage. Instead, their dense smoke blocks all natural, thermographic, and electronic visual devices within a 10-metre radius hemisphere for up to 10 Rounds. This duration is subject to the Game Master’s judgement based upon weather conditions.
 
 _Source: OW Core Rulebook, p. 195_
+
+## Solar Pulse
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 97 | fan |
+
+### Description
+
+Often incorporated into an Eldritch Lance, as a Half Action, the Cryptek can ignite the Solar Pulse, forcing all non-Necron characters within 1km to pass a Very Hard (–30) Toughness Test or be Blinded for 1d10+5 Rounds and Stunned for 1d5. If the Solar Pulse is used twice in one encounter, it burns out the Eldritch Lance until it can be repaired.
+
+_Source: RT Fear and Loathing 1.5.2, p. 97 (fan)_
 
 ## Soul Mask
 
@@ -4497,19 +5540,54 @@ Originally intended as a heavy-duty utility servitor that could operate in hazar
 
 _Source: DH1 The Lathe Worlds, p. 68 (described under “Spatha-Pattern Combat Servitor”)_
 
+## Spectre Data Jammer
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 83 | fan | Near Unique |
+
+### Description
+
+House attempts to provide battlesuits with a Stealth Field have borne limited fruit. The bearer gains a Stealth Field Generator with the following modes that can be switched as a half action. Passive: -10 to BS tests against bearer Active: -30 to BS tests against bearer, limited to one weapon per turn from power drain
+
+_Source: RT Fear and Loathing 1.5.2, p. 83 (fan)_
+
+## Spectre Holofield
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 90 | fan | Near Unique |
+
+### Description
+
+The Shadow Spectre wears flowing robes and exotic technology that work with his armor to disrupt his image. Enemies suffer a –20 to all Weapon Skill and Ballistic Skill Tests when attacking the wearer. Additionally, when stationary, the holofield user gains +30 bonus to any Concealment Tests.
+
+_Source: RT Fear and Loathing 1.5.2, p. 89 (fan)_
+
 ## Spectre Jetpack
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in RT Eldar Character Guide.
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2 and RT Eldar Character Guide.
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
 | RT Eldar Character Guide | 54 | fan | 25 kg | Near Unique |
+| RT Fear and Loathing 1.5.2 | 90 | fan | — | Near Unique |
 
 ### Description
 
 A Jetpack utilized by the Shadow Spectre Aspect Warriors. This Jetpack confers the flyer (12) trait on the wearer, and requires the Pilot (Personal) skill to use, but otherwise functions the same as the Jump Pack in the Rogue Trader Core Rulebook
 
 _Source: RT Eldar Character Guide, p. 53 (fan)_
+
+#### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+The Spectre Jetpack allows the user to float silently over the battlefield. The Spectre Jetpack confers the Flyer (12) trait for up to one hour before needing a minute to recharge. In addition, the Spectre Jetpack is completely silent, and the bearer suffers no penalty to Move Silently and Concealment tests with it.
+
+_Source: RT Fear and Loathing 1.5.2, p. 89 (fan)_
 
 ## Spider Pads
 
@@ -4553,6 +5631,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 105 (described under “Spine Pick, F
 |---|---|---|---|---|
 | RT The Navis Primer | 125 | official | 1 kg | Near Unique |
 | RT Eldar Character Guide | 54 | fan | 1 kg | Near Unique |
+| RT Fear and Loathing 1.5.2 | 90 | fan | — | Near Unique |
 
 ### Description
 
@@ -4561,6 +5640,12 @@ Craftworld Eldar carry empty spirit stones to capture their spirits as their ess
 _Source: RT The Navis Primer, p. 125_
 
 Same text in: RT Eldar Character Guide p. 53 (fan).
+
+#### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+If an Eldar dies, their soul goes in here. While considered freaky by most, the alternative is for the soul to go to Slaanesh. This is generally considered by most to be a very bad thing.
+
+_Source: RT Fear and Loathing 1.5.2, p. 89 (fan)_
 
 ## Spoor Targeter
 
@@ -4605,6 +5690,20 @@ The Dark Angels, like many of the Space Marine Chapters, have sacred standards w
 
 _Source: DW firstfounding, p. 104 (described under “Standard of Fortitude (Dark Angels)”)_
 
+## Starmist Raiment
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Notes |
+|---|---|---|---|
+| RT The Fringe is Yours | 135 | fan | Armour |
+
+### Description
+
+Armor - - - - - - - The Laughing God’s Eye Wargear - - - - - - -
+
+_Source: RT The Fringe is Yours, p. 135 (fan)_
+
 ## Stasis Cage
 
 | Source | Page | Authority | Wt | Availability |
@@ -4616,6 +5715,20 @@ _Source: DW firstfounding, p. 104 (described under “Standard of Fortitude (Dar
 The Stasis Cage is a fast and portable method of holding xenos creatures for further study. Consecrated for use during one of the many Askellian Purgation Wars against a now-forgotten alien race, many still exist for use by Inquisitors of the Ordo Xenos, elite bounty hunters, and Faceless Trade hunters. A Stasis Cage generates a field large enough to hold anything with a Size trait of 7 or lower that does not possess the Incorporeal trait for five hours (if using the battery pack), or indefinitely if
 
 _Source: DH2 Enemies Without, p. 46_
+
+## Stimulant Injector
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 83 | fan | Extremely Rare |
+
+### Description
+
+The Battlesuit has stores of soothing lotion on board to assuage the damage from a Nova Reactor sunburn. Reroll the damage from Nova Reactor overheats. The second result stands. This can only be taken for the Riptide.
+
+_Source: RT Fear and Loathing 1.5.2, p. 83 (fan)_
 
 ## Stink Bomb
 
@@ -4744,19 +5857,40 @@ Developed by Forge Master Greyweaver and used by the Deathwatch in the Jericho R
 
 _Source: DW firstfounding, p. 104 (described under “Suppression Stabiliser (Deathwatch)”)_
 
+## Swooping Hawk Grenade Pack
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 90 | fan | Near Unique |
+
+### Description
+
+Packs of grenades are on hand if the Swooping Hawk needs to bombard an enemy. This small pack can be used to make one free attack per turn on any target flown over as part of the user’s regular move, counting as being at Long Range. The attack must use a grenade, and does not count towards the Swooping Hawk’s limit of 1 attack per turn.
+
+_Source: RT Fear and Loathing 1.5.2, p. 89 (fan)_
+
 ## Swooping Hawk Wings
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in RT Eldar Character Guide.
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2 and RT Eldar Character Guide.
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
 | RT Eldar Character Guide | 54 | fan | 25 kg | Near Unique |
+| RT Fear and Loathing 1.5.2 | 90 | fan | — | Near Unique |
 
 ### Description
 
 These allow the Swooping Hawk to glide safely down from any height and make an unlimited number of short jumps, doubling his Base Movement in any direction and ignoring all intervening terrain and obstacles. The Swooping Hawk must normally land at the end of his turn, but may use maximum power to gain the Flyer (12) Trait for up to five minutes before the wings require a minute to recharge. Swooping Hawk Wings require the Pilot (Personal) Skill to use.
 
 _Source: RT Eldar Character Guide, p. 53 (fan)_
+
+#### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+Near Unique Runes of Warding Extremely Rare Runes of Witnessing Extremely Rare Eldar Jetbike Near Unique A rare image of an Eldar Aspect Warrior, dressed in ritual garb. Know your enemy, Guardsmen! Your faith and armor are superior! Ave Imperator!
+
+_Source: RT Fear and Loathing 1.5.2, p. 90 (fan)_
 
 ## Syckle Oil
 
@@ -4932,6 +6066,20 @@ Though she would eventually succumb to the most fearsome of the diseases she res
 
 _Source: RT faithandcoin, p. 107_
 
+## The Ghoulmask
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Notes |
+|---|---|---|---|
+| RT The Fringe is Yours | 135 | fan | Wargear |
+
+### Description
+
+Wargear - - - - - - -
+
+_Source: RT The Fringe is Yours, p. 135 (fan)_
+
 ## The Glorious Standard
 
 | Source | Page | Authority | Req | Renown |
@@ -4979,6 +6127,20 @@ _Source: DW firstfounding, p. 103 (described under “the Heart of Iron (Iron Ha
 One of the most widespread books in the galaxy, every Imperial Guardsman must (by regulation) have a copy of it on their person at all times. It is filled with useful information including xenos recognition, weapon maintenance and use, survival and medical tips, and combat formations. More importantly, it carries prayers, hymns, litanies and inspirational passages to ensure that proper spiritual and morale levels are kept at proper levels.
 
 _Source: DH1 The Inquisitor's Handbook, p. 183_
+
+## The Laughing God's Eye
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Notes |
+|---|---|---|---|
+| RT The Fringe is Yours | 135 | fan | Wargear |
+
+### Description
+
+A pendant of rune-carved wraithbone, this artifact draws the watchful eye of Cegorach himself. Psychic powers flicker and die in its presence, for the Laughing God will not have any warp-based harm beset his children. When suffering damage from a Psychic attack or attack with the Warp Weapon quality, the bearer and allies within 15m may roll 1d10. On an 8+, that damage is ignored.
+
+_Source: RT The Fringe is Yours, p. 135 (fan)_
 
 ## The Levin Shield
 
@@ -5032,6 +6194,20 @@ The Pleician Tome was created by a senior Tech-priest of the Adeptus Mechanicus,
 
 _Source: DW ritesofbattle, p. 161_
 
+## The Suit of Hidden Knives
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Notes |
+|---|---|---|---|
+| RT The Fringe is Yours | 135 | fan | Armour |
+
+### Description
+
+This holo-suit is lined with a subweave of crystalline blades that flicker in and out as the wearer fights. For most, it is a death sentence, but for Harlequins, it is a thrilling challenge. At the end of the bearer’s turn where they were in melee combat, the character rolls 1d5. He may perform that many additional attacks against enemies which are Size (Massive) or below, which inflict 1d10 damage, ignoring Armor, Toughness, and Defensive Fields.
+
+_Source: RT The Fringe is Yours, p. 135 (fan)_
+
 ## The Tears of the Dragon
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -5067,6 +6243,20 @@ _Source: RT faithandcoin, p. 102_
 Said to be rendered from a proscription laid down by the warrior-saint Drusus himself during the war-torn days of the Angevin Crusade, this incense—a mixture of myrrh, camphor, verdigris and the crushed blossoms of the rare Iocathine rose—is prepared ritually in the vaults of the Cathedral of Illumination in Hive Tarsus and is renowned for its powerful purifying effect. Highly valued by the faithful, Drusine incense is used in high masses and ceremonies of import across the Calixis Sector, and the Holy Ordos know that folk tales of the incense’s ability to ward-off evil hold more than a grain of truth. Drusine incense is a coarse reddish-gold crystalline powder burned in a self-heating metal censer suspended on chains called a thurible. The incense burned and dispersed in this creates a cloud up to three metres across. Within this cloud, characters with 10 or less Corruption Points are immune to the effects of the Daemonic Presence special rule. A single portion of incense burns for 1d10+20 minutes.
 
 _Source: DH1 The Inquisitor's Handbook, p. 194 (from the surrounding text; the book gives this item no description of its own)_
+
+## Timesplinter Cloak
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 97 | fan |
+
+### Description
+
+A Timesplinter Cloak is a Field with a Protection Rating of 70 and an Overload Roll of 01. In addition, whenever a Timesplinter Cloak successfully stops a Melee Attack, the attacker must make an Agility Test or be disarmed as his weapon is caught in another time stream and thrown slightly forward or backward in time. If the test results in two or more Degrees of Failure, the weapon cannot be retrieved for 1d5 Rounds, as it is thrown several moments into the future and hence does not exist during the interim.
+
+_Source: RT Fear and Loathing 1.5.2, p. 97 (fan)_
 
 ## Tool Kit
 
@@ -5147,6 +6337,34 @@ Consisting of both a marker (which is approximately the size of a Throne coin) a
 
 _Source: DH1 The Radical's Handbook, p. 159_
 
+## Tremorstave
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 98 | fan |
+
+### Description
+
+When a Cryptek drives the tip of his Tremorstave into the ground, a wave of energy is released, travelling in a straight line directly towards his intended target, splitting the very ground open and sending shards of stone and sprays of dirt blasting out
+
+_Source: RT Fear and Loathing 1.5.2, p. 98 (fan)_
+
+## Triarch Stalker
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 96 | fan | Unique |
+
+### Description
+
+Scorpion-like mechanical constructs, the Triarch Praetorians ride the Stalkers into battle and act as anti-vehicle support on the battlefield. The Triarch Stalker also makes an excellent anti-infantry platform with sweeping scythes of its heat ray. More is known about the capabilities of these vehicles than most thanks to the reports of an acolyte cell dispatched to the world of Nova Prosperous, who were granted the knowledge to pilot them against an Eldar Warhost during the Squat Crusade Incident. Type: Walker Tactical Speed: 15m Cruising Speed: 120 kph Maneuverability: +20 Structural Integrity: 45 Size: Enormous Armour: Front 28, Side 28, Rear 28 Crew: One Triarch Praetorian or other pilot Carrying Capacity: None.
+
+_Source: RT Fear and Loathing 1.5.2, p. 95 (fan)_
+
 ## Trophy Maker
 
 | Source | Page | Authority | Cost | Availability | Notes |
@@ -5220,6 +6438,48 @@ _No description in source._
 Having travelled far and wide across much of the Koronus Expanse as Seneschal to the Rogue Trader Zhorne, Grigory van Heuring visited scores of planets and managed countless wares passing through the cavernous holds of the Lux Salvationis. A studious chronicler and prolific writer, van Heuring complied a great deal of his vast knowledge into a compendium cataloguing virtually everything of value that came into his possession during his storied career. Copies of Van Heuring’s Compendium are highly sought after by Rogue Traders and Seneschals, its concise entries providing incredible insight into the nature and value of practically every commodity in the Expanse, from weapons and rare xenos artefacts to refined nephium and the beasts of Burnscour. An Explorer who possesses Van Heuring’s Compendium gains a +10 bonus to Common Lore (Koronus Expanse) and Evaluate Tests. Additionally, some scholars have come to believe that one or more of the missionaries famous for seeking the fabled Tomb of Cognatius might have confided some portion of their knowledge in Grigory van Heuring. If there are any secrets hidden in Van Heuring’s Compendium, they have not been discovered yet—but enterprising Explorers might be able to find what other eyes have overlooked. If he so desires, the Game Master can use van Heuring’s compendium to introduce the adventure found in Chapter IV: The Sacred Heart.
 
 _Source: RT faithandcoin, p. 102_
+
+## Vectorer Retrothrusters
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 83 | fan | Very Rare |
+
+### Description
+
+Supplemental thrusters have been added to the battlesuit, increasing its agility in battle. The bearer may disengage from close combat as a free action, and may make a free Half Move when dodging. This can only be taken for the Crisis Suit, and the Hazard suit where it comes standard.
+
+_Source: RT Fear and Loathing 1.5.2, p. 83 (fan) (described under “Vectored Retrothrusters”)_
+
+## Veil of Darkness
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority |
+|---|---|---|
+| RT Fear and Loathing 1.5.2 | 96 | fan |
+
+### Description
+
+Using a Veil of Darkness requires a Full Action. The Cryptek and any number of Necrons within 10m are teleported to any location within 300m. The Cryptek using the Veil of Darkness makes an Ordinary (+10) Tech-Use Test. On a failure, the teleported Necrons arrive 1d10m per Degree of Failure away from the intended destination in a random direction.
+
+_Source: RT Fear and Loathing 1.5.2, p. 96 (fan)_
+
+## Velocity Tracker
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 83 | fan | Very Rare |
+
+### Description
+
+Advanced motion detecting sensor systems allow the battlesuit to accurately track aircraft. The bearer suffers no penalties for shooting at Aircraft from wargear or speed.
+
+_Source: RT Fear and Loathing 1.5.2, p. 83 (fan)_
 
 ## Velox-Pattern Servitor
 
@@ -5320,6 +6580,20 @@ _Source: DH1 The Lathe Worlds, p. 70 (described under “Lucius-Pattern Vision C
 While the search for priceless archeotech is one of the most profitable endeavours a Rogue Trader can undertake, there are those who dedicate their lives to the suppression and elimination of many wondrous items from the Dark Age of Technology. One such item sought after by both camps is the Void Abacus, most famously unearthed on the cursed Munitorum planet of Solomon in the Markayn Marches but also recovered in the bowels of many an ancient hive spire or nameless space hulk. For these can do something very valuable indeed—when integrated into a ship’s auspex and propulsion systems they can allow a ship to make accurate void jumps four or five times longer than normal without a Navigator’s aid. This allows many more types of ships to travel safely, something the Navigator’s Guild cannot allow. While the Guild cannot directly outlaw their use, they can act to buy, destroy, or sabotage any and all they can find. That they will arrange for the same fate to befall to any vessel found using one is an open secret as well. Having an Abacus networked into a ship’s systems allows the crew to safely plot warp jumps of up to 5-10 days in duration with an Ordinary (+10) Navigation (Warp) Test.
 
 _Source: RT intothestorm, p. 141_
+
+## Void Armor
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 131 | fan | Very Rare |
+
+### Description
+
+Based off patterns ceded from the rings of Saturn, Void Armor is a specialized form of armor used in the void and other hazardous environments. Equivalent to Carapace in protection, its sealed design allows survivability in toxic or lack of atmosphere. Void Armor provides 6 Armor to all locations (head, body, arms, legs) and comes pre-equipped with the Vac-Sealed Upgrade, allowing it to function as a voidsuit with a 6 hour air supply. Void Armor grants a +10 bonus to Toughness tests to resist extreme heat, extreme cold, and ambient radiation (though directed radiation from weapons can overwhelm it), and can automatically seal the first puncture suffered in void conditions.
+
+_Source: RT The Fringe is Yours, p. 130 (fan)_
 
 ## Void Coffer
 

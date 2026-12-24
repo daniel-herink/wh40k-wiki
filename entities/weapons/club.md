@@ -8,6 +8,7 @@ lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p140"
+  - "dh1/dh1-40k-wepons-compilation p3"
 class: ["Melee"]
 ---
 
@@ -18,6 +19,7 @@ class: ["Melee"]
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | official | Melee | — | 1d10 I | 0 | Primitive | 2 kg | 5 | Abundant |
+| DH1 40K Wepons Compilation | 3 | fan | Melee | – | 1d10 I | 0 | Primitive | 2 kg | 5 | Abundant |
 
 ## Description
 

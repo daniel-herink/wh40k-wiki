@@ -9,6 +9,7 @@ tags: [armour, battlesuit, tau, line-rt]
 sources:
   - "rt/rt-taucharacterguide p40"
   - "rt/rt-twilight-crusade p93"
+  - "rt/rt-fear-and-loathing-1-5-2 p78"
 ---
 
 # XV9 Hazard Battlesuit
@@ -69,3 +70,20 @@ While piloting her Customised XV9 Hazard Suit, Commander Skyroar gains the follo
 - **Target Lock System:** This system gives Ja’Vra the benefits of a Target Lock (see page 112).
 - **Vectored Retro-Thrusters:** Commander Skyroar may make a Disengage Action as a Half Action.
 - **Photon Casters:** As a Half Action or Reaction, Ja’Vra may make a Routine (+20) Ballistic Skill Test to use the photon casters to blind her foes. If she succeeds, the battlesuit fires a charge that explodes with the effects of a Tau photon grenade (see page 114), centred on itself. Note that the pilot of the XV9 Battlesuit is not affected by her own Photon Casters, thanks to the Blacksun Filtration System.
+
+## Fan-made version (RT Fear and Loathing 1.5.2)
+
+| Name | Locations | AP | Availability |
+|---|---|---|---|
+| XV-9 Hazard Armor | All | 10 | Unique |
+
+A variant of battlesuit designed to survive close combat, the XV-9 Hazard Battlesuit’s short range but devastating weapons mean a pilot has to be brave enough to get close. Indeed, these pilots are given the title Shas’yr, or Experienced Ones. When piloting the XV-9, the pilot uses the following changes.
+
+- Increase Size to Enormous
+- Use Armor 10, Strength and Toughness 65 (Unnatural x2), Agility 50, and 45 Wounds
+- If reduced to 0 wounds, must burn fate to live
+- Incorporates a Multi-Tracker, Blacksun Filter, Jetpack granting Flyer 12, Vectored Retrothrusters, and an Auspex.
+- A freshly bought XV-9 is armed with two TL Burst Cannon. It may be upgraded with further weaponry. These must be bought separately.
+- The XV-9 has slots for ONE Special Issue system. These must be bought separately.
+
+_Source: RT Fear and Loathing 1.5.2, pp. 77, 78 (fan)_

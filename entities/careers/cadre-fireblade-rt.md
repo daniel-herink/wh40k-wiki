@@ -187,7 +187,7 @@ Rank 5, 17,000–20,999 xp.
 | [Independent Targeting](../talents/independent-targeting.md) | 500 | Talent | BS 40 |
 | [Jaded](../talents/jaded.md) | 500 | Talent | WP 30 |
 | [Marksman](../talents/marksman.md) | 500 | Talent | BS 35 |
-| Command Link Drone Certification, Drone Slot (1) | 500 | Special | — |
+| [Command Link Drone Certification, Drone Slot (1)](../gear/other-gear.md#command-link-drone) | 500 | Special | — |
 
 ### Rank 6
 
@@ -214,7 +214,7 @@ Rank 6, 21,000–24,999 xp.
 | [Iron Jaw](../talents/iron-jaw.md) | 500 | Talent | T40 |
 | [Sharpshooter](../talents/sharpshooter.md) | 500 | Talent | BS40, Deadeye Shot |
 | [Sprint](../talents/sprint.md) | 500 | Talent | — |
-| XV-22 Certification | 750 | Special | — |
+| [XV-22 Certification](../armour/xv-22-05-commander-armor.md) | 750 | Special | — |
 
 ### Rank 7
 

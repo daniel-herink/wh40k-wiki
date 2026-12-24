@@ -10,6 +10,7 @@ sources:
   - "dh1/dh1-core-rulebook p140"
   - "bc/bc-core-rulebook p166"
   - "ow/ow-hammer-of-the-emperor p120"
+  - "dh1/dh1-40k-wepons-compilation p3"
 class: ["Melee"]
 ---
 
@@ -22,6 +23,7 @@ class: ["Melee"]
 | DH1 Core Rulebook | 140 | official | Melee | — | 1d10+1 R | 0 | Primitive, Unbalanced | 4 kg | 20 | Average |
 | BC Core Rulebook | 166 | official | Melee | — | 1d10+1 R | 0 | Unwieldy | 4 kg | — | Average |
 | OW Hammer of The Emperor | 120 | official | Melee | — | 1d10+1 R | 0 | Unbalanced | 4 kg | — | Common |
+| DH1 40K Wepons Compilation | 3 | fan | Melee | – | 1d10+1 R | 0 | Primitive, Unbalanced | 4 kg | 20 | Average |
 
 ## Description
 

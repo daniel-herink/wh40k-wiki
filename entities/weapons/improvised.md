@@ -13,6 +13,7 @@ sources:
   - "bc/bc-core-rulebook p166"
   - "ow/ow-core-rulebook p186"
   - "dh2/dh2-core-rulebook p160"
+  - "dh1/dh1-40k-wepons-compilation p3"
 aliases: ["Improvised Weapon"]
 class: ["Melee"]
 ---
@@ -29,6 +30,7 @@ class: ["Melee"]
 | BC Core Rulebook | 166 | official | Melee | — | 1d10 I | 0 | Primitive (7), Unbalanced | Varies | — | Plentiful | — | — |
 | OW Core Rulebook | 186 | official | Melee | — | 1d10–2 I | 0 | Ogryn-Proof, Primitive (7), Unbalanced | — | — | — | — | — |
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d10–2 I | 0 | Primitive (7), Unbalanced | — | — | — | — | — |
+| DH1 40K Wepons Compilation | 3 | fan | Melee | – | 1d10-2 I | 0 | Primitive, Unbalanced | – | – | – | — | — |
 
 ## Description
 

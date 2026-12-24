@@ -9,6 +9,8 @@ tags: [weapon, line-dh1, line-dh2]
 sources:
   - "dh1/dh1-ascension p142"
   - "dh2/dh2-enemies-within p47"
+  - "dh1/dh1-40k-weapons-and-ammo-descriptions p2"
+  - "dh1/dh1-40k-wepons-compilation p3"
 class: ["Melee"]
 ---
 
@@ -16,10 +18,12 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 142 | official | Melee | — | 1d10+7 E | 5 | Power Field, Unbalanced, Sanctified | 1 kg | Very Rare |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | official | Melee | – | 1d10+7 E | 5 | Power Field, Sanctified, Unbalanced | 1 kg | Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 142 | official | Melee | — | 1d10+7 E | 5 | Power Field, Unbalanced, Sanctified | 1 kg | — | Very Rare |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | official | Melee | – | 1d10+7 E | 5 | Power Field, Sanctified, Unbalanced | 1 kg | — | Very Rare |
+| DH1 40k Weapons and Ammo Descriptions | 2 | fan | — | — | — | — | — | — | — | — |
+| DH1 40K Wepons Compilation | 3 | fan | Melee | – | 1d10+5 E | 6 | Power Field | 2 kg | 2250 | Very Rare |
 
 ## Description
 
@@ -32,3 +36,9 @@ _Source: DH1 Ascension, p. 143 (described under “The Power Stakes of Witch Hun
 Cast from a single rod of blessed iron and featuring a compact power field generator, a power stake is most effective when plunged into the heart of a heretic psyker. Covered in etchings and runes that protect against the machinations of the Warp, it uses the victim’s own psychic potency against himself. A power stake inflicts an additional 1d10 Energy damage for every point of psy rating the target possesses. Additionally, possessing a power stake grants a +10 bonus to all Interaction tests made with those aligned with the Ordo Hereticus.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 47_
+
+### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
+
+A Power Stake is a specialized type of power weapon used by Witch Hunters to destroy their prey. If it hits, a power stake adds another 1d10E of damage for each Psi rating the struck target has.
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 2 (fan)_

@@ -9,6 +9,7 @@ tags: [weapon, line-rt]
 sources:
   - "rt/rt-the-navis-primer p124"
   - "rt/rt-eldar-character-guide p54"
+  - "rt/rt-fear-and-loathing-1-5-2 p87"
 aliases: ["Singing Spear (Thrown)"]
 class: ["Melee", "Melee\u2020\u2020", "Thrown", "Thrown\u2020\u2020"]
 ---
@@ -23,6 +24,8 @@ class: ["Melee", "Melee\u2020\u2020", "Thrown", "Thrown\u2020\u2020"]
 | RT The Navis Primer | 124 | official | — | Thrown†† | Psy Rating x 2m | — | 1d10+5 R | 5 | — | — | Power Field, Witch-Edge | 3 kg | Near Unique |
 | RT Eldar Character Guide | 54 | fan | Thrown | Thrown | Psy Rating x2 | S/–/– | 1d10+5 R | 5 | — | — | Power Field, Witch Edge, Special | 3 kg | Near Unique |
 | RT Eldar Character Guide | 54 | fan | — | Melee | — | — | 1d10+5 R | 5 | — | — | Power Field, Witch Edge, Special | 3 kg | Near Unique |
+| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | — | — | 1d10+5R | 5 | — | — | Power Field, Witch Edge | — | Near Unique |
+| RT Fear and Loathing 1.5.2 | 87 | fan | Thrown | Thrown | — | — | 1d10+5R | 5 | — | — | Power Field, Witch Edge | — | – |
 
 ## Description
 
@@ -31,6 +34,12 @@ Singing spears are weapons that are related to the witchblades wielded by Farsee
 _Source: RT The Navis Primer, p. 124_
 
 Same text in: RT Eldar Character Guide p. 50 (fan).
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+Similar to the Witchblade, the Singing Spear doubles as a psychically attuned throwing weapon, and can return to its wielder, often bringing angry friends along for the ride. Once per round, as a Free Action, the owner can recall the Singing Spear with a range equal to 5x Psy Rating. The weapon automatically unstucks and heads to the owner. Any dumb fucker can try to hold on with a Very Hard (-30) Strength test to embark on Mr. Warlock’s Wild Ride.
+
+_Source: RT Fear and Loathing 1.5.2, p. 87 (fan)_
 
 ## Table notes
 

@@ -12,6 +12,8 @@ sources:
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p153"
+  - "dh1/dh1-40k-wepons-compilation p1"
+  - "dh1/dh1-las-weapons3 p5"
 class: ["Basic"]
 ---
 
@@ -26,6 +28,8 @@ class: ["Basic"]
 | BC Core Rulebook | 155 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | Accurate, Reliable, Felling (4) | 4.5 kg | — | Scarce |
 | OW Core Rulebook | 175 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | Accurate, Reliable, Felling (4) | 4.5 kg | — | Scarce |
 | DH2 Core Rulebook | 153 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | Accurate, Felling (4), Reliable | 4.5 kg | — | Scarce |
+| DH1 40K Wepons Compilation | 1 | fan | Basic | 150m | S/-/- | 1d10+3 E | 1 | 40 | Full | Accurate,Reliable | 4.5 kg | 100 | Scarce |
+| DH1 Las weapons3 | 5 | fan | Basic | 150m | S/-/- | by magazine | by magazine | Heavy Laspack or Heavy Sabot-rack | Full | Accurate, Reliable; uses 2 charges per shot | 7 kg | 450 | Scarce |
 
 ## Description
 

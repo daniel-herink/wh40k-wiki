@@ -12,6 +12,8 @@ sources:
   - "rt/rt-corerulebook p119"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p153"
+  - "dh1/dh1-40k-wepons-compilation p1"
+  - "dh1/dh1-40k-weapons-and-ammo-descriptions p1"
 aliases: ["Hellpistol (Lucius)", "Hot-shot Laspistol"]
 ---
 
@@ -33,6 +35,8 @@ aliases: ["Hellpistol (Lucius)", "Hot-shot Laspistol"]
 | DH1 The Inquisitor's Handbook | 178 | official | Pistol | 35m | S/2/– | 1d10+3 E | 3 | 20 | 2 Full | — | 4kg† | 140 | Rare |
 | OW Core Rulebook (as “Hot-shot Laspistol”) | 175 | official | Pistol | 20m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | — | 4 kg | — | Rare |
 | DH2 Core Rulebook (as “Hot-shot Laspistol”) | 153 | official | Pistol | 20m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | — | 4 kg | — | Rare |
+| DH1 40K Wepons Compilation | 1 | fan | Pistol | 30m | S/-/- | 1d10+2 E | 4 | 39 | Full | – | 4 kg | 150 | Scarce |
+| DH1 40k Weapons and Ammo Descriptions | 1 | fan | — | — | — | — | — | — | — | — | — | — | — |
 
 ### Description
 
@@ -59,6 +63,12 @@ _Source: OW Core Rulebook, p. 177_
 Specialised variants of the standard las weapon design, hotshot weapons use stronger power packs that provide extra energy for each shot. High ranking military officers and elite forces such as the Militarum Tempestus use them frequently, but other Imperial agencies with sufficient means also favour the extra stopping power they provide against heretics and other threats. Hot-shot weapons use a 10 kg backpack power source rather than a standard plug-in pack, even for the smaller hot-shot pistol. Larger packs mean greater power behind each shot, but make reloading more impractical, which is a trade-offmost are willing to make. Hot-shot weapons can also be linked to larger backpacks for additional ammunition (see page 162). Hot-shot weapons do not benefit from the Las Weapon Variable Setting rules.
 
 _Source: DH2 Core Rulebook, p. 155_
+
+#### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
+
+The hellpistol corresponds to the laspistol the same way the hellgun corresponds to the lasgun - it is deadlier and only slightly heavier than the laspistol. However, it is correspondingly more expensive in terms of materials and manpower to manufacture and are usually found with grenadier or storm trooper sergeants, although higher-ranking officers also have access to this weapon by virtue of their higher rank. Some Inquisitors will also use this weapon as a matter of preference. A hellpistol uses high power specialized charge pack which costs three times that of a normal charge pack. A Hellpistol may use a normal charge pack as well but it lasts only half as long as normal. A normal Laspistol may use this normal charge pack as well, which lasts twice as long then a normal charge pack when used in this way. Alternately, a hellpistol may use a hip-stored charge pack which is linked to the weapon via a hardline. This pack costs 50 thrones, weighs 3 kg, and lasts for double the normal clip.
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 1 (fan)_
 
 ### Table notes
 

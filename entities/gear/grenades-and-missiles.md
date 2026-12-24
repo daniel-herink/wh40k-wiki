@@ -10,6 +10,7 @@ sources:
   - "bc/bc-core-rulebook"
   - "bc/bc-tome-of-blood"
   - "bc/bc-tome-of-decay"
+  - "dh1/dh1-40k-ammunitions-and-upgrades"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-daemon-hunter"
   - "dh1/dh1-the-inquisitor-s-handbook"
@@ -28,9 +29,11 @@ sources:
   - "rt/rt-corerulebook"
   - "rt/rt-eldar-character-guide"
   - "rt/rt-faithandcoin"
+  - "rt/rt-fear-and-loathing-1-5-2"
   - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
   - "rt/rt-taucharacterguide"
+  - "rt/rt-the-fringe-is-yours"
   - "rt/rt-the-soul-reaver"
   - "rt/rt-twilight-crusade"
 ---
@@ -72,7 +75,9 @@ sources:
 | [Cryo Grenade](#cryo-grenade) | DW |
 | [Cyclonic Missile](#cyclonic-missile) | RT |
 | [Det-cord, Det-tape](#det-cord-det-tape) | DH1, RT |
+| [Eldar Melta Bomb](#eldar-melta-bomb) | RT |
 | [Eldar Plasma Grenade](#eldar-plasma-grenade) | DH2, RT |
+| [Electromagnetic Storm Charge](#electromagnetic-storm-charge) | RT |
 | [EMP Grenade](#emp-grenade) | DW |
 | [EMP Torpedo](#emp-torpedo) | DH1 |
 | [Filament](#filament) | RT |
@@ -87,7 +92,7 @@ sources:
 | [Gunmetal Solid Mark III Frag Grenade](#gunmetal-solid-mark-iii-frag-grenade) | DH1 |
 | [Hallucinogen Grenade](#hallucinogen-grenade) | DH1, DH2, RT, BC, OW |
 | [Haywire](#haywire) | RT |
-| [Haywire Grenade](#haywire-grenade) | DH1, DH2, BC |
+| [Haywire Grenade](#haywire-grenade) | DH1, DH2, RT, BC |
 | [Hopper Mine](#hopper-mine) | DW |
 | [Howler](#howler) | RT |
 | [Incendiary Torpedo](#incendiary-torpedo) | DH1 |
@@ -97,6 +102,7 @@ sources:
 | [Kinetic](#kinetic) | RT |
 | [Krak Grenade](#krak-grenade) | DH1, DH2, RT, BC, OW |
 | [Krak Missile](#krak-missile) | DH1, DH2, RT, BC, OW |
+| [Kraken Penetrator Heavy Missile](#kraken-penetrator-heavy-missile) | RT |
 | [Kyaire Riveblade Grenade](#kyaire-riveblade-grenade) | DH2 |
 | [Life-Seeker Missile](#life-seeker-missile) | RT |
 | [Limpet Mine](#limpet-mine) | DH1 |
@@ -107,6 +113,8 @@ sources:
 | [Minefield Round](#minefield-round) | RT, OW |
 | [Monoball Grenade](#monoball-grenade) | DW |
 | [Nail Bomb](#nail-bomb) | DH1 |
+| [Phosphex Bomb](#phosphex-bomb) | RT |
+| [Phosphex Bomb Cluster](#phosphex-bomb-cluster) | RT |
 | [Photon Flash Grenade](#photon-flash-grenade) | DH1, DH2, RT, DW, BC, OW |
 | [Photon Flash Round](#photon-flash-round) | OW |
 | [Photon Grenade](#photon-grenade) | DH2, RT |
@@ -132,6 +140,7 @@ sources:
 | [Stinkbomb](#stinkbomb) | RT |
 | [Stun Grenade](#stun-grenade) | DH1, DH2, RT, BC, OW |
 | [Stunner](#stunner) | RT |
+| [Sunfury Heavy Missile](#sunfury-heavy-missile) | RT |
 | [Tanglefoot](#tanglefoot) | RT |
 | [Tears of the Emperor](#tears-of-the-emperor) | DH2 |
 | [Toxin](#toxin) | RT |
@@ -480,6 +489,7 @@ _Source: BC Core Rulebook, p. 160_
 | RT Core Rulebook (as “Blind”) | 128 | official | Thrown | SBx3 | — | 0 | Smoke | 0.5 kg | — | Rare |
 | OW Core Rulebook | 184 | official | Thrown | SBx3 | 2d10 E | 0 | Smoke (3) | 0.5 kg | — | Scarce |
 | DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Smoke (2) | 0.5 kg | — | Scarce |
+| DH1 40k Ammunitions and Upgrades (as “Blind”) | 2 | fan | Thrown | SBx3 | – | 0 | Smoke | .5 kg | 25 | Scarce |
 
 ### Description
 
@@ -676,6 +686,20 @@ The two most common types of explosives timer used in the Imperial Guard due to 
 
 _Source: RT intothestorm, p. 136_
 
+## Eldar Melta Bomb
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT Fear and Loathing 1.5.2.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT Fear and Loathing 1.5.2 | 89 | fan | – |
+
+### Description
+
+For when that bunker really needs to go, the Eldar use their Melta Bombs. They lack the power of Imperial versions but have an outward blast. They have a range of SBx2, and deal 5d10+10E Pen 10 with the Blast (2) quality.
+
+_Source: RT Fear and Loathing 1.5.2, p. 89 (fan) (described under “Melta Bomb”)_
+
 ## Eldar Plasma Grenade
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -683,6 +707,7 @@ _Source: RT intothestorm, p. 136_
 | RT The Soul Reaver | 110 | official | Thrown | SBx3 | 1d10+6 E | 4 | Blast (4), Shocking | 0.5 kg | Common |
 | DH2 Enemies Without | 48 | official | Thrown | SBx3 | 1d10+8 E | 8 | Blast (4), Shocking | 0.5 kg | Very Rare |
 | RT Eldar Character Guide | 54 | fan | Thrown | SBx3 | 1d10+6 E | 4 | Blast 4, Shocking | 0.5 kg | Common |
+| RT Fear and Loathing 1.5.2 (as “Plasma Grenades”) | 89 | fan | — | — | — | — | — | — | Common |
 
 ### Description
 
@@ -697,6 +722,26 @@ Same text in: RT Eldar Character Guide p. 47 (fan).
 Vastly superior to the crude and unstable designs of the Adeptus Mechanicus, these grenades deliver a focused blast of intense heat and electromagnetic interference that leaves surviving foes disoriented. A cache of these grenades is a rare find, and single grenades often go for extravagant prices in Faceless Trade dens.
 
 _Source: DH2 Enemies Without, p. 47_
+
+#### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+These grenades pack a punch equivalent to Imperial Frag grenades. They have a range of SBx3, and deal 1d10+6E Pen 4 with the Blast (4) and Shocking qualities. They have an Availability of Common.
+
+_Source: RT Fear and Loathing 1.5.2, p. 89 (fan)_
+
+## Electromagnetic Storm Charge
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT The Fringe is Yours | 149 | fan | Missile | 200m | 1d10+3E | 6 | Blast (10), Haywire | Very Rare |
+
+### Description
+
+The Electromagnetic Storm Charge is one of the Imperium’s few remaining Haywire weapons, a domain that has in recent years fallen to the specialization of Xenos. Able to disable all electronic systems and vehicles in a large radius, the Electromagnetic Storm Charge does little direct damage, but the sacred mystery of electromagnetism makes up for it. Rolls on the Haywire table are increased by 2 before applying the result. For example, a roll of 6 on the table is modified to 8 on the Haywire table.
+
+_Source: RT The Fringe is Yours, p. 150 (fan)_
 
 ## EMP Grenade
 
@@ -752,6 +797,7 @@ _Source: RT Eldar Character Guide, p. 47 (fan)_
 | DH1 Core Rulebook | 132 | official | Thrown | SB×3 | 1d10+3 E | 6 | Blast (3) | 0.5 kg | 5 | Plentiful |
 | OW Core Rulebook (as “Fire Bomb Grenade”) | 184 | official | Thrown | SBx3 | 1d10+3 E | 6 | Blast (3), Flame | 0.5 kg | — | Plentiful |
 | DH2 Core Rulebook | 158 | official | Thrown | SBx3 | 1d10+2 E | 0 | Blast (2), Flame | 0.5 kg | — | Plentiful |
+| DH1 40k Ammunitions and Upgrades | 2 | fan | Thrown | SBx3 | 1d10+3 E | 6 | Blast (3) | .5 kg | 5 | Plentiful |
 
 ### Description
 
@@ -802,6 +848,7 @@ _Source: BC Tome of Decay, p. 45_
 | BC Core Rulebook | 160 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (3) | .5 kg | — | Common |
 | OW Core Rulebook | 184 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (3), Ogryn-Proof | 0.5 kg | — | Common |
 | DH2 Core Rulebook | 158 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (3) | 0.5 kg | — | Common |
+| DH1 40k Ammunitions and Upgrades (as “Frag”) | 2 | fan | Thrown | SBx3 | 2d10 X | 0 | Blast (4) | .5 kg | 10 | Common |
 
 ### Description
 
@@ -946,6 +993,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 177 (described under “Gunmetal Soli
 | BC Core Rulebook | 160 | official | Thrown | SBx3 | — | 0 | Hallucinogenic (2), Blast (6) | .5 kg | — | Scarce |
 | OW Core Rulebook | 184 | official | Thrown | SBx3 | — | 0 | Hallucinogenic (2), Blast (6) | 0.5 kg | — | Scarce |
 | DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Blast (6), Hallucinogenic (2) | 0.5 kg | — | Scarce |
+| DH1 40k Ammunitions and Upgrades (as “Hallucinogen”) | 2 | fan | Thrown | SBx3 | Special | 0 | – | .5 kg | 40 | Scarce |
 
 ### Description
 
@@ -1000,6 +1048,7 @@ _Source: RT intothestorm, p. 117_
 | DH1 The Lathe Worlds | 66 | official | Thrown | SBx3 | — | 0 | Haywire (3) | 0.5 kg | 200 | Very Rare |
 | BC Core Rulebook | 160 | official | Thrown | SBx3 | — | 0 | Haywire (3) | .5 kg | — | Rare |
 | DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Haywire (2) | 0.5 kg | — | Very Rare |
+| RT Fear and Loathing 1.5.2 (as “Haywire Grenades”) | 88 | fan | — | — | — | — | — | — | — | Rare |
 
 ### Description
 
@@ -1018,6 +1067,12 @@ _Source: BC Core Rulebook, p. 161_
 Haywire grenades ignore the flesh and instead seek to injure machine spirits and technological devices through a shower of harmful electromagnetic radiation. Machines that suffer such indignities are often crippled, leaving their users helpless against attacking foes.
 
 _Source: DH2 Core Rulebook, p. 158_
+
+#### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+These make a big mess out of cybernetics and technology. They have a range of SBx3, and roll on the Haywire table. They have an availability of Rare.
+
+_Source: RT Fear and Loathing 1.5.2, p. 88 (fan)_
 
 ## Hopper Mine
 
@@ -1124,6 +1179,7 @@ _Source: RT intothestorm, p. 117 (described under “Kinetic Grenade”)_
 | BC Core Rulebook | 160 | official | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | .5 kg | — | Rare |
 | OW Core Rulebook | 184 | official | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | 0.5 kg | — | Rare |
 | DH2 Core Rulebook | 158 | official | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | 0.5 kg | — | Rare |
+| DH1 40k Ammunitions and Upgrades (as “Krak”) | 2 | fan | Thrown | SBx3 | 2d10+4 X | 6 | – | .5 kg | 50 | Rare |
 
 ### Description
 
@@ -1198,6 +1254,20 @@ _Source: OW Core Rulebook, p. 184_
 Designed more for armour penetration, these weapons focus their explosion into a concentrated effect that can punch holes in most tanks or bunker walls. Krak weapons gain the Vengeful (9) quality when used against vehicles.
 
 _Source: DH2 Core Rulebook, p. 158_
+
+## Kraken Penetrator Heavy Missile
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT The Fringe is Yours | 149 | fan | Missile | 300m | 3d10+10X | 20 | Armorbane | Extremely Rare |
+
+### Description
+
+Designed to punch through armor in the same way as Kraken bolts for a bolter, the Kraken Penetrator Heavy Missile can breach the heavy armor of vehicles, slabs of ceramite providing only barely more protection than tissue paper. Armorbane: Against Vehicles, Structures, and enemies with the Daemon Engine trait, the weapon's Penetration is doubled.
+
+_Source: RT The Fringe is Yours, p. 150 (fan)_
 
 ## Kyaire Riveblade Grenade
 
@@ -1334,6 +1404,34 @@ The confines and dense crowds of a hive make weapons such as frag grenades perfe
 
 _Source: DH1 The Inquisitor's Handbook, p. 123 (described under “Nail Bomb”)_
 
+## Phosphex Bomb
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT The Fringe is Yours | 129 | fan | Thrown | SBx3 | 2d10+5E | 12 | Blast (5), Corrosive, Toxic*, Lingering Death, Crawling Fire | Near Unique |
+
+### Description
+
+A corrosive and incendiary compound that even the Imperium feels should have remained dead and buried in the turbulent past, Phosphex burns with an eerie blue-green flame, and cannot be extinguished in anything short of vacuum. If this was not bad enough, the cloud of flame MOVES, seeking out movement around it to feed its unstoppable path of incineration. Worse than even Rad Weaponry, to resurrect Phosphex is to contaminate a place with the taint of death itself. Phosphex Bombs inflict their base damage, ignoring armor and toughness, if the enemy fails a Hard (-20) Toughness test from the Toxic quality. Lingering Death: After resolving the Phosphex Bomb attack, make note of the blast’s final location. The blast cloud does not dissipate, but rather remains active at that location. Crawling Fire: At the start of every round, the GM may move any Phosphex Bomb clouds from the Lingering Death rule up to 3m in any direction, as long as that direction is closer to a living organism – be it ally or enemy to the party. The GM must immediately resolve a Phosphex Bomb hit against anything that falls under the Phosphex Bomb cloud’s new location. This will cause damage, but no new blasts are created (the only way to create more clouds is to chuck more Bombs).
+
+_Source: RT The Fringe is Yours, p. 127 (fan)_
+
+## Phosphex Bomb Cluster
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT The Fringe is Yours | 149 | fan | Missile | 200m | 2d10+5E | 12 | Crawling Fire, Lingering Death, Blast (5) | Unique |
+
+### Description
+
+A Phosphex Bomb is a weapon that even the Imperium is afraid of, a weapon of such destructive power that its very use is proscribed, allowed in only the most dire of circumstances. So obviously the best thing to do is duct tape a bunch of them together, and drop them on the enemy.
+
+_Source: RT The Fringe is Yours, p. 150 (fan)_
+
 ## Photon Flash Grenade
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability | Req | Renown |
@@ -1344,6 +1442,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 123 (described under “Nail Bomb”)
 | BC Core Rulebook (as “Photon Flash”) | 160 | official | Thrown | SBx3 | — | 0 | Blast (10) | .5 kg | — | Rare | — | — |
 | OW Core Rulebook | 184 | official | Thrown | SBx3 | — | 0 | Blast (10) | 0.5 kg | — | Rare | — | — |
 | DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Blast (6) | 0.5 kg | — | Rare | — | — |
+| DH1 40k Ammunitions and Upgrades (as “Photon Flash”) | 2 | fan | Thrown | SBx3 | Special | 0 | – | .5 kg | 60 | Scarce | — | — |
 
 ### Description
 
@@ -1408,6 +1507,7 @@ _Source: OW Core Rulebook, p. 184 (described under “Photon Flash”)_
 | RT taucharacterguide (as “Tau Photon Grenade”) | 29 | official | Thrown | SBx3m | – | – | Blast (12) | 0.5 kg | Rare |
 | RT Twilight Crusade (as “Tau Photon Grenade”) | 114 | official | Thrown | SBx3m | — | — | Blast (12) | 0.5 kg | Rare |
 | DH2 Enemies Without | 51 | official | Thrown | 3xSB | – | — | Blast (12) | 0.5 kg | Very Rare |
+| RT Fear and Loathing 1.5.2 (as “Photon Grenades”) | 75 | fan | — | — | — | — | — | — | Scarce |
 
 ### Description
 
@@ -1422,6 +1522,12 @@ Same text in: RT Twilight Crusade p. 114.
 A more efficient type of Imperial photon flash grenade, the Kroot use photon grenades to overwhelm their enemies. Combined with the grenades’ shrill screeching, the blast blinds opponents and leaves them easy victims for assault.
 
 _Source: DH2 Enemies Without, p. 51_
+
+#### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+These small and unassuming disk-like weapons find uses in storming rooms and stopping charges, with bright flashes of light. Anyone within 15m of a photon flash when it detonates must pass a Toughness test or be blinded for 1d5 Rounds. These have an Availability of Scarce.
+
+_Source: RT Fear and Loathing 1.5.2, p. 75 (fan)_
 
 ### Category notes
 
@@ -1843,6 +1949,20 @@ _Source: DH2 Core Rulebook, p. 159_
 Milder than most gas types, this disorientates the target through neurological bio-agents which cause a stupefying effect but no actual physical harm. Covert operatives and high-end thieves make use of these devices in situations where no permanent harm is required but only incapacitation for a short while. Anyone within 10 metres of a detonating Stun grenade must pass an Ordinary (+10) Toughness Test or be Stunned for a number of rounds equal to the degrees of failure of the Test. Respirators and sealed armour provide a +20 bonus to this Test. This grenade can only be thrown.
 
 _Source: RT intothestorm, p. 118_
+
+## Sunfury Heavy Missile
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT The Fringe is Yours | 149 | fan | Missile | 300m | 2d10+9E | 8 | Blast (10) | Very Rare |
+
+### Description
+
+Unleash the power of the sun with the Sunfury Heavy Missile, which releases a full spectrum blast of energy in a concentrated area. Used against heavilyarmored infantry and closely packed enemies, the Sunfury Heavy Missile can easily disable entire squads just as it can kill. Enemies within 100m of a Sunfury Heavy Missile must succeed at a Very Hard (-30) Toughness test or suffer Blindness for 1d10 rounds.
+
+_Source: RT The Fringe is Yours, p. 149 (fan)_
 
 ## Tanglefoot
 

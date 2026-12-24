@@ -9,6 +9,7 @@ tags: [armour, battlesuit, tau, line-rt]
 sources:
   - "rt/rt-taucharacterguide p40"
   - "rt/rt-twilight-crusade p77"
+  - "rt/rt-fear-and-loathing-1-5-2 p78"
 ---
 
 # XV8 Crisis Battlesuit
@@ -64,3 +65,20 @@ While piloting a XV8 Crisis Battlesuit, an Explorer gains the following benefits
 - **Jet Pack:** An Explorer can make a Routine (+20) Pilot (Personal) Test to make a safe, guided fall from any height or a short jump over intervening terrain (or foes), landing at the end of the move. The Explorer can also make a Challenging (+0) Pilot (Personal) Test as a Half Action to gain the Flyer (12) Trait for up to one minute (or 1d5+10 Rounds in Structured Time).
 - **Multi-tracker:** The Explorer may fire a weapon with each hand as if he had the Two-Weapon Wielder Talent. If he possesses this Talent already, he gains an additional +10 bonus when making an attack with a weapon in each hand.
 - **Vectored Retro-Thrusters:** The Explorer may make a Disengage Action as a Half Action.
+
+## Fan-made version (RT Fear and Loathing 1.5.2)
+
+| Name | Locations | AP | Availability |
+|---|---|---|---|
+| XV-8 Crisis Armor | All | 10 | Near Unique |
+
+The most famous of the Tau Battlesuits, the XV-8 Crisis Battlesuit can be upgraded to hold a variety of weapons, or even altered into sub-forms, like the Crisis Coldstar XV-8-06. When piloting the XV-8, the pilot uses the following changes.
+
+- Increase Size to Enormous
+- Use Armor 10, Strength and Toughness 55 (Unnatural x2), Agility 40, and 30 Wounds
+- If reduced to 0 wounds, must burn fate to live
+- Incorporates a Multi-Tracker, Blacksun Filter, Jetpack granting Flyer 12, and an Auspex.
+- A freshly bought XV-8 is armed with a burst cannon, and flamer. It may be upgraded with further weaponry. These must be bought separately.
+- The XV-8 has slots for TWO Special Issue systems. These must be bought separately.
+
+_Source: RT Fear and Loathing 1.5.2, pp. 77, 78 (fan)_

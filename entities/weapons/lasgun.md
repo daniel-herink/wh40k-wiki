@@ -15,7 +15,10 @@ sources:
   - "ow/ow-core-rulebook p175"
   - "ow/ow-hammer-of-the-emperor p112"
   - "dh2/dh2-core-rulebook p153"
-aliases: ["Accatran-pattern MkIV Lasgun", "Lucius-pattern Lasgun", "M36 Lasgun", "Mark III", "Mars-pattern Mark III Short Lasgun", "Roth Pattern", "Roth-pattern Lightning Lasgun", "Triplex Pattern Lasgun"]
+  - "dh1/dh1-40k-wepons-compilation p1"
+  - "dh1/dh1-las-weapons3 p4"
+  - "dh1/dh1-humanity-s-shield-5-6-17 p59"
+aliases: ["Accatran-pattern MkIV Lasgun", "Las Gun", "Lucius-pattern Lasgun", "M36 Lasgun", "Mark III", "Mars-pattern Mark III Short Lasgun", "Roth Pattern", "Roth-pattern Lightning Lasgun", "Triplex Pattern Lasgun"]
 ---
 
 # Lasgun
@@ -45,6 +48,8 @@ aliases: ["Accatran-pattern MkIV Lasgun", "Lucius-pattern Lasgun", "M36 Lasgun",
 | DW Core Rulebook | 146 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | — | N/A | – |
 | BC Core Rulebook | 155 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | Common | — | — |
 | DH2 Core Rulebook | 153 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | Common | — | — |
+| DH1 40K Wepons Compilation (as “Las Gun”) | 1 | fan | Basic | 100m | S/3/- | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | 75 | Common | — | — |
+| DH1 Las weapons3 | 4 | fan | Basic | 100m | S/3/- | by magazine | by magazine | Laspack or Sabot-rack | Full | Reliable, Setting selector | 4 kg | 85 | Common | — | — |
 
 ### Description
 
@@ -132,12 +137,15 @@ _Source: DH1 The Inquisitor's Handbook, p. 174 (described under “Roth Pattern 
 
 ## Triplex Pattern Lasgun
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 30 | Full | — | 4.5 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 175 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 30 | Full | — | 4.5 kg | — | Rare |
+| DH1 Humanity's Shield (5-6-17) | 59 | fan | Basic | 100m | S/3/- | 1d10+3 | 0 | 30 | Half | Lasgun Variable Setting | 4.5 kg | 1000 | Scarce |
 
 ### Description
 
 A highly refined variant of the standard lasgun, the triplex offers alternative firing modes that make the weapon more versatile on the battlefield. When fired in standard mode, the weapon uses the Rate of Fire, Range, and Damage listed. When fired in precision mode, the Rate of Fire is changed to S/–/–, the Range is changed to 150m, and the weapon gains the Accurate Quality. When fired in burst mode, the Rate of Fire is changed to S/–/–, the Range is changed to 50m, and the weapon gains Proven (5) and Felling (4).
 
 _Source: OW Core Rulebook, p. 177 (described under “Triplex Pattern”)_
+
+Same text in: DH1 Humanity's Shield (5-6-17) p. 59 (fan).

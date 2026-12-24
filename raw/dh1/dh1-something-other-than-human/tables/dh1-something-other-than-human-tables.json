@@ -1,0 +1,77 @@
+{
+ "source_path": "Dark Heresy - First Edition/Fan-made/Something_Other_than_Human.pdf",
+ "slug": "dh1-something-other-than-human",
+ "line": "dh1",
+ "tables": [
+  {
+   "page": 6,
+   "kind": "weapon-ranged",
+   "title": "Ogryn Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Ogryn Ripper Gun",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/3/-",
+      "Dam": "2d10 I",
+      "Pen": "0",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "Scatter, Inaccurate, Reliable",
+      "Wt": "30kg",
+      "Cost": "500",
+      "Availability": "Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 6,
+   "kind": "gear",
+   "title": "Bionics",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "BONE Enhancement",
+      "Cost": "5,000 Thrones",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 68.0,
+    "x1": 251.4,
+    "baselines": [
+     683.5,
+     692.5
+    ]
+   }
+  }
+ ]
+}

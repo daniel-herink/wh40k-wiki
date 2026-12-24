@@ -12,6 +12,8 @@ sources:
   - "dw/dw-corerulebook p146"
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
+  - "dh1/dh1-40k-wepons-compilation p2"
+  - "dh1/dh1-40k-weapons-and-ammo-descriptions p2"
 aliases: ["Astartes Multi-melta (Maxima)", "Multi-Melta (Mars)"]
 ---
 
@@ -31,6 +33,8 @@ aliases: ["Astartes Multi-melta (Maxima)", "Multi-Melta (Mars)"]
 | DW Core Rulebook (as “Astartes Multi-melta (Maxima)”) | 146 | official | Heavy | 60m | S/–/– | 4d10+6 E | 13 | 12 | 2 Full | Blast (1) | 72 kg | — | — | 35 | Respected |
 | BC Core Rulebook | 155 | official | Heavy | 60m | S/–/– | 2d10+16E | 12 | 12 | 2 Full | Melta, Blast (1) | 40 kg | — | Very Rare | — | — |
 | OW Core Rulebook | 175 | official | Heavy | 60m | S/–/– | 2d10+16 E | 12 | 12 | Full | Melta, Blast (1) | 40 kg | — | Extremely Rare | — | — |
+| DH1 40K Wepons Compilation | 2 | fan | Heavy | 40m | S/-/- | 2d10+8 E | 12 | 5 | 4 Full | – | 19 kg | 6500 | Very Rare | — | — |
+| DH1 40k Weapons and Ammo Descriptions | 2 | fan | — | — | — | — | — | — | — | — | — | — | — | — | — |
 
 ### Description
 
@@ -57,6 +61,12 @@ _Source: BC Core Rulebook, p. 158_
 The multi-melta is a larger type of melta weapon, usually only employed by the Adeptus Astartes or mounted upon Imperial vehicles. This huge weapon carries more fuel, fires at much longer ranges, and creates a larger blast area, cooking several square metres at a time. It also generates much more heat than its smaller cousins and most users must insulate themselves with protective clothing or armour.
 
 _Source: OW Core Rulebook, p. 181_
+
+#### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
+
+The multi-melta (also known as a thermal cannon) is a larger, longer-ranged version of the meltagun. Essentially created by bolting a second meltagun onto the first and wiring them togeather for greater range and power. Due to it's weight and cost, it is not commonly used by infantry. However, it is one of the best options for piercing heavy armor. A multi-melta canister costs 20 Thrones and holds a full five shots.
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 2 (fan)_
 
 ## Multi-Melta (Mars)
 

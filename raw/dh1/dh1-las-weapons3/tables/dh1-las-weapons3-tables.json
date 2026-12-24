@@ -1,0 +1,891 @@
+{
+ "source_path": "Dark Heresy - First Edition/Fan-made/Las weapons3.pdf",
+ "slug": "dh1-las-weapons3",
+ "line": "dh1",
+ "tables": [
+  {
+   "page": 3,
+   "kind": "weapon-ranged",
+   "title": "Las Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Laspistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Pistol Laspack or Pistol Sabot-rack",
+      "Rld": "Full",
+      "Special": "Reliable, Setting selector",
+      "Wt": "1.5kg",
+      "Cost": "50",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Laspistol (Hellpistol)",
+      "Class": "Pistol",
+      "Range": "35m",
+      "RoF": "S/-/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Heavy Pistol Laspack or Heavy Pistol Sabot-rack",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "2kg",
+      "Cost": "250",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mini-laspistol (Derringer)",
+      "Class": "Pistol",
+      "Range": "20m",
+      "RoF": "S/-/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Mini-Pistol Laspack",
+      "Rld": "Full",
+      "Special": "Reliable, can be concealed",
+      "Wt": "0.5kg",
+      "Cost": "60",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Digital Laser",
+      "Class": "Pistol",
+      "Range": "10m",
+      "RoF": "S/-/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Internal micro-charge",
+      "Rld": "N/A",
+      "Special": "Reliable, Inaccurate, Recharge",
+      "Wt": "0kg",
+      "Cost": "35,000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Damage and Penetration depend on the magazine: see the laspacks and lasgenerators on the ammunition page."
+   ]
+  },
+  {
+   "page": 4,
+   "kind": "weapon-ranged",
+   "title": "Las Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Laspistol (Needler)",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Needle Pistol Laspack",
+      "Rld": "Full",
+      "Special": "Reliable, Accurate",
+      "Wt": "1.5kg",
+      "Cost": "1250",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Multi-Laspistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/3/6",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Pistol Laspack or Pistol Sabot-rack",
+      "Rld": "Full",
+      "Special": "Reliable, Inaccurate",
+      "Wt": "1.5kg",
+      "Cost": "100",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Laspistol (Scum-rigged)",
+      "Class": "Pistol",
+      "Range": "20m",
+      "RoF": "S/-/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Pistol Laspack or Pistol Sabot-rack",
+      "Rld": "Full",
+      "Special": "Unreliable, Inaccurate, Recharge; uses 2 charges per shot",
+      "Wt": "2.5kg",
+      "Cost": "30",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lascarbine",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/2/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Laspack or Sabot-rack",
+      "Rld": "Full",
+      "Special": "Reliable, Setting selector",
+      "Wt": "3kg",
+      "Cost": "75",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lasgun",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/3/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Laspack or Sabot-rack",
+      "Rld": "Full",
+      "Special": "Reliable, Setting selector",
+      "Wt": "4kg",
+      "Cost": "85",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lasgun (Scum-rigged)",
+      "Class": "Basic",
+      "Range": "70m",
+      "RoF": "S/-/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Laspack or Sabot-rack",
+      "Rld": "Full",
+      "Special": "Unreliable, Inaccurate, Recharge; uses 2 charges per shot",
+      "Wt": "5.5kg",
+      "Cost": "65",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Damage and Penetration depend on the magazine: see the laspacks and lasgenerators on the ammunition page."
+   ]
+  },
+  {
+   "page": 5,
+   "kind": "weapon-ranged",
+   "title": "Las Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Long-Las",
+      "Class": "Basic",
+      "Range": "150m",
+      "RoF": "S/-/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Heavy Laspack or Heavy Sabot-rack",
+      "Rld": "Full",
+      "Special": "Accurate, Reliable; uses 2 charges per shot",
+      "Wt": "7kg",
+      "Cost": "450",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Jezzail-Las",
+      "Class": "Basic",
+      "Range": "120m",
+      "RoF": "S/-/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Laspack or Sabot-rack",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "5kg",
+      "Cost": "550",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Lasgun (Hellgun)",
+      "Class": "Basic",
+      "Range": "110m",
+      "RoF": "S/3/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Heavy Laspack or Heavy Sabot-rack",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "6kg",
+      "Cost": "250",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lasgun (Twin-barrel)",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/6",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Laspack or Sabot-rack",
+      "Rld": "Full",
+      "Special": "Reliable, Inaccurate",
+      "Wt": "7kg",
+      "Cost": "285",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Blaser (Lasblaster)",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/-/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Laspack or Sabot-rack",
+      "Rld": "Full",
+      "Special": "Reliable, Scatter, Inaccurate",
+      "Wt": "4.5kg",
+      "Cost": "155",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lasgun (Needler)",
+      "Class": "Basic",
+      "Range": "120m",
+      "RoF": "S/-/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Needle Laspack",
+      "Rld": "Full",
+      "Special": "Reliable, Accurate",
+      "Wt": "4kg",
+      "Cost": "1500",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Multi-Lascarbine",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/3/6",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Laspack or Sabot-rack",
+      "Rld": "Full",
+      "Special": "Reliable, Inaccurate",
+      "Wt": "3kg",
+      "Cost": "150",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Multi-Lasgun",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/3/6",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Laspack or Sabot-rack",
+      "Rld": "Full",
+      "Special": "Reliable, Inaccurate",
+      "Wt": "4kg",
+      "Cost": "175",
+      "Availability": "Common"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Damage and Penetration depend on the magazine: see the laspacks and lasgenerators on the ammunition page."
+   ]
+  },
+  {
+   "page": 6,
+   "kind": "weapon-ranged",
+   "title": "Las Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Lascannon (Man-portable)",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/-/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Lasgenerator (MP)",
+      "Rld": "4 Full",
+      "Special": "Reliable, Extra Hefty",
+      "Wt": "40kg",
+      "Cost": "5000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Multi-laser (Man-portable)",
+      "Class": "Heavy",
+      "Range": "200m",
+      "RoF": "-/4/10",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Multi-Lasgenerator (MP)",
+      "Rld": "4 Full",
+      "Special": "Reliable, Inaccurate, Extra Hefty",
+      "Wt": "40kg",
+      "Cost": "3800",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lascannon",
+      "Class": "Heavy",
+      "Range": "600m",
+      "RoF": "S/-/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Heavy Lasgenerator",
+      "Rld": "8 Full",
+      "Special": "Reliable, Tripod, Flak plate",
+      "Wt": "75kg",
+      "Cost": "8500",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Multi-laser",
+      "Class": "Heavy",
+      "Range": "400m",
+      "RoF": "-/4/10",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Multi-Lasgenerator",
+      "Rld": "8 Full",
+      "Special": "Reliable, Inaccurate, Tripod, Flak plate",
+      "Wt": "65kg",
+      "Cost": "6000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Damage and Penetration depend on the magazine: see the laspacks and lasgenerators on the ammunition page."
+   ]
+  },
+  {
+   "page": 6,
+   "kind": "gear",
+   "title": "Las Ammunition",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Pistol Laspack",
+      "Dam": "1d10+2E",
+      "Pen": "0",
+      "Special": "Capacity 30",
+      "Wt": "0.2kg",
+      "Cost": "10",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Pistol Sabot Rack",
+      "Dam": "–",
+      "Pen": "–",
+      "Special": "Capacity 30x Pistol Laspack (6)",
+      "Wt": "2.5kg (+Laspacks)",
+      "Cost": "65",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Pistol Laspack",
+      "Dam": "1d10+3E",
+      "Pen": "3",
+      "Special": "Capacity 15",
+      "Wt": "0.2kg",
+      "Cost": "15",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Pistol Sabot Rack",
+      "Dam": "–",
+      "Pen": "–",
+      "Special": "Capacity 15x Heavy Pistol Laspack (6)",
+      "Wt": "3kg (+Laspacks)",
+      "Cost": "85",
+      "Availability": "Scarce"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 7,
+   "kind": "gear",
+   "title": "Las Ammunition",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Mini-Pistol Laspack",
+      "Dam": "1d10+1E",
+      "Pen": "1",
+      "Special": "Capacity 15",
+      "Wt": "0.1kg",
+      "Cost": "10",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Needle Pistol Laspack",
+      "Dam": "1d10+2E + Toxin",
+      "Pen": "0",
+      "Special": "Capacity 10",
+      "Wt": "0.4kg",
+      "Cost": "155",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Needle Laspack",
+      "Dam": "1d10+3E + Toxin",
+      "Pen": "0",
+      "Special": "Capacity 8",
+      "Wt": "0.5kg",
+      "Cost": "235",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Laspack",
+      "Dam": "1d10+3E",
+      "Pen": "0",
+      "Special": "Capacity 60",
+      "Wt": "0.5kg",
+      "Cost": "25",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Sabot Rack",
+      "Dam": "–",
+      "Pen": "–",
+      "Special": "Capacity 60x Laspack (6)",
+      "Wt": "5.5kg (+Laspacks)",
+      "Cost": "145",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Laspack",
+      "Dam": "1d10+4E",
+      "Pen": "3",
+      "Special": "Capacity 30",
+      "Wt": "0.5kg",
+      "Cost": "50",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Sabot Rack",
+      "Dam": "–",
+      "Pen": "–",
+      "Special": "Capacity 30x Heavy Laspack (6)",
+      "Wt": "7.5kg (+Laspacks)",
+      "Cost": "195",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lasgenerator (MP)",
+      "Dam": "1d10+25E",
+      "Pen": "5",
+      "Special": "Capacity 10",
+      "Wt": "16kg",
+      "Cost": "350",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 8,
+   "kind": "gear",
+   "title": "Las Ammunition",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Multi-Lasgenerator (MP)",
+      "Dam": "1d10+3E",
+      "Pen": "1",
+      "Special": "Capacity 200",
+      "Wt": "16kg",
+      "Cost": "350",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Lasgenerator",
+      "Dam": "1d10+35E",
+      "Pen": "12",
+      "Special": "Capacity 10",
+      "Wt": "35kg",
+      "Cost": "550",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Multi-Lasgenerator",
+      "Dam": "1d10+8E",
+      "Pen": "4",
+      "Special": "Capacity 200",
+      "Wt": "35kg",
+      "Cost": "550",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 8,
+   "kind": "gear",
+   "title": "Las Recharging",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Recharge Rack",
+      "Wt": "12 kg",
+      "Cost": "85",
+      "Availability": "Common"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 10,
+   "kind": "weapon-ranged",
+   "title": "Las Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Kantrael Amp4.2 Short Pattern Laspistol",
+      "Class": "Pistol",
+      "Range": "25m",
+      "RoF": "S/-/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Pistol Laspack or Pistol Sabot-rack",
+      "Rld": "Full",
+      "Special": "Accurate, Reliable, Setting selector",
+      "Wt": "1.5kg",
+      "Cost": "75",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Kantrael Amp7 Hellpistol",
+      "Class": "Pistol",
+      "Range": "35m",
+      "RoF": "S/-/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Heavy Pistol Sabot-rack",
+      "Rld": "Full",
+      "Special": "Reliable, Hefty",
+      "Wt": "12.5kg (including sabot rack)",
+      "Cost": "345",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Kantrael Mk.III Short Pattern Lascarbine",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/2/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Laspack or Sabot-rack",
+      "Rld": "Full",
+      "Special": "Accurate, Reliable, Setting selector",
+      "Wt": "3.5kg",
+      "Cost": "90",
+      "Availability": "Average"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Damage and Penetration depend on the magazine: see the laspacks and lasgenerators on the ammunition page."
+   ]
+  },
+  {
+   "page": 11,
+   "kind": "weapon-ranged",
+   "title": "Las Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Lucius Pattern No.98 Lasgun",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/-/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Heavy Laspack",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "5kg",
+      "Cost": "85",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lucius pattern no.98a lasgun",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/3/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Heavy Laspack",
+      "Rld": "Full",
+      "Special": "Overheats",
+      "Wt": "5kg",
+      "Cost": "285",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Catachan Mk.4 Lascarbine",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/2/-",
+      "Dam": "by magazine",
+      "Pen": "by magazine",
+      "Clip": "Laspack",
+      "Rld": "Full",
+      "Special": "Reliable, Setting selector",
+      "Wt": "3kg",
+      "Cost": "75",
+      "Availability": "Common"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Damage and Penetration depend on the magazine: see the laspacks and lasgenerators on the ammunition page."
+   ]
+  }
+ ]
+}

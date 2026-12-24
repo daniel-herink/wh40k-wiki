@@ -11,6 +11,8 @@ sources:
   - "rt/rt-faithandcoin p90"
   - "bc/bc-core-rulebook p165"
   - "dh2/dh2-enemies-within p47"
+  - "dh1/dh1-40k-wepons-compilation p4"
+aliases: ["Elecro Flail (Two Hands)"]
 class: ["Melee"]
 ---
 
@@ -24,6 +26,7 @@ class: ["Melee"]
 | RT faithandcoin | 90 | official | Melee | 4m | 1d10+3 I | 1 | Flexible, Shocking | 6 kg | — | Rare |
 | BC Core Rulebook | 165 | official | Melee | — | 1d10+2 I | 0 | Flexible Shocking | 5 kg | — | Rare |
 | DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | official | Melee | — | 1d10+2 R | 0 | Flexible, Shocking | 4.5 kg | — | Rare |
+| DH1 40K Wepons Compilation (as “Elecro Flail (Two Hands)”) | 4 | fan | Melee | – | 1d10+2 I | 0 | Flexible, Shocking | 4.5 kg | 375 | Rare |
 
 ## Description
 

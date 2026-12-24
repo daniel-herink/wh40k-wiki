@@ -10,24 +10,40 @@ sources:
   - "dh1/dh1-the-inquisitor-s-handbook p135"
   - "rt/rt-corerulebook p129"
   - "dh2/dh2-core-rulebook p154"
-class: ["Basic", "Exotic"]
+  - "rt/rt-the-fringe-is-yours p95"
+  - "rt/rt-the-fringe-is-yours p124"
+class: ["Basic", "Exotic", "Heavy"]
 ---
 
 # Graviton Gun
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 135 | official | Exotic | 30m | S/–/– | special | — | 3 | 2 Full | Blast (5) | 5 kg | 3,500 | Very Rare |
-| RT Core Rulebook | 129 | official | Basic | 30m | S/–/– | Special | — | 3 | 2 Full | Blast (5) | 5 kg | — | Near Unique |
-| DH2 Core Rulebook | 154 | official | Basic | 30m | S/3/– | 1d10+6 I | 8 | 9 | 2 Full | Concussive (2), Graviton | 6 kg | — | Extremely Rare |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 135 | official | — | Exotic | 30m | S/–/– | special | — | 3 | 2 Full | Blast (5) | 5 kg | 3,500 | Very Rare |
+| RT Core Rulebook | 129 | official | — | Basic | 30m | S/–/– | Special | — | 3 | 2 Full | Blast (5) | 5 kg | — | Near Unique |
+| DH2 Core Rulebook | 154 | official | — | Basic | 30m | S/3/– | 1d10+6 I | 8 | 9 | 2 Full | Concussive (2), Graviton | 6 kg | — | Extremely Rare |
+| RT The Fringe is Yours | 95 | fan | – | Heavy | 30m | S/-/- | – | – | — | — | Concussive, Graviton Wave, Blast (5), Haywire | — | — | Near Unique |
+| RT The Fringe is Yours | 124 | fan | – | Heavy | 30m | S/-/- | – | – | 3 | 2 Full | Blast (5), Concussive, Graviton Wave, Haywire | — | — | Near Unique |
 
 ## Description
 
 The Graviton Gun fires a stream of particles that disrupt the localised gravimetric field around the target area, increasing the apparent mass of the enemy and slowing if not pinning them outright to the ground. While the enemy is normally not harmed greatly, they are incapacitated until the effects wear off. As it is not a lethal device, the Graviton Gun is useful for when someone must be captured alive rather than dead. They are exceedingly rare relics from the Dark Age of Technology, and each is a sacred device jealously guarded by the Adeptus Mechanicus—who very rarely allow one outside of their armouries. Everything caught in the gun’s blast area is violently pressed to the floor and must take a Very Hard (–30) Strength Test or be knocked down. Being thrown to a solid surface from a standing position and forced to the ground in this way is enough to inflict 1d5 I (Primitive) Damage—treat this as effecting the Body location—although what the character or object is thrown against and how far they fall may well make this effect far worse. Additionally, anyone attempting to move or perform physical actions within the blast radius for 2d5 Rounds afterwards must first pass an Opposed Strength Test versus Strength 60 (Unnatural (×2)) each Round—see page 368 for more details on this kind of Test). At the GM’s discretion, the flux may shatter brittle objects, collapse loose flooring, rupture containment vessels, damage vehicles and machinery, plus wreak any other chaos deemed appropriate.
 
 _Source: RT Core Rulebook, p. 129_
+
+### Rogue Trader – The Fringe is Yours (fan)
+
+Graviton Weaponry was not meant to be a weapon in the first place. Its worth in the dark days of the Horus Heresy, however, meant the weapons would be refined and improved over the following 10,000 years. The weapon’s ability to crush enemies with the weight of their own armor quickly gave it a niche in armored combat. Graviton Wave: Everything caught in the gun’s blast area is violently pressed to the floor and must take a Very Hard (–30) Strength Test or be knocked down. Being thrown to a solid surface from a standing position and forced to the ground in this way is enough to inflict 1d5 I (Primitive) Damage—treat this as effecting the Body location—although what the character or object is thrown against and how far they fall may well make this effect far worse. Additionally, anyone attempting to move or perform physical actions within the blast radius for 2d5 Rounds afterwards must first pass an Opposed Strength Test versus Strength 60 (Unnatural (×2)) each Round. At the GMs discretion, the flux may shatter brittle objects, collapse loose flooring, rupture containment vessels, damage vehicles and machinery, plus wreak any other chaos deemed appropriate.
+
+_Source: RT The Fringe is Yours, p. 98 (fan)_
+
+### Rogue Trader – The Fringe is Yours (fan)
+
+Graviton Weaponry was not meant to be a weapon in the first place. Its worth in the dark days of the Horus Heresy, however, meant the weapons would be refined and improved over the following 10,000 years. The weapon’s ability to crush enemies with the weight of their own armor quickly gave it a niche in armored combat. Graviton Wave: Everything caught in the gun’s blast area is violently pressed to the floor and must take a Very Hard (–30) Strength Test or be knocked down. Being thrown to a solid surface from a standing position and forced to the ground in this way is enough to inflict 1d5 I (Primitive) Damage—treat this as effecting the Body location—although what the character or object is thrown against and how far they fall may well make this effect far worse. Additionally, anyone attempting to move or perform physical actions within the blast radius for 2d5 Rounds afterwards must first pass an Opposed Strength Test versus Strength 60 (Unnatural (×2)) each Round. At the GMs discretion, the flux may shatter brittle objects, collapse loose flooring, rupture containment vessels, damage vehicles and machinery, plus wreak any other chaos deemed appropriate.
+
+_Source: RT The Fringe is Yours, p. 121 (fan)_
 
 ## Category notes
 

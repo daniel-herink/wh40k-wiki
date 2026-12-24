@@ -1,0 +1,36 @@
+{
+ "slug": "dh1-something-other-than-human",
+ "line": "dh1",
+ "descriptions": [
+  {
+   "table": 0,
+   "row": 0,
+   "name": "Ogryn Ripper Gun",
+   "kind": "weapon-ranged",
+   "table_page": 6,
+   "section": null,
+   "match": "exact",
+   "chapter": 0,
+   "categories": [],
+   "page": 6,
+   "heading": null,
+   "text": "The Ogryn Ripper Gun is a huge shotgun designed for Ogryns to wield. As a result, it‟s large, rugged and exceedingly brutal. Shells for Ripper Guns cost three times as much as normal. Further, the Ripper Gun is so robust that it may be used as a Great Weapon in melee. In the hands of anyone who is smaller than an Ogryn (anyone who lacks the Hulking, Enormous or Massive traits), it counts as a Heavy weapon instead of a Basic weapon, and suffers an additional -20% penalty on their to-hit roll due to back-breaking recoil.",
+   "chars": 524
+  },
+  {
+   "table": 1,
+   "row": 0,
+   "name": "BONE Enhancement",
+   "kind": "gear",
+   "table_page": 6,
+   "section": null,
+   "match": "exact",
+   "chapter": 0,
+   "categories": [],
+   "page": 6,
+   "heading": null,
+   "text": "Bionic Ogryn Neural Enhancement, also known as Biochemical Ogryn Neural Enhancement is a procedure sometimes performed on Ogryns who have demonstrated intellect and insight above the norm. Using a combination of Augmetic implants, biochemical treatments, electro-shock therapy and surgery, the subject‟s brain is enhanced, allowing it to operate more efficiently than a normal Ogryn‟s brain. An Ogryn who has undergone this procedure is known as a BONE‟ead, a title which is worn with pride by those granted it. This procedure is performed as per the Attaching Bionics and Implants sidebar in the Armoury chapter of the rulebook, as well as requiring a six-week course of drugs to be administered. An Ogryn BONE‟ead loses, and no longer suffers from, the Uneducated trait, and can spend experience on Intelligence and Fellowship-based skills normally.",
+   "chars": 851
+  }
+ ]
+}

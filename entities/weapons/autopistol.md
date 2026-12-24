@@ -14,6 +14,7 @@ sources:
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
+  - "dh1/dh1-40k-wepons-compilation p1"
 aliases: ["Orthlack Mark IV Thollos Autopistol", "Orthlak Mark IV"]
 ---
 
@@ -35,14 +36,15 @@ aliases: ["Orthlack Mark IV Thollos Autopistol", "Orthlak Mark IV"]
 
 ## Autopistol
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | official | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 2.5 kg | 75 | Common | — | — |
-| RT Core Rulebook | 119 | official | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | – | 2.5 kg | — | Common | — | — |
-| DW Core Rulebook | 146 | official | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | – | 2.5 kg | — | — | N/A | – |
-| BC Core Rulebook | 155 | official | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — | — |
-| OW Core Rulebook | 175 | official | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — | — |
-| DH2 Core Rulebook | 154 | official | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — | — |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | — | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 2.5 kg | 75 | Common | — | — |
+| RT Core Rulebook | 119 | official | — | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | – | 2.5 kg | — | Common | — | — |
+| DW Core Rulebook | 146 | official | — | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | – | 2.5 kg | — | — | N/A | – |
+| BC Core Rulebook | 155 | official | — | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — | — |
+| OW Core Rulebook | 175 | official | — | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — | — |
+| DH2 Core Rulebook | 154 | official | — | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — | — |
+| DH1 40K Wepons Compilation | 1 | fan | – | Pistol | 30m | S/-/6 | 1d10+2 I | 0 | 18 | Full | – | 2.5 kg | 75 | Common | — | — |
 
 ### Description
 

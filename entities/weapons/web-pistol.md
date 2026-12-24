@@ -10,6 +10,7 @@ sources:
   - "dh1/dh1-core-rulebook p132"
   - "rt/rt-intothestorm p121"
   - "dh2/dh2-core-rulebook p154"
+  - "dh1/dh1-40k-wepons-compilation p3"
 class: ["Pistol"]
 ---
 
@@ -22,6 +23,7 @@ class: ["Pistol"]
 | DH1 Core Rulebook | 132 | official | Pistol | 30m | S/–/– | — | 0 | 1 | Full | Snare | 3.5 kg | 1,200 | Rare |
 | RT intothestorm | 121 | official | Pistol | 30m | S/–/– | — | 0 | 1 | Full | Snare | 3.5 kg | — | Rare |
 | DH2 Core Rulebook | 154 | official | Pistol | 30m | S/–/– | — | 0 | 1 | Full | Snare (0) | 3.5 kg | — | Very Rare |
+| DH1 40K Wepons Compilation | 3 | fan | Pistol | 30m | S/-/- | – | 0 | 1 | Full | Snare | 3.5 kg | 1200 | Rare |
 
 ## Description
 

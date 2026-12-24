@@ -1,23 +1,26 @@
 ---
-title: "Shotgun (Pump-Action)"
+title: "Shotgun (Pump Action)"
 slug: shotgun-pump-action
 type: weapon
 created: 2026-12-18
 updated: 2026-12-23
-lines: [ow]
-tags: [weapon, line-ow]
+lines: [dh1, ow]
+tags: [weapon, line-dh1, line-ow]
 sources:
   - "ow/ow-core-rulebook p175"
+  - "dh1/dh1-40k-wepons-compilation p1"
+aliases: ["Shotgun - Pump Action"]
 class: ["Basic"]
 ---
 
-# Shotgun (Pump-Action)
+# Shotgun (Pump Action)
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 12 | 2 Full | Scatter | 5 kg | Average |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 175 | official | — | Basic | 30m | S/–/– | 1d10+3 I | 0 | 12 | 2 Full | Scatter | 5 kg | — | Average |
+| DH1 40K Wepons Compilation (as “Shotgun - Pump Action”) | 1 | fan | – | Basic | 30m | S/-/- | 1d10+4 I | 0 | 8 | 2 Full | Scatter | 5 kg | 75 | Average |
 
 ## Description
 

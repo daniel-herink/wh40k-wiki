@@ -4,10 +4,11 @@ slug: aeonstave
 type: weapon
 created: 2026-12-18
 updated: 2026-12-23
-lines: [dw]
-tags: [weapon, line-dw]
+lines: [rt, dw]
+tags: [weapon, line-rt, line-dw]
 sources:
   - "dw/dw-outerreach p125"
+  - "rt/rt-fear-and-loathing-1-5-2 p97"
 class: ["Melee"]
 ---
 
@@ -15,12 +16,19 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Dam | Pen | Special |
-|---|---|---|---|---|---|---|
-| DW outerreach | 125 | official | Melee | 1d10+4 I | 0 | Special |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Special |
+|---|---|---|---|---|---|---|---|---|---|
+| DW outerreach | 125 | official | — | Melee | — | — | 1d10+4 I | 0 | Special |
+| RT Fear and Loathing 1.5.2 | 97 | fan | – | Melee | – | – | 1d10+4I | 0 | – |
 
 ## Description
 
 The crystalline head of an Aeonstave generates a kind of lowlevel stasis field with each blow, encapsulating the Cryptek’s enemy in a bubble of slow-time. A character struck by an Aeonstave, whether or not any Damage is suffered, has his Weapon Skill, Ballistic Skill, Agility (and movement), and Perception reduced by half for 1d5 Rounds. In addition, the character loses one Half Action each Round he is affected. Weapon Skill and Ballistic Skill Tests made to attack a target under the effects of an Aeonstave receive a +10 bonus.
 
 _Source: DW outerreach, p. 124_
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+A character struck by an Aeonstave, whether or not any Damage is suffered, is caught in a bubble of slow-time and has his Weapon Skill, Ballistic Skill, Agility (and movement), and Perception reduced by half for 1d5 Rounds. In addition, the character loses one Half Action each Round he is affected. Weapon Skill and Ballistic Skill Tests made to attack a target under the effects of an Aeonstave receive a +10 bonus.
+
+_Source: RT Fear and Loathing 1.5.2, p. 97 (fan)_

@@ -8,6 +8,8 @@ lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, tools] 
 sources:
   - "bc/bc-core-rulebook"
+  - "dh1/dh1-40k-ammunitions-and-upgrades"
+  - "dh1/dh1-40k-weapons-and-ammo-descriptions"
   - "dh1/dh1-blood-of-martyrs"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-daemon-hunter"
@@ -2539,12 +2541,20 @@ _Source: DH1 Daemon Hunter, p. 76_
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 192 | official | — | 250ea | Very Rare |
+| DH1 40k Ammunitions and Upgrades | 1 | fan | — | 100/1 | Very Rare |
+| DH1 40k Weapons and Ammo Descriptions | 6 | fan | — | — | — |
 
 ### Description
 
 A true psycannon is a highly advanced form of bolter weapon utilised by the legendary Grey Knights, and aside from their armouries and a few powerful members of the Ordo Malleus, it is extremely rare even among the ranks of the Inquisition. Psycannon bolts, however, utilise the same core of psy-anthaemic substance in their construction and are capable of ripping through warp-stuff and barriers of psychic force with ease. Shockingly fatal even to those without psychic powers, it is whispered by some that those slain by psycannon bolts have their souls snuffed out like guttering candles. Psycannon bolts add +5 to all Critical Damage inflicted. Psycannon bolts inflict double their rolled Damage against targets with a Psy Rating, Daemons and other warp entities after Armour and Toughness Bonuses are taken into account. Damage inflicted by psycannon bolts is classed as Holy and ignores any psychically or warp-generated armour or protective field (such as Daemonic Resilience, Telekinetic Shield, etc). Psycannon bolts are only ever obtainable from somebody with full Inquisitorial rank. Used with: Bolt weapons.
 
 _Source: DH1 The Inquisitor's Handbook, p. 192_
+
+#### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
+
+Psycannon Bolts are used by the Inquisition, primarily the Ordo Malleus and Grey Knights. They are very similar in nature to the rounds fired by their namesake, the Psycannon, and are similarly used against psychic and daemonic targets. Of all the rounds these are the most expensive, as each and every bolt is inscribed with runes on a microscopic level. Other sources say that they contain an anti-psychic substance that still others claim is a byproduct of the Emperor's Golden Throne. The psychic nature of these rounds are not only effective at destroying daemonic targets but also highly efficient at piercing the powerful barriers created by forcefield generators. A weapon firing Psycannon Bolts gains 1 to armor penetration and ignores any sort of special reduction due to a force field or similar effect. Against Daemons, psycannon bolts ignore armor and toughness as well when determining damage. Used With: All bolt weapons
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
 
 ## Psycrystal
 

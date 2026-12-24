@@ -12,6 +12,8 @@ sources:
   - "bc/bc-core-rulebook p166"
   - "ow/ow-core-rulebook p186"
   - "dh2/dh2-core-rulebook p160"
+  - "dh1/dh1-40k-wepons-compilation p3"
+aliases: ["Spear (Two Hands)"]
 class: ["Melee", "Melee, Thrown"]
 ---
 
@@ -26,6 +28,7 @@ class: ["Melee", "Melee, Thrown"]
 | BC Core Rulebook | 166 | official | Melee | — | 1d10 R | 0 | Primitive (8), | 3 kg | — | Common |
 | OW Core Rulebook | 186 | official | Melee | — | 1d10 R | 0 | Primitive (8) | 3 kg | — | Common |
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d10 R | 0 | Primitive (8) | 3 kg | — | Common |
+| DH1 40K Wepons Compilation (as “Spear (Two Hands)”) | 3 | fan | Melee, Thrown | 10m | 1d10 R | 0 | Primitive | 3 kg | 15 | Common |
 
 ## Description
 

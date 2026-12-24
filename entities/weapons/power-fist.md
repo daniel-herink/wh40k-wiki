@@ -11,7 +11,9 @@ sources:
   - "rt/rt-corerulebook p132"
   - "ow/ow-core-rulebook p186"
   - "dh2/dh2-core-rulebook p160"
-aliases: ["Power Fist (Mezoa)"]
+  - "dh1/dh1-40k-weapons-and-ammo-descriptions p2"
+  - "dh1/dh1-40k-wepons-compilation p3"
+aliases: ["Power Fist (Mezoa)", "Powerfist"]
 ---
 
 # Power Fist
@@ -31,6 +33,8 @@ aliases: ["Power Fist (Mezoa)"]
 | DH1 The Inquisitor's Handbook | 181 | official | Melee | — | 2d10† E | 8 | Power Field, Unwieldy | 12 kg | 3,100 | Very Rare |
 | OW Core Rulebook | 186 | official | Melee | — | 2d10† E | 9 | Power Field, Unwieldy | 13 kg | — | Very Rare |
 | DH2 Core Rulebook | 160 | official | Melee | — | 2d10 E††† | 9 | Power Field, Unwieldy | 13 kg | — | Very Rare |
+| DH1 40k Weapons and Ammo Descriptions (as “Powerfist”) | 2 | fan | — | — | — | — | — | — | — | — |
+| DH1 40K Wepons Compilation (as “Powerfist”) | 3 | fan | Melee | – | 1d10+5 E | 6 | Power Field, Unwieldy, Heavy | 6.5 kg | 2750 | Very Rare |
 
 ### Description
 
@@ -51,6 +55,12 @@ _Source: OW Core Rulebook, p. 187_
 One of the most devastating melee st weapons in the 41 Millennium, a power fist encloses the user’s own hand with a huge mechanical glove complete with articulated fingers. The entire device is sheathed in a power field generated from a source mounted on a backpack or contained within heavy armour, allowing the weapon to crush tank hulls and tear apart barricades. Many are relics dating back centuries, with each user’s accomplishments and lineage carefully enscrolled upon the outer surface.
 
 _Source: DH2 Core Rulebook, p. 162_
+
+#### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
+
+Essentially an oversized, armoured gauntlet, the powerfist generates an energy field around it that disrupts any matter it touches. A powerfist doubles the strength of the wearer, making it a popular weapon choice within the Imperium. However, the weapon is cumbersome to use and slows the user down, meaning that the opponent will usually have the chance to injure the user before being struck. Powerfists feature a special quality called Heavy. This allows the wielder to add double his Strength bonus to damage, but the wielder may not use the Defensive Stance, Feint, or Guarded Attack actions due to the weight of the weapon. Heavy weapons are usually also Unwieldy.
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 2 (fan)_
 
 ### Table notes
 

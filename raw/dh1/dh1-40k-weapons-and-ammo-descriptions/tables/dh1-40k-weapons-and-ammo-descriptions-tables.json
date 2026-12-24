@@ -1,0 +1,433 @@
+{
+ "source_path": "Dark Heresy - First Edition/Fan-made/40k Weapons and Ammo Descriptions.pdf",
+ "slug": "dh1-40k-weapons-and-ammo-descriptions",
+ "line": "dh1",
+ "tables": [
+  {
+   "page": 1,
+   "kind": "weapon-ranged",
+   "title": "Weapon Descriptions",
+   "transcribed": true,
+   "header": [
+    "Name"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Autocannon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eviscerator"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Flamer"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hellgun"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hellpistol"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 2,
+   "kind": "weapon-ranged",
+   "title": "Weapon Descriptions",
+   "transcribed": true,
+   "header": [
+    "Name"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Kroot Gun"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Kroot Hunting Rifle"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Kroot Rifle"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lightning Claw"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Military Grade Bolter"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Multilaser"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Multi-Melta"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Phase Sword"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Powerfist"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Power Stake"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 3,
+   "kind": "weapon-ranged",
+   "title": "Weapon Descriptions",
+   "transcribed": true,
+   "header": [
+    "Name"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Pulse Carbine"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Pulse Pistol"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Pulse Rifle"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Rail Rifle"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Ripper Gun"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shuriken Catapult"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shuriken Pistol"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 4,
+   "kind": "weapon-ranged",
+   "title": "Weapon Descriptions",
+   "transcribed": true,
+   "header": [
+    "Name"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Storm Bolter"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Big Shoota"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Burna"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Chain Choppa"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Choppa"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Deffgun"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Grabba Stikk"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Grot Blaster"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Grot Prod"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Grotzooka"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 5,
+   "kind": "weapon-ranged",
+   "title": "Weapon Descriptions",
+   "transcribed": true,
+   "header": [
+    "Name"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Pokkin Stikk"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Power Klaw"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Slugga"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shoota"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Snazzgun"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 5,
+   "kind": "gear",
+   "title": "Weapon Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Blasta"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Combi Weapons"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "M40 Targeting System"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "More Dakka"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Power Bayonet"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shootier"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 6,
+   "kind": "gear",
+   "title": "Weapon Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Suspensor Unit"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Targeter"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Underslung Grenade Launcher"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 6,
+   "kind": "gear",
+   "title": "Ammunition Types",
+   "transcribed": true,
+   "header": [
+    "Name"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Consecrated Promethium"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hellfire Rounds"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Holy Stakes"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Kraken Pattern Penetrator Rounds"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Metal Storm Frag Shells"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Psycannon Bolts"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 7,
+   "kind": "gear",
+   "title": "Ammunition Types",
+   "transcribed": true,
+   "header": [
+    "Name"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Stalker Silenced Shells"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  }
+ ]
+}

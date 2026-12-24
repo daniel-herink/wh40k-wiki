@@ -8,19 +8,27 @@ lines: [rt]
 tags: [weapon, line-rt]
 sources:
   - "rt/rt-intothestorm p121"
-class: ["Basic"]
+  - "rt/rt-the-fringe-is-yours p95"
+class: ["Basic", "Knight"]
 ---
 
 # Lightning Cannon
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 121 | official | Basic | 60m | S/–/– | 2d5+4 E | 4 | 2 | Full | Overheats, Shocking | 0.5 kg | Near Unique |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 121 | official | — | Basic | 60m | S/–/– | 2d5+4 E | 4 | 2 | Full | Overheats, Shocking | 0.5 kg | Near Unique |
+| RT The Fringe is Yours | 95 | fan | – | Knight | 300m | S/-/- | 3d10+8E | 8 | — | — | Tearing, Razor Sharp, Blast (10), Devastating (5), Tesla | — | Near Unique |
 
 ## Description
 
 These weapons are believed to be of ancient human design, discovered in the deep data vaults of the Lathe Forge worlds in the Calixis Sector. Though not as powerful as many other devices, they are suitably impressive, especially to native populaces or xenos barbarians. Made of ceramics and glass, when triggered a micro-beam of ionizing energies is focused on the target to create a large electrostatic charge differential between the target and the gun’s spiked barrel tip. The longer the trigger is held , the larger the charge created. When the trigger is released, a powerful bolt of lightning leaps from the gun to the target, accompanied by a huge thunderclap. Add +2 Damage and +2 Pen for a every Half Action spent aiming the weapon before it was fired (to a maximum of +4 Damage and +4 Pen). Note: this still grants the aiming bonus as well.
 
 _Source: RT intothestorm, p. 120_
+
+### Rogue Trader – The Fringe is Yours (fan)
+
+This baroque and ancient cannon fires an ionized lasbeam, reminiscent of lightning bolts, that carries a phased discharge of electromagnetic force that rips apart armor and flesh. Tesla: If this weapon scores Righteous Fury, or kills or otherwise incapacitates a target, lightning arcs to an additional, randomly determined target within 5m of the first, scoring an additional hit against that target. This extra hit has the potential to score further “extra” hits in the same manner. No attack roll is needed for these additional hits, which are applied to the target’s Body location.
+
+_Source: RT The Fringe is Yours, p. 98 (fan)_

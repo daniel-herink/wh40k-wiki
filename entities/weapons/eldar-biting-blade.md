@@ -9,6 +9,8 @@ tags: [weapon, line-rt]
 sources:
   - "rt/rt-hostileacquisitions p56"
   - "rt/rt-eldar-character-guide p54"
+  - "rt/rt-fear-and-loathing-1-5-2 p87"
+aliases: ["Biting Blade"]
 class: ["Melee"]
 ---
 
@@ -16,10 +18,11 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 56 | official | Melee | – | 1d10+6 R | 2 | Tearing, Unbalanced | 7 kg | Unique |
-| RT Eldar Character Guide | 54 | fan | Melee | — | 1d10+6 R | 2 | Tearing, Unbalanced, Special | 7 kg | Unique |
+| Source | Page | Authority | Mode | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 56 | official | — | Melee | – | 1d10+6 R | 2 | Tearing, Unbalanced | 7 kg | Unique |
+| RT Eldar Character Guide | 54 | fan | — | Melee | — | 1d10+6 R | 2 | Tearing, Unbalanced, Special | 7 kg | Unique |
+| RT Fear and Loathing 1.5.2 (as “Biting Blade”) | 87 | fan | – | Melee | — | 1d10+6R | 2 | Tearing, Unbalanced | — | Unique |
 
 ## Description
 
@@ -28,3 +31,9 @@ Reminiscent of the massive eviscerators used by zealots within the Imperium, Bit
 _Source: RT hostileacquisitions, p. 56_
 
 Same text in: RT Eldar Character Guide p. 50 (fan).
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+A massive two-handed chainsword used by the Striking Scorpion Exarchs, the Biting Blade delivers a brutal and messy deathblow. A Biting Blade is a Two-Handed weapon, and deals 2 more damage per two degrees of success on a hit.
+
+_Source: RT Fear and Loathing 1.5.2, p. 87 (fan)_

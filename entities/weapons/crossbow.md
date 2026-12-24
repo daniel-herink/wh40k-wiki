@@ -12,6 +12,7 @@ sources:
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p176"
   - "dh2/dh2-core-rulebook p153"
+  - "dh1/dh1-40k-wepons-compilation p2"
 class: ["Basic"]
 ---
 
@@ -26,6 +27,7 @@ class: ["Basic"]
 | BC Core Rulebook | 155 | official | Basic | 30m | S/–/– | 1d10+1 R | 0 | 1 | 2 Full | Primitive (7) | 3 kg | — | Average |
 | OW Core Rulebook | 176 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | 2 Full | Primitive (7) | 3 kg | — | Common |
 | DH2 Core Rulebook | 153 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | 2 Full | Primitive (7) | 3 kg | — | Common |
+| DH1 40K Wepons Compilation | 2 | fan | Basic | 30m | S/-/- | 1d10 R | 0 | 1 | 2 Full | Primitive | 3 kg | 10 | Common |
 
 ## Description
 

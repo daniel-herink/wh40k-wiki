@@ -1,0 +1,934 @@
+{
+ "source_path": "Dark Heresy - First Edition/Fan-made/Bolters v2.2.pdf",
+ "slug": "dh1-bolters-v2-2",
+ "line": "dh1",
+ "tables": [
+  {
+   "page": 10,
+   "kind": "gear",
+   "title": "Bolt Magazines (ammunition)",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Straight Bolter Magazine",
+      "Special": "Capacity 0.75 x15",
+      "Wt": "1 kg (full)",
+      "Cost": "25",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Straight Bolt Pistol Magazine",
+      "Special": "Capacity 0.75 x6",
+      "Wt": "0.5 kg (full)",
+      "Cost": "25",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Sickle Bolter Magazine",
+      "Special": "Capacity 0.75 x20",
+      "Wt": "1 kg (full)",
+      "Cost": "20",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Sickle Bolt Pistol Magazine",
+      "Special": "Capacity 0.75 x8",
+      "Wt": "0.5 kg (full)",
+      "Cost": "20",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Drum Bolter Magazine",
+      "Special": "Capacity 0.75 x50. Makes weapon Unreliable and Hefty",
+      "Wt": "3.5 kg (full)",
+      "Cost": "65",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Multi-feed Drum Magazine",
+      "Special": "Capacity 0.75 x3x18. Makes weapon Unreliable and Hefty",
+      "Wt": "4.5 kg (full)",
+      "Cost": "465",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 11,
+   "kind": "gear",
+   "title": "Bolt Magazines (ammunition)",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Bolt Belt Magazine (disintegrating)",
+      "Special": "Capacity 0.75 x200 (typical). Makes weapon Unreliable and Hefty; increases weapon reload by 1 Full",
+      "Wt": "2 kg empty; 7 kg (0.75 x200) or 12 kg (1.00 x200)",
+      "Cost": "135 (for 200 capacity belt)",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Belt Magazine Hopper",
+      "Special": "Capacity 200 rounds",
+      "Wt": "7 kg empty; 12 kg (0.75 x200) or 17 kg (1.00 x200)",
+      "Cost": "65",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Belt Magazine Bulk-Hopper",
+      "Special": "Capacity 450 rounds",
+      "Wt": "14 kg empty; 25 kg (0.75 x450) or 36 kg (1.00 x450)",
+      "Cost": "265",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 12,
+   "kind": "gear",
+   "title": "Bolt Ammunition",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Dense Core Bolt (0.75)",
+      "Dam": "1d10+8X",
+      "Pen": "4",
+      "Special": "–",
+      "Wt": "0.25 kg/10",
+      "Cost": "16/shot",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Kraken Penetrator (0.75)",
+      "Dam": "1d10+5X",
+      "Pen": "8",
+      "Special": "Kraken pattern armour piercers are bolt shells which have adamantium tips and core for better armour penetration.",
+      "Wt": "0.25 kg/10",
+      "Cost": "16/shot",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Inferno Round (0.75)",
+      "Dam": "1d10+9E",
+      "Pen": "4",
+      "Special": "Target must roll vs Agility or catch fire.",
+      "Wt": "0.25 kg/10",
+      "Cost": "22/shot",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hellfire Round (0.75)",
+      "Dam": "1d10+8X",
+      "Pen": "4",
+      "Special": "Toxic",
+      "Wt": "0.25 kg/10",
+      "Cost": "24/shot",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Stalker Round (0.75)",
+      "Dam": "1d10+6I",
+      "Pen": "2",
+      "Special": "Reduces range by 20%. Weapon becomes silent.",
+      "Wt": "0.25 kg/10",
+      "Cost": "18/shot",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Metal Storm Round (0.75)",
+      "Dam": "1d10+8X",
+      "Pen": "1",
+      "Special": "Blast(1). Metalstorm pattern bolt shells burst into a spray of fragments just before they strike their target.",
+      "Wt": "0.25 kg/10",
+      "Cost": "22/shot",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 13,
+   "kind": "gear",
+   "title": "Bolt Ammunition",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Dense Core Bolt (1.00)",
+      "Dam": "1d10+12X",
+      "Pen": "5",
+      "Special": "–",
+      "Wt": "0.5 kg/10",
+      "Cost": "36/shot",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Kraken Penetrator (1.00)",
+      "Dam": "1d10+8X",
+      "Pen": "8",
+      "Special": "Kraken pattern armour piercers are bolt shells which have adamantium tips and core for better armour penetration.",
+      "Wt": "0.5 kg/10",
+      "Cost": "36/shot",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Inferno Round (1.00)",
+      "Dam": "1d10+14E",
+      "Pen": "4",
+      "Special": "Target must roll vs Agility or catch fire.",
+      "Wt": "0.5 kg/10",
+      "Cost": "54/shot",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hellfire Round (1.00)",
+      "Dam": "1d10+12X",
+      "Pen": "4",
+      "Special": "Toxic",
+      "Wt": "0.5 kg/10",
+      "Cost": "54/shot",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Stalker Round (1.00)",
+      "Dam": "1d10+8I",
+      "Pen": "3",
+      "Special": "Reduces range by 20%. Weapon becomes silent.",
+      "Wt": "0.5 kg/10",
+      "Cost": "58/shot",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Metal Storm Round (1.00)",
+      "Dam": "1d10+12X",
+      "Pen": "2",
+      "Special": "Blast(2). Metalstorm pattern bolt shells burst into a spray of fragments just before they strike their target.",
+      "Wt": "0.5 kg/10",
+      "Cost": "42/shot",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 14,
+   "kind": "gear",
+   "title": "Heavy Bolter Mounts",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Heavy Bolter Tripod",
+      "Wt": "24 kg",
+      "Cost": "185",
+      "Availability": "Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 15,
+   "kind": "weapon-ranged",
+   "title": "Bolt Pistols",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Bolt Pistol (Mk.I Crow Pattern)",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "Full",
+      "Special": "Unreliable. Oldest pattern still in production. Pistol magazine or belt feed only. Calibre 0.75",
+      "Wt": "3.5kg",
+      "Cost": "250",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bolt Pistol (Mk.III Garm Pattern)",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/-",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "Full",
+      "Special": "Pistol magazine or belt feed only. Standard Imperial Officer sidearm of choice. Often brandished by Commissars. Calibre 0.75",
+      "Wt": "4.5kg",
+      "Cost": "350",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bolt Revolver Mk.I Reason-Hyrus Pattern",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "2Full",
+      "Special": "Reliable.The bolt revolver features an integral 4-shot revolving drum. Reloading the drum takes 1 full action for two shots. Calibre 0.75",
+      "Wt": "3kg",
+      "Cost": "350",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bolt Pistol (Mk.III Sacristan Pattern)",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/-",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "Full",
+      "Special": "Hefty. Reliable. Pistol magazine only. Made for Ordo Calixis. Calibre 0.75",
+      "Wt": "3.3kg",
+      "Cost": "380",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bolt Pistol (Mk.III Mauler Pattern)",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/3/-",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "Full",
+      "Special": "Pistol magazine or belt feed only. Each is hand-made. For double price, it can be fitted to particular user, making it Best quality weapon. Calibre 0.75",
+      "Wt": "2.75kg",
+      "Cost": "375",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bolt Pistol (Mk.I Astartes Ultima Pattern)",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/3/-",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "Full",
+      "Special": "Hefty. Armoured. Pistol magazine or belt feed only. Grip is made for use in power armour. Calibre 0.75",
+      "Wt": "4.5kg",
+      "Cost": "450",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Micro Bolt Pistol Mk.IV Duke Pattern",
+      "Class": "Pistol",
+      "Range": "10m",
+      "RoF": "S/-/-",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "Full",
+      "Special": "Integral box magazine (contains 1 shot). Calibre 0.75",
+      "Wt": "1kg",
+      "Cost": "650",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Damage and Penetration depend on the bolt and its calibre: see the 0.75 and 1.00 bolts on the ammunition page."
+   ]
+  },
+  {
+   "page": 15,
+   "kind": "weapon-ranged",
+   "title": "Boltguns",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Boltgun (Mk.XIX Avenger BX Pattern)",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/-",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "Full",
+      "Special": "Calibre 0.75",
+      "Wt": "8kg",
+      "Cost": "500",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Boltgun Carabine Mk.I Phandaal Pattern",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/3/-",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "Full",
+      "Special": "Lightened and shortened boltgun. Calibre 0.75",
+      "Wt": "4kg",
+      "Cost": "350",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Boltgun (Mk.I Crusade Pattern)",
+      "Class": "Basic",
+      "Range": "70m",
+      "RoF": "S/3/-",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "Full",
+      "Special": "Inaccurate. Oldest pattern still in production. Calibre 0.75",
+      "Wt": "7kg",
+      "Cost": "350",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Boltgun (Mk.III Crusade Pattern)",
+      "Class": "Basic",
+      "Range": "80m",
+      "RoF": "S/3/-",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "Full",
+      "Special": "Calibre 0.75",
+      "Wt": "7.5kg",
+      "Cost": "475",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Boltgun (Mk.II Mars Scourge Pattern)",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/-",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "Full",
+      "Special": "Reliable. Hefty. Favoured by Adeptus Sororitas. Equipped with a sarrisa bayonet fixture (counts as axe in melee). Calibre 0.75",
+      "Wt": "10kg",
+      "Cost": "650",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Boltgun (Mk.III Godwyn Pattern)",
+      "Class": "Basic",
+      "Range": "80m",
+      "RoF": "S/3/-",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "Full",
+      "Special": "Hefty. Calibre 0.75",
+      "Wt": "6kg",
+      "Cost": "500",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Boltgun (Mk.IV Astartes Ultima Pattern)",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/3/6",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "Full",
+      "Special": "Hefty. Armoured. Calibre 0.75",
+      "Wt": "8kg",
+      "Cost": "650",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Boltgun (Mk.IV Godwyn-Deaz Pattern)",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/3/-",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "Full",
+      "Special": "Hefty. Calibre 0.75",
+      "Wt": "6kg",
+      "Cost": "450",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Boltgun (Mk.VII Nostra Pattern)",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/3/6",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "2Full",
+      "Special": "Inaccurate. Must be attached to the forearm of a power armour suit. Belt feed only. Calibre 0.75",
+      "Wt": "5kg",
+      "Cost": "1450",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Damage and Penetration depend on the bolt and its calibre: see the 0.75 and 1.00 bolts on the ammunition page."
+   ]
+  },
+  {
+   "page": 16,
+   "kind": "weapon-ranged",
+   "title": "Storm Bolters",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Storm Bolter (Mk.III Triplex Phall Pattern)",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "-/3/10",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "2Full",
+      "Special": "Inaccurate. Hefty. Calibre 0.75",
+      "Wt": "11kg",
+      "Cost": "900",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Storm Bolter (Mk.IV Triplex Phall Pattern)",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "-/3/10",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "2Full",
+      "Special": "Inaccurate, Hefty, Armoured. Grip is made for use in power armour. Calibre 0.75",
+      "Wt": "14kg",
+      "Cost": "1000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Storm Bolter (Mk.VII Terminatus Pattern)",
+      "Class": "Basic",
+      "Range": "80m",
+      "RoF": "-/3/10",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "2Full",
+      "Special": "Inaccurate. Must be attached to the forearm of a power armour suit. Belt feed only. Calibre 0.75",
+      "Wt": "6kg",
+      "Cost": "1300",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Combi Bolter Mk.I Conquest Pattern",
+      "Class": "Basic",
+      "Range": "80m",
+      "RoF": "-/4/10",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "2Full",
+      "Special": "Inaccurate, Unreliable, Hefty, Armoured. Calibre 0.75",
+      "Wt": "6kg",
+      "Cost": "1600",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Damage and Penetration depend on the bolt and its calibre: see the 0.75 and 1.00 bolts on the ammunition page."
+   ]
+  },
+  {
+   "page": 16,
+   "kind": "weapon-ranged",
+   "title": "Bolt Sniper Rifles",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Angelus Bolt Carabine",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/-/-",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "3Full",
+      "Special": "Accurate. Integral stock magazine contains 3 shots. Each shot must be loaded individually, taking 1Full action per each shot loaded. Calibre 0.75",
+      "Wt": "11kg",
+      "Cost": "2000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bolt Sniper Rifle (Mk.I Axefield E Pattern)",
+      "Class": "Basic",
+      "Range": "120m",
+      "RoF": "S/-/-",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "5Full",
+      "Special": "Accurate. Illegal weapon, favoured by bounty hunters. Integral box magazine contains 5 shots. Each shot must be loaded individually, taking 1Full action per each shot loaded. Calibre 0.75",
+      "Wt": "12kg",
+      "Cost": "1500",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bolt Sniper Rifle (Mk.IV Surgeon Pattern)",
+      "Class": "Basic",
+      "Range": "150m",
+      "RoF": "S/-/-",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "2Full",
+      "Special": "Accurate. Calibre 0.75",
+      "Wt": "12.5kg",
+      "Cost": "2500",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bolt Sniper Rifle (Mk.VII Astartes Pattern)",
+      "Class": "Basic",
+      "Range": "180m",
+      "RoF": "S/-/-",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "2Full",
+      "Special": "Accurate.This is a bolt rifle prefered by Space Marine Scouts. Calibre 1.00",
+      "Wt": "15kg",
+      "Cost": "2800",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Damage and Penetration depend on the bolt and its calibre: see the 0.75 and 1.00 bolts on the ammunition page."
+   ]
+  },
+  {
+   "page": 16,
+   "kind": "weapon-ranged",
+   "title": "Heavy Bolters",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Scout Heavy Bolter Mk.I Godwyn Pattern",
+      "Class": "Heavy",
+      "Range": "100m",
+      "RoF": "-/3/8",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "4Full",
+      "Special": "Inaccurate, Extra Hefty, belt ammunition only. This is a “scout“ heavy bolter. It is used mainly in light infantry units, mostly Space Marine Scouts. Calibre 1.00",
+      "Wt": "25kg",
+      "Cost": "1500",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Imperial Guard Heavy Bolter Mk.III Godwyn Pattern",
+      "Class": "Heavy",
+      "Range": "120m",
+      "RoF": "-/-/10",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "4Full",
+      "Special": "Tripod, Flak plate, belt ammunition only (becomes Unreliable if fired without the aid of a gunner to ensure the belt feeds properly). Calibre 1.00",
+      "Wt": "50kg",
+      "Cost": "1800",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Bolter Mk.IVa Astartes Pattern",
+      "Class": "Heavy",
+      "Range": "120m",
+      "RoF": "-/3/10",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "8Full",
+      "Special": "Armoured. Extra Hefty. Belt ammunition only. Calibre 1.00",
+      "Wt": "40kg",
+      "Cost": "2000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Marine Heavy Bolter Mk.IVc Astartes Pattern",
+      "Class": "Heavy",
+      "Range": "140m",
+      "RoF": "-/3/10",
+      "Dam": "by bolt",
+      "Pen": "by bolt",
+      "Clip": "–",
+      "Rld": "8Full",
+      "Special": "Armoured. Extra Hefty. Belt Magazine Bulk-Hopper. Belt ammunition only. Calibre 1.00",
+      "Wt": "42kg",
+      "Cost": "2200",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Damage and Penetration depend on the bolt and its calibre: see the 0.75 and 1.00 bolts on the ammunition page."
+   ]
+  }
+ ]
+}

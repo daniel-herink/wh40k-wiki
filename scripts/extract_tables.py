@@ -1206,7 +1206,7 @@ def load_transcribed(folder: Path, slug: str) -> list[dict]:
             cells = [c.strip() for c in ln.strip().strip("|").split("|")]
             if not t["header"]:
                 t["header"] = cells
-            elif len(cells) == 1:
+            elif len(cells) == 1 and len(t["header"]) > 1:       # a table of names only has one column itself
                 section = cells[0]
             elif len(cells) != len(t["header"]):
                 raise ValueError(f"{f}: p{t['page']}: {len(cells)} cells, expected {len(t['header'])}: {ln}")

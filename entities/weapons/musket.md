@@ -10,6 +10,7 @@ sources:
   - "dh1/dh1-core-rulebook p132"
   - "rt/rt-corerulebook p120"
   - "dh2/dh2-enemies-within p44"
+  - "dh1/dh1-40k-wepons-compilation p2"
 class: ["Basic"]
 ---
 
@@ -22,6 +23,7 @@ class: ["Basic"]
 | DH1 Core Rulebook | 132 | official | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 5 Full | Primitive, UnreliableInaccurate | 7 kg | 30 | Common |
 | RT Core Rulebook | 120 | official | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 5 Full | Primitive, Unreliable, Inaccurate | 7 kg | — | Common |
 | DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 2 Full | Inaccurate, Primitive (8), Unreliable | 7 kg | — | Common |
+| DH1 40K Wepons Compilation | 2 | fan | Basic | 30m | S/-/- | 1d10+2 I | 0 | 1 | 5 Full | Primitive, Unreliable, Inaccurate | 7 kg | 30 | Common |
 
 ## Description
 

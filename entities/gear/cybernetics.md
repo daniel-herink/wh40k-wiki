@@ -10,6 +10,7 @@ sources:
   - "bc/bc-core-rulebook"
   - "bc/bc-tome-of-decay"
   - "dh1/dh1-core-rulebook"
+  - "dh1/dh1-something-other-than-human"
   - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion"
   - "dh2/dh2-core-rulebook"
@@ -45,6 +46,7 @@ sources:
 | [Black Blood](#black-blood) | BC |
 | [Blackbone Bracing](#blackbone-bracing) | RT |
 | [Blade-tines](#blade-tines) | BC |
+| [BONE Enhancement](#bone-enhancement) | DH1 |
 | [Calculus Logi Upgrade](#calculus-logi-upgrade) | DH2, RT, OW |
 | [Cerebral Implants](#cerebral-implants) | DH2, BC, OW |
 | [Chem Gland](#chem-gland) | DH1 |
@@ -537,6 +539,20 @@ _Source: RT intothestorm, p. 142_
 Long, thin blades sprout from one of the Heretic’s hands, razor sharp and useful as scalpels or cutting weapons. The hand must be completely rebuilt to accommodate this, and most versions feature long, spindly fingers that can extend past the blades to allow for dextrous tasks. The full appearance is decidedly unpleasant and even downright sinister. The blade-tines grant the Heretic +5 to Medicae Tests, +5 to Interrogation Tests, and can be used as a melee weapon in close combat, dealing 1d5+2 (plus Strength Bonus) Damage with a Penetration of 2. Good Craftsmanship versions can vibrate the blades at high frequencies, increasing the cutting power. The weapons gain the Tearing Trait. Best Craftsmanship versions also include drug producing bio-mechanical glands, with thin tubules to carry the venomous liquids to small openings underneath the blades. This grants the weapons the Toxic (0) Quality. Poor Craftsmanship versions only deal 1d5 plus Strength Bonus Damage without any Penetration.
 
 _Source: BC Core Rulebook, p. 191_
+
+## BONE Enhancement
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Something Other than Human.
+
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Something Other than Human | 6 | fan | 5,000 Thrones | Very Rare |
+
+### Description
+
+Bionic Ogryn Neural Enhancement, also known as Biochemical Ogryn Neural Enhancement is a procedure sometimes performed on Ogryns who have demonstrated intellect and insight above the norm. Using a combination of Augmetic implants, biochemical treatments, electro-shock therapy and surgery, the subject‟s brain is enhanced, allowing it to operate more efficiently than a normal Ogryn‟s brain. An Ogryn who has undergone this procedure is known as a BONE‟ead, a title which is worn with pride by those granted it. This procedure is performed as per the Attaching Bionics and Implants sidebar in the Armoury chapter of the rulebook, as well as requiring a six-week course of drugs to be administered. An Ogryn BONE‟ead loses, and no longer suffers from, the Uneducated trait, and can spend experience on Intelligence and Fellowship-based skills normally.
+
+_Source: DH1 Something Other than Human, p. 6 (fan)_
 
 ## Calculus Logi Upgrade
 

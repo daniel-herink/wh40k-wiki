@@ -208,7 +208,7 @@ Rank 7, 25,000–29,999 xp.
 | [Rapid Reaction](../talents/rapid-reaction.md) | 600 | Talent | Ag 40 |
 | [Unarmed Master](../talents/unarmed-master.md) | 600 | Talent | WS 45, Ag 40, Unarmed Warrior |
 | [Sound Constitution x2](../talents/sound-constitution.md) | 600 | Talent | — |
-| Flensing Scarabs Certification | 1000 | Talent | — |
+| [Flensing Scarabs Certification](../gear/other-gear.md#flensing-scarabs) | 1000 | Talent | — |
 
 ### Rank 8
 

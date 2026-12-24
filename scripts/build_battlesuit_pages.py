@@ -398,6 +398,26 @@ def render_rules(body: list[dict], level: str) -> list[str]:
     return out
 
 
+# suits that a fan book prints too: model -> name in its armour table
+FAN_BOOK = "rt-fear-and-loathing-1-5-2"
+FAN_SUITS = {"XV8": "XV-8 Crisis Armor", "XV9": "XV-9 Hazard Armor", "XV104": "XV-104 Riptide Armor"}
+
+
+def fan_section(raw_dir: Path, rec: dict, name: str) -> tuple[list[str], str]:
+    """(section, source) for a suit's fan version, from the fan book's armour table and linked description."""
+    d = raw_dir / rec["line"] / rec["slug"] / "tables"
+    tables = json.loads((d / f"{rec['slug']}-tables.json").read_text())["tables"]
+    descs = {(e["table"], e["row"]): e for e in json.loads((d / f"{rec['slug']}-descriptions.json").read_text())["descriptions"]}
+    t, r = next((t, r) for t, tb in enumerate(tables) for r, row in enumerate(tb["rows"]) if row["cells"]["Name"] == name)
+    c, e, page = tables[t]["rows"][r]["cells"], descs[(t, r)], tables[t]["page"]
+    book = f"{LINE_SHORT[rec['line']]} {book_short(rec['path'].split('/')[-1].rsplit('.pdf', 1)[0])}"
+    text, *changes = re.split(r"\s+-(?=[A-Z])", e["text"])
+    out = [f"## Fan-made version ({book})", "", "| Name | Locations | AP | Availability |", "|---|---|---|---|",
+           f"| {name} | {c['Locations']} | {c['AP']} | {c['Availability']} |", "", text, ""]
+    out += [f"- {x}" for x in changes] + ["", f"_Source: {book}, pp. {e['page']}, {page} (fan)_", ""]
+    return out, f"{rec['line']}/{rec['slug']} p{page}"
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--manifest", type=Path, required=True)
@@ -405,6 +425,7 @@ def main() -> int:
     ap.add_argument("--out", type=Path, required=True)
     args = ap.parse_args()
     today = dt.date.today().isoformat()
+    fan_rec = next(r for r in json.loads(args.manifest.read_text()) if r["slug"] == FAN_BOOK)
     manifest = [r for r in json.loads(args.manifest.read_text()) if r["include"] and r["authority"] == "official"]
 
     # battlesuit weapon pages written by build_item_pages.py
@@ -492,7 +513,8 @@ def main() -> int:
         out = ["---", f'title: "{name}"', f"slug: {slug}", "type: armour", f"created: {today}", f"updated: {today}",
                f"lines: [{', '.join(lines)}]",
                f"tags: [armour, battlesuit, tau, {', '.join('line-' + l for l in lines)}]", "sources:"]
-        out += [f'  - "{x}"' for x in srcs]
+        fan, fan_src = fan_section(args.raw_dir, fan_rec, FAN_SUITS[key]) if key in FAN_SUITS else ([], None)
+        out += [f'  - "{x}"' for x in srcs + ([fan_src] if fan_src else [])]
         if variant_of:
             out.append(f"variant_of: {slugs[variant_of]}")
         out += ["---", "", f"# {name}", ""]
@@ -567,6 +589,7 @@ def main() -> int:
                         mounted.setdefault(hit[1], []).append((f"{name} ({label(erec)})", f"../armour/{slug}.md"))
                 out += ["**Weapons:** " + ", ".join(links), ""]
             out += render_rules(merged, "###")
+        out += fan
         write_page(args.out / "armour" / f"{slug}.md", "\n".join(out).rstrip() + "\n")
 
     # weapon pages: "Mounted on" back-links, systems link

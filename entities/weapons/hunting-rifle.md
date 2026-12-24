@@ -8,6 +8,7 @@ lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p131"
+  - "dh1/dh1-40k-wepons-compilation p1"
 class: ["Basic"]
 ---
 
@@ -15,9 +16,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | official | Basic | 150m | S/–/– | 1d10+3 I | 0 | 5 | Full | Accurate | 5 kg | 100 | Scarce |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | — | Basic | 150m | S/–/– | 1d10+3 I | 0 | 5 | Full | Accurate | 5 kg | 100 | Scarce |
+| DH1 40K Wepons Compilation | 1 | fan | – | Basic | 150m | S/-/- | 1d10+4 I | 0 | 5 | Full | Accurate | 5 kg | 100 | Scarce |
 
 ## Description
 

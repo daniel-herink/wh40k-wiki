@@ -9,7 +9,10 @@ tags: [gear, weapon-upgrades]
 sources:
   - "bc/bc-core-rulebook"
   - "bc/bc-tome-of-excess"
+  - "dh1/dh1-40k-ammunitions-and-upgrades"
+  - "dh1/dh1-40k-weapons-and-ammo-descriptions"
   - "dh1/dh1-core-rulebook"
+  - "dh1/dh1-humanity-s-shield-5-6-17"
   - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-beyond"
@@ -22,6 +25,7 @@ sources:
   - "rt/rt-faithandcoin"
   - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
+  - "rt/rt-the-fringe-is-yours"
 ---
 
 # Weapon Upgrades
@@ -30,27 +34,36 @@ sources:
 |---|---|
 | [Adamantine Hilt Guard](#adamantine-hilt-guard) | RT |
 | [Ammo Glutton](#ammo-glutton) | BC |
+| [Anbaric Claw](#anbaric-claw) | RT |
+| [Armored Ceramite](#armored-ceramite) | RT |
 | [Astartes Melee Attachment (Chain)](#astartes-melee-attachment-chain) | DW |
 | [Astartes Melee Attachment (Mono)](#astartes-melee-attachment-mono) | DW |
+| [Auxiliary Drive](#auxiliary-drive) | RT |
 | [Auxiliary Grenade Launcher](#auxiliary-grenade-launcher) | DH2, OW |
 | [Auxiliary Shotgun](#auxiliary-shotgun) | OW |
 | [Backpack Ammo Supply](#backpack-ammo-supply) | DH2 |
 | [Belt Feed](#belt-feed) | BC |
+| [Blasta](#blasta) | DH1 |
 | [Blessed Edge](#blessed-edge) | RT |
 | [Calamity Vent](#calamity-vent) | RT |
+| [Carbine](#carbine) | DH1 |
 | [Censer Attachment](#censer-attachment) | BC |
 | [Chain Attachment](#chain-attachment) | OW |
+| [Combi-Weapon](#combi-weapon) | DH1 |
 | [Compact](#compact) | DH1, DH2, RT, OW |
 | [Consecrated Filter Canister](#consecrated-filter-canister) | RT |
 | [Counterfeit Xenos Weapon](#counterfeit-xenos-weapon) | RT |
 | [Cursed Metal](#cursed-metal) | BC |
-| [Custom Grip](#custom-grip) | DH2 |
-| [Deactivated Safety Features](#deactivated-safety-features) | DH2 |
+| [Custom Grip](#custom-grip) | DH1, DH2 |
+| [Deactivated Safety Features](#deactivated-safety-features) | DH1, DH2 |
 | [Deathwatch Suspensor](#deathwatch-suspensor) | DW |
 | [Dipole Mag-lock](#dipole-mag-lock) | DW |
 | [Discharge Pack](#discharge-pack) | RT |
 | [Duellist's Grip](#duellists-grip) | BC |
 | [Duplus Ammo Clips](#duplus-ammo-clips) | DH1 |
+| [Explorator Adaptions](#explorator-adaptions) | RT |
+| [Explorator Augury Web](#explorator-augury-web) | RT |
+| [Extended Barrel](#extended-barrel) | DH1 |
 | [Extended Magazine](#extended-magazine) | DH2, BC, OW |
 | [Exterminator](#exterminator) | DH1, DH2, OW |
 | [Exterminator Cartridge](#exterminator-cartridge) | RT |
@@ -58,24 +71,28 @@ sources:
 | [Feral Manufacture](#feral-manufacture) | BC |
 | [Fiendish Recoil](#fiendish-recoil) | BC |
 | [Fire Selector](#fire-selector) | DH1, DH2, RT, DW, BC |
-| [Fluid Action](#fluid-action) | DH2 |
+| [Fluid Action](#fluid-action) | DH1, DH2 |
 | [Forearm Weapon Mounting](#forearm-weapon-mounting) | DH1, DH2, RT, DW, OW |
 | [Grapnel Mounting](#grapnel-mounting) | OW |
 | [Gun Carriage](#gun-carriage) | OW |
 | [Gun Shield](#gun-shield) | OW |
 | [Hellgun Capacitor](#hellgun-capacitor) | DH1 |
+| [Home Materials](#home-materials) | DH1 |
 | [Homemade Rounds](#homemade-rounds) | BC |
 | [Loyalty Spirit (Arcane)](#loyalty-spirit-arcane) | RT |
 | [Loyalty Spirit (Dermprint)](#loyalty-spirit-dermprint) | RT |
 | [Loyalty Spirit (Genelock)](#loyalty-spirit-genelock) | RT |
 | [Loyalty Spirit (Vox)](#loyalty-spirit-vox) | RT |
+| [M40 Targeting System](#m40-targeting-system) | DH1 |
 | [Mag-lock Holster/Scabbard](#mag-lock-holster-scabbard) | BC |
 | [Maglev Impeller](#maglev-impeller) | RT |
+| [Manual Operation](#manual-operation) | DH1 |
 | [Melee Attachment](#melee-attachment) | DH1, DH2, RT, BC, OW |
 | [Micro](#micro) | RT |
-| [Modified Stock](#modified-stock) | DH2 |
+| [Modified Stock](#modified-stock) | DH1, DH2 |
 | [Mono](#mono) | DH1, DH2, RT, BC, OW |
 | [Mono-sight](#mono-sight) | RT |
+| [More Dakka](#more-dakka) | DH1 |
 | [Motion Predictor](#motion-predictor) | DH2, RT, DW, OW |
 | [Noxious Discharge](#noxious-discharge) | BC |
 | [Omni-Scope](#omni-scope) | DH2, RT, OW |
@@ -85,16 +102,21 @@ sources:
 | [Photo Sight](#photo-sight) | DH2, BC, OW |
 | [Photo-scope](#photo-scope) | RT |
 | [Pistol Grip](#pistol-grip) | DH2, RT, BC |
+| [Power Bayonet](#power-bayonet) | DH1 |
 | [Preysense Sight](#preysense-sight) | DH2, DW, OW |
 | [Preysense-scope](#preysense-scope) | RT |
 | [Pyre-lance Nozzle](#pyre-lance-nozzle) | RT |
-| [Quick-Release](#quick-release) | DH2 |
+| [Quick-Release](#quick-release) | DH1, DH2 |
+| [Ramjet Diffraction Grid](#ramjet-diffraction-grid) | RT |
 | [Rangefinder](#rangefinder) | RT |
 | [Recoil Baffling](#recoil-baffling) | DW, BC |
 | [Red Dot Laser Sight](#red-dot-laser-sight) | DH1, DH2, RT, DW, BC, OW |
-| [Reinforced](#reinforced) | DH2 |
-| [Sacred Inscriptions](#sacred-inscriptions) | DH2 |
+| [Reduced Weight](#reduced-weight) | DH1 |
+| [Reinforced](#reinforced) | DH1, DH2 |
+| [Sacred Inscriptions](#sacred-inscriptions) | DH1, DH2 |
+| [Sawn-Off](#sawn-off) | DH1 |
 | [Scavenged](#scavenged) | BC |
+| [Shootier](#shootier) | DH1 |
 | [Silencer](#silencer) | DH1, DH2, RT, DW, BC, OW |
 | [Single Shot](#single-shot) | BC |
 | [Slow Recharge](#slow-recharge) | BC |
@@ -104,14 +126,17 @@ sources:
 | [Starflare Vents](#starflare-vents) | RT |
 | [Storm Field](#storm-field) | BC |
 | [Suspensor](#suspensor) | DH2, RT, BC, OW |
+| [Suspensor Unit](#suspensor-unit) | DH1 |
 | [Symbol of Sanctity](#symbol-of-sanctity) | OW |
 | [Targeter](#targeter) | DH1, DH2, OW |
 | [Telescopic Sight](#telescopic-sight) | DH1, DH2, RT, DW, BC, OW |
 | [Tox Dispenser](#tox-dispenser) | DH2, RT, OW |
+| [Trigger Adjustment](#trigger-adjustment) | DH1 |
 | [Tripod and Bipod](#tripod-and-bipod) | DH1, OW |
 | [Tripod/Bipod](#tripod-bipod) | DH2 |
 | [Truesilver Gilding](#truesilver-gilding) | DH2 |
 | [Truesilver Weaving](#truesilver-weaving) | DH2 |
+| [Underslung Grenade Launcher](#underslung-grenade-launcher) | DH1 |
 | [Venom Drip](#venom-drip) | BC |
 | [Vox-Operated](#vox-operated) | DH2, RT, DW, OW |
 | [Warpleech Canister](#warpleech-canister) | DH2 |
@@ -141,6 +166,34 @@ Due to poor design or an erratic rate of fire, the weapon uses up more ammunitio
 
 _Source: BC Core Rulebook, p. 172_
 
+## Anbaric Claw
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 148 | fan | Extremely Rare |
+
+### Description
+
+A defensive system mounted on high priority vehicles, the Anbaric Claw offers an added layer of defense against enemy assaults. As a Reaction, the Driver may trigger the Anbaric Claw when subject to the Charge action or attacked in Melee. The claw discharges a storm of energy, inflicting a single hit on all enemies within 2m, dealing 2d10+3E Pen 6 with the Shocking and Haywire qualities.
+
+_Source: RT The Fringe is Yours, p. 148 (fan)_
+
+## Armored Ceramite
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 148 | fan | Rare |
+
+### Description
+
+Additional ceramite plates allow a vehicle to survive blasts of intense heat and radiation. Vehicles with Armored Ceramite ignore the Melta Quality from Melta weapons.
+
+_Source: RT The Fringe is Yours, p. 148 (fan)_
+
 ## Astartes Melee Attachment (Chain)
 
 | Source | Page | Authority | Wt | Req | Renown |
@@ -164,6 +217,20 @@ _Source: DW Core Rulebook, p. 157 (described under “Astartes Melee Attachment�
 The value of a bayonet or similar combat attachment on a ranged weapon is unquestioned, giving the wielder versatility to deal with enemies close-up without having to change weapons. However, the common spear-like attachments made for normal human weapons would be an insult to both a Space Marine and his weapon. The Adeptus Astartes utilize fine, mono-edged blades and whirring chain attachments that are almost as effective in melee combat as a dedicated sword. Melee attachments are available that allow the weapon to count as either a Combat Knife or a Chainsword in close combat, although in the latter case it lacks the Balanced Quality. Upgrades: Any Basic ranged weapon
 
 _Source: DW Core Rulebook, p. 157 (described under “Astartes Melee Attachment”)_
+
+## Auxiliary Drive
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 148 | fan | Rare |
+
+### Description
+
+Some vehicles contain extra drive motors in the event of malfunction or difficult terrain. Tech Use tests to repair this vehicle gain a +20 bonus. When attempting to specifically restore a Drive Damaged result, the Tech Use test is considered two steps easier in addition.
+
+_Source: RT The Fringe is Yours, p. 148 (fan)_
 
 ## Auxiliary Grenade Launcher
 
@@ -220,6 +287,21 @@ The weapons conventional magazine has been removed and replaced with a belt feed
 
 _Source: BC Core Rulebook, p. 170_
 
+## Blasta
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
+
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 40k Ammunitions and Upgrades | 2 | fan | 2 kg | 50 Teef | Very Rare |
+| DH1 40k Weapons and Ammo Descriptions | 5 | fan | — | — | — |
+
+### Description
+
+An Orky upgrade that increases a weapons AP by 2 and gives it the Overheats special rule.
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 5 (fan)_
+
 ## Blessed Edge
 
 | Source | Page | Authority | Wt | Availability |
@@ -243,6 +325,20 @@ _Source: RT faithandcoin, p. 92_
 One attempt to compensate for the dangers of plasma weaponry (or other weapons that overheat or overload), socalled “calamity vents” are emergency purge vents designed to direct the superheated exhaust away from the firer. They have never become widely popular, as their new and somewhat inferior design interferes with the ancient and superior workings of certain weapons, such as plasma weaponry (sometimes with disastrous results). If a weapon with a Calamity Vent overheats and the bearer chooses not to drop it, roll 1d10. On a 4 or higher, the vent operates as designed. The bearer takes no damage, and the weapon does not need to spend a round cooling. On a 3 or lower, however, the bearer counts as being hit with a shot from the weapon in his body, as the vent misdirects the backblast. Unlike regular overheating, this hit has a Pen equal to the Pen of the weapon, not 0. The weapon still does not need to spend a round cooling. This may be equipped to any weapon with the Overheat Quality.
 
 _Source: RT intothestorm, p. 128_
+
+## Carbine
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
+| Source | Page | Authority |
+|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 60 | fan |
+
+### Description
+
+Some Guardsmen prefer a lighter, more manoeuvrable weapon than a rifle, while also requiring more stability than a pistol can offer. With the addition of a stock and possibly some additional modifications, a pistol weapon can be effectively turned into a carbine. A weapon with this customisation changes its type to Basic and increases its Range by half. Applies to: Any Pistol weapon.
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 60 (fan)_
 
 ## Censer Attachment
 
@@ -268,6 +364,21 @@ Many Imperial Guard regiments are trained to affix their standard issue combat k
 
 _Source: OW Hammer of The Emperor, p. 122_
 
+## Combi-Weapon
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
+
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 40k Ammunitions and Upgrades | 2 | fan | Special | 200 | Scarce |
+| DH1 40k Weapons and Ammo Descriptions (as “Combi Weapons”) | 5 | fan | — | — | — |
+
+### Description
+
+Made by bolting a modified version of a weapon to another, a combi-weapon is a one-shot unit designed to increase the variety of firepower at the users disposal. Choose any basic ranged weapon and halve the price, as well as the weight. Increase the cost of the primary weapon by this number plus 200, and add the halved weight to the primary weapons overall weight. The combi-weapon is treated as a single-shot version of the original, with ammo costing half that of normal (if based on thrones per clip) or remains the same (if based on thrones per shot). Used With: Autogun, Lasgun, Lascarbine, Hellgun, Bolter
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 5 (fan)_
+
 ## Compact
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -276,6 +387,7 @@ _Source: OW Hammer of The Emperor, p. 122_
 | RT Core Rulebook | 134 | official | x1/2 | — | Average |
 | OW Core Rulebook | 189 | official | x1/2 | — | Average |
 | DH2 Core Rulebook | 165 | official | x1/2 | — | Average |
+| DH1 40k Ammunitions and Upgrades | 2 | fan | x1/2 | 50 | Average |
 
 ### Description
 
@@ -342,6 +454,7 @@ _Source: BC Core Rulebook, p. 172_
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
 | DH2 Core Rulebook | 165 | official | — | Rare |
+| DH1 Humanity's Shield (5-6-17) | 60 | fan | — | — |
 
 ### Description
 
@@ -349,17 +462,26 @@ Though minor, altering the weapon’s grip to perfectly match its owner’s hand
 
 _Source: DH2 Core Rulebook, p. 163_
 
+#### Dark Heresy (1st ed.) – Humanity's Shield (5-6-17) (fan)
+
+The weapon’s hilt, under-barrel grip, or handle is modified to better fit the character’s hands. The grip might be textured, changed in size, or grooves might be added that align perfectly with the character’s fingers. As a consequence of these changes, the character for whom the customisation was performed receives a +5 to Ballistic Skill or Weapon Skill when wielding the weapon. Any other character wielding the weapon receives a –5 penalty, as the weapon feels slightly out of alignment when they attempt to use it. Applies to: Any weapon.
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 60 (fan)_
+
 ## Deactivated Safety Features
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
 | DH2 Core Rulebook | 165 | official | — | Rare |
+| DH1 Humanity's Shield (5-6-17) (as “Deactivate Safety Features”) | 60 | fan | — | — |
 
 ### Description
 
 The weapon has been modified so that its volatile nature is always at the forefront, and is always ready to be fired or wielded in an instant. When using a Ready action to prepare a weapon with this modification, a character may Ready another weapon or draw another item as part of the same action. However, any time a character who is carrying a weapon with this modification suffers four or more degrees of failure on a Movement skill test, this weapon fires, activates, or cuts itself free as a result of the jostling. Upgrades: Any weapon.
 
 _Source: DH2 Core Rulebook, p. 163_
+
+Same text in: DH1 Humanity's Shield (5-6-17) p. 60 (fan).
 
 ## Deathwatch Suspensor
 
@@ -421,6 +543,48 @@ Double-ended ammunition clips designed to shorten reloading time. Users simply f
 
 _Source: DH1 The Inquisitor's Handbook, p. 179 (described under “Duplus Ammo Clips”)_
 
+## Explorator Adaptions
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 148 | fan | Very Rare |
+
+### Description
+
+By hermetically sealing the vehicle, it can operate in a wide variety of battlefield and exotic conditions. The vehicle has a PR20 defensive “field” against weapons with the Blast, Spray, or Flame Quality. This field, being a representation of sealed spaces, does not overload. The vehicle is capable of operating in the void or lack of atmosphere, containing 6 hours of air. The crew and passengers are protected from toxic gas or other environmental effects. The vehicle treats all terrain as open terrain. However, the vehicle is incapable of mounting sponsons.
+
+_Source: RT The Fringe is Yours, p. 148 (fan)_
+
+## Explorator Augury Web
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 148 | fan | Near Unique |
+
+### Description
+
+A set of augurs built into a number of Mechanicum vehicles, most predate the Imperium itself, which makes their use rare and preservation important. Attendant Techpriests can uses them to scan enemy positions and coordinate allies. The Explorator Augury Web allows the vehicle to move up to double its Tactical Speed as a free action before initiative is rolled in an encounter. The vehicle moves normally afterwards. It may function in two modes, switched by the driver as a Half Action. In Relay Mode, any character using this equipment also gains a +20 to Command Skill tests and may reroll any failed Command Skill tests. The character may use his Command skill to affect a number of squads, units, or other teams equal to his Fellowship bonus. This effect combines with Fellowship-based Talents such as Iron Discipline, Master Orator, and the like. In Disruption mode, any enemy within 5km suffers a -20 to Command tests, and must reroll successful Command tests. This upgrade may only be mounted on the Macrocarid Explorator, and reduces its transport capacity to 8 Armsmen and supporting gear.
+
+_Source: RT The Fringe is Yours, p. 148 (fan)_
+
+## Extended Barrel
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
+| Source | Page | Authority |
+|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 60 | fan |
+
+### Description
+
+While the Departmento Munitorum issues long-lases and sniper rifles to dedicated snipers, some Guardsmen take it upon themselves to modify their weapons to better utilise their skill as a marksman. Often, this is most readily achieved with components from a similar or identical weapon, either scavenged from the field or “borrowed” from the quartermaster. A weapon with an extended barrel increases its Range and weight by half. Applies to: Las, Solid Projectile, or Bolt weapon.
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 60 (fan)_
+
 ## Extended Magazine
 
 | Source | Page | Authority | Can Upgrade | Wt | Availability |
@@ -454,6 +618,7 @@ _Source: DH2 Core Rulebook, p. 164_
 | DH1 Core Rulebook | 142 | official | +1 kg | 35 | Common |
 | OW Core Rulebook | 189 | official | +1kg | — | Common |
 | DH2 Core Rulebook | 165 | official | +1kg | — | Common |
+| DH1 40k Ammunitions and Upgrades | 2 | fan | +1kg | 35 | Common |
 
 ### Description
 
@@ -487,6 +652,7 @@ _Source: RT intothestorm, p. 128_
 |---|---|---|---|---|---|
 | DH1 Core Rulebook | 142 | official | ×1/3 | 25 | Plentiful |
 | OW Core Rulebook | 189 | official | x1/3 | — | Common |
+| DH1 40k Ammunitions and Upgrades | 2 | fan | x1/3 | 25 | Plentiful |
 
 ### Description
 
@@ -529,6 +695,7 @@ _Source: BC Core Rulebook, p. 172_
 | DW Core Rulebook | 158 | official | — | +1 | — | — | 2 | – |
 | BC Core Rulebook | 170 | official | Any Weapon with a clip size of 2+ and the ability to take multiple ammo types | — | — | — | — | — |
 | DH2 Core Rulebook | 165 | official | — | +1kg | — | Rare | — | — |
+| DH1 40k Ammunitions and Upgrades | 2 | fan | — | +.5kg | 25 | Scarce | — | — |
 
 ### Description
 
@@ -561,12 +728,19 @@ _Source: DH2 Core Rulebook, p. 164_
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
 | DH2 Core Rulebook | 165 | official | — | Rare |
+| DH1 Humanity's Shield (5-6-17) | 61 | fan | — | — |
 
 ### Description
 
 The weapon’s internal mechanisms have been thoroughly lubricated and carefully maintained down to the finest detail. When the character uses the weapon as part of a successful Semi-Auto Burst action, he counts as scoring one additional degree of success for purposes of determining the number of rounds that hit the target. Weapons with this customisation are trickier to load, as the ammunition feed must be more carefully engaged, and so reload time is increased by an additional Half Action. Upgrades: Any ranged weapon capable of Semi-Automatic fire.
 
 _Source: DH2 Core Rulebook, p. 164_
+
+#### Dark Heresy (1st ed.) – Humanity's Shield (5-6-17) (fan)
+
+The weapon’s internal mechanisms have been thoroughly lubricated and carefully maintained down to the finest detail. When the character uses the weapon as part of a Semi-Auto Burst Action, he counts as scoring one additional Degree of Success than actually rolled for purposes of determining the number of rounds that hit the target. Note that this modifier does not affect whether the initial attack hits the target, only whether additional rounds strike home. Weapons with this customisation are trickier to load as the ammunition feed must be more carefully engaged. Reload time is increased by an additional Half Action. Applies to: Any ranged weapon capable of Semi-Automatic fire.
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 61 (fan)_
 
 ## Forearm Weapon Mounting
 
@@ -654,6 +828,20 @@ _Source: OW Hammer of The Emperor, p. 122_
 
 _No description in source._
 
+## Home Materials
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
+| Source | Page | Authority |
+|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 61 | fan |
+
+### Description
+
+Some of the weapon’s components— typically stock, grip, hilt, or shaft—is constructed of materials manufactured or grown upon his regiment’s home planet. This serves as a powerful reminder of the Guardsman’s home and a constant reminder of his duty to serve and protect the Imperium of Man. Characters who wield a weapon that features this modification receive a +5 bonus to any Fear Test. Applies to: Any weapon.
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 61 (fan)_
+
 ## Homemade Rounds
 
 | Source | Page | Authority | Can Upgrade |
@@ -714,6 +902,21 @@ The gun’s spirit rebels against those who attempt to wield it, save for its on
 
 _Source: RT hostileacquisitions, p. 58 (described under “Loyalty Spirit”)_
 
+## M40 Targeting System
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
+
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 40k Ammunitions and Upgrades | 2 | fan | 1 kg | 1,000 | Very Rare |
+| DH1 40k Weapons and Ammo Descriptions | 5 | fan | — | — | — |
+
+### Description
+
+The M40 Targeting System with autosense link is a bolter-use system often employed by the Deathwatch Kill-teams of the Ordo Xenos. When equipped, a Bolter gains the Accurate trait and ignores penalties for long and extreme range as long as the shooter takes a full round action to aim. Used With: Boltgun
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 5 (fan)_
+
 ## Mag-lock Holster/Scabbard
 
 | Source | Page | Authority | Can Upgrade |
@@ -738,6 +941,20 @@ Thanks to technologies no longer commonplace on such small devices, these projec
 
 _Source: RT hostileacquisitions, p. 58_
 
+## Manual Operation
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
+| Source | Page | Authority |
+|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 61 | fan |
+
+### Description
+
+Expert marksmen sometimes disdain the use of automatic weapons, believing that a single, well-placed shot is far preferable. As a result of this thinking, some veterans modify their weapons to fire only single shots. While this may partially be for simple bragging rights, such modifications do reduce the wear on the weapon, maintaining its efficiency over longer periods of time. A weapon with this customisation changes its fire mode to S/–/– and gains the Reliable Quality, or loses the Unreliable Quality, if it had it. Applies to: Any Solid Projectile or Bolt weapon capable of Semi-Auto or Full Auto fire.
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 61 (fan)_
+
 ## Melee Attachment
 
 | Source | Page | Authority | Can Upgrade | Wt | Cost | Availability |
@@ -747,6 +964,7 @@ _Source: RT hostileacquisitions, p. 58_
 | BC Core Rulebook | 170 | official | Any Basic weapon | — | — | — |
 | OW Core Rulebook | 189 | official | — | +2kg | — | Plentiful |
 | DH2 Core Rulebook | 165 | official | — | +2kg | — | Plentiful |
+| DH1 40k Ammunitions and Upgrades | 2 | fan | — | +2kg | 25 | Plentiful |
 
 ### Description
 
@@ -785,12 +1003,19 @@ _Source: RT hostileacquisitions, p. 59_
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
 | DH2 Core Rulebook | 165 | official | — | Scarce |
+| DH1 Humanity's Shield (5-6-17) | 61 | fan | — | — |
 
 ### Description
 
 When the character holds a weapon with a modified stock up to aim, its contours perfectly align to his form. As the character takes aim with the weapon, it feels like a natural extension of his arms. When a character takes an Aim action with weapons modified in this way, he receives an additional +2 bonus on a Half Action or an additional +4 bonus for a Full Action. This customisation is compatible with any other devices that modify Aim actions. It is most commonly applied to the stock of a Basic ranged weapon, but comparable changes can be made to virtually any weapon. Upgrades: Any weapon.
 
 _Source: DH2 Core Rulebook, p. 164_
+
+#### Dark Heresy (1st ed.) – Humanity's Shield (5-6-17) (fan)
+
+When the character holds a weapon with a modified stock up to aim, its contours perfectly align with his shoulder and cheek. The weapon fits his body perfectly and there is no moment of hesitation. As the character takes aim with the weapon, it feels like a natural extension of his body. When a character takes an Aim Action with weapons modified in this way, he receives an additional +2 bonus on a Half Action or an additional +4 bonus for a Full Action. This customisation is compatible with any other devices that modify Aim Actions. This customisation is most commonly applied to the stock of a Basic ranged weapon, but comparable changes may be made to virtually any weapon. Applies to: Any weapon.
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 61 (fan)_
 
 ## Mono
 
@@ -801,6 +1026,7 @@ _Source: DH2 Core Rulebook, p. 164_
 | BC Core Rulebook | 170 | official | Any Melee weapon | — | — | — |
 | OW Core Rulebook | 189 | official | — | +0kg | — | Scarce |
 | DH2 Core Rulebook | 165 | official | — | +0kg | — | Scarce |
+| DH1 40k Ammunitions and Upgrades | 2 | fan | — | 0 kg | 40 | Scarce |
 
 ### Description
 
@@ -843,6 +1069,21 @@ _Source: DH2 Core Rulebook, p. 164_
 A mono-sight consists of an augmetic monocle connected by a thick cable to a pict-thief attached in place of a weapon’s sight. This device allows a warrior to fire his weapon without exposing himself to enemy fire, using the pict-thief to aim from the weapon’s perspective. A character using a mono-sight may aim and fire at a target that he cannot directly see with his own eyes by using the pict-thief. It requires at least a half action Aim in order to benefit from this sight. Upgrades: Any Basic-class Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A monosight counts as a sight and a gun can only have one sight.
 
 _Source: RT hostileacquisitions, p. 59_
+
+## More Dakka
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
+
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 40k Ammunitions and Upgrades | 2 | fan | + x1/2 weapon wgt | 50 Teef | Rare |
+| DH1 40k Weapons and Ammo Descriptions | 5 | fan | — | — | — |
+
+### Description
+
+An Orky upgrade that adds +1 to the number of Semi-Auto shots a weapon can fire, even if it could not fire Semi-Auto before. It adds +2 to the number of Full-Auto shots a weapon can fire, but only if the weapon had full auto before.
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 5 (fan)_
 
 ## Motion Predictor
 
@@ -912,6 +1153,7 @@ Same text in: OW Core Rulebook p. 190; DH2 Core Rulebook p. 164.
 | DH1 Core Rulebook | 142 | official | +0.5 kg | 15 | Common |
 | RT Core Rulebook | 134 | official | +0.5 kg | — | Common |
 | OW Core Rulebook | 189 | official | +0.5kg | — | Common |
+| DH1 40k Ammunitions and Upgrades | 2 | fan | +5kg | 15 | Common |
 
 ### Description
 
@@ -1009,6 +1251,21 @@ This modified handle is designed for smoother usage, and allows the weapon to be
 
 _Source: DH2 Core Rulebook, p. 165_
 
+## Power Bayonet
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
+
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 40k Ammunitions and Upgrades | 2 | fan | 3 kg | 2,000 | Very Rare |
+| DH1 40k Weapons and Ammo Descriptions | 5 | fan | — | — | — |
+
+### Description
+
+A lucky few Ogryn who prove themselves on the battlefield may receive a special power bayonet for their massive ripper gun, greatly increasing it's effectiveness in melee combat. A Ripper Gun with this addition deals 1d10+4 energy damage and has an armor penetration of 6 in melee combat. Used With: Ripper Gun
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 5 (fan)_
+
 ## Preysense Sight
 
 | Source | Page | Authority | Wt | Availability | Req | Renown |
@@ -1064,12 +1321,33 @@ _Source: RT hostileacquisitions, p. 59_
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
 | DH2 Core Rulebook | 165 | official | — | Rare |
+| DH1 Humanity's Shield (5-6-17) | 61 | fan | — | — |
 
 ### Description
 
 This customisation can encompass blessed lubricant oils, extra clips mounted along the stock, revered ejection springs recovered from ancient weapons, and more, all designed to create more time shooting and less time reloading. The weapon’s reload time is reduced by a Half Action, down to a minimum of a Half Action. For example, a weapon that normally took 2 Full Actions to reload can be reloaded with one Full Action and one Half Action. Upgrades: Any ranged weapon.
 
 _Source: DH2 Core Rulebook, p. 165_
+
+#### Dark Heresy (1st ed.) – Humanity's Shield (5-6-17) (fan)
+
+The mechanism for removing a magazine is carefully modified so that it may be ejected forcibly and rapidly, reducing the amount of time required for inserting fresh ammunition. The mechanism could be more thoroughly lubricated, might have springs or magnets installed, or might use some more sophisticated system. As a consequence of these changes, the weapon’s Reload time is reduced by a Half Action, down to a minimum of a Half Action. For example, a weapon that normally took 2 Full Actions to reload can be reloaded with one Full and one Half Action. Applies to: Any ranged weapon.
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 61 (fan)_
+
+## Ramjet Diffraction Grid
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
+
+| Source | Page | Authority | Availability |
+|---|---|---|---|
+| RT The Fringe is Yours | 148 | fan | Near Unique |
+
+### Description
+
+The Ramjet Diffraction Grid uses the same principles of a Flare Shield to weaken enemy attacks before they reach the vehicle’s armor. Enemy ranged attacks against the vehicle’s Side and Rear facings roll one less damage die for damage. Enemy ranged attacks with the Blast or Spray rule are reduced by a further damage die. For example, a Lascannon shot against a Flare Shield would be reduced from 5d10+10 Pen 10 to 4d10+10 Pen 10. This has no effect on attacks made in melee, point blank explosives such as melta bombs, Haywire attacks, or extremely powerful destroyer weapons such as the Volcano Cannon. This may only be applied to Flyers and Spacecraft.
+
+_Source: RT The Fringe is Yours, p. 149 (fan)_
 
 ## Rangefinder
 
@@ -1112,6 +1390,7 @@ _Source: BC Core Rulebook, p. 171_
 | BC Core Rulebook | 170 | official | Any Pistol or Basic weapon | — | — | — | — | — |
 | OW Core Rulebook | 189 | official | — | +0.5kg | — | Scarce | — | — |
 | DH2 Core Rulebook | 165 | official | — | +0.5kg | — | Scarce | — | — |
+| DH1 40k Ammunitions and Upgrades | 2 | fan | — | +.5kg | 50 | Scarce | — | — |
 
 ### Description
 
@@ -1139,11 +1418,26 @@ This small, crimson laser sight is common on many guns, where it aids in both ta
 
 _Source: DH2 Core Rulebook, p. 165_
 
+## Reduced Weight
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
+| Source | Page | Authority |
+|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 61 | fan |
+
+### Description
+
+This customisation involves shaving off excess parts, boring holes through non-structural solid features, and generally replacing as many parts of the weapon as possible with alternative components made of lighter weight materials. In some cases, these materials can be obtained from the stores of other regiments, while in others, they must be fabricated from whatever materials are available on the base. Regardless of how the changes are implemented, weapons that undergo this customisation decrease their weight by 20%, or a minimum of a 0.5 kg loss. However, the resulting weapon is substantially more fragile. If it is used in melee—either as intended or as an improvised weapon—it may crumple under an impact. Any unmodified roll of 90–100 results in the weapon shattering and becoming irreparably damaged. Applies to: Any weapon.
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 61 (fan)_
+
 ## Reinforced
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
 | DH2 Core Rulebook | 165 | official | +20% | Scarce |
+| DH1 Humanity's Shield (5-6-17) | 62 | fan | — | — |
 
 ### Description
 
@@ -1151,17 +1445,44 @@ Most combat veterans know that no matter their ranged skill, there are always oc
 
 _Source: DH2 Core Rulebook, p. 165_
 
+#### Dark Heresy (1st ed.) – Humanity's Shield (5-6-17) (fan)
+
+Additional support brackets are affixed to the weapon so that it can better handle the stresses of battlefield abuse. These brackets could be scavenged from other equipment, custom fabricated from alternative components, or simply be from alternative patterns of comparable weapons. With the additional reinforcement, the weapon is better suited to melee combat. If the customised arm is a ranged weapon, it receives an additional +1 bonus to Damage when used as an improvised weapon. If the base item is a Melee weapon, when parried by a weapon with a power field, its chance of destruction is reduced to 60%. In any case, the weapon’s weight is increased by 20%. Applies to: Any weapon.
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 62 (fan)_
+
 ## Sacred Inscriptions
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
 | DH2 Core Rulebook | 165 | official | — | Scarce |
+| DH1 Humanity's Shield (5-6-17) (as “Sacred Inscription”) | 62 | fan | — | — |
 
 ### Description
 
 The character inscribes a sacred script from the Imperial Creed upon the weapon. These inscriptions are generally etched into the weapon’s surface and might be lavishly illuminated with valuable metals, jewels, and embedded relics, medals, or talismans from members of the Ecclesiarchy. The constant reminder of his faith serves to instil additional courage in the weapon’s wielder when his courage is tested. A character who possesses one or more weapons with this modification gains a +10 bonus to Pinning tests. Upgrades: Any weapon.
 
 _Source: DH2 Core Rulebook, p. 165_
+
+#### Dark Heresy (1st ed.) – Humanity's Shield (5-6-17) (fan)
+
+The character inscribes a sacred script from the Imperial Creed upon the weapon. These inscriptions are generally etched into the weapon’s surface and might be lavishly illuminated with valuable metals, jewels, and embedded relics, medals, or talismans from members of the Ecclesiarchy. Characters who wield these weapons are held in high regard by any priests or missionaries with whom they work but are also held to the highest standards by these same individuals. The constant reminder of their faith serves to instil additional courage in the weapon’s wielder when his faith is tested. The weapon provides a +10 bonus to any Pinning Test. Applies to: Any weapon.
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 62 (fan)_
+
+## Sawn-Off
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
+| Source | Page | Authority |
+|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 62 | fan |
+
+### Description
+
+While most often applied to shotguns, other weapons are sometimes cut down. Though this modification results in a slight reduction in range and power, sawn-off weapons are lighter and more easily manoeuvrable, making them desirable for city fighting or boarding actions, where soldiers must be able to move through narrow doors or other openings, while keeping their weapon ready. Sawn-off weapons are also easier to conceal, a trait which, while desirable for hive gangers and other criminals, can also come in handy for a Guardsman attempting to hide his unsanctioned firearm during inspection. A sawn-off weapon reduces its range and weight by one quarter and inflicts an additional +2 Damage when fired at Short Range or closer. Applies to: Any shotgun or autogun.
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 62 (fan)_
 
 ## Scavenged
 
@@ -1175,6 +1496,21 @@ In the Vortex, bone-pickers constantly scavenge the endless fields of war for we
 
 _Source: BC Core Rulebook, p. 172_
 
+## Shootier
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
+
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 40k Ammunitions and Upgrades | 2 | fan | 1 kg | 50 Teef | Rare |
+| DH1 40k Weapons and Ammo Descriptions | 5 | fan | — | — | — |
+
+### Description
+
+An orky upgrade that adds +1 to the damage roll of a weapon
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 5 (fan)_
+
 ## Silencer
 
 | Source | Page | Authority | Can Upgrade | Wt | Cost | Availability | Req | Renown |
@@ -1185,6 +1521,7 @@ _Source: BC Core Rulebook, p. 172_
 | BC Core Rulebook | 170 | official | Any Pistol or Basic weapon | — | — | — | — | — |
 | OW Core Rulebook | 189 | official | — | +0.5kg | — | Plentiful | — | — |
 | DH2 Core Rulebook | 165 | official | — | +0.5kg | — | Plentiful | — | — |
+| DH1 40k Ammunitions and Upgrades | 2 | fan | — | +.5kg | 10 | Plentiful | — | — |
 
 ### Description
 
@@ -1331,6 +1668,21 @@ Suspensors are similar to the grav plating on voidships, but instead act to ligh
 
 _Source: DH2 Core Rulebook, p. 165_
 
+## Suspensor Unit
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
+
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 40k Ammunitions and Upgrades | 2 | fan | 5 kg | 1,000 | Very Rare |
+| DH1 40k Weapons and Ammo Descriptions | 6 | fan | — | — | — |
+
+### Description
+
+Used by Deathwatch Kill-teams to provide advancing firepower, a Suspensor Unit is a large harness which allows certain heavy weapons to be fired more effectively on the move. The weapons weight is halved for encumbrance and may be fired without bracing, but the weapons range is also halved. Additionally, the weapon gains the inaccurate trait. Ammo is also quadrupled, due to backpack feed. Used With: Heavy Bolter, Plasma Cannon
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
+
 ## Symbol of Sanctity
 
 | Source | Page | Authority | Wt | Availability |
@@ -1350,6 +1702,8 @@ _Source: OW Hammer of The Emperor, p. 123_
 | DH1 The Inquisitor's Handbook | 180 | official | +1.5kg | 2,250 | Rare |
 | OW Core Rulebook | 189 | official | +1.5kg | — | Rare |
 | DH2 Core Rulebook | 165 | official | +1.5kg | — | Rare |
+| DH1 40k Ammunitions and Upgrades | 2 | fan | 2.5 kg | 250 | Scarce |
+| DH1 40k Weapons and Ammo Descriptions | 6 | fan | — | — | — |
 
 ### Description
 
@@ -1369,6 +1723,12 @@ Heavy and precious, targeters are highly valuable devices that use a combination
 
 _Source: DH2 Core Rulebook, p. 166_
 
+#### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
+
+Designed for use with the recoil-less series of las weapons, the Targeter assists in acquiring and locking onto enemies, making them easier to hit as a result. The system links with the weapon as well as a head-mounted piece, granting any weapon equipped with one the accurate trait. Used With: Lasgun, Lascarbine, Laspistol, Lascannon, Hellgun, Hellpistol
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
+
 ## Telescopic Sight
 
 | Source | Page | Authority | Can Upgrade | Wt | Cost | Availability | Req | Renown |
@@ -1379,6 +1739,7 @@ _Source: DH2 Core Rulebook, p. 166_
 | BC Core Rulebook | 170 | official | Any ranged weapon | — | — | — | — | — |
 | OW Core Rulebook | 189 | official | — | +1kg | — | Average | — | — |
 | DH2 Core Rulebook | 165 | official | — | +1kg | — | Average | — | — |
+| DH1 40k Ammunitions and Upgrades | 2 | fan | — | +1kg | 35 | Average | — | — |
 
 ### Description
 
@@ -1427,6 +1788,20 @@ Same text in: OW Core Rulebook p. 190.
 The custom of lining a blade with deadly toxins has been with humanity since the dawn of recorded time. Although smearing a poison on the blade has the advantage of simplicity, technology has since provided a better solution. A series of micro-dispensers allow a wielder to coat his weapon with poisons by simply pushing a button. As a Free Action, a character with a weapon equipped with a tox dispenser may cause his weapon to gain the Toxic (2) quality for one round. A tox dispenser can be used 10 times before requiring refilling; no Requisition test in needed as long as the character is in a location the ingredients would be available. Upgrades: Any Low-Tech or Chain melee weapon.
 
 _Source: DH2 Core Rulebook, p. 166_
+
+## Trigger Adjustment
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Humanity's Shield (5-6-17).
+
+| Source | Page | Authority |
+|---|---|---|
+| DH1 Humanity's Shield (5-6-17) | 62 | fan |
+
+### Description
+
+Through precise adjustments, the weapon is modified so that its trigger pull better fits with the length of the character’s fingers and the way they grip the weapon. This is a very precise adjustment that requires careful workmanship to not disrupt the firing mechanism, safety features, and the travel length of the trigger. When wielding a weapon with a finely adjusted trigger, the character is able to aim the weapon and snap off the first shot much more quickly. During the first Round of combat, a character wielding a weapon with this modification receives a +1 bonus to Initiative. However, due to the variation, if any other individual uses the weapon, he suffers a –5 penalty to Ballistic Skill Tests made with it. Applies to: Any ranged weapon.
+
+_Source: DH1 Humanity's Shield (5-6-17), p. 62 (fan)_
 
 ## Tripod and Bipod
 
@@ -1482,6 +1857,21 @@ _Source: DH2 Enemies Beyond, p. 46_
 More costly and time-consuming than the more traditional uses for Truesilver, some artisans thread tiny strands of Truesilver across the surface of bullets, quarrels, and even some explosives. The amount used is insignificant, but the effects on the daemonic can be quite dramatic. Effect: Truesilver weaving does not upgrade the weapon, but the ammunition the weapon uses. The modification requires a skilled artisan and upgrades one clip at a time. Whenever a target with the Daemonic trait attempts to Dodge an attack made with a weapon using ammunition upgraded with Truesilver weaving, the target suffers a penalty to the Dodge test equal to 5 times the attacker’s Willpower bonus. Used With: Any Launcher, Low-Tech, or Solid Projectile ranged weapon.
 
 _Source: DH2 Enemies Beyond, p. 46_
+
+## Underslung Grenade Launcher
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
+
+| Source | Page | Authority | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 40k Ammunitions and Upgrades | 2 | fan | 1 kg | 200 | Scarce |
+| DH1 40k Weapons and Ammo Descriptions | 6 | fan | — | — | — |
+
+### Description
+
+Made for use with various rifles and carbines, the Grenade Launcher is a single-shot weapon which fires the same grenades as a standard grenade launcher. Treat the underslung grenade launcher as a grenade launcher with a clip size of 1. Used With: Autogun, Lasgun, Lascarbine, Hellgun, Pulse Carbine, Bolter
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
 
 ## Venom Drip
 

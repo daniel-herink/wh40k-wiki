@@ -1,0 +1,2126 @@
+{
+ "source_path": "Dark Heresy - First Edition/Fan-made/40K Wepons Compilation.pdf",
+ "slug": "dh1-40k-wepons-compilation",
+ "line": "dh1",
+ "tables": [
+  {
+   "page": 1,
+   "kind": "weapon-ranged",
+   "title": "Las Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Hellgun",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/3/-",
+      "Dam": "1d10+3 E",
+      "Pen": "4",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "–",
+      "Wt": "6kg",
+      "Cost": "400",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hellpistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+2 E",
+      "Pen": "4",
+      "Clip": "39",
+      "Rld": "Full",
+      "Special": "–",
+      "Wt": "4kg",
+      "Cost": "150",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Las Carbine",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/2/-",
+      "Dam": "1d10+2 E",
+      "Pen": "0",
+      "Clip": "40",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "3kg",
+      "Cost": "75",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Las Gun",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/3/-",
+      "Dam": "1d10+3 E",
+      "Pen": "0",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "4kg",
+      "Cost": "75",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Las Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+2 E",
+      "Pen": "0",
+      "Clip": "30",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "1.5kg",
+      "Cost": "50",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Long Las",
+      "Class": "Basic",
+      "Range": "150m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+3 E",
+      "Pen": "1",
+      "Clip": "40",
+      "Rld": "Full",
+      "Special": "Accurate,Reliable",
+      "Wt": "4.5kg",
+      "Cost": "100",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "MP Lascannon",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/-/-",
+      "Dam": "5d10+10 E",
+      "Pen": "10",
+      "Clip": "5",
+      "Rld": "2 Full",
+      "Special": "–",
+      "Wt": "55kg",
+      "Cost": "5000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Multilaser",
+      "Class": "Heavy",
+      "Range": "120m",
+      "RoF": "-/-/10",
+      "Dam": "2d10+2 E",
+      "Pen": "2",
+      "Clip": "60",
+      "Rld": "2 Full",
+      "Special": "–",
+      "Wt": "40kg",
+      "Cost": "2000",
+      "Availability": "Scarce"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 1,
+   "kind": "weapon-ranged",
+   "title": "Solid Projectile Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Mode",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Autocannon",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "180m",
+      "RoF": "-/-/6",
+      "Dam": "2D10+6 I",
+      "Pen": "5",
+      "Clip": "120",
+      "Rld": "3 Full",
+      "Special": "–",
+      "Wt": "45kg",
+      "Cost": "3000",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Autogun",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/3/10",
+      "Dam": "1d10+3 I",
+      "Pen": "0",
+      "Clip": "30",
+      "Rld": "Full",
+      "Special": "–",
+      "Wt": "3.5kg",
+      "Cost": "100",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Autopistol",
+      "Mode": "–",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/-/6",
+      "Dam": "1d10+2 I",
+      "Pen": "0",
+      "Clip": "18",
+      "Rld": "Full",
+      "Special": "–",
+      "Wt": "2.5kg",
+      "Cost": "75",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hand Cannon",
+      "Mode": "–",
+      "Class": "Pistol",
+      "Range": "35m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+4 I",
+      "Pen": "2",
+      "Clip": "5",
+      "Rld": "2 Full",
+      "Special": "–",
+      "Wt": "3kg",
+      "Cost": "65",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Stubber",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "120m",
+      "RoF": "-/-/10",
+      "Dam": "1d10+4 I",
+      "Pen": "3",
+      "Clip": "200",
+      "Rld": "2 Full",
+      "Special": "–",
+      "Wt": "35kg",
+      "Cost": "750",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hunting Rifle",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "150m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+4 I",
+      "Pen": "0",
+      "Clip": "5",
+      "Rld": "Full",
+      "Special": "Accurate",
+      "Wt": "5kg",
+      "Cost": "100",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Kroot Gun",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "180m",
+      "RoF": "S/3/-",
+      "Dam": "2d10+6 E",
+      "Pen": "5",
+      "Clip": "12",
+      "Rld": "2 Full",
+      "Special": "–",
+      "Wt": "35kg",
+      "Cost": "500",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Kroot Hunting Rifle",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "150m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+5 E",
+      "Pen": "4",
+      "Clip": "5",
+      "Rld": "Full",
+      "Special": "Accurate",
+      "Wt": "7.5kg",
+      "Cost": "350",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Kroot Hunting Rifle",
+      "Mode": "Melee",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10 R",
+      "Pen": "–",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Balanced, Primitive",
+      "Wt": "5kg",
+      "Cost": "100",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Kroot Rifle",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+5 E",
+      "Pen": "2",
+      "Clip": "5",
+      "Rld": "Full",
+      "Special": "–",
+      "Wt": "5kg",
+      "Cost": "100",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Ripper Gun",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/-/3",
+      "Dam": "2D10 I",
+      "Pen": "0",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "Scatter, Inaccurate, Reliable",
+      "Wt": "30kg",
+      "Cost": "300",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shotgun - Combat",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/3/-",
+      "Dam": "1d10+4 I",
+      "Pen": "0",
+      "Clip": "18",
+      "Rld": "Full",
+      "Special": "Scatter",
+      "Wt": "6.5kg",
+      "Cost": "150",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shotgun - Pump Action",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+4 I",
+      "Pen": "0",
+      "Clip": "8",
+      "Rld": "2 Full",
+      "Special": "Scatter",
+      "Wt": "5kg",
+      "Cost": "75",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shotgun - Two Barrel",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/2/-",
+      "Dam": "1d10+4 I",
+      "Pen": "0",
+      "Clip": "2",
+      "Rld": "2 Full",
+      "Special": "Scatter, Reliable",
+      "Wt": "5kg",
+      "Cost": "60",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Stub Automatic",
+      "Mode": "–",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/3/-",
+      "Dam": "1d10+3 I",
+      "Pen": "0",
+      "Clip": "9",
+      "Rld": "Full",
+      "Special": "–",
+      "Wt": "1.5kg",
+      "Cost": "50",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Stub Revolver",
+      "Mode": "–",
+      "Class": "Pistol",
+      "Range": "30",
+      "RoF": "S/-/-",
+      "Dam": "1d10+3 I",
+      "Pen": "0",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Reliable",
+      "Wt": "1kg",
+      "Cost": "40",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 1,
+   "kind": "weapon-ranged",
+   "title": "Bolt Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Bolt Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/-",
+      "Dam": "1d10+5 X",
+      "Pen": "4",
+      "Clip": "8",
+      "Rld": "Full",
+      "Special": "–",
+      "Wt": "3.5kg",
+      "Cost": "250",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Boltgun",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/-",
+      "Dam": "1d10+5 X",
+      "Pen": "4",
+      "Clip": "24",
+      "Rld": "Full",
+      "Special": "–",
+      "Wt": "7kg",
+      "Cost": "500",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Bolter",
+      "Class": "Heavy",
+      "Range": "120m",
+      "RoF": "-/-/10",
+      "Dam": "2d10 X",
+      "Pen": "5",
+      "Clip": "60",
+      "Rld": "2 Full",
+      "Special": "–",
+      "Wt": "40kg",
+      "Cost": "2000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Military Grade Bolt Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/4",
+      "Dam": "1d10+7 X",
+      "Pen": "4",
+      "Clip": "12",
+      "Rld": "Full",
+      "Special": "–",
+      "Wt": "12kg",
+      "Cost": "1000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Military Grade Bolter",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/3/6",
+      "Dam": "1d10+7 X",
+      "Pen": "4",
+      "Clip": "24",
+      "Rld": "Full",
+      "Special": "–",
+      "Wt": "9kg",
+      "Cost": "1000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Storm Bolter",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "-/4/8",
+      "Dam": "1d10+5 X",
+      "Pen": "4",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "–",
+      "Wt": "12kg",
+      "Cost": "750",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 2,
+   "kind": "weapon-ranged",
+   "title": "Flame and Plasma Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Flamer",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+4 E",
+      "Pen": "3",
+      "Clip": "3",
+      "Rld": "2 Full",
+      "Special": "Flame",
+      "Wt": "6kg",
+      "Cost": "300",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hand Flamer",
+      "Class": "Pistol",
+      "Range": "10m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+4 E",
+      "Pen": "2",
+      "Clip": "2",
+      "Rld": "2 Full",
+      "Special": "Flame",
+      "Wt": "3.5kg",
+      "Cost": "200",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Flamer",
+      "Class": "Heavy",
+      "Range": "40m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+6 E",
+      "Pen": "4",
+      "Clip": "5",
+      "Rld": "2 Full",
+      "Special": "Flame",
+      "Wt": "12kg",
+      "Cost": "750",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Military Grade Plasma Pistol",
+      "Class": "Heavy",
+      "Range": "30m",
+      "RoF": "S/2/-",
+      "Dam": "2d10+2 E",
+      "Pen": "6",
+      "Clip": "10",
+      "Rld": "4 Full",
+      "Special": "Recharge, Overheats",
+      "Wt": "4kg",
+      "Cost": "6000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Military Grade Plasma Rifle",
+      "Class": "Heavy",
+      "Range": "90m",
+      "RoF": "S/2/4",
+      "Dam": "2d10+4 E",
+      "Pen": "6",
+      "Clip": "20",
+      "Rld": "8 Full",
+      "Special": "Recharge, Overheats",
+      "Wt": "11kg",
+      "Cost": "5000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Plasma Cannon",
+      "Class": "Heavy",
+      "Range": "160m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+6 E",
+      "Pen": "6",
+      "Clip": "10",
+      "Rld": "12 Full",
+      "Special": "Recharge, Overheats, Blast (3)",
+      "Wt": "50kg",
+      "Cost": "7000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Plasma Gun",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/-",
+      "Dam": "1d10+6 E",
+      "Pen": "6",
+      "Clip": "20",
+      "Rld": "8 Full",
+      "Special": "Recharge, Overheats",
+      "Wt": "11kg",
+      "Cost": "3000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Plasma Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+6 E",
+      "Pen": "6",
+      "Clip": "10",
+      "Rld": "4 Full",
+      "Special": "Recharge, Overheats",
+      "Wt": "2.5kg",
+      "Cost": "7500",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 2,
+   "kind": "weapon-ranged",
+   "title": "Melta Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Inferno Pistol",
+      "Class": "Pistol",
+      "Range": "10m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+4 E",
+      "Pen": "12",
+      "Clip": "3",
+      "Rld": "Full",
+      "Special": "–",
+      "Wt": "2.5kg",
+      "Cost": "7500",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Meltagun",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+4 E",
+      "Pen": "12",
+      "Clip": "5",
+      "Rld": "2 Full",
+      "Special": "–",
+      "Wt": "8kg",
+      "Cost": "4000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Multi Melta",
+      "Class": "Heavy",
+      "Range": "40m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+8 E",
+      "Pen": "12",
+      "Clip": "5",
+      "Rld": "4 Full",
+      "Special": "–",
+      "Wt": "19kg",
+      "Cost": "6500",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 2,
+   "kind": "weapon-ranged",
+   "title": "Shuriken Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Shuriken Catapult",
+      "Class": "Basic",
+      "Range": "75m",
+      "RoF": "-/10/20",
+      "Dam": "1d10 R",
+      "Pen": "4",
+      "Clip": "80",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Wt": "4kg",
+      "Cost": "500",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shuriken Pistol",
+      "Class": "Pistol",
+      "Range": "2m",
+      "RoF": "-/5/10",
+      "Dam": "1d10 R",
+      "Pen": "4",
+      "Clip": "40",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Wt": "2kg",
+      "Cost": "250",
+      "Availability": "Common"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 2,
+   "kind": "weapon-ranged",
+   "title": "Pulse Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Pulse Carbine",
+      "Class": "Basic",
+      "Range": "75m",
+      "RoF": "S/3/6",
+      "Dam": "2d10 E",
+      "Pen": "3",
+      "Clip": "30",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "3kg",
+      "Cost": "400",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Pulse Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/-",
+      "Dam": "2d10 E",
+      "Pen": "3",
+      "Clip": "20",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "3kg",
+      "Cost": "400",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Pulse Rifle",
+      "Class": "Basic",
+      "Range": "125m",
+      "RoF": "S/2/-",
+      "Dam": "2d10 E",
+      "Pen": "3",
+      "Clip": "30",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "3.5kg",
+      "Cost": "400",
+      "Availability": "Average"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 2,
+   "kind": "weapon-ranged",
+   "title": "Rail Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Rail Rifle",
+      "Class": "Basic",
+      "Range": "150m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+3 R",
+      "Pen": "6",
+      "Clip": "10",
+      "Rld": "Full",
+      "Special": "Accurate",
+      "Wt": "14.5kg",
+      "Cost": "950",
+      "Availability": "Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 2,
+   "kind": "weapon-ranged",
+   "title": "Vehicle Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Demolisher Cannon",
+      "Class": "Heavy (SP)",
+      "Range": "100m",
+      "RoF": "S/-/-",
+      "Dam": "7d10 R",
+      "Pen": "10",
+      "Clip": "1",
+      "Rld": "2 Full",
+      "Special": "Blast (10)",
+      "Wt": "–",
+      "Cost": "–",
+      "Availability": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mega Battle Cannon",
+      "Class": "Heavy (SP)",
+      "Range": "700m",
+      "RoF": "S/-/-",
+      "Dam": "5d10 R",
+      "Pen": "10",
+      "Clip": "1",
+      "Rld": "2 Full",
+      "Special": "Blast (10)",
+      "Wt": "–",
+      "Cost": "–",
+      "Availability": "–"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 2,
+   "kind": "weapon-ranged",
+   "title": "Primitive Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Bolas",
+      "Class": "Thrown",
+      "Range": "10m",
+      "RoF": "S/-/-",
+      "Dam": "–",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "–",
+      "Special": "Primitive, Snare, Inaccurate",
+      "Wt": "1.5kg",
+      "Cost": "10",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bow",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "Half",
+      "Special": "Primitive, Reliable",
+      "Wt": "2kg",
+      "Cost": "10",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Crossbow",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "2 Full",
+      "Special": "Primitive",
+      "Wt": "3kg",
+      "Cost": "10",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Flintlock Pistol",
+      "Class": "Pistol",
+      "Range": "15m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+2 I",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "3 Full",
+      "Special": "Primitive, Unreliable, Inaccurate",
+      "Wt": "4kg",
+      "Cost": "10",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hand Bow",
+      "Class": "Pistol",
+      "Range": "15m",
+      "RoF": "S/-/-",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "Full",
+      "Special": "Primitive",
+      "Wt": "1 kf",
+      "Cost": "200",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Musket",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+2 I",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "5 Full",
+      "Special": "Primitive, Unreliable, Inaccurate",
+      "Wt": "7kg",
+      "Cost": "30",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Sling",
+      "Class": "Basic",
+      "Range": "15m",
+      "RoF": "S/-/-",
+      "Dam": "1d10-2 I",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "Full",
+      "Special": "Primitive",
+      "Wt": ".5kg",
+      "Cost": "10",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 3,
+   "kind": "weapon-ranged",
+   "title": "Launchers",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Grenade Launcher",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/-/-",
+      "Dam": "*",
+      "Pen": "*",
+      "Clip": "6",
+      "Rld": "Full",
+      "Special": "*",
+      "Wt": "9kg",
+      "Cost": "500",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "RPG Launcher",
+      "Class": "Heavy",
+      "Range": "120m",
+      "RoF": "S/-/-",
+      "Dam": "*",
+      "Pen": "*",
+      "Clip": "1",
+      "Rld": "Full",
+      "Special": "*",
+      "Wt": "15kg",
+      "Cost": "1200",
+      "Availability": "Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Damage, Armor Piercing and Special Qualities are determined by the ammunition fired."
+   ]
+  },
+  {
+   "page": 3,
+   "kind": "weapon-ranged",
+   "title": "Exotic Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Needle Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Clip": "6",
+      "Rld": "Full",
+      "Special": "Accurate, Toxic",
+      "Wt": "1.5kg",
+      "Cost": "1250",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Needle Rifle",
+      "Class": "Basic",
+      "Range": "180m",
+      "RoF": "S/-/-",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Accurate, Toxic",
+      "Wt": "2kg",
+      "Cost": "1000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Web Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "–",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "Full",
+      "Special": "Snare",
+      "Wt": "3.5kg",
+      "Cost": "1200",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Webber",
+      "Class": "Basic",
+      "Range": "50m",
+      "RoF": "S/-/-",
+      "Dam": "–",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "Full",
+      "Special": "Blast (5), Snare",
+      "Wt": "8kg",
+      "Cost": "1800",
+      "Availability": "Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 3,
+   "kind": "weapon-melee",
+   "title": "Melee - Primitive",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Axe",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+1 R",
+      "Pen": "0",
+      "Special": "Primitive, Unbalanced",
+      "Wt": "4kg",
+      "Cost": "20",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Brass Knuckles",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d5-1 I",
+      "Pen": "0",
+      "Special": "Primitive",
+      "Wt": ".5kg",
+      "Cost": "5",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Club",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Primitive",
+      "Wt": "2kg",
+      "Cost": "5",
+      "Availability": "Abundant"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Flail",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+2 I",
+      "Pen": "0",
+      "Special": "Fleible, Primitive",
+      "Wt": "4kg",
+      "Cost": "20",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Great Weapon (Two Hands)",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "2d10 R",
+      "Pen": "2",
+      "Special": "Primitive, Unwieldly",
+      "Wt": "7kg",
+      "Cost": "70",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hammer",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+1 I",
+      "Pen": "0",
+      "Special": "Primitive, Unbalanced",
+      "Wt": "4kg",
+      "Cost": "10",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Improvised",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10-2 I",
+      "Pen": "0",
+      "Special": "Primitive, Unbalanced",
+      "Wt": "–",
+      "Cost": "–",
+      "Availability": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Knife",
+      "Class": "Melee,Thrown",
+      "Range": "3m",
+      "Dam": "1d5 R",
+      "Pen": "0",
+      "Special": "Primitive",
+      "Wt": ".5kg",
+      "Cost": "5",
+      "Availability": "Abundant"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shield",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d5 R",
+      "Pen": "0",
+      "Special": "Primitive, Defensive",
+      "Wt": "3kg",
+      "Cost": "25",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Spear (Two Hands)",
+      "Class": "Melee, Thrown",
+      "Range": "10m",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Special": "Primitive",
+      "Wt": "3kg",
+      "Cost": "15",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Staff (Two Hands)",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Balanced, Primitive",
+      "Wt": "3kg",
+      "Cost": "10",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Sword",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Special": "Balanced, Primitive",
+      "Wt": "3kg",
+      "Cost": "15",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Throwing Star",
+      "Class": "Thrown",
+      "Range": "5m",
+      "Dam": "1d5 R",
+      "Pen": "0",
+      "Special": "Primitive",
+      "Wt": ".5kg",
+      "Cost": "5",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† The sheet adds: \"Add SB to Damage\"."
+   ]
+  },
+  {
+   "page": 3,
+   "kind": "weapon-melee",
+   "title": "Melee - Chain Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Chain Axe",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+4 R",
+      "Pen": "2",
+      "Special": "Tearing, Unwieldy, Heavy",
+      "Wt": "13kg",
+      "Cost": "450",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Chain sword",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+2 R",
+      "Pen": "2",
+      "Special": "Balanced, Tearing",
+      "Wt": "6kg",
+      "Cost": "275",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Eviscerator",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "2d10+6 R",
+      "Pen": "12",
+      "Special": "Tearing, Unwieldy, Heavy",
+      "Wt": "22kg",
+      "Cost": "1100",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† The sheet adds: \"Add SB to Damage\"."
+   ]
+  },
+  {
+   "page": 3,
+   "kind": "weapon-melee",
+   "title": "Melee - Power Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Lightning Claw",
+      "Class": "Exotic",
+      "Range": "–",
+      "Dam": "1d10+5 E",
+      "Pen": "8",
+      "Special": "Power Field, Tearing",
+      "Wt": "7kg",
+      "Cost": "3250",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Power Blade",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+3 E",
+      "Pen": "6",
+      "Special": "Power Field",
+      "Wt": "1.5kg",
+      "Cost": "1750",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Power Stake",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+5 E",
+      "Pen": "6",
+      "Special": "Power Field",
+      "Wt": "2kg",
+      "Cost": "2250",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Power Sword",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+5 E",
+      "Pen": "6",
+      "Special": "Balanced, Power Field",
+      "Wt": "3.5kg",
+      "Cost": "2500",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Powerfist",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+5 E",
+      "Pen": "6",
+      "Special": "Power Field, Unwieldy, Heavy",
+      "Wt": "6.5kg",
+      "Cost": "2750",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† The sheet adds: \"Add SB to Damage\"."
+   ]
+  },
+  {
+   "page": 4,
+   "kind": "weapon-melee",
+   "title": "Melee - Shock Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Elecro Flail (Two Hands)",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+2 I",
+      "Pen": "0",
+      "Special": "Flexible, Shocking",
+      "Wt": "4.5kg",
+      "Cost": "375",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shock Maul",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Shocking",
+      "Wt": "2.5kg",
+      "Cost": "150",
+      "Availability": "Scarce"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† The sheet adds: \"Add SB to Damage\"."
+   ]
+  },
+  {
+   "page": 4,
+   "kind": "weapon-melee",
+   "title": "Melee - Miscellaneous Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Phase Sword",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+5 E",
+      "Pen": "10",
+      "Special": "Power Field, Phase, Balanced",
+      "Wt": "2kg",
+      "Cost": "NA",
+      "Availability": "Unique"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† The sheet adds: \"Add SB to Damage\"."
+   ]
+  },
+  {
+   "page": 4,
+   "kind": "weapon-ranged",
+   "title": "Orky Weapons - Ranged",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Mode",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Big Shoota",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "120m",
+      "RoF": "-/-/10",
+      "Dam": "2d10 I",
+      "Pen": "4",
+      "Clip": "75",
+      "Rld": "2 Full",
+      "Special": "Reliable, Inaccurate",
+      "Wt": "25kg",
+      "Cost": "25 Teef",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Burna",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+4 E",
+      "Pen": "3",
+      "Clip": "3",
+      "Rld": "2 Full",
+      "Special": "Flame",
+      "Wt": "8kg",
+      "Cost": "50 Teef",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Burna",
+      "Mode": "Melee",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+4 R",
+      "Pen": "6",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Power Field, Unbalanced",
+      "Wt": "8kg",
+      "Cost": "50 Teef",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Deff Gun",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "240m",
+      "RoF": "-/1d5/2d10",
+      "Dam": "2d10+6 I",
+      "Pen": "5",
+      "Clip": "200",
+      "Rld": "2 Full",
+      "Special": "–",
+      "Wt": "50kg",
+      "Cost": "100 Teef",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Grott Blasta",
+      "Mode": "–",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Clip": "10",
+      "Rld": "Half",
+      "Special": "Unreliable, Primitive",
+      "Wt": "2kg",
+      "Cost": "2 Teef",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Grotzooka",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "-/2/-",
+      "Dam": "1d10+5 I",
+      "Pen": "2",
+      "Clip": "12",
+      "Rld": "Full",
+      "Special": "Unreliable, Primitive, Blast (2)",
+      "Wt": "10kg",
+      "Cost": "20 Teef",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Slugga",
+      "Mode": "–",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/-",
+      "Dam": "1d10+3 I",
+      "Pen": "2",
+      "Clip": "10",
+      "Rld": "Half",
+      "Special": "Reliable, Inaccurate",
+      "Wt": "4kg",
+      "Cost": "5 Teef",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Slugga",
+      "Mode": "Melee",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10 R",
+      "Pen": "–",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Primitive",
+      "Wt": "4kg",
+      "Cost": "5 Teef",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shoota",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/3/-",
+      "Dam": "1d10+5 I",
+      "Pen": "2",
+      "Clip": "40",
+      "Rld": "Full",
+      "Special": "Reliable, Inaccurate",
+      "Wt": "10kg",
+      "Cost": "15 Teef",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Snazzgun",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/6",
+      "Dam": "1d10+8",
+      "Pen": "1d10",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "Inaccurate, Unstable",
+      "Wt": "12kg",
+      "Cost": "75 Teef",
+      "Availability": "Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 4,
+   "kind": "weapon-melee",
+   "title": "Orky Weapons - Melee",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Pokkin Stikk",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Special": "Primitive",
+      "Wt": "1kg",
+      "Cost": "2 Teef",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Grabba Stikk",
+      "Class": "Melee",
+      "Range": "2m",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Primitive, Balanced, Two Handed",
+      "Wt": "3kg",
+      "Cost": "5 Teef",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Grot Prod",
+      "Class": "Melee",
+      "Range": "2m",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Shocking, Two Handed",
+      "Wt": "3kg",
+      "Cost": "10 Teef",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Choppa",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+1 R",
+      "Pen": "0",
+      "Special": "Primitive",
+      "Wt": "3kg",
+      "Cost": "5 Teef",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Uge Choppa",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "2d10+2 R",
+      "Pen": "2",
+      "Special": "Primitive, Unwieldy",
+      "Wt": "10kg",
+      "Cost": "15 Teef",
+      "Availability": "Uncommon"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Chain Choppa",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+4 R",
+      "Pen": "2",
+      "Special": "Tearing",
+      "Wt": "6kg",
+      "Cost": "40 Teef",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Power Klaw",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+5 E",
+      "Pen": "6",
+      "Special": "Power Field, Unwieldy, Heavy",
+      "Wt": "8kg",
+      "Cost": "150 Teef",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† The sheet adds: \"Add SB to Damage\"."
+   ]
+  }
+ ]
+}

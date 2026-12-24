@@ -10,6 +10,7 @@ sources:
   - "rt/rt-the-navis-primer p124"
   - "rt/rt-lure-of-the-expanse p133"
   - "rt/rt-eldar-character-guide p54"
+  - "rt/rt-fear-and-loathing-1-5-2 p87"
 class: ["Melee"]
 ---
 
@@ -17,11 +18,12 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Navis Primer | 124 | official | Melee | — | — | 1d10+5 R | 0 | — | — | Power Field, Balanced, Witch-Edge | 1.5 kg | Near Unique |
-| RT Lure of the Expanse | 133 | official | Melee | - | - | 1d10+5 | Special | - | - | Power Field, Balanced | 40 kg | — |
-| RT Eldar Character Guide | 54 | fan | Melee | — | — | 1d10+5 R | 0 | — | — | Power Field, Balanced, Witch Edge, Special | 1.5 kg | Near Unique |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT The Navis Primer | 124 | official | — | Melee | — | — | 1d10+5 R | 0 | — | — | Power Field, Balanced, Witch-Edge | 1.5 kg | Near Unique |
+| RT Lure of the Expanse | 133 | official | — | Melee | - | - | 1d10+5 | Special | - | - | Power Field, Balanced | 40 kg | — |
+| RT Eldar Character Guide | 54 | fan | — | Melee | — | — | 1d10+5 R | 0 | — | — | Power Field, Balanced, Witch Edge, Special | 1.5 kg | Near Unique |
+| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | — | — | 1d10+5R | 0 | — | — | Power Field, Balanced, Witch Edge | — | Near Unique |
 
 ## Description
 
@@ -30,3 +32,9 @@ Witchblades are psychically attuned weapons that Eldar walking the Path of the S
 _Source: RT The Navis Primer, p. 124_
 
 Same text in: RT Eldar Character Guide p. 50 (fan).
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+Psychically attuned weapons, the Witchblade only resonates with its fullest power when wielded by one who has studied the secrets of the seers.
+
+_Source: RT Fear and Loathing 1.5.2, p. 87 (fan)_

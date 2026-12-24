@@ -10,8 +10,12 @@ sources:
   - "bc/bc-tome-of-decay"
   - "bc/bc-tome-of-excess"
   - "bc/bc-tome-of-fate"
+  - "dh1/dh1-40k-ammunitions-and-upgrades"
+  - "dh1/dh1-40k-weapons-and-ammo-descriptions"
   - "dh1/dh1-ascension"
+  - "dh1/dh1-bolters-v2-2"
   - "dh1/dh1-core-rulebook"
+  - "dh1/dh1-las-weapons3"
   - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-beyond"
   - "dh2/dh2-enemies-within"
@@ -33,14 +37,21 @@ sources:
 | [Abyssal Bolts](#abyssal-bolts) | DH2 |
 | [Acid Shells](#acid-shells) | RT |
 | [Airtorch Canister](#airtorch-canister) | RT |
+| [Arrows](#arrows) | DH1 |
 | [Arrows/Quarrels](#arrows-quarrels) | DH1, RT, OW |
 | [Artillery](#artillery) | OW |
 | [Astartes Backpack Ammo Supply](#astartes-backpack-ammo-supply) | DW |
+| [Belt Magazine Bulk-Hopper](#belt-magazine-bulk-hopper) | DH1 |
+| [Belt Magazine Hopper](#belt-magazine-hopper) | DH1 |
 | [Bleeder Round](#bleeder-round) | DH2, RT, OW |
 | [Bloodrot Rounds](#bloodrot-rounds) | BC |
+| [Bolt Belt Magazine (disintegrating)](#bolt-belt-magazine-disintegrating) | DH1 |
 | [Bolt Shells](#bolt-shells) | DH1, RT, DW, OW |
 | [Breaching Rounds](#breaching-rounds) | DW |
 | [Bullets](#bullets) | DH1, RT, DW, OW |
+| [Cannister (Basic)](#cannister-basic) | DH1 |
+| [Cannister (Heavy)](#cannister-heavy) | DH1 |
+| [Cannister (Pistol)](#cannister-pistol) | DH1 |
 | [Capacitor Rounds](#capacitor-rounds) | RT |
 | [Cartridge](#cartridge) | OW |
 | [Charge Cell](#charge-cell) | OW |
@@ -48,8 +59,13 @@ sources:
 | [Charge Pack (basic)](#charge-pack-basic) | DH1, RT, OW |
 | [Charge Pack (heavy)](#charge-pack-heavy) | DH1, RT, OW |
 | [Charge Pack (pistol)](#charge-pack-pistol) | DH1, RT, OW |
+| [Consecrated Promethium](#consecrated-promethium) | DH1 |
+| [Dense Core Bolt (0.75)](#dense-core-bolt-0-75) | DH1 |
+| [Dense Core Bolt (1.00)](#dense-core-bolt-1-00) | DH1 |
 | [Dragonfire Bolts](#dragonfire-bolts) | RT |
 | [Dragonfire Shells](#dragonfire-shells) | DW |
+| [Drum Bolter Magazine](#drum-bolter-magazine) | DH1 |
+| [Dumdums](#dumdums) | DH1 |
 | [Envenomed Ammunition](#envenomed-ammunition) | OW |
 | [Executioner Shotgun Shells](#executioner-shotgun-shells) | DH1 |
 | [Exitus Hellfire Rounds](#exitus-hellfire-rounds) | DH1 |
@@ -71,29 +87,55 @@ sources:
 | [Gas Rounds](#gas-rounds) | RT |
 | [Glittershells](#glittershells) | BC |
 | [Heavy Frag Shell](#heavy-frag-shell) | OW |
+| [Heavy Lasgenerator](#heavy-lasgenerator) | DH1 |
+| [Heavy Laspack](#heavy-laspack) | DH1 |
 | [Heavy Minefield Shell](#heavy-minefield-shell) | OW |
+| [Heavy Multi-Lasgenerator](#heavy-multi-lasgenerator) | DH1 |
+| [Heavy Pistol Laspack](#heavy-pistol-laspack) | DH1 |
+| [Heavy Pistol Sabot Rack](#heavy-pistol-sabot-rack) | DH1 |
+| [Heavy Sabot Rack](#heavy-sabot-rack) | DH1 |
 | [Hellfire Bolts](#hellfire-bolts) | RT |
-| [Hellfire Rounds](#hellfire-rounds) | DW |
+| [Hellfire Round (0.75)](#hellfire-round-0-75) | DH1 |
+| [Hellfire Round (1.00)](#hellfire-round-1-00) | DH1 |
+| [Hellfire Rounds](#hellfire-rounds) | DH1, DW |
 | [High Explosive Rounds](#high-explosive-rounds) | RT |
+| [Holy Stakes](#holy-stakes) | DH1 |
 | [Hot-Shot Charge](#hot-shot-charge) | DH1 |
 | [Ignis Rounds](#ignis-rounds) | DW |
 | [Implosion Shells](#implosion-shells) | DW |
 | [Incendiary Rounds](#incendiary-rounds) | RT |
+| [Inferno Round (0.75)](#inferno-round-0-75) | DH1 |
+| [Inferno Round (1.00)](#inferno-round-1-00) | DH1 |
 | [Infernus Mortar Shell](#infernus-mortar-shell) | OW |
+| [Kraken Pattern Penetrator Rounds](#kraken-pattern-penetrator-rounds) | DH1 |
+| [Kraken Penetrator (0.75)](#kraken-penetrator-0-75) | DH1 |
+| [Kraken Penetrator (1.00)](#kraken-penetrator-1-00) | DH1 |
 | [Kraken Rounds](#kraken-rounds) | RT, DW |
+| [Lasgenerator (MP)](#lasgenerator-mp) | DH1 |
+| [Laspack](#laspack) | DH1 |
 | [Manticore Missile](#manticore-missile) | OW |
 | [Melta Canister](#melta-canister) | DW |
 | [Melta Canister (basic)](#melta-canister-basic) | DH1, RT, OW |
 | [Melta Canister (heavy)](#melta-canister-heavy) | RT, OW |
 | [Melta Canister (pistol)](#melta-canister-pistol) | DH1, RT, OW |
+| [Metal Storm Frag Shells](#metal-storm-frag-shells) | DH1 |
+| [Metal Storm Round (0.75)](#metal-storm-round-0-75) | DH1 |
+| [Metal Storm Round (1.00)](#metal-storm-round-1-00) | DH1 |
 | [Micro-blast Needles](#micro-blast-needles) | RT |
 | [Microburst Flask](#microburst-flask) | RT |
+| [Mini-Pistol Laspack](#mini-pistol-laspack) | DH1 |
+| [Multi-feed Drum Magazine](#multi-feed-drum-magazine) | DH1 |
+| [Multi-Lasgenerator (MP)](#multi-lasgenerator-mp) | DH1 |
+| [Needle Laspack](#needle-laspack) | DH1 |
+| [Needle Pistol Laspack](#needle-pistol-laspack) | DH1 |
 | [Needle Precipitator](#needle-precipitator) | DW |
 | [Nephium Fuel Tank](#nephium-fuel-tank) | RT |
 | [Nitidus Rounds](#nitidus-rounds) | DH2 |
 | [Organgrinder Rounds](#organgrinder-rounds) | RT |
 | [Penetrator Rounds](#penetrator-rounds) | DW |
 | [Penetrator Slug](#penetrator-slug) | OW |
+| [Pistol Laspack](#pistol-laspack) | DH1 |
+| [Pistol Sabot Rack](#pistol-sabot-rack) | DH1 |
 | [Plasma Flask](#plasma-flask) | DW |
 | [Plasma Flask (basic)](#plasma-flask-basic) | DH1, RT, OW |
 | [Plasma Flask (heavy)](#plasma-flask-heavy) | RT, OW |
@@ -106,6 +148,7 @@ sources:
 | [Pyre Rounds](#pyre-rounds) | RT |
 | [Q'Sal Crystal Caster Shells](#qsal-crystal-caster-shells) | BC |
 | [Razorweb Ammo](#razorweb-ammo) | DW |
+| [Sabot Rack](#sabot-rack) | DH1 |
 | [Sanctified Ammunition](#sanctified-ammunition) | DH2 |
 | [Scatterscream Rounds](#scatterscream-rounds) | BC |
 | [Scourge Shells](#scourge-shells) | BC |
@@ -114,14 +157,21 @@ sources:
 | [Shot](#shot) | DH1, RT, OW |
 | [Shredder Rounds](#shredder-rounds) | DW |
 | [Shrieker Ammunition](#shrieker-ammunition) | RT |
+| [Sickle Bolt Pistol Magazine](#sickle-bolt-pistol-magazine) | DH1 |
+| [Sickle Bolter Magazine](#sickle-bolter-magazine) | DH1 |
 | [Siege Shell](#siege-shell) | OW |
 | [Silver Stakes](#silver-stakes) | DH2 |
 | [Sky Eagle Rocket](#sky-eagle-rocket) | OW |
 | [Slug Rounds](#slug-rounds) | DW |
 | [Snare Shells](#snare-shells) | RT |
 | [Solid Slugs](#solid-slugs) | RT, OW |
+| [Stalker Round (0.75)](#stalker-round-0-75) | DH1 |
+| [Stalker Round (1.00)](#stalker-round-1-00) | DH1 |
 | [Stalker Rounds](#stalker-rounds) | DW |
+| [Stalker Silenced Shells](#stalker-silenced-shells) | DH1 |
 | [Storm Eagle Rocket](#storm-eagle-rocket) | OW |
+| [Straight Bolt Pistol Magazine](#straight-bolt-pistol-magazine) | DH1 |
+| [Straight Bolter Magazine](#straight-bolter-magazine) | DH1 |
 | [Stun Shells](#stun-shells) | RT |
 | [Tempest Bolt Shell](#tempest-bolt-shell) | DH2, RT, OW |
 | [Theta-Pattern Concussion Bolts](#theta-pattern-concussion-bolts) | DH2 |
@@ -174,6 +224,18 @@ Whilst regular melta weapons are known for the tight focus of the superheated bl
 
 _Source: RT intothestorm, p. 129_
 
+## Arrows
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades.
+
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 40k Ammunitions and Upgrades | 1 | fan | 1/20 | Common |
+
+### Description
+
+_No description in source._
+
 ## Arrows/Quarrels
 
 | Source | Page | Authority | Cost | Availability |
@@ -214,6 +276,34 @@ Many weapons require larger ammunition sources to function during extended battl
 
 _Source: DW Core Rulebook, p. 160_
 
+## Belt Magazine Bulk-Hopper
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 11 | fan | Capacity 450 rounds | 14 kg empty; 25 kg (0.75 x450) or 36 kg (1.00 x450) | 265 | Very Rare |
+
+### Description
+
+A large-capacity armoured polymer backpack the hopper holds the coiled belt and incorporates a smooth-feeder aperture to prevent jamming or belt twist.
+
+_Source: DH1 Bolters v2.2, p. 11 (fan)_
+
+## Belt Magazine Hopper
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 11 | fan | Capacity 200 rounds | 7 kg empty; 12 kg (0.75 x200) or 17 kg (1.00 x200) | 65 | Very Rare |
+
+### Description
+
+Typically a polymer backpack or hip-box the hopper holds the coiled belt and incorporates a smooth-feeder aperture to prevent jamming or belt twist.
+
+_Source: DH1 Bolters v2.2, p. 11 (fan)_
+
 ## Bleeder Round
 
 | Source | Page | Authority | Availability |
@@ -252,6 +342,18 @@ Made in small quantities on a handful of Screaming Vortex worlds, the Bloodrot R
 
 _Source: BC Tome of Decay, p. 45_
 
+## Bolt Belt Magazine (disintegrating)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 11 | fan | Capacity 0.75 x200 (typical). Makes weapon Unreliable and Hefty; increases weapon reload by 1 Full | 2 kg empty; 7 kg (0.75 x200) or 12 kg (1.00 x200) | 135 (for 200 capacity belt) | Very Rare |
+
+### Description
+
+_No description in source._
+
 ## Bolt Shells
 
 | Source | Page | Authority | Cost | Availability | Req | Renown |
@@ -261,6 +363,7 @@ _Source: BC Tome of Decay, p. 45_
 | RT hostileacquisitions | 61 | official | — | Rare | — | — |
 | DW Core Rulebook | 159 | official | — | — | N/A | – |
 | OW Core Rulebook | 193 | official | — | Rare | — | — |
+| DH1 40k Ammunitions and Upgrades | 1 | fan | 16/1 | Rare | — | — |
 
 ### Description
 
@@ -302,6 +405,7 @@ _Source: DW ritesofbattle, p. 141_
 | RT Core Rulebook | 136 | official | — | Plentiful | — | — |
 | DW Core Rulebook | 159 | official | — | — | N/A | – |
 | OW Core Rulebook | 193 | official | — | Plentiful | — | — |
+| DH1 40k Ammunitions and Upgrades | 1 | fan | 1/20 | Plentiful | — | — |
 
 ### Description
 
@@ -322,6 +426,42 @@ _Source: DW Core Rulebook, p. 159_
 Hard rounds are common for many weapons within the Imperium and vary greatly in calibre and design. Bullets from one kind of firearm cannot be used in another unless they are very similar in make. So, for example, you could use bullets bought for a stub revolver in a stub automatic, but not in an autogun. Used With: Autopistols, stub revolvers, stub automatics, hand cannons, autoguns, sniper rifles, and heavy stubbers.
 
 _Source: OW Core Rulebook, p. 193_
+
+## Cannister (Basic)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades.
+
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 40k Ammunitions and Upgrades | 1 | fan | 50/1 | Rare |
+
+### Description
+
+_No description in source._
+
+## Cannister (Heavy)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades.
+
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 40k Ammunitions and Upgrades | 1 | fan | 100/1 | Rare |
+
+### Description
+
+_No description in source._
+
+## Cannister (Pistol)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades.
+
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 40k Ammunitions and Upgrades | 1 | fan | 25/1 | Rare |
+
+### Description
+
+_No description in source._
 
 ## Capacitor Rounds
 
@@ -378,6 +518,7 @@ _Source: DW Core Rulebook, p. 159_
 | DH1 Core Rulebook | 143 | official | 15/full clip | Common |
 | RT Core Rulebook | 136 | official | — | Common |
 | OW Core Rulebook | 193 | official | — | Common |
+| DH1 40k Ammunitions and Upgrades (as “Chargepack - Basic”) | 1 | fan | 15/Clip | Common |
 
 ### Description
 
@@ -404,6 +545,7 @@ _Source: OW Core Rulebook, p. 193_
 | DH1 Core Rulebook | 143 | official | 30/full clip | Rare |
 | RT Core Rulebook | 136 | official | — | Rare |
 | OW Core Rulebook | 193 | official | — | Rare |
+| DH1 40k Ammunitions and Upgrades (as “Chargepack - Heavy”) | 1 | fan | 30/Clip | Rare |
 
 ### Description
 
@@ -430,6 +572,7 @@ _Source: OW Core Rulebook, p. 193_
 | DH1 Core Rulebook | 143 | official | 10/full clip | Common |
 | RT Core Rulebook | 136 | official | — | Common |
 | OW Core Rulebook | 193 | official | — | Common |
+| DH1 40k Ammunitions and Upgrades (as “Chargepack - Pistol”) | 1 | fan | 10/Clip | Common |
 
 ### Description
 
@@ -448,6 +591,44 @@ _Source: RT Core Rulebook, p. 136_
 Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: All las weapons.
 
 _Source: OW Core Rulebook, p. 193_
+
+## Consecrated Promethium
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Weapons and Ammo Descriptions.
+
+| Source | Page | Authority |
+|---|---|---|
+| DH1 40k Weapons and Ammo Descriptions | 6 | fan |
+
+### Description
+
+A weapon firing Consecrated Promethium gains 1 to armor penetration and ignores any sort of special reduction due to a force field or similar effect. Against Daemons, Consecrated Promethium ignore armor and toughness as well when determining damage.
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
+
+## Dense Core Bolt (0.75)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Dam | Pen | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 12 | fan | 1d10+8X | 4 | 0.25 kg/10 | 16/shot | Rare |
+
+### Description
+
+_No description in source._
+
+## Dense Core Bolt (1.00)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Dam | Pen | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 13 | fan | 1d10+12X | 5 | 0.5 kg/10 | 36/shot | Very Rare |
+
+### Description
+
+_No description in source._
 
 ## Dragonfire Bolts
 
@@ -472,6 +653,30 @@ _Source: RT faithandcoin, p. 93_
 Dragonfire shells replace their main explosive charge with an air-reactive concentrate. When the round detonates, the payload combusts in a burst of fire, offering area saturation comparable to a flamer. Effects: Decrease the weapon’s Damage by 2. Anyone within 2 metres of, and including, the target must succeed on an Agility Test or catch on fire. The firer may choose to target an object or specific area instead of an opponent. In this case the shot is Routine (+20), and everyone in the 2 metre radius must Test to avoid catching fire. Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 160_
+
+## Drum Bolter Magazine
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 10 | fan | Capacity 0.75 x50. Makes weapon Unreliable and Hefty | 3.5 kg (full) | 65 | Very Rare |
+
+### Description
+
+_No description in source._
+
+## Dumdums
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades.
+
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 40k Ammunitions and Upgrades | 1 | fan | 5/6 | Scarce |
+
+### Description
+
+_No description in source._
 
 ## Envenomed Ammunition
 
@@ -561,6 +766,7 @@ _No description in source._
 | RT Core Rulebook | 136 | official | — | Very Rare | — | — |
 | DW Core Rulebook | 159 | official | — | — | N/A | Varies |
 | OW Core Rulebook | 193 | official | — | Very Rare | — | — |
+| DH1 40k Ammunitions and Upgrades | 1 | fan | 20/1 | Very Rare | — | — |
 
 ### Description
 
@@ -701,6 +907,7 @@ _Source: DW Core Rulebook, p. 159_
 | DH1 Core Rulebook | 143 | official | 10/full clip | Scarce |
 | RT Core Rulebook | 136 | official | — | Scarce |
 | OW Core Rulebook | 193 | official | — | Scarce |
+| DH1 40k Ammunitions and Upgrades (as “Fuel - Basic”) | 1 | fan | 10/Clip | Scarce |
 
 ### Description
 
@@ -732,6 +939,7 @@ Same text in: OW Core Rulebook p. 194.
 | DH1 Core Rulebook | 143 | official | 8/full clip | Scarce |
 | RT Core Rulebook | 136 | official | — | Scarce |
 | OW Core Rulebook | 193 | official | — | Scarce |
+| DH1 40k Ammunitions and Upgrades (as “Fuel - Pistol”) | 1 | fan | 8/Clip | Scarce |
 
 ### Description
 
@@ -793,6 +1001,32 @@ The standard shell of the heavy mortar, the heavy frag shell lacks the punch of 
 
 _Source: OW Shield of Humanity, p. 130_
 
+## Heavy Lasgenerator
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Las weapons3 | 8 | fan | 1d10+35E | 12 | Capacity 10 | 35 kg | 550 | Very Rare |
+
+### Description
+
+A large armoured generator typically configured as a chest to be carried by two men. The heavy lasgenerator contains kW batteries, capacitor couplings and hardened power cables that plug into a Lascannon, providing the massive power it needs to fire. Heavy Lasgenerators can be recharged, but only by plugging into an Imperial standard power system.
+
+_Source: DH1 Las weapons3, p. 8 (fan)_
+
+## Heavy Laspack
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Las weapons3 | 7 | fan | 1d10+4E | 3 | Capacity 30 | 0.5 kg | 50 | Scarce |
+
+### Description
+
+_No description in source._
+
 ## Heavy Minefield Shell
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
@@ -804,6 +1038,60 @@ _Source: OW Shield of Humanity, p. 130_
 Most often used to block enemy infantry movement, heavy minefield shells scatter multiple sub-munitions across a wide area. The mines are hard to see and easily catch the unwary underfoot with lethal consequences. A heavy minefield shell creates a minefield 1d10 metres in diameter. This minefield remains in place until ten mines have exploded, or if the area is cleared by a minesweeper. Mine detonations cannot be Dodged unless the victim is aware he is in a minefield.
 
 _Source: OW Shield of Humanity, p. 130_
+
+## Heavy Multi-Lasgenerator
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Las weapons3 | 8 | fan | 1d10+8E | 4 | Capacity 200 | 35 kg | 550 | Very Rare |
+
+### Description
+
+A large armoured generator typically configured as a chest to be carried by two men. The heavy multi-lasgenerator contains kW batteries, capacitor couplings and hardened power cables that plug into a multilaser, providing the massive power it needs to fire. Heavy multi-lasgenerators can be recharged, but only by plugging into an Imperial standard power system.
+
+_Source: DH1 Las weapons3, p. 8 (fan)_
+
+## Heavy Pistol Laspack
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Las weapons3 | 6 | fan | 1d10+3E | 3 | Capacity 15 | 0.2 kg | 15 | Scarce |
+
+### Description
+
+_No description in source._
+
+## Heavy Pistol Sabot Rack
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+
+| Source | Page | Authority | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Las weapons3 | 6 | fan | Capacity 15x Heavy Pistol Laspack (6) | 3kg (+Laspacks) | 85 | Scarce |
+
+### Description
+
+The heavy pistol sabot rack is a belt or bandolier-mounted capacity housing. It can hold up to six heavy pistol laspacks, drawing their power off into a capacitor and transferring that to a laspistol via a hardened flex-cable that slots into the pistol’s usual laspack receiver. This allows a heavy laspistol to multiply its ammunition capacity by up to six times. Power is drawn from the saboted laspacks sequentially so they are drained in sequence. The cumbersome cabling unbalances the pistol making it Hefty.
+
+_Source: DH1 Las weapons3, p. 6 (fan)_
+
+## Heavy Sabot Rack
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+
+| Source | Page | Authority | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Las weapons3 | 7 | fan | Capacity 30x Heavy Laspack (6) | 7.5kg (+Laspacks) | 195 | Scarce |
+
+### Description
+
+The heavy sabot rack is a belt or bandoliermounted capacity housing. It can hold up to six heavy laspacks, drawing their power off into a capacitor and transferring that to a heavy lasgun via a hardened flex-cable that slots into the weapon’s usual laspack receiver. This allows a heavy lasgun to multiply its ammunition capacity by up to six times. Power is drawn from the saboted heavy laspacks sequentially so they are drained in sequence. The cumbersome cabling unbalances the weapon making it Hefty.
+
+_Source: DH1 Las weapons3, p. 7 (fan)_
 
 ## Hellfire Bolts
 
@@ -817,17 +1105,49 @@ Created to combat threats far from the Koronus Expanse, hellfire rounds have pro
 
 _Source: RT faithandcoin, p. 93_
 
+## Hellfire Round (0.75)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 12 | fan | 1d10+8X | 4 | Toxic | 0.25 kg/10 | 24/shot | Very Rare |
+
+### Description
+
+_No description in source._
+
+## Hellfire Round (1.00)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 13 | fan | 1d10+12X | 4 | Toxic | 0.5 kg/10 | 54/shot | Very Rare |
+
+### Description
+
+_No description in source._
+
 ## Hellfire Rounds
 
-| Source | Page | Authority | Req | Renown |
-|---|---|---|---|---|
-| DW Core Rulebook | 160 | official | 25 | – |
+| Source | Page | Authority | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DW Core Rulebook | 160 | official | — | — | 25 | – |
+| DH1 40k Ammunitions and Upgrades | 1 | fan | 100/1 | Very Rare | — | — |
+| DH1 40k Weapons and Ammo Descriptions | 6 | fan | — | — | — | — |
 
 ### Description
 
 Originally designed to combat the Tyranid threat, hellfire rounds have a devastating effect on organic matter. Their cores are replaced with vials of mutagenic acid that eats through any living material with horrific speed. Effects: The weapon ignores Natural Armour and may inflict Righteous Fury on any damage die results of a 9 or 10. In addition, the weapon gains the Tearing Quality (if it did not already possess it). When used in a Heavy Bolter, it changes the weapon’s ROF to S/–/– and adds the Blast (3) Quality. When used against a Horde, Hellfire Rounds add one additional point of damage to the Horde’s Magnitude per hit. Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 160_
+
+#### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
+
+Hellfire rounds have devastating results on organic matter, as the rounds are developed to combat Tyranids. The core and tip are replaced with a vial of mutagenic acid with thousands of needles that fire into target upon the shattering of the vial, pumping the acid into the target. They are loaded singularly into a weapon, making it S/-/-. The weapon also gains the Toxic and Blast (3) qualities. Used With: All bolt weapons
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
 
 ## High Explosive Rounds
 
@@ -841,11 +1161,27 @@ Replacing normal solid shot ammunition in autocannons, these shells are filled w
 
 _Source: RT faithandcoin, p. 93_
 
+## Holy Stakes
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
+
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 40k Ammunitions and Upgrades | 1 | fan | 100/1 | Very Rare |
+| DH1 40k Weapons and Ammo Descriptions | 6 | fan | — | — |
+
+### Description
+
+Holy Stakes are blessed silver bolts used by witch hunters to destroy dangerous psykers and witches. They deal 1d10+1R and have an AP of 3. However, if they strike a target with a Psi rating they deal an additional 1d10E damage per Psi rating the target possesses. They also cause the weapon to lose the Primitive trait. Used With: Crossbow
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
+
 ## Hot-Shot Charge
 
 | Source | Page | Authority | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 143 | official | 15/1 | Scarce |
+| DH1 40k Ammunitions and Upgrades | 1 | fan | 15/1 | Scarce |
 
 ### Description
 
@@ -889,6 +1225,30 @@ These rounds are tipped with tiny quantities of hot-burning material that ignite
 
 _Source: RT hostileacquisitions, p. 61_
 
+## Inferno Round (0.75)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 12 | fan | 1d10+9E | 4 | Target must roll vs Agility or catch fire. | 0.25 kg/10 | 22/shot | Very Rare |
+
+### Description
+
+_No description in source._
+
+## Inferno Round (1.00)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 13 | fan | 1d10+14E | 4 | Target must roll vs Agility or catch fire. | 0.5 kg/10 | 54/shot | Very Rare |
+
+### Description
+
+_No description in source._
+
 ## Infernus Mortar Shell
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
@@ -900,6 +1260,45 @@ _Source: RT hostileacquisitions, p. 61_
 Much like the heavy frag shell, the infernus mortar shell lacks the punch of standard sized infernus shells, but the roaring inferno that follows is no less dangerous to lightly armoured infantry.
 
 _Source: OW Shield of Humanity, p. 130_
+
+## Kraken Pattern Penetrator Rounds
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
+
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 40k Ammunitions and Upgrades | 1 | fan | 32/1 | Very Rare |
+| DH1 40k Weapons and Ammo Descriptions | 6 | fan | — | — |
+
+### Description
+
+Kraken Pattern Penetrator Rounds are powerful armour-piercing rounds. The deuterium core is replaced by a solid adamantine core and uses a heavier main charge. Upon impact, the outer casing peels away and the high velocity adamantium needle accelerates into the victim, where the larger detonator propels shards of super hardened metal further into the wound. A weapon firing these rounds adds 2 to armor penetration and increases range by a third. Used With: All bolt weapons
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
+
+## Kraken Penetrator (0.75)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 12 | fan | 1d10+5X | 8 | Kraken pattern armour piercers are bolt shells which have adamantium tips and core for better armour penetration. | 0.25 kg/10 | 16/shot | Very Rare |
+
+### Description
+
+_No description in source._
+
+## Kraken Penetrator (1.00)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 13 | fan | 1d10+8X | 8 | Kraken pattern armour piercers are bolt shells which have adamantium tips and core for better armour penetration. | 0.5 kg/10 | 36/shot | Very Rare |
+
+### Description
+
+_No description in source._
 
 ## Kraken Rounds
 
@@ -919,6 +1318,32 @@ _Source: RT faithandcoin, p. 94 (described under “Kraken Bolts and Penetrator 
 The superior propellants in kraken rounds provide increased range without sacrificing armour penetration, while their ultra-dense adamantine composition and improved explosive charge provide a final burst of force for puncturing the heaviest armours. Effects: The weapon’s Penetration increases to 8, and its Range increases by 50%. Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 160_
+
+## Lasgenerator (MP)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Las weapons3 | 7 | fan | 1d10+25E | 5 | Capacity 10 | 16 kg | 350 | Very Rare |
+
+### Description
+
+A large armoured generator typically configured as a backpack, the man-portable lasgenerator contains kW batteries, capacitor couplings and hardened power cables that plug into an MP Lascannon, providing the massive power it needs to fire. MP Lasgenerators can be recharged, but only by plugging into an Imperial standard power system. While wearing an MP Lasgenerator backpack, a character suffers a -20 penalty to all Agility tests.
+
+_Source: DH1 Las weapons3, p. 8 (fan)_
+
+## Laspack
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Las weapons3 | 7 | fan | 1d10+3E | 0 | Capacity 60 | 0.5 kg | 25 | Common |
+
+### Description
+
+_No description in source._
 
 ## Manticore Missile
 
@@ -951,6 +1376,7 @@ _Source: DW Core Rulebook, p. 159_
 | DH1 Core Rulebook | 143 | official | 15/full clip | Rare |
 | RT Core Rulebook | 136 | official | — | Very Rare |
 | OW Core Rulebook | 193 | official | — | Very Rare |
+| DH1 40k Ammunitions and Upgrades (as “Melta Cannister - Basic”) | 1 | fan | 15/Clip | Rare |
 
 ### Description
 
@@ -982,6 +1408,7 @@ Same text in: OW Core Rulebook p. 194.
 | DH1 Core Rulebook | 143 | official | 20/full clip | Very Rare |
 | RT Core Rulebook | 136 | official | — | Very Rare |
 | OW Core Rulebook | 193 | official | — | Very Rare |
+| DH1 40k Ammunitions and Upgrades (as “Melta Cannister - Pistol”) | 1 | fan | 20/Clip | Very Rare |
 
 ### Description
 
@@ -990,6 +1417,45 @@ Meltaguns use specially refined chemicals injected into highly pressurised canis
 _Source: DH1 Core Rulebook, p. 144 (described under “Melta Canister”)_
 
 Same text in: RT Core Rulebook p. 137; OW Core Rulebook p. 194.
+
+## Metal Storm Frag Shells
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
+
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 40k Ammunitions and Upgrades | 1 | fan | 32/1 | Very Rare |
+| DH1 40k Weapons and Ammo Descriptions | 6 | fan | — | — |
+
+### Description
+
+Metal Storm Frag Shells are best against multiple lightly-armoured targets. They detonate before impact and spray shrapnel, shredding their victims. A proximity detonator replaces the mass-reactive cap, and the diamantine tip and deuterium core are replaced with an increased charge and fragmentation casing. They are similar to flak rounds and are used against clusters of enemies. Weapons firing this round gain the Tearing quality and deal an additional 2 damage, but their AP is reduced to 0 and range is reduced by a third. Used With: All bolt weapons
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
+
+## Metal Storm Round (0.75)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 12 | fan | 1d10+8X | 1 | Blast(1). Metalstorm pattern bolt shells burst into a spray of fragments just before they strike their target. | 0.25 kg/10 | 22/shot | Very Rare |
+
+### Description
+
+_No description in source._
+
+## Metal Storm Round (1.00)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 13 | fan | 1d10+12X | 2 | Blast(2). Metalstorm pattern bolt shells burst into a spray of fragments just before they strike their target. | 0.5 kg/10 | 42/shot | Very Rare |
+
+### Description
+
+_No description in source._
 
 ## Micro-blast Needles
 
@@ -1014,6 +1480,74 @@ _Source: RT hostileacquisitions, p. 61_
 Filled with much higher concentrations of heavy ions, Microburst flasks allow a plasma weapon to fire smaller but denser bursts at farther ranges and with greater armour penetration. Microburst plasmas are cooler, however, but many users prefer it this way, given the normal thermal temperament of the weapon. Effects: Plasma weapons using Microburst ammo add -2 Damage, +2 Penetration and +10 metres to the weapon’s Range but cannot be fired in Maximal Mode. Using microburst ammo keeps the weapon from Overheating as well. Flasks add 1kg to the weapon weight. Used With: Plasma pistols and plasma guns.
 
 _Source: RT intothestorm, p. 129_
+
+## Mini-Pistol Laspack
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Las weapons3 | 7 | fan | 1d10+1E | 1 | Capacity 15 | 0.1 kg | 10 | Average |
+
+### Description
+
+_No description in source._
+
+## Multi-feed Drum Magazine
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 10 | fan | Capacity 0.75 x3x18. Makes weapon Unreliable and Hefty | 4.5 kg (full) | 465 | Very Rare |
+
+### Description
+
+This drum incorporates thee separate feeder lines that allows three separate types of ammunition to be loaded into the drum. The drum has a feed selector switch on it that allows the type of ammo feed to be changed without having to load a new magazine. It takes a half action to alter the feed selector. E.g. this would allow the drum to have Dense core – regular, Kraken and Infrerno rounds loaded into it and the user can switch between each type as a half action.
+
+_Source: DH1 Bolters v2.2, p. 10 (fan)_
+
+## Multi-Lasgenerator (MP)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Las weapons3 | 8 | fan | 1d10+3E | 1 | Capacity 200 | 16 kg | 350 | Very Rare |
+
+### Description
+
+A large armoured generator typically configured as a backpack, the man-portable multi-lasgenerator contains kW batteries, capacitor couplings and hardened power cables that plug into an MP multi-laser, providing the massive power it needs to fire. MP Multi-Lasgenerators can be recharged, but only by plugging into an Imperial standard power system. While wearing an MP Multi-Lasgenerator backpack, a character suffers a -20 penalty to all Agility tests.
+
+_Source: DH1 Las weapons3, p. 8 (fan)_
+
+## Needle Laspack
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Las weapons3 | 7 | fan | 1d10+3E + Toxin | 0 | Capacity 8 | 0.5 kg | 235 | Very Rare |
+
+### Description
+
+A needle laspack contains the basic lasenergy charge, but also a supply feed of toxic needles. Both feed into the needle lasgun. A needle pack is not rechargeable and must be discarded after use.
+
+_Source: DH1 Las weapons3, p. 7 (fan)_
+
+## Needle Pistol Laspack
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Las weapons3 | 7 | fan | 1d10+2E + Toxin | 0 | Capacity 10 | 0.4 kg | 155 | Very Rare |
+
+### Description
+
+A needle pistol laspack contains the basic las-energy charge, but also a supply feed of toxic needles. Both feed into the needle laspistol. A needle pistol pack is not rechargeable and must be discarded after use.
+
+_Source: DH1 Las weapons3, p. 7 (fan)_
 
 ## Needle Precipitator
 
@@ -1087,6 +1621,32 @@ Designed to punch through personal armour with ease, penetrator slugs are perfec
 
 _Source: OW Shield of Humanity, p. 129_
 
+## Pistol Laspack
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Las weapons3 | 6 | fan | 1d10+2E | 0 | Capacity 30 | 0.2 kg | 10 | Common |
+
+### Description
+
+_No description in source._
+
+## Pistol Sabot Rack
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+
+| Source | Page | Authority | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Las weapons3 | 6 | fan | Capacity 30x Pistol Laspack (6) | 2.5kg (+Laspacks) | 65 | Average |
+
+### Description
+
+The pistol sabot rack is a belt or bandoliermounted capacity housing. It can hold up to six Pistol laspacks, drawing their power off into a capacitor and transferring that to a laspistol via a hardened flex-cable that slots into the pistol’s usual laspack receiver. This allows a laspistol to multiply its ammunition capacity by up to six times. Power is drawn from the saboted laspacks sequentially so they are drained in sequence. The cumbersome cabling unbalances the pistol making it Hefty.
+
+_Source: DH1 Las weapons3, p. 6 (fan)_
+
 ## Plasma Flask
 
 | Source | Page | Authority | Req | Renown |
@@ -1106,6 +1666,7 @@ _Source: DW Core Rulebook, p. 159_
 | DH1 Core Rulebook | 143 | official | 18/full clip | Rare |
 | RT Core Rulebook | 136 | official | — | Rare |
 | OW Core Rulebook | 193 | official | — | Rare |
+| DH1 40k Ammunitions and Upgrades (as “Plasma Flask - Basic”) | 1 | fan | 18/Clip | Rare |
 
 ### Description
 
@@ -1147,6 +1708,7 @@ Same text in: OW Core Rulebook p. 194.
 | DH1 Core Rulebook | 143 | official | 24/full clip | Rare |
 | RT Core Rulebook | 136 | official | — | Rare |
 | OW Core Rulebook | 193 | official | — | Rare |
+| DH1 40k Ammunitions and Upgrades (as “Plasma Flask - Pistol”) | 1 | fan | 24/Clip | Rare |
 
 ### Description
 
@@ -1262,6 +1824,20 @@ Razor webs originated in the Calixis Sector, and have made their way into Jerich
 
 _Source: DW ritesofbattle, p. 141 (described under “Razor-web”)_
 
+## Sabot Rack
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+
+| Source | Page | Authority | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Las weapons3 | 7 | fan | Capacity 60x Laspack (6) | 5.5kg (+Laspacks) | 145 | Average |
+
+### Description
+
+The sabot rack is a belt or bandolier-mounted capacity housing. It can hold up to six laspacks, drawing their power off into a capacitor and transferring that to a lasgun via a hardened flex-cable that slots into the weapon’s usual laspack receiver. This allows a lasgun to multiply its ammunition capacity by up to six times. Power is drawn from the saboted laspacks sequentially so they are drained in sequence. The cumbersome cabling unbalances the weapon making it Hefty.
+
+_Source: DH1 Las weapons3, p. 7 (fan)_
+
 ## Sanctified Ammunition
 
 | Source | Page | Authority | Availability |
@@ -1317,6 +1893,7 @@ _Source: DH2 Core Rulebook, p. 167_
 | DH1 Core Rulebook | 143 | official | 1/20 | Common | — | — |
 | RT Core Rulebook | 136 | official | — | Common | — | — |
 | DW Core Rulebook | 159 | official | — | — | N/A | – |
+| DH1 40k Ammunitions and Upgrades | 1 | fan | 1/20 | Common | — | — |
 
 ### Description
 
@@ -1339,6 +1916,7 @@ _Source: RT Core Rulebook, p. 136_
 | DH1 Core Rulebook | 143 | official | 1/20 | Common |
 | RT Core Rulebook | 136 | official | — | Common |
 | OW Core Rulebook | 193 | official | — | Common |
+| DH1 40k Ammunitions and Upgrades | 1 | fan | 1/20 | Common |
 
 ### Description
 
@@ -1371,6 +1949,30 @@ _Source: DW ritesofbattle, p. 141_
 These barbed crystalline discs are hollow and filled with a virulent genetic toxin that turns a victim’s biochemistry against itself explosively. The ammunition gets its name from the harrowing noise the discs produce as air is dragged into the poison reservoir to replace the toxin as it floods into the target’s body. The toxin subverts the victim’s genetics, defiling tissues and causing organs to fail spectacularly. The resultant damage often causes the victim to detonate, spraying tainted blood and viscera everywhere—something quite distressing for his allies. Effect: The shot is considered to have the Toxic quality, with the following change: if the Toughness Test is failed, the weapon deals 3d10 Explosive damage. When using Shrieker Ammunition, all RoFs of the weapon (except single shot) are halved (so RoF –/–/6 would become –/–/3) Used With: Shuriken Cannons.
 
 _Source: RT hostileacquisitions, p. 62_
+
+## Sickle Bolt Pistol Magazine
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 10 | fan | Capacity 0.75 x8 | 0.5 kg (full) | 20 | Very Rare |
+
+### Description
+
+_No description in source._
+
+## Sickle Bolter Magazine
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 10 | fan | Capacity 0.75 x20 | 1 kg (full) | 20 | Very Rare |
+
+### Description
+
+_No description in source._
 
 ## Siege Shell
 
@@ -1455,6 +2057,30 @@ Solid slug rounds replace the scattershot of standard shotgun cartridges with a 
 
 _Source: OW Hammer of The Emperor, p. 124_
 
+## Stalker Round (0.75)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 12 | fan | 1d10+6I | 2 | Reduces range by 20%. Weapon becomes silent. | 0.25 kg/10 | 18/shot | Very Rare |
+
+### Description
+
+_No description in source._
+
+## Stalker Round (1.00)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 13 | fan | 1d10+8I | 3 | Reduces range by 20%. Weapon becomes silent. | 0.5 kg/10 | 58/shot | Very Rare |
+
+### Description
+
+_No description in source._
+
 ## Stalker Rounds
 
 | Source | Page | Authority | Req | Renown |
@@ -1467,6 +2093,20 @@ Stalker rounds were designed for sniping use in Stalker-pattern boltguns, and th
 
 _Source: DW Core Rulebook, p. 161_
 
+## Stalker Silenced Shells
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Weapons and Ammo Descriptions.
+
+| Source | Page | Authority |
+|---|---|---|
+| DH1 40k Weapons and Ammo Descriptions | 7 | fan |
+
+### Description
+
+Stalker Silenced Shells are rounds with low sound signatures, meant for covert fighting and often used in conjunction with an M40 targeting system and an extended barrel and stock on a bolter to produce a sniping weapon system. A solidified mercury slug replaces the mass-reactive warhead for lethality at sub-sonic projectile speed. A gas cartridge also replaces both the propellant base and main charge for silent firing. A weapon firing Stalker Silenced Shells is treated as having a Silencer. Used With: All bolt weapons
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 7 (fan)_
+
 ## Storm Eagle Rocket
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Availability |
@@ -1478,6 +2118,30 @@ _Source: DW Core Rulebook, p. 161_
 A slightly longer rocket that is gaining popularity among Spinward Front artillery crews stationed on worlds with heavy Ork populations, the Storm Eagle Rocket deploys multiple smaller warheads that lack the penetrative capabilities of the standard missiles but more than make up for it with their explosive yield. Once the final hit location for a Storm Eagle rocket is determined, the Guardsman that fired it should scatter 1d5 additional hits 2d10 metres away from the initial hit. Once the location of every hit has been determined resolve Damage as normal.
 
 _Source: OW Shield of Humanity, p. 130_
+
+## Straight Bolt Pistol Magazine
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 10 | fan | Capacity 0.75 x6 | 0.5 kg (full) | 25 | Very Rare |
+
+### Description
+
+_No description in source._
+
+## Straight Bolter Magazine
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Bolters v2.2.
+
+| Source | Page | Authority | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Bolters v2.2 | 10 | fan | Capacity 0.75 x15 | 1 kg (full) | 25 | Very Rare |
+
+### Description
+
+_No description in source._
 
 ## Stun Shells
 

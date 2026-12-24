@@ -10,19 +10,21 @@ sources:
   - "rt/rt-taucharacterguide p36"
   - "rt/rt-twilight-crusade p77"
   - "dw/dw-corerulebook p367"
+  - "rt/rt-fear-and-loathing-1-5-2 p81"
 aliases: ["Burst Cannon"]
-class: ["Basic"]
+class: ["Basic", "Crisis"]
 ---
 
 # Burst Cannon (Tau Battlesuit)
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Burst Cannon”) | 36 | official | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full | — | 15 kg | Very Rare |
-| RT Twilight Crusade (as “Burst Cannon”) | 77 | official | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full | — | — | — |
-| DW Core Rulebook (as “Burst Cannon”) | 367 | official | Basic | 60m | –/–/10 | 2d10+2 E | 4 | — | — | Mounted | — | — |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Burst Cannon”) | 36 | official | — | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full | — | 15 kg | Very Rare |
+| RT Twilight Crusade (as “Burst Cannon”) | 77 | official | — | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full | — | — | — |
+| DW Core Rulebook (as “Burst Cannon”) | 367 | official | — | Basic | 60m | –/–/10 | 2d10+2 E | 4 | — | — | Mounted | — | — |
+| RT Fear and Loathing 1.5.2 (as “Burst Cannon”) | 81 | fan | – | Crisis | 60m | -/-/10 | 1d10+12E | 4 | — | — | – | — | Very Rare |
 
 ## Mounted on
 
@@ -42,6 +44,12 @@ Based off the same plasma pulse generation technology as the pulse rifle and its
 _Source: RT taucharacterguide, p. 37_
 
 Same text in: RT Twilight Crusade p. 77.
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+A multi-barrel version of the basic Pulse weapons, the Burst Cannon’s high rate of fire makes it useful against groups of lightly armored enemies.
+
+_Source: RT Fear and Loathing 1.5.2, p. 80 (fan)_
 
 ## Category notes
 

@@ -4,20 +4,22 @@ slug: demolisher-cannon
 type: weapon
 created: 2026-12-18
 updated: 2026-12-23
-lines: [ow]
-tags: [weapon, line-ow]
+lines: [dh1, ow]
+tags: [weapon, line-dh1, line-ow]
 sources:
   - "ow/ow-core-rulebook p175"
-class: ["Vehicle"]
+  - "dh1/dh1-40k-wepons-compilation p2"
+class: ["Heavy (SP)", "Vehicle"]
 ---
 
 # Demolisher Cannon
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | official | Vehicle | 50m | S/–/– | 4d10+20 X | 10 | 2 | Full | Blast (10), Concussive (3) | 400 kg | Rare |
+| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 175 | official | Vehicle | 50m | S/–/– | 4d10+20 X | 10 | 2 | Full | Blast (10), Concussive (3) | 400 kg | — | Rare |
+| DH1 40K Wepons Compilation | 2 | fan | Heavy (SP) | 100m | S/-/- | 7d10 R | 10 | 1 | 2 Full | Blast (10) | – | – | – |
 
 ## Description
 

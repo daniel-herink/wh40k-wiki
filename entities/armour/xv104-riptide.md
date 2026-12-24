@@ -8,6 +8,7 @@ lines: [rt]
 tags: [armour, battlesuit, tau, line-rt]
 sources:
   - "rt/rt-taucharacterguide p42"
+  - "rt/rt-fear-and-loathing-1-5-2 p78"
 ---
 
 # XV104 Riptide
@@ -42,3 +43,22 @@ Once per Round, as a Half Action or Reaction, an Explorer piloting a Riptide may
 - One of the Riptide’s weapons gains the Storm Quality.
 - One of the Riptide’s weapons gains the Overcharge (5) Quality or increases its Overcharge Quality’s value by 5.
 - The Riptide increases the value of its Flyer Trait by 1, plus 1 per Degree of Success the Explorer scored on the Test.
+
+## Fan-made version (RT Fear and Loathing 1.5.2)
+
+| Name | Locations | AP | Availability |
+|---|---|---|---|
+| XV-104 Riptide Armor | All | 12 | – |
+
+The largest Battlesuit yet to grace the galaxy, the Riptide is an invincible juggernaut that can destroy any ahead of it. With its Nova Reactor fueling incredibly powerful weaponry and a shield that can survive even anti-building shells, the sight of a Riptide means one of two things – either the Tau Empire has arrived to initiate gunboat diplomacy, or some poor fucker has pissed off the House and some well-armed bounty hunters have come to collect.
+
+- Increase Size to Massive
+- Use Armor 12, Strength and Toughness 75 (Unnatural x3), Agility 40, and 120 Wounds
+- If reduced to 0 wounds, must burn fate to live
+- Incorporates a PR35 shield, which does not overload in normal conditions
+- Incorporates a Multi-Tracker, Blacksun Filter, Jetpack granting Flyer 12, and an Auspex.
+- Gain Access to the Nova Reactor. At the beginning of a player's turn, they may choose to activate the Nova Reactor. Roll 1d10. On a 1-3, the player character (NOT the Battlesuit) suffers 1d10 wounds, not reduced by Armor / Toughness. On a 4+, the reactor happens and the player may select from the following list. Nova Shield: Boost shield to PR65 until beginning of next turn Ripple Fire: Fire Secondary Weapon twice at no penalty Boost: Flyer trait becomes 25. Novacharge: Use the Nova-Charge profile on Primary Weapon
+- A freshly bought XV-104 is armed with one heavy burst cannon (Primary) and TL Smart Missile System (Secondary). It may be upgraded with further weaponry. These must be bought separately.
+- The XV-104 has slots for TWO Special Issue systems. These must be bought separately.
+
+_Source: RT Fear and Loathing 1.5.2, pp. 78, 78 (fan)_

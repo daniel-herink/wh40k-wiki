@@ -12,6 +12,8 @@ sources:
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
+  - "dh1/dh1-40k-wepons-compilation p1"
+  - "rt/rt-the-fringe-is-yours p95"
 aliases: ["Heavy Stubber (Orthlack)", "Heavy Stubber (Ursid)"]
 ---
 
@@ -31,12 +33,14 @@ aliases: ["Heavy Stubber (Orthlack)", "Heavy Stubber (Ursid)"]
 
 ## Heavy Stubber
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | official | Heavy | 120m | –/–/10 | 1d10+4 I | 3 | 200 | 2 Full | — | 35 kg | 750 | Scarce |
-| BC Core Rulebook | 155 | official | Heavy | 100m | –/–/8 | 1d10+5 I | 3 | 75 | 2 Full | — | 30 kg | — | Rare |
-| OW Core Rulebook | 175 | official | Heavy | 100m | –/–/8 | 1d10+4 I | 3 | 75 | 2 Full | Ogryn-Proof | 30 kg | — | Rare |
-| DH2 Core Rulebook | 154 | official | Heavy | 100m | –/–/8 | 1d10+4 I | 3 | 80 | 2 Full | — | 30 kg | — | Rare |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | — | Heavy | 120m | –/–/10 | 1d10+4 I | 3 | 200 | 2 Full | — | 35 kg | 750 | Scarce |
+| BC Core Rulebook | 155 | official | — | Heavy | 100m | –/–/8 | 1d10+5 I | 3 | 75 | 2 Full | — | 30 kg | — | Rare |
+| OW Core Rulebook | 175 | official | — | Heavy | 100m | –/–/8 | 1d10+4 I | 3 | 75 | 2 Full | Ogryn-Proof | 30 kg | — | Rare |
+| DH2 Core Rulebook | 154 | official | — | Heavy | 100m | –/–/8 | 1d10+4 I | 3 | 80 | 2 Full | — | 30 kg | — | Rare |
+| DH1 40K Wepons Compilation | 1 | fan | – | Heavy | 120m | -/-/10 | 1d10+4 I | 3 | 200 | 2 Full | – | 35 kg | 750 | Scarce |
+| RT The Fringe is Yours | 95 | fan | – | Heavy | 120m | -/-/10 | 1d10+5I | 3 | — | — | – | — | — | Average |
 
 ### Description
 
@@ -61,6 +65,12 @@ _Source: OW Core Rulebook, p. 179_
 Heavy stubbers are common both on the battlefield and in the underhive, as many times there is little difference between the two locations. Relatively simple to produce and maintain, they use standard ammunition that can provide a hail of suppressive fire against infantry and light vehicles. Few have the muscles to fire one, especially with its infamous recoil, so most users rely on a bipod or other support. Like all stub weapons, heavy stubbers come in many forms and use many ammunition intakes, such as long belt feeds, huge clips, or wide drums.
 
 _Source: DH2 Core Rulebook, p. 157_
+
+#### Rogue Trader – The Fringe is Yours (fan)
+
+The Heavy Stubber is a Knight’s last resort, when his cannons run dry and his chainsword jams with the blood of his enemies.
+
+_Source: RT The Fringe is Yours, p. 97 (fan)_
 
 ## Heavy Stubber (Orthlack)
 

@@ -86,7 +86,7 @@ Rank 1, 5,000–6,999 xp.
 | [Logis Implant](../talents/logis-implant.md) | 200 | Talent | — |
 | [Sound Constitution x2](../talents/sound-constitution.md) | 200 | Talent | Ag 40 |
 | [Peer (Underworld)](../talents/peer.md) | 500 | Talent | Fel 30 |
-| Gun Drone Certification | 500 | Special | — |
+| [Gun Drone Certification](../gear/other-gear.md#gun-drone) | 500 | Special | — |
 
 ### Rank 2
 
@@ -112,7 +112,7 @@ Rank 2, 7,000–9,999 xp.
 | [Total Recall](../talents/total-recall.md) | 200 | Talent | — |
 | [Maglev Grace](../talents/maglev-grace.md) | 500 | Talent | — |
 | [Pistol Weapon Training (Universal)](../talents/pistol-weapon-training.md) | 500 | Talent | — |
-| Marker Drone Certification | 500 | Special | — |
+| [Marker Drone Certification](../gear/other-gear.md#marker-drone) | 500 | Special | — |
 
 ### Rank 3
 
@@ -135,7 +135,7 @@ Rank 3, 10,000–12,999 xp.
 | [Gun Blessing](../talents/gun-blessing.md) | 500 | Talent | E.C. Implants |
 | [The Flesh is Weak 1](../talents/the-flesh-is-weak.md) | 500 | Talent | E.C. Implants |
 | [Maglev Transcendence](../talents/maglev-transcendence.md) | 500 | Talent | — |
-| Shield Drone Certification, Drone Slot (2) | 500 | Special | — |
+| [Shield Drone Certification, Drone Slot (2)](../gear/other-gear.md#mv-52-shield-drone) | 500 | Special | — |
 
 ### Rank 4
 
@@ -182,7 +182,7 @@ Rank 5, 17,000–20,999 xp.
 | Infused Knowledge | — | — | Int 40 |
 | [Master Enginseer](../talents/master-enginseer.md) | 500 | Talent | Tech Use +10, E.C. |
 | [Rite of Fear](../talents/rite-of-fear.md) | 500 | Talent | Implants E.C. Implants |
-| Missile Drone Certification, Drone Slot (3) | 600 | Special | — |
+| [Missile Drone Certification, Drone Slot (3)](../gear/other-gear.md#missile-drone) | 600 | Special | — |
 
 ### Rank 6
 
@@ -204,7 +204,7 @@ Rank 6, 21,000–24,999 xp.
 | [The Flesh is Weak 4](../talents/the-flesh-is-weak.md) | 500 | Talent | The Flesh is Weak3 |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 500 | Talent | BS 30 |
 | [Energy Cache](../talents/energy-cache.md) | 500 | Talent | E.C. Implants |
-| XV-16-2 Technical Armor Certification | 500 | Special | — |
+| [XV-16-2 Technical Armor Certification](../armour/xv-16-2-technical-armor.md) | 500 | Special | — |
 
 ### Rank 7
 

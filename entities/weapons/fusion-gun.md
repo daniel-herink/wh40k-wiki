@@ -9,6 +9,7 @@ tags: [weapon, line-rt]
 sources:
   - "rt/rt-hostileacquisitions p54"
   - "rt/rt-eldar-character-guide p54"
+  - "rt/rt-fear-and-loathing-1-5-2 p86"
 aliases: ["Eldar Fusion Gun"]
 class: ["Basic"]
 ---
@@ -17,10 +18,11 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 54 | official | Basic | 20m | S/–/– | 2d10+6 E | 13 | 10 | 2 Full | Reliable | 3 kg | Near Unique |
-| RT Eldar Character Guide (as “Eldar Fusion Gun”) | 54 | fan | Basic | 20m | S/–/– | 2d10+6 E | 13 | 10 | 2 Full | Reliable | 3 kg | Near Unique |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 54 | official | — | Basic | 20m | S/–/– | 2d10+6 E | 13 | 10 | 2 Full | Reliable | 3 kg | Near Unique |
+| RT Eldar Character Guide (as “Eldar Fusion Gun”) | 54 | fan | — | Basic | 20m | S/–/– | 2d10+6 E | 13 | 10 | 2 Full | Reliable | 3 kg | Near Unique |
+| RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 20m | S/-/- | 2d10+9E | 13 | 6 | Full | Reliable, Melta | — | Near Unique |
 
 ## Description
 
@@ -29,3 +31,9 @@ Similar to meltaguns in effect and purpose, the fusion guns used by the Eldar ar
 _Source: RT hostileacquisitions, p. 54 (described under “Eldar Fusion Gun”)_
 
 Same text in: RT Eldar Character Guide p. 48 (fan).
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+The Eldar equivalent of the Imperial Melta Gun is, well, to be completely honest not much different from the Imperial Melta Gun. Sorry for the disappointment.
+
+_Source: RT Fear and Loathing 1.5.2, p. 85 (fan)_

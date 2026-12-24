@@ -8,6 +8,7 @@ lines: [dh1]
 tags: [weapon, line-dh1, no-description]
 sources:
   - "dh1/dh1-core-rulebook p131"
+  - "dh1/dh1-40k-wepons-compilation p1"
 class: ["Heavy"]
 ---
 
@@ -18,6 +19,7 @@ class: ["Heavy"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | official | Heavy | 300m | S/–/– | 5d10+10 E | 10 | 5 | 2 Full | — | 55 kg | 5,000 | Very Rare |
+| DH1 40K Wepons Compilation | 1 | fan | Heavy | 300m | S/-/- | 5d10+10 E | 10 | 5 | 2 Full | – | 55 kg | 5000 | Very Rare |
 
 ## Description
 

@@ -4,11 +4,12 @@ slug: gear/armour-upgrades
 type: gear-category
 created: 2026-12-22
 updated: 2026-12-23
-lines: [rt, bc, dh2]
+lines: [dh1, rt, bc, dh2]
 tags: [gear, armour-upgrades] 
 sources:
   - "bc/bc-core-rulebook"
   - "bc/bc-tome-of-excess"
+  - "dh1/dh1-power-armour3"
   - "dh2/dh2-enemies-beyond"
   - "dh2/dh2-enemies-within"
   - "rt/rt-hostileacquisitions"
@@ -28,24 +29,32 @@ sources:
 | [Concealed Weapon](#concealed-weapon) | RT |
 | [Deflective Construction](#deflective-construction) | RT |
 | [Devotional Iconography](#devotional-iconography) | DH2 |
+| [Drug Injector Unit (Power Armour)](#drug-injector-unit-power-armour) | DH1 |
 | [Hexagrammatic Wards](#hexagrammatic-wards) | DH2 |
 | [Impact Gel Cells](#impact-gel-cells) | RT |
+| [Infra-Red Optic Overlays (Power Armour)](#infra-red-optic-overlays-power-armour) | DH1 |
 | [Insulated](#insulated) | BC |
+| [Lamp (Power Armour)](#lamp-power-armour) | DH1 |
 | [Lathe-wrought](#lathe-wrought) | RT |
 | [Lumen-heraldry](#lumen-heraldry) | RT |
+| [Magnetic Boots (Power Armour)](#magnetic-boots-power-armour) | DH1 |
 | [Nightshroud Layer](#nightshroud-layer) | RT |
 | [Pentagramatic Wards](#pentagramatic-wards) | DH2 |
 | [Power Assisted](#power-assisted) | RT |
 | [Reflec Coating](#reflec-coating) | RT |
 | [Refractory](#refractory) | BC |
+| [Replacement Power Cell Rack (Power Armour)](#replacement-power-cell-rack-power-armour) | DH1 |
 | [Robes of Torment](#robes-of-torment) | BC |
 | [Servo-manipulators](#servo-manipulators) | RT |
+| [Sonar Auspex Emitter (Power Armour)](#sonar-auspex-emitter-power-armour) | DH1 |
 | [Sonic Shrieker](#sonic-shrieker) | BC |
 | [Spikes](#spikes) | BC |
 | [Thermal](#thermal) | BC |
 | [Tool Mount](#tool-mount) | RT |
 | [Truesilver Filigree](#truesilver-filigree) | DH2 |
 | [Vac-Sealed](#vac-sealed) | BC |
+| [Void Thrusters (Power Armour)](#void-thrusters-power-armour) | DH1 |
+| [Vox Caster (Power Armour)](#vox-caster-power-armour) | DH1 |
 
 ## Ablative
 
@@ -167,6 +176,20 @@ Devotional iconography takes many forms, including sanctified scrolls, purity se
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
+## Drug Injector Unit (Power Armour)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour3.
+
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Power Armour3 | 7 | fan | 125 | Very Rare |
+
+### Description
+
+The suit has an inbuilt drug auto-injector which holds 10 doses. Each dose is a full action to administer.
+
+_Source: DH1 Power Armour3, p. 7 (fan)_
+
 ## Hexagrammatic Wards
 
 | Source | Page | Authority | Wt | Availability |
@@ -191,6 +214,20 @@ Durable cells of impact-dispersing gel are concealed within the structure of the
 
 _Source: RT hostileacquisitions, p. 64_
 
+## Infra-Red Optic Overlays (Power Armour)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour3.
+
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Power Armour3 | 7 | fan | 275 | Very Rare |
+
+### Description
+
+The suit auto-senses gain the effects of IR goggles (p147).
+
+_Source: DH1 Power Armour3, p. 7 (fan)_
+
 ## Insulated
 
 | Source | Page | Authority | Can Upgrade | Wt |
@@ -202,6 +239,20 @@ _Source: RT hostileacquisitions, p. 64_
 This armour has been modified with cooling regulators and fluid dispersal tubes under the plates, to allow for greater survivability in adverse environments. Heretics with Insulated upgrades to their armour do not need to take Toughness Tests due to hot temperatures or environments (within reason, as this will not protect against the extreme heat of being burned, for example).
 
 _Source: BC Core Rulebook, p. 179_
+
+## Lamp (Power Armour)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour3.
+
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Power Armour3 | 7 | fan | 45 | Very Rare |
+
+### Description
+
+The suit has a mounted lamp pack (p150) that runs off the suit’s power and so never needs recharging.
+
+_Source: DH1 Power Armour3, p. 7 (fan)_
 
 ## Lathe-wrought
 
@@ -226,6 +277,20 @@ _Source: RT hostileacquisitions, p. 64_
 The surface of the armour is covered in shifting, dynamic patterns of luminescent colour, creating shapes and images that flow as the wearer moves and fights. Beloved by the ostentatious and those who seek to leave a strong impression, lumen-heraldry depicts animated murals of grand or terrifying imagery. Effect: The imagery on the armour grants the wearer a +10 bonus to Intimidate and Command Tests, but also imposes a –30 penalty on Concealment Tests, as the luminous shapes make it difficult to hide. The heraldry contains a power source, which must be recharged after 5 days of use (if the armour already has a power source, it can be connected to that instead with no noticeable drawback). Upgrades: Any armour.
 
 _Source: RT hostileacquisitions, p. 64_
+
+## Magnetic Boots (Power Armour)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour3.
+
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Power Armour3 | 7 | fan | 250 | Very Rare |
+
+### Description
+
+The suit is upgraded with magnetic boot soles that can be turned on or off at will. They allow the wearer to walk across metal surfaces (such as the outside of a starship) as normal.
+
+_Source: DH1 Power Armour3, p. 7 (fan)_
 
 ## Nightshroud Layer
 
@@ -287,6 +352,20 @@ Reflective or Refractory armour coatings can redirect and dissipate laser bolts 
 
 _Source: BC Core Rulebook, p. 179_
 
+## Replacement Power Cell Rack (Power Armour)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour3.
+
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Power Armour3 | 7 | fan | 350 | Very Rare |
+
+### Description
+
+A replacement power cell rack for the suit.
+
+_Source: DH1 Power Armour3, p. 7 (fan)_
+
 ## Robes of Torment
 
 | Source | Page | Authority | Can Upgrade | Wt | Availability |
@@ -310,6 +389,20 @@ _Source: BC Tome of Excess, p. 40_
 Many of the most cumbersome suits of armour are a hindrance to fine dexterity, the bulky gauntlets hindering the ability to perform precise tasks. While this is seldom a concern for most warriors, those who wear armour for reasons other than combat must often make a compromise between protection and dexterity, or make use of additional tools to compensate for the difficulties. Such tools are commonly known as servo-manipulators, consisting of an array of probes, micro-claws, magno-clamps and tool connectors on omnidirectional articulated arms, operated by a control unit that tracks the user’s eye movements and facial muscles, and responds to vox commands. Effect: A set of servo-manipulators remove any penalty to fine manipulation caused by armour. Upgrades: Any armour which imposes a penalty to agility tests or tests to fine manipulation.
 
 _Source: RT hostileacquisitions, p. 65_
+
+## Sonar Auspex Emitter (Power Armour)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour3.
+
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Power Armour3 | 7 | fan | 500 | Very Rare |
+
+### Description
+
+The suit auto-senses gain the ‘sonar sense’ trait (p332).
+
+_Source: DH1 Power Armour3, p. 7 (fan)_
 
 ## Sonic Shrieker
 
@@ -382,3 +475,31 @@ _Source: DH2 Enemies Beyond, p. 45_
 This armour has been modified with seals around joints, and has a helmet rebreather and self-contained air supply. Heretics with Vac-Sealed upgrades to their armour can survive in vacuum (or other environments with a hostile atmosphere) for 6 hours without suffering adverse affects. After that time, they run out of oxygen and suffocate.
 
 _Source: BC Core Rulebook, p. 179_
+
+## Void Thrusters (Power Armour)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour3.
+
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Power Armour3 | 7 | fan | 750 | Very Rare |
+
+### Description
+
+The suit incorporates small directional thrusters allowing it to manoeuvre through the Void or on airless, zero-gravity worlds. These move the suit a walking pace and require an Acrobatics skill test to change direction.
+
+_Source: DH1 Power Armour3, p. 7 (fan)_
+
+## Vox Caster (Power Armour)
+
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour3.
+
+| Source | Page | Authority | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Power Armour3 | 7 | fan | 350 | Very Rare |
+
+### Description
+
+The suit has an integral vox caster (p151).
+
+_Source: DH1 Power Armour3, p. 7 (fan)_

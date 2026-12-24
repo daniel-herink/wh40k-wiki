@@ -1,0 +1,206 @@
+{
+ "source_path": "Dark Heresy - First Edition/Fan-made/Humanity's Shield (5-6-17).pdf",
+ "slug": "dh1-humanity-s-shield-5-6-17",
+ "line": "dh1",
+ "tables": [
+  {
+   "page": 59,
+   "kind": "weapon-ranged",
+   "title": "New Ranged Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Triplex Pattern Lasgun",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/3/-",
+      "Dam": "1d10+3",
+      "Pen": "0",
+      "Clip": "30",
+      "Rld": "Half",
+      "Special": "Lasgun Variable Setting",
+      "Wt": "4.5kg",
+      "Cost": "1000",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Ripper Gun",
+      "Class": "Exotic",
+      "Range": "30m",
+      "RoF": "S/-/6",
+      "Dam": "1d10+8I",
+      "Pen": "0",
+      "Clip": "48",
+      "Rld": "2 Full",
+      "Special": "Scatter",
+      "Wt": "35kg",
+      "Cost": "500",
+      "Availability": "Common"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 60,
+   "kind": "gear",
+   "title": "Weapon Customisations (upgrades)",
+   "transcribed": true,
+   "header": [
+    "Name"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Carbine"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Custom Grip"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Deactivate Safety Features"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Extended Barrel"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 61,
+   "kind": "gear",
+   "title": "Weapon Customisations (upgrades)",
+   "transcribed": true,
+   "header": [
+    "Name"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Fluid Action"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Home Materials"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Manual Operation"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Modified Stock"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Quick Release"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Reduced Weight"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 62,
+   "kind": "gear",
+   "title": "Weapon Customisations (upgrades)",
+   "transcribed": true,
+   "header": [
+    "Name"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Reinforced"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Sacred Inscription"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Sawn-Off"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Trigger Adjustment"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 63,
+   "kind": "gear",
+   "title": "Gear and Tools",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Grav Chute",
+      "Cost": "250",
+      "Availability": "Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  }
+ ]
+}

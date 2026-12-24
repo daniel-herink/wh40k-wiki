@@ -12,6 +12,7 @@ sources:
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
+  - "dh1/dh1-40k-wepons-compilation p1"
 class: ["Pistol"]
 ---
 
@@ -19,13 +20,14 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1 kg | 40 | Plentiful |
-| RT Core Rulebook | 119 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1 kg | — | Plentiful |
-| BC Core Rulebook | 155 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1.5 kg | — | Plentiful |
-| OW Core Rulebook | 175 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1.5 kg | — | Plentiful |
-| DH2 Core Rulebook | 154 | official | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1.5 kg | — | Plentiful |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | — | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1 kg | 40 | Plentiful |
+| RT Core Rulebook | 119 | official | — | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1 kg | — | Plentiful |
+| BC Core Rulebook | 155 | official | — | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1.5 kg | — | Plentiful |
+| OW Core Rulebook | 175 | official | — | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1.5 kg | — | Plentiful |
+| DH2 Core Rulebook | 154 | official | — | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1.5 kg | — | Plentiful |
+| DH1 40K Wepons Compilation | 1 | fan | – | Pistol | 30 | S/-/- | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1 kg | 40 | Plentiful |
 
 ## Description
 

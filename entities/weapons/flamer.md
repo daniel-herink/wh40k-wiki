@@ -14,6 +14,8 @@ sources:
   - "ow/ow-core-rulebook p176"
   - "ow/ow-hammer-of-the-emperor p113"
   - "dh2/dh2-core-rulebook p153"
+  - "dh1/dh1-40k-wepons-compilation p2"
+  - "rt/rt-the-fringe-is-yours p124"
 aliases: ["Flamer (Mezoa)", "Hades Assault Flamer", "Voss Pattern", "Voss-pattern Nightfire Flamer"]
 ---
 
@@ -35,12 +37,14 @@ aliases: ["Flamer (Mezoa)", "Hades Assault Flamer", "Voss Pattern", "Voss-patter
 
 ## Flamer
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 132 | official | Basic | 20m | S/–/– | 1d10+4 E | 3 | 3 | 2 Full | Flame | 6 kg | 300 | Scarce |
-| BC Core Rulebook | 156 | official | Basic | 20m | S/–/– | 1d10+4E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Common |
-| OW Core Rulebook | 176 | official | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Scarce |
-| DH2 Core Rulebook | 153 | official | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Scarce |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 132 | official | — | Basic | 20m | S/–/– | 1d10+4 E | 3 | 3 | 2 Full | Flame | 6 kg | 300 | Scarce |
+| BC Core Rulebook | 156 | official | — | Basic | 20m | S/–/– | 1d10+4E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Common |
+| OW Core Rulebook | 176 | official | — | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Scarce |
+| DH2 Core Rulebook | 153 | official | — | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Scarce |
+| DH1 40K Wepons Compilation | 2 | fan | — | Basic | 20m | S/-/- | 1d10+4 E | 3 | 3 | 2 Full | Flame | 6 kg | 300 | Scarce |
+| RT The Fringe is Yours | 124 | fan | – | Basic | 20m | S/-/- | 1d10+4E | 2 | 6 | 2 Full | Flame, Spray | — | — | Scarce |
 
 ### Description
 
@@ -65,6 +69,12 @@ _Source: OW Core Rulebook, p. 182_
 A common weapon in many gangs and cults (who savour the smell of burning flesh), flamers relatively easy to construct and maintain. They do not rely on expert marksmanship, and are ideal for attacking enemies in cover or confined spaces with indiscriminate conflagrations.
 
 _Source: DH2 Core Rulebook, p. 153_
+
+#### Rogue Trader – The Fringe is Yours (fan)
+
+Fire has been mankind’s friend for 450,000 years. Can you abandon a friend? Not when that friend makes problems go away, leaving naught but ash.
+
+_Source: RT The Fringe is Yours, p. 121 (fan)_
 
 ## Flamer (Mezoa)
 

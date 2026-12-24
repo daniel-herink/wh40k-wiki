@@ -13,6 +13,9 @@ sources:
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p153"
+  - "dh1/dh1-40k-wepons-compilation p2"
+  - "rt/rt-the-fringe-is-yours p95"
+  - "rt/rt-the-fringe-is-yours p124"
 aliases: ["Meltagun (Mars)", "Meltagun (Mezoa)", "Ultimo", "Voss-pattern Mark III Ultimo Meltagun"]
 ---
 
@@ -30,12 +33,15 @@ aliases: ["Meltagun (Mars)", "Meltagun (Mezoa)", "Ultimo", "Voss-pattern Mark II
 
 ## Meltagun
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 131 | official | Basic | 20m | S/–/– | 2d10+4 E | 12 | 5 | 2 Full | — | 8 kg | 4,000 | Rare |
-| BC Core Rulebook | 155 | official | Basic | 20m | S/–/– | 2d10+10E | 12 | 5 | 2 Full | Melta | 15 kg | — | Very Rare |
-| OW Core Rulebook | 175 | official | Basic | 20m | S/–/– | 2d10+10 E | 12 | 5 | Full | Melta | 15 kg | — | Very Rare |
-| DH2 Core Rulebook | 153 | official | Basic | 20m | S/–/– | 2d10+10 E | 12 | 5 | Full | Melta | 15 kg | — | Very Rare |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | official | — | Basic | 20m | S/–/– | 2d10+4 E | 12 | 5 | 2 Full | — | 8 kg | 4,000 | Rare |
+| BC Core Rulebook | 155 | official | — | Basic | 20m | S/–/– | 2d10+10E | 12 | 5 | 2 Full | Melta | 15 kg | — | Very Rare |
+| OW Core Rulebook | 175 | official | — | Basic | 20m | S/–/– | 2d10+10 E | 12 | 5 | Full | Melta | 15 kg | — | Very Rare |
+| DH2 Core Rulebook | 153 | official | — | Basic | 20m | S/–/– | 2d10+10 E | 12 | 5 | Full | Melta | 15 kg | — | Very Rare |
+| DH1 40K Wepons Compilation | 2 | fan | — | Basic | 20m | S/-/- | 2d10+4 E | 12 | 5 | 2 Full | – | 8 kg | 4000 | Very Rare |
+| RT The Fringe is Yours | 95 | fan | – | Basic | 20m | S/-/- | 2d10+10E | 12 | — | — | Melta | — | — | Very Rare |
+| RT The Fringe is Yours | 124 | fan | – | Basic | 20m | S/-/- | 2d10+10E | 12 | 5 | Full | Melta | — | — | Very Rare |
 
 ### Description
 
@@ -60,6 +66,18 @@ _Source: OW Core Rulebook, p. 180_
 Meltaguns are a favourite weapon for anti-tank specialists, who use their close-range destructive power to cut through armour plate and heavy bulkheads alike.
 
 _Source: DH2 Core Rulebook, p. 156_
+
+#### Rogue Trader – The Fringe is Yours (fan)
+
+Firing superheated gases at short ranges, the Meltagun can melt heavy armor with no trouble whatsoever, and is often chosen by Knight Pilots who lack ranged anti-armor.
+
+_Source: RT The Fringe is Yours, p. 97 (fan)_
+
+#### Rogue Trader – The Fringe is Yours (fan)
+
+Firing superheated gases at short ranges, the Meltagun is given to those brave or stupid enough to charge a tank headon.
+
+_Source: RT The Fringe is Yours, p. 121 (fan)_
 
 ## Meltagun (Mars)
 

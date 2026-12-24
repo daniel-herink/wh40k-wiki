@@ -9,18 +9,20 @@ tags: [weapon, line-rt]
 sources:
   - "rt/rt-taucharacterguide p36"
   - "rt/rt-twilight-crusade p93"
+  - "rt/rt-fear-and-loathing-1-5-2 p81"
 aliases: ["Phased Ion Gun"]
-class: ["Heavy"]
+class: ["Hazard", "Heavy"]
 ---
 
 # Phased Ion Gun (Tau Battlesuit)
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Phased Ion Gun”) | 36 | official | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6) | 35 kg | Near Unique |
-| RT Twilight Crusade (as “Phased Ion Gun”) | 93 | official | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6)† | 35 kg | Near Unique |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Phased Ion Gun”) | 36 | official | — | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6) | 35 kg | Near Unique |
+| RT Twilight Crusade (as “Phased Ion Gun”) | 93 | official | — | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6)† | 35 kg | Near Unique |
+| RT Fear and Loathing 1.5.2 (as “Phased Ion Gun”) | 81 | fan | – | Hazard | 60m | -/-/10 | 1d10+5E | 5 | — | — | Tearing, Razor Sharp | — | Extremely Rare |
 
 ## Mounted on
 
@@ -40,6 +42,12 @@ _Source: RT taucharacterguide, p. 37_
 This weapon represents an attempt to downscale the vehicle-mounted Ion Cannon and thus create a mass-production version of the cyclic ion blaster for use on battlesuits. These double-barrelled guns are usually underslung from the XV9’s arms, and can be extremely deadly against armoured infantry and vehicles alike.
 
 _Source: RT Twilight Crusade, p. 93_
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+Known amongst the House as the Phaser, and among the galaxy at large as the PIG, the Phased Ion Gun maintains a more consistent ionization effect and higher rate of fire, though its damage is comparatively low.
+
+_Source: RT Fear and Loathing 1.5.2, p. 81 (fan)_
 
 ## Table notes
 

@@ -8,17 +8,19 @@ lines: [rt]
 tags: [weapon, line-rt]
 sources:
   - "rt/rt-twilight-crusade p77"
+  - "rt/rt-fear-and-loathing-1-5-2 p81"
 aliases: ["Flamer"]
-class: ["Basic"]
+class: ["Basic", "Crisis"]
 ---
 
 # Flamer (Tau Battlesuit)
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT Twilight Crusade (as “Flamer”) | 77 | official | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Twilight Crusade (as “Flamer”) | 77 | official | — | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame | — |
+| RT Fear and Loathing 1.5.2 (as “Flamer”) | 81 | fan | – | Crisis | 30m | S/-/- | 1d10+5E | 3 | — | — | Flame | Very Rare |
 
 ## Mounted on
 
@@ -34,3 +36,9 @@ Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](
 Whether by coincidence or the truth of its design, the flame-weapons used by the Tau Empire function similarly to the flame-weapons of the Imperium of Man. Essentially a simple mechanism for projecting an ignition fuel, this weapon is mostly used for close-order anti-personnel support.
 
 _Source: RT Twilight Crusade, p. 77_
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+The Flamer shoots flames. Who would have thought? Its wide spray and burning after-effects makes it a superb area-denial weapon.
+
+_Source: RT Fear and Loathing 1.5.2, p. 80 (fan)_

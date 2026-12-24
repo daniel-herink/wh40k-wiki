@@ -508,7 +508,13 @@ def collect(paras, i):
     return trim_trailer(" ".join(x for x in pieces if x).strip())
 
 
+# a whole table that flowed in behind the text (fan books): "...of the weapon. Name Availability Searchlight Plentiful..."
+TABLE_RUN_RE = re.compile(r"\s+Name (?:Class|Type|Locations|Availability)(?: (?:Class|Type|Range|RoF|Dam|Pen|Mag|Rld|Reload|Count|Special|Notes|AP|"
+                          r"Availability|Covered|Locations))*(?=\s|$)(?:.*?(?:Unique|Rare|Scarce|Common|Average|Plentiful)(?=\s+[a-z])|.*$)")
+
+
 def trim_trailer(text: str) -> str:
+    text = TABLE_RUN_RE.sub("", text)      # text that goes on in lower case after the table's last row is kept
     # a table caption or footer that flowed into the same column ends the description:
     # "...gangs and criminals. Table 5–7: Ranged Weapons (cont)" / "...Chapter V: armoury"
     # A caption can land mid-sentence ("the name given Table 5-8: Melee Weapons"), so it is cut wherever it appears,
@@ -645,6 +651,10 @@ def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None,
                     print(f"  WARNING manual category not found: {rec['slug']} {head!r} p{pg}", file=sys.stderr)
                 elif compact(head) not in [compact(c["heading"]) for c in e["categories"]]:
                     e["categories"].append({"heading": head, "page": pg, "text": text})
+            if manual and manual.get("no_text"):  # the entry is a stat line only, already in the table: no description
+                e.pop("issues", None)
+                e.update(match=None, page=None, heading=None, text=None, chars=0)
+                manual = None
             if manual and "page" not in manual:   # categories only
                 manual = None
             if manual and ("heading" in manual or "between" in manual):

@@ -11,7 +11,9 @@ sources:
   - "rt/rt-corerulebook p119"
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
-aliases: ["Lascarbine (Locke)"]
+  - "dh1/dh1-40k-wepons-compilation p1"
+  - "dh1/dh1-las-weapons3 p4"
+aliases: ["Lascarbine", "Lascarbine (Locke)"]
 ---
 
 # Las Carbine
@@ -33,6 +35,8 @@ aliases: ["Lascarbine (Locke)"]
 | DH1 Core Rulebook | 131 | official | Basic | 60m | S/2/– | 1d10+2 E | 0 | 40 | Full | Reliable | 3 kg | 75 | Common |
 | BC Core Rulebook | 155 | official | Basic | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | Reliable | 2.5 kg | — | Common |
 | OW Core Rulebook | 175 | official | Basic | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | Reliable | 2.5 kg | — | Common |
+| DH1 40K Wepons Compilation | 1 | fan | Basic | 60m | S/2/- | 1d10+2 E | 0 | 40 | Full | Reliable | 3 kg | 75 | Common |
+| DH1 Las weapons3 (as “Lascarbine”) | 4 | fan | Basic | 60m | S/2/- | by magazine | by magazine | Laspack or Sabot-rack | Full | Reliable, Setting selector | 3 kg | 75 | Common |
 
 ### Description
 

@@ -9,6 +9,7 @@ tags: [weapon, line-rt]
 sources:
   - "rt/rt-the-navis-primer p124"
   - "rt/rt-eldar-character-guide p54"
+  - "rt/rt-fear-and-loathing-1-5-2 p87"
 class: ["Melee"]
 ---
 
@@ -16,10 +17,11 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| RT The Navis Primer | 124 | official | Melee | — | 1d10+8 R | 2 | Balanced, Tearing | 2 kg | Extremely Rare |
-| RT Eldar Character Guide | 54 | fan | Melee | — | 1d10+8 R | 2 | Balanced, Tearing | 2 kg | Extremely Rare |
+| Source | Page | Authority | Mode | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| RT The Navis Primer | 124 | official | — | Melee | — | 1d10+8 R | 2 | Balanced, Tearing | 2 kg | Extremely Rare |
+| RT Eldar Character Guide | 54 | fan | — | Melee | — | 1d10+8 R | 2 | Balanced, Tearing | 2 kg | Extremely Rare |
+| RT Fear and Loathing 1.5.2 | 87 | fan | – | Melee | — | 1d10+8R | 2 | Balanced, Tearing, Void Edge | — | Extremely Rare |
 
 ## Description
 
@@ -28,6 +30,12 @@ Supposedly cursed blades that many high-ranking Eldar void pirates carry, these 
 _Source: RT The Navis Primer, p. 124_
 
 Same text in: RT Eldar Character Guide p. 50 (fan).
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+The Void Sabre is carried as a badge of honor and status amongst Eldar Corsairs, and looked upon with fear and trepidation by Craftworlders. Void Edge: When scoring Righteous Fury, the hit is resolved at Pen 10 instead of Pen 2.
+
+_Source: RT Fear and Loathing 1.5.2, p. 86 (fan)_
 
 ## Table notes
 

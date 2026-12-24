@@ -202,7 +202,7 @@ Rank 7, 25,000–29,999 xp.
 | [Master and Commander](../talents/master-commander.md) | 600 | Talent | Int 35, Fel 35 |
 | [Crack Shot](../talents/crack-shot.md) | 600 | Talent | — |
 | [Exotic Weapon Training (Any Necron)](../talents/exotic-weapon-training.md) | 600 | Talent | — |
-| Mindshackle Scarabs Certification | 1000 | Talent | — |
+| [Mindshackle Scarabs Certification](../gear/other-gear.md#mindshackle-scarabs) | 1000 | Talent | — |
 | [Unnatural Fellowship x2](../traits/unnatural-characteristic.md) | 1000 | Trait | — |
 
 ### Rank 8
@@ -221,6 +221,6 @@ Rank 8, 30,000–34,999 xp.
 | [Sound Constitution x2](../talents/sound-constitution.md) | 600 | Talent | — |
 | [Talented (Tactics (Any Doctrine))](../talents/talented.md) | 600 | Talent | — |
 | [Lightning Reflexes](../talents/lightning-reflexes.md) | 800 | Talent | — |
-| Catacomb Command Barge Certification | 1500 | Talent | — |
+| [Catacomb Command Barge Certification](../gear/other-gear.md#catacomb-command-barge) | 1500 | Talent | — |
 
 _Source: RT Fear and Loathing 1.5.2, p. 39–41_

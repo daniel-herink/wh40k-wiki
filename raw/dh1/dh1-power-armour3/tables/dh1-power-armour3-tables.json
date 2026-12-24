@@ -1,0 +1,283 @@
+{
+ "source_path": "Dark Heresy - First Edition/Fan-made/Power Armour3.pdf",
+ "slug": "dh1-power-armour3",
+ "line": "dh1",
+ "tables": [
+  {
+   "page": 3,
+   "kind": "armour",
+   "title": "Power Armour",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Civitas Pattern Power Armour (Class Alpha)",
+      "Locations": "All (not head if helmet removed)",
+      "AP": "10",
+      "Wt": "100kg",
+      "Cost": "150,000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 4,
+   "kind": "armour",
+   "title": "Power Armour",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Civitas Pattern Power Armour (Class Beta)",
+      "Locations": "All (not head if helmet removed)",
+      "AP": "9",
+      "Wt": "130kg",
+      "Cost": "45,000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 5,
+   "kind": "armour",
+   "title": "Power Armour",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Civitas Pattern Power Armour (Class Gamma)",
+      "Locations": "All (not head if helmet removed)",
+      "AP": "8",
+      "Wt": "150kg",
+      "Cost": "15,000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 6,
+   "kind": "armour",
+   "title": "Power Armour",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Civitas Pattern Power Armour (Class Delta)",
+      "Locations": "All (not head if helmet removed)",
+      "AP": "7",
+      "Wt": "185kg",
+      "Cost": "7500",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 7,
+   "kind": "gear",
+   "title": "Armour Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Replacement Power Cell Rack (Power Armour)",
+      "Cost": "350",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Sonar Auspex Emitter (Power Armour)",
+      "Cost": "500",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Infra-Red Optic Overlays (Power Armour)",
+      "Cost": "275",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Drug Injector Unit (Power Armour)",
+      "Cost": "125",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lamp (Power Armour)",
+      "Cost": "45",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Vox Caster (Power Armour)",
+      "Cost": "350",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Void Thrusters (Power Armour)",
+      "Cost": "750",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Magnetic Boots (Power Armour)",
+      "Cost": "250",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 8,
+   "kind": "armour",
+   "title": "Power Armour",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Thorian Pattern Mk.I Power Armour",
+      "Locations": "All (not head if helmet removed)",
+      "AP": "13",
+      "Wt": "80kg",
+      "Cost": "350,000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 9,
+   "kind": "armour",
+   "title": "Power Armour",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Angel Pattern Mk.IIa Power Armour",
+      "Locations": "All (not head if helmet removed)",
+      "AP": "12 (head, body); 11 (legs); 10 (arms)",
+      "Wt": "60kg",
+      "Cost": "200,000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 10,
+   "kind": "armour",
+   "title": "Power Armour",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Angel Pattern Mk.IIb Power Armour",
+      "Locations": "All (not head if helmet removed)",
+      "AP": "12 (all)",
+      "Wt": "+20kg",
+      "Cost": "+50,000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [
+    "† Mk.IIb is an upgrade: weight and cost are added to the Mk.IIa suit."
+   ]
+  }
+ ]
+}

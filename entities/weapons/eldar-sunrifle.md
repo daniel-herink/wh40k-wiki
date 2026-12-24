@@ -9,6 +9,8 @@ tags: [weapon, line-rt]
 sources:
   - "rt/rt-intothestorm p121"
   - "rt/rt-eldar-character-guide p54"
+  - "rt/rt-fear-and-loathing-1-5-2 p86"
+aliases: ["Sunrifle"]
 class: ["Basic"]
 ---
 
@@ -16,10 +18,11 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 121 | official | Basic | 90m | S/4/8 | 1d10+6 E | 4 | 60 | Full | Reliable, Storm | 4 kg | Unique |
-| RT Eldar Character Guide | 54 | fan | Basic | 90m | S/4/8 | 1d10+6 E | 4 | 60 | Full | Reliable, Storm | 4 kg | Unique |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 121 | official | — | Basic | 90m | S/4/8 | 1d10+6 E | 4 | 60 | Full | Reliable, Storm | 4 kg | Unique |
+| RT Eldar Character Guide | 54 | fan | — | Basic | 90m | S/4/8 | 1d10+6 E | 4 | 60 | Full | Reliable, Storm | 4 kg | Unique |
+| RT Fear and Loathing 1.5.2 (as “Sunrifle”) | 86 | fan | – | Basic | 90m | S/4/8 | 1d10+6E | 7 | 60 | Full | Reliable, Storm | — | Unique |
 
 ## Description
 
@@ -28,3 +31,9 @@ A more advanced version of the Lasblaster, a Sunrifle sacrifices a longer range 
 _Source: RT intothestorm, p. 120_
 
 Same text in: RT Eldar Character Guide p. 48 (fan).
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+Unleash the power of the sun. The weapon of the Swooping Hawk Exarchs, the Sunrifle gives up range for even more offensive punch. You weren’t going to use that extra 30m anyway.
+
+_Source: RT Fear and Loathing 1.5.2, p. 85 (fan)_

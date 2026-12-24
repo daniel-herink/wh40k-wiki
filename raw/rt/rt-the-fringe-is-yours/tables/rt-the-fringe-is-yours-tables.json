@@ -1,0 +1,2855 @@
+{
+ "source_path": "Rogue Trader/Fan-Made/The Fringe is Yours.pdf",
+ "slug": "rt-the-fringe-is-yours",
+ "line": "rt",
+ "tables": [
+  {
+   "page": 95,
+   "kind": "weapon-ranged",
+   "title": "Knight Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Mode",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Special",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Heavy Stubber",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "120m",
+      "RoF": "-/-/10",
+      "Dam": "1d10+5I",
+      "Pen": "3",
+      "Special": "–",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Ironhail Heavy Stubber",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "120m",
+      "RoF": "-/-/10",
+      "Dam": "1d10+5I",
+      "Pen": "6",
+      "Special": "–",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Flamer",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+8E",
+      "Pen": "5",
+      "Special": "Flame, Spray",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Meltagun",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+10E",
+      "Pen": "12",
+      "Special": "Melta",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Multi-Laser",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "-/-/5",
+      "Dam": "2d10+10E",
+      "Pen": "2",
+      "Special": "Reliable",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lascannon",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/-/-",
+      "Dam": "5d10+10E",
+      "Pen": "10",
+      "Special": "Proven (3)",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Phased Plasma Fusil",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/4",
+      "Dam": "2d10E",
+      "Pen": "6",
+      "Special": "–",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Heavy Bolter",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "-/-/6",
+      "Dam": "1d10+8X",
+      "Pen": "5",
+      "Special": "Tearing",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Autocannon",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/3/-",
+      "Dam": "3d10+8I",
+      "Pen": "6",
+      "Special": "Reliable",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Volkite Culverin",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "280m",
+      "RoF": "S/2/4",
+      "Dam": "2d10+9E",
+      "Pen": "4",
+      "Special": "Deflagrate",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Irad Cleanser",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "50m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+3E",
+      "Pen": "4",
+      "Special": "Spray, Fleshbane, Rad-Phage",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Graviton Gun",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "–",
+      "Pen": "–",
+      "Special": "Concussive, Graviton Wave, Blast (5), Haywire",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Standard-Pattern RF Battle Cannon",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "700m",
+      "RoF": "S/2/-",
+      "Dam": "3d10+10X",
+      "Pen": "8",
+      "Special": "Blast (10), Concussive (3), Reliable",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Questoris-Pattern RF Battle Cannon",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "700m",
+      "RoF": "S/3/-",
+      "Dam": "2d10+10X",
+      "Pen": "8",
+      "Special": "Blast (10), Concussive (3), Reliable",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Avenger Gatling Cannon",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "225m",
+      "RoF": "-/-/12",
+      "Dam": "2d10+6R",
+      "Pen": "8",
+      "Special": "Razor Sharp",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Thermal Cannon",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "200m",
+      "RoF": "S/-/-",
+      "Dam": "3d10+10E",
+      "Pen": "15",
+      "Special": "Melta",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lightning Cannon",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "300m",
+      "RoF": "S/-/-",
+      "Dam": "3d10+8E",
+      "Pen": "8",
+      "Special": "Tearing, Razor Sharp, Blast (10), Devastating (5), Tesla",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Volkite Chieorovile",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "280m",
+      "RoF": "-/-/5",
+      "Dam": "3d10+10E",
+      "Pen": "8",
+      "Special": "Deflagrate",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Castigator Boltcannon",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "120m",
+      "RoF": "-/-/8",
+      "Dam": "2d10+9X",
+      "Pen": "8",
+      "Special": "Tearing, Twin-Linked",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Acheron Flame Cannon",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "60m",
+      "RoF": "S/-/2",
+      "Dam": "3d10+5E",
+      "Pen": "8",
+      "Special": "Flame, Spray, Cleansing Fire, Ignores Cover",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Atrapos Lascutter",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "20m",
+      "RoF": "S/-/-",
+      "Dam": "5d10+20E",
+      "Pen": "20",
+      "Special": "–",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Atrapos Lascutter",
+      "Mode": "Melee",
+      "Class": "–",
+      "Range": "Melee",
+      "RoF": "–",
+      "Dam": "4d10+30E",
+      "Pen": "20",
+      "Special": "Wrecker",
+      "Availability": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Graviton Singularity Cannon",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "250m",
+      "RoF": "S/-/-",
+      "Dam": "3d10+10I",
+      "Pen": "12",
+      "Special": "Blast (10), Armorbane, Collapsing Singularity",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Magna-Lascannon",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "500m",
+      "RoF": "S/2/-",
+      "Dam": "3d10+30E",
+      "Pen": "15",
+      "Special": "Blast (10), Twin-Linked",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Conversion Beam Cannon",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "Target < 60m",
+      "RoF": "S/-/-",
+      "Dam": "3d10+30E",
+      "Pen": "8",
+      "Special": "Blast (5), Twin-Linked",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Conversion Beam Cannon",
+      "Mode": "60m < Target < 275m",
+      "Class": "Knight",
+      "Range": "60m < Target < 275m",
+      "RoF": "S/-/-",
+      "Dam": "3d10+30E",
+      "Pen": "12",
+      "Special": "Blast (10), Twin-Linked",
+      "Availability": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Conversion Beam Cannon",
+      "Mode": "275m < Target",
+      "Class": "Knight",
+      "Range": "275m < Target",
+      "RoF": "S/-/-",
+      "Dam": "3d10+30E",
+      "Pen": "15",
+      "Special": "Blast (15), Twin-Linked",
+      "Availability": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Karacnos Mortar Battery",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "350m",
+      "RoF": "-/-/3",
+      "Dam": "2d10+3E",
+      "Pen": "6",
+      "Special": "Indirect, Blast (3), Fleshbane, Rad-Phage, Ignores Cover, Pinning",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cerastus-Pattern Shock Lance",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "60m",
+      "RoF": "S/3/6",
+      "Dam": "3d10+8E",
+      "Pen": "10",
+      "Special": "Concussive (3)",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cerastus-Pattern Shock Lance",
+      "Mode": "Melee",
+      "Class": "–",
+      "Range": "Melee",
+      "RoF": "–",
+      "Dam": "7d10+5E",
+      "Pen": "20",
+      "Special": "Swift Strike, Power Field",
+      "Availability": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Reaper Chainsword",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "Melee",
+      "RoF": "–",
+      "Dam": "6d10+10E",
+      "Pen": "20",
+      "Special": "Tearing, Power Field",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Thunderstrike Gauntlet",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "Melee",
+      "RoF": "–",
+      "Dam": "7d10E",
+      "Pen": "20",
+      "Special": "Unwieldy, Power Field, Hurl",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Ion Gauntlet Shield",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "Melee",
+      "RoF": "–",
+      "Dam": "1d10I",
+      "Pen": "0",
+      "Special": "Defensive, Power Field, Gauntlet Field",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cerastus-Pattern Tempest Warblade",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "Melee",
+      "RoF": "–",
+      "Dam": "5d10+15E",
+      "Pen": "20",
+      "Special": "Balanced, Power Field, Deflagrate",
+      "Availability": "Unique"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 73.4,
+    "x1": 553.1,
+    "baselines": [
+     57.5,
+     72.5,
+     87.5,
+     98.0,
+     108.5,
+     123.5,
+     138.5,
+     153.5,
+     168.5,
+     183.5,
+     198.5,
+     213.5,
+     228.5,
+     249.0,
+     259.5,
+     269.5,
+     280.0,
+     290.5,
+     301.0,
+     311.0,
+     321.5,
+     332.0,
+     342.0,
+     357.0,
+     367.5,
+     378.0,
+     388.0,
+     403.0,
+     418.0,
+     428.5,
+     439.0,
+     454.0,
+     469.0,
+     479.5,
+     489.5,
+     504.5,
+     515.0,
+     525.5,
+     536.0,
+     546.0,
+     556.5,
+     566.5,
+     577.0,
+     587.5,
+     598.0,
+     608.0,
+     618.5,
+     629.0,
+     644.0,
+     659.0,
+     669.0,
+     679.5,
+     690.0,
+     700.5,
+     710.5
+    ]
+   }
+  },
+  {
+   "page": 96,
+   "kind": "weapon-ranged",
+   "title": "Knight Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Mode",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Special",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Reaper Chainfist",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "Melee",
+      "RoF": "–",
+      "Dam": "8d10E",
+      "Pen": "20",
+      "Special": "Unwieldy, Power Field, Machine Destroyer",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hekaton Siege Claw",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "Melee",
+      "RoF": "–",
+      "Dam": "5d10+5E",
+      "Pen": "20",
+      "Special": "Unwieldy, Power Field, Razor Sharp, Wrecker",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Ironstorm Missiles",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "300m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+3X",
+      "Pen": "6",
+      "Special": "Blast 10, Indirect (3), Carapace",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Stormspear Rockets",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "600m",
+      "RoF": "-/3/-",
+      "Dam": "3d10+10X",
+      "Pen": "8",
+      "Special": "Carapace",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Icarus Autocannon",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "300m",
+      "RoF": "S/3/-",
+      "Dam": "3d10+8I",
+      "Pen": "6",
+      "Special": "Anti-Air (Advanced), Twin-Linked, Carapace",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Helios Defense Missiles",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "350m",
+      "RoF": "S/2/-",
+      "Dam": "3d10+10X",
+      "Pen": "12",
+      "Special": "Anti-Air (Advanced), Carapace",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Las-Impulsor",
+      "Mode": "Low Intensity",
+      "Class": "Knight",
+      "Range": "250m",
+      "RoF": "S/3/6",
+      "Dam": "2d10+9E",
+      "Pen": "8",
+      "Special": "Blast (3), Heavy Charge",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Las-Impulsor",
+      "Mode": "High Intensity",
+      "Class": "–",
+      "Range": "60m",
+      "RoF": "S/-/-",
+      "Dam": "5d10+10E",
+      "Pen": "15",
+      "Special": "Blast (5), Heavy Focus",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Plasma Decimator",
+      "Mode": "Standard",
+      "Class": "Knight",
+      "Range": "300m",
+      "RoF": "S/2/-",
+      "Dam": "3d10+10E",
+      "Pen": "10",
+      "Special": "Volatile, Maximal",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Plasma Decimator",
+      "Mode": "Maximal",
+      "Class": "–",
+      "Range": "350m",
+      "RoF": "S/2/-",
+      "Dam": "4d10+10E",
+      "Pen": "15",
+      "Special": "Overloads, Volatile, Blast (10)",
+      "Availability": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Volcano Lance",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "900m",
+      "RoF": "S/-/-",
+      "Dam": "8d10+10E",
+      "Pen": "20",
+      "Special": "Blast (5), Felling (2), Destroyer",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Thundercoil Harpoon",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "5d10+30R",
+      "Pen": "20",
+      "Special": "Blood and Thunder, Victory at Sea",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Conflagration Cannon",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "60m",
+      "RoF": "S/2/3",
+      "Dam": "3d10+5E",
+      "Pen": "8",
+      "Special": "Flame, Spray, Ignores Cover",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Armiger Autocannon",
+      "Mode": "AP Rounds",
+      "Class": "Armiger",
+      "Range": "350m",
+      "RoF": "S/3/5",
+      "Dam": "3d10+8I",
+      "Pen": "6",
+      "Special": "Reliable, Sunder",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Armiger Autocannon",
+      "Mode": "Incendiary Rounds",
+      "Class": "–",
+      "Range": "350m",
+      "RoF": "S/3/5",
+      "Dam": "3d10+8I",
+      "Pen": "6",
+      "Special": "Reliable, Ignores Cover",
+      "Availability": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Thermal Spear",
+      "Mode": "–",
+      "Class": "Armiger",
+      "Range": "250m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+12E",
+      "Pen": "12",
+      "Special": "Melta, Blast (3)",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Reaper Chain-Cleaver",
+      "Mode": "–",
+      "Class": "Armiger",
+      "Range": "Melee",
+      "RoF": "–",
+      "Dam": "4d10+10E",
+      "Pen": "12",
+      "Special": "Tearing, Power Field",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Siegebreaker Cannon",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "300m",
+      "RoF": "S/2/4",
+      "Dam": "3d10+8I",
+      "Pen": "6",
+      "Special": "Reliable, Blast (3)",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shieldbreaker Missile",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "300m",
+      "RoF": "S/-/-",
+      "Dam": "3d10+30X",
+      "Pen": "12",
+      "Special": "Shieldbreaker",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Stomp",
+      "Mode": "–",
+      "Class": "Knight",
+      "Range": "Melee",
+      "RoF": "–",
+      "Dam": "2d10+10I",
+      "Pen": "6",
+      "Special": "Power Field, Blast (5), Unstable",
+      "Availability": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Moirax Conversion Beam Cannon",
+      "Mode": "–",
+      "Class": "Moirax",
+      "Range": "Target < 60m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+10E",
+      "Pen": "4",
+      "Special": "Blast (5)",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Moirax Conversion Beam Cannon",
+      "Mode": "60m < Target < 200m",
+      "Class": "Moirax",
+      "Range": "60m < Target < 200m",
+      "RoF": "S/-/-",
+      "Dam": "3d10+10E",
+      "Pen": "6",
+      "Special": "Blast (8)",
+      "Availability": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Moirax Conversion Beam Cannon",
+      "Mode": "200m < Target",
+      "Class": "Moirax",
+      "Range": "200m < Target",
+      "RoF": "S/-/-",
+      "Dam": "3d10+20E",
+      "Pen": "8",
+      "Special": "Blast (10)",
+      "Availability": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Graviton Pulsar",
+      "Mode": "–",
+      "Class": "Moirax",
+      "Range": "100m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+10I",
+      "Pen": "10",
+      "Special": "Blast (5), Graviton",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lightning Lock",
+      "Mode": "–",
+      "Class": "Moirax",
+      "Range": "250m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+10E",
+      "Pen": "4",
+      "Special": "Tearing, Razor Sharp, Blast (5), Devastating (2), Tesla",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Volkite Veuglaire",
+      "Mode": "–",
+      "Class": "Moirax",
+      "Range": "250m",
+      "RoF": "S/3/5",
+      "Dam": "2d10+12E",
+      "Pen": "6",
+      "Special": "Deflagrate",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Gyges Siege Claw",
+      "Mode": "–",
+      "Class": "Moirax",
+      "Range": "Melee",
+      "RoF": "–",
+      "Dam": "4d10+5E",
+      "Pen": "12",
+      "Special": "Unwieldy, Power Field, Razor Sharp, Wrecker",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 73.4,
+    "x1": 553.1,
+    "baselines": [
+     82.5,
+     96.5,
+     107.0,
+     117.0,
+     127.5,
+     138.0,
+     148.0,
+     158.5,
+     173.5,
+     184.0,
+     194.0,
+     204.5,
+     215.0,
+     235.5,
+     250.5,
+     271.5,
+     281.5,
+     292.0,
+     302.5,
+     313.0,
+     323.0,
+     333.5,
+     343.5,
+     354.0,
+     375.0,
+     390.0,
+     405.0,
+     420.0,
+     435.0,
+     450.0,
+     460.0,
+     470.5,
+     481.0,
+     491.0,
+     501.5,
+     512.0,
+     522.5,
+     532.5,
+     543.0,
+     558.0,
+     568.5,
+     578.5,
+     589.0,
+     604.0,
+     614.5
+    ]
+   }
+  },
+  {
+   "page": 103,
+   "kind": "gear",
+   "title": "Knight Gear",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Bio-Corrosive Rounds",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Occular Augmentics",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Blessed Autosimulacra",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Dootguy-Pattern Servitor",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Sanctuary",
+      "Availability": "Special"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Helm of the Nameless Warrior",
+      "Availability": "Special"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mark of the Omnissiah",
+      "Availability": "Special"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Core Drill",
+      "Availability": "Special"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 325.0,
+    "x1": 521.2,
+    "baselines": [
+     628.5,
+     641.0,
+     652.5,
+     663.5,
+     675.0,
+     686.5,
+     698.5,
+     710.0,
+     721.5,
+     732.5,
+     744.0,
+     755.5
+    ]
+   }
+  },
+  {
+   "page": 124,
+   "kind": "weapon-ranged",
+   "title": "Battle Automata Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Mode",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Flamer",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+4E",
+      "Pen": "2",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Flame, Spray",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Meltagun",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+10E",
+      "Pen": "12",
+      "Clip": "5",
+      "Rld": "Full",
+      "Special": "Melta",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Volkite Charger",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "55m",
+      "RoF": "S/2/-",
+      "Dam": "2d10+3E",
+      "Pen": "4",
+      "Clip": "20",
+      "Rld": "3 Full",
+      "Special": "Deflagrate",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Graviton Gun",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "–",
+      "Pen": "–",
+      "Clip": "3",
+      "Rld": "2 Full",
+      "Special": "Blast (5), Concussive, Graviton Wave, Haywire",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Plasma Gun",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/-",
+      "Dam": "1d10+8E",
+      "Pen": "10",
+      "Clip": "20",
+      "Rld": "5 Full",
+      "Special": "Overheats, Maximal",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Plasma Blaster",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/2/-",
+      "Dam": "2d10+8E",
+      "Pen": "12",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Volatile, Maximal",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Battle Automata Power Blade",
+      "Mode": "–",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+3E",
+      "Pen": "12",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Power Field, Tearing",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Siege Wrecker",
+      "Mode": "–",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "2d10+7I",
+      "Pen": "10",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Power Field, Proven (3), Unwieldy, Structural Collapse",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lightning Gun",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "50m",
+      "RoF": "S/-/-",
+      "Dam": "3d10+8E",
+      "Pen": "4",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Integrated, Tearing, Razor Sharp",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Rotor Cannon",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "-/6/10",
+      "Dam": "1d10+6I",
+      "Pen": "3",
+      "Clip": "200",
+      "Rld": "3 Full",
+      "Special": "Tearing",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Irad Cleanser",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+3E",
+      "Pen": "4",
+      "Clip": "20",
+      "Rld": "4 Full",
+      "Special": "Spray, Fleshbane, Rad-Phage",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Darkfire Cannon",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "375m",
+      "RoF": "S/2/-",
+      "Dam": "2d10+14E",
+      "Pen": "5",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Felling (1), Proven (4), Overheats, Lance, Integrated",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mauler Bolt Cannon",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "90m",
+      "RoF": "-/-/6",
+      "Dam": "2d10+8X",
+      "Pen": "8",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Domitar Missile Launcher",
+      "Mode": "Krak",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/-/-",
+      "Dam": "3d10+10X",
+      "Pen": "10",
+      "Clip": "20",
+      "Rld": "Half",
+      "Special": "–",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Domitar Missile Launcher",
+      "Mode": "Ignis Frag",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+3X",
+      "Pen": "2",
+      "Clip": "20",
+      "Rld": "Half",
+      "Special": "Blast (3), Flame, Ignores Cover",
+      "Availability": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Arlatax Power Claw",
+      "Mode": "–",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+7E",
+      "Pen": "12",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Power Field, Tearing",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Arlatax Power Claw",
+      "Mode": "Ranged",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "-/-/3",
+      "Dam": "2d10+9I",
+      "Pen": "6",
+      "Clip": "60",
+      "Rld": "2 Full",
+      "Special": "–",
+      "Availability": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Arc Scourge",
+      "Mode": "–",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+2E",
+      "Pen": "12",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Power Field, Armorbane, Concussive, Flexible",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Scyllax Bolter",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "150m",
+      "RoF": "S/3/-",
+      "Dam": "1d10+9X",
+      "Pen": "6",
+      "Clip": "24",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mechadendrite Combat Array",
+      "Mode": "–",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+5R",
+      "Pen": "4",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Tearing, Maelstrom",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mechadendrite Combat Array",
+      "Mode": "Dismemberment",
+      "Class": "–",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+10R",
+      "Pen": "12",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Tearing, Unwieldy",
+      "Availability": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Battle Automata Shock Charger",
+      "Mode": "–",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+2E",
+      "Pen": "10",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Concussive, Unwieldy",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Graviton Hammer",
+      "Mode": "–",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "2d10I",
+      "Pen": "15",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Concussive, Unwieldy, Graviton Wall, Structural Collapse",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Graviton Ram",
+      "Mode": "Melee",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "3d10I",
+      "Pen": "15",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Concussive, Unwieldy, Graviton Wall, Structural Collapse",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Graviton Ram",
+      "Mode": "Ranged",
+      "Class": "Heavy",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "–",
+      "Pen": "6",
+      "Clip": "10",
+      "Rld": "2 Full",
+      "Special": "Concussive, Graviton Wave, Spray, Haywire",
+      "Availability": "–"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hellex Plasma Mortar",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "30m - 300m",
+      "RoF": "S/-/-",
+      "Dam": "3d10+10X",
+      "Pen": "12",
+      "Clip": "20",
+      "Rld": "6 Full",
+      "Special": "Blast (8), Plasma Wave, Stable Firing Platform",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Sollex Pattern Heavy Lascannon",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "350m",
+      "RoF": "S/-/-",
+      "Dam": "3d10+30E",
+      "Pen": "12",
+      "Clip": "12",
+      "Rld": "5 Full",
+      "Special": "Proven (4)",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cynis-Pattern Plasma Ejectors",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "60m",
+      "RoF": "-/2/-",
+      "Dam": "2d10+12E",
+      "Pen": "10",
+      "Clip": "16",
+      "Rld": "6 Full",
+      "Special": "Overheats, Maximal, Blast (3), Plasma Wave",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Vultarax Arc Blaster",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "100m",
+      "RoF": "S/2/3",
+      "Dam": "2d10+12E",
+      "Pen": "4",
+      "Clip": "30",
+      "Rld": "3 Full",
+      "Special": "Haywire, Tearing",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Setheno-Pattern Havoc Launchers",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "100m",
+      "RoF": "S/2/-",
+      "Dam": "2d10+3X",
+      "Pen": "4",
+      "Clip": "20",
+      "Rld": "3 Full",
+      "Special": "Blast (4), Devastating (2), Twin-Linked, Setheno-Djinn",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 46.6,
+    "x1": 564.6,
+    "baselines": [
+     76.5,
+     91.5,
+     106.5,
+     121.5,
+     136.5,
+     147.0,
+     157.0,
+     172.0,
+     187.0,
+     197.5,
+     208.0,
+     218.0,
+     228.5,
+     239.0,
+     249.5,
+     259.5,
+     274.5,
+     295.5,
+     305.5,
+     316.0,
+     326.5,
+     337.0,
+     347.0,
+     367.5,
+     378.0,
+     388.5,
+     399.0,
+     409.0,
+     424.0,
+     434.5,
+     445.0,
+     455.0,
+     465.5,
+     476.0,
+     486.5,
+     501.5,
+     511.5,
+     522.0,
+     532.5,
+     542.5,
+     553.0,
+     563.5,
+     574.0,
+     584.0,
+     594.5,
+     605.0,
+     615.0,
+     625.5,
+     636.0,
+     646.0,
+     656.5,
+     667.0,
+     677.5,
+     687.5,
+     698.0
+    ]
+   }
+  },
+  {
+   "page": 125,
+   "kind": "gear",
+   "title": "Battle Automata Gear",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Searchlight",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Infravisor",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Enhanced Targeting Array",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bio-Corrosive Rounds",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 310.8,
+    "x1": 518.3,
+    "baselines": [
+     352.0,
+     365.5,
+     376.5,
+     388.0,
+     399.5,
+     411.0
+    ]
+   }
+  },
+  {
+   "page": 129,
+   "kind": "weapon-ranged",
+   "title": "Weapons of the Imperium and Mechanicum",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Mode",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Archeotech Pistol",
+      "Mode": "–",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+8E",
+      "Pen": "6",
+      "Clip": "8",
+      "Rld": "2 Full",
+      "Special": "–",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Graviton Imploder",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "90m",
+      "RoF": "S/3/5",
+      "Dam": "2d10I",
+      "Pen": "10",
+      "Clip": "50",
+      "Rld": "3 Full",
+      "Special": "–",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lucifex",
+      "Mode": "–",
+      "Class": "Pistol",
+      "Range": "15m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+1E",
+      "Pen": "4",
+      "Clip": "5",
+      "Rld": "4 Full",
+      "Special": "Fleshbane, Rad-Phage",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Irad Cleanser",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+3E",
+      "Pen": "4",
+      "Clip": "20",
+      "Rld": "4 Full",
+      "Special": "Spray, Fleshbane, Rad-Phage",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Irad Engine",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "50m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+12E",
+      "Pen": "8",
+      "Clip": "30",
+      "Rld": "4 Full",
+      "Special": "Spray, Fleshbane, Rad-Phage. Torrent",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Blast Pistol",
+      "Mode": "–",
+      "Class": "Pistol",
+      "Range": "15m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+3E",
+      "Pen": "0",
+      "Clip": "5",
+      "Rld": "2 Full",
+      "Special": "LVS, Twin-Linked, Overheats",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Auxilia Lasrifle",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "150m",
+      "RoF": "S/3/-",
+      "Dam": "1d10+3E",
+      "Pen": "0",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "LVS, Reliable",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Auxilia Lasrifle",
+      "Mode": "Collimator",
+      "Class": "Heavy",
+      "Range": "250m",
+      "RoF": "S/3/-",
+      "Dam": "1d10+3E",
+      "Pen": "0",
+      "Clip": "–",
+      "Rld": "Full",
+      "Special": "LVS",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Auxilia Lasrifle",
+      "Mode": "Blast Charger",
+      "Class": "Heavy",
+      "Range": "120m",
+      "RoF": "S/-/-",
+      "Dam": "3d10+3E",
+      "Pen": "2",
+      "Clip": "–",
+      "Rld": "2 Full",
+      "Special": "Charger Burnout, Recharge",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Laslock",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+6E",
+      "Pen": "2",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Integrated",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mitralock",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+7E",
+      "Pen": "2",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Tearing, Integrated",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Lightning Gun",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "50m",
+      "RoF": "S/-/-",
+      "Dam": "3d10+8E",
+      "Pen": "4",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Integrated, Tearing, Razor Sharp",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Maxim Bolter",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "-/-/5",
+      "Dam": "1d10+5X",
+      "Pen": "4",
+      "Clip": "25",
+      "Rld": "2 Full",
+      "Special": "Tearing",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mauler Bolt Cannon",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "90m",
+      "RoF": "-/-/6",
+      "Dam": "2d10+8X",
+      "Pen": "8",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Phosphex Bomb",
+      "Mode": "–",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/-/-",
+      "Dam": "2d10+5E",
+      "Pen": "12",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Blast (5), Corrosive, Toxic*, Lingering Death, Crawling Fire",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Photon Gauntlet",
+      "Mode": "–",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/-",
+      "Dam": "2d10+3E",
+      "Pen": "12",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Proven (2), Overheats, Integrated",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Photon Thruster",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "300m",
+      "RoF": "S/2/-",
+      "Dam": "2d10+8E",
+      "Pen": "5",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Felling (1), Proven (3), Overheats, Lance, Integrated",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Darkfire Cannon",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "375m",
+      "RoF": "S/2/-",
+      "Dam": "2d10+14E",
+      "Pen": "5",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Felling (1), Proven (4), Overheats, Lance, Integrated",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Rotor Cannon",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "-/6/10",
+      "Dam": "1d10+6I",
+      "Pen": "3",
+      "Clip": "200",
+      "Rld": "3 Full",
+      "Special": "Tearing",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Volkite Serpenta",
+      "Mode": "–",
+      "Class": "Pistol",
+      "Range": "25m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+2E",
+      "Pen": "4",
+      "Clip": "10",
+      "Rld": "2 Full",
+      "Special": "Deflagrate",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Volkite Charger",
+      "Mode": "–",
+      "Class": "Basic",
+      "Range": "55m",
+      "RoF": "S/2/-",
+      "Dam": "2d10+3E",
+      "Pen": "4",
+      "Clip": "20",
+      "Rld": "3 Full",
+      "Special": "Deflagrate",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Volkite Caliver",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "165m",
+      "RoF": "S/2/3",
+      "Dam": "2d10+6E",
+      "Pen": "4",
+      "Clip": "30",
+      "Rld": "4 Full",
+      "Special": "Deflagrate",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Volkite Culverin",
+      "Mode": "–",
+      "Class": "Heavy",
+      "Range": "280m",
+      "RoF": "S/2/4",
+      "Dam": "2d10+9E",
+      "Pen": "4",
+      "Clip": "40",
+      "Rld": "5 Full",
+      "Special": "Deflagrate",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Charnabal Sabre",
+      "Mode": "–",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+5R",
+      "Pen": "0",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Tearing, Duelist’s Edge, Flawless Cut",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Corposant Stave",
+      "Mode": "–",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+8E",
+      "Pen": "6",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Concussive, Haywire",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Paragon Blade",
+      "Mode": "–",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "2d10+8E",
+      "Pen": "10",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Power Field, Murderous Strike",
+      "Availability": "Unique"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 42.2,
+    "x1": 565.5,
+    "baselines": [
+     75.0,
+     91.0,
+     106.0,
+     121.0,
+     144.0,
+     155.5,
+     167.0,
+     178.5,
+     190.0,
+     201.5,
+     213.0,
+     228.0,
+     243.0,
+     254.5,
+     266.0,
+     281.0,
+     296.0,
+     307.5,
+     319.0,
+     330.5,
+     342.0,
+     353.5,
+     365.0,
+     376.5
+    ]
+   }
+  },
+  {
+   "page": 131,
+   "kind": "gear",
+   "title": "Equipment of the Imperium and Mechanicum",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Void Armor",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mechanicum Protectiva",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Iron Halo",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Abeyant",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cyber Familiar",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Djinn Skein",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Grav Wave Generator",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Psi Jammer",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Rad Furnace",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cortex Controller",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 332.5,
+    "x1": 543.2,
+    "baselines": [
+     221.5,
+     234.0,
+     245.5,
+     257.0,
+     268.5,
+     280.0,
+     292.0,
+     303.0,
+     314.5,
+     326.0,
+     337.5
+    ]
+   }
+  },
+  {
+   "page": 133,
+   "kind": "weapon-ranged",
+   "title": "Harlequin Weapons",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Harlequin’s Blade",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+4R",
+      "Pen": "6",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Power Field, Balanced",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Harlequin’s Kiss",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+8R",
+      "Pen": "10",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Tearing, Murderous Strike",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Harlequin’s Caress",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+4E",
+      "Pen": "8",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Caress of Death",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Harlequin’s Embrace",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+6E",
+      "Pen": "8",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Embrace of Death",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Miststave",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+8I",
+      "Pen": "6",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Concussive, Fleshbane",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Riveblades",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+3E",
+      "Pen": "8",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Power Field, Balanced, Murderous Strike",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Zephyrglaive",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+4E",
+      "Pen": "8",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Power Field",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Jester’s Blade",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+5R",
+      "Pen": "6",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Power Field, Balanced, Fast",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shrieker Cannon",
+      "Class": "Heavy",
+      "Range": "110m",
+      "RoF": "-/-/6",
+      "Dam": "2d10+5R",
+      "Pen": "8",
+      "Clip": "200",
+      "Rld": "3 Full",
+      "Special": "Reliable, Toxic",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Fusion Pistol",
+      "Class": "Pistol",
+      "Range": "15m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+12E",
+      "Pen": "12",
+      "Clip": "10",
+      "Rld": "Full",
+      "Special": "Melta",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Neuro Disruptor",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+9E",
+      "Pen": "8",
+      "Clip": "10",
+      "Rld": "Full",
+      "Special": "Fleshbane",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hallucinogen Grenade Launcher",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/-/-",
+      "Dam": "–",
+      "Pen": "–",
+      "Clip": "6",
+      "Rld": "Full",
+      "Special": "Hallucinogenic (2), Blast (3)",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 40.8,
+    "x1": 566.2,
+    "baselines": [
+     91.0,
+     107.0,
+     118.5,
+     130.0,
+     141.5,
+     153.0,
+     164.5,
+     176.0,
+     187.5,
+     199.0,
+     210.5,
+     222.0,
+     233.5,
+     245.0,
+     256.5,
+     268.0,
+     279.5,
+     291.0,
+     302.5,
+     314.0,
+     325.5,
+     340.5,
+     352.0,
+     363.5,
+     375.0
+    ]
+   }
+  },
+  {
+   "page": 135,
+   "kind": "weapon-ranged",
+   "title": "Harlequin Relics",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "The Storied Sword",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+5E",
+      "Pen": "10",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Power Field, Balanced, Storied Fall"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Crescendo",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/3/5",
+      "Dam": "1d10+6R",
+      "Pen": "10",
+      "Clip": "80",
+      "Rld": "2 Full",
+      "Special": "Reliable, Storm"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cegorach’s Rose",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+12R",
+      "Pen": "10",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Tearing, Murderous Strike"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Twilight Fang",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+7E",
+      "Pen": "10",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Power Field, Balanced, Serpent’s Gift"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 49.5,
+    "x1": 559.6,
+    "baselines": [
+     87.5,
+     103.5,
+     115.0,
+     126.5,
+     149.5,
+     164.5,
+     179.5,
+     194.5,
+     217.5,
+     232.5,
+     247.5,
+     259.0,
+     273.5
+    ]
+   }
+  },
+  {
+   "page": 135,
+   "kind": "gear",
+   "title": "Harlequin Relics (gear)",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Notes"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "The Suit of Hidden Knives",
+      "Notes": "Armour"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Starmist Raiment",
+      "Notes": "Armour"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "The Laughing God’s Eye",
+      "Notes": "Wargear"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shadow Stone",
+      "Notes": "Wargear"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "The Ghoulmask",
+      "Notes": "Wargear"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 137,
+   "kind": "gear",
+   "title": "Tau Drones",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "DX-1 Translator Drone",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "DX-W Warscaper Drone",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 330.1,
+    "x1": 543.2,
+    "baselines": [
+     584.5,
+     597.0,
+     608.5
+    ]
+   }
+  },
+  {
+   "page": 148,
+   "kind": "gear",
+   "title": "Vehicle Upgrades of the Imperium",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Anbaric Claw",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Armored Ceramite",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Auxiliary Drive",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Blessed Autosimulacra",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Explorator Adaptions",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Explorator Augury Web",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Flare Shield",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Ramjet Diffraction Grid",
+      "Availability": "Near Unique"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": [],
+   "zone": {
+    "x0": 305.9,
+    "x1": 518.2,
+    "baselines": [
+     639.0,
+     651.5,
+     663.0,
+     674.5,
+     686.0,
+     697.5,
+     709.0,
+     720.5,
+     732.0
+    ]
+   }
+  },
+  {
+   "page": 149,
+   "kind": "weapon-ranged",
+   "title": "Vehicle Missiles",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Special",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Sunfury Heavy Missile",
+      "Class": "Missile",
+      "Range": "300m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+9E",
+      "Pen": "8",
+      "Clip": "20",
+      "Special": "Blast (10)",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Kraken Penetrator Heavy Missile",
+      "Class": "Missile",
+      "Range": "300m",
+      "RoF": "S/-/-",
+      "Dam": "3d10+10X",
+      "Pen": "20",
+      "Clip": "12",
+      "Special": "Armorbane",
+      "Availability": "Extremely Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Phosphex Bomb Cluster",
+      "Class": "Missile",
+      "Range": "200m",
+      "RoF": "S/-/-",
+      "Dam": "2d10+5E",
+      "Pen": "12",
+      "Clip": "6",
+      "Special": "Crawling Fire, Lingering Death, Blast (5)",
+      "Availability": "Unique"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Electromagnetic Storm Charge",
+      "Class": "Missile",
+      "Range": "200m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+3E",
+      "Pen": "6",
+      "Clip": "6",
+      "Special": "Blast (10), Haywire",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  }
+ ]
+}

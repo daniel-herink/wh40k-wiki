@@ -12,7 +12,8 @@ sources:
   - "rt/rt-hostileacquisitions p56"
   - "ow/ow-core-rulebook p186"
   - "dh2/dh2-core-rulebook p160"
-aliases: ["Chain Sword", "Chainsword (Hecate)", "Chainsword (Hydraphur)"]
+  - "dh1/dh1-40k-wepons-compilation p3"
+aliases: ["Chain Sword", "Chain sword", "Chainsword (Hecate)", "Chainsword (Hydraphur)"]
 ---
 
 # Chainsword
@@ -34,6 +35,7 @@ aliases: ["Chain Sword", "Chainsword (Hecate)", "Chainsword (Hydraphur)"]
 | DH1 Core Rulebook | 140 | official | Melee | — | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | 275 | Rare |
 | OW Core Rulebook | 186 | official | Melee | — | 1d10+2 R | 2 | Tearing, Balanced | 6 kg | — | Average |
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | — | Average |
+| DH1 40K Wepons Compilation (as “Chain sword”) | 3 | fan | Melee | – | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | 275 | Rare |
 
 ### Description
 

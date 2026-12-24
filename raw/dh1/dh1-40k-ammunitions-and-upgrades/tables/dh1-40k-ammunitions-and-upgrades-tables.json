@@ -1,0 +1,527 @@
+{
+ "source_path": "Dark Heresy - First Edition/Fan-made/40k Ammunitions and Upgrades.pdf",
+ "slug": "dh1-40k-ammunitions-and-upgrades",
+ "line": "dh1",
+ "tables": [
+  {
+   "page": 1,
+   "kind": "gear",
+   "title": "Ammunition",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Arrows",
+      "Cost": "1/20",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bolt Shells",
+      "Cost": "16/1",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Bullets",
+      "Cost": "1/20",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cannister (Basic)",
+      "Cost": "50/1",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cannister (Heavy)",
+      "Cost": "100/1",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Cannister (Pistol)",
+      "Cost": "25/1",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Chargepack - Basic",
+      "Cost": "15/Clip",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Chargepack - Heavy",
+      "Cost": "30/Clip",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Chargepack - Pistol",
+      "Cost": "10/Clip",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Dumdums",
+      "Cost": "5/6",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Exotic",
+      "Cost": "20/1",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Fuel - Basic",
+      "Cost": "10/Clip",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Fuel - Pistol",
+      "Cost": "8/Clip",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hellfire Rounds",
+      "Cost": "100/1",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Holy Stakes",
+      "Cost": "100/1",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hot Shot Charge",
+      "Cost": "15/1",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Inferno Shells",
+      "Cost": "18/1",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Kraken Pattern Penetrator Rounds",
+      "Cost": "32/1",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Man Stopper Bullets",
+      "Cost": "5/6",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Melta Cannister - Basic",
+      "Cost": "15/Clip",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Melta Cannister - Pistol",
+      "Cost": "20/Clip",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Metal Storm Frag Shells",
+      "Cost": "32/1",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Plasma Flask - Basic",
+      "Cost": "18/Clip",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Plasma Flask - Pistol",
+      "Cost": "24/Clip",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Psycannon Bolts",
+      "Cost": "100/1",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shells",
+      "Cost": "1/20",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shot",
+      "Cost": "1/20",
+      "Availability": "Common"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 2,
+   "kind": "weapon-thrown-or-grenade",
+   "title": "Grenades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Blind",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "Dam": "–",
+      "Pen": "0",
+      "Special": "Smoke",
+      "Wt": ".5kg",
+      "Cost": "25",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Fire Bomb",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "Dam": "1d10+3 E",
+      "Pen": "6",
+      "Special": "Blast (3)",
+      "Wt": ".5kg",
+      "Cost": "5",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Frag",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "Dam": "2d10 X",
+      "Pen": "0",
+      "Special": "Blast (4)",
+      "Wt": ".5kg",
+      "Cost": "10",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Hallucinogen",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "Dam": "Special",
+      "Pen": "0",
+      "Special": "–",
+      "Wt": ".5kg",
+      "Cost": "40",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Krak",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "Dam": "2d10+4 X",
+      "Pen": "6",
+      "Special": "–",
+      "Wt": ".5kg",
+      "Cost": "50",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Photon Flash",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "Dam": "Special",
+      "Pen": "0",
+      "Special": "–",
+      "Wt": ".5kg",
+      "Cost": "60",
+      "Availability": "Scarce"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 2,
+   "kind": "gear",
+   "title": "Weapon Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Blasta",
+      "Wt": "2kg",
+      "Cost": "50 Teef",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Combi-Weapon",
+      "Wt": "Special",
+      "Cost": "200",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Compact",
+      "Wt": "x1/2",
+      "Cost": "50",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Exterminator",
+      "Wt": "+1kg",
+      "Cost": "35",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Extra Grip",
+      "Wt": "x1/3",
+      "Cost": "25",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Fire Selector",
+      "Wt": "+.5kg",
+      "Cost": "25",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "M40 Targeting System",
+      "Wt": "1kg",
+      "Cost": "1,000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Melee Attachment",
+      "Wt": "+2kg",
+      "Cost": "25",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mono",
+      "Wt": "0",
+      "Cost": "40",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "More Dakka",
+      "Wt": "+ x1/2 weapon wgt",
+      "Cost": "50 Teef",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Overcharge Pack",
+      "Wt": "+5kg",
+      "Cost": "15",
+      "Availability": "Common"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Power Bayonet",
+      "Wt": "3kg",
+      "Cost": "2,000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Red Dot Laser Sight",
+      "Wt": "+.5kg",
+      "Cost": "50",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Shootier",
+      "Wt": "1kg",
+      "Cost": "50 Teef",
+      "Availability": "Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Silencer",
+      "Wt": "+.5kg",
+      "Cost": "10",
+      "Availability": "Plentiful"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Suspensor Unit",
+      "Wt": "5kg",
+      "Cost": "1,000",
+      "Availability": "Very Rare"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Targeter",
+      "Wt": "2.5kg",
+      "Cost": "250",
+      "Availability": "Scarce"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Telescopic Sight",
+      "Wt": "+1kg",
+      "Cost": "35",
+      "Availability": "Average"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Underslung Grenade Launcher",
+      "Wt": "1kg",
+      "Cost": "200",
+      "Availability": "Scarce"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  }
+ ]
+}

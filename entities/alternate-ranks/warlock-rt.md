@@ -54,6 +54,6 @@ Careers: [Eldar Corsair](../careers/eldar-corsair-rt.md).
 | Warlock Psychic Power x3 | 500 | Talent | — |
 | [Secrets of the Seers](../talents/secrets-of-the-seers.md) | 600 | Talent | — |
 | [Eldritch Mastery](../traits/eldritch-mastery.md) | 600 | Trait | — |
-| Eldar Jetbike Certification | 800 | Talent | — |
+| [Eldar Jetbike Certification](../gear/other-gear.md#eldar-jetbike) | 800 | Talent | — |
 
 _Source: RT Fear and Loathing 1.5.2, p. 69_

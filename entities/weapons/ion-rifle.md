@@ -9,7 +9,8 @@ tags: [weapon, line-rt]
 sources:
   - "rt/rt-taucharacterguide p29"
   - "rt/rt-twilight-crusade p114"
-class: ["Basic"]
+  - "rt/rt-fear-and-loathing-1-5-2 p74"
+class: ["Basic", "Heavy"]
 ---
 
 # Ion Rifle
@@ -20,6 +21,7 @@ class: ["Basic"]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT taucharacterguide | 29 | official | Basic | 110m | S/2/4 | 2d10+5 E | 5 | 24 | Full | Overcharge (6) | 12 kg | Near Unique |
 | RT Twilight Crusade | 114 | official | Basic | 110m | S/2/4 | 2d10+5 E | 5 | 24 | Full | Overcharge (6) | 12 kg | Near Unique |
+| RT Fear and Loathing 1.5.2 | 74 | fan | Heavy | 110m | S/2/- | 2d10+10E | 6 | 12 | Full | Overcharge | — | Near Unique |
 
 ## Description
 
@@ -32,3 +34,9 @@ _Source: RT taucharacterguide, p. 29_
 Tau ion weapons are typically found on heavy vehicles and voidcraft, this lightweight man-portable variant is still considered highly experimental. The weapon operates by creating a stream of highly ionised particles and using advanced electromagnetic fields to direct them at a target.
 
 _Source: RT Twilight Crusade, p. 114_
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+A new addition to the armory, the Ion Rifle can crack open vehicles and infantry alike in a devastating blast of energy. Overcharging boosts the power, but can cause overheating. Overcharge: The weapon’s type becomes Heavy, its firing mode becomes S/-/-, its damage gains 1d10+2E, and gains the Blast (3), Recharge, and Overheats property. Each shot uses 2 ammunition. Note that a Recharging Ion weapon cannot fire, even if a Sweeping Order is used.
+
+_Source: RT Fear and Loathing 1.5.2, p. 73 (fan)_

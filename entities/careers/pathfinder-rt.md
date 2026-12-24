@@ -128,7 +128,7 @@ Rank 3, 10,000–12,999 xp.
 | Swim +10 | 200 | Skill | Swim |
 | [Deadeye Shot](../talents/deadeye-shot.md) | 500 | Talent | BS 30 |
 | [Sprint](../talents/sprint.md) | 200 | Talent | — |
-| Pulse Accelerator Drone Certification, Drone Slot (1) | 500 | Special | — |
+| [Pulse Accelerator Drone Certification, Drone Slot (1)](../gear/other-gear.md#pulse-accelerator-drone) | 500 | Special | — |
 
 ### Rank 4
 
@@ -151,7 +151,7 @@ Rank 4, 13,000–16,999 xp.
 | [Fieldcraft](../talents/fieldcraft.md) | 500 | Talent | — |
 | [Sharpshooter](../talents/sharpshooter.md) | 500 | Talent | BS 40, Deadeye |
 | [Stealth Sniper](../talents/stealth-sniper.md) | 500 | Talent | Shot |
-| Grav Inhibitor Drone Certification | 500 | Special | — |
+| [Grav Inhibitor Drone Certification](../gear/other-gear.md#grav-inhibitor-drone) | 500 | Special | — |
 
 ### Rank 5
 
@@ -170,7 +170,7 @@ Rank 5, 17,000–20,999 xp.
 | [Light Sleeper](../talents/light-sleeper.md) | 200 | Talent | Per 30 |
 | [Ambush](../talents/ambush.md) | 500 | Talent | — |
 | [Mighty Shot](../talents/mighty-shot.md) | 500 | Talent | BS 40 |
-| XV-15 Stealth Suit Certification | 500 | Special | — |
+| [XV-15 Stealth Suit Certification](../armour/xv-15-stealth-armor.md) | 500 | Special | — |
 
 ### Rank 6
 
@@ -191,7 +191,7 @@ Rank 6, 21,000–24,999 xp.
 | [Heightened Senses (Hearing)](../talents/heightened-senses.md) | 300 | Talent | — |
 | [Hip Shooting](../talents/hip-shooting.md) | 200 | Talent | BS 40 Ag 40 |
 | [Leap Up](../talents/leap-up.md) | 200 | Talent | Ag 30 |
-| Recon Drone Certification | 600 | Special | — |
+| [Recon Drone Certification](../gear/other-gear.md#recon-drone) | 600 | Special | — |
 
 ### Rank 7
 

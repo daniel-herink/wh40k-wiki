@@ -213,7 +213,7 @@ Rank 7, 25,000–29,999 xp.
 | [Lightning Attack](../talents/lightning-attack.md) | 600 | Talent | Swift Attack |
 | [Lightning Reflexes](../talents/lightning-reflexes.md) | 600 | Talent | — |
 | [Marksman](../talents/marksman.md) | 600 | Talent | BS 35 |
-| Mindshackle Scarabs Certification | 1000 | Talent | — |
+| [Mindshackle Scarabs Certification](../gear/other-gear.md#mindshackle-scarabs) | 1000 | Talent | — |
 
 ### Rank 8
 
@@ -232,6 +232,6 @@ Rank 8, 30,000–34,999 xp.
 | [Logis Implant](../talents/logis-implant.md) | 600 | Talent | — |
 | [Step Aside](../talents/step-aside.md) | 600 | Talent | Ag 40, Dodge |
 | [Sound Constitution x2](../talents/sound-constitution.md) | 600 | Talent | — |
-| Triarch Stalker Certification | 1500 | Talent | — |
+| [Triarch Stalker Certification](../gear/other-gear.md#triarch-stalker) | 1500 | Talent | — |
 
 _Source: RT Fear and Loathing 1.5.2, p. 55–57_

@@ -4,12 +4,14 @@ slug: big-shoota
 type: weapon
 created: 2026-12-18
 updated: 2026-12-23
-lines: [rt, dh2]
-tags: [weapon, line-rt, line-dh2]
+lines: [dh1, rt, dh2]
+tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
   - "rt/rt-thekoronusbestiary p71"
   - "rt/rt-intothestorm p144"
   - "dh2/dh2-enemies-without p49"
+  - "dh1/dh1-40k-wepons-compilation p4"
+  - "dh1/dh1-40k-weapons-and-ammo-descriptions p4"
 class: ["Basic"]
 ---
 
@@ -17,11 +19,13 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT thekoronusbestiary | 71 | official | Basic | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 1 Full | Inaccurate, Unreliable | 6 kg | Rare |
-| RT intothestorm | 144 | official | Basic | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 1 Full | Inaccurate, Unreliable | 6 kg | Rare/Average |
-| DH2 Enemies Without | 49 | official | Basic | 120m | –/–/10 | 1d10+6 I | 2 | 60 | 2 Full | Inaccurate, Unreliable† | 6 kg | Very Rare |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT thekoronusbestiary | 71 | official | — | Basic | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 1 Full | Inaccurate, Unreliable | 6 kg | — | Rare |
+| RT intothestorm | 144 | official | — | Basic | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 1 Full | Inaccurate, Unreliable | 6 kg | — | Rare/Average |
+| DH2 Enemies Without | 49 | official | — | Basic | 120m | –/–/10 | 1d10+6 I | 2 | 60 | 2 Full | Inaccurate, Unreliable† | 6 kg | — | Very Rare |
+| DH1 40K Wepons Compilation | 4 | fan | – | Basic | 120m | -/-/10 | 2d10 I | 4 | 75 | 2 Full | Reliable, Inaccurate | 25 kg | 25 Teef | Scarce |
+| DH1 40k Weapons and Ammo Descriptions | 4 | fan | — | — | — | — | — | — | — | — | — | — | — | — |
 
 ## Description
 
@@ -40,6 +44,12 @@ _Source: RT intothestorm, p. 143_
 The largest shoota used by most Orks, big shootas spray crude bullets and shell casings in all directions, much to the delight of their owners. So long as they are loud and impressive, few greenskins care if they actually hit their targets.
 
 _Source: DH2 Enemies Without, p. 49_
+
+### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
+
+Like a Shoota, but bigger. This weapon also causes a +20% bonus on tests to hear the weapon firing.
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 4 (fan)_
 
 ## Table notes
 

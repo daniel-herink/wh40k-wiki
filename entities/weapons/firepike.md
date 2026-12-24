@@ -9,6 +9,7 @@ tags: [weapon, line-rt]
 sources:
   - "rt/rt-hostileacquisitions p54"
   - "rt/rt-eldar-character-guide p54"
+  - "rt/rt-fear-and-loathing-1-5-2 p86"
 aliases: ["Eldar Firepike"]
 class: ["Basic"]
 ---
@@ -17,10 +18,11 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 54 | official | Basic | 60m | S/–/– | 2d10+10 E | 13 | 20 | 4 Full | Reliable | 6 kg | Unique |
-| RT Eldar Character Guide (as “Eldar Firepike”) | 54 | fan | Basic | 60m | S/–/– | 2d10+10 E | 13 | 20 | 4 Full | Reliable | 6 kg | Unique |
+| Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 54 | official | — | Basic | 60m | S/–/– | 2d10+10 E | 13 | 20 | 4 Full | Reliable | 6 kg | Unique |
+| RT Eldar Character Guide (as “Eldar Firepike”) | 54 | fan | — | Basic | 60m | S/–/– | 2d10+10 E | 13 | 20 | 4 Full | Reliable | 6 kg | Unique |
+| RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 40m | S/-/- | 2d10+12E | 13 | 6 | Full | Reliable, Melta | — | Unique |
 
 ## Description
 
@@ -29,3 +31,9 @@ These potent weapons pre-date the Imperium, having been created by Eldar artisan
 _Source: RT hostileacquisitions, p. 53 (described under “Eldar Firepike”)_
 
 Same text in: RT Eldar Character Guide p. 48 (fan).
+
+### Rogue Trader – Fear and Loathing 1.5.2 (fan)
+
+The Firepike is the weapon of the Fire Dragon Exarchs, and is essentially a Fusion Gun with a longer range. While comparable to the Fusion Blaster of the Tau, the Firepike is a handheld weapon that does not require a battlesuit.
+
+_Source: RT Fear and Loathing 1.5.2, p. 85 (fan)_

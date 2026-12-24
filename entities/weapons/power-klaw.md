@@ -4,11 +4,13 @@ slug: power-klaw
 type: weapon
 created: 2026-12-18
 updated: 2026-12-23
-lines: [rt]
-tags: [weapon, line-rt]
+lines: [dh1, rt]
+tags: [weapon, line-dh1, line-rt]
 sources:
   - "rt/rt-thekoronusbestiary p71"
   - "rt/rt-intothestorm p145"
+  - "dh1/dh1-40k-wepons-compilation p4"
+  - "dh1/dh1-40k-weapons-and-ammo-descriptions p5"
 class: ["Melee"]
 ---
 
@@ -16,10 +18,12 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| RT thekoronusbestiary | 71 | official | Melee | — | 2d10††† E | 10 | Power Field, Tearing, Unwieldy | 17 kg | Near Unique |
-| RT intothestorm | 145 | official | Melee | - | 2d10 E | 10 | Power Field, Tearing, Unwieldy | 17 kg | Near Unique/Very Rare |
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| RT thekoronusbestiary | 71 | official | Melee | — | 2d10††† E | 10 | Power Field, Tearing, Unwieldy | 17 kg | — | Near Unique |
+| RT intothestorm | 145 | official | Melee | - | 2d10 E | 10 | Power Field, Tearing, Unwieldy | 17 kg | — | Near Unique/Very Rare |
+| DH1 40K Wepons Compilation | 4 | fan | Melee | – | 1d10+5 E | 6 | Power Field, Unwieldy, Heavy | 8 kg | 150 Teef | Very Rare |
+| DH1 40k Weapons and Ammo Descriptions | 5 | fan | — | — | — | — | — | — | — | — |
 
 ## Description
 
@@ -32,6 +36,12 @@ _Source: RT thekoronusbestiary, p. 71_
 This brutal mechanical gauntlet is a favoured weapon of Ork Warbosses. Strapped to an Ork’s arm, the power klaw ends in two or more snapping blades that can cut through nearly anything. Within Ork society, a power klaw is a symbol of status as much as a weapon. Orks often amputate their own arms and graft a power klaw to the stump, taking the weapon as an augmentic implant. Power Klaws double the wearer’s Strength Bonus with that weapon, as if they had the Unnatural Strength Trait. If they do have the Unnatural Strength Trait, they add +1 to that Trait (x2 would go to x3, for example).
 
 _Source: RT intothestorm, p. 145_
+
+### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
+
+Power Klaws feature a special quality called Heavy. This allows the wielder to add double his Strength bonus to damage, but the wielder may not use the Defensive Stance, Feint, or Guarded Attack actions due to the weight of the weapon. Heavy weapons are usually also Unwieldy.
+
+_Source: DH1 40k Weapons and Ammo Descriptions, p. 5 (fan)_
 
 ## Category notes
 

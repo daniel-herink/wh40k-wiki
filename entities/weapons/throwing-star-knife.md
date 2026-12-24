@@ -8,6 +8,7 @@ lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p140"
+  - "dh1/dh1-40k-wepons-compilation p3"
 aliases: ["Throwing Star"]
 class: ["Thrown"]
 ---
@@ -19,6 +20,7 @@ class: ["Thrown"]
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | official | Thrown | 5m | 1d5 R | 0 | Primitive | 0.5 kg | 5 | Plentiful |
+| DH1 40K Wepons Compilation (as “Throwing Star”) | 3 | fan | Thrown | 5m | 1d5 R | 0 | Primitive | .5 kg | 5 | Plentiful |
 
 ## Description
 

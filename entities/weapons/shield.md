@@ -12,6 +12,7 @@ sources:
   - "bc/bc-core-rulebook p166"
   - "ow/ow-core-rulebook p186"
   - "dh2/dh2-core-rulebook p160"
+  - "dh1/dh1-40k-wepons-compilation p3"
 aliases: ["Shields"]
 class: ["Melee"]
 ---
@@ -27,6 +28,7 @@ class: ["Melee"]
 | BC Core Rulebook | 166 | official | Melee | — | 1d10 I | 0 | Primitive (6), Defensive | 3 kg | — | Common |
 | OW Core Rulebook (as “Shields”) | 186 | official | Melee | — | 1d5 I | 0 | Defensive, Primitive (6) | 3 kg | — | Common |
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d5 I | 0 | Defensive | 3 kg | — | Common |
+| DH1 40K Wepons Compilation | 3 | fan | Melee | – | 1d5 R | 0 | Primitive, Defensive | 3 kg | 25 | Average |
 
 ## Description
 
