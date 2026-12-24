@@ -63,7 +63,7 @@ The sisters of the Order Vespila have earned the name ‘dark sisters’ because
 | Common Lore (War) | 200 | Skill | — |
 | Tech Use | 200 | Skill | — |
 | Trade (Copyist) | 300 | Skill | — |
-| Faith Talent | 300 | Talent | Varies |
+| [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Varies |
 | [Master Chirurgeon](../talents/master-chirurgeon.md) | 300 | Talent | — |
 | [Pure Faith](../talents/pure-faith.md) | 400 | Talent | — |
 | [Talented (Medicae)](../talents/talented.md) | 400 | Talent | Medicae |

@@ -141,7 +141,7 @@ Rank 3, 10,000–12,999 xp.
 | Medicae | 300 | Skill | — |
 | [Exotic Weapon Training (Any Eldar)](../talents/exotic-weapon-training.md) | 300 | Talent | — |
 | [Air of Authority](../talents/air-of-authority.md) | 500 | Talent | Fel 30 |
-| Eldar Talent (x2) | 500 | Talent | Must Meet Talent Prerequisites |
+| [Eldar Talent (x2)](../talents/eldar-talents.md) | 500 | Talent | Must Meet Talent Prerequisites |
 | [Hip Shooting](../talents/hip-shooting.md) | 500 | Talent | BS 40, AG 40 |
 | [Mighty Shot](../talents/mighty-shot.md) | 500 | Talent | BS 40 |
 
@@ -172,7 +172,7 @@ Rank 4, 13,000–16,999 xp.
 | [Berserk Charge](../talents/berserk-charge.md) | 500 | Talent | — |
 | [Crack Shot](../talents/crack-shot.md) | 500 | Talent | BS 40 |
 | [Double Team](../talents/double-team.md) | 500 | Talent | — |
-| Eldar Talent (x2) | 500 | Talent | Must Meet Talent Prerequisites |
+| [Eldar Talent (x2)](../talents/eldar-talents.md) | 500 | Talent | Must Meet Talent Prerequisites |
 | [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md) | 500 | Talent | Iron Discipline |
 | [Lightning Reflexes](../talents/lightning-reflexes.md) | 500 | Talent | — |
 | [Total Recall](../talents/total-recall.md) | 500 | Talent | Int 30 |
@@ -197,7 +197,7 @@ Rank 5, 17,000–20,999 xp.
 | [Exotic Weapon Training (Any Eldar)](../talents/exotic-weapon-training.md) | 300 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
 | [Assassin Strike](../talents/assassin-strike.md) | 500 | Talent | — |
-| Eldar Talent | 500 | Talent | Must Meet Talent Prerequisites |
+| [Eldar Talent](../talents/eldar-talents.md) | 500 | Talent | Must Meet Talent Prerequisites |
 | [Foresight](../talents/foresight.md) | 500 | Talent | Int 30 |
 | [Master & Commander](../talents/master-commander.md) | 500 | Talent | Int 35, Fel 35 |
 | [Marksman](../talents/marksman.md) | 500 | Talent | BS 35 |
@@ -228,7 +228,7 @@ Rank 6, 21,000–24,999 xp.
 | Pilot (Personal) +20 | 300 | Skill | Pilot (Personal) +10 |
 | [Blademaster](../talents/blademaster.md) | 300 | Talent | WS 30, Melee Weapon Training (Any) |
 | [Counter Attack](../talents/counter-attack.md) | 500 | Talent | WS 40 |
-| Eldar Talent (x2) | 500 | Talent | Must Meet Talent Prerequisites |
+| [Eldar Talent (x2)](../talents/eldar-talents.md) | 500 | Talent | Must Meet Talent Prerequisites |
 | [Exotic Weapon Training (Any Eldar)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
 | [Furious Assault](../talents/furious-assault.md) | 500 | Talent | WS 35 |
 | [Master Orator](../talents/master-orator.md) | 500 | Talent | Fel 30 |
@@ -265,7 +265,7 @@ Rank 7, 25,000–29,999 xp.
 | [Talented (Pilot (Any))](../talents/talented.md) | 500 | Talent | — |
 | [Fearless](../talents/fearless.md) | 500 | Talent | — |
 | [Unarmed Warrior](../talents/unarmed-warrior.md) | 500 | Talent | WS 35, AG 35 |
-| Eldar Talent | 1000 | Talent | Must Meet Talent Prerequisites |
+| [Eldar Talent](../talents/eldar-talents.md) | 1000 | Talent | Must Meet Talent Prerequisites |
 
 ### Rank 8
 
@@ -296,7 +296,7 @@ Rank 8, 30,000–34,999 xp.
 | [Hotshot Pilot](../talents/hotshot-pilot.md) | 500 | Talent | Pilot (Any), Agility 40 |
 | [Unarmed Master](../talents/unarmed-master.md) | 500 | Talent | WS 45, AG 40, Unarmed Warrior |
 | [Wall of Steel](../talents/wall-of-steel.md) | 500 | Talent | AG 35 |
-| Eldar Talent (x2) | 1000 | Talent | Must Meet Talent Prerequisites |
+| [Eldar Talent (x2)](../talents/eldar-talents.md) | 1000 | Talent | Must Meet Talent Prerequisites |
 | [Lightning Attack](../talents/lightning-attack.md) | 1000 | Talent | Swift Attack |
 | [Unnatural Agility (x3)](../traits/unnatural-characteristic.md) | 1000 | Talent | Unnatural Agility (x2) |
 

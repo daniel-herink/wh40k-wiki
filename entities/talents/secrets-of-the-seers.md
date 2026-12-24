@@ -3,9 +3,9 @@ title: "Secrets of the Seers"
 slug: secrets-of-the-seers
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
-tags: [talent, line-rt]
+tags: [talent, eldar-talent, line-rt]
 sources:
   - "rt/rt-the-navis-primer p124"
   - "rt/rt-eldar-character-guide p43"

@@ -68,7 +68,7 @@ In addition to the Dreadnought-specific advance table above, Dreadnoughts can be
 | [Cleanse and Purify](../talents/cleanse-and-purify.md) | 1000 | Talent | — |
 | [Crushing Blow](../talents/crushing-blow.md) | 1000 | Talent | — |
 | [Disturbing Voice](../talents/disturbing-voice.md) | 500 | Talent | — |
-| Ferocious Assault | 1500 | Talent | — |
+| [Furious Assault](../talents/furious-assault.md) | 1500 | Talent | — |
 | [Good Reputation (Adeptus Astartes)](../talents/good-reputation.md) | 500 | Talent | Peer (Adeptus Astartes) |
 | [Hatred (Any)](../talents/hatred.md) | 500 | Talent | — |
 | [Lightning Attack](../talents/lightning-attack.md) | 1500 | Talent | Swift Attack |

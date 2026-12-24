@@ -60,7 +60,7 @@ After the Space Hulk Pinnacle of Savagery was splintered in space over the world
 | [Melee Weapon Training (Power)](../talents/melee-weapon-training.md) | 200 | Talent | — |
 | [Pistol Training (Melta)](../talents/pistol-training.md) | 200 | Talent | — |
 | [Dual Shot](../talents/dual-shot.md) | 300 | Talent | — |
-| Faith Talent | 300 | Talent | Varies |
+| [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Varies |
 | [Gunslinger](../talents/gunslinger.md) | 300 | Talent | BS 40, Two Weapon Wielder |
 | [Lightning Reflexes](../talents/lightning-reflexes.md) | 300 | Talent | — |
 | Pilot (Jump Pack) +20 | 400 | Skill | Pilot (Jump Pack) +10 |

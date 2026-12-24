@@ -3,9 +3,9 @@ title: "Traveling the Paths"
 slug: traveling-the-paths
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [rt]
-tags: [talent, line-rt, fan-made]
+tags: [talent, eldar-talent, line-rt, fan-made]
 authority: fan
 sources:
   - "rt/rt-eldar-character-guide p43"

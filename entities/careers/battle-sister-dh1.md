@@ -77,7 +77,7 @@ Rank 1, 0–499 xp.
 | [Pistol Training (Las)](../talents/pistol-training.md) | 200 | Talent | — |
 | [Pistol Training (SP)](../talents/pistol-training.md) | 200 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
-| Faith Talent† | 300 | Talent | Varies |
+| [Faith Talent†](../talents/faith-talents.md) | 300 | Talent | Varies |
 
 † You may take this Talent two times at this Rank.
 
@@ -104,7 +104,7 @@ Rank 2, 500–999 xp.
 | Scholastic Lore (Archaic) | 200 | Talent | — |
 | Scholastic Lore (Philosophy) | 200 | Talent | — |
 | [Thrown Weapon Training](../talents/thrown-weapon-training.md) | 200 | Talent | — |
-| Faith Talent | 300 | Talent | Varies |
+| [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Varies |
 
 ### Rank 3
 
@@ -131,7 +131,7 @@ Rank 3, 1,000–1,999 xp.
 | [Pistol Training (Flame)](../talents/pistol-training.md) | 200 | Talent | — |
 | [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
 | [Unshakeable Faith](../talents/unshakeable-faith.md) | 200 | Talent | — |
-| Faith Talent | 300 | Talent | Varies |
+| [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Varies |
 
 ### Rank 4
 
@@ -152,7 +152,7 @@ Rank 4, 2,000–2,999 xp.
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Armour of Contempt](../talents/armour-of-contempt.md) | 300 | Talent | WP 40 |
 | [Arms Master](../talents/arms-master.md) | 300 | Talent | BS 30, Basic Weapon Training (any two) |
-| Faith Talent | 300 | Talent | Varies |
+| [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Varies |
 | [Heavy Weapon Training (Flame)](../talents/heavy-weapon-training.md) | 300 | Talent | — |
 | [Litany of Battle](../talents/litany-of-battle.md) | 300 | Talent | Fel 30 |
 | [Hardy](../talents/hardy.md) | 400 | Talent | — |
@@ -180,7 +180,7 @@ Rank 5, 3,000–5,999 xp.
 | [Melee Weapon Training (Power)](../talents/melee-weapon-training.md) | 200 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Die Hard](../talents/die-hard.md) | 300 | Talent | WP 40 |
-| Faith Talent† | 300 | Talent | Varies |
+| [Faith Talent†](../talents/faith-talents.md) | 300 | Talent | Varies |
 | [Marksman](../talents/marksman.md) | 300 | Talent | BS 35 |
 
 ### Rank 6
@@ -202,7 +202,7 @@ Rank 6, 6,000–7,999 xp.
 | [Peer (Adepta Sororitas)](../talents/peer.md) | 200 | Talent | Fel 30 |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | Search +20 | 300 | Skill | Search +10 |
-| Faith Talent† | 300 | Talent | Varies |
+| [Faith Talent†](../talents/faith-talents.md) | 300 | Talent | Varies |
 | [Heavy Weapon Training (Melta)](../talents/heavy-weapon-training.md) | 300 | Talent | — |
 | [Litany of Hate](../talents/litany-of-hate.md) | 300 | Talent | Hatred |
 | [Tests of Faith](../talents/tests-of-faith.md) | 300 | Talent | WP 30 |
@@ -229,7 +229,7 @@ Rank 7, 8,000–9,999 xp.
 | [Sharp Shooter](../talents/sharpshooter.md) | 200 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Air of Authority](../talents/air-of-authority.md) | 300 | Talent | Fel 30 |
-| Faith Talent | 300 | Talent | Varies |
+| [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Varies |
 | [Iron Discipline](../talents/iron-discipline.md) | 300 | Talent | WP 30, Command |
 
 ### Rank 8
@@ -249,7 +249,7 @@ Rank 8, 10,000–14,999 xp.
 | [Sound Constitution †](../talents/sound-constitution.md) | 200 | Talent | — |
 | Drive (Ground) +20 | 300 | Skill | Drive (Ground) +10 |
 | Forbidden Lore (Psykers) +10 | 300 | Skill | Forbidden Lore (Psykers) |
-| Faith Talent | 300 | Talent | Varies |
+| [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Varies |
 | [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md) | 300 | Talent | Iron Discipline |
 | [Peer (Ecclesiarchy)](../talents/peer.md) | 300 | Talent | Fel 30 |
 | [Miraculous Survival](../talents/miraculous-survival.md) | 400 | Talent | — |

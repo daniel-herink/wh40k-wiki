@@ -3,9 +3,9 @@ title: "Daemon Trap"
 slug: daemon-trap
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1]
-tags: [talent, line-dh1]
+tags: [talent, faith-talent, line-dh1]
 sources:
   - "dh1/dh1-blood-of-martyrs p106"
 ---

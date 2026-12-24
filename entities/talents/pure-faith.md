@@ -5,7 +5,7 @@ type: talent
 created: 2026-12-22
 updated: 2026-12-23
 lines: [dh1, rt]
-tags: [talent, line-dh1, line-rt]
+tags: [talent, faith-talent, line-dh1, line-rt]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p51"
   - "dh1/dh1-blood-of-martyrs p102"

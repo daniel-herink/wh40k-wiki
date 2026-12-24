@@ -61,7 +61,7 @@ Careers: [Cleric](../careers/cleric-dh1.md).
 | [Strong Minded](../talents/strong-minded.md) | 200 | Talent | WP30, Resistance (Psychic Powers) |
 | Forbidden Lore (Daemonology) +20 | 300 | Skill | Forbidden Lore (Daemonology) +10 |
 | Scholastic Lore (Occult) +20 | 300 | Skill | Scholastic Lore (Occult) +10 |
-| Faith Talent | 300 | Talent | Varies |
+| [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Varies |
 | [Fearless](../talents/fearless.md) | 400 | Talent | — |
 
 _Source: DH1 Blood of Martyrs, p. 67, 68_

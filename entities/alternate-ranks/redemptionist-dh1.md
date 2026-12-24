@@ -62,6 +62,6 @@ The Drusus Shrine World (also known as Sentinel) is home to a sect of Redemption
 | Pure Faith | 200 | Skill | — |
 | [Chain Weapon Expert](../talents/chain-weapon-expert.md) | 300 | Talent | Melee Weapon Training (Chain) |
 | [Flame Weapon Expert](../talents/flame-weapon-expert.md) | 300 | Talent | Basic Weapon Training (Flame) |
-| Faith Talent | 300 | Talent | Pure Faith |
+| [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Pure Faith |
 
 _Source: DH1 Blood of Martyrs, p. 65, 66_

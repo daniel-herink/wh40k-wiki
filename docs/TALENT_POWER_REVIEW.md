@@ -16,7 +16,7 @@ Pages: [Furious Assault](../entities/talents/furious-assault.md), [Deathwatch Dr
 
 Recommendation: yes, link it to Furious Assault and keep the printed name in the table.
 
-Decision:
+Decision: Yes. change the name in the tables so it is "Furious Assault".
 
 ## 2. Monster Hunter (fan) has no rules. Leave it unlinked?
 
@@ -31,7 +31,7 @@ Page: [Beast Hunter](../entities/talents/beast-hunter.md)
 
 Recommendation: yes, leave it unlinked.
 
-Decision:
+Decision: Yes, leave unlinked. Can look into it later.
 
 ## 3. Necron "Certification" talents (fan): link them to gear entries?
 
@@ -48,7 +48,7 @@ Fear and Loathing sells permission to use wargear as talents, with no talent tex
 
 Recommendation: yes. Add the scarabs to the gear pages and link them now; link the two vehicles when vehicles are built.
 
-Decision:
+Decision: Yes, let's go ahead and grab all the gear from the fan books at this point. Since we're already doing it for this fix.
 
 ## 4. Build the psychic powers next, before origins and home worlds?
 
@@ -70,7 +70,7 @@ Proposed access note on each power, taken from its own chapter:
 
 Recommendation: yes.
 
-Decision:
+Decision: Sure.
 
 ## For reference: where the powers are
 
@@ -116,3 +116,9 @@ Counts are headings followed by a power's stat line. They include some section h
 - Skills the books label as talents: Charm, Survival, Psyniscience, and the Forbidden Lore, Scholastic Lore and Trade entries.
 - Powers: Eldar Psychic Technique, Bestial Ally, Phantasmancy, Telepathy, Void Dreamer and Warlock powers.
 - Abilities defined inside an NPC's stat block (Genestealer's Kiss, Tox Blood, Wall of Brass and others) wait for the NPC phase, as with the shortened faith talents.
+
+My notes:
+* faith talents are a category of talents
+* "Eldar Talent" refers to things that require a character to be an eldar in the prereq talent list?
+* Skills can link to their skill, at the point we have them.
+* Powers can link to their powers when the psychic powers are ingested

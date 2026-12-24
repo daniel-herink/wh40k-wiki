@@ -106,7 +106,7 @@ Rank 9, 13,000–16,999 xp.
 | [Melee Weapon Expertise](../talents/melee-weapon-expertise-ascension.md) | 500 | Paragon Talent | — |
 | Secret Tongue (Throne Agent) | 500 | Skill | — |
 | [Exotic Weapon Training (Choose One)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
-| Faith Talent | 700 | Talent | — |
+| [Faith Talent](../talents/faith-talents.md) | 700 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 500 | Talent | — |
 | [Swift Attack](../talents/swift-attack.md) | 500 | Talent | Weapon Skill 35 |
 | [Wall of Steel](../talents/wall-of-steel.md) | 500 | Talent | Agility35 |
@@ -125,7 +125,7 @@ Rank 10, 17,000–20,999 xp.
 | Common Lore Mastery | 700 | Mastered Skill | — |
 | [Soul of Stone](../talents/soul-of-stone.md) | 700 | Paragon Talent | Willpower 40 |
 | [Peerless Marksman](../talents/peerless-marksman.md) | 700 | Paragon Talent | Ballistic Skill 40 |
-| Faith Talent | 700 | Talent | — |
+| [Faith Talent](../talents/faith-talents.md) | 700 | Talent | — |
 | [Infused Knoweledge](../talents/infused-knowledge.md) | 500 | Talent | Intelligence 40 |
 
 ### Rank 11
@@ -142,7 +142,7 @@ Rank 11, 21,000–24,999 xp.
 | [Gunfighter Saint](../talents/gunfighter-saint.md) | 1000 | Paragon Talent | Ballistic Skill 40, Agility 40, Pistol Training (Any) |
 | [Heightened Reactions](../talents/heightened-reactions.md) | 700 | Paragon Talent | Agility40, Perception 40 |
 | [The Emperor Protects](../talents/the-emperor-protects.md) | 500 | Talent | Pure Faith |
-| Faith Talent | 700 | Talent | — |
+| [Faith Talent](../talents/faith-talents.md) | 700 | Talent | — |
 | [Lightning Attack](../talents/lightning-attack.md) | 500 | Talent | Swift Attack |
 
 ### Rank 12
@@ -162,7 +162,7 @@ Rank 12, 25,000–29,999 xp.
 | Athletic Mastery | 700 | Mastered Skill | — |
 | [Mental Aegis](../talents/mental-aegis.md) | 700 | Paragon Talent | Willpower 50 |
 | [Combat Sense](../talents/combat-sense.md) | 700 | Talent | — |
-| Faith Talent | 700 | Talent | — |
+| [Faith Talent](../talents/faith-talents.md) | 700 | Talent | — |
 
 ### Rank 13
 
@@ -177,7 +177,7 @@ Rank 13, 30,000–34,999 xp.
 | [Peer (PDF)](../talents/peer.md) | 500 | Influence Talent | Fellowship 30 |
 | [Berserker](../talents/berserker.md) | 700 | Paragon Talent | — |
 | [Target Selection](../talents/target-selection.md) | 700 | Talent | Ballistic Skill 50 |
-| Faith Talent | 700 | Talent | — |
+| [Faith Talent](../talents/faith-talents.md) | 700 | Talent | — |
 | [Favoured By Fate](../talents/favoured-by-fate.md) | 700 | Talent | — |
 | [Sound Constitution (x2)](../talents/sound-constitution.md) | 500 | Talent | — |
 
@@ -198,7 +198,7 @@ Rank 14, 35,000–39,999 xp.
 | [Wide Correspondence](../talents/wide-correspondence.md) | 700 | Influence Talent | — |
 | Driving Mastery | 1000 | Mastered Skill | — |
 | Linguistic Mastery | 700 | Mastered Skill | — |
-| Faith Talent | 700 | Talent | — |
+| [Faith Talent](../talents/faith-talents.md) | 700 | Talent | — |
 | [Guardian](../talents/guardian.md) | 700 | Talent | Agility 40 |
 | [Polyglot](../talents/polyglot.md) | 700 | Talent | Intelligence 40, Fellowship 30 |
 | [Power of Faith](../talents/power-of-faith.md) | 1000 | Talent | Pure Faith |
@@ -216,7 +216,7 @@ Rank 15, 40,000–44,999 xp.
 | [Deathblow](../talents/death-blow.md) | 1000 | Paragon Talent | Weapon Skill 50, Strength 50 |
 | [Unassailable Grace](../talents/unassailable-grace.md) | 700 | Paragon Talent | Agility 50, Dodge |
 | [Power of Faith](../talents/power-of-faith.md) | 1000 | Talent | Pure Faith |
-| Faith Talent | 700 | Talent | — |
+| [Faith Talent](../talents/faith-talents.md) | 700 | Talent | — |
 | [Favoured By Fate](../talents/favoured-by-fate.md) | 700 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 500 | Talent | — |
 
@@ -234,6 +234,6 @@ Rank 16, 45,000–49,999 xp.
 | [Indomitable Fortitude](../talents/indomitable-fortitude.md) | 700 | Paragon Talent | Toughness 40, Willpower 40 |
 | [Transcendent Hatred](../talents/transcendent-hate.md) | 1000 | Paragon Talent | Fellowship 30 |
 | [Power of Faith](../talents/power-of-faith.md) | 1000 | Talent | Pure Faith |
-| Faith Talent | 700 | Talent | — |
+| [Faith Talent](../talents/faith-talents.md) | 700 | Talent | — |
 
 _Source: DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion), p. 7–9_

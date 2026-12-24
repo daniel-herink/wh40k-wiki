@@ -56,6 +56,6 @@ The world of Veneris is well known for its massive statues of the Emperor and Im
 | [Disturbing Voice](../talents/disturbing-voice.md) | 200 | Talent | — |
 | [Pure Faith](../talents/pure-faith.md) | 200 | Talent | — |
 | [Air of Authority](../talents/air-of-authority.md) | 300 | Talent | — |
-| Faith Talent | 300 | Talent | Pure Faith |
+| [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Pure Faith |
 
 _Source: DH1 Blood of Martyrs, p. 61, 62_

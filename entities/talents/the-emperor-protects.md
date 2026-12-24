@@ -3,9 +3,9 @@ title: "The Emperor Protects"
 slug: the-emperor-protects
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, rt]
-tags: [talent, line-dh1, line-rt]
+tags: [talent, faith-talent, line-dh1, line-rt]
 sources:
   - "dh1/dh1-ascension p123"
   - "rt/rt-corerulebook p108"

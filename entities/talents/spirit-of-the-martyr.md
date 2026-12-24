@@ -3,9 +3,9 @@ title: "Spirit of the Martyr"
 slug: spirit-of-the-martyr
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 lines: [dh1, dh2]
-tags: [talent, line-dh1, line-dh2]
+tags: [talent, faith-talent, line-dh1, line-dh2]
 sources:
   - "dh1/dh1-blood-of-martyrs p105"
   - "dh2/dh2-enemies-within p40"

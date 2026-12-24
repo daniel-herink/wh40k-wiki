@@ -68,7 +68,7 @@ Tasked with the care of holy relics reclaimed from the clutches of renegades and
 | Speak Language (Hive Dialect) | 200 | Skill | — |
 | Trade (Copyist) +20 | 200 | Skill | Trade (Copyist) +10 |
 | Scholastic Lore (Cryptology) +10 | 300 | Skill | Scholastic Lore (Cryptology) |
-| Faith Talent | 300 | Talent | Pure Faith |
+| [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Pure Faith |
 | [Foresight](../talents/foresight.md) | 300 | Talent | Int 30 |
 | Forbidden Lore (Xenos) | 400 | Skill | — |
 | [Pure Faith](../talents/pure-faith.md) | 400 | Talent | — |

@@ -139,6 +139,50 @@ def render(name, apps, slug, meta, today, noun="talent", tags=(), intro=()) -> s
     return "\n".join(out).rstrip() + "\n"
 
 
+# Categories a career table sells as one advance ("Faith Talent"): page title -> (name in the tables, text, [(heading, {book: pages}, [more names])]).
+# A talent belongs to a heading when one of its entries is printed on those pages.
+CATEGORIES = {
+    "Faith Talents": ("Faith Talent", "Career tables sell these as \"Faith Talent\": the character picks one whose prerequisites he meets. All of them require "
+                      "[Pure Faith](pure-faith.md). The DH1 Inquisitor's Handbook and DH1 Blood of Martyrs each have their own set; Blood of Martyrs says "
+                      "its rules stand alone, and that the GM may mix the two.",
+                      [("Basis", {}, ["Pure Faith"]),
+                       ("The Emperor's Sign (DH1 Blood of Martyrs)", {"dh1-blood-of-martyrs": (104, 105, 106)}, []),
+                       ("The Emperor's Mercy (DH1 Blood of Martyrs)", {"dh1-blood-of-martyrs": (107, 108, 109)}, []),
+                       ("The Emperor's Wrath (DH1 Blood of Martyrs)", {"dh1-blood-of-martyrs": (110, 111, 112)}, []),
+                       ("DH1 The Inquisitor's Handbook", {"dh1-the-inquisitor-s-handbook": (52,)}, []),
+                       ("Rogue Trader", {}, ["The Emperor Protects"])]),
+    "Eldar Talents": ("Eldar Talent", "The Path of the Outcast and Path of the Seer tables sell these as \"Eldar Talent\". The guide's own list of Eldar "
+                      "Talents is meant: any talent below whose prerequisites the character meets, and nearly all of them require an Eldar.",
+                      [("RT Eldar Character Guide (fan)", {"rt-eldar-character-guide": (42, 43, 44)}, [])]),
+}
+
+
+def category_pages(pages, folder, previous, today):
+    """entities/talents/faith-talents.md, eldar-talents.md; every member gets the category's tag. {talent key: tag}"""
+    tags = {}
+    for title_, (sold_as, text, parts) in CATEGORIES.items():
+        slug, body, srcs, lines, fan = slugify(title_), [], [], [], True
+        for head, books, names in parts:
+            hit = [p for p in pages.values() if p["name"] in names or any(a["page"] in books.get(a["slug"], ()) for a in p["apps"])]
+            if not hit or len(names) > len([p for p in hit if p["name"] in names]):
+                raise SystemExit(f"{title_}: {head}: talents not found")
+            body += [f"## {head}", ""]
+            for p in sorted(hit, key=lambda p: p["name"]):
+                apps = [a for a in p["apps"] if a["page"] in books.get(a["slug"], ())] or p["apps"]
+                srcs += [f"{a['line']}/{a['slug']} p{a['page']}" for a in apps]
+                lines += [a["line"] for a in apps]
+                fan = fan and all(a["authority"] == "fan" for a in apps)
+                body.append(f"- [{p['name']}]({p['slug']}.md) — {value(apps[0].get('prerequisites')) or 'no prerequisites'}")
+                tags[key(p["name"])] = slug[:-1]
+            body.append("")
+        head = ["---", f"title: {json.dumps(title_)}", f"slug: {slug}", "type: talent-category", f"created: {today}", f"updated: {today}",
+                f"lines: [{', '.join(sorted(set(lines), key=LINE_ORDER.index))}]", f"tags: [talent-category{', fan-made' if fan else ''}]"]
+        head += (["authority: fan"] if fan else []) + ["sources:"] + [f'  - "{x}"' for x in dict.fromkeys(srcs)]
+        head += [f"aliases: [{json.dumps(sold_as)}]", "---", "", f"# {title_}", "", text, ""]
+        write_page(folder / f"{slug}.md", "\n".join(head + body).rstrip() + "\n", previous.get(folder / f"{slug}.md"))
+    return tags
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--manifest", type=Path, required=True)
@@ -175,8 +219,12 @@ def main() -> int:
         p["apps"].sort(key=order_key)
         slug = slugify(p["name"])
         slug += "-talent" if slug in taken else ""
+        p["slug"] = slug
+    tags = category_pages(pages, folder, previous, today)
+    for k, p in pages.items():
+        slug = p["slug"]
         path = folder / f"{slug}.md"
-        write_page(path, render(p["name"], p["apps"], slug, meta, today), previous.get(path))
+        write_page(path, render(p["name"], p["apps"], slug, meta, today, tags=[tags[k]] if k in tags else []), previous.get(path))
     ks = sorted(pages)
     near = [f"{pages[a]['name']}  |  {pages[b]['name']}" for i, a in enumerate(ks) for b in ks[i + 1:]
             if difflib.SequenceMatcher(None, a, b).ratio() >= 0.86]

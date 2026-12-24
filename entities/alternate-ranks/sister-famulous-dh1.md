@@ -69,7 +69,7 @@ The Order Sabine is a minor Order of the Adepta Sororitas in the Calixis sector,
 | Inquiry | 200 | Skill | — |
 | Logic | 200 | Skill | — |
 | [Decadence](../talents/decadence.md) | 200 | Talent | — |
-| Faith Talent | 300 | Talent | Varies |
+| [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Varies |
 | [Total Recall](../talents/total-recall.md) | 300 | Talent | — |
 | [Pure Faith](../talents/pure-faith.md) | 400 | Talent | — |
 

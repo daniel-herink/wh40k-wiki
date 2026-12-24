@@ -106,7 +106,7 @@ A Furioso Dreadnought may only purchase new Skills and Talents from Table 2–1:
 | [Cleanse and Purify](../talents/cleanse-and-purify.md) | 1,000 | Talent | – |
 | [Crushing Blow](../talents/crushing-blow.md) | 1,000 | Talent | – |
 | [Disturbing Voice](../talents/disturbing-voice.md) | 500 | Talent | – |
-| Ferocious Assault | 1,500 | Talent | – |
+| [Furious Assault](../talents/furious-assault.md) | 1,500 | Talent | – |
 | [Good Reputation (Adeptus Astartes)](../talents/good-reputation.md) | 500 | Talent | Peer (Adeptus Astartes) |
 | [Hatred (any)](../talents/hatred.md) | 500 | Talent | – |
 | [Swift Attack](../talents/swift-attack.md) | 1,500 | Talent | – |

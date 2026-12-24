@@ -150,7 +150,7 @@ Rank 3, 10,000–12,999 xp.
 | [Rapid Reload](../talents/rapid-reload.md) | 200 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 200 | Talent | — |
 | [Exotic Weapon Training (Any Eldar)](../talents/exotic-weapon-training.md) | 300 | Talent | — |
-| Eldar Talent (x2) | 500 | Talent | Must Meet Prerequisites |
+| [Eldar Talent (x2)](../talents/eldar-talents.md) | 500 | Talent | Must Meet Prerequisites |
 | [Psychic Discipline (Any Non-Eldar)](../talents/psychic-discipline.md) | 500 | Talent | Psy Rating |
 | [Strong Minded](../talents/strong-minded.md) | 500 | Talent | WP 30, Resistance (Psychic Techniques) |
 
@@ -176,7 +176,7 @@ Rank 4, 13,000–16,999 xp.
 | [Two-Weapon Wielder (Melee)](../talents/two-weapon-wielder.md) | 200 | Talent | — |
 | [Exotic Weapon Training (Any Eldar)](../talents/exotic-weapon-training.md) | 300 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
-| Eldar Talent (x2) | 500 | Talent | Must Meet Prerequisites |
+| [Eldar Talent (x2)](../talents/eldar-talents.md) | 500 | Talent | Must Meet Prerequisites |
 | Eldar Psychic Technique | 500 | Talent | Eldar, Psy Rating, The Path of the Seer Career Path |
 | [Marksman](../talents/marksman.md) | 500 | Talent | BS 35 |
 | [Psychic Discipline (Eldar)](../talents/psychic-discipline.md) | 500 | Talent | Eldar, Psy Rating, The Path of the Seer Career Path |
@@ -203,7 +203,7 @@ Rank 5, 17,000–20,999 xp.
 | [Psychic Technique (x2)](../talents/psychic-technique.md) | 300 | Talent | — |
 | [Sound Constitution](../talents/sound-constitution.md) | 300 | Talent | — |
 | [Assassin Strike](../talents/assassin-strike.md) | 500 | Talent | Ag 40, Acrobatics |
-| Eldar Talent | 500 | Talent | Must Meet Prerequisites |
+| [Eldar Talent](../talents/eldar-talents.md) | 500 | Talent | Must Meet Prerequisites |
 | Eldar Psychic Technique | 500 | Talent | Eldar, Psy Rating, The Path of the Seer Career Path |
 | [Favored by the Warp](../talents/favoured-by-the-warp.md) | 500 | Talent | WP 35 |
 | [Warp Sense](../talents/warp-sense.md) | 500 | Talent | Psy Rating, Psyniscience, Per 30+ |
@@ -229,7 +229,7 @@ Rank 6, 21,000–24,999 xp.
 | [Bastion of Iron Will](../talents/bastion-of-iron-will.md) | 500 | Talent | Psy Rating, Strong Minded, WP 40 |
 | [Counter-Attack](../talents/counter-attack.md) | 500 | Talent | WS 40 |
 | Eldar Psychic Technique (x2) | 500 | Talent | Eldar, Psy Rating, The Path of the Seer Career Path |
-| Eldar Talent (x2) | 500 | Talent | Must Meet Prerequisites |
+| [Eldar Talent (x2)](../talents/eldar-talents.md) | 500 | Talent | Must Meet Prerequisites |
 | [Exotic Weapon Training (Any Eldar)](../talents/exotic-weapon-training.md) | 500 | Talent | — |
 | [Improved Warp Sense](../talents/improved-warp-sense.md) | 500 | Talent | Warp Sense |
 | [Psychic Discipline (Any Non-Eldar)](../talents/psychic-discipline.md) | 500 | Talent | Psy Rating |
@@ -260,7 +260,7 @@ Rank 7, 25,000–29,999 xp.
 | [Psychic Technique (x2)](../talents/psychic-technique.md) | 500 | Talent | — |
 | [Step Aside](../talents/step-aside.md) | 500 | Talent | Ag 40, Dodge |
 | [Warp Conduit](../talents/warp-conduit.md) | 500 | Talent | Psy Rating, Strong Minded, WP 50 |
-| Eldar Talent | 1000 | Talent | Must Meet Prerequisites |
+| [Eldar Talent](../talents/eldar-talents.md) | 1000 | Talent | Must Meet Prerequisites |
 
 ### Rank 8
 
@@ -286,7 +286,7 @@ Rank 8, 30,000–34,999 xp.
 | [Psy Rating 8](../talents/psy-rating.md) | 500 | Talent | Psy Rating 7 |
 | [Psychic Technique (x2)](../talents/psychic-technique.md) | 500 | Talent | — |
 | [Wall of Steel](../talents/wall-of-steel.md) | 500 | Talent | Ag 35 |
-| Eldar Talent (x2) | 1000 | Talent | Must Meet Prerequisites |
+| [Eldar Talent (x2)](../talents/eldar-talents.md) | 1000 | Talent | Must Meet Prerequisites |
 | [Unnatural Willpower (x2)](../traits/unnatural-characteristic.md) | 1000 | Talent | — |
 
 _Source: RT Eldar Character Guide, p. 37–40_

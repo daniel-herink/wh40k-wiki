@@ -61,7 +61,7 @@ If the stories and rumours are accurate, Celestians have accomplished many of th
 | [Air of Authority](../talents/air-of-authority.md) | 300 | Talent | Fel 30 |
 | [Blind Fighting](../talents/blind-fighting.md) | 300 | Talent | Per 30 |
 | [Dual Strike](../talents/dual-strike.md) | 300 | Talent | Ag 40, Two Weapon Wielder (Melee) |
-| Faith Talent | 300 | Talent | Varies |
+| [Faith Talent](../talents/faith-talents.md) | 300 | Talent | Varies |
 | Intimidate +10 | 400 | Skill | Intimidate |
 | [Counter-Attack](../talents/counter-attack.md) | 400 | Talent | WS 40 |
 

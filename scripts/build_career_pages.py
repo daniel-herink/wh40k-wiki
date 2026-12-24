@@ -114,6 +114,8 @@ MISSPELT = {"Good Repuatation (Ecclesiarchy)": "Good Reputation", "Heightened Se
             "Minor Daemonym": "Daemonym", "Lesser Daemonym": "Daemonym", "Greater Daemonym": "Daemonym",
             "Scourge Augmentations": "Scourge Augmentation", "Street Fighter": "Street Fighting", "Sicarius Training": "Sicarius Tutoring",
             "Exotic Weapon Proficiency": "Exotic Weapon Training", "Auto-Stabilized": "Auto-Stabilised"}
+# printed name -> the talent meant; the tables show the right name (user decision 2026-12-23)
+RENAMED = {"Ferocious Assault": "Furious Assault"}
 TYPES = {"S": "Skill", "T": "Talent"}
 
 
@@ -217,6 +219,7 @@ def advance_table(t, talents, where):
             r["Advance"], t["note"] = m[1] + "†", "† " + m[2]
     out = ["| Advance | Cost | Type | Prerequisites |", "|---|---|---|---|"]
     for r in t["rows"]:
+        r["Advance"] = RENAMED.get(r["Advance"], r["Advance"])
         kind = TYPES.get(r.get("Type", ""), r.get("Type", ""))
         name = talents.link(r["Advance"], where) if re.search("Talent|Trait", kind) else md_cell(r["Advance"])
         out.append(f"| {name} | {md_cell(r['Cost'])} | {md_cell(kind) or '—'} | {md_cell(r.get('Prerequisites') or '') or '—'} |")
