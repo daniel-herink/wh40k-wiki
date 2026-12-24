@@ -15,6 +15,10 @@ sources:
   - "ow/ow-hammer-of-the-emperor p39"
   - "dh2/dh2-core-rulebook p35"
   - "dh2/dh2-core-rulebook p36"
+  - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion p4"
+  - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion p5"
+  - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion p6"
+  - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion p7"
   - "dh2/dh2-enemies-within p91"
   - "dh2/dh2-enemies-within p109"
 ---
@@ -30,7 +34,7 @@ sources:
 | OW Hammer of The Emperor | 39 | +3 to any two of Intelligence, Perception, Toughness | Common Lore (Adeptus Mechanicus), Common Lore (Tech), Linguistics (Low Gothic), Linguistics (Techna Lingua), and Logic | –1 | — | Blessed of the Omnissiah, Rites of Rewiring, Isolated by Machines | 4 | — |
 | DH2 Core Rulebook | 35–36 | + Intelligence, + Toughness, – Fellowship | — | 8+1d5 | 3 (Emperor’s Blessing 8+) | Omnissiah’s Chosen | — | Intelligence |
 
-Named worlds that change these rules: [Pellenne](#pellenne-dh2), [Selvanus Binary](#selvanus-binary-dh2).
+Named worlds that change these rules: [Lathe-Hadd](#lathe-hadd-dh1), [Lathe-Hesh](#lathe-hesh-dh1), [Lathe-Het](#lathe-het-dh1), [Belecane](#belecane-dh1), [Cyclopea](#cyclopea-dh1), [Explorator Fleet](#explorator-fleet-dh1), [Idumea](#idumea-dh1), [Mechanicum Research Station](#mechanicum-research-station-dh1), [Omnicron 71-DX](#omnicron-71-dx-dh1), [Opus Macharius](#opus-macharius-dh1), [Perinetus](#perinetus-dh1), [Ryboth](#ryboth-dh1), [Skorgulian](#skorgulian-dh1), [Synford](#synford-dh1), [Synford II](#synford-ii-dh1), [Turanshush](#turanshush-dh1), [Uziel/Heterodyne Station](#uziel-heterodyne-station-dh1), [Pellenne](#pellenne-dh2), [Selvanus Binary](#selvanus-binary-dh2).
 
 See also: [Lathe Worlds](lathe-worlds.md).
 
@@ -234,6 +238,144 @@ _Source: DH2 Core Rulebook, p. 35–36_
 ## Named worlds
 
 Each uses the rules above for its game line, with the changes given here.
+
+The Dark Heresy worlds are from The Lathe Worlds Companion. It uses the Dark Heresy rules above without Credo Omnissiah (p. 4): each world’s own rules take its place. It calls Stranger to the Cult “Stranger to the Aquila”.
+
+### Lathe-Hadd (DH1)
+
+**Rules:** Characters originating from Lathe-Hadd start with either the [Paranoia](../talents/paranoia.md) or [Jaded](../talents/jaded.md) Talent.
+
+A stifled world of endless procrastination, those who dwell within the bureaucratic and technological quagmire of Lathe-Hadd tend to either live a life of looking over their shoulder, or have simply given up hope of ever seeing any progress in their lifetimes.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 4_
+
+### Lathe-Hesh (DH1)
+
+**Rules:** Characters originating from Lathe-Hesh start with the [Technical Knock](../talents/technical-knock.md) Talent.
+
+As the premier forge world of the Calixis Sector, Lathe-Hesh represents everything most Imperial citizens have come to expect from a forge world.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 4_
+
+### Lathe-Het (DH1)
+
+**Rules:** Characters originating from Lathe-Het start with the Talent [Electro Graft Use](../talents/electro-graft-use.md) and a Common-Quality Mind Impulse Unit. They do not benefit from the Fit for Purpose Trait.
+
+Having lost the majority of its manufacturing capacity years ago, Lathe-Het is now the data centre of the Lathe worlds, housing untold amounts of knowledge in ancient decaying datacrypts and cogitators that span the entire world. Those who originate from Lathe-Het are usually quite adept at accessing information quickly, and often have the means to do so.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 4_
+
+### Belecane (DH1)
+
+**Rules:** Characters originating from Belecane start with the [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Stasis Grenades) Talent as well as one other Exotic Weapon Training Talent of their choice.
+
+Considered to be one of the more conventional forge worlds within the Calixis Sector, those from Belecane have often have more contact with the ancient and scarcely understood technology of stasis weapons even most senior Tech-Priests elsewhere, as well as other technological marvels unique to Belecane.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 4–5_
+
+### Cyclopea (DH1)
+
+**Rules:** Characters originating from Cyclopea begin play with training in the Forbidden Lore (Archeotech) Skill and the Talent [Binary Chatter](../talents/binary-chatter.md).
+
+Once a Tech-Priest known only as “The Fabricator” ruled in apostasy over this forge world, which is in truth a series of space stations known as the Cyclopean Network. Orbiting a blighted world of misery and pain, the Network was entirely staffed with Servitors during his eccentric reign, and it remains a place for silent research. Tech-Priests from all across the Calixis Sector come to learn what secrets its enigmatic ruler left behind when he fled to a distant sector.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 5_
+
+### Explorator Fleet (DH1)
+
+**Rules:** Characters originating from an Explorator Fleet gain the Void Accustomed Trait listed on page 22 of the Dark Heresy Core Rulebook as well as training in one of the following Skills: Forbidden Lore (Archeotech), Inquiry, Navigation (Stellar), or Scholastic Lore (Astromancy).
+
+The Explorator fleets crisscross the galaxy in the never-ending Quest for Knowledge. Each crewmember of each ship, from the lowliest rating to the highest Magos, knows that it is his duty to travel the stars and reclaim mankind’s lost heritage. There are numerous Explorator fleets within the Calixis Sector, some acting act as permanent defence fleets while others simply stop by on their way to the Halo Stars and beyond. Those who leave their fleet to start on a new path are a hardy and capable people, ready for any challenge.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 5_
+
+### Idumea (DH1)
+
+**Rules:** Those that hail from Idumea are unlikely to be part of the conspiracy, but it is difficult to spend a significant amount of time on the surface without at least coming into contact with the servants of the Phaenonites. Characters originating from Idumea start with either the [Peer](../talents/peer.md) (Underworld) or [Unremarkable](../talents/unremarkable.md) Talent. Additionally they treat Common Lore (Underworld), Forbidden Lore (Cults) and Scholastic Lore (Occult) as untrained Basic Skills. Imperial Psykers may also select this forge world Homeworld as their Origin, but they must select the Unremarkable Talent rather than Peer (Underworld).
+
+Idumea is a minor forge world at the edge of the Calixis Sector that has found itself caught in the tendrils of the Phaenonite Conspiracy. The most brazen and unholy types of tech-heresy bubble just beneath the surface of this choked and polluted world, waiting for the moment when its rulers will rise up to take their place as leaders of not just the Calixis Sector, but perhaps the Imperium itself.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 5_
+
+### Mechanicum Research Station (DH1)
+
+**Rules:** Characters originating from a Mechanicum Research Station begin play with training in one of the following Skills: Common Lore, Forbidden Lore, Scholastic Lore, or Trade. They also gain the [Talented](../talents/talented.md) Talent for that specific Skill.
+
+The Sector contains an endless variety of interesting nebulae, oddly radiating stars, worlds with unusual fauna, and other anomalies of interest to the Mechanicum, and they strive to deploy research stations to study them all—an impossible task, even with their vast resources. Some of these installations are closely guarded secrets or havens for techno-recidivists, whereas some are celebrated centres of knowledge or simply forgotten altogether. Those that have spent their lives on such a station usually pick up a myriad of skills that can make them quite useful to many Calixian organisations.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 5–6_
+
+### Omnicron 71-DX (DH1)
+
+**Rules:** Characters originating from Omnicron 71-DX start with training in the Pilot (Space Craft) and Scholastic Lore (Astromancy) Skills.
+
+Close to the Adrantis Nebula, Omnicron 71-DX has been used as a research station for hundreds of years, and those who herald from this small but important location are said to be more adept at stargazing than other Tech-Priests in the Calixis Sector.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 6_
+
+### Opus Macharius (DH1)
+
+**Rules:** Characters originating from Opus Macharius start with the [Bulging Biceps](../talents/bulging-biceps.md) and [Nerves of Steel](../talents/nerves-of-steel.md) Talents, but reduce their starting Perception by 5.
+
+Those from the homeworld of the Legio Venator are no strangers to the deafening, ground-shattering footfalls of Titans. Often stronger than those of other forge worlds, the denizens of Opus Macharius are calm under fire—even if they can be somewhat hard of hearing.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 6_
+
+### Perinetus (DH1)
+
+**Rules:** Characters originating from Perinetus gain the Void Accustomed Trait listed on page 22 of the Dark Heresy Core Rulebook, and treat Trade (Armourer), Trade (Technomat) and Trade (Wright) as untrained Basic Skills.
+
+Being from the largest and most important ship-building and repair facility in the Calixis Sector, the natives of Perinetus are adept at operating extremely heavy machinery and weathering the rigours of space travel.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 6_
+
+### Ryboth (DH1)
+
+**Rules:** Characters from Ryboth reduce their starting Strength and Toughness by 3 and reduce their starting Wounds by 1, but gain the [Hardy](../talents/hardy.md) and [Resistance](../talents/resistance.md) (Radiation) Talents, as well as one additional Fate Point.
+
+Only those that are truly blessed can flourish on the surface of Ryboth. Still languishing in the aftereffects of the radiation storm that brought the forge world to its knees two hundred years ago, the remaining population ekes out a meagre existence in the hope that one day their world might be restored.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 6_
+
+### Skorgulian (DH1)
+
+**Rules:** Characters originating from Skorgulian gain training in the Scholastic Lore (Bureaucracy) Skill, the [Resistance](../talents/resistance.md) (Cold) Talent, and treat Trade (Miner) and Trade (Prospector) as untrained Basic Skills.
+
+A dark and desolate world dominated by Mechanicum mining operations, the people of Skorgulian must not only learn to live in the horrific conditions of the surface, but also how to navigate the Byzantine political structure of the world. Houses can rise and fall as quickly as the tides of its polluted oceans, and those who do not adapt are quickly swept aside.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 6_
+
+### Synford (DH1)
+
+**Rules:** Characters from Synford gain training in the Common Lore (Imperial Guard) and Drive (Ground Vehicle) Skills, and treat Trade (Armourer), Trade (Technomat), and Trade (Wright) as untrained Basic Skills.
+
+Synford is responsible for more Imperial Guard vehicles than any other forge world in the Sector. From its production lines roll Leman Russ Battle Tanks, Chimeras and many other patterns, but the world is most famous for its dominating Baneblades. Still able to produce them in significant numbers, and retaining the technology to produce the Baneblade’s signature cannon shells, Synford is a forge world the Imperium cannot afford to lose.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 6_
+
+### Synford II (DH1)
+
+**Rules:** Those who hail from Synford II cling to the former glory of their world, spending more time reminiscing about the past than looking to the future. They gain training in the Performer (Storyteller) Skill, the [Total Recall](../talents/total-recall.md) Talent, and treat Scholastic Lore (Archaic), Scholastic Lore (Heraldry), and Scholastic Lore (Legend) as untrained Basic Skills.
+
+Despite the similar name, Synford II is both nothing like and nowhere near Synford. Sitting in the Malfian Sub-Sector, Synford II is a shadow of its former self and a casualty of the Malygrisian Tech-Heresy. Some form of seismic weapon was unleashed upon the surface during the Tech-Heresy, removing most of Synford II’s production capacity and destabilising the world’s surface so much that mining its abundant resources is now almost impossible.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 6_
+
+### Turanshush (DH1)
+
+**Rules:** Characters originating from Turanshush do not start with the Stranger to the Aquila Trait. In its place they gain the [Insanely Faithful](../talents/insanely-faithful.md) Talent, as well training in one of the following pairs of Skills: Common Lore (Machine Cult) and Common Lore (Tech), or Common Lore (Ecclesiarchy) and Common Lore (Imperial Creed). Characters who choose the Mechanicumbased Skills always suffer a –20 penalty when interacting with members of the Adeptus Ministorum, whilst characters that choose the Ecclesiarchy-based skills always suffer a –20 penalty when interacting with members of the Adeptus Mechanicus. A Cleric can use this option to select a the forge world Homeworld Origin, but if he does, he must choose Common Lore (Ecclesiarchy) and Common Lore (Imperial Creed) when selecting his trained Skills from this Origin above.
+
+The Adeptus Ministorum already had a sizable presence on Turanshush when the world was ceded to the Adeptus Mechanicus, but rather than starting a conflict with the fiery priests of the Ecclesiarchy, the ruling Fabricator chose to leave them alone. Since then, relations between the forge world and the small enclave have always been strained, with the Mechanicus keeping the small group isolated from the rest of the world both figuratively and literally. The result has been a people of furious religious conviction, either in the guise of worship to the Machine God or worship to the God-Emperor of Mankind.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 7_
+
+### Uziel/Heterodyne Station (DH1)
+
+**Rules:** Tech-Priests originating from Uziel/Heterodyne Station start with the either the [Rite of Awe](../talents/rite-of-awe.md) or [Rite of Fear](../talents/rite-of-fear.md) Talent. All other types of characters gain training in either the Trade (Agri) or Trade (Smith) Skill. Further, instead of treating Common Lore (Tech) as an untrained Basic Skill (as normal for a forge world Homeworld Origin), they treat Forbidden Lore (Adeptus Mechanicus) as an untrained Basic Skill instead.
+
+A feudal world where the Adeptus Mechanicus has successfully integrated the Machine Cult with day-to-day activities, Uziel is a world that mixes the primitive and the highly advanced. The serfs and petty nobles know nothing of the Ecclesiarchy, as the Magos of the Heterodyne Station have slowly but surely made the Omnissiah the object of the populace’s worship.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 7_
 
 ### Pellenne (DH2)
 

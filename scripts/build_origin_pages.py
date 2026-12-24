@@ -30,7 +30,7 @@ STAGES = ["Home World", "Birthright", "Lure of the Void", "Trials and Travails",
 
 def load(raw, rec):
     md = (raw / rec["line"] / rec["slug"] / f"{rec['slug']}-full.md").read_text()
-    return [(int(p), " ".join(x.split())) for p, b in re.findall(r"(?s)<!-- page (\d+) -->(.*?)(?=<!-- page \d+ -->|\Z)", md)
+    return [(int(p), " ".join(x.replace("‟", "’").replace("„", "‘").split())) for p, b in re.findall(r"(?s)<!-- page (\d+) -->(.*?)(?=<!-- page \d+ -->|\Z)", md)
             for x in b.split("\n\n") if x.strip() and not x.strip().startswith("<!--")]
 
 
@@ -179,6 +179,7 @@ def main() -> int:
             else:                                            # a book without headings: whole pages, headings named in the data
                 sec = [(p, x) for p, x in paras(b) if e["first"] <= p <= e["last"] or p in e.get("shared", [])]
             sec = [(p, re.sub(r"(?<=[.!?\]]) \d{1,2}$", "", x) if meta[b]["slug"] == "dh1-the-inquisitor-s-handbook" else x) for p, x in sec]      # page number
+            sec = [(p, x) for p, x in sec if x not in e.get("drop", [])]          # running heads and page numbers
             for a, h in e.get("as_heads", {}).items():
                 n = next((n for n, (_, x) in enumerate(sec) if x.startswith(a)), None)
                 if n is None:
@@ -235,7 +236,7 @@ def main() -> int:
                     v = find(t)
                     if v is None:
                         raise SystemExit(f"{where}: trait not found: {t!r}")
-                    tr.append((e.get("names", {}).get(t, t), "\n\n".join(re.sub(r" (Effect): ", r"\n\n**\1:** ", re.sub(r"^(Benefit|Penalty|Effect):", r"**\1:**", x)) for x in v)))
+                    tr.append((e.get("names", {}).get(t, t), "\n\n".join(re.sub(r" (Effect|Benefit): ", r"\n\n**\1:** ", re.sub(r"^(Benefit|Penalty|Effect):", r"**\1:**", x)) for x in v)))
                 for k, h in e.get("rule_heads", {}).items():
                     v = find(h)
                     if v is None:
@@ -245,9 +246,10 @@ def main() -> int:
                 rules += box
                 tr.append(tuple(bonus.split(": ", 1)))
             rules += [(k, v) for k, v in e.get("typed", {}).items()]
-            order = ["template", "characteristic", "startingskills", "skills", "startingtalents", "startingtraits", "startinggear", "aptitude", "startingwounds", "wounds", "fate", "startingfate", "recommended", "cost", "randomhome", "randomcareer"]
+            order = ["template", "characteristic", "startingskills", "skills", "startingtalents", "startingtraits", "startinggear", "aptitude", "startingwounds", "wounds", "fate", "startingfate", "recommended", "cost", "randomhome", "randomcareer", "inroguetrader"]
             rules.sort(key=lambda r: next(n for n, o in enumerate(order) if key(r[0]).startswith(o)))
-            out = [f"## {LINE_NAMES[line]}", "", "### Rules", ""]
+            twice = sum(meta[x["book"]]["line"] == line for x in entries) > 1
+            out = [f"## {LINE_NAMES[line]}" + (f": {lab(b)}" if twice else ""), "", "### Rules", ""]
             for k, v in rules:
                 out += [f"**{k}:** {link(v)}", ""]
             if e.get("grid"):
@@ -298,8 +300,13 @@ def main() -> int:
                 parts[h].append(x)
             find = lambda h: next((join(x) for k, x in parts.items() if key(k) == key(h)), None)      # noqa: E731, B023
             anchor = f"{slug}.md#{slugify(v['name'] + ' ' + LINE_SHORT[line])}"
-            local += [f"### {v['name']} ({LINE_SHORT[line]})", "", f"**Changes:** {v['changes']}", ""]
-            if v.get("bonus"):
+            local += [f"### {v['name']} ({LINE_SHORT[line]})", "", *([f"**Changes:** {v['changes']}", ""] if v.get("changes") else [])]
+            if v.get("origin"):                              # a short text, then the rule
+                x = join([x for k in parts for x in parts[k]])
+                if len(x) < 2:
+                    raise SystemExit(f"{v['name']}: rule not found")
+                local += ["**Rules:** " + link(" ".join(x[1:])), "", x[0], ""]
+            elif v.get("bonus"):
                 text = " ".join(x for k in parts for x in parts[k])
                 i = text.find(v["bonus"] + ":")
                 j = text.find(v["end"], i)
@@ -338,7 +345,7 @@ def main() -> int:
             out += ["Named worlds that change these rules: " + ", ".join(names) + ".", ""]
         if w.get("see"):
             out += ["See also: " + ", ".join(f"[{n}]({slugify(n)}.md)" for n in w["see"]) + ".", ""]
-        out += body + (["## Named worlds", "", "Each uses the rules above for its game line, with the changes given here.", ""] + local if local else [])
+        out += body + (["## Named worlds", "", "Each uses the rules above for its game line, with the changes given here.", ""] + ([w["local_note"], ""] if w.get("local_note") else []) + local if local else [])
         pages[dirs[0] / f"{slug}.md"] = out
 
     # Dark Heresy: random home world and career
@@ -439,7 +446,8 @@ def main() -> int:
                 v = re.sub(r"\s*•\s*([^:•]+):", r"\n- **\1:**", v)
                 v = "\n".join(link(x) for x in v.split("\n")).replace("\n- ", "\n\n- ", 1)
                 out += [v if k == "Effect" else f"**{k}:** {v}", ""]
-            out += table + ["## Background", "", intro, ""]
+            out += table + ([f"**Errata:** {c['errata']['text']}", "", cite(c["errata"]["book"], c["errata"]["page"]), ""] if c.get("errata") else [])
+            out += ["## Background", "", intro, ""]
         out += [cite(b, *pp), "", f"## Where {name} fits on the Origin Path", ""]
         at = places(name)
         if stage == "Lineage":

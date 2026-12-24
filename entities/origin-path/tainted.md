@@ -22,6 +22,10 @@ Choose one of the following results and apply it to your character.
 - **Insane:** You suffer your choice of either –3 Fellowship or –1 Fate point. You gain +3 Toughness, the [Peer](../talents/peer.md) (The Insane) Talent, and suffer 2d10 Insanity Points.
 - **Deviant Philosophy:** You gain +3 Willpower and the [Enemy](../talents/enemy.md) (Ecclesiarchy) Talent.
 
+**Errata:** For Mutant, only results of 74 or lower may be selected.
+
+_Source: RT Rogue Trader Errata v. 1.4 HQ (errata), p. 2_
+
 ## Background
 
 You are vile in the eyes of the holy, declared tainted by your twisted form or marked by your accursed bloodline or your strange demeanour and heretical beliefs. Few look more closely than is needed to condemn you, fearing the contagion of evil and the judgment of the God-Emperor’s appointed servants. But despite the excoriation by the witless fools who have turned their hands against you, your soul burns for greatness. You now search relentlessly for the place where you might attain even a small fraction of what would have been your rightful victories were your life not so blighted by fate, and the power to avenge yourself on those who would see you suffer.

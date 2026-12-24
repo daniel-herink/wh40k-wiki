@@ -307,7 +307,12 @@
    "first": 27,
    "last": 27,
    "start": "Tainted",
-   "stop": "Criminal"
+   "stop": "Criminal",
+   "errata": {
+    "book": "rt-errata-v-1-4-hq",
+    "page": 2,
+    "text": "For Mutant, only results of 74 or lower may be selected."
+   }
   },
   {
    "name": "Criminal",
@@ -378,7 +383,12 @@
    "labels": [
     "Unwilling Accomplice",
     "Jealous Freedom"
-   ]
+   ],
+   "errata": {
+    "book": "rt-errata-v-1-4-hq",
+    "page": 13,
+    "text": "Unwilling Accomplice gives a Skill, as printed, not a Talent. An improved level of a Skill (such as Medicae +10) cannot be chosen."
+   }
   },
   {
    "name": "Calamity",

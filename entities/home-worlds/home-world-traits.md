@@ -44,6 +44,10 @@ sources:
   - "rt/rt-corerulebook p21"
   - "dh2/dh2-core-rulebook p35"
   - "dh2/dh2-core-rulebook p36"
+  - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion p4"
+  - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion p5"
+  - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion p6"
+  - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion p7"
   - "dh2/dh2-enemies-within p91"
   - "dh2/dh2-enemies-within p109"
   - "rt/rt-intothestorm p12"
@@ -87,6 +91,8 @@ sources:
   - "rt/rt-corerulebook p25"
   - "dh1/dh1-the-radical-s-handbook p35"
   - "dh1/dh1-humanity-s-shield-5-6-17 p24"
+  - "dh1/dh1-something-other-than-human p1"
+  - "dh1/dh1-something-other-than-human p2"
   - "ow/ow-shield-of-humanity p30"
   - "ow/ow-core-rulebook p63"
   - "dh2/dh2-enemies-beyond p29"
@@ -98,6 +104,7 @@ sources:
   - "dh2/dh2-enemies-beyond p32"
   - "dh2/dh2-enemies-beyond p79"
   - "dh1/dh1-humanity-s-shield-5-6-17 p25"
+  - "dh1/dh1-something-other-than-human p3"
   - "dh2/dh2-enemies-without p32"
   - "dh2/dh2-enemies-without p33"
   - "dh2/dh2-enemies-without p82"
@@ -114,6 +121,8 @@ sources:
   - "dh2/dh2-enemies-beyond p90"
   - "dh2/dh2-forgotten-gods p110"
   - "dh1/dh1-humanity-s-shield-5-6-17 p26"
+  - "dh1/dh1-something-other-than-human p4"
+  - "dh1/dh1-something-other-than-human p5"
   - "dh1/dh1-core-rulebook p21"
   - "dh1/dh1-core-rulebook p22"
   - "dh1/dh1-core-rulebook p23"
@@ -173,6 +182,7 @@ Every trait a home world gives. The full text is on the page of the home world.
 | Dark Obsession | [Dark Echo](research-station.md#dark-echo-dh2) | DH2 |
 | Dark Tales | [Dusk](feral-world.md#dusk-dh1) | DH1 |
 | Decayed Society | [Sinophia](imperial-world.md#sinophia-dh1) | DH1 |
+| Densely Built | [Ogryn World](ogryn-world.md) | DH1 |
 | Deny Thyself | [Kalto](agri-world.md#kalto-dh2) | DH2 |
 | Distrustful of Authority | [Frontier World](frontier-world.md) | OW |
 | Duty and Honour | [Highborn](highborn.md) | OW |
@@ -198,14 +208,17 @@ Every trait a home world gives. The full text is on the page of the home world.
 | Forceful Negotiations | [Port Aquila](void-born.md#port-aquila-dh2) | DH2 |
 | Ghillam Blood | [Darkholder](void-born.md#darkholder-dh1) | DH1 |
 | Grim | [Volg Hive](hive-world.md#volg-hive-dh1) | DH1 |
+| Grudge-bearers | [Squat](squat.md) | DH1 |
 | Guard the Pure-blooded | [Pellenne](forge-world.md#pellenne-dh2) | DH2 |
 | Hagiography | [Imperial World](imperial-world.md) | DH1, RT |
 | Hardened | [Death World](death-world.md) | RT, OW |
+| Harrowing Past | [Squat](squat.md) | DH1 |
 | Hated Enemy | [Fortress World](fortress-world.md) | RT, OW |
 | Hivebound | [Hive World](hive-world.md) | DH1, RT, OW |
 | Honour Amongst One’s Peers | [Child of Dynasty](child-of-dynasty.md) | RT |
 | Honour Amongst Thieves | [Penal Colony](penal-colony.md) | OW |
 | Horrors of the Past | [Post-Cataclysmic World](post-cataclysmic-world.md) | OW |
+| Hulking | [Ogryn World](ogryn-world.md) | DH1 |
 | If It Bleeds, I Can Kill It | [Death World](death-world.md) | RT |
 | Ill-Omened | [Void Born](void-born.md) | DH1, OW |
 | Ill-omened | [Void Born](void-born.md) | RT |
@@ -218,11 +231,13 @@ Every trait a home world gives. The full text is on the page of the home world.
 | Kill the Mutant | [Imperial World](imperial-world.md) | OW |
 | Know your Place | [Monastic Upbringing](monastic-upbringing.md) | DH1 |
 | Larcenous | [Penal Colony](penal-colony.md) | OW |
+| Larcenous | [Ratling World](ratling-world.md) | DH1 |
 | Leery of Outsiders | [Frontier World](frontier-world.md) | RT |
 | Legacy of Wealth | [Noble Born](noble-born.md) | RT |
 | Life on the Verge | [Frontier World](frontier-world.md) | OW |
 | Little Left to Fear | [Dusk](feral-world.md#dusk-dh1) | DH1 |
 | Liturgical Familiarity | [Imperial World](imperial-world.md) | DH1, RT |
+| Machine-savvy | [Squat](squat.md) | DH1 |
 | Manners are All | [Gregorn](feral-world.md#gregorn-dh2) | DH2 |
 | Master of the Drunnels | [Oath Unspoken](void-born.md#oath-unspoken-dh2) | DH2 |
 | Monstrous Lineage | [The Tainted Blood of Malfi](noble-born.md#the-tainted-blood-of-malfi-dh1) | DH1 |
@@ -231,6 +246,7 @@ Every trait a home world gives. The full text is on the page of the home world.
 | Narrow Focus | [Ogryn World](ogryn-world.md) | OW |
 | Narrow Focus | [Ratling World](ratling-world.md) | OW |
 | Natural Marksman | [Ratling World](ratling-world.md) | OW |
+| Natural Survivor | [Ogryn World](ogryn-world.md) | DH1 |
 | Nightmares | [Penal World](penal-world.md) | RT |
 | Non-Imperial | [Ogryn World](ogryn-world.md) | DH1 |
 | Non-Imperial | [Ratling World](ratling-world.md) | DH1 |
@@ -257,6 +273,7 @@ Every trait a home world gives. The full text is on the page of the home world.
 | Rite of Passage | [Feral World](feral-world.md) | DH1 |
 | Rites of Rewiring | [Forge World](forge-world.md) | OW |
 | Schola Education | [Schola Progenium](schola-progenium.md) | DH1 |
+| Scrawny | [Ratling World](ratling-world.md) | DH1 |
 | Scum and Villainy | [Penal Colony](penal-colony.md) | OW |
 | Secretive by Nature | [Quarantine World](quarantine-world.md) | DH2 |
 | Serenity of the Green | [Garden World](garden-world.md) | DH2 |
@@ -272,6 +289,7 @@ Every trait a home world gives. The full text is on the page of the home world.
 | Street Knowledge | [Footfallen](footfallen.md) | RT |
 | Strength from the Land | [Agri-World](agri-world.md) | DH2 |
 | Strength through Adversity | [Hive Mutant](hive-world.md#hive-mutant-dh1) | DH1 |
+| Sturdy Form | [Squat](squat.md) | DH1 |
 | Superior Origins | [Imperial World](imperial-world.md) | DH1 |
 | Supplicant | [Shrine World](shrine-world.md) | DH1 |
 | Supremely Connected | [Noble Born](noble-born.md) | DH1, RT |
@@ -301,6 +319,7 @@ Every trait a home world gives. The full text is on the page of the home world.
 | Twist | [Hive Mutant](hive-world.md#hive-mutant-dh1) | DH1 |
 | Unaccustomed to Light | [Mining Colony](mining-colony.md) | OW |
 | Underground Resources | [Penal World](penal-world.md) | RT |
+| Uneducated | [Ogryn World](ogryn-world.md) | DH1 |
 | Unseen Enemy | [Child of Dynasty](child-of-dynasty.md) | RT |
 | Untempered Zeal | [Penitent](penitent.md) | OW |
 | Urban Violence | [Hive World](hive-world.md) | OW |

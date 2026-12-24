@@ -789,11 +789,165 @@
     "changes": "replaces the Home World Bonus.",
     "bonus": "Obsession to Tech-Ritual",
     "end": "lpower bonus, he gains 1 Insanity point."
+   },
+   {
+    "name": "Lathe-Hadd",
+    "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+    "first": 4,
+    "last": 4,
+    "start": "Origin: Lathe-Hadd",
+    "stop": "Origin: Lathe-Hesh",
+    "origin": true
+   },
+   {
+    "name": "Lathe-Hesh",
+    "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+    "first": 4,
+    "last": 4,
+    "start": "Origin: Lathe-Hesh",
+    "stop": "Origin: Lathe-Het",
+    "origin": true
+   },
+   {
+    "name": "Lathe-Het",
+    "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+    "first": 4,
+    "last": 4,
+    "start": "Origin: Lathe-Het",
+    "stop": "Origin: Belecane",
+    "origin": true
+   },
+   {
+    "name": "Belecane",
+    "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+    "first": 4,
+    "last": 5,
+    "start": "Origin: Belecane",
+    "stop": "Origin: Cyclopea",
+    "origin": true
+   },
+   {
+    "name": "Cyclopea",
+    "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+    "first": 5,
+    "last": 5,
+    "start": "Origin: Cyclopea",
+    "stop": "Origin: Explorator Fleet",
+    "origin": true
+   },
+   {
+    "name": "Explorator Fleet",
+    "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+    "first": 5,
+    "last": 5,
+    "start": "Origin: Explorator Fleet",
+    "stop": "Origin: Idumea",
+    "origin": true
+   },
+   {
+    "name": "Idumea",
+    "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+    "first": 5,
+    "last": 5,
+    "start": "Origin: Idumea",
+    "stop": "Origin: Mechanicum Research Station",
+    "origin": true
+   },
+   {
+    "name": "Mechanicum Research Station",
+    "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+    "first": 5,
+    "last": 6,
+    "start": "Origin: Mechanicum Research Station",
+    "stop": "Origin: Omnicron 71-DX",
+    "origin": true
+   },
+   {
+    "name": "Omnicron 71-DX",
+    "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+    "first": 6,
+    "last": 6,
+    "start": "Origin: Omnicron 71-DX",
+    "stop": "Origin: Opus Macharius",
+    "origin": true
+   },
+   {
+    "name": "Opus Macharius",
+    "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+    "first": 6,
+    "last": 6,
+    "start": "Origin: Opus Macharius",
+    "stop": "Origin: Perinetus",
+    "origin": true
+   },
+   {
+    "name": "Perinetus",
+    "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+    "first": 6,
+    "last": 6,
+    "start": "Origin: Perinetus",
+    "stop": "Origin: Ryboth",
+    "origin": true
+   },
+   {
+    "name": "Ryboth",
+    "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+    "first": 6,
+    "last": 6,
+    "start": "Origin: Ryboth",
+    "stop": "Origin: Skorgulian",
+    "origin": true
+   },
+   {
+    "name": "Skorgulian",
+    "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+    "first": 6,
+    "last": 6,
+    "start": "Origin: Skorgulian",
+    "stop": "Origin: Synford",
+    "origin": true
+   },
+   {
+    "name": "Synford",
+    "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+    "first": 6,
+    "last": 6,
+    "start": "Origin: Synford",
+    "stop": "Origin: Synford II",
+    "origin": true
+   },
+   {
+    "name": "Synford II",
+    "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+    "first": 6,
+    "last": 7,
+    "start": "Origin: Synford II",
+    "stop": "More Forge World Information",
+    "origin": true
+   },
+   {
+    "name": "Turanshush",
+    "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+    "first": 7,
+    "last": 7,
+    "start": "Origin: Turanshush",
+    "stop": "Origin: Uziel/Heterodyne Station",
+    "origin": true
+   },
+   {
+    "name": "Uziel/Heterodyne Station",
+    "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+    "first": 7,
+    "last": 7,
+    "start": "Origin: Uziel/Heterodyne Station",
+    "stop": "Lathe-pilot (NPC)",
+    "origin": true
    }
   ],
   "see": [
    "Lathe Worlds"
-  ]
+  ],
+  "local_note": "The Dark Heresy worlds are from The Lathe Worlds Companion. It uses the Dark Heresy rules above without Credo Omnissiah (p. 4): each world’s own rules take its place. It calls Stranger to the Cult “Stranger to the Aquila”."
  },
  {
   "name": "Fortress World",
@@ -1956,6 +2110,197 @@
     "fix": {
      "New Homeworld Option: Ogryn ": ""
     }
+   },
+   {
+    "book": "dh1-something-other-than-human",
+    "first": 1,
+    "last": 2,
+    "drop": [
+     "### October 24, 2009",
+     "### Something Other Than Human",
+     "## Something Other than Human",
+     "### Abhuman Player Characters in Dark Heresy, by Nathan “N0-1_H3r3” Dowdell",
+     "### Ogryn",
+     "### Ratling",
+     "### Squats",
+     "### Version II",
+     "### Page 1",
+     "II",
+     "### III",
+     "III",
+     "IV",
+     "V"
+    ],
+    "as_heads": {
+     "Guardsman": "Guardsman",
+     "Scum": "Scum",
+     "Ogryns gain the following traits": "Claustrophobic",
+     "Uneducated": "Uneducated",
+     "Densely Built": "Densely Built",
+     "Natural Survivor": "Natural Survivor",
+     "Hulking": "Hulking"
+    },
+    "skip": [
+     "Ogryns may take the following",
+     "Ogryns gain the following traits"
+    ],
+    "move": {
+     "“The common Ogryn": "",
+     "Humankind colonised": "",
+     "Ogryns are built to survive": "Ogryn Evolution",
+     "The most obvious facet": "Ogryn Evolution",
+     "The other most notable": "Ogryn Evolution",
+     "All this, however": "Ogryn Evolution"
+    },
+    "rule_heads": {
+     "Starting skills": "Ogryn Skills"
+    },
+    "traits": [
+     "Claustrophobic",
+     "Uneducated",
+     "Densely Built",
+     "Natural Survivor",
+     "Hulking"
+    ],
+    "typed": {
+     "Characteristics": "see the table (p. 6).",
+     "Starting wounds": "1d5+16 (p. 6).",
+     "Fate points": "roll 1d10: 1–4 gives 0, 5–10 gives 1 (p. 6)."
+    },
+    "grid": [
+     [
+      "Weapon Skill",
+      "Ballistic Skill",
+      "Strength",
+      "Toughness",
+      "Agility",
+      "Intelligence",
+      "Perception",
+      "Willpower",
+      "Fellowship"
+     ],
+     [
+      "2d10+20",
+      "2d10+10",
+      "2d10+30",
+      "2d10+30",
+      "2d10+10",
+      "2d10+10",
+      "2d10+20",
+      "2d10+20",
+      "2d10+10"
+     ]
+    ],
+    "careers": [
+     "Guardsman",
+     "Scum"
+    ],
+    "careers_head": "Careers",
+    "about": [
+     "Ogryn Evolution",
+     "Ogryn Appearance",
+     "Abhumans in Rogue Trader"
+    ],
+    "characters": "Ogryn PCs",
+    "tables": [
+     {
+      "title": "Build (Table 1–3)",
+      "head": [
+       "Roll (d100)",
+       "Build",
+       "Male",
+       "Female"
+      ],
+      "rows": [
+       [
+        "01–20",
+        "Big",
+        "2.9m/270kg",
+        "2.7m/250kg"
+       ],
+       [
+        "21–50",
+        "Huge",
+        "3m/290kg",
+        "2.8m/270kg"
+       ],
+       [
+        "51–80",
+        "Colossal",
+        "3.1m/315kg",
+        "2.9m/290kg"
+       ],
+       [
+        "81–90",
+        "Mammoth",
+        "3.2m/340kg",
+        "3m/310kg"
+       ],
+       [
+        "91–00",
+        "Tremendous",
+        "3.3m/365kg",
+        "3.1m/330kg"
+       ]
+      ]
+     },
+     {
+      "title": "Age (Table 1–4)",
+      "head": [
+       "Roll (d100)",
+       "Age"
+      ],
+      "rows": [
+       [
+        "01–10",
+        "Warrior (15+1d10)"
+       ],
+       [
+        "11–20",
+        "Warrior (15+1d10)"
+       ],
+       [
+        "21–30",
+        "Warrior (15+1d10)"
+       ],
+       [
+        "31–40",
+        "Warrior (15+1d10)"
+       ],
+       [
+        "41–50",
+        "Warrior (15+1d10)"
+       ],
+       [
+        "51–60",
+        "Warrior (15+1d10)"
+       ],
+       [
+        "61–70",
+        "Warrior (15+1d10)"
+       ],
+       [
+        "71–80",
+        "Warrior (15+1d10)"
+       ],
+       [
+        "81–90",
+        "Old One (25+1d10)"
+       ],
+       [
+        "91–00",
+        "Old One (25+1d10)"
+       ]
+      ]
+     }
+    ],
+    "summary": {
+     "Characteristics": "see the table",
+     "Starting wounds": "1d5+16",
+     "Fate points": "0–1",
+     "Skills": "Survival",
+     "Traits": "Claustrophobic, Uneducated, Densely Built, Natural Survivor, Hulking"
+    }
    }
   ]
  },
@@ -2230,6 +2575,190 @@
      "Fate points": "1–2",
      "Skills": "Concealment, Silent Move, Trade (Cook)",
      "Traits": "Non-Imperial, Not Quite Human, Size (Scrawny)"
+    }
+   },
+   {
+    "book": "dh1-something-other-than-human",
+    "first": 3,
+    "last": 3,
+    "drop": [
+     "### October 24, 2009",
+     "### Something Other Than Human",
+     "## Something Other than Human",
+     "### Abhuman Player Characters in Dark Heresy, by Nathan “N0-1_H3r3” Dowdell",
+     "### Ogryn",
+     "### Ratling",
+     "### Squats",
+     "### Version II",
+     "### Page 1",
+     "II",
+     "### III",
+     "III",
+     "IV",
+     "V"
+    ],
+    "as_heads": {
+     "Assassin": "Assassin",
+     "Guardsman": "Guardsman",
+     "Scum": "Scum",
+     "Ratlings gain the following traits": "Larcenous",
+     "Scrawny": "Scrawny"
+    },
+    "skip": [
+     "Ratlings may take the following",
+     "Ratlings gain the following traits"
+    ],
+    "move": {
+     "Humankind colonised": "",
+     "Benefit: Blather": "Larcenous",
+     "Ratlings are inclined towards": "Larcenous"
+    },
+    "rule_heads": {
+     "Starting skills": "Ratling Skills"
+    },
+    "traits": [
+     "Larcenous",
+     "Scrawny"
+    ],
+    "typed": {
+     "Characteristics": "see the table (p. 6).",
+     "Starting wounds": "1d5+4 (p. 6).",
+     "Fate points": "roll 1d10: always 3 (p. 6).",
+     "In Rogue Trader": "on the Origin Path it counts as Imperial World, with its own traits and characteristics; raise every characteristic by 5; never an Astropath Transcendent, Navigator or Rogue Trader (p. 2)."
+    },
+    "grid": [
+     [
+      "Weapon Skill",
+      "Ballistic Skill",
+      "Strength",
+      "Toughness",
+      "Agility",
+      "Intelligence",
+      "Perception",
+      "Willpower",
+      "Fellowship"
+     ],
+     [
+      "2d10+10",
+      "2d10+30",
+      "2d10+10",
+      "2d10+10",
+      "2d10+30",
+      "2d10+20",
+      "2d10+30",
+      "2d10+10",
+      "2d10+30"
+     ]
+    ],
+    "careers": [
+     "Assassin",
+     "Guardsman",
+     "Scum"
+    ],
+    "careers_head": "Careers",
+    "about": [
+     "Ratling Evolution",
+     "Ratling Appearance"
+    ],
+    "characters": "Ratling PCs",
+    "tables": [
+     {
+      "title": "Build (Table 1–3)",
+      "head": [
+       "Roll (d100)",
+       "Build",
+       "Male",
+       "Female"
+      ],
+      "rows": [
+       [
+        "01–20",
+        "Miniscule",
+        "0.9m/13kg",
+        "0.85m/11kg"
+       ],
+       [
+        "21–50",
+        "Diminutive",
+        "1m/17kg",
+        "0.9m/15kg"
+       ],
+       [
+        "51–80",
+        "Tiny",
+        "1.1m/20kg",
+        "1m/18kg"
+       ],
+       [
+        "81–90",
+        "Little",
+        "1.2m/23kg",
+        "1.1m/20kg"
+       ],
+       [
+        "91–00",
+        "Small",
+        "1.3m/25kg",
+        "1.2m/22kg"
+       ]
+      ]
+     },
+     {
+      "title": "Age (Table 1–4)",
+      "head": [
+       "Roll (d100)",
+       "Age"
+      ],
+      "rows": [
+       [
+        "01–10",
+        "Kid (15+1d10)"
+       ],
+       [
+        "11–20",
+        "Kid (15+1d10)"
+       ],
+       [
+        "21–30",
+        "Adult (25+2d10)"
+       ],
+       [
+        "31–40",
+        "Adult (25+2d10)"
+       ],
+       [
+        "41–50",
+        "Adult (25+2d10)"
+       ],
+       [
+        "51–60",
+        "Adult (25+2d10)"
+       ],
+       [
+        "61–70",
+        "Adult (25+2d10)"
+       ],
+       [
+        "71–80",
+        "Elder (45+3d10)"
+       ],
+       [
+        "81–90",
+        "Elder (45+3d10)"
+       ],
+       [
+        "91–00",
+        "Elder (45+3d10)"
+       ]
+      ]
+     }
+    ],
+    "summary": {
+     "Characteristics": "see the table",
+     "Starting wounds": "1d5+4",
+     "Fate points": "3",
+     "Skills": "Trade (Cook)",
+     "Traits": "Larcenous, Scrawny"
     }
    }
   ]
@@ -2607,6 +3136,197 @@
      "— Attributed to Leman Russ, Primarch of the Space",
      "Wolves Legion, Meditations"
     ]
+   },
+   {
+    "book": "dh1-something-other-than-human",
+    "first": 4,
+    "last": 5,
+    "drop": [
+     "### October 24, 2009",
+     "### Something Other Than Human",
+     "## Something Other than Human",
+     "### Abhuman Player Characters in Dark Heresy, by Nathan “N0-1_H3r3” Dowdell",
+     "### Ogryn",
+     "### Ratling",
+     "### Squats",
+     "### Version II",
+     "### Page 1",
+     "II",
+     "### III",
+     "III",
+     "IV",
+     "V"
+    ],
+    "as_heads": {
+     "Adept": "Adept",
+     "Arbitrator": "Arbitrator",
+     "Guardsman": "Guardsman",
+     "Scum": "Scum",
+     "Tech-Priest": "Tech-Priest",
+     "Grudge-bearers": "Grudge-bearers",
+     "Sturdy Form": "Sturdy Form",
+     "Machine-savvy": "Machine-savvy",
+     "Harrowing Past": "Harrowing Past"
+    },
+    "skip": [
+     "Squat Careers Ratlings may",
+     "Squats gain the following traits"
+    ],
+    "move": {
+     "Humankind colonised": "",
+     "Where some have turned": ""
+    },
+    "rule_heads": {
+     "Starting skills": "Squat Skills"
+    },
+    "traits": [
+     "Grudge-bearers",
+     "Sturdy Form",
+     "Machine-savvy",
+     "Harrowing Past"
+    ],
+    "typed": {
+     "Characteristics": "see the table (p. 6).",
+     "Starting wounds": "1d5+10 (p. 6).",
+     "Fate points": "roll 1d10: 1–4 gives 2, 5–10 gives 3 (p. 6).",
+     "In Rogue Trader": "on the Origin Path it counts as Forge World, with its own traits and characteristics; raise every characteristic by 5; never an Astropath Transcendent, Navigator or Rogue Trader (p. 2)."
+    },
+    "grid": [
+     [
+      "Weapon Skill",
+      "Ballistic Skill",
+      "Strength",
+      "Toughness",
+      "Agility",
+      "Intelligence",
+      "Perception",
+      "Willpower",
+      "Fellowship"
+     ],
+     [
+      "2d10+30",
+      "2d10+20",
+      "2d10+20",
+      "2d10+30",
+      "2d10+15",
+      "2d10+20",
+      "2d10+20",
+      "2d10+30",
+      "2d10+10"
+     ]
+    ],
+    "careers": [
+     "Adept",
+     "Arbitrator",
+     "Guardsman",
+     "Scum",
+     "Tech-Priest"
+    ],
+    "careers_head": "Careers",
+    "about": [
+     "Squat Evolution",
+     "Squat Appearance"
+    ],
+    "characters": "Squat PCs",
+    "tables": [
+     {
+      "title": "Build (Table 1–3)",
+      "head": [
+       "Roll (d100)",
+       "Build",
+       "Male",
+       "Female"
+      ],
+      "rows": [
+       [
+        "01–20",
+        "Compact",
+        "1.2m/65kg",
+        "1.1m/60kg"
+       ],
+       [
+        "21–50",
+        "Low-set",
+        "1.25m/70kg",
+        "1.2m/65kg"
+       ],
+       [
+        "51–80",
+        "Rotund",
+        "1.3m/80kg",
+        "1.25m/75kg"
+       ],
+       [
+        "81–90",
+        "Chunky",
+        "1.45m/90kg",
+        "1.3m/80kg"
+       ],
+       [
+        "91–00",
+        "Solid",
+        "1.6m/100kg",
+        "1.4m/90kg"
+       ]
+      ]
+     },
+     {
+      "title": "Age (Table 1–4)",
+      "head": [
+       "Roll (d100)",
+       "Age"
+      ],
+      "rows": [
+       [
+        "01–10",
+        "Beardling (30+1d10)"
+       ],
+       [
+        "11–20",
+        "Guildsman (50+3d10)"
+       ],
+       [
+        "21–30",
+        "Guildsman (50+3d10)"
+       ],
+       [
+        "31–40",
+        "Guildsman (50+3d10)"
+       ],
+       [
+        "41–50",
+        "Guildsman (50+3d10)"
+       ],
+       [
+        "51–60",
+        "Survivor (100+5d10)"
+       ],
+       [
+        "61–70",
+        "Survivor (100+5d10)"
+       ],
+       [
+        "71–80",
+        "Survivor (100+5d10)"
+       ],
+       [
+        "81–90",
+        "Survivor (100+5d10)"
+       ],
+       [
+        "91–00",
+        "Ancestor (200+1d100)"
+       ]
+      ]
+     }
+    ],
+    "summary": {
+     "Characteristics": "see the table",
+     "Starting wounds": "1d5+10",
+     "Fate points": "2–3",
+     "Skills": "Speak Language (Squat) (Int) and Speak Language (League Dialect) (Int)",
+     "Traits": "Grudge-bearers, Sturdy Form, Machine-savvy, Harrowing Past"
+    }
    }
   ]
  },

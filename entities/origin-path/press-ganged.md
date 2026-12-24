@@ -20,6 +20,10 @@ Origin Path stage: [Trials and Travails](trials-and-travails.md)
 
 **Jealous Freedom:** Having endured captivity once, you have no intention of doing so again. You react violently towards the prospect of imprisonment or loss of your freedom. You may take a Willpower Test to avert this, modified by the provocation and the consequences (set by the GM) of succumbing to your dread.
 
+**Errata:** Unwilling Accomplice gives a Skill, as printed, not a Talent. An improved level of a Skill (such as Medicae +10) cannot be chosen.
+
+_Source: RT Rogue Trader Errata v. 1.4 HQ (errata), p. 13_
+
 ## Background
 
 Skilled women and men with unique and valuable talents, be they Navigators or Armsmen, are themselves commodities to the unscrupulous and the desperate. There are many voyages undertaken and crewed by those who have little choice in the matter, from ratings that toil under an overseer’s lash in the depths of a warship to abducted Astropaths and scions of Rogue Trader blood whose shackles may be made of silken threats and prison cells crafted by insidious blackmail but are no less real for that. Although some may see such experiences as no more than part of the “great game” of things, you take a different view and have sworn never to be a puppet or pawn in someone else’s game again. Just who you were forced into serving in the past and how you managed to escape your bondage is a secret you rarely share, but one day your captors will have cause to remember the offence they did you and regret it.
