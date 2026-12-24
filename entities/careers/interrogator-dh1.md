@@ -3,7 +3,7 @@ title: "Interrogator (DH1)"
 slug: interrogator-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -39,25 +39,25 @@ _Source: DH1 Ascension, p. 67_
 
 When you take up the path of the Interrogator you automatically gain the His Right Hand Trait and Wild Skills and Talents. You must also choose one other trait from the list below.
 
-### His Right Hand
+### [His Right Hand](../traits/his-right-hand.md)
 
 An Interrogator’s role is to enact the will of his master, when and where it is needed. In this capacity, they learn the basics of many skills and abilities, often mimicking those of their master. Once per game session, an Interrogator may count as having a Talent or Skill (though not Paragon Talent, Special Talent or Mastered Skill) possessed by his Inquisitor. He does not need to meet the normal requirements to use this Talent or Skill (with the exception of Tech-Priest and Psychic Talents), and its effects last for a full encounter or the duration of one combat.
 
-### Wild Skills and Talents
+### [Wild Skills and Talents](../traits/wild-skills-and-talents.md)
 
 The first two Ranks of the Interrogator Career Path contain a number of Skills (Any) and Talents (Any). These are skills and talents that can be chosen from ANY basic career path from the Dark Heresy Rulebook (excluding Tech-Priests and Imperial Psykers), reflecting an Interrogator’s wide range of aptitudes. Prerequisites for these skills and talents must be met as normal. Note that Sound Constitution may not be selected by this ability.
 
 ### Choose One…
 
-### Inquisitorial Student
+### [Inquisitorial Student](../traits/inquisitorial-student.md)
 
 An Interrogator is a student of his Inquisitor and has learned the secrets and skills that his master and mentor have to pass on. In this way, an Interrogator hangs on the words of his master, soaking up his knowledge and speeding his own learning. Any Talent, Paragon Talent, Skill or Mastered Skill that is available to an Interrogator as an advance (and which he of sufficient Rank to take)—which has also already been taken by his Inquisitor—may be purchased at a discount of 100xp (to a minimum of 100xp).
 
-### Master Questioner
+### [Master Questioner](../traits/master-questioner.md)
 
 It is not without reason that Interrogators’ bear their title, and many are well versed in the art of interrogation and finding truth. Once per game session, the Interrogator may automatically pass one Interrogation test, even if penalties would normally make passing such a test impossible. Should degrees of success be a factor, then the Inquisitor is consider to have rolled a 01 on this test. In addition, the GM may allow the Interrogator to use the Interrogation skill on subjects normally immune to its effects.
 
-### The Psyker’s Gift
+### [The Psyker’s Gift](../traits/the-psykers-gift.md)
 
 As with their masters, many Interrogators are psykers and develop their powers under their master’s tutelage. You must already be a psyker to select this trait. You may select the Minor Psychic Power Talent as an Elite Advance for 500xp, the Major Psychic Power Talent as an Elite Advance for 750xp, or the Ascended Psychic Power Talent as an Elite Advance for 2,000 xp. You may also increase your current Psy Rating by +1 as an Elite Advance for 1,500 xp. The xp cost of the Ascended Psychic Power Talent may be reduced in the normal fashion (see page 125).
 

@@ -3,7 +3,7 @@ title: "Inquisitor (DH1)"
 slug: inquisitor-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -40,21 +40,21 @@ _Source: DH1 Ascension, p. 95_
 
 When you take up the path of the Inquisitor, you automatically gain the Indomitable Will of the Inquisition Trait. You must also choose one other trait from the list below.
 
-### Indomitable Will of the Inquisition
+### [Indomitable Will of the Inquisition](../traits/indomitable-will-of-the-inquisition.md)
 
 To become an Inquisitor is to have strength of will beyond that of normal men, to be able to look into the face of man’s worst fears and carry on regardless. No one who carries the rosette does so without the will to back it up. Once per game session, the Inquisitor may automatically pass one Willpower test (this may also include skill tests based on Willpower and psychic powers). Should degrees of success be a factor, then the Inquisitor is considered to have rolled a 01 on this test. This ability can be used before or after the character makes the Willpower Test, and can always be made regardless any other modifiers that apply to the Test.
 
 ### Choose One…
 
-### Conviction is Strength
+### [Conviction is Strength](../traits/conviction-is-strength.md)
 
 By the time an Inquisitor receives his rosette, he has usually already had a great deal of experience in serving the Inquisition and dealing with its foes. For many, this steels them against the horrors they must face and protects their iron minds against whatever evils the universe may hurl at them. From now on, the Inquisitor reduces all Insanity Points he gains by half (rounding down).
 
-### The Psyker’s Gift
+### [The Psyker’s Gift](../traits/the-psykers-gift.md)
 
 Many Inquisitors are also psychically gifted, their powerful wills and intimate knowledge of the warp lending themselves to the path of the psykers. You must already be a psyker to select this trait. You may select the Minor Psychic Power Talent as an Elite Advance for 500xp, the Major Psychic Power Talent as an Elite Advance for 750xp, or the Ascended Psychic Power Talent as an Elite Advance for 2,000 xp. You may also increase your current Psy Rating by +1 as an Elite Advance for 1,500 xp. The xp cost of the Ascended Psychic Power Talent may be reduced in the normal fashion (see page 125).
 
-### Purity Is The Only Defense
+### [Purity Is The Only Defense](../traits/purity-is-the-only-defense.md)
 
 To be an Inquisitor is to have a rare insight into the very soul of the Emperor. This affects men in different ways, sometimes affirming their faith and sometimes shattering it. Those who stay true to the path of the Emperor, however, have a powerful shield against the darkness of the warp and the insidious whispers of its inhabitants. From now on, the Inquisitor reduces all Corruption Points he gains by half (rounding down).
 

@@ -3,7 +3,7 @@ title: "Sage (DH1)"
 slug: sage-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -39,21 +39,21 @@ _Source: DH1 Ascension, p. 84_
 
 When you take up the path of the Sage, you automatically gain the Knowledge is Power Trait. You must also choose one other trait from the list below.
 
-### Knowledge is Power
+### [Knowledge is Power](../traits/knowledge-is-power.md)
 
 A Sage’s mind is an incredible thing, always working, always in motion, as it considers countless possibilities and outcomes. Once per session, a Sage may automatically pass an Intelligence Test or a Skill Test based on Intelligence. This automatic pass is only considered a standard success and does not grant any additional degrees of success.
 
 ### Choose One…
 
-### Cyclopaedic Learning
+### [Cyclopaedic Learning](../traits/cyclopaedic-learning.md)
 
 Sages accumulate a vast store of knowledge over their lives and learn far more about the universe than anyone truly has a right to know. Most Sages also focus on a single area of expertise and become exhaustive encyclopaedias of knowledge on that subject. The Sage can choose a single Common Lore, Scholastic Lore or Forbidden Lore skill (not a Mastered Skill) to master. From now on, all tests against this skill automatically succeed. If degrees of success are required, the Sage is considered to have rolled a 01 on his test.
 
-### Unknown and Unnamed
+### [Unknown and Unnamed](../traits/unknown-and-unnamed.md)
 
 Such is the vast amount of data a Sage gathers during his studies that he is likely to know at least a little about almost anything. The Sage may treat all Common, Scholastic, and Forbidden Lore Skills as Basic Skills. In addition, he may use this trait to make a Lore skill test (using the Lore skill of his choice) to learn about things for which no Lore skill exists. The GM, however, has the final say on what can be learnt using Lore skills. The Sage also gains a bonus degree of success with any successful Investigation Skill Test.
 
-### Unfazeable
+### [Unfazeable](../traits/unfazeable.md)
 
 In his studies, a Sage often comes across things that can break the minds of mortal men. For this reason, many Sages become adept at “reading without reading” and gleaning knowledge from texts without looking too closely at the writings. The Sage no longer gains any Insanity Points or Corruption Points from indirect sources, such as reading books or similar texts. The GM, of course, may still rule that particularly vile or warp-touched tomes have other effects on the Sage.
 

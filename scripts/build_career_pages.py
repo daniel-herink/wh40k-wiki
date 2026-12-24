@@ -436,6 +436,9 @@ def main() -> int:
         body += ["## Ranks", ""] + ranks(b, titles, RT_XP, pages, f"{name} (RT)") + [src(b, [f"{span[0]}–{span[1]}"])]
         made.append(page(name, b, "career-path", sorted({*desc, pack, *pages}), body, today, meta))
 
+    trait_pages = {key(json.loads(re.search(r"(?m)^title: (.*)$", t)[1]).removesuffix(" (Ascended)")): f.name for f in sorted((args.out / "traits").glob("*.md"))
+                   for t in [f.read_text()] if "ascended-trait" in t}
+
     def ascended(name, b, first, last):
         paras = [(q, x) for q in range(first, last + 1) for x in b.prose(q)]
         i = next(k for k, (_, x) in enumerate(paras) if re.match(r"#+ Starting Skills, Talents", x))
@@ -456,7 +459,8 @@ def main() -> int:
             if re.match(r"(Rank \d+ |#+ Rank \d)", x) or re.search(r"Characteristics? Advances$|^Advances$", x) or x.startswith(("|", "<!--")):
                 continue
             if x.startswith("#"):
-                x = "### " + x.lstrip("# ")
+                x = x.lstrip("# ")
+                x = "### " + (f"[{x}](../traits/{trait_pages[key(x)]})" if key(x) in trait_pages else x)
             body += [x, ""]
             end = q
         body += [src(b, sorted({paras[j][0], end})), "", "## Characteristic advances", ""]

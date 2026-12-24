@@ -3,7 +3,7 @@ title: "Crusader (DH1)"
 slug: crusader-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -37,7 +37,7 @@ _Source: DH1 Ascension, p. 52_
 
 When you take up the path of the Crusader, you automatically gain the Shield Against Harm Trait. You must also choose one other trait from the list below.
 
-### Shield Against Harm
+### [Shield Against Harm](../traits/shield-against-harm.md)
 
 Part of a Crusader’s role is to protect his Inquisitor—with his life if need be. This can entail interposing himself between his master and danger or taking damage so that his lord may escape unscathed. During combat, a Crusader may perform the following abilities if he is no more than 4 metres from his Inquisitor’s side:
 
@@ -46,15 +46,15 @@ Part of a Crusader’s role is to protect his Inquisitor—with his life if need
 
 ### Choose One…
 
-### Scourge of Heretics
+### [Scourge of Heretics](../traits/scourge-of-heretics-trait.md)
 
 The Crusader has taken a vow to purge heretics wherever he finds them and has honed his skills in dispatching them. This is not a blood-fuelled rage but rather a cold, calculated skill drilled into the Crusader through countless hours of training and prayer. The Crusader gains a +10 to his WS and a +2 to melee weapon damage when combating heretics. It is up to the GM to decide exactly which enemies count as heretics.
 
-### Hunter of Aliens
+### [Hunter of Aliens](../traits/hunter-of-aliens-trait.md)
 
 Aliens are a foul and constant threat to the Imperium, and the Crusader has taken a vow to ride the galaxy of their foul presence. Though he knows such a task is greater than his actions alone, he hopes that vile xenos blood he spills goes some way to winning the Emperor’s war against this most terrible of foes. The Crusader gains a +10 to his WS and a +2 to melee weapon damage when combating aliens.
 
-### Slayer of Daemons
+### [Slayer of Daemons](../traits/slayer-of-daemons-trait.md)
 
 Vowing to battle the beyond, the Crusader has marked the warp-spawned for death. A most terrifying and brutal foe, few Crusaders who choose to take the battle to the denizens of the warp live long and happy lives—although the Inquisition praises them for their courage. The Crusader gains a +10 to his WS and a +2 to melee weapon damage when combating creatures with the Daemonic trait.
 

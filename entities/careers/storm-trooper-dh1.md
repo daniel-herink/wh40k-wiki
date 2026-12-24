@@ -3,7 +3,7 @@ title: "Storm Trooper (DH1)"
 slug: storm-trooper-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -39,7 +39,7 @@ _Source: DH1 Ascension, p. 87_
 
 When you take up the path of the Storm Trooper you automatically gain the Special Operations Training Trait. You must also choose one other trait from the list below.
 
-### Special Operations Training
+### [Special Operations Training](../traits/special-operations-training.md)
 
 Storm Troopers train to proficiency with almost every weapon and piece of military equipment used in the Imperium’s militant forces. However, they are especially proficient in their signature weapons and equipment; hellguns and carapace armour. When a Storm Trooper is firing a hellgun or hellpistol, these weapons gain the Tearing Quality as a result of constant practice with these guns. In addition, Storm Troopers wearing Imperial-issue carapace armour do not count that armour’s weight against their carry limits (see page 215 in the Dark Heresy Rulebook).
 
@@ -47,15 +47,15 @@ Storm Troopers are skilled with wearing and maintaining their carapace armour—
 
 ### Choose One…
 
-### Specialist: Field Command
+### [Specialist: Field Command](../traits/specialist-field-command.md)
 
 All Storm Troopers are trained to use their initiative and be aggressive on the battlefield. Particularly talented Troopers are singled out for field commands and given the extra training and skills to lead men in battle. One per combat, the Storm Trooper may, as a Full Action, choose to direct allies within range of his voice (this could also include those who can hear his voice over a vox or via psychic means) with a successful Challenging (+0) Command Test. Those under his direction gain a +2 to their Initiative scores and may reroll failed Ballistic Skill Tests (for using personal weapons, not those on a vehicle or any other outside source) for that turn.
 
-### Specialist: Drop Trooper
+### [Specialist: Drop Trooper](../traits/specialist-drop-trooper.md)
 
 Storm Trooper regiments use a variety of vehicles to both carry them into battle and fight once there. Storm Troopers are especially skilled in aerial insertions and extractions using Valkyrie assault carriers. The Storm Trooper gains +10 to all Skill Tests made to drive or pilot a military ground vehicle, walker, skimmer, or flyer. When using a grav-chute, the Storm Trooper automatically passes all tests to manually deploy his chute.
 
-### Specialist: Recon
+### [Specialist: Recon](../traits/specialist-recon.md)
 
 Storm Troopers are frequently used as recon and covert assault troopers (one of the reasons they are favoured by the Inquisition). Often, entire Storm Trooper companies receive specialised training in the art of stealth and infiltration. The Storm Trooper gains +10 to Concealment and +10 to Silent Move checks, and +2 to Initiative. However, carapace armour is the heaviest armour a Storm Trooper can wear and still gain these bonuses. In game terms, any armour with more than 7 AP negates these benefits.
 

@@ -3,7 +3,7 @@ title: "Judge (DH1)"
 slug: judge-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -39,7 +39,7 @@ _Source: DH1 Ascension, p. 72_
 
 When you take up the path of the Judge, you automatically gain the Imperial Authority Trait. You must also choose one other trait from the list below.
 
-### Imperial Authority
+### [Imperial Authority](../traits/imperial-authority.md)
 
 For most of those who live on Imperial worlds, obedience is not a virtue, but a necessary means of survival. Absolute, unquestioning obedience of Imperial authority has been drilled into most Imperial citizens since birth, as well as the terrible consequences for failing to do so. A Judge can issue orders that Imperial citizens are conditioned to obey. If this takes place during combat, it counts as a free action that a Judge may perform once per turn. When the Judge issues this order, a number of targets equal to his Willpower Bonus must make an Easy (+30) Willpower Test or obey the order. The targets must be Imperial citizens, must be able to hear and understand the order, and the order must be simple (able to be accomplished during a single round). Some possible orders are “halt,” “get into cover,” or “stop that man!” In addition, the Judge must be carrying something to identify himself as Arbites (this could be a badge, power maul with an Arbites logo, etc.). The GM may determine that certain targets (such as long-time cultists or hardened recidivist criminals) are immune from this ability. If the Judge is wearing a full set of Arbites Judge’s regalia (Arbites carapace armour and Arbites badge) and the target can see the Judge issuing the order (this can include a pict-caster screen!),
 
@@ -47,11 +47,11 @@ the test becomes Challenging (+0) instead. If the Judge has the Air of Authority
 
 ### Choose One…
 
-### Hammer of Heretics
+### [Hammer of Heretics](../traits/hammer-of-heretics.md)
 
 Many judges specialise against a particular menace, learning everything they can about their adversaries so that they might be more adept at bringing it to justice. Heretics are a common foe who represent a constant threat to law and order. The Judge gains a bonus of +20 when making Intimidate or Interrogate Skill Tests against heretics. In addition, heretics that are also Imperial Citizens suffer a further –10 against his Imperial Authority power. It is up to the GM to decide exactly which enemies count as heretics.
 
-### Master of Mutants
+### [Master of Mutants](../traits/master-of-mutants.md)
 
 Mutants form a large proportion of the population of many Imperial worlds, where they are used as cheap and plentiful labour. As any Judge will tell you, however, mutants are nothing but trouble. The Judge gains a bonus of +20 when making Intimidate or Interrogate Skill Tests against mutants. In addition, mutants that are also Imperial Citizens suffer a further –10 against his Imperial Authority power.
 

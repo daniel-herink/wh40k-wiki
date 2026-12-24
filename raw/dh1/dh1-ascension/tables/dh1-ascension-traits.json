@@ -16,6 +16,487 @@
     "This creature has a strange and ill-understood physiology. It cannot be harmed by diseases, poisons, or toxic effects. It has no need to breathe and can survive unaided in a vacuum."
    ],
    "kind": "creature"
+  },
+  {
+   "name": "Shield Against Harm",
+   "page": 52,
+   "text": [
+    "Part of a Crusader’s role is to protect his Inquisitor—with his life if need be. This can entail interposing himself between his master and danger or taking damage so that his lord may escape unscathed. During combat, a Crusader may perform the following abilities if he is no more than 4 metres from his Inquisitor’s side: • The Crusader may make a Parry test as a Reaction to block an attack made against the Inquisitor. • Sacrificing his next turn, the Crusader may take all of the damage from one hit just suffered by his Inquisitor."
+   ],
+   "kind": "ascended",
+   "career": "Crusader",
+   "gained": "automatic"
+  },
+  {
+   "name": "Scourge of Heretics",
+   "page": 52,
+   "text": [
+    "The Crusader has taken a vow to purge heretics wherever he finds them and has honed his skills in dispatching them. This is not a blood-fuelled rage but rather a cold, calculated skill drilled into the Crusader through countless hours of training and prayer. The Crusader gains a +10 to his WS and a +2 to melee weapon damage when combating heretics. It is up to the GM to decide exactly which enemies count as heretics."
+   ],
+   "kind": "ascended",
+   "career": "Crusader",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Hunter of Aliens",
+   "page": 52,
+   "text": [
+    "Aliens are a foul and constant threat to the Imperium, and the Crusader has taken a vow to ride the galaxy of their foul presence. Though he knows such a task is greater than his actions alone, he hopes that vile xenos blood he spills goes some way to winning the Emperor’s war against this most terrible of foes. The Crusader gains a +10 to his WS and a +2 to melee weapon damage when combating aliens."
+   ],
+   "kind": "ascended",
+   "career": "Crusader",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Slayer of Daemons",
+   "page": 52,
+   "text": [
+    "Vowing to battle the beyond, the Crusader has marked the warp-spawned for death. A most terrifying and brutal foe, few Crusaders who choose to take the battle to the denizens of the warp live long and happy lives—although the Inquisition praises them for their courage. The Crusader gains a +10 to his WS and a +2 to melee weapon damage when combating creatures with the Daemonic trait."
+   ],
+   "kind": "ascended",
+   "career": "Crusader",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Preternatural Speed",
+   "page": 56,
+   "text": [
+    "The life of a Death Cult Assassin is one of constant training and sacrifice. Only when they have truly given up their ties to mortality and pointless shackles of morality can they arise to the bloody heights as masters of death—combat masters who can perform feats of physical prowess almost supernatural in their agility and grace. A Death Cult Assassin can use Swift Attack and Lighting Attack as a Half Action rather than a Full Action. In addition, the Death Cult Assassin may use the Swift Attack and Lightning Attack Talents during a Charge."
+   ],
+   "kind": "ascended",
+   "career": "Death Cult Assassin",
+   "gained": "automatic"
+  },
+  {
+   "name": "Cult of Blood",
+   "page": 56,
+   "text": [
+    "There are countless death cults within the Imperium, all of which prescribe to a slightly different aspect of worship of the Emperor. Most train long and hard in the arts of murder and are supremely skilled in dealing out damage, pain, and death. The Death Cult Assassin automatically confirms all Righteous Fury rolls when inflicting damage with a melee weapon. In addition, the Penetration of all melee weapons the Assassin is using in combat are increased by 1."
+   ],
+   "kind": "ascended",
+   "career": "Death Cult Assassin",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Cult of Death",
+   "page": 56,
+   "text": [
+    "Whilst some cults worship the means and execution of killing, others worship death itself. Rumours say that some of these cults have knowledge of killing that surpasses mere skill at anatomy and enters into the supernatural. Once per combat, the Death Cult Assassin may achieve Righteous Fury on any melee weapon’s damage dice result of a 7 or higher during one Round. In addition, all critical hits with melee weapons that the Assassin makes are increased by 1."
+   ],
+   "kind": "ascended",
+   "career": "Death Cult Assassin",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Cult of Pain",
+   "page": 56,
+   "text": [
+    "While most death cults are highly skilled at inflicting both pain and death on others, there are some who also teach the skills of resisting such torments. Followers of these cults injure themselves almost unto death, bleeding themselves white or breaking their bones so that they may learn how to kill even when death itself reaches for them. Once per game session, the Death Cult Assassin may ignore all wounds from a single hit, including any special effects or damage it would have caused. In addition, all critical hits on the Assassin are reduced by 1 point."
+   ],
+   "kind": "ascended",
+   "career": "Death Cult Assassin",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Criminal Mastermind",
+   "page": 59,
+   "text": [
+    "In a world of thieves, muggers, confidence tricksters, rakehells, gangers, and common murderers, Desperados are simply the best. Part of that is the skill to operate unhindered in that world, or any Imperial underworld, as if one had been born there. Once per game session, a Desperado may automatically succeed on any one Interaction Skill Test in the minimum time possible, provided the Skill Test involves any group for which the Desperado possesses a Peer or Good Reputation Talent. Should degrees of success be a factor, then the Desperado is considered to have rolled a 01 on this test."
+   ],
+   "kind": "ascended",
+   "career": "Desperado",
+   "gained": "automatic"
+  },
+  {
+   "name": "Master of Coin",
+   "page": 60,
+   "text": [
+    "It is a Desperado’s business to understand the way thrones move and flow throughout the Imperium. A skilled master of coin knows just when to sell, when to buy, just what should be paid, and just how much he can get away with. Whenever the Desperado, or a group being headed by a Desperado, makes an Acquisition or Influence Test to purchase goods or services, add +5 to the roll. The GM may, at his discretion, decide that this bonus does not apply in cases where the either no coin is involved or the Desperado would very obviously not be able to use his abilities."
+   ],
+   "kind": "ascended",
+   "career": "Desperado",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Shady Reputation",
+   "page": 60,
+   "text": [
+    "Many criminals draw a web of respect, fear, and awe around themselves and value their reputations almost as much as their own lives. Death can come from anywhere in the underworld— it can leap out at the most unexpected times, and those who survive have a seemingly preternatural awareness of danger. The Throne Agent gains the Rapid Reaction Talent if he did not already possess it, and may automatically succeed at any one Dodge Test (instead of rolling) once per game session. Should degrees of success be a factor, then the Desperado is considered to have rolled a 01 on this test."
+   ],
+   "kind": "ascended",
+   "career": "Desperado",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Master of Locks and Tricks",
+   "page": 60,
+   "text": [
+    "While those that reach the heights of Desperado seldom do their own dirty work, there are still those who revel in their skill at thievery. Such men and women are never content to simply stand by and let others have all the fun; not when they still crave the challenge of swindling others and lifting their goods. Once per gaming session, the Desperado can automatically pass a Concealment, Disguise, Security, Silent Move or Sleight of Hand Test. Should degrees of success be a factor, then the Desperado is considered to have rolled a 01 on this test."
+   ],
+   "kind": "ascended",
+   "career": "Desperado",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Favoured of the Emperor",
+   "page": 64,
+   "text": [
+    "Those that live in the light of the Emperor live knowing that His divine hand protects them from harm. For a Hierophant, this becomes more than faith and is an actual shield against the denizens of the warp and the twisting influence of the anathema of man. Such is the potency of this protection that creatures with the Daemonic trait must pass a Challenging (+0) Willpower Test each Round to make melee attacks against the Hierophant. In addition, once per game session, the Hierophant can ignore a single increase to his Corruption Points regardless of its size or source."
+   ],
+   "kind": "ascended",
+   "career": "Hierophant",
+   "gained": "automatic"
+  },
+  {
+   "name": "Voice of the Emperor",
+   "page": 64,
+   "text": [
+    "The cult of the God-Emperor grows on the strength of His teachings and the glory of His words. Hierophants often become skilled orators for this very reason, and many become capable of incredible impassioned speeches and damning litanies capable of moving a crowd to rapture or murderous rage. When dealing with the faithful of the Emperor (the true faithful of the Imperial Creed), the Hierophant gains a +30 to all Interaction Skill Tests. In addition, if he has the Master Orator talent, then the Hierophant can now affect anyone that can hear and draw line of sight to him with Interaction Skills."
+   ],
+   "kind": "ascended",
+   "career": "Hierophant",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Wrath of the Emperor",
+   "page": 64,
+   "text": [
+    "The Emperor is vengeful, and Hierophants can channel his anger through their weapons, especially when striking out against the most hated foes of Man—creatures of the warp. Melee attacks made by the Hierophant, and by those within 4 metres of him, count as holy and blessed attacks when applying damage. Note that this power does not affect, and is not affected by, any Faith powers the Hierophant may have. Instead, this ability exists in addition to any Faith ability."
+   ],
+   "kind": "ascended",
+   "career": "Hierophant",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Mercy of the Emperor",
+   "page": 64,
+   "text": [
+    "A skilled Hierophant can use his connection to the Lord of Mankind to mend wounds and restore the broken, though it is a rare and special gift given only to a few. The Hierophant can perform a faith healing a number of times per day equal to his Fellowship Bonus. To perform this miracle, he must lay both his hands on the subject and make a Routine (+20) Fellowship Test. This restores 2 wounds to the subject plus an additional 2 wounds for each degree of success. This counts as a Full Action if performed in combat. This healing may only be performed once per person per injury. Note that this power does not affect and is not affected by any Faith powers the Hierophant may have. Instead, this ability exists in addition to any Faith ability."
+   ],
+   "kind": "ascended",
+   "career": "Hierophant",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "His Right Hand",
+   "page": 68,
+   "text": [
+    "An Interrogator’s role is to enact the will of his master, when and where it is needed. In this capacity, they learn the basics of many skills and abilities, often mimicking those of their master. Once per game session, an Interrogator may count as having a Talent or Skill (though not Paragon Talent, Special Talent or Mastered Skill) possessed by his Inquisitor. He does not need to meet the normal requirements to use this Talent or Skill (with the exception of Tech-Priest and Psychic Talents), and its effects last for a full encounter or the duration of one combat."
+   ],
+   "kind": "ascended",
+   "career": "Interrogator",
+   "gained": "automatic"
+  },
+  {
+   "name": "Wild Skills and Talents",
+   "page": 68,
+   "text": [
+    "The first two Ranks of the Interrogator Career Path contain a number of Skills (Any) and Talents (Any). These are skills and talents that can be chosen from ANY basic career path from the Dark Heresy Rulebook (excluding Tech-Priests and Imperial Psykers), reflecting an Interrogator’s wide range of aptitudes. Prerequisites for these skills and talents must be met as normal. Note that Sound Constitution may not be selected by this ability."
+   ],
+   "kind": "ascended",
+   "career": "Interrogator",
+   "gained": "automatic"
+  },
+  {
+   "name": "Inquisitorial Student",
+   "page": 68,
+   "text": [
+    "An Interrogator is a student of his Inquisitor and has learned the secrets and skills that his master and mentor have to pass on. In this way, an Interrogator hangs on the words of his master, soaking up his knowledge and speeding his own learning. Any Talent, Paragon Talent, Skill or Mastered Skill that is available to an Interrogator as an advance (and which he of sufficient Rank to take)—which has also already been taken by his Inquisitor—may be purchased at a discount of 100xp (to a minimum of 100xp)."
+   ],
+   "kind": "ascended",
+   "career": "Interrogator",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Master Questioner",
+   "page": 68,
+   "text": [
+    "It is not without reason that Interrogators’ bear their title, and many are well versed in the art of interrogation and finding truth. Once per game session, the Interrogator may automatically pass one Interrogation test, even if penalties would normally make passing such a test impossible. Should degrees of success be a factor, then the Inquisitor is consider to have rolled a 01 on this test. In addition, the GM may allow the Interrogator to use the Interrogation skill on subjects normally immune to its effects."
+   ],
+   "kind": "ascended",
+   "career": "Interrogator",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "The Psyker’s Gift",
+   "page": 68,
+   "text": [
+    "As with their masters, many Interrogators are psykers and develop their powers under their master’s tutelage. You must already be a psyker to select this trait. You may select the Minor Psychic Power Talent as an Elite Advance for 500xp, the Major Psychic Power Talent as an Elite Advance for 750xp, or the Ascended Psychic Power Talent as an Elite Advance for 2,000 xp. You may also increase your current Psy Rating by +1 as an Elite Advance for 1,500 xp. The xp cost of the Ascended Psychic Power Talent may be reduced in the normal fashion (see page 125)."
+   ],
+   "kind": "ascended",
+   "career": "Interrogator",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Imperial Authority",
+   "page": 72,
+   "text": [
+    "For most of those who live on Imperial worlds, obedience is not a virtue, but a necessary means of survival. Absolute, unquestioning obedience of Imperial authority has been drilled into most Imperial citizens since birth, as well as the terrible consequences for failing to do so. A Judge can issue orders that Imperial citizens are conditioned to obey. If this takes place during combat, it counts as a free action that a Judge may perform once per turn. When the Judge issues this order, a number of targets equal to his Willpower Bonus must make an Easy (+30) Willpower Test or obey the order. The targets must be Imperial citizens, must be able to hear and understand the order, and the order must be simple (able to be accomplished during a single round). Some possible orders are “halt,” “get into cover,” or “stop that man!” In addition, the Judge must be carrying something to identify himself as Arbites (this could be a badge, power maul with an Arbites logo, etc.). The GM may determine that certain targets (such as long-time cultists or hardened recidivist criminals) are immune from this ability. If the Judge is wearing a full set of Arbites Judge’s regalia (Arbites carapace armour and Arbites badge) and the target can see the Judge issuing the order (this can include a pict-caster screen!), the test becomes Challenging (+0) instead. If the Judge has the Air of Authority Talent, he can affect a number of targets equal to 10x his Willpower Bonus instead."
+   ],
+   "kind": "ascended",
+   "career": "Judge",
+   "gained": "automatic"
+  },
+  {
+   "name": "Hammer of Heretics",
+   "page": 72,
+   "text": [
+    "Many judges specialise against a particular menace, learning everything they can about their adversaries so that they might be more adept at bringing it to justice. Heretics are a common foe who represent a constant threat to law and order. The Judge gains a bonus of +20 when making Intimidate or Interrogate Skill Tests against heretics. In addition, heretics that are also Imperial Citizens suffer a further –10 against his Imperial Authority power. It is up to the GM to decide exactly which enemies count as heretics."
+   ],
+   "kind": "ascended",
+   "career": "Judge",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Master of Mutants",
+   "page": 72,
+   "text": [
+    "Mutants form a large proportion of the population of many Imperial worlds, where they are used as cheap and plentiful labour. As any Judge will tell you, however, mutants are nothing but trouble. The Judge gains a bonus of +20 when making Intimidate or Interrogate Skill Tests against mutants. In addition, mutants that are also Imperial Citizens suffer a further –10 against his Imperial Authority power."
+   ],
+   "kind": "ascended",
+   "career": "Judge",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Soul of Iron",
+   "page": 76,
+   "text": [
+    "True servants of the Omnissiah inevitably give up humanity in order to embrace the glory of the machine god. This is especially true of most Magos who only vaguely remember a time when the concerns of mortals plagued their mind. All Interaction Skill Tests used against a Magos suffer a –30 penalty. The Magos should choose one appropriate Common Lore, Scholastic Lore, Forbidden Lore, or Trade Skill as his main focus and area of expertise. The Magos gains one bonus degree of success with any of his successful Skill Tests involving Tech-Use or his chosen Skill, and in addition gains +10 to any Opposed Test involving Tech-Use or his chosen Skill."
+   ],
+   "kind": "ascended",
+   "career": "Magos",
+   "gained": "automatic"
+  },
+  {
+   "name": "Weapon-Tech",
+   "page": 76,
+   "text": [
+    "All Magos become masters of machine spirits and the sacred workings of tech. Many, however, specialise learning the blessed and secret intricacies of particular devices such as guns. Once per combat, the Magos can enhance his weapon, or seek out the weak points in an opponent’s armour, increasing the Magos’ deadliness. Once per game session, a weapon personally wielded by the Magos from the las, melta, plasma, shock, or power category (this may also include the Exotic category at the GM’s discretion) increases its Damage and Penetration by an amount equal to his Intelligence Bonus for one Round."
+   ],
+   "kind": "ascended",
+   "career": "Magos",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Armour-Monger",
+   "page": 76,
+   "text": [
+    "The finest armours and most powerful shields are all products of the followers of the machine god, based on the fabled and ancient designs of man’s glorious past. With years of training, a Magos can learn to enhance these protections, or use them in their optimum fashion. The Magos increases the Armour Points of any armour he wears by 2 on all locations it would normally cover as long as he has at least an hour each day to bless and prepare the armour. This bonus applies only to armour worn by the Magos."
+   ],
+   "kind": "ascended",
+   "career": "Magos",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Tech-Tinker",
+   "page": 76,
+   "text": [
+    "Not all Magos focus on war. Some favour the workings of other more miscellaneous kinds of machinery. A Magos can increase the effectiveness of a piece of technology, increasing its function or output. Once per day as a Full Action, the Magos can increase the power of a piece of technology which is neither a weapon nor protective device. This, in effect, increases its function by 50%, be it the range of the signal it can broadcast or the amount of items it can fabricate. This boost only lasts for the duration of a single scene or encounter (this amount of time may be extended at the GM’s discretion). The GM always has final say in the exact effects of a boosted piece of tech."
+   ],
+   "kind": "ascended",
+   "career": "Magos",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Scholastica Psykana Failsafes",
+   "page": 80,
+   "text": [
+    "Wards and psy-active micro-circuitry have been surgically grafted into the Primaris Psyker, granting him some manner of defence against the warp’s predications. When the Primaris Psyker is required to roll on the Perils of the Warp Table (but not the Psychic Phenomena Table), he may modify the result rolled by 1d5 (either increasing it or decreasing it as he chooses). In addition, if the Primaris Psyker ever rolls a result on the Perils of the Warp Table that would result in him being possessed, he must make a Challenging (+0) Willpower Test. Success means his conditioning activates, and he kills himself with whatever weapon he has at hand (or his Psykana Mercy Blade). The Psyker may still permanently burn a Fate Point to avoid death; if he does so, he does not count as having suffered any of the listed effects from his Perils roll."
+   ],
+   "kind": "ascended",
+   "career": "Primaris Psyker",
+   "gained": "automatic"
+  },
+  {
+   "name": "Psychic Soldier",
+   "page": 80,
+   "text": [
+    "Many Primaris Psykers end up in the ranks of the Imperial Guard, serving as part of a high ranking officer’s command. However, such a position does not protect them from combat, and such assignments often see them on the front lines, where they must learn to use their powers swiftly and without mercy. Once per combat, the Primaris Psyker may use a psychic power that normally requires either a Full Action or a Half Action as a Free Action. He may still only use a single psychic power in his turn."
+   ],
+   "kind": "ascended",
+   "career": "Primaris Psyker",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Untainted Core",
+   "page": 80,
+   "text": [
+    "Some Primaris Psykers can create a calm around them within the warp, stilling the raging energies that they must channel in order to use their powers. These skilled individuals are almost impossible to disrupt, disturb, or cut off completely with the use of warp witchery. Once per turn, the Primaris Psyker may ignore the effects from a single source that affects either his chances of invoking the perils of the warp or rolls he makes on the perils of the warp table (including psychic phenomena). If affected by multiple sources of disruption, the Pysker must choose which to ignore at the start of his turn. Note that this ability does not overcome sources that block psi powers, such as Untouchables, but only those that disrupt them and make them more unstable."
+   ],
+   "kind": "ascended",
+   "career": "Primaris Psyker",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "A Ghost in the Warp",
+   "page": 80,
+   "text": [
+    "It is useful to the Imperium, especially the Inquisition, to have Psykers that can move about undetected and without a trace. Such men and women are feared even by other Psykers, for surely such a dark ability can only lead to evil. Once per game session, the Psyker can leave no signature or trace when using psychic powers and can choose for his powers to have no visual or auditory effects (unless these would be required for the power to function). In all other respects, his powers function as normal. At the GM’s discretion, he may decide that some powers are so potent or destructive that they cannot be hidden by this ability."
+   ],
+   "kind": "ascended",
+   "career": "Primaris Psyker",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Knowledge is Power",
+   "page": 84,
+   "text": [
+    "A Sage’s mind is an incredible thing, always working, always in motion, as it considers countless possibilities and outcomes. Once per session, a Sage may automatically pass an Intelligence Test or a Skill Test based on Intelligence. This automatic pass is only considered a standard success and does not grant any additional degrees of success."
+   ],
+   "kind": "ascended",
+   "career": "Sage",
+   "gained": "automatic"
+  },
+  {
+   "name": "Cyclopaedic Learning",
+   "page": 84,
+   "text": [
+    "Sages accumulate a vast store of knowledge over their lives and learn far more about the universe than anyone truly has a right to know. Most Sages also focus on a single area of expertise and become exhaustive encyclopaedias of knowledge on that subject. The Sage can choose a single Common Lore, Scholastic Lore or Forbidden Lore skill (not a Mastered Skill) to master. From now on, all tests against this skill automatically succeed. If degrees of success are required, the Sage is considered to have rolled a 01 on his test."
+   ],
+   "kind": "ascended",
+   "career": "Sage",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Unknown and Unnamed",
+   "page": 84,
+   "text": [
+    "Such is the vast amount of data a Sage gathers during his studies that he is likely to know at least a little about almost anything. The Sage may treat all Common, Scholastic, and Forbidden Lore Skills as Basic Skills. In addition, he may use this trait to make a Lore skill test (using the Lore skill of his choice) to learn about things for which no Lore skill exists. The GM, however, has the final say on what can be learnt using Lore skills. The Sage also gains a bonus degree of success with any successful Investigation Skill Test."
+   ],
+   "kind": "ascended",
+   "career": "Sage",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Unfazeable",
+   "page": 84,
+   "text": [
+    "In his studies, a Sage often comes across things that can break the minds of mortal men. For this reason, many Sages become adept at “reading without reading” and gleaning knowledge from texts without looking too closely at the writings. The Sage no longer gains any Insanity Points or Corruption Points from indirect sources, such as reading books or similar texts. The GM, of course, may still rule that particularly vile or warp-touched tomes have other effects on the Sage."
+   ],
+   "kind": "ascended",
+   "career": "Sage",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Special Operations Training",
+   "page": 87,
+   "text": [
+    "Storm Troopers train to proficiency with almost every weapon and piece of military equipment used in the Imperium’s militant forces. However, they are especially proficient in their signature weapons and equipment; hellguns and carapace armour. When a Storm Trooper is firing a hellgun or hellpistol, these weapons gain the Tearing Quality as a result of constant practice with these guns. In addition, Storm Troopers wearing Imperial-issue carapace armour do not count that armour’s weight against their carry limits (see page 215 in the Dark Heresy Rulebook).",
+    "Storm Troopers are skilled with wearing and maintaining their carapace armour—therefore, a Storm Trooper’s carapace armour always counts as one step higher in Craftsmanship. For example, a Storm Trooper that dons a set of commoncraftsmanship carapace armour gains the benefit of wearing good-craftsmanship carapace armour."
+   ],
+   "kind": "ascended",
+   "career": "Storm Trooper",
+   "gained": "automatic"
+  },
+  {
+   "name": "Specialist: Field Command",
+   "page": 88,
+   "text": [
+    "All Storm Troopers are trained to use their initiative and be aggressive on the battlefield. Particularly talented Troopers are singled out for field commands and given the extra training and skills to lead men in battle. One per combat, the Storm Trooper may, as a Full Action, choose to direct allies within range of his voice (this could also include those who can hear his voice over a vox or via psychic means) with a successful Challenging (+0) Command Test. Those under his direction gain a +2 to their Initiative scores and may reroll failed Ballistic Skill Tests (for using personal weapons, not those on a vehicle or any other outside source) for that turn."
+   ],
+   "kind": "ascended",
+   "career": "Storm Trooper",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Specialist: Drop Trooper",
+   "page": 88,
+   "text": [
+    "Storm Trooper regiments use a variety of vehicles to both carry them into battle and fight once there. Storm Troopers are especially skilled in aerial insertions and extractions using Valkyrie assault carriers. The Storm Trooper gains +10 to all Skill Tests made to drive or pilot a military ground vehicle, walker, skimmer, or flyer. When using a grav-chute, the Storm Trooper automatically passes all tests to manually deploy his chute."
+   ],
+   "kind": "ascended",
+   "career": "Storm Trooper",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Specialist: Recon",
+   "page": 88,
+   "text": [
+    "Storm Troopers are frequently used as recon and covert assault troopers (one of the reasons they are favoured by the Inquisition). Often, entire Storm Trooper companies receive specialised training in the art of stealth and infiltration. The Storm Trooper gains +10 to Concealment and +10 to Silent Move checks, and +2 to Initiative. However, carapace armour is the heaviest armour a Storm Trooper can wear and still gain these bonuses. In game terms, any armour with more than 7 AP negates these benefits."
+   ],
+   "kind": "ascended",
+   "career": "Storm Trooper",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Temple Assassin",
+   "page": 92,
+   "text": [
+    "Imperial Assassins are trained and augmented to be ultimate killing machines. They exist for this single purpose and so are bred for combat, their minds and meat carved into forms useful to the Emperor and the power of the Imperium. This physical superiority grants the Assassin two main benefits. The first is physical perfection which grants him a re-roll on any Acrobatics, Climb, Contortionist and Swim Test. The second is a preternatural grace which allows the Assassin a number of extra Reactions equal to his Agility Bonus. These bonus reactions may only be used to make Dodge or Parry tests. The Assassin may still only attempt a single Dodge or Parry against each attack made against him. Additionally, the Assassin may attempt to Dodge any attack, including attacks that are not normally eligible for a Dodge Test, such as massive explosions, a descending titan’s foot, or an invisible psychic attack (The GM should make the final decision on which attacks may not be Dodged, and at his discretion, this ability may not apply)."
+   ],
+   "kind": "ascended",
+   "career": "Vindicare Assassin",
+   "gained": "automatic"
+  },
+  {
+   "name": "Sacrificial Past",
+   "page": 92,
+   "text": [
+    "It is common for an Assassin’s past to be purged when he is inducted into the Temple. Such a process wipes away most of who the person once was, but remakes them stronger and more stable. When this trait is chosen, the Assassin loses all his accrued Insanity and Corruption Points and any effects related to Insanity or Corruption. However, he must now re-roll his Intelligence, Willpower and Fellowship using 2d10+20, losing his old characteristics forever. All advances to his previous characteristics (of those listed above) are also lost. Apply any effects from Transition Packages to Intelligence, Willpower and Fellowship after the Assassin has generated his new scores. Note: This trait may not be combined with any other talent or Transition Package which reduces Insanity or Corruption."
+   ],
+   "kind": "ascended",
+   "career": "Vindicare Assassin",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Killing Sprint",
+   "page": 92,
+   "text": [
+    "Assassins are taught to kill swiftly and without mercy. Unlike Death Cultists, a Temple Assassin does not revel in the blood and pain of his victims, but only cares that they are dead. If the Assassin kills (reduces to 0 wounds or less) an opponent in his turn, then he gains either a +10 to WS (if the kill was made with a melee weapon) or +10 to BS (if the kill was made with a ranged weapon) in his following turn against a new target. This can continue if the Assassin continues to make a kill each turn up to a maximum of +30 to either WS or BS."
+   ],
+   "kind": "ascended",
+   "career": "Vindicare Assassin",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Conditioning",
+   "page": 92,
+   "text": [
+    "An Assassin’s mind is his fortress, shielded against those that would try and subvert him from his mission. Fellowship Tests and Skill Tests based on Fellowship have no effect on a Assassin. In addition, any attempt to control or influence the Assassin using tech, psychic powers, or drugs either imposes a –20 penalty to the aggressor or a +20 bonus to the Assassin to resist. The GM has the final say in what powers and effects can be affected by this trait."
+   ],
+   "kind": "ascended",
+   "career": "Vindicare Assassin",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Indomitable Will of the Inquisition",
+   "page": 95,
+   "text": [
+    "To become an Inquisitor is to have strength of will beyond that of normal men, to be able to look into the face of man’s worst fears and carry on regardless. No one who carries the rosette does so without the will to back it up. Once per game session, the Inquisitor may automatically pass one Willpower test (this may also include skill tests based on Willpower and psychic powers). Should degrees of success be a factor, then the Inquisitor is considered to have rolled a 01 on this test. This ability can be used before or after the character makes the Willpower Test, and can always be made regardless any other modifiers that apply to the Test."
+   ],
+   "kind": "ascended",
+   "career": "Inquisitor",
+   "gained": "automatic"
+  },
+  {
+   "name": "Conviction is Strength",
+   "page": 96,
+   "text": [
+    "By the time an Inquisitor receives his rosette, he has usually already had a great deal of experience in serving the Inquisition and dealing with its foes. For many, this steels them against the horrors they must face and protects their iron minds against whatever evils the universe may hurl at them. From now on, the Inquisitor reduces all Insanity Points he gains by half (rounding down)."
+   ],
+   "kind": "ascended",
+   "career": "Inquisitor",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "The Psyker’s Gift",
+   "page": 96,
+   "text": [
+    "Many Inquisitors are also psychically gifted, their powerful wills and intimate knowledge of the warp lending themselves to the path of the psykers. You must already be a psyker to select this trait. You may select the Minor Psychic Power Talent as an Elite Advance for 500xp, the Major Psychic Power Talent as an Elite Advance for 750xp, or the Ascended Psychic Power Talent as an Elite Advance for 2,000 xp. You may also increase your current Psy Rating by +1 as an Elite Advance for 1,500 xp. The xp cost of the Ascended Psychic Power Talent may be reduced in the normal fashion (see page 125)."
+   ],
+   "kind": "ascended",
+   "career": "Inquisitor",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Purity Is The Only Defense",
+   "page": 96,
+   "text": [
+    "To be an Inquisitor is to have a rare insight into the very soul of the Emperor. This affects men in different ways, sometimes affirming their faith and sometimes shattering it. Those who stay true to the path of the Emperor, however, have a powerful shield against the darkness of the warp and the insidious whispers of its inhabitants. From now on, the Inquisitor reduces all Corruption Points he gains by half (rounding down)."
+   ],
+   "kind": "ascended",
+   "career": "Inquisitor",
+   "gained": "one of a choice"
   }
  ]
 }

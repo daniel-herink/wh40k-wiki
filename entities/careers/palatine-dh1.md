@@ -3,7 +3,7 @@ title: "Palatine (DH1)"
 slug: palatine-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -53,7 +53,7 @@ _Source: DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion
 
 Upon becoming a Palatine, the character gains the Favoured of the Emperor trait. She must also choose one additional trait from the selections below.
 
-### Favoured of the Emperor
+### [Favoured of the Emperor](../traits/favoured-of-the-emperor.md)
 
 Such is the power of her faith that a Palatine does not suffer the warp’s foul taint. She is immune to the effects of any Corruption Points she accumulates. In addition, she reduces any Corruption or Insanity Points she gains by her Willpower Bonus to a minimum of 1. When a Palatine reaches 100 Corruption Points, the character must be retired. It is up to the GM to decide how this process happens, but self-martyrdom is an option many Palatines seek.
 
@@ -63,11 +63,11 @@ Weapons with a Proven rating treat any damage die roll lower than the Proven rat
 
 ### Choose One...
 
-### Miracle Worker
+### [Miracle Worker](../traits/miracle-worker.md)
 
 The Palatine is one of a rare handful able to work great miracles in the Emperor’s name, and is known in many circles as unquestioning proof of the God-Emperor’s divine power. Once per game session the Palatine may spend a Fate Point to activate a Faith Power as if she had burned a Fate Point. The effects of this power last for only a single scene if they would normally last longer.
 
-### Heroine of the Order
+### [Heroine of the Order](../traits/heroine-of-the-order.md)
 
 Battles on countless worlds have honed the Palatine’s skill at arms. Against foes for which she has the appropriate Hatred Talent the Palatine treats her weapon as Sanctified and Proven (3). In addition, she will always confirm Righteous Fury against such targets.
 

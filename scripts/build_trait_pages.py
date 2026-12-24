@@ -80,6 +80,12 @@ def main() -> int:
         slug = slugify(name)
         slug += "-trait" if slug in taken else ""
         intro = [f"Applies to: {APPLIES[kind]}.", ""] if kind in APPLIES else []
+        if kind == "ascended":
+            if len(p["apps"]) > 1:                           # same name, other rules: say whose they are
+                for a in p["apps"]:
+                    a["text"] = [f"**{a['career']}:** {a['text'][0]}", *a["text"][1:]]
+            who = [f"[{a['career']}](../careers/{slugify(a['career'])}-dh1.md) ({a['gained']})" for a in p["apps"]]
+            intro += ["Ascended Trait of: " + ", ".join(who) + ".", ""]
         others = [n for n in sorted(kinds[k]) if n != kind]
         if others:
             links = []

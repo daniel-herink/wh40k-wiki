@@ -3,7 +3,7 @@ title: "Desperado (DH1)"
 slug: desperado-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -37,7 +37,7 @@ _Source: DH1 Ascension, p. 59_
 
 When you take up the path of the Desperado, you automatically gain the Criminal Mastermind Trait. You must also choose one other trait from the list below.
 
-### Criminal Mastermind
+### [Criminal Mastermind](../traits/criminal-mastermind.md)
 
 In a world of thieves, muggers, confidence tricksters, rakehells, gangers, and common murderers, Desperados are simply the best. Part of that is the skill to operate unhindered in that world, or any Imperial underworld, as if one had been born there. Once per
 
@@ -45,15 +45,15 @@ game session, a Desperado may automatically succeed on any one Interaction Skill
 
 ### Choose One…
 
-### Master of Coin
+### [Master of Coin](../traits/master-of-coin.md)
 
 It is a Desperado’s business to understand the way thrones move and flow throughout the Imperium. A skilled master of coin knows just when to sell, when to buy, just what should be paid, and just how much he can get away with. Whenever the Desperado, or a group being headed by a Desperado, makes an Acquisition or Influence Test to purchase goods or services, add +5 to the roll. The GM may, at his discretion, decide that this bonus does not apply in cases where the either no coin is involved or the Desperado would very obviously not be able to use his abilities.
 
-### Shady Reputation
+### [Shady Reputation](../traits/shady-reputation.md)
 
 Many criminals draw a web of respect, fear, and awe around themselves and value their reputations almost as much as their own lives. Death can come from anywhere in the underworld— it can leap out at the most unexpected times, and those who survive have a seemingly preternatural awareness of danger. The Throne Agent gains the Rapid Reaction Talent if he did not already possess it, and may automatically succeed at any one Dodge Test (instead of rolling) once per game session. Should degrees of success be a factor, then the Desperado is considered to have rolled a 01 on this test.
 
-### Master of Locks and Tricks
+### [Master of Locks and Tricks](../traits/master-of-locks-and-tricks.md)
 
 While those that reach the heights of Desperado seldom do their own dirty work, there are still those who revel in their skill at thievery. Such men and women are never content to simply stand by and let others have all the fun; not when they still crave the challenge of swindling others and lifting their goods. Once per gaming session, the Desperado can automatically pass a Concealment, Disguise, Security, Silent Move or Sleight of Hand Test. Should degrees of success be a factor, then the Desperado is considered to have rolled a 01 on this test.
 

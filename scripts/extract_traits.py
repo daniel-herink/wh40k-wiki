@@ -4,7 +4,8 @@
   1. RANGES: the trait chapters, where every heading is a trait except SKIP (not a trait) and SUB (part of the one before)
   2. data/trait_names.json: traits printed elsewhere, often run into a paragraph ("... in combat. Kroot Leap")
 Each entry has a kind: creature, vehicle, mount, horde or daemon engine (KINDS; default creature).
-Home world traits and the special abilities of careers (DH1 Ascended Traits) are not here: they belong to those pages.
+  3. ASCENDED: the Ascended Traits of the DH1 Ascended Careers (kind "ascended", with the career and how it is gained)
+Home world traits are not here: they belong to the home world pages.
 
 Usage: python scripts/extract_traits.py --manifest data/extraction_manifest.json --raw-dir raw [--dry-run]
 """
@@ -206,6 +207,40 @@ def extract(slug: str, md: Path) -> list[dict]:
     return out
 
 
+ASCENDED = {"dh1-ascension": 12, "dh1-heresy-begets-retribution-ascension-and-blood-of-martyrs-companion": 1}      # careers in the book
+TABLE = re.compile(r"Rank \d+ .*Advances|Advance Cost|Characteristic Heroic|.*Characteristics? Advances$")
+
+
+def ascended(slug: str, md: Path) -> list[dict]:
+    """Traits under each "Ascended Traits" heading; advance tables of the same page stand between them."""
+    ps, out, careers = paragraphs(md), [], 0
+    for i, (page, q) in enumerate(ps):
+        m = q.startswith("#### Ascended Traits") and re.match(r"(?:When you take up the path of the|Upon becoming a) (.+?),? (?:you automatically gain|the character gains)", ps[i + 1][1])
+        if not m:
+            continue
+        careers += 1
+        gained, rec = "automatic", None
+        for p, x in ps[i + 2:]:
+            if p > page + 1 or x.startswith("## ") or re.match(r"Rank 10 ", x):
+                break
+            if x.startswith("#"):
+                head = x.lstrip("# ").strip()
+                rec = None
+                if head.startswith("Choose One"):
+                    gained = "one of a choice"
+                elif not head.startswith("New Weapon Quality"):
+                    rec = {"name": head, "page": p, "text": [], "kind": "ascended", "career": m[1], "gained": gained}
+                    out.append(rec)
+            elif rec and not TABLE.match(x) and not x.startswith(("|", "<!--")):
+                if rec["text"] and not re.search(r"[.!?:)”]$", rec["text"][-1]):
+                    rec["text"][-1] += " " + x
+                else:
+                    rec["text"].append(x)
+    if careers != ASCENDED[slug]:
+        raise SystemExit(f"{slug}: {careers} careers with Ascended Traits, expected {ASCENDED[slug]}")
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--manifest", type=Path, required=True)
@@ -217,7 +252,7 @@ def main() -> int:
         md = a.raw_dir / r["line"] / r["slug"] / f"{r['slug']}-full.md"
         if not r["include"] or not md.exists():
             continue
-        recs = extract(r["slug"], md)
+        recs = extract(r["slug"], md) + (ascended(r["slug"], md) if r["slug"] in ASCENDED else [])
         if not recs:
             continue
         total += len(recs)

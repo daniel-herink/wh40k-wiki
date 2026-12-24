@@ -1,0 +1,242 @@
+{
+ "_comment": "Into the Storm p34-45. Chart p35 (an image; read 2026-12-24, positions from the text layer): each row left to right as [place, choice, Ship Points, Profit Factor]. A choice leads to the places k-1, k and k+1 of the next row (p34). Names after RT Errata 1.4 p8. The numbers are checked against the text of each choice.",
+ "book": "rt-intothestorm",
+ "errata": {
+  "book": "rt-errata-v-1-4-hq",
+  "page": 8
+ },
+ "stages": [
+  {
+   "name": "Warrant Age",
+   "row": [
+    [
+     1,
+     "The Age of Rebirth",
+     12,
+     10
+    ],
+    [
+     2,
+     "The Forging",
+     10,
+     8
+    ],
+    [
+     3,
+     "Age of Apostasy",
+     8,
+     6
+    ],
+    [
+     4,
+     "Age of Redemption",
+     6,
+     4
+    ],
+    [
+     5,
+     "The Waning",
+     4,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Fortune & Fate",
+   "row": [
+    [
+     1,
+     "Fallen From Grace",
+     4,
+     2
+    ],
+    [
+     2,
+     "Struggling",
+     6,
+     4
+    ],
+    [
+     3,
+     "Stable",
+     8,
+     6
+    ],
+    [
+     4,
+     "Ascending",
+     10,
+     8
+    ],
+    [
+     5,
+     "Rising Star",
+     12,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Acquisition",
+   "row": [
+    [
+     0,
+     "Reward",
+     16,
+     2
+    ],
+    [
+     1,
+     "Intrigue",
+     12,
+     2
+    ],
+    [
+     2,
+     "Administratum Trade Mandate",
+     10,
+     4
+    ],
+    [
+     3,
+     "Ministorum Bequest",
+     8,
+     6
+    ],
+    [
+     4,
+     "Prize of War",
+     6,
+     8
+    ],
+    [
+     5,
+     "Blackmail",
+     4,
+     10
+    ],
+    [
+     6,
+     "Exile",
+     2,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "Sanction",
+   "row": [
+    [
+     1,
+     "Age of Plunder",
+     12,
+     2
+    ],
+    [
+     2,
+     "Angevin Crusade",
+     10,
+     4
+    ],
+    [
+     3,
+     "The Meritech Wars",
+     8,
+     6
+    ],
+    [
+     4,
+     "Fall of the Tellurian Combine",
+     6,
+     8
+    ],
+    [
+     5,
+     "Halo Artefacts",
+     4,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Contacts",
+   "row": [
+    [
+     1,
+     "Battlefleet",
+     12,
+     2
+    ],
+    [
+     2,
+     "Adeptus Mechanicus",
+     10,
+     4
+    ],
+    [
+     3,
+     "Missionaria Galaxia",
+     8,
+     6
+    ],
+    [
+     4,
+     "Merchant House",
+     6,
+     8
+    ],
+    [
+     5,
+     "Pirates",
+     4,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Warrant Renown",
+   "row": [
+    [
+     2,
+     "Famous",
+     14,
+     4
+    ],
+    [
+     3,
+     "Unknown",
+     10,
+     8
+    ],
+    [
+     4,
+     "Infamous",
+     6,
+     12
+    ]
+   ]
+  }
+ ],
+ "chart_names": {
+  "Intrigue": "Bribery",
+  "Ministorum Bequest": "Ecclesiarchial Bequest"
+ },
+ "fix": {
+  "pledg ing": "pledging",
+  "Imperium ’s": "Imperium’s"
+ },
+ "boxes": {
+  "ARCHEOTECH AND XENOSTECH": "Archeotech and Xenostech",
+  "SYSTEMS OF AMBITION": "Systems of Ambition",
+  "OPTION 1: A VOID-CARAVAN": "Option 1: A Void-Caravan",
+  "OPTION 2: HAVE MACROCANNON, WILL TRAVEL": "Option 2: Have Macrocannon, Will Travel",
+  "OPTION 3: WAR STORIES": "Option 3: War Stories"
+ },
+ "back": [
+  [
+   "OPTION 3: WAR STORIES",
+   "sectors are powerful institutions",
+   "Merchant House"
+  ]
+ ]
+}

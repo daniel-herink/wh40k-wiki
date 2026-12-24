@@ -3,7 +3,7 @@ title: "Death Cult Assassin (DH1)"
 slug: death-cult-assassin-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -39,21 +39,21 @@ _Source: DH1 Ascension, p. 56_
 
 When you take up the path of the Death Cult Assassin, you automatically gain the Preternatural Speed Trait. You must also choose one other trait from the list below.
 
-### Preternatural Speed
+### [Preternatural Speed](../traits/preternatural-speed-trait.md)
 
 The life of a Death Cult Assassin is one of constant training and sacrifice. Only when they have truly given up their ties to mortality and pointless shackles of morality can they arise to the bloody heights as masters of death—combat masters who can perform feats of physical prowess almost supernatural in their agility and grace. A Death Cult Assassin can use Swift Attack and Lighting Attack as a Half Action rather than a Full Action. In addition, the Death Cult Assassin may use the Swift Attack and Lightning Attack Talents during a Charge.
 
 ### Choose One…
 
-### Cult of Blood
+### [Cult of Blood](../traits/cult-of-blood.md)
 
 There are countless death cults within the Imperium, all of which prescribe to a slightly different aspect of worship of the Emperor. Most train long and hard in the arts of murder and are supremely skilled in dealing out damage, pain, and death. The Death Cult Assassin automatically confirms all Righteous Fury rolls when inflicting damage with a melee weapon. In addition, the Penetration of all melee weapons the Assassin is using in combat are increased by 1.
 
-### Cult of Death
+### [Cult of Death](../traits/cult-of-death.md)
 
 Whilst some cults worship the means and execution of killing, others worship death itself. Rumours say that some of these cults have knowledge of killing that surpasses mere skill at anatomy and enters into the supernatural. Once per combat, the Death Cult Assassin may achieve Righteous Fury on any melee weapon’s damage dice result of a 7 or higher during one Round. In addition, all critical hits with melee weapons that the Assassin makes are increased by 1.
 
-### Cult of Pain
+### [Cult of Pain](../traits/cult-of-pain.md)
 
 While most death cults are highly skilled at inflicting both pain and death on others, there are some who also teach the skills of resisting such torments. Followers of these cults injure themselves almost unto death, bleeding themselves white or breaking their bones so that they may learn how to kill even when death itself reaches for them. Once per game session, the Death Cult Assassin may ignore all wounds from a single hit, including any special effects or damage it would have caused. In addition, all critical hits on the Assassin are reduced by 1 point.
 

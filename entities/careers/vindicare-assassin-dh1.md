@@ -3,7 +3,7 @@ title: "Vindicare Assassin (DH1)"
 slug: vindicare-assassin-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -35,21 +35,21 @@ _Source: DH1 Ascension, p. 92_
 
 When you take up the path of the Vindicare Assassin, you automatically gain the Temple Assassin Trait. You must also choose one other trait from the list below.
 
-### Temple Assassin
+### [Temple Assassin](../traits/temple-assassin.md)
 
 Imperial Assassins are trained and augmented to be ultimate killing machines. They exist for this single purpose and so are bred for combat, their minds and meat carved into forms useful to the Emperor and the power of the Imperium. This physical superiority grants the Assassin two main benefits. The first is physical perfection which grants him a re-roll on any Acrobatics, Climb, Contortionist and Swim Test. The second is a preternatural grace which allows the Assassin a number of extra Reactions equal to his Agility Bonus. These bonus reactions may only be used to make Dodge or Parry tests. The Assassin may still only attempt a single Dodge or Parry against each attack made against him. Additionally, the Assassin may attempt to Dodge any attack, including attacks that are not normally eligible for a Dodge Test, such as massive explosions, a descending titan’s foot, or an invisible psychic attack (The GM should make the final decision on which attacks may not be Dodged, and at his discretion, this ability may not apply).
 
 ### Choose One…
 
-### Sacrificial Past
+### [Sacrificial Past](../traits/sacrificial-past.md)
 
 It is common for an Assassin’s past to be purged when he is inducted into the Temple. Such a process wipes away most of who the person once was, but remakes them stronger and more stable. When this trait is chosen, the Assassin loses all his accrued Insanity and Corruption Points and any effects related to Insanity or Corruption. However, he must now re-roll his Intelligence, Willpower and Fellowship using 2d10+20, losing his old characteristics forever. All advances to his previous characteristics (of those listed above) are also lost. Apply any effects from Transition Packages to Intelligence, Willpower and Fellowship after the Assassin has generated his new scores. Note: This trait may not be combined with any other talent or Transition Package which reduces Insanity or Corruption.
 
-### Killing Sprint
+### [Killing Sprint](../traits/killing-sprint.md)
 
 Assassins are taught to kill swiftly and without mercy. Unlike Death Cultists, a Temple Assassin does not revel in the blood and pain of his victims, but only cares that they are dead. If the Assassin kills (reduces to 0 wounds or less) an opponent in his turn, then he gains either a +10 to WS (if the kill was made with a melee weapon) or +10 to BS (if the kill was made with a ranged weapon) in his following turn against a new target. This can continue if the Assassin continues to make a kill each turn up to a maximum of +30 to either WS or BS.
 
-### Conditioning
+### [Conditioning](../traits/conditioning.md)
 
 An Assassin’s mind is his fortress, shielded against those that would try and subvert him from his mission. Fellowship Tests and Skill Tests based on Fellowship have no effect on a Assassin. In addition, any attempt to control or influence the Assassin using tech, psychic powers, or drugs either imposes a –20 penalty to the aggressor or a +20 bonus to the Assassin to resist. The GM has the final say in what powers and effects can be affected by this trait.
 

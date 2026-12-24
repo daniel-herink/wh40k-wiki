@@ -3,7 +3,7 @@ title: "Primaris Psyker (DH1)"
 slug: primaris-psyker-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -37,21 +37,21 @@ _Source: DH1 Ascension, p. 79_
 
 When you take up the path of the Primaris Psyker, you automatically gain the Scholastica Psykana Failsafes Trait. You must also choose one other trait from the list below.
 
-### Scholastica Psykana Failsafes
+### [Scholastica Psykana Failsafes](../traits/scholastica-psykana-failsafes.md)
 
 Wards and psy-active micro-circuitry have been surgically grafted into the Primaris Psyker, granting him some manner of defence against the warp’s predications. When the Primaris Psyker is required to roll on the Perils of the Warp Table (but not the Psychic Phenomena Table), he may modify the result rolled by 1d5 (either increasing it or decreasing it as he chooses). In addition, if the Primaris Psyker ever rolls a result on the Perils of the Warp Table that would result in him being possessed, he must make a Challenging (+0) Willpower Test. Success means his conditioning activates, and he kills himself with whatever weapon he has at hand (or his Psykana Mercy Blade). The Psyker may still permanently burn a Fate Point to avoid death; if he does so, he does not count as having suffered any of the listed effects from his Perils roll.
 
 ### Choose One…
 
-### Psychic Soldier
+### [Psychic Soldier](../traits/psychic-soldier.md)
 
 Many Primaris Psykers end up in the ranks of the Imperial Guard, serving as part of a high ranking officer’s command. However, such a position does not protect them from combat, and such assignments often see them on the front lines, where they must learn to use their powers swiftly and without mercy. Once per combat, the Primaris Psyker may use a psychic power that normally requires either a Full Action or a Half Action as a Free Action. He may still only use a single psychic power in his turn.
 
-### Untainted Core
+### [Untainted Core](../traits/untainted-core.md)
 
 Some Primaris Psykers can create a calm around them within the warp, stilling the raging energies that they must channel in order to use their powers. These skilled individuals are almost impossible to disrupt, disturb, or cut off completely with the use of warp witchery. Once per turn, the Primaris Psyker may ignore the effects from a single source that affects either his chances of invoking the perils of the warp or rolls he makes on the perils of the warp table (including psychic phenomena). If affected by multiple sources of disruption, the Pysker must choose which to ignore at the start of his turn. Note that this ability does not overcome sources that block psi powers, such as Untouchables, but only those that disrupt them and make them more unstable.
 
-### A Ghost in the Warp
+### [A Ghost in the Warp](../traits/a-ghost-in-the-warp.md)
 
 It is useful to the Imperium, especially the Inquisition, to have Psykers that can move about undetected and without a trace. Such men and women are feared even by other Psykers, for surely such a dark ability can only lead to evil. Once per game session, the Psyker can leave no signature or trace when using psychic powers and can choose for his powers to have no visual or auditory effects (unless these would be required for the power to function). In all other respects, his powers function as normal. At the GM’s discretion, he may decide that some powers are so potent or destructive that they cannot be hidden by this ability.
 

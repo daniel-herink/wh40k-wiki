@@ -1,0 +1,35 @@
+{
+ "slug": "dh1-heresy-begets-retribution-ascension-and-blood-of-martyrs-companion",
+ "traits": [
+  {
+   "name": "Favoured of the Emperor",
+   "page": 7,
+   "text": [
+    "Such is the power of her faith that a Palatine does not suffer the warp’s foul taint. She is immune to the effects of any Corruption Points she accumulates. In addition, she reduces any Corruption or Insanity Points she gains by her Willpower Bonus to a minimum of 1. When a Palatine reaches 100 Corruption Points, the character must be retired. It is up to the GM to decide how this process happens, but self-martyrdom is an option many Palatines seek."
+   ],
+   "kind": "ascended",
+   "career": "Palatine",
+   "gained": "automatic"
+  },
+  {
+   "name": "Miracle Worker",
+   "page": 7,
+   "text": [
+    "The Palatine is one of a rare handful able to work great miracles in the Emperor’s name, and is known in many circles as unquestioning proof of the God-Emperor’s divine power. Once per game session the Palatine may spend a Fate Point to activate a Faith Power as if she had burned a Fate Point. The effects of this power last for only a single scene if they would normally last longer."
+   ],
+   "kind": "ascended",
+   "career": "Palatine",
+   "gained": "one of a choice"
+  },
+  {
+   "name": "Heroine of the Order",
+   "page": 7,
+   "text": [
+    "Battles on countless worlds have honed the Palatine’s skill at arms. Against foes for which she has the appropriate Hatred Talent the Palatine treats her weapon as Sanctified and Proven (3). In addition, she will always confirm Righteous Fury against such targets."
+   ],
+   "kind": "ascended",
+   "career": "Palatine",
+   "gained": "one of a choice"
+  }
+ ]
+}

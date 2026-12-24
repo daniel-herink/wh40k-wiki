@@ -3,7 +3,7 @@ title: "Hierophant (DH1)"
 slug: hierophant-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, ascended-career, line-dh1]
 sources:
@@ -39,21 +39,21 @@ _Source: DH1 Ascension, p. 64_
 
 When you take up the path of the Hierophant, you automatically gain the Favoured of the Emperor Trait. You must also choose one other trait from the list below.
 
-### Favoured of the Emperor
+### [Favoured of the Emperor](../traits/favoured-of-the-emperor.md)
 
 Those that live in the light of the Emperor live knowing that His divine hand protects them from harm. For a Hierophant, this becomes more than faith and is an actual shield against the denizens of the warp and the twisting influence of the anathema of man. Such is the potency of this protection that creatures with the Daemonic trait must pass a Challenging (+0) Willpower Test each Round to make melee attacks against the Hierophant. In addition, once per game session, the Hierophant can ignore a single increase to his Corruption Points regardless of its size or source.
 
 ### Choose One…
 
-### Voice of the Emperor
+### [Voice of the Emperor](../traits/voice-of-the-emperor.md)
 
 The cult of the God-Emperor grows on the strength of His teachings and the glory of His words. Hierophants often become skilled orators for this very reason, and many become capable of incredible impassioned speeches and damning litanies capable of moving a crowd to rapture or murderous rage. When dealing with the faithful of the Emperor (the true faithful of the Imperial Creed), the Hierophant gains a +30 to all Interaction Skill Tests. In addition, if he has the Master Orator talent, then the Hierophant can now affect anyone that can hear and draw line of sight to him with Interaction Skills.
 
-### Wrath of the Emperor
+### [Wrath of the Emperor](../traits/wrath-of-the-emperor.md)
 
 The Emperor is vengeful, and Hierophants can channel his anger through their weapons, especially when striking out against the most hated foes of Man—creatures of the warp. Melee attacks made by the Hierophant, and by those within 4 metres of him, count as holy and blessed attacks when applying damage. Note that this power does not affect, and is not affected by, any Faith powers the Hierophant may have. Instead, this ability exists in addition to any Faith ability.
 
-### Mercy of the Emperor
+### [Mercy of the Emperor](../traits/mercy-of-the-emperor.md)
 
 A skilled Hierophant can use his connection to the Lord of Mankind to mend wounds and restore the broken, though it is a rare and special gift given only to a few. The Hierophant can perform a faith healing a number of times per day equal to his Fellowship Bonus. To perform this miracle, he must lay both his hands on the subject and make a Routine (+20) Fellowship Test. This restores 2 wounds to the subject plus an additional 2 wounds for each degree of success. This counts as a Full Action if performed in combat. This healing may only be performed once per person per injury. Note that this power does not affect and is not affected by any Faith powers the Hierophant may have. Instead, this ability exists in addition to any Faith ability.
 

@@ -7,7 +7,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 ## At a glance
 
 - 302 files in the collection, 125 included (104 official, 6 errata, 15 fan).
-- 3548 pages in entities/. Lint: 3548 pages checked, 0 problems, 51 possible description bleeds.
+- 3634 pages in entities/. Lint: 3634 pages checked, 0 problems, 52 possible description bleeds.
 - Nothing is waiting for the user's review.
 
 ## Pages
@@ -19,7 +19,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Force fields | 32 | build_item_pages.py | done |
 | Gear | 9 category pages | build_item_pages.py | done, official and fan books |
 | Talents | 833 | build_talent_pages.py | done |
-| Traits | 277 | build_trait_pages.py | done; home world traits stand on the home world pages; DH1 Ascended Traits still to do |
+| Traits | 326 | build_trait_pages.py | done, DH1 Ascended Traits included; home world traits stand on the home world pages |
 | Careers | 61 | build_career_pages.py | done for DH1, RT and DW |
 | Alternate ranks and packages | 210 | build_rank_pages.py | done |
 | Campaign packages | 1 | build_rank_pages.py | done |
@@ -28,10 +28,11 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Psychic disciplines | 58 | build_power_pages.py | done |
 | Psychic rules | 1 | build_power_pages.py | Psychic Attacks only |
 | Home worlds | 33, plus trait index and DH1 random tables | build_origin_pages.py | done, official and fan books |
+| Ship and Warrant Path (RT) | 30 choices, 6 stage pages, 1 rules page | build_ship_path_pages.py | done |
 | Background packages (DH1) | 64, plus an index | build_background_pages.py | done: 49 official, 15 fan |
 | Rogue Trader Origin Path | 43 choices, 5 stage pages | build_origin_pages.py | done |
 
-Build order: items, battlesuits, talents, traits, careers, ranks, modes, ranks again (for the links), powers, origins, background packages. scripts/run_pipeline.sh covers only tables, prose, descriptions and item pages.
+Build order: items, battlesuits, talents, traits, careers, ranks, modes, ranks again (for the links), powers, origins, background packages, ship and warrant path. Build the traits before the careers, which link to the Ascended Traits. scripts/run_pipeline.sh covers only tables, prose, descriptions and item pages.
 
 ## Checks
 
@@ -47,7 +48,7 @@ For the errata phase: DW Living Errata p7 adds to Psychic Scream that its damage
 
 ## Next
 
-1. DH1 Ascended Traits, and the Rogue Trader Ship and Warrant Path (Into the Storm p34 on). The Nemesis Path (Hostile Acquisitions p111 on) is a GM tool.
+1. The Nemesis Path (Hostile Acquisitions p111 on) is a GM tool.
 2. Roles, backgrounds, archetypes, regiments and specialities of DH2, BC and OW.
 3. Creatures and NPCs.
 4. Skills, weapon-quality glossary, general psychic rules, starships.
@@ -55,7 +56,7 @@ For the errata phase: DW Living Errata p7 adds to Psychic Scream that its damage
 
 ## Known gaps
 
-- Path charts that are images and not read yet: Into the Storm p35 (Ship and Warrant), Hostile Acquisitions p113 (Nemesis). The two Origin Path charts are in data/origin_path.json.
+- Path chart that is an image and not read yet: Hostile Acquisitions p113 (Nemesis). The Origin Path charts are in data/origin_path.json, the Ship and Warrant chart in data/ship_path.json.
 - Origin Path, Hunter: Into the Storm's text (p22) and chart (p17) disagree on what it replaces; the page follows the chart and says so.
 - Requirement text may be cut short on nascent-psyker-dh1 and imperial-knight-rt; stray letters may remain on cult-stalker-dh1, apothecary-dw and explorator-rt. Not yet checked against the PDFs.
 - Secrets of the Expanse has handout pages with scattered text; low value, left as is.
