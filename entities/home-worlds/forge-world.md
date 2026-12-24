@@ -199,7 +199,7 @@ _Source: OW Hammer of The Emperor, p. 39_
 
 **Fate threshold:** 3 (Emperor’s Blessing 8+)
 
-**Recommended backgrounds:** Adeptus Administratum, Adeptus Arbites, Adeptus Mechanicus, Imperial Guard
+**Recommended backgrounds:** [Adeptus Administratum](../backgrounds/adeptus-administratum-dh2.md), [Adeptus Arbites](../backgrounds/adeptus-arbites-dh2.md), [Adeptus Mechanicus](../backgrounds/adeptus-mechanicus-dh2.md), [Imperial Guard](../backgrounds/imperial-guard-dh2.md)
 
 **Random home world:** 16–33 on d100 (p. 32).
 

@@ -152,7 +152,7 @@ _Source: OW Hammer of The Emperor, p. 38_
 
 **Fate threshold:** 2 (Emperor’s Blessing 3+)
 
-**Recommended backgrounds:** Adeptus Arbites, Adeptus Astra Telepathica, Imperial Guard, Outcast
+**Recommended backgrounds:** [Adeptus Arbites](../backgrounds/adeptus-arbites-dh2.md), [Adeptus Astra Telepathica](../backgrounds/adeptus-astra-telepathica-dh2.md), [Imperial Guard](../backgrounds/imperial-guard-dh2.md), [Outcast](../backgrounds/outcast-dh2.md)
 
 **Random home world:** 01–15 on d100 (p. 32).
 

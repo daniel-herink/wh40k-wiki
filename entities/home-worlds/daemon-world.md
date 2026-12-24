@@ -34,7 +34,7 @@ Named worlds that change these rules: [Tuchulcha](#tuchulcha-dh2).
 
 **Fate threshold:** 3 (Emperor’s Blessing 4+)
 
-**Recommended backgrounds:** Adeptus Astra Telepathica, Adeptus Ministorum, Exorcised, Outcast
+**Recommended backgrounds:** [Adeptus Astra Telepathica](../backgrounds/adeptus-astra-telepathica-dh2.md), [Adeptus Ministorum](../backgrounds/adeptus-ministorum-dh2.md), [Exorcised](../backgrounds/exorcised-dh2.md), [Outcast](../backgrounds/outcast-dh2.md)
 
 **Random home world:** If using Table 2–1 (Random Home World) from page 31 of the Dark Heresy Core Rulebook, a Daemon world can be generated on any roll where the results of the two d10 dice add to a sum of 8.
 

@@ -67,7 +67,7 @@ _Source: OW Hammer of The Emperor, p. 38–39_
 
 **Fate threshold:** 3 (Emperor’s Blessing 6+)
 
-**Recommended backgrounds:** Adepta Sororitas, Adeptus Administratum, Adeptus Ministorum, Imperial Guard
+**Recommended backgrounds:** [Adepta Sororitas](../backgrounds/adepta-sororitas-dh2.md), [Adeptus Administratum](../backgrounds/adeptus-administratum-dh2.md), [Adeptus Ministorum](../backgrounds/adeptus-ministorum-dh2.md), [Imperial Guard](../backgrounds/imperial-guard-dh2.md)
 
 **Random home world:** If using Table 2–1 (Random Home World) from page 31 of the DARK HERESY Core Rulebook, a feudal world can be generated on a roll of 16–33 with an odd result.
 

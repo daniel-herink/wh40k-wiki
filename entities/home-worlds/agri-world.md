@@ -62,7 +62,7 @@ _Source: OW Hammer of The Emperor, p. 37_
 
 **Fate threshold:** 2 (Emperor’s Blessing 7+)
 
-**Recommended backgrounds:** Adeptus Mechanicus, Adeptus Ministorum, Imperial Guard, Mutant
+**Recommended backgrounds:** [Adeptus Mechanicus](../backgrounds/adeptus-mechanicus-dh2.md), [Adeptus Ministorum](../backgrounds/adeptus-ministorum-dh2.md), [Imperial Guard](../backgrounds/imperial-guard-dh2.md), [Mutant](../backgrounds/mutant-dh2.md)
 
 **Random home world:** If using Table 2–1 (Random Home World) from page 31 of the DARK HERESY Core Rulebook, an agri-world can be generated on a roll of 86–100 with an even result.
 

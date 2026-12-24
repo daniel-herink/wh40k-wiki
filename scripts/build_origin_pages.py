@@ -21,6 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_background_pages import links as package_links  # noqa: E402
+from build_dh2_pages import option_links  # noqa: E402
 from build_item_pages import LINE_NAMES, LINE_ORDER, LINE_SHORT, md_cell, not_official, slugify, source_label  # noqa: E402
 from build_talent_pages import key, title as nice  # noqa: E402
 from page_io import snapshot, write_page  # noqa: E402
@@ -244,7 +245,8 @@ def main() -> int:
                         raise SystemExit(f"{where}: heading not found: {h!r}")
                     rules.append((k, " ".join(v)))
             if box:
-                rules += box
+                to = option_links("background")
+                rules += [(k, ", ".join(f"[{x}]({to[x]})" for x in v.split(", "))) if k == "Recommended backgrounds" else (k, v) for k, v in box]
                 tr.append(tuple(bonus.split(": ", 1)))
             rules += [(k, v) for k, v in e.get("typed", {}).items()]
             order = ["template", "characteristic", "startingskills", "skills", "startingtalents", "startingtraits", "startinggear", "aptitude", "startingwounds", "wounds", "fate", "startingfate", "recommended", "cost", "randomhome", "randomcareer", "inroguetrader"]

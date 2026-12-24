@@ -1,0 +1,334 @@
+{
+ "_comment": "What scripts/build_dh2_pages.py reads: pages and headings of each entry; edit = paragraphs (joined by newlines) that the layout split, and how they belong together; faq = first words of its paragraphs in the FAQ 1.2.",
+ "entries": [
+  {
+   "kind": "background",
+   "name": "Adeptus Administratum",
+   "book": "dh2-core-rulebook",
+   "first": 47,
+   "last": 48,
+   "start": "Adeptus Administratum",
+   "stop": null
+  },
+  {
+   "kind": "background",
+   "name": "Adeptus Arbites",
+   "book": "dh2-core-rulebook",
+   "first": 49,
+   "last": 50,
+   "start": "Adeptus Arbites",
+   "stop": null,
+   "faq": [
+    "Question: The Adeptus Arbites background bonus"
+   ]
+  },
+  {
+   "kind": "background",
+   "name": "Adeptus Astra Telepathica",
+   "book": "dh2-core-rulebook",
+   "first": 51,
+   "last": 52,
+   "start": "Adeptus Astra Telepathica",
+   "stop": null,
+   "faq": [
+    "Question: If a character uses Spook"
+   ]
+  },
+  {
+   "kind": "background",
+   "name": "Adeptus Mechanicus",
+   "book": "dh2-core-rulebook",
+   "first": 53,
+   "last": 54,
+   "start": "Adeptus Mechanicus",
+   "stop": null,
+   "faq": [
+    "Question: Can a Tech-Priest character ever"
+   ]
+  },
+  {
+   "kind": "background",
+   "name": "Adeptus Ministorum",
+   "book": "dh2-core-rulebook",
+   "first": 55,
+   "last": 56,
+   "start": "Adeptus Ministorum",
+   "stop": null
+  },
+  {
+   "kind": "background",
+   "name": "Imperial Guard",
+   "book": "dh2-core-rulebook",
+   "first": 57,
+   "last": 58,
+   "start": "Imperial Guard",
+   "stop": null
+  },
+  {
+   "kind": "background",
+   "name": "Outcast",
+   "book": "dh2-core-rulebook",
+   "first": 59,
+   "last": 60,
+   "start": "Outcast",
+   "stop": null
+  },
+  {
+   "kind": "background",
+   "name": "Adepta Sororitas",
+   "book": "dh2-enemies-within",
+   "first": 31,
+   "last": 32,
+   "start": "new background: Adepta Sororitas",
+   "stop": null
+  },
+  {
+   "kind": "background",
+   "name": "Mutant",
+   "book": "dh2-enemies-within",
+   "first": 33,
+   "last": 34,
+   "start": "new background: Mutant",
+   "stop": null,
+   "boxes": {
+    "mutant Acolytes in Dark Heresy": "Mutant Acolytes in Dark Heresy"
+   }
+  },
+  {
+   "kind": "background",
+   "name": "Exorcised",
+   "book": "dh2-enemies-beyond",
+   "first": 33,
+   "last": 34,
+   "start": "New Background: Exorcised",
+   "stop": null,
+   "edit": [
+    [
+     "### Exorcised\n### Rules",
+     "### Exorcised Rules"
+    ]
+   ]
+  },
+  {
+   "kind": "background",
+   "name": "Heretek",
+   "book": "dh2-enemies-without",
+   "first": 34,
+   "last": 35,
+   "start": "New Background: Heretek",
+   "stop": null,
+   "edit": [
+    [
+     "Sample Heretek Background:\n#### The Bone Collectors",
+     "#### Sample Heretek Background: The Bone Collectors"
+    ]
+   ]
+  },
+  {
+   "kind": "background",
+   "name": "Imperial Navy",
+   "book": "dh2-enemies-without",
+   "first": 36,
+   "last": 37,
+   "start": "New Background: Imperial Navy",
+   "stop": null,
+   "edit": [
+    [
+     "#### Sample Imperial Navy Background:\nTriumph of Juno This",
+     "#### Sample Imperial Navy Background: Triumph of Juno\nThis"
+    ]
+   ]
+  },
+  {
+   "kind": "background",
+   "name": "Rogue Trader Fleet",
+   "book": "dh2-enemies-without",
+   "first": 38,
+   "last": 39,
+   "start": "New Background: Rogue Trader Fleet",
+   "stop": null,
+   "edit": [
+    [
+     "### Rogue Trader\n### Fleet Rules",
+     "### Rogue Trader Fleet Rules"
+    ],
+    [
+     "#### Sample Rogue Trader\nFleet Background:\n#### The Boundless Endeavour",
+     "#### Sample Rogue Trader Fleet Background: The Boundless Endeavour"
+    ]
+   ]
+  },
+  {
+   "kind": "role",
+   "name": "Assassin",
+   "book": "dh2-core-rulebook",
+   "first": 63,
+   "last": 64,
+   "start": "Assassin",
+   "stop": null
+  },
+  {
+   "kind": "role",
+   "name": "Chirurgeon",
+   "book": "dh2-core-rulebook",
+   "first": 65,
+   "last": 66,
+   "start": "Chirurgeon",
+   "stop": null
+  },
+  {
+   "kind": "role",
+   "name": "Desperado",
+   "book": "dh2-core-rulebook",
+   "first": 67,
+   "last": 68,
+   "start": "Desperado",
+   "stop": null,
+   "faq": [
+    "Concerning the Desperado"
+   ]
+  },
+  {
+   "kind": "role",
+   "name": "Hierophant",
+   "book": "dh2-core-rulebook",
+   "first": 69,
+   "last": 70,
+   "start": "Hierophant",
+   "stop": null
+  },
+  {
+   "kind": "role",
+   "name": "Mystic",
+   "book": "dh2-core-rulebook",
+   "first": 71,
+   "last": 72,
+   "start": "Mystic",
+   "stop": null
+  },
+  {
+   "kind": "role",
+   "name": "Sage",
+   "book": "dh2-core-rulebook",
+   "first": 73,
+   "last": 74,
+   "start": "Sage",
+   "stop": null
+  },
+  {
+   "kind": "role",
+   "name": "Seeker",
+   "book": "dh2-core-rulebook",
+   "first": 75,
+   "last": 76,
+   "start": "Seeker",
+   "stop": null
+  },
+  {
+   "kind": "role",
+   "name": "Warrior",
+   "book": "dh2-core-rulebook",
+   "first": 77,
+   "last": 78,
+   "start": "Warrior",
+   "stop": null
+  },
+  {
+   "kind": "role",
+   "name": "Fanatic",
+   "book": "dh2-enemies-within",
+   "first": 35,
+   "last": 36,
+   "start": "new role: Fanatic",
+   "stop": null
+  },
+  {
+   "kind": "role",
+   "name": "Penitent",
+   "book": "dh2-enemies-within",
+   "first": 37,
+   "last": 38,
+   "start": "new role: Penitent",
+   "stop": null
+  },
+  {
+   "kind": "role",
+   "name": "Crusader",
+   "book": "dh2-enemies-beyond",
+   "first": 35,
+   "last": 36,
+   "start": "New Role: Crusader",
+   "stop": null
+  },
+  {
+   "kind": "role",
+   "name": "Ace",
+   "book": "dh2-enemies-without",
+   "first": 40,
+   "last": 41,
+   "start": "New Role: Ace",
+   "stop": null
+  },
+  {
+   "kind": "elite-advance",
+   "name": "Inquisitor",
+   "book": "dh2-core-rulebook",
+   "first": 89,
+   "last": 90,
+   "start": "Inquisitor",
+   "stop": null,
+   "faq": [
+    "Question: Could the Inquisitor talents",
+    "Question: If a character with the Witch Finder"
+   ]
+  },
+  {
+   "kind": "elite-advance",
+   "name": "Psyker",
+   "book": "dh2-core-rulebook",
+   "first": 91,
+   "last": 92,
+   "start": "Psyker",
+   "stop": "Untouchable",
+   "boxes": {
+    "rogue Psykers": "Rogue Psykers"
+   },
+   "faq": [
+    "Psyker Special Rules",
+    "Question: Can a Tech-Priest character ever"
+   ]
+  },
+  {
+   "kind": "elite-advance",
+   "name": "Untouchable",
+   "book": "dh2-core-rulebook",
+   "first": 92,
+   "last": 93,
+   "start": "Untouchable",
+   "stop": null,
+   "faq": [
+    "Untouchable Special Rules",
+    "Question: Can an Untouchable",
+    "Question: If an Untouchable"
+   ]
+  },
+  {
+   "kind": "elite-advance",
+   "name": "Sister of Battle",
+   "book": "dh2-enemies-within",
+   "first": 39,
+   "last": 40,
+   "start": "new elite advance: Sister of Battle",
+   "stop": null
+  },
+  {
+   "kind": "elite-advance",
+   "name": "Astropath",
+   "book": "dh2-enemies-beyond",
+   "first": 37,
+   "last": 38,
+   "start": "New Elite Advance: Astropath",
+   "stop": null
+  }
+ ]
+}

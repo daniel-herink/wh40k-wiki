@@ -73,7 +73,7 @@ _Source: OW Core Rulebook, p. 62–63_
 
 **Fate threshold:** 3 (Emperor’s Blessing 8+)
 
-**Recommended backgrounds:** Adeptus Administratum, Adeptus Ministorum, Imperial Guard, Outcast
+**Recommended backgrounds:** [Adeptus Administratum](../backgrounds/adeptus-administratum-dh2.md), [Adeptus Ministorum](../backgrounds/adeptus-ministorum-dh2.md), [Imperial Guard](../backgrounds/imperial-guard-dh2.md), [Outcast](../backgrounds/outcast-dh2.md)
 
 **Random home world:** If using Table 2–1 (Random Home World) from page 31 of the Dark Heresy Core Rulebook, a penal colony can be generated on any roll where the results of the two d10 dice add to a sum of 13.
 

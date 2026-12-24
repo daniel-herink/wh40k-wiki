@@ -132,7 +132,7 @@ _Source: OW Shield of Humanity, p. 32_
 
 **Fate threshold:** 3 (Emperor’s Blessing 6+)
 
-**Recommended backgrounds:** Adeptus Administratum, Adeptus Arbites, Adeptus Ministorum, Imperial Guard
+**Recommended backgrounds:** [Adeptus Administratum](../backgrounds/adeptus-administratum-dh2.md), [Adeptus Arbites](../backgrounds/adeptus-arbites-dh2.md), [Adeptus Ministorum](../backgrounds/adeptus-ministorum-dh2.md), [Imperial Guard](../backgrounds/imperial-guard-dh2.md)
 
 **Random home world:** 70–85 on d100 (p. 32).
 

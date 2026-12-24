@@ -116,7 +116,7 @@ _Source: OW Core Rulebook, p. 60_
 
 **Fate threshold:** 2 (Emperor’s Blessing 5+)
 
-**Recommended backgrounds:** Adeptus Arbites, Adeptus Mechanicus, Adeptus Ministorum, Imperial Guard
+**Recommended backgrounds:** [Adeptus Arbites](../backgrounds/adeptus-arbites-dh2.md), [Adeptus Mechanicus](../backgrounds/adeptus-mechanicus-dh2.md), [Adeptus Ministorum](../backgrounds/adeptus-ministorum-dh2.md), [Imperial Guard](../backgrounds/imperial-guard-dh2.md)
 
 **Random home world:** If using Table 2–1 (Random Home World) from page 31 of the Dark Heresy Core Rulebook, a death world can be generated on a roll of 01–15 with an odd result.
 

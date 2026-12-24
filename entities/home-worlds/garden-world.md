@@ -34,7 +34,7 @@ Named worlds that change these rules: [Forraliss](#forraliss-dh2).
 
 **Fate threshold:** 2 (Emperor’s Blessing 4+)
 
-**Recommended backgrounds:** Adeptus Administratum, Adeptus Astra Telepathica, Adeptus Ministorum, Rogue Trader Fleet
+**Recommended backgrounds:** [Adeptus Administratum](../backgrounds/adeptus-administratum-dh2.md), [Adeptus Astra Telepathica](../backgrounds/adeptus-astra-telepathica-dh2.md), [Adeptus Ministorum](../backgrounds/adeptus-ministorum-dh2.md), [Rogue Trader Fleet](../backgrounds/rogue-trader-fleet-dh2.md)
 
 **Random home world:** If using Table 2–1 (Random Home World) from page 31 of the Dark Heresy Core Rulebook, a garden world can be generated on a roll of 70–85 with an even result.
 

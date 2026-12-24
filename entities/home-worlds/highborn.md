@@ -73,7 +73,7 @@ _Source: OW Core Rulebook, p. 61_
 
 **Fate threshold:** 4 (Emperor’s Blessing 10+)
 
-**Recommended backgrounds:** Adeptus Administratum, Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Ministorum
+**Recommended backgrounds:** [Adeptus Administratum](../backgrounds/adeptus-administratum-dh2.md), [Adeptus Arbites](../backgrounds/adeptus-arbites-dh2.md), [Adeptus Astra Telepathica](../backgrounds/adeptus-astra-telepathica-dh2.md), [Adeptus Ministorum](../backgrounds/adeptus-ministorum-dh2.md)
 
 **Random home world:** 34–44 on d100 (p. 32).
 

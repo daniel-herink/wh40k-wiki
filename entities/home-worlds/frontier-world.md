@@ -119,7 +119,7 @@ _Source: OW Hammer of The Emperor, p. 39–40_
 
 **Fate threshold:** 3 (Emperor’s Blessing 7+)
 
-**Recommended backgrounds:** Adeptus Arbites, Adeptus Astra Telepathica, Mutant, Outcast
+**Recommended backgrounds:** [Adeptus Arbites](../backgrounds/adeptus-arbites-dh2.md), [Adeptus Astra Telepathica](../backgrounds/adeptus-astra-telepathica-dh2.md), [Mutant](../backgrounds/mutant-dh2.md), [Outcast](../backgrounds/outcast-dh2.md)
 
 **Random home world:** If using Table 2–1 (Random Home World) from page 31 of the DARK HERESY Core Rulebook, a frontier world can be generated on a roll of 34–44 with an even result.
 

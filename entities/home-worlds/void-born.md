@@ -204,7 +204,7 @@ _Source: OW Shield of Humanity, p. 32_
 
 **Fate threshold:** 3 (Emperor’s Blessing 5+)
 
-**Recommended backgrounds:** Adeptus Astra Telepathica, Adeptus Mechanicus, Adeptus Ministorum, Outcast
+**Recommended backgrounds:** [Adeptus Astra Telepathica](../backgrounds/adeptus-astra-telepathica-dh2.md), [Adeptus Mechanicus](../backgrounds/adeptus-mechanicus-dh2.md), [Adeptus Ministorum](../backgrounds/adeptus-ministorum-dh2.md), [Outcast](../backgrounds/outcast-dh2.md)
 
 **Random home world:** 86–100 on d100 (p. 32).
 

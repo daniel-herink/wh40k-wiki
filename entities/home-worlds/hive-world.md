@@ -209,7 +209,7 @@ _Source: OW Core Rulebook, p. 61–62_
 
 **Fate threshold:** 2 (Emperor’s Blessing 6+)
 
-**Recommended backgrounds:** Adeptus Arbites, Adeptus Mechanicus, Imperial Guard, Outcast
+**Recommended backgrounds:** [Adeptus Arbites](../backgrounds/adeptus-arbites-dh2.md), [Adeptus Mechanicus](../backgrounds/adeptus-mechanicus-dh2.md), [Imperial Guard](../backgrounds/imperial-guard-dh2.md), [Outcast](../backgrounds/outcast-dh2.md)
 
 **Random home world:** 45–69 on d100 (p. 32).
 

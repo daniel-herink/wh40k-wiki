@@ -34,7 +34,7 @@ Named worlds that change these rules: [Kul](#kul-dh2).
 
 **Fate threshold:** 3 (Emperor’s Blessing 9+)
 
-**Recommended backgrounds:** Adeptus Arbites, Adeptus Mechanicus, Imperial Guard, Outcast
+**Recommended backgrounds:** [Adeptus Arbites](../backgrounds/adeptus-arbites-dh2.md), [Adeptus Mechanicus](../backgrounds/adeptus-mechanicus-dh2.md), [Imperial Guard](../backgrounds/imperial-guard-dh2.md), [Outcast](../backgrounds/outcast-dh2.md)
 
 **Random home world:** If using Table 2–1 (Random Home World) from page 31 of the Dark Heresy Core Rulebook, a quarantine world can be generated on any roll where the ones digit is a zero.
 
