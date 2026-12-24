@@ -1,5 +1,5 @@
 {
- "_comment": "DH2 discipline trees, read from the drawings by tracing the lines. links: confirmed. doubtful: shown to the user in docs/POWER_TREE_REVIEW.md; move to links or delete once answered.",
+ "_comment": "DH2 discipline trees, read from the drawings by tracing the lines; unclear lines settled by the user (2026-12-23). height: distance of the power from the top of the page; lines are followed downwards or sideways, never up.",
  "Biomancy": {
   "book": "dh2-core-rulebook",
   "page": 202,
@@ -36,14 +36,23 @@
    [
     "Life Leech",
     "Haemorrhage"
-   ]
-  ],
-  "doubtful": [
+   ],
    [
     "Iron Arm",
     "Warp Speed"
    ]
-  ]
+  ],
+  "height": {
+   "Invigourate": 56,
+   "Smite": 146,
+   "Shape Flesh": 233,
+   "Enfeeble": 253,
+   "Iron Arm": 341,
+   "Endurance": 342,
+   "Life Leech": 353,
+   "Warp Speed": 448,
+   "Haemorrhage": 461
+  }
  },
  "Divination": {
   "book": "dh2-core-rulebook",
@@ -83,12 +92,17 @@
     "Precognition"
    ]
   ],
-  "doubtful": [
-   [
-    "Forewarning",
-    "Winding Fate"
-   ]
-  ]
+  "height": {
+   "Warp Perception": 101,
+   "Misfortune": 179,
+   "Prescience": 202,
+   "Foreboding": 216,
+   "Scrier’s Gaze": 309,
+   "Forewarning": 327,
+   "Winding Fate": 407,
+   "Precognition": 418,
+   "Perfect Timing": 430
+  }
  },
  "Pyromancy": {
   "book": "dh2-core-rulebook",
@@ -126,22 +140,23 @@
    [
     "Molten Beam",
     "Inferno"
-   ]
-  ],
-  "doubtful": [
+   ],
    [
     "Sunburst",
     "Inferno"
-   ],
-   [
-    "Molten Beam",
-    "Sunburst"
-   ],
-   [
-    "Cauterise",
-    "Molten Beam"
    ]
-  ]
+  ],
+  "height": {
+   "Manipulate Flame": 120,
+   "Flame Breath": 210,
+   "Fire Shield": 215,
+   "Fiery Form": 215,
+   "Spontaneous Combustion": 220,
+   "Cauterise": 314,
+   "Sunburst": 316,
+   "Molten Beam": 317,
+   "Inferno": 432
+  }
  },
  "Telekinesis": {
   "book": "dh2-core-rulebook",
@@ -185,16 +200,17 @@
     "Vortex of Doom"
    ]
   ],
-  "doubtful": [
-   [
-    "Telekine Dome",
-    "Shockwave"
-   ],
-   [
-    "Objuration Mechanicum",
-    "Shockwave"
-   ]
-  ]
+  "height": {
+   "Telekinetic Control": 97,
+   "Assail": 183,
+   "Objuration Mechanicum": 257,
+   "Telekine Shield": 270,
+   "Crush": 271,
+   "Gate of Infinity": 358,
+   "Telekine Dome": 366,
+   "Shockwave": 367,
+   "Vortex of Doom": 457
+  }
  },
  "Telepathy": {
   "book": "dh2-core-rulebook",
@@ -246,12 +262,17 @@
     "Puppet Master"
    ]
   ],
-  "doubtful": [
-   [
-    "Psychic Shriek",
-    "Invisibility"
-   ]
-  ]
+  "height": {
+   "Telepathic Link": 77,
+   "Erasure": 155,
+   "Hallucination": 163,
+   "Psychic Shriek": 163,
+   "Mental Fortitude": 255,
+   "Terrify": 255,
+   "Dominate": 256,
+   "Invisibility": 284,
+   "Puppet Master": 356
+  }
  },
  "Sanctic": {
   "book": "dh2-enemies-beyond",
@@ -295,16 +316,17 @@
     "Holocaust"
    ]
   ],
-  "doubtful": [
-   [
-    "Psychic Communion",
-    "Exorcism"
-   ],
-   [
-    "Hammerhand",
-    "Cleansing Flame"
-   ]
-  ]
+  "height": {
+   "Psychic Communion": 47,
+   "Word of the Emperor": 122,
+   "Exorcism": 165,
+   "Purge Soul": 209,
+   "Hammerhand": 248,
+   "Banishment": 268,
+   "Cleansing Flame": 317,
+   "Sanctuary": 364,
+   "Holocaust": 431
+  }
  },
  "Malefic": {
   "book": "dh2-enemies-beyond",
@@ -326,9 +348,7 @@
    [
     "Dark Flame",
     "Infernal Gaze"
-   ]
-  ],
-  "doubtful": [
+   ],
    [
     "Incursion",
     "Sacrifice"
@@ -341,6 +361,15 @@
     "Infernal Gaze",
     "Possession"
    ]
-  ]
+  ],
+  "height": {
+   "Summoning": 71,
+   "Cursed Earth": 169,
+   "Dark Flame": 214,
+   "Incursion": 262,
+   "Infernal Gaze": 318,
+   "Sacrifice": 362,
+   "Possession": 423
+  }
  }
 }

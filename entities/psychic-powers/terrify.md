@@ -24,7 +24,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 | DH1 Core Rulebook | 181 | official | — | — | Half Action | Threshold 13 | 8m | No | — |
 | RT Core Rulebook | 166 | official | 200 | [Mind Probe](mind-probe.md) | Full Action | Willpower | 5m x Psy Rating | Yes | — |
 | OW Core Rulebook | 239 | official | 400 | [Hallucination](hallucination.md) | Half Action | Difficult (–10) Opposed Willpower | 10 metres x Psy Rating | No | Concentration |
-| DH2 Core Rulebook | 215 | official | 400 | Fellowship 45; one of: [Hallucination](hallucination.md), [Mental Fortitude](mental-fortitude-power.md), [Puppet Master](puppet-master.md) | Half Action | Difficult (–10) Opposed Willpower | 10 metres x psy rating | No | Concentration |
+| DH2 Core Rulebook | 215 | official | 400 | Fellowship 45; one of: [Hallucination](hallucination.md), [Mental Fortitude](mental-fortitude-power.md) | Half Action | Difficult (–10) Opposed Willpower | 10 metres x psy rating | No | Concentration |
 
 ## Who can take it
 

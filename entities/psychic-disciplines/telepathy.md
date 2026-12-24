@@ -64,17 +64,17 @@ sources:
 
 ## Discipline tree (DH2)
 
-A power is open once you have any one of the powers beside it, and meet its other prerequisites.
+A power is open once you have any one of the powers beside it, and meet its other prerequisites. At a fork, the power above opens every power below it.
 
 | Power | Needs one of |
 |---|---|
 | [Telepathic Link](../psychic-powers/telepathic-link.md) | Nothing: top of the tree |
-| [Erasure](../psychic-powers/erasure.md) | [Telepathic Link](../psychic-powers/telepathic-link.md), [Dominate](../psychic-powers/dominate.md) |
-| [Hallucination](../psychic-powers/hallucination.md) | [Telepathic Link](../psychic-powers/telepathic-link.md), [Terrify](../psychic-powers/terrify.md) |
-| [Dominate](../psychic-powers/dominate.md) | [Erasure](../psychic-powers/erasure.md), [Mental Fortitude](../psychic-powers/mental-fortitude-power.md), [Puppet Master](../psychic-powers/puppet-master.md) |
+| [Erasure](../psychic-powers/erasure.md) | [Telepathic Link](../psychic-powers/telepathic-link.md) |
+| [Hallucination](../psychic-powers/hallucination.md) | [Telepathic Link](../psychic-powers/telepathic-link.md) |
+| [Dominate](../psychic-powers/dominate.md) | [Erasure](../psychic-powers/erasure.md), [Mental Fortitude](../psychic-powers/mental-fortitude-power.md) |
 | [Psychic Shriek](../psychic-powers/psychic-shriek.md) | [Hallucination](../psychic-powers/hallucination.md) |
-| [Terrify](../psychic-powers/terrify.md) | [Hallucination](../psychic-powers/hallucination.md), [Mental Fortitude](../psychic-powers/mental-fortitude-power.md), [Puppet Master](../psychic-powers/puppet-master.md) |
-| [Mental Fortitude](../psychic-powers/mental-fortitude-power.md) | [Dominate](../psychic-powers/dominate.md), [Terrify](../psychic-powers/terrify.md), [Puppet Master](../psychic-powers/puppet-master.md) |
+| [Terrify](../psychic-powers/terrify.md) | [Hallucination](../psychic-powers/hallucination.md), [Mental Fortitude](../psychic-powers/mental-fortitude-power.md) |
+| [Mental Fortitude](../psychic-powers/mental-fortitude-power.md) | [Dominate](../psychic-powers/dominate.md), [Terrify](../psychic-powers/terrify.md) |
 | [Puppet Master](../psychic-powers/puppet-master.md) | [Dominate](../psychic-powers/dominate.md), [Mental Fortitude](../psychic-powers/mental-fortitude-power.md), [Terrify](../psychic-powers/terrify.md) |
 | [Invisibility](../psychic-powers/invisibility.md) | [Terrify](../psychic-powers/terrify.md) |
 

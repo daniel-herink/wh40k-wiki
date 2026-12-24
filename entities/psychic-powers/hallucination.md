@@ -20,7 +20,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | OW Core Rulebook | 239 | official | 200 | — | Half Action | Challenging (+0) Opposed Willpower | 10 metres x Psy Rating | No | Concentration |
-| DH2 Core Rulebook | 213 | official | 200 | Fellowship 40; one of: [Telepathic Link](telepathic-link.md), [Terrify](terrify.md) | Half Action | Challenging (+0) Opposed Willpower | 10 metres x psy rating | No | Concentration |
+| DH2 Core Rulebook | 213 | official | 200 | Fellowship 40; [Telepathic Link](telepathic-link.md) | Half Action | Challenging (+0) Opposed Willpower | 10 metres x psy rating | No | Concentration |
 
 ## Who can take it
 

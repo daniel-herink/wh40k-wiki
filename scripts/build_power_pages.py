@@ -136,16 +136,18 @@ SEE_ALSO = [("Astral Telepathy", "Astrotelepathy"), ("Psychic Scream", "Psychic 
 
 
 def opened_by(tree, name):
-    """DH2 p. 200: a power is open when a line runs to it from the top-most power through powers the character has. So: every
-    neighbour that can itself be reached without this power. Any one of them is enough."""
-    near = lambda n: [b if a == n else a for a, b in tree["links"] if n in (a, b)]      # noqa: E731
+    """The powers that open this one; any one of them is enough. DH2 p. 200: trace a line "from the top-most power down to the
+    desired power" through powers the character has. So a line is followed down or sideways (same row), never up."""
+    y = tree["height"]
+    down = lambda a, b: y[b] > y[a] - 40                                                    # noqa: E731
     seen, todo = {name}, [tree["top"]]
     while todo:
         n = todo.pop()
         if n not in seen:
             seen.add(n)
-            todo += near(n)
-    return [n for n in near(name) if n in seen and n != name] if name != tree["top"] else []
+            todo += [m for a, b in tree["links"] if n in (a, b) for m in (a, b) if m != n and down(n, m)]
+    near = [b if a == name else a for a, b in tree["links"] if name in (a, b)]
+    return [n for n in near if n in seen and down(n, name)] if name != tree["top"] else []
 
 
 def spaced(text):
@@ -364,7 +366,7 @@ def main() -> int:
         if tree and any(b[0] == tree["book"] for b in books):
             src = lab({"slug": tree["book"], "line": meta[tree["book"]]["line"]})
             to = lambda n: f"[{n}](../psychic-powers/{powers[key(n)]['slug']}.md)"           # noqa: E731
-            out += ["## Discipline tree (DH2)", "", "A power is open once you have any one of the powers beside it, and meet its other prerequisites.", "",
+            out += ["## Discipline tree (DH2)", "", "A power is open once you have any one of the powers beside it, and meet its other prerequisites. At a fork, the power above opens every power below it.", "",
                     "| Power | Needs one of |", "|---|---|"]
             order = [tree["top"]]
             for n in order:

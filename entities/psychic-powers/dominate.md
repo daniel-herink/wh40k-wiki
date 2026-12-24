@@ -26,7 +26,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 | RT Core Rulebook | 166 | official | 300 | [Sensory Deprivation](sensory-deprivation.md) | Half Action | Opposed Willpower | 5m x Psy Rating | Yes | — |
 | DW Core Rulebook | 191 | official | 1000 | [Compel](compel.md), WP 50+ | Full | Opposed | 10 metres x PR | Yes | — |
 | OW Core Rulebook | 238 | official | 200 | Willpower 40+ | Full Action | Challenging (+0) Opposed Willpower | 5 metres x Psy Rating | No | Concentration |
-| DH2 Core Rulebook | 213 | official | 200 | Willpower 40; one of: [Erasure](erasure.md), [Mental Fortitude](mental-fortitude-power.md), [Puppet Master](puppet-master.md) | Full Action | Challenging (+0) Opposed Willpower | 5 metres x psy rating | No | Concentration |
+| DH2 Core Rulebook | 213 | official | 200 | Willpower 40; one of: [Erasure](erasure.md), [Mental Fortitude](mental-fortitude-power.md) | Full Action | Challenging (+0) Opposed Willpower | 5 metres x psy rating | No | Concentration |
 
 ## Who can take it
 
