@@ -4,9 +4,12 @@ slug: forge-world
 type: home-world
 created: 2026-12-24
 updated: 2026-12-24
-lines: [rt, ow, dh2]
-tags: [home-world, line-rt, line-ow, line-dh2]
+lines: [dh1, rt, ow, dh2]
+tags: [home-world, line-dh1, line-rt, line-ow, line-dh2]
 sources:
+  - "dh1/dh1-the-inquisitor-s-handbook p10"
+  - "dh1/dh1-the-inquisitor-s-handbook p11"
+  - "dh1/dh1-the-inquisitor-s-handbook p12"
   - "rt/rt-corerulebook p20"
   - "rt/rt-corerulebook p21"
   - "ow/ow-hammer-of-the-emperor p39"
@@ -20,15 +23,93 @@ sources:
 
 ## At a glance
 
-| Source | Page | Characteristics | Starting wounds | Fate points | Traits | Skills | Regiment points | Aptitude |
+| Source | Page | Characteristics | Skills | Starting wounds | Fate points | Traits | Regiment points | Aptitude |
 |---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 20–21 | –5 Weapon Skill, +5 Intelligence | Toughness Bonus x2, +1d5+1 | 2–4 | Credo Omnissiah, Fit For Purpose, Stranger to the Cult | Common Lore (Tech) (Int) and Common Lore (Machine Cult) (Int) | — | — |
-| OW Hammer of The Emperor | 39 | +3 to any two of Intelligence, Perception, Toughness | –1 | — | Blessed of the Omnissiah, Rites of Rewiring, Isolated by Machines | Common Lore (Adeptus Mechanicus), Common Lore (Tech), Linguistics (Low Gothic), Linguistics (Techna Lingua), and Logic | 4 | — |
-| DH2 Core Rulebook | 35–36 | + Intelligence, + Toughness, – Fellowship | 8+1d5 | 3 (Emperor’s Blessing 8+) | Omnissiah’s Chosen | — | — | Intelligence |
+| DH1 The Inquisitor's Handbook | 10–12 | –5 Weapon Skill, +5 Intelligence (against the usual 2d10+20); +3 to one by career | Common Lore (Tech) (Int) and Common Lore (Machine Cult) (Int) as Basic Skills | 1d5+7 | 1–3 | Fit For Purpose, Stranger to the Cult, Credo Omnissiah | — | — |
+| RT Core Rulebook | 20–21 | –5 Weapon Skill, +5 Intelligence | Common Lore (Tech) (Int) and Common Lore (Machine Cult) (Int) | Toughness Bonus x2, +1d5+1 | 2–4 | Credo Omnissiah, Fit For Purpose, Stranger to the Cult | — | — |
+| OW Hammer of The Emperor | 39 | +3 to any two of Intelligence, Perception, Toughness | Common Lore (Adeptus Mechanicus), Common Lore (Tech), Linguistics (Low Gothic), Linguistics (Techna Lingua), and Logic | –1 | — | Blessed of the Omnissiah, Rites of Rewiring, Isolated by Machines | 4 | — |
+| DH2 Core Rulebook | 35–36 | + Intelligence, + Toughness, – Fellowship | — | 8+1d5 | 3 (Emperor’s Blessing 8+) | Omnissiah’s Chosen | — | Intelligence |
 
 Named worlds that change these rules: [Pellenne](#pellenne-dh2), [Selvanus Binary](#selvanus-binary-dh2).
 
 See also: [Lathe Worlds](lathe-worlds.md).
+
+## Dark Heresy (1st ed.)
+
+### Rules
+
+**Characteristics:** Weapon Skill 2d10+15, Intelligence 2d10+25, all others 2d10+20 (p. 21).
+
+**Starting skills:** Common Lore (Tech) (Int) and Common Lore (Machine Cult) (Int) are Basic Skills for you.
+
+**Starting wounds:** Forge world characters start with d5+7 Wounds.
+
+**Fate points:** Roll 1d10 to determine your starting Fate Points. On a 1–5, you begin with 1 Fate Point; on a 6–9, you begin with 2 Fate Points; on a 10, you begin with 3 Fate Points.
+
+**Random home world:** 66–75 on d100 (p. 9).
+
+**Random career (d100):** see the table (p. 21).
+
+| Adept | Assassin | Guardsman | Scum | Tech-Priest |
+|---|---|---|---|---|
+| 01–25 | 26–35 | 36–60 | 61–70 | 71–00 |
+
+#### Fit For Purpose
+
+A forge world inhabitant is repeatedly tested, channelled and trained from birth for their chosen station and role in life. Weakness is not tolerated and failure met with painful incentives to do better. Even those who follow a rogue’s path must strive to be better than their peers to survive.
+
+**Effect:** Depending on your chosen Career, increase your Characteristic by +3: Adept—Intelligence, Assassin— Agility, Guardsman—Ballistic Skill, Scum—Perception, or Tech-Priest—Willpower.
+
+#### Stranger to the Cult
+
+Although forge world born citizens know that the Emperor is their god and saviour, they see the Imperial Creed through the lens of Cult Mechanicus doctrine. As a result, they can be surprisingly—and sometimes dangerously—ignorant of the common teachings and practices of the Ecclesiarchy, often failing to offer its clerics the level of deference they expect.
+
+**Effect:** Forge world characters take a –10 penalty on Tests involving knowledge of the Imperial Creed, and a –5 penalty on Fellowship Tests to interact with members of the Ecclesiarchy in formal settings.
+
+#### Credo Omnissiah
+
+Rather than being fully indoctrinated into the Imperial Cult, even the lowliest member of a forge world’s society is brought up to venerate the spirits of the machine and to know and trust the basic rites of tech-propitiation.
+
+**Effect:** You gain the [Technical Knock](../talents/technical-knock.md) talent.
+
+### Point of Origin (Table 1–2)
+
+Although the rites, beliefs and society of the Adeptus Mechanicus remain remarkably constant, not all characters are born in the same circumstances. Table 1–2 (Point of Origin) illustrates some possible points of origin and how they might affect your outlook.
+
+| Roll (d100) | Result |
+|---|---|
+| 01–30 | **Greater Forge World:** Your character was raised in the shadows of one of the vast and powerful greater forges, such as the Lathe worlds of Calixis. You have felt the earth shake with the footfalls of Titans and basked in the fire-glow of kilometre-wide molten metal crucibles. Few spectacles impress you and the superiority of the Machine God is as evident in your mind as it is absolute. |
+| 31–47 | **Minor Forge World:** You were born and trained on a minor forge world, either one yet to gain its majority or one where conditions were either particularly adverse or threatened. Hard experience has taught you the value of duty, unity and obedience and that the work of many is far harder to destroy than the work of one. |
+| 48–61 | **Orbital:** You hail from one of the Mechanicus’s city-sized orbital stations and are accustomed to the miracles of contragravity, power fields and the mysteries of circuit and plasma. Each orbital serves a specialised task such as weaponsmithing or crystal promulgation, and you value purity of purpose and mastery of skill above all else. |
+| 62–74 | **Demesne:** A child of one of the Mechanicus’s dominion worlds, you were singled-out and selected from your people at an early age for your potential and launched upon the path the Omnissiah has chosen for you. You have faith in your destiny and ability to overcome whatever is set against you; the weak perish and the superior survive. |
+| 75–89 | **Research Outpost:** You spent your formative years serving on an isolated outpost scattered amongst the cold and unforgiving stars. You value single-minded pursuit of a goal above other considerations and you see dependence on the company of others as a weakness. |
+| 90–00 | **Explorator Fleet:** Assigned at a young age to the forces of an Explorator Magos, you have travelled to distant and unknown stars and set foot upon worlds aeons dead. You have seen wonders and horrors few even suspect exist. Your encounters have left you craving always to know more, witness more and rip open the galaxy’s secrets, one xenos body at a time if need be. |
+
+### Careers
+
+- **[Adept](../careers/adept-dh1.md):** Forge world Adepts toil among the gathered wisdom and incomprehensible minutia of the ages. Some consider themselves to be holy priests of knowledge, while for others the temptation to simply “know” becomes too much. For such driven and zealous individuals, data and its acquisition can become an addiction as dangerous and urgent as any drug, leading them to overstep the safe boundaries of ritual and clearance in search of ever more secret and obscure lore to the peril of life, sanity and soul.
+- **[Assassin](../careers/assassin-dh1.md):** Subtle murder and infiltration are arts far from unknown in forge world politics. Bitter rivalries between individual Magos, demesne guild houses and opposing tech-sects can sometimes lead to outright data-theft, sabotage and bloodshed. The answer for some factions is to train and augment agents able to fulfil the roles of spy, saboteur and killer, and a few even sell their services for hire off-world.
+- **[Guardsman](../careers/guardsman-dh1.md):** The regular armed forces of the Cult Mechanicus are the Skitarii Tech-Guard, raised as other worlds might form PDF units or regiments of the Imperial Guard. Selected and relentlessly trained to defend and enforce order on the forge worlds. Most will be part of a forge world’s standing defences or law enforcement, while others may serve in the retinues of individual Magos or allied guild houses.
+- **[Scum](../careers/scum-dh1.md):** Most forge world Scum are classed as hereteks. A hidden underclass in the worker’s slum-habs and abandoned buildings, they take what scraps of tech-lore they have managed to learn or steal and turn it to their own profit, often manufacturing illegal goods, drugs and arms from materials stolen from their erstwhile masters. All know that to be apprehended by the Mechanicus for their crimes often means a fate worse than death.
+- **[Tech-Priest](../careers/tech-priest-dh1.md):** To be a tech-priest in a forge world is both a boon and a curse; it is to have access to the Machine God’s greater glories but at the same time to be merely one among many; to be the least and most easily replaceable of the Omnissiah’s servants. The society of tech-priests has a tendency to breed two polar groups; those who serve blindly and diligently and those who strive to overcome and advance themselves at any cost. For this latter division, flesh is merely weakness to be rid of, knowledge and power things to be coldly craved if the Machine God’s mysteries are to be revealed and embraced.
+
+### Life and background
+
+“You were born in the shadow of the Omnissiah and all your life you have been surrounded with the great wonders and dire terrors of the Machine God’s arts. Ever since you were born you have been weighed, measured, codified and tested so that your masters might find your place in the great pattern; an unforgiving process that has fitted you well for survival and supremacy.”
+
+— Explorator Archmagos Thule, address prior to the Helstrom Pursuit.
+
+The domains of the Adeptus Mechanicus are many, from the ceaseless industry of the iron realms of the forge worlds, to labyrinthine orbitals and distant research outposts, to the nomadic and self-contained void caravans of the explorator fleets. They are an empire within and empire, distinct and yet interwoven with the fabric of the Imperium. Their masters are as ancient, wise, mysterious and cold as the machineries they tend.
+
+#### Life on a Forge World
+
+Forge worlds are the beating iron heart of the Imperium and the sovereign domains of the Priesthood of Mars. They are given over to the demands of vast industrialisation and eternally hungry for new resources to consume. A forge world’s wheels never cease to turn and day-in-day-out for millennia, the reactors blaze and the foundries thunder, turning out refined materials and high technology to meet the Imperium’s unending needs. A forge world is also far more than the sum of its continentspanning manufactorums; each is blessed with a higher level of technological advancement than the wider Imperium as a whole, and many arcane and strange wonders are common currency in their baroque labyrinths of ferrocrete and steel. They are also home to vast repositories of data, knowledge and lore, with as much as a third of any given forge world’s entire infrastructure consisting of endless scriptoriums, mimetic vaults and knowledge dumps, tended in perpetuity by mindless drones and generations of archive adepts. A forge world’s undisputed masters are the Magos and Adepts of the Cult Mechanicus who rule with harsh precision and cold logic. To them the human population of their domains are little more than cogs and gears in the great machine, resources to be measured, graded and used to fit their worth. At their direction, the bulk of a forge world’s human population is utilised as a skilled and trained labour force, while the brightest and best are inducted to the Adeptus Mechanicus itself. The more militant are chosen for the Skitarii Tech-Guard. Those deemed unworthy or irredeemable are fated to be “recycled” into servitor components, and indeed, servitors and drones often far outnumber a forge world’s freewilled population. Such is the price of failure. Despite their mechanistic society and ceaseless industry, the life for the average citizen on a forge world is little harsher than on most hive worlds. Each forge world, regardless of its rigidly enforced order and the cold reason of its masters, is still home to very human ambition and apathy, vice and virtue. Indeed, the Mechanicus, with their cogitator-enhanced minds and iron logic, are still prone to factionalism and schism, often for reasons and causes quite incomprehensible to outsiders. Rivalries and feuds simmer betweens sects and individual Magos, each with their own devices and desires. By far the largest and most important Mechanicus domains are the great forge worlds, such as the Lathe worlds of Calixis. This character Origin also covers those born and raised on the city-sized orbital stations, Mechanicus administered colonies (often called demesnes), research outposts and even in the forces of the restless explorator fleets, for the rites, rituals and beliefs of the Omnissiah also govern these places.
+
+#### Characters
+
+Forge worlds are not environments that reward, let alone tolerate, weakness in body or in mind. To have survived and prospered enough to leave a forge world’s rigid society, your character must possess a great deal of drive, ambition and good fortune, or at the very least be bloody-minded and ruthless enough to have endured. You find yourself in a wider Imperial society that is at once familiar and strangely alien to you, where fools baulk in superstition at technology without understanding its spiritual mysteries and purity of essence. Nor do they seem to understand mankind’s survival demands power and, as the Omnissiah teaches, power is knowledge incarnate.
+
+_Source: DH1 The Inquisitor's Handbook, p. 10–12_
 
 ## Rogue Trader
 

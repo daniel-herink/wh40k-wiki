@@ -256,6 +256,103 @@
   ]
  },
  {
+  "name": "Famulous Protégé",
+  "entries": [
+   {
+    "book": "dh1-blood-of-martyrs",
+    "first": 53,
+    "last": 54,
+    "start": "Famulous Protégé",
+    "rule_heads": {
+     "Starting skills": "Famulous Protégé skills",
+     "Starting wounds": "Starting Wounds",
+     "Fate points": "Fate Points"
+    },
+    "traits": [
+     "Etiquette",
+     "Famulous Network",
+     "Wealth",
+     "Mysterious Lineage"
+    ],
+    "typed": {
+     "Characteristics": "Ballistic Skill and Willpower 2d10+15, Intelligence and Fellowship 2d10+25, all others 2d10+20 (p. 50).",
+     "Random home world": "95–97 on d100 (p. 49).",
+     "Random career (d100)": "see the table (p. 50)."
+    },
+    "grid": [
+     [
+      "Adept",
+      "Arbitrator",
+      "Cleric",
+      "Imperial Psyker",
+      "Scum"
+     ],
+     [
+      "01–20",
+      "21–32",
+      "33–60",
+      "61–80",
+      "81–00"
+     ]
+    ],
+    "about": [],
+    "characters": "fAMULOUs PROtÉGÉ cHARActERs",
+    "summary": {
+     "Characteristics": "–5 Ballistic Skill, –5 Willpower, +5 Intelligence, +5 Fellowship (against the usual 2d10+20)",
+     "Starting wounds": "1d5+8",
+     "Fate points": "1–3",
+     "Skills": "Literacy (Int), Speak Language (High Gothic) (Int), Common Lore (Imperial Creed) (Int)",
+     "Traits": "Etiquette, Famulous Network, Wealth, Mysterious Lineage"
+    },
+    "tables": [
+     {
+      "title": "Mysterious Lineage (Table 2–7)",
+      "head": [
+       "Roll (d10)",
+       "Result"
+      ],
+      "rows": [
+       [
+        "1-2",
+        "You are extremely intelligent, though you are prone to peculiar headaches and delusions. Increase your intelligence and insanity points by 1d10 (roll only once and apply the result to both)."
+       ],
+       [
+        "3-4",
+        "The constant manipulation of your family's ancestry has rendered you a mule, much to the disappointment of the Ordo Famulous. You gain the Chem Geld talent."
+       ],
+       [
+        "5-6",
+        "You are a naturally gifted orator and dissembler but are unaccustomed to not being the centre of attention. You gain the Talented (Deceive) Talent and a -10 to all Concealment and Move Silent tests."
+       ],
+       [
+        "7-8",
+        "Your health has been affected by an ancient genetic defect, but the Sister Famulous nevertheless prepared you for your destiny. Lose 1 wound and -5 Toughness but begin play with Forbidden Lore (Daemonology, Heresy, Inquisition or Psykers)."
+       ],
+       [
+        "9-0",
+        "You are astonishingly comely externally but at the cost of hidden imperfections. Increase your Fellowship and Corruption points by 1d10 (roll only once and apply the result to both)."
+       ]
+      ]
+     }
+    ],
+    "skip": [
+     "Table 2-7 Mysterious",
+     "Roll (D10) Result",
+     "1-2",
+     "You are extremely intelligent, though you are prone to peculiar headaches and delusions. Increase your intelligence and insanity points by 1d10 (roll only once and apply the result to both).",
+     "3-4",
+     "The constant manipulation of your family's ancestry has rendered you a mule, much to the disappointment of the Ordo Famulous. You gain the Chem Geld talent.",
+     "5-6",
+     "You are a naturally gifted orator and dissembler but are unaccustomed to not being the centre of attention. You gain the Talented (Deceive) Talent and a -10 to all Concealment and Move Silent tests.",
+     "7-8",
+     "Your health has been affected by an ancient genetic defect, but the Sister Famulous nevertheless prepared you for your destiny. Lose 1 wound and -5 Toughness but begin play with Forbidden Lore (Daemonology, Heresy, Inquisition or Psykers).",
+     "9-0",
+     "You are astonishingly comely externally but at the cost of hidden imperfections. Increase your Fellowship and Corruption points by 1d10 (roll only once and apply the result to both)."
+    ]
+   }
+  ]
+ },
+ {
   "name": "Feral World",
   "entries": [
    {
@@ -382,6 +479,24 @@
     "changes": "replaces the Home World Bonus.",
     "bonus": "Manners are All",
     "end": "against that character."
+   },
+   {
+    "name": "Dusk",
+    "book": "dh1-the-inquisitor-s-handbook",
+    "first": 23,
+    "last": 23,
+    "start": "Dusk (Feral World)",
+    "changes": "replaces Iron Stomach and Rite of Passage.",
+    "traits": [
+     "Dusk Native Skills",
+     "Bad Blood",
+     "Dark Tales",
+     "Little Left to Fear"
+    ],
+    "about": {
+     "": "",
+     "Dusk Born PCs": "Characters"
+    }
    }
   ]
  },
@@ -545,6 +660,112 @@
     "stop": "highborn",
     "typed": {
      "Random home world": "16–33 on d100 (p. 32)."
+    }
+   },
+   {
+    "book": "dh1-the-inquisitor-s-handbook",
+    "first": 10,
+    "last": 12,
+    "start": "Forge Worlds",
+    "rule_heads": {
+     "Starting skills": "Forge World Skills",
+     "Starting wounds": "Starting Wounds",
+     "Fate points": "Fate Points"
+    },
+    "traits": [
+     "Fit For Purpose",
+     "Stranger to the Cult",
+     "Credo Omnissiah"
+    ],
+    "typed": {
+     "Characteristics": "Weapon Skill 2d10+15, Intelligence 2d10+25, all others 2d10+20 (p. 21).",
+     "Random home world": "66–75 on d100 (p. 9).",
+     "Random career (d100)": "see the table (p. 21)."
+    },
+    "grid": [
+     [
+      "Adept",
+      "Assassin",
+      "Guardsman",
+      "Scum",
+      "Tech-Priest"
+     ],
+     [
+      "01–25",
+      "26–35",
+      "36–60",
+      "61–70",
+      "71–00"
+     ]
+    ],
+    "careers": [
+     "Adept",
+     "Assassin",
+     "Guardsman",
+     "Scum",
+     "Tech-Priest"
+    ],
+    "career_heads": {
+     "Adept": "Forge World Adepts",
+     "Assassin": "Forge World Assassins",
+     "Guardsman": "Forge World Guardsmen",
+     "Scum": "Forge World Scum",
+     "Tech-Priest": "Forge World Tech-Priests"
+    },
+    "careers_head": "Careers",
+    "about": [
+     "Life on a Forge World"
+    ],
+    "characters": "Forge Born PCs",
+    "tables": [
+     {
+      "title": "Point of Origin (Table 1–2)",
+      "intro": "The Past—Point of Origin",
+      "head": [
+       "Roll (d100)",
+       "Result"
+      ],
+      "rows": [
+       [
+        "01–30",
+        "**Greater Forge World:** Your character was raised in the shadows of one of the vast and powerful greater forges, such as the Lathe worlds of Calixis. You have felt the earth shake with the footfalls of Titans and basked in the fire-glow of kilometre-wide molten metal crucibles. Few spectacles impress you and the superiority of the Machine God is as evident in your mind as it is absolute."
+       ],
+       [
+        "31–47",
+        "**Minor Forge World:** You were born and trained on a minor forge world, either one yet to gain its majority or one where conditions were either particularly adverse or threatened. Hard experience has taught you the value of duty, unity and obedience and that the work of many is far harder to destroy than the work of one."
+       ],
+       [
+        "48–61",
+        "**Orbital:** You hail from one of the Mechanicus’s city-sized orbital stations and are accustomed to the miracles of contragravity, power fields and the mysteries of circuit and plasma. Each orbital serves a specialised task such as weaponsmithing or crystal promulgation, and you value purity of purpose and mastery of skill above all else."
+       ],
+       [
+        "62–74",
+        "**Demesne:** A child of one of the Mechanicus’s dominion worlds, you were singled-out and selected from your people at an early age for your potential and launched upon the path the Omnissiah has chosen for you. You have faith in your destiny and ability to overcome whatever is set against you; the weak perish and the superior survive."
+       ],
+       [
+        "75–89",
+        "**Research Outpost:** You spent your formative years serving on an isolated outpost scattered amongst the cold and unforgiving stars. You value single-minded pursuit of a goal above other considerations and you see dependence on the company of others as a weakness."
+       ],
+       [
+        "90–00",
+        "**Explorator Fleet:** Assigned at a young age to the forces of an Explorator Magos, you have travelled to distant and unknown stars and set foot upon worlds aeons dead. You have seen wonders and horrors few even suspect exist. Your encounters have left you craving always to know more, witness more and rip open the galaxy’s secrets, one xenos body at a time if need be."
+       ]
+      ]
+     }
+    ],
+    "summary": {
+     "Characteristics": "–5 Weapon Skill, +5 Intelligence (against the usual 2d10+20); +3 to one by career",
+     "Skills": "Common Lore (Tech) (Int) and Common Lore (Machine Cult) (Int) as Basic Skills",
+     "Starting wounds": "1d5+7",
+     "Fate points": "1–3",
+     "Traits": "Fit For Purpose, Stranger to the Cult, Credo Omnissiah"
+    },
+    "stop": "Mind Cleansed",
+    "move": {
+     "involving knowledge of the Imperial Creed": "Stranger to the Cult"
+    },
+    "fix": {
+     "Table 1-2: Point of Origin": "Table 1–2 (Point of Origin)"
     }
    }
   ],
@@ -1156,6 +1377,42 @@
      "With religion, superstition": "Life on an Imperial World"
     }
    }
+  ],
+  "local": [
+   {
+    "name": "Maccabeus Quintus",
+    "book": "dh1-the-inquisitor-s-handbook",
+    "first": 25,
+    "last": 25,
+    "start": "Maccabeus Quintus (Imperial World)",
+    "changes": "replaces Superior Origins.",
+    "traits": [
+     "Barren World",
+     "Beloved of the God-Emperor"
+    ],
+    "about": {
+     "": "",
+     "Maccabian PCs": "Characters"
+    },
+    "stop": "Sinophia (Imperial World)"
+   },
+   {
+    "name": "Sinophia",
+    "book": "dh1-the-inquisitor-s-handbook",
+    "first": 25,
+    "last": 26,
+    "start": "Sinophia (Imperial World)",
+    "changes": "replaces Blessed Ignorance, Hagiography and Superior Origins.",
+    "traits": [
+     "Blighted Origins",
+     "Decayed Society"
+    ],
+    "about": {
+     "": "",
+     "Sinophian PCs": "Characters"
+    },
+    "stop": "Volg Hive–Fenksworld (Hive World)"
+   }
   ]
  },
  {
@@ -1193,6 +1450,168 @@
   ]
  },
  {
+  "name": "Mind Cleansed",
+  "entries": [
+   {
+    "book": "dh1-the-inquisitor-s-handbook",
+    "first": 12,
+    "last": 15,
+    "start": "Mind Cleansed",
+    "rule_heads": {
+     "Starting wounds": "Starting Wounds",
+     "Fate points": "Starting Fate Points"
+    },
+    "traits": [
+     "Engram Implantation",
+     "Failsafe Control",
+     "Imperial Conditioning",
+     "Through A Mirror Darkly"
+    ],
+    "typed": {
+     "Characteristics": "Willpower 2d10+25, Fellowship 2d10+15, all others 2d10+20 (p. 21).",
+     "Random home world": "96–00 on d100 (p. 9).",
+     "Random career (d100)": "see the table (p. 21)."
+    },
+    "grid": [
+     [
+      "Arbitrator",
+      "Assassin",
+      "Cleric",
+      "Guardsman",
+      "Imperial Psyker",
+      "Tech-Priest"
+     ],
+     [
+      "01–15",
+      "16–50",
+      "51–60",
+      "61–80",
+      "81–90",
+      "91–00"
+     ]
+    ],
+    "careers": [
+     "Arbitrator",
+     "Assassin",
+     "Cleric",
+     "Guardsman",
+     "Imperial Psyker",
+     "Tech-Priest"
+    ],
+    "career_heads": {
+     "Arbitrator": "Cleansed Arbitrators",
+     "Assassin": "Cleansed Assassins",
+     "Cleric": "Cleansed Clerics",
+     "Guardsman": "Cleansed Guardsman",
+     "Imperial Psyker": "Cleansed Psykers",
+     "Tech-Priest": "Cleansed Tech-Priests"
+    },
+    "careers_head": "Careers",
+    "about": [],
+    "characters": "Mind Cleansed PCs",
+    "tables": [
+     {
+      "title": "Shards of Memory (Table 1–3)",
+      "intro": "Shards of Memory",
+      "head": [
+       "Roll (d100)",
+       "Result"
+      ],
+      "rows": [
+       [
+        "01–22",
+        "**The Shattered Mirror:** Sensations fill your mind—a vision of a partner and a child, a snatch of a melody, the smell of food cooking, a house, sudden barbs of emotion that flee before they can be grasped. Are they your lost family or maybe your victims?"
+       ],
+       [
+        "23–34",
+        "**The Cold Grave:** Stillness, silence, smothering darkness and utter cold. Cold enough to freeze the soul and burn the mind. Death—you’re sure it was; death had claimed you till they brought you back and it waits for you every waking moment, lurking just at the edge of sight, waiting to claim you again."
+       ],
+       [
+        "35–40",
+        "**The Night of the Daemon:** The fire and shadow, the vast terrifying shape of that terrible horned thing looming at the heart of the dark storm, laughing and calling a name you can’t quite make out— your true name? Only the Daemon knows."
+       ],
+       [
+        "41–52",
+        "**The Sole Survivor:** The steel walls are stained with blood, the blood of your friends and comrades. You can hear their screams still as if they were frozen in the air. You wander long corridors empty but for the memory of death, alone, the last survivor envying the dead."
+       ],
+       [
+        "53–61",
+        "**The Dark Altar:** The ceremony has begun and the awful chanting from robed figures erodes your mind as they move in spirals of night around the dark altar. Your cause is just and your faith unshakable, but you know that however many of the heretics you kill, the terrible chanting burning in your brain won’t stop; won’t ever stop…"
+       ],
+       [
+        "62–71",
+        "**The Throne of Blood:** You stand triumphant, your followers’ heads bow as you pass, their life and death yours to command, yours by right. Then abruptly all is chaos and ruin, fire and blood. You are shackled and broken, dark figures drag you away, but that sweet taste of powers lingers a moment yet."
+       ],
+       [
+        "72–80",
+        "**The Nightmare Forest:** You are lost and terrified in the alien landscape. Trees of black glass sing with unnatural voices as the blood-hot wind stirs them. You stumble aimlessly and panicked through the bloated corpse-white loam—it follows you, stalking you. You keep catching glimpses of its foul bulk floating between the jagged black trees, it is working its way closer, slowly moving in and when you see it, you know you will simply go mad."
+       ],
+       [
+        "81–95",
+        "**The Malfian Candidate:** You look down on the opulent assembly from on high; lords and ladies, adepts and priests, glittering with wealth and satiated with power. The greatest among them steps forward and the fawning worthies part as he glides by in stately progress. You raise the weapon to your shoulder and centre the optic sight on his patrician countenance and your finger tightens on the trigger."
+       ],
+       [
+        "96–00",
+        "**The Repairer of Reputations:** You sit begging the strange man in his dim parlour. Only he can help, you plead. It’s gone too far, you can’t stop it, you’re a heartbeat from discovery and if they find you, you’ll lose everything. The kindly old man, with eyes like dead stars, smiles slyly as you plead on your knees before him, and the shadows cast by the burning coals behind him are not of a man at all."
+       ]
+      ]
+     }
+    ],
+    "summary": {
+     "Characteristics": "+5 Willpower, –5 Fellowship (against the usual 2d10+20)",
+     "Skills": "Deceive (Fel) and Intimidate (S)",
+     "Starting wounds": "1d5+8",
+     "Fate points": "2–4",
+     "Traits": "Engram Implantation, Failsafe Control, Imperial Conditioning, Through A Mirror Darkly"
+    },
+    "move": {
+     "them from turning on their masters": "Failsafe Control"
+    },
+    "fix": {
+     "a house filled with 11": "a house filled with",
+     "Table 1-3: Shards of Memory": "Table 1–3 (Shards of Memory)"
+    },
+    "skip": [
+     "Table 1–3: Shards of Memory",
+     "Roll Result",
+     "(d100)",
+     "01–22 The Shattered Mirror: Sensations fill your mind—a vision of a partner and a child, a snatch of a",
+     "melody, the smell of food cooking, a house, sudden barbs of emotion that flee before they can be",
+     "grasped. Are they your lost family or maybe your victims?",
+     "23–34 The Cold Grave: Stillness, silence, smothering darkness and utter cold. Cold enough to freeze the soul",
+     "and burn the mind. Death—you’re sure it was; death had claimed you till they brought you back and it",
+     "waits for you every waking moment, lurking just at the edge of sight, waiting to claim you again.",
+     "35–40 The Night of the Daemon: The fire and shadow, the vast terrifying shape of that terrible horned",
+     "thing looming at the heart of the dark storm, laughing and calling a name you can’t quite make out—",
+     "your true name? Only the Daemon knows.",
+     "41–52 The Sole Survivor: The steel walls are stained with blood, the blood of your friends and comrades.",
+     "You can hear their screams still as if they were frozen in the air. You wander long corridors empty but",
+     "for the memory of death, alone, the last survivor envying the dead.",
+     "53–61 The Dark Altar: The ceremony has begun and the awful chanting from robed figures erodes your mind",
+     "as they move in spirals of night around the dark altar. Your cause is just and your faith unshakable, but",
+     "you know that however many of the heretics you kill, the terrible chanting burning in your brain won’t",
+     "stop; won’t ever stop…",
+     "62–71 The Throne of Blood: You stand triumphant, your followers’ heads bow as you pass, their life and",
+     "death yours to command, yours by right. Then abruptly all is chaos and ruin, fire and blood. You are",
+     "shackled and broken, dark figures drag you away, but that sweet taste of powers lingers a moment yet.",
+     "72–80 The Nightmare Forest: You are lost and terrified in the alien landscape. Trees of black glass sing with",
+     "unnatural voices as the blood-hot wind stirs them. You stumble aimlessly and panicked through the",
+     "bloated corpse-white loam—it follows you, stalking you. You keep catching glimpses of its foul bulk",
+     "floating between the jagged black trees, it is working its way closer, slowly moving in and when you",
+     "see it, you know you will simply go mad.",
+     "81–95 The Malfian Candidate: You look down on the opulent assembly from on high; lords and ladies, adepts",
+     "and priests, glittering with wealth and satiated with power. The greatest among them steps forward and",
+     "the fawning worthies part as he glides by in stately progress. You raise the weapon to your shoulder and",
+     "centre the optic sight on his patrician countenance and your finger tightens on the trigger.",
+     "96–00 The Repairer of Reputations: You sit begging the strange man in his dim parlour. Only he can help,",
+     "you plead. It’s gone too far, you can’t stop it, you’re a heartbeat from discovery and if they find you,",
+     "you’ll lose everything. The kindly old man, with eyes like dead stars, smiles slyly as you plead on your",
+     "knees before him, and the shadows cast by the burning coals behind him are not of a man at all."
+    ]
+   }
+  ]
+ },
+ {
   "name": "Mining Colony",
   "entries": [
    {
@@ -1220,6 +1639,55 @@
      "Skills": "Awareness, Common Lore (Tech), Linguistics (Low Gothic), and Tech-Use"
     },
     "rules": ""
+   }
+  ]
+ },
+ {
+  "name": "Monastic Upbringing",
+  "entries": [
+   {
+    "book": "dh1-blood-of-martyrs",
+    "first": 55,
+    "last": 55,
+    "start": "Monastic Upbringing",
+    "rule_heads": {},
+    "traits": [
+     "Know your Place",
+     "sign of the aquila"
+    ],
+    "typed": {
+     "Template": "use the Dark Heresy [Imperial World](imperial-world.md) rules, without the Hagiography trait and with the traits below.",
+     "Characteristics": "as an Imperial World character: all 2d10+20 (p. 49).",
+     "Random home world": "90–94 on d100 (p. 49).",
+     "Random career (d100)": "see the table (p. 50)."
+    },
+    "grid": [
+     [
+      "Adept",
+      "Assassin",
+      "Adepta Sororitas",
+      "Cleric",
+      "Guardsman",
+      "Scum"
+     ],
+     [
+      "01–25",
+      "26–50",
+      "51–60",
+      "61–85",
+      "86–95",
+      "91–00"
+     ]
+    ],
+    "about": [],
+    "characters": "MONAstIc UPBRINGING cHARActERs",
+    "summary": {
+     "Characteristics": "as Imperial World",
+     "Traits": "Know your Place, Sign of the Aquila (Hagiography is removed)"
+    },
+    "names": {
+     "sign of the aquila": "Sign of the Aquila"
+    }
    }
   ]
  },
@@ -1252,11 +1720,141 @@
      "Skills": "Literacy (Int), Speak Language (High Gothic) (Int), and Speak Language (Low Gothic) (Int) as untrained Basic Skills"
     },
     "rules": "Noble born Characters"
+   },
+   {
+    "book": "dh1-the-inquisitor-s-handbook",
+    "first": 16,
+    "last": 18,
+    "start": "Noble Born",
+    "rule_heads": {
+     "Starting skills": "Noble Born Skills",
+     "Starting wounds": "Starting Wounds",
+     "Fate points": "Fate Points"
+    },
+    "traits": [
+     "Etiquette",
+     "Supremely Connected",
+     "Vendetta",
+     "Wealth"
+    ],
+    "typed": {
+     "Characteristics": "Willpower 2d10+15, Fellowship 2d10+25, all others 2d10+20 (p. 21).",
+     "Random home world": "86–95 on d100 (p. 9).",
+     "Random career (d100)": "see the table (p. 21)."
+    },
+    "grid": [
+     [
+      "Adept",
+      "Arbitrator",
+      "Assassin",
+      "Cleric",
+      "Guardsman",
+      "Imperial Psyker",
+      "Scum"
+     ],
+     [
+      "01–18",
+      "19–30",
+      "31–40",
+      "41–56",
+      "57–75",
+      "76–85",
+      "86–00"
+     ]
+    ],
+    "careers": [
+     "Adept",
+     "Arbitrator",
+     "Assassin",
+     "Cleric",
+     "Guardsman",
+     "Scum"
+    ],
+    "career_heads": {
+     "Adept": "Noble Born Adepts",
+     "Arbitrator": "Noble Born Arbitrator",
+     "Assassin": "Noble Born Assassins",
+     "Cleric": "Noble Born Clerics",
+     "Guardsman": "Noble Born Guardsmen",
+     "Scum": "Noble Born Scum"
+    },
+    "careers_head": "Careers",
+    "about": [],
+    "characters": "Noble Born PCs",
+    "tables": [
+     {
+      "title": "Lineage of Renown (Table 1–4)",
+      "intro": "The Past—Lineage of Renown",
+      "head": [
+       "Roll (d100)",
+       "Result"
+      ],
+      "rows": [
+       [
+        "01–15",
+        "**Merchant Magnates:** Your family controls vast trading operations throughout the sector and beyond. The accumulation of wealth and power through trade requires all scions of the house to have a quick head for business or find themselves marginalised."
+       ],
+       [
+        "16–30",
+        "**Family Militant:** Your house was built by the blood of your forebears who were the heroes of past wars. The family has strong ties with the military wings of the Imperium, and its traditions are bound to those of warrior honour and glory."
+       ],
+       [
+        "31–45",
+        "**Commanders of Mankind:** Your family is among the hereditary rulers of your world. Your house is among the finest, most powerful and trusted of all noble families, but with enemies to match."
+       ],
+       [
+        "46–60",
+        "**Provender of the Imperium:** Your house is built on vast holdings which produce the raw materials on which the Imperium depends, be it ore or grain, though you yourself are far removed from such dirty work."
+       ],
+       [
+        "61–75",
+        "**House of the Iron Spires:** You come from one of the high noble houses of a hive world. The fortunes of your house are built on the labour of the multitudes that toil far beneath your family’s spire-top manses."
+       ],
+       [
+        "76–85",
+        "**The Blood of Greatness:** One of your ancestors was a legendary figure in the Imperium. His or her deeds built your house in a single lifetime and it has endured on their labour and renown ever since."
+       ],
+       [
+        "86–95",
+        "**Rogue’s Fortune:** Your family possesses an ancient Rogue Trader charter and their fortunes have been forged by boldness and daring in the darkness between distant stars. Although accepted by your noble peers, they might consider your clan eccentric or dangerous, and not without reason."
+       ],
+       [
+        "96–00",
+        "**Shadowed Blood:** Your family are not what they seem. Some past disgrace, disaster or dishonour haunts the name of your house, and your family possesses but a shadow of its past glories. Your mansions are all but dusty ruins and your name whispered fearfully by those you command."
+       ]
+      ]
+     }
+    ],
+    "summary": {
+     "Characteristics": "–5 Willpower, +5 Fellowship (against the usual 2d10+20)",
+     "Skills": "Literacy (Int), Speak Language (High Gothic) (Int), and Speak Language (Low Gothic) (Int)",
+     "Starting wounds": "1d5+8",
+     "Fate points": "1–3",
+     "Traits": "Etiquette, Supremely Connected, Vendetta, Wealth"
+    }
    }
   ],
   "see": [
    "Highborn",
    "Child of Dynasty"
+  ],
+  "local": [
+   {
+    "name": "The Tainted Blood of Malfi",
+    "book": "dh1-the-radical-s-handbook",
+    "first": 35,
+    "last": 35,
+    "start": "The Tainted Blood of Malfi (Noble Born)",
+    "changes": "replaces Etiquette.",
+    "traits": [
+     "Fiendish Mind",
+     "Monstrous Lineage"
+    ],
+    "about": {
+     "": "",
+     "Tainted Blood PCs": "Characters"
+    }
+   }
   ]
  },
  {
@@ -1289,6 +1887,75 @@
      "Skills": "Survival and Intimidate"
     },
     "rules": ""
+   },
+   {
+    "book": "dh1-humanity-s-shield-5-6-17",
+    "first": 24,
+    "last": 24,
+    "shared": [
+     23
+    ],
+    "as_heads": {
+     "All characters must": "unused",
+     "Non-Imperial": "Non-Imperial",
+     "Not Quite Human": "Not Quite Human",
+     "New Homeworld Option: Ogryn": "Background",
+     "Starting Attributes": "numbers",
+     "Claustrophobic": "Claustrophobic",
+     "Clumsy": "Clumsy"
+    },
+    "traits": [
+     "Non-Imperial",
+     "Not Quite Human",
+     "Claustrophobic",
+     "Clumsy"
+    ],
+    "typed": {
+     "Starting skills": "Intimidate or Survival",
+     "Starting talents": "Exotic Weapon Training (Ogryn Ripper Gun)",
+     "Starting traits": "Auto-Stabilised, Claustrophobic, Clumsy, Non-Imperial, Not Quite Human, Size (Hulking), Sturdy, Unnatural Strength (x2), Unnatural Toughness (x2)",
+     "Starting gear": "Ogryn Ripper Gun (Replaces normal starting weapons)",
+     "Starting wounds": "1d5+10",
+     "Fate points": "roll 1d10: 1–4 gives 1, 5–10 gives 2",
+     "Characteristics": "starting attributes as in the table."
+    },
+    "grid": [
+     [
+      "Weapon Skill",
+      "Ballistic Skill",
+      "Strength",
+      "Toughness",
+      "Agility",
+      "Intelligence",
+      "Perception",
+      "Willpower",
+      "Fellowship"
+     ],
+     [
+      "20",
+      "20",
+      "25",
+      "25",
+      "10",
+      "10",
+      "10",
+      "15",
+      "10"
+     ]
+    ],
+    "about": [
+     "Background"
+    ],
+    "summary": {
+     "Characteristics": "see the table",
+     "Starting wounds": "1d5+10",
+     "Fate points": "1–2",
+     "Skills": "Intimidate or Survival",
+     "Traits": "Auto-Stabilised, Claustrophobic, Clumsy, Non-Imperial, Not Quite Human, Size (Hulking), Sturdy, Unnatural Strength (x2), Unnatural Toughness (x2)"
+    },
+    "fix": {
+     "New Homeworld Option: Ogryn ": ""
+    }
    }
   ]
  },
@@ -1502,6 +2169,68 @@
      "Skills": "Awareness or Stealth, Deceive, Linguistics (Low Gothic), and Trade (Cook)"
     },
     "rules": ""
+   },
+   {
+    "book": "dh1-humanity-s-shield-5-6-17",
+    "first": 25,
+    "last": 25,
+    "shared": [
+     23
+    ],
+    "as_heads": {
+     "All characters must": "unused",
+     "Non-Imperial": "Non-Imperial",
+     "Not Quite Human": "Not Quite Human",
+     "New Homeworld Option: Ratlings": "Background",
+     "Starting Attributes": "numbers"
+    },
+    "traits": [
+     "Non-Imperial",
+     "Not Quite Human"
+    ],
+    "typed": {
+     "Starting skills": "Concealment, Silent Move, Trade (Cook)",
+     "Starting talents": "Heightened Senses (Hearing, Sight)",
+     "Starting traits": "Non-Imperial, Not Quite Human, Size (Scrawny)",
+     "Starting gear": "Long Las, Mono-Knife (Replaces Starting Weapons granted by class.)",
+     "Starting wounds": "1d5+6",
+     "Fate points": "roll 1d10: 1–4 gives 1, 5–8 gives 2 (the book gives nothing for 9–10)",
+     "Characteristics": "starting attributes as in the table."
+    },
+    "grid": [
+     [
+      "Weapon Skill",
+      "Ballistic Skill",
+      "Strength",
+      "Toughness",
+      "Agility",
+      "Intelligence",
+      "Perception",
+      "Willpower",
+      "Fellowship"
+     ],
+     [
+      "20",
+      "20",
+      "20",
+      "10",
+      "20",
+      "20",
+      "25",
+      "20",
+      "25"
+     ]
+    ],
+    "about": [
+     "Background"
+    ],
+    "summary": {
+     "Characteristics": "see the table",
+     "Starting wounds": "1d5+6",
+     "Fate points": "1–2",
+     "Skills": "Concealment, Silent Move, Trade (Cook)",
+     "Traits": "Non-Imperial, Not Quite Human, Size (Scrawny)"
+    }
    }
   ]
  },
@@ -1556,6 +2285,131 @@
      "Skills": "Common Lore (Imperial Guard), Common Lore (Imperium), Common Lore (War), and Linguistics (High Gothic, Low Gothic)"
     },
     "rules": ""
+   },
+   {
+    "book": "dh1-the-inquisitor-s-handbook",
+    "first": 19,
+    "last": 21,
+    "start": "Schola Progenium",
+    "rule_heads": {
+     "Starting skills": "Schola Progenium Skills",
+     "Starting wounds": "Starting Wounds",
+     "Fate points": "Fate Points"
+    },
+    "traits": [
+     "Schola Education",
+     "Skill at Arms",
+     "Sheltered Upbringing",
+     "Tempered Will"
+    ],
+    "typed": {
+     "Characteristics": "all 2d10+20 (p. 21).",
+     "Random home world": "76–85 on d100 (p. 9).",
+     "Random career (d100)": "see the table (p. 21)."
+    },
+    "grid": [
+     [
+      "Adept",
+      "Arbitrator",
+      "Cleric",
+      "Guardsman",
+      "Adepta Sororitas"
+     ],
+     [
+      "01–20",
+      "21–40",
+      "41–60",
+      "61–80",
+      "81–00"
+     ]
+    ],
+    "careers": [
+     "Adept",
+     "Arbitrator",
+     "Cleric",
+     "Guardsman",
+     "Adepta Sororitas"
+    ],
+    "career_heads": {
+     "Adept": "Schola Progenium Adepts",
+     "Arbitrator": "Schola Progenium Arbitrators",
+     "Cleric": "Schola Progenium Clerics",
+     "Guardsman": "Schola Progenium Guardsmen",
+     "Adepta Sororitas": "Schola Progenium Sororitas"
+    },
+    "careers_head": "Careers",
+    "about": [],
+    "characters": "Schola Progenium PCs",
+    "tables": [
+     {
+      "title": "Family’s Fate (Table 1–5)",
+      "intro": "The Past: Orphan",
+      "head": [
+       "Roll (d100)",
+       "Result"
+      ],
+      "rows": [
+       [
+        "01–25",
+        "**Warrior Martyr:** Your parents were members of the Imperial Guard and perished at the hands of the enemies of mankind."
+       ],
+       [
+        "26–45",
+        "**Slaughtered by Rebels:** Your parents were Imperial loyalists caught in a rebellion that brutally claimed their lives."
+       ],
+       [
+        "46–65",
+        "**Distant Outpost:** Your parents were posted to a distant and lonely outpost, so remote communication could never again be made in your life time."
+       ],
+       [
+        "66–75",
+        "**Lost to the Void:** Your parents were devoted servants of the Adeptus Terra and disappeared along with the ship they travelled on."
+       ],
+       [
+        "76–85",
+        "**Without a Trace:** There are no records of what happened to your parents, though you know who they were; at some point, they simply vanished from all records."
+       ],
+       [
+        "86–95",
+        "**Never to Return:** Your parents were attached to an Imperial crusade or Rogue Trader expedition that ventured far beyond Imperial space and has never returned."
+       ],
+       [
+        "96–00",
+        "**Not Spoken Of:** No one will talk of your parents or your family. You have no idea how they died or who they were; all enquires about them are met with stony silence."
+       ]
+      ]
+     }
+    ],
+    "summary": {
+     "Characteristics": "none (the usual 2d10+20)",
+     "Skills": "Literacy (Int), Speak Language (High Gothic) (Int), and Speak Language (Low Gothic) (Int)",
+     "Starting wounds": "1d5+8",
+     "Fate points": "1–3",
+     "Traits": "Schola Education, Skill at Arms, Sheltered Upbringing, Tempered Will"
+    },
+    "stop": "Generating Characteristics O"
+   }
+  ],
+  "local": [
+   {
+    "name": "Blighted Schola",
+    "book": "dh1-the-radical-s-handbook",
+    "first": 29,
+    "last": 30,
+    "start": "Blighted Schola (Schola Progenium)",
+    "changes": "replaces Schola Education and Sheltered Upbringing.",
+    "traits": [
+     "Tutored in the Profane",
+     "Conditioned Mind"
+    ],
+    "about": {
+     "": "",
+     "The Excommunication of the Golgenna Coven": "The Excommunication of the Golgenna Coven",
+     "Blighted Schola PCs": "Characters"
+    },
+    "move": {
+     "not for the nature of their": ""
+    }
    }
   ]
  },
@@ -1600,6 +2454,60 @@
     "typed": {
      "Random home world": "70–85 on d100 (p. 32)."
     }
+   },
+   {
+    "book": "dh1-blood-of-martyrs",
+    "first": 51,
+    "last": 52,
+    "start": "Shrine Worlds",
+    "rule_heads": {
+     "Starting skills": "shrine Worlder skills",
+     "Starting wounds": "Starting Wounds",
+     "Fate points": "Fate Points"
+    },
+    "traits": [
+     "Fear the Unhallowed",
+     "The Power of Hate",
+     "Supplicant"
+    ],
+    "typed": {
+     "Characteristics": "Intelligence and Perception 2d10+15, Willpower and Fellowship 2d10+25, all others 2d10+20 (p. 50).",
+     "Random home world": "66–74 on d100 (p. 49).",
+     "Random career (d100)": "see the table (p. 50)."
+    },
+    "grid": [
+     [
+      "Adept",
+      "Arbitrator",
+      "Assassin",
+      "Adepta Sororitas",
+      "Cleric",
+      "Guardsman"
+     ],
+     [
+      "01–10",
+      "11–18",
+      "19–30",
+      "31–55",
+      "56–80",
+      "81–00"
+     ]
+    ],
+    "about": [
+     "VENERIs (IMPERIAL sHRINE WORLD)"
+    ],
+    "characters": "sHRINE WORLD cHARActERs",
+    "summary": {
+     "Characteristics": "–5 Intelligence, –5 Perception, +5 Willpower, +5 Fellowship (against the usual 2d10+20)",
+     "Starting wounds": "1d5+8",
+     "Fate points": "1–3",
+     "Skills": "Common Lore (Imperial Creed) (Int)",
+     "Traits": "Fear the Unhallowed, The Power of Hate, Supplicant"
+    },
+    "stop": "Famulous Protégé",
+    "names": {
+     "VENERIs (IMPERIAL sHRINE WORLD)": "Veneris (Imperial Shrine World)"
+    }
    }
   ],
   "local": [
@@ -1622,6 +2530,83 @@
     "changes": "replaces the Home World Bonus.",
     "bonus": "The Dead are Watchful",
     "end": "exceed his Fate threshold)."
+   }
+  ],
+  "see": [
+   "Monastic Upbringing",
+   "Famulous Protégé"
+  ]
+ },
+ {
+  "name": "Squat",
+  "entries": [
+   {
+    "book": "dh1-humanity-s-shield-5-6-17",
+    "first": 26,
+    "last": 26,
+    "shared": [
+     23
+    ],
+    "as_heads": {
+     "All characters must": "unused",
+     "Non-Imperial": "Non-Imperial",
+     "Not Quite Human": "Not Quite Human",
+     "New Homeworld Option: Squat": "Background",
+     "Starting Attributes": "numbers"
+    },
+    "traits": [
+     "Non-Imperial",
+     "Not Quite Human"
+    ],
+    "typed": {
+     "Starting skills": "Common Lore (Tech), Forbidden Lore (Archeotech), Tech-Use",
+     "Starting traits": "Non-Imperial, Not Quite Human, Sturdy",
+     "Starting wounds": "1d5+8",
+     "Fate points": "roll 1d10: 1–4 gives 1, 5–10 gives 2",
+     "Characteristics": "starting attributes as in the table."
+    },
+    "grid": [
+     [
+      "Weapon Skill",
+      "Ballistic Skill",
+      "Strength",
+      "Toughness",
+      "Agility",
+      "Intelligence",
+      "Perception",
+      "Willpower",
+      "Fellowship"
+     ],
+     [
+      "20",
+      "20",
+      "20",
+      "25",
+      "15",
+      "25",
+      "15",
+      "20",
+      "20"
+     ]
+    ],
+    "about": [
+     "Background"
+    ],
+    "summary": {
+     "Characteristics": "see the table",
+     "Starting wounds": "1d5+8",
+     "Fate points": "1–2",
+     "Skills": "Common Lore (Tech), Forbidden Lore (Archeotech), Tech-Use",
+     "Traits": "Non-Imperial, Not Quite Human, Sturdy"
+    },
+    "fix": {
+     "New Homeworld Option: Squat ": "",
+     "Book XVI The Squats (": "— Attributed to Leman Russ, Primarch of the Space Wolves Legion, Meditations on Imperial Command, Book XVI\n\nThe Squats ("
+    },
+    "skip": [
+     "— Attributed to Leman Russ, Primarch of the Space",
+     "Wolves Legion, Meditations"
+    ]
    }
   ]
  },
@@ -1801,6 +2786,46 @@
     "changes": "replaces the Home World Bonus.",
     "bonus": "Master of the Drunnels",
     "end": "of the Commerce skill."
+   },
+   {
+    "name": "Battlefleet Calixis",
+    "book": "dh1-the-inquisitor-s-handbook",
+    "first": 22,
+    "last": 22,
+    "start": "Battlefleet Calixis (Void Born)",
+    "changes": "replaces Charmed and Ill-Omened.",
+    "traits": [
+     "Naval Lineage Skills",
+     "Close-Quarter Fighter",
+     "Officer on Deck"
+    ],
+    "about": {
+     "": "",
+     "Battlefleet Calixis PCs": "Characters"
+    }
+   },
+   {
+    "name": "Darkholder",
+    "book": "dh1-the-radical-s-handbook",
+    "first": 31,
+    "last": 32,
+    "start": "Darkholder (Void Born)",
+    "changes": "replaces Charmed.",
+    "traits": [
+     "Darkholder Skills",
+     "Ghillam Blood",
+     "Cold-Souled and Hungry"
+    ],
+    "about": {
+     "": "",
+     "The Bountiful Beast": "The Bountiful Beast",
+     "Darkholder PCs": "Characters"
+    },
+    "stop": "Hive Mutant (Hive World)",
+    "move": {
+     "often lost on those": "",
+     "Livestock and Victual": "The Bountiful Beast"
+    }
    }
   ],
   "see": [

@@ -1,0 +1,288 @@
+{
+ "_comment": "From the text layer: Core p14, Inquisitor's Handbook p9, Blood of Martyrs p49. Read from the page image: Blood of Martyrs p50 (Table 2-2).",
+ "sources": [
+  "dh1/dh1-core-rulebook p14",
+  "dh1/dh1-the-inquisitor-s-handbook p9",
+  "dh1/dh1-blood-of-martyrs p49",
+  "dh1/dh1-blood-of-martyrs p50"
+ ],
+ "tables": [
+  {
+   "title": "Core Rulebook",
+   "head": [
+    "Home world",
+    "d100"
+   ],
+   "rows": [
+    [
+     "Feral World",
+     "01–20"
+    ],
+    [
+     "Hive World",
+     "21–45"
+    ],
+    [
+     "Imperial World",
+     "46–90"
+    ],
+    [
+     "Void Born",
+     "91–00"
+    ]
+   ],
+   "book": "dh1-core-rulebook",
+   "page": 14
+  },
+  {
+   "title": "The Inquisitor’s Handbook (Table 1–1)",
+   "head": [
+    "Home world",
+    "d100"
+   ],
+   "rows": [
+    [
+     "Feral World",
+     "01–15"
+    ],
+    [
+     "Hive World",
+     "16–35"
+    ],
+    [
+     "Imperial World",
+     "36–55"
+    ],
+    [
+     "Void Born",
+     "56–65"
+    ],
+    [
+     "Forge World",
+     "66–75"
+    ],
+    [
+     "Schola Progenium",
+     "76–85"
+    ],
+    [
+     "Noble Born",
+     "86–95"
+    ],
+    [
+     "Mind Cleansed",
+     "96–00"
+    ]
+   ],
+   "book": "dh1-the-inquisitor-s-handbook",
+   "page": 9
+  },
+  {
+   "title": "Blood of Martyrs (Table 2–1)",
+   "head": [
+    "Home world",
+    "d100"
+   ],
+   "rows": [
+    [
+     "Imperial World",
+     "01–20"
+    ],
+    [
+     "Hive World",
+     "21–35"
+    ],
+    [
+     "Feral World",
+     "36–50"
+    ],
+    [
+     "Schola Progenium",
+     "51–55"
+    ],
+    [
+     "Forge World",
+     "56–65"
+    ],
+    [
+     "Shrine World",
+     "66–74"
+    ],
+    [
+     "Noble Born",
+     "75–80"
+    ],
+    [
+     "Void Born",
+     "81–89"
+    ],
+    [
+     "Monastic Upbringing",
+     "90–94"
+    ],
+    [
+     "Famulous Protégé",
+     "95–97"
+    ],
+    [
+     "Mind Cleansed",
+     "98–00"
+    ]
+   ],
+   "book": "dh1-blood-of-martyrs",
+   "page": 49
+  },
+  {
+   "title": "Career by home world, Blood of Martyrs (Table 2–2)",
+   "head": [
+    "Home world",
+    "Adept",
+    "Arbitrator",
+    "Assassin",
+    "Adepta Sororitas",
+    "Cleric",
+    "Guardsman",
+    "Imperial Psyker",
+    "Scum",
+    "Tech-Priest"
+   ],
+   "rows": [
+    [
+     "Imperial World",
+     "01–11",
+     "12–23",
+     "24–33",
+     "34–42",
+     "43–54",
+     "55–65",
+     "66–77",
+     "78–89",
+     "90–00"
+    ],
+    [
+     "Hive World",
+     "—",
+     "01–17",
+     "18–20",
+     "—",
+     "21–25",
+     "26–35",
+     "36–40",
+     "41–79",
+     "80–00"
+    ],
+    [
+     "Feral World",
+     "—",
+     "—",
+     "01–30",
+     "—",
+     "—",
+     "31–80",
+     "81–90",
+     "91–00",
+     "—"
+    ],
+    [
+     "Void Born",
+     "01–10",
+     "11–20",
+     "21–25",
+     "—",
+     "26–35",
+     "—",
+     "36–75",
+     "76–85",
+     "86–00"
+    ],
+    [
+     "Schola Progenium",
+     "01–20",
+     "21–40",
+     "—",
+     "41–60",
+     "61–80",
+     "81–00",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "Forge World",
+     "01–25",
+     "—",
+     "26–35",
+     "—",
+     "—",
+     "36–60",
+     "—",
+     "61–70",
+     "71–00"
+    ],
+    [
+     "Noble Born",
+     "01–18",
+     "19–30",
+     "31–40",
+     "—",
+     "41–56",
+     "57–75",
+     "76–85",
+     "86–00",
+     "—"
+    ],
+    [
+     "Mind Cleansed",
+     "—",
+     "01–15",
+     "16–50",
+     "—",
+     "51–60",
+     "61–80",
+     "81–90",
+     "—",
+     "91–00"
+    ],
+    [
+     "Shrine World",
+     "01–10",
+     "11–18",
+     "19–30",
+     "31–55",
+     "56–80",
+     "81–00",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "Famulous Protégé",
+     "01–20",
+     "21–32",
+     "—",
+     "—",
+     "33–60",
+     "—",
+     "61–80",
+     "81–00",
+     "—"
+    ],
+    [
+     "Monastic Upbringing",
+     "01–25",
+     "—",
+     "26–50",
+     "51–60",
+     "61–85",
+     "86–95",
+     "—",
+     "91–00",
+     "—"
+    ]
+   ],
+   "note": "Adepta Sororitas (Battle Sister) characters must be female; re-roll if your character is male.",
+   "book": "dh1-blood-of-martyrs",
+   "page": 50
+  }
+ ]
+}

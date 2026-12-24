@@ -4,9 +4,11 @@ slug: shrine-world
 type: home-world
 created: 2026-12-24
 updated: 2026-12-24
-lines: [ow, dh2]
-tags: [home-world, line-ow, line-dh2]
+lines: [dh1, ow, dh2]
+tags: [home-world, line-dh1, line-ow, line-dh2]
 sources:
+  - "dh1/dh1-blood-of-martyrs p51"
+  - "dh1/dh1-blood-of-martyrs p52"
   - "ow/ow-shield-of-humanity p32"
   - "dh2/dh2-core-rulebook p41"
   - "dh2/dh2-core-rulebook p42"
@@ -18,12 +20,71 @@ sources:
 
 ## At a glance
 
-| Source | Page | Characteristics | Starting wounds | Regiment points | Traits | Skills | Fate points | Aptitude |
+| Source | Page | Characteristics | Starting wounds | Fate points | Skills | Traits | Regiment points | Aptitude |
 |---|---|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 32 | +3 to Fellowship, and +3 to Weapon Skill or Willpower | normal | 3 | Fluency, Virtuous Ignorance, The Gift of Hate, Armour of Faith | Common Lore (Ecclesiarchy), Common Lore (Imperial Creed), Linguistics (Low Gothic) | — | — |
-| DH2 Core Rulebook | 41–42 | + Fellowship, + Willpower, – Perception | 7+1d5 | — | Faith in the Creed | — | 3 (Emperor’s Blessing 6+) | Willpower |
+| DH1 Blood of Martyrs | 51–52 | –5 Intelligence, –5 Perception, +5 Willpower, +5 Fellowship (against the usual 2d10+20) | 1d5+8 | 1–3 | Common Lore (Imperial Creed) (Int) | Fear the Unhallowed, The Power of Hate, Supplicant | — | — |
+| OW Shield of Humanity | 32 | +3 to Fellowship, and +3 to Weapon Skill or Willpower | normal | — | Common Lore (Ecclesiarchy), Common Lore (Imperial Creed), Linguistics (Low Gothic) | Fluency, Virtuous Ignorance, The Gift of Hate, Armour of Faith | 3 | — |
+| DH2 Core Rulebook | 41–42 | + Fellowship, + Willpower, – Perception | 7+1d5 | 3 (Emperor’s Blessing 6+) | — | Faith in the Creed | — | Willpower |
 
 Named worlds that change these rules: [Ossuar](#ossuar-dh2), [Thaur](#thaur-dh2).
+
+See also: [Monastic Upbringing](monastic-upbringing.md), [Famulous Protégé](famulous-protege.md).
+
+## Dark Heresy (1st ed.)
+
+### Rules
+
+**Characteristics:** Intelligence and Perception 2d10+15, Willpower and Fellowship 2d10+25, all others 2d10+20 (p. 50).
+
+**Starting skills:** You begin play with Common Lore (Imperial Creed) (Int). You treat Common Lore (Ecclesiarchy) (Int) and Literacy (Int) as Basic Skills.
+
+**Starting wounds:** Shrine World characters start with d5+8 Wounds.
+
+**Fate points:** Roll 1d10 to determine starting Fate Points. On a 1-2, the character begins with 1 Fate Point; on a 3-7, the character begins with 2 Fate Points; on a 8-10 the character begins with 3 Fate Points.
+
+**Random home world:** 66–74 on d100 (p. 49).
+
+**Random career (d100):** see the table (p. 50).
+
+| Adept | Arbitrator | Assassin | Adepta Sororitas | Cleric | Guardsman |
+|---|---|---|---|---|---|
+| 01–10 | 11–18 | 19–30 | 31–55 | 56–80 | 81–00 |
+
+#### Fear the Unhallowed
+
+Such was the strict observance of the Imperial Creed during your youth that you, even now, feel an instinctive and automatic revulsion towards that which is tainted by the wiles of the enemies of mankind. Regardless of your views about Imperial religion, it has marked you with a fundamental if entirely unconscious hatred of the malefic.
+
+**Effect:** Your hatred of the unholy imposes a –10 penalty on Forbidden Lore (Int) Tests.
+
+#### The Power of Hate
+
+Throughout your formative years, you spent much of your time within the halls of grand cathedrals. You may have listened in rapt attention to preachers screaming out their abhorrence of the heretic and now you cannot shake the negative connotations of their sermons even if you wanted to. You may have spent your childhood gazing up at the face of the Emperor, in the form of one of the myriad colossi scattered across your home planet. This experience, has created a powerful impression upon you, forging a personal relationship with the God-Emperor that you have retained your whole life.
+
+**Effect:** The character gains the [Hatred](../talents/hatred.md) (Heretics) Talent or the [Insanely Faithful](../talents/insanely-faithful.md) Talent.
+
+#### Supplicant
+
+Even if you struggle yourself with the inherent contradictions of your faith, or have cast it aside, you cannot bear to hear it criticised by others.
+
+**Effect:** When faced with direct challenges to the underlying tenets of the Imperial faith (whether these take the form of mockery, reasoned debate or gentle criticism) the character reacts violently. He may take a Willpower Test to suppress these violent urges, modified by the provocation and the consequences (set by the GM) of succumbing to his anger.
+
+### Life and background
+
+“So you’ve killed a couple of heretics and now you’re feeling all pleased with yourself, eh? Look at the hills yonder, boy. No, really look at them. That’s right. That there’s a true servant of the God-Emperor… Can’t see anything you’ve done that’s worthy of carving a mountain into your image…”
+
+–Pater Gruddus, Venerisian lay preacher
+
+Shrine Worlds are strongholds of the Adeptus Ministorum, entire planets dedicated to exalting the glory of the God-Emperor. They are mighty engines of faith that pulse with the fervid devotions of supplicants, pilgrims and clergy alike. No two Shrine Worlds are identical: some are near empty deserts dotted with the occasional faded tomb and raving hermit, while others are swirling carnivals of colour, sound and spectacle, with vast million-strong crowds of pilgrims and chanting dervishes from a thousand cultures gathered together to kneel before cathedrals that dwarf the cities clustered around their immense buttresses. These worlds are spiritual tinderboxes, waiting for the right sermon or prophesy to spark colossal wars of faith that can ignite entire sectors in flame, fury and slaughter. The Hierophants, Cardinals, and High Confessors of the Adeptus Ministorum who rule these worlds in the name of the Ecclesiarch of distant Holy Terra do so by virtue of their influence over the common, uneducated, and illiterate masses. Their rule can be either contemplative and peaceful or frenzied and apocalyptic, for maintaining their rule demands an endless stream of external enemies to focus the devotions of the faithful on their holy task of conquering the stars and praising the Master of Mankind. For planets devoted to spirituality, Shrine Worlds within the Calixis sector are often surprisingly worldly places. They often export only faith to the wider Imperium, so their economies are frequently dependent upon Ecclesiarchal power and support. Often the greatest Shrine Worlds compete with each other to gather the relics of great Imperial saints and stockpile them in their colossal cathedrals. These relics are enshrined with reverence in sacristies that glitter with gold and ornamentation paid for by the devotions of the most pious of humanity. The Calixis Ministorum relies upon these humble citizens, yet some clergy treat their parishes with breathtaking disdain, cynically exploiting them to further their own aims. There are even those who will design pilgrimage routes to deliberately milk as many Thrones from the religious as possible before abandoning the pilgrims, penniless, to their fate with no provisions. Such is the influence of these corrupt clergy that they are able to portray such a sacrifice as a noble and pious act, guaranteeing a place at the Emperor’s right hand. The inhabitants of Shrine Worlds fall into two broad classes: the clergy and their flock. The clergy form the heart and structure of the Imperial faith. They are faithful servants locked in a vast hierarchy designed in pieces over millennia. Their lives are dominated by tradition, precedent, and rituals. They are expected to preach the creed and may not fully understand it themselves. True faith is a rare commodity amongst humanity even on the holiest Shrine World. And yet there are those who have risen above their role to place their trust in the Holy nature of the Emperor and His divine creed. The Shrine Worlds also play host to lowly masses of lay servants, uneducated and humble serfs, and pilgrims in their uncounted millions. These souls seek their faith in a belief that by visiting the Shrine Worlds and abasing themselves before the images of the God-Emperor and his greatest saints that they shall be forgiven for their transgressions and permitted to join Him-On-Earth upon their death.
+
+#### Veneris (Imperial Shrine World)
+
+The last in a chain of shrine worlds across the devout Drusus Marches, Veneris lacks any clear connection to the works of the divinely inspired Saint Drusus, or indeed any of the lesser saints of the Sector’s apocryphal history. As such, it should be, in terms of the great Calixian pilgrimage routes, a backwater useful only for temporary layovers after visits to the holier worlds of Maccabeus Quintus and Sentinel. Yet despite its inauspicious history, Veneris is one of the most popular pilgrimage sites in the entire Sector. This is due entirely to the vast statues carved out of the mountain ranges which crisscross the planet. Veneris is a grey, dry, desert world, with a handful of shabby towns that cower along the edges of small salty lakes, the only remnants of once vast seas. Sparsely inhabited since the days of the Angevin Crusade, Veneris was never a strategically important or wealthy world. Indeed, it only came into its own some five hundred years after the death of Saint Drusus. Inspired by the devotions of its neighbours, the inhabitants of Veneris used ancient atomic weapons to reshape dozens of the planet’s vast mountain ranges into the likenesses of great Imperial Saints such as Thor, Drusus, Vidicus and Perditar the Forgotten. Now Veneris is renowned across the Calixis Sector and beyond for statues on a scale unheard of outside the Segmentum Solar. For a brief, three hundred year period, the planet’s inhabitants engaged in a literally colossal project to reshape their world. Using atomics, conventional explosives, and millions of devout sculptorslaves, the Venerisians carved titanic religious images up to twenty kilometres long, using entire mountain ranges as their building blocks. The larger sculptures portray Imperial Saints prone, as if sleeping, awaiting the summons of the God Emperor. Smaller colossi test the limits of human engineering skill, depicting the Emperor himself, standing up to three kilometres high, gazing into the stars as if hungry for further conquest. Centuries after the world-sculpting project ground to a halt amid massive dust-storms, depopulation and starvation, the planet’s lone, grimy starport now draws pilgrims by their millions, destined to travel via macro-hauler across the marble wastes, in hushed and awed silence past the colossal castoffs of the natives’ ancestors: eroded yet noble visages weighing thousands of tonnes, vast and trunkless legs of stone, and petrified hands that if living could crush a battle titan.
+
+#### Characters
+
+You were born into a charged and hysterical religious environment. Your life has been dominated by the peculiar vagaries of your homeworld’s take on the Imperial creed, and your view of the wider galaxy is heavily influenced even now by your spiritual education. You may be a devout, superstitious follower of the Imperial Creed who makes the sign of the Aquila before every roadside shrine, or a cynical atheist disgusted by the self-indulgence and cruelty of the clergy. Either way, you have been marked by your past, and drawn the attention of greater powers who now seek to use your unique background for their own ends.
+
+_Source: DH1 Blood of Martyrs, p. 51–52_
 
 ## Only War
 

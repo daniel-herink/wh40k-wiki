@@ -4,9 +4,10 @@ slug: ogryn-world
 type: home-world
 created: 2026-12-24
 updated: 2026-12-24
-lines: [ow]
-tags: [home-world, line-ow]
+lines: [dh1, ow]
+tags: [home-world, line-dh1, line-ow]
 sources:
+  - "dh1/dh1-humanity-s-shield-5-6-17 p24"
   - "ow/ow-shield-of-humanity p29"
   - "ow/ow-shield-of-humanity p30"
 ---
@@ -15,9 +16,64 @@ sources:
 
 ## At a glance
 
-| Source | Page | Characteristics | Starting wounds | Regiment points | Traits | Skills |
-|---|---|---|---|---|---|---|
-| OW Shield of Humanity | 29–30 | +10 Strength, +10 Toughness, –15 Intelligence, –10 Agility, and an additional +3 to either Strength or Toughness | +15 | 5 | Toughened, Fluency, Ogryn, Abhumans, Narrow Focus | Survival and Intimidate |
+| Source | Page | Characteristics | Starting wounds | Fate points | Skills | Traits | Regiment points |
+|---|---|---|---|---|---|---|---|
+| DH1 Humanity's Shield (5-6-17) (fan) | 24 | see the table | 1d5+10 | 1–2 | Intimidate or Survival | Auto-Stabilised, Claustrophobic, Clumsy, Non-Imperial, Not Quite Human, Size (Hulking), Sturdy, Unnatural Strength (x2), Unnatural Toughness (x2) | — |
+| OW Shield of Humanity | 29–30 | +10 Strength, +10 Toughness, –15 Intelligence, –10 Agility, and an additional +3 to either Strength or Toughness | +15 | — | Survival and Intimidate | Toughened, Fluency, Ogryn, Abhumans, Narrow Focus | 5 |
+
+## Dark Heresy (1st ed.)
+
+### Rules
+
+**Characteristics:** starting attributes as in the table.
+
+**Starting skills:** Intimidate or Survival
+
+**Starting talents:** Exotic Weapon Training (Ogryn Ripper Gun)
+
+**Starting traits:** Auto-Stabilised, Claustrophobic, Clumsy, Non-Imperial, Not Quite Human, Size (Hulking), Sturdy, Unnatural Strength (x2), Unnatural Toughness (x2)
+
+**Starting gear:** Ogryn Ripper Gun (Replaces normal starting weapons)
+
+**Starting wounds:** 1d5+10
+
+**Fate points:** roll 1d10: 1–4 gives 1, 5–10 gives 2
+
+| Weapon Skill | Ballistic Skill | Strength | Toughness | Agility | Intelligence | Perception | Willpower | Fellowship |
+|---|---|---|---|---|---|---|---|---|
+| 20 | 20 | 25 | 25 | 10 | 10 | 10 | 15 | 10 |
+
+#### Non-Imperial
+
+This Character was not raised amongst humans, and knows little about the culture and history of the Imperium. The laws, traditions, religion and superstitions of Mankind are unfamiliar and alien to Characters with this trait. The character suffers a -10 penalty on all Common Lore, Forbidden Lore and Scholastic Lore tests relating to the Imperium of Man.
+
+#### Not Quite Human
+
+While biologically divergent evolutions of humanity, Abhumans are still treated with a degree of distrust by the rest of Humanity.
+
+Abhuman characters count all Fellowship based tests as being one step more difficult when dealing with creatures of a species other than its own. Additionally, those of other species treat their Fellowship-based tests as being one step more difficult when dealing with him. These penalties do not apply when dealing with individuals who have come to trust the Abhuman player character, for whatever reason (although the final arbitrator of this is the GM). Finally, the presence of any Abhuman aboard a human vessel is unsettling for the crew, and as rumours spread, discontent over the alien presence in their midst becomes noticeable. The continued presence of one or more Abhuman player characters aboard a ship reduces its Morale by 1.
+
+#### Claustrophobic
+
+Despite their fearsome and fearless nature, Ogryns are extremely claustrophobic. They will not enter caves, basements, ruins, infantry fighting vehicles like the Chimera, or even smaller than average buildings, of their own free will. Commanding Officers can order them into such places, but suffer a –10 penalty to any Command Skill Tests to do so, and Ogryns suffer a –10 to all Tests when so confined.
+
+#### Clumsy
+
+Ogryn’s hands are not only much larger than those of a normal human, but also far stronger, and most Ogryn have a hard time using them to perform delicate, or even normal, tasks. Because of this, Ogryn cannot use most weapons made for humans, as they tend to break them when they try. Any weapon which is not the Frag Grenade, Ripper Gun, Autocannon, or Heavy Stubber cannot be used by a character with the Clumsy Trait. If an Ogryn ever has 30 or more in Agility AND Intelligence, they are considered to have become intelligent enough to handle other weapons and lose this trait, effectively becoming a Bone'ead.
+
+### Life and background
+
+#### Background
+
+Source Disclaimer: Lore in this section is taken from the Only War Core Rulebook. “Brute force not work? It because you not use enough of it!”
+
+–Karg, Ogryn Bone’ead. Ogryns are huge, powerful abhumans fielded by the Imperial Guard as shock troops. Standing heads taller than an average man, these savage, simple-minded creatures are thick with bulk and muscle, and are descended from humans who were stranded on cold, high-gravity worlds in a time long forgotten. Their thick frames are capable of lifting immense weight and protecting them from most small weapons fire, and their great strength is invaluable for fighting on the front lines.
+
+Once the Ogryns were rediscovered, the leadership of the Departmento Munitorum was able to find appropriate uses for the big, dim abhumans. Carrying special, sturdily built, Ogryn-specific equipment like the brutal ripper gun and ripper saw, they are still utilised as shock troops, deployed on the front lines to smash enemy units and cause as much damage and havoc as possible in as short a time as possible. While not as common as they once were, there are many regiments who still field Ogryns, either in dedicated Ogryn squads, or mixed in with other Guardsmen, who can help guide them and keep an eye on them, to prevent them from hurting themselves and their comrades.
+
+Conveniently for the Imperial Guard, Ogryn are incredibly loyal once befriended, and will go to any ends to fulfil the commands of someone they trust. They worship the God-Emperor with a child-like devotion, and are more than happy to charge into battle to keep the Imperium safe.
+
+_Source: DH1 Humanity's Shield (5-6-17) (fan), p. 24_
 
 ## Only War
 

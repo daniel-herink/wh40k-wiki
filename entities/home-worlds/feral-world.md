@@ -12,6 +12,7 @@ sources:
   - "ow/ow-hammer-of-the-emperor p38"
   - "dh2/dh2-core-rulebook p33"
   - "dh2/dh2-core-rulebook p34"
+  - "dh1/dh1-the-inquisitor-s-handbook p23"
   - "dh2/dh2-enemies-within p105"
   - "dh2/dh2-enemies-without p87"
 ---
@@ -26,7 +27,7 @@ sources:
 | OW Hammer of The Emperor | 38 | +3 to any two of Agility, Strength, and Weapon Skill | +2 | — | Awareness, Parry, and Intimidate or Sleight of Hand | Fluency, Brutal Warrior, Violence Answers All, Suspicious of Machine Spirits | 4 | — |
 | DH2 Core Rulebook | 33–34 | + Strength, + Toughness, – Influence | 9+1d5 | 2 (Emperor’s Blessing 3+) | — | The Old Ways | — | Toughness |
 
-Named worlds that change these rules: [Rund](#rund-dh2), [Gregorn](#gregorn-dh2).
+Named worlds that change these rules: [Dusk](#dusk-dh1), [Rund](#rund-dh2), [Gregorn](#gregorn-dh2).
 
 ## Dark Heresy (1st ed.)
 
@@ -190,6 +191,46 @@ _Source: DH2 Core Rulebook, p. 33–34_
 ## Named worlds
 
 Each uses the rules above for its game line, with the changes given here.
+
+### Dusk (DH1)
+
+**Changes:** replaces Iron Stomach and Rite of Passage.
+
+#### Dusk Native Skills
+
+You begin play with the Speak Language (Dusk Cant) (Int) skill.
+
+#### Bad Blood
+
+The Dusk born are an ill-omened people, considered by most to be accursed by the simple fact of their birth world. Truth be told, there is some credence to this belief as trauma, madness, supernatural occurrences and morbid eccentricity are all common currency on Dusk as accepted facts of life.
+
+**Effect:** Dusk characters begin the game with 1d5 Insanity points and 1d5 Corruption points. They also benefit from a +3 increase to both their Perception and Willpower Characteristics.
+
+#### Dark Tales
+
+One key way of learning to survive for a child on Dusk is to pay heed to the many strange tales and nightmarish stories told by the fireside when the storms howl or the dank fogs press close, and the stories of Dusk hold many dark truths and shadowed pearls of wisdom.
+
+**Effect:** You start the game with Common Lore (Dusk Folklore) (Int). In addition, you treat Forbidden Lore (Daemonology) (Int) and Scholastic Lore (Occult) (Int) as Basic Skills.
+
+#### Little Left to Fear
+
+While other worlds may indeed host worse perils than Dusk, the dangers encountered there are of a singularly macabre and often horrific kind, and after a lifetime spent surviving them, the bestial predators and weird happenings of other worlds hold little terror.
+
+**Effect:** You reduce the effects of Fear on your character by one degree (reducing Fear 3 to Fear 2, etc.) Essentially this also means that you suffer no effects from creatures or phenomena with a Fear Rating of 1. Since your life has been full of near-scrapes with things best left unsaid, you also reduce your starting number of Fate Points by –1.
+
+#### Background
+
+“Gods of the warp strike me down if I ever return to that place. Oh we landed hard and well armed; a score of us—killjacks and pirates every one. We took the cutter down to where the tip-off said the deal was happening… empty, nothing but rotten shacks… nothing! Then that devil fog rolled in and all hell broke loose. I made it out running blind—the screams and the laugher and the awful mocking things all around me! Could have been days, could have been hours, I don’t know… it was the old hag that dragged me out of the fog, and my left eye she took in payment, but at least I was gone from that haunted place!” — The Heretic “Captain” Gadred Bayle, Interrogation Testimony Vol. 17.
+
+The world of Dusk is a legendarily dangerous and ill-omened planet on the very edge of the Halo Stars, famed both for the lethality of its wildlife and for the many nightmarish legends and baleful tales clustering around the world like moths to a flame. Dusk is a place of trackless fens, mist-drenched forests, and moss-shrouded wooded swamps—a prime candidate for conversion to mass agriculture, (particularly as its distant locale might allow for further exploitation of the region). Attempt after attempt has been made to colonise Dusk since the days of Angevin’s crusade; each has met with disaster, suffering and death, making the world’s very name synonymous with ill-omen, sinister mystery and folly. Dusk’s fecund nature is also its curse. Its teaming wetlands breed all manner of fevers, parasites and other morbidities, while its forests and swamps are home to some of the most deadly indigenous life forms in the sector; while moss, fast-growing plant-life, mildew and rot quickly claim any abandoned structure. Worse still, as any psyker or seer will tell you upon setting foot on the world, it is a place where the veil between realspace and the immaterium—between the waking world and nightmare—is very thin indeed. No accurate census has ever been taken of Dusk’s population, and the planet’s inhabitants have been formed from a melting pot of colonial survivors, outcasts and wanderers scattered among isolated villages and plantations, where oil lamps and black powder guns are all they have to keep the dark at bay. The Dusk born are insular and superstitious to a degree rarely seen even in the Imperium. Feuding, sudden madness, strange phenomena, mysterious disappearances—all are accepted facts of daily life. The rate of psyker births among the population of the planet is also known to be comparably high, and the people of Dusk have come under Ecclesiarchy and Inquisitorial suspicion for descending into the worship of strange cults and creeds in the past, and several purges have been carried out down the years with visits by the Black Ships comparably frequent despite the world’s distant locale. But for all of this, Dusk yet endures, and for those few willing to risk the journey and the dangers of the world itself, Dusk’s fecund wildlife and fauna hold great worth in trade both legal and proscribed, and it is these off-worlders that have ensured Dusk’s ongoing place as a world of dark repute in the minds of the wider sector.
+
+Fundamentally, Dusk is a world caught on the edge and its inhabitants caught on the brink with it: the edge of known space, the edge of savagery, the edge of sanity and the edge of the endless abyss of the warp.
+
+#### Characters
+
+The people of Dusk are unsurprisingly well versed in both survival and dark lore from the cradle, and to look into the eyes of the Dusk born is to meet the gaze of someone who has seen terrors most hardened war zone veterans would shrink from. Although often withdrawn, menacing and with a macabre humour, they make for excellent Inquisitorial Acolytes, well-armed by bitter experience against the nature of the perils they must face.
+
+_Source: DH1 The Inquisitor's Handbook, p. 23_
 
 ### Rund (DH2)
 

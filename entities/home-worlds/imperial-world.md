@@ -12,6 +12,8 @@ sources:
   - "rt/rt-corerulebook p23"
   - "rt/rt-corerulebook p24"
   - "ow/ow-core-rulebook p62"
+  - "dh1/dh1-the-inquisitor-s-handbook p25"
+  - "dh1/dh1-the-inquisitor-s-handbook p26"
 ---
 
 # Imperial World
@@ -23,6 +25,8 @@ sources:
 | DH1 Core Rulebook | 19–20 | +3 Willpower (from Superior Origins) | 1d5+8 | 2–3 | Blessed Ignorance, Hagiography, Liturgical Familiarity, Superior Origins | — | — |
 | RT Core Rulebook | 23–24 | +3 Willpower | Toughness Bonus x2, +1d5 | 3–4 | Blessed Ignorance, Hagiography, Liturgical Familiarity | — | — |
 | OW Core Rulebook | 62 | +3 to Willpower and +3 to any one other Characteristic | normal | — | Blessed Ignorance, Kill the Mutant | 1 | Common Lore (Imperial Creed), Common Lore (Imperium), and Linguistics (Low Gothic) |
+
+Named worlds that change these rules: [Maccabeus Quintus](#maccabeus-quintus-dh1), [Sinophia](#sinophia-dh1).
 
 ## Dark Heresy (1st ed.)
 
@@ -168,3 +172,63 @@ The general citizens of the Imperium are trained from birth to fear mutation, fo
 Characters from Imperial world regiments represent best the greatest mass of humanity. Their minds are shaped by faith and humble duty, their bodies honed by toil. While lacking the tenacity of death worlders, the unyielding discipline of a fortress worlder, or the unthinking zeal of the penitent, Imperial worlders are faithful, loyal, and adaptable, unconstrained by the focus of specialisation.
 
 _Source: OW Core Rulebook, p. 62_
+
+## Named worlds
+
+Each uses the rules above for its game line, with the changes given here.
+
+### Maccabeus Quintus (DH1)
+
+**Changes:** replaces Superior Origins.
+
+#### Barren World
+
+Maccabeus Quintus is an arid and bitterly cold world with a harsh, bright sun, and prone to terrible famines and droughts which leave their mark even on its strongest inhabitants.
+
+**Effects:** You take a –5 penalty on all Perception Tests that involve sight. In addition, reduce your starting Toughness by –3. In exchange, you begin play with the [Resistance](../talents/resistance.md) (Cold) talent.
+
+#### Beloved of the God-Emperor
+
+To be born on the shrine world of Maccabeus Quintus is to know that you are born of a place blessed by miracles and touched by a saint.
+
+**Effect:** Increase your starting number of Fate Points by 1.
+
+#### Background
+
+“Here a man died and a saint was born. It is a place of blessedness and of legends, and its time shall come!” — Pontifex Grabrilus of Maccabeus Quintus.
+
+A world of vast dry salt flats, dust-laden winds, and harsh chill sun; the fifth planet of the unforgiving Maccabeus star is nevertheless a blessed place. Blessed not because of the resources it is gifted with (which are few), or because of the climate (which is harsh), but because of faith that grows in the dust like the Ghostfire blooms on far Iocanthos. For this is the place were a great man fell and was raised up a saint by the glory of the Emperor. The holy chronicles tell in the dawning days that General Drusus, commanding the Trailward salient of Angevin’s Crusade, had pushed towards the Halo Stars, hoping to carve out a stable domain in what had been a fraught and bitter decade of war, when a sudden vicious resurgence of hostilities in the systems around Spectoris at his rear caused his advance to shudder to a halt. The order to mass and regroup was given. The planet chosen for this gathering was an uncolonised world in the obscure and unoccupied Maccabeus system, and as Drusus’s forces gathered, the general himself prayed for guidance, knowing that a wrong choice could result in the collapse of the salient and jeopardise perhaps the fate of the whole Crusade. Infamy struck, and employing unholy methods, his enemies discovered Drusus’s location and unleashed a deadly and unnatural assassin against him. Drusus fell, but even as the killing blow was struck did the power of the Emperor rent the assassin apart and spared the great man. After ten days and nights in shadow did Drusus return, and the power of the Emperor was within him. In the years that followed, Drusus knew not defeat, and one after the other did his enemies fall and Calixis was born. So it was that on dry Maccabeus Quintus, the Emperor raised Drusus up, the life of a man ended and the life of a saint began. Today Maccabeus Quintus is a world of hard, bright light and deep darkness: of open, echoing spaces, cold, arid planes and great shrine cities from which coloured prayer pennants flutter. It is also a distant counterweight and perhaps one day will be a threat to the primacy of the Ecclesiarchy’s holdings on Scintilla. To those born and raised in the cold shadows of the Maccabean shrine cities, faith is central to their lives. They know that no matter the harshness of their lives, they are the children of a place favoured in the sight of the Emperor.
+
+#### Characters
+
+Faith is so much a part of your life that it is as essential as the air you breathe. To ask whether you are faithful is like asking whether you are alive. You are a Maccabian and even if you are a rogue or a killer, that means you are blessed in the sight of the God-Emperor.
+
+_Source: DH1 The Inquisitor's Handbook, p. 25_
+
+### Sinophia (DH1)
+
+**Changes:** replaces Blessed Ignorance, Hagiography and Superior Origins.
+
+#### Blighted Origins
+
+Growing up in the slow decay of Sinophia burns bitterness, malaise and regret into the soul. It teaches you to watch your back and never trust anyone but yourself. These lessons have not been gained without a price…
+
+**Effect:** Increase your starting Perception Characteristic by +5 and gain the [Paranoia](../talents/paranoia.md) talent. Reduce your starting Willpower and Fellowship Characteristics by –3 each.
+
+#### Decayed Society
+
+Sinophian society is a decayed shadow of its former greatness: corruption and moral rot have penetrated into its every crevice and walk of life.
+
+**Effect:** You begin play with the Deceive (Fel) skill. You also treat Common Lore (Underworld) (Int), Forbidden Lore (Cults) (Int), and Forbidden Lore (Heresy) as Basic Skills.
+
+#### Background
+
+“Cursed? No not cursed. Who can say that amongst all these riches?” — Sire Morcar Del Sheen, The Sanctum Cells, Sinophia Magna.
+
+Sinophia was once a world of pivotal destiny and economic power on the very edge of the Calixis Sector but is now little more than forlorn and forgotten relic of the past, an ancient and mouldering world of deserted cities and faded grandeur. Robbed of its population and trapped in an economic downward spiral that has lasted centuries, the planet is rife with petty corruption, apathy and slow decay. Its remaining inhabited areas are a wasteland of neglect and partial abandonment, ruled by a bickering, jaded aristocracy headed by a near-powerless figurehead governor, while its people labour under the heavy burden of the taxes imposed on them by their dissolute masters. Shorn of hope and empty of purpose, Sinophia is a world slowly dying. Founded in elder days as the personal fief of the Rogue Trader Teresa Sinos, the world would, a millennium later, serve as a primary staging post for the Angevin Crusade that carved the Calixis Sector into being. But as the centuries passed and Calixis coalesced into its own sovereignty and self-sufficiency, Sinophia’s prominence began to wane as its purpose faded. Increasingly sidelined and marginalised, much of its population, sickened by the excesses of the nobility, began to flee. Many took passage as colonists, lured by the perceived freedoms of life on new worlds, while their embittered rulers attempted to fight back with spiteful intrigues and secret plots, but only succeeded in further bankrupting their world and dooming Sinophia to its blighted fate. Sinophia, today, is a world suffering the final throws of a long drawn-out death by economic starvation and slow civil collapse. Criminality and corruption are utterly ingrained and what little off-world contact it has is with smugglers, independent cartels (themselves skirting the fringes of the law) and a few hardy pilgrims. Whole cities lie deserted, and where Imperial civilisation does exist, it does so in twilight, clinging desperately to the faded glories of the past amidst the crumbling decay of the present.
+
+#### Characters
+
+Malaise, melancholy and corruption (in both the mundane and esoteric senses) are the abiding qualities of the Sinophian people—hope is simply a word, faith and ambition are the subjects of quiet, bitter mockery, and selfishness is viewed as a survival trait. Sinophians are, to put it bluntly, a morose, fearful, self-absorbed and often vicious and untrustworthy lot, and usually assume that everyone else is the same. There are obviously plenty of exceptions to this stereotype, both good and bad, and perhaps the most dangerous of them are the ones who genuinely have found a cause to believe in, because they often take to it with the fanaticism of a true convert.
+
+_Source: DH1 The Inquisitor's Handbook, p. 25–26_

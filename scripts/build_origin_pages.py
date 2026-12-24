@@ -14,6 +14,7 @@ import argparse
 import datetime as dt
 import json
 import re
+import unicodedata
 import shutil
 import sys
 from pathlib import Path
@@ -120,6 +121,14 @@ class Links:
         return "".join(self.re.sub(one, s) if re.search(r"\b[Tt]alents?\b", s) else s for s in re.split(r"(?<=[.!?]) (?=[A-Z])|(?<=\n)", text) for s in [s + " "]).strip()
 
 
+_slugify = slugify
+
+
+def slugify(name):  # noqa: F811
+    """Protégé -> protege, not prot-g."""
+    return _slugify(unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode() if re.search(r"[À-ÿ]", name) else name)
+
+
 TAKEN, STAGE_OF = set(), {}                                  # filled in main()
 
 
@@ -165,7 +174,16 @@ def main() -> int:
         for e in entries:
             b, line = e["book"], meta[e["book"]]["line"]
             where = f"{w['name']} {b}"
-            sec = [(p, x) for p, x in section(paras(b), e["first"], e["last"], e["start"], e.get("stop"))]
+            if e.get("start"):
+                sec = section(paras(b), e["first"], e["last"], e["start"], e.get("stop"))
+            else:                                            # a book without headings: whole pages, headings named in the data
+                sec = [(p, x) for p, x in paras(b) if e["first"] <= p <= e["last"] or p in e.get("shared", [])]
+            sec = [(p, re.sub(r"(?<=[.!?\]]) \d{1,2}$", "", x) if meta[b]["slug"] == "dh1-the-inquisitor-s-handbook" else x) for p, x in sec]      # page number
+            for a, h in e.get("as_heads", {}).items():
+                n = next((n for n, (_, x) in enumerate(sec) if x.startswith(a)), None)
+                if n is None:
+                    raise SystemExit(f"{where}: paragraph not found: {a!r}")
+                sec[n:n + 1] = [(sec[n][0], "#### " + h)] + ([] if sec[n][1] == a else [sec[n]])
             pp = [e["first"], max(p for p, _ in sec)]
             sources += [f"{line}/{b} p{p}" for p in range(pp[0], pp[1] + 1)]
             for a, new in e.get("fix", {}).items():
@@ -217,7 +235,7 @@ def main() -> int:
                     v = find(t)
                     if v is None:
                         raise SystemExit(f"{where}: trait not found: {t!r}")
-                    tr.append((t, "\n\n".join(re.sub(r"^(Benefit|Penalty|Effect):", r"**\1:**", x) for x in v)))
+                    tr.append((e.get("names", {}).get(t, t), "\n\n".join(re.sub(r" (Effect): ", r"\n\n**\1:** ", re.sub(r"^(Benefit|Penalty|Effect):", r"**\1:**", x)) for x in v)))
                 for k, h in e.get("rule_heads", {}).items():
                     v = find(h)
                     if v is None:
@@ -227,7 +245,7 @@ def main() -> int:
                 rules += box
                 tr.append(tuple(bonus.split(": ", 1)))
             rules += [(k, v) for k, v in e.get("typed", {}).items()]
-            order = ["characteristic", "startingskills", "skills", "aptitude", "startingwounds", "wounds", "fate", "startingfate", "recommended", "cost", "randomhome", "randomcareer"]
+            order = ["template", "characteristic", "startingskills", "skills", "startingtalents", "startingtraits", "startinggear", "aptitude", "startingwounds", "wounds", "fate", "startingfate", "recommended", "cost", "randomhome", "randomcareer"]
             rules.sort(key=lambda r: next(n for n, o in enumerate(order) if key(r[0]).startswith(o)))
             out = [f"## {LINE_NAMES[line]}", "", "### Rules", ""]
             for k, v in rules:
@@ -237,11 +255,14 @@ def main() -> int:
             for n, v in tr:
                 out += [f"#### {n}", "", "\n\n".join(link(x) for x in v.split("\n\n")), ""]
                 traits.append((n, w["name"], slug + ".md", line, v))
+            for t in e.get("tables", []):
+                out += [f"### {t['title']}", ""] + (spaced(find(t["intro"])) if t.get("intro") else [])
+                out += ["| " + " | ".join(t["head"]) + " |", "|" + "---|" * len(t["head"])] + ["| " + " | ".join(r) + " |" for r in t["rows"]] + [""]
             if e.get("careers"):
                 out += [f"### {e['careers_head']}", ""]
                 for c in e["careers"]:
                     f = args.out / "careers" / f"{slugify(c)}-{line}.md"
-                    out += [(f"- **[{c}](../careers/{f.name}):** " if f.exists() else f"- **{c}:** ") + " ".join(find(c))]
+                    out += [(f"- **[{c}](../careers/{f.name}):** " if f.exists() else f"- **{c}:** ") + " ".join(find(e.get("career_heads", {}).get(c, c)))]
                 out += [""]
             out += ["### Life and background", ""]
             if e.get("rules") != "":                         # "": the rules stand in the opening text, already split above
@@ -268,6 +289,13 @@ def main() -> int:
                     parts.setdefault(name, [])
                 else:
                     parts[name].append(re.sub(r"(?<=[.!?\]]) \d{2,3}$", "", x))       # page number at the end of the last column
+            for a, h in v.get("move", {}).items():           # text a page break put under another heading
+                k = next((k for k in parts if any(x.startswith(a) for x in parts[k])), None)
+                if k is None:
+                    raise SystemExit(f"{v['name']}: move not found: {a!r}")
+                x = next(x for x in parts[k] if x.startswith(a))
+                parts[k].remove(x)
+                parts[h].append(x)
             find = lambda h: next((join(x) for k, x in parts.items() if key(k) == key(h)), None)      # noqa: E731, B023
             anchor = f"{slug}.md#{slugify(v['name'] + ' ' + LINE_SHORT[line])}"
             local += [f"### {v['name']} ({LINE_SHORT[line]})", "", f"**Changes:** {v['changes']}", ""]
@@ -300,8 +328,10 @@ def main() -> int:
         all_sources += sources
         lines = [x for x in LINE_ORDER if any(s.startswith(x + "/") for s in sources)]
         cols = list(dict.fromkeys(k for _, _, s in rows for k in s))
-        out = front(w["name"], slug, "home-world", ["home-world"], lines, sources, today)
-        out += [f"# {w['name']}", "", "## At a glance", "", "| Source | Page | " + " | ".join(cols) + " |", "|---|---|" + "---|" * len(cols)]
+        fan = all(meta[e["book"]]["authority"] == "fan" for e in entries)
+        out = front(w["name"], slug, "home-world", ["home-world"] + (["fan-made"] if fan else []), lines, sources, today)
+        out += [f"# {w['name']}", ""] + ([f"> **Fan-made:** this home world is not from an official rulebook. It appears only in {' and '.join(dict.fromkeys(lab(e['book']) for e in entries))}.", ""] if fan else [])
+        out += ["## At a glance", "", "| Source | Page | " + " | ".join(cols) + " |", "|---|---|" + "---|" * len(cols)]
         out += [f"| {s} | {p[0]}{f'–{p[1]}' if p[1] != p[0] else ''} | " + " | ".join(md_cell(r.get(c, "")) for c in cols) + " |" for s, p, r in rows] + [""]
         if local:
             names = [f"[{v['name']}](#{slugify(v['name'] + ' ' + LINE_SHORT[meta[v['book']]['line']])})" for v in sorted(w["local"], key=lambda v: LINE_ORDER.index(meta[v["book"]]["line"]))]
@@ -310,6 +340,16 @@ def main() -> int:
             out += ["See also: " + ", ".join(f"[{n}]({slugify(n)}.md)" for n in w["see"]) + ".", ""]
         out += body + (["## Named worlds", "", "Each uses the rules above for its game line, with the changes given here.", ""] + local if local else [])
         pages[dirs[0] / f"{slug}.md"] = out
+
+    # Dark Heresy: random home world and career
+    rnd = json.loads((ROOT / "data/dh1_random_worlds.json").read_text())
+    title = "Random Home World (Dark Heresy)"
+    out = front(title, slugify(title), "index", ["home-world", "index"], ["dh1"], rnd["sources"], today)
+    out += [f"# {title}", "", "Each later table replaces the one before it. Use the newest one your group has the books for.", ""]
+    for t in rnd["tables"]:
+        out += [f"## {t['title']}", "", "| " + " | ".join(t["head"]) + " |", "|" + "---|" * len(t["head"])]
+        out += ["| " + " | ".join([f"[{r[0]}]({slugify(r[0])}.md)"] + r[1:]) + " |" for r in t["rows"]] + [""] + ([t["note"], ""] if t.get("note") else []) + [cite(t["book"], t["page"]), ""]
+    pages[dirs[0] / f"{slugify(title)}.md"] = out
 
     # index of traits
     lines = [x for x in LINE_ORDER if any(t[3] == x for t in traits)]

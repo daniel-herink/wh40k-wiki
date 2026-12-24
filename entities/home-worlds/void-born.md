@@ -15,6 +15,9 @@ sources:
   - "ow/ow-shield-of-humanity p32"
   - "dh2/dh2-core-rulebook p43"
   - "dh2/dh2-core-rulebook p44"
+  - "dh1/dh1-the-inquisitor-s-handbook p22"
+  - "dh1/dh1-the-radical-s-handbook p31"
+  - "dh1/dh1-the-radical-s-handbook p32"
   - "dh2/dh2-enemies-within p98"
   - "dh2/dh2-enemies-beyond p96"
   - "dh2/dh2-forgotten-gods p58"
@@ -31,7 +34,7 @@ sources:
 | OW Shield of Humanity | 32 | +3 to Willpower and +3 to either Agility or Perception | –1 | — | Common Lore (Tech), Linguistics (Low Gothic), Navigate (Stellar), Operate (Aeronautica), and Tech-Use | Charmed, Ill-Omened, Void Accustomed | 3 | — |
 | DH2 Core Rulebook | 43–44 | + Intelligence, + Willpower, – Strength | 7+1d5 | 3 (Emperor’s Blessing 5+) | — | Child of the Dark | — | Intelligence |
 
-Named worlds that change these rules: [Port Aquila](#port-aquila-dh2), [The Emperor’s Song](#the-emperors-song-dh2), [Oath Unspoken](#oath-unspoken-dh2).
+Named worlds that change these rules: [Battlefleet Calixis](#battlefleet-calixis-dh1), [Darkholder](#darkholder-dh1), [Port Aquila](#port-aquila-dh2), [The Emperor’s Song](#the-emperors-song-dh2), [Oath Unspoken](#oath-unspoken-dh2).
 
 See also: [Battlefleet](battlefleet.md).
 
@@ -238,6 +241,74 @@ _Source: DH2 Core Rulebook, p. 43–44_
 ## Named worlds
 
 Each uses the rules above for its game line, with the changes given here.
+
+### Battlefleet Calixis (DH1)
+
+**Changes:** replaces Charmed and Ill-Omened.
+
+#### Naval Lineage Skills
+
+You begin play with the Speak Language (Battlefleet War Cant) (Int) and you treat Common Lore (Tech) (Int) as a Basic Skill.
+
+#### Close-Quarter Fighter
+
+The business of the Navy is war, both in the cold void of space between vessels, and in murderous close-quarter boarding actions aboard them, battles for which you have been trained from childhood.
+
+**Effect:** Increase you starting Strength by +5. You also begin play with the [Basic Weapon Training](../talents/basic-weapon-training.md) (SP) talent. In addition, when engaged in melee combat with your back to a solid wall or in a confined space, such as a narrow corridor, you gain a +5 bonus on Weapon Skill Tests. However, you are unaccustomed to fighting “dirtside” and you take a –1 penalty on Initiative rolls when fighting outdoors on a planet’s surface. Also, you take an additional –10 penalty on Ballistic Skill Tests when firing a weapon at Long Range or greater.
+
+#### Officer on Deck
+
+On a warship, orders are obeyed swiftly and to the letter or people die. The Naval bloodlines are used to bellowing orders and having them carried out, regardless of their actual status in life.
+
+**Effect:** You gain a +10 bonus on all Command Tests while aboard a star vessel. You also gain a +5 bonus on all Fellowship Tests made to interact with Void Born.
+
+#### Background
+
+The men and women of the Imperial Navy’s officer class are a breed apart even from other void born. A cornerstone of the Imperium’s war machine, they descend from a long and noble line of naval families and warship clans that trace their history of service back millennia into the Imperium’s distant past. Many have links to the ruling classes of worlds that administer the battlefleet’s ships, where their house and their families are emboldened with grandeur taken from the spoils of war. They are a proud and martially-minded people with a strong sense of personal honour. They respect duty, loyalty and strength of character and despise weakness, inconstancy and deceit. Many are notably much more powerfully built than the void born of trade or chartist vessels, and thanks to their reputation as mankind’s shield, they are far better respected, though often seem to lack the void born’s legendary good fortune. The ships of Battlefleet Calixis are widely dispersed across the sector; some maintain the trade routes and welltravelled courses of the great chartist vessels, while others patrol the danger zones of the Adrantis Nebula and the Hazeroth Abyss where dark forces lurk still. But their most unpredictable and dangerous task is to guard the border of the Halo Stars, beyond which horrors uncounted and unknown lurk beyond the reach of Imperial space.
+
+#### Characters
+
+Characters from a Battlefleet Calixis grand lineage come from a long tradition of heroic sacrifice, adventure and bravery. For generations, it has been their families’ sacred duty to keep the Imperium together and functioning by protecting its worlds from aggression and keeping the trade and communication lanes open, and they demand the respect that is their due. Regardless of whether they have followed their kin into direct military service or not, they have a tendency to be loud, confident and brash, but with the skills and mettle to back it up.
+
+_Source: DH1 The Inquisitor's Handbook, p. 22_
+
+### Darkholder (DH1)
+
+**Changes:** replaces Charmed.
+
+#### Darkholder Skills
+
+Those raised in the sinister atmosphere of a Darkhold vessel begin with the Skills Speak Language (Int) (Ship Cant) and treat Forbidden Lore (Warp) (Int) as a Basic Skill.
+
+#### Ghillam Blood
+
+Some say the darkholder’s blood is tainted, that they are descended from half-human pale things that coil in the dark shadows on the deep nightmare holds, that secretly they all crave human blood and have the souls of daemons. They may be right.
+
+**Effect:** The character adds +5 to his starting Toughness and Willpower Characteristics, and gains the [Jaded](../talents/jaded.md) and [Paranoia](../talents/paranoia.md) Talents.
+
+#### Cold-Souled and Hungry
+
+There is something ineffably sinister about darkholders, and none feel it more than the other Void Born.
+
+**Effect:** The character receives –5 to his starting Fellowship and Intelligence Characteristics and begins the game with 1d5+1 Corruption Points. Darkholders also suffer with a further –5 penalty on peaceful social interaction Tests.
+
+#### Background
+
+“Have you ever seen blood in zero-gravity my friend? It lives, it is a serpent, glorious and delightful, and how it twists and coils like a lover around your blade. It is the only thing hot enough to quench the cold, and I’m so very, very cold now my friend, so very cold…”
+
+–Ezra Morbius, Void Reclaimator
+
+Just as with some worlds, there are certain spacefaring vessels both great and small with a dark reputation. Although all starships have their own histories, not all of them pleasant, and many have dark secrets and half-abandoned depths where things best left unseen sometimes crawl, certain vessels hold an infamy all their own. These ships, some of them ancient and legendary in their own right, ply the dark void between the stars but often hold a deeper darkness within, couched in stories of dire curses, ill-omens, bleak fortunes, baleful massacres, cannibalism, hauntings and worse. The void born call such ships darkholds, and those that hail from them or can find a berth nowhere else have an equally shadowed reputation, shunned and considered to be unlucky and illfated by their eccentric kind. Although such distinctions are often lost on those outsiders who cannot tell the difference from one ‘spook’ void born and another, those that spend much of their lives sealed between the hulls of a great ship fear the darkholds, mistrust those that call them home, and hold their protective talismans tight when they draw close. The darkholders are a breed apart to those with the wisdom to see it, lean and hungry, with the cold black dancing in their eyes. The Calixis sector has several notorious darkholds of its own, from the gargantuan and blood-drenched Bountiful Beast, to the blackly storied far trader Blinded Saint whose seven-year course takes it out into the reaches of the Hazeroth Abyss, to the sinister grand mausoleum barge Pale Sepulchre and the infamous naval battlecruiser Chalice of Fire, recovered empty and adrift centuries ago and taken back into service, said still to be haunted by the thousands of souls of her former crew, disappeared without trace.
+
+#### The Bountiful Beast
+
+Livestock and Victual Mass Conveyance Provender Bountiful Beast, to give it its proper title, or the Reek as it has been known for centuries, has since the Calixis sector’s founding plied the cold void carrying a cargo of live flesh and dead meat to assuage the hunger of the masses. A vast patchwork relic of ancient days, the Bountiful Beast rivals the largest warships in size and takes the form of an irregular fat cylinder nearly sixteen kilometres long from stem to stern; its hull is heat-blackened and corroded, pitted with ancient scars and haloed with debris and vented vapour mist that shrouds its passage. The Bountiful Beast’s origins are lost to antiquity, but it seems certain it first came to the nascent sector as part of the forces of the Angevin Crusade as a long-range supply vessel, though the ship’s prior history no doubts predates this by at least several millennia and perhaps longer. In the aftermath of the crusade’s success it seems the ship’s master became one of the earliest Chartist Captains, and this independence and license has never been given up by any of the D’Rais family line since. The Bountiful Beast follows an erratic path around the fringes and backwaters of the Calixis sector from the Periphery to the edges of the Threnos Zone. Garnering livestock for transport and meat for rendering at feral and feudal worlds in return for manufactured goods, before transporting its processed cargo to isolated mining colonies and frontier planets, the Bountiful Beast’s appearance can mean the difference between starvation and plenty for the inhabitants. But to the other Chartist captains and the void born it is a bloody and ill-omened thing. The Bountiful Beast is no silent, steel coffin sailing the darkness; it is a mobile, steaming, bustling, stench-ridden and blood soaked industry unto itself. At once a cattle-wagon, breeding pen, abattoir and freighter, it is crewed by thousands of victualers, cooks, coldbloods, slaughtermen, beast-handlers and skinners in addition to the thousands of ratings and crewman needed to run a starship of this size, and they in turn are dwarfed in numbers by the potential tens of thousands of creatures, live or dead, in the Bountiful Beast’s holds. As with most large interstellar vessels, many of those who serve aboard are void born, or more accurately darkholders, a particularly notorious strain of the type and likely the latest generation of their families in an unbroken chain down the centuries on this single ship. In the Bountiful Beast’s case many more of its crew are taken on during its many stops as volunteers and hired muscle. The ship’s industries are arduous and ceaseless, and it has a rapacious desire for new blood, so it is that each time the Bountiful Beast makes port it has need for scores of new crew members; losses caused by desertions are one culprit, and a great many die onboard either through accident, brawling or factional fighting. Many more simply disappear midvoyage. More than enough tales of its vast slaughter-chambers, lakes of rendered fat, and red-dewed corridors have been spoken by those that have left this iron abattoir to have painted pictures as close to hell as any could wish for to those that listen to the tales told in star ports and way stations across the sector.
+
+#### Characters
+
+You cannot escape what you are, no matter how far you travel, no matter that you put solid ground beneath your feet and endless free air above you, no matter how fervently you pray to the God-Emperor you can’t escape it. The cold black, the fathomless dark, calling to you, whispering like a shadow in your veins. Perhaps it isn’t all bad though, in a universe fraught with monsters, being a monster yourself is perhaps no bad thing….
+
+_Source: DH1 The Radical's Handbook, p. 31–32_
 
 ### Port Aquila (DH2)
 
