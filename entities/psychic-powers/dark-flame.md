@@ -32,10 +32,10 @@ Drawing on his own corruption, the psyker projects a gout of dark Warp-fire. The
 
 Any character who suffers damage from Dark Flame must succeed at an Easy (+30) Willpower test or gain 1 Corruption point for each degree of failure.
 
-**Psychic Bolt**
+**Dark Flame**
 
-| Range | Damage | Pen | Special |
-|---|---|---|---|
-| 5m x PR | 1d10+PR+CB (E) | CB | Flame, Spray |
+| Attack type | Range | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-dh2) | 5m x PR | 1d10+PR+CB (E) | CB | Flame, Spray |
 
 _Source: DH2 Enemies Beyond, p. 58_

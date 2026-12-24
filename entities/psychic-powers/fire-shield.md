@@ -41,10 +41,10 @@ With but a gesture, the psyker summons a wall of shimmering, unnatural fire in t
 
 While this power is in effect, any character in range and line of sight that successfully strikes the psyker with an attack immediately suffers Energy damage equal to the psyker’s psy rating. The degrees of success on this attack are equal to those from the Focus Power test, and the inflicted damage is not reduced by Armour or Toughness bonus.
 
-**Psychic Bolt**
+**Fire Shield**
 
-| Range | Damage | Pen | Special |
-|---|---|---|---|
-| 20m x PR | PR (E) | 0 | Flame |
+| Attack type | Range | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-dh2) | 20m x PR | PR (E) | 0 | Flame |
 
 _Source: DH2 Core Rulebook, p. 207_

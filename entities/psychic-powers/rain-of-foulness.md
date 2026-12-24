@@ -29,7 +29,7 @@ Discipline: [Nurgle Powers](../psychic-disciplines/nurgle-powers.md)
 
 ### Black Crusade
 
-At the Sorcerer’s command, the skies fill with brooding, discoloured clouds that split open and pour filth and rotten blood down upon the Sorcerer’s foes. Few can do little more than flee from this downpour of vileness. The most devout of Nurgle’s sorcerers speak of this power as being a gift from Grandfather Nurgle, bestowed upon the world from the Plague Lord’s domain. This power is a Psychic Blast with a radius of 1+ the Degrees of Success on the Focus Power Test. Anyone caught within the area of effect suffers 1d10+7 I Damage with a Pen equal to Psy Rating and the Toxic (3) Quality, and must take a Pinning Test.
+At the Sorcerer’s command, the skies fill with brooding, discoloured clouds that split open and pour filth and rotten blood down upon the Sorcerer’s foes. Few can do little more than flee from this downpour of vileness. The most devout of Nurgle’s sorcerers speak of this power as being a gift from Grandfather Nurgle, bestowed upon the world from the Plague Lord’s domain. This power is a [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-bc) with a radius of 1+ the Degrees of Success on the Focus Power Test. Anyone caught within the area of effect suffers 1d10+7 I Damage with a Pen equal to Psy Rating and the Toxic (3) Quality, and must take a Pinning Test.
 
 Also known as: Torrent of Decay, the Grandfather’s Gift.
 

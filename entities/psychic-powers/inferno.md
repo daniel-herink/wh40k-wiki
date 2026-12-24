@@ -31,7 +31,7 @@ Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md)
 
 ### Only War
 
-Channelling his rage into the fires of the Warp, the psyker calls down a pillar of flame upon his enemies. The whirling blast sets the very air aflame as it smashes into his foes. This power is a Psychic Blast with a radius equal to the psyker’s Psy Rating. All creatures caught in the blast suffer 2d10 Energy Damage, +3 per point of Psy Rating, with a Pen of 0 and the Flame Quality.
+Channelling his rage into the fires of the Warp, the psyker calls down a pillar of flame upon his enemies. The whirling blast sets the very air aflame as it smashes into his foes. This power is a [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-ow) with a radius equal to the psyker’s Psy Rating. All creatures caught in the blast suffer 2d10 Energy Damage, +3 per point of Psy Rating, with a Pen of 0 and the Flame Quality.
 
 _Source: OW Core Rulebook, p. 234_
 
@@ -39,10 +39,10 @@ _Source: OW Core Rulebook, p. 234_
 
 Focussing his power, the psyker ignites the very atmosphere surrounding his target, placing his foe in the midst of a sudden and violent conflagration.
 
-**Psychic Blast**
+**Inferno**
 
-| Range | Damage | Pen | Special |
-|---|---|---|---|
-| 10m x PR | 2d10+3 x PR (E) | 0 | Blast (PR), Flame |
+| Attack type | Range | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-dh2) | 10m x PR | 2d10+3 x PR (E) | 0 | Blast (PR), Flame |
 
 _Source: DH2 Core Rulebook, p. 208_

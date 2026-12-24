@@ -29,7 +29,7 @@ Discipline: [Unaligned Powers](../psychic-disciplines/unaligned-powers.md)
 
 ### Black Crusade
 
-Great long bonds of warp-spawned ropes, chains, and lengths of barbed sinew erupt from the ground and wind themselves around any creatures within reach. These bonds ensnare and constrict as if alive, and sprout barbs and thorns which dig deep into the flesh of those so ensnared. Foul Cage is a Psychic Blast with a radius equal to the power’s Psy Rating, that deals 1d10+3 R Damage with the Crippling (1d10), Snare (2) and Tearing qualities.
+Great long bonds of warp-spawned ropes, chains, and lengths of barbed sinew erupt from the ground and wind themselves around any creatures within reach. These bonds ensnare and constrict as if alive, and sprout barbs and thorns which dig deep into the flesh of those so ensnared. Foul Cage is a [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-bc) with a radius equal to the power’s Psy Rating, that deals 1d10+3 R Damage with the Crippling (1d10), Snare (2) and Tearing qualities.
 
 Also known as: Chains of Torment, Bonds of Flesh.
 

@@ -147,11 +147,42 @@ LAST = {"range": r"(?:You|Self|Unlimited|Personal|Touch|(?:up to )?\d+(?:d10)? ?
         "action": r"(?:Half|Full|Free) Action", "sustained": r"(?:Yes|No)"}
 
 
+# the four attack types: book -> page of the rule. They get a page of their own, which attack boxes and rules text link to.
+ATTACK_RULES = {"bc-core-rulebook": 210, "ow-core-rulebook": 227, "dh2-core-rulebook": 199}
+ATTACK_PAGE = "../psychic-rules/psychic-attacks.md"
+BOX = "\n\n| Attack type |"                                 # how an attack box is told from other paragraphs
+BOX_NAMES = {"vortexexplosion": "Vortex Explosion"}          # boxes whose name is not that of a power
+
+
+def attack_rules(paras, page):
+    """{"Psychic Bolt": [paragraphs], "Psychic Barrage": ..., ...} from a book's rules page."""
+    at = next(n for n, (p, x) in enumerate(paras) if p == page and x.startswith("#") and key(x) == "psychicbolts")
+    body = []
+    for _, x in paras[at + 1:]:
+        if x.startswith("#"):
+            if key(x) not in ("psychicbarrage", "pyschicbarrage", "psychicstorm", "psychicblast"):
+                break
+            continue
+        body.append(x)
+    text = " ".join(body)
+    starts = {"Psychic Bolt": 0, "Psychic Barrage": text.index("A Psychic Barrage is"), "Psychic Storm": re.search(r"A Psychic Storm (?:is|comprises)", text).start(),
+              "Psychic Blast": text.index("A Psychic Blast detonates")}
+    ends = list(starts.values())[1:] + [len(text)]
+    out = {k: [text[a:b].strip()] for (k, a), b in zip(starts.items(), ends)}
+    blast, dodge = re.match(r"(?s)(.*?)( Psychic Bolts of all kinds .*)?$", out["Psychic Blast"][0]).groups()
+    if dodge:                                                # BC prints the dodge rule last; it is about all four
+        out["Psychic Blast"] = [blast]
+        out["Psychic Bolt"].append(dodge.strip())
+    return out
+
+
 PROFILE_RE = re.compile(r"(?i)^psychic (bolt|barrage|blast|storm) ")
 
 
 def profiles(paras):
-    """DH2 attack boxes ("psyChiC bolT ... / rng ... dMg ... pen ... / speCial: ...") -> one paragraph holding a table."""
+    """DH2 attack boxes ("psyChiC bolT ... / rng ... dMg ... pen ... / speCial: ...") -> one paragraph: the box's name, then a table
+    whose first column is the attack type ("Psychic Blast")."""
+    names = {key(x): nice(x.lstrip("# ")) for _, x in paras if x.startswith("#")} | BOX_NAMES
     out, n = [], 0
     while n < len(paras):
         p, x = paras[n]
@@ -166,8 +197,9 @@ def profiles(paras):
         cells = [fix(v[1]), fix(v[2]), fix(v[3]), fix(sp[1])]
         cells[3] = re.sub(r"†.*", "† Pen = current vortex radius", cells[3])
         cells[3] = ", ".join(t[:1].upper() + t[1:] for t in cells[3].split(", "))
-        name = "Explosion" if "e x P l o" in x else ""
-        out.append((p, f"**Psychic {m[1].capitalize()}{' (' + name + ')' if name else ''}**\n\n| Range | Damage | Pen | Special |\n|---|---|---|---|\n| " + " | ".join(cells) + " |"))
+        name = names[key(x[m.end():])]
+        kind = f"Psychic {m[1].capitalize()}"
+        out.append((p, f"**{name}**{BOX} Range | Damage | Pen | Special |\n|---|---|---|---|---|\n| [{kind}]({ATTACK_PAGE}#{slugify(kind)}-dh2) | " + " | ".join(cells) + " |"))
         n += 3
     return out
 
@@ -194,7 +226,7 @@ def section(paras, slug, first, start, last, stop):
         elif stop and head == stop:
             break
         only = ONLY.get((slug, p))
-        if only is not None and not any(x.startswith(s) for s in only) and not x.startswith("**Psychic ") or JUNK.match(x) or x.startswith("|") \
+        if only is not None and not any(x.startswith(s) for s in only) and BOX not in x or JUNK.match(x) or x.startswith("|") \
                 or any(x.startswith(s) for s in SKIP.get(slug, {}).get(p, [])):
             continue
         to = next((h for (b, q, s), h in MOVE.items() if (b, q) == (slug, p) and x.startswith(s)), None)
@@ -273,7 +305,7 @@ def rounds(text):
     """'Round 1 (Contact) Information: ...', '• Thought Reading: ...', 'One Success: ...' on lines of their own."""
     out = []
     for t in text:
-        if t.startswith("**Psychic "):
+        if BOX in t:
             out.append(t)
             continue
         t = re.sub(r"(?<=[–-]\d0) (?=If the [Pp]syker (?:passes|successfully))", "\n", t)
@@ -373,7 +405,7 @@ def whole(body):
     """Rejoin sentences cut by a column or page break; label lines stay apart."""
     out = []
     for x in body:
-        if x.startswith("**Psychic "):
+        if BOX in x:
             out.append(x)
             continue
         if out and not re.search(r"[.!?:;)”’\"|]$", out[-1]) and not LABEL_RE.match(x) and not LABEL_RE.match(out[-1]):
@@ -436,7 +468,7 @@ def main() -> int:
     tables, facts = data["tables"], data["facts"]
     trees = json.loads((ROOT / "data/power_trees.json").read_text())
     powers, about, extra = collect(args, meta, tables)
-    dirs = [args.out / "psychic-powers", args.out / "psychic-disciplines"]
+    dirs = [args.out / "psychic-powers", args.out / "psychic-disciplines", args.out / "psychic-rules"]
     previous = snapshot(dirs)
     for d in dirs:
         shutil.rmtree(d, ignore_errors=True)
@@ -485,7 +517,13 @@ def main() -> int:
         out += ["", "## Who can take it", ""] + [f"- **{LINE_SHORT[a['line']]}:** {access(a)}" for a in apps] + ["", "## Rules text", ""]
         for a in apps:
             out += [f"### {LINE_NAMES[a['line']]}", ""]
-            out += spaced(a["text"])
+            text, linked = [], a["slug"] not in ATTACK_RULES and a["line"] not in ("bc", "ow", "dh2")
+            for t in a["text"]:
+                if not linked and BOX not in t and re.search(r"\bPsychic (?:Bolt|Barrage|Storm|Blast)\b", t):
+                    t = re.sub(r"\bPsychic (?:Bolt|Barrage|Storm|Blast)\b", lambda m: f"[{m[0]}]({ATTACK_PAGE}#{slugify(m[0])}-{a['line']})", t, count=1)
+                    linked = True
+                text.append(t)
+            out += spaced(text)
             for t in a["tables"]:
                 out += table_md(t)
             if a.get("alias"):
@@ -537,6 +575,18 @@ def main() -> int:
                 out += [f"_Source: {src}, p. {page}_", ""]
         f = dirs[1] / f"{slug}.md"
         write_page(f, "\n".join(out).rstrip() + "\n", previous.get(f))
+    title = "Psychic Attacks"
+    out = ["---", f"title: {json.dumps(title)}", "slug: psychic-attacks", "type: psychic-rules", f"created: {today}", f"updated: {today}", "lines: [bc, ow, dh2]",
+           "tags: [psychic-rules, line-bc, line-ow, line-dh2]", "sources:"] + [f'  - "{meta[b]["line"]}/{b} p{p}"' for b, p in ATTACK_RULES.items()]
+    out += ["---", "", f"# {title}", "", "Many attack powers are one of four types: Psychic Bolt, Barrage, Storm or Blast. The type says how many hits the power makes and who is hit.", ""]
+    for b, page in ATTACK_RULES.items():
+        src = lab({"slug": b, "line": meta[b]["line"]})
+        out += [f"## {src}", ""]
+        for kind, body in attack_rules(paragraphs(args.raw_dir, meta[b]), page).items():
+            out += [f"### {kind} ({LINE_SHORT[meta[b]['line']]})", ""] + spaced(body)
+        out += [f"_Source: {src}, p. {page}_", ""]
+    f = dirs[2] / "psychic-attacks.md"
+    write_page(f, "\n".join(out).rstrip() + "\n", previous.get(f))
     print(f"{len(powers)} power pages from {sum(len(p['apps']) for p in powers.values())} entries, {len(DISCIPLINES)} discipline pages")
     return 0
 

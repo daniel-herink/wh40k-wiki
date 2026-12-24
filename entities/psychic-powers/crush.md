@@ -41,10 +41,10 @@ Rather than using his abilities to turn inanimate objects into weapons, the tele
 
 The psyker nominates a single target in range and line of sight who opposes this power with a Toughness test. If the target fails to resist the power, it suffers the attack below.
 
-**Psychic Bolt**
+**Crush**
 
-| Range | Damage | Pen | Special |
-|---|---|---|---|
-| 10m x PR | 1d10+PR (I) | 2 | Snare (PR/2) |
+| Attack type | Range | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-dh2) | 10m x PR | 1d10+PR (I) | 2 | Snare (PR/2) |
 
 _Source: DH2 Core Rulebook, p. 210_

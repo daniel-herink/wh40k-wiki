@@ -31,7 +31,7 @@ Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md)
 
 ### Only War
 
-The psyker reaches into the body of his foe, pooling his anger into his victim and igniting his rage with the powers of the Warp. The target’s blood boils and flesh smoulders, and as the psyker rage reaches its pinnacle, the target’s body begins to explode in blasts of ash and flame. This power is a Psychic Bolt that deals 1d10+2 Energy Damage, +2 per point of Psy Rating, with a Pen of 0 and the Flame Quality.
+The psyker reaches into the body of his foe, pooling his anger into his victim and igniting his rage with the powers of the Warp. The target’s blood boils and flesh smoulders, and as the psyker rage reaches its pinnacle, the target’s body begins to explode in blasts of ash and flame. This power is a [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-ow) that deals 1d10+2 Energy Damage, +2 per point of Psy Rating, with a Pen of 0 and the Flame Quality.
 
 _Source: OW Core Rulebook, p. 235_
 
@@ -39,10 +39,10 @@ _Source: OW Core Rulebook, p. 235_
 
 In one of the purest displays of his power, the psyker ignites his enemies, burning them alive. The target’s blood boils and flesh smoulders, and as the psyker’s rage reaches its pinnacle, the target’s body begins to explode in blasts of ash and flame.
 
-**Psychic Bolt**
+**Spontaneous Combustion**
 
-| Range | Damage | Pen | Special |
-|---|---|---|---|
-| 20m x PR | 1d10+2+2 x PR (E) | 0 | Flame |
+| Attack type | Range | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-dh2) | 20m x PR | 1d10+2+2 x PR (E) | 0 | Flame |
 
 _Source: DH2 Core Rulebook, p. 209_

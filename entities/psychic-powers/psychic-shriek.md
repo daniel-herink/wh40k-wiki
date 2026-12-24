@@ -42,7 +42,7 @@ _Source: DH1 Core Rulebook, p. 181_
 
 ### Only War
 
-The psyker draws in a deep breath, pulling the power of the Warp inside of his body. He unleashes the energy in an other-worldly howl focussed with pinpoint accuracy on an enemy. The psyker’s screech of psychic energy shreds the mind and body of his victim, tearing them apart with barrages of vicious resonance. This power is a Psychic Bolt that deals 1d10+2 Explosive Damage, +2 per point of Psy Rating, with a Pen of 0 and the Concussive (1) Quality.
+The psyker draws in a deep breath, pulling the power of the Warp inside of his body. He unleashes the energy in an other-worldly howl focussed with pinpoint accuracy on an enemy. The psyker’s screech of psychic energy shreds the mind and body of his victim, tearing them apart with barrages of vicious resonance. This power is a [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-ow) that deals 1d10+2 Explosive Damage, +2 per point of Psy Rating, with a Pen of 0 and the Concussive (1) Quality.
 
 _Source: OW Core Rulebook, p. 238_
 
@@ -50,11 +50,11 @@ _Source: OW Core Rulebook, p. 238_
 
 Drawing a deep soul-breath, the psyker unleashes a rippling Warp tide that sears the souls and blasts the minds of those in its path. The violent psychic wave is enough to overwhelm and shut down the minds of those it strikes, while those not slain outright are left reeling and dazed.
 
-**Psychic Bolt**
+**Psychic Shriek**
 
-| Range | Damage | Pen | Special |
-|---|---|---|---|
-| 10m x PR | 1d10+2+2 x PR (X) | 0 | Concussive (1) |
+| Attack type | Range | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-dh2) | 10m x PR | 1d10+2+2 x PR (X) | 0 | Concussive (1) |
 
 _Source: DH2 Core Rulebook, p. 214_
 

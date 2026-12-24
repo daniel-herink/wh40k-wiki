@@ -31,7 +31,7 @@ Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md)
 
 ### Only War
 
-The psyker pools his hate inside himself, channelling it into the power of the Warp. As he collects his rage he begins to glow with energy until he surrounded by a blinding globe of light that dulls out the very light of the sun. As he opens his eyes he unleashes this pent-up energy on his unfortunate target, assailing them with an unending barrage of flame. This power is a Psychic Storm that deals 1d10+2 Energy Damage, +2 per point of Psy Rating, with a Pen of 0 and the Flame Quality.
+The psyker pools his hate inside himself, channelling it into the power of the Warp. As he collects his rage he begins to glow with energy until he surrounded by a blinding globe of light that dulls out the very light of the sun. As he opens his eyes he unleashes this pent-up energy on his unfortunate target, assailing them with an unending barrage of flame. This power is a [Psychic Storm](../psychic-rules/psychic-attacks.md#psychic-storm-ow) that deals 1d10+2 Energy Damage, +2 per point of Psy Rating, with a Pen of 0 and the Flame Quality.
 
 _Source: OW Core Rulebook, p. 235_
 
@@ -39,10 +39,10 @@ _Source: OW Core Rulebook, p. 235_
 
 The psyker releases a nova of fiery energy from his body. As the psyker focuses his power, a blazing aura coalesces around him, growing brighter and hotter before rapidly expanding outward in all directions. As the calm at the eye of the firestorm, the psyker is untouched, while all around him is reduced to ash and cinder.
 
-**Psychic Storm**
+**Sunburst**
 
-| Range | Damage | Pen | Special |
-|---|---|---|---|
-| 20m x PR | 1d10+2+2 x PR (E) | 0 | Flame |
+| Attack type | Range | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Psychic Storm](../psychic-rules/psychic-attacks.md#psychic-storm-dh2) | 20m x PR | 1d10+2+2 x PR (E) | 0 | Flame |
 
 _Source: DH2 Core Rulebook, p. 209_

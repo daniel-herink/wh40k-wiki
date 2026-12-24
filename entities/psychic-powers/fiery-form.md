@@ -31,7 +31,7 @@ Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md)
 
 ### Only War
 
-The psyker engulfs his own body in the fire of the Warp. It spreads over every inch of his skin, transforming his very flesh into living Warpfire. Reborn a being of living flame, the psyker burns everything he touches, transforming his surrounding into a burning hellscape with every step he takes. While this power is in effect, all of the psyker’s melee attacks deal addition Energy Damage equal to his Psy Rating and gain the Flame Quality. In addition, at the end of each of the psyker’s Turns in which he sustains this power he emits a Psychic Blast centred on himself with a radius equal to his Psy Rating. All creatures within the area of effect, with the exception of the psyker, suffer 1d10 + Psy Rating Energy Damage with a Pen of 0 and the Flame Quality.
+The psyker engulfs his own body in the fire of the Warp. It spreads over every inch of his skin, transforming his very flesh into living Warpfire. Reborn a being of living flame, the psyker burns everything he touches, transforming his surrounding into a burning hellscape with every step he takes. While this power is in effect, all of the psyker’s melee attacks deal addition Energy Damage equal to his Psy Rating and gain the Flame Quality. In addition, at the end of each of the psyker’s Turns in which he sustains this power he emits a [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-ow) centred on himself with a radius equal to his Psy Rating. All creatures within the area of effect, with the exception of the psyker, suffer 1d10 + Psy Rating Energy Damage with a Pen of 0 and the Flame Quality.
 
 _Source: OW Core Rulebook, p. 234_
 
@@ -39,12 +39,12 @@ _Source: OW Core Rulebook, p. 234_
 
 Unnatural flame engulfs the psyker’s entire body. He is cloaked in sheets of fire that somehow do not harm him, but burns any nearby with horrifying results.
 
-While this power is in effect, all of the psyker’s melee attacks deal additional Energy damage equal to his psy rating and gain the Flame quality. In addition, at the end of each of the psyker’s turns in which he sustains this power, he emits a Psychic Blast centred on his location. Each character within the area of the blast, with the exception of the psyker himself, are struck.
+While this power is in effect, all of the psyker’s melee attacks deal additional Energy damage equal to his psy rating and gain the Flame quality. In addition, at the end of each of the psyker’s turns in which he sustains this power, he emits a [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-dh2) centred on his location. Each character within the area of the blast, with the exception of the psyker himself, are struck.
 
-**Psychic Blast**
+**Fiery Form**
 
-| Range | Damage | Pen | Special |
-|---|---|---|---|
-| (Self) | 1d10+PR (E) | 0 | Blast (PR), Flame |
+| Attack type | Range | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-dh2) | (Self) | 1d10+PR (E) | 0 | Blast (PR), Flame |
 
 _Source: DH2 Core Rulebook, p. 207_

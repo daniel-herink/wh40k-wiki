@@ -32,10 +32,10 @@ The psyker projects his purity in a great gout of holy flames. The azure fires b
 
 When a character is set on fire by this power, the damage he suffers from the flames counts as having the Sanctified quality.
 
-**Psychic Bolt**
+**Cleansing Flame**
 
-| Range | Damage | Pen | Special |
-|---|---|---|---|
-| 5m x PR | 1d10+PR+WPB (E) | 0 | Flame, Sanctified, Spray |
+| Attack type | Range | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-dh2) | 5m x PR | 1d10+PR+WPB (E) | 0 | Flame, Sanctified, Spray |
 
 _Source: DH2 Enemies Beyond, p. 55_

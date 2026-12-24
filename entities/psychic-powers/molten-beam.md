@@ -31,7 +31,7 @@ Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md)
 
 ### Only War
 
-The psyker extend his palm towards his enemy and unleashes a concentrated, white-hot beam of energy. Such is the heat of the focused beam of Warpfire that armour melts to slag and flesh simply vaporises as it effortlessly cuts through them. This power is a Psychic Bolt that deals 1d10+5 Energy Damage, +3 per point of Psy Rating, with a Pen equal to twice the psyker’s Psy Rating, and the Melta quality.
+The psyker extend his palm towards his enemy and unleashes a concentrated, white-hot beam of energy. Such is the heat of the focused beam of Warpfire that armour melts to slag and flesh simply vaporises as it effortlessly cuts through them. This power is a [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-ow) that deals 1d10+5 Energy Damage, +3 per point of Psy Rating, with a Pen equal to twice the psyker’s Psy Rating, and the Melta quality.
 
 _Source: OW Core Rulebook, p. 235_
 
@@ -39,10 +39,10 @@ _Source: OW Core Rulebook, p. 235_
 
 The pyrokine projects from his hands a blindingly bright beam of sun-hot energy. At the touch of this blazing ray, plasteel liquefies and flesh bursts into ash.
 
-**Psychic Bolt**
+**Molten Beam**
 
-| Range | Damage | Pen | Special |
-|---|---|---|---|
-| 5m x PR | 1d10+5+3 x PR (E) | 2 x PR | Melta |
+| Attack type | Range | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-dh2) | 5m x PR | 1d10+5+3 x PR (E) | 2 x PR | Melta |
 
 _Source: DH2 Core Rulebook, p. 209_

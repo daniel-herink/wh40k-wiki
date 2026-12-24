@@ -29,7 +29,7 @@ Discipline: [Unaligned Powers](../psychic-disciplines/unaligned-powers.md)
 
 ### Black Crusade
 
-Known by a variety of names, the Doombolt is a common destructive power utilised by a great many Chaos magos to strike down their foes. Formed from the coalesced spite and loathing of the Sorcerer, they are corrosive bolts of dark energy, raining down like black hail upon the enemy. As the Sorcerer conjures these bitter projectiles with clenched fists, he fills the air with the stench of brimstone and the booming roar of daemons for the brief moment of the power’s manifestation. Doombolt is a Psychic Barrage that deals 1d10+ Psy Rating Energy Damage with a Pen of 8.
+Known by a variety of names, the Doombolt is a common destructive power utilised by a great many Chaos magos to strike down their foes. Formed from the coalesced spite and loathing of the Sorcerer, they are corrosive bolts of dark energy, raining down like black hail upon the enemy. As the Sorcerer conjures these bitter projectiles with clenched fists, he fills the air with the stench of brimstone and the booming roar of daemons for the brief moment of the power’s manifestation. Doombolt is a [Psychic Barrage](../psychic-rules/psychic-attacks.md#psychic-barrage-bc) that deals 1d10+ Psy Rating Energy Damage with a Pen of 8.
 
 Also known as: Shards of Malice, Fist of Ruin.
 

@@ -31,7 +31,7 @@ Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md)
 
 ### Only War
 
-A truly horrifying sight, the psyker faces his enemy, opening his eyes and mouth wide as torrents of psychic flame spew forth from them at his target. This power is a Psychic Barrage that deals 1d10+2 Energy Damage, +2 per point of Psy Rating, with a Pen of 0 and the Flame Quality.
+A truly horrifying sight, the psyker faces his enemy, opening his eyes and mouth wide as torrents of psychic flame spew forth from them at his target. This power is a [Psychic Barrage](../psychic-rules/psychic-attacks.md#psychic-barrage-ow) that deals 1d10+2 Energy Damage, +2 per point of Psy Rating, with a Pen of 0 and the Flame Quality.
 
 _Source: OW Core Rulebook, p. 234_
 
@@ -39,10 +39,10 @@ _Source: OW Core Rulebook, p. 234_
 
 Using his body as a conduit for his Warp-drawn power, the psyker expels a torrent of flame from his mouth and eyes. Even his allies can find the sight terrifying as his foes are burned with his unnatural exhalations.
 
-**Psychic Barrage**
+**Flame Breath**
 
-| Range | Damage | Pen | Special |
-|---|---|---|---|
-| 20m x PR | 1d10+2+2 x PR (E) | 0 | Flame |
+| Attack type | Range | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Psychic Barrage](../psychic-rules/psychic-attacks.md#psychic-barrage-dh2) | 20m x PR | 1d10+2+2 x PR (E) | 0 | Flame |
 
 _Source: DH2 Core Rulebook, p. 207_

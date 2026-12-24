@@ -49,7 +49,7 @@ _Source: RT Core Rulebook, p. 172_
 
 ### Black Crusade
 
-The psyker gathers up his will, coalescing it into a fist-sized bolt. The Eldar, when inclined to tell of their lore at all, speak of the arrows of the hunter-god Kurnous that strike invisibly and silently, while the psykers of the Imperium, when not teaching of bland and clinical telekinesis, speak of destructive thoughts and righteous fury given physical form. This power is a Psychic Bolt that deals 1d10+2 Impact Damage, +2 per point of Psy Rating, with a Pen of 0. If the psyker hits after scoring at least four Degrees of Success the target is also thrown 1d5 metres away and knocked prone (certain especially large targets such as battle tanks, Greater Daemons, and Titans are immune to this at the GM’s discretion).
+The psyker gathers up his will, coalescing it into a fist-sized bolt. The Eldar, when inclined to tell of their lore at all, speak of the arrows of the hunter-god Kurnous that strike invisibly and silently, while the psykers of the Imperium, when not teaching of bland and clinical telekinesis, speak of destructive thoughts and righteous fury given physical form. This power is a [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-bc) that deals 1d10+2 Impact Damage, +2 per point of Psy Rating, with a Pen of 0. If the psyker hits after scoring at least four Degrees of Success the target is also thrown 1d5 metres away and knocked prone (certain especially large targets such as battle tanks, Greater Daemons, and Titans are immune to this at the GM’s discretion).
 
 Also known as: Kurnous’ Arrow, Mind-bullet, Destructive Impulse, Furious Echo.
 

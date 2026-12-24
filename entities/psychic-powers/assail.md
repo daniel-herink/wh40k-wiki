@@ -31,7 +31,7 @@ Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 
 ### Only War
 
-With nothing but the power of his own mind, the psyker picks up a nearby object; lifting a plasteel barrel, ripping a metal pipe from a wall, or even tearing a boulder from the earth. He then pushes the object through the air, hurling it at his opponent with startling speed. This power is a Psychic Bolt that deals 1d10 + Psy Rating Impact Damage with a Pen of 2. If the psyker scores at least three Degrees of Success on the Focus Power Test, the target is also thrown 1d5 metres away and knocked prone (certain especially large targets such as battle tanks, Greater Daemons, and Titans are immune to this at the GM’s discretion).
+With nothing but the power of his own mind, the psyker picks up a nearby object; lifting a plasteel barrel, ripping a metal pipe from a wall, or even tearing a boulder from the earth. He then pushes the object through the air, hurling it at his opponent with startling speed. This power is a [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-ow) that deals 1d10 + Psy Rating Impact Damage with a Pen of 2. If the psyker scores at least three Degrees of Success on the Focus Power Test, the target is also thrown 1d5 metres away and knocked prone (certain especially large targets such as battle tanks, Greater Daemons, and Titans are immune to this at the GM’s discretion).
 
 _Source: OW Core Rulebook, p. 235_
 
@@ -41,10 +41,10 @@ The psyker reaches out with his mind to pluck up whatever objects are available 
 
 If the psyker scores at least three degrees of success on the Focus Power test for this attack, the target is also thrown 1d5 metres away and knocked Prone. Certain especially large targets such as battle tanks, Greater Daemons, and Titans are immune to this effect at the Game Master’s discretion.
 
-**Psychic Bolt**
+**Assail**
 
-| Range | Damage | Pen | Special |
-|---|---|---|---|
-| 20m x PR | 1d10+PR (I) | 2 | — |
+| Attack type | Range | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Psychic Bolt](../psychic-rules/psychic-attacks.md#psychic-bolt-dh2) | 20m x PR | 1d10+PR (I) | 2 | — |
 
 _Source: DH2 Core Rulebook, p. 210_

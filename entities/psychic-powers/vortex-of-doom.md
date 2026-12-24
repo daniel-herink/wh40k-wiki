@@ -56,11 +56,11 @@ In perhaps the ultimate display of his mastery of both the physical world and th
 
 The psyker chooses a point in range and line of sight, and creates a vortex of energy centred on that point that starts with a radius of 2 metres. Each character who is touching the vortex at the end of the psyker’s turn suffers damage as detailed below.
 
-**Psychic Blast**
+**Vortex of Doom**
 
-| Range | Damage | Pen | Special |
-|---|---|---|---|
-| 5m x PR | 2d10+2 x PR (X) | † | Blast (2), † Pen = current vortex radius |
+| Attack type | Range | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-dh2) | 5m x PR | 2d10+2 x PR (X) | † | Blast (2), † Pen = current vortex radius |
 
 The psyker cannot voluntarily stop sustaining this power. Instead, at the beginning of each turn the psyker is sustaining the vortex, he must make a Challenging (+0) Willpower test with a –5 penalty for each metre in the vortex’s current radius. If he passes the test, he may perform one of the following actions:
 
@@ -70,10 +70,10 @@ The psyker cannot voluntarily stop sustaining this power. Instead, at the beginn
 
 If the psyker fails the Willpower test to sustain the vortex, or if he is unable to make the test due to other circumstances, its radius increases by one metre and it moves a number of metres equal to the psyker’s psy rating in a random direction (see the Scatter Diagram on page 230). If the vortex’s radius ever decreases to zero metres, the power ends and the vortex disappears. If the vortex’s radius ever grows larger than the psyker’s psy rating, it explodes, ending the power, and destroying the vortex. The psyker is hit by this damage regardless of his proximity to the exploding vortex as the energy of the Warp he was channelling lashes back into him.
 
-**Psychic Blast (Explosion)**
+**Vortex Explosion**
 
-| Range | Damage | Pen | Special |
-|---|---|---|---|
-| — | 2d10+4 x PR (X) | † | Blast (2 x PR), † Pen = current vortex radius |
+| Attack type | Range | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-dh2) | — | 2d10+4 x PR (X) | † | Blast (2 x PR), † Pen = current vortex radius |
 
 _Source: DH2 Core Rulebook, p. 212_

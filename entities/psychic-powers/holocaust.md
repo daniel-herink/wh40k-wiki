@@ -41,10 +41,10 @@ The psyker ignites his very soul in a devastating conflagration that washes out 
 
 Each round the psyker sustains Holocaust, he emits a psychic blast centred on himself. He is not affected by the blast, but each turn the psyker sustains the power he suffers 1d10+psy rating Energy damage, ignoring armour and Toughness bonus.
 
-**Psychic Blast**
+**Holocaust**
 
-| Range | Damage | Pen | Special |
-|---|---|---|---|
-| Self | 1d10 x PR (E) | 0 | Blast (PR), Flame, Warp Weapon |
+| Attack type | Range | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-dh2) | Self | 1d10 x PR (E) | 0 | Blast (PR), Flame, Warp Weapon |
 
 _Source: DH2 Enemies Beyond, p. 57_
