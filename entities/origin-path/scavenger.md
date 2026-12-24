@@ -32,9 +32,9 @@ You can only combine Scavenger with these choices, unless your GM allows a free 
 |---|---|---|
 | Home World you can come from | Death World | Frontier World |
 |  | Void Born | Footfallen |
-| Lure of the Void you can take next | Tainted | Hunter |
-|  | Criminal | Crusade |
+| Lure of the Void you can take next | [Tainted](tainted.md) | [Hunter](hunter.md) |
+|  | [Criminal](criminal.md) | [Crusade](crusade.md) |
 
-Can be replaced by: Fringe Survivor, a choice from RT intothestorm for the same place on the chart.
+Into the Storm alternative for the same place: [Fringe Survivor](fringe-survivor.md).
 
 _Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_

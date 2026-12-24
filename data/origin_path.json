@@ -1,5 +1,5 @@
 {
- "_comment": "chart: RT Core p17 and Into the Storm p17, left to right; second name = Into the Storm's replacement for the same place.",
+ "_comment": "chart: RT Core p17 and Into the Storm p17, left to right; second name = Into the Storm's alternative for the same place. Career has one place more at each end.",
  "chart": {
   "Home World": [
    [
@@ -130,15 +130,119 @@
     "Prestige",
     "Exhilaration"
    ]
+  ],
+  "Career": [
+   [
+    "Astropath Transcendent"
+   ],
+   [
+    "Arch-Militant"
+   ],
+   [
+    "Void-Master"
+   ],
+   [
+    "Explorator"
+   ],
+   [
+    "Missionary"
+   ],
+   [
+    "Seneschal"
+   ],
+   [
+    "Navigator"
+   ],
+   [
+    "Rogue Trader"
+   ]
   ]
  },
  "stages": [
   {
    "name": "Birthright",
-   "book": "rt-corerulebook",
-   "page": 25,
-   "start": "bIRTHRIGHT",
-   "stop": "scaVeNgeR"
+   "lead": "A stage of the Rogue Trader Origin Path.",
+   "intro": [
+    {
+     "book": "rt-corerulebook",
+     "page": 25,
+     "start": "BIRTHRIGHT",
+     "stop": "Scavenger"
+    },
+    {
+     "book": "rt-intothestorm",
+     "page": 18,
+     "start": "NEW BIRTHRIGHT OPTIONS",
+     "stop": "FRINGE SURVIVOR"
+    }
+   ]
+  },
+  {
+   "name": "Lure of the Void",
+   "lead": "A stage of the Rogue Trader Origin Path.",
+   "intro": [
+    {
+     "book": "rt-corerulebook",
+     "page": 26,
+     "start": "LURE OF THE VOID",
+     "stop": "Tainted"
+    },
+    {
+     "book": "rt-intothestorm",
+     "page": 21,
+     "start": "NEW LURE OF THE VOID OPTIONS",
+     "stop": "CRUSADE"
+    }
+   ]
+  },
+  {
+   "name": "Trials and Travails",
+   "lead": "A stage of the Rogue Trader Origin Path.",
+   "intro": [
+    {
+     "book": "rt-corerulebook",
+     "page": 28,
+     "start": "TRIALS AND TRAVAILS",
+     "stop": "The Hand of War"
+    },
+    {
+     "book": "rt-intothestorm",
+     "page": 24,
+     "start": "NEWTRIALS ANDTRAVAILS OPTIONS",
+     "stop": "DARKNESS"
+    }
+   ]
+  },
+  {
+   "name": "Motivation",
+   "lead": "A stage of the Rogue Trader Origin Path.",
+   "intro": [
+    {
+     "book": "rt-corerulebook",
+     "page": 30,
+     "start": "MOTIVATION",
+     "stop": "Endurance"
+    },
+    {
+     "book": "rt-intothestorm",
+     "page": 26,
+     "start": "NEW MOTIVATION OPTIONS",
+     "stop": "DEVOTION"
+    }
+   ]
+  },
+  {
+   "name": "Lineage",
+   "lead": "An optional addition to the Rogue Trader Origin Path, from Into the Storm.",
+   "intro": [
+    {
+     "book": "rt-intothestorm",
+     "page": 29,
+     "last": 30,
+     "start": "Lineage",
+     "stop": "A LONG AND GLORIOUS HISTORY"
+    }
+   ]
   }
  ],
  "choices": [
@@ -148,8 +252,506 @@
    "book": "rt-corerulebook",
    "first": 25,
    "last": 26,
-   "start": "scaVeNgeR",
-   "stop": "scaPegRace"
+   "start": "Scavenger",
+   "stop": "Scapegrace"
+  },
+  {
+   "name": "Scapegrace",
+   "stage": "Birthright",
+   "book": "rt-corerulebook",
+   "first": 26,
+   "last": 26,
+   "start": "Scapegrace",
+   "stop": "Stubjack"
+  },
+  {
+   "name": "Stubjack",
+   "stage": "Birthright",
+   "book": "rt-corerulebook",
+   "first": 26,
+   "last": 26,
+   "start": "Stubjack",
+   "stop": "Child of the Creed"
+  },
+  {
+   "name": "Child of the Creed",
+   "stage": "Birthright",
+   "book": "rt-corerulebook",
+   "first": 26,
+   "last": 26,
+   "start": "Child of the Creed",
+   "stop": "Savant"
+  },
+  {
+   "name": "Savant",
+   "stage": "Birthright",
+   "book": "rt-corerulebook",
+   "first": 26,
+   "last": 26,
+   "start": "Savant",
+   "stop": "Vaunted"
+  },
+  {
+   "name": "Vaunted",
+   "stage": "Birthright",
+   "book": "rt-corerulebook",
+   "first": 26,
+   "last": 26,
+   "start": "Vaunted",
+   "stop": "LURE OF THE VOID"
+  },
+  {
+   "name": "Tainted",
+   "stage": "Lure of the Void",
+   "book": "rt-corerulebook",
+   "first": 27,
+   "last": 27,
+   "start": "Tainted",
+   "stop": "Criminal"
+  },
+  {
+   "name": "Criminal",
+   "stage": "Lure of the Void",
+   "book": "rt-corerulebook",
+   "first": 27,
+   "last": 27,
+   "start": "Criminal",
+   "stop": "Renegade"
+  },
+  {
+   "name": "Renegade",
+   "stage": "Lure of the Void",
+   "book": "rt-corerulebook",
+   "first": 27,
+   "last": 28,
+   "start": "Renegade",
+   "stop": "Duty Bound"
+  },
+  {
+   "name": "Duty Bound",
+   "stage": "Lure of the Void",
+   "book": "rt-corerulebook",
+   "first": 28,
+   "last": 28,
+   "start": "Duty Bound",
+   "stop": "Zealot"
+  },
+  {
+   "name": "Zealot",
+   "stage": "Lure of the Void",
+   "book": "rt-corerulebook",
+   "first": 28,
+   "last": 28,
+   "start": "Zealot",
+   "stop": "Chosen by Destiny"
+  },
+  {
+   "name": "Chosen by Destiny",
+   "stage": "Lure of the Void",
+   "book": "rt-corerulebook",
+   "first": 28,
+   "last": 28,
+   "start": "Chosen by Destiny",
+   "stop": "TRIALS AND TRAVAILS"
+  },
+  {
+   "name": "The Hand of War",
+   "stage": "Trials and Travails",
+   "book": "rt-corerulebook",
+   "first": 28,
+   "last": 29,
+   "start": "The Hand of War",
+   "stop": "Press-ganged",
+   "labels": [
+    "The Ashes of War",
+    "The Face of the Enemy"
+   ]
+  },
+  {
+   "name": "Press-ganged",
+   "stage": "Trials and Travails",
+   "book": "rt-corerulebook",
+   "first": 29,
+   "last": 29,
+   "start": "Press-ganged",
+   "stop": "Calamity",
+   "labels": [
+    "Unwilling Accomplice",
+    "Jealous Freedom"
+   ]
+  },
+  {
+   "name": "Calamity",
+   "stage": "Trials and Travails",
+   "book": "rt-corerulebook",
+   "first": 29,
+   "last": 29,
+   "start": "Calamity",
+   "stop": "Ship-Lorn",
+   "labels": [
+    "Inured to Adversity",
+    "Echo of Hard Times"
+   ]
+  },
+  {
+   "name": "Ship-Lorn",
+   "stage": "Trials and Travails",
+   "book": "rt-corerulebook",
+   "first": 29,
+   "last": 29,
+   "start": "Ship-Lorn",
+   "stop": "Dark Voyage",
+   "labels": [
+    "Against All Odds",
+    "Ill-starred"
+   ]
+  },
+  {
+   "name": "Dark Voyage",
+   "stage": "Trials and Travails",
+   "book": "rt-corerulebook",
+   "first": 29,
+   "last": 30,
+   "start": "Dark Voyage",
+   "stop": "High Vendetta",
+   "labels": [
+    "Things Man Was Not Meant to Know",
+    "Marked by Darkness"
+   ]
+  },
+  {
+   "name": "High Vendetta",
+   "stage": "Trials and Travails",
+   "book": "rt-corerulebook",
+   "first": 30,
+   "last": 30,
+   "start": "High Vendetta",
+   "stop": "MOTIVATION",
+   "labels": [
+    "Blood Will Have Blood",
+    "Brook No Insult"
+   ]
+  },
+  {
+   "name": "Endurance",
+   "stage": "Motivation",
+   "book": "rt-corerulebook",
+   "first": 30,
+   "last": 30,
+   "start": "Endurance",
+   "stop": "Fortune"
+  },
+  {
+   "name": "Fortune",
+   "stage": "Motivation",
+   "book": "rt-corerulebook",
+   "first": 30,
+   "last": 30,
+   "start": "Fortune",
+   "stop": "Vengeance"
+  },
+  {
+   "name": "Vengeance",
+   "stage": "Motivation",
+   "book": "rt-corerulebook",
+   "first": 30,
+   "last": 30,
+   "start": "Vengeance",
+   "stop": "Renown"
+  },
+  {
+   "name": "Renown",
+   "stage": "Motivation",
+   "book": "rt-corerulebook",
+   "first": 30,
+   "last": 30,
+   "start": "Renown",
+   "stop": "Pride"
+  },
+  {
+   "name": "Pride",
+   "stage": "Motivation",
+   "book": "rt-corerulebook",
+   "first": 30,
+   "last": 31,
+   "start": "Pride",
+   "stop": "Prestige"
+  },
+  {
+   "name": "Prestige",
+   "stage": "Motivation",
+   "book": "rt-corerulebook",
+   "first": 31,
+   "last": 31,
+   "start": "Prestige",
+   "stop": "CAREER"
+  },
+  {
+   "name": "Fringe Survivor",
+   "stage": "Birthright",
+   "book": "rt-intothestorm",
+   "first": 18,
+   "last": 19,
+   "start": "FRINGE SURVIVOR",
+   "stop": "UNNATURAL ORIGIN",
+   "options": [
+    "Survivalist",
+    "Heretek",
+    "Pit-Fighter"
+   ]
+  },
+  {
+   "name": "Unnatural Origin",
+   "stage": "Birthright",
+   "book": "rt-intothestorm",
+   "first": 19,
+   "last": 20,
+   "start": "UNNATURAL ORIGIN",
+   "stop": "IN SERVICE TO THE THRONE",
+   "options": [
+    "Contaminated Environs",
+    "False-Man",
+    "Tainted by the Warp"
+   ]
+  },
+  {
+   "name": "In Service to the Throne",
+   "stage": "Birthright",
+   "book": "rt-intothestorm",
+   "first": 20,
+   "last": 21,
+   "start": "IN SERVICE TO THE THRONE",
+   "stop": "NEW LURE OF THE VOID OPTIONS",
+   "options": [
+    "Tithed",
+    "Born to Lead",
+    "One Amongst Billions"
+   ]
+  },
+  {
+   "name": "Crusade",
+   "stage": "Lure of the Void",
+   "book": "rt-intothestorm",
+   "first": 21,
+   "last": 22,
+   "start": "CRUSADE",
+   "stop": "HUNTER",
+   "options": [
+    "Call to War",
+    "Chasing the Enemy",
+    "Warrior"
+   ]
+  },
+  {
+   "name": "Hunter",
+   "stage": "Lure of the Void",
+   "book": "rt-intothestorm",
+   "first": 22,
+   "last": 23,
+   "start": "HUNTER",
+   "stop": "NEW HORIZONS",
+   "options": [
+    "Bounty Hunter",
+    "Xenos Hunter",
+    "Hunted"
+   ],
+   "note": "The book disagrees with itself: its text (p. 22) says Hunter replaces Tainted or Renegade, its chart (p. 17) puts Hunter with Tainted and Duty Bound. The tables here follow the chart."
+  },
+  {
+   "name": "New Horizons",
+   "stage": "Lure of the Void",
+   "book": "rt-intothestorm",
+   "first": 23,
+   "last": 24,
+   "start": "NEW HORIZONS",
+   "stop": "NEWTRIALS ANDTRAVAILS OPTIONS",
+   "options": [
+    "Seeker of Truth",
+    "Xeno-Arcanist",
+    "Archeotechnologist"
+   ]
+  },
+  {
+   "name": "Darkness",
+   "stage": "Trials and Travails",
+   "book": "rt-intothestorm",
+   "first": 24,
+   "last": 25,
+   "start": "DARKNESS",
+   "stop": "A PRODUCT OF UPBRINGING",
+   "options": [
+    "Forbidden Knowledge",
+    "Warp Incursion",
+    "Dark Secret"
+   ]
+  },
+  {
+   "name": "Product of Upbringing",
+   "stage": "Trials and Travails",
+   "book": "rt-intothestorm",
+   "first": 25,
+   "last": 26,
+   "start": "A PRODUCT OF UPBRINGING",
+   "stop": "LOST WORLDS",
+   "options": [
+    "New Blood",
+    "Rivals",
+    "Decadent"
+   ]
+  },
+  {
+   "name": "Lost Worlds",
+   "stage": "Trials and Travails",
+   "book": "rt-intothestorm",
+   "first": 26,
+   "last": 26,
+   "start": "LOST WORLDS",
+   "stop": "NEW MOTIVATION OPTIONS",
+   "options": [
+    "Lost Dynasty",
+    "Rogue Planet",
+    "Beyond the Pale"
+   ]
+  },
+  {
+   "name": "Devotion",
+   "stage": "Motivation",
+   "book": "rt-intothestorm",
+   "first": 26,
+   "last": 27,
+   "start": "DEVOTION",
+   "stop": "KNOWLEDGE",
+   "options": [
+    "Creed",
+    "Duty",
+    "Loyalty"
+   ]
+  },
+  {
+   "name": "Knowledge",
+   "stage": "Motivation",
+   "book": "rt-intothestorm",
+   "first": 27,
+   "last": 28,
+   "start": "KNOWLEDGE",
+   "stop": "FEAR",
+   "options": [
+    "Knowledge is Life, Life is Knowledge",
+    "Know Thy Foe",
+    "Knowledge is Power, Guard It Well"
+   ]
+  },
+  {
+   "name": "Fear",
+   "stage": "Motivation",
+   "book": "rt-intothestorm",
+   "first": 28,
+   "last": 28,
+   "start": "FEAR",
+   "stop": "FLAGELLANT (TALENT)",
+   "options": [
+    "Enemy in Ascendance",
+    "Haunted by Thy Own Sins",
+    "Tormented by the Unspeakable"
+   ]
+  },
+  {
+   "name": "Exhilaration",
+   "stage": "Motivation",
+   "book": "rt-intothestorm",
+   "first": 29,
+   "last": 29,
+   "start": "EXHILARATION",
+   "stop": "Lineage",
+   "options": [
+    "New Horizons",
+    "The Thrill of War",
+    "No Joy Unexplored"
+   ]
+  },
+  {
+   "name": "A Long and Glorious History",
+   "stage": "Lineage",
+   "book": "rt-intothestorm",
+   "first": 30,
+   "last": 30,
+   "start": "A LONG AND GLORIOUS HISTORY",
+   "stop": "9emembe r Your Forebears",
+   "options": [
+    "A Dark Secret",
+    "My Great-Grandfather Built This Colony",
+    "Prominent Ancestry"
+   ]
+  },
+  {
+   "name": "A Proud Tradition",
+   "stage": "Lineage",
+   "book": "rt-intothestorm",
+   "first": 31,
+   "last": 31,
+   "start": "A PROUD TRADITION",
+   "stop": "ACCURSED BE THY NAME",
+   "options": [
+    "Heir Apparent",
+    "Uncertain Inheritance",
+    "Shameful Offspring"
+   ]
+  },
+  {
+   "name": "Accursed Be Thy Name",
+   "stage": "Lineage",
+   "book": "rt-intothestorm",
+   "first": 31,
+   "last": 31,
+   "start": "ACCURSED BE THY NAME",
+   "stop": "DISGRACED",
+   "options": [
+    "Outraged Scion",
+    "Secret Taint",
+    "Vile Insight"
+   ]
+  },
+  {
+   "name": "Disgraced",
+   "stage": "Lineage",
+   "book": "rt-intothestorm",
+   "first": 32,
+   "last": 32,
+   "start": "DISGRACED",
+   "stop": "OF EXTENSIVE MEANS",
+   "options": [
+    "Another Generation of Shame",
+    "The Last Child",
+    "The One to Redeem Them"
+   ]
+  },
+  {
+   "name": "Of Extensive Means",
+   "stage": "Lineage",
+   "book": "rt-intothestorm",
+   "first": 32,
+   "last": 33,
+   "start": "OF EXTENSIVE MEANS",
+   "stop": "WITCH-BORN",
+   "options": [
+    "A Powerful Legacy",
+    "Born to Wealth",
+    "Far-Reaching Contacts"
+   ]
+  },
+  {
+   "name": "Witch-Born",
+   "stage": "Lineage",
+   "book": "rt-intothestorm",
+   "first": 33,
+   "last": 33,
+   "start": "WITCH-BORN",
+   "stop": "Power and Profit: The Ship",
+   "options": [
+    "Perilous Choice",
+    "Proven to be Pure",
+    "Witch-knowledge"
+   ]
   }
  ]
 }

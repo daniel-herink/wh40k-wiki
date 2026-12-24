@@ -68,7 +68,7 @@ def by_label(text, labels, where):
     """"Intro. Label: text Label: text" -> (intro, {label: text})."""
     at = []
     for lab in labels:
-        m = re.search(rf"(?:^|(?<= )){re.escape(lab)}:? (?=\S)", text)
+        m = re.search(rf"(?:^|(?<= )){re.escape(lab)}: ?(?=\S)", text)
         if not m:
             raise SystemExit(f"{where}: label not found: {lab!r}")
         at.append((m.start(), m.end(), lab))
@@ -95,6 +95,14 @@ class Links:
         return "".join(self.re.sub(one, s) if re.search(r"\b[Tt]alents?\b", s) else s for s in re.split(r"(?<=[.!?]) (?=[A-Z])|(?<=\n)", text) for s in [s + " "]).strip()
 
 
+TAKEN, STAGE_OF = set(), {}                                  # filled in main()
+
+
+def choice_slug(name):
+    """Endurance, Fear and Fortune are psychic powers too: such a page gets its stage in the file name."""
+    return slugify(name) + (f"-{slugify(STAGE_OF[name])}" if slugify(name) in TAKEN and name in STAGE_OF else "")
+
+
 def front(title, slug, kind, tags, lines, sources, today):
     return ["---", f"title: {json.dumps(title)}", f"slug: {slug}", f"type: {kind}", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]",
             f"tags: [{', '.join(tags + ['line-' + x for x in lines])}]", "sources:"] + [f'  - "{s}"' for s in dict.fromkeys(sources)] + ["---", ""]
@@ -115,6 +123,8 @@ def main() -> int:
     path = json.loads((ROOT / "data/origin_path.json").read_text())
     today, link, books = dt.date.today().isoformat(), Links(args.out), {}
     dirs = [args.out / "home-worlds", args.out / "origin-path"]
+    TAKEN.update(p.stem for p in args.out.rglob("*.md") if p.parent not in dirs)
+    STAGE_OF.update({c["name"]: c["stage"] for c in path["choices"]})
     previous, pages, traits, all_sources = snapshot(dirs), {}, [], []
 
     def paras(b):
@@ -271,44 +281,125 @@ def main() -> int:
     # Origin Path
     built = {key(c["name"]) for c in path["choices"]}
     built_worlds = {key(w["name"]) for w in worlds}
+    chart = path["chart"]
 
     def to(n):
-        n0 = n.split(" (")[0]
-        if key(n0) in built:
-            return f"[{n}]({slugify(n0)}.md)"
-        return f"[{n}](../home-worlds/{slugify(n0)}.md)" if key(n0) in built_worlds else n
-    chart = path["chart"]
+        if key(n) in built:
+            return f"[{n}]({choice_slug(n)}.md)"
+        if (args.out / "careers" / f"{slugify(n)}-rt.md").exists():
+            return f"[{n}](../careers/{slugify(n)}-rt.md)"
+        return f"[{n}](../home-worlds/{slugify(n)}.md)" if key(n) in built_worlds else n
+
+    def places(name):
+        """[(row number, place)] of a choice on the chart. Careers start one place to the left of the other rows."""
+        return [(r, k - (st == "Career")) for r, st in enumerate(STAGES) for k, cell in enumerate(chart[st]) if name in cell]
+
+    def fits(name, r, at):
+        """Rows of the table for one place on the chart: same place, or one beside it, in the row before and the row after."""
+        rows = []
+        for k, words in ((r - 1, "you can come from"), (r + 1, "you can take next")):
+            if not 0 <= k < len(STAGES):
+                continue
+            shift = STAGES[k] == "Career"
+            near = [chart[STAGES[k]][x + shift] for x in (at - 1, at, at + 1) if 0 <= x + shift < len(chart[STAGES[k]])]
+            rows += [f"| {STAGES[k] + ' ' + words if not n else ''} | {to(c[0])} | {', '.join(to(x) for x in c[1:]) or '—'} |" for n, c in enumerate(near)]
+        return ["| Stage | Core Rulebook | Into the Storm alternative |", "|---|---|---|"] + rows + [""]
+
+    chart_source = f"_Source: {lab('rt-corerulebook')}, p. 16–17; {lab('rt-intothestorm')}, p. 17_"
+    costs = {}
     for c in path["choices"]:
-        b, stage = c["book"], c["stage"]
-        sec = section(paras(b), c["first"], c["last"], c["start"], c.get("stop"))
-        pp = [sec[0][0], sec[-1][0]]
-        intro, got = by_label(" ".join(join([x for _, x in sec])), ["Effect"], c["name"])
-        at = [n for n, cell in enumerate(chart[stage]) if c["name"] in cell]
-        n = STAGES.index(stage)
-        def fits(st):
-            """[(core choice, Into the Storm alternatives)] one can combine with this choice: same place or one beside it."""
-            return [(to(chart[st][k][0]), ", ".join(to(x) for x in chart[st][k][1:]) or "—")
-                    for k in sorted({k for a in at for k in (a - 1, a, a + 1) if 0 <= k < len(chart[st])})]      # noqa: B023
-        same = [x for a in at for x in chart[stage][a] if x != c["name"]]
-        out = front(c["name"], slugify(c["name"]), "origin-path", ["origin-path", slugify(stage)], ["rt"], [f"rt/{b} p{p}" for p in range(pp[0], pp[1] + 1)] , today)
-        out += [f"# {c['name']}", "", f"Origin Path stage: [{stage}]({slugify(stage)}.md)", "", "## Effect", "", link(got["Effect"]), "", "## Background", ""] + spaced([intro])
-        out += [cite(b, *pp), "", f"## Where {c['name']} fits on the Origin Path", "",
-                f"You can only combine {c['name']} with these choices, unless your GM allows a free choice.", "",
-                "| Stage | Core Rulebook | Into the Storm alternative |", "|---|---|---|"]
-        for k, words in ((n - 1, "you can come from"), (n + 1, "you can take next")):
-            if 0 <= k < len(STAGES) and STAGES[k] in chart:
-                out += [f"| {STAGES[k] + ' ' + words if not r else ''} | {x} | {y} |" for r, (x, y) in enumerate(fits(STAGES[k]))]
-        out += [""] + ([f"Can be replaced by: {', '.join(to(x) for x in same)}, a choice from {lab('rt-intothestorm')} for the same place on the chart.", ""] if same else [])
-        out += [f"_Source: {lab('rt-corerulebook')}, p. 16–17; {lab('rt-intothestorm')}, p. 17_", ""]
-        pages[dirs[1] / f"{slugify(c['name'])}.md"] = out
+        b, stage, name = c["book"], c["stage"], c["name"]
+        sec = [(p, x) for p, x in section(paras(b), c["first"], c["last"], c["start"], c.get("stop"))]
+        for a in c.get("skip", []):
+            if not any(x.startswith(a) for _, x in sec):
+                raise SystemExit(f"{name}: skip not found: {a!r}")
+        sec = [(p, x) for p, x in sec if not any(x.startswith(a) for a in c.get("skip", []))]
+        pp = [c["first"], sec[-1][0]]
+        out = front(name, choice_slug(name), "origin-path", ["origin-path", slugify(stage)], ["rt"], [f"rt/{b} p{p}" for p in range(pp[0], pp[1] + 1)], today)
+        out += [f"# {name}", "", f"Origin Path stage: [{stage}]({slugify(stage)}.md)", ""]
+        if c.get("options"):
+            heads = {key(h): h for h in c["options"]}
+            parts, cur = {"": []}, ""
+            for _, x in sec:
+                if x.startswith("#"):
+                    cur = key(x)
+                    if cur not in heads:
+                        raise SystemExit(f"{name}: unexpected heading {x!r}")
+                    parts[cur] = []
+                else:
+                    parts[cur].append(x)
+            opts = []
+            for k, h in heads.items():
+                m = re.match(r"(.*?) ?Cost: (\d+) ?xp\.? Effects?: (.*)$", " ".join(parts.get(k, [])))
+                if not m:
+                    raise SystemExit(f"{name}: option not read: {h!r}")
+                opts.append((h, m[2], re.sub(r" (Special): ", r"\n\n**\1:** ", m[3]), m[1]))
+            costs[name] = [int(o[1]) for o in opts]
+            out += ["Pick one of these options and pay its cost from your starting experience.", "", "| Option | XP cost |", "|---|---|"]
+            out += [f"| [{h}](#{slugify(h)}) | {xp} |" for h, xp, _, _ in opts] + [""]
+            for h, xp, eff, text in opts:
+                out += [f"## {h}", "", f"**Cost:** {xp} xp", "", "**Effect:** " + "\n\n".join(link(x) for x in eff.split("\n\n")), "", text, ""]
+            out += ["## Background", ""] + spaced(join(parts[""]))
+        else:
+            table = []
+            n = next((n for n, (_, x) in enumerate(sec) if x.startswith("Table 1–2")), None)
+            if n is not None:                                # Pride: each item is printed before its d100 range
+                rows, sec = [x for _, x in sec[n + 1:] if x != "1d100 Item"], sec[:n]
+                if len(rows) != 10 or not all(re.fullmatch(r"\d\d–\d\d", x) for x in rows[1::2]):
+                    raise SystemExit(f"{name}: heirloom table not read")
+                table = ["### Heirloom Items (Table 1–2)", "", "| 1d100 | Item |", "|---|---|"] + \
+                        [f"| {r} | {re.sub(r'^([^:]+):', r'**\1:**', x)} |" for x, r in zip(rows[::2], rows[1::2])] + [""]
+            intro, got = by_label(" ".join(x for _, x in sec), c.get("labels", ["Effect"]), name)
+            out += ["## Effect", ""]
+            for k, v in got.items():
+                v = re.sub(r"\s*•\s*([^:•]+):", r"\n- **\1:**", v)
+                v = "\n".join(link(x) for x in v.split("\n")).replace("\n- ", "\n\n- ", 1)
+                out += [v if k == "Effect" else f"**{k}:** {v}", ""]
+            out += table + ["## Background", "", intro, ""]
+        out += [cite(b, *pp), "", f"## Where {name} fits on the Origin Path", ""]
+        at = places(name)
+        if stage == "Lineage":
+            out += ["Lineage is optional and stands outside the chart. You can combine it with any other choice.", "", f"_Source: {lab(b)}, p. 29–30_", ""]
+        elif name == "Fear":
+            out += ["Fear can take the place of any other Motivation, so it combines with every choice.", "", f"_Source: {lab(b)}, p. 17 and 28_", ""]
+        else:
+            if not at:
+                raise SystemExit(f"{name}: not on the chart")
+            its = b == "rt-intothestorm"
+            out += [f"You can only combine {name} with these choices, unless your GM allows a free choice." +
+                    (" It can stand in two places on the chart, and each place has its own choices." if len(at) > 1 else ""), ""]
+            for r, k in at:
+                if its:
+                    out += [f"**In the place of {to(chart[STAGES[r]][k][0])}:**", ""]
+                out += fits(name, r, k)
+            other = [x for r, k in at for x in chart[STAGES[r]][k] if x != name]
+            if not its:
+                out += [f"Into the Storm alternative for the same place: {', '.join(to(x) for x in other)}.", ""]
+            out += ([c["note"], ""] if c.get("note") else []) + [chart_source, ""]
+        pages[dirs[1] / f"{choice_slug(name)}.md"] = out
     for st in path["stages"]:
-        sec = section(paras(st["book"]), st["page"], st["page"], st["start"], st["stop"])
-        out = front(st["name"], slugify(st["name"]), "index", ["origin-path", "index"], ["rt"], [f"rt/{st['book']} p{st['page']}", "rt/rt-corerulebook p17", "rt/rt-intothestorm p17"], today)
-        out += [f"# {st['name']}", "", "A stage of the Rogue Trader Origin Path.", ""] + spaced(join([x for _, x in sec])) + [cite(st["book"], st["page"]), "", "## Choices", "",
-                "In the order of the chart. From one stage to the next you may go to the choice straight below or to one beside it.", "", "| Place | Core Rulebook | Into the Storm |", "|---|---|---|"]
-        out += [f"| {k} | {to(cell[0])} | {', '.join(to(x) for x in cell[1:]) or '—'} |" for k, cell in enumerate(chart[st["name"]], 1)]
-        out += ["", f"_Source: {lab('rt-corerulebook')}, p. 16–17; {lab('rt-intothestorm')}, p. 17_", ""]
-        pages[dirs[1] / f"{slugify(st['name'])}.md"] = out
+        name = st["name"]
+        out = front(name, choice_slug(name), "index", ["origin-path", "index"], ["rt"],
+                    [f"rt/{x['book']} p{x['page']}" for x in st["intro"]] + ([] if name == "Lineage" else ["rt/rt-corerulebook p17", "rt/rt-intothestorm p17"]), today)
+        out += [f"# {name}", "", st["lead"], ""]
+        if name == "Lineage":
+            out += ["## Choices", "", "| Choice | XP cost |", "|---|---|"]
+            for c in path["choices"]:
+                if c["stage"] == name:
+                    out.append(f"| {to(c['name'])} | {min(costs[c['name']])}–{max(costs[c['name']])} |")
+            out += [""]
+        else:
+            out += ["## Choices", "", "In the order of the chart. From one stage to the next you may go to the choice straight below or to one beside it.", "",
+                    "| Place | Core Rulebook | Into the Storm alternative |", "|---|---|---|"]
+            out += [f"| {k} | {to(cell[0])} | {', '.join(to(x) for x in cell[1:]) or '—'} |" for k, cell in enumerate(chart[name], 1)]
+            out += ["", "The Core Rulebook choices are free. Those from Into the Storm cost xp.", ""]
+            out += [f"{to('Fear')} (Into the Storm) can replace any of these.", ""] if name == "Motivation" else []
+            out += [chart_source, ""]
+        for x in st["intro"]:
+            sec = section(paras(x["book"]), x["page"], x.get("last", x["page"]), x["start"], x["stop"])
+            out += [f"## {'About this stage' if x['book'] == 'rt-corerulebook' or name == 'Lineage' else 'The Into the Storm choices'}", ""]
+            out += spaced([re.sub(r"^#+ (.*)$", lambda m: "### " + m[1].capitalize(), y) for y in join([y for _, y in sec])]) + [cite(x["book"], x["page"], x.get("last", x["page"])), ""]
+        pages[dirs[1] / f"{choice_slug(name)}.md"] = out
 
     for d in dirs:                                           # only now: a failed check leaves the old pages alone
         shutil.rmtree(d, ignore_errors=True)
