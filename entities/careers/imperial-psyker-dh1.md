@@ -3,7 +3,7 @@ title: "Imperial Psyker (DH1)"
 slug: imperial-psyker-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -550,3 +550,12 @@ These name this career in their requirements; ranks open to any career are not l
 - [Tainted Psyker](../alternate-ranks/tainted-psyker-dh1.md)
 - [Templar Calix of the Scholastia Psykana](../alternate-ranks/templar-calix-of-the-scholastia-psykana-dh1.md)
 - [Theomancer](../alternate-ranks/theomancer-dh1.md)
+
+## Background packages
+
+These name this career in their requirements; packages open to any career are in the [list](../background-packages/background-packages.md).
+
+- [A Shadow Over Thy Soul](../background-packages/a-shadow-over-thy-soul.md)
+- [Hive Gang Member](../background-packages/hive-gang-member.md)
+- [Living Nightmare](../background-packages/living-nightmare.md)
+- [The Guiding Light of the God-Emperor](../background-packages/the-guiding-light-of-the-god-emperor.md)

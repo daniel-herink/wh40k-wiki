@@ -7,7 +7,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 ## At a glance
 
 - 302 files in the collection, 125 included (104 official, 6 errata, 15 fan).
-- 3483 pages in entities/. Lint: 3483 pages checked, 0 problems, 51 possible description bleeds.
+- 3548 pages in entities/. Lint: 3548 pages checked, 0 problems, 51 possible description bleeds.
 - Nothing is waiting for the user's review.
 
 ## Pages
@@ -28,9 +28,10 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Psychic disciplines | 58 | build_power_pages.py | done |
 | Psychic rules | 1 | build_power_pages.py | Psychic Attacks only |
 | Home worlds | 33, plus trait index and DH1 random tables | build_origin_pages.py | done, official and fan books |
+| Background packages (DH1) | 64, plus an index | build_background_pages.py | done: 49 official, 15 fan |
 | Rogue Trader Origin Path | 43 choices, 5 stage pages | build_origin_pages.py | done |
 
-Build order: items, battlesuits, talents, traits, careers, ranks, modes, ranks again (for the links), powers, origins. scripts/run_pipeline.sh covers only tables, prose, descriptions and item pages.
+Build order: items, battlesuits, talents, traits, careers, ranks, modes, ranks again (for the links), powers, origins, background packages. scripts/run_pipeline.sh covers only tables, prose, descriptions and item pages.
 
 ## Checks
 
@@ -46,7 +47,7 @@ For the errata phase: DW Living Errata p7 adds to Psychic Scream that its damage
 
 ## Next
 
-1. Background packages of DH1 (Inquisitor's Handbook p27 on, Radical's Handbook p36 on, and others) and the Rogue Trader Ship and Warrant Path (Into the Storm p34 on). The Nemesis Path (Hostile Acquisitions p111 on) is a GM tool.
+1. DH1 Ascended Traits, and the Rogue Trader Ship and Warrant Path (Into the Storm p34 on). The Nemesis Path (Hostile Acquisitions p111 on) is a GM tool.
 2. Roles, backgrounds, archetypes, regiments and specialities of DH2, BC and OW.
 3. Creatures and NPCs.
 4. Skills, weapon-quality glossary, general psychic rules, starships.

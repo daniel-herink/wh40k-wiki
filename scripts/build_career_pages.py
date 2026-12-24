@@ -561,6 +561,7 @@ def main() -> int:
         if not full.startswith("Space Marine Advances"):
             titles.setdefault(full.rsplit("(", 1)[1][:-1].lower(), {})[full.rsplit(" (", 1)[0]] = full
     Path("logs/career_tables.json").write_text(json.dumps({"used": sorted((b.slug, i) for b in every for i in b.used), "titles": titles}, indent=1, ensure_ascii=False) + "\n")
+    from build_background_pages import links
     from build_rank_pages import careers_of, collect, give_titles
     ranks_ = [e for e in collect(args.manifest, args.raw_dir, {(b.slug, i) for b in every for i in b.used}) if e["kind"] != "custom-chapter"]
     give_titles(ranks_, {f.stem for f in args.out.rglob("*.md") if f.parent.name not in ("careers", "alternate-ranks", "campaign-packages")} | {m[0] for m in made})
@@ -574,6 +575,10 @@ def main() -> int:
         if full in back:
             text = text.rstrip() + "\n\n## Alternate ranks\n\nThese name this career in their requirements; ranks open to any career are not listed.\n\n" \
                 + "\n".join(f"- {x}" for x in sorted(back[full])) + "\n"
+        packs = links(args.out, "careers", full.removesuffix(" (DH1)")) if full.endswith(" (DH1)") else []
+        if packs:
+            text = text.rstrip() + "\n\n## Background packages\n\nThese name this career in their requirements; packages open to any career are in the [list](../background-packages/background-packages.md).\n\n" \
+                + "\n".join(f"- {x}" for x in packs) + "\n"
         if slug in taken or (folder / f"{slug}.md").exists():
             raise SystemExit(f"slug used twice: {slug}")
         write_page(folder / f"{slug}.md", text, previous.get(folder / f"{slug}.md"))

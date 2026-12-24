@@ -37,6 +37,8 @@ sources:
 
 Named worlds that change these rules: [Gunmetal City](#gunmetal-city-dh1), [Volg Hive](#volg-hive-dh1), [Hive Mutant](#hive-mutant-dh1), [Hive Desoleum](#hive-desoleum-dh2), [Snope’s World](#snopes-world-dh2), [Vouxis Prime](#vouxis-prime-dh2).
 
+Dark Heresy background packages that require this home world: [Hive Gang Member](../background-packages/hive-gang-member.md), [Kasballica “Noble”](../background-packages/kasballica-noble.md), [Sibellus Scrounger](../background-packages/sibellus-scrounger.md), [The Beast Slaver](../background-packages/the-beast-slaver.md), [The Brotherhood of Thollos](../background-packages/the-brotherhood-of-thollos.md), [The Great Chantries of Tarsus](../background-packages/the-great-chantries-of-tarsus.md), [The Moritat](../background-packages/the-moritat.md), [Underhive Merchant](../background-packages/underhive-merchant.md).
+
 ## Dark Heresy (1st ed.)
 
 ### Rules

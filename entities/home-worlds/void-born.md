@@ -38,6 +38,8 @@ Named worlds that change these rules: [Battlefleet Calixis](#battlefleet-calixis
 
 See also: [Battlefleet](battlefleet.md).
 
+Dark Heresy background packages that require this home world: [Cold Guild Courier](../background-packages/cold-guild-courier.md), [Cold Trader](../background-packages/cold-trader-background.md), [Malygrisian Tech Heresy](../background-packages/malygrisian-tech-heresy.md), [The Astral Knives](../background-packages/the-astral-knives.md), [The Disciples of Thule](../background-packages/the-disciples-of-thule.md), [Void Commercia](../background-packages/void-commercia.md).
+
 ## Dark Heresy (1st ed.)
 
 ### Rules

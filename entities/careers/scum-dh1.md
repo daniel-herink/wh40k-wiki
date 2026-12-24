@@ -3,7 +3,7 @@ title: "Scum (DH1)"
 slug: scum-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -400,3 +400,17 @@ These name this career in their requirements; ranks open to any career are not l
 - [Metallican Gunslinger](../alternate-ranks/metallican-gunslinger-dh1.md)
 - [Reclaimator](../alternate-ranks/reclaimator-dh1.md)
 - [Suffering Marshal](../alternate-ranks/suffering-marshal-dh1.md)
+
+## Background packages
+
+These name this career in their requirements; packages open to any career are in the [list](../background-packages/background-packages.md).
+
+- [Cold Guild Courier](../background-packages/cold-guild-courier.md)
+- [Cold Trader](../background-packages/cold-trader-background.md)
+- [Enforcer](../background-packages/enforcer.md)
+- [Hive Gang Member](../background-packages/hive-gang-member.md)
+- [Kasballica “Noble”](../background-packages/kasballica-noble.md)
+- [Sibellus Scrounger](../background-packages/sibellus-scrounger.md)
+- [The Beast Slaver](../background-packages/the-beast-slaver.md)
+- [The Brotherhood of Thollos](../background-packages/the-brotherhood-of-thollos.md)
+- [Underhive Merchant](../background-packages/underhive-merchant.md)

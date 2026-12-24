@@ -28,6 +28,8 @@ sources:
 
 Named worlds that change these rules: [Maccabeus Quintus](#maccabeus-quintus-dh1), [Sinophia](#sinophia-dh1).
 
+Dark Heresy background packages that require this home world: [Kasballica “Noble”](../background-packages/kasballica-noble.md), [Scholar of the Colleges Hetaireia Lexis](../background-packages/scholar-of-the-colleges-hetaireia-lexis.md), [The Beast Slaver](../background-packages/the-beast-slaver.md), [The Brotherhood of Thollos](../background-packages/the-brotherhood-of-thollos.md), [The Great Chantries of Tarsus](../background-packages/the-great-chantries-of-tarsus.md), [The Moritat](../background-packages/the-moritat.md).
+
 ## Dark Heresy (1st ed.)
 
 ### Rules

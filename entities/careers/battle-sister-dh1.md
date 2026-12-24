@@ -3,7 +3,7 @@ title: "Battle Sister (DH1)"
 slug: battle-sister-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -263,3 +263,9 @@ These name this career in their requirements; ranks open to any career are not l
 - [Celestian](../alternate-ranks/celestian-dh1.md)
 - [Seraphim](../alternate-ranks/seraphim-dh1.md)
 - [Sister Repentia](../alternate-ranks/sister-repentia-dh1.md)
+
+## Background packages
+
+These name this career in their requirements; packages open to any career are in the [list](../background-packages/background-packages.md).
+
+- [Blessed Birth](../background-packages/blessed-birth.md)

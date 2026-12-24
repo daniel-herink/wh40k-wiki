@@ -3,7 +3,7 @@ title: "Guardsman (DH1)"
 slug: guardsman-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -393,3 +393,15 @@ These name this career in their requirements; ranks open to any career are not l
 - [Pyroclast](../alternate-ranks/pyroclast-dh1.md)
 - [Sin Eater](../alternate-ranks/sin-eater-dh1.md)
 - [Suffering Marshal](../alternate-ranks/suffering-marshal-dh1.md)
+
+## Background packages
+
+These name this career in their requirements; packages open to any career are in the [list](../background-packages/background-packages.md).
+
+- [Hive Gang Member](../background-packages/hive-gang-member.md)
+- [Sibellus Scrounger](../background-packages/sibellus-scrounger.md)
+- [Soldier of the Margin Crusade](../background-packages/soldier-of-the-margin-crusade.md)
+- [The Mara Landing Massacre](../background-packages/the-mara-landing-massacre.md)
+- [Tranch War Veteran](../background-packages/tranch-war-veteran.md)
+- [Underhive Merchant](../background-packages/underhive-merchant.md)
+- [Witness to the Divine](../background-packages/witness-to-the-divine.md)

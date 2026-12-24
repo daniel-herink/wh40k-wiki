@@ -3,7 +3,7 @@ title: "Arbitrator (DH1)"
 slug: arbitrator-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -400,3 +400,15 @@ These name this career in their requirements; ranks open to any career are not l
 - [Sin Eater](../alternate-ranks/sin-eater-dh1.md)
 - [Suffering Marshal](../alternate-ranks/suffering-marshal-dh1.md)
 - [Warden of the Divisio Immoralis](../alternate-ranks/warden-of-the-divisio-immoralis-dh1.md)
+
+## Background packages
+
+These name this career in their requirements; packages open to any career are in the [list](../background-packages/background-packages.md).
+
+- [Enforcer](../background-packages/enforcer.md)
+- [Justice, Not Law](../background-packages/justice-not-law.md)
+- [Sibellus Scrounger](../background-packages/sibellus-scrounger.md)
+- [The Calixian Pattern Killings](../background-packages/the-calixian-pattern-killings.md)
+- [The Empty Men of Sinophia Magna](../background-packages/the-empty-men-of-sinophia-magna.md)
+- [The Red Vaults of Luggnum](../background-packages/the-red-vaults-of-luggnum.md)
+- [Underhive Merchant](../background-packages/underhive-merchant.md)

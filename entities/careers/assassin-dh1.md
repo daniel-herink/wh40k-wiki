@@ -3,7 +3,7 @@ title: "Assassin (DH1)"
 slug: assassin-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -387,3 +387,14 @@ These name this career in their requirements; ranks open to any career are not l
 - [Redemptionist](../alternate-ranks/redemptionist-dh1.md)
 - [Sin Eater](../alternate-ranks/sin-eater-dh1.md)
 - [Suffering Marshal](../alternate-ranks/suffering-marshal-dh1.md)
+
+## Background packages
+
+These name this career in their requirements; packages open to any career are in the [list](../background-packages/background-packages.md).
+
+- [Cold Trader](../background-packages/cold-trader-background.md)
+- [Enforcer](../background-packages/enforcer.md)
+- [Hive Gang Member](../background-packages/hive-gang-member.md)
+- [The Astral Knives](../background-packages/the-astral-knives.md)
+- [The Moritat](../background-packages/the-moritat.md)
+- [The Sons of Dispater](../background-packages/the-sons-of-dispater.md)

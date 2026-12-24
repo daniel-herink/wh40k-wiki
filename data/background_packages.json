@@ -1,0 +1,941 @@
+[
+ {
+  "name": "Munitorium Quastor",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 27,
+  "last": 28,
+  "start": "Munitorium Quastor",
+  "stop": "Scholar of the Colleges Hetaireia Lexis",
+  "careers": [
+   "Adept"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "Scholar of the Colleges Hetaireia Lexis",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 28,
+  "last": 28,
+  "start": "Scholar of the Colleges Hetaireia Lexis",
+  "stop": "Void Commercia",
+  "careers": [
+   "Adept"
+  ],
+  "worlds": [
+   "Imperial World",
+   "Noble Born"
+  ]
+ },
+ {
+  "name": "Void Commercia",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 28,
+  "last": 28,
+  "start": "Void Commercia",
+  "stop": "Arbitrators: Case File Access Denied",
+  "careers": [
+   "Adept"
+  ],
+  "worlds": [
+   "Void Born"
+  ]
+ },
+ {
+  "name": "The Calixian Pattern Killings",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 28,
+  "last": 29,
+  "start": "The Calixian Pattern Killings",
+  "stop": "The Empty Men of Sinophia Magna",
+  "careers": [
+   "Arbitrator"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "The Empty Men of Sinophia Magna",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 29,
+  "last": 29,
+  "start": "The Empty Men of Sinophia Magna",
+  "stop": "The Red Vaults of Luggnum",
+  "careers": [
+   "Arbitrator"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "The Red Vaults of Luggnum",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 29,
+  "last": 29,
+  "start": "The Red Vaults of Luggnum",
+  "stop": null,
+  "careers": [
+   "Arbitrator"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "The Astral Knives",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 31,
+  "last": 31,
+  "start": "The Astral Knives",
+  "stop": "The Moritat",
+  "careers": [
+   "Assassin"
+  ],
+  "worlds": [
+   "Void Born"
+  ]
+ },
+ {
+  "name": "The Moritat",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 32,
+  "last": 32,
+  "start": "The Moritat",
+  "stop": "The Sons of Dispater",
+  "careers": [
+   "Assassin"
+  ],
+  "worlds": [
+   "Feral World",
+   "Imperial World",
+   "Hive World"
+  ],
+  "drop": [
+   "“Identify your target. Concentrate",
+   "exclusion of all else. When it is",
+   "destroyed choose another target."
+  ]
+ },
+ {
+  "name": "The Sons of Dispater",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 32,
+  "last": 32,
+  "start": "The Sons of Dispater",
+  "stop": null,
+  "careers": [
+   "Assassin"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "The Great Chantries of Tarsus",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 33,
+  "last": 33,
+  "start": "The Great Chantries of Tarsus",
+  "stop": "Mendicantine Missionary",
+  "careers": [
+   "Cleric"
+  ],
+  "worlds": [
+   "Noble Born",
+   "Imperial World",
+   "Hive World"
+  ]
+ },
+ {
+  "name": "Mendicantine Missionary",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 33,
+  "last": 33,
+  "start": "Mendicantine Missionary",
+  "stop": "Redemptionist Firebrand",
+  "careers": [
+   "Cleric"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "Redemptionist Firebrand",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 33,
+  "last": 34,
+  "start": "Redemptionist Firebrand",
+  "stop": null,
+  "careers": [
+   "Cleric"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "The Mara Landing Massacre",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 35,
+  "last": 35,
+  "start": "The Mara Landing Massacre",
+  "stop": "Soldier of the Margin Crusade",
+  "careers": [
+   "Guardsman"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "Soldier of the Margin Crusade",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 35,
+  "last": 35,
+  "start": "Soldier of the Margin Crusade",
+  "stop": "Tranch War Veteran",
+  "careers": [
+   "Guardsman"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "Tranch War Veteran",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 35,
+  "last": 35,
+  "start": "Tranch War Veteran",
+  "stop": null,
+  "careers": [
+   "Guardsman"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "A Shadow Over Thy Soul",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 36,
+  "last": 36,
+  "start": "A Shadow Over Thy Soul",
+  "stop": "The Guiding Light",
+  "careers": [
+   "Imperial Psyker"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "The Guiding Light of the God-Emperor",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 36,
+  "last": 36,
+  "start": "of the God-Emperor",
+  "stop": "Living Nightmare",
+  "careers": [
+   "Imperial Psyker"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "Living Nightmare",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 36,
+  "last": 36,
+  "start": "Living Nightmare",
+  "stop": null,
+  "careers": [
+   "Imperial Psyker"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "The Beast Slaver",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 37,
+  "last": 37,
+  "start": "The Beast Slaver",
+  "stop": "Cold Guild Courier",
+  "careers": [
+   "Scum"
+  ],
+  "worlds": [
+   "Feral World",
+   "Hive World",
+   "Imperial World"
+  ]
+ },
+ {
+  "name": "Cold Guild Courier",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 37,
+  "last": 38,
+  "start": "Cold Guild Courier",
+  "stop": "The Brotherhood of Thollos",
+  "careers": [
+   "Scum"
+  ],
+  "worlds": [
+   "Void Born"
+  ]
+ },
+ {
+  "name": "The Brotherhood of Thollos",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 38,
+  "last": 38,
+  "start": "The Brotherhood of Thollos",
+  "stop": "Tech-Priests: Cults of the Ma c hi n e",
+  "careers": [
+   "Scum"
+  ],
+  "worlds": [
+   "Hive World",
+   "Imperial World"
+  ]
+ },
+ {
+  "name": "The Disciples of Thule",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 38,
+  "last": 38,
+  "start": "The Disciples of Thule",
+  "stop": "The Divine Light of Sollex",
+  "careers": [
+   "Tech-Priest"
+  ],
+  "worlds": [
+   "Forge World",
+   "Void Born"
+  ]
+ },
+ {
+  "name": "The Divine Light of Sollex",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 38,
+  "last": 39,
+  "start": "The Divine Light of Sollex",
+  "stop": "Malygrisian Tech Heresy",
+  "careers": [
+   "Tech-Priest"
+  ],
+  "worlds": [
+   "Forge World"
+  ]
+ },
+ {
+  "name": "Malygrisian Tech Heresy",
+  "book": "dh1-the-inquisitor-s-handbook",
+  "first": 39,
+  "last": 39,
+  "start": "Malygrisian Tech Heresy",
+  "stop": null,
+  "careers": [
+   "Tech-Priest"
+  ],
+  "worlds": [
+   "Forge World",
+   "Void Born"
+  ]
+ },
+ {
+  "name": "Denounced and Condemned",
+  "book": "dh1-the-radical-s-handbook",
+  "first": 37,
+  "last": 37,
+  "start": "Denounced and Condemned",
+  "stop": "Heretical Sect",
+  "careers": [
+   "Adepta Sororitas"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "Heretical Sect",
+  "book": "dh1-the-radical-s-handbook",
+  "first": 37,
+  "last": 37,
+  "start": "Heretical Sect",
+  "stop": "Justice, Not Law",
+  "careers": [
+   "Cleric"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "Justice, Not Law",
+  "book": "dh1-the-radical-s-handbook",
+  "first": 38,
+  "last": 38,
+  "start": "Justice, Not Law",
+  "stop": "Penitent",
+  "careers": [
+   "Arbitrator"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "Penitent",
+  "book": "dh1-the-radical-s-handbook",
+  "first": 38,
+  "last": 38,
+  "start": "Penitent",
+  "stop": "Thy Name I Keep",
+  "careers": [],
+  "worlds": []
+ },
+ {
+  "name": "Thy Name I Keep",
+  "book": "dh1-the-radical-s-handbook",
+  "first": 38,
+  "last": 38,
+  "start": "Thy Name I Keep",
+  "stop": "Untouchable",
+  "careers": [
+   "Adept"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "Untouchable",
+  "book": "dh1-the-radical-s-handbook",
+  "first": 39,
+  "last": 39,
+  "start": "Untouchable",
+  "stop": "Warp Touched",
+  "careers": [],
+  "worlds": [],
+  "boxes": {
+   "and the Profane": "The Untouchable and the Profane"
+  },
+  "drop": [
+   "#### The Untouchable"
+  ]
+ },
+ {
+  "name": "Warp Touched",
+  "book": "dh1-the-radical-s-handbook",
+  "first": 39,
+  "last": 40,
+  "start": "Warp Touched",
+  "stop": "Wyrd",
+  "careers": [],
+  "worlds": []
+ },
+ {
+  "name": "Wyrd",
+  "book": "dh1-the-radical-s-handbook",
+  "first": 40,
+  "last": 40,
+  "start": "Wyrd",
+  "stop": null,
+  "careers": [],
+  "worlds": []
+ },
+ {
+  "name": "Blessed Birth",
+  "book": "dh1-blood-of-martyrs",
+  "first": 57,
+  "last": 57,
+  "start": "Blessed Birth",
+  "stop": "Convert",
+  "careers": [
+   "Cleric",
+   "Adepta Sororitas",
+   "Battle Sister"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "Convert",
+  "book": "dh1-blood-of-martyrs",
+  "first": 57,
+  "last": 57,
+  "start": "Convert",
+  "stop": null,
+  "careers": [],
+  "worlds": [
+   "Feral World"
+  ]
+ },
+ {
+  "name": "Pilgrim",
+  "book": "dh1-blood-of-martyrs",
+  "first": 58,
+  "last": 58,
+  "start": "Pilgrim",
+  "stop": "Omnissian Apostate",
+  "careers": [],
+  "worlds": []
+ },
+ {
+  "name": "Omnissian Apostate",
+  "book": "dh1-blood-of-martyrs",
+  "first": 58,
+  "last": 58,
+  "start": "Omnissian Apostate",
+  "stop": null,
+  "careers": [
+   "Tech-Priest"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "Witness to the Divine",
+  "book": "dh1-blood-of-martyrs",
+  "first": 59,
+  "last": 59,
+  "start": "Witness to the Divine",
+  "stop": null,
+  "careers": [
+   "Guardsman"
+  ],
+  "worlds": [],
+  "boxes": {
+   "MIRAcLULOUs EVENts": "Miraculous Events"
+  }
+ },
+ {
+  "name": "Cold Trader",
+  "book": "dh1-book-of-judgement",
+  "first": 38,
+  "last": 38,
+  "start": "Cold Trader",
+  "stop": "Enforcer",
+  "careers": [
+   "Adept",
+   "Assassin",
+   "Cleric",
+   "Scum",
+   "Tech-Priest"
+  ],
+  "worlds": [
+   "Void Born"
+  ]
+ },
+ {
+  "name": "Enforcer",
+  "book": "dh1-book-of-judgement",
+  "first": 38,
+  "last": 38,
+  "start": "Enforcer",
+  "stop": null,
+  "careers": [
+   "Adept",
+   "Arbitrator",
+   "Assassin",
+   "Scum"
+  ],
+  "worlds": []
+ },
+ {
+  "name": "Hive Gang Member",
+  "book": "dh1-book-of-judgement",
+  "first": 39,
+  "last": 39,
+  "start": "Hive Gang Member",
+  "stop": "Impostor",
+  "careers": [
+   "Assassin",
+   "Guardsman",
+   "Scum",
+   "Imperial Psyker"
+  ],
+  "worlds": [
+   "Hive World"
+  ]
+ },
+ {
+  "name": "Impostor",
+  "book": "dh1-book-of-judgement",
+  "first": 39,
+  "last": 39,
+  "start": "Impostor",
+  "stop": null,
+  "careers": [],
+  "worlds": []
+ },
+ {
+  "name": "Kasballica “Noble”",
+  "book": "dh1-book-of-judgement",
+  "first": 40,
+  "last": 40,
+  "start": "Kasballica “Noble”",
+  "stop": "Proven Innocent",
+  "careers": [
+   "Adept",
+   "Scum"
+  ],
+  "worlds": [
+   "Hive World",
+   "Imperial World"
+  ],
+  "drop": [
+   "Kasballica \"Noble\" Income",
+   "D10 Result Earnings"
+  ],
+  "tables": [
+   {
+    "title": "Kasballica “Noble” Income",
+    "head": [
+     "1d10",
+     "Result",
+     "Earnings"
+    ],
+    "rows": [
+     [
+      "1",
+      "Grift",
+      "1d10 + 10"
+     ],
+     [
+      "2–3",
+      "“Honest” Trade",
+      "2d10 + FB"
+     ],
+     [
+      "4–5",
+      "Embezzlement",
+      "2d10 x IB"
+     ],
+     [
+      "6–7",
+      "Extortion",
+      "2d10 x SB"
+     ],
+     [
+      "8–9",
+      "Short Con",
+      "2d10 x FB"
+     ],
+     [
+      "10",
+      "Long Con",
+      "4d10 x FB"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Proven Innocent",
+  "book": "dh1-book-of-judgement",
+  "first": 40,
+  "last": 40,
+  "start": "Proven Innocent",
+  "stop": null,
+  "careers": [],
+  "worlds": []
+ },
+ {
+  "name": "Sibellus Scrounger",
+  "book": "dh1-book-of-judgement",
+  "first": 41,
+  "last": 41,
+  "start": "Sibellus Scrounger",
+  "stop": "Underhive Merchant",
+  "careers": [
+   "Adept",
+   "Arbitrator",
+   "Guardsman",
+   "Scum",
+   "Tech-Priest"
+  ],
+  "worlds": [
+   "Hive World"
+  ]
+ },
+ {
+  "name": "Underhive Merchant",
+  "book": "dh1-book-of-judgement",
+  "first": 41,
+  "last": 41,
+  "start": "Underhive Merchant",
+  "stop": null,
+  "careers": [
+   "Adept",
+   "Arbitrator",
+   "Cleric",
+   "Guardsman",
+   "Scum",
+   "Tech-Priest"
+  ],
+  "worlds": [
+   "Hive World"
+  ]
+ },
+ {
+  "name": "Corporeal Sanctification",
+  "book": "dh1-daemon-hunter",
+  "first": 44,
+  "last": 44,
+  "start": "Corporeal Sanctification",
+  "stop": null,
+  "careers": [],
+  "worlds": [],
+  "boxes": {
+   "talent: Malleus conditioning": "Talent: Malleus Conditioning"
+  },
+  "cut": [
+   "TABLE 2-1: Sanctification Effects",
+   "powerful daemon (one that"
+  ],
+  "tables": [
+   {
+    "title": "Sanctification Effects (Table 2–1)",
+    "head": [
+     "1d10",
+     "Result"
+    ],
+    "rows": [
+     [
+      "1–2",
+      "The character has been blessed with visions of the immortal foe and given the knowledge on how to defeat them at the small cost of a portion of his sanity. Gain Hatred (Daemons) and 1d10 Insanity points"
+     ],
+     [
+      "3–4",
+      "The process has left the body broken, but the mind sharper than ever. Reduce the character's Strength by 1d10, but increase his Intelligence by the same amount (roll only once for both effects)."
+     ],
+     [
+      "5–6",
+      "The strength of the wards inscribed into his bones has filled the character with the light of the Emperor. Unfortunately this inner fire steadily roasts the character's skin, which burns and sloughs off in large patches and heals slowly. Reduce the character's Fellowship by 1d10, and he gains a Fate Point (to a maximum of 5)."
+     ],
+     [
+      "7–8",
+      "The subject's eyes are constantly aglow with the power inscribed within, but this makes him a beacon for any foe lashing out psychically. The character gains the Dark Sight Trait, but receives a –10 penalty to any Test made to resist psychic powers used by non–daemons."
+     ],
+     [
+      "9–0",
+      "The warding process has left no outward markings upon the skin, and the only visible sign of the process is a small mark on the tongue. The engraving on the character's bones, however, is carefully designed to thwart the powers of a specific warp entity. The GM chooses a daemonic force, and the character is completely immune to any fear or corruptive influence from this entity. This could be a single type of lesser daemon (such as Khorne Bloodletters) or a specific powerful daemon (one that is pertinent to the campaign)."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Daemonic Vanquisher",
+  "book": "dh1-daemon-hunter",
+  "first": 45,
+  "last": 45,
+  "start": "Daemonic Vanquisher",
+  "stop": "Fate-Eater",
+  "careers": [],
+  "worlds": []
+ },
+ {
+  "name": "Fate-Eater",
+  "book": "dh1-daemon-hunter",
+  "first": 45,
+  "last": 45,
+  "start": "Fate-Eater",
+  "stop": "Host-Bound",
+  "careers": [],
+  "worlds": []
+ },
+ {
+  "name": "Host-Bound",
+  "book": "dh1-daemon-hunter",
+  "first": 45,
+  "last": 45,
+  "start": "Host-Bound",
+  "stop": null,
+  "careers": [],
+  "worlds": []
+ },
+ {
+  "name": "Armageddon Steel Legion",
+  "book": "dh1-humanity-s-shield-5-6-17",
+  "first": 29,
+  "last": 30,
+  "fan": true,
+  "careers": [],
+  "worlds": [],
+  "credit": "–Commissar Yarrick during the Third War for Armageddon",
+  "heads": [
+   "The Armageddon Steel Legion in the Spinward Front",
+   "Armageddon Steel Legion 808th"
+  ]
+ },
+ {
+  "name": "Attilan Rough Rider",
+  "book": "dh1-humanity-s-shield-5-6-17",
+  "first": 31,
+  "last": 32,
+  "fan": true,
+  "careers": [],
+  "worlds": [],
+  "credit": "–Common saying among the Attilan Rough Riders",
+  "heads": [
+   "The Attilan Rough Riders in the Spinward Front",
+   "The Attilan Rough Riders 264th"
+  ]
+ },
+ {
+  "name": "Brontian Longknife",
+  "book": "dh1-humanity-s-shield-5-6-17",
+  "first": 33,
+  "last": 34,
+  "fan": true,
+  "careers": [],
+  "worlds": [],
+  "credit": "–Sergeant Uan Shaill, 5th Brontian Longknives",
+  "heads": [
+   "Brontian Longknives in the Spinward Front",
+   "The 5th Brontian Longknives"
+  ]
+ },
+ {
+  "name": "Cadian Shock Trooper",
+  "book": "dh1-humanity-s-shield-5-6-17",
+  "first": 35,
+  "last": 36,
+  "fan": true,
+  "careers": [],
+  "worlds": [],
+  "credit": "–Common Cadian aphorism",
+  "heads": [
+   "Cadian Shock Troops in the Spinward Front",
+   "The Cadian 99th Mechanised Infantry"
+  ]
+ },
+ {
+  "name": "Catachan Jungle Fighter",
+  "book": "dh1-humanity-s-shield-5-6-17",
+  "first": 37,
+  "last": 38,
+  "fan": true,
+  "careers": [],
+  "worlds": [],
+  "credit": "–Captain Rock of the Catachan III “Green Devils,” commenting on Varestus Prime",
+  "heads": [
+   "Catachan Jungle Fighters in the Spinward Front",
+   "The Catachan 18th “Drakebats”"
+  ]
+ },
+ {
+  "name": "Death Korps of Krieg",
+  "book": "dh1-humanity-s-shield-5-6-17",
+  "first": 39,
+  "last": 40,
+  "fan": true,
+  "careers": [],
+  "worlds": [],
+  "credit": "–Final line of the Litany of Sacrifice, recited by Krieg Korpsmen when entering battle.",
+  "heads": [
+   "The Death Korps of Krieg in the Spinward Front",
+   "The Krieg 616th Siege Regiment"
+  ]
+ },
+ {
+  "name": "Elysian Drop Trooper",
+  "book": "dh1-humanity-s-shield-5-6-17",
+  "first": 41,
+  "last": 42,
+  "fan": true,
+  "careers": [],
+  "worlds": [],
+  "credit": "–Colonel Johanna van Meer, Elysian 13th “Helldivers” Drop Troops",
+  "heads": [
+   "Elysian Drop Troopers in the Spinward Front",
+   "The Elysian 13th “Helldivers” Drop Troops"
+  ]
+ },
+ {
+  "name": "Last Chancers",
+  "book": "dh1-humanity-s-shield-5-6-17",
+  "first": 43,
+  "last": 44,
+  "fan": true,
+  "careers": [],
+  "worlds": [],
+  "credit": "–Colonel Schaeffer, commander of the 13th Penal Legion",
+  "heads": [
+   "Last Chancers in the Spinward Front",
+   "Colonel Schaeffer’s 13th"
+  ]
+ },
+ {
+  "name": "Maccabian Janissary",
+  "book": "dh1-humanity-s-shield-5-6-17",
+  "first": 45,
+  "last": 46,
+  "fan": true,
+  "careers": [],
+  "worlds": [],
+  "credit": "–Verse III of the Janissary’s Oath.",
+  "title": "Maccabian Janissaries",
+  "heads": [
+   "Maccabian Janissaries in the Spinward front",
+   "The Maccabian Janissaries 1322nd"
+  ]
+ },
+ {
+  "name": "Mordian Iron Guard",
+  "book": "dh1-humanity-s-shield-5-6-17",
+  "first": 47,
+  "last": 48,
+  "fan": true,
+  "careers": [],
+  "worlds": [],
+  "credit": "–Colonel Kostan Drescher, Mordian 18th Iron Guard, addressing the newly-raised regiment",
+  "heads": [
+   "Mordian Iron Guard in the Spinward Front",
+   "The Mordian 12th Armoured Regiment"
+  ]
+ },
+ {
+  "name": "Scintillan Fusiliers",
+  "book": "dh1-humanity-s-shield-5-6-17",
+  "first": 49,
+  "last": 50,
+  "fan": true,
+  "careers": [],
+  "worlds": [],
+  "credit": "–Commander-General Pailus, on the Scintillan Fusiliers 17th",
+  "heads": [
+   "The Scintillan Fusiliers in the Spinward Front",
+   "The Scintillan Fusiliers 17th “Spireborn”"
+  ]
+ },
+ {
+  "name": "Tallarn Desert Raider",
+  "book": "dh1-humanity-s-shield-5-6-17",
+  "first": 51,
+  "last": 52,
+  "fan": true,
+  "careers": [],
+  "worlds": [],
+  "credit": "–Colonel Aram Shayan, Tallarn military philosopher",
+  "heads": [
+   "Tallarn Desert Raiders in the Spinward Front",
+   "The Tallarn 11th Desert Raiders"
+  ]
+ },
+ {
+  "name": "Tanith First and Only",
+  "book": "dh1-humanity-s-shield-5-6-17",
+  "first": 53,
+  "last": 54,
+  "fan": true,
+  "careers": [],
+  "worlds": [],
+  "credit": "–Colonel-Commissar Ibram Gaunt",
+  "heads": [
+   "Playing a Ghost"
+  ]
+ },
+ {
+  "name": "Valhallan Ice Warrior",
+  "book": "dh1-humanity-s-shield-5-6-17",
+  "first": 55,
+  "last": 56,
+  "fan": true,
+  "careers": [],
+  "worlds": [],
+  "credit": "–Colonel Kasteen of the 597th Valhallan Ice Warriors Regimen",
+  "heads": [
+   "Valhallan Ice Warriors in the Spinward Front",
+   "The 442nd Valhallan Ice Warriors Regiment"
+  ]
+ },
+ {
+  "name": "Vostroyan Firstborn",
+  "book": "dh1-humanity-s-shield-5-6-17",
+  "first": 57,
+  "last": 58,
+  "fan": true,
+  "careers": [],
+  "worlds": [],
+  "credit": "–Sergeant Teodor Arinkev, berating new recruits recently arrived from Vostroya",
+  "heads": [
+   "Vostroyan Firstborn in the Spinward Front",
+   "The Vostroyan Firstborn 55th"
+  ]
+ }
+]

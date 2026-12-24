@@ -29,6 +29,8 @@ sources:
 
 Named worlds that change these rules: [Dusk](#dusk-dh1), [Rund](#rund-dh2), [Gregorn](#gregorn-dh2).
 
+Dark Heresy background packages that require this home world: [Convert](../background-packages/convert.md), [The Beast Slaver](../background-packages/the-beast-slaver.md), [The Moritat](../background-packages/the-moritat.md).
+
 ## Dark Heresy (1st ed.)
 
 ### Rules

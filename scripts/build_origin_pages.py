@@ -20,6 +20,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build_background_pages import links as package_links  # noqa: E402
 from build_item_pages import LINE_NAMES, LINE_ORDER, LINE_SHORT, md_cell, not_official, slugify, source_label  # noqa: E402
 from build_talent_pages import key, title as nice  # noqa: E402
 from page_io import snapshot, write_page  # noqa: E402
@@ -345,6 +346,9 @@ def main() -> int:
             out += ["Named worlds that change these rules: " + ", ".join(names) + ".", ""]
         if w.get("see"):
             out += ["See also: " + ", ".join(f"[{n}]({slugify(n)}.md)" for n in w["see"]) + ".", ""]
+        packs = package_links(args.out, "worlds", w["name"])
+        if packs:
+            out += ["Dark Heresy background packages that require this home world: " + ", ".join(packs) + ".", ""]
         out += body + (["## Named worlds", "", "Each uses the rules above for its game line, with the changes given here.", ""] + ([w["local_note"], ""] if w.get("local_note") else []) + local if local else [])
         pages[dirs[0] / f"{slug}.md"] = out
 

@@ -3,7 +3,7 @@ title: "Adept (DH1)"
 slug: adept-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -405,3 +405,17 @@ These name this career in their requirements; ranks open to any career are not l
 - [Magistrate](../alternate-ranks/magistrate-dh1.md)
 - [Malefic Scholar](../alternate-ranks/malefic-scholar-dh1.md)
 - [Verispex Adept](../alternate-ranks/verispex-adept-dh1.md)
+
+## Background packages
+
+These name this career in their requirements; packages open to any career are in the [list](../background-packages/background-packages.md).
+
+- [Cold Trader](../background-packages/cold-trader-background.md)
+- [Enforcer](../background-packages/enforcer.md)
+- [Kasballica “Noble”](../background-packages/kasballica-noble.md)
+- [Munitorium Quastor](../background-packages/munitorium-quastor.md)
+- [Scholar of the Colleges Hetaireia Lexis](../background-packages/scholar-of-the-colleges-hetaireia-lexis.md)
+- [Sibellus Scrounger](../background-packages/sibellus-scrounger.md)
+- [Thy Name I Keep](../background-packages/thy-name-i-keep.md)
+- [Underhive Merchant](../background-packages/underhive-merchant.md)
+- [Void Commercia](../background-packages/void-commercia.md)

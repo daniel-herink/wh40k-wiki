@@ -28,6 +28,8 @@ Named worlds that change these rules: [The Tainted Blood of Malfi](#the-tainted-
 
 See also: [Highborn](highborn.md), [Child of Dynasty](child-of-dynasty.md).
 
+Dark Heresy background packages that require this home world: [Scholar of the Colleges Hetaireia Lexis](../background-packages/scholar-of-the-colleges-hetaireia-lexis.md), [The Great Chantries of Tarsus](../background-packages/the-great-chantries-of-tarsus.md).
+
 ## Dark Heresy (1st ed.)
 
 ### Rules

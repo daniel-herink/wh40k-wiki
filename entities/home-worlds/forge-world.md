@@ -38,6 +38,8 @@ Named worlds that change these rules: [Lathe-Hadd](#lathe-hadd-dh1), [Lathe-Hesh
 
 See also: [Lathe Worlds](lathe-worlds.md).
 
+Dark Heresy background packages that require this home world: [Malygrisian Tech Heresy](../background-packages/malygrisian-tech-heresy.md), [The Disciples of Thule](../background-packages/the-disciples-of-thule.md), [The Divine Light of Sollex](../background-packages/the-divine-light-of-sollex.md).
+
 ## Dark Heresy (1st ed.)
 
 ### Rules

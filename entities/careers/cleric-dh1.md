@@ -3,7 +3,7 @@ title: "Cleric (DH1)"
 slug: cleric-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -414,3 +414,15 @@ These name this career in their requirements; ranks open to any career are not l
 - [Frateris Militia](../alternate-ranks/frateris-militia-dh1.md)
 - [Legate Investigator](../alternate-ranks/legate-investigator-dh1.md)
 - [Redemptionist](../alternate-ranks/redemptionist-dh1.md)
+
+## Background packages
+
+These name this career in their requirements; packages open to any career are in the [list](../background-packages/background-packages.md).
+
+- [Blessed Birth](../background-packages/blessed-birth.md)
+- [Cold Trader](../background-packages/cold-trader-background.md)
+- [Heretical Sect](../background-packages/heretical-sect.md)
+- [Mendicantine Missionary](../background-packages/mendicantine-missionary.md)
+- [Redemptionist Firebrand](../background-packages/redemptionist-firebrand.md)
+- [The Great Chantries of Tarsus](../background-packages/the-great-chantries-of-tarsus.md)
+- [Underhive Merchant](../background-packages/underhive-merchant.md)

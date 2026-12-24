@@ -3,7 +3,7 @@ title: "Tech-Priest (DH1)"
 slug: tech-priest-dh1
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [career, career-path, line-dh1]
 sources:
@@ -462,3 +462,15 @@ These name this career in their requirements; ranks open to any career are not l
 - [Heretek Savant](../alternate-ranks/heretek-savant-dh1.md)
 - [Mechanicus Secutor](../alternate-ranks/mechanicus-secutor-dh1.md)
 - [Techsorcist](../alternate-ranks/techsorcist-dh1.md)
+
+## Background packages
+
+These name this career in their requirements; packages open to any career are in the [list](../background-packages/background-packages.md).
+
+- [Cold Trader](../background-packages/cold-trader-background.md)
+- [Malygrisian Tech Heresy](../background-packages/malygrisian-tech-heresy.md)
+- [Omnissian Apostate](../background-packages/omnissian-apostate.md)
+- [Sibellus Scrounger](../background-packages/sibellus-scrounger.md)
+- [The Disciples of Thule](../background-packages/the-disciples-of-thule.md)
+- [The Divine Light of Sollex](../background-packages/the-divine-light-of-sollex.md)
+- [Underhive Merchant](../background-packages/underhive-merchant.md)
