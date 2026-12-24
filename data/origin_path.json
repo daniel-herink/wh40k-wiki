@@ -1,0 +1,155 @@
+{
+ "_comment": "chart: RT Core p17 and Into the Storm p17, left to right; second name = Into the Storm's replacement for the same place.",
+ "chart": {
+  "Home World": [
+   [
+    "Death World",
+    "Frontier World"
+   ],
+   [
+    "Void Born",
+    "Footfallen"
+   ],
+   [
+    "Forge World",
+    "Fortress World"
+   ],
+   [
+    "Hive World",
+    "Battlefleet"
+   ],
+   [
+    "Imperial World",
+    "Penal World"
+   ],
+   [
+    "Noble Born",
+    "Child of Dynasty"
+   ]
+  ],
+  "Birthright": [
+   [
+    "Scavenger",
+    "Fringe Survivor"
+   ],
+   [
+    "Scapegrace",
+    "Unnatural Origin"
+   ],
+   [
+    "Stubjack",
+    "Unnatural Origin"
+   ],
+   [
+    "Child of the Creed",
+    "In Service to the Throne"
+   ],
+   [
+    "Savant",
+    "Fringe Survivor"
+   ],
+   [
+    "Vaunted",
+    "In Service to the Throne"
+   ]
+  ],
+  "Lure of the Void": [
+   [
+    "Tainted",
+    "Hunter"
+   ],
+   [
+    "Criminal",
+    "Crusade"
+   ],
+   [
+    "Renegade",
+    "Crusade"
+   ],
+   [
+    "Duty Bound",
+    "Hunter"
+   ],
+   [
+    "Zealot",
+    "New Horizons"
+   ],
+   [
+    "Chosen by Destiny",
+    "New Horizons"
+   ]
+  ],
+  "Trials and Travails": [
+   [
+    "The Hand of War",
+    "Darkness"
+   ],
+   [
+    "Press-ganged",
+    "Product of Upbringing"
+   ],
+   [
+    "Calamity",
+    "Lost Worlds"
+   ],
+   [
+    "Ship-Lorn",
+    "Product of Upbringing"
+   ],
+   [
+    "Dark Voyage",
+    "Lost Worlds"
+   ],
+   [
+    "High Vendetta",
+    "Darkness"
+   ]
+  ],
+  "Motivation": [
+   [
+    "Endurance",
+    "Devotion"
+   ],
+   [
+    "Fortune",
+    "Exhilaration"
+   ],
+   [
+    "Vengeance",
+    "Knowledge"
+   ],
+   [
+    "Renown",
+    "Devotion"
+   ],
+   [
+    "Pride",
+    "Knowledge"
+   ],
+   [
+    "Prestige",
+    "Exhilaration"
+   ]
+  ]
+ },
+ "stages": [
+  {
+   "name": "Birthright",
+   "book": "rt-corerulebook",
+   "page": 25,
+   "start": "bIRTHRIGHT",
+   "stop": "scaVeNgeR"
+  }
+ ],
+ "choices": [
+  {
+   "name": "Scavenger",
+   "stage": "Birthright",
+   "book": "rt-corerulebook",
+   "first": 25,
+   "last": 26,
+   "start": "scaVeNgeR",
+   "stop": "scaPegRace"
+  }
+ ]
+}

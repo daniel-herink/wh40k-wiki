@@ -1,0 +1,263 @@
+[
+ {
+  "name": "Hive World",
+  "entries": [
+   {
+    "book": "dh1-core-rulebook",
+    "first": 17,
+    "last": 18,
+    "start": "Hive World HIVE WORLD",
+    "skip": [
+     "Hive World Careers Characters",
+     "Hive worlders gain the following Traits."
+    ],
+    "rule_heads": {
+     "Starting skills": "Hive Worlder Skills"
+    },
+    "traits": [
+     "Accustomed to Crowds",
+     "Caves of Steel",
+     "Hivebound",
+     "Wary"
+    ],
+    "typed": {
+     "Characteristics": "Toughness 2d10+15, Fellowship 2d10+25, all others 2d10+20 (p. 24).",
+     "Starting wounds": "1d5+8 (p. 29).",
+     "Fate points": "roll 1d10: 1–4 gives 1, 5–8 gives 2, 9–10 gives 3 (p. 29).",
+     "Random home world": "21–45 on d100 (p. 14).",
+     "Random career (d100)": "see the table (p. 25)."
+    },
+    "grid": [
+     [
+      "Arbitrator",
+      "Assassin",
+      "Cleric",
+      "Guardsman",
+      "Imperial Psyker",
+      "Scum",
+      "Tech-Priest"
+     ],
+     [
+      "01–17",
+      "18–20",
+      "21–25",
+      "26–35",
+      "36–40",
+      "41–89",
+      "90–00"
+     ]
+    ],
+    "careers": [
+     "Arbitrator",
+     "Assassin",
+     "Cleric",
+     "Guardsman",
+     "Imperial Psyker",
+     "Scum",
+     "Tech-Priest"
+    ],
+    "careers_head": "Careers open to hive worlders",
+    "about": [
+     "Life on a Hive World"
+    ],
+    "characters": "Hive World PCs",
+    "summary": {
+     "Characteristics": "–5 Toughness, +5 Fellowship (against the usual 2d10+20)",
+     "Starting wounds": "1d5+8",
+     "Fate points": "1–3",
+     "Skills": "Speak Language (Hive Dialect)",
+     "Traits": "Accustomed to Crowds, Caves of Steel, Hivebound, Wary"
+    },
+    "move": {
+     "and basic materials for the teeming": "Life on a Hive World",
+     "Beneath the hive-city is": "Life on a Hive World",
+     "Underhives are frontiers": "Life on a Hive World"
+    }
+   },
+   {
+    "book": "rt-corerulebook",
+    "first": 21,
+    "last": 22,
+    "start": "hIVe WoRld",
+    "stop": "ImPeRIal WoRld",
+    "rules": "Hive World Characters",
+    "labels": [
+     "Characteristic Modifiers",
+     "Starting Skills",
+     "Starting Wounds",
+     "Starting Fate Points"
+    ],
+    "traits": [
+     "Accustomed to Crowds",
+     "Caves of Steel",
+     "Hivebound",
+     "Wary"
+    ],
+    "about": [
+     "Life on a Hive World"
+    ],
+    "summary": {
+     "Characteristics": "–5 Toughness, +5 Fellowship",
+     "Starting wounds": "Toughness Bonus x2, +1d5+1",
+     "Fate points": "2–4",
+     "Skills": "Speak Language (Hive Dialect)",
+     "Traits": "Accustomed to Crowds, Caves of Steel, Hivebound, Wary"
+    }
+   },
+   {
+    "book": "dh2-core-rulebook",
+    "first": 39,
+    "last": 40,
+    "start": "hive World",
+    "stop": "shrine World",
+    "traits": [],
+    "bonus": true,
+    "skip": [
+     "A character from a hive world applies",
+     "fate threshold",
+     "Wounds A hive"
+    ],
+    "rule_heads": {
+     "Characteristic modifiers": "characteristic modifiers",
+     "Aptitude": "home world aptitude",
+     "Recommended backgrounds": "recommended backgrounds"
+    },
+    "typed": {
+     "Fate threshold": "2 (Emperor’s Blessing 6+).",
+     "Starting wounds": "8+1d5.",
+     "Random home world": "45–69 on d100 (p. 32)."
+    },
+    "about": [
+     "life on a hive World",
+     "samPle hive World: hulee v"
+    ],
+    "names": {
+     "life on a hive World": "Life on a Hive World",
+     "samPle hive World: hulee v": "Sample hive world: Hulee V"
+    },
+    "characters": "hive World CharaCters",
+    "fix": {
+     "offfrom": "off from",
+     "offthe": "off the",
+     "adept criminals. “Meet": "adept criminals.\n\n“Meet"
+    },
+    "summary": {
+     "Characteristics": "+ Agility, + Perception, – Willpower",
+     "Starting wounds": "8+1d5",
+     "Fate points": "2 (Emperor’s Blessing 6+)",
+     "Traits": "Teeming Masses in Metal Mountains",
+     "Aptitude": "Perception"
+    }
+   },
+   {
+    "book": "ow-core-rulebook",
+    "first": 61,
+    "last": 62,
+    "start": "HIVE WORLD",
+    "stop": "IMPERIAL WORLD",
+    "rules": "",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Skills",
+     "Starting Wounds"
+    ],
+    "traits": [
+     "Accustomed to Crowds",
+     "Hivebound",
+     "Urban Violence"
+    ],
+    "summary": {
+     "Characteristics": "+3 to any two of Agility, Fellowship and Perception",
+     "Starting wounds": "–1",
+     "Skills": "Common Lore (Imperium), Deceive, Linguistics (Low Gothic)",
+     "Traits": "Accustomed to Crowds, Hivebound, Urban Violence",
+     "Regiment points": "3"
+    }
+   }
+  ],
+  "local": [
+   {
+    "name": "Gunmetal City",
+    "book": "dh1-the-inquisitor-s-handbook",
+    "first": 24,
+    "last": 24,
+    "start": "Gunmetal City— Scintilla (Hive World)",
+    "changes": "replaces Accustomed to Crowds.",
+    "traits": [
+     "Gunmetal Hiver Skills",
+     "Packing Iron",
+     "Way of the Gun"
+    ],
+    "about": {
+     "": "",
+     "Metallican PCs": "Characters"
+    }
+   },
+   {
+    "name": "Volg Hive",
+    "book": "dh1-the-inquisitor-s-handbook",
+    "first": 26,
+    "last": 26,
+    "start": "Volg Hive—fenksworld (Hive World)",
+    "changes": "replaces Wary.",
+    "traits": [
+     "Volg Hiver Skills",
+     "Born Survivor",
+     "Grim"
+    ],
+    "about": {
+     "": "",
+     "Volg PCs": "Characters"
+    }
+   },
+   {
+    "name": "Hive Mutant",
+    "book": "dh1-the-radical-s-handbook",
+    "first": 32,
+    "last": 33,
+    "start": "Hive Mutant (Hive World)",
+    "changes": "replaces Accustomed to Crowds.",
+    "traits": [
+     "Twist",
+     "Strength through Adversity"
+    ],
+    "about": {
+     "": "",
+     "Hive Mutant PCs": "Characters"
+    }
+   },
+   {
+    "name": "Hive Desoleum",
+    "book": "dh2-forgotten-gods",
+    "first": 8,
+    "last": 8,
+    "start": "Home World: Hive Desoleum",
+    "stop": "The Trade Sable",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "The Sacredness of Oaths",
+    "end": "1d5 Insanity Points."
+   },
+   {
+    "name": "Snope’s World",
+    "book": "dh2-enemies-within",
+    "first": 116,
+    "last": 116,
+    "start": "home world: snope’s world",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "Attention to Nuance",
+    "end": "Subtlety value."
+   },
+   {
+    "name": "Vouxis Prime",
+    "book": "dh2-enemies-without",
+    "first": 93,
+    "last": 93,
+    "start": "Vouxis Prime",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "Art from Below",
+    "end": "(Trained) skill."
+   }
+  ]
+ }
+]

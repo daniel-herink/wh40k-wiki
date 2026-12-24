@@ -7,7 +7,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 ## At a glance
 
 - 302 files in the collection, 125 included (104 official, 6 errata, 15 fan).
-- 3400 pages in entities/. Lint: 3400 pages checked, 0 problems, 50 possible description bleeds.
+- 3404 pages in entities/. Lint: 3404 pages checked, 0 problems, 50 possible description bleeds.
 - Nothing is waiting for the user's review.
 
 ## Pages
@@ -44,7 +44,7 @@ For the errata phase: DW Living Errata p7 adds to Psychic Scream that its damage
 
 ## Next
 
-1. Origins and home worlds.
+1. Origins and home worlds: samples built (Hive World, Scavenger, Birthright), layout with the user.
 2. Roles, backgrounds, archetypes, regiments and specialities of DH2, BC and OW.
 3. Creatures and NPCs.
 4. Skills, weapon-quality glossary, general psychic rules, starships.
