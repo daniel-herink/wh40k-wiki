@@ -42,6 +42,18 @@ CHECKS = {
 }
 
 
+# Forms only these fan books use (checked against the pages 2026-12-23). Per book, so the official books keep the strict check.
+FAN_FORMS = {
+    "dh1-40k-wepons-compilation": {"Range": r"30", "Class": r"Heavy \(SP\)", "RoF": r"-/1d5/2d10"},
+    "dh1-bolters-v2-2": {"Dam": r"by bolt", "Pen": r"by bolt"},                       # set by the ammunition
+    "dh1-las-weapons3": {"Dam": r"by magazine", "Pen": r"by magazine", "Clip": r".*(?:[Ll]aspack|Sabot-rack|[Ll]asgenerator|micro-charge)(?: \(MP\))?"},
+    "dh1-power-armour3": {"AP": r"\d+ \([a-z, ]+\)(?:; \d+ \([a-z, ]+\))*"},
+    "rt-eldar-character-guide": {"Class": r"Special", "Range": r"Psy Rating x2"},
+    "rt-fear-and-loathing-1-5-2": {"Class": r"(?:Crisis|Hazard|Riptide|Riptide Secondary|Primary|Missile)(?:, Riptide Secondary)?", "Range": r"Melee", "RoF": r"\d/-/-",
+                                   "AP": r"Head, Body 8 Arms, Legs 7", "Dam": r"210\+5E"},      # Dam: misprint for 2d10+5E, noted in the table file
+    "rt-the-fringe-is-yours": {"Class": r"Knight|Armiger|Moirax|Missile", "Range": r"Melee|(?:\d+m < )?Target(?: < \d+m)?|\d+m < Target|30m - 300m"},
+}
+
 PRINTED_BLANK = {
     ("dh1-ascension", 138, "Digital Explosive"): ("Clip", "Rld"),
     ("dw-outerreach", 125, "Harp of Dissonance"): ("Clip", "Rld"),
@@ -76,6 +88,7 @@ def main() -> int:
                 melee = (cells.get("Class") or "").lower().startswith("melee")
                 blank = PRINTED_BLANK.get((doc["slug"], t["page"], cells.get("Name")), ())
                 failed = [c for c, ok in CHECKS.items() if c in t["header"] and not ok(cells.get(c, ""))
+                          and not re.fullmatch(FAN_FORMS.get(doc["slug"], {}).get(c, r"(?!)"), cells.get(c) or "")
                           and not (not cells.get(c) and (c in blank or (melee and c in ("Range", "RoF", "Clip", "Rld"))))]
                 if r.get("issues"):
                     failed.append("issues")

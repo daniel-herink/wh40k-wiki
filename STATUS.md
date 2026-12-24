@@ -33,7 +33,7 @@ Build order: items, battlesuits, talents, traits, careers, ranks, modes, ranks a
 ## Checks
 
 - Item text: item text 3654/4588 (80%); item or category text 3872/4588 (logs/descriptions_report.txt, last full rebuild 2026-12-23).
-- Table validator: TOTAL 2819 rows, 142 flagged (5.0%); by column: {'Range': 21, 'Class': 77, 'RoF': 4, 'Dam': 57, 'Pen': 56, 'Clip': 28, 'AP': 3}.
+- Table validator: 2819 rows, 0 flagged. The 142 rows flagged earlier on 2026-12-23 were all in seven fan books: their own notation ("by magazine", class "Knight") or misprints in the book. Those forms are now listed per book in scripts/validate_tables.py (FAN_FORMS); official books keep the strict check. Known misprint left as printed: Fear and Loathing p81 Heavy Burst Cannon damage "210+5E", probably 2d10+5E.
 - Internal links on the psychic pages: none broken.
 
 ## Psychic powers
