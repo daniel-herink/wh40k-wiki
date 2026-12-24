@@ -4,36 +4,43 @@ slug: eldar-farseer
 type: psychic-discipline
 created: 2026-12-23
 updated: 2026-12-23
-lines: [rt]
-tags: [psychic-discipline, line-rt]
+lines: [rt, dw]
+tags: [psychic-discipline, line-rt, line-dw]
 sources:
   - "rt/rt-the-navis-primer p127"
   - "rt/rt-lure-of-the-expanse p134"
+  - "rt/rt-warpstorm-3-fallen-suns p64"
+  - "rt/rt-eldar-character-guide p56"
+  - "dw/dw-fallingstar p18"
 ---
 
 # Eldar Farseer
 
-10 powers in 1 game line. A number is the xp cost.
+11 powers in 2 game lines. A number is the xp cost.
 
 ## Powers
 
-| Power | RT |
-|---|---|
-| [Battle Fate](../psychic-powers/battle-fate.md) | — |
-| [Crystal Seer](../psychic-powers/crystal-seer.md) | — |
-| [Doom](../psychic-powers/doom.md) | — |
-| [Eldritch Storm](../psychic-powers/eldritch-storm.md) | — |
-| [Force of Asuryan](../psychic-powers/force-of-asuryan.md) | — |
-| [Fortune](../psychic-powers/fortune.md) | — |
-| [Guide](../psychic-powers/guide.md) | — |
-| [Mind War](../psychic-powers/mind-war.md) | — |
-| [Phoenix Spirit](../psychic-powers/phoenix-spirit.md) | — |
-| [Temporal Exile](../psychic-powers/temporal-exile.md) | — |
+| Power | RT | DW |
+|---|---|---|
+| [Battle Fate](../psychic-powers/battle-fate.md) | — |  |
+| [Crystal Seer](../psychic-powers/crystal-seer.md) | — |  |
+| [Doom](../psychic-powers/doom.md) | — |  |
+| [Eldritch Storm](../psychic-powers/eldritch-storm.md) | — |  |
+| [Force of Asuryan](../psychic-powers/force-of-asuryan.md) | — |  |
+| [Fortune](../psychic-powers/fortune.md) | — |  |
+| [Guide](../psychic-powers/guide.md) | — |  |
+| [Mind War](../psychic-powers/mind-war.md) | — | — |
+| [Phoenix Spirit](../psychic-powers/phoenix-spirit.md) | — |  |
+| [Temporal Exile](../psychic-powers/temporal-exile.md) | — |  |
+| [Veil](../psychic-powers/veil.md) |  | — |
 
 ## Who can take them
 
 - **RT:** Not for player characters: Eldar Farseers (RT The Navis Primer, p. 127).
 - **RT:** Not for player characters: Eldar Farseers (RT Lure of the Expanse, p. 134).
+- **RT:** Not for player characters: Eldar Farseers (RT Warpstorm - 3 - Fallen Suns, p. 64).
+- **RT:** Eldar Seers with this discipline, through the Eldar Psychic Power talent (RT Eldar Character Guide (fan), p. 55).
+- **DW:** Not for player characters: the Eldar Farseer (DW fallingstar, p. 18).
 
 ## What each book says
 

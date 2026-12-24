@@ -1,30 +1,33 @@
 ---
-title: "Truth-Seeker"
+title: "Truth Seeker"
 slug: truth-seeker
 type: psychic-power
 created: 2026-12-23
 updated: 2026-12-23
-lines: [dh1, dw]
-tags: [psychic-power, minor-psychic-powers, blood-ravens-powers, line-dh1, line-dw]
+lines: [dh1, rt, dw]
+tags: [psychic-power, minor-psychic-powers, telepathy, blood-ravens-powers, line-dh1, line-rt, line-dw]
 sources:
   - "dh1/dh1-the-radical-s-handbook p151"
+  - "rt/rt-converted-dark-heresy-psychic-powers p4"
   - "dw/dw-honourthechapter p34"
 ---
 
-# Truth-Seeker
+# Truth Seeker
 
-Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.md), [Blood Ravens Powers](../psychic-disciplines/blood-ravens-powers.md)
+Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.md), [Telepathy](../psychic-disciplines/telepathy.md), [Blood Ravens Powers](../psychic-disciplines/blood-ravens-powers.md)
 
 ## Stats by game line
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 The Radical's Handbook | 151 | official | — | — | Full Action | Threshold 6 | Touch | Yes | — |
+| RT Converted Dark Heresy Psychic Powers | 4 | fan | 100 | — | Full Action | Willpower | Touch | Yes | — |
 | DW honourthechapter | 34 | official | 1000 | — | Half Action | Not opposed | Self | Yes | — |
 
 ## Who can take it
 
 - **DH1:** Any psyker (DH1 The Radical's Handbook, p. 149).
+- **RT:** Rogue Trader psykers who know the Telepathy Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 - **DW:** Blood Ravens Librarians only (DW honourthechapter, p. 34).
 
 ## Rules text
@@ -36,6 +39,12 @@ It is very difficult to lie to you while affected by this power. While affected,
 Overbleed: For every 5 points by which you exceed the Threshold, the difficulty of the test increases by one level.
 
 _Source: DH1 The Radical's Handbook, p. 151_
+
+### Rogue Trader
+
+Those affected by this Technique must succeed on a Opposed Willpower Test in order to lie, or otherwise utter a falsehood. The target may choose to remain silent rather than respond. Overbleed 5: The user gains a +10 bonus on his Opposed Willpower Test. Special: Can substitute for Delude as a prerequisite for Compel.
+
+_Source: RT Converted Dark Heresy Psychic Powers (fan), p. 4_
 
 ### Deathwatch
 

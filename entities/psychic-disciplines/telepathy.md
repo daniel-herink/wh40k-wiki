@@ -3,7 +3,7 @@ title: "Telepathy"
 slug: telepathy
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [psychic-discipline, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -12,6 +12,7 @@ sources:
   - "dh1/dh1-creatures-anathema p72"
   - "rt/rt-corerulebook p163"
   - "rt/rt-intothestorm p194"
+  - "rt/rt-converted-dark-heresy-psychic-powers p3"
   - "dw/dw-corerulebook p191"
   - "dw/dw-ritesofbattle p117"
   - "bc/bc-core-rulebook p224"
@@ -21,24 +22,29 @@ sources:
 
 # Telepathy
 
-39 powers in 6 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
+51 powers in 6 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
 
 ## Powers
 
 | Power | DH1 | RT | DW | BC | OW | DH2 |
 |---|---|---|---|---|---|---|
 | [Alien Minds](../psychic-powers/alien-minds.md) |  |  | 1500 |  |  |  |
-| [Astral Telepathy](../psychic-powers/astral-telepathy.md) |  | free |  |  |  |  |
+| [Astral Telepathy](../psychic-powers/astral-telepathy.md) |  | free (astropaths only) |  |  |  |  |
 | [Astrotelepathy](../psychic-powers/astrotelepathy.md) |  |  | 500 |  |  |  |
 | [Beacon](../psychic-powers/beacon.md) |  | 200 |  |  |  |  |
 | [Beastmaster](../psychic-powers/beastmaster.md) | T 13 | 200 |  |  |  |  |
 | [Bestial Ally](../psychic-powers/bestial-ally.md) | T 18 |  |  |  |  |  |
 | [Bond of Brotherhood](../psychic-powers/bond-of-brotherhood.md) |  |  | 1500 |  |  |  |
 | [Chaos Mind](../psychic-powers/chaos-mind.md) |  | 300 |  |  |  |  |
+| [Cipher Seed](../psychic-powers/cipher-seed.md) |  | 100 (fan) |  |  |  |  |
 | [Compel](../psychic-powers/compel.md) | T 17 | 200 | 1000 | 200 |  |  |
+| [Deja Vu](../psychic-powers/deja-vu.md) |  | 100 (fan) |  |  |  |  |
 | [Delude](../psychic-powers/delude.md) |  | 100 |  | 100 |  |  |
+| [Distort Vision](../psychic-powers/distort-vision.md) |  | 200 (fan) |  |  |  |  |
 | [Dominate](../psychic-powers/dominate.md) | T 24 | 300 | 1000 |  | 200 | 200 |
 | [Erasure](../psychic-powers/erasure.md) |  |  |  |  |  | 100 |
+| [Fearful Aura](../psychic-powers/fearful-aura.md) |  | 300 (fan) |  |  |  |  |
+| [Forget Me](../psychic-powers/forget-me.md) |  | 100 (fan) |  |  |  |  |
 | [Hallucination](../psychic-powers/hallucination.md) |  |  |  |  | 200 | 200 |
 | [Inspire](../psychic-powers/inspire.md) | T 9 | 100 | 500 | 100 |  |  |
 | [Invisibility](../psychic-powers/invisibility.md) |  |  |  |  | 400 | 400 |
@@ -51,21 +57,28 @@ sources:
 | [Mind Scan](../psychic-powers/mind-scan.md) | T 23 | 300 | 500 |  |  |  |
 | [Mind Ward](../psychic-powers/mind-ward.md) |  | 100 |  |  |  |  |
 | [Mind's Eye](../psychic-powers/minds-eye.md) |  | 200 |  |  |  |  |
+| [Mutable Features](../psychic-powers/mutable-features.md) |  | 200 (fan) |  |  |  |  |
 | [Projection](../psychic-powers/projection.md) | T 21 |  |  |  |  |  |
 | [Psychic Scream](../psychic-powers/psychic-scream.md) |  | 300 |  | 300 |  |  |
 | [Psychic Shriek](../psychic-powers/psychic-shriek.md) | T 18 |  |  |  | 300 | 300 |
 | [Puppet Master](../psychic-powers/puppet-master.md) |  | 300 |  |  | 400 | 400 |
 | [Reprogram](../psychic-powers/reprogram.md) |  | 500 |  |  |  |  |
 | [See Me Not](../psychic-powers/see-me-not.md) | T 14 |  |  |  |  |  |
-| [Seed Mind](../psychic-powers/seed-mind.md) | T 26 |  |  |  |  |  |
+| [Seed Mind](../psychic-powers/seed-mind.md) | T 26 | 400 (fan) |  |  |  |  |
 | [Sensory Deprivation](../psychic-powers/sensory-deprivation.md) |  | 200 |  |  |  |  |
 | [Short Range Telepathy](../psychic-powers/short-range-telepathy.md) |  | 100 | 500 |  |  |  |
-| [Soul Killer](../psychic-powers/soul-killer.md) | T 25 |  |  |  |  |  |
+| [Soul Killer](../psychic-powers/soul-killer.md) | T 25 | 400 (fan) |  |  |  |  |
 | [Telepathic Link](../psychic-powers/telepathic-link.md) |  |  |  |  |  | 100 |
 | [Telepathy](../psychic-powers/telepathy-power.md) | T 11 |  |  |  |  |  |
 | [Terrify](../psychic-powers/terrify.md) | T 13 | 200 |  |  | 400 | 400 |
 | [Thought Sending](../psychic-powers/thought-sending.md) |  | basic |  | 100 |  |  |
-| [Zone of Compulsion](../psychic-powers/zone-of-compulsion.md) | T 19 |  |  |  |  |  |
+| [Touch of Madness](../psychic-powers/touch-of-madness.md) |  | 200 (fan) |  |  |  |  |
+| [Trusting Aura](../psychic-powers/trusting-aura.md) |  | 200 (fan) |  |  |  |  |
+| [Truth Seeker](../psychic-powers/truth-seeker.md) |  | 100 (fan) |  |  |  |  |
+| [Twitch](../psychic-powers/twitch.md) |  | 100 (fan) |  |  |  |  |
+| [Warp Howl](../psychic-powers/warp-howl.md) |  | 100 (fan) |  |  |  |  |
+| [White Noise](../psychic-powers/white-noise.md) |  | 200 (fan) |  |  |  |  |
+| [Zone of Compulsion](../psychic-powers/zone-of-compulsion.md) | T 19 | 300 (fan) |  |  |  |  |
 
 ## Who can take them
 
@@ -74,6 +87,7 @@ sources:
 - **DH1:** Printed as a new Telepathy power; the Verminspeaker rank buys it as an advance (DH1 Creatures Anathema, p. 71).
 - **RT:** Psykers with the Telepathy Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
 - **RT:** Astropaths; other psykers with the GM's permission (RT intothestorm, p. 194).
+- **RT:** Rogue Trader psykers who know the Telepathy Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 - **DW:** Librarians of any Chapter (DW Core Rulebook, p. 190).
 - **DW:** Librarians with the Epistolary advanced speciality only (DW ritesofbattle, p. 117).
 - **BC:** Any psyker, whatever his species or allegiance (BC Core Rulebook, p. 213).

@@ -3,7 +3,7 @@ title: "Astral Telepathy"
 slug: astral-telepathy
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt, dh2]
 tags: [psychic-power, telepathy, astropath-powers, line-rt, line-dh2]
 sources:
@@ -19,7 +19,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md), [Astropath Powers]
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 163 | official | Free | Soul-bound to the Emperor | Varies | Willpower | — | No | — |
+| RT Core Rulebook | 163 | official | Free (Astropaths only) | Soul-bound to the Emperor | Varies | Willpower | — | No | — |
 | DH2 Enemies Beyond | 38 | official | 200 | [Telepathic Link](telepathic-link.md), Willpower 40 | Full Action | Hard (–20) Opposed Willpower | 1,000 kilometres x psy rating | No | Concentration |
 
 ## Who can take it

@@ -9,6 +9,7 @@ tags: [psychic-power, telepathy, line-dh1, line-rt, line-dw, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p179"
   - "rt/rt-corerulebook p166"
+  - "rt/rt-converted-dark-heresy-psychic-powers p5"
   - "dw/dw-corerulebook p191"
   - "ow/ow-core-rulebook p238"
   - "dh2/dh2-core-rulebook p213"
@@ -24,6 +25,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 179 | official | — | — | Half Action | Threshold 24 | 8m | Yes | — |
 | RT Core Rulebook | 166 | official | 300 | [Sensory Deprivation](sensory-deprivation.md) | Half Action | Opposed Willpower | 5m x Psy Rating | Yes | — |
+| RT Converted Dark Heresy Psychic Powers | 5 | fan | — | — | — | — | — | — | — |
 | DW Core Rulebook | 191 | official | 1000 | [Compel](compel.md), WP 50+ | Full | Opposed | 10 metres x PR | Yes | — |
 | OW Core Rulebook | 238 | official | 200 | Willpower 40+ | Full Action | Challenging (+0) Opposed Willpower | 5 metres x Psy Rating | No | Concentration |
 | DH2 Core Rulebook | 213 | official | 200 | Willpower 40; one of: [Erasure](erasure.md), [Mental Fortitude](mental-fortitude-power.md) | Full Action | Challenging (+0) Opposed Willpower | 5 metres x psy rating | No | Concentration |
@@ -32,6 +34,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 - **DH1:** Psykers who know the Telepathy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
 - **RT:** Psykers with the Telepathy Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
+- **RT:** Rogue Trader psykers who know the Telepathy Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 - **DW:** Librarians of any Chapter (DW Core Rulebook, p. 190).
 - **OW:** Sanctioned Psykers only (OW Core Rulebook, p. 224).
 - **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telepathy tree (DH2 Core Rulebook, p. 200).
@@ -46,11 +49,17 @@ One of the most infamous of all telepathic abilities, you reach out with your mi
 
 _Source: DH1 Core Rulebook, p. 179_
 
-### Rogue Trader
+### Rogue Trader: Core Rulebook
 
 The psyker has gained the most infamous power attributed to witches and renegades, the control of another’s mind. The psyker makes an Opposed Willpower Test against the target. If the psyker succeeds, the target is controlled as if he were a puppet. For as long as the psyker maintains the power, he can divide his Actions between himself and the target. The dominated target uses its own Characteristics, but at a –10 penalty to all Tests—except Opposed Willpower Tests—due to the crudity of the control. Any action deemed suicidal forces another Opposed Willpower Test to try and break the hold. The range for Dominate counts for both for the initial Test and for ongoing control.
 
 _Source: RT Core Rulebook, p. 166_
+
+### Rogue Trader: Converted Dark Heresy Psychic Powers (fan)
+
+Overbleed 10: The user gains a +10 bonus on his Opposed Willpower Test. Otherwise identical to RT entry.
+
+_Source: RT Converted Dark Heresy Psychic Powers (fan), p. 5_
 
 ### Deathwatch
 

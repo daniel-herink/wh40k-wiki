@@ -4,11 +4,12 @@ slug: pyromancy
 type: psychic-discipline
 created: 2026-12-23
 updated: 2026-12-23
-lines: [dh1, bc, ow, dh2]
-tags: [psychic-discipline, line-dh1, line-bc, line-ow, line-dh2]
+lines: [dh1, rt, bc, ow, dh2]
+tags: [psychic-discipline, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p175"
   - "dh1/dh1-disciples-of-the-dark-gods p30"
+  - "rt/rt-converted-dark-heresy-psychic-powers p7"
   - "bc/bc-tome-of-fate p61"
   - "ow/ow-core-rulebook p234"
   - "dh2/dh2-core-rulebook p207"
@@ -16,41 +17,46 @@ sources:
 
 # Pyromancy
 
-24 powers in 4 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
+28 powers in 5 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
 
 ## Powers
 
-| Power | DH1 | BC | OW | DH2 |
-|---|---|---|---|---|
-| [Blinding Flash](../psychic-powers/blinding-flash.md) | T 11 |  |  |  |
-| [Burning Fist](../psychic-powers/burning-fist.md) | T 10 |  |  |  |
-| [Call Flame](../psychic-powers/call-flame.md) | T 8 |  |  |  |
-| [Cauterise](../psychic-powers/cauterise.md) |  |  |  | 300 |
-| [Douse Flames](../psychic-powers/douse-flames.md) | T 16 |  |  |  |
-| [Fiery Form](../psychic-powers/fiery-form.md) |  |  | 400 | 400 |
-| [Fire Barrage](../psychic-powers/fire-barrage.md) |  | 250 |  |  |
-| [Fire Bolt](../psychic-powers/fire-bolt.md) | T 11 | 100 |  |  |
-| [Fire Shield](../psychic-powers/fire-shield.md) |  |  | 300 | 300 |
-| [Fire Storm](../psychic-powers/fire-storm.md) | T 16 | 500 |  |  |
-| [Flame Breath](../psychic-powers/flame-breath.md) |  |  | 300 | 300 |
-| [Flaming Gauntlets](../psychic-powers/flaming-gauntlets.md) |  | 200 |  |  |
-| [Holocaust](../psychic-powers/holocaust.md) | T 23 |  |  |  |
-| [Incinerate](../psychic-powers/incinerate.md) | T 19 | 750 |  |  |
-| [Inferno](../psychic-powers/inferno.md) |  |  | 500 | 500 |
-| [Manifest Flame](../psychic-powers/manifest-flame.md) |  | 100 |  |  |
-| [Manipulate Flame](../psychic-powers/manipulate-flame.md) |  |  |  | 100 |
-| [Molten Beam](../psychic-powers/molten-beam.md) |  |  | 400 | 400 |
-| [Molten Man](../psychic-powers/molten-man.md) | T 27 | 700 |  |  |
-| [One with the Flame](../psychic-powers/one-with-the-flame.md) |  | 400 |  |  |
-| [Sculpt Flame](../psychic-powers/sculpt-flame.md) | T 13 |  |  |  |
-| [Spontaneous Combustion](../psychic-powers/spontaneous-combustion.md) |  |  | 200 | 200 |
-| [Sunburst](../psychic-powers/sunburst.md) |  |  | 400 | 400 |
-| [Wall of Fire](../psychic-powers/wall-of-fire.md) | T 17 |  |  |  |
+| Power | DH1 | RT | BC | OW | DH2 |
+|---|---|---|---|---|---|
+| [Blinding Flash](../psychic-powers/blinding-flash.md) | T 11 | 200 (fan) |  |  |  |
+| [Burning Fist](../psychic-powers/burning-fist.md) | T 10 | 100 (fan) |  |  |  |
+| [Call Flame](../psychic-powers/call-flame.md) | T 8 |  |  |  |  |
+| [Cauterise](../psychic-powers/cauterise.md) |  |  |  |  | 300 |
+| [Douse Flames](../psychic-powers/douse-flames.md) | T 16 |  |  |  |  |
+| [Endure Flames](../psychic-powers/endure-flames.md) |  | 300 (fan) |  |  |  |
+| [Fiery Form](../psychic-powers/fiery-form.md) |  |  |  | 400 | 400 |
+| [Fire Barrage](../psychic-powers/fire-barrage.md) |  |  | 250 |  |  |
+| [Fire Bolt](../psychic-powers/fire-bolt.md) | T 11 | 100 (fan) | 100 |  |  |
+| [Fire Shield](../psychic-powers/fire-shield.md) |  |  |  | 300 | 300 |
+| [Fire Storm](../psychic-powers/fire-storm.md) | T 16 | 300 (fan) | 500 |  |  |
+| [Flame Breath](../psychic-powers/flame-breath.md) |  |  |  | 300 | 300 |
+| [Flaming Gauntlets](../psychic-powers/flaming-gauntlets.md) |  |  | 200 |  |  |
+| [Flash Bang](../psychic-powers/flash-bang.md) |  | 100 (fan) |  |  |  |
+| [Holocaust](../psychic-powers/holocaust.md) | T 23 | 500 (fan) |  |  |  |
+| [Incinerate](../psychic-powers/incinerate.md) | T 19 | 200 (fan) | 750 |  |  |
+| [Inferno](../psychic-powers/inferno.md) |  |  |  | 500 | 500 |
+| [Manifest Flame](../psychic-powers/manifest-flame.md) |  |  | 100 |  |  |
+| [Manipulate Flame](../psychic-powers/manipulate-flame.md) |  |  |  |  | 100 |
+| [Molten Beam](../psychic-powers/molten-beam.md) |  |  |  | 400 | 400 |
+| [Molten Man](../psychic-powers/molten-man.md) | T 27 | 400 (fan) | 700 |  |  |
+| [One with the Flame](../psychic-powers/one-with-the-flame.md) |  |  | 400 |  |  |
+| [Pyromastery](../psychic-powers/pyromastery.md) |  | basic (fan) |  |  |  |
+| [Sculpt Flame](../psychic-powers/sculpt-flame.md) | T 13 |  |  |  |  |
+| [Spontaneous Combustion](../psychic-powers/spontaneous-combustion.md) |  |  |  | 200 | 200 |
+| [Sunburst](../psychic-powers/sunburst.md) |  |  |  | 400 | 400 |
+| [Torch](../psychic-powers/torch.md) |  | 100 (fan) |  |  |  |
+| [Wall of Fire](../psychic-powers/wall-of-fire.md) | T 17 | 200 (fan) |  |  |  |
 
 ## Who can take them
 
 - **DH1:** Psykers who know the Pyromancy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
 - **DH1:** Psykers who know the Pyromancy Discipline, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
+- **RT:** Rogue Trader psykers who know the Pyromancy Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 - **BC:** Any psyker, devoted to Chaos or not (BC Tome of Fate, p. 45).
 - **OW:** Sanctioned Psykers only (OW Core Rulebook, p. 224).
 - **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Pyromancy tree (DH2 Core Rulebook, p. 200).
@@ -82,6 +88,12 @@ Deemed by the majority of Imperial savants (those who are at liberty to discuss 
 Note: Any Pyromancy power that inflicts Damage may also set the target on fire; see page 210 for details of things catching fire.
 
 _Source: DH1 Core Rulebook, p. 175_
+
+### RT Converted Dark Heresy Psychic Powers (fan)
+
+Activation Time: Half Action Range: 5 x Psy Rating Sustained: Yes Power Scale: Reflected primarily in psychic techniques. Technique Trees: Pyrotechnics Special: Any Pyromancy Techniques that deal damage may light their victims on fire.
+
+_Source: RT Converted Dark Heresy Psychic Powers (fan), p. 7_
 
 ### BC Tome of Fate
 

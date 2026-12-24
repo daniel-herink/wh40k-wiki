@@ -4,10 +4,11 @@ slug: seal-wounds
 type: psychic-power
 created: 2026-12-23
 updated: 2026-12-23
-lines: [dh1]
-tags: [psychic-power, biomancy, line-dh1]
+lines: [dh1, rt]
+tags: [psychic-power, biomancy, line-dh1, line-rt]
 sources:
   - "dh1/dh1-core-rulebook p171"
+  - "rt/rt-converted-dark-heresy-psychic-powers p11"
 ---
 
 # Seal Wounds
@@ -19,10 +20,12 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 171 | official | — | — | Half Action | Threshold 10 | 10m | No | — |
+| RT Converted Dark Heresy Psychic Powers | 11 | fan | 500 | [Regenerate](regenerate.md) | Half Action | Willpower | 5m x Psy Rating | No | — |
 
 ## Who can take it
 
 - **DH1:** Psykers who know the Biomancy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
+- **RT:** Rogue Trader psykers who know the Biomancy Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 
 ## Rules text
 
@@ -33,3 +36,9 @@ You focus your power to repair your damaged flesh or that of any character withi
 **Overbleed:** For every 5 points by which you exceed the Threshold, you may achieve any of the following: extend the Range by 10 metres, target an additional character within Range, or remove an additional 1d10+WB Damage from the target.
 
 _Source: DH1 Core Rulebook, p. 171_
+
+### Rogue Trader
+
+Restores 1d10 Wounds plus the user’s Psy Rating to a living target within Range (Critical Damage is removed first). The target also removes the Blood Loss condition if this Technique restores him to Lightly Wounded status or better. Overbleed 5: Increase the Range of this Technique by 10m, OR, remove an additional 1d10 + user’s Psy Rating Wounds, OR affect another legal target within Range.
+
+_Source: RT Converted Dark Heresy Psychic Powers (fan), p. 11_

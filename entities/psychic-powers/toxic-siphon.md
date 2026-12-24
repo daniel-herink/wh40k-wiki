@@ -4,10 +4,11 @@ slug: toxic-siphon
 type: psychic-power
 created: 2026-12-23
 updated: 2026-12-23
-lines: [dh1, bc]
-tags: [psychic-power, biomancy, line-dh1, line-bc]
+lines: [dh1, rt, bc]
+tags: [psychic-power, biomancy, line-dh1, line-rt, line-bc]
 sources:
   - "dh1/dh1-core-rulebook p171"
+  - "rt/rt-converted-dark-heresy-psychic-powers p11"
   - "bc/bc-tome-of-fate p60"
 aliases: ["Unvenom", "Tox Flush"]
 ---
@@ -21,11 +22,13 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 171 | official | — | — | Half Action | Threshold 11 | Touch (You) | No | — |
+| RT Converted Dark Heresy Psychic Powers | 11 | fan | 200 | — | Half Action | Willpower | 5m x Psy Rating | No | — |
 | BC Tome of Fate | 60 | official | 200 | Psy Rating 2 | Half Action | Challenging (+0) Willpower | Touch | No | Concentration |
 
 ## Who can take it
 
 - **DH1:** Psykers who know the Biomancy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
+- **RT:** Rogue Trader psykers who know the Biomancy Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 - **BC:** Any psyker, devoted to Chaos or not (BC Tome of Fate, p. 45).
 
 ## Rules text
@@ -37,6 +40,12 @@ You draw poisons from the flesh. This has the same effect as taking a dose of de
 **Overbleed:** For every 5 points by which you exceed the Threshold, you may draw poison from an additional target, who must be touching you or another person being purged by you.
 
 _Source: DH1 Core Rulebook, p. 171_
+
+### Rogue Trader
+
+Acts as a dose of Detox on a living target within Range, though it costs the target a Full Action as it expels the poison naturally. This Technique also purges infections and diseases, though for each disease to be removed, the user must succeed on a Willpower Test subject to the Difficulty Rating of resisting that disease. Overbleed 5: Increase the Range of this Technique by 10m, OR affect another legal target within Range OR gain a +10 Bonus on the Willpower Test.
+
+_Source: RT Converted Dark Heresy Psychic Powers (fan), p. 11_
 
 ### Black Crusade
 

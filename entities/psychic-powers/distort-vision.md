@@ -3,26 +3,29 @@ title: "Distort Vision"
 slug: distort-vision
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
-lines: [dh1]
-tags: [psychic-power, minor-psychic-powers, line-dh1]
+updated: 2026-12-24
+lines: [dh1, rt]
+tags: [psychic-power, minor-psychic-powers, telepathy, line-dh1, line-rt]
 sources:
   - "dh1/dh1-core-rulebook p167"
+  - "rt/rt-converted-dark-heresy-psychic-powers p4"
 ---
 
 # Distort Vision
 
-Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.md)
+Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.md), [Telepathy](../psychic-disciplines/telepathy.md)
 
 ## Stats by game line
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 167 | official | — | — | Free Action | Threshold 8 | You | No | — |
+| RT Converted Dark Heresy Psychic Powers | 4 | fan | 200 | [Delude](delude.md) OR [Forget Me](forget-me.md) OR [Deja Vu](deja-vu.md) | Free Action | Willpower | Self | No | — |
 
 ## Who can take it
 
 - **DH1:** Any Psyker. Each [Minor Psychic Power](../talents/minor-psychic-power.md) advance gives one minor power (DH1 Core Rulebook, p. 165).
+- **RT:** Rogue Trader psykers who know the Telepathy Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 
 ## Rules text
 
@@ -31,3 +34,9 @@ Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.m
 With this power, you disappear and your image reappears in another space no more than 10 metres away. Until the start of your next Turn, you are effectively invisible to all other creatures, defeating even sensory equipment. All attacks against you, should your position be discovered by means of a Psyniscience Test, are Very Hard (–30). Creatures and sensors that do not rely on sight are not affected by this power.
 
 _Source: DH1 Core Rulebook, p. 167_
+
+### Rogue Trader
+
+The user’s form appears to distort, becoming blurry and indistinct, almost imperceptible, making him hard to hit. All attacks made against the user suffer a -30 penalty to hit, he gains a +30 bonus to Concealment Tests, and he may attempt a Concealment Tests even while being observed and without proper concealment until the end of his next Turn. The penalty to hit decreases to -10 for attackers possessing the Blind Fighting Talent. A character that succeeds on a Challenging (+0) Psyniscience Test ignores all penalties imposed by this Technique, and otherwise counts as if he were not reliant on sight for the purposes of determining the effects of this Technique. Sensors, creatures and entities that do not rely on sight are not affected by this Technique, ignoring any bonuses or penalties it provides and automatically succeed at detecting the user if he attempts to make a Concealment Test while being observed by them and/or without proper concealment. Overbleed 10: Increase the difficulty of the Psyniscience Test by one step OR increase the Duration by 1 Round. Special: Can substitute for Compel as a prerequisite for Sensory Deprivation.
+
+_Source: RT Converted Dark Heresy Psychic Powers (fan), p. 4_

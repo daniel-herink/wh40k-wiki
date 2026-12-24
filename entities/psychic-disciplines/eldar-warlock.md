@@ -3,30 +3,38 @@ title: "Eldar Warlock"
 slug: eldar-warlock
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
-lines: [rt]
-tags: [psychic-discipline, line-rt]
+updated: 2026-12-24
+lines: [rt, dh2]
+tags: [psychic-discipline, line-rt, line-dh2]
 sources:
   - "rt/rt-the-navis-primer p122"
+  - "rt/rt-lure-of-the-expanse p134"
+  - "rt/rt-eldar-character-guide p61"
+  - "dh2/dh2-core-rulebook p415"
+  - "dh2/dh2-enemies-without p111"
 ---
 
 # Eldar Warlock
 
-5 powers in 1 game line. A number is the xp cost.
+5 powers in 2 game lines. A number is the xp cost.
 
 ## Powers
 
-| Power | RT |
-|---|---|
-| [Conceal](../psychic-powers/conceal.md) | — |
-| [Destructor](../psychic-powers/destructor-power.md) | — |
-| [Embolden](../psychic-powers/embolden.md) | — |
-| [Enhance](../psychic-powers/enhance.md) | — |
-| [Executioner](../psychic-powers/executioner-power.md) | — |
+| Power | RT | DH2 |
+|---|---|---|
+| [Conceal](../psychic-powers/conceal.md) | — | — |
+| [Destructor](../psychic-powers/destructor-power.md) | — | — |
+| [Embolden](../psychic-powers/embolden.md) | — |  |
+| [Enhance](../psychic-powers/enhance.md) | — |  |
+| [Executioner](../psychic-powers/executioner-power.md) | — |  |
 
 ## Who can take them
 
 - **RT:** Not for player characters: Eldar Warlocks (RT The Navis Primer, p. 122).
+- **RT:** Not for player characters: Eldar Warlocks (RT Lure of the Expanse, p. 134).
+- **RT:** Eldar Seers with this discipline, through the Eldar Psychic Power talent (RT Eldar Character Guide (fan), p. 55).
+- **DH2:** Not for player characters: the Eldar Warlock (DH2 Core Rulebook, p. 415).
+- **DH2:** Not for player characters: the Eldar Spiritseer (DH2 Enemies Without, p. 111).
 
 ## What each book says
 

@@ -4,28 +4,50 @@ slug: bolt-of-change
 type: psychic-power
 created: 2026-12-23
 updated: 2026-12-23
-lines: [bc]
-tags: [psychic-power, tzeentch-powers, line-bc]
+lines: [dh1, dw, bc]
+tags: [psychic-power, tzeentch-powers, chaos-psychic-powers, line-dh1, line-dw, line-bc]
 sources:
+  - "dh1/dh1-ascension p207"
+  - "dw/dw-markofthexenos p128"
   - "bc/bc-core-rulebook p219"
 aliases: ["Crimson Fire of Tzeentch", "M’Kachan’s Wrath", "The Inevitable Gift"]
 ---
 
 # Bolt of Change
 
-Discipline: [Tzeentch Powers](../psychic-disciplines/tzeentch-powers.md)
+Discipline: [Tzeentch Powers](../psychic-disciplines/tzeentch-powers.md), [Chaos Psychic Powers](../psychic-disciplines/chaos-psychic-powers.md)
 
 ## Stats by game line
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 207 | official | — | — | — | Threshold 27 | 45 metres | No | — |
+| DW markofthexenos | 128 | official | — | — | Half Action | — | 50m x PR | No | — |
 | BC Core Rulebook | 219 | official | 500 | Mark of Tzeentch, WP 50+, Psy Rating 5 | Half Action | Challenging (+0) Willpower | 10 metres x Psy Rating | No | Attack, Concentration |
 
 ## Who can take it
 
+- **DH1:** Not for player characters: the greatest Daemons of Tzeentch (DH1 Ascension, p. 207).
+- **DW:** Not for player characters: Chaos Space Marine Sorcerers (DW markofthexenos, p. 128).
 - **BC:** Heretics Aligned to Tzeentch; a psyker who stops being Aligned keeps the power but cannot use it (BC Core Rulebook, p. 213).
 
 ## Rules text
+
+### Dark Heresy (1st ed.)
+
+The greatest Daemons of Tzeentch can strike down their enemies with a bolt of pure chaos, causing their flesh to writhe with mutation.
+
+This is a psychic shooting attack. Any target hit by a Bolt of Change must make a Very Hard (–30) Willpower Test or suffer one permanent, random mutation (see page 334 of the Dark Heresy Rulebook). If the target fails its Willpower Test by five or more degrees, it dissolves into a mewling Chaos Spawn and counts as slain.
+
+Overbleed: For every 9 points by which Marabas exceeds the threshold, he may attack one additional target with a Bolt of Change.
+
+_Source: DH1 Ascension, p. 207_
+
+### Deathwatch
+
+The Sorcerer hurls a roiling ball of coruscating energy at the target. This blast is formed of the raw magic of primal Chaos, and its touch brings rapid mutation and death. Victims of the Bolt of Change are torn apart as their bodies rebel against the blasphemous energies that warp them. The bolt does 1d10 x Psy Rating E damage. Additionally, a victim of the Bolt of Change must pass a Challenging (+0) Willpower Test. Failure by 5 degrees or more indicates that the victim is either violently torn apart by the uncontrolled power or mutated into a mewling spawn of Chaos that rapidly expires. (In either case, the victim instantly dies unless he burns a Fate Point, which also prevents mutation in the case of a Battle-Brother.) If the victim passes the Test, or fails by less than 5 degrees, there is no additional effect.
+
+_Source: DW markofthexenos, p. 128_
 
 ### Black Crusade
 

@@ -11,6 +11,7 @@ sources:
   - "dh1/dh1-disciples-of-the-dark-gods p30"
   - "rt/rt-corerulebook p172"
   - "rt/rt-intothestorm p196"
+  - "rt/rt-converted-dark-heresy-psychic-powers p6"
   - "bc/bc-core-rulebook p226"
   - "ow/ow-core-rulebook p235"
   - "dh2/dh2-core-rulebook p210"
@@ -18,18 +19,19 @@ sources:
 
 # Telekinesis
 
-30 powers in 5 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
+32 powers in 5 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
 
 ## Powers
 
 | Power | DH1 | RT | BC | OW | DH2 |
 |---|---|---|---|---|---|
 | [Assail](../psychic-powers/assail.md) |  |  |  | 200 | 200 |
-| [Catch Projectiles](../psychic-powers/catch-projectiles.md) | T 16 |  |  |  |  |
+| [Catch Projectiles](../psychic-powers/catch-projectiles.md) | T 16 | 300 (fan) |  |  |  |
 | [Crush](../psychic-powers/crush.md) |  |  |  | 300 | 300 |
 | [Death Grip](../psychic-powers/death-grip.md) |  | 200 |  |  |  |
 | [Fling](../psychic-powers/fling.md) | T 14 |  |  |  |  |
-| [Force Barrage](../psychic-powers/force-barrage.md) | T 21 |  |  |  |  |
+| [Float](../psychic-powers/float.md) |  | 200 (fan) |  |  |  |
+| [Force Barrage](../psychic-powers/force-barrage.md) | T 21 | 500 (fan) |  |  |  |
 | [Force Bolt](../psychic-powers/force-bolt.md) | T 13 | 100 | 200 |  |  |
 | [Force Shards](../psychic-powers/force-shards.md) |  | 400 |  |  |  |
 | [Force Storm](../psychic-powers/force-storm.md) |  |  | 350 |  |  |
@@ -42,7 +44,7 @@ sources:
 | [Psychic Crush](../psychic-powers/psychic-crush.md) | T 17 |  |  |  |  |
 | [Psycho-Kinetic Mist](../psychic-powers/psycho-kinetic-mist.md) |  | 200 |  |  |  |
 | [Psycho-Kinetic Shield](../psychic-powers/psycho-kinetic-shield.md) |  | 300 |  |  |  |
-| [Psychokinetic Storm](../psychic-powers/psychokinetic-storm.md) | T 12 |  |  |  |  |
+| [Psychokinetic Storm](../psychic-powers/psychokinetic-storm.md) | T 12 | 100 (fan) |  |  |  |
 | [Push](../psychic-powers/push.md) | T 13 |  |  |  |  |
 | [Shockwave](../psychic-powers/shockwave.md) |  |  |  | 300 | 300 |
 | [Storm of Force](../psychic-powers/storm-of-force.md) |  | 500 |  |  |  |
@@ -54,6 +56,7 @@ sources:
 | [Telekinetic Shield](../psychic-powers/telekinetic-shield.md) | T 17 | 200 | 200 |  |  |
 | [Telekinetic Weapon](../psychic-powers/telekinetic-weapon.md) |  | 200 | 200 |  |  |
 | [Vortex of Doom](../psychic-powers/vortex-of-doom.md) |  |  |  | 400 | 400 |
+| [Weapon Jinx](../psychic-powers/weapon-jinx.md) |  | 200 (fan) |  |  |  |
 
 ## Who can take them
 
@@ -61,6 +64,7 @@ sources:
 - **DH1:** Psykers who know the Telekinesis Discipline, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
 - **RT:** Psykers with the Telekinesis Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
 - **RT:** Astropaths; other psykers with the GM's permission (RT intothestorm, p. 194).
+- **RT:** Rogue Trader psykers who know the Telekinesis Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 - **BC:** Any psyker, whatever his species or allegiance (BC Core Rulebook, p. 213).
 - **OW:** Sanctioned Psykers only (OW Core Rulebook, p. 224).
 - **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telekinesis tree (DH2 Core Rulebook, p. 200).

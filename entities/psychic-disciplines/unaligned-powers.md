@@ -9,6 +9,7 @@ tags: [psychic-discipline, line-bc]
 sources:
   - "bc/bc-core-rulebook p214"
   - "bc/bc-tome-of-fate p45"
+  - "bc/bc-broken-chains-additional-characters-high-res p2"
 ---
 
 # Unaligned Powers
@@ -40,6 +41,7 @@ sources:
 
 - **BC:** Any Chaos sorcerer, aligned to a god or not (BC Core Rulebook, p. 213).
 - **BC:** Any Chaos sorcerer, aligned to a god or not (BC Tome of Fate, p. 45).
+- **BC:** The ready-made character Kastala; simplified rules (BC Broken Chains Additional Characters (High Res), p. 2).
 
 ## What each book says
 

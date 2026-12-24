@@ -1,0 +1,349 @@
+[
+ {
+  "discipline": "Tyranid Powers",
+  "book": "dw-corerulebook",
+  "page": 371,
+  "name": "Catalyst",
+  "first": "As a Half Action, the Hive Tyrant may send",
+  "last": "gains 10+1d10 Magnitude.",
+  "set": {
+   "action": "Half Action",
+   "range": "75 metres",
+   "sustained": "No"
+  }
+ },
+ {
+  "discipline": "Tyranid Powers",
+  "book": "dw-corerulebook",
+  "page": 371,
+  "name": "Psychic Scream",
+  "first": "As a Half Action, the Hive Tyrant may let forth",
+  "last": "stunned for 1d5 rounds.",
+  "set": {
+   "action": "Half Action",
+   "range": "20 metres",
+   "sustained": "No"
+  }
+ },
+ {
+  "discipline": "Tyranid Powers",
+  "book": "dw-corerulebook",
+  "page": 371,
+  "name": "The Horror",
+  "first": "As a Half Action, the Hive Tyrant may unleash",
+  "last": "or flee in panic.",
+  "set": {
+   "action": "Half Action",
+   "range": "75 metres",
+   "sustained": "No"
+  }
+ },
+ {
+  "discipline": "Chaos Psychic Powers",
+  "book": "dw-emperorschosen",
+  "page": 142,
+  "name": "Doombolt",
+  "first": "Action: Half Action Opposed: No Range: 20 metres",
+  "last": "Pen 8."
+ },
+ {
+  "discipline": "Chaos Psychic Powers",
+  "book": "dw-emperorschosen",
+  "page": 142,
+  "name": "Warp Time",
+  "first": "Action: Half Action Range: You",
+  "last": "one damage dice every Round."
+ },
+ {
+  "discipline": "Chaos Psychic Powers",
+  "book": "dw-achilusassault",
+  "page": 98,
+  "name": "Nurgle's Rot",
+  "first": "Action: Half Action Opposed: No Range: 5 metres +",
+  "last": "normal Psychic Phenomena."
+ },
+ {
+  "discipline": "Chaos Psychic Powers",
+  "book": "dw-achilusassault",
+  "page": 98,
+  "name": "Stream of Corruption",
+  "first": "Action: Half Action Opposed: No Range: 5 metres x",
+  "last": "Warp Weapon Qualities."
+ },
+ {
+  "discipline": "Chaos Psychic Powers",
+  "book": "dw-firstfounding",
+  "page": 86,
+  "name": "Nurgle's Rot",
+  "first": "Action: Half Action Opposed: No Range: 5 metres +",
+  "last": "normal Psychic Phenomena."
+ },
+ {
+  "discipline": "Chaos Psychic Powers",
+  "book": "dw-firstfounding",
+  "page": 89,
+  "name": "Warp Time",
+  "first": "Action: Half Action Opposed: No Range: Self",
+  "last": "one damage dice every Round."
+ },
+ {
+  "discipline": "Major Arcana",
+  "book": "dh1-disciples-of-the-dark-gods",
+  "page": 131,
+  "name": "Black Channelling",
+  "first": "Threshold: 25",
+  "last": "or lose a Wound."
+ },
+ {
+  "discipline": "Major Arcana",
+  "book": "dh1-disciples-of-the-dark-gods",
+  "page": 131,
+  "name": "Storm of Malignancy",
+  "first": "Threshold: 18",
+  "last": "double the radius of the power."
+ },
+ {
+  "discipline": "Minor Arcana",
+  "book": "dh1-disciples-of-the-dark-gods",
+  "page": 157,
+  "name": "Revelation of Truth",
+  "first": "Threshold: 13",
+  "last": "extends by 5 metres."
+ },
+ {
+  "discipline": "Major Arcana",
+  "book": "dh1-disciples-of-the-dark-gods",
+  "page": 157,
+  "name": "Time Distortion",
+  "first": "Threshold: 20",
+  "last": "inflicting 3d10 E Damage."
+ },
+ {
+  "discipline": "Unique Powers",
+  "book": "dh1-disciples-of-the-dark-gods",
+  "page": 128,
+  "name": "Holocaust of Torment",
+  "first": "Threshold: 28",
+  "last": "effect radius by 10 metres."
+ },
+ {
+  "discipline": "Sorcery of Tzeentch",
+  "book": "dh1-daemon-hunter",
+  "page": 102,
+  "name": "Warp Fire",
+  "first": "Threshold: 9",
+  "last": "increase the damage by 1d10."
+ },
+ {
+  "discipline": "Sorcery of Tzeentch",
+  "book": "dh1-daemon-hunter",
+  "page": 102,
+  "name": "Boon of Mutation",
+  "first": "Threshold: 18",
+  "last": "increase the damage by 1d10."
+ },
+ {
+  "discipline": "Sorcery of Tzeentch",
+  "book": "dh1-daemon-hunter",
+  "page": 102,
+  "name": "Bolt of Tzeentch",
+  "first": "Threshold: 27",
+  "last": "gains the Tearing Quality."
+ },
+ {
+  "discipline": "Tzeentch Powers",
+  "book": "dh1-ascension",
+  "page": 207,
+  "name": "Bolt of Change",
+  "first": "Threshold: 27",
+  "last": "with a Bolt of Change.",
+  "intro": "The greatest Daemons of Tzeentch can strike down their enemies with a bolt of pure chaos, causing their flesh to writhe with mutation."
+ },
+ {
+  "discipline": "Nurgle Powers",
+  "book": "dh2-core-rulebook",
+  "page": 407,
+  "name": "Nurgle's Rot",
+  "first": "Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 2 metres",
+  "last": "Plaguebearer (see page 415).",
+  "intro": "The psyker focuses his mind on the generosity of Grandfather Nurgle, drawing forth from the Warp a great gift of disease to share with those around him. A noxious and unnatural slime splashes across all those nearby, infecting them with the galaxy’s most perfect disease."
+ },
+ {
+  "discipline": "Eldar Warlock",
+  "book": "dh2-core-rulebook",
+  "page": 415,
+  "name": "Destructor",
+  "first": "Action: Half Action Focus Power: Ordinary (+10) Willpower attack",
+  "last": "Subtype: Attack",
+  "intro": "The Warlock draws forth his anger and inner desire for destruction, focusing it as a roiling wave of devastating energy.",
+  "add": [
+   "**Destructor**\n\n| Attack type | Range | Damage | Pen | Special |\n|---|---|---|---|---|\n| [Psychic Blast](../psychic-rules/psychic-attacks.md#psychic-blast-dh2) | 10m x PR | 1d10+10 (5+PR) E | 1 | Spray |"
+  ]
+ },
+ {
+  "discipline": "Eldar Warlock",
+  "book": "dh2-enemies-without",
+  "page": 111,
+  "name": "Conceal",
+  "first": "Action: Half Action Focus Power: Difficult",
+  "last": "when manifesting the power."
+ },
+ {
+  "discipline": "Eldar Harlequin",
+  "book": "dh2-enemies-without",
+  "page": 127,
+  "name": "Veil of Tears",
+  "first": "Action: Half Action Focus Power: Ordinary",
+  "last": "+10 on Stealth tests.",
+  "intro": "The Shadowseer obfuscates his troupe from the minds of the enemy, so that their presence is all but forgotten and their path masked from sight."
+ },
+ {
+  "discipline": "Eldar Harlequin",
+  "book": "dw-outerreach",
+  "page": 64,
+  "name": "Shroud of Sorrow",
+  "first": "Action: Free Action",
+  "last": "until the end of his next Turn."
+ },
+ {
+  "discipline": "Eldar Farseer",
+  "book": "dw-fallingstar",
+  "page": 18,
+  "name": "Mind War",
+  "first": "Action: Half Action",
+  "last": "always applied to the Head."
+ },
+ {
+  "discipline": "Eldar Farseer",
+  "book": "dw-fallingstar",
+  "page": 18,
+  "name": "Veil",
+  "first": "Action: Half Action Opposed: No Range: 10 metres x PR Sustain: Sustained",
+  "last": "loses all benefits of the power.",
+  "set": {
+   "sustained": "Yes"
+  }
+ },
+ {
+  "discipline": "Eldar Farseer",
+  "book": "rt-warpstorm-3-fallen-suns",
+  "page": 64,
+  "name": "Doom",
+  "first": "Focus Time: Half Action",
+  "last": "equal to the Farseer’s Psy Rating."
+ },
+ {
+  "discipline": "Eldar Farseer",
+  "book": "rt-warpstorm-3-fallen-suns",
+  "page": 64,
+  "name": "Guide",
+  "first": "Focus Time: Half Action Sustain: Yes Focus Power Test: Willpower The",
+  "last": "may be sustained normally."
+ },
+ {
+  "discipline": "Eldar Farseer",
+  "book": "rt-warpstorm-3-fallen-suns",
+  "page": 64,
+  "name": "Mind War",
+  "first": "Focus Time: Half Action Sustain: No",
+  "last": "always applied to the head."
+ },
+ {
+  "discipline": "Weirdboy Waaagh!",
+  "book": "ow-core-rulebook",
+  "page": 370,
+  "name": "Frazzle",
+  "first": "Action: Half Action Focus Power: Challenging",
+  "last": "has the Shocking Quality."
+ },
+ {
+  "discipline": "Weirdboy Waaagh!",
+  "book": "ow-core-rulebook",
+  "page": 370,
+  "name": "Warpath",
+  "first": "Action: Full Action Focus Power: Hard",
+  "last": "the Lightning Attack Talent."
+ },
+ {
+  "discipline": "Weirdboy Waaagh!",
+  "book": "ow-core-rulebook",
+  "page": 370,
+  "name": "Zzap",
+  "first": "Action: Half Action Focus Power: Very Hard",
+  "last": "has the Melta Quality."
+ },
+ {
+  "discipline": "Unaligned Powers",
+  "book": "bc-broken-chains-additional-characters-high-res",
+  "page": 2,
+  "name": "Doombolt",
+  "first": "Range: 80m",
+  "last": "with 8 Pen.",
+  "set": {
+   "subtype": "Attack, Concentration"
+  }
+ },
+ {
+  "discipline": "Divination",
+  "book": "bc-broken-chains-additional-characters-high-res",
+  "page": 2,
+  "name": "Precognitive Dodge",
+  "first": "Range: Self Action: Reaction",
+  "last": "additional hits from the attack).",
+  "set": {
+   "subtype": "Concentration"
+  }
+ },
+ {
+  "discipline": "Eldar Warlock",
+  "book": "rt-lure-of-the-expanse",
+  "page": 134,
+  "name": "Destructor",
+  "first": "The warlock concentrates his will",
+  "last": "does not trigger any psychic phenomena.",
+  "set": {
+   "action": "—",
+   "test": "None: works automatically",
+   "range": "10 metres"
+  }
+ },
+ {
+  "discipline": "Eldar Warlock",
+  "book": "rt-lure-of-the-expanse",
+  "page": 135,
+  "name": "Enhance",
+  "first": "The Warlock’s eldritch power energizes",
+  "last": "does not trigger any psychic phenomena.",
+  "set": {
+   "action": "—",
+   "test": "None: works automatically",
+   "range": "20m"
+  }
+ },
+ {
+  "discipline": "Tyranid Powers",
+  "book": "dw-jerichoreach",
+  "page": 196,
+  "name": "The Horror",
+  "first": "As a Half Action, the Malanthrope may unleash",
+  "last": "flee in panic.",
+  "set": {
+   "action": "Half Action",
+   "range": "75 metres",
+   "sustained": "No"
+  }
+ },
+ {
+  "discipline": "Tyranid Powers",
+  "book": "dw-jerichoreach",
+  "page": 207,
+  "name": "Catalyst",
+  "first": "As a Half Action, “What Lies Beneath” may send",
+  "last": "Magnitude.",
+  "set": {
+   "action": "Half Action",
+   "range": "75 metres",
+   "sustained": "No"
+  }
+ }
+]

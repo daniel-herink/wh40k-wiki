@@ -4,37 +4,39 @@ slug: weirdboy-waaagh
 type: psychic-discipline
 created: 2026-12-23
 updated: 2026-12-23
-lines: [rt]
-tags: [psychic-discipline, line-rt]
+lines: [rt, ow]
+tags: [psychic-discipline, line-rt, line-ow]
 sources:
   - "rt/rt-the-navis-primer p105"
+  - "ow/ow-core-rulebook p370"
 ---
 
 # Weirdboy Waaagh!
 
-13 powers in 1 game line. A number is the xp cost.
+13 powers in 2 game lines. A number is the xp cost.
 
 ## Powers
 
-| Power | RT |
-|---|---|
-| ['Ead to 'Ead](../psychic-powers/ead-to-ead.md) | 500 |
-| ['Ere We Go](../psychic-powers/ere-we-go.md) | 400 |
-| [Deff Wave](../psychic-powers/deff-wave.md) | 400 |
-| [Dis Iz Takin' Too Long!](../psychic-powers/dis-iz-takin-too-long.md) | 200 |
-| [Frazzle](../psychic-powers/frazzle.md) | 100 |
-| [I'z Gunna Squig Ya!](../psychic-powers/iz-gunna-squig-ya.md) | 500 |
-| [Krump 'Em All](../psychic-powers/krump-em-all.md) | 400 |
-| [Powa' Burst](../psychic-powers/powa-burst.md) | basic |
-| [Smash da Gitz](../psychic-powers/smash-da-gitz.md) | 200 |
-| [Up an' at 'Em!](../psychic-powers/up-an-at-em.md) | 100 |
-| [Warpath](../psychic-powers/warpath.md) | 200 |
-| [We'z Gotta Be Lucky](../psychic-powers/wez-gotta-be-lucky.md) | 300 |
-| [Zzap](../psychic-powers/zzap.md) | 300 |
+| Power | RT | OW |
+|---|---|---|
+| ['Ead to 'Ead](../psychic-powers/ead-to-ead.md) | 500 |  |
+| ['Ere We Go](../psychic-powers/ere-we-go.md) | 400 |  |
+| [Deff Wave](../psychic-powers/deff-wave.md) | 400 |  |
+| [Dis Iz Takin' Too Long!](../psychic-powers/dis-iz-takin-too-long.md) | 200 |  |
+| [Frazzle](../psychic-powers/frazzle.md) | 100 | — |
+| [I'z Gunna Squig Ya!](../psychic-powers/iz-gunna-squig-ya.md) | 500 |  |
+| [Krump 'Em All](../psychic-powers/krump-em-all.md) | 400 |  |
+| [Powa' Burst](../psychic-powers/powa-burst.md) | basic |  |
+| [Smash da Gitz](../psychic-powers/smash-da-gitz.md) | 200 |  |
+| [Up an' at 'Em!](../psychic-powers/up-an-at-em.md) | 100 |  |
+| [Warpath](../psychic-powers/warpath.md) | 200 | — |
+| [We'z Gotta Be Lucky](../psychic-powers/wez-gotta-be-lucky.md) | 300 |  |
+| [Zzap](../psychic-powers/zzap.md) | 300 | — |
 
 ## Who can take them
 
 - **RT:** Ork Weirdboyz (RT The Navis Primer, p. 105).
+- **OW:** Not for player characters: Ork Weirdboyz (OW Core Rulebook, p. 370).
 
 ## What each book says
 

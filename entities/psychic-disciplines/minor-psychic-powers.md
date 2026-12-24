@@ -27,11 +27,11 @@ sources:
 | [Call Item](../psychic-powers/call-item.md) | T 5 |  |
 | [Chameleon](../psychic-powers/chameleon.md) | T 7 |  |
 | [Cipher Seed](../psychic-powers/cipher-seed.md) | T 9 |  |
+| [Deja Vu](../psychic-powers/deja-vu.md) | T 8 | 200 |
 | [Disintegrating Directive](../psychic-powers/disintegrating-directive.md) | T 6 |  |
 | [Distort Vision](../psychic-powers/distort-vision.md) | T 8 |  |
 | [Distortion](../psychic-powers/distortion.md) | T 6 |  |
 | [Dull Pain](../psychic-powers/dull-pain.md) | T 8 |  |
-| [Déjà Vu](../psychic-powers/deja-vu.md) | T 8 | 200 |
 | [Endure Flames](../psychic-powers/endure-flames.md) | T 8 |  |
 | [Familiar Bond](../psychic-powers/familiar-bond.md) | T 10 |  |
 | [Fearful Aura](../psychic-powers/fearful-aura.md) | T 7 |  |
@@ -67,7 +67,7 @@ sources:
 | [Touch of Madness](../psychic-powers/touch-of-madness.md) | T 11 |  |
 | [Trick](../psychic-powers/trick.md) | T 5 |  |
 | [Trusting Aura](../psychic-powers/trusting-aura.md) | T 7 |  |
-| [Truth-Seeker](../psychic-powers/truth-seeker.md) | T 6 |  |
+| [Truth Seeker](../psychic-powers/truth-seeker.md) | T 6 |  |
 | [Twitch](../psychic-powers/twitch.md) | T 5 |  |
 | [Unnatural Aim](../psychic-powers/unnatural-aim.md) | T 8 |  |
 | [Verminspeaking](../psychic-powers/verminspeaking.md) | T 10 |  |

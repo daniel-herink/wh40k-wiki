@@ -19,7 +19,7 @@ sources:
 | Power | DW |
 |---|---|
 | [Battle Sight](../psychic-powers/battle-sight.md) | 1500 |
-| [Truth-Seeker](../psychic-powers/truth-seeker.md) | 1000 |
+| [Truth Seeker](../psychic-powers/truth-seeker.md) | 1000 |
 | [Warp Whispers](../psychic-powers/warp-whispers.md) | 1000 |
 
 ## Who can take them

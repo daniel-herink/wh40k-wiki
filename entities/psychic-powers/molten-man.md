@@ -4,10 +4,11 @@ slug: molten-man
 type: psychic-power
 created: 2026-12-23
 updated: 2026-12-23
-lines: [dh1, bc]
-tags: [psychic-power, pyromancy, line-dh1, line-bc]
+lines: [dh1, rt, bc]
+tags: [psychic-power, pyromancy, line-dh1, line-rt, line-bc]
 sources:
   - "dh1/dh1-disciples-of-the-dark-gods p30"
+  - "rt/rt-converted-dark-heresy-psychic-powers p8"
   - "bc/bc-tome-of-fate p63"
 aliases: ["The Ninth Incantation of Rholian"]
 ---
@@ -21,11 +22,13 @@ Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md)
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Disciples of The Dark Gods | 30 | official | — | — | Full Action | Threshold 27 | You | Yes | — |
+| RT Converted Dark Heresy Psychic Powers | 8 | fan | 400 | [Endure Flames](endure-flames.md) | Half Action | Willpower | Self | Yes | — |
 | BC Tome of Fate | 63 | official | 700 | Psy Rating 6, At least four other pyromancy powers | Half Action | Hard (–20) Willpower | Self | No | Concentration |
 
 ## Who can take it
 
 - **DH1:** Psykers who know the Pyromancy Discipline, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
+- **RT:** Rogue Trader psykers who know the Pyromancy Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 - **BC:** Any psyker, devoted to Chaos or not (BC Tome of Fate, p. 45).
 
 ## Rules text
@@ -41,6 +44,20 @@ You become a thing of pure heat and flame, a raging inferno with a humanoid form
 - Your unarmed attacks inflict 1d10+SB E Damage with a Pen of 5 and count as having the Power Field quality. Any weapon that strikes you has a 75% chance of being destroyed, as by a weapon with the Power Field Quality. Special: After this power lapses, the psyker suffers 1d5 levels of Fatigue.
 
 _Source: DH1 Disciples of The Dark Gods, p. 30_
+
+### Rogue Trader
+
+While active, this Technique bestows the following effects:
+
+- All weapons, clothing and gear you’re currently carrying and wearing burst into flames and are permanently destroyed.
+- You are immune to Damage from Fire and Fire based weaponry, and reduce the Damage dealt to you by Plasma, Las and Melta weaponry by half before reduction by your Toughness Bonus and Armour.
+- Gain The Stuff of Nightmares trait, and add +3 to your Toughness Bonus.
+- Anything within 5 Metres of you suffers 1d5 E Damage each Round. Any flammable material in this Radius will ignite.
+- Your unarmed attacks deal 1d10+5+SB E Damage, have Pen equal to this Technique’s effective Psy Rating, and count as having the Power Field quality. Any melee weapon that strikes you has a 75% chance of being destroyed as if struck by a weapon with the Power Field quality.
+
+After this power lapses, the user suffers 1d5 levels of Fatigue. Overbleed 10: Reduce the Damage dealt to you by Plasma, Las, and Melta weaponry by an additional 1 point OR increase the Damage and Penetration of your unarmed attacks by 1.
+
+_Source: RT Converted Dark Heresy Psychic Powers (fan), p. 8_
 
 ### Black Crusade
 

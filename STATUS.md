@@ -7,7 +7,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 ## At a glance
 
 - 302 files in the collection, 125 included (104 official, 6 errata, 15 fan).
-- 3347 pages in entities/. Lint: 3347 pages checked, 0 problems, 50 possible description bleeds.
+- 3400 pages in entities/. Lint: 3400 pages checked, 0 problems, 50 possible description bleeds.
 - Nothing is waiting for the user's review.
 
 ## Pages
@@ -24,8 +24,8 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Alternate ranks and packages | 210 | build_rank_pages.py | done |
 | Campaign packages | 1 | build_rank_pages.py | done |
 | Solo and Squad Mode abilities | 25 | build_mode_pages.py | done; 2 abilities are flagged as cut short |
-| Psychic powers | 517 | build_power_pages.py | in progress, see below |
-| Psychic disciplines | 50 | build_power_pages.py | in progress |
+| Psychic powers | 562 | build_power_pages.py | done, official and fan books |
+| Psychic disciplines | 58 | build_power_pages.py | done |
 | Psychic rules | 1 | build_power_pages.py | Psychic Attacks only |
 
 Build order: items, battlesuits, talents, traits, careers, ranks, modes, ranks again (for the links), powers. scripts/run_pipeline.sh covers only tables, prose, descriptions and item pages.
@@ -36,18 +36,11 @@ Build order: items, battlesuits, talents, traits, careers, ranks, modes, ranks a
 - Table validator: TOTAL 2819 rows, 142 flagged (5.0%); by column: {'Range': 21, 'Class': 77, 'RoF': 4, 'Dam': 57, 'Pen': 56, 'Clip': 28, 'AP': 3}.
 - Internal links on the psychic pages: none broken.
 
-## In progress: psychic powers
+## Psychic powers
 
-Done: the six core rulebooks and the power chapters of the official supplements.
+All powers found in the official and fan books are in: 562 powers, 58 disciplines. Creature and villain powers are included and marked "Not for player characters"; powers printed inside a creature entry are listed in data/single_powers.json. The Eldar Character Guide repeats the Navis Primer powers, so it is cited as "Same text in". Left out: DH2 GM's Kit p25 (repeats Core p407).
 
-Still to build, official books (creature and villain powers outside the power chapters; some are reprints):
-
-- Dark Heresy 1: Disciples of the Dark Gods p118-120, 128, 131, 157 (sorcery); Daemon Hunter p102 (Sorcery of Tzeentch); Ascension p207.
-- Dark Heresy 2: Core p407, 415; Enemies Without p111, 127. GM's Kit p25 repeats Core p407 and is no source.
-- Deathwatch: Mark of the Xenos p35-36 (Tyranid) and p128 (Chaos); The Achilus Assault p98; First Founding p86, 89; The Emperor's Chosen p142; Falling Star p18; The Outer Reach p64.
-- Rogue Trader: Fallen Suns p64. Only War: Core p370 (Weirdboy). Black Crusade: Broken Chains characters p2.
-
-Still to build, fan books: Exorcism discipline (DH1), converted Dark Heresy powers (RT), Eldar Character Guide p55-62, The Fringe is Yours p32-34 and 63-64.
+For the errata phase: DW Living Errata p7 adds to Psychic Scream that its damage ignores Armour but not Toughness Bonus.
 
 ## Next
 

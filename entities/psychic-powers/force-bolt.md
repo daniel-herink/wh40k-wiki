@@ -9,6 +9,7 @@ tags: [psychic-power, telekinesis, line-dh1, line-rt, line-bc]
 sources:
   - "dh1/dh1-core-rulebook p177"
   - "rt/rt-corerulebook p172"
+  - "rt/rt-converted-dark-heresy-psychic-powers p6"
   - "bc/bc-core-rulebook p226"
 aliases: ["Kurnous’ Arrow", "Mind-bullet", "Destructive Impulse", "Furious Echo"]
 ---
@@ -23,12 +24,14 @@ Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 177 | official | — | — | Half Action | Threshold 13 | 10m×Willpower Bonus | No | — |
 | RT Core Rulebook | 172 | official | 100 | — | Half Action | Willpower | 10m x Psy Rating | No | — |
+| RT Converted Dark Heresy Psychic Powers | 6 | fan | — | — | — | — | — | — | — |
 | BC Core Rulebook | 226 | official | 200 | [Mind over Matter](mind-over-matter.md) | Half Action | Ordinary (+10) Willpower | 10 metres per Psy Rating | No | Attack |
 
 ## Who can take it
 
 - **DH1:** Psykers who know the Telekinesis Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
 - **RT:** Psykers with the Telekinesis Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
+- **RT:** Rogue Trader psykers who know the Telekinesis Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 - **BC:** Any psyker, whatever his species or allegiance (BC Core Rulebook, p. 213).
 
 ## Rules text
@@ -41,11 +44,17 @@ Use this power to hurl a burst of tangible mental force at your opponent. Test W
 
 _Source: DH1 Core Rulebook, p. 177_
 
-### Rogue Trader
+### Rogue Trader: Core Rulebook
 
 The psyker can hurl a bolt of force at an opponent. The psyker makes a Ballistic Skill Test to hit the target, and deals 1d10 Impact Damage with a bonus of +2 Damage per Psy Rating.
 
 _Source: RT Core Rulebook, p. 172_
+
+### Rogue Trader: Converted Dark Heresy Psychic Powers (fan)
+
+Overbleed 5: Increase this Technique’s effective Psy Rating by 1. Otherwise identical to RT entry.
+
+_Source: RT Converted Dark Heresy Psychic Powers (fan), p. 6_
 
 ### Black Crusade
 

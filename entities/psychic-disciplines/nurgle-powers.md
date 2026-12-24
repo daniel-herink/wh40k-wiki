@@ -4,40 +4,42 @@ slug: nurgle-powers
 type: psychic-discipline
 created: 2026-12-23
 updated: 2026-12-23
-lines: [bc]
-tags: [psychic-discipline, line-bc]
+lines: [bc, dh2]
+tags: [psychic-discipline, line-bc, line-dh2]
 sources:
   - "bc/bc-core-rulebook p216"
   - "bc/bc-tome-of-fate p48"
+  - "dh2/dh2-core-rulebook p407"
 ---
 
 # Nurgle Powers
 
-14 powers in 1 game line. A number is the xp cost.
+14 powers in 2 game lines. A number is the xp cost.
 
 ## Powers
 
-| Power | BC |
-|---|---|
-| [Acidium Vitae](../psychic-powers/acidium-vitae.md) | 300 |
-| [Brain Fever](../psychic-powers/brain-fever.md) | 100 |
-| [Choir of Poxes](../psychic-powers/choir-of-poxes.md) | 100 |
-| [Corpse Burst](../psychic-powers/corpse-burst.md) | 300 |
-| [Dirge of Decay](../psychic-powers/dirge-of-decay.md) | 400 |
-| [Field of Pestilence](../psychic-powers/field-of-pestilence.md) | 300 |
-| [Inviolable Flesh](../psychic-powers/inviolable-flesh.md) | 200 |
-| [Leper's Curse](../psychic-powers/lepers-curse.md) | 400 |
-| [Nurgle's Rot](../psychic-powers/nurgles-rot.md) | 400 |
-| [Putrefying Embrace](../psychic-powers/putrefying-embrace.md) | 200 |
-| [Rain of Foulness](../psychic-powers/rain-of-foulness.md) | 300 |
-| [Tendrils of Corrosion](../psychic-powers/tendrils-of-corrosion.md) | 300 |
-| [Vile Contagion](../psychic-powers/vile-contagion.md) | 400 |
-| [Ward of Worms](../psychic-powers/ward-of-worms.md) | 500 |
+| Power | BC | DH2 |
+|---|---|---|
+| [Acidium Vitae](../psychic-powers/acidium-vitae.md) | 300 |  |
+| [Brain Fever](../psychic-powers/brain-fever.md) | 100 |  |
+| [Choir of Poxes](../psychic-powers/choir-of-poxes.md) | 100 |  |
+| [Corpse Burst](../psychic-powers/corpse-burst.md) | 300 |  |
+| [Dirge of Decay](../psychic-powers/dirge-of-decay.md) | 400 |  |
+| [Field of Pestilence](../psychic-powers/field-of-pestilence.md) | 300 |  |
+| [Inviolable Flesh](../psychic-powers/inviolable-flesh.md) | 200 |  |
+| [Leper's Curse](../psychic-powers/lepers-curse.md) | 400 |  |
+| [Nurgle's Rot](../psychic-powers/nurgles-rot.md) | 400 | — |
+| [Putrefying Embrace](../psychic-powers/putrefying-embrace.md) | 200 |  |
+| [Rain of Foulness](../psychic-powers/rain-of-foulness.md) | 300 |  |
+| [Tendrils of Corrosion](../psychic-powers/tendrils-of-corrosion.md) | 300 |  |
+| [Vile Contagion](../psychic-powers/vile-contagion.md) | 400 |  |
+| [Ward of Worms](../psychic-powers/ward-of-worms.md) | 500 |  |
 
 ## Who can take them
 
 - **BC:** Heretics Aligned to Nurgle; a psyker who stops being Aligned keeps the power but cannot use it (BC Core Rulebook, p. 213).
 - **BC:** Heretics devoted to Nurgle who meet the prerequisites (BC Tome of Fate, p. 45).
+- **DH2:** Not for player characters: a psyker of a Nurgle cult (DH2 Core Rulebook, p. 407).
 
 ## What each book says
 

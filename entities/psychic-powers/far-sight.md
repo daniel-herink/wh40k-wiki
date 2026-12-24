@@ -4,10 +4,11 @@ slug: far-sight
 type: psychic-power
 created: 2026-12-23
 updated: 2026-12-23
-lines: [dh1]
-tags: [psychic-power, divination, line-dh1]
+lines: [dh1, rt]
+tags: [psychic-power, divination, line-dh1, line-rt]
 sources:
   - "dh1/dh1-core-rulebook p173"
+  - "rt/rt-converted-dark-heresy-psychic-powers p2"
 ---
 
 # Far Sight
@@ -19,10 +20,12 @@ Discipline: [Divination](../psychic-disciplines/divination.md)
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 173 | official | — | — | Full Action | Threshold 17 | 1km/Willpower Bonus | Yes | — |
+| RT Converted Dark Heresy Psychic Powers | 2 | fan | 300 | [Preternatural Awareness](preternatural-awareness.md) | Full Action | Willpower | 1km x Psy Rating | Yes | — |
 
 ## Who can take it
 
 - **DH1:** Psykers who know the Divination Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
+- **RT:** Rogue Trader psykers who know the Divination Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 
 ## Rules text
 
@@ -37,3 +40,9 @@ While under the effects of this power, you are disoriented and cannot spend more
 **Overbleed:** For every 10 points by which you exceed the power’s Threshold, you can double the Range of this power.
 
 _Source: DH1 Core Rulebook, p. 173_
+
+### Rogue Trader
+
+Your vision moves to a fixed spot of your choice anywhere within Range. If this would cause your vision to materialize within a solid object, the Technique fails automatically. You can turn your vantage up to 90 degrees as a Half Action while sustaining this Technique. Far Sight does not grant you special vision, and does not extend your hearing, though it can be used in conjunction with other Techniques such as Soul Sight that are active on your person. This Technique is disorientating, restricting you to a Half Action each round, and imposing a -30 penalty to all Tests prompted by actions with the Concentration, Movement and Attack subtypes while active and sustained. Overbleed 10: Increase this Technique’s effective Psy Rating by 1.
+
+_Source: RT Converted Dark Heresy Psychic Powers (fan), p. 2_

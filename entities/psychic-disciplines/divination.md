@@ -10,15 +10,17 @@ sources:
   - "dh1/dh1-core-rulebook p172"
   - "rt/rt-corerulebook p169"
   - "rt/rt-intothestorm p195"
+  - "rt/rt-converted-dark-heresy-psychic-powers p1"
   - "dw/dw-corerulebook p193"
   - "bc/bc-core-rulebook p227"
+  - "bc/bc-broken-chains-additional-characters-high-res p2"
   - "ow/ow-core-rulebook p232"
   - "dh2/dh2-core-rulebook p204"
 ---
 
 # Divination
 
-34 powers in 6 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
+36 powers in 6 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
 
 ## Powers
 
@@ -33,7 +35,7 @@ sources:
 | [Divine Shot](../psychic-powers/divine-shot.md) | T 15 |  |  |  |  |  |
 | [Divining the Future](../psychic-powers/divining-the-future.md) |  | 200 |  |  |  |  |
 | [Dowsing](../psychic-powers/dowsing.md) | T 11 |  |  |  |  |  |
-| [Far Sight](../psychic-powers/far-sight.md) | T 17 |  |  |  |  |  |
+| [Far Sight](../psychic-powers/far-sight.md) | T 17 | 300 (fan) |  |  |  |  |
 | [Foreboding](../psychic-powers/foreboding.md) |  |  |  |  | 200 | 200 |
 | [Foreshadow](../psychic-powers/foreshadow.md) |  | 100 |  |  |  |  |
 | [Forewarning](../psychic-powers/forewarning.md) |  |  |  |  | 400 | 400 |
@@ -48,12 +50,14 @@ sources:
 | [Precognitive Dodge](../psychic-powers/precognitive-dodge.md) | T 11 |  |  | 200 |  |  |
 | [Precognitive Strike](../psychic-powers/precognitive-strike.md) | T 17 |  |  | 300 |  |  |
 | [Prescience](../psychic-powers/prescience.md) |  |  |  |  | 200 | 200 |
-| [Preternatural Awareness](../psychic-powers/preternatural-awareness.md) | T 9 |  |  | 100 |  |  |
+| [Preternatural Awareness](../psychic-powers/preternatural-awareness.md) | T 9 | 300 (fan) |  | 100 |  |  |
 | [Psycholocation](../psychic-powers/psycholocation.md) |  | 100 |  |  |  |  |
 | [Psychometry](../psychic-powers/psychometry.md) | T 16 | 200 | 500 |  |  |  |
 | [Reading](../psychic-powers/reading.md) |  |  | 500 |  |  |  |
 | [Scrier's Gaze](../psychic-powers/scriers-gaze.md) |  |  |  |  | 200 | 200 |
-| [Soul Sight](../psychic-powers/soul-sight.md) | T 23 |  |  |  |  |  |
+| [Sense Mechanism](../psychic-powers/sense-mechanism.md) |  | 200 (fan) |  |  |  |  |
+| [Sense Presence](../psychic-powers/sense-presence.md) |  | 200 (fan) |  |  |  |  |
+| [Soul Sight](../psychic-powers/soul-sight.md) | T 23 | 400 (fan) |  |  |  |  |
 | [The Action Again](../psychic-powers/the-action-again.md) |  | 300 |  |  |  |  |
 | [Walking the Path](../psychic-powers/walking-the-path.md) |  | 200 |  |  |  |  |
 | [Warp Perception](../psychic-powers/warp-perception.md) |  |  |  |  |  | 100 |
@@ -64,8 +68,10 @@ sources:
 - **DH1:** Psykers who know the Divination Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
 - **RT:** Psykers with the Divination Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
 - **RT:** Astropaths; other psykers with the GM's permission (RT intothestorm, p. 194).
+- **RT:** Rogue Trader psykers who know the Divination Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 - **DW:** Librarians of any Chapter (DW Core Rulebook, p. 190).
 - **BC:** Any psyker, whatever his species or allegiance (BC Core Rulebook, p. 213).
+- **BC:** The ready-made character Kastala; simplified rules (BC Broken Chains Additional Characters (High Res), p. 2).
 - **OW:** Sanctioned Psykers only (OW Core Rulebook, p. 224).
 - **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Divination tree (DH2 Core Rulebook, p. 200).
 

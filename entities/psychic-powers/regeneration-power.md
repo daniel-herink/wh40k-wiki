@@ -34,3 +34,7 @@ Of the many feats of biomancy, Regeneration perhaps ranks second in power to the
 Also known as: Rebirth.
 
 _Source: BC Tome of Fate, p. 59_
+
+## See also
+
+- [Regenerate](regenerate.md)

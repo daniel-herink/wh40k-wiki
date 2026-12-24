@@ -8,6 +8,7 @@ lines: [rt]
 tags: [psychic-discipline, line-rt]
 sources:
   - "rt/rt-the-navis-primer p129"
+  - "rt/rt-eldar-character-guide p59"
 ---
 
 # Eldar Void Dreamer
@@ -28,6 +29,7 @@ sources:
 ## Who can take them
 
 - **RT:** Not for player characters: Eldar Corsair Void Dreamers (RT The Navis Primer, p. 129).
+- **RT:** Eldar Seers with this discipline, through the Eldar Psychic Power talent (RT Eldar Character Guide (fan), p. 55).
 
 ## What each book says
 

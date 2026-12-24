@@ -4,11 +4,12 @@ slug: biomancy
 type: psychic-discipline
 created: 2026-12-23
 updated: 2026-12-23
-lines: [dh1, bc, ow, dh2]
-tags: [psychic-discipline, line-dh1, line-bc, line-ow, line-dh2]
+lines: [dh1, rt, bc, ow, dh2]
+tags: [psychic-discipline, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p170"
   - "dh1/dh1-disciples-of-the-dark-gods p30"
+  - "rt/rt-converted-dark-heresy-psychic-powers p10"
   - "bc/bc-tome-of-fate p57"
   - "ow/ow-core-rulebook p231"
   - "dh2/dh2-core-rulebook p201"
@@ -16,45 +17,54 @@ sources:
 
 # Biomancy
 
-28 powers in 4 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
+36 powers in 5 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
 
 ## Powers
 
-| Power | DH1 | BC | OW | DH2 |
-|---|---|---|---|---|
-| [Agony](../psychic-powers/agony.md) | T 13 |  |  |  |
-| [Bio-Lightning](../psychic-powers/bio-lightning.md) | T 14 |  |  |  |
-| [Blood Boil](../psychic-powers/blood-boil.md) | T 19 | 300 |  |  |
-| [Cellular Control](../psychic-powers/cellular-control.md) | T 16 | 300 |  |  |
-| [Chitin Shell](../psychic-powers/chitin-shell.md) |  | 200 |  |  |
-| [Constrict](../psychic-powers/constrict.md) | T 13 |  |  |  |
-| [Drain Vigour](../psychic-powers/drain-vigour.md) | T 20 |  |  |  |
-| [Endurance](../psychic-powers/endurance.md) |  |  | 300 | 300 |
-| [Enfeeble](../psychic-powers/enfeeble.md) |  |  | 100 | 100 |
-| [Enhanced Senses](../psychic-powers/enhanced-senses.md) | T 10 |  |  |  |
-| [Flesh Like Iron](../psychic-powers/flesh-like-iron.md) | T 18 |  |  |  |
-| [Flesh Mould](../psychic-powers/flesh-mould.md) |  | 400 |  |  |
-| [Haemorrhage](../psychic-powers/haemorrhage.md) |  |  | 400 | 400 |
-| [Hammerhand](../psychic-powers/hammerhand.md) | T 15 |  |  |  |
-| [Invigourate](../psychic-powers/invigourate.md) |  |  |  | 100 |
-| [Iron Arm](../psychic-powers/iron-arm.md) |  |  | 400 | 400 |
-| [Last Breath](../psychic-powers/last-breath.md) |  | 300 |  |  |
-| [Life Leech](../psychic-powers/life-leech.md) |  |  | 400 | 400 |
-| [Neural Storm](../psychic-powers/neural-storm.md) |  | 250 |  |  |
-| [Regenerate](../psychic-powers/regenerate.md) | T 23 |  |  |  |
-| [Regeneration](../psychic-powers/regeneration-power.md) |  | 400 |  |  |
-| [Seal Wounds](../psychic-powers/seal-wounds.md) | T 10 |  |  |  |
-| [Shape Flesh](../psychic-powers/shape-flesh.md) | T 19 |  |  | 200 |
-| [Sharpened Senses](../psychic-powers/sharpened-senses.md) |  | 300 |  |  |
-| [Smite](../psychic-powers/smite.md) |  |  | 200 | 200 |
-| [Toxic Siphon](../psychic-powers/toxic-siphon.md) | T 11 | 200 |  |  |
-| [Unnatural Healing](../psychic-powers/unnatural-healing.md) |  | 300 |  |  |
-| [Warp Speed](../psychic-powers/warp-speed.md) |  |  | 500 | 500 |
+| Power | DH1 | RT | BC | OW | DH2 |
+|---|---|---|---|---|---|
+| [Agony](../psychic-powers/agony.md) | T 13 | 200 (fan) |  |  |  |
+| [Bio-Lightning](../psychic-powers/bio-lightning.md) | T 14 | 100 (fan) |  |  |  |
+| [Blood Boil](../psychic-powers/blood-boil.md) | T 19 | 300 (fan) | 300 |  |  |
+| [Cellular Control](../psychic-powers/cellular-control.md) | T 16 |  | 300 |  |  |
+| [Chitin Shell](../psychic-powers/chitin-shell.md) |  |  | 200 |  |  |
+| [Constrict](../psychic-powers/constrict.md) | T 13 | 200 (fan) |  |  |  |
+| [Drain Vigour](../psychic-powers/drain-vigour.md) | T 20 | 300 (fan) |  |  |  |
+| [Dull Pain](../psychic-powers/dull-pain.md) |  | 100 (fan) |  |  |  |
+| [Endurance](../psychic-powers/endurance.md) |  |  |  | 300 | 300 |
+| [Enfeeble](../psychic-powers/enfeeble.md) |  |  |  | 100 | 100 |
+| [Enhanced Senses](../psychic-powers/enhanced-senses.md) | T 10 |  |  |  |  |
+| [Flesh Like Iron](../psychic-powers/flesh-like-iron.md) | T 18 | 300 (fan) |  |  |  |
+| [Flesh Mould](../psychic-powers/flesh-mould.md) |  |  | 400 |  |  |
+| [Haemorrhage](../psychic-powers/haemorrhage.md) |  |  |  | 400 | 400 |
+| [Hammerhand](../psychic-powers/hammerhand.md) | T 15 | 200 (fan) |  |  |  |
+| [Healer](../psychic-powers/healer.md) |  | 200 (fan) |  |  |  |
+| [Inflict Pain](../psychic-powers/inflict-pain.md) |  | 100 (fan) |  |  |  |
+| [Invigourate](../psychic-powers/invigourate.md) |  |  |  |  | 100 |
+| [Iron Arm](../psychic-powers/iron-arm.md) |  |  |  | 400 | 400 |
+| [Last Breath](../psychic-powers/last-breath.md) |  |  | 300 |  |  |
+| [Life Leech](../psychic-powers/life-leech.md) |  |  |  | 400 | 400 |
+| [Mind Over Body](../psychic-powers/mind-over-body.md) |  | basic (fan) |  |  |  |
+| [Neural Storm](../psychic-powers/neural-storm.md) |  |  | 250 |  |  |
+| [Open Wounds](../psychic-powers/open-wounds.md) |  | 200 (fan) |  |  |  |
+| [Regenerate](../psychic-powers/regenerate.md) | T 23 | 400 (fan) |  |  |  |
+| [Regeneration](../psychic-powers/regeneration-power.md) |  |  | 400 |  |  |
+| [Seal Wounds](../psychic-powers/seal-wounds.md) | T 10 | 500 (fan) |  |  |  |
+| [Shape Flesh](../psychic-powers/shape-flesh.md) | T 19 |  |  |  | 200 |
+| [Sharpened Senses](../psychic-powers/sharpened-senses.md) |  |  | 300 |  |  |
+| [Smite](../psychic-powers/smite.md) |  |  |  | 200 | 200 |
+| [Spasm](../psychic-powers/spasm.md) |  | 100 (fan) |  |  |  |
+| [Staunch Bleeding](../psychic-powers/staunch-bleeding.md) |  | 100 (fan) |  |  |  |
+| [Toxic Siphon](../psychic-powers/toxic-siphon.md) | T 11 | 200 (fan) | 200 |  |  |
+| [Unnatural Healing](../psychic-powers/unnatural-healing.md) |  |  | 300 |  |  |
+| [Warp Speed](../psychic-powers/warp-speed.md) |  |  |  | 500 | 500 |
+| [Wither](../psychic-powers/wither.md) |  | 100 (fan) |  |  |  |
 
 ## Who can take them
 
 - **DH1:** Psykers who know the Biomancy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
 - **DH1:** Psykers who know the Biomancy Discipline, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
+- **RT:** Rogue Trader psykers who know the Biomancy Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 - **BC:** Any psyker, devoted to Chaos or not (BC Tome of Fate, p. 45).
 - **OW:** Sanctioned Psykers only (OW Core Rulebook, p. 224).
 - **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Biomancy tree (DH2 Core Rulebook, p. 200).
@@ -84,6 +94,12 @@ _Source: DH2 Core Rulebook, p. 202. The book only draws the tree; this list was 
 Biomancers specialise in manipulating bio-electrical energy with their minds. They are masters of the flesh, learning to shape and direct their bodies according to their wills. Biomancers are often considered venal souls. Most are viewed with no small amount of jealousy, as they freely feast and drink, yet maintain a healthy, toned physique.
 
 _Source: DH1 Core Rulebook, p. 170_
+
+### RT Converted Dark Heresy Psychic Powers (fan)
+
+Activation Time: Half Action Range: Self Sustained: Yes Power Scale: Reflected primarily in psychic techniques. Technique Trees: Biomedicae, Biogladius
+
+_Source: RT Converted Dark Heresy Psychic Powers (fan), p. 10_
 
 ### BC Tome of Fate
 

@@ -9,6 +9,7 @@ tags: [psychic-power, telekinesis, line-dh1, line-rt, line-bc]
 sources:
   - "dh1/dh1-core-rulebook p178"
   - "rt/rt-corerulebook p173"
+  - "rt/rt-converted-dark-heresy-psychic-powers p6"
   - "bc/bc-core-rulebook p227"
 aliases: ["Bulwark", "Kineshield", "Bunker of Will"]
 ---
@@ -23,12 +24,14 @@ Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 178 | official | — | — | Half Action | Threshold 17 | You | Yes | — |
 | RT Core Rulebook | 173 | official | 200 | [Telekinetic Crush](telekinetic-crush.md) | Half Action | Willpower | Personal | Yes | — |
+| RT Converted Dark Heresy Psychic Powers | 6 | fan | — | — | — | — | — | — | — |
 | BC Core Rulebook | 227 | official | 200 | [Mind over Matter](mind-over-matter.md), Willpower 45+ | Half Action | Ordinary (+10) Willpower | Self | Free Action | Concentration |
 
 ## Who can take it
 
 - **DH1:** Psykers who know the Telekinesis Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
 - **RT:** Psykers with the Telekinesis Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
+- **RT:** Rogue Trader psykers who know the Telekinesis Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 - **BC:** Any psyker, whatever his species or allegiance (BC Core Rulebook, p. 213).
 
 ## Rules text
@@ -41,11 +44,17 @@ You erect a field of telekinetic energy about you. This field functions as a for
 
 _Source: DH1 Core Rulebook, p. 178_
 
-### Rogue Trader
+### Rogue Trader: Core Rulebook
 
 The psyker can create a field of telekinetic energy for selfdefence. The form-fitting shield grants the psyker 1 point of AP per Psy Rating—this technique lasts for one round unless the psyker chooses to sustain it. This protection counts as armour on every location that stacks with any other armour the psyker may be wearing. The shield is not opaque and does not block line of sight. The defence provided by this power will also work against attacks with the Warp Weapon quality.
 
 _Source: RT Core Rulebook, p. 173_
+
+### Rogue Trader: Converted Dark Heresy Psychic Powers (fan)
+
+Overbleed 10: Increase this Technique’s effective Psy Rating by 1. Otherwise identical to RT entry.
+
+_Source: RT Converted Dark Heresy Psychic Powers (fan), p. 6_
 
 ### Black Crusade
 

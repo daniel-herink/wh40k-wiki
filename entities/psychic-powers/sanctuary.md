@@ -5,17 +5,18 @@ type: psychic-power
 created: 2026-12-23
 updated: 2026-12-23
 lines: [dh1, rt, dh2]
-tags: [psychic-power, grey-knight-powers, ascended-powers, theosophamy, sanctic-daemonology, line-dh1, line-rt, line-dh2]
+tags: [psychic-power, grey-knight-powers, ascended-powers, exorcism, theosophamy, sanctic-daemonology, line-dh1, line-rt, line-dh2]
 sources:
   - "dh1/dh1-daemon-hunter p130"
   - "dh1/dh1-ascension p132"
+  - "dh1/dh1-exorcism-discipline p5"
   - "rt/rt-intothestorm p199"
   - "dh2/dh2-enemies-beyond p57"
 ---
 
 # Sanctuary
 
-Discipline: [Grey Knight Powers](../psychic-disciplines/grey-knight-powers.md), [Ascended Powers](../psychic-disciplines/ascended-powers.md), [Theosophamy](../psychic-disciplines/theosophamy.md), [Sanctic Daemonology](../psychic-disciplines/sanctic-daemonology.md)
+Discipline: [Grey Knight Powers](../psychic-disciplines/grey-knight-powers.md), [Ascended Powers](../psychic-disciplines/ascended-powers.md), [Exorcism](../psychic-disciplines/exorcism-discipline.md), [Theosophamy](../psychic-disciplines/theosophamy.md), [Sanctic Daemonology](../psychic-disciplines/sanctic-daemonology.md)
 
 ## Stats by game line
 
@@ -23,6 +24,7 @@ Discipline: [Grey Knight Powers](../psychic-disciplines/grey-knight-powers.md), 
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Daemon Hunter | 130 | official | — | — | Full Action | Threshold 17 | You | Yes | — |
 | DH1 Ascension | 132 | official | 500 | [Ascended Psychic Power (Daemonsbane)](../talents/ascended-psychic-power.md) | Half Action | Threshold 21 | Self | Yes | — |
+| DH1 Exorcism Discipline | 5 | fan | — | [Rejection](rejection.md) | Full Action | Threshold 16 | Personal | Yes | — |
 | RT intothestorm | 199 | official | 300 | [Soul of Adamantium](soul-of-adamantium.md) | Half/Full Action | Psyniscience | self/special | Yes | — |
 | DH2 Enemies Beyond | 57 | official | 400 | Willpower 45; [Banishment](banishment.md) | Full Action | Challenging (+0) Willpower | Self | Half Action | Concentration |
 
@@ -30,6 +32,7 @@ Discipline: [Grey Knight Powers](../psychic-disciplines/grey-knight-powers.md), 
 
 - **DH1:** Grey Knights; with the GM's care also Ordo Malleus Inquisitors and Primaris Psykers (DH1 Daemon Hunter, p. 129).
 - **DH1:** Psykers of Rank 9 or higher with the [Ascended Psychic Power](../talents/ascended-psychic-power.md) talent for that power (DH1 Ascension, p. 126). The talent gives the first ability; the other two are bought with xp (DH1 Ascension, p. 127).
+- **DH1:** The article does not say who may take the Exorcism Discipline.
 - **RT:** Astropaths (RT intothestorm, p. 198).
 - **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Sanctic Daemonology tree (DH2 Enemies Beyond, p. 55).
 
@@ -52,6 +55,20 @@ The glory of the God-emperor is channelled through the psyker, causing all who w
 Overbleed: For every 4 points by which the psyker exceeds the threshold, he can extend the benefits of Sanctuary to one ally within 3 metres of him. If the ally makes a ranged attack or move more than 3 metres from the psyker, he loses the benefits of Sanctuary and cannot regain it unless the power is re-manifested.
 
 _Source: DH1 Ascension, p. 132_
+
+### Dark Heresy (1st ed.): Exorcism Discipline (fan)
+
+The psyker creates a zone of negative warp power around himself that can damage daemonic entities. A successful invocation of this power creates a zone with a radius of the Psykers WP bonus in meters, centered on the psyker. Any daemonic entity inside or wishing to cross the barrier into it must immediately test for Warp Instability. If the roll is failed, the Daemon will try to flee outside the Sanctuary as its next action.
+
+In addition, at the beginning of the daemons turn, it needs to test Warp Instability again. The difficulty of this test is increased by one degree for every turn it stays inside the Sanctuary.
+
+A Daemon can never manifest inside a Sanctuary.
+
+Other Psykers feel unwell inside this zone, and adds the Exorcists WP Bonus to Psychic Thresholds.
+
+**Overbleed:** For every 10 points of overbleed, extend the range of the Sanctuary by 1 meter.
+
+_Source: DH1 Exorcism Discipline (fan), p. 5_
 
 ### Rogue Trader
 

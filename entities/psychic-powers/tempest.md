@@ -4,25 +4,28 @@ slug: tempest
 type: psychic-power
 created: 2026-12-23
 updated: 2026-12-23
-lines: [dh1]
-tags: [psychic-power, ascended-powers, line-dh1]
+lines: [dh1, rt]
+tags: [psychic-power, ascended-powers, high-psykana, line-dh1, line-rt]
 sources:
   - "dh1/dh1-ascension p134"
+  - "rt/rt-the-fringe-is-yours p33"
 ---
 
 # Tempest
 
-Discipline: [Ascended Powers](../psychic-disciplines/ascended-powers.md)
+Discipline: [Ascended Powers](../psychic-disciplines/ascended-powers.md), [High Psykana](../psychic-disciplines/high-psykana.md)
 
 ## Stats by game line
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Ascension | 134 | official | 1000 | [Ascended Psychic Power (Psychokinesis)](../talents/ascended-psychic-power.md) | Full Action | Threshold 30 | 100 metres | Yes | — |
+| RT The Fringe is Yours | 33 | fan | 300 | — | Full Action | Willpower (+0) | 10m x Psy Rating | Yes | — |
 
 ## Who can take it
 
 - **DH1:** Psykers of Rank 9 or higher with the [Ascended Psychic Power](../talents/ascended-psychic-power.md) talent for that power (DH1 Ascension, p. 126). The talent gives the first ability; the other two are bought with xp (DH1 Ascension, p. 127).
+- **RT:** Skink Oracles. Other psykers only if an Oracle teaches them, with the GM's agreement (RT The Fringe is Yours (fan), p. 32).
 
 ## Rules text
 
@@ -33,3 +36,11 @@ The most powerful psychokinetics can agitate the very air around them, creating 
 Overbleed: For every 5 points by which the psyker exceeds the threshold, he may do an additional 1d10 damage with successful attacks. For every 10 points by which the psyker exceeds the threshold, he may increase the range of the Tempest by 100 metres.
 
 _Source: DH1 Ascension, p. 134_
+
+### Rogue Trader
+
+The Psyker makes a Focus Power test. If he succeeds, the psyker produces a swirling, smoky whirlwind. Tempest hits as long as the psyker passes his Focus Power test, and targets may Dodge as normal. The blast scatters as normal if the psyker "misses." The Tempest deals 1d10+Psy Rating E damage with a Pen of Psy Rating, and the Blast (Psy Rating) quality. If the target has the Flyer Trait, the damage increases to 2d10+Psy Rating E damage. Targets that take at least one wound from this power are at a -10 penalty to their Weapon Skill and Ballistic Skill tests until they leave the area of effect. Flame and Spray weapons firing into or out of the Tempest must roll 1d10 - on a 6+ the attack functions as normal, otherwise the attack is swept up into the Tempest and dissipated.
+
+While this power may be sustained, the blast location may NOT be moved.
+
+_Source: RT The Fringe is Yours (fan), p. 33_
