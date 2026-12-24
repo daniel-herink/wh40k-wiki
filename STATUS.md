@@ -7,7 +7,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 ## At a glance
 
 - 302 files in the collection, 125 included (104 official, 6 errata, 15 fan).
-- 3694 pages in entities/. Lint: 3694 pages checked, 0 problems, 57 possible description bleeds.
+- 3718 pages in entities/. Lint: 3718 pages checked, 0 problems, 57 possible description bleeds.
 - Nothing is waiting for the user's review.
 
 ## Pages
@@ -30,11 +30,12 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Home worlds | 33, plus trait index and DH1 random tables | build_origin_pages.py | done, official and fan books |
 | DH2 backgrounds, roles, elite advances | 13, 12, 5, plus 3 indexes | build_dh2_pages.py | done |
 | Archetypes (BC) | 26, plus an index with the starting abilities | build_archetype_pages.py | done |
+| Regiments (OW) | 23, plus an index | build_regiment_pages.py | done; creation options (home worlds, officers, doctrines, drawbacks) not yet |
 | Ship and Warrant Path (RT) | 30 choices, 6 stage pages, 1 rules page | build_ship_path_pages.py | done |
 | Background packages (DH1) | 64, plus an index | build_background_pages.py | done: 49 official, 15 fan |
 | Rogue Trader Origin Path | 43 choices, 5 stage pages | build_origin_pages.py | done |
 
-Build order: items, battlesuits, talents, traits, careers, ranks, modes, ranks again (for the links), powers, origins, background packages, ship and warrant path, DH2 options, BC archetypes. Build the traits before the careers, which link to the Ascended Traits. scripts/run_pipeline.sh covers only tables, prose, descriptions and item pages.
+Build order: items, battlesuits, talents, traits, careers, ranks, modes, ranks again (for the links), powers, origins, background packages, ship and warrant path, DH2 options, BC archetypes, OW regiments. Build the traits before the careers, which link to the Ascended Traits. scripts/run_pipeline.sh covers only tables, prose, descriptions and item pages.
 
 ## Checks
 
@@ -51,7 +52,7 @@ For the errata phase: DW Living Errata p7 adds to Psychic Scream that its damage
 ## Next
 
 1. The Nemesis Path (Hostile Acquisitions p111 on) is a GM tool.
-2. Only War regiments and specialities (one page per entry plus an index per type; layout approved).
+2. Only War specialities and advanced specialities, then the regiment creation options (one page per entry plus an index per type; layout approved).
 3. Creatures and NPCs.
 4. Skills, weapon-quality glossary, general psychic rules, starships.
 5. Errata overlay.

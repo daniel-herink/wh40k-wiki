@@ -1,0 +1,342 @@
+{
+ "_comment": "What scripts/build_regiment_pages.py reads. traits = names of the special rules in the rules box; more = paragraphs of the box after the first; edit = headings the layout ran into the text; start = heading when it is not the name; credit = paragraphs of the quote's attribution.",
+ "regiments": [
+  {
+   "name": "Cadian Shock Troops",
+   "unit": "Cadian 99th Mechanised Infantry",
+   "book": "ow-core-rulebook",
+   "first": 43,
+   "last": 44,
+   "traits": [
+    "Bred For War",
+    "Hated Enemy"
+   ]
+  },
+  {
+   "name": "Catachan Jungle Fighters",
+   "unit": "Catachan 18th “Drakebats”",
+   "book": "ow-core-rulebook",
+   "first": 45,
+   "last": 46,
+   "traits": [
+    "Fluency",
+    "Survivalists (Jungle)",
+    "Wary of Outsiders"
+   ]
+  },
+  {
+   "name": "Death Korps of Krieg",
+   "unit": "Krieg 616th Siege Regiment",
+   "book": "ow-core-rulebook",
+   "first": 47,
+   "last": 48,
+   "traits": [
+    "Only One Life to Give",
+    "Faceless, Nameless, and Selfless"
+   ]
+  },
+  {
+   "name": "Elysian Drop Troops",
+   "unit": "Elysian 13th “Helldivers”",
+   "book": "ow-core-rulebook",
+   "first": 49,
+   "last": 50,
+   "traits": [
+    "Blessed Ignorance",
+    "Demolitions Doctrine"
+   ]
+  },
+  {
+   "name": "Maccabian Janissaries",
+   "unit": "Maccabian Janissaries 1322nd",
+   "book": "ow-core-rulebook",
+   "first": 51,
+   "last": 52,
+   "traits": [
+    "Only One Life to Give",
+    "Untempered Zeal"
+   ],
+   "edit": [
+    [
+     "Janissary’s Oath. A\nworld of vast",
+     "Janissary’s Oath.\nA world of vast"
+    ]
+   ]
+  },
+  {
+   "name": "Mordian Iron Guard",
+   "unit": "Mordian 12th Armoured Regiment",
+   "book": "ow-core-rulebook",
+   "first": 53,
+   "last": 54,
+   "traits": [
+    "Accustomed to Crowds",
+    "Hivebound"
+   ],
+   "edit": [
+    [
+     "newly-raised regiment A\ntiny world",
+     "newly-raised regiment\nA tiny world"
+    ]
+   ]
+  },
+  {
+   "name": "Tallarn Desert Raiders",
+   "unit": "Tallarn 11th Desert Raiders",
+   "book": "ow-core-rulebook",
+   "first": 55,
+   "last": 56,
+   "traits": [
+    "Fluency",
+    "Guerrilla Warfare",
+    "Wary of Outsiders"
+   ]
+  },
+  {
+   "name": "Vostroyan Firstborn",
+   "unit": "Vostroyan Firstborn 55th",
+   "book": "ow-core-rulebook",
+   "first": 57,
+   "last": 58,
+   "traits": [
+    "Blessed Ignorance"
+   ]
+  },
+  {
+   "name": "Armageddon Steel Legion",
+   "unit": "808th Armageddon Steel Legion",
+   "book": "ow-hammer-of-the-emperor",
+   "first": 9,
+   "last": 12,
+   "traits": [
+    "Surefooted",
+    "Unused to the Open"
+   ],
+   "errata": [
+    "Equipment of the 808th"
+   ],
+   "edit": [
+    [
+     " Toxic-Resistant Trenchcoat\n",
+     "\n#### Toxic-Resistant Trenchcoat\n"
+    ],
+    [
+     " Armageddon-pattern Rebreather\n",
+     "\n#### Armageddon-pattern Rebreather\n"
+    ]
+   ]
+  },
+  {
+   "name": "Attilan Rough Riders",
+   "unit": "Attilan 264th “Swift Lances”",
+   "book": "ow-hammer-of-the-emperor",
+   "first": 13,
+   "last": 15,
+   "traits": [
+    "Fluency",
+    "Suspicious of Machine Spirits",
+    "Sanguinary Bond",
+    "Skirmishers",
+    "Pride Over Life"
+   ],
+   "errata": [
+    "Regimental Rules (Attilan"
+   ]
+  },
+  {
+   "name": "Brontian Longknives",
+   "unit": "Brontian Longknives 5th “Scar-Sowers”",
+   "book": "ow-hammer-of-the-emperor",
+   "first": 17,
+   "last": 18,
+   "traits": [
+    "Accustomed to Crowds",
+    "Hive-bound"
+   ]
+  },
+  {
+   "name": "Death Riders of Krieg",
+   "unit": "Death Riders of Krieg 9th “Uhlans”",
+   "book": "ow-hammer-of-the-emperor",
+   "first": 19,
+   "last": 20,
+   "traits": [
+    "Only One Life to Give",
+    "Faceless, Nameless, and Selfless",
+    "Heavy Lancers",
+    "Limited Numbers"
+   ]
+  },
+  {
+   "name": "Kasrkin",
+   "unit": "Kasrkin",
+   "book": "ow-hammer-of-the-emperor",
+   "first": 21,
+   "last": 22,
+   "traits": [
+    "Bred for War",
+    "Hated Enemy",
+    "The Few"
+   ]
+  },
+  {
+   "name": "Last Chancers",
+   "unit": "13th Penal Legion",
+   "book": "ow-hammer-of-the-emperor",
+   "first": 23,
+   "last": 24,
+   "traits": [
+    "The Emperor’s Scum",
+    "Close-Quarters Battle",
+    "Infiltrators"
+   ]
+  },
+  {
+   "name": "Scintillan Fusiliers",
+   "unit": "Scintillan 17th “Spireborn”",
+   "book": "ow-hammer-of-the-emperor",
+   "first": 25,
+   "last": 28,
+   "traits": [
+    "Fluency",
+    "Duty and Honour",
+    "Extremely Abundant Resources"
+   ],
+   "credit": 2
+  },
+  {
+   "name": "Tanith First-and-Only",
+   "unit": "Tanith 1st “Gaunt’s Ghosts”",
+   "book": "ow-hammer-of-the-emperor",
+   "first": 29,
+   "last": 32,
+   "traits": [
+    "Ghosts in Name and Action",
+    "Distrustful of Authority",
+    "Survivor’s Guilt",
+    "Diverse Recruits"
+   ],
+   "more": 2,
+   "edit": [
+    [
+     " The Belladon 81st Recon Regiment\n",
+     "\n#### The Belladon 81st Recon Regiment\n"
+    ],
+    [
+     "Unlike most other\n#### The Verhastites Recruits\nGuardsman, a Tanith",
+     "Unlike most other Guardsman, a Tanith"
+    ],
+    [
+     "\nUnlike the members of the First-and-Only who hail",
+     "\n#### The Verhastites Recruits\nUnlike the members of the First-and-Only who hail"
+    ]
+   ]
+  },
+  {
+   "name": "Valhallan Ice Warriors",
+   "unit": "442nd Valhallan Ice Warriors",
+   "book": "ow-hammer-of-the-emperor",
+   "first": 33,
+   "last": 36,
+   "traits": [
+    "Intractable",
+    "Untempered Zeal"
+   ],
+   "errata": [
+    "Equipment of the 442nd"
+   ],
+   "edit": [
+    [
+     " Thermal-Insulated Flak Greatcoat and Helmet\n",
+     "\n#### Thermal-Insulated Flak Greatcoat and Helmet\n"
+    ]
+   ]
+  },
+  {
+   "name": "Cyprian Huntsmen",
+   "unit": "Cyprian 5th Light Infantry “Eagle-Eyes”",
+   "book": "ow-shield-of-humanity",
+   "first": 17,
+   "last": 20,
+   "traits": [
+    "Abhumans",
+    "Narrow Focus"
+   ]
+  },
+  {
+   "name": "Orcan Stonecrushers",
+   "unit": "Orcan 97th Stonecrushers",
+   "book": "ow-shield-of-humanity",
+   "first": 21,
+   "last": 24,
+   "traits": [
+    "Fluency",
+    "Abhumans",
+    "Narrow Focus"
+   ]
+  },
+  {
+   "name": "Crimson Guard",
+   "unit": "Lathe-Hadd 10th Venatorii maniple",
+   "book": "ow-shield-of-humanity",
+   "first": 25,
+   "last": 28,
+   "traits": [
+    "The True Flesh",
+    "Isolated by Machines",
+    "Soldiers of the Omnissiah",
+    "Disciples of the Machine God"
+   ],
+   "stop": "New Regimental"
+  },
+  {
+   "name": "Ohmsworld Spireguard",
+   "unit": "Ohmsworld Spireguard 12th",
+   "book": "ow-enemies-of-the-imperium",
+   "first": 27,
+   "last": 28,
+   "traits": [
+    "Accustomed to Crowds",
+    "Hivebound"
+   ],
+   "start": "Severan Dominate Regiments"
+  },
+  {
+   "name": "Vostroyan Void Shrikes",
+   "unit": "Vostroyan 1054th Void Shrikes",
+   "book": "ow-no-surrender",
+   "first": 14,
+   "last": 17,
+   "traits": [
+    "Blessed Ignorance",
+    "Void Specialist"
+   ],
+   "start": "TH THE 1054 VOSTROYAN VOID SHRIKES",
+   "noquote": true,
+   "edit": [
+    [
+     "## CONSTRUCTING THE\nTH VOSTROYAN 1054\n",
+     "## Constructing the 1054th Vostroyan\n"
+    ]
+   ]
+  },
+  {
+   "name": "Luggnum Sewer Rats",
+   "unit": "Luggnum 3rd Light Infantry",
+   "book": "ow-final-testament",
+   "first": 123,
+   "last": 124,
+   "traits": [],
+   "edit": [
+    [
+     " FLAK KILT\n",
+     "\n#### Flak Kilt\n"
+    ],
+    [
+     " CLAN SWORD\n",
+     "\n#### Clan Sword\n"
+    ]
+   ]
+  }
+ ]
+}
