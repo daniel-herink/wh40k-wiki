@@ -93,4 +93,18 @@ However, a number of regiments stand out from the rest of the Scintillans tithed
 
 Despite their reputation for avoiding the most brutal of conflicts in favour of more “sophisticated” encounters, the Scintillan Fusiliers 17th recently suffered a stinging defeat at the hands of the Orks during the assault on the planet Aeyras. The regiment is currently standing down at Firebase Long-Tooth for reinforcements and resupply. Once their downtime is at an end, the regiment is set to be redeployed in the Spinward Front to push against the Dark Eldar. It is here that Commander-General Pailus believes that the skills and abilities of his chosen regiment can be put to best use, fighting a cunning and sophisticated enemy rather than grubbing around on backwater planets squabbling with Ork rabble. Whether this will be the case or not remains to be seen. While the 17th is competent despite the meddling and political wrangling of its powerful patron, the Dark Eldar are a challenge the likes of which they have never faced.
 
+### Note printed on p. 28
+
+> Daily Investigation Data-Log (Inscribed) CLXVII
+>
+> Despite the maelstrom of confusion into which the God-Emperor has delivered me, I have sought to remain true to the original purpose of this excursion and traced the route of the missing supplies. While confirming my records against those in the possession of Commander Khutulun (once I dredged them from the bottom of the unmarked sack in which they had been “secured”), I found an extremely odd detail. Though the Attilans had never received the supplies, they had been given orders to oversee the transfer of the phantom supplies to the Scintillan Fusiliers 397th - orders they had ignored in absence of the requisite supplies.
+>
+> By purest coincidence, I had the fortune of seeing the Scintillan Fusiliers 397 parading across the upper hive in Scintilla a some time ago. In their finery, they seemed paragons of honour, alight with the glory of the God-Emperor Himself.
+>
+> At the time, an elder scribe commented to me that seeing the men and women of the Imperial Guard up close helped scroll-keepers such as ourselves to better understand our place in the great Imperium of Mankind. Looking back, he spoke the words naively, but they were not wrong.
+>
+> Though this coincidence is strange, the true oddity lies in the fact that, not a month later, the Scintillan Fusiliers 397th vanished from all official records and then were unceremoniously reported annihilated in action without further explanation. In fact, I can find no official reports that they ever reached the Spinward Front. Though I hardly dare inscribe it upon this page, I cannot help but suspect that the “error” involving the missing supplies was no error at all; instead, the supplies are being sent elsewhere, to some battlefield far away from prying eyes. If some force is concealing a major conflict in the region, I suspect that my best option is to seek evidence here in the field, where some traces may remain. I hope that a more detailed search into the history of the Imperial Guard in the Spinward Front, will reveal more on this matter.
+>
+> -Cellivar Gehan, Secondary Chronicler of Calixis Supply Route 4754a to the Attilan Rough Riders on Cepyrsk
+
 _Source: OW Hammer of The Emperor, p. 25–28_

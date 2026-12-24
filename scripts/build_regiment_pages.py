@@ -3,7 +3,7 @@
 
 One page per regiment from data/ow_regiments.json. The rules box and the list of creation choices stand in the middle of the
 running text in the books; they are taken out and put on top. A rule or heading that is not found stops the build.
-The hand-written "Daily Investigation Data-Log" notes of Hammer of the Emperor are left out: their text layer is scrambled.
+The hand-written notes of Hammer of the Emperor come from data/ow_notes.json (scripts/read_tilted_notes.py).
 
 Usage: python scripts/build_regiment_pages.py --manifest data/extraction_manifest.json --raw-dir raw --out entities
 """
@@ -45,6 +45,7 @@ def main() -> int:
     args = ap.parse_args()
     meta = {r["slug"]: r for r in json.loads(args.manifest.read_text())}
     every = json.loads((ROOT / "data/ow_regiments.json").read_text())["regiments"]
+    notes = json.loads((ROOT / "data/ow_notes.json").read_text())
     today, books, pages, folder = dt.date.today().isoformat(), {}, {}, args.out / FOLDER
 
     def paras(b):
@@ -61,7 +62,9 @@ def main() -> int:
 
     for e in every:
         name, b = e["name"], e["book"]
-        text = "\n".join(x for p, x in paras(b) if e["first"] <= p <= e["last"])
+        mine = [n for n in notes if n["book"] == b and e["first"] <= n["page"] <= e["last"]]
+        drop = {(n["page"], d) for n in mine for d in n["drop"]}
+        text = "\n".join(x for p, x in paras(b) if e["first"] <= p <= e["last"] and (p, x[:60]) not in drop)
         for a, new in e.get("edit", []):
             if text.count(a) != 1:
                 raise SystemExit(f"{name}: edit found {text.count(a)} times: {a!r}")
@@ -147,6 +150,8 @@ def main() -> int:
                 h = nice(h) if h.isupper() else h
                 out += [f"### {re.sub(r'(?<=[0-9])(St|Nd|Rd|Th)\b', lambda m: m[0].lower(), h)}", ""]
             out += spaced(join(ps))
+        for m in mine:
+            out += [f"### Note printed on p. {m['page']}", ""] + [y for x in m["text"] for y in ("> " + x, ">")][:-1] + [""]
         pages[folder / f"{slug(name)}.md"] = out + [cite(b, e["first"], e["last"]), ""]
 
     out = front("Regiments (OW)", FOLDER, "index", ["regiment", "index"], ["ow"], [f"ow/{b} p{p}" for b, p in sorted({(e["book"], e["first"]) for e in every})], today)

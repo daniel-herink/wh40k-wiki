@@ -1,0 +1,2034 @@
+{
+ "_comment": "What scripts/build_speciality_pages.py reads. advances = the Recommended Advances tables of the Core Rulebook, read by letter position (some letters are printed twice in the text layer) and compared with the page images of p84, 96 and 98. edit = text the layout split.",
+ "entries": [
+  {
+   "name": "Heavy Gunner",
+   "book": "ow-core-rulebook",
+   "first": 77,
+   "last": 78,
+   "group": "Guardsman",
+   "advances": [
+    [
+     "Ballistic Skill – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Ballistic Skill – Intermediate",
+     "Characteristic",
+     "102",
+     "Ballistic Skill – Simple"
+    ],
+    [
+     "Perception – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Perception – Intermediate",
+     "Characteristic",
+     "102",
+     "Perception – Simple"
+    ],
+    [
+     "Toughness – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Toughness – Intermediate",
+     "Characteristic",
+     "102",
+     "Toughness – Simple"
+    ],
+    [
+     "Athletics†",
+     "Skill",
+     "117",
+     ""
+    ],
+    [
+     "Athletics +10",
+     "Skill",
+     "117",
+     "Athletics"
+    ],
+    [
+     "Awareness",
+     "Skill",
+     "118",
+     ""
+    ],
+    [
+     "Awareness +10",
+     "Skill",
+     "118",
+     "Awareness"
+    ],
+    [
+     "Dodge",
+     "Skill",
+     "121",
+     ""
+    ],
+    [
+     "Dodge +10",
+     "Skill",
+     "121",
+     "Dodge"
+    ],
+    [
+     "Intimidate +10",
+     "Skill",
+     "123",
+     "Intimidate"
+    ],
+    [
+     "Survival†",
+     "Skill",
+     "132",
+     ""
+    ],
+    [
+     "Survival +10",
+     "Skill",
+     "132",
+     "Survival"
+    ],
+    [
+     "Bulging Biceps",
+     "Talent",
+     "141",
+     "S 45"
+    ],
+    [
+     "Combat Sense",
+     "Talent",
+     "142",
+     "Per 30"
+    ],
+    [
+     "Crack Shot",
+     "Talent",
+     "142",
+     "BS 50"
+    ],
+    [
+     "Eye of Vengeance",
+     "Talent",
+     "144",
+     "BS 50"
+    ],
+    [
+     "Hardy",
+     "Talent",
+     "145",
+     "T 40"
+    ],
+    [
+     "Mighty Shot",
+     "Talent",
+     "148",
+     "BS 40"
+    ],
+    [
+     "Sound Constitution",
+     "Talent",
+     "151",
+     ""
+    ],
+    [
+     "Storm of Iron",
+     "Talent",
+     "151",
+     "BS 45, Weapon Training (any one ranged)"
+    ],
+    [
+     "Target Selection",
+     "Talent",
+     "152",
+     "BS 50"
+    ],
+    [
+     "True Grit",
+     "Talent",
+     "152",
+     "T 40"
+    ]
+   ]
+  },
+  {
+   "name": "Medic",
+   "book": "ow-core-rulebook",
+   "first": 79,
+   "last": 80,
+   "group": "Guardsman",
+   "advances": [
+    [
+     "Intelligence – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Intelligence – Intermediate",
+     "Characteristic",
+     "102",
+     "Intelligence – Simple"
+    ],
+    [
+     "Perception – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Perception – Intermediate",
+     "Characteristic",
+     "102",
+     "Perception – Simple"
+    ],
+    [
+     "Willpower – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Willpower – Intermediate",
+     "Characteristic",
+     "102",
+     "Willpower – Simple"
+    ],
+    [
+     "Awareness",
+     "Skill",
+     "118",
+     ""
+    ],
+    [
+     "Awareness +10",
+     "Skill",
+     "118",
+     "Awareness"
+    ],
+    [
+     "Dodge",
+     "Skill",
+     "121",
+     ""
+    ],
+    [
+     "Dodge +10",
+     "Skill",
+     "121",
+     "Dodge"
+    ],
+    [
+     "Medicae +10",
+     "Skill",
+     "125",
+     "Medicae"
+    ],
+    [
+     "Scholastic Lore (Chymistry) +10",
+     "Skill",
+     "130",
+     "Scholastic Lore (Chymistry)"
+    ],
+    [
+     "Scrutiny†",
+     "Skill",
+     "131",
+     ""
+    ],
+    [
+     "Scrutiny +10",
+     "Skill",
+     "131",
+     "Scrutiny"
+    ],
+    [
+     "Trade (Chymist)†",
+     "Skill",
+     "134",
+     ""
+    ],
+    [
+     "Trade (Chymist) +10",
+     "Skill",
+     "134",
+     "Trade (Chymist)"
+    ],
+    [
+     "Cold Hearted†",
+     "Talent",
+     "141",
+     ""
+    ],
+    [
+     "Combat Sense",
+     "Talent",
+     "142",
+     "Per 30"
+    ],
+    [
+     "Die Hard",
+     "Talent",
+     "142",
+     "WP 40"
+    ],
+    [
+     "Foresight",
+     "Talent",
+     "144",
+     "Int 30"
+    ],
+    [
+     "Jaded†",
+     "Talent",
+     "146",
+     "WP 40"
+    ],
+    [
+     "Light Sleeper",
+     "Talent",
+     "147",
+     "Per 30"
+    ],
+    [
+     "Master Chirurgeon",
+     "Talent",
+     "148",
+     "Medicae +10"
+    ],
+    [
+     "Meditation",
+     "Talent",
+     "148",
+     ""
+    ],
+    [
+     "Paranoia",
+     "Talent",
+     "149",
+     ""
+    ],
+    [
+     "Total Recall",
+     "Talent",
+     "152",
+     "Int 30"
+    ],
+    [
+     "Unshakable Faith",
+     "Talent",
+     "153",
+     "WP 35"
+    ]
+   ]
+  },
+  {
+   "name": "Operator",
+   "book": "ow-core-rulebook",
+   "first": 81,
+   "last": 82,
+   "group": "Guardsman",
+   "advances": [
+    [
+     "Agility – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Agility – Intermediate",
+     "Characteristic",
+     "102",
+     "Agility – Simple"
+    ],
+    [
+     "Ballistic Skill – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Ballistic Skill – Intermediate",
+     "Characteristic",
+     "102",
+     "Ballistic Skill – Simple"
+    ],
+    [
+     "Intelligence – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Intelligence – Intermediate",
+     "Characteristic",
+     "102",
+     "Intelligence – Simple"
+    ],
+    [
+     "Common Lore (Tech)†",
+     "Skill",
+     "120",
+     ""
+    ],
+    [
+     "Common Lore (Tech) +10",
+     "Skill",
+     "120",
+     "Common Lore (Tech)"
+    ],
+    [
+     "Dodge",
+     "Skill",
+     "121",
+     ""
+    ],
+    [
+     "Dodge +10",
+     "Skill",
+     "121",
+     "Dodge"
+    ],
+    [
+     "Navigate (Surface)†",
+     "Skill",
+     "127",
+     ""
+    ],
+    [
+     "Navigate (Surface) +10",
+     "Skill",
+     "127",
+     "Navigate (Surface)"
+    ],
+    [
+     "Operate (Surface) +10",
+     "Skill",
+     "128",
+     "Operate (Surface)"
+    ],
+    [
+     "Security",
+     "Skill",
+     "131",
+     ""
+    ],
+    [
+     "Security +10",
+     "Skill",
+     "131",
+     "Security"
+    ],
+    [
+     "Tech-Use +10",
+     "Skill",
+     "133",
+     "Tech-Use"
+    ],
+    [
+     "Armour-Monger",
+     "Talent",
+     "140",
+     "Int 35, Tech-Use, Trade (Armourer)"
+    ],
+    [
+     "Hard Target",
+     "Talent",
+     "145",
+     "Ag 50"
+    ],
+    [
+     "Hotshot Pilot",
+     "Talent",
+     "146",
+     "Ag 40, Operate (any)"
+    ],
+    [
+     "Lightning Reflexes",
+     "Talent",
+     "147",
+     ""
+    ],
+    [
+     "Rapid Reaction",
+     "Talent",
+     "150",
+     "Ag 40"
+    ],
+    [
+     "Rapid Reload",
+     "Talent",
+     "150",
+     ""
+    ],
+    [
+     "Sprint",
+     "Talent",
+     "151",
+     ""
+    ],
+    [
+     "Target Selection",
+     "Talent",
+     "152",
+     "BS 50"
+    ],
+    [
+     "Weapon-Tech",
+     "Talent",
+     "153",
+     "Tech Use +10, Int 40"
+    ]
+   ]
+  },
+  {
+   "name": "Sergeant",
+   "book": "ow-core-rulebook",
+   "first": 83,
+   "last": 84,
+   "group": "Guardsman",
+   "advances": [
+    [
+     "Fellowship – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Fellowship – Intermediate",
+     "Characteristic",
+     "102",
+     "Fellowship – Simple"
+    ],
+    [
+     "Weapon Skill – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Weapon Skill – Intermediate",
+     "Characteristic",
+     "102",
+     "Weapon Skill – Simple"
+    ],
+    [
+     "Command +10",
+     "Skill",
+     "119",
+     "Command"
+    ],
+    [
+     "Navigate (Surface)†",
+     "Skill",
+     "127",
+     ""
+    ],
+    [
+     "Navigate (Surface) +10",
+     "Skill",
+     "127",
+     "Navigate (Surface)"
+    ],
+    [
+     "Parry",
+     "Skill",
+     "129",
+     ""
+    ],
+    [
+     "Parry +10",
+     "Skill",
+     "129",
+     "Parry +10"
+    ],
+    [
+     "Scholastic Lore (Tactica Imperialis)†",
+     "Skill",
+     "130",
+     ""
+    ],
+    [
+     "Scholastic Lore (Tactica Imperialis) +10",
+     "Skill",
+     "130",
+     "Scholastic Lore (Tactica Imperialis) +10"
+    ],
+    [
+     "Air of Authority†",
+     "Talent",
+     "140",
+     "Fel 30"
+    ],
+    [
+     "Ambidextrous",
+     "Talent",
+     "140",
+     "Ag 30"
+    ],
+    [
+     "Combat Formation",
+     "Talent",
+     "141",
+     "Int 40"
+    ],
+    [
+     "Into the Jaws of Hell",
+     "Talent",
+     "146",
+     "Iron Discipline, Fel 50"
+    ],
+    [
+     "Iron Discipline†",
+     "Talent",
+     "146",
+     "Fel 30"
+    ],
+    [
+     "Sidearm",
+     "Talent",
+     "151",
+     "WS 40, BS 40, Two-Weapon Wielder"
+    ],
+    [
+     "Two-Weapon Wielder",
+     "Talent",
+     "152",
+     ""
+    ]
+   ]
+  },
+  {
+   "name": "Weapon Specialist",
+   "book": "ow-core-rulebook",
+   "first": 85,
+   "last": 86,
+   "group": "Guardsman",
+   "advances": [
+    [
+     "Agility – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Agility – Intermediate",
+     "Characteristic",
+     "102",
+     "Agility – Simple"
+    ],
+    [
+     "Ballistic Skill – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Ballistic Skill – Intermediate",
+     "Characteristic",
+     "102",
+     "Ballistic Skill – Simple"
+    ],
+    [
+     "Weapon Skill – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Weapon Skill – Intermediate",
+     "Characteristic",
+     "102",
+     "Weapon Skill – Simple"
+    ],
+    [
+     "Athletics†",
+     "Skill",
+     "117",
+     ""
+    ],
+    [
+     "Athletics +10",
+     "Skill",
+     "117",
+     "Athletics"
+    ],
+    [
+     "Common Lore (Imperial Guard) +10",
+     "Skill",
+     "120",
+     "Common Lore (Imperial Guard)"
+    ],
+    [
+     "Common Lore (War) +10",
+     "Skill",
+     "120",
+     "Common Lore (War)"
+    ],
+    [
+     "Dodge",
+     "Skill",
+     "121",
+     ""
+    ],
+    [
+     "Dodge +10",
+     "Skill",
+     "121",
+     "Dodge"
+    ],
+    [
+     "Navigate (Surface) +10",
+     "Skill",
+     "127",
+     "Navigate (Surface)"
+    ],
+    [
+     "Survival†",
+     "Skill",
+     "132",
+     ""
+    ],
+    [
+     "Survival +10",
+     "Skill",
+     "132",
+     "Survival"
+    ],
+    [
+     "Arms Master",
+     "Talent",
+     "140",
+     "WS 40, BS 40, Weapon Training (any two)"
+    ],
+    [
+     "Crack Shot",
+     "Talent",
+     "142",
+     "BS 50"
+    ],
+    [
+     "Deadeye Shot",
+     "Talent",
+     "142",
+     "BS 30"
+    ],
+    [
+     "Hip Shooting",
+     "Talent",
+     "145",
+     "BS 40, Ag 40"
+    ],
+    [
+     "Lasgun Barrage†",
+     "Talent",
+     "146",
+     "Weapon Training (Las), BS 40"
+    ],
+    [
+     "Precise Blow",
+     "Talent",
+     "150",
+     "WS 40, Sure Strike"
+    ],
+    [
+     "Quick Draw",
+     "Talent",
+     "150",
+     ""
+    ],
+    [
+     "Rapid Reload†",
+     "Talent",
+     "150",
+     ""
+    ],
+    [
+     "Sharpshooter",
+     "Talent",
+     "151",
+     "BS 40"
+    ],
+    [
+     "Sure Strike",
+     "Talent",
+     "151",
+     "WS 30"
+    ],
+    [
+     "Target Selection",
+     "Talent",
+     "152",
+     "BS 50"
+    ]
+   ]
+  },
+  {
+   "name": "Commissar",
+   "book": "ow-core-rulebook",
+   "first": 87,
+   "last": 88,
+   "group": "Support Specialist",
+   "advances": [
+    [
+     "Agility – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Agility – Intermediate",
+     "Characteristic",
+     "102",
+     "Agility – Simple"
+    ],
+    [
+     "Weapon Skill – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Weapon Skill – Intermediate",
+     "Characteristic",
+     "102",
+     "Weapon Skill – Simple"
+    ],
+    [
+     "Willpower – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Willpower – Intermediate",
+     "Characteristic",
+     "102",
+     "Willpower – Simple"
+    ],
+    [
+     "Command†",
+     "Skill",
+     "119",
+     ""
+    ],
+    [
+     "Command +10",
+     "Skill",
+     "119",
+     "Command"
+    ],
+    [
+     "Common Lore (Imperial Guard) +10",
+     "Skill",
+     "120",
+     "Common Lore (Imperial Guard)"
+    ],
+    [
+     "Intimidate†",
+     "Skill",
+     "123",
+     ""
+    ],
+    [
+     "Intimidate +10",
+     "Skill",
+     "123",
+     "Intimidate"
+    ],
+    [
+     "Parry",
+     "Skill",
+     "129",
+     ""
+    ],
+    [
+     "Parry +10",
+     "Skill",
+     "129",
+     "Parry"
+    ],
+    [
+     "Scholastic Lore (Tactica Imperialis) +10",
+     "Skill",
+     "130",
+     "Scholastic Lore (Tactica Imperialis)"
+    ],
+    [
+     "Ambidextrous",
+     "Talent",
+     "140",
+     "Ag 30"
+    ],
+    [
+     "Cold Hearted†",
+     "Talent",
+     "141",
+     ""
+    ],
+    [
+     "Inspire Wrath",
+     "Talent",
+     "146",
+     "Air of Authority"
+    ],
+    [
+     "Into the Jaws of Hell",
+     "Talent",
+     "146",
+     "Iron Discipline, Fel 50"
+    ],
+    [
+     "Iron Discipline",
+     "Talent",
+     "146",
+     "Fel 30"
+    ],
+    [
+     "Lightning Attack",
+     "Talent",
+     "147",
+     "Swift Attack"
+    ],
+    [
+     "Sidearm",
+     "Talent",
+     "151",
+     "WS 40, BS 40, Two-Weapon Wielder"
+    ],
+    [
+     "Swift Attack",
+     "Talent",
+     "151",
+     "WS 30"
+    ],
+    [
+     "Two-Weapon Wielder",
+     "Talent",
+     "152",
+     ""
+    ],
+    [
+     "Unshakeable Faith†",
+     "Talent",
+     "153",
+     "WP 35"
+    ],
+    [
+     "Whirlwind of Death",
+     "Talent",
+     "153",
+     "WS 40"
+    ]
+   ]
+  },
+  {
+   "name": "Ministorum Priest",
+   "book": "ow-core-rulebook",
+   "first": 89,
+   "last": 90,
+   "group": "Support Specialist",
+   "advances": [
+    [
+     "Fellowship – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Fellowship – Intermediate",
+     "Characteristic",
+     "102",
+     "Fellowship – Simple"
+    ],
+    [
+     "Strength – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Strength – Intermediate",
+     "Characteristic",
+     "102",
+     "Strength – Simple"
+    ],
+    [
+     "Weapon Skill – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Weapon Skill – Intermediate",
+     "Characteristic",
+     "102",
+     "Weapon Skill – Simple"
+    ],
+    [
+     "Charm†",
+     "Skill",
+     "118",
+     ""
+    ],
+    [
+     "Charm +10",
+     "Skill",
+     "118",
+     "Charm"
+    ],
+    [
+     "Common Lore (Ecclesiarchy) +10",
+     "Skill",
+     "120",
+     "Common Lore (Ecclesiarchy)"
+    ],
+    [
+     "Forbidden Lore (Heresy) +10",
+     "Skill",
+     "121",
+     "Forbidden Lore (Heresy)"
+    ],
+    [
+     "Inquiry†",
+     "Skill",
+     "122",
+     ""
+    ],
+    [
+     "Inquiry +10",
+     "Skill",
+     "122",
+     "Inquiry"
+    ],
+    [
+     "Parry",
+     "Skill",
+     "129",
+     ""
+    ],
+    [
+     "Parry +10",
+     "Skill",
+     "129",
+     "Parry"
+    ],
+    [
+     "Air of Authority",
+     "Talent",
+     "140",
+     "Fel 30"
+    ],
+    [
+     "Counter Attack",
+     "Talent",
+     "142",
+     "WS 40"
+    ],
+    [
+     "Crushing Blow",
+     "Talent",
+     "142",
+     "WS 40"
+    ],
+    [
+     "Disturbing Voice",
+     "Talent",
+     "142",
+     ""
+    ],
+    [
+     "Furious Assault",
+     "Talent",
+     "144",
+     "WS 35"
+    ],
+    [
+     "Hammer Blow",
+     "Talent",
+     "145",
+     "Crushing Blow"
+    ],
+    [
+     "Inspire Wrath",
+     "Talent",
+     "146",
+     "Air of Authority"
+    ],
+    [
+     "Killing Strike",
+     "Talent",
+     "146",
+     "WS 50"
+    ],
+    [
+     "Master Orator",
+     "Talent",
+     "148",
+     "Inspire Wrath"
+    ],
+    [
+     "Mimic",
+     "Talent",
+     "148",
+     ""
+    ],
+    [
+     "Polyglot",
+     "Talent",
+     "150",
+     "Int 40, Fel 30"
+    ],
+    [
+     "Radiant Presence",
+     "Talent",
+     "150",
+     "Fel 45"
+    ]
+   ]
+  },
+  {
+   "name": "Ogryn",
+   "book": "ow-core-rulebook",
+   "first": 91,
+   "last": 92,
+   "group": "Support Specialist",
+   "advances": [
+    [
+     "Strength – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Strength – Intermediate",
+     "Characteristic",
+     "102",
+     "Strength – Simple"
+    ],
+    [
+     "Toughness – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Toughness – Intermediate",
+     "Characteristic",
+     "102",
+     "Toughness – Simple"
+    ],
+    [
+     "Athletics",
+     "Skill",
+     "117",
+     ""
+    ],
+    [
+     "Athletics +10",
+     "Skill",
+     "117",
+     "Athletics"
+    ],
+    [
+     "Intimidate†",
+     "Skill",
+     "123",
+     ""
+    ],
+    [
+     "Intimidate +10",
+     "Skill",
+     "123",
+     "Intimidate"
+    ],
+    [
+     "Survival†",
+     "Skill",
+     "132",
+     ""
+    ],
+    [
+     "Survival +10",
+     "Skill",
+     "132",
+     "Survival"
+    ],
+    [
+     "Berserk Charge",
+     "Talent",
+     "141",
+     ""
+    ],
+    [
+     "Crushing Blow",
+     "Talent",
+     "142",
+     "WS 40"
+    ],
+    [
+     "Die Hard†",
+     "Talent",
+     "142",
+     "WP 40"
+    ],
+    [
+     "Frenzy",
+     "Talent",
+     "144",
+     ""
+    ],
+    [
+     "Hammer Blow",
+     "Talent",
+     "145",
+     "Crushing Blow"
+    ],
+    [
+     "Hardy",
+     "Talent",
+     "145",
+     "T 40"
+    ],
+    [
+     "Iron Jaw†",
+     "Talent",
+     "146",
+     "T 40"
+    ],
+    [
+     "Thunder Charge",
+     "Talent",
+     "152",
+     "S 50"
+    ],
+    [
+     "True Grit",
+     "Talent",
+     "152",
+     "T 40"
+    ]
+   ]
+  },
+  {
+   "name": "Ratling",
+   "book": "ow-core-rulebook",
+   "first": 93,
+   "last": 94,
+   "group": "Support Specialist",
+   "errata": [
+    "Question: Do both of the Ratling"
+   ],
+   "advances": [
+    [
+     "Agility – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Agility – Intermediate",
+     "Characteristic",
+     "102",
+     "Agility – Simple"
+    ],
+    [
+     "Ballistic Skill – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Ballistic Skill – Intermediate",
+     "Characteristic",
+     "102",
+     "Ballistic Skill – Simple"
+    ],
+    [
+     "Fellowship – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Fellowship – Intermediate",
+     "Characteristic",
+     "102",
+     "Fellowship – Simple"
+    ],
+    [
+     "Perception – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Perception – Intermediate",
+     "Characteristic",
+     "102",
+     "Perception – Simple"
+    ],
+    [
+     "Acrobatics",
+     "Skill",
+     "116",
+     ""
+    ],
+    [
+     "Acrobatics +10",
+     "Skill",
+     "116",
+     "Acrobatics"
+    ],
+    [
+     "Awareness†",
+     "Skill",
+     "118",
+     ""
+    ],
+    [
+     "Awareness +10",
+     "Skill",
+     "118",
+     "Awareness"
+    ],
+    [
+     "Deceive +10",
+     "Skill",
+     "120",
+     "Deceive"
+    ],
+    [
+     "Sleight of Hand",
+     "Skill",
+     "131",
+     ""
+    ],
+    [
+     "Sleight of Hand +10",
+     "Skill",
+     "131",
+     "Sleight of Hand"
+    ],
+    [
+     "Stealth†",
+     "Skill",
+     "132",
+     ""
+    ],
+    [
+     "Stealth +10",
+     "Skill",
+     "132",
+     "Stealth"
+    ],
+    [
+     "Trade (Cook) +10",
+     "Skill",
+     "134",
+     "Trade (Cook)"
+    ],
+    [
+     "Crack Shot",
+     "Talent",
+     "142",
+     "BS 50"
+    ],
+    [
+     "Eye of Vengeance",
+     "Talent",
+     "144",
+     "BS 50"
+    ],
+    [
+     "Heightened Senses (Sight)†",
+     "Talent",
+     "145",
+     ""
+    ],
+    [
+     "Heightened Senses (Smell)†",
+     "Talent",
+     "145",
+     ""
+    ],
+    [
+     "Heightened Senses (Taste)†",
+     "Talent",
+     "145",
+     ""
+    ],
+    [
+     "Lightning Reflexes",
+     "Talent",
+     "147",
+     "Per 30"
+    ],
+    [
+     "Light Sleeper†",
+     "Talent",
+     "147",
+     ""
+    ],
+    [
+     "Marksman",
+     "Talent",
+     "147",
+     "BS 35"
+    ],
+    [
+     "Mighty Shot",
+     "Talent",
+     "148",
+     "BS 40"
+    ],
+    [
+     "Paranoia",
+     "Talent",
+     "149",
+     ""
+    ],
+    [
+     "Rapid Reload",
+     "Talent",
+     "150",
+     ""
+    ],
+    [
+     "Sharpshooter",
+     "Talent",
+     "151",
+     "BS 40"
+    ],
+    [
+     "Target Selection",
+     "Talent",
+     "152",
+     "BS 50"
+    ]
+   ]
+  },
+  {
+   "name": "Sanctioned Psyker",
+   "book": "ow-core-rulebook",
+   "first": 95,
+   "last": 96,
+   "group": "Support Specialist",
+   "errata": [
+    "Question: Can a Sanctioned Psyker use"
+   ],
+   "advances": [
+    [
+     "Perception – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Perception – Intermediate",
+     "Characteristic",
+     "102",
+     "Perception – Simple"
+    ],
+    [
+     "Willpower – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Willpower – Intermediate",
+     "Characteristic",
+     "102",
+     "Willpower – Simple"
+    ],
+    [
+     "Common Lore (Adeptus Astra Telepathica) +10",
+     "Skill",
+     "120",
+     "Common Lore (Adeptus Astra Telepathica)"
+    ],
+    [
+     "Forbidden Lore (Psykers) +10",
+     "Skill",
+     "121",
+     "Forbidden Lore (Psykers)"
+    ],
+    [
+     "Psyniscience +10",
+     "Skill",
+     "129",
+     "Psyniscience"
+    ],
+    [
+     "Bastion of Iron Will",
+     "Talent",
+     "140",
+     "PR, Strong Minded, WP 40"
+    ],
+    [
+     "Favoured by the Warp",
+     "Talent",
+     "144",
+     "WP 35"
+    ],
+    [
+     "Resistance (Psychic Techniques)",
+     "Talent",
+     "150",
+     ""
+    ],
+    [
+     "Strong Minded",
+     "Talent",
+     "151",
+     "WP 30, Resistance (Psychic Techniques)"
+    ],
+    [
+     "Warp Conduit",
+     "Talent",
+     "153",
+     "PR, Strong Minded, WP 50"
+    ],
+    [
+     "Warp Lock",
+     "Talent",
+     "153",
+     "PR, Strong Minded, WP 50"
+    ],
+    [
+     "Warp Sense",
+     "Talent",
+     "153",
+     "PR, Psyniscience, Per 30"
+    ]
+   ]
+  },
+  {
+   "name": "Storm Trooper",
+   "book": "ow-core-rulebook",
+   "first": 97,
+   "last": 98,
+   "group": "Support Specialist",
+   "errata": [
+    "Question: Does the Stormtrooper"
+   ],
+   "advances": [
+    [
+     "Ballistic Skill – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Ballistic Skill – Intermediate",
+     "Characteristic",
+     "102",
+     "Ballistic Skill – Simple"
+    ],
+    [
+     "Toughness – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Toughness – Intermediate",
+     "Characteristic",
+     "102",
+     "Toughness – Simple"
+    ],
+    [
+     "Weapon Skill – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Weapon Skill – Intermediate",
+     "Characteristic",
+     "102",
+     "Weapon Skill – Simple"
+    ],
+    [
+     "Awareness +10",
+     "Skill",
+     "118",
+     "Awareness"
+    ],
+    [
+     "Dodge†",
+     "Skill",
+     "121",
+     ""
+    ],
+    [
+     "Dodge +10",
+     "Skill",
+     "121",
+     "Dodge"
+    ],
+    [
+     "Intimidate†",
+     "Skill",
+     "123",
+     ""
+    ],
+    [
+     "Intimidate +10",
+     "Skill",
+     "123",
+     "Intimidate"
+    ],
+    [
+     "Parry†",
+     "Skill",
+     "129",
+     ""
+    ],
+    [
+     "Parry +10",
+     "Skill",
+     "129",
+     "Parry"
+    ],
+    [
+     "Scholastic Lore (Tactica Imperialis) +10",
+     "Skill",
+     "130",
+     "Scholastic Lore (Tactica Imperialis)"
+    ],
+    [
+     "Security†",
+     "Skill",
+     "131",
+     ""
+    ],
+    [
+     "Security +10",
+     "Skill",
+     "131",
+     "Security"
+    ],
+    [
+     "Stealth +10",
+     "Skill",
+     "132",
+     "Stealth"
+    ],
+    [
+     "Catfall",
+     "Talent",
+     "141",
+     "Ag 30"
+    ],
+    [
+     "Eye of Vengeance",
+     "Talent",
+     "144",
+     "BS 50"
+    ],
+    [
+     "Lasgun Barrage",
+     "Talent",
+     "146",
+     "Weapon Training (Las), BS 40"
+    ],
+    [
+     "Lightning Reflexes",
+     "Talent",
+     "147",
+     ""
+    ],
+    [
+     "Mighty Shot",
+     "Talent",
+     "148",
+     "BS 40"
+    ],
+    [
+     "Quick Draw†",
+     "Talent",
+     "150",
+     ""
+    ],
+    [
+     "Rapid Reload†",
+     "Talent",
+     "150",
+     ""
+    ],
+    [
+     "Sprint",
+     "Talent",
+     "151",
+     ""
+    ],
+    [
+     "Step Aside",
+     "Talent",
+     "151",
+     "Ag 40, Dodge Parry"
+    ],
+    [
+     "Storm of Iron",
+     "Talent",
+     "151",
+     "BS 45, Weapon Training (any one ranged)"
+    ]
+   ]
+  },
+  {
+   "name": "Tech-Priest Enginseer",
+   "book": "ow-core-rulebook",
+   "first": 99,
+   "last": 100,
+   "group": "Support Specialist",
+   "edit": [
+    [
+     "Bessemer C\nonspicuous",
+     "Bessemer\nConspicuous"
+    ]
+   ],
+   "advances": [
+    [
+     "Intelligence – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Intelligence – Intermediate",
+     "Characteristic",
+     "102",
+     "Intelligence – Simple"
+    ],
+    [
+     "Strength – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Strength – Intermediate",
+     "Characteristic",
+     "102",
+     "Strength – Simple"
+    ],
+    [
+     "Toughness – Simple",
+     "Characteristic",
+     "102",
+     ""
+    ],
+    [
+     "Toughness – Intermediate",
+     "Characteristic",
+     "102",
+     "Toughness – Simple"
+    ],
+    [
+     "Common Lore (Adeptus Mechanicus) +10",
+     "Skill",
+     "120",
+     "Common Lore (Adeptus Mechanicus)"
+    ],
+    [
+     "Common Lore (Tech) +10",
+     "Skill",
+     "120",
+     "Common Lore (Tech)"
+    ],
+    [
+     "Forbidden Lore (Adeptus Mechanicus) +10",
+     "Skill",
+     "121",
+     "Forbidden Lore (Adeptus Mechanicus)"
+    ],
+    [
+     "Forbidden Lore (Archeotech)†",
+     "Skill",
+     "121",
+     ""
+    ],
+    [
+     "Forbidden Lore (Archeotech) +10",
+     "Skill",
+     "121",
+     "Forbidden Lore (Archeotech)"
+    ],
+    [
+     "Logic",
+     "Skill",
+     "125",
+     ""
+    ],
+    [
+     "Logic +10",
+     "Skill",
+     "125",
+     "Logic"
+    ],
+    [
+     "Tech-Use +10",
+     "Skill",
+     "133",
+     "Tech-Use"
+    ],
+    [
+     "Cold Hearted†",
+     "Talent",
+     "141",
+     ""
+    ],
+    [
+     "Ferric Summons",
+     "Talent",
+     "144",
+     ""
+    ],
+    [
+     "Luminen Blast",
+     "Talent",
+     "147",
+     ""
+    ],
+    [
+     "Luminen Shock",
+     "Talent",
+     "147",
+     ""
+    ],
+    [
+     "Maglev Transcendence",
+     "Talent",
+     "147",
+     ""
+    ],
+    [
+     "Master Enginseer",
+     "Talent",
+     "148",
+     ""
+    ],
+    [
+     "Orthoproxy",
+     "Talent",
+     "149",
+     ""
+    ],
+    [
+     "Prosanguine",
+     "Talent",
+     "150",
+     ""
+    ],
+    [
+     "Technical Knock†",
+     "Talent",
+     "152",
+     ""
+    ],
+    [
+     "Weapon-Tech",
+     "Talent",
+     "153",
+     ""
+    ]
+   ]
+  },
+  {
+   "name": "Brawler",
+   "book": "ow-hammer-of-the-emperor",
+   "first": 55,
+   "last": 58,
+   "group": "Advanced"
+  },
+  {
+   "name": "Breacher",
+   "book": "ow-hammer-of-the-emperor",
+   "first": 59,
+   "last": 62,
+   "group": "Advanced"
+  },
+  {
+   "name": "Commander",
+   "book": "ow-hammer-of-the-emperor",
+   "first": 63,
+   "last": 66,
+   "group": "Advanced",
+   "errata": [
+    "Multiple Comrades (Sidebar)"
+   ]
+  },
+  {
+   "name": "Field Chirurgeon",
+   "book": "ow-hammer-of-the-emperor",
+   "first": 67,
+   "last": 70,
+   "group": "Advanced",
+   "edit": [
+    [
+     "Troopers Regiment A\nfield chirurgeon is",
+     "Troopers Regiment\nA field chirurgeon is"
+    ],
+    [
+     " It’s Not As Bad As All That...\nType: ",
+     "\n#### It’s Not As Bad As All That...\nType: "
+    ]
+   ]
+  },
+  {
+   "name": "Master of Ordnance",
+   "book": "ow-hammer-of-the-emperor",
+   "first": 71,
+   "last": 74,
+   "group": "Advanced"
+  },
+  {
+   "name": "Scout",
+   "book": "ow-hammer-of-the-emperor",
+   "first": 75,
+   "last": 78,
+   "group": "Advanced"
+  },
+  {
+   "name": "Sentry",
+   "book": "ow-hammer-of-the-emperor",
+   "first": 79,
+   "last": 82,
+   "group": "Advanced"
+  },
+  {
+   "name": "Sharpshooter",
+   "book": "ow-hammer-of-the-emperor",
+   "first": 83,
+   "last": 86,
+   "group": "Advanced"
+  },
+  {
+   "name": "Tank Ace",
+   "book": "ow-hammer-of-the-emperor",
+   "first": 87,
+   "last": 90,
+   "group": "Advanced",
+   "edit": [
+    [
+     "(–30) instead.\nIf the driver",
+     "(–30) instead. If the driver"
+    ],
+    [
+     "the title “ace”\nhaving killed",
+     "the title “ace” having killed"
+    ]
+   ]
+  },
+  {
+   "name": "Architectus Magna",
+   "book": "ow-shield-of-humanity",
+   "first": 46,
+   "last": 49,
+   "group": "Advanced"
+  },
+  {
+   "name": "Crimson Exemplar",
+   "book": "ow-shield-of-humanity",
+   "first": 50,
+   "last": 53,
+   "group": "Advanced"
+  },
+  {
+   "name": "Enginseer Prime",
+   "book": "ow-shield-of-humanity",
+   "first": 54,
+   "last": 58,
+   "group": "Advanced"
+  },
+  {
+   "name": "Bone ’ead",
+   "book": "ow-shield-of-humanity",
+   "first": 59,
+   "last": 62,
+   "group": "Advanced"
+  },
+  {
+   "name": "Bulwark",
+   "book": "ow-shield-of-humanity",
+   "first": 63,
+   "last": 66,
+   "group": "Advanced",
+   "credit": 2
+  },
+  {
+   "name": "Gun Lugger",
+   "book": "ow-shield-of-humanity",
+   "first": 67,
+   "last": 70,
+   "group": "Advanced",
+   "credit": 2
+  },
+  {
+   "name": "Fixer",
+   "book": "ow-shield-of-humanity",
+   "first": 71,
+   "last": 74,
+   "group": "Advanced",
+   "credit": 2
+  },
+  {
+   "name": "Longshooter",
+   "book": "ow-shield-of-humanity",
+   "first": 75,
+   "last": 78,
+   "group": "Advanced",
+   "credit": 2
+  },
+  {
+   "name": "Trailblazer",
+   "book": "ow-shield-of-humanity",
+   "first": 79,
+   "last": 82,
+   "group": "Advanced",
+   "credit": 2
+  },
+  {
+   "name": "Incinerant Priest",
+   "book": "ow-shield-of-humanity",
+   "first": 83,
+   "last": 86,
+   "group": "Advanced",
+   "credit": 2
+  },
+  {
+   "name": "Praecentor of Penance",
+   "book": "ow-shield-of-humanity",
+   "first": 87,
+   "last": 90,
+   "group": "Advanced"
+  },
+  {
+   "name": "Prelate-at-Arms",
+   "book": "ow-shield-of-humanity",
+   "first": 91,
+   "last": 94,
+   "group": "Advanced"
+  },
+  {
+   "name": "Rector Erudite",
+   "book": "ow-shield-of-humanity",
+   "first": 95,
+   "last": 99,
+   "group": "Advanced",
+   "credit": 2
+  }
+ ]
+}

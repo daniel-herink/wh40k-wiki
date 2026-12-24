@@ -10,6 +10,7 @@ sources:
   - "ow/ow-hammer-of-the-emperor p13"
   - "ow/ow-hammer-of-the-emperor p14"
   - "ow/ow-hammer-of-the-emperor p15"
+  - "ow/ow-hammer-of-the-emperor p16"
   - "ow/ow-only-war-living-errata-v1-0-hqfin"
 ---
 
@@ -66,7 +67,7 @@ Members of this regiment must pass a Difficult (–10) Willpower Test to refuse 
 | Drawback | Honour Bound |
 | Total Cost | 12 |
 
-_Source: OW Hammer of The Emperor, p. 13–15_
+_Source: OW Hammer of The Emperor, p. 13–16_
 
 ## Errata
 
@@ -112,4 +113,16 @@ The Attilan Rough Riders 264th are a regiment that have won some note in the Spi
 
 Unfortunately, in recent months, the campaign has ground to a halt thanks to a number of aircraft possessed by the renegades. Without a dedicated core of anti-aircraft weapons, the Attilans, and Krieg stationed on Cepyrsk have been forced to fight a defensive battle, holding on until the proper support arrives. Commander Khutulun and her Attilans have been particularly aggravated by this turn of events. The Attilan Rough Riders favour the offence, using swift Rough Riders to throw the enemy into confusion before decisively crushing them with the bulk of their forces. As such, Khutulun has made targeting the airfields a priority, and hopes to rout the renegades defending these key locations with a set of rapid, aggressive strikes by her vanguard units while the aircraft engage the rest of the Imperial Guard at Garhive.
 
-_Source: OW Hammer of The Emperor, p. 13–15_
+### Note printed on p. 16
+
+> Daily Investigation Data-Log (Inscribed) CLXI
+>
+> After months in the void, the journey is over. Or perhaps I should say, after months in the void, the journey begins. For as soon as the creaking craft bearing its load of lasguns (and myself) reached the ground and I could wrench myself from my appeals to Him on Earth for safe passage, I found myself in an even stranger realm of open ground and endless sky, a hive visible only in the vaguest distance. The commander of one of the Imperial Guard regiments arrived at the drop site soon thereafter. Though I had never met a member of the Emperor’s anointed warriors before, I had seen members of the proud Scintillan Fusiliers parade across a portion of the hive, their colours resplendent and their formation flawless. Commander Khutulun, the leader of the Attilan 264th on Cepyrsk was not at all what I had expected. She and a small cadre of her elite approached on large, quadrupedal riding beasts. The Commander slid casually from her steed and approached one of the crates, carrying herself with a casual air of confidence utterly devoid of the Scintillans’ formality. She drew a long knife from a scabbard at her belt and slashed open the bindings on one of the crates, then hefted the lid. Inside were rows of lasguns. Dropping the lid, she rounded on me harshly, and I could not help but step back. “More lasguns? We did not request more lasguns. We need specialist equipment to bring down aircraft.” Her tone carried an accusation, and I cast my eyes about before realizing that I was alone. Finding myself utterly without support, I pulled upon all of the pride of my noble calling and blustered. “The Departmento Munitorum does not make mistakes.”
+>
+> At this, the commander cast her head back and laughed. I feared for a moment that the rough peals of her laughter might be my death knell. But she sheathed her knife and stuck me a blow on the back that I can only hope was intended to be friendly despite knocking the wind from me.
+>
+> “Very well. I did not expect an ink-handed scribe to have a sense of humour.”
+>
+> -Cellivar Gehan, Secondary Chronicler of Calixis Supply Route 4754a to the Imperial Guard forces on Cepyrsk
+
+_Source: OW Hammer of The Emperor, p. 13–16_
