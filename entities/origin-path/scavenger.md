@@ -24,12 +24,16 @@ You became an adult amidst the yearning and poverty of the least of the God-Empe
 
 _Source: RT Core Rulebook, p. 25_
 
-## Place on the Origin Path
+## Where Scavenger fits on the Origin Path
 
-| Stage | Choices next to this one |
-|---|---|
-| Home World (stage before) | Death World or Frontier World; Void Born or Footfallen |
-| Lure of the Void (stage after) | Tainted or Hunter; Criminal or Crusade |
+You can only combine Scavenger with these choices, unless your GM allows a free choice.
+
+| Stage | Core Rulebook | Into the Storm alternative |
+|---|---|---|
+| Home World you can come from | Death World | Frontier World |
+|  | Void Born | Footfallen |
+| Lure of the Void you can take next | Tainted | Hunter |
+|  | Criminal | Crusade |
 
 Can be replaced by: Fringe Survivor, a choice from RT intothestorm for the same place on the chart.
 

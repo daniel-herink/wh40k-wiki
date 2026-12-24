@@ -285,12 +285,19 @@ def main() -> int:
         intro, got = by_label(" ".join(join([x for _, x in sec])), ["Effect"], c["name"])
         at = [n for n, cell in enumerate(chart[stage]) if c["name"] in cell]
         n = STAGES.index(stage)
-        beside = lambda st: "; ".join(" or ".join(to(x) for x in chart[st][k]) for k in sorted({k for a in at for k in (a - 1, a, a + 1) if 0 <= k < len(chart[st])}))      # noqa: E731, B023
+        def fits(st):
+            """[(core choice, Into the Storm alternatives)] one can combine with this choice: same place or one beside it."""
+            return [(to(chart[st][k][0]), ", ".join(to(x) for x in chart[st][k][1:]) or "—")
+                    for k in sorted({k for a in at for k in (a - 1, a, a + 1) if 0 <= k < len(chart[st])})]      # noqa: B023
         same = [x for a in at for x in chart[stage][a] if x != c["name"]]
         out = front(c["name"], slugify(c["name"]), "origin-path", ["origin-path", slugify(stage)], ["rt"], [f"rt/{b} p{p}" for p in range(pp[0], pp[1] + 1)] , today)
         out += [f"# {c['name']}", "", f"Origin Path stage: [{stage}]({slugify(stage)}.md)", "", "## Effect", "", link(got["Effect"]), "", "## Background", ""] + spaced([intro])
-        out += [cite(b, *pp), "", "## Place on the Origin Path", "", "| Stage | Choices next to this one |", "|---|---|"]
-        out += [f"| {STAGES[k]} (stage {'before' if k < n else 'after'}) | {beside(STAGES[k])} |" for k in (n - 1, n + 1) if 0 <= k < len(STAGES) - 1]
+        out += [cite(b, *pp), "", f"## Where {c['name']} fits on the Origin Path", "",
+                f"You can only combine {c['name']} with these choices, unless your GM allows a free choice.", "",
+                "| Stage | Core Rulebook | Into the Storm alternative |", "|---|---|---|"]
+        for k, words in ((n - 1, "you can come from"), (n + 1, "you can take next")):
+            if 0 <= k < len(STAGES) and STAGES[k] in chart:
+                out += [f"| {STAGES[k] + ' ' + words if not r else ''} | {x} | {y} |" for r, (x, y) in enumerate(fits(STAGES[k]))]
         out += [""] + ([f"Can be replaced by: {', '.join(to(x) for x in same)}, a choice from {lab('rt-intothestorm')} for the same place on the chart.", ""] if same else [])
         out += [f"_Source: {lab('rt-corerulebook')}, p. 16–17; {lab('rt-intothestorm')}, p. 17_", ""]
         pages[dirs[1] / f"{slugify(c['name'])}.md"] = out
