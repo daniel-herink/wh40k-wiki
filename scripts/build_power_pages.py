@@ -155,7 +155,12 @@ def rounds(text):
         t = re.sub(r"\s*((?:One|Two|Three|Four or More) Success(?:es)?): ", r"\n- **\1:** ", t)
         t = re.sub(r"^(Overbleed|Major Reprogramming):", r"**\1:**", t)
         t = re.sub(r" (The Danger of Paradox):", r"\n\n**\1:**", t)
-        out += [z.strip() for z in t.split("\n") if z.strip()]
+        t = re.sub(r" (?=Untouchables, mindless creatures)", "\n", t) if "\n- **" in t else t      # RT Mind Scan: general text after the list
+        for z in (z.strip() for z in t.split("\n")):
+            if z.startswith("Information: ") and out and re.fullmatch(r"- \*\*Round .*:\*\*", out[-1]):
+                out[-1] += " " + z.removeprefix("Information: ")
+            elif z:
+                out.append(z)
     return out
 
 

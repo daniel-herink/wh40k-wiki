@@ -40,25 +40,11 @@ Mind Scan is a lengthy process, extending over five Rounds. During each of these
 
 Each Round that Mind Scan is successfully maintained, the following information is revealed:
 
-- **Round 1 (Contact):**
-
-Information: The Psyker contacts the target’s mind, learning basic information such as name, mood, Insanity Level, physical health, and so on.
-
-- **Round 2 (Surface Thoughts):**
-
-Information: The Psyker investigates the thoughts which are uppermost in the target’s mind, such as opinions on the Psyker, immediate fears, conscious lies, a single location, object, event or person which is significant to the target (such as a lover, personal hab block, treasured heirloom or cult initiation). It is not apparent why the significant thing is important—only the emotions associated with it. The target’s Corruption Level is also apparent to the Psyker.
-
-- **Round 3 (Short Term Memory):**
-
-Information: The Psyker may rifle through the target’s memories over the previous twelve hours, and may uncover two further significant locations, objects, events or persons. Again, it is not apparent why the significant thing is important—only the key emotions associated with it. The Psyker may also dredge up simple passwords and routine behaviours from the target’s mind (e.g. hab block entry code, habitual paths to work, bank ident numerals or frequently used Skills, Talents and Characteristics).
-
-- **Round 4 (Subconscious):**
-
-Information: The Psyker may gain detailed understanding of why significant locations, objects, events or persons hold importance to the target, and how they relate to each other. The target’s beliefs, motivations and personal goals are apparent to the Psyker, as are the target’s immediate network of contacts. Complicated ciphers may be extracted from the target’s mind, and the Psyker is aware of pivotal moments in the target’s life (earliest memory, adolescence, coming of age and so on).
-
-- **Round 5 (Soul Baring):**
-
-Information: The Psyker may plunder the target’s mind at will. Any information contained within the target’s psyche is there for the Psyker to do with what he wishes.
+- **Round 1 (Contact):** The Psyker contacts the target’s mind, learning basic information such as name, mood, Insanity Level, physical health, and so on.
+- **Round 2 (Surface Thoughts):** The Psyker investigates the thoughts which are uppermost in the target’s mind, such as opinions on the Psyker, immediate fears, conscious lies, a single location, object, event or person which is significant to the target (such as a lover, personal hab block, treasured heirloom or cult initiation). It is not apparent why the significant thing is important—only the emotions associated with it. The target’s Corruption Level is also apparent to the Psyker.
+- **Round 3 (Short Term Memory):** The Psyker may rifle through the target’s memories over the previous twelve hours, and may uncover two further significant locations, objects, events or persons. Again, it is not apparent why the significant thing is important—only the key emotions associated with it. The Psyker may also dredge up simple passwords and routine behaviours from the target’s mind (e.g. hab block entry code, habitual paths to work, bank ident numerals or frequently used Skills, Talents and Characteristics).
+- **Round 4 (Subconscious):** The Psyker may gain detailed understanding of why significant locations, objects, events or persons hold importance to the target, and how they relate to each other. The target’s beliefs, motivations and personal goals are apparent to the Psyker, as are the target’s immediate network of contacts. Complicated ciphers may be extracted from the target’s mind, and the Psyker is aware of pivotal moments in the target’s life (earliest memory, adolescence, coming of age and so on).
+- **Round 5 (Soul Baring):** The Psyker may plunder the target’s mind at will. Any information contained within the target’s psyche is there for the Psyker to do with what he wishes.
 
 The Psyker may attempt to scan his target’s mind covertly. In this case, the Psyker must make an Opposed Willpower Test at a -10 penalty. Should the Psyker succeed in a covert scan, the target gains a faint sense of unease, but is unaware that his mind is being probed.
 
@@ -73,7 +59,9 @@ The psyker extends his mind to contact and identify other sentient minds within 
 - **One Success:** The psyker gains a crude impression of the number of conscious minds in his range and his general position in relation to them.
 - **Two Successes:** The psyker knows the number, general location and relative ‘strength’ of conscious minds within the area of effect, and may determine if those minds are themselves psykers with a successful Challenging (+0) Psyniscience Test.
 - **Three Successes:** As per two successes, plus the psyker may attempt to initiate telepathic communication with any of the minds he has sensed in the area.
-- **Four or More Successes:** As per three successes, plus the psyker may attempt to carry out a Mind Probe on one of the minds he has sensed in the area. Untouchables, mindless creatures—such as servitors or robots—and other psychically inert creatures are invisible to Mind Scan. Also, individuals with the Resistance (Psychic Techniques) Talent inflict a –10 penalty on the Psyker’s Focus Power Test (the penalty does not stack with itself ). Other creatures or individuals that are resistant to psychic powers may be hidden entirely at the GM’s discretion.
+- **Four or More Successes:** As per three successes, plus the psyker may attempt to carry out a Mind Probe on one of the minds he has sensed in the area.
+
+Untouchables, mindless creatures—such as servitors or robots—and other psychically inert creatures are invisible to Mind Scan. Also, individuals with the Resistance (Psychic Techniques) Talent inflict a –10 penalty on the Psyker’s Focus Power Test (the penalty does not stack with itself ). Other creatures or individuals that are resistant to psychic powers may be hidden entirely at the GM’s discretion.
 
 _Source: RT Core Rulebook, p. 165_
 
