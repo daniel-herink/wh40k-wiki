@@ -26,15 +26,15 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 | RT Core Rulebook | 166 | official | 300 | [Sensory Deprivation](sensory-deprivation.md) | Half Action | Opposed Willpower | 5m x Psy Rating | Yes | — |
 | DW Core Rulebook | 191 | official | 1000 | [Compel](compel.md), WP 50+ | Full | Opposed | 10 metres x PR | Yes | — |
 | OW Core Rulebook | 238 | official | 200 | Willpower 40+ | Full Action | Challenging (+0) Opposed Willpower | 5 metres x Psy Rating | No | Concentration |
-| DH2 Core Rulebook | 213 | official | 200 | Willpower 40 | Full Action | Challenging (+0) Opposed Willpower | 5 metres x psy rating | No | Concentration |
+| DH2 Core Rulebook | 213 | official | 200 | Willpower 40; one of: [Erasure](erasure.md), [Mental Fortitude](mental-fortitude-power.md), [Puppet Master](puppet-master.md) | Full Action | Challenging (+0) Opposed Willpower | 5 metres x psy rating | No | Concentration |
 
 ## Who can take it
 
-- **DH1:** Psykers who know the Telepathy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (p. 122).
-- **RT:** Psykers with the Telepathy Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (p. 160).
-- **DW:** Librarians of any Chapter (p. 190).
-- **OW:** Sanctioned Psykers only (p. 224).
-- **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telepathy tree (p. 200).
+- **DH1:** Psykers who know the Telepathy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
+- **RT:** Psykers with the Telepathy Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
+- **DW:** Librarians of any Chapter (DW Core Rulebook, p. 190).
+- **OW:** Sanctioned Psykers only (OW Core Rulebook, p. 224).
+- **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telepathy tree (DH2 Core Rulebook, p. 200).
 
 ## Rules text
 

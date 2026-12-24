@@ -22,7 +22,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 ## Who can take it
 
-- **DH1:** Psykers who know the Telepathy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (p. 122).
+- **DH1:** Psykers who know the Telepathy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
 
 ## Rules text
 

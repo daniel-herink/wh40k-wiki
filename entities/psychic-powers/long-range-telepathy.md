@@ -22,7 +22,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 ## Who can take it
 
-- **DW:** Librarians of any Chapter (p. 190).
+- **DW:** Librarians of any Chapter (DW Core Rulebook, p. 190).
 
 ## Rules text
 

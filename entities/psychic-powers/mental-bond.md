@@ -22,7 +22,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 ## Who can take it
 
-- **RT:** Psykers with the Telepathy Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (p. 160).
+- **RT:** Psykers with the Telepathy Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
 
 ## Rules text
 

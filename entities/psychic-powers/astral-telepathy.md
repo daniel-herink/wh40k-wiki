@@ -22,7 +22,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 ## Who can take it
 
-- **RT:** Astropaths only (soul-bound to the Emperor); free (p. 163).
+- **RT:** Astropaths only (soul-bound to the Emperor); free (RT Core Rulebook, p. 163).
 
 ## Rules text
 
@@ -49,3 +49,7 @@ An astropath’s “signal strength”—broadly how far in average conditions i
 †† This is the basic difficulty for a test needed to transmit or receive a message at this distance; prevailing difficulties such as Warp Storms can adversely effect this.
 
 _Source: RT Core Rulebook, p. 163_
+
+## See also
+
+- [Astrotelepathy](astrotelepathy.md)

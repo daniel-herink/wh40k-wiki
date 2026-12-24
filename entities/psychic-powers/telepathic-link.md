@@ -18,11 +18,11 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH2 Core Rulebook | 215 | official | 100 | Willpower 35 | Half Action | Difficult (–10) Opposed Willpower | 20 metres x psy rating | No | Concentration |
+| DH2 Core Rulebook | 215 | official | 100 | Willpower 35; top of the tree, no power needed | Half Action | Difficult (–10) Opposed Willpower | 20 metres x psy rating | No | Concentration |
 
 ## Who can take it
 
-- **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telepathy tree (p. 200).
+- **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telepathy tree (DH2 Core Rulebook, p. 200).
 
 ## Rules text
 

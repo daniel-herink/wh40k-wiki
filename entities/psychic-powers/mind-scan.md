@@ -26,9 +26,9 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 ## Who can take it
 
-- **DH1:** Psykers who know the Telepathy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (p. 122).
-- **RT:** Psykers with the Telepathy Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (p. 160).
-- **DW:** Librarians of any Chapter (p. 190).
+- **DH1:** Psykers who know the Telepathy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
+- **RT:** Psykers with the Telepathy Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
+- **DW:** Librarians of any Chapter (DW Core Rulebook, p. 190).
 
 ## Rules text
 

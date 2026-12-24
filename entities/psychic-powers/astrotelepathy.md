@@ -22,7 +22,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 ## Who can take it
 
-- **DW:** Librarians of any Chapter (p. 190).
+- **DW:** Librarians of any Chapter (DW Core Rulebook, p. 190).
 
 ## Rules text
 
@@ -40,3 +40,7 @@ Librarians can use their gifts to send psychic messages and communications acros
 | Psy Rating 10+ | The message can reach out to a recipient in an adjacent sector. |
 
 _Source: DW Core Rulebook, p. 191_
+
+## See also
+
+- [Astral Telepathy](astral-telepathy.md)

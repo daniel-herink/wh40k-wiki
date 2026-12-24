@@ -1,0 +1,346 @@
+{
+ "_comment": "DH2 discipline trees, read from the drawings by tracing the lines. links: confirmed. doubtful: shown to the user in docs/POWER_TREE_REVIEW.md; move to links or delete once answered.",
+ "Biomancy": {
+  "book": "dh2-core-rulebook",
+  "page": 202,
+  "top": "Invigourate",
+  "links": [
+   [
+    "Invigourate",
+    "Smite"
+   ],
+   [
+    "Smite",
+    "Shape Flesh"
+   ],
+   [
+    "Smite",
+    "Enfeeble"
+   ],
+   [
+    "Shape Flesh",
+    "Iron Arm"
+   ],
+   [
+    "Shape Flesh",
+    "Endurance"
+   ],
+   [
+    "Endurance",
+    "Warp Speed"
+   ],
+   [
+    "Enfeeble",
+    "Life Leech"
+   ],
+   [
+    "Life Leech",
+    "Haemorrhage"
+   ]
+  ],
+  "doubtful": [
+   [
+    "Iron Arm",
+    "Warp Speed"
+   ]
+  ]
+ },
+ "Divination": {
+  "book": "dh2-core-rulebook",
+  "page": 206,
+  "top": "Warp Perception",
+  "links": [
+   [
+    "Warp Perception",
+    "Prescience"
+   ],
+   [
+    "Warp Perception",
+    "Foreboding"
+   ],
+   [
+    "Foreboding",
+    "Misfortune"
+   ],
+   [
+    "Foreboding",
+    "Forewarning"
+   ],
+   [
+    "Forewarning",
+    "Perfect Timing"
+   ],
+   [
+    "Prescience",
+    "Scrier’s Gaze"
+   ],
+   [
+    "Scrier’s Gaze",
+    "Winding Fate"
+   ],
+   [
+    "Scrier’s Gaze",
+    "Precognition"
+   ]
+  ],
+  "doubtful": [
+   [
+    "Forewarning",
+    "Winding Fate"
+   ]
+  ]
+ },
+ "Pyromancy": {
+  "book": "dh2-core-rulebook",
+  "page": 208,
+  "top": "Manipulate Flame",
+  "links": [
+   [
+    "Manipulate Flame",
+    "Fire Shield"
+   ],
+   [
+    "Manipulate Flame",
+    "Spontaneous Combustion"
+   ],
+   [
+    "Fire Shield",
+    "Fiery Form"
+   ],
+   [
+    "Fire Shield",
+    "Cauterise"
+   ],
+   [
+    "Spontaneous Combustion",
+    "Molten Beam"
+   ],
+   [
+    "Spontaneous Combustion",
+    "Flame Breath"
+   ],
+   [
+    "Flame Breath",
+    "Sunburst"
+   ],
+   [
+    "Molten Beam",
+    "Inferno"
+   ]
+  ],
+  "doubtful": [
+   [
+    "Sunburst",
+    "Inferno"
+   ],
+   [
+    "Molten Beam",
+    "Sunburst"
+   ],
+   [
+    "Cauterise",
+    "Molten Beam"
+   ]
+  ]
+ },
+ "Telekinesis": {
+  "book": "dh2-core-rulebook",
+  "page": 211,
+  "top": "Telekinetic Control",
+  "links": [
+   [
+    "Telekinetic Control",
+    "Assail"
+   ],
+   [
+    "Assail",
+    "Telekine Shield"
+   ],
+   [
+    "Assail",
+    "Crush"
+   ],
+   [
+    "Crush",
+    "Objuration Mechanicum"
+   ],
+   [
+    "Crush",
+    "Shockwave"
+   ],
+   [
+    "Telekine Shield",
+    "Telekine Dome"
+   ],
+   [
+    "Telekine Dome",
+    "Gate of Infinity"
+   ],
+   [
+    "Telekine Dome",
+    "Vortex of Doom"
+   ],
+   [
+    "Shockwave",
+    "Vortex of Doom"
+   ]
+  ],
+  "doubtful": [
+   [
+    "Telekine Dome",
+    "Shockwave"
+   ],
+   [
+    "Objuration Mechanicum",
+    "Shockwave"
+   ]
+  ]
+ },
+ "Telepathy": {
+  "book": "dh2-core-rulebook",
+  "page": 214,
+  "top": "Telepathic Link",
+  "links": [
+   [
+    "Telepathic Link",
+    "Erasure"
+   ],
+   [
+    "Telepathic Link",
+    "Hallucination"
+   ],
+   [
+    "Erasure",
+    "Dominate"
+   ],
+   [
+    "Hallucination",
+    "Psychic Shriek"
+   ],
+   [
+    "Hallucination",
+    "Terrify"
+   ],
+   [
+    "Dominate",
+    "Mental Fortitude"
+   ],
+   [
+    "Mental Fortitude",
+    "Terrify"
+   ],
+   [
+    "Terrify",
+    "Invisibility"
+   ],
+   [
+    "Dominate",
+    "Puppet Master"
+   ],
+   [
+    "Mental Fortitude",
+    "Puppet Master"
+   ],
+   [
+    "Terrify",
+    "Puppet Master"
+   ]
+  ],
+  "doubtful": [
+   [
+    "Psychic Shriek",
+    "Invisibility"
+   ]
+  ]
+ },
+ "Sanctic": {
+  "book": "dh2-enemies-beyond",
+  "page": 56,
+  "top": "Psychic Communion",
+  "links": [
+   [
+    "Psychic Communion",
+    "Word of the Emperor"
+   ],
+   [
+    "Word of the Emperor",
+    "Exorcism"
+   ],
+   [
+    "Word of the Emperor",
+    "Purge Soul"
+   ],
+   [
+    "Exorcism",
+    "Banishment"
+   ],
+   [
+    "Banishment",
+    "Sanctuary"
+   ],
+   [
+    "Purge Soul",
+    "Hammerhand"
+   ],
+   [
+    "Purge Soul",
+    "Cleansing Flame"
+   ],
+   [
+    "Sanctuary",
+    "Holocaust"
+   ],
+   [
+    "Cleansing Flame",
+    "Holocaust"
+   ]
+  ],
+  "doubtful": [
+   [
+    "Psychic Communion",
+    "Exorcism"
+   ],
+   [
+    "Hammerhand",
+    "Cleansing Flame"
+   ]
+  ]
+ },
+ "Malefic": {
+  "book": "dh2-enemies-beyond",
+  "page": 59,
+  "top": "Summoning",
+  "links": [
+   [
+    "Summoning",
+    "Cursed Earth"
+   ],
+   [
+    "Cursed Earth",
+    "Incursion"
+   ],
+   [
+    "Cursed Earth",
+    "Dark Flame"
+   ],
+   [
+    "Dark Flame",
+    "Infernal Gaze"
+   ]
+  ],
+  "doubtful": [
+   [
+    "Incursion",
+    "Sacrifice"
+   ],
+   [
+    "Sacrifice",
+    "Possession"
+   ],
+   [
+    "Infernal Gaze",
+    "Possession"
+   ]
+  ]
+ }
+}

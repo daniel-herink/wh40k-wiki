@@ -25,8 +25,8 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 ## Who can take it
 
-- **RT:** Psykers with the Telepathy Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (p. 160).
-- **BC:** Any psyker, whatever his species or allegiance (p. 213).
+- **RT:** Psykers with the Telepathy Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
+- **BC:** Any psyker, whatever his species or allegiance (BC Core Rulebook, p. 213).
 
 ## Rules text
 
@@ -43,3 +43,7 @@ The psyker’s mind unleashes a wave of psychic force that resonates in the targ
 Also known as: The Banshee’s Wail, Splinter of Agony, Soul-killer.
 
 _Source: BC Core Rulebook, p. 225_
+
+## See also
+
+- [Psychic Shriek](psychic-shriek.md)

@@ -131,9 +131,21 @@ def parse(body):
 RETYPED = {("dw-corerulebook", "Starting Psychic Powers"): [
     "A Rank 1 Librarian begins play with any three Psychic Powers chosen from the following list:", "- Augury", "- Avenger", "- Inspire", "- Iron Arm", "- Reading",
     "- Short-Range Telepathy", "- Smite", "These powers are gained as part of character creation and do not the cost the Librarian any Experience Points to acquire."]}
-# DH2 prints which power opens which only as a drawing
-TREE_NOTE = {"dh2-core-rulebook": "The book draws the {d} tree as a picture (p. {p}). Its connecting lines are not transcribed here, so check the book for which power opens which."}
-TREE_PAGE = {("dh2-core-rulebook", "Telepathy"): 214}
+# powers with a similar name and purpose that keep pages of their own (user decision 2026-12-23)
+SEE_ALSO = [("Astral Telepathy", "Astrotelepathy"), ("Psychic Scream", "Psychic Shriek")]
+
+
+def opened_by(tree, name):
+    """DH2 p. 200: a power is open when a line runs to it from the top-most power through powers the character has. So: every
+    neighbour that can itself be reached without this power. Any one of them is enough."""
+    near = lambda n: [b if a == n else a for a, b in tree["links"] if n in (a, b)]      # noqa: E731
+    seen, todo = {name}, [tree["top"]]
+    while todo:
+        n = todo.pop()
+        if n not in seen:
+            seen.add(n)
+            todo += near(n)
+    return [n for n in near(name) if n in seen and n != name] if name != tree["top"] else []
 
 
 def spaced(text):
@@ -272,6 +284,7 @@ def main() -> int:
     meta = {r["slug"]: r for r in json.loads(args.manifest.read_text())}
     data = json.loads((ROOT / "data/power_tables.json").read_text())
     tables, facts = data["tables"], data["facts"]
+    trees = json.loads((ROOT / "data/power_trees.json").read_text())
     powers, about, extra = collect(args, meta, tables)
     dirs = [args.out / "psychic-powers", args.out / "psychic-disciplines"]
     previous = snapshot(dirs)
@@ -286,7 +299,22 @@ def main() -> int:
         p["apps"].sort(key=lambda a: (LINE_ORDER.index(a["line"]), a["priority"], a["page"]))
     link = Linker(args.out, powers)
     lab = lambda a: source_label(a, meta)                                                   # noqa: E731
-    access = lambda a: ACCESS_POWER.get((a["slug"], a["printed"])) or ACCESS[a["slug"]].format(d=a["discipline"])      # noqa: E731
+    book = lambda t, slug: re.sub(r"\((p\. \d+)\)", lambda m: f"({lab({'slug': slug, 'line': meta[slug]['line']})}, {m[1]})", t)      # noqa: E731
+    access = lambda a: book(ACCESS_POWER.get((a["slug"], a["printed"])) or ACCESS[a["slug"]].format(d=a["discipline"]), a["slug"])      # noqa: E731
+    page_of = lambda n: f"[{n}]({powers[key(n)]['slug']}.md)"                                # noqa: E731
+
+    def needs(a):
+        """Prerequisites cell; for DH2 with the powers that open this one in the discipline tree."""
+        own = link(re.sub(r"^None$", "", a.get("prerequisites", "")))
+        tree = trees.get(a["discipline"])
+        if not tree or tree["book"] != a["slug"]:
+            return own
+        by = opened_by(tree, a["printed"])
+        if not by and a["printed"] != tree["top"]:
+            raise SystemExit(f"{a['printed']}: not in the {a['discipline']} tree")
+        way = "top of the tree, no power needed" if not by else ("one of: " if len(by) > 1 else "") + ", ".join(page_of(n) for n in by)
+        return way if own == "—" else f"{own}; {way}"
+
     for p in powers.values():
         apps = p["apps"]
         lines = [x for x in LINE_ORDER if any(a["line"] == x for a in apps)]
@@ -300,7 +328,7 @@ def main() -> int:
         out += ["---", "", f"# {p['name']}", "", "Discipline: " + ", ".join(f"[{d}](../psychic-disciplines/{slugify(d)}.md)" for d in discs), ""]
         out += ["## Stats by game line", "", "| Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |", "|" + "---|" * 10]
         for a in apps:
-            cells = [lab(a), str(a["page"]), a["authority"], cost_of(a), link(re.sub(r"^None$", "", a.get("prerequisites", ""))), a.get("action", "—"), test_of(a),
+            cells = [lab(a), str(a["page"]), a["authority"], cost_of(a), needs(a), a.get("action", "—"), test_of(a),
                      a.get("range", "—"), a.get("sustained", "—"), a.get("subtype", "—")]
             out.append("| " + " | ".join(md_cell(c) for c in cells) + " |")
         out += ["", "## Who can take it", ""] + [f"- **{LINE_SHORT[a['line']]}:** {access(a)}" for a in apps] + ["", "## Rules text", ""]
@@ -312,6 +340,9 @@ def main() -> int:
             if a.get("alias"):
                 out += [f"Also known as: {a['alias']}.", ""]
             out += [f"_Source: {lab(a)}, p. {a['page']}_", ""]
+        also = [y if x == p["name"] else x for x, y in SEE_ALSO if p["name"] in (x, y)]
+        if also:
+            out += ["## See also", ""] + [f"- {page_of(n)}" for n in also]
         f = dirs[0] / f"{p['slug']}.md"
         write_page(f, "\n".join(out).rstrip() + "\n", previous.get(f))
     for disc, books in DISCIPLINES.items():
@@ -328,20 +359,30 @@ def main() -> int:
                 a = next((a for a in p["apps"] if a["line"] == x), None)
                 row.append("" if not a else f"T {a['threshold']}" if a.get("threshold") else cost_of(a) if cost_of(a)[0].isdigit() else {"with the Discipline": "basic"}.get(a["value"], cost_of(a).lower()))
             out.append(f"| [{p['name']}](../psychic-powers/{p['slug']}.md) | " + " | ".join(row) + " |")
-        out += ["", "## Who can take them", ""] + [f"- **{LINE_SHORT[meta[b[0]]['line']]}:** {ACCESS[b[0]].format(d=disc)}" for b in books] + [""]
-        for (b2, d2), q in TREE_PAGE.items():
-            if d2 == disc:
-                out += [TREE_NOTE[b2].format(d=disc, p=q), ""]
-        out += ["## Description by game line", ""]
-        last = None
-        for slug2, page, body in sorted(about.get(disc, []), key=lambda t: (LINE_ORDER.index(meta[t[0]]["line"]), t[1])):
-            out += ([] if slug2 == last else [f"### {LINE_NAMES[meta[slug2]['line']]}", ""]) + [z for t in body for z in (t, "")] + [f"_Source: {lab({'slug': slug2, 'line': meta[slug2]['line']})}, p. {page}_", ""]
-            last = slug2
-        for slug2, page, name, body in extra.get(disc, []):
-            out += [f"## {name} ({LINE_SHORT[meta[slug2]['line']]})", ""] + spaced(body)
-            for t in tables.get(f"{slug2}|{name}|*", []):
-                out += table_md(t)
-            out += [f"_Source: {lab({'slug': slug2, 'line': meta[slug2]['line']})}, p. {page}_", ""]
+        out += ["", "## Who can take them", ""] + [f"- **{LINE_SHORT[meta[b[0]]['line']]}:** {book(ACCESS[b[0]].format(d=disc), b[0])}" for b in books] + [""]
+        tree = trees.get(disc)
+        if tree and any(b[0] == tree["book"] for b in books):
+            src = lab({"slug": tree["book"], "line": meta[tree["book"]]["line"]})
+            to = lambda n: f"[{n}](../psychic-powers/{powers[key(n)]['slug']}.md)"           # noqa: E731
+            out += ["## Discipline tree (DH2)", "", "A power is open once you have any one of the powers beside it, and meet its other prerequisites.", "",
+                    "| Power | Needs one of |", "|---|---|"]
+            order = [tree["top"]]
+            for n in order:
+                order += [m for a, b in tree["links"] if n in (a, b) for m in (a, b) if m not in order]
+            out += [f"| {to(n)} | {', '.join(to(m) for m in opened_by(tree, n)) or 'Nothing: top of the tree'} |" for n in order]
+            out += ["", f"_Source: {src}, p. {tree['page']}. The book only draws the tree; this list was read from the lines of the drawing._", ""]
+        # everything a book says about the discipline stands together, books in line order
+        parts = [(b2, page, None, body) for b2, page, body in about.get(disc, [])] + extra.get(disc, [])
+        out += ["## What each book says", ""]
+        for b2 in dict.fromkeys(b[0] for b in books):
+            src = lab({"slug": b2, "line": meta[b2]["line"]})
+            mine_ = sorted((t for t in parts if t[0] == b2), key=lambda t: (t[2] is not None, t[1]))
+            out += [f"### {src}", ""] if mine_ else []
+            for _, page, name, body in mine_:
+                out += ([f"#### {name}", ""] if name else []) + spaced(body)
+                for t in tables.get(f"{b2}|{name}|*", []):
+                    out += table_md(t)
+                out += [f"_Source: {src}, p. {page}_", ""]
         f = dirs[1] / f"{slug}.md"
         write_page(f, "\n".join(out).rstrip() + "\n", previous.get(f))
     print(f"{len(powers)} power pages from {sum(len(p['apps']) for p in powers.values())} entries, {len(DISCIPLINES)} discipline pages")

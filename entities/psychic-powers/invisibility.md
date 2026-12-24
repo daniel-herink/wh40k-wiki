@@ -20,12 +20,12 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | OW Core Rulebook | 239 | official | 400 | Agility 30, Psy Rating 4 | Half Action | Difficult (–10) Willpower | 10 metres x Psy Rating | Free Action | Concentration |
-| DH2 Core Rulebook | 213 | official | 400 | Agility 30, psy rating 4 | Half Action | Difficult (–10) Willpower | 10 metres x psy rating | Free Action | Concentration |
+| DH2 Core Rulebook | 213 | official | 400 | Agility 30, psy rating 4; [Terrify](terrify.md) | Half Action | Difficult (–10) Willpower | 10 metres x psy rating | Free Action | Concentration |
 
 ## Who can take it
 
-- **OW:** Sanctioned Psykers only (p. 224).
-- **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telepathy tree (p. 200).
+- **OW:** Sanctioned Psykers only (OW Core Rulebook, p. 224).
+- **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telepathy tree (DH2 Core Rulebook, p. 200).
 
 ## Rules text
 

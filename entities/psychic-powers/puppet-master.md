@@ -22,13 +22,13 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 |---|---|---|---|---|---|---|---|---|---|
 | RT Core Rulebook | 167 | official | 300 | [Dominate](dominate.md) | Full Action | Opposed Willpower | 1 km x Psy Rating | Yes | — |
 | OW Core Rulebook | 238 | official | 400 | [Dominate](dominate.md) | Full Action | Difficult (–10) Opposed Willpower | 10 metres x Psy Rating | Special | Concentration |
-| DH2 Core Rulebook | 215 | official | 400 | Fellowship 55 | Full Action | Difficult (–10) Opposed Willpower | 10 metres x psy rating | Special | Concentration |
+| DH2 Core Rulebook | 215 | official | 400 | Fellowship 55; one of: [Dominate](dominate.md), [Mental Fortitude](mental-fortitude-power.md), [Terrify](terrify.md) | Full Action | Difficult (–10) Opposed Willpower | 10 metres x psy rating | Special | Concentration |
 
 ## Who can take it
 
-- **RT:** Psykers with the Telepathy Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (p. 160).
-- **OW:** Sanctioned Psykers only (p. 224).
-- **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telepathy tree (p. 200).
+- **RT:** Psykers with the Telepathy Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
+- **OW:** Sanctioned Psykers only (OW Core Rulebook, p. 224).
+- **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telepathy tree (DH2 Core Rulebook, p. 200).
 
 ## Rules text
 

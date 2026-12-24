@@ -18,11 +18,11 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH2 Core Rulebook | 213 | official | 100 | Fellowship 40 | Full Action | Challenging (+0) Opposed Willpower | 5 metres x psy rating | No | Concentration |
+| DH2 Core Rulebook | 213 | official | 100 | Fellowship 40; one of: [Telepathic Link](telepathic-link.md), [Dominate](dominate.md) | Full Action | Challenging (+0) Opposed Willpower | 5 metres x psy rating | No | Concentration |
 
 ## Who can take it
 
-- **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telepathy tree (p. 200).
+- **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telepathy tree (DH2 Core Rulebook, p. 200).
 
 ## Rules text
 

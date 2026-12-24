@@ -22,13 +22,13 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 181 | official | — | — | Half Action | Threshold 18 | 10m | No | — |
 | OW Core Rulebook | 238 | official | 300 | Psy Rating 3 | Half Action | Challenging (+0) Willpower | 10 metres x Psy Rating | No | Attack |
-| DH2 Core Rulebook | 214 | official | 300 | Psy rating 3 | Half Action | Challenging (+0) Willpower | 10 metres x psy rating | No | Attack |
+| DH2 Core Rulebook | 214 | official | 300 | Psy rating 3; [Hallucination](hallucination.md) | Half Action | Challenging (+0) Willpower | 10 metres x psy rating | No | Attack |
 
 ## Who can take it
 
-- **DH1:** Psykers who know the Telepathy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (p. 122).
-- **OW:** Sanctioned Psykers only (p. 224).
-- **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telepathy tree (p. 200).
+- **DH1:** Psykers who know the Telepathy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
+- **OW:** Sanctioned Psykers only (OW Core Rulebook, p. 224).
+- **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telepathy tree (DH2 Core Rulebook, p. 200).
 
 ## Rules text
 
@@ -57,3 +57,7 @@ Drawing a deep soul-breath, the psyker unleashes a rippling Warp tide that sears
 | 10m x PR | 1d10+2+2xPR (X) | 0 | Concussive (1) |
 
 _Source: DH2 Core Rulebook, p. 214_
+
+## See also
+
+- [Psychic Scream](psychic-scream.md)

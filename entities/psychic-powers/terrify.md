@@ -24,14 +24,14 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 | DH1 Core Rulebook | 181 | official | — | — | Half Action | Threshold 13 | 8m | No | — |
 | RT Core Rulebook | 166 | official | 200 | [Mind Probe](mind-probe.md) | Full Action | Willpower | 5m x Psy Rating | Yes | — |
 | OW Core Rulebook | 239 | official | 400 | [Hallucination](hallucination.md) | Half Action | Difficult (–10) Opposed Willpower | 10 metres x Psy Rating | No | Concentration |
-| DH2 Core Rulebook | 215 | official | 400 | Fellowship 45 | Half Action | Difficult (–10) Opposed Willpower | 10 metres x psy rating | No | Concentration |
+| DH2 Core Rulebook | 215 | official | 400 | Fellowship 45; one of: [Hallucination](hallucination.md), [Mental Fortitude](mental-fortitude-power.md), [Puppet Master](puppet-master.md) | Half Action | Difficult (–10) Opposed Willpower | 10 metres x psy rating | No | Concentration |
 
 ## Who can take it
 
-- **DH1:** Psykers who know the Telepathy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (p. 122).
-- **RT:** Psykers with the Telepathy Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (p. 160).
-- **OW:** Sanctioned Psykers only (p. 224).
-- **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telepathy tree (p. 200).
+- **DH1:** Psykers who know the Telepathy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
+- **RT:** Psykers with the Telepathy Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
+- **OW:** Sanctioned Psykers only (OW Core Rulebook, p. 224).
+- **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telepathy tree (DH2 Core Rulebook, p. 200).
 
 ## Rules text
 
