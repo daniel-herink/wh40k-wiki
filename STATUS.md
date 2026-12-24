@@ -1,44 +1,70 @@
 # Status
 
-Last updated: 2026-12-18 (overnight)
+Last updated: 2026-12-23
 
-## Pipeline
+What is built, what is open and what comes next. Decisions and page layouts are in docs/PLAN.md; the December 17-18 overnight log is docs/OVERNIGHT.md.
 
-| Step | Script | Output | State |
+## At a glance
+
+- 302 files in the collection, 125 included (104 official, 6 errata, 15 fan).
+- 3347 pages in entities/. Lint: 3347 pages checked, 0 problems, 50 possible description bleeds.
+- Nothing is waiting for the user's review.
+
+## Pages
+
+| Category | Pages | Script | State |
 |---|---|---|---|
-| Manifest | scripts/build_manifest.py | data/extraction_manifest.json (+ .summary.txt) | done: 302 files, 125 included |
-| Prose | scripts/extract_prose.py | raw/<line>/<slug>/<slug>-full.md | done: 125 text-layer books, ~4.5 min on login VM |
-| Prose QA | scripts/qa_prose.py | logs/qa_prose.txt | runs; flags listed below |
-| OCR | scripts/surya_ocr_pages.py (LSF) | raw/ocr/<slug>/ | tool ready; no book needs it yet (Primer skipped: lore only) |
-| Tables | scripts/extract_tables.py | raw/<line>/<slug>/tables/<slug>-tables.json | 5 core books + all official DH2, BC and OW books. With tables: DH2 Enemies Beyond/Within/Without; BC Binding Contacts, Tome of Blood/Decay/Excess/Fate; OW GM Kit, Hammer of the Emperor, Salvaging Solace, Shield of Humanity. The other DH2/BC/OW books have none (NPC stat blocks, adventures, errata). RT supplements (26 official books, tables in 10: Edge of the Abyss, Faith and Coin, Hostile Acquisitions, Into the Storm, Lure of the Expanse, Tau Character Guide, Dark Kin, Navis Primer, Soul Reaver, Twilight Crusade). DH1 supplements (26 official books, tables in 11; Inquisitor's Handbook 465 rows). DW supplements (21 official books, tables in 11, 206 weapon/armour rows; Rites of Battle letter-spaced, mostly undetected). Gear lists in right-hand columns, Name | Availability lists and OW special-issue ammunition (Name Dam Pen Special Wt Availability) are extracted too (+603 rows). Not yet run: DW core armoury (raster, OCR); fan books |
-| Table QA | scripts/validate_tables.py | logs/validate_tables.txt | 3061 rows (2003 weapon/armour), 84 flagged (4.2%; RT supplements 19, DH1 supplements 38, DW 23, see docs/OVERNIGHT.md Morning review) |
-| Pages | scripts/build_item_pages.py, scripts/lint_item_pages.py | entities/{weapons,armour,force-fields}/<slug>.md, entities/gear/<category>.md | 101 books: 2040 items — 1060 weapons, 137 armour, 10 force fields, 833 gear items on 8 category pages (incl. ammunition); 1215 pages; lint clean. Same name in two page groups: the item with more sources keeps the plain slug, the other gets -<group> (refractor-field-armour). Rows with a dash in every stat column go to gear |
-| Descriptions | scripts/link_descriptions.py | raw/<line>/<slug>/tables/<slug>-descriptions.json, logs/descriptions_report.txt | 3061 rows: 1995 have their own text (65%), 2276 (74%) own or category text (DH1 Inquisitor's Handbook only 24%; DW GM Kit / Living Errata are summaries with ~no item text). OW GM Kit (35 rows) is a reference summary with no item text |
+| Weapons | 1153 | build_item_pages.py | done, official and fan books |
+| Armour | 178 | build_item_pages.py, build_battlesuit_pages.py | done, official and fan books |
+| Force fields | 32 | build_item_pages.py | done |
+| Gear | 9 category pages | build_item_pages.py | done, official and fan books |
+| Talents | 833 | build_talent_pages.py | done |
+| Traits | 277 | build_trait_pages.py | done; home world and Ascended traits wait for the origins phase |
+| Careers | 61 | build_career_pages.py | done for DH1, RT and DW |
+| Alternate ranks and packages | 210 | build_rank_pages.py | done |
+| Campaign packages | 1 | build_rank_pages.py | done |
+| Solo and Squad Mode abilities | 25 | build_mode_pages.py | done; 2 abilities are flagged as cut short |
+| Psychic powers | 517 | build_power_pages.py | in progress, see below |
+| Psychic disciplines | 50 | build_power_pages.py | in progress |
+| Psychic rules | 1 | build_power_pages.py | Psychic Attacks only |
 
-Python: /proj/staq6cana0/design_azp_01/devel/c78636/pyve-3.12.13/bin/python (has PyMuPDF, surya, marker).
-LSF: `. /pkg/lsf/azp/conf/profile.lsf` before bsub (no /etc/lsf.conf on this VM).
+Build order: items, battlesuits, talents, traits, careers, ranks, modes, ranks again (for the links), powers. scripts/run_pipeline.sh covers only tables, prose, descriptions and item pages.
 
-## Known issues / next
+## Checks
 
-- scripts/pdf_text.py page_rawdict(): used by extract_tables/extract_prose; repairs Times New Roman (RT Into the Storm) and ColumbusMT (DH1 Book of Judgement, Lathe Worlds, Blood of Martyrs, Black Sepulchre) Identity-H subsets with incomplete ToUnicode, using glyph maps measured across the corpus. REQUIEM-Inquisitor heading font in Navis Primer / Honour the Chapter / Lathe Worlds is still garbled (section titles).
+- Item text: item text 3654/4588 (80%); item or category text 3872/4588 (logs/descriptions_report.txt, last full rebuild 2026-12-23).
+- Table validator: TOTAL 2819 rows, 142 flagged (5.0%); by column: {'Range': 21, 'Class': 77, 'RoF': 4, 'Dam': 57, 'Pen': 56, 'Clip': 28, 'AP': 3}.
+- Internal links on the psychic pages: none broken.
 
-- Deathwatch core armoury tables (p146 Table 5-5 ranged, p163 armour) are raster images: need OCR (surya on LSF).
-  Check the other DW books for the same.
-- qa_prose "stutter" flags on stat-block pages are characteristic rows ("30 30 30"), and "o o o o" are
-  pre-gen character-sheet checkbox grids; not extraction bugs.
-- rt-secrets-of-the-expanse: 18% fragments. In-universe handout pages with rotated/scattered text; low value.
-- OW core p185 Mole Mortar: table row with blank Range (verify against PDF).
-- DH2 Enemies Without p49 Rokkit Launcha Range "150" and p53 Guldaniri Bile Projector Range "60": printed without "m" in the PDF (source typo, validator flags them; left as printed).
-- DH2 Enemies Within prose has dropped ff/fi/ffi ligatures in the text layer itself ("sufers", "efects", "Diicult to ind"; 82 hits). The glyphs are missing from the PDF, not split; would need a dictionary repair pass. Other DH2 books are clean.
-- DH2 supplement weapons without own text (logs/descriptions_report.txt): quoted-name headings ("“Snapper” Repeating Rifle", "Selvanus-Pattern “Castigator” Heavy Crossbow") and per-mode rows ("Burna (Melee)", "Quillgun (Ataractic)") don't match yet.
-- Armour items mostly have only category text (FFG describes "Flak Armour", not each flak piece); stored as
-  category_text, never as the item's own description.
-- 32 rows with no text at all (logs/descriptions_report.txt UNMATCHED without "category:"). Some are real gaps
-  in the book (DH1 Stub Automatic is described inside the Stub Revolver paragraph), others are RT xenos/digi
-  weapons under a group heading the matcher doesn't cover yet.
-- RT core "Clothing and Adornment" table (p142) extracts badly (variants in parentheses split across rows).
-- data/aliases.json merges spelling variants (reviewed by hand from logs/item_merge_review.txt; nothing is
-  auto-merged). Remaining review pairs: Light Flak Cloak vs Light Flak Coat (different items in DH1).
-- Pattern variants stay separate pages ("Hellgun (Lucius)" RT vs no "Hellgun" elsewhere yet); revisit once
-  more books are in (may want a family page linking variants).
-- Next: run tables + descriptions + pages over all supplements; weapon-quality glossary pages to link Special.
+## In progress: psychic powers
+
+Done: the six core rulebooks and the power chapters of the official supplements.
+
+Still to build, official books (creature and villain powers outside the power chapters; some are reprints):
+
+- Dark Heresy 1: Disciples of the Dark Gods p118-120, 128, 131, 157 (sorcery); Daemon Hunter p102 (Sorcery of Tzeentch); Ascension p207.
+- Dark Heresy 2: Core p407, 415; Enemies Without p111, 127. GM's Kit p25 repeats Core p407 and is no source.
+- Deathwatch: Mark of the Xenos p35-36 (Tyranid) and p128 (Chaos); The Achilus Assault p98; First Founding p86, 89; The Emperor's Chosen p142; Falling Star p18; The Outer Reach p64.
+- Rogue Trader: Fallen Suns p64. Only War: Core p370 (Weirdboy). Black Crusade: Broken Chains characters p2.
+
+Still to build, fan books: Exorcism discipline (DH1), converted Dark Heresy powers (RT), Eldar Character Guide p55-62, The Fringe is Yours p32-34 and 63-64.
+
+## Next
+
+1. Origins and home worlds.
+2. Roles, backgrounds, archetypes, regiments and specialities of DH2, BC and OW.
+3. Creatures and NPCs.
+4. Skills, weapon-quality glossary, general psychic rules, starships.
+5. Errata overlay.
+
+## Known gaps
+
+- Origin path charts are images: RT Core p17, Into the Storm p17 and p35, Hostile Acquisitions p113.
+- Requirement text may be cut short on nascent-psyker-dh1 and imperial-knight-rt; stray letters may remain on cult-stalker-dh1, apothecary-dw and explorator-rt. Not yet checked against the PDFs.
+- Secrets of the Expanse has handout pages with scattered text; low value, left as is.
+- A small image holding text on a page with plenty of other text could still have been missed.
+
+## Environment
+
+- Python: /proj/staq6cana0/design_azp_01/devel/c78636/pyve-3.12.13/bin/python (has PyMuPDF, surya, marker).
+- LSF: `. /pkg/lsf/azp/conf/profile.lsf` before bsub. If the normal queue is full, `bswitch short JOBID`.
