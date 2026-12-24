@@ -1,0 +1,351 @@
+{
+ "_comment": "What scripts/build_archetype_pages.py reads. edit = text the layout split or damaged, and how it reads (newline = next paragraph); credit = paragraphs of the quote's attribution; errata = first words of its paragraphs in the errata; changed = rules the errata replaces. implants (Core p50) and table are transcribed from the page images: their text layer is scrambled.",
+ "advanced": {
+  "bc-tome-of-blood": 25,
+  "bc-tome-of-fate": 27,
+  "bc-tome-of-excess": 25,
+  "bc-tome-of-decay": 25
+ },
+ "entries": [
+  {
+   "name": "Champion",
+   "book": "bc-core-rulebook",
+   "first": 55,
+   "last": 56
+  },
+  {
+   "name": "Chosen",
+   "book": "bc-core-rulebook",
+   "first": 57,
+   "last": 58,
+   "errata": [
+    "Chosen: Starting Skills"
+   ],
+   "changed": [
+    "Starting Talents"
+   ]
+  },
+  {
+   "name": "Forsaken",
+   "book": "bc-core-rulebook",
+   "first": 59,
+   "last": 60,
+   "edit": [
+    [
+     "one of t h e",
+     "one of the"
+    ]
+   ]
+  },
+  {
+   "name": "Sorcerer",
+   "book": "bc-core-rulebook",
+   "first": 61,
+   "last": 62,
+   "errata": [
+    "Sorcerer: Starting Skills"
+   ],
+   "changed": [
+    "Starting Talents",
+    "Starting Gear"
+   ],
+   "edit": [
+    [
+     "the Merciless A\nSpace Marine Librarian",
+     "the Merciless\nA Space Marine Librarian"
+    ]
+   ]
+  },
+  {
+   "name": "Apostate",
+   "book": "bc-core-rulebook",
+   "first": 63,
+   "last": 64,
+   "errata": [
+    "Apostate: Starting Skills",
+    "Question: Does a successful use of the “Serpent’s Tongue”"
+   ],
+   "changed": [
+    "Starting Gear"
+   ]
+  },
+  {
+   "name": "Heretek",
+   "book": "bc-core-rulebook",
+   "first": 65,
+   "last": 66,
+   "errata": [
+    "Heretek: Starting Skills",
+    "Question: When creating a Heretek"
+   ],
+   "changed": [
+    "Starting Gear"
+   ]
+  },
+  {
+   "name": "Renegade",
+   "book": "bc-core-rulebook",
+   "first": 67,
+   "last": 68,
+   "errata": [
+    "Renegade: Starting Skills"
+   ],
+   "changed": [
+    "Starting Talents",
+    "Starting Gear"
+   ]
+  },
+  {
+   "name": "Psyker",
+   "book": "bc-core-rulebook",
+   "first": 69,
+   "last": 70,
+   "errata": [
+    "Psyker: Starting Skills"
+   ],
+   "changed": [
+    "Starting Gear"
+   ]
+  },
+  {
+   "name": "Khorne Berzerker",
+   "book": "bc-tome-of-blood",
+   "first": 29,
+   "last": 30
+  },
+  {
+   "name": "Night Lords Chaos Space Marine",
+   "book": "bc-tome-of-blood",
+   "first": 31,
+   "last": 32
+  },
+  {
+   "name": "Xurunt Frost Father",
+   "book": "bc-tome-of-blood",
+   "first": 33,
+   "last": 34
+  },
+  {
+   "name": "Chem-Hunter of Messia",
+   "book": "bc-tome-of-blood",
+   "first": 35,
+   "last": 36
+  },
+  {
+   "name": "Thousand Sons Sorcerer",
+   "book": "bc-tome-of-fate",
+   "first": 31,
+   "last": 32,
+   "edit": [
+    [
+     "Starting Skills, Talents & Gear Thousand Sons Sorcerers must be Chaos Space Marines.\nCharacteristic Bonus:",
+     "Thousand Sons Sorcerers must be Chaos Space Marines. Characteristic Bonus:"
+    ]
+   ]
+  },
+  {
+   "name": "Alpha Legion Chaos Space Marine",
+   "book": "bc-tome-of-fate",
+   "first": 33,
+   "last": 34
+  },
+  {
+   "name": "Q’Sal Magister Immaterial",
+   "book": "bc-tome-of-fate",
+   "first": 35,
+   "last": 36,
+   "edit": [
+    [
+     "Sovlenas” Q\n’Sal is a planet",
+     "Sovlenas”\nQ’Sal is a planet"
+    ]
+   ]
+  },
+  {
+   "name": "Idolitrex Magos of Forge Polix",
+   "book": "bc-tome-of-fate",
+   "first": 37,
+   "last": 38
+  },
+  {
+   "name": "Noise Marine",
+   "book": "bc-tome-of-excess",
+   "first": 29,
+   "last": 30
+  },
+  {
+   "name": "Dark Apostle",
+   "book": "bc-tome-of-excess",
+   "first": 31,
+   "last": 32
+  },
+  {
+   "name": "Pirate Prince of the Ragged Helix",
+   "book": "bc-tome-of-excess",
+   "first": 33,
+   "last": 34
+  },
+  {
+   "name": "Flesh Shaper of Melancholia",
+   "book": "bc-tome-of-excess",
+   "first": 35,
+   "last": 36,
+   "credit": 2
+  },
+  {
+   "name": "Plague Marine",
+   "book": "bc-tome-of-decay",
+   "first": 31,
+   "last": 32
+  },
+  {
+   "name": "Veteran of the Long War",
+   "book": "bc-tome-of-decay",
+   "first": 33,
+   "last": 34,
+   "credit": 2
+  },
+  {
+   "name": "Warpsmith",
+   "book": "bc-tome-of-decay",
+   "first": 35,
+   "last": 36,
+   "credit": 2
+  },
+  {
+   "name": "Writhing World Sorcerer-King",
+   "book": "bc-tome-of-decay",
+   "first": 37,
+   "last": 38
+  },
+  {
+   "name": "Death Priest of Mire",
+   "book": "bc-tome-of-decay",
+   "first": 39,
+   "last": 40,
+   "credit": 2
+  },
+  {
+   "name": "Plaguemeister",
+   "book": "bc-tome-of-decay",
+   "first": 41,
+   "last": 42,
+   "table": {
+    "title": "Boons of the Plague God (Table 2–1)",
+    "from": "Table 2–1",
+    "head": [
+     "1d10",
+     "Effect"
+    ],
+    "rows": [
+     [
+      "1–4",
+      "The character develops noxious hives. While grotesque, these are harmless, except to aesthetics and comfort."
+     ],
+     [
+      "5",
+      "The character becomes infected with the Death’s Grasp Disease (see page 46)."
+     ],
+     [
+      "6",
+      "The character becomes infected with the Enfeeble Disease (see page 46)."
+     ],
+     [
+      "7",
+      "Roll 1d10 again. On a result of 7, the character becomes Possessed by a Plaguebearer of Nurgle (see Possessed Heretics on page 56). On any other result, permanently increase the character’s Toughness Characteristic by 1d5–3 (minimum 0)."
+     ],
+     [
+      "8",
+      "The character becomes infected with the Nurgle’s Breath Disease (see page 47)."
+     ],
+     [
+      "9",
+      "The character becomes infected with the Festering Shroud Disease (see page 47)."
+     ],
+     [
+      "10",
+      "The character gains the Toxic (7) Trait for 7 hours."
+     ]
+    ]
+   }
+  }
+ ],
+ "implants": [
+  [
+   "Secondary Heart",
+   "This organ contributes to the Unnatural Strength and Toughness Traits."
+  ],
+  [
+   "Ossmodula",
+   "This implant contributes to the Unnatural Toughness Trait."
+  ],
+  [
+   "Biscopea",
+   "This implant contributes to the Unnatural Strength Trait."
+  ],
+  [
+   "Haemastamen",
+   "This organ contributes to the Unnatural Strength and Toughness Traits."
+  ],
+  [
+   "Larraman’s Organ",
+   "The Chaos Space Marine only has a 5 percent chance of dying each round from Blood Loss, rather than the normal 10 percent."
+  ],
+  [
+   "Catalepsean Node",
+   "Chaos Space Marines suffer no penalties to Perception-based Tests (such as Awareness) when awake for long periods of time."
+  ],
+  [
+   "Preomnor",
+   "This implant contributes to the Resistance (Poisons) Trait."
+  ],
+  [
+   "Omophagea",
+   "By devouring a portion of an enemy, a Chaos Space Marine can gain access to certain information from the foe’s memories. The information he can access is at the GM’s discretion, keeping in mind what may have been known by the enemy in the first place."
+  ],
+  [
+   "Multi-lung",
+   "This organ provides the Amphibious Trait."
+  ],
+  [
+   "Occulobe",
+   "This implant grants the Heightened Senses (Sight) Talent."
+  ],
+  [
+   "Lyman’s Ear",
+   "This implant grants the Heightened Senses (Hearing) Talent."
+  ],
+  [
+   "Sus-an Membrane",
+   "The Chaos Space Marine may voluntarily enter a form of suspended animation. To do so, the character must meditate for 1d5 Rounds. This organ automatically activates if the character is knocked unconscious by Critical Damage. While in suspended animation, the Chaos Space Marine’s wounds will not deteriorate or heal. It requires chemical therapy, auto-suggestion techniques, and a successful Hard (–20) Medicae Test to revive a character from suspended animation."
+  ],
+  [
+   "Melanchromic Organ",
+   "This organ contributes to the Unnatural Toughness Trait."
+  ],
+  [
+   "Oolitic Kidney",
+   "This organ contributes to the Resistance (Poisons) Trait."
+  ],
+  [
+   "Neuroglottis",
+   "This implant contributes to the Resistance (Poisons) Trait."
+  ],
+  [
+   "Mucranoid",
+   "The organ contributes to the Resistance (Heat, Cold) Traits."
+  ],
+  [
+   "Betcher’s Gland",
+   "The Chaos Space Marine may spit acid at his foes. This acts as a ranged weapon with the following profile: (Range: 3m; Damage: 1d5; Pen: 4; Toxic). If the character rolls three or more Degrees of Success on his Ballistic Skill Test, he may also blind the opponent for 1d5 Rounds."
+  ],
+  [
+   "Progenoids",
+   "Implanted in a regular human, these glands may change his body into that of a Space Marine, or they may overwhelm his physique and destroy him. The loyalist Adeptus Astartes place great stock in recovering the Progenoid glands from their fallen brethren to create new Space Marines. However, many Chaos Space Marines are less concerned with this. This gland has no in-game effect, though certain individuals may be interested in obtaining them for nefarious purposes (such as creating more Space Marines!)."
+  ],
+  [
+   "Black Carapace",
+   "This implant gives the Chaos Space Marine exceptional control over his power armour. Although a Space Marine in power armour has the Size (Hulking) Trait, his enemies gain no bonus to hit him thanks to the Black Carapace."
+  ]
+ ]
+}
