@@ -8,8 +8,12 @@ lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [psychic-discipline, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p179"
+  - "dh1/dh1-disciples-of-the-dark-gods p31"
+  - "dh1/dh1-creatures-anathema p72"
   - "rt/rt-corerulebook p163"
+  - "rt/rt-intothestorm p194"
   - "dw/dw-corerulebook p191"
+  - "dw/dw-ritesofbattle p117"
   - "bc/bc-core-rulebook p224"
   - "ow/ow-core-rulebook p238"
   - "dh2/dh2-core-rulebook p213"
@@ -17,15 +21,20 @@ sources:
 
 # Telepathy
 
-29 powers in 6 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
+39 powers in 6 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
 
 ## Powers
 
 | Power | DH1 | RT | DW | BC | OW | DH2 |
 |---|---|---|---|---|---|---|
+| [Alien Minds](../psychic-powers/alien-minds.md) |  |  | 1500 |  |  |  |
 | [Astral Telepathy](../psychic-powers/astral-telepathy.md) |  | free |  |  |  |  |
 | [Astrotelepathy](../psychic-powers/astrotelepathy.md) |  |  | 500 |  |  |  |
+| [Beacon](../psychic-powers/beacon.md) |  | 200 |  |  |  |  |
 | [Beastmaster](../psychic-powers/beastmaster.md) | T 13 | 200 |  |  |  |  |
+| [Bestial Ally](../psychic-powers/bestial-ally.md) | T 18 |  |  |  |  |  |
+| [Bond of Brotherhood](../psychic-powers/bond-of-brotherhood.md) |  |  | 1500 |  |  |  |
+| [Chaos Mind](../psychic-powers/chaos-mind.md) |  | 300 |  |  |  |  |
 | [Compel](../psychic-powers/compel.md) | T 17 | 200 | 1000 | 200 |  |  |
 | [Delude](../psychic-powers/delude.md) |  | 100 |  | 100 |  |  |
 | [Dominate](../psychic-powers/dominate.md) | T 24 | 300 | 1000 |  | 200 | 200 |
@@ -34,11 +43,13 @@ sources:
 | [Inspire](../psychic-powers/inspire.md) | T 9 | 100 | 500 | 100 |  |  |
 | [Invisibility](../psychic-powers/invisibility.md) |  |  |  |  | 400 | 400 |
 | [Long-Range Telepathy](../psychic-powers/long-range-telepathy.md) |  |  | 750 |  |  |  |
+| [Mental Alacrity](../psychic-powers/mental-alacrity.md) |  | 200 |  |  |  |  |
 | [Mental Bond](../psychic-powers/mental-bond.md) |  | 300 |  |  |  |  |
 | [Mental Fortitude](../psychic-powers/mental-fortitude-power.md) |  |  |  |  | 300 | 300 |
 | [Mind Link](../psychic-powers/mind-link.md) |  | 200 |  | 200 |  |  |
 | [Mind Probe](../psychic-powers/mind-probe.md) |  | 200 | 750 | 200 |  |  |
 | [Mind Scan](../psychic-powers/mind-scan.md) | T 23 | 300 | 500 |  |  |  |
+| [Mind Ward](../psychic-powers/mind-ward.md) |  | 100 |  |  |  |  |
 | [Mind's Eye](../psychic-powers/minds-eye.md) |  | 200 |  |  |  |  |
 | [Projection](../psychic-powers/projection.md) | T 21 |  |  |  |  |  |
 | [Psychic Scream](../psychic-powers/psychic-scream.md) |  | 300 |  | 300 |  |  |
@@ -46,18 +57,25 @@ sources:
 | [Puppet Master](../psychic-powers/puppet-master.md) |  | 300 |  |  | 400 | 400 |
 | [Reprogram](../psychic-powers/reprogram.md) |  | 500 |  |  |  |  |
 | [See Me Not](../psychic-powers/see-me-not.md) | T 14 |  |  |  |  |  |
+| [Seed Mind](../psychic-powers/seed-mind.md) | T 26 |  |  |  |  |  |
 | [Sensory Deprivation](../psychic-powers/sensory-deprivation.md) |  | 200 |  |  |  |  |
 | [Short Range Telepathy](../psychic-powers/short-range-telepathy.md) |  | 100 | 500 |  |  |  |
+| [Soul Killer](../psychic-powers/soul-killer.md) | T 25 |  |  |  |  |  |
 | [Telepathic Link](../psychic-powers/telepathic-link.md) |  |  |  |  |  | 100 |
 | [Telepathy](../psychic-powers/telepathy-power.md) | T 11 |  |  |  |  |  |
 | [Terrify](../psychic-powers/terrify.md) | T 13 | 200 |  |  | 400 | 400 |
 | [Thought Sending](../psychic-powers/thought-sending.md) |  | basic |  | 100 |  |  |
+| [Zone of Compulsion](../psychic-powers/zone-of-compulsion.md) | T 19 |  |  |  |  |  |
 
 ## Who can take them
 
 - **DH1:** Psykers who know the Telepathy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
+- **DH1:** Psykers who know the Telepathy Discipline, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
+- **DH1:** Printed as a new Telepathy power; the Verminspeaker rank buys it as an advance (DH1 Creatures Anathema, p. 71).
 - **RT:** Psykers with the Telepathy Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
+- **RT:** Astropaths; other psykers with the GM's permission (RT intothestorm, p. 194).
 - **DW:** Librarians of any Chapter (DW Core Rulebook, p. 190).
+- **DW:** Librarians with the Epistolary advanced speciality only (DW ritesofbattle, p. 117).
 - **BC:** Any psyker, whatever his species or allegiance (BC Core Rulebook, p. 213).
 - **OW:** Sanctioned Psykers only (OW Core Rulebook, p. 224).
 - **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telepathy tree (DH2 Core Rulebook, p. 200).
@@ -120,6 +138,18 @@ Astropathic relays are techno-arcane installations found both aboard major star 
 
 _Source: RT Core Rulebook, p. 164_
 
+### RT intothestorm
+
+The telepathy discipline is iconic for Astropaths, but a skilled telepath can accomplish far more than sending psychic messages.
+
+_Source: RT intothestorm, p. 194_
+
+#### New Psychic Powers
+
+The powers presented below are primarily intended for the Astropath career. However, any character that is capable of making use of psychic powers can (with the Game Master’s permission) make use of these powers as well. Because these powers are designed primarily for use by an Astropath, they fall into one of the three psychic disciplines presented in the Rogue Trader Core Rulebook: Telepathy, Divination, and Telekinesis.
+
+_Source: RT intothestorm, p. 194_
+
 ### DW Core Rulebook
 
 Telepathy is the ability to communicate over long distances directly into the minds of others. It is a vital part of a Librarian’s role within his Chapter as it allows him to maintain lines of command and relay orders instantly across a battle-zone. Telepathy also allows a psyker to read thoughts and intentions and steal secrets from the minds of others. At higher levels this can lead to its use as a weapon, breaking a person’s psyche or even changing the way he thinks entirely.
@@ -145,6 +175,12 @@ A Rank 1 Librarian begins play with any three Psychic Powers chosen from the fol
 These powers are gained as part of character creation and do not the cost the Librarian any Experience Points to acquire.
 
 _Source: DW Core Rulebook, p. 191_
+
+### DW ritesofbattle
+
+The following two new psychic powers are only available to Battle-Brothers who have taken the Epistolary advanced specialisation. They are Telepathy powers, though they do not require any prerequisites and can be purchased by an Epistolary character for the experience points indicated.
+
+_Source: DW ritesofbattle, p. 117_
 
 ### BC Core Rulebook
 

@@ -1,0 +1,57 @@
+---
+title: "Molten Man"
+slug: molten-man
+type: psychic-power
+created: 2026-12-23
+updated: 2026-12-23
+lines: [dh1, bc]
+tags: [psychic-power, pyromancy, line-dh1, line-bc]
+sources:
+  - "dh1/dh1-disciples-of-the-dark-gods p30"
+  - "bc/bc-tome-of-fate p63"
+aliases: ["The Ninth Incantation of Rholian"]
+---
+
+# Molten Man
+
+Discipline: [Pyromancy](../psychic-disciplines/pyromancy.md)
+
+## Stats by game line
+
+| Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Disciples of The Dark Gods | 30 | official | — | — | Full Action | Threshold 27 | You | Yes | — |
+| BC Tome of Fate | 63 | official | 700 | Psy Rating 6, At least four other pyromancy powers | Half Action | Hard (–20) Willpower | Self | No | Concentration |
+
+## Who can take it
+
+- **DH1:** Psykers who know the Pyromancy Discipline, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
+- **BC:** Any psyker, devoted to Chaos or not (BC Tome of Fate, p. 45).
+
+## Rules text
+
+### Dark Heresy (1st ed.)
+
+You become a thing of pure heat and flame, a raging inferno with a humanoid form. The following effects apply to the psyker for the duration of the power:
+
+- All weapons and equipment you are carrying are permanently destroyed, as they’re consumed by your flames.
+- You are completely immune to all hits from fire and Flame weapons, and suffer only half Damage (before reduction for armour and Toughness Bonus) from Plasma, Las, and Melta weapons.
+- Gain The Stuff of Nightmares trait and add +3 Toughness Bonus while this power lasts.
+- Anything within 5 metres of you suffers 1d5 E Damage each Round, and any flammable objects within this radius will quickly ignite.
+- Your unarmed attacks inflict 1d10+SB E Damage with a Pen of 5 and count as having the Power Field quality. Any weapon that strikes you has a 75% chance of being destroyed, as by a weapon with the Power Field Quality. Special: After this power lapses, the psyker suffers 1d5 levels of Fatigue.
+
+_Source: DH1 Disciples of The Dark Gods, p. 30_
+
+### Black Crusade
+
+To have transcended the physical form and become an avatar of pure energy is no simple feat, and thus only the wisest and most learned have mastered such a trick. In this form, the psyker does not merely destroy, but consumes all matter in fire. Committing one’s self to the form of the Molten Man results in the following consequences:
+
+- All equipment and weaponry carried by the psyker immediately bursts into flames and disintegrates at his feet. Even metal fails to resist the heat being so close in proximity to the psyker in this state. This causes no damage to the psyker himself.
+- Before accounting for Toughness and Armour, the psyker reduces all Damage from heat and fire and half of the Damage caused by plasma, las, and melta weapons.
+- **The psyker gains the following qualities:** Stuff of Nightmares and Unnatural Toughness (3).
+- The heat he radiates is so intense that all creatures and objects within five metres of the psyker suffer 1d5 Energy Damage at the beginning of each of the psyker’s turns.
+- The psyker also gains the Deadly Natural Weapons Trait and can deal 1d10 + Psy Rating + Strength Bonus Energy Damage with his touch. Molten Man lasts for a number of rounds equal to the psyker’s Psy Rating, at which time he reverts to his normal form and suffers 1d5 levels of Fatigue due to the shock of the escaping heat and the resultant cold.
+
+Also known as: The Ninth Incantation of Rholian.
+
+_Source: BC Tome of Fate, p. 63_

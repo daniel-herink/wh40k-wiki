@@ -4,17 +4,18 @@ slug: mind-scan
 type: psychic-power
 created: 2026-12-23
 updated: 2026-12-23
-lines: [dh1, rt, dw]
-tags: [psychic-power, telepathy, line-dh1, line-rt, line-dw]
+lines: [dh1, rt, dw, dh2]
+tags: [psychic-power, telepathy, astropath-powers, line-dh1, line-rt, line-dw, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p180"
   - "rt/rt-corerulebook p165"
   - "dw/dw-corerulebook p192"
+  - "dh2/dh2-enemies-beyond p38"
 ---
 
 # Mind Scan
 
-Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
+Discipline: [Telepathy](../psychic-disciplines/telepathy.md), [Astropath Powers](../psychic-disciplines/astropath-powers.md)
 
 ## Stats by game line
 
@@ -23,12 +24,14 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 | DH1 Core Rulebook | 180 | official | — | — | Extended Action | Threshold 23 | Touch | No | — |
 | RT Core Rulebook | 165 | official | 300 | [Mind’s Eye](minds-eye.md), [Mind Probe](mind-probe.md) | Full Action | Willpower | 250m x Psy Rating | Yes | — |
 | DW Core Rulebook | 192 | official | 500 | [Long-range Telepathy](long-range-telepathy.md) | Half | Not opposed | 200 metres x PR | No | — |
+| DH2 Enemies Beyond | 38 | official | 300 | Fellowship 40, [Telepathic Bond](telepathic-bond.md), Willpower 50 | Full Action | Hard (–20) Willpower | 1 metre x psy rating | Full Action | Concentration |
 
 ## Who can take it
 
 - **DH1:** Psykers who know the Telepathy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
 - **RT:** Psykers with the Telepathy Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
 - **DW:** Librarians of any Chapter (DW Core Rulebook, p. 190).
+- **DH2:** Astropaths only; these powers are in no discipline tree (DH2 Enemies Beyond, p. 38).
 
 ## Rules text
 
@@ -79,3 +82,17 @@ The psyker extends his mind to contact and identify other sentient minds within 
 | 8+ | As all the above, plus the psyker may attempt to carry out a Mind Probe on one of the minds he has contacted. |
 
 _Source: DW Core Rulebook, p. 192_
+
+### Dark Heresy (2nd ed.)
+
+Exhibiting his full psychic potential, the Astropath strips back the layers of his target’s psyche, exposing truths even unknown to the victim. With each passing moment, more truths are revealed, until the Astropath gains unfettered access to his target’s mind.
+
+The psyker chooses a target within range and line of sight who resists the power with a Willpower test. The target may attempt to resist each round the power is sustained. If the target wins, the psyker is repelled from his mind and gains no further information. The information the psyker learns corresponds to the number of rounds he successfully sustains the power:
+
+- **First Round:** The psyker learns basic information, including the target’s name, mood, and general state of health.
+- **Second Round:** The psyker accesses the target’s surface thoughts and learns his number of Insanity points and number of Corruption points.
+- **Third Round:** The psyker successfully gains access to the target’s short-term memory and learns of any mental disorders.
+- **Fourth Round:** The target’s subconscious is revealed.
+- **Fifth Round:** The target’s mind is laid bare for the psyker to plunder at will, from the target’s happiest memories to his darkest secrets.
+
+_Source: DH2 Enemies Beyond, p. 38_

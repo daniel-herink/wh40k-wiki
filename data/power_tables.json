@@ -635,6 +635,247 @@
      ]
     ]
    }
+  ],
+  "rt-intothestorm|Mind Ward": [
+   {
+    "caption": "Table 6–1: Mind Ward",
+    "header": [
+     "Degrees of Success",
+     "Protection Level"
+    ],
+    "rows": [
+     [
+      "0",
+      "Any psychic attack that attacks the mind of the psyker must pass an Opposed Willpower Test in order to succeed. If an opposed Willpower Test is already required, the psyker gains a +20 bonus to his Test."
+     ],
+     [
+      "1",
+      "Psychic attacks that attack the mind of the psyker with a Psy Rating of 2 or less are negated."
+     ],
+     [
+      "2",
+      "Psychic attacks that attack the mind of the psyker with a Psy Rating of 3 or less are negated."
+     ],
+     [
+      "3",
+      "Psychic attacks that attack the mind of the psyker with a Psy Rating of 4 or less are negated."
+     ],
+     [
+      "4+",
+      "Psychic attacks that attack the mind of the psyker with a Psy Rating of 5 or less are negated. In addition to this, the psyker is also immune to the effects of Fear as long as the power is maintained."
+     ]
+    ]
+   }
+  ],
+  "rt-intothestorm|Detect Taint": [
+   {
+    "caption": "Table 6–2: Detect Taint",
+    "header": [
+     "Degrees of Success",
+     "Results"
+    ],
+    "rows": [
+     [
+      "1",
+      "The psyker is able to detect whether or not an object has been in contact with the warp, psychic powers, or other warp-related abilities as long as contact has been within a number of hours equal to the psyker’s Psy Rating."
+     ],
+     [
+      "2",
+      "The psyker can determine the exact nature and type of contact an item has had with the warp –whether it was used as part of a ritual, held by another psyker, etc. This taint can be detected up to a number of hours equal to the psyker’s Psy Rating."
+     ],
+     [
+      "3",
+      "The psyker can detect the touch of the warp on people. It does not provide any other detail other than they have been touched somehow by the warp."
+     ],
+     [
+      "4",
+      "The psyker can determine the nature of a person’s relationship with the warp. It can detect if they are a psyker, sorcerer, or possessed."
+     ],
+     [
+      "5+",
+      "The psyker can now discern the nature of any person, place, or object’s connection with the warp. It can detect the presence of warp gates, Dark Pacts, possession, etc."
+     ]
+    ]
+   }
+  ],
+  "rt-the-navis-primer|Quest for Warmth": [
+   {
+    "caption": "Table 4–2: Quest Results",
+    "header": [
+     "Degrees of Success",
+     "Results"
+    ],
+    "rows": [
+     [
+      "Success",
+      "The psyker senses the direction and approximate distance to the living minds."
+     ],
+     [
+      "2",
+      "The psyker detects the rough number of living minds within a reasonable margin of error, but no specifics about their species."
+     ],
+     [
+      "3+",
+      "The psyker is able to identify the species of the minds he senses, even if he is unfamiliar with that species."
+     ]
+    ]
+   }
+  ],
+  "rt-the-navis-primer|Powa' Burst": [
+   {
+    "caption": "Table 4–5: Powa’ Burst Effects",
+    "header": [
+     "1d100 Roll",
+     "Effect"
+    ],
+    "rows": [
+     [
+      "1–5",
+      "Anticlimactic Fizzle! The Waaagh! manifests as a nothing more than a shower of shiny but harmless sparks flying from the psyker’s head."
+     ],
+     [
+      "6–20",
+      "Frazzle"
+     ],
+     [
+      "21–30",
+      "Up an’ at ‘Em!"
+     ],
+     [
+      "31–40",
+      "Warpath"
+     ],
+     [
+      "41–50",
+      "Zzap"
+     ],
+     [
+      "51–60",
+      "Dis Is Takin’ Too Long!"
+     ],
+     [
+      "61–70",
+      "Smash da Gitz"
+     ],
+     [
+      "71–75",
+      "‘Ere We Go"
+     ],
+     [
+      "76–80",
+      "We’z Gotta Be Lucky"
+     ],
+     [
+      "81–85",
+      "Deff Wave"
+     ],
+     [
+      "86–90",
+      "Krump ‘Em All"
+     ],
+     [
+      "91–95",
+      "‘Ead to ‘Ead"
+     ],
+     [
+      "96–99",
+      "I’z Gonna Squig Ya!"
+     ],
+     [
+      "100",
+      "Waaagh! Overload! Choose any other result from this table and roll once on Table 3–3: ‘Eadbang (see page 59) after it resolves!"
+     ]
+    ]
+   }
+  ],
+  "rt-the-navis-primer|Fires of Revelation": [
+   {
+    "caption": "Table 5–11: Fires of Revelation Transformations",
+    "header": [
+     "Psy Rating",
+     "Extent of Mental Change"
+    ],
+    "rows": [
+     [
+      "1–2",
+      "Minor preference, e.g. eating habit, common stylistic choice."
+     ],
+     [
+      "3–4",
+      "Strong preference, e.g. attitudes towards others, philosophical outlook."
+     ],
+     [
+      "5–6",
+      "Priority, e.g. goals, plans, visceral reactions."
+     ],
+     [
+      "7–8",
+      "Deep seated value, e.g. allegiance, ingrained cultural nature."
+     ],
+     [
+      "9+",
+      "Core Belief, e.g. faith, dreams, desires."
+     ]
+    ]
+   }
+  ],
+  "bc-tome-of-fate|Mask of Deceit": [
+   {
+    "caption": "Table 2–5: Mask of Deceit Difficulty",
+    "header": [
+     "Difficulty",
+     "Familiarity with Target"
+    ],
+    "rows": [
+     [
+      "Difficult (–10)",
+      "Intimately Familiar: The Heretic and the subject see and interact with each other every day."
+     ],
+     [
+      "Very Hard (–30)",
+      "Familiar: The Heretic and the subject interact occasionally."
+     ],
+     [
+      "Punishing (–50)",
+      "Acquainted: The Heretic and subject have only met recently."
+     ]
+    ]
+   }
+  ],
+  "dh1-the-radical-s-handbook|Create Door": [
+   {
+    "caption": "Create Door difficulty",
+    "header": [
+     "Distance",
+     "Difficulty"
+    ],
+    "rows": [
+     [
+      "10m–100m",
+      "Routine"
+     ],
+     [
+      "101m–1000m",
+      "Ordinary"
+     ],
+     [
+      "Anywhere upon a Planet",
+      "Challenging"
+     ],
+     [
+      "Anywhere within a System",
+      "Difficult"
+     ],
+     [
+      "Anywhere within a Subsector",
+      "Hard"
+     ],
+     [
+      "Anywhere within a Sector",
+      "Very Hard"
+     ]
+    ]
+   }
   ]
  },
  "facts": {
@@ -765,6 +1006,248 @@
   "rt-corerulebook|Storm of Force": {
    "action": "Full Action",
    "sustained": "Yes"
+  },
+  "dw-firstfounding|Deus Ex Ferrum": {
+   "value": "1000",
+   "prerequisites": "WP 40+"
+  },
+  "dw-firstfounding|Betrayal of Flesh": {
+   "value": "500"
+  },
+  "dw-firstfounding|Punish the Weak": {
+   "value": "1000",
+   "prerequisites": "WP 50+"
+  },
+  "dw-firstfounding|Corax's Ingenuity": {
+   "value": "1000",
+   "prerequisites": "WP 40+"
+  },
+  "dw-firstfounding|Curse of the Raven": {
+   "value": "500"
+  },
+  "dw-firstfounding|The Unkindness of Deliverance": {
+   "value": "1000",
+   "prerequisites": "WP 50+"
+  },
+  "dw-firstfounding|Fury of the Salamander": {
+   "value": "1000",
+   "prerequisites": "WP 40+"
+  },
+  "dw-firstfounding|Heat of the Furnace": {
+   "value": "500"
+  },
+  "dw-firstfounding|Nocturne's Fire": {
+   "value": "2500",
+   "prerequisites": "Rank 5, WP 50+"
+  },
+  "dw-firstfounding|Vulkan's Anvil": {
+   "value": "1500",
+   "prerequisites": "Rank 3, WP 45+"
+  },
+  "dw-firstfounding|Heart of the Khan": {
+   "value": "1500",
+   "prerequisites": "Rank 3, WP 50+"
+  },
+  "dw-firstfounding|Spirits of the Steppes": {
+   "value": "2000",
+   "prerequisites": "Rank 5, WP 50+"
+  },
+  "dw-firstfounding|Stormlance": {
+   "value": "1000",
+   "prerequisites": "WP 40+"
+  },
+  "dw-firstfounding|The Howling Wind": {
+   "value": "500"
+  },
+  "dw-honourthechapter|Bone Breaker": {
+   "value": "1000",
+   "prerequisites": "Str 45+"
+  },
+  "dw-honourthechapter|Tormented Flesh": {
+   "value": "1000",
+   "prerequisites": "WP 40+"
+  },
+  "dw-honourthechapter|Word of the Codex Astartes": {
+   "value": "1500",
+   "prerequisites": "Fel 40+"
+  },
+  "dw-honourthechapter|Darkness Gate": {
+   "value": "1500",
+   "prerequisites": "Per 40+"
+  },
+  "dw-honourthechapter|Shadows in the Stars": {
+   "value": "1000"
+  },
+  "dw-honourthechapter|Void Hammer": {
+   "value": "2000",
+   "prerequisites": "WP 40+"
+  },
+  "dw-honourthechapter|Depths of Rage": {
+   "value": "500"
+  },
+  "dw-honourthechapter|Flensing": {
+   "value": "1000"
+  },
+  "dw-honourthechapter|Razor Blades": {
+   "value": "1500",
+   "prerequisites": "WP 35+"
+  },
+  "dw-honourthechapter|Bloody Fist": {
+   "value": "1500",
+   "prerequisites": "WP 45+"
+  },
+  "dw-honourthechapter|Enduring Duty": {
+   "value": "1000"
+  },
+  "dw-honourthechapter|Hammer of Man": {
+   "value": "1500",
+   "prerequisites": "WP 35+"
+  },
+  "dw-honourthechapter|Blood Oath": {
+   "value": "500"
+  },
+  "dw-honourthechapter|Griffon's Howl": {
+   "value": "1500"
+  },
+  "dw-honourthechapter|Periclitor's Bane": {
+   "value": "1500",
+   "prerequisites": "WP 40+"
+  },
+  "dw-honourthechapter|Ancestral Strength": {
+   "value": "1500",
+   "prerequisites": "WP 40+"
+  },
+  "dw-honourthechapter|Sky-Sight": {
+   "value": "1000"
+  },
+  "dw-honourthechapter|Vulnerability": {
+   "value": "1500",
+   "prerequisites": "WP 40+"
+  },
+  "dw-honourthechapter|Librarian's Farsight": {
+   "value": "1000"
+  },
+  "dw-honourthechapter|Raptor's Wings": {
+   "value": "2000",
+   "prerequisites": "WP 40+"
+  },
+  "dw-honourthechapter|Screaming Eagles": {
+   "value": "1500",
+   "prerequisites": "WP 35+"
+  },
+  "dw-honourthechapter|From the Depths": {
+   "value": "750",
+   "prerequisites": "Concealment +10, Silent Move +10"
+  },
+  "dw-honourthechapter|Rending Maw": {
+   "value": "1000",
+   "prerequisites": "WP 50"
+  },
+  "dw-honourthechapter|The Quickening": {
+   "value": "1000"
+  },
+  "dw-honourthechapter|Emperor's Wrath": {
+   "value": "1000"
+  },
+  "dw-honourthechapter|Null Zone": {
+   "value": "1000"
+  },
+  "rt-edgeoftheabyss|Agonising Grasp": {
+   "action": "Half Action",
+   "sustained": "No"
+  },
+  "rt-edgeoftheabyss|Dark Curse": {
+   "action": "Half Action",
+   "sustained": "No"
+  },
+  "rt-edgeoftheabyss|Flesh Warp": {
+   "action": "Half Action",
+   "sustained": "Yes"
+  },
+  "rt-edgeoftheabyss|Serpent's Scales": {
+   "action": "Full Action",
+   "sustained": "Yes"
+  },
+  "rt-edgeoftheabyss|Summon Daemon": {
+   "action": "Three Full Actions",
+   "sustained": "Yes"
+  },
+  "rt-edgeoftheabyss|Tide of Lies": {
+   "action": "Full Action",
+   "sustained": "No"
+  },
+  "rt-edgeoftheabyss|Warpfire": {
+   "action": "Half Action",
+   "sustained": "No"
+  },
+  "rt-edgeoftheabyss|Warp Secrets": {
+   "action": "Full Action",
+   "sustained": "No"
+  },
+  "dh1-daemon-hunter|Might of Titan": {
+   "prerequisites": "Nemesis Hammerhand",
+   "note": "Cost in a Deathwatch game: 1000 xp (p. 129)."
+  },
+  "dh1-daemon-hunter|Mind Blades": {
+   "prerequisites": "Quicksilver, Might of Titan",
+   "note": "Cost in a Deathwatch game: 1000 xp (p. 129)."
+  },
+  "dh1-daemon-hunter|Quicksilver": {
+   "prerequisites": "Nemesis Hammerhand",
+   "note": "Cost in a Deathwatch game: 1500 xp (p. 129)."
+  },
+  "dh1-daemon-hunter|Nemesis Hammerhand": {
+   "note": "Cost in a Deathwatch game: 500 xp (p. 129). The table on p. 129 gives the Focus Time as a Free Action, the entry as a Half Action."
+  },
+  "dh1-daemon-hunter|Sanctuary": {
+   "note": "Cost in a Deathwatch game: 500 xp (p. 129)."
+  },
+  "dh1-daemon-hunter|The Shrouding": {
+   "note": "Cost in a Deathwatch game: 500 xp (p. 129)."
+  },
+  "dh1-daemon-hunter|The Summoning": {
+   "prerequisites": "Warp Quake",
+   "note": "Cost in a Deathwatch game: 1000 xp (p. 129)."
+  },
+  "dh1-daemon-hunter|Warp Quake": {
+   "note": "Cost in a Deathwatch game: 1500 xp (p. 129)."
+  },
+  "dh1-daemon-hunter|Warp Rift": {
+   "prerequisites": "The Summoning",
+   "note": "Cost in a Deathwatch game: 1500 xp (p. 129)."
+  },
+  "dw-ritesofbattle|Noble Praetorian": {
+   "value": "500"
+  },
+  "dw-ritesofbattle|Ultimate Sacrifice": {
+   "value": "1500",
+   "prerequisites": "Rank 3, WP 40+"
+  },
+  "dw-ritesofbattle|Stonebane": {
+   "value": "1000"
+  },
+  "dw-ritesofbattle|The Golden Son": {
+   "value": "2000",
+   "prerequisites": "Rank 5, WP 50+"
+  },
+  "dw-ritesofbattle|Into the Crucible": {
+   "value": "1500",
+   "prerequisites": "Rank 3, WP 40+"
+  },
+  "dw-ritesofbattle|Wave of Penance": {
+   "value": "1500",
+   "prerequisites": "Rank 3, WP 40+"
+  },
+  "dw-honourthechapter|Battle Sight": {
+   "value": "1500",
+   "prerequisites": "Int 40"
+  },
+  "dw-honourthechapter|Truth Seeker": {
+   "value": "1000"
+  },
+  "dw-honourthechapter|Warp Whispers": {
+   "value": "1000",
+   "prerequisites": "WP 40"
   }
  }
 }

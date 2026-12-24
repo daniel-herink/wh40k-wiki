@@ -4,25 +4,28 @@ slug: astral-telepathy
 type: psychic-power
 created: 2026-12-23
 updated: 2026-12-23
-lines: [rt]
-tags: [psychic-power, telepathy, line-rt]
+lines: [rt, dh2]
+tags: [psychic-power, telepathy, astropath-powers, line-rt, line-dh2]
 sources:
   - "rt/rt-corerulebook p163"
+  - "dh2/dh2-enemies-beyond p38"
 ---
 
 # Astral Telepathy
 
-Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
+Discipline: [Telepathy](../psychic-disciplines/telepathy.md), [Astropath Powers](../psychic-disciplines/astropath-powers.md)
 
 ## Stats by game line
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | RT Core Rulebook | 163 | official | Free | Soul-bound to the Emperor | Varies | Willpower | — | No | — |
+| DH2 Enemies Beyond | 38 | official | 200 | [Telepathic Link](telepathic-link.md), Willpower 40 | Full Action | Hard (–20) Opposed Willpower | 1,000 kilometres x psy rating | No | Concentration |
 
 ## Who can take it
 
 - **RT:** Astropaths only (soul-bound to the Emperor); free (RT Core Rulebook, p. 163).
+- **DH2:** Astropaths only; these powers are in no discipline tree (DH2 Enemies Beyond, p. 38).
 
 ## Rules text
 
@@ -49,6 +52,16 @@ An astropath’s “signal strength”—broadly how far in average conditions i
 †† This is the basic difficulty for a test needed to transmit or receive a message at this distance; prevailing difficulties such as Warp Storms can adversely effect this.
 
 _Source: RT Core Rulebook, p. 163_
+
+### Dark Heresy (2nd ed.)
+
+Although the true practice of astrotelepathy involves long and complex rituals unique to each Astropath, these psykers often evince the ability to communicate telepathically at a distance unseen amongst other telepaths. A practiced Astropath can communicate with even non-psykers at orbital ranges.
+
+The psyker chooses a person he is aware of within range who resists the power with a Willpower test. This can be someone the psyker has met personally, or someone he is aware of by description. If the power succeeds, the psyker can transmit a brief verbal message of no more than 5 seconds x psy rating.
+
+If the target is aware of the psyker’s action, he may choose to fail the Willpower test, counting as having rolled a 100.
+
+_Source: DH2 Enemies Beyond, p. 38_
 
 ## See also
 

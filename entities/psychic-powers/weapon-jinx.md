@@ -4,10 +4,11 @@ slug: weapon-jinx
 type: psychic-power
 created: 2026-12-23
 updated: 2026-12-23
-lines: [dh1]
-tags: [psychic-power, minor-psychic-powers, line-dh1]
+lines: [dh1, dh2]
+tags: [psychic-power, minor-psychic-powers, line-dh1, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p169"
+  - "dh2/dh2-enemies-within p62"
 ---
 
 # Weapon Jinx
@@ -19,10 +20,12 @@ Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.m
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 169 | official | — | — | Full Action | Threshold 8 | 50m | No | — |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 62 | official | 200 | Intelligence 35 | Half Action | Difficult (–10) Willpower | 5 metres x psy rating | No | Concentration |
 
 ## Who can take it
 
 - **DH1:** Any Psyker. Each [Minor Psychic Power](../talents/minor-psychic-power.md) advance gives one minor power (DH1 Core Rulebook, p. 165).
+- **DH2:** Any character with a psy rating of 1 or higher; these powers are in no discipline tree (DH2 Dark Heresy Second Edtiion - Enemies Within, p. 60).
 
 ## Rules text
 
@@ -33,3 +36,11 @@ You reach into nearby machines with your mind to scramble their circuitry. All m
 **Overbleed:** For every 5 points by which you exceed the Threshold, you extend the Range of this power by 10 metres, or you can affect an additional weapon.
 
 _Source: DH1 Core Rulebook, p. 169_
+
+### Dark Heresy (2nd ed.)
+
+The psyker reaches out with his power, fouling the mechanisms of nearby weapons.
+
+The psyker chooses a number of ranged weapons within range up to the psyker’s psy rating, with each Best craftsmanship weapon counting as two weapons for the purposes of this power. Affected weapons count as Poor craftsmanship until repaired. If the psyker’s degrees of success on the Focus Power test exceed the psy rating of the power, then the affected weapons also jam immediately. Should the psyker fail the test with 2 or more degrees of failure, his own ranged weapons jam immediately.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 62_

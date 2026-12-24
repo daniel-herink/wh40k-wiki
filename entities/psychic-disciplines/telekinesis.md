@@ -8,7 +8,9 @@ lines: [dh1, rt, bc, ow, dh2]
 tags: [psychic-discipline, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p177"
+  - "dh1/dh1-disciples-of-the-dark-gods p30"
   - "rt/rt-corerulebook p172"
+  - "rt/rt-intothestorm p196"
   - "bc/bc-core-rulebook p226"
   - "ow/ow-core-rulebook p235"
   - "dh2/dh2-core-rulebook p210"
@@ -16,7 +18,7 @@ sources:
 
 # Telekinesis
 
-25 powers in 5 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
+30 powers in 5 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
 
 ## Powers
 
@@ -25,17 +27,22 @@ sources:
 | [Assail](../psychic-powers/assail.md) |  |  |  | 200 | 200 |
 | [Catch Projectiles](../psychic-powers/catch-projectiles.md) | T 16 |  |  |  |  |
 | [Crush](../psychic-powers/crush.md) |  |  |  | 300 | 300 |
+| [Death Grip](../psychic-powers/death-grip.md) |  | 200 |  |  |  |
 | [Fling](../psychic-powers/fling.md) | T 14 |  |  |  |  |
 | [Force Barrage](../psychic-powers/force-barrage.md) | T 21 |  |  |  |  |
 | [Force Bolt](../psychic-powers/force-bolt.md) | T 13 | 100 | 200 |  |  |
 | [Force Shards](../psychic-powers/force-shards.md) |  | 400 |  |  |  |
 | [Force Storm](../psychic-powers/force-storm.md) |  |  | 350 |  |  |
 | [Gate of Infinity](../psychic-powers/gate-of-infinity.md) |  |  |  | 400 | 400 |
+| [Levitation](../psychic-powers/levitation.md) |  | 400 |  |  |  |
 | [Mind Over Matter](../psychic-powers/mind-over-matter.md) |  | basic | 100 |  |  |
 | [Objuration Mechanicum](../psychic-powers/objuration-mechanicum.md) |  |  |  | 300 | 300 |
 | [Precision Telekinesis](../psychic-powers/precision-telekinesis.md) | T 23 | 100 | 100 |  |  |
 | [Psychic Blade](../psychic-powers/psychic-blade.md) | T 19 |  |  |  |  |
 | [Psychic Crush](../psychic-powers/psychic-crush.md) | T 17 |  |  |  |  |
+| [Psycho-Kinetic Mist](../psychic-powers/psycho-kinetic-mist.md) |  | 200 |  |  |  |
+| [Psycho-Kinetic Shield](../psychic-powers/psycho-kinetic-shield.md) |  | 300 |  |  |  |
+| [Psychokinetic Storm](../psychic-powers/psychokinetic-storm.md) | T 12 |  |  |  |  |
 | [Push](../psychic-powers/push.md) | T 13 |  |  |  |  |
 | [Shockwave](../psychic-powers/shockwave.md) |  |  |  | 300 | 300 |
 | [Storm of Force](../psychic-powers/storm-of-force.md) |  | 500 |  |  |  |
@@ -51,7 +58,9 @@ sources:
 ## Who can take them
 
 - **DH1:** Psykers who know the Telekinesis Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
+- **DH1:** Psykers who know the Telekinesis Discipline, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
 - **RT:** Psykers with the Telekinesis Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
+- **RT:** Astropaths; other psykers with the GM's permission (RT intothestorm, p. 194).
 - **BC:** Any psyker, whatever his species or allegiance (BC Core Rulebook, p. 213).
 - **OW:** Sanctioned Psykers only (OW Core Rulebook, p. 224).
 - **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telekinesis tree (DH2 Core Rulebook, p. 200).
@@ -81,6 +90,12 @@ _Source: DH2 Core Rulebook, p. 211. The book only draws the tree; this list was 
 The art of the Telekinetic Discipline is to translate mental energy into physical force. Wielders of these powers are known as the telekine, and they readily break the laws of physics with their abilities. Telekine are notorious for their forceful personalities, which, while unpleasant to deal with, are fairly understandable. In many places, there is a common image of the telekine as a pallid, unfit and spoilt individual. In reality, Telekinetics often suffer intense migraines, nose bleeds and high blood pressure as a result of focusing their powers.
 
 _Source: DH1 Core Rulebook, p. 177_
+
+### RT intothestorm
+
+The power of telekinesis is commonly associated with the ability to lift and throw objects with one’s mind. However, when performed by a skilled psyker, it can do far more.
+
+_Source: RT intothestorm, p. 196_
 
 ### BC Core Rulebook
 

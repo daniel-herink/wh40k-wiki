@@ -52,7 +52,9 @@ _Source: DH2 Enemies Beyond, p. 59. The book only draws the tree; this list was 
 
 “O mighty corrupter of mortals and slaughterer of worlds! I beseech thee, appear!”
 
-–From the Maleficum Auspicus The discipline of Daemonology is perhaps the most dangerous of all psychic disciplines, and certainly amongst the most specialised. Most psykers who wield such powers are already servants of the Ordo Malleus, for the sole purpose of Sanctic Daemonology is to combat the Daemon—a task to which only select psykers are suited.
+–From the Maleficum Auspicus
+
+The discipline of Daemonology is perhaps the most dangerous of all psychic disciplines, and certainly amongst the most specialised. Most psykers who wield such powers are already servants of the Ordo Malleus, for the sole purpose of Sanctic Daemonology is to combat the Daemon—a task to which only select psykers are suited.
 
 The dark mirror to the Adeptus Astra Telepathica’s Sanctic Daemonology is Malefic Daemonology. This forbidden art is concerned with the summoning of Daemons and strengthening their unnatural forms. As such, it is the domain of heretics, as well as the most Radical of Inquisitors and their servants.
 

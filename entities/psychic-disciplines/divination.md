@@ -9,6 +9,7 @@ tags: [psychic-discipline, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh
 sources:
   - "dh1/dh1-core-rulebook p172"
   - "rt/rt-corerulebook p169"
+  - "rt/rt-intothestorm p195"
   - "dw/dw-corerulebook p193"
   - "bc/bc-core-rulebook p227"
   - "ow/ow-core-rulebook p232"
@@ -17,7 +18,7 @@ sources:
 
 # Divination
 
-31 powers in 6 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
+34 powers in 6 game lines. A number is the xp cost. DH1 has no cost per power, so its column gives the Threshold (T).
 
 ## Powers
 
@@ -25,7 +26,9 @@ sources:
 |---|---|---|---|---|---|---|
 | [Augury](../psychic-powers/augury.md) |  | 200 | 500 |  |  |  |
 | [Aura Reading](../psychic-powers/aura-reading.md) |  | basic |  |  |  |  |
+| [Auto-Séance](../psychic-powers/auto-seance.md) |  | 200 |  |  |  |  |
 | [Blessed by the Emperor](../psychic-powers/blessed-by-the-emperor.md) |  | 300 |  |  |  |  |
+| [Detect Taint](../psychic-powers/detect-taint.md) |  | 100 |  |  |  |  |
 | [Divination](../psychic-powers/divination-power.md) |  |  | 750 |  |  |  |
 | [Divine Shot](../psychic-powers/divine-shot.md) | T 15 |  |  |  |  |  |
 | [Divining the Future](../psychic-powers/divining-the-future.md) |  | 200 |  |  |  |  |
@@ -51,6 +54,7 @@ sources:
 | [Reading](../psychic-powers/reading.md) |  |  | 500 |  |  |  |
 | [Scrier's Gaze](../psychic-powers/scriers-gaze.md) |  |  |  |  | 200 | 200 |
 | [Soul Sight](../psychic-powers/soul-sight.md) | T 23 |  |  |  |  |  |
+| [The Action Again](../psychic-powers/the-action-again.md) |  | 300 |  |  |  |  |
 | [Walking the Path](../psychic-powers/walking-the-path.md) |  | 200 |  |  |  |  |
 | [Warp Perception](../psychic-powers/warp-perception.md) |  |  |  |  |  | 100 |
 | [Winding Fate](../psychic-powers/winding-fate.md) |  |  |  |  |  | 500 |
@@ -59,6 +63,7 @@ sources:
 
 - **DH1:** Psykers who know the Divination Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
 - **RT:** Psykers with the Divination Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
+- **RT:** Astropaths; other psykers with the GM's permission (RT intothestorm, p. 194).
 - **DW:** Librarians of any Chapter (DW Core Rulebook, p. 190).
 - **BC:** Any psyker, whatever his species or allegiance (BC Core Rulebook, p. 213).
 - **OW:** Sanctioned Psykers only (OW Core Rulebook, p. 224).
@@ -89,6 +94,12 @@ _Source: DH2 Core Rulebook, p. 206. The book only draws the tree; this list was 
 Diviners seek to discern the hidden past and know the course of future events. Their abilities allow them to look into the immaterium to find the answers they seek. Their art is horribly taxing, though. The warp lies heavy on diviners; many of them are morose and sullen individuals. Insanity is common amongst their ranks. Divination is the most widely known Psychic Discipline, mainly due to use of the Emperor’s Tarot.
 
 _Source: DH1 Core Rulebook, p. 172_
+
+### RT intothestorm
+
+Divination concerns itself with the prediction of future events, and seeing the truth in the present. However, the warp is extremely fickle, making accurate predictions highly difficult—and often dangerous.
+
+_Source: RT intothestorm, p. 195_
 
 ### DW Core Rulebook
 

@@ -18,10 +18,26 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_item_pages import LINE_NAMES, LINE_ORDER, LINE_SHORT, md_cell, slugify, source_label  # noqa: E402
-from build_talent_pages import key, title as nice, whole_sentences  # noqa: E402
+from build_talent_pages import key as plain_key, title as nice, whole_sentences  # noqa: E402
 from page_io import snapshot, write_page  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def disc_slug(name):
+    """Major Arcana and Soul Ward are talents too: the discipline's page name says what it is."""
+    return slugify(name) + ("-discipline" if name in ("Major Arcana", "Soul Ward") else "")
+
+
+def ascii_(name):
+    """Déjà Vu -> Deja Vu, Æther Worm -> Aether Worm."""
+    return unicodedata.normalize("NFKD", name.replace("Æ", "Ae").replace("æ", "ae").replace("’", "'").replace("‘", "'")).encode("ascii", "ignore").decode()
+
+
+def key(name):
+    return plain_key(ascii_(name))
+
+
 # discipline -> [(book, first page, heading it starts at, last page, heading it ends before)]
 DISCIPLINES = {
     "Telepathy": [("dh1-core-rulebook", 179, "telepathy", 181, None),
@@ -62,6 +78,54 @@ DISCIPLINES = {
     "Sanctic Daemonology": [("dh2-enemies-beyond", 55, "sancticdaemonology", 57, None)],
     "Malefic Daemonology": [("dh2-enemies-beyond", 58, "maleficdaemonology", 59, None)],
 }
+# the official supplements, added to the disciplines above or as disciplines of their own
+for _disc, _books in {
+    "Telepathy": [("dw-ritesofbattle", 117, "newpsychicpowers", 117, None), ("dh1-disciples-of-the-dark-gods", 31, "newtelepathypowers", 31, None), ("dh1-creatures-anathema", 72, "newmajorpsychicpowertelepathydiscipline", 72, None), ("rt-intothestorm", 194, "telepathydiscipline", 195, "divinationdiscipline")],
+    "Biomancy": [("dh1-disciples-of-the-dark-gods", 30, "newbiomancypowers", 30, "newpyromancypower"), ("bc-tome-of-fate", 57, "biomancypowers", 60, None)],
+    "Divination": [("rt-intothestorm", 195, "divinationdiscipline", 196, "telekinesisdiscipline")],
+    "Pyromancy": [("dh1-disciples-of-the-dark-gods", 30, "newpyromancypower", 30, "newtelekineticspower"), ("bc-tome-of-fate", 61, "pyromancypowers", 63, None)],
+    "Telekinesis": [("dh1-disciples-of-the-dark-gods", 30, "newtelekineticspower", 30, None), ("rt-intothestorm", 196, "telekinesisdiscipline", 197, None)],
+    "Minor Psychic Powers": [("dh1-disciples-of-the-dark-gods", 28, "newminorpowers", 29, "untouchablespecialtrait"), ("dh1-the-radical-s-handbook", 149, "minorpowers", 151, None), ("dh1-creatures-anathema", 72, "newminorpsychicpower", 72, "newmajorpsychicpowertelepathydiscipline"), ("dh2-enemies-within", 60, "minorpsychicpowers", 62, None)],
+    "Codex Powers": [("dw-honourthechapter", 103, "codexpsychicpowers", 103, None)],
+    "Unaligned Powers": [("bc-tome-of-fate", 45, "unalignedpowers", 48, "nurglepowers")],
+    "Nurgle Powers": [("bc-tome-of-fate", 48, "nurglepowers", 50, "slaaneshpowers")],
+    "Slaanesh Powers": [("bc-tome-of-fate", 50, "slaaneshpowers", 52, None)],
+    "Tzeentch Powers": [("bc-tome-of-fate", 53, "tzeentchpowers", 56, "exaltedpowers")],
+    "Exalted Powers": [("bc-tome-of-fate", 56, "exaltedpowers", 57, "biomancypowers")],
+    "Iron Hands Powers": [("dw-firstfounding", 14, "ironhandspsychicpowers", 14, "ironhandschaptertrappings")],
+    "Raven Guard Powers": [("dw-firstfounding", 19, "ravenguardpsychicpowers", 20, "ravenguardchaptertrappings")],
+    "Salamanders Powers": [("dw-firstfounding", 26, "salamanderspsychicpowers", 27, "salamanderschaptertrappings")],
+    "White Scars Powers": [("dw-firstfounding", 34, "whitescarspsychicpowers", 35, "whitescarschaptertrappings")],
+    "Imperial Fists Powers": [("dw-ritesofbattle", 51, "imperialfistspsychicpowers", 52, "imperialfistschaptertrappings")],
+    "Blood Ravens Powers": [("dw-honourthechapter", 34, "bloodravenpsychicpowers", 34, "bloodraventrappings")],
+    "Red Scorpions Powers": [("dw-honourthechapter", 42, "redscorpionspsychicpowers", 42, "redscorpionstrappings")],
+    "Marines Errant Powers": [("dw-honourthechapter", 49, "marineserrantpsychicpowers", 50, "marineserranttrappings")],
+    "Flesh Tearers Powers": [("dw-honourthechapter", 57, "fleshtearerspsychicpowers", 58, "fleshtearerstrappings")],
+    "Crimson Fists Powers": [("dw-honourthechapter", 65, "crimsonfistpsychicpowers", 66, "crimsonfiststrappings")],
+    "Howling Griffons Powers": [("dw-honourthechapter", 74, "howlinggriffonpsychicpowers", 74, "howlinggriffonstrappings")],
+    "Novamarines Powers": [("dw-honourthechapter", 82, "novamarinespsychicpowers", 82, "novamarinestrappings")],
+    "Raptors Powers": [("dw-honourthechapter", 88, "raptorspsychicpowers", 89, "raptorstrappings")],
+    "Carcharodons Powers": [("dw-honourthechapter", 97, "carcharodonspsychicpowers", 97, "carcharodonschaptertrappings")],
+    "Ascended Powers": [("dh1-ascension", 127, "specialrulesofascendedpsychicpowers", 135, None)],
+    "Major Arcana": [("dh1-the-radical-s-handbook", 171, "majorarcana", 174, None)],
+    "Grey Knight Powers": [("dh1-daemon-hunter", 129, "greyknightpsychicdiscipline", 130, None), ("dh1-daemon-hunter", 125, "astralaim", 125, None), ("dh1-daemon-hunter", 127, "cleansingflame", 127, "specialtraits")],
+    "Astropath Powers": [("dh2-enemies-beyond", 38, "astropathpsychicpowers", 38, None)],
+    "Psykana Malifica": [("rt-edgeoftheabyss", 83, "psykanamalifica", 85, "thedarkartofsorcery")],
+    "Theosophamy": [("rt-intothestorm", 198, "theosophamy", 200, "astropathic")],
+    "Voidfrost": [("rt-the-navis-primer", 93, "voidfrost", 96, None)],
+    "Soul Ward": [("rt-the-navis-primer", 97, "soulward", 99, None)],
+    "Renegade Psyker Techniques": [("rt-the-navis-primer", 101, "renegadepsykertechniques", 104, None)],
+    "Weirdboy Waaagh!": [("rt-the-navis-primer", 105, "orkpsychictechniques", 108, None)],
+    "Eldar Farseer": [("rt-lure-of-the-expanse", 134, "farseerpsychicpowers", 134, "warlock"), ("rt-the-navis-primer", 127, "eldarfarseerdiscipline", 128, None)],
+    "Eldar Warlock": [("rt-the-navis-primer", 122, "eldarwarlockdiscipline", 123, None)],
+    "Eldar Void Dreamer": [("rt-the-navis-primer", 129, "eldarvoiddreamerdiscipline", 130, None)],
+    "Eldar Voidsinger": [("dw-outerreach", 60, "voidsingerspsychicpowers", 60, None)],
+    "Rak'Gol Powers": [("rt-the-navis-primer", 135, "rakgolpowers", 136, None)],
+    "Daemon Techniques": [("rt-the-navis-primer", 141, "daemontechniques", 143, None)],
+    "Tyranid Powers": [("dw-jerichoreach", 192, "psychicpowers", 192, None)],
+}.items():
+    DISCIPLINES.setdefault(_disc, []).extend(_books)
+POWER_STARTS = ("astralaim", "cleansingflame")                # sections that start at a power, not at a discipline heading
 CHAPTERS = ("Blood Angels", "Dark Angels", "Space Wolves", "Storm Wardens", "Ultramarines")
 GODS = ("Nurgle", "Slaanesh", "Tzeentch")
 # where a book describes the discipline elsewhere than under the heading above: [(page, heading, name to print or None)]
@@ -93,11 +157,94 @@ ACCESS |= {
     ("dh2-enemies-beyond", "Malefic Daemonology"): "Any character with a psy rating of 1 or higher who can reach the power in the {d} tree, with an in-game reason for knowing it: "
                                                    "to the Imperium it is the gravest heresy (p. 55).",
 }
-ACCESS_POWER = {("rt-corerulebook", "Astral Telepathy"): "Astropaths only (soul-bound to the Emperor); free (p. 163)."}
+ACCESS |= {
+    ("dw-firstfounding", "Iron Hands Powers"): "Iron Hands Librarians only (p. 14).",
+    ("dw-firstfounding", "Raven Guard Powers"): "Raven Guard Librarians only (p. 19).",
+    ("dw-firstfounding", "Salamanders Powers"): "Salamanders Librarians only (p. 26).",
+    ("dw-firstfounding", "White Scars Powers"): "White Scars Librarians only (p. 34).",
+    ("dw-ritesofbattle", "Imperial Fists Powers"): "Imperial Fists Librarians only (p. 51).",
+    ("dw-honourthechapter", "Blood Ravens Powers"): "Blood Ravens Librarians only (p. 34).",
+    ("dw-honourthechapter", "Red Scorpions Powers"): "Red Scorpions Librarians only (p. 42).",
+    ("dw-honourthechapter", "Marines Errant Powers"): "Marines Errant Librarians only (p. 49).",
+    ("dw-honourthechapter", "Flesh Tearers Powers"): "Flesh Tearers Librarians only (p. 57).",
+    ("dw-honourthechapter", "Crimson Fists Powers"): "Crimson Fists Librarians only (p. 65).",
+    ("dw-honourthechapter", "Howling Griffons Powers"): "Howling Griffons Librarians only (p. 74).",
+    ("dw-honourthechapter", "Novamarines Powers"): "Novamarines Librarians only (p. 82).",
+    ("dw-honourthechapter", "Raptors Powers"): "Raptors Librarians only (p. 88).",
+    ("dw-honourthechapter", "Carcharodons Powers"): "Carcharodons Librarians only (p. 97).",
+    ("dw-honourthechapter", "Codex Powers"): "Librarians of a Codex Chapter made with this book's rules (p. 103).",
+    ("dw-ritesofbattle", "Telepathy"): "Librarians with the Epistolary advanced speciality only (p. 117).",
+    ("dh1-disciples-of-the-dark-gods", "Minor Psychic Powers"): "Any psyker, when learning a new power (p. 28).",
+    ("dh1-disciples-of-the-dark-gods", "Telepathy"): "Psykers who know the {d} Discipline, when learning a new power (p. 28).",
+    ("dh1-disciples-of-the-dark-gods", "Biomancy"): "Psykers who know the {d} Discipline, when learning a new power (p. 28).",
+    ("dh1-disciples-of-the-dark-gods", "Pyromancy"): "Psykers who know the {d} Discipline, when learning a new power (p. 28).",
+    ("dh1-disciples-of-the-dark-gods", "Telekinesis"): "Psykers who know the {d} Discipline, when learning a new power (p. 28).",
+    ("dh1-the-radical-s-handbook", "Minor Psychic Powers"): "Any psyker (p. 149).",
+    ("dh1-the-radical-s-handbook", "Major Arcana"): "Characters with the [Sorcerer](../talents/sorcerer.md) talent. A psyker who has it may take Major Arcana as a Psychic Discipline (p. 171).",
+    ("dh1-creatures-anathema", "Minor Psychic Powers"): "Printed as a new minor psychic power; the Verminspeaker rank buys it as an advance (p. 71).",
+    ("dh1-creatures-anathema", "Telepathy"): "Printed as a new Telepathy power; the Verminspeaker rank buys it as an advance (p. 71).",
+    ("dh1-ascension", "Ascended Powers"): "Psykers of Rank 9 or higher with the [Ascended Psychic Power](../talents/ascended-psychic-power.md) talent for that power (p. 126). The talent gives the first ability; the other two are bought with xp (p. 127).",
+    ("dh1-daemon-hunter", "Grey Knight Powers"): "Grey Knights; with the GM's care also Ordo Malleus Inquisitors and Primaris Psykers (p. 129).",
+    ("bc-tome-of-fate", "Unaligned Powers"): "Any Chaos sorcerer, aligned to a god or not (p. 45).",
+    ("bc-tome-of-fate", "Exalted Powers"): "Unaligned Heretics only (p. 56).",
+    ("bc-tome-of-fate", "Biomancy"): "Any psyker, devoted to Chaos or not (p. 45).",
+    ("bc-tome-of-fate", "Pyromancy"): "Any psyker, devoted to Chaos or not (p. 45).",
+    ("bc-tome-of-fate", "Nurgle Powers"): "Heretics devoted to Nurgle who meet the prerequisites (p. 45).",
+    ("bc-tome-of-fate", "Slaanesh Powers"): "Heretics devoted to Slaanesh who meet the prerequisites (p. 45).",
+    ("bc-tome-of-fate", "Tzeentch Powers"): "Heretics devoted to Tzeentch who meet the prerequisites (p. 45).",
+    ("dh2-enemies-within", "Minor Psychic Powers"): "Any character with a psy rating of 1 or higher; these powers are in no discipline tree (p. 60).",
+    ("dh2-enemies-beyond", "Astropath Powers"): "Astropaths only; these powers are in no discipline tree (p. 38).",
+    ("rt-edgeoftheabyss", "Psykana Malifica"): "Explorers with the Wyrdling mutation, or with psychic powers from their Origin Path or from Sorcery talents. Astropaths only as an elite advance, if the GM allows it (p. 83).",
+    ("rt-intothestorm", "Telepathy"): "Astropaths; other psykers with the GM's permission (p. 194).",
+    ("rt-intothestorm", "Divination"): "Astropaths; other psykers with the GM's permission (p. 194).",
+    ("rt-intothestorm", "Telekinesis"): "Astropaths; other psykers with the GM's permission (p. 194).",
+    ("rt-intothestorm", "Theosophamy"): "Astropaths (p. 198).",
+    ("rt-the-navis-primer", "Voidfrost"): "Astropaths (p. 93).",
+    ("rt-the-navis-primer", "Soul Ward"): "Astropaths (p. 93).",
+    ("rt-the-navis-primer", "Renegade Psyker Techniques"): "Explorers with a Psy Rating, if the GM allows it. There is no discipline to buy first (p. 101).",
+    ("rt-the-navis-primer", "Weirdboy Waaagh!"): "Ork Weirdboyz (p. 105).",
+    ("rt-lure-of-the-expanse", "Eldar Farseer"): "Not for player characters: Eldar Farseers (p. 134).",
+    ("rt-the-navis-primer", "Eldar Farseer"): "Not for player characters: Eldar Farseers (p. 127).",
+    ("rt-the-navis-primer", "Eldar Warlock"): "Not for player characters: Eldar Warlocks (p. 122).",
+    ("rt-the-navis-primer", "Eldar Void Dreamer"): "Not for player characters: Eldar Corsair Void Dreamers (p. 129).",
+    ("dw-outerreach", "Eldar Voidsinger"): "Not for player characters: the Farseer Erandel Voidsinger (p. 60).",
+    ("rt-the-navis-primer", "Rak'Gol Powers"): "Not for player characters: Rak'Gol Techno-Shamans (p. 135).",
+    ("rt-the-navis-primer", "Daemon Techniques"): "Not for player characters: Daemons (p. 141).",
+    ("dw-jerichoreach", "Tyranid Powers"): "Not for player characters: Tyranid psykers such as the Tervigon (p. 192).",
+}
+ACCESS_POWER = {("rt-corerulebook", "Astral Telepathy"): "Astropaths only (soul-bound to the Emperor); free (p. 163).",
+                ("dh1-daemon-hunter", "Astral Aim"): "Purgation Squad Grey Knights, who know it from the start (p. 125).",
+                ("dh1-daemon-hunter", "Cleansing Flame"): "Grey Knight Purifiers, who know it from the start (p. 127)."}
+# text put right before it is read: book -> [(page, text as extracted, text as it should be)]
+FIX = {
+    "dh1-creatures-anathema": [(72, "Verminspeaking\n\nThreshold", "#### Verminspeaking\n\nThreshold"), (72, "Bestial Ally\n\nThreshold", "#### Bestial Ally\n\nThreshold")],
+    "dh1-ascension": [(127, "#### Unnatural Willpower and\n\n#### Ascended", "#### Unnatural Willpower and Ascended")],
+    "bc-tome-of-fate": [(63, "At least four other\n\npyromancy powers Action", "At least four other pyromancy powers\n\nAction")],
+    "rt-lure-of-the-expanse": [(134, "Willlpower", "Willpower")],
+    "dw-ritesofbattle": [(52, "Sustained: x ", "Sustained: not given (the book prints “x”) ")],
+}
+# headings in a font without a letter map: (book, page) -> (how the heading starts, what it says)
+HEADS = {("rt-the-navis-primer", 101): ("## CV_VXRUV", "## Renegade Psyker Techniques"), ("rt-the-navis-primer", 105): ("## @c", "## Ork Psychic Techniques"),
+         ("rt-the-navis-primer", 141): ("## 5RV", "## Daemon Techniques")}
+UNWRAP = {("rt-intothestorm", 198)}                          # every line came out as a paragraph
+# boxes inside a power: they stay with the power above them
+INSIDE = {"example", "worminfestation", "charmersgaze", "lashofwarpflame"}
 # paragraphs that belong to no power: pieces of tables and of the DH2 discipline tree
-JUNK = re.compile(r"(?:#+ )?Table \d+\s*[–-]\s*\d+\s*:|<!--|Name (?:Threshold|Focus)|Time$|[\w’' -]*?\d+ (?:(?:Half|Full|Free) Action|Reaction) (?:Yes|No)\b|Name Focus|Rounds of Contact|"
-                  r"Degrees of Effect|Astrotelepathy Range$|Degrees? of Success Result|Rounds Result|(?i:DoS Result)$|\d+\+?$")
+JUNK = re.compile(r"(?:#+ )?Table \d+\s*[–—-]\s*\d+\s*:|ERS\]|YZT ?A|Power XP|Degrees of Success (?:Results?|Protection)|<!--|Name (?:Threshold|Focus)|Time$|[\w’' -]*?\d+ (?:(?:Half|Full|Free) Action|Reaction) (?:Yes|No)\b|Name Focus|Rounds of Contact|"
+                  r"Degrees of Effect|Astrotelepathy Range$|Degrees? of Success Result|Rounds Result|(?i:DoS Result)$|\d+(?:\+|[–-]\d+)?$")
 SKIP = {
+    "dh1-ascension": {128: [""]},                             # a table of all Ascended Powers; every value is in the entries too
+    "dh1-the-radical-s-handbook": {171: ["Distance Diff", "10m-", "101m-", "Anywhere "]},
+    "dw-honourthechapter": {97: ["Concealment +10, From"]},
+    "bc-tome-of-fate": {55: ["Difficulty Fam"]},
+    "rt-edgeoftheabyss": {84: ["41 n,"]},                     # a handwritten journal page
+    "rt-intothestorm": {195: ["Any psychic attack that", "Psychic attacks that attack"],
+                        196: ["The psyker is able to detect", "The psyker can determine", "The psyker can detect", "The psyker can now discern"]},
+    "rt-the-navis-primer": {94: ["The psyker senses the", "Success", "direction and approx", "distance to the", "The psyker detects the rough", "number of living", "a reasonable margin",
+                                 "but no specifics", "The psyker is able to identify", "the species of", "senses, even", "with that species"],
+                            97: ["Chorus of the Half", "Strength of Truth Half", "Glory of the Just Full"], 102: ["Incite Rage Half"],
+                            105: ["1d100 Roll", "Anticlimactic", "Waaagh! Overload"], 122: ["Em Conc"],
+                            142: ["#### PLAGUEBEARER", "#### Plaguebearer Profile", "#### WS BS", "(8) (15)", "Movement: 3/6", "These servants of Nurgle"], 143: ["Psy Rating Extent"]},
     "dh1-core-rulebook": {172: ["Precognitive", "Preternatural"], 173: ["10 You sense"], 174: ["dominant colours", "tides of", "impressions of", "0 Doom"],
                           177: ["Catch Projectiles", "Precision Telekinesis", "Telekinetic Shield"]},
     "ow-core-rulebook": {234: ["Single Threat", "Troop ", "Commander’s Plans"]},
@@ -126,7 +273,12 @@ ONLY = {("dh2-core-rulebook", 214): ["#### PsyChiC shriek", "Drawing a deep", "P
         ("dh2-enemies-beyond", 56): ["#### Exorcism", "Many psykers", "Prerequisite:", "Action:", "#### Hammerhand", "Imbuing his"],
         ("dh2-enemies-beyond", 59): ["#### Sacrifice", "The psyker uses", "Prerequisite:", "Action:", "#### Summoning", "Drawing on his"]}
 # a paragraph printed under the wrong heading: (book, page, start) -> heading it belongs to
-MOVE = {("rt-corerulebook", 164, "Astropathic relays are"): "astropathicrelays",
+MOVE = {("bc-tome-of-fate", 51, "Willpower Damage, gains"): "pangsofmisery",
+        ("dh1-ascension", 129, "Area Attack:"): "specialrulesofascendedpsychicpowers",
+        ("rt-intothestorm", 194, "determine how far away"): "beacon",
+        ("rt-the-navis-primer", 122, "Test to unleash"): "destructor",
+        ("rt-the-navis-primer", 122, "The Eldar are a race"): "eldritchmasterytrait",
+        ("rt-corerulebook", 164, "Astropathic relays are"): "astropathicrelays",
         ("rt-corerulebook", 173, "This technique is an elegant"): "forceshards",
         ("dw-corerulebook", 193, "As with all forms of divination"): "augury",
         ("dw-corerulebook", 193, "The majority of the powers"): "npcandenemypsykers",
@@ -134,15 +286,21 @@ MOVE = {("rt-corerulebook", 164, "Astropathic relays are"): "astropathicrelays",
         ("dh1-core-rulebook", 174, "When this power is manifested"): "soulsight",
         ("dh1-core-rulebook", 178, "only produces a gentle"): "telekineticshield",
         ("dh1-core-rulebook", 178, "Overbleed: For every 10 points by which you exceed the power’s Threshold, you increase the Armour"): "telekineticshield"}
-RENAME = {"Basic Technique: Thought Sending": "Thought Sending", "Special Power: Astral Telepathy": "Astral Telepathy",
+RENAME = {"quiCKsliVer": "Quicksilver",                       # misprint in the heading; the table has it right
+          "Basic Technique: Thought Sending": "Thought Sending", "Special Power: Astral Telepathy": "Astral Telepathy",
           "Basic Technique: Aura Reading": "Aura Reading", "basic Technique: Mind over Matter": "Mind over Matter", "THE GATE OF INFINITY": "Gate of Infinity"}
-LABELS = [("alias", r"Alternate Names?"), ("value", r"Value"), ("prerequisites", r"Prerequisites?"), ("threshold", r"Threshold"),
-          ("action", r"Focus Time|Activation Time|Action"), ("test", r"Focus Power Test|Focus Power"), ("opposed", r"Opposed"),
+# names the general title rule gets wrong
+NAMES = {"Up An' at 'Em!": "Up an' at 'Em!", "Smash Da Gitz": "Smash da Gitz", "Warptime": "Warp Time", "'Ead to 'Ead": "'Ead to 'Ead"}
+# other spellings used in prerequisites -> key of the power
+SPELLINGS = {"disistakintoolong": "disiztakintoolong", "upanatem": "upanatem", "mindsourge": "mindscourge"}
+LABELS = [("alias", r"Alternate Names?"), ("value", r"Value|Cost"), ("prerequisites", r"Prerequisites?"), ("threshold", r"Threshold"),
+          ("action", r"Focus Power Time|Focus Time|Activation Time|Action"), ("test", r"Focus Power Test|Focus Power"), ("opposed", r"Opposed"),
           ("range", r"Range"), ("sustained", r"Sustained|Sustain|Maintainable"), ("subtype", r"Subtype"), ("scale", r"Power Scale"),
           ("trees", r"Technique Trees"), ("text", r"Description|Effects?")]
 LABEL_RE = re.compile(r"(?<![\w])(?:" + "|".join(f"(?P<{n}>{p})" for n, p in LABELS) + r"):\s*")
 # the value of the last label runs into the text: what a value can look like
-LAST = {"range": r"(?:You|Self|Unlimited|Personal|Touch|(?:up to )?\d+(?:d10)? ?k?m(?: radius)?(?:\s*[/×x]\s*(?:Willpower Bonus|Psy Rating))?(?: radius)?)"
+LAST = {"range": r"(?:You|Self|Unlimited|Personal|Touch|Earshot|Special|\(5 \+ Willpower Bonus\) radius in Metres|10 Metre Radius from the Psyker\."
+                 r"|(?:up to )?\d+(?:d10)? ?(?:k?m|[Mm]etres?|VU)(?: radius)?(?:\s*[/×x]\s*(?:Willpower Bonus|Psy Rating))?(?: radius)?)"
                  r"(?: \((?:see text|You|1m x Psy Rating)\))?(?=\s+[A-Z])", "test": r"(?:None|No|(?:Opposed )?Willpower)(?=\s+[A-Z])",
         "action": r"(?:Half|Full|Free) Action", "sustained": r"(?:Yes|No)"}
 
@@ -206,7 +364,23 @@ def profiles(paras):
 
 def paragraphs(raw, rec):
     md = (raw / rec["line"] / rec["slug"] / f"{rec['slug']}-full.md").read_text()
+    for page, a, b in FIX.get(rec["slug"], []):
+        i, j = md.index(f"<!-- page {page} -->"), md.find(f"<!-- page {page + 1} -->")
+        if a not in md[i:j]:
+            raise SystemExit(f"FIX {rec['slug']} p{page}: text not found: {a[:40]!r}")
+        md = md[:i] + md[i:j].replace(a, b) + md[j:]
     out = [(int(p), x.strip()) for p, b in re.findall(r"(?s)<!-- page (\d+) -->(.*?)(?=<!-- page \d+ -->|\Z)", md) for x in b.split("\n\n") if x.strip()]
+    for (slug, page), (a, b) in HEADS.items():
+        if slug == rec["slug"]:
+            out[next(n for n, (p, x) in enumerate(out) if p == page and x.startswith(a))] = (page, b)
+    if any(b == rec["slug"] for b, _ in UNWRAP):
+        joined = []
+        for p, x in out:
+            if (rec["slug"], p) in UNWRAP and len(x) < 90 and not x.startswith("#") and joined and joined[-1][0] == p and not joined[-1][1].startswith("#"):
+                joined[-1] = (p, joined[-1][1] + " " + x)
+            else:
+                joined.append((p, x))
+        out = joined
     if rec["slug"] == "dh1-core-rulebook":                    # colons missing in print
         out = [(p, re.sub(r"\bFocus Time (?=Half|Full)", "Focus Time: ", re.sub(r"^Threshold (?=\d)", "Threshold: ", x))) for p, x in out]
     return profiles(out)
@@ -235,7 +409,7 @@ def section(paras, slug, first, start, last, stop):
         n = next(n for n, (_, y) in enumerate(out) if y.startswith("#") and key(y) == to)
         n = next((k for k in range(n + 1, len(out)) if out[k][1].startswith("#")), len(out))
         out.insert(n, (p, x))
-    return out
+    return [(p, f"**{nice(x.lstrip('# '))}:**") if x.startswith("#") and key(x) in INSIDE else (p, x) for p, x in out]
 
 
 def parse(body):
@@ -243,7 +417,7 @@ def parse(body):
     fields, text = {}, []
     for x in body:
         ms = [m for m in LABEL_RE.finditer(x)]
-        if "text" in fields or not ms or not fields and not re.search(r"(?i)(?:range|sustain\w*|focus power(?: test)?|value|action):", x):
+        if "text" in fields or not ms or not fields and not re.search(r"(?i)(?:range|sustain\w*|focus power(?: test)?|value|action|prerequisites?):", x):
             text.append(x)
             continue
         if "range" in fields and ms[0].start() > 0:           # a colon inside the running text
@@ -314,6 +488,7 @@ def rounds(text):
         t = re.sub(r"\s*• ?(?=[A-Z])", "\n- ", t)               # any other bullet
         t = re.sub(r"(?<=\.) (?=If the psyker fails the Willpower [Tt]est to sustain the vortex)", "\n", t)     # text after the list
         t = re.sub(r"\s*((?:One|Two|Three|Four or More) Success(?:es)?): ", r"\n- **\1:** ", t)
+        t = re.sub(r"(?<=[.!?)”]) (?=Overbleed: )", "\n", t)
         t = re.sub(r"^(Overbleed|Major Reprogramming|Psychic Phenomena):", r"**\1:**", t)
         t = re.sub(r" (The Danger of Paradox):", r"\n\n**\1:**", t)
         t = re.sub(r" (?=Untouchables, mindless creatures)", "\n", t) if "\n- **" in t else t      # RT Mind Scan: general text after the list
@@ -350,21 +525,30 @@ def collect(args, meta, tables):
             paras = paragraphs(args.raw_dir, rec)
             sec = section(paras, slug, first, start, last, stop)
             heads = [n for n, (_, x) in enumerate(sec) if x.startswith("#")] + [len(sec)]
-            basic = None
+            basic, group = None, None
             facts_dw, tables_dw = dw_tables(paras, first, last) if slug == "dw-corerulebook" else ({}, {})
             for a, b in zip(heads, heads[1:]):
                 page, name = sec[a][0], nice(RENAME.get(sec[a][1].lstrip("# "), sec[a][1].lstrip("# ")))
                 name = RENAME.get(name, name)
                 body = [x for _, x in sec[a + 1:b]]
                 name, tag = re.subn(r"\s*\[corruption\]", "", name, flags=re.I)
-                got = parse(whole(body)) if a else None
-                if a == 0 or key(sec[a][1]) == start and not got:
-                    if slug == "rt-corerulebook":              # the discipline's own stat line is that of its basic technique
-                        basic = parse(body)[0]
-                    elif body:
+                name = re.sub(r"(?i)^basic technique\s*:\s*", "", name)
+                rank = re.match(r"Rank (\d): (.*)", name)          # DH1 Ascension: three abilities under each Ascended Power
+                name = NAMES.get(name, name[:1].upper() + name[1:])
+                if rank:
+                    name = NAMES.get(nice(rank[2]), nice(rank[2]))
+                elif sec[a][1].startswith("## "):
+                    group = name
+                first_ = parse(body)
+                if first_ and "scale" in first_[0]:            # RT: a discipline's own stat line is that of its basic technique
+                    basic = first_[0]
+                    continue
+                got = parse(whole(body)) if a or start in POWER_STARTS else None
+                if a == 0 and not got or key(sec[a][1]) == start and not got:
+                    if body:
                         about.setdefault(disc, []).append((slug, page, whole(body)))
                     continue
-                if sec[a][1].lstrip("# ").lower().startswith("basic technique:"):
+                if sec[a][1].lstrip("# ").lower().replace(" :", ":").startswith("basic technique:"):
                     got = ({k: v for k, v in basic.items() if k != "trees"}, whole(body))
                     got[1].append("**Power Scale:** " + got[0].pop("scale") + ".")
                     got[0]["value"] = "with the Discipline"
@@ -373,6 +557,9 @@ def collect(args, meta, tables):
                         extra.setdefault(disc, []).append((slug, page, name, RETYPED.get((slug, name)) or rounds(whole(body))))
                     continue
                 f, text = got
+                if rank:
+                    f["prerequisites"] = f"Ascended Psychic Power ({group})"
+                    f.setdefault("value", "with the Talent")
                 if tag:
                     text.append("The book marks this power [Corruption].")
                 f |= {k: v for k, v in facts_dw.get(re.sub("^the", "", key(name)), {}).items() if v}
@@ -405,7 +592,7 @@ def whole(body):
     """Rejoin sentences cut by a column or page break; label lines stay apart."""
     out = []
     for x in body:
-        if BOX in x:
+        if BOX in x or out and re.match(r"[–—-] ?[A-Z]", out[-1]) and len(out[-1]) < 120 and re.match(r"[A-Z]", x):      # who said the quote above; the text starts here
             out.append(x)
             continue
         if out and not re.search(r"[.!?:;)”’\"|]$", out[-1]) and not LABEL_RE.match(x) and not LABEL_RE.match(out[-1]):
@@ -417,10 +604,15 @@ def whole(body):
     return out
 
 
-def fill(app, facts):
-    """Values a book prints in its overview table and not in the entry."""
-    for k, v in facts.get(f"{app['slug']}|{app['printed']}", {}).items():
-        app.setdefault(k, v)
+def fill(app, facts, used):
+    """Values a book prints in its overview table and not in the entry. A "note" goes under the text."""
+    k0 = f"{app['slug']}|{app['printed']}"
+    used.add(k0)
+    for k, v in facts.get(k0, {}).items():
+        if k == "note":
+            app["text"].append(v)
+        else:
+            app.setdefault(k, v)
 
 
 def table_md(t):
@@ -437,7 +629,7 @@ class Linker:
 
     def __call__(self, v):
         def one(s):
-            for k in (key(s), key(re.sub(r"\s*\(.*", "", s))):
+            for k in (key(s), SPELLINGS.get(key(s)), key(re.sub(r"\s*\(.*", "", s))):
                 if k in self.t and not re.search(r"\d", s):
                     return f"[{s}]({self.t[k]})"
             return s
@@ -467,19 +659,23 @@ def main() -> int:
     data = json.loads((ROOT / "data/power_tables.json").read_text())
     tables, facts = data["tables"], data["facts"]
     trees = json.loads((ROOT / "data/power_trees.json").read_text())
+    for books in DISCIPLINES.values():
+        books.sort(key=lambda b: (LINE_ORDER.index(meta[b[0]]["line"]), meta[b[0]]["priority"]))
     powers, about, extra = collect(args, meta, tables)
     dirs = [args.out / "psychic-powers", args.out / "psychic-disciplines", args.out / "psychic-rules"]
     previous = snapshot(dirs)
-    for d in dirs:
-        shutil.rmtree(d, ignore_errors=True)
-    taken = {f.stem for f in args.out.rglob("*.md")} | {slugify(d) for d in DISCIPLINES}
-    today = dt.date.today().isoformat()
+    taken = {f.stem for f in args.out.rglob("*.md") if f.parent not in dirs} | {disc_slug(d) for d in DISCIPLINES}
+    today, used = dt.date.today().isoformat(), set()
     for p in powers.values():
-        plain = slugify(unicodedata.normalize("NFKD", p["name"]).encode("ascii", "ignore").decode())       # Déjà Vu -> deja-vu
+        plain = slugify(ascii_(p["name"]))       # Déjà Vu -> deja-vu
         p["slug"] = plain + ("-power" if plain in taken else "")
         for a in p["apps"]:
-            fill(a, facts)
+            fill(a, facts, used)
         p["apps"].sort(key=lambda a: (LINE_ORDER.index(a["line"]), a["priority"], a["page"]))
+    if set(facts) - used:
+        raise SystemExit(f"power_tables.json facts: no such power: {sorted(set(facts) - used)}")
+    for d in dirs:                                           # only now: a failed check leaves the old pages alone
+        shutil.rmtree(d, ignore_errors=True)
     link = Linker(args.out, powers)
     lab = lambda a: source_label(a, meta)                                                   # noqa: E731
     book = lambda t, slug: re.sub(r"\((p\. \d+)\)", lambda m: f"({lab({'slug': slug, 'line': meta[slug]['line']})}, {m[1]})", t)      # noqa: E731
@@ -508,15 +704,16 @@ def main() -> int:
         out += [f'  - "{a["line"]}/{a["slug"]} p{a["page"]}"' for a in apps]
         if alias:
             out.append("aliases: [" + ", ".join(json.dumps(x, ensure_ascii=False) for x in alias) + "]")
-        out += ["---", "", f"# {p['name']}", "", "Discipline: " + ", ".join(f"[{d}](../psychic-disciplines/{slugify(d)}.md)" for d in discs), ""]
+        out += ["---", "", f"# {p['name']}", "", "Discipline: " + ", ".join(f"[{d}](../psychic-disciplines/{disc_slug(d)}.md)" for d in discs), ""]
         out += ["## Stats by game line", "", "| Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |", "|" + "---|" * 10]
         for a in apps:
             cells = [lab(a), str(a["page"]), a["authority"], cost_of(a), needs(a), a.get("action", "—"), test_of(a),
                      a.get("range", "—"), a.get("sustained", "—"), a.get("subtype", "—")]
             out.append("| " + " | ".join(md_cell(c) for c in cells) + " |")
-        out += ["", "## Who can take it", ""] + [f"- **{LINE_SHORT[a['line']]}:** {access(a)}" for a in apps] + ["", "## Rules text", ""]
+        out += ["", "## Who can take it", ""] + list(dict.fromkeys(f"- **{LINE_SHORT[a['line']]}:** {access(a)}" for a in apps)) + ["", "## Rules text", ""]
         for a in apps:
-            out += [f"### {LINE_NAMES[a['line']]}", ""]
+            twice = sum(b["line"] == a["line"] for b in apps) > 1      # two books of one line: say which
+            out += [f"### {LINE_NAMES[a['line']]}" + (f": {lab(a).removeprefix(LINE_SHORT[a['line']] + ' ')}" if twice else ""), ""]
             text, linked = [], a["slug"] not in ATTACK_RULES and a["line"] not in ("bc", "ow", "dh2")
             for t in a["text"]:
                 if not linked and BOX not in t and re.search(r"\bPsychic (?:Bolt|Barrage|Storm|Blast)\b", t):
@@ -537,7 +734,7 @@ def main() -> int:
     for disc, books in DISCIPLINES.items():
         mine = sorted((p for p in powers.values() if any(a["discipline"] == disc for a in p["apps"])), key=lambda p: p["name"])
         lines = [x for x in LINE_ORDER if any(a["line"] == x and a["discipline"] == disc for p in mine for a in p["apps"])]
-        slug = slugify(disc)
+        slug = disc_slug(disc)
         out = ["---", f"title: {json.dumps(disc)}", f"slug: {slug}", "type: psychic-discipline", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]",
                f"tags: [{', '.join(['psychic-discipline'] + ['line-' + x for x in lines])}]", "sources:"] + [f'  - "{meta[b[0]]["line"]}/{b[0]} p{b[1]}"' for b in books]
         out += ["---", "", f"# {disc}", "", f"{len(mine)} powers in {len(lines)} game line{'s' if len(lines) > 1 else ''}."
@@ -549,7 +746,7 @@ def main() -> int:
                 a = next((a for a in p["apps"] if a["line"] == x and a["discipline"] == disc), None)
                 row.append("" if not a else f"T {a['threshold']}" if a.get("threshold") else cost_of(a) if cost_of(a)[0].isdigit() else {"with the Discipline": "basic"}.get(a.get("value"), cost_of(a).lower()))
             out.append(f"| [{p['name']}](../psychic-powers/{p['slug']}.md) | " + " | ".join(row) + " |")
-        out += ["", "## Who can take them", ""] + [f"- **{LINE_SHORT[meta[b[0]]['line']]}:** {book(ACCESS.get((b[0], disc), ACCESS.get(b[0], "")).format(d=disc), b[0])}" for b in books] + [""]
+        out += ["", "## Who can take them", ""] + list(dict.fromkeys(f"- **{LINE_SHORT[meta[b[0]]['line']]}:** {book(ACCESS.get((b[0], disc), ACCESS.get(b[0], '')).format(d=disc), b[0])}" for b in books)) + [""]
         tree = trees.get(disc)
         if tree and any(b[0] == tree["book"] for b in books):
             src = lab({"slug": tree["book"], "line": meta[tree["book"]]["line"]})

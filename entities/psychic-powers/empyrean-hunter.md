@@ -1,0 +1,33 @@
+---
+title: "Empyrean Hunter"
+slug: empyrean-hunter
+type: psychic-power
+created: 2026-12-23
+updated: 2026-12-23
+lines: [rt]
+tags: [psychic-power, eldar-void-dreamer, line-rt]
+sources:
+  - "rt/rt-the-navis-primer p129"
+---
+
+# Empyrean Hunter
+
+Discipline: [Eldar Void Dreamer](../psychic-disciplines/eldar-void-dreamer.md)
+
+## Stats by game line
+
+| Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
+|---|---|---|---|---|---|---|---|---|---|
+| RT The Navis Primer | 129 | official | — | — | Full Action | Psyniscience | 5 VU x Psy Rating | Yes | — |
+
+## Who can take it
+
+- **RT:** Not for player characters: Eldar Corsair Void Dreamers (RT The Navis Primer, p. 129).
+
+## Rules text
+
+### Rogue Trader
+
+The connection that a Void Dreamer shares with the Immaterium is such that he can track other vessels through realspace or the Warp the same way a bloodtracker trails his prey. As long as the psyker sustains this Technique, he can follow another vessel using the Tracking Skill (page 88 of the ROGUE TRADER Core Rulebook). He can follow a ship’s trail as old as a number of months equal to his Perception Bonus, plus one month per Degree of Success that he scores on his Focus Power Test.
+
+_Source: RT The Navis Primer, p. 129_
