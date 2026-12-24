@@ -1,0 +1,175 @@
+---
+title: "Forge World"
+slug: forge-world
+type: home-world
+created: 2026-12-24
+updated: 2026-12-24
+lines: [rt, ow, dh2]
+tags: [home-world, line-rt, line-ow, line-dh2]
+sources:
+  - "rt/rt-corerulebook p20"
+  - "rt/rt-corerulebook p21"
+  - "ow/ow-hammer-of-the-emperor p39"
+  - "dh2/dh2-core-rulebook p35"
+  - "dh2/dh2-core-rulebook p36"
+  - "dh2/dh2-enemies-within p91"
+  - "dh2/dh2-enemies-within p109"
+---
+
+# Forge World
+
+## At a glance
+
+| Source | Page | Characteristics | Starting wounds | Fate points | Traits | Skills | Regiment points | Aptitude |
+|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 20–21 | –5 Weapon Skill, +5 Intelligence | Toughness Bonus x2, +1d5+1 | 2–4 | Credo Omnissiah, Fit For Purpose, Stranger to the Cult | Common Lore (Tech) (Int) and Common Lore (Machine Cult) (Int) | — | — |
+| OW Hammer of The Emperor | 39 | +3 to any two of Intelligence, Perception, Toughness | –1 | — | Blessed of the Omnissiah, Rites of Rewiring, Isolated by Machines | Common Lore (Adeptus Mechanicus), Common Lore (Tech), Linguistics (Low Gothic), Linguistics (Techna Lingua), and Logic | 4 | — |
+| DH2 Core Rulebook | 35–36 | + Intelligence, + Toughness, – Fellowship | 8+1d5 | 3 (Emperor’s Blessing 8+) | Omnissiah’s Chosen | — | — | Intelligence |
+
+Named worlds that change these rules: [Pellenne](#pellenne-dh2), [Selvanus Binary](#selvanus-binary-dh2).
+
+See also: [Lathe Worlds](lathe-worlds.md).
+
+## Rogue Trader
+
+### Rules
+
+**Characteristic Modifiers:** –5 Weapon Skill, +5 Intelligence
+
+**Starting Skills:** Common Lore (Tech) (Int) and Common Lore (Machine Cult) (Int) are untrained Basic Skills for forge world characters.
+
+**Starting Wounds:** Forge world characters double their starting Toughness Bonus and add 1d5+1 to the result to determine their starting number of Wounds.
+
+**Starting Fate Points:** Roll 1d10 to determine a forge world character’s starting Fate Points. On a 1–5, he begins with 2 Fate Points; on a 6–9, he begins with 3 Fate Points; on a 10, he begins with 4 Fate Points.
+
+#### Credo Omnissiah
+
+Rather than being fully indoctrinated into the Imperial Cult, even the lowliest member of a forge world’s society is brought up to properly venerate the spirits of the machine and taught the basic rites of tech-propitiation. All forge world characters begin with the [Technical Knock](../talents/technical-knock.md) Talent.
+
+#### Fit For Purpose
+
+A forge world inhabitant is tested, indoctrinated, and trained from birth for his chosen station and role in life. Weakness is not tolerated, and failure brings painful incentives to do better. Even those who follow an errant path must strive to be better than their peers to survive. Because of this, a starting forge world character may increase a Characteristic of his choice by +3.
+
+#### Stranger to the Cult
+
+Although forge world born citizens know that the Emperor is their god and saviour, they see the Imperial Creed through the lens of Cult Mechanicus doctrine. As a result, they can be surprisingly—and sometimes dangerously—ignorant of the common teachings and practices of the Ecclesiarchy, often failing to offer its clerics the level of deference they expect. Forge world characters suffer a –10 penalty on Tests involving knowledge of the Imperial Creed and a –5 penalty on Fellowship Tests to interact with members of the Ecclesiarchy in formal settings.
+
+### Life and background
+
+“You were born in the shadow of the Omnissiah and all your life you have been surrounded by the great wonders and dire terrors of the Machine God’s arts. Ever since you were born, you have been weighed, measured, codified, and tested so that your masters might find your place in the great pattern. This unforgiving process has fitted you well for survival and supremacy.”
+
+The domains of the Adeptus Mechanicus are many, from the ceaseless industry of the iron realms of the forge worlds, to labyrinthine orbitals and distant research outposts, to the nomadic and self-contained void caravans of the explorator fleets. They are an empire within an empire, distinct and yet interwoven with the fabric of the Imperium since its founding. Their masters are as ancient, wise, mysterious, and cold as the machineries they tend. Beyond the forge worlds, this Home World option also includes those born and raised on city-sized orbital stations, Mechanicus-administered colonies (often called demesnes), research outposts, and restless explorator fleets, for the rites, rituals, and beliefs of the Omnissiah also govern those places.
+
+#### Life On A Forge World
+
+Forge worlds, such as the Lathe worlds of the Calixis Sector, are the beating iron heart of the Imperium and sovereign domains of the Priesthood of Mars. They are given over to the demands of vast macro-industries too vital or rare to be entrusted to the petty domains of the Imperial Governors of hive worlds, and are eternally hungry for new resources to consume. A forge world’s wheels never cease to turn: the reactors blaze and foundries thunder unendingly for millennia, turning out refined materials and technologies to meet the Imperium’s needs. Forge worlds are far more than the sum of their continent-spanning manufactories, however. Each is blessed with a higher level of technological advancement than the wider Imperium as a whole, and many arcane wonders are commonplace in their baroque labyrinths of ferrocrete and steel. Forge worlds also house vast repositories of data and obscure lore, with as much as a third of any given forge world’s entire infrastructure consisting of endless scriptoriums, mimetic vaults, info-tombs, and libraria, tended in perpetuity by mindless drones and generations of archive adepts. A forge world’s undisputed masters are the Magi of the Cult Mechanicus, who rule with harsh precision and cold logic. To them, the human menials of their domains are little more than cogs and gears in the great machine, resources to be measured, graded, and used to fit their worth. At their direction, the bulk of a forge world’s population is utilised as a skilled and trained labour force, whilst the brightest and best are inducted to the Adeptus Mechanicus itself. The more militant are chosen for the Skitarii Tech-guard. Those deemed unworthy or irredeemable are fated to be “recycled” into servitor components, and indeed, servitors and drones often far outnumber a forge world’s free-willed population. Such is the price of failure. Despite their mechanistic society and ceaseless industry, the life for the average forge world menial is little harsher than on most hive worlds. Each forge world, regardless of its rigidly enforced order and the cold reason of its masters, is still home to very human ambition and apathy, still home to vice and virtue. The Mechanicus themselves, with their cogitator-enhanced minds and iron logic, are still prone to factionalism and schism, often for reasons quite incomprehensible to outsiders. Rivalries and feuds simmer between sects and individual magos, each with his own plots and desires.
+
+#### Characters
+
+Forge worlds are not environments that reward, let alone tolerate, weakness in body or in mind. To have survived and prospered enough to leave a forge world’s rigid society, a character must possess drive, ambition, and good fortune, or at the very least be bloody-minded and ruthless enough to have endured. You find yourself in a wider Imperial society that is at once familiar and strangely alien, where fools either fear or profane sacred technology and have no understanding of its spiritual mysteries and purity of essence. Nor do they seem to grasp that men can only prosper by the teachings of the Omnissiah, that survival requires power, and power is knowledge incarnate.
+
+_Source: RT Core Rulebook, p. 20–21_
+
+## Only War
+
+### Rules
+
+**Characteristic Modifiers:** +3 to any two of the following Characteristics–Intelligence, Perception, Toughness.
+
+**Skills:** All forge world characters start with Common Lore (Adeptus Mechanicus), Common Lore (Tech), Linguistics (Low Gothic), Linguistics (Techna Lingua), and Logic.
+
+**Starting Wounds:** Forge world characters begin play with –1 starting Wounds.
+
+**Cost:** 4
+
+#### Blessed of the Omnissiah
+
+The Omnissiah grants many blessings upon his favoured subjects, and many mysteries of technology are revealed to those so blessed. Forge world characters start with the [Peer](../talents/peer.md) (Adeptus Mechanicus) Talent.
+
+#### Rites of Rewiring
+
+Where most Imperial citizens see a machine as a singular and mysterious entity, those from a forge world view machines as a collection of discreet, sacred components, each with a uniquely important purpose. They are highly prized by armoured, mechanised, and siege regiments for their ability to both keep friendly machines running in the worst conditions and to efficiently dismantle enemy equipment. Forge world characters can choose to start with one of the following Talents: [Technical Knock](../talents/technical-knock.md) or Weapons Tech.
+
+#### Isolated by Machines
+
+Life on an Imperial forge world is an experience unlike that of any other world in the galaxy. Forge worlders are surrounded by the wonders of the Machine God and the teachings of the Priesthood of Mars from birth, and the mysteries and wonders of technology are as common to them as a herd of Grox to an agri-worlder. While this makes these relatively tech-savvy Guardsmen well suited for more technological occupations in the Imperial Guard, such as Operators and Tech-Priest Enginseers, it also has a tendency to produce insular, awkward troopers not fit for polite company. Forge world natives often relate to machines and servitors more readily than their flesh and blood counterparts, and have a sad tendency toward jargon and filling their conversations of long strings of Techna Lingua that are nearly unintelligible to the average trooper. Forge world characters suffer a –10 penalty to any Interaction Tests made to interact with characters who are not also from a forge world or initiates of the Adeptus Mechanicus.
+
+### Life and background
+
+Characters drawn from the Adeptus Mechanicus’ forge worlds tend to be highly intelligent, clear-minded technomats who have an innate talent for using and caring for the mysteries of technology and who seem to relate to machines more easily than to their flesh and blood comrades. Steeped in the dogma of the Cult of the Machine God, these craftsmen, engineers, and technicians bring an immense font of knowledge to the Imperial Guard and form the backbone of its engineering and technical abilities. Forge world characters tend and soothe the countless machine spirits that inhabit the Imperial Guard’s equipment and war machines. They pilot the tanks and infantry fighting vehicles, they raise fortifications, dig trenches, build and destroy infrastructure, and even bring the devastating power of the ancient Titans to bear on the enemies of the Imperium. While such regiments are certainly not revered by their counterparts in other Imperial Guard regiments, they are unparalleled in their ability to keeping the weapons working and the tanks running. However, their ties with the Cult of the Machine God make many outsiders, especially the more pious among the rank and file of the Imperial Guard, look upon their strange ways with suspicion.
+
+_Source: OW Hammer of The Emperor, p. 39_
+
+## Dark Heresy (2nd ed.)
+
+### Rules
+
+**Characteristic modifiers:** + Intelligence, + Toughness, – Fellowship
+
+**Aptitude:** Intelligence
+
+**Starting wounds:** 8+1d5
+
+**Fate threshold:** 3 (Emperor’s Blessing 8+)
+
+**Recommended backgrounds:** Adeptus Administratum, Adeptus Arbites, Adeptus Mechanicus, Imperial Guard
+
+**Random home world:** 16–33 on d100 (p. 32).
+
+#### Omnissiah’s Chosen
+
+A forge world character starts with either the [Technical Knock](../talents/technical-knock.md) or [Weapon-Tech](../talents/weapon-tech.md) talent.
+
+### Life and background
+
+Skilled with machinery and commonly using the most advanced forms of technology known to the Imperium; surrounded ZLWK VDQFWLoHG WHFKQRORJ\ DQG RIWHQ JUDQWHG F\EHUQHWLFDOO\ augmented bodies, they manifest the Omnissiah's blessings.
+
+“Cease. You dishonour the machine spirit. Speak the litany first, and only then strike the siding so.”
+
+–Osmin Ril, Inspector of the Rites, Factorum Aleph VII
+
+Forge worlds are the main armouries and assembly lines of the Imperium. On these densely-populated worlds, citizens toil endlessly to craft weaponry for the armies of the Emperor, their bodies often enhanced with technology so that they might better fulfil their tasks or survive the toxic conditions of the factories. The denizens are likely to have been born to do a specific task, like their parents before them and their children that will come after, focusing their entire lives on a single job. It is a rigid society from which few escape, where the great Machine Cult and Tech-Priest overlords enforce the construction and toil of the teeming billions working below.
+
+#### Life on a Forge World
+
+Forge worlds are a vital part of the Imperium; they are the great factories without which its armies would falter and cease to exist. Because they provide the bulk of its armaments and munitions, forge worlds utilise technology unseen elsewhere in the Imperium. Around them might be tracked cities that continually move lest their toxic clouds dissolve the walls, or orbital elevators reaching from the surface into the depths of space like skeletal fingers. The teeming workforce swells with hordes of servitors fashioned from the bodies of lobotomised humans and mechanical parts.
+
+Technology is both embraced and feared within the Imperium, and much of what was once known has been lost. What remains is bound in ignorance, ritual, and mystery. This is the purview of the Adeptus Mechanicus, the keepers of Imperial technological lore and secrets and overseers of forge worlds. For the Machine Cult, and by extension the Imperium, technology has become a complex religion shrouded in mystery and ritual. For most citizens, it is frightening and strange, hidden behind odd rites, prayers, and the dire warnings of their preachers. For a forge worlder, technology is more omnipresent but no less revered. He might have greater familiarity and access to technology, but he has just as little true understanding. For him, the metal and plasteel marvels around him are perhaps less strange but no less sacred.
+
+Everyone born on a forge world has his place, often mere cogs in the huge machines that keep its factories running. Some might rise into positions within the Machine Cult, and take on the mantle of Tech-Priest. Others live out their days as mere drones, mastering their trade until they can pass it down to the next generation.
+
+#### Sample Forge World: Rhodin IV
+
+The Cult of the Machine God has occupied this planet for several thousand years, ever since it was awarded to the Adeptus Mechanicus for its aid in repelling a nearby Ork uprising. Rich in promethium and other useful ores, this once-verdant world has since become layered with plasteel and pollutants. Factories many kilometres tall churn out a wide variety of armaments and munitions. Deep mines weave through the planet’s crust, so invasive that elaborate networks of cyclopean support beams are needed to buttress the immense weight of the manufactorums that cover the surface. Many of the Tech-Priests spend their entire lives underground, feverishly directing legions of servitors to maintain these complex metal webs.
+
+#### Characters
+
+A forge world is not one, but many, societies pressed together in a carefully constructed system. Characters that hail from a forge world can come from several classes, either overseeing the forges, serving in the armies of the Omnissiah, or toiling on the manufactorum floor. Others might even operate illegal enterprises, or merely try to survive in the dark areas between abandoned habs. What they all share is exposure to fabulous and terrible technological mysteries, and are often fitted with augmentations only available on a forge world. This makes them favoured to become part of the Machine Cult, but also makes them favoured with other organisations focused on the use and abuse of technology. Those who aspire to become Tech-Priests are most likely to originate from forge worlds, where the training they receive can set them on a path within the Mechanicum. From here, they can then serve in any number of capacities, or be sent to aid another Imperial organisation, such as the Imperial Guard to maintain tanks and weapons, or the Imperial Navy to oversee a starship’s machine spirit. They can even find a place in the service of an Inquisitor, where their technological expertise can prove invaluable.
+
+Forge worlds also sometimes provide tithed manpower for forces such as the Imperial Guard. Service here is often a worker’s first exposure to open air and sunlight away from the oppressive heat of his manufactorum. Unlike those pressed into service, or those who must suffice with whatever meagre weapons the Imperium can provide, regiments from a forge world might be equipped with weaponry beyond what might be granted to a lesser world. The men making up these ranks often forge the very weapons they carry. Imperial fighting forces always have a use for those raised among the manufactorums and habs of a forge world, their supreme reverence for the machine setting them apart from the countless masses of the Imperium.
+
+_Source: DH2 Core Rulebook, p. 35–36_
+
+## Named worlds
+
+Each uses the rules above for its game line, with the changes given here.
+
+### Pellenne (DH2)
+
+**Changes:** replaces the Home World Bonus.
+
+#### Guard the Pure-blooded
+
+A Pellennian character starts with the [Resistance](../talents/resistance.md) (Radiation) talent and the Trade (Prospector) skill at rank 1 (Known), plus either the [Hatred](../talents/hatred.md) (Mutants) talent or the Dark-sight trait.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 91_
+
+### Selvanus Binary (DH2)
+
+**Changes:** replaces the Home World Bonus.
+
+#### Obsession to Tech-Ritual
+
+A character from Selvanus Binary always seeks to follow the proper rites associated with correct usage of holy technology. As a Full Action, he may make a Difficult (–10) Logic test before using a device. If he succeeds, the device counts as being one level of craftsmanship higher (Poor becomes Average, Average becomes Good, etc.) until the end of the encounter. If he fails with a number of degrees of failure greater than his Willpower bonus, he gains 1 Insanity point.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 109_

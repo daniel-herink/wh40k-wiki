@@ -30,8 +30,8 @@ You can only combine Scavenger with these choices, unless your GM allows a free 
 
 | Stage | Core Rulebook | Into the Storm alternative |
 |---|---|---|
-| Home World you can come from | Death World | Frontier World |
-|  | Void Born | Footfallen |
+| Home World you can come from | [Death World](../home-worlds/death-world.md) | [Frontier World](../home-worlds/frontier-world.md) |
+|  | [Void Born](../home-worlds/void-born.md) | [Footfallen](../home-worlds/footfallen.md) |
 | Lure of the Void you can take next | [Tainted](tainted.md) | [Hunter](hunter.md) |
 |  | [Criminal](criminal.md) | [Crusade](crusade.md) |
 

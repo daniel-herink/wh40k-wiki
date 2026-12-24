@@ -1,5 +1,799 @@
 [
  {
+  "name": "Agri-World",
+  "entries": [
+   {
+    "book": "ow-hammer-of-the-emperor",
+    "first": 37,
+    "last": 37,
+    "start": "Agri-World",
+    "stop": "Feral World",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Skills",
+     "Starting Wounds"
+    ],
+    "traits": [
+     "One With the Land",
+     "Blind to the Horror"
+    ],
+    "summary": {
+     "Characteristics": "+3 to any two of Fellowship, Strength, Toughness",
+     "Starting wounds": "+2",
+     "Regiment points": "3",
+     "Traits": "One With the Land, Blind to the Horror",
+     "Skills": "Linguistics (Low Gothic), Operate (Surface), and Scholastic Lore (Beasts)"
+    },
+    "rules": ""
+   },
+   {
+    "book": "dh2-enemies-within",
+    "first": 25,
+    "last": 26,
+    "start": "new home world: Agri-world",
+    "traits": [],
+    "dh2": true
+   }
+  ],
+  "local": [
+   {
+    "name": "Kalto",
+    "book": "dh2-enemies-within",
+    "first": 86,
+    "last": 86,
+    "start": "home world: kAlto",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "Deny Thyself",
+    "end": "Core Rulebook)."
+   }
+  ]
+ },
+ {
+  "name": "Battlefleet",
+  "entries": [
+   {
+    "book": "rt-intothestorm",
+    "first": 13,
+    "last": 13,
+    "start": "BATTLEFLEET",
+    "stop": "PENAL WORLD",
+    "labels": [
+     "Characteristic Modifiers",
+     "Starting Skills",
+     "Starting Wounds",
+     "Starting Fate Points"
+    ],
+    "traits": [
+     "Officer on Deck",
+     "Void-Born Ancestry",
+     "Ship-Bound Fighter"
+    ],
+    "summary": {
+     "Characteristics": "+5 Willpower; +3 Fellowship; –5 Perception",
+     "Starting wounds": "Toughness Bonus x2, +1d5",
+     "Fate points": "3–4",
+     "Traits": "Officer on Deck, Void-Born Ancestry, Ship-Bound Fighter",
+     "Skills": "Common Lore (Imperial Navy) (Int), and Speak Language (Battlefleet War Cant) (Int) as Trained Skills"
+    },
+    "rules": "Battlefleet Characters",
+    "about": [
+     "LIFE IN THE BATTLEFLEET"
+    ],
+    "names": {
+     "LIFE IN THE BATTLEFLEET": "Life In The Battlefleet"
+    },
+    "skip": [
+     "progress on to"
+    ],
+    "fix": {
+     "As they mature, they": "As they mature, they progress on to",
+     "These penalties the character if they are": "These penalties don’t apply to the character if they are",
+     "don’t apply to inside a tunnel": "inside a tunnel",
+     "counterparts..": "counterparts."
+    }
+   }
+  ],
+  "see": [
+   "Void Born"
+  ]
+ },
+ {
+  "name": "Child of Dynasty",
+  "entries": [
+   {
+    "book": "rt-intothestorm",
+    "first": 15,
+    "last": 16,
+    "start": "CHILD OF DYNASTY",
+    "labels": [
+     "Characteristic Modifiers",
+     "Starting Skills",
+     "Starting Wounds",
+     "Starting Fate Points"
+    ],
+    "traits": [
+     "Dynastic Warrant",
+     "Honour Amongst One’s Peers",
+     "Unseen Enemy"
+    ],
+    "summary": {
+     "Characteristics": "–3 Toughness; +3 Intelligence; –5 Willpower; +5 Fellowship",
+     "Starting wounds": "Toughness Bonus x2, +1d5",
+     "Fate points": "2–4",
+     "Traits": "Dynastic Warrant, Honour Amongst One’s Peers, Unseen Enemy",
+     "Skills": "The Child of Dynasty character begins with Literacy (Int), and Speak (High Gothic) as trained Skills."
+    },
+    "rules": "Child of Dynasty Characters",
+    "about": [
+     "Life as a Child of Dynasty"
+    ],
+    "names": {
+     "Life as a Child of Dynasty": "Life As A Child Of Dynasty"
+    },
+    "skip": [
+     "family gifted with a Warrant",
+     "the immense"
+    ],
+    "fix": {
+     "You are the child of a Your dynasty": "You are the child of a family gifted with a Warrant of Trade. Your dynasty",
+     "granted responsibility": "granted the immense responsibility",
+     "upstart..": "upstart."
+    }
+   }
+  ],
+  "see": [
+   "Noble Born"
+  ]
+ },
+ {
+  "name": "Daemon World",
+  "entries": [
+   {
+    "book": "dh2-enemies-beyond",
+    "first": 27,
+    "last": 28,
+    "start": "New Home World: Daemon World",
+    "traits": [],
+    "dh2": true
+   }
+  ],
+  "local": [
+   {
+    "name": "Tuchulcha",
+    "book": "dh2-enemies-beyond",
+    "first": 100,
+    "last": 100,
+    "start": "Tuchulcha",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "Inured to the Horrors",
+    "end": "beginning of his next turn."
+   }
+  ]
+ },
+ {
+  "name": "Death World",
+  "entries": [
+   {
+    "book": "rt-corerulebook",
+    "first": 18,
+    "last": 18,
+    "start": "death WoRld",
+    "stop": "VoId BoRN",
+    "labels": [
+     "Characteristic Modifiers",
+     "Starting Skills",
+     "Starting Wounds",
+     "Starting Fate Points"
+    ],
+    "traits": [
+     "Hardened",
+     "If It Bleeds, I Can Kill It",
+     "Paranoid",
+     "Survivor"
+    ],
+    "summary": {
+     "Characteristics": "+5 Strength, +5 Toughness, –5 Willpower, –5 Fellowship",
+     "Starting wounds": "Toughness Bonus x2, +1d5+2",
+     "Fate points": "2–3",
+     "Traits": "Hardened, If It Bleeds, I Can Kill It, Paranoid, Survivor",
+     "Skills": "Survival Skill"
+    },
+    "rules": "Death World Characters",
+    "about": [
+     "Life on a Death World"
+    ],
+    "names": {
+     "Life on a Death World": "Life On A Death World"
+    }
+   },
+   {
+    "book": "ow-core-rulebook",
+    "first": 60,
+    "last": 60,
+    "start": "DEATH WORLD",
+    "stop": "FORTRESS WORLD",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Skills",
+     "Starting Wounds"
+    ],
+    "traits": [
+     "Fluency",
+     "Hardened",
+     "Wary of Outsiders"
+    ],
+    "summary": {
+     "Characteristics": "+3 to any two of Perception, Strength, Toughness",
+     "Starting wounds": "+2",
+     "Regiment points": "3",
+     "Traits": "Fluency, Hardened, Wary of Outsiders",
+     "Skills": "Survival"
+    },
+    "rules": ""
+   },
+   {
+    "book": "dh2-enemies-without",
+    "first": 28,
+    "last": 29,
+    "start": "New Home World: Death World",
+    "traits": [],
+    "dh2": true
+   }
+  ],
+  "local": [
+   {
+    "name": "Yanth",
+    "book": "dh2-enemies-without",
+    "first": 100,
+    "last": 100,
+    "start": "Yanth",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "Craftsmaster",
+    "end": "needed for completion."
+   }
+  ]
+ },
+ {
+  "name": "Feral World",
+  "entries": [
+   {
+    "book": "ow-hammer-of-the-emperor",
+    "first": 38,
+    "last": 38,
+    "start": "Feral World",
+    "stop": "Feudal World",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Skills",
+     "Starting Wounds"
+    ],
+    "traits": [
+     "Fluency",
+     "Brutal Warrior",
+     "Violence Answers All",
+     "Suspicious of Machine Spirits"
+    ],
+    "summary": {
+     "Characteristics": "+3 to any two of Agility, Strength, and Weapon Skill",
+     "Starting wounds": "+2",
+     "Regiment points": "4",
+     "Traits": "Fluency, Brutal Warrior, Violence Answers All, Suspicious of Machine Spirits",
+     "Skills": "Awareness, Parry, and Intimidate or Sleight of Hand"
+    },
+    "rules": ""
+   },
+   {
+    "book": "dh1-core-rulebook",
+    "first": 15,
+    "last": 16,
+    "start": "Feral World FERAL WORLD",
+    "rule_heads": {
+     "Starting skills": "Feral Worlder Skills"
+    },
+    "traits": [
+     "Iron Stomach",
+     "Primitive",
+     "Rite of Passage",
+     "Wilderness Savvy"
+    ],
+    "typed": {
+     "Characteristics": "Strength and Toughness 2d10+25, Willpower and Fellowship 2d10+15, all others 2d10+20 (p. 24).",
+     "Starting wounds": "1d5+9 (p. 29).",
+     "Fate points": "roll 1d10: 1–4 gives 1, 5–10 gives 2 (p. 29).",
+     "Random home world": "01–20 on d100 (p. 14).",
+     "Random career (d100)": "see the table (p. 25)."
+    },
+    "grid": [
+     [
+      "Assassin",
+      "Guardsman",
+      "Imperial Psyker",
+      "Scum"
+     ],
+     [
+      "01–30",
+      "31–80",
+      "81–90",
+      "91–00"
+     ]
+    ],
+    "careers": [
+     "Assassin",
+     "Guardsman",
+     "Imperial Psyker",
+     "Scum"
+    ],
+    "careers_head": "Careers open to feral worlders",
+    "about": [
+     "Life on a Feral World"
+    ],
+    "characters": "Feral World PCs",
+    "summary": {
+     "Characteristics": "+5 Strength, +5 Toughness, –5 Willpower, –5 Fellowship (against the usual 2d10+20)",
+     "Starting wounds": "1d5+9",
+     "Fate points": "1–2",
+     "Skills": "Speak Language (Tribal Dialect)",
+     "Traits": "Iron Stomach, Primitive, Rite of Passage, Wilderness Savvy"
+    },
+    "heads": [
+     "Wilderness Savvy"
+    ],
+    "skip": [
+     "Feral World Careers Characters",
+     "Feral worlders gain the following Traits."
+    ],
+    "move": {
+     "The inhabitants of feral worlds are": "Life on a Feral World"
+    }
+   },
+   {
+    "book": "dh2-core-rulebook",
+    "first": 33,
+    "last": 34,
+    "start": "feral World",
+    "traits": [],
+    "dh2": true,
+    "stop": "forge World",
+    "typed": {
+     "Random home world": "01–15 on d100 (p. 32)."
+    }
+   }
+  ],
+  "local": [
+   {
+    "name": "Rund",
+    "book": "dh2-enemies-within",
+    "first": 105,
+    "last": 105,
+    "start": "home world: rund",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "Zeal of the Convert",
+    "end": "within 10 metres."
+   },
+   {
+    "name": "Gregorn",
+    "book": "dh2-enemies-without",
+    "first": 87,
+    "last": 87,
+    "start": "Gregorn",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "Manners are All",
+    "end": "against that character."
+   }
+  ]
+ },
+ {
+  "name": "Feudal World",
+  "entries": [
+   {
+    "book": "ow-hammer-of-the-emperor",
+    "first": 38,
+    "last": 39,
+    "start": "Feudal World",
+    "stop": "Forge World",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Skills",
+     "Starting Wounds"
+    ],
+    "traits": [
+     "Fluency",
+     "Fealty",
+     "Suspicious of Machine Spirits"
+    ],
+    "summary": {
+     "Characteristics": "+3 to any two of Weapon Skill, Strength, Toughness",
+     "Starting wounds": "+1",
+     "Regiment points": "3",
+     "Traits": "Fluency, Fealty, Suspicious of Machine Spirits",
+     "Skills": "Athletics and Common Lore (War)"
+    },
+    "rules": ""
+   },
+   {
+    "book": "dh2-enemies-within",
+    "first": 27,
+    "last": 28,
+    "start": "new home world: feudAl world",
+    "traits": [],
+    "dh2": true
+   }
+  ],
+  "local": [
+   {
+    "name": "Hrax",
+    "book": "dh2-enemies-within",
+    "first": 81,
+    "last": 81,
+    "start": "home world: hrAx",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "A Keen Blade",
+    "end": "until the end of the encounter."
+   }
+  ]
+ },
+ {
+  "name": "Footfallen",
+  "entries": [
+   {
+    "book": "rt-intothestorm",
+    "first": 11,
+    "last": 11,
+    "start": "FOOTFALLEN",
+    "stop": "FORTRESS WORLD",
+    "labels": [
+     "Characteristic Modifiers",
+     "Starting Skills",
+     "Starting Wounds",
+     "Starting Fate Points"
+    ],
+    "traits": [
+     "Street Knowledge",
+     "Web of Contacts",
+     "Port of Call",
+     "Sixth Sense"
+    ],
+    "summary": {
+     "Characteristics": "–5 Ballistic Skill; –5 Toughness; +5 Agility; +5 Fellowship",
+     "Starting wounds": "Toughness Bonus x2, +1d5",
+     "Fate points": "2–4",
+     "Traits": "Street Knowledge, Web of Contacts, Port of Call, Sixth Sense",
+     "Skills": "Common Lore (Koronus Expanse) (Int) as a trained Skill"
+    },
+    "rules": "Footfallen Characters",
+    "about": [
+     "LIFE AS A FOOTFALLEN"
+    ],
+    "names": {
+     "LIFE AS A FOOTFALLEN": "Life As A Footfallen"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Forge World",
+  "entries": [
+   {
+    "book": "rt-corerulebook",
+    "first": 20,
+    "last": 21,
+    "start": "foRge WoRld",
+    "stop": "hIVe WoRld",
+    "labels": [
+     "Characteristic Modifiers",
+     "Starting Skills",
+     "Starting Wounds",
+     "Starting Fate Points"
+    ],
+    "traits": [
+     "Credo Omnissiah",
+     "Fit For Purpose",
+     "Stranger to the Cult"
+    ],
+    "summary": {
+     "Characteristics": "–5 Weapon Skill, +5 Intelligence",
+     "Starting wounds": "Toughness Bonus x2, +1d5+1",
+     "Fate points": "2–4",
+     "Traits": "Credo Omnissiah, Fit For Purpose, Stranger to the Cult",
+     "Skills": "Common Lore (Tech) (Int) and Common Lore (Machine Cult) (Int)"
+    },
+    "rules": "Forge World Characters",
+    "about": [
+     "Life on a Forge World"
+    ],
+    "names": {
+     "Life on a Forge World": "Life On A Forge World"
+    }
+   },
+   {
+    "book": "ow-hammer-of-the-emperor",
+    "first": 39,
+    "last": 39,
+    "start": "Forge World",
+    "stop": "Frontier World",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Skills",
+     "Starting Wounds"
+    ],
+    "traits": [
+     "Blessed of the Omnissiah",
+     "Rites of Rewiring",
+     "Isolated by Machines"
+    ],
+    "summary": {
+     "Characteristics": "+3 to any two of Intelligence, Perception, Toughness",
+     "Starting wounds": "–1",
+     "Regiment points": "4",
+     "Traits": "Blessed of the Omnissiah, Rites of Rewiring, Isolated by Machines",
+     "Skills": "Common Lore (Adeptus Mechanicus), Common Lore (Tech), Linguistics (Low Gothic), Linguistics (Techna Lingua), and Logic"
+    },
+    "rules": ""
+   },
+   {
+    "book": "dh2-core-rulebook",
+    "first": 35,
+    "last": 36,
+    "start": "forge World",
+    "traits": [],
+    "dh2": true,
+    "stop": "highborn",
+    "typed": {
+     "Random home world": "16–33 on d100 (p. 32)."
+    }
+   }
+  ],
+  "local": [
+   {
+    "name": "Pellenne",
+    "book": "dh2-enemies-within",
+    "first": 91,
+    "last": 91,
+    "start": "home world: pellenne",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "Guard the Pure-blooded",
+    "end": "Dark-sight trait."
+   },
+   {
+    "name": "Selvanus Binary",
+    "book": "dh2-enemies-within",
+    "first": 109,
+    "last": 109,
+    "start": "home world: selvAnus binAry",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "Obsession to Tech-Ritual",
+    "end": "lpower bonus, he gains 1 Insanity point."
+   }
+  ],
+  "see": [
+   "Lathe Worlds"
+  ]
+ },
+ {
+  "name": "Fortress World",
+  "entries": [
+   {
+    "book": "rt-intothestorm",
+    "first": 12,
+    "last": 12,
+    "start": "FORTRESS WORLD",
+    "stop": "BATTLEFLEET",
+    "labels": [
+     "Characteristic Modifiers",
+     "Starting Skills",
+     "Starting Wounds",
+     "Starting Fate Points"
+    ],
+    "traits": [
+     "Hated Enemy",
+     "Constant Combat Training",
+     "Steel Nerve"
+    ],
+    "summary": {
+     "Characteristics": "+5 Ballistic Skill; +5 Willpower; –5 Intelligence; –5 Fellowship",
+     "Starting wounds": "Toughness Bonus x2, +1d5+1",
+     "Fate points": "3–4",
+     "Traits": "Hated Enemy, Constant Combat Training, Steel Nerve",
+     "Skills": "the Secret Tongue (Military) (Int) and Common Lore (War) as trained Skills"
+    },
+    "rules": "Fortress World Characters",
+    "about": [
+     "LIFE ON A FORTRESS WORLD"
+    ],
+    "names": {
+     "LIFE ON A FORTRESS WORLD": "Life On A Fortress World"
+    }
+   },
+   {
+    "book": "ow-core-rulebook",
+    "first": 60,
+    "last": 61,
+    "start": "FORTRESS WORLD",
+    "stop": "HIGHBORN",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Skills",
+     "Starting Wounds"
+    ],
+    "traits": [
+     "Hated Enemy",
+     "Combat Doctrine",
+     "Bred for War"
+    ],
+    "summary": {
+     "Characteristics": "+3 to any two of Ballistic Skill, Willpower, Toughness",
+     "Starting wounds": "normal",
+     "Regiment points": "3",
+     "Traits": "Hated Enemy, Combat Doctrine, Bred for War",
+     "Skills": "Common Lore (War), Common Lore (Imperium), Common Lore (Imperial Guard), and Linguistics (Low Gothic)"
+    },
+    "rules": ""
+   }
+  ]
+ },
+ {
+  "name": "Frontier World",
+  "entries": [
+   {
+    "book": "rt-intothestorm",
+    "first": 10,
+    "last": 10,
+    "start": "FRONTIER WORLD",
+    "stop": "FOOTFALLEN",
+    "labels": [
+     "Characteristic Modifiers",
+     "Starting Skills",
+     "Starting Wounds",
+     "Starting Fate Points"
+    ],
+    "traits": [
+     "Tough as Grox-Hide",
+     "Leery of Outsiders",
+     "Tenacious Survivalist",
+     "Xenos Interaction"
+    ],
+    "summary": {
+     "Characteristics": "+5 Strength; –5 Intelligence",
+     "Starting wounds": "Toughness Bonus x2, +1d5+2",
+     "Fate points": "2–3",
+     "Traits": "Tough as Grox-Hide, Leery of Outsiders, Tenacious Survivalist, Xenos Interaction",
+     "Skills": "Survival (Int) and Wrangling (Int) as trained Skills"
+    },
+    "rules": "Frontier World Characters",
+    "about": [
+     "LIFE ON A FRONTIER WORLD"
+    ],
+    "names": {
+     "LIFE ON A FRONTIER WORLD": "Life On A Frontier World"
+    }
+   },
+   {
+    "book": "ow-hammer-of-the-emperor",
+    "first": 39,
+    "last": 40,
+    "start": "Frontier World",
+    "stop": "Mining Colony",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Skills",
+     "Starting Wounds"
+    ],
+    "traits": [
+     "Life on the Verge",
+     "Independent Operation",
+     "Distrustful of Authority"
+    ],
+    "summary": {
+     "Characteristics": "+3 to any two of Agility, Ballistic Skill, and Perception",
+     "Starting wounds": "normal",
+     "Regiment points": "4",
+     "Traits": "Life on the Verge, Independent Operation, Distrustful of Authority",
+     "Skills": "Awareness, Linguistics (Low Gothic), Navigate (Surface), and Survival"
+    },
+    "rules": ""
+   },
+   {
+    "book": "dh2-enemies-within",
+    "first": 29,
+    "last": 30,
+    "start": "new home world: frontier world",
+    "traits": [],
+    "dh2": true
+   }
+  ],
+  "local": [
+   {
+    "name": "Temperance",
+    "book": "dh2-enemies-within",
+    "first": 123,
+    "last": 123,
+    "start": "home world: temperAnCe",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "Cleansing of Flames",
+    "end": "(Flame) talent."
+   }
+  ]
+ },
+ {
+  "name": "Garden World",
+  "entries": [
+   {
+    "book": "dh2-enemies-without",
+    "first": 30,
+    "last": 31,
+    "start": "New Home World: Garden World",
+    "traits": [],
+    "dh2": true
+   }
+  ],
+  "local": [
+   {
+    "name": "Forraliss",
+    "book": "dh2-enemies-without",
+    "first": 78,
+    "last": 78,
+    "start": "Forraliss",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "The Perfect Host",
+    "end": "Deceive tests."
+   }
+  ]
+ },
+ {
+  "name": "Highborn",
+  "entries": [
+   {
+    "book": "ow-core-rulebook",
+    "first": 61,
+    "last": 61,
+    "start": "HIGHBORN",
+    "stop": "HIVE WORLD",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Skills",
+     "Starting Wounds"
+    ],
+    "traits": [
+     "Fluency",
+     "Duty and Honour",
+     "Abundant Resources",
+     "The Finest Tutors"
+    ],
+    "summary": {
+     "Characteristics": "+3 to any two of Fellowship, Intelligence, Weapon Skill",
+     "Starting wounds": "–1",
+     "Regiment points": "3",
+     "Traits": "Fluency, Duty and Honour, Abundant Resources, The Finest Tutors",
+     "Skills": "Common Lore (Administratum), Inquiry, and Linguistics (High Gothic)"
+    },
+    "rules": ""
+   },
+   {
+    "book": "dh2-core-rulebook",
+    "first": 37,
+    "last": 38,
+    "start": "highborn",
+    "traits": [],
+    "dh2": true,
+    "stop": "hive World",
+    "typed": {
+     "Random home world": "34–44 on d100 (p. 32)."
+    }
+   }
+  ],
+  "see": [
+   "Noble Born"
+  ]
+ },
+ {
   "name": "Hive World",
   "entries": [
    {
@@ -105,51 +899,6 @@
     }
    },
    {
-    "book": "dh2-core-rulebook",
-    "first": 39,
-    "last": 40,
-    "start": "hive World",
-    "stop": "shrine World",
-    "traits": [],
-    "bonus": true,
-    "skip": [
-     "A character from a hive world applies",
-     "fate threshold",
-     "Wounds A hive"
-    ],
-    "rule_heads": {
-     "Characteristic modifiers": "characteristic modifiers",
-     "Aptitude": "home world aptitude",
-     "Recommended backgrounds": "recommended backgrounds"
-    },
-    "typed": {
-     "Fate threshold": "2 (Emperor’s Blessing 6+).",
-     "Starting wounds": "8+1d5.",
-     "Random home world": "45–69 on d100 (p. 32)."
-    },
-    "about": [
-     "life on a hive World",
-     "samPle hive World: hulee v"
-    ],
-    "names": {
-     "life on a hive World": "Life on a Hive World",
-     "samPle hive World: hulee v": "Sample hive world: Hulee V"
-    },
-    "characters": "hive World CharaCters",
-    "fix": {
-     "offfrom": "off from",
-     "offthe": "off the",
-     "adept criminals. “Meet": "adept criminals.\n\n“Meet"
-    },
-    "summary": {
-     "Characteristics": "+ Agility, + Perception, – Willpower",
-     "Starting wounds": "8+1d5",
-     "Fate points": "2 (Emperor’s Blessing 6+)",
-     "Traits": "Teeming Masses in Metal Mountains",
-     "Aptitude": "Perception"
-    }
-   },
-   {
     "book": "ow-core-rulebook",
     "first": 61,
     "last": 62,
@@ -173,6 +922,22 @@
      "Skills": "Common Lore (Imperium), Deceive, Linguistics (Low Gothic)",
      "Traits": "Accustomed to Crowds, Hivebound, Urban Violence",
      "Regiment points": "3"
+    }
+   },
+   {
+    "book": "dh2-core-rulebook",
+    "first": 39,
+    "last": 40,
+    "start": "hive World",
+    "traits": [],
+    "dh2": true,
+    "stop": "shrine World",
+    "typed": {
+     "Random home world": "45–69 on d100 (p. 32)."
+    },
+    "fix": {
+     "offfrom": "off from",
+     "offthe": "off the"
     }
    }
   ],
@@ -258,6 +1023,788 @@
     "bonus": "Art from Below",
     "end": "(Trained) skill."
    }
+  ]
+ },
+ {
+  "name": "Imperial World",
+  "entries": [
+   {
+    "book": "rt-corerulebook",
+    "first": 23,
+    "last": 24,
+    "start": "ImPeRIal WoRld",
+    "stop": "NoBle BoRN",
+    "labels": [
+     "Characteristic Modifiers",
+     "Starting Wounds",
+     "Starting Fate Points"
+    ],
+    "traits": [
+     "Blessed Ignorance",
+     "Hagiography",
+     "Liturgical Familiarity"
+    ],
+    "summary": {
+     "Characteristics": "+3 Willpower",
+     "Starting wounds": "Toughness Bonus x2, +1d5",
+     "Fate points": "3–4",
+     "Traits": "Blessed Ignorance, Hagiography, Liturgical Familiarity"
+    },
+    "rules": "Imperial World Characters",
+    "about": [
+     "Life on an Imperial World"
+    ],
+    "names": {
+     "Life on an Imperial World": "Life On An Imperial World"
+    }
+   },
+   {
+    "book": "ow-core-rulebook",
+    "first": 62,
+    "last": 62,
+    "start": "IMPERIAL WORLD",
+    "stop": "PENAL COLONY",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Skills",
+     "Starting Wounds"
+    ],
+    "traits": [
+     "Blessed Ignorance",
+     "Kill the Mutant"
+    ],
+    "summary": {
+     "Characteristics": "+3 to Willpower and +3 to any one other Characteristic",
+     "Starting wounds": "normal",
+     "Regiment points": "1",
+     "Traits": "Blessed Ignorance, Kill the Mutant",
+     "Skills": "Common Lore (Imperial Creed), Common Lore (Imperium), and Linguistics (Low Gothic)"
+    },
+    "rules": ""
+   },
+   {
+    "book": "dh1-core-rulebook",
+    "first": 19,
+    "last": 20,
+    "start": "Imperial World IMPERIAL WORLD",
+    "rule_heads": {},
+    "traits": [
+     "Blessed Ignorance",
+     "Hagiography",
+     "Liturgical Familiarity",
+     "Superior Origins"
+    ],
+    "typed": {
+     "Characteristics": "all 2d10+20 (p. 24).",
+     "Starting wounds": "1d5+8 (p. 29).",
+     "Fate points": "roll 1d10: 1–8 gives 2, 9–10 gives 3 (p. 29).",
+     "Random home world": "46–90 on d100 (p. 14).",
+     "Random career (d100)": "see the table (p. 25)."
+    },
+    "grid": [
+     [
+      "Adept",
+      "Arbitrator",
+      "Assassin",
+      "Cleric",
+      "Guardsman",
+      "Imperial Psyker",
+      "Scum",
+      "Tech-Priest"
+     ],
+     [
+      "01–12",
+      "13–25",
+      "26–38",
+      "39–52",
+      "53–65",
+      "66–79",
+      "80–90",
+      "91–00"
+     ]
+    ],
+    "careers": [
+     "Adept",
+     "Arbitrator",
+     "Assassin",
+     "Cleric",
+     "Guardsman",
+     "Imperial Psyker",
+     "Scum",
+     "Tech-Priest"
+    ],
+    "careers_head": "Careers open to Imperial worlders",
+    "about": [
+     "Life on an Imperial World"
+    ],
+    "characters": "Imperial World PCs",
+    "summary": {
+     "Characteristics": "+3 Willpower (from Superior Origins)",
+     "Starting wounds": "1d5+8",
+     "Fate points": "2–3",
+     "Traits": "Blessed Ignorance, Hagiography, Liturgical Familiarity, Superior Origins"
+    },
+    "skip": [
+     "Characters from Imperial worlds can take",
+     "Imperial worlders gain the following Traits."
+    ],
+    "move": {
+     "feudal backwaters with": "Life on an Imperial World",
+     "Most major scientific advances": "Life on an Imperial World",
+     "The waifs and strays": "Life on an Imperial World",
+     "With religion, superstition": "Life on an Imperial World"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Lathe Worlds",
+  "entries": [
+   {
+    "book": "ow-shield-of-humanity",
+    "first": 29,
+    "last": 29,
+    "start": "The Lathe Worlds",
+    "stop": "Ogryn World",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Starting Skills",
+     "Wounds"
+    ],
+    "traits": [
+     "The True Flesh",
+     "Isolated by Machines",
+     "Soldiers of the Omnissiah"
+    ],
+    "summary": {
+     "Characteristics": "+3 to Intelligence and +3 to either Perception or Ballistic Skill",
+     "Starting wounds": "normal",
+     "Regiment points": "4",
+     "Traits": "The True Flesh, Isolated by Machines, Soldiers of the Omnissiah",
+     "Skills": "Common Lore (Adeptus Mechanicus), Common Lore (Tech), Linguistics (Low Gothic), Linguistics (Techna-Lingua), and Logic, and are Trained in Tech-Use"
+    },
+    "rules": ""
+   }
+  ],
+  "see": [
+   "Forge World"
+  ]
+ },
+ {
+  "name": "Mining Colony",
+  "entries": [
+   {
+    "book": "ow-hammer-of-the-emperor",
+    "first": 40,
+    "last": 40,
+    "start": "Mining Colony",
+    "stop": "NEW TRAINING AND DOCTRINES",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Skills",
+     "Starting Wounds"
+    ],
+    "traits": [
+     "Acclimated to Darkness",
+     "Tunnel Rat",
+     "Unaccustomed to Light"
+    ],
+    "summary": {
+     "Characteristics": "+3 to any two of Agility, Perception, and Toughness",
+     "Starting wounds": "+1",
+     "Regiment points": "3",
+     "Traits": "Acclimated to Darkness, Tunnel Rat, Unaccustomed to Light",
+     "Skills": "Awareness, Common Lore (Tech), Linguistics (Low Gothic), and Tech-Use"
+    },
+    "rules": ""
+   }
+  ]
+ },
+ {
+  "name": "Noble Born",
+  "entries": [
+   {
+    "book": "rt-corerulebook",
+    "first": 24,
+    "last": 25,
+    "start": "NoBle BoRN",
+    "stop": "home WoRlds aNd caReeRs",
+    "labels": [
+     "Characteristic Modifiers",
+     "Starting Skills",
+     "Starting Wounds",
+     "Fate Points"
+    ],
+    "traits": [
+     "Etiquette",
+     "Legacy of Wealth",
+     "Supremely Connected",
+     "Vendetta"
+    ],
+    "summary": {
+     "Characteristics": "–5 Willpower, +5 Fellowship",
+     "Starting wounds": "Toughness Bonus x2, +1d5",
+     "Fate points": "2–4",
+     "Traits": "Etiquette, Legacy of Wealth, Supremely Connected, Vendetta",
+     "Skills": "Literacy (Int), Speak Language (High Gothic) (Int), and Speak Language (Low Gothic) (Int) as untrained Basic Skills"
+    },
+    "rules": "Noble born Characters"
+   }
+  ],
+  "see": [
+   "Highborn",
+   "Child of Dynasty"
+  ]
+ },
+ {
+  "name": "Ogryn World",
+  "entries": [
+   {
+    "book": "ow-shield-of-humanity",
+    "first": 29,
+    "last": 30,
+    "start": "Ogryn World",
+    "stop": "Post-Cataclysmic World",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Starting Skills",
+     "Wounds"
+    ],
+    "traits": [
+     "Toughened",
+     "Fluency",
+     "Ogryn",
+     "Abhumans",
+     "Narrow Focus"
+    ],
+    "summary": {
+     "Characteristics": "+10 Strength, +10 Toughness, –15 Intelligence, –10 Agility, and an additional +3 to either Strength or Toughness",
+     "Starting wounds": "+15",
+     "Regiment points": "5",
+     "Traits": "Toughened, Fluency, Ogryn, Abhumans, Narrow Focus",
+     "Skills": "Survival and Intimidate"
+    },
+    "rules": ""
+   }
+  ]
+ },
+ {
+  "name": "Penal Colony",
+  "entries": [
+   {
+    "book": "ow-core-rulebook",
+    "first": 62,
+    "last": 63,
+    "start": "PENAL COLONY",
+    "stop": "PENITENT",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Skills",
+     "Starting Wounds"
+    ],
+    "traits": [
+     "Honour Amongst Thieves",
+     "Larcenous",
+     "Scum and Villainy"
+    ],
+    "summary": {
+     "Characteristics": "+3 to any two of Agility, Strength, Toughness",
+     "Starting wounds": "+1",
+     "Regiment points": "2",
+     "Traits": "Honour Amongst Thieves, Larcenous, Scum and Villainy",
+     "Skills": "Intimidate and Linguistics (Low Gothic)"
+    },
+    "rules": ""
+   },
+   {
+    "book": "dh2-enemies-beyond",
+    "first": 29,
+    "last": 30,
+    "start": "New Home World: Penal Colony",
+    "traits": [],
+    "dh2": true
+   }
+  ],
+  "local": [
+   {
+    "name": "Nexum",
+    "book": "dh2-enemies-beyond",
+    "first": 84,
+    "last": 84,
+    "start": "Nexum",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "Find the Weak Spot",
+    "end": "Effects table."
+   }
+  ],
+  "see": [
+   "Penal World"
+  ]
+ },
+ {
+  "name": "Penal World",
+  "entries": [
+   {
+    "book": "rt-intothestorm",
+    "first": 14,
+    "last": 14,
+    "start": "PENAL WORLD",
+    "stop": "iel",
+    "labels": [
+     "Characteristic Modifiers",
+     "Starting Skills",
+     "Starting Wounds",
+     "Starting Fate Points"
+    ],
+    "traits": [
+     "Syndicate",
+     "Criminal",
+     "Nightmares",
+     "Underground Resources"
+    ],
+    "summary": {
+     "Characteristics": "–5 Willpower; +5 Perception; +5 Toughness; –5 Fellowship",
+     "Starting wounds": "Toughness Bonus x2, +1d5+1",
+     "Fate points": "2–4",
+     "Traits": "Syndicate, Criminal, Nightmares, Underground Resources",
+     "Skills": "Security (Ag) as an untrained Basic Skill; they also have a choice of either Deceive (Fel) or Intimidate (S) as a trained Skill"
+    },
+    "rules": "Penal World Characters",
+    "about": [
+     "LIFE ON A PENAL WORLD"
+    ],
+    "names": {
+     "LIFE ON A PENAL WORLD": "Life On A Penal World"
+    }
+   }
+  ],
+  "see": [
+   "Penal Colony"
+  ]
+ },
+ {
+  "name": "Penitent",
+  "entries": [
+   {
+    "book": "ow-core-rulebook",
+    "first": 63,
+    "last": 63,
+    "start": "PENITENT",
+    "stop": "SCHOLA PROGENIUM",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Skills",
+     "Starting Wounds"
+    ],
+    "traits": [
+     "The Blood of Martyrs",
+     "Only One Life to Give",
+     "Untempered Zeal"
+    ],
+    "summary": {
+     "Characteristics": "+3 to any two of Fellowship, Toughness, Willpower",
+     "Starting wounds": "+2",
+     "Regiment points": "3",
+     "Traits": "The Blood of Martyrs, Only One Life to Give, Untempered Zeal",
+     "Skills": "Common Lore (Ecclesiarchy), Common Lore (Imperial Creed), Intimidate, and Linguistics (Low Gothic)"
+    },
+    "rules": ""
+   }
+  ]
+ },
+ {
+  "name": "Post-Cataclysmic World",
+  "entries": [
+   {
+    "book": "ow-shield-of-humanity",
+    "first": 30,
+    "last": 31,
+    "start": "Post-Cataclysmic World",
+    "stop": "Ratling World",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Starting Skills",
+     "Wounds"
+    ],
+    "traits": [
+     "Resourceful",
+     "Horrors of the Past"
+    ],
+    "summary": {
+     "Characteristics": "+3 to any two of Ballistic Skill, Weapon Skill, Perception",
+     "Starting wounds": "normal",
+     "Regiment points": "3",
+     "Traits": "Resourceful, Horrors of the Past",
+     "Skills": "Awareness, Linguistics (Low Gothic), and Survival"
+    },
+    "rules": ""
+   }
+  ]
+ },
+ {
+  "name": "Quarantine World",
+  "entries": [
+   {
+    "book": "dh2-enemies-beyond",
+    "first": 31,
+    "last": 32,
+    "start": "New Home World: Quarantine World",
+    "traits": [],
+    "dh2": true
+   }
+  ],
+  "local": [
+   {
+    "name": "Kul",
+    "book": "dh2-enemies-beyond",
+    "first": 79,
+    "last": 79,
+    "start": "Kul",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "Myth Made Truth",
+    "end": "higher otherwise."
+   }
+  ]
+ },
+ {
+  "name": "Ratling World",
+  "entries": [
+   {
+    "book": "ow-shield-of-humanity",
+    "first": 31,
+    "last": 31,
+    "start": "Ratling World",
+    "stop": "Shrine World",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Starting Skills",
+     "Wounds"
+    ],
+    "traits": [
+     "Natural Marksman",
+     "Ratling",
+     "Abhumans",
+     "Narrow Focus"
+    ],
+    "summary": {
+     "Characteristics": "+10 to Perception, +5 to Fellowship, +5 Agility, –5 Strength, –10 Toughness, and an additional +3 to either Perception, Fellowship, or Agility",
+     "Starting wounds": "–3",
+     "Regiment points": "3",
+     "Traits": "Natural Marksman, Ratling, Abhumans, Narrow Focus",
+     "Skills": "Awareness or Stealth, Deceive, Linguistics (Low Gothic), and Trade (Cook)"
+    },
+    "rules": ""
+   }
+  ]
+ },
+ {
+  "name": "Research Station",
+  "entries": [
+   {
+    "book": "dh2-enemies-without",
+    "first": 32,
+    "last": 33,
+    "start": "New Home World: Research Station",
+    "traits": [],
+    "dh2": true
+   }
+  ],
+  "local": [
+   {
+    "name": "Dark Echo",
+    "book": "dh2-enemies-without",
+    "first": 82,
+    "last": 82,
+    "start": "Dark Echo",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "Dark Obsession",
+    "end": "ranks in that skill."
+   }
+  ]
+ },
+ {
+  "name": "Schola Progenium",
+  "entries": [
+   {
+    "book": "ow-core-rulebook",
+    "first": 63,
+    "last": 63,
+    "start": "SCHOLA PROGENIUM",
+    "stop": "COMMANDING OFFICER",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Skills",
+     "Starting Wounds"
+    ],
+    "traits": [
+     "Only In Death Does Duty End"
+    ],
+    "summary": {
+     "Characteristics": "+3 to Willpower, and +3 to either Weapon Skill or Ballistic Skill",
+     "Starting wounds": "+1",
+     "Regiment points": "3",
+     "Traits": "Only In Death Does Duty End",
+     "Skills": "Common Lore (Imperial Guard), Common Lore (Imperium), Common Lore (War), and Linguistics (High Gothic, Low Gothic)"
+    },
+    "rules": ""
+   }
+  ]
+ },
+ {
+  "name": "Shrine World",
+  "entries": [
+   {
+    "book": "ow-shield-of-humanity",
+    "first": 32,
+    "last": 32,
+    "start": "Shrine World",
+    "stop": "Void Born",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Starting Skills",
+     "Wounds"
+    ],
+    "traits": [
+     "Fluency",
+     "Virtuous Ignorance",
+     "The Gift of Hate",
+     "Armour of Faith"
+    ],
+    "summary": {
+     "Characteristics": "+3 to Fellowship, and +3 to Weapon Skill or Willpower",
+     "Starting wounds": "normal",
+     "Regiment points": "3",
+     "Traits": "Fluency, Virtuous Ignorance, The Gift of Hate, Armour of Faith",
+     "Skills": "Common Lore (Ecclesiarchy), Common Lore (Imperial Creed), Linguistics (Low Gothic)"
+    },
+    "rules": ""
+   },
+   {
+    "book": "dh2-core-rulebook",
+    "first": 41,
+    "last": 42,
+    "start": "shrine World",
+    "traits": [],
+    "dh2": true,
+    "stop": "voidborn",
+    "typed": {
+     "Random home world": "70–85 on d100 (p. 32)."
+    }
+   }
+  ],
+  "local": [
+   {
+    "name": "Ossuar",
+    "book": "dh2-enemies-beyond",
+    "first": 90,
+    "last": 90,
+    "start": "Ossuar",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "Absolute Faith in the Past",
+    "end": "1 Insanity point."
+   },
+   {
+    "name": "Thaur",
+    "book": "dh2-forgotten-gods",
+    "first": 110,
+    "last": 110,
+    "start": "Thaur",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "The Dead are Watchful",
+    "end": "exceed his Fate threshold)."
+   }
+  ]
+ },
+ {
+  "name": "Void Born",
+  "entries": [
+   {
+    "book": "rt-corerulebook",
+    "first": 19,
+    "last": 20,
+    "start": "VoId BoRN",
+    "stop": "foRge WoRld",
+    "labels": [
+     "Characteristic Modifiers",
+     "Starting Skills",
+     "Starting Wounds",
+     "Starting Fate Points"
+    ],
+    "traits": [
+     "Charmed",
+     "Ill-omened",
+     "Shipwise",
+     "Void Accustomed"
+    ],
+    "summary": {
+     "Characteristics": "–5 Strength, +5 Willpower",
+     "Starting wounds": "Toughness Bonus x2, +1d5",
+     "Fate points": "3–4",
+     "Traits": "Charmed, Ill-omened, Shipwise, Void Accustomed",
+     "Skills": "Speak Language (Ship Dialect) Skill"
+    },
+    "rules": "Void born Characters",
+    "about": [
+     "Life as a Void born"
+    ],
+    "names": {
+     "Life as a Void born": "Life As A Void Born"
+    }
+   },
+   {
+    "book": "ow-shield-of-humanity",
+    "first": 32,
+    "last": 32,
+    "start": "Void Born",
+    "labels": [
+     "Cost",
+     "Characteristic Modifiers",
+     "Starting Skills",
+     "Wounds"
+    ],
+    "traits": [
+     "Charmed",
+     "Ill-Omened",
+     "Void Accustomed"
+    ],
+    "summary": {
+     "Characteristics": "+3 to Willpower and +3 to either Agility or Perception",
+     "Starting wounds": "–1",
+     "Regiment points": "3",
+     "Traits": "Charmed, Ill-Omened, Void Accustomed",
+     "Skills": "Common Lore (Tech), Linguistics (Low Gothic), Navigate (Stellar), Operate (Aeronautica), and Tech-Use"
+    },
+    "rules": ""
+   },
+   {
+    "book": "dh1-core-rulebook",
+    "first": 21,
+    "last": 23,
+    "start": "VVoOiIdD B BOoRrnN",
+    "rule_heads": {
+     "Starting skills": "Void Born Skills"
+    },
+    "traits": [
+     "Charmed",
+     "Ill-Omened",
+     "Shipwise",
+     "Void Accustomed"
+    ],
+    "typed": {
+     "Characteristics": "Strength 2d10+15, Willpower 2d10+25, all others 2d10+20 (p. 24).",
+     "Starting wounds": "1d5+6 (p. 29).",
+     "Fate points": "roll 1d10: 1–4 gives 2, 5–10 gives 3 (p. 29).",
+     "Random home world": "91–00 on d100 (p. 14).",
+     "Random career (d100)": "see the table (p. 25)."
+    },
+    "grid": [
+     [
+      "Adept",
+      "Arbitrator",
+      "Assassin",
+      "Cleric",
+      "Imperial Psyker",
+      "Scum",
+      "Tech-Priest"
+     ],
+     [
+      "01–10",
+      "11–20",
+      "21–25",
+      "26–35",
+      "36–75",
+      "76–85",
+      "86–00"
+     ]
+    ],
+    "careers": [
+     "Adept",
+     "Arbitrator",
+     "Assassin",
+     "Cleric",
+     "Imperial Psyker",
+     "Scum",
+     "Tech-Priest"
+    ],
+    "careers_head": "Careers open to the void born",
+    "about": [
+     "Life as a Void Born"
+    ],
+    "characters": "Void Born PCs",
+    "summary": {
+     "Characteristics": "–5 Strength, +5 Willpower (against the usual 2d10+20)",
+     "Starting wounds": "1d5+6",
+     "Fate points": "2–3",
+     "Skills": "Speak Language (Ship Dialect)",
+     "Traits": "Charmed, Ill-Omened, Shipwise, Void Accustomed"
+    },
+    "stop": "Example",
+    "skip": [
+     "Void born characters can take any",
+     "The void born gain the following Traits."
+    ],
+    "move": {
+     "Those who live their lives on spacecraft": "Life as a Void Born",
+     "Some void born are raised": "Life as a Void Born",
+     "Worst of all are the Black": "Life as a Void Born"
+    }
+   },
+   {
+    "book": "dh2-core-rulebook",
+    "first": 43,
+    "last": 44,
+    "start": "voidborn",
+    "traits": [],
+    "dh2": true,
+    "typed": {
+     "Random home world": "86–100 on d100 (p. 32)."
+    }
+   }
+  ],
+  "local": [
+   {
+    "name": "Port Aquila",
+    "book": "dh2-enemies-within",
+    "first": 98,
+    "last": 98,
+    "start": "home world: port AquilA",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "Forceful Negotiations",
+    "end": "making Commerce tests."
+   },
+   {
+    "name": "The Emperor’s Song",
+    "book": "dh2-enemies-beyond",
+    "first": 96,
+    "last": 96,
+    "start": "The Emperor's Song",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "Attuned to the Warp",
+    "end": "Deny the Witch talent."
+   },
+   {
+    "name": "Oath Unspoken",
+    "book": "dh2-forgotten-gods",
+    "first": 58,
+    "last": 58,
+    "start": "The",
+    "changes": "replaces the Home World Bonus.",
+    "bonus": "Master of the Drunnels",
+    "end": "of the Commerce skill."
+   }
+  ],
+  "see": [
+   "Battlefleet"
   ]
  }
 ]

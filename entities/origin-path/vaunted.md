@@ -30,8 +30,8 @@ You can only combine Vaunted with these choices, unless your GM allows a free ch
 
 | Stage | Core Rulebook | Into the Storm alternative |
 |---|---|---|
-| Home World you can come from | Imperial World | Penal World |
-|  | Noble Born | Child of Dynasty |
+| Home World you can come from | [Imperial World](../home-worlds/imperial-world.md) | [Penal World](../home-worlds/penal-world.md) |
+|  | [Noble Born](../home-worlds/noble-born.md) | [Child of Dynasty](../home-worlds/child-of-dynasty.md) |
 | Lure of the Void you can take next | [Zealot](zealot.md) | [New Horizons](new-horizons.md) |
 |  | [Chosen by Destiny](chosen-by-destiny.md) | [New Horizons](new-horizons.md) |
 

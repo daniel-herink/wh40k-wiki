@@ -30,9 +30,9 @@ You can only combine Scapegrace with these choices, unless your GM allows a free
 
 | Stage | Core Rulebook | Into the Storm alternative |
 |---|---|---|
-| Home World you can come from | Death World | Frontier World |
-|  | Void Born | Footfallen |
-|  | Forge World | Fortress World |
+| Home World you can come from | [Death World](../home-worlds/death-world.md) | [Frontier World](../home-worlds/frontier-world.md) |
+|  | [Void Born](../home-worlds/void-born.md) | [Footfallen](../home-worlds/footfallen.md) |
+|  | [Forge World](../home-worlds/forge-world.md) | [Fortress World](../home-worlds/fortress-world.md) |
 | Lure of the Void you can take next | [Tainted](tainted.md) | [Hunter](hunter.md) |
 |  | [Criminal](criminal.md) | [Crusade](crusade.md) |
 |  | [Renegade](renegade.md) | [Crusade](crusade.md) |

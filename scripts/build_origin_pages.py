@@ -20,7 +20,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_item_pages import LINE_NAMES, LINE_ORDER, LINE_SHORT, md_cell, not_official, slugify, source_label  # noqa: E402
-from build_talent_pages import key  # noqa: E402
+from build_talent_pages import key, title as nice  # noqa: E402
 from page_io import snapshot, write_page  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -74,6 +74,31 @@ def by_label(text, labels, where):
         at.append((m.start(), m.end(), lab))
     at.sort()
     return text[:at[0][0]].strip(), {lab: text[e:n[0] if n else len(text)].strip() for (_, e, lab), n in zip(at, at[1:] + [None])}
+
+
+BACKGROUND = r"(?:Adepta Sororitas|Adeptus (?:Administratum|Arbites|Astra Telepathica|Mechanicus|Ministorum)|Imperial Guard|Rogue Trader Fleet|Outcast|Mutant|Exorcised)"
+DH2_RULES = re.compile(rf"(?i)characteristic modifiers (?P<c>.+?) fate threshold (?P<f>\d \(Emperor’s Blessing \d+\+\)) home world bonus (?P<b>.+?) (?:home world )?aptitude "
+                       rf"(?P<a>(?:Weapon |Ballistic )?\w+) wounds .*?(?P<w>\d+\+1d5) wounds\.? recommended backgrounds (?P<r>{BACKGROUND}(?:, {BACKGROUND})*)"
+                       rf"(?: random selection (?P<s>If using .+?\.)(?=\s[A-Z]|$))?")
+
+
+def dh2_world(sec, where):
+    """DH2: the rules box, cut into lines and mixed with headings -> [(label, text)], bonus, and the section without the box."""
+    heads = [n for n, (_, x) in enumerate(sec) if x.startswith("#")]
+    a = next((n for n in heads if key(sec[n][1]).endswith("rules")), None)
+    if a is None:
+        raise SystemExit(f"{where}: rules box not found")
+    b = next((n for n in heads if n > a and (re.match(r"life|sample", key(sec[n][1])) or key(sec[n][1]).endswith("characters"))), len(sec))
+    text, starts = "", []
+    for _, x in sec[a + 1:b]:
+        starts.append(len(text))
+        text += x.lstrip("# ") + " "
+    m = DH2_RULES.search(text.rstrip())
+    if not m:
+        raise SystemExit(f"{where}: rules box not read: {text[:300]!r}")
+    rest = [sec[a + 1 + n] for n, at in enumerate(starts) if at >= m.end()]          # life text that goes on after the box
+    rules = [("Characteristic modifiers", m["c"]), ("Fate threshold", m["f"]), ("Aptitude", m["a"]), ("Starting wounds", m["w"]), ("Recommended backgrounds", m["r"])]
+    return rules + ([("Random home world", m["s"].replace("Table 2–1: Random Home World", "Table 2–1 (Random Home World)"))] if m["s"] else []), m["b"], sec[:a] + rest + sec[b:]
 
 
 class Links:
@@ -147,6 +172,22 @@ def main() -> int:
                 if not any(a in x for _, x in sec):
                     raise SystemExit(f"{where}: fix not found: {a!r}")
                 sec = [(p, x.replace(a, new)) for p, x in sec]
+            for h in e.get("heads", []):                     # a heading that runs into its paragraph
+                n = next((n for n, (_, x) in enumerate(sec) if x.startswith(h + " ")), None)
+                if n is None:
+                    raise SystemExit(f"{where}: run-in heading not found: {h!r}")
+                sec[n:n + 1] = [(sec[n][0], "#### " + h), (sec[n][0], sec[n][1][len(h) + 1:])]
+            box = None
+            if e.get("dh2"):
+                sec = [(p, y) for p, x in sec for y in (re.split(r"(?<=[.!?]) (?=“)", x, maxsplit=1) if p == e["first"] and x is sec[0][1] else [x])]      # summary | quote
+                box, bonus, sec = dh2_world(sec, where)
+                heads2 = [x.lstrip("# ") for _, x in sec if x.startswith("#")]
+                e["characters"] = next(h for h in heads2 if key(h).endswith("characters"))
+                e["about"] = [h for h in heads2 if h != e["characters"]]
+                e["names"] = {h: re.sub(r"\b(Iv|Ix|Iii|Ii)\b", lambda m: m[1].upper(), nice(h)) for h in e["about"]}
+                got2 = dict(box)
+                e["summary"] = {"Characteristics": got2["Characteristic modifiers"], "Starting wounds": got2["Starting wounds"], "Fate points": got2["Fate threshold"],
+                                "Traits": bonus.split(": ", 1)[0], "Aptitude": got2["Aptitude"]}
             # headings -> parts
             parts, name, moved = {"": []}, "", set()
             for _, x in sec:
@@ -182,11 +223,11 @@ def main() -> int:
                     if v is None:
                         raise SystemExit(f"{where}: heading not found: {h!r}")
                     rules.append((k, " ".join(v)))
-            if e.get("bonus"):                               # DH2: "Name: text" under Home World Bonus
-                n, v = " ".join(find("home world bonus")).split(": ", 1)
-                tr.append((n, v))
+            if box:
+                rules += box
+                tr.append(tuple(bonus.split(": ", 1)))
             rules += [(k, v) for k, v in e.get("typed", {}).items()]
-            order = ["characteristic", "startingskills", "skills", "aptitude", "startingwounds", "fate", "startingfate", "recommended", "cost", "randomhome", "randomcareer"]
+            order = ["characteristic", "startingskills", "skills", "aptitude", "startingwounds", "wounds", "fate", "startingfate", "recommended", "cost", "randomhome", "randomcareer"]
             rules.sort(key=lambda r: next(n for n, o in enumerate(order) if key(r[0]).startswith(o)))
             out = [f"## {LINE_NAMES[line]}", "", "### Rules", ""]
             for k, v in rules:
@@ -232,7 +273,8 @@ def main() -> int:
             local += [f"### {v['name']} ({LINE_SHORT[line]})", "", f"**Changes:** {v['changes']}", ""]
             if v.get("bonus"):
                 text = " ".join(x for k in parts for x in parts[k])
-                i, j = text.find(v["bonus"] + ":"), text.find(v["end"])
+                i = text.find(v["bonus"] + ":")
+                j = text.find(v["end"], i)
                 if i < 0 or j < i:
                     raise SystemExit(f"{v['name']}: bonus text not found")
                 t = text[i + len(v["bonus"]) + 1:j + len(v["end"])].strip()
@@ -260,10 +302,12 @@ def main() -> int:
         cols = list(dict.fromkeys(k for _, _, s in rows for k in s))
         out = front(w["name"], slug, "home-world", ["home-world"], lines, sources, today)
         out += [f"# {w['name']}", "", "## At a glance", "", "| Source | Page | " + " | ".join(cols) + " |", "|---|---|" + "---|" * len(cols)]
-        out += [f"| {s} | {p[0]}–{p[1]} | " + " | ".join(md_cell(r.get(c, "")) for c in cols) + " |" for s, p, r in rows] + [""]
+        out += [f"| {s} | {p[0]}{f'–{p[1]}' if p[1] != p[0] else ''} | " + " | ".join(md_cell(r.get(c, "")) for c in cols) + " |" for s, p, r in rows] + [""]
         if local:
             names = [f"[{v['name']}](#{slugify(v['name'] + ' ' + LINE_SHORT[meta[v['book']]['line']])})" for v in sorted(w["local"], key=lambda v: LINE_ORDER.index(meta[v["book"]]["line"]))]
             out += ["Named worlds that change these rules: " + ", ".join(names) + ".", ""]
+        if w.get("see"):
+            out += ["See also: " + ", ".join(f"[{n}]({slugify(n)}.md)" for n in w["see"]) + ".", ""]
         out += body + (["## Named worlds", "", "Each uses the rules above for its game line, with the changes given here.", ""] + local if local else [])
         pages[dirs[0] / f"{slug}.md"] = out
 

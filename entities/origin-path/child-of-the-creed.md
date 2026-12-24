@@ -30,9 +30,9 @@ You can only combine Child of the Creed with these choices, unless your GM allow
 
 | Stage | Core Rulebook | Into the Storm alternative |
 |---|---|---|
-| Home World you can come from | Forge World | Fortress World |
-|  | [Hive World](../home-worlds/hive-world.md) | Battlefleet |
-|  | Imperial World | Penal World |
+| Home World you can come from | [Forge World](../home-worlds/forge-world.md) | [Fortress World](../home-worlds/fortress-world.md) |
+|  | [Hive World](../home-worlds/hive-world.md) | [Battlefleet](../home-worlds/battlefleet.md) |
+|  | [Imperial World](../home-worlds/imperial-world.md) | [Penal World](../home-worlds/penal-world.md) |
 | Lure of the Void you can take next | [Renegade](renegade.md) | [Crusade](crusade.md) |
 |  | [Duty Bound](duty-bound.md) | [Hunter](hunter.md) |
 |  | [Zealot](zealot.md) | [New Horizons](new-horizons.md) |

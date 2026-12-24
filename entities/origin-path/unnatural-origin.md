@@ -61,9 +61,9 @@ You can only combine Unnatural Origin with these choices, unless your GM allows 
 
 | Stage | Core Rulebook | Into the Storm alternative |
 |---|---|---|
-| Home World you can come from | Death World | Frontier World |
-|  | Void Born | Footfallen |
-|  | Forge World | Fortress World |
+| Home World you can come from | [Death World](../home-worlds/death-world.md) | [Frontier World](../home-worlds/frontier-world.md) |
+|  | [Void Born](../home-worlds/void-born.md) | [Footfallen](../home-worlds/footfallen.md) |
+|  | [Forge World](../home-worlds/forge-world.md) | [Fortress World](../home-worlds/fortress-world.md) |
 | Lure of the Void you can take next | [Tainted](tainted.md) | [Hunter](hunter.md) |
 |  | [Criminal](criminal.md) | [Crusade](crusade.md) |
 |  | [Renegade](renegade.md) | [Crusade](crusade.md) |
@@ -72,9 +72,9 @@ You can only combine Unnatural Origin with these choices, unless your GM allows 
 
 | Stage | Core Rulebook | Into the Storm alternative |
 |---|---|---|
-| Home World you can come from | Void Born | Footfallen |
-|  | Forge World | Fortress World |
-|  | [Hive World](../home-worlds/hive-world.md) | Battlefleet |
+| Home World you can come from | [Void Born](../home-worlds/void-born.md) | [Footfallen](../home-worlds/footfallen.md) |
+|  | [Forge World](../home-worlds/forge-world.md) | [Fortress World](../home-worlds/fortress-world.md) |
+|  | [Hive World](../home-worlds/hive-world.md) | [Battlefleet](../home-worlds/battlefleet.md) |
 | Lure of the Void you can take next | [Criminal](criminal.md) | [Crusade](crusade.md) |
 |  | [Renegade](renegade.md) | [Crusade](crusade.md) |
 |  | [Duty Bound](duty-bound.md) | [Hunter](hunter.md) |

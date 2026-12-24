@@ -203,9 +203,9 @@ _Source: OW Core Rulebook, p. 61–62_
 
 **Aptitude:** Perception
 
-**Starting wounds:** 8+1d5.
+**Starting wounds:** 8+1d5
 
-**Fate threshold:** 2 (Emperor’s Blessing 6+).
+**Fate threshold:** 2 (Emperor’s Blessing 6+)
 
 **Recommended backgrounds:** Adeptus Arbites, Adeptus Mechanicus, Imperial Guard, Outcast
 
@@ -231,7 +231,7 @@ Hive cities are ancient constructions, each century slowly growing wider across 
 
 Nearly everything is recycled and reused. The air a hive worlder breathes, the water he drinks, and the food he eats has all passed through the bodies of countless others, endlessly restored to be consumed once again. When a hiver dies, his duty to the hive and house is not done, and most hives reconstitute their dead. All of his possessions, from the hab room where he lives to the clothes on his back, likewise come from those before him. There is a definite class division in most hives, however. Resources become scarcer as one descends from the spires at the hive top, where the rulers enjoy all the wealth the Imperium has to offer, down through the guilds and houses where some live in relative comfort, to the lower levels where workers and dregs exist in crushing poverty. The farther downhive one goes, the more decayed and dangerous it becomes, the detritus of billions drifting down to rest among the darkness. The rule of law breaks down in the depths of these wild and deadly domains. Some come here to escape their lives above, but most find only death and despair among the mutants and violent gangs.
 
-#### Sample hive world: Hulee V
+#### Sample Hive World: Hulee V
 
 Hulee V hosts many hive cities with the largest, Hive Krakex, appearing more like a huge mountain than a building. Generations continually build new outer layers that roll off the hive’s outer surface like lava dripping down a massive volcano. Each new layer widens its circumference across the surrounding wastelands and consumes kilometres of land from the ragged millions teeming outside the hive shell. Billions more exist inside, transforming bulk-imported raw ores into the plate armour that protects many of the tanks and fortresses across Askellon. Most never see sky or sun, and cannot imagine a life without enclosed roofing, processed air, and immense crowds omnipresent on all sides.
 

@@ -30,9 +30,9 @@ You can only combine Stubjack with these choices, unless your GM allows a free c
 
 | Stage | Core Rulebook | Into the Storm alternative |
 |---|---|---|
-| Home World you can come from | Void Born | Footfallen |
-|  | Forge World | Fortress World |
-|  | [Hive World](../home-worlds/hive-world.md) | Battlefleet |
+| Home World you can come from | [Void Born](../home-worlds/void-born.md) | [Footfallen](../home-worlds/footfallen.md) |
+|  | [Forge World](../home-worlds/forge-world.md) | [Fortress World](../home-worlds/fortress-world.md) |
+|  | [Hive World](../home-worlds/hive-world.md) | [Battlefleet](../home-worlds/battlefleet.md) |
 | Lure of the Void you can take next | [Criminal](criminal.md) | [Crusade](crusade.md) |
 |  | [Renegade](renegade.md) | [Crusade](crusade.md) |
 |  | [Duty Bound](duty-bound.md) | [Hunter](hunter.md) |
