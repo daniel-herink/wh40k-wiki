@@ -23,37 +23,37 @@ Please answer the six questions; "all as recommended" is enough if you agree. Th
 
 As in sample A: a comparison table on top, then each line's full profile and description. **Recommended: yes**, as for weapons and talents. The numbers of different lines are never mixed.
 
-Decision:
+Decision: Yes.
 
 ### 2. Named characters in a folder of their own?
 
 Many profiles are individuals from adventures, such as sample C. **Recommended: yes**, `entities/npcs/` for named individuals and `entities/creatures/` for everything else (Ork Boy, Mad Dok, Imperial Guardsman), each with its own index. Otherwise the creature index fills up with people who appear in one adventure.
 
-Decision:
+Decision: Yes.
 
 ### 3. How much adventure text should a named character's page have?
 
 **Recommended:** the profile, the special rules and any description printed with the profile, plus a page reference to the adventure, but not the plot. This keeps the pages short and mostly free of spoilers.
 
-Decision:
+Decision: Including everything after the sub-title, which is their given name, is what you mean, right? If so, yes, I want all the details, lore and rules, in their page.
 
 ### 4. Weapons as a table?
 
 The books print most weapons inside the paragraph. **Recommended: yes**, as in the samples, with a link where the weapon has its own page. The numbers stay those printed in the profile, because they usually include the creature's Strength bonus already.
 
-Decision:
+Decision: Sure, this is acceptable.
 
 ### 5. Same name, but a different creature?
 
 **Recommended:** separate pages, with an addition in the title. Unclear cases, and similar names that may be the same creature, go into a list for you to decide. Nothing is merged on a guess.
 
-Decision:
+Decision: Yes, this is a fine way of handling it.
 
 ### 6. How should the indexes be sorted?
 
 **Recommended:** by group (Orks, Tyranids, Daemons of Khorne, Imperial Guard, beasts and so on), with game line, tier and Wounds in the table. The books do not always name a group, so I would assign some of them myself and list those for you to check.
 
-Decision:
+Decision: Yes.
 
 ## Also planned, unless you object
 

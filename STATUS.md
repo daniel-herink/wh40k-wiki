@@ -54,7 +54,7 @@ For the errata phase: DW Living Errata p7 adds to Psychic Scream that its damage
 ## Next
 
 1. The Nemesis Path (Hostile Acquisitions p111 on) is a GM tool.
-2. Creatures and NPCs: surveyed (about 1,800 profiles); layout proposal with six questions in docs/CREATURES_REVIEW.md, waiting for the user's answers. scripts/survey_profiles.py is the first reader for the five older lines; DH2 boxes need their own.
+2. Creatures and NPCs: surveyed (about 1,800 profiles); layout approved (decisions in docs/PLAN.md, samples in docs/CREATURES_REVIEW.md). First The Koronus Bestiary as a trial for the user to check, then the rest. scripts/survey_profiles.py is the first reader for the five older lines; DH2 boxes need their own.
 3. Skills, weapon-quality glossary, general psychic rules, starships.
 4. Errata overlay.
 5. Clean-up and beautify pass, at the very end. Review the lore paragraphs then: remove or improve set dressing such as the notes under "Note printed on p. N" on the Only War pages (kept for now, user is ambivalent).
