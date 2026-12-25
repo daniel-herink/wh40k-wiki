@@ -32,8 +32,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from build_item_pages import (BATTLESUIT_SUFFIX, LINE_NAMES, LINE_SHORT, book_short, clean_name,  # noqa: E402
-                              desc_lines, slugify, word_sim)
+from build_item_pages import (BATTLESUIT_SUFFIX, LINE_NAMES, clean_name, desc_lines, slugify,  # noqa: E402
+                              source_label, word_sim)
 from page_io import write_page  # noqa: E402
 
 PAGE_RE = re.compile(r"^<!-- page (\d+) -->$")
@@ -273,7 +273,7 @@ def roll_table(paras: list[dict]) -> tuple[list[str], int] | None:
 
 def render_systems_page(book: dict, chapter: list[dict], p0: int, p1: int, today: str) -> tuple[str, dict]:
     src = f"{book['line']}/{book['slug']}"
-    label = f"{LINE_SHORT[book['line']]} {book_short(book['path'].split('/')[-1].rsplit('.pdf', 1)[0])}"
+    label = source_label(book, {book["slug"]: book})
     out = ["---", 'title: "Tau Battlesuit Systems"', f"slug: {SYSTEMS_SLUG}", "type: rules",
            f"created: {today}", f"updated: {today}", f"lines: [{book['line']}]",
            f"tags: [rules, battlesuit, tau, line-{book['line']}]", "sources:", f'  - "{src} p{p0}-{p1}"', "---", "",
@@ -410,7 +410,7 @@ def fan_section(raw_dir: Path, rec: dict, name: str) -> tuple[list[str], str]:
     descs = {(e["table"], e["row"]): e for e in json.loads((d / f"{rec['slug']}-descriptions.json").read_text())["descriptions"]}
     t, r = next((t, r) for t, tb in enumerate(tables) for r, row in enumerate(tb["rows"]) if row["cells"]["Name"] == name)
     c, e, page = tables[t]["rows"][r]["cells"], descs[(t, r)], tables[t]["page"]
-    book = f"{LINE_SHORT[rec['line']]} {book_short(rec['path'].split('/')[-1].rsplit('.pdf', 1)[0])}"
+    book = source_label(rec, {rec["slug"]: rec})
     text, *changes = re.split(r"\s+-(?=[A-Z])", e["text"])
     out = [f"## Fan-made version ({book})", "", "| Name | Locations | AP | Availability |", "|---|---|---|---|",
            f"| {name} | {c['Locations']} | {c['AP']} | {c['Availability']} |", "", text, ""]
@@ -509,7 +509,7 @@ def main() -> int:
         srcs = [f'{rec["line"]}/{rec["slug"]} p{s["page"]}'] + [f'{e["book"]["line"]}/{e["book"]["slug"]} p{e["page"]}'
                                                                 for e in suit["extra"]]
         lines = sorted({rec["line"]} | {e["book"]["line"] for e in suit["extra"]})
-        label = lambda r: f"{LINE_SHORT[r['line']]} {book_short(r['path'].split('/')[-1].rsplit('.pdf', 1)[0])}"
+        label = lambda r: source_label(r, {r["slug"]: r})
         out = ["---", f'title: "{name}"', f"slug: {slug}", "type: armour", f"created: {today}", f"updated: {today}",
                f"lines: [{', '.join(lines)}]",
                f"tags: [armour, battlesuit, tau, {', '.join('line-' + l for l in lines)}]", "sources:"]

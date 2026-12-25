@@ -3,7 +3,7 @@ title: "Kroot Leap"
 slug: kroot-leap-trait
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [dw, ow, dh2]
 tags: [trait, creature-trait, line-dw, line-ow, line-dh2]
 sources:
@@ -20,7 +20,7 @@ Some books print this as a talent: [Kroot Leap](../talents/kroot-leap.md).
 
 | Source | Page | Authority |
 |---|---|---|
-| DW markofthexenos | 22 | official |
+| DW Mark of the Xenos | 22 | official |
 | OW Enemies of the Imperium | 99 | official |
 | DH2 Enemies Without | 104 | official |
 
@@ -28,7 +28,7 @@ Some books print this as a talent: [Kroot Leap](../talents/kroot-leap.md).
 
 Kroot are adept at using their long legs to jump, hop, and leap long distances. The Kroot has learned to use this advantage whilst rushing an enemy in close combat. When making a Charge action, the Kroot can ignore obstacles between him and his target by making a Running Vertical Jump (see page 207 of the Deathwatch Rulebook). This Talent may only be used if there is room for the Kroot to land next to his target and if there is enough overhead space for the Kroot to leap over the obstacles. For example, a wall that goes from floor to ceiling may not be leapt over, nor would something taller than the Kroot’s vertical jump distance. If the Kroot successfully strikes his target whilst using this Talent, the Kroot may make a Knock-Down Action against the target (see page 241 of the Deathwatch Rulebook) as a Free Action.
 
-_Source: DW markofthexenos, p. 22_
+_Source: DW Mark of the Xenos, p. 22_
 
 ### Only War
 

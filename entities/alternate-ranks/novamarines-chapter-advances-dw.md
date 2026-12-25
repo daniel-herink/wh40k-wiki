@@ -3,7 +3,7 @@ title: "Novamarines Chapter Advances (DW)"
 slug: novamarines-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -26,4 +26,4 @@ Solo and Squad Mode abilities: [Novamarines](../mode-abilities/novamarines-solo-
 | [Infused Knowledge (any)](../talents/infused-knowledge.md) | 600 | Talent | Int 40 |
 | [Talented (any)](../talents/talented.md) | 600 | Talent | – |
 
-_Source: DW honourthechapter, p. 80_
+_Source: DW Honour the Chapter, p. 80_

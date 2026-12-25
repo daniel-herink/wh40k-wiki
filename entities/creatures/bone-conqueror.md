@@ -50,7 +50,7 @@ sources:
 
 **†††Warp Blast:** The Bone Conqueror draws the power for its Warp Blast from the warp and so its ammunition is functionally limitless. These attacks also count as having the Warp Weapon Trait.
 
-_Source: RT thekoronusbestiary, p. 108_
+_Source: RT The Koronus Bestiary, p. 108_
 
 ## Description
 
@@ -70,4 +70,4 @@ The physical basis for a Bone Conqueror is a small artefact, typically less than
 
 One unusual characteristic of the Bone Conqueror is that, because of its organic components, they seem to be far less stable than most other Yu’Vath constructs. When these terrors are left in isolation from any available corpses, they eventually revert to an inactive state. However, if they are later moved into a region where bodies become available, they swiftly reactivate. Anecdotal reports suggest that in such cases their capacity is proportionate to the number of bodies available, but no upper limit to its capacity has been identified. In at least one incident, a ship’s crew discovered an active Bone Conqueror in their hold after human remains awaiting processing to corpse starch were temporarily stored near a cache of unknown xenos artefacts.
 
-_Source: RT thekoronusbestiary, p. 107–108_
+_Source: RT The Koronus Bestiary, p. 107–108_

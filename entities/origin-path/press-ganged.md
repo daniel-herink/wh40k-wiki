@@ -22,7 +22,7 @@ Origin Path stage: [Trials and Travails](trials-and-travails.md)
 
 **Errata:** Unwilling Accomplice gives a Skill, as printed, not a Talent. An improved level of a Skill (such as Medicae +10) cannot be chosen.
 
-_Source: RT Rogue Trader Errata v. 1.4 HQ (errata), p. 13_
+_Source: RT Living Errata v1.4 (errata), p. 13_
 
 ## Background
 
@@ -45,4 +45,4 @@ You can only combine Press-ganged with these choices, unless your GM allows a fr
 
 Into the Storm alternative for the same place: [Product of Upbringing](product-of-upbringing.md).
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

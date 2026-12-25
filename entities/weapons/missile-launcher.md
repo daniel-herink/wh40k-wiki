@@ -3,7 +3,7 @@ title: "Missile Launcher"
 slug: missile-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -112,11 +112,11 @@ Same text as [Missile Launcher (Locke)](#missile-launcher-locke).
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW emperorprotects | 121 | official | Heavy | 250m | S/–/– | 3d10+10 X | 6 | 1 | Full | 40 kg |
+| DW The Emperor Protects | 121 | official | Heavy | 250m | S/–/– | 3d10+10 X | 6 | 1 | Full | 40 kg |
 
 ### Table notes
 
-- ††Using Krak Missiles (DW emperorprotects, p. 121)
+- ††Using Krak Missiles (DW The Emperor Protects, p. 121)
 
 ## Man's Reach Exceeds His Grasp
 

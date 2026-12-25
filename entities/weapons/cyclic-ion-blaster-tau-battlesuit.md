@@ -19,7 +19,7 @@ class: ["Crisis", "Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Cyclic Ion Blaster”) | 36 | official | — | Heavy | 50m | S/3/6 | 2d10+5 E | 6 | 100 | 2 Full | Overcharge (4) | 25 kg | Near Unique |
+| RT Tau Character Guide (as “Cyclic Ion Blaster”) | 36 | official | — | Heavy | 50m | S/3/6 | 2d10+5 E | 6 | 100 | 2 Full | Overcharge (4) | 25 kg | Near Unique |
 | RT Fear and Loathing 1.5.2 (as “Cyclic Ion Blaster”) | 81 | fan | – | Crisis | 90m | S/3/- | 3d10+8X | 6 | — | — | Overcharge | — | Near Unique |
 
 ## Mounted on
@@ -32,7 +32,7 @@ Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](
 
 An experimental weapon that combines the designs of the burst cannon and the ion rifle, this quad barrelled weapon fires a rapid stream of ion radiation capable of annihilating lightly armoured troops. The design, however, is not perfect. Although the rate of fire is stable, the ion radiation is still quite unpredictable, resulting in an uneven performance when deployed against armour.
 
-_Source: RT taucharacterguide, p. 37_
+_Source: RT Tau Character Guide, p. 37_
 
 ### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 

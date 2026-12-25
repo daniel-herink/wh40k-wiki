@@ -3,7 +3,7 @@ title: "Deathwatch Watch Captain (DW)"
 slug: deathwatch-watch-captain-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -79,4 +79,4 @@ Space Marines are exceptional shock troops; highly trained and extremely organis
 
 †New Talent
 
-_Source: DW ritesofbattle, p. 127, 128, 129, 130_
+_Source: DW Rites of Battle, p. 127, 128, 129, 130_

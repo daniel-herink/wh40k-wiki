@@ -3,7 +3,7 @@ title: "Kroot Beak"
 slug: kroot-beak
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [trait, creature-trait, line-rt]
 sources:
@@ -16,10 +16,10 @@ sources:
 
 | Source | Page | Authority |
 |---|---|---|
-| RT intothestorm | 50 | official |
+| RT Into the Storm | 50 | official |
 
 ## Rules text
 
 The Kroot’s beak is a natural weapon (see page 366 in ROGUE TRADER) with the following profile: 1d5+SB R, Primitive.
 
-_Source: RT intothestorm, p. 50_
+_Source: RT Into the Storm, p. 50_

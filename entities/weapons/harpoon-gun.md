@@ -3,7 +3,7 @@ title: "Harpoon Gun"
 slug: harpoon-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt, bc]
 tags: [weapon, line-rt, line-bc]
 sources:
@@ -18,14 +18,14 @@ class: ["Basic", "Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 50 | official | Basic | 60m | S/–/– | 1d10+4 R | 2 | 1 | Full | Snare, Tearing | 5 kg | Rare |
+| RT Hostile Acquisitions | 50 | official | Basic | 60m | S/–/– | 1d10+4 R | 2 | 1 | Full | Snare, Tearing | 5 kg | Rare |
 | BC Core Rulebook | 155 | official | Heavy | 40m | S/–/– | 2d10+2 R | 0 | 1 | 4 Full | Crippling (5), Primitive (9), Snare (1) | 18 kg | Scarce |
 
 ## Description
 
 A significantly larger and heavier version of the void speargun (InTo The SToRm, page 112), these weapons violently propel long, heavy, barbed spears that can easily puncture most voidsuits and leave deep wounds in their wearers. Harpoon guns may not use any special ammunition.
 
-_Source: RT hostileacquisitions, p. 51_
+_Source: RT Hostile Acquisitions, p. 51_
 
 ### Black Crusade
 
@@ -35,6 +35,6 @@ _Source: BC Core Rulebook, p. 157_
 
 ## Category notes
 
-**Solid Projectile Weapons** (RT hostileacquisitions, p. 49): Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective.
+**Solid Projectile Weapons** (RT Hostile Acquisitions, p. 49): Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective.
 
 **Solid Projectile Weapons** (BC Core Rulebook, p. 154): Commonly known as slug-throwers, these weapons are exceedingly common throughout the Vortex. Most alien races have their own versions as well, as it’s a fairly simple technology that is easy to manufacture. People of all types commonly carry one kind or another for their basic protection or livelihood.

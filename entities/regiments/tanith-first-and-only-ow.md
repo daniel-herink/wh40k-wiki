@@ -62,7 +62,7 @@ Over the years, the Tanith First-and-Only have lost many members of the original
 | Drawback | [Lost Home World](../regiment-creation/drawbacks.md#lost-home-world) |
 | Total Cost | 12 |
 
-_Source: OW Hammer of The Emperor, p. 29–32_
+_Source: OW Hammer of the Emperor, p. 29–32_
 
 ## Description
 
@@ -126,4 +126,4 @@ Unlike the other two elements of the Ghosts, the Belladon are not united by a sh
 
 The simplest mechanical option is to treat members of the former Belladon 81st as members of the Tanith First-and-Only, using all of its rules. However, if the players and the Game Master wish to do so, they can instead treat the Belladon 81st as part of a Mixed Regiment (see page 48) with the Tanith First-and-Only and the Verhastites. In that case, the Tanith count as the Core Regiment and the Belladon use the rules below: Home World: Imperial World Commanding Officer: Maverick Regiment Type: Guerrilla Regiment Doctrines: Chameleoline, Survivalists (Forest) Drawback: Scarred of Loss Total Cost: 12
 
-_Source: OW Hammer of The Emperor, p. 29–32_
+_Source: OW Hammer of the Emperor, p. 29–32_

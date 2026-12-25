@@ -3,7 +3,7 @@ title: "Hellfire Flamer"
 slug: hellfire-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,10 +17,10 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW firstfounding | 98 | official | Basic | 20m | S/–/– | 1d10+9 E | 5 | 6 | 2 Full | Flame, Tearing | 15 kg | 25 | — |
+| DW First Founding | 98 | official | Basic | 20m | S/–/– | 1d10+9 E | 5 | 6 | 2 Full | Flame, Tearing | 15 kg | 25 | — |
 
 ## Description
 
 A modification of the tech that created Hellfire Bolt Rounds, the Hellfire Flamer was recovered from the Omega Vault shortly after the first reports of Hive Fleet Dagon reached the Watch Fortress. Mixing potent mutagenic acids into the refined promethium mix, the fire from a Hellfire Flamer eats away at chitin and bone with alarming speed, making it an ideal weapon for facing Tyranids. Hits from a Hellfire Flamer ignore Natural Armour and will inflict Righteous Fury on a die result of 9 or 0.
 
-_Source: DW firstfounding, p. 99 (described under “Hellfire Flamer (Deathwatch)”)_
+_Source: DW First Founding, p. 99 (described under “Hellfire Flamer (Deathwatch)”)_

@@ -31,7 +31,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 10–12 | –5 Weapon Skill, +5 Intelligence (against the usual 2d10+20); +3 to one by career | Common Lore (Tech) (Int) and Common Lore (Machine Cult) (Int) as Basic Skills | 1d5+7 | 1–3 | Fit For Purpose, Stranger to the Cult, Credo Omnissiah | — | — |
 | RT Core Rulebook | 20–21 | –5 Weapon Skill, +5 Intelligence | Common Lore (Tech) (Int) and Common Lore (Machine Cult) (Int) | Toughness Bonus x2, +1d5+1 | 2–4 | Credo Omnissiah, Fit For Purpose, Stranger to the Cult | — | — |
-| OW Hammer of The Emperor | 39 | +3 to any two of Intelligence, Perception, Toughness | Common Lore (Adeptus Mechanicus), Common Lore (Tech), Linguistics (Low Gothic), Linguistics (Techna Lingua), and Logic | –1 | — | Blessed of the Omnissiah, Rites of Rewiring, Isolated by Machines | 4 | — |
+| OW Hammer of the Emperor | 39 | +3 to any two of Intelligence, Perception, Toughness | Common Lore (Adeptus Mechanicus), Common Lore (Tech), Linguistics (Low Gothic), Linguistics (Techna Lingua), and Logic | –1 | — | Blessed of the Omnissiah, Rites of Rewiring, Isolated by Machines | 4 | — |
 | DH2 Core Rulebook | 35–36 | + Intelligence, + Toughness, – Fellowship | — | 8+1d5 | 3 (Emperor’s Blessing 8+) | Omnissiah’s Chosen | — | Intelligence |
 
 Named worlds that change these rules: [Lathe-Hadd](#lathe-hadd-dh1), [Lathe-Hesh](#lathe-hesh-dh1), [Lathe-Het](#lathe-het-dh1), [Belecane](#belecane-dh1), [Cyclopea](#cyclopea-dh1), [Explorator Fleet](#explorator-fleet-dh1), [Idumea](#idumea-dh1), [Mechanicum Research Station](#mechanicum-research-station-dh1), [Omnicron 71-DX](#omnicron-71-dx-dh1), [Opus Macharius](#opus-macharius-dh1), [Perinetus](#perinetus-dh1), [Ryboth](#ryboth-dh1), [Skorgulian](#skorgulian-dh1), [Synford](#synford-dh1), [Synford II](#synford-ii-dh1), [Turanshush](#turanshush-dh1), [Uziel/Heterodyne Station](#uziel-heterodyne-station-dh1), [Pellenne](#pellenne-dh2), [Selvanus Binary](#selvanus-binary-dh2).
@@ -185,7 +185,7 @@ Life on an Imperial forge world is an experience unlike that of any other world 
 
 Characters drawn from the Adeptus Mechanicus’ forge worlds tend to be highly intelligent, clear-minded technomats who have an innate talent for using and caring for the mysteries of technology and who seem to relate to machines more easily than to their flesh and blood comrades. Steeped in the dogma of the Cult of the Machine God, these craftsmen, engineers, and technicians bring an immense font of knowledge to the Imperial Guard and form the backbone of its engineering and technical abilities. Forge world characters tend and soothe the countless machine spirits that inhabit the Imperial Guard’s equipment and war machines. They pilot the tanks and infantry fighting vehicles, they raise fortifications, dig trenches, build and destroy infrastructure, and even bring the devastating power of the ancient Titans to bear on the enemies of the Imperium. While such regiments are certainly not revered by their counterparts in other Imperial Guard regiments, they are unparalleled in their ability to keeping the weapons working and the tanks running. However, their ties with the Cult of the Machine God make many outsiders, especially the more pious among the rank and file of the Imperial Guard, look upon their strange ways with suspicion.
 
-_Source: OW Hammer of The Emperor, p. 39_
+_Source: OW Hammer of the Emperor, p. 39_
 
 ## Dark Heresy (2nd ed.)
 
@@ -387,7 +387,7 @@ _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 7_
 
 A Pellennian character starts with the [Resistance](../talents/resistance.md) (Radiation) talent and the Trade (Prospector) skill at rank 1 (Known), plus either the [Hatred](../talents/hatred.md) (Mutants) talent or the Dark-sight trait.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 91_
+_Source: DH2 Enemies Within, p. 91_
 
 ### Selvanus Binary (DH2)
 
@@ -397,4 +397,4 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 91_
 
 A character from Selvanus Binary always seeks to follow the proper rites associated with correct usage of holy technology. As a Full Action, he may make a Difficult (–10) Logic test before using a device. If he succeeds, the device counts as being one level of craftsmanship higher (Poor becomes Average, Average becomes Good, etc.) until the end of the encounter. If he fails with a number of degrees of failure greater than his Willpower bonus, he gains 1 Insanity point.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 109_
+_Source: DH2 Enemies Within, p. 109_

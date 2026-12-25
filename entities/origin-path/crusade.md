@@ -51,7 +51,7 @@ The Imperial war machine is ever on the lookout for those with a natural aptitud
 
 A character may select Crusade instead of the Criminal or Renegade entries on the standard Origin Path table. The Imperium is in a near-total state of war, and the need for those willing to fight in the Emperor’s name is great. In these times, great armies are raised, a Warmaster is named, and crusades head out in massive campaigns to smash the enemy into oblivion. As great as the Imperial war machine is, there are thousands of smaller units and PDFs that struggle to hold out until reinforcements arrive. Many citizens answer the clarion call to march in the name of the Golden Throne. There are some who have been charged with eliminating the enemy from their territory, and just as they are about to complete the herculean task set before them, the cowardly enemy flees across the expanse. It’s only fit and right for these soldiers of the Imperium to pursue such cowards and eliminate them with extreme prejudice as an affront to the God-Emperor of Man. Others excel at martial combat, trained by the Imperiumt until their skills are razor-sharp. These men and women comprise the elite forces that are aimed at the enemies of the Imperium, striving to become ever better by seeking out other warriors on the field of battle and test their mettle in single combat—either learning new techniques in the process, or becoming another casualty of war. Select one of the following options:
 
-_Source: RT intothestorm, p. 21–22_
+_Source: RT Into the Storm, p. 21–22_
 
 ## Where Crusade fits on the Origin Path
 
@@ -79,4 +79,4 @@ You can only combine Crusade with these choices, unless your GM allows a free ch
 |  | [Calamity](calamity.md) | [Lost Worlds](lost-worlds.md) |
 |  | [Ship-Lorn](ship-lorn.md) | [Product of Upbringing](product-of-upbringing.md) |
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

@@ -83,13 +83,13 @@ sources:
 ## Who can take them
 
 - **DH1:** Psykers who know the Telepathy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
-- **DH1:** Psykers who know the Telepathy Discipline, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
+- **DH1:** Psykers who know the Telepathy Discipline, when learning a new power (DH1 Disciples of the Dark Gods, p. 28).
 - **DH1:** Printed as a new Telepathy power; the Verminspeaker rank buys it as an advance (DH1 Creatures Anathema, p. 71).
 - **RT:** Psykers with the Telepathy Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
-- **RT:** Astropaths; other psykers with the GM's permission (RT intothestorm, p. 194).
+- **RT:** Astropaths; other psykers with the GM's permission (RT Into the Storm, p. 194).
 - **RT:** Rogue Trader psykers who know the Telepathy Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 - **DW:** Librarians of any Chapter (DW Core Rulebook, p. 190).
-- **DW:** Librarians with the Epistolary advanced speciality only (DW ritesofbattle, p. 117).
+- **DW:** Librarians with the Epistolary advanced speciality only (DW Rites of Battle, p. 117).
 - **BC:** Any psyker, whatever his species or allegiance (BC Core Rulebook, p. 213).
 - **OW:** Sanctioned Psykers only (OW Core Rulebook, p. 224).
 - **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Telepathy tree (DH2 Core Rulebook, p. 200).
@@ -152,17 +152,17 @@ Astropathic relays are techno-arcane installations found both aboard major star 
 
 _Source: RT Core Rulebook, p. 164_
 
-### RT intothestorm
+### RT Into the Storm
 
 The telepathy discipline is iconic for Astropaths, but a skilled telepath can accomplish far more than sending psychic messages.
 
-_Source: RT intothestorm, p. 194_
+_Source: RT Into the Storm, p. 194_
 
 #### New Psychic Powers
 
 The powers presented below are primarily intended for the Astropath career. However, any character that is capable of making use of psychic powers can (with the Game Master’s permission) make use of these powers as well. Because these powers are designed primarily for use by an Astropath, they fall into one of the three psychic disciplines presented in the Rogue Trader Core Rulebook: Telepathy, Divination, and Telekinesis.
 
-_Source: RT intothestorm, p. 194_
+_Source: RT Into the Storm, p. 194_
 
 ### DW Core Rulebook
 
@@ -190,11 +190,11 @@ These powers are gained as part of character creation and do not the cost the Li
 
 _Source: DW Core Rulebook, p. 191_
 
-### DW ritesofbattle
+### DW Rites of Battle
 
 The following two new psychic powers are only available to Battle-Brothers who have taken the Epistolary advanced specialisation. They are Telepathy powers, though they do not require any prerequisites and can be purchased by an Epistolary character for the experience points indicated.
 
-_Source: DW ritesofbattle, p. 117_
+_Source: DW Rites of Battle, p. 117_
 
 ### BC Core Rulebook
 

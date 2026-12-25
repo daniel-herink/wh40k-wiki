@@ -3,7 +3,7 @@ title: "Seed Mind"
 slug: seed-mind
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt]
 tags: [psychic-power, telepathy, line-dh1, line-rt]
 sources:
@@ -19,12 +19,12 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Disciples of The Dark Gods | 31 | official | — | — | Extended Action | Threshold 26 | Touch | No | — |
+| DH1 Disciples of the Dark Gods | 31 | official | — | — | Extended Action | Threshold 26 | Touch | No | — |
 | RT Converted Dark Heresy Psychic Powers | 5 | fan | 400 | [Dominate](dominate.md), [Mind Probe](mind-probe.md) | — | Opposed Willpower | Touch | No | — |
 
 ## Who can take it
 
-- **DH1:** Psykers who know the Telepathy Discipline, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
+- **DH1:** Psykers who know the Telepathy Discipline, when learning a new power (DH1 Disciples of the Dark Gods, p. 28).
 - **RT:** Rogue Trader psykers who know the Telepathy Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 
 ## Rules text
@@ -35,7 +35,7 @@ This power allows you to subvert the minds of others by planting a seed of influ
 
 Overbleed: For every 10 points by which the Threshold is exceeded, you gain an additional +10 bonus on your Opposed Willpower Test.
 
-_Source: DH1 Disciples of The Dark Gods, p. 31_
+_Source: DH1 Disciples of the Dark Gods, p. 31_
 
 ### Rogue Trader
 

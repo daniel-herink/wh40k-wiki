@@ -3,7 +3,7 @@ title: "Tyrannic War Veteran (DW)"
 slug: tyrannic-war-veteran-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -50,4 +50,4 @@ Battle-Brother has purchased. This requires a Full-Round Action and costs a sing
 | [Strong Minded](../talents/strong-minded.md) | 2,000 | Talent | WP 30, Resistance (Psychic Powers) |
 | [Tyrannic War Stratagem (x3)](../talents/tyrannic-war-stratagem.md) | 1,000 | Talent | – |
 
-_Source: DW firstfounding, p. 70, 71_
+_Source: DW First Founding, p. 70, 71_

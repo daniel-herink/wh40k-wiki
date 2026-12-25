@@ -52,10 +52,10 @@ Your family has long held a fascination with the warp, the witch, and the daemon
 
 The taint of the Witch is strong within your family, and many of your ancestors could wield the energies of the Warp. Whether they bore this taint openly, travelling to Terra aboard the Blackships to be tested and Sanctioned, or kept it secret is another matter entirely, but one thing is certain—whether or not you possess psychic powers, your heritage has influenced you in some way. Select one of the following options:
 
-_Source: RT intothestorm, p. 33_
+_Source: RT Into the Storm, p. 33_
 
 ## Where Witch-Born fits on the Origin Path
 
 Lineage is optional and stands outside the chart. You can combine it with any other choice.
 
-_Source: RT intothestorm, p. 29–30_
+_Source: RT Into the Storm, p. 29–30_

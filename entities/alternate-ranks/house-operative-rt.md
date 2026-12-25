@@ -3,7 +3,7 @@ title: "House Operative (RT)"
 slug: house-operative-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -64,4 +64,4 @@ Talents and traits introduced here: [Operative Conditioning](../talents/operativ
 | [Unremarkable](../talents/unremarkable.md) | 500 | Talent | — |
 | [Operative Conditioning](../talents/operative-conditioning.md) | 750 | Talent | WP 30 |
 
-_Source: RT hostileacquisitions, p. 39, 40_
+_Source: RT Hostile Acquisitions, p. 39, 40_

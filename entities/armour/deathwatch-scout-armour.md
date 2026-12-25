@@ -3,7 +3,7 @@ title: "Deathwatch Scout Armour"
 slug: deathwatch-scout-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [armour, line-dw]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Locations | AP | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | official | Arms, Body, Legs | 6 | 30 kg | N/A | — |
+| DW Rites of Battle | 148 | official | Arms, Body, Legs | 6 | 30 kg | N/A | — |
 
 ## Description
 
@@ -31,4 +31,4 @@ Based on the scout armour fielded by all Space Marine Chapters, Deathwatch Scout
   - Two doses of pain suppressing drugs that allow a Space Marine wearing the armour to ignore the effects of critical damage for 1d10 rounds. These doses can be used in succession or staggered.
   - If the wearer gets stunned, the cogitator will inject him with a cocktail of stimulants within 1d5 rounds, which will negate the stun effects.
 
-_Source: DW ritesofbattle, p. 143_
+_Source: DW Rites of Battle, p. 143_

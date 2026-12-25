@@ -69,4 +69,4 @@ The Fanatic often displays the righteousness of his fervent beliefs through exam
 - **Skills:** Acrobatics, Athletics, Intimidate, Navigate (Surface)
 - **Talents:** [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Frenzy](../talents/frenzy.md), [Hammer Blow](../talents/hammer-blow.md), [Purity of Hatred](../talents/purity-of-hatred.md), [Unarmed Specialist](../talents/unarmed-specialist.md)
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 35–36_
+_Source: DH2 Enemies Within, p. 35–36_

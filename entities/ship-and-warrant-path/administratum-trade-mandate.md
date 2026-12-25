@@ -26,7 +26,7 @@ A Trade Mandate is an example of one of countless numbers of administrative inst
 
 The Trade Mandate is a product of this system. In such a case, the cogitations have determined that at such and such a date, in such and such a region, the efforts and services of a Rogue Trader House will be required in order to steer the region’s fortunes or to expand it borders in response to a particular threat. The date at which the Mandate is to be granted might be many centuries in the future, and so entire armies of scribes will spend their whole lives selecting the eventual recipient of the Mandate, even to the extent of determining that an Imperial Servant not yet even born is to receive it.
 
-_Source: RT intothestorm, p. 39_
+_Source: RT Into the Storm, p. 39_
 
 ## Where Administratum Trade Mandate fits on the path
 
@@ -35,4 +35,4 @@ _Source: RT intothestorm, p. 39_
 | [Fortune & Fate](fortune-fate.md): you can come from | [Fallen From Grace](fallen-from-grace.md), [Struggling](struggling.md), [Stable](stable.md) |
 | [Sanction](sanction.md): you can take next | [Age of Plunder](age-of-plunder.md), [Angevin Crusade](angevin-crusade.md), [The Meritech Wars](the-meritech-wars.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

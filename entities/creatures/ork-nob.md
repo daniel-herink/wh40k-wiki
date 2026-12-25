@@ -43,7 +43,7 @@ sources:
 | or [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
 | [Choppa](../weapons/choppa.md) | — | — | 1d10+11 R | 2 | — | — | Unbalanced |
 
-_Source: RT thekoronusbestiary, p. 72_
+_Source: RT The Koronus Bestiary, p. 72_
 
 ## Description
 
@@ -57,4 +57,4 @@ The Nobz that are found on the voidships of the Freebooterz are a different bree
 
 After untold years of battle throughout the Expanse, especially on the outskirts of the Rifts of Hecaton, some Freebooter Nobz found themselves affected by the nearby warp rifts in strange ways. The powerful and unusual energies began to alter their brains, bringing on madness and overwhelming battle lust even beyond that normally found in Orks. Cunning Kaptins restrain these crazed Nobz below decks, bound in chains where they scream their war cries and chants to Gork and Mork to sate their thirst for battle. These Krushas fight without tiring when unleashed into battle. Many Kaptins in the Expanse fill a Ramship with these insane killers and launch them into an enemy vessel. Once the hull has been breached, the Krushas do not stop until they have slaughtered everyone in their path or they meet their own end in battle. Krusha Attack!: A Krusha loses himself in his battle frenzy, to the delight of many Kaptins (and detriment of any nearby Boyz). In this battle-crazed state, a Krusha lashes out mindlessly, his attacks clouded by his bloodlust and directed against friend and foe alike. If a Krusha Nob successfully hits his target when using the Charge Action, he immediately makes an additional attack against each target in range using the same bonuses and penalties as the original attack.
 
-_Source: RT thekoronusbestiary, p. 72_
+_Source: RT The Koronus Bestiary, p. 72_

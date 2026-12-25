@@ -42,7 +42,7 @@ sources:
 
 **†Daemonic Presence:** All creatures within 20 metres take a –10 penalty to Willpower Tests.
 
-_Source: RT thekoronusbestiary, p. 121_
+_Source: RT The Koronus Bestiary, p. 121_
 
 ## Description
 
@@ -50,4 +50,4 @@ Unlike many of the daemons studied by the Ordo Malleus, Furies do not belong to 
 
 Mortal servants of Chaos also attempt to summon and enslave Furies. Their great mobility, horrifying visage, and relative weakness make them a popular summoning choice for heretical worshippers seeking power. Various cults in the Koronus Expanse are known to have used Furies for a variety of purposes, the most common being simply sending the daemon out to cause death and destruction, be that on a planet or inside a vessel. Most of these sad practitioners find, to their dismay, that even the weakest of daemons is more than a match for a deluded mortal.
 
-_Source: RT thekoronusbestiary, p. 121_
+_Source: RT The Koronus Bestiary, p. 121_

@@ -3,7 +3,7 @@ title: "Rail Rifle"
 slug: rail-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dw]
 tags: [weapon, line-dh1, line-rt, line-dw]
 sources:
@@ -22,10 +22,10 @@ class: ["Basic", "Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 29 | official | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | Felling, Proven (2) | 8 kg | — | Near Unique |
+| RT Tau Character Guide | 29 | official | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | Felling, Proven (2) | 8 kg | — | Near Unique |
 | RT Twilight Crusade | 114 | official | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | Felling, Proven (2) | 8 kg | — | Near Unique |
-| DW markofthexenos | 11 | official | Heavy | 150m | S/–/– | 2d10+10 I | 9 | 16 | Full | Devastating (1), Overheats | — | — | — |
-| DH1 40K Wepons Compilation | 2 | fan | Basic | 150m | S/-/- | 2d10+3 R | 6 | 10 | Full | Accurate | 14.5 kg | 950 | Rare |
+| DW Mark of the Xenos | 11 | official | Heavy | 150m | S/–/– | 2d10+10 I | 9 | 16 | Full | Devastating (1), Overheats | — | — | — |
+| DH1 40K Weapons Compilation | 2 | fan | Basic | 150m | S/-/- | 2d10+3 R | 6 | 10 | Full | Accurate | 14.5 kg | 950 | Rare |
 | DH1 40k Weapons and Ammo Descriptions | 3 | fan | — | — | — | — | — | — | — | — | — | — | — |
 | RT Fear and Loathing 1.5.2 | 74 | fan | Basic | 120m | S/-/- | 2d10+8I | 8 | 16 | Full | Devastating(1) Razor Sharp | — | — | Extremely Rare |
 
@@ -43,6 +43,6 @@ _Source: RT Fear and Loathing 1.5.2, p. 72 (fan)_
 
 ## Category notes
 
-**Rail Weapons** (RT taucharacterguide, p. 29): Tau rail weaponry is based on the technology of linear accelerators. The barrel of each weapon is surrounded in super-conductive electrodes. These electrodes create a wave of magnetic acceleration used to hurl projectiles at incredible velocities. Numerous variants on this technology exist, but the two most common are the rail rifle, carried by Tau Pathfinders and sniper drones, and the heavy rail rifle mounted on Broadside Battlesuits. The rail rifle is deployed as a sniper weapon and is capable of killing even large creatures like Ogryns and Tyranid Warriors in a single shot.
+**Rail Weapons** (RT Tau Character Guide, p. 29): Tau rail weaponry is based on the technology of linear accelerators. The barrel of each weapon is surrounded in super-conductive electrodes. These electrodes create a wave of magnetic acceleration used to hurl projectiles at incredible velocities. Numerous variants on this technology exist, but the two most common are the rail rifle, carried by Tau Pathfinders and sniper drones, and the heavy rail rifle mounted on Broadside Battlesuits. The rail rifle is deployed as a sniper weapon and is capable of killing even large creatures like Ogryns and Tyranid Warriors in a single shot.
 
 **Rail Weapons** (RT Twilight Crusade, p. 114): Tau rail weaponry is based on the technology of linear accelerators. The barrel of each weapon is surrounded in super-conductive electrodes. These electrodes create a wave of magnetic acceleration used to hurl a projectile at incredible velocities.

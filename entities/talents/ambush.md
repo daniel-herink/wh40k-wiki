@@ -3,7 +3,7 @@ title: "Ambush"
 slug: ambush
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt, ow]
 tags: [talent, line-rt, line-ow]
 sources:
@@ -17,7 +17,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 97 | official | 1 | Stealth | Agility, Fieldcraft |
+| OW Hammer of the Emperor | 97 | official | 1 | Stealth | Agility, Fieldcraft |
 | RT Fear and Loathing 1.5.2 | 8 | fan | — | — | — |
 
 ## Rules text
@@ -26,7 +26,7 @@ The Tactica Imperialis teaches that a battle is easily won if the enemy does not
 
 This character’s attacks against Unaware Targets inflict 1 additional Damage for every 2 Degrees of Success on the Weapon Skill or Ballistic Skill Test beyond the first.
 
-_Source: OW Hammer of The Emperor, p. 97_
+_Source: OW Hammer of the Emperor, p. 97_
 
 ### Rogue Trader (fan)
 

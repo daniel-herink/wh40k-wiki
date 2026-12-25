@@ -3,7 +3,7 @@ title: "Coordinated Strike"
 slug: coordinated-strike
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -16,10 +16,10 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT faithandcoin | 70 | official | Wrangling +10, Bestial Minion |
+| RT Faith and Coin | 70 | official | Wrangling +10, Bestial Minion |
 
 ## Rules text
 
 The Explorer and his bestial charge act in deadly unison, working to provide openings and opportunities for each other to exploit in battle. Whether hunting their quarry as a pack or striking to create openings for one another, the two can synchronise their assaults with practiced lethality. As a Reaction, after hitting with a ranged or melee attack, this Explorer may make a Challenging (+0) Wrangling Test. If he succeeds, one creature he acquired with the Bestial Minion Talent gains a +20 bonus to the next Attack Action it makes against that target until the end of its next Turn.
 
-_Source: RT faithandcoin, p. 70_
+_Source: RT Faith and Coin, p. 70_

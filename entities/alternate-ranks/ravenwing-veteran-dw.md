@@ -3,7 +3,7 @@ title: "Ravenwing Veteran (DW)"
 slug: ravenwing-veteran-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -56,4 +56,4 @@ The Ravenwing excel at roaming ahead of their allies and seeking out their foes,
 | [Talented (Drive (Skimmer))](../talents/talented.md) | 500 | Talent | – |
 | [Orthoproxy](../talents/orthoproxy.md) | 500 | Talent | – |
 
-_Source: DW firstfounding, p. 49, 50_
+_Source: DW First Founding, p. 49, 50_

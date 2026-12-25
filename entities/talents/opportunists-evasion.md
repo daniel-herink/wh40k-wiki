@@ -3,7 +3,7 @@ title: "Opportunist's Evasion"
 slug: opportunists-evasion
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT taucharacterguide | 21 | official | Agility 45, Hard Target |
+| RT Tau Character Guide | 21 | official | Agility 45, Hard Target |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ Pathfinders are skilled at creating openings for their allies to exploit, both s
 
 Whenever this Explorer succeeds on a Dodge or Parry Test to avoid an attack made by an enemy within 20 metres, his allies gain a +20 bonus to Weapon Skill and Ballistic Skill Tests made against that foe until the beginning of this Explorer’s next Turn.
 
-_Source: RT taucharacterguide, p. 21_
+_Source: RT Tau Character Guide, p. 21_

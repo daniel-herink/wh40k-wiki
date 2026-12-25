@@ -3,7 +3,7 @@ title: "Guide"
 slug: guide
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [psychic-power, eldar-farseer, line-rt]
 sources:
@@ -19,21 +19,21 @@ Discipline: [Eldar Farseer](../psychic-disciplines/eldar-farseer.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Warpstorm - 3 - Fallen Suns | 64 | official | — | — | Half Action | Willpower | — | Yes | — |
+| RT Warpstorm 3: Fallen Suns | 64 | official | — | — | Half Action | Willpower | — | Yes | — |
 | RT Lure of the Expanse | 134 | official | — | — | Half Action | Willpower | — | Yes | — |
 
 ## Who can take it
 
-- **RT:** Not for player characters: Eldar Farseers (RT Warpstorm - 3 - Fallen Suns, p. 64).
+- **RT:** Not for player characters: Eldar Farseers (RT Warpstorm 3: Fallen Suns, p. 64).
 - **RT:** Not for player characters: Eldar Farseers (RT Lure of the Expanse, p. 134).
 
 ## Rules text
 
-### Rogue Trader: Warpstorm - 3 - Fallen Suns
+### Rogue Trader: Warpstorm 3: Fallen Suns
 
 The Farseer and all allies within an area equal to 5m x the Farseer’s Psy Rating may re-roll failed Weapon Skill and Ballistic Skill Tests for a number of rounds equal to the Farseer’s Psy Rating. This power does not stack with rerolls from other effects, and may be sustained normally.
 
-_Source: RT Warpstorm - 3 - Fallen Suns, p. 64_
+_Source: RT Warpstorm 3: Fallen Suns, p. 64_
 
 ### Rogue Trader: Lure of the Expanse
 

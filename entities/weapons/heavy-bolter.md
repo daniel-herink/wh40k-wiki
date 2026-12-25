@@ -3,7 +3,7 @@ title: "Heavy Bolter"
 slug: heavy-bolter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -32,7 +32,7 @@ aliases: ["Godwyn-De'az Heavy Bolter", "Heavy Bolter (Solar)"]
 
 **Bolt Weapons** (DH2 Core Rulebook, p. 152): Fear acts to keep the Imperium of Man a rightfully dominant force across the galaxy, and few things are as fearsome as bolt weapons. They fire devastating, self-propelled shells, known as bolts, which explode violently on target penetration. Bolters are a horrific mix of advanced technology and deliberate brutality, and have helped the Imperium survive for over ten thousand years. Bolt weapons are superb, if temperamental, devices requiring skilled maintenance using the correct rituals and blessings. Many are centuries old, passed down along family or warrior lines through the long years, and have accumulated as many legends as their users. Though primarily the signature weapon of the mighty Adeptus Astartes, other, more human servants of the Emperor also have been blessed to use them, though their versions are much smaller and less massive. Bolter ammunition is equally as rare and difficult to manufacture, and few have the means to obtain it. The standard round has a super-dense metallic core with a diamantine tip, but more specialised shells can be used to deal with even greater threats.
 
-**Godwyn-de’az Bolt Weapons** (DH2 Dark Heresy Second Edtiion - Enemies Within, p. 43): The expertly crafted Godwyn-De’az line of bolters are more than just weapons of war. They are handcrafted artefacts—their components sanctified and blessed at every step of construction— and icons of devotion. Untold billions of heretics have fallen before the howl of these holy weapons, and they remain fearful symbols of the Adepta Sororitas across the Imperium. Such weapons are normally only available to Acolytes with the Adepta Sororitas background—those without it must provide a rationale to their GM when attempting to acquire these items.
+**Godwyn-de’az Bolt Weapons** (DH2 Enemies Within, p. 43): The expertly crafted Godwyn-De’az line of bolters are more than just weapons of war. They are handcrafted artefacts—their components sanctified and blessed at every step of construction— and icons of devotion. Untold billions of heretics have fallen before the howl of these holy weapons, and they remain fearful symbols of the Adepta Sororitas across the Imperium. Such weapons are normally only available to Acolytes with the Adepta Sororitas background—those without it must provide a rationale to their GM when attempting to acquire these items.
 
 ## Heavy Bolter
 
@@ -42,7 +42,7 @@ aliases: ["Godwyn-De'az Heavy Bolter", "Heavy Bolter (Solar)"]
 | BC Core Rulebook | 155 | official | — | Heavy | 150m | –/–/6 | 1d10+8X | 5 | 60 | Full | Tearing | 40 kg | — | Very Rare |
 | OW Core Rulebook | 175 | official | — | Heavy | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing | 40 kg | — | Very Rare |
 | DH2 Core Rulebook | 153 | official | — | Heavy | 150m | –/–/6 | 1d10+8 X | 5 | 60 | Full | Tearing | 40 kg | — | Very Rare |
-| DH1 40K Wepons Compilation | 1 | fan | — | Heavy | 120m | -/-/10 | 2d10 X | 5 | 60 | 2 Full | – | 40 kg | 2000 | Very Rare |
+| DH1 40K Weapons Compilation | 1 | fan | — | Heavy | 120m | -/-/10 | 2d10 X | 5 | 60 | 2 Full | – | 40 kg | 2000 | Very Rare |
 | RT The Fringe is Yours | 95 | fan | – | Heavy | 150m | -/-/6 | 1d10+8X | 5 | — | — | Tearing | — | — | Very Rare |
 
 ### Description
@@ -87,4 +87,4 @@ _Source: RT Core Rulebook, p. 123_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Heavy | 140m | –/–/6 | 1d10+8 X | 5 | 80 | Full | Reliable, Tearing | 35 kg | Extremely Rare |
+| DH2 Enemies Within | 44 | official | Heavy | 140m | –/–/6 | 1d10+8 X | 5 | 80 | Full | Reliable, Tearing | 35 kg | Extremely Rare |

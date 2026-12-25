@@ -3,7 +3,7 @@ title: "Heroic Inspiration"
 slug: heroic-inspiration
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 100 | official | 1 | Fellowship 35, Command | Leadership, Social |
+| OW Hammer of the Emperor | 100 | official | 1 | Fellowship 35, Command | Leadership, Social |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ This character is exceptionally skilled at knowing just what to say to bring out
 
 Once per Turn, this character can use the Inspire Special Use of the Command Skill as a Half Action instead of a Full Action (see page 119 of the Only War Core Rulebook).
 
-_Source: OW Hammer of The Emperor, p. 100_
+_Source: OW Hammer of the Emperor, p. 100_

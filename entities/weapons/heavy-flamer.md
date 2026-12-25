@@ -3,7 +3,7 @@ title: "Heavy Flamer"
 slug: heavy-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -43,7 +43,7 @@ aliases: ["Heavy Flamer (Locke)"]
 | OW Core Rulebook | 176 | official | — | Heavy | 30m | S/–/– | 1d10+5 E | 4 | 10 | 2 Full | Flame, Spray | 45 kg | — | Rare |
 | DH2 Core Rulebook | 153 | official | — | Heavy | 30m | S/–/– | 1d10+5 E | 4 | 10 | 2 Full | Flame, Spray | 45 kg | — | Rare |
 | DH1 40k Weapons and Ammo Descriptions | 1 | fan | — | — | — | — | — | — | — | — | — | — | — | — |
-| DH1 40K Wepons Compilation | 2 | fan | — | Heavy | 40m | S/-/- | 1d10+6 E | 4 | 5 | 2 Full | Flame | 12 kg | 750 | Scarce |
+| DH1 40K Weapons Compilation | 2 | fan | — | Heavy | 40m | S/-/- | 1d10+6 E | 4 | 5 | 2 Full | Flame | 12 kg | 750 | Scarce |
 | RT The Fringe is Yours | 95 | fan | – | Heavy | 30m | S/-/- | 1d10+8E | 5 | — | — | Flame, Spray | — | — | Rare |
 
 ### Description

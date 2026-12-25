@@ -3,7 +3,7 @@ title: "Ripper Gun"
 slug: ripper-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, ow]
 tags: [weapon, line-dh1, line-ow]
 sources:
@@ -21,7 +21,7 @@ class: ["Basic", "Exotic", "Heavy"]
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | OW Core Rulebook | 175 | official | — | Heavy | 30m | S/–/6 | 1d10+8 I | 0 | 48 | 2 Full | Ogryn-Proof, Scatter | 35 kg | — | Common |
-| DH1 40K Wepons Compilation | 1 | fan | – | Basic | 30m | S/-/3 | 2D10 I | 0 | 60 | Full | Scatter, Inaccurate, Reliable | 30 kg | 300 | Rare |
+| DH1 40K Weapons Compilation | 1 | fan | – | Basic | 30m | S/-/3 | 2D10 I | 0 | 60 | Full | Scatter, Inaccurate, Reliable | 30 kg | 300 | Rare |
 | DH1 40k Weapons and Ammo Descriptions | 3 | fan | — | — | — | — | — | — | — | — | — | — | — | — |
 | DH1 Humanity's Shield (5-6-17) | 59 | fan | — | Exotic | 30m | S/-/6 | 1d10+8I | 0 | 48 | 2 Full | Scatter | 35 kg | 500 | Common |
 

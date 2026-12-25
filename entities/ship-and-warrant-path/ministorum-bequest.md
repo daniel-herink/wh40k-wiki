@@ -27,7 +27,7 @@ The Ecclesiarchy does not hold the power to grant a Warrant of Trade, for that p
 
 Though the preachers utilise simplistic, even crude methods to gain the support of the masses, they are highly adept at the far subtler ways of ensuring their voice is heard. Even while the confessor preaches hate and bloodshed to the masses, his agents move amongst the Imperium’s institutions, making promises of great favour and wealth to those who aid them, and making veiled threats to those who seek to obstruct them. One such promise the adepts might issue is the granting of a Warrant of Trade, the confessor’s allies ensuring that certain individuals with the power to grant such a reward are spoken to, in return for certain favours being performed.
 
-_Source: RT intothestorm, p. 39–40_
+_Source: RT Into the Storm, p. 39–40_
 
 ## Where Ministorum Bequest fits on the path
 
@@ -38,4 +38,4 @@ _Source: RT intothestorm, p. 39–40_
 
 The chart (p. 35) prints this choice as “Ecclesiarchial Bequest”. The errata corrects the name to Ministorum Bequest.
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

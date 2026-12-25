@@ -17,7 +17,7 @@ Stage 2 of 6 of the [Ship and Warrant Path](ship-and-warrant-path.md).
 
 The future of your Rogue Trader House rests in your hands, but you may first have to rescue it from the state in which a predecessor left it. Or perhaps yours is the unenviable task of living up to the successes of your forebears. Whatever the case, you can be sure than the eyes of generations yet to come will be upon you, and history will be the judge of your actions.
 
-_Source: RT intothestorm, p. 38_
+_Source: RT Into the Storm, p. 38_
 
 ## Choices
 
@@ -31,4 +31,4 @@ In the order of the chart, left to right.
 | [Ascending](ascending.md) | 10 | 8 | — |
 | [Rising Star](rising-star.md) | 12 | 10 | — |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

@@ -3,7 +3,7 @@ title: "Spear"
 slug: spear
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -28,7 +28,7 @@ class: ["Melee", "Melee, Thrown"]
 | BC Core Rulebook | 166 | official | Melee | — | 1d10 R | 0 | Primitive (8), | 3 kg | — | Common |
 | OW Core Rulebook | 186 | official | Melee | — | 1d10 R | 0 | Primitive (8) | 3 kg | — | Common |
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d10 R | 0 | Primitive (8) | 3 kg | — | Common |
-| DH1 40K Wepons Compilation (as “Spear (Two Hands)”) | 3 | fan | Melee, Thrown | 10m | 1d10 R | 0 | Primitive | 3 kg | 15 | Common |
+| DH1 40K Weapons Compilation (as “Spear (Two Hands)”) | 3 | fan | Melee, Thrown | 10m | 1d10 R | 0 | Primitive | 3 kg | 15 | Common |
 
 ## Description
 

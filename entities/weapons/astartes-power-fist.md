@@ -3,7 +3,7 @@ title: "Astartes Power Fist"
 slug: astartes-power-fist
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -21,7 +21,7 @@ class: ["Melee"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 155 | official | Melee | — | — | 2d10† E | 9 | — | — | Power Field, Unwieldy | 25 kg | — | 30 | Distinguished |
-| DW finalsanction (as “Powerfist”) | 20 | official | — | — | — | 2d10 | 9 | — | — | Power Field, Unwieldy | — | — | — | — |
+| DW Final Sanction (as “Powerfist”) | 20 | official | — | — | — | 2d10 | 9 | — | — | Power Field, Unwieldy | — | — | — | — |
 | BC Core Rulebook (as “Power Fist (Legion)”) | 165 | official | Melee | — | — | 2d10 E | 9 | — | — | Power Field, Unwieldy | 25 kg | Extremely Rare | — | — |
 
 ## Description
@@ -30,7 +30,7 @@ A power fist generates an energy field so violently disruptive that the weapon i
 
 _Source: DW Core Rulebook, p. 156_
 
-Same text in: DW finalsanction p. 19.
+Same text in: DW Final Sanction p. 19.
 
 ### Black Crusade
 

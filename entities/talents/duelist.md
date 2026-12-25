@@ -3,7 +3,7 @@ title: "Duelist"
 slug: duelist
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt, ow]
 tags: [talent, line-rt, line-ow]
 sources:
@@ -17,7 +17,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 99 | official | 1 | Weapon Skill 35, Sure Strike | Finesse, Weapon Skill |
+| OW Hammer of the Emperor | 99 | official | 1 | Weapon Skill 35, Sure Strike | Finesse, Weapon Skill |
 | RT The Fringe is Yours | 19 | fan | — | WS 35, Sure Strike | — |
 
 ## Rules text
@@ -26,7 +26,7 @@ Thanks to extensive practice in ritualised duels, years of fighting in impromptu
 
 While engaged in melee with only a single opponent who is not engaged in melee with anyone else, this character counts as scoring an additional two Degrees of Success on his successful Weapon Skill Tests.
 
-_Source: OW Hammer of The Emperor, p. 99_
+_Source: OW Hammer of the Emperor, p. 99_
 
 ### Rogue Trader (fan)
 

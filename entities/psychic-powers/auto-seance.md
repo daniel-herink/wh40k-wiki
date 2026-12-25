@@ -3,7 +3,7 @@ title: "Auto-Séance"
 slug: auto-seance
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [psychic-power, divination, line-rt]
 sources:
@@ -18,11 +18,11 @@ Discipline: [Divination](../psychic-disciplines/divination.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 195 | official | 200 | [Psychometry](psychometry.md) | Two Full Actions | Psyniscience | special | Yes | — |
+| RT Into the Storm | 195 | official | 200 | [Psychometry](psychometry.md) | Two Full Actions | Psyniscience | special | Yes | — |
 
 ## Who can take it
 
-- **RT:** Astropaths; other psykers with the GM's permission (RT intothestorm, p. 194).
+- **RT:** Astropaths; other psykers with the GM's permission (RT Into the Storm, p. 194).
 
 ## Rules text
 
@@ -32,4 +32,4 @@ Astropaths are far more than mere telepaths. With their psychic abilities they a
 
 When using this power, the psyker clears his mind and makes a Focus Power Test. Should the Focus Power Test succeed, the other psyker that is being enhanced activates any divination power that he knows. If that power succeeds, then that psyker gains a bonus to his Psy Rating equal to half of the Psy Rating of the psyker using the auto-séance power. In addition, up to half of any damage suffered by the other psyker from either the use of other divination powers or through any Psychic Phenomena or Perils of the Warp events may be transferred to the psyker maintaining the auto-séance power.
 
-_Source: RT intothestorm, p. 195_
+_Source: RT Into the Storm, p. 195_

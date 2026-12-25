@@ -3,7 +3,7 @@ title: "Hand Cannon"
 slug: hand-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -27,7 +27,7 @@ class: ["Pistol"]
 | BC Core Rulebook | 155 | official | — | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | — | Scarce |
 | OW Core Rulebook | 175 | official | — | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | — | Scarce |
 | DH2 Core Rulebook | 154 | official | — | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3 kg | — | Scarce |
-| DH1 40K Wepons Compilation | 1 | fan | – | Pistol | 35m | S/-/- | 1d10+4 I | 2 | 5 | 2 Full | – | 3 kg | 65 | Average |
+| DH1 40K Weapons Compilation | 1 | fan | – | Pistol | 35m | S/-/- | 1d10+4 I | 2 | 5 | 2 Full | – | 3 kg | 65 | Average |
 
 ## Description
 

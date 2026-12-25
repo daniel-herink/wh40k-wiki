@@ -3,7 +3,7 @@ title: "Librarian Dreadnought (DW)"
 slug: librarian-dreadnought-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -32,4 +32,4 @@ Unlike most Dreadnoughts, Librarian Dreadnoughts may continue to purchase advanc
 
 _This package has no advance table of its own._
 
-_Source: DW firstfounding, p. 43_
+_Source: DW First Founding, p. 43_

@@ -3,7 +3,7 @@ title: "Grenade Launcher"
 slug: grenade-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -29,7 +29,7 @@ aliases: ["Grenade Launcher (Mezoa)", "Grenade Launcher (Voss)", "Voss Automatic
 
 **Launchers** (OW Core Rulebook, p. 183): In a galaxy raked by war and disorder there is a high demand for extremely destructive ordnance. To that end, the forge worlds of the Imperium send out a steady stream of explosives, grenades, and similar weaponry, some of which may find its way into the hands of the Guardsmen and their foes. To use the various classes of launchers, a character must have the Weapon Training (Launcher) Talent. Setting explosives requires the Demolition special use of the Tech-Use Skill (see Chapter IV: Skills, page 133).
 
-**Launchers** (OW Hammer of The Emperor, p. 115): Launchers allow Imperial Guard troopers lob explosives at targets outside of their throwing range and sometimes even outside of their line of sight, firing grenades, missiles, and rounds much farther and with a vastly greater degree of accuracy than most Guardsmen could hurl such explosives. These weapons are extremely versatile, and can be loaded with a number of different kinds of ammunition for different situations and targets. Of course, a Guardsman must first procure this appropriate ammunition, which can sometimes be as difficult as securing the launcher itself. To use the various launcher weapons listed here, a character must have the Weapon Training (Launchers) Talent.
+**Launchers** (OW Hammer of the Emperor, p. 115): Launchers allow Imperial Guard troopers lob explosives at targets outside of their throwing range and sometimes even outside of their line of sight, firing grenades, missiles, and rounds much farther and with a vastly greater degree of accuracy than most Guardsmen could hurl such explosives. These weapons are extremely versatile, and can be loaded with a number of different kinds of ammunition for different situations and targets. Of course, a Guardsman must first procure this appropriate ammunition, which can sometimes be as difficult as securing the launcher itself. To use the various launcher weapons listed here, a character must have the Weapon Training (Launchers) Talent.
 
 **Launcher Weapons** (DH2 Core Rulebook, p. 155): Unlike most ranged weapons, launchers fire large rounds with highly explosive or penetrating payloads, often in tall arcs designed to offer greater range or effectiveness. Most can also fire a variety of rounds, making the weapon more tactically flexible than most. Unless stated otherwise, launcher weapons come with one clip of frag rounds and one clip of krak rounds when acquired.
 
@@ -41,7 +41,7 @@ aliases: ["Grenade Launcher (Mezoa)", "Grenade Launcher (Voss)", "Voss Automatic
 | BC Core Rulebook | 156 | official | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
 | OW Core Rulebook | 176 | official | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
 | DH2 Core Rulebook | 153 | official | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
-| DH1 40K Wepons Compilation | 3 | fan | Basic | 60m | S/-/- | * | * | 6 | Full | * | 9 kg | 500 | Scarce |
+| DH1 40K Weapons Compilation | 3 | fan | Basic | 60m | S/-/- | * | * | 6 | Full | * | 9 kg | 500 | Scarce |
 
 ### Description
 
@@ -103,10 +103,10 @@ Same text as [Grenade Launcher (Mezoa)](#grenade-launcher-mezoa).
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 115 | official | Basic | 40m | S/3/– | † | † | 6 | 2 Full | Inaccurate† | 12.5 kg | Scarce |
+| OW Hammer of the Emperor | 115 | official | Basic | 40m | S/3/– | † | † | 6 | 2 Full | Inaccurate† | 12.5 kg | Scarce |
 
 ### Description
 
 Though disliked by some troopers due to its poor accuracy, there is little denying the raw destruction that can be dealt by a Vosspattern MkV. Though similar in appearance to other patterns of grenade launcher incorporating a drum magazine, the Vosspattern revolves much faster, and is capable of firing almost as quickly as the user can pull the trigger. The high rate of fire of the Voss MkV suits it well to drop infantry and other elite regiments, who often lack the numbers of traditional infantry regiments.
 
-_Source: OW Hammer of The Emperor, p. 115 (described under “Voss Mkv Automatic Grenade Launcher”)_
+_Source: OW Hammer of the Emperor, p. 115 (described under “Voss Mkv Automatic Grenade Launcher”)_

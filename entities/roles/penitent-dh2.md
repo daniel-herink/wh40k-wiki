@@ -70,4 +70,4 @@ Many a soulless pariah often spends his life convinced he deserves the abhorrenc
 - **Talents:** [Flagellant](../talents/flagellant.md), [Jaded](../talents/jaded.md), [Psychic Null](../talents/psychic-null.md), [Warp Anathema](../talents/warp-anathema.md), [Warp Bane](../talents/warp-bane.md), [Warp Disruption](../talents/warp-disruption.md)
 - **Elite Advance:** [Untouchable](../elite-advances/untouchable-dh2.md)
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 37–38_
+_Source: DH2 Enemies Within, p. 37–38_

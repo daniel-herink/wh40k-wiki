@@ -3,7 +3,7 @@ title: "Astartes Power Claymore"
 slug: astartes-power-claymore
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,13 +17,13 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | official | Melee | 2d10+6 E | 6 | Power Field, Unwieldy, Devastating (1) | 18 kg | 15 | Distinguished |
+| DW Rites of Battle | 148 | official | Melee | 2d10+6 E | 6 | Power Field, Unwieldy, Devastating (1) | 18 kg | 15 | Distinguished |
 
 ## Description
 
 These massive, two-handed swords are nearly as long as an average Space Marine is tall, and are extremely devastating in the right hands. These weapons are fit more for open field combat and are woefully ineffective in tight quarters.
 
-_Source: DW ritesofbattle, p. 140_
+_Source: DW Rites of Battle, p. 140_
 
 ## Man's Reach Exceeds His Grasp
 

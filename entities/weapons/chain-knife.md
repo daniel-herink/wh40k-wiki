@@ -3,7 +3,7 @@ title: "Chain Knife"
 slug: chain-knife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, ow]
 tags: [weapon, line-dh1, line-ow]
 sources:
@@ -19,7 +19,7 @@ class: ["Melee"]
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 125 | official | Melee | — | 1d5+3 R | 2 | Tearing | 2.5 kg | 80 | Scarce |
-| OW Hammer of The Emperor | 117 | official | Melee | — | 1d10+1 R | 2 | Tearing | 4 kg | — | Rare |
+| OW Hammer of the Emperor | 117 | official | Melee | — | 1d10+1 R | 2 | Tearing | 4 kg | — | Rare |
 
 ## Description
 
@@ -33,8 +33,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 124_
 
 The smallest chain weapon available, at the size of a heavy combat knife, the chain knife’s slight profile belies its lethality. With chain teeth moving at high speed, a mere glancing blow from a chain knife can easily rip a man’s flesh open. A single stabbing wound from a chain knife inflicts massive tissue damage, accomplishing in one blow what would require scores from a traditional dagger, allowing a wielder to literally disembowel a foe with but a single wellplaced thrust. This is a one-handed melee weapon.
 
-_Source: OW Hammer of The Emperor, p. 117_
+_Source: OW Hammer of the Emperor, p. 117_
 
 ## Category notes
 
-**Chain Weapons** (OW Hammer of The Emperor, p. 117): Many Guardsmen are accustomed to the distinctive whirr of a chain weapon, as these devastating weapons are a favourite of many commanders and Commissars alike. While the righteous soldiers of the Imperium wield chain weapons to slaughter the heretic and xenos, mockeries of Imperial chain weapons are often used by vile xenos such as the Orks and Eldar. Even worse are the once-noble chain weapons profaned by the use of traitors and the disciples of the dark Gods. To use the various chain weapons listed here, a character must have the Weapon Training (Chain) Talent.
+**Chain Weapons** (OW Hammer of the Emperor, p. 117): Many Guardsmen are accustomed to the distinctive whirr of a chain weapon, as these devastating weapons are a favourite of many commanders and Commissars alike. While the righteous soldiers of the Imperium wield chain weapons to slaughter the heretic and xenos, mockeries of Imperial chain weapons are often used by vile xenos such as the Orks and Eldar. Even worse are the once-noble chain weapons profaned by the use of traitors and the disciples of the dark Gods. To use the various chain weapons listed here, a character must have the Weapon Training (Chain) Talent.

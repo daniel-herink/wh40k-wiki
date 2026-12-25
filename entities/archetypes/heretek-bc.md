@@ -48,7 +48,7 @@ Heretek: Starting Skills, Talents, and Gear (page 65): The Starting Gear subsect
 
 **Answer:** Yes, but he must buy the appropriate prerequisites when spending his initial Experience Points.
 
-_Source: BC Black Crusade Errata English CS3 HQ (errata), p. 2, 6_
+_Source: BC Errata (errata), p. 2, 6_
 
 ## Description
 

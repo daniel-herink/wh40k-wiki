@@ -18,7 +18,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Onager Gauntlet”) | 36 | official | Melee | – | – | 3d10+10 E | 10 | – | – | Power Field, Unwieldy, Shocking | 20 kg | Unique |
+| RT Tau Character Guide (as “Onager Gauntlet”) | 36 | official | Melee | – | – | 3d10+10 E | 10 | – | – | Power Field, Unwieldy, Shocking | 20 kg | Unique |
 
 ## Mounted on
 
@@ -31,4 +31,4 @@ Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](
 An experimental technology created by the Earth caste in a moment of great need, the onager gauntlet is a melee weapon—one of only a few ever designed for use with a Crisis Suit. These devices were few in number to begin with, and almost all were lost on the battlefield in the wake of their use. An onager gauntlet cannot be used for a Swift Attack or Lightning Attack Action.
 
 
-_Source: RT taucharacterguide, p. 38_
+_Source: RT Tau Character Guide, p. 38_

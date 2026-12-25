@@ -3,7 +3,7 @@ title: "Warp Blast"
 slug: warp-blast
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [psychic-power, tyranid-powers, line-dw]
 sources:
@@ -18,11 +18,11 @@ Discipline: [Tyranid Powers](../psychic-disciplines/tyranid-powers.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos | 36 | official | — | — | Half | Not opposed | 50m x PR | No | — |
+| DW Mark of the Xenos | 36 | official | — | — | Half | Not opposed | 50m x PR | No | — |
 
 ## Who can take it
 
-- **DW:** Not for player characters: Tyranid psykers such as the Hive Tyrant, Broodlord and Zoanthrope (DW markofthexenos, p. 35).
+- **DW:** Not for player characters: Tyranid psykers such as the Hive Tyrant, Broodlord and Zoanthrope (DW Mark of the Xenos, p. 35).
 
 ## Rules text
 
@@ -30,4 +30,4 @@ Discipline: [Tyranid Powers](../psychic-disciplines/tyranid-powers.md)
 
 By sending out a burning bolt of warp energy, the Zoanthrope blasts an area with power. The Zoanthrope must choose a single creature within range as the target, through others nearby may be affected. The Zoanthrope does not need to hit with the Warp Blast, though its Focus Power Test is modified as if it were making a ranged attack at the target, taking into account such things as range and concealment. Warp Blast inflicts 1d10 Energy Damage x PR, with a Penetration of 2 x PR. Creatures within 1m x PR of the target are also affected and suffer damage as well.
 
-_Source: DW markofthexenos, p. 36_
+_Source: DW Mark of the Xenos, p. 36_

@@ -3,7 +3,7 @@ title: "Lightning Claws"
 slug: lightning-claws
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,14 +17,14 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 90 | official | Melee | — | 1d10+8 E | 8 | Power Field, Tearing | 12 kg | Extremely Rare |
+| RT Faith and Coin | 90 | official | Melee | — | 1d10+8 E | 8 | Power Field, Tearing | 12 kg | Extremely Rare |
 
 ## Description
 
 Lighting claws are among the most fearsome close combat weapons available. Often wielded in pairs, these power gloves feature razor-sharp, adamantine blades sheathed in a power field, and are capable of impaling a man or slicing through most armour with contemptuous ease. Though difficult to come by in the Koronus Expanse, the sight of an Arch-militant or Witch Finder armed a pair of lightning claws is enough to make most foes think twice. A lightning claw is a one-handed weapon. Unless worn as part of a pair of these weapons by a user with a Strength Bonus of 4 or more, a lightning claw gains the Unwieldy Quality. An Explorer armed with lightning claws also gains a +10 bonus to Intimidate Tests, due to the weapons’ overtly frightening appearance.
 
-_Source: RT faithandcoin, p. 89_
+_Source: RT Faith and Coin, p. 89_
 
 ## Category notes
 
-**Power Weapons** (RT faithandcoin, p. 89): Power weapons are wreathed in a murderous halo of energy that tears apart all but the most resilient of defences.
+**Power Weapons** (RT Faith and Coin, p. 89): Power weapons are wreathed in a murderous halo of energy that tears apart all but the most resilient of defences.

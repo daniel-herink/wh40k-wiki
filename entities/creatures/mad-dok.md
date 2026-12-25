@@ -56,7 +56,7 @@ sources:
 | 9 | Bionic Upgrade (gains Bionic arm, leg, etc.) |
 | 10 | Cyborg Body (gains +5 Wounds, +5 Strength, +10 Toughness) |
 
-_Source: RT thekoronusbestiary, p. 76_
+_Source: RT The Koronus Bestiary, p. 76_
 
 ## Description
 
@@ -64,6 +64,6 @@ To say that Ork physiology is resilient would be something of an understatement;
 
 ### Enhanced Boyz
 
-When a Mad Dok takes the field of battle, he is almost always accompanied by a group of fanatically loyal Ork Boyz who he has performed a number of procedures on. Dok’s Boyz are standard Ork Boyz with the addition of two Enhancements from the following Table. Roll twice on the table to see what upgrades each Boy gains. If the same result is rolled, the “Job’s a Bad ‘Un” instead! That Boy instead loses 1d5 wounds and 1d10 Toughness, and gains one Poor Quality Bionic Limb.
+When a Mad Dok takes the field of battle, he is almost always accompanied by a group of fanatically loyal Ork Boyz who he has performed a number of procedures on. Dok’s Boyz are standard Ork Boyz with the addition of two Enhancements from the following Table (Table 3–3, above). Roll twice on the table to see what upgrades each Boy gains. If the same result is rolled, the “Job’s a Bad ‘Un” instead! That Boy instead loses 1d5 wounds and 1d10 Toughness, and gains one Poor Quality Bionic Limb.
 
-_Source: RT thekoronusbestiary, p. 76_
+_Source: RT The Koronus Bestiary, p. 76_

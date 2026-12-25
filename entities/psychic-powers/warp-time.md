@@ -3,7 +3,7 @@ title: "Warp Time"
 slug: warp-time
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, dw, bc]
 tags: [psychic-power, ascended-powers, chaos-psychic-powers, unaligned-powers, line-dh1, line-dw, line-bc]
 sources:
@@ -24,17 +24,17 @@ Discipline: [Ascended Powers](../psychic-disciplines/ascended-powers.md), [Chaos
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Ascension | 135 | official | 1,500 | [Ascended Psychic Power (Temporal Manipulation)](../talents/ascended-psychic-power.md) | Free Action | Threshold 36 | 15 metres | No | — |
-| DW firstfounding | 89 | official | — | — | Half Action | Not opposed | Self | Yes | — |
-| DW markofthexenos | 128 | official | — | — | Half Action | — | You | Yes | — |
-| DW emperorschosen | 142 | official | — | — | Half Action | — | You | Yes | — |
+| DW First Founding | 89 | official | — | — | Half Action | Not opposed | Self | Yes | — |
+| DW Mark of the Xenos | 128 | official | — | — | Half Action | — | You | Yes | — |
+| DW The Emperor's Chosen | 142 | official | — | — | Half Action | — | You | Yes | — |
 | BC Core Rulebook | 215 | official | 400 | Psy Rating 4 | Half Action | Difficult (–10) Willpower | Self | Free Action | Concentration |
 
 ## Who can take it
 
 - **DH1:** Psykers of Rank 9 or higher with the [Ascended Psychic Power](../talents/ascended-psychic-power.md) talent for that power (DH1 Ascension, p. 126). The talent gives the first ability; the other two are bought with xp (DH1 Ascension, p. 127).
-- **DW:** Not for player characters: Chaos Space Marine sorcerers such as Ussax and Atum Sun (DW firstfounding, p. 86).
-- **DW:** Not for player characters: Chaos Space Marine Sorcerers (DW markofthexenos, p. 128).
-- **DW:** Not for player characters: the Chaos sorcerer described there (DW emperorschosen, p. 142).
+- **DW:** Not for player characters: Chaos Space Marine sorcerers such as Ussax and Atum Sun (DW First Founding, p. 86).
+- **DW:** Not for player characters: Chaos Space Marine Sorcerers (DW Mark of the Xenos, p. 128).
+- **DW:** Not for player characters: the Chaos sorcerer described there (DW The Emperor's Chosen, p. 142).
 - **BC:** Any Chaos sorcerer, aligned to a god or not (BC Core Rulebook, p. 213).
 
 ## Rules text
@@ -47,19 +47,19 @@ Overbleed: For every 4 points by which the psyker exceeds the threshold, he may 
 
 _Source: DH1 Ascension, p. 135_
 
-### Deathwatch: firstfounding
+### Deathwatch: First Founding
 
 The timeless nature of the Warp grants the cunning Sorcerer the means to defy the normal limits of time, hastening his movements and reflexes such that his enemies appear to be moving in slow motion. The Sorcerer surrounds himself with a field of dimensional instability, warping the passage of time. The Sorcerer gains a bonus to his Weapon Skill, Ballistic Skill, and Agility equal to his Psy Rating +10, and he may re-roll one damage dice every Round.
 
-_Source: DW firstfounding, p. 89_
+_Source: DW First Founding, p. 89_
 
-### Deathwatch: markofthexenos
+### Deathwatch: Mark of the Xenos
 
 The Sorcerer surrounds himself with a field of dimensional instability, warping the passage of time. The Sorcerer gains a bonus to his Weapon Skill and Ballistic Skill equal to his Psy Rating +10, and he may re-roll one damage dice every Round.
 
-_Source: DW markofthexenos, p. 128_
+_Source: DW Mark of the Xenos, p. 128_
 
-Same text in: DW emperorschosen, p. 142.
+Same text in: DW The Emperor's Chosen, p. 142.
 
 ### Black Crusade
 

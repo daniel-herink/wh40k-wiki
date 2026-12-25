@@ -44,7 +44,7 @@ sources:
 
 **†Only Hovers:** If forced to the ground, a Thornmaw can barely crawl and has an effective Move of 1.
 
-_Source: RT thekoronusbestiary, p. 32_
+_Source: RT The Koronus Bestiary, p. 32_
 
 ## Description
 
@@ -60,4 +60,4 @@ A Thornmaw is a truly bizarre-looking entity. Its bulk is a rough teardrop shape
 
 The prey, once entangled by the powerful limbs and subdued by the attack, is then devoured in thin grinding bites, usually head first. Some Explorers related grisly tales of Thornmaws having even been known to dismember their victims slowly, snipping off limbs bit by bit before going in for the final kill. The sudden and unexpected way it attacks, along with the horrifically painful nature of its feeding manner, leads many to believe it also feeds on the prey’s psychically released terror and agony, perhaps even more so than the actual flesh consumed. There have only been isolated encounters with this creature in the Koronus Expanse, most prevalent along regions of calm warp tides. This, along with the widespread locations reported (including aboard ships travelling through the warp), lead some to believe it may indeed use hidden passages through what the xenos call web ways to travel throughout the void. The first and most infamous is from the freighter Light of Calixis, where it appears only a few score Thornmaws slowly moved through the ship, leaving bloody remnants of unlucky crew in their wake. Despite aggressive searches that managed to kill off a few of the beings, and even the venting of some compartments to the void, the foul things managed to devour everything in their path. The final communications reveal the extent of the terror, with search parties falling prey to the beasts as they sought out their missing compatriots. Only a few crewmen survived in a single saviour pod, luckily found on the outskirts of Lucin’s Breath, with wild tales of dangling arms that ripped apart bodies and awful maws that bit through skulls with terrible ease. Since then, there have only been a handful of incidents, for which many a Rogue Trader has given praise to the God-Emperor. Calixian spire nobles with a penchant for xenos collectibles and always eager for the latest and rarest of finds have already created a demand for huge thorns and bony tentacle lengths, and Cold Traders have made small fortunes crafting clever fakes to satisfy their endless desires.
 
-_Source: RT thekoronusbestiary, p. 31–32_
+_Source: RT The Koronus Bestiary, p. 31–32_

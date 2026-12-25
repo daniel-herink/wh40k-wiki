@@ -38,7 +38,7 @@ sources:
 |---|---|---|---|
 | Bite | 1d10+6 R | 0 | Tearing |
 
-_Source: RT thekoronusbestiary, p. 83_
+_Source: RT The Koronus Bestiary, p. 83_
 
 ## Description
 
@@ -46,4 +46,4 @@ In addition to Orks and Gretchin, the lands of the greenskins are filled with sm
 
 In battle, the larger, most ferocious Squigs are used by the Orks in many ways. One of the most common is the Attack Squig. This creature is nothing more than a fanged mouth and a bad attitude that is unleashed on the enemies of its Ork master. There are many varieties of Attack Squig and breeding them is a favourite pastime of all manner of Orks. The most common type is known as the Ravenous Face-Biter, though others are growing in popularity amongst the Freebooterz of the Expanse including the Insatiable Armripper, the Gut-Growler, and the Large-Eyed Legsnapper.
 
-_Source: RT thekoronusbestiary, p. 83_
+_Source: RT The Koronus Bestiary, p. 83_

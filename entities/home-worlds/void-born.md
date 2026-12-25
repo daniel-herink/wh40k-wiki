@@ -320,7 +320,7 @@ _Source: DH1 The Radical's Handbook, p. 31–32_
 
 A character from Port Aquila starts at rank 1 (Known) in the Commerce skill, and can use his Strength or Willpower characteristic instead of Intelligence when making Commerce tests.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 98_
+_Source: DH2 Enemies Within, p. 98_
 
 ### The Emperor’s Song (DH2)
 
@@ -340,4 +340,4 @@ _Source: DH2 Enemies Beyond, p. 96_
 
 All those from the Oath Unspoken have become expert at the art of haggling and trading from time spent in the Drunnels or from working with their Rogue Trader Captain. A character from this vessel gains a +20 bonus to Opposed Commerce tests and tests for the Evaluate special use of the Commerce skill.
 
-_Source: DH2 DH 2e - Forgotten Gods, p. 58_
+_Source: DH2 Forgotten Gods, p. 58_

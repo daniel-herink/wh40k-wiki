@@ -3,7 +3,7 @@ title: "Eviscerator"
 slug: eviscerator
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -25,11 +25,11 @@ class: ["Melee"]
 |---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Blood of Martyrs | 117 | official | Melee | — | 1d10+10 R | 5 | Tearing, Special, Unwieldy | 12 kg | 750 | Scarce |
 | DH1 The Inquisitor's Handbook | 189 | official | Melee | — | 1d10+10 R | 5 | Tearing, Special, Unwieldy | 12 kg | 750 | Scarce |
-| RT faithandcoin | 90 | official | Melee | — | 2d10+3 R | 5 | Tearing, Unwieldy | 12 kg | — | Very Rare |
+| RT Faith and Coin | 90 | official | Melee | — | 2d10+3 R | 5 | Tearing, Unwieldy | 12 kg | — | Very Rare |
 | OW Core Rulebook | 186 | official | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | — | Very Rare |
 | DH2 Core Rulebook | 160 | official | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | — | Very Rare |
 | DH1 40k Weapons and Ammo Descriptions | 1 | fan | — | — | — | — | — | — | — | — |
-| DH1 40K Wepons Compilation | 3 | fan | Melee | – | 2d10+6 R | 12 | Tearing, Unwieldy, Heavy | 22 kg | 1100 | Very Rare |
+| DH1 40K Weapons Compilation | 3 | fan | Melee | – | 2d10+6 R | 12 | Tearing, Unwieldy, Heavy | 22 kg | 1100 | Very Rare |
 
 ## Description
 
@@ -49,7 +49,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 188_
 
 Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is a grotesquely large double-handed chainsword. Although unwieldy and difficult to use, the eviscerator is capable of cutting an armoured man in half or ripping through the hide of the most hideously corrupted mutant with a single bloody stroke. A fair number of eviscerators can be found in the lawless frontier of the Expanse, brought through the Maw by missionaries and fanatics whose zeal exceeded their martial skill. An eviscerator is a two-handed weapon. When an attack with an eviscerator inflicts Righteous Fury, it inflicts an additional +3 Damage.
 
-_Source: RT faithandcoin, p. 89_
+_Source: RT Faith and Coin, p. 89_
 
 ### Only War
 
@@ -71,7 +71,7 @@ _Source: DH1 40k Weapons and Ammo Descriptions, p. 1 (fan)_
 
 ## Category notes
 
-**Chain Weapons** (RT faithandcoin, p. 89): From the cramped halls of Footfall to worlds long-forgotten in the depths of the Koronus Expanse, the whine of whirling blades is often a precursor to the bloody and painful demise of the listener. Some missionaries wield chain weapons, including the aptly named eviscerator, and use these deadly weapons to demonstrate the overwhelming power of the Emperor in a direct and horrifying fashion.
+**Chain Weapons** (RT Faith and Coin, p. 89): From the cramped halls of Footfall to worlds long-forgotten in the depths of the Koronus Expanse, the whine of whirling blades is often a precursor to the bloody and painful demise of the listener. Some missionaries wield chain weapons, including the aptly named eviscerator, and use these deadly weapons to demonstrate the overwhelming power of the Emperor in a direct and horrifying fashion.
 
 **Chain Weapons** (OW Core Rulebook, p. 186): Chain weapons are popular as most races and planets have the basic technology to produce these brutal war-devices. They come in a variety of styles, but all feature fast moving chains with serrated metallic teeth running down what would normally be a weapon’s bladed edge. Once engaged, the chain drive roars loudly to life, acting as a clear warning to all. Even the slightest impact can tear open flesh and solid blows can cut through most armour. To use chain weapons, a character must have the Weapon Training (Chain) Talent.
 

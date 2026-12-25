@@ -51,7 +51,7 @@ Whatever the reason, you have been irrevocably tainted by contact with the Immat
 
 A character may select An Unnatural Origin instead of the Scapegrace or Stubjack entries on the standard Origin Path table. There are many in the Imperium whose existence is not kind; indeed, there are few for whom the Imperium is anything other than a distant and uncaring master. For some, however, existence is something to be suffered and endured. For these wretched few, life is a twisted and unnatural thing, and such men and women either find release in an early death or rise above their abhorrent origins. Some are cursed by a polluted environment, others doomed by the taint of the Warp, while others still are false-men, wrought or remade in flesh-vats and genetic vaults, their lives and bodies as clay to the whims of others. Those who endure their bleak existence are hardened by it, made resolute by an unrelenting desire to leave their past behind. In either case, it is said in hushed tones that these men and women may be something less than human. Select one of the following options:
 
-_Source: RT intothestorm, p. 19–20_
+_Source: RT Into the Storm, p. 19–20_
 
 ## Where Unnatural Origin fits on the Origin Path
 
@@ -79,4 +79,4 @@ You can only combine Unnatural Origin with these choices, unless your GM allows 
 |  | [Renegade](renegade.md) | [Crusade](crusade.md) |
 |  | [Duty Bound](duty-bound.md) | [Hunter](hunter.md) |
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

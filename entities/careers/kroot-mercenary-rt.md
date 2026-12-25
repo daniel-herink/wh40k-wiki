@@ -3,7 +3,7 @@ title: "Kroot Mercenary (RT)"
 slug: kroot-mercenary-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -29,7 +29,7 @@ Kroot are fearsome opponents in an assault, able to fight far more effectively a
 
 However, the vast wealth and resources of a Rogue Trader are a perfect fit for the Kroot Mercenary’s approach, and more than a few Rogue Traders who operate in the Koronus Expanse, such as the famous Madam Charabelle, are known to employ Kroot amongst their armsmen. Some particularly cunning or resourceful Kroot take their place amongst a Rogue Trader’s closest confidantes and advisors. In this capacity, Kroot serve as a bodyguard or chief warrior whilst providing the benefits of the Kroot’s superior senses and ferocity when trouble strikes.
 
-_Source: RT intothestorm, p. 53_
+_Source: RT Into the Storm, p. 53_
 
 ## Starting package
 
@@ -41,7 +41,7 @@ _Source: RT intothestorm, p. 53_
 
 **Starting Gear:** Kroot Rifle, mono-knife, kroot leathers, Kroot-modified void-suit, micro-bead.
 
-_Source: RT intothestorm, p. 53_
+_Source: RT Into the Storm, p. 53_
 
 ## Characteristic advances
 
@@ -233,4 +233,4 @@ Rank 8, 30,000–34,999 xp.
 | [Lightning Attack](../talents/lightning-attack.md) | 500 | Talent | Swift Attack |
 | [Unnatural Perception x3](../traits/unnatural-characteristic.md) | 1,000 | Trait | Unnatural Perception (x2) |
 
-_Source: RT intothestorm, p. 54–56_
+_Source: RT Into the Storm, p. 54–56_

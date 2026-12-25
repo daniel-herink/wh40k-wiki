@@ -3,7 +3,7 @@ title: "Death Serves the Righteous"
 slug: death-serves-the-righteous
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 99 | official | 3 | Ballistic Skill 50, Deadeye Shot, Sharpshooter | Ballistic Skill, Offence |
+| OW Hammer of the Emperor | 99 | official | 3 | Ballistic Skill 50, Deadeye Shot, Sharpshooter | Ballistic Skill, Offence |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ The character is a consummate killer, with focus such that time seems to slow do
 
 Once per Combat Encounter, this character may spend a Fate Point in order to change a result of 1 on a single Damage die from a ranged attack to a result of 10. This can inflict Righteous Fury as normal.
 
-_Source: OW Hammer of The Emperor, p. 99_
+_Source: OW Hammer of the Emperor, p. 99_

@@ -3,7 +3,7 @@ title: "Custom Chapter Advances (DW)"
 slug: custom-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -166,4 +166,4 @@ Advance tables for a Chapter of the players' own making (Rites of Battle, custom
 | [Peer (Inquisition)](../talents/peer.md) | 400 | Talent | — |
 | [Jaded](../talents/jaded.md) | 400 | Talent | WP 30 |
 
-_Source: DW ritesofbattle, p. 41, 42, 43_
+_Source: DW Rites of Battle, p. 41, 42, 43_

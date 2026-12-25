@@ -3,7 +3,7 @@ title: "Heavy Power Armour"
 slug: heavy-power-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt, dh2]
 tags: [armour, line-rt, line-dh2]
 sources:
@@ -17,7 +17,7 @@ sources:
 
 | Source | Page | Authority | Locations | AP | Wt | Availability |
 |---|---|---|---|---|---|---|
-| RT intothestorm | 131 | official | All | 9 | 150 kg | Extremely Rare |
+| RT Into the Storm | 131 | official | All | 9 | 150 kg | Extremely Rare |
 | DH2 Enemies Beyond | 47 | official | All | 8 | 65 kg | Extremely Rare |
 
 ## Description

@@ -3,7 +3,7 @@ title: "Honour Blades"
 slug: honour-blades
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,10 +17,10 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW firstfounding | 100 | official | Melee | 1d10+5 | 6 | Balanced, Power Field | 8 kg | 20 | Respected |
+| DW First Founding | 100 | official | Melee | 1d10+5 | 6 | Balanced, Power Field | 8 kg | 20 | Respected |
 
 ## Description
 
 Presented to champions of the Chapter, Honour Blades are a matching Broadsword and Poniard power blade set. Wielded together, the blades are perfectly matched and provide the champion with an expert defence and attack. When used together, Honour Blades grant the wielder the Wall of Steel Talent unless he already has it, and also grant a further +20 to Parry Tests (in addition to the +10 for the Balanced Special Quality).
 
-_Source: DW firstfounding, p. 100 (described under “Honour Blades (Ultramarines)”)_
+_Source: DW First Founding, p. 100 (described under “Honour Blades (Ultramarines)”)_

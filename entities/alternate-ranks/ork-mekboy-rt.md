@@ -3,7 +3,7 @@ title: "Ork Mekboy (RT)"
 slug: ork-mekboy-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -73,4 +73,4 @@ Talents and traits introduced here: [Worky Gubbinz](../talents/worky-gubbinz.md)
 | [Two-Weapon Wielder (Ballistic)](../talents/two-weapon-wielder.md) | 500 | Talent | BS 35, Ag 35 |
 | [Worky Gubbinz](../talents/worky-gubbinz.md) | 500 | Talent | Ork, Tech-Use +10, WP 30 |
 
-_Source: RT intothestorm, p. 95, 96_
+_Source: RT Into the Storm, p. 95, 96_

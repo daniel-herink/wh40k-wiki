@@ -55,13 +55,13 @@ Characters from this regiment may re-roll any failed Charm Test to inspire relig
 | Drawback | [Poorly Provisioned](../regiment-creation/drawbacks.md#poorly-provisioned) |
 | Total Cost | 10 |
 
-_Source: OW Hammer of The Emperor, p. 33–36_
+_Source: OW Hammer of the Emperor, p. 33–36_
 
 ## Errata
 
 Equipment of the 442nd Valhallan Ice Warriors Regiment (Sidebar) (page 34): The description of the thermal-insulated flak greatcoat and Helmet should end with the sentence: “The thermal-insulated flak greatcoat and helmet use the profiles for the flak coat and flak helmet (see page 195 of the Only War Core Rulebook) with the above-listed modifications.”
 
-_Source: OW IGP03 Only War Living Errata v1 0 HQFIN (errata), p. 4_
+_Source: OW Living Errata v1.0 (errata), p. 4_
 
 ## Description
 
@@ -121,4 +121,4 @@ After this narrowly-averted catastrophe, the Valhallan 442nd found a chance to r
 
 The Valhallans relished the opportunity to spill the blood their ancient foes, but the bloody reunion was cut short when several marauding pirate vessels disabled the transports used to deliver the Valhallans. Without immediate extraction available, the Valhallans dug in to weather the storm of both Chaos pirates and Orks. To the credit of their commanders, when several Imperial Navy frigates arrived to dispatch the renegades and search for any survivors, they found the Valhallan forces largely intact, slowly but surely grinding away at their enemies through the artificial trenches and corridors of Death’s Door. Somewhat reluctantly, Colonel Rusk agreed to abandon the defensive position they had established and have his forces extracted that they might serve the God-Emperor elsewhere in the Spinward Front.
 
-_Source: OW Hammer of The Emperor, p. 33–36_
+_Source: OW Hammer of the Emperor, p. 33–36_

@@ -48,7 +48,7 @@ sources:
 
 **Crystal Skeleton:** The true value of the Sand Tiger is its unique crystal endoskeleton, which is exacting to retrieve intact. A character may make a Difficult (–10) Survival Test, with an additional –20 modifier if the creature was killed by weapons dealing Impact or Explosive Damage (the GM may impose additional penalties if the means of killing was even more egregious, such as driving over the Sand Tiger with a Rhino APC). An intact Sand Tiger skeleton has an Availability of Unique. This decreases by one step for every Degree of Failure on the Survival Test.
 
-_Source: RT thekoronusbestiary, p. 24_
+_Source: RT The Koronus Bestiary, p. 24_
 
 ## Description
 
@@ -74,4 +74,4 @@ One of the more popular stories told by voidfarers well in their cups is the tal
 
 Of course, most assume this is simply a story, designed to prise a few free drinks from the gullible in the Calixis Sector eager for tales of the fearsome and dangerous Expanse. Some hold it contains a measure of truth, however, and several expeditions have nearly been organised to seek out Du’Bane’s last resting place. A Sand Tiger lure would seem to be a guaranteed way to make immense profit—if one ignored the danger of hundreds of ravenous predators converging on his location.
 
-_Source: RT thekoronusbestiary, p. 23–24_
+_Source: RT The Koronus Bestiary, p. 23–24_

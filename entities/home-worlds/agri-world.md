@@ -19,8 +19,8 @@ sources:
 
 | Source | Page | Characteristics | Starting wounds | Regiment points | Traits | Skills | Fate points | Aptitude |
 |---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 37 | +3 to any two of Fellowship, Strength, Toughness | +2 | 3 | One With the Land, Blind to the Horror | Linguistics (Low Gothic), Operate (Surface), and Scholastic Lore (Beasts) | — | — |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 25–26 | + Fellowship, + Strength, – Agility | 8+1d5 | — | Strength from the Land | — | 2 (Emperor’s Blessing 7+) | Strength |
+| OW Hammer of the Emperor | 37 | +3 to any two of Fellowship, Strength, Toughness | +2 | 3 | One With the Land, Blind to the Horror | Linguistics (Low Gothic), Operate (Surface), and Scholastic Lore (Beasts) | — | — |
+| DH2 Enemies Within | 25–26 | + Fellowship, + Strength, – Agility | 8+1d5 | — | Strength from the Land | — | 2 (Emperor’s Blessing 7+) | Strength |
 
 Named worlds that change these rules: [Kalto](#kalto-dh2).
 
@@ -48,7 +48,7 @@ Those men and women raised on bucolic and backwater agricultural worlds have lit
 
 Agri-worlds are the breadbasket of the Calixis Sector. These verdant planets are given over almost entirely to industrialscale agriculture, and are home to massive, city-sized farms and ranches controlled by sector wide agriculture business concerns. They produce the bulk of the Sector’s food, as well as many plant and animal-based products such as oils, medicines, building materials, and textiles. While some of these worlds are fully automated, home only to a handful of technicians and overseers keeping tabs on ancient cultivating apparatus and armies of servitors, most are home to millions of Imperial citizens, both cosmopolitan, business-minded merchants and agents in the port cities and the many hardy homesteaders and labourers who do the actual work of tilling fields and breeding beasts. While agri-worlders have a reputation as honest, strong, and hard working, they are also viewed, unfairly or not, as unsophisticated yokels and easy marks for confidence men, grifters, and other predators. Many agri-worlders serve with distinction as infantrymen in the Imperial Guard, and there are quite a few armoured and mechanised regiments where these Guardsmen have put their skills operating heavy machinery to more martial uses.
 
-_Source: OW Hammer of The Emperor, p. 37_
+_Source: OW Hammer of the Emperor, p. 37_
 
 ## Dark Heresy (2nd ed.)
 
@@ -96,7 +96,7 @@ Working on any agri-world, no matter its produce, is harsh and remorseless. Ther
 
 Agri-worlds often supply the bulk of their Imperial Tithes in edible produce rather than manpower, given their relatively low populations and the importance of their exports. Still, the Imperial Guard is known to draw in agri-world natives, especially in times of invasion for nearby planets. Some agri-worlders might develop an affinity for machinery, after much experience working with auto-scythes or harvest crawlers, and could be noticed for recruitment into the Cult Mechanicus. The Ecclesiarchy calls to others, from their years spent intoning prayers for successful harvests. The endless tabulations of harvest output, seed usage, or other essential organisational recording can indicate a talent perfectly suited to the Adeptus Administratum and a vital posting anywhere across the Imperium. The curse of mutation is also present, though less often confronted and eradicated. Agri-worlds, with lower population densities, allow the afflicted to more easily hide deformities or elude watchful eyes. Such characters would welcome escape offworld, where they can repay their rescuers with inhuman muscle or arcane abilities.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 25–26_
+_Source: DH2 Enemies Within, p. 25–26_
 
 ## Named worlds
 
@@ -110,4 +110,4 @@ Each uses the rules above for its game line, with the changes given here.
 
 A character from Kalto ignores any effects from his first level of Fatigue, and counts his Toughness bonus as two higher for the purposes of determining starvation (see page 267 of the DARK HERESY Core Rulebook).
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 86_
+_Source: DH2 Enemies Within, p. 86_

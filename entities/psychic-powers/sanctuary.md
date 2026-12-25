@@ -3,7 +3,7 @@ title: "Sanctuary"
 slug: sanctuary
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dh2]
 tags: [psychic-power, grey-knight-powers, ascended-powers, exorcism, theosophamy, sanctic-daemonology, line-dh1, line-rt, line-dh2]
 sources:
@@ -25,7 +25,7 @@ Discipline: [Grey Knight Powers](../psychic-disciplines/grey-knight-powers.md), 
 | DH1 Daemon Hunter | 130 | official | — | — | Full Action | Threshold 17 | You | Yes | — |
 | DH1 Ascension | 132 | official | 500 | [Ascended Psychic Power (Daemonsbane)](../talents/ascended-psychic-power.md) | Half Action | Threshold 21 | Self | Yes | — |
 | DH1 Exorcism Discipline | 5 | fan | — | [Rejection](rejection.md) | Full Action | Threshold 16 | Personal | Yes | — |
-| RT intothestorm | 199 | official | 300 | [Soul of Adamantium](soul-of-adamantium.md) | Half/Full Action | Psyniscience | self/special | Yes | — |
+| RT Into the Storm | 199 | official | 300 | [Soul of Adamantium](soul-of-adamantium.md) | Half/Full Action | Psyniscience | self/special | Yes | — |
 | DH2 Enemies Beyond | 57 | official | 400 | Willpower 45; [Banishment](banishment.md) | Full Action | Challenging (+0) Willpower | Self | Half Action | Concentration |
 
 ## Who can take it
@@ -33,7 +33,7 @@ Discipline: [Grey Knight Powers](../psychic-disciplines/grey-knight-powers.md), 
 - **DH1:** Grey Knights; with the GM's care also Ordo Malleus Inquisitors and Primaris Psykers (DH1 Daemon Hunter, p. 129).
 - **DH1:** Psykers of Rank 9 or higher with the [Ascended Psychic Power](../talents/ascended-psychic-power.md) talent for that power (DH1 Ascension, p. 126). The talent gives the first ability; the other two are bought with xp (DH1 Ascension, p. 127).
 - **DH1:** The article does not say who may take the Exorcism Discipline.
-- **RT:** Astropaths (RT intothestorm, p. 198).
+- **RT:** Astropaths (RT Into the Storm, p. 198).
 - **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Sanctic Daemonology tree (DH2 Enemies Beyond, p. 55).
 
 ## Rules text
@@ -76,7 +76,7 @@ By tapping into the various breaches and cracks that exist in the real world, th
 
 By spending a Full Action instead of a Half Action, the psyker can extend this protection to any ally they can see (have LOS) within 5 metres. The same restrictions and conditions that applied to the psyker apply to the target instead. The psyker can maintain this technique.
 
-_Source: RT intothestorm, p. 199_
+_Source: RT Into the Storm, p. 199_
 
 ### Dark Heresy (2nd ed.)
 

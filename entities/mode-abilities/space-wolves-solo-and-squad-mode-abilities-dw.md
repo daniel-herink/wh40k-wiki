@@ -3,7 +3,7 @@ title: "Space Wolves Solo and Squad Mode Abilities (DW)"
 slug: space-wolves-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -53,7 +53,7 @@ The Battle-Brother slays with unrelenting fury, the blood coating his blade only
 
 Many tales have been told of heroes triumphing against monstrous foes, and many Space Wolves seek out such prey to prove their might. A number of times equal to the Battle-Brother’s rank, he may re-roll an attack roll made against a target (creature or vehicle) that is Enormous or larger or which has a Toughness Bonus of 10 or higher. This does not have to be a failed attack roll—the Battle-Brother could re-roll a successful roll in the hopes of scoring more Degrees of Success. Fear Not the Beast: To demonstrate that he does not fear such mighty foes, the Battle-Brother must deal the killing blow to at least one enemy that is Enormous or larger or which has a Toughness Bonus of 10 or higher.
 
-_Source: DW firstfounding, p. 65_
+_Source: DW First Founding, p. 65_
 
 ## Squad Mode
 
@@ -78,7 +78,7 @@ The Wolves of Fenris hunt. If nothing else can be said of the Space Wolves’ wa
 
 **Improvements:** If the Battle-Brother is Rank 4 or above, the Battle-Brother and those in support range may move up to twice their Agility Bonus in metres.
 
-_Source: DW firstfounding, p. 67_
+_Source: DW First Founding, p. 67_
 
 ### Pack Tactics
 
@@ -94,4 +94,4 @@ The Space Wolves are not ones to eschew the frenzy of melee, and will often meet
 
 **Improvements:** If the Battle-Brother is Rank 5 or above, the charging enemy (if it survives) must pass a Challenging (+0) Toughness Test or be Stunned, losing their attack.
 
-_Source: DW firstfounding, p. 67_
+_Source: DW First Founding, p. 67_

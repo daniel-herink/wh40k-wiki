@@ -3,7 +3,7 @@ title: "Staff"
 slug: staff
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -28,7 +28,7 @@ class: ["Melee"]
 | BC Core Rulebook | 166 | official | Melee | — | 1d10 I | 0 | Primitive (7), Balanced | 3 kg | — | Plentiful |
 | OW Core Rulebook | 186 | official | Melee | — | 1d10 I | 0 | Balanced, Primitive (7) | 3 kg | — | Plentiful |
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d10 I | 0 | Balanced, Primitive (7) | 3 kg | — | Plentiful |
-| DH1 40K Wepons Compilation (as “Staff (Two Hands)”) | 3 | fan | Melee | – | 1d10 I | 0 | Balanced, Primitive | 3 kg | 10 | Plentiful |
+| DH1 40K Weapons Compilation (as “Staff (Two Hands)”) | 3 | fan | Melee | – | 1d10 I | 0 | Balanced, Primitive | 3 kg | 10 | Plentiful |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Eldar Lasblaster"
 slug: eldar-lasblaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -18,13 +18,13 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 121 | official | Basic | 120m | S/3/6 | 1d10+4 E | 4 | 90 | Full | Reliable | 3.5 kg | Near Unique |
+| RT Into the Storm | 121 | official | Basic | 120m | S/3/6 | 1d10+4 E | 4 | 90 | Full | Reliable | 3.5 kg | Near Unique |
 | RT Eldar Character Guide | 54 | fan | Basic | 120m | S/3/6 | 1d10+4 E | 4 | 90 | Full | Reliable | 3.5 kg | Near Unique |
 
 ## Description
 
 The Eldar are masters of laser weapons, and use a variety of elegant and lethal light-based devices. Their Lasblasters can release a fury of laser strikes at medium ranges, easily outperforming even the most advanced Imperial las weapons. Eldar take particular pride in their ability to use these powerful laser devices, signifying to all their control over light itself.
 
-_Source: RT intothestorm, p. 120_
+_Source: RT Into the Storm, p. 120_
 
 Same text in: RT Eldar Character Guide p. 47 (fan).

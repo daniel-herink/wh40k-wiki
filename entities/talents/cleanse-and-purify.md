@@ -3,7 +3,7 @@ title: "Cleanse and Purify"
 slug: cleanse-and-purify
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [dh1, rt, dw, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-ow]
 sources:
@@ -22,7 +22,7 @@ sources:
 | DH1 Core Rulebook | 114 | official | — | Basic Weapon Training (Flame) talent | — |
 | RT Core Rulebook | 96 | official | — | Flame Weapons Training (Universal) Talent | — |
 | DW Core Rulebook | 116 | official | — | Basic Weapons Training (Flame) Talent or equivalent | — |
-| OW Hammer of The Emperor | 98 | official | 2 | Willpower 35, Weapon Training (Flame) | Offence, Willpower |
+| OW Hammer of the Emperor | 98 | official | 2 | Willpower 35, Weapon Training (Flame) | Offence, Willpower |
 
 ## Rules text
 
@@ -48,4 +48,4 @@ The character is a firm believer in the purifying power of fire—that the heret
 
 When this character hits an enemy with an attack from a weapon with the Flame Quality, that enemy suffers a –20 penalty on his Agility Test to avoid catching fire. Additionally, when this character inflicts Righteous Fury on an attack with a weapon with the Flame Quality, the target is automatically set on fire.
 
-_Source: OW Hammer of The Emperor, p. 98_
+_Source: OW Hammer of the Emperor, p. 98_

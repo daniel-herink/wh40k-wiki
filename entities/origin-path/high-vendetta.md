@@ -39,4 +39,4 @@ You can only combine High Vendetta with these choices, unless your GM allows a f
 
 Into the Storm alternative for the same place: [Darkness](darkness.md).
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

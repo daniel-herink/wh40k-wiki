@@ -3,7 +3,7 @@ title: "Mob Rule"
 slug: mob-rule
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt, dw, ow]
 tags: [trait, creature-trait, line-rt, line-dw, line-ow]
 sources:
@@ -22,10 +22,10 @@ sources:
 | Source | Page | Authority |
 |---|---|---|
 | RT The Navis Primer | 54 | official |
-| RT thekoronusbestiary | 71 | official |
-| RT Warpstorm - 1 - The Frozen Reaches | 62 | official |
-| DW markofthexenos | 62 | official |
-| DW arkoflostsouls | 120 | official |
+| RT The Koronus Bestiary | 71 | official |
+| RT Warpstorm 1: The Frozen Reaches | 62 | official |
+| DW Mark of the Xenos | 62 | official |
+| DW Ark of Lost Souls | 120 | official |
 | OW Core Rulebook | 365 | official |
 
 ## Rules text
@@ -34,25 +34,25 @@ Orks grow in confidence and brutality in the presence of their own kind, their e
 
 _Source: RT The Navis Primer, p. 54_
 
-### Rogue Trader – thekoronusbestiary
+### Rogue Trader – The Koronus Bestiary
 
 All Orks are latently psychic, an ability that increases in strength the more of them there are in one place, bolstering their confidence and courage to near fearless levels when they gather en masse. For every additional Ork within 10m, the Ork’s Willpower is increased by +10 to resist the effects of Fear and Pinning.
 
-_Source: RT thekoronusbestiary, p. 71_
+_Source: RT The Koronus Bestiary, p. 71_
 
-### Rogue Trader – Warpstorm - 1 - The Frozen Reaches
+### Rogue Trader – Warpstorm 1: The Frozen Reaches
 
 Greenskins grow in confidence and brutality in the presence of their own kind. For every additional Ork within 10m, the Ork’s Willpower increases by +10 to resist the effects of Fear and Pinning. Note that Gretchen benefiting from this Trait gain the bonus for Orks and Gretchen within 10m, while Orks only gain the bonus from other Orks (only a Gretchen would gain confidence from another Gretchen!)
 
-_Source: RT Warpstorm - 1 - The Frozen Reaches, p. 62_
+_Source: RT Warpstorm 1: The Frozen Reaches, p. 62_
 
 ### Deathwatch
 
 All Orks are latently psychic, an ability that increases in strength the more of them there are in one place. This bolsters their confidence and courage to near-fearless levels when they gather en masse. For every additional Ork within 10m, the Ork’s Willpower gains a +10 bonus to resist the effects of Fear and Pinning. In a Horde, Orks are immune to Fear and Pinning.
 
-_Source: DW markofthexenos, p. 62_
+_Source: DW Mark of the Xenos, p. 62_
 
-Same text in: DW arkoflostsouls, p. 120.
+Same text in: DW Ark of Lost Souls, p. 120.
 
 ### Only War
 

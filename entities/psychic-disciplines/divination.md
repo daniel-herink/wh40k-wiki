@@ -3,7 +3,7 @@ title: "Divination"
 slug: divination
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [psychic-discipline, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -67,11 +67,11 @@ sources:
 
 - **DH1:** Psykers who know the Divination Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
 - **RT:** Psykers with the Divination Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
-- **RT:** Astropaths; other psykers with the GM's permission (RT intothestorm, p. 194).
+- **RT:** Astropaths; other psykers with the GM's permission (RT Into the Storm, p. 194).
 - **RT:** Rogue Trader psykers who know the Divination Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 - **DW:** Librarians of any Chapter (DW Core Rulebook, p. 190).
 - **BC:** Any psyker, whatever his species or allegiance (BC Core Rulebook, p. 213).
-- **BC:** The ready-made character Kastala; simplified rules (BC Broken Chains Additional Characters (High Res), p. 2).
+- **BC:** The ready-made character Kastala; simplified rules (BC Broken Chains: Additional Characters, p. 2).
 - **OW:** Sanctioned Psykers only (OW Core Rulebook, p. 224).
 - **DH2:** Any character with a psy rating of 1 or higher who can reach the power in the Divination tree (DH2 Core Rulebook, p. 200).
 
@@ -101,11 +101,11 @@ Diviners seek to discern the hidden past and know the course of future events. T
 
 _Source: DH1 Core Rulebook, p. 172_
 
-### RT intothestorm
+### RT Into the Storm
 
 Divination concerns itself with the prediction of future events, and seeing the truth in the present. However, the warp is extremely fickle, making accurate predictions highly difficult—and often dangerous.
 
-_Source: RT intothestorm, p. 195_
+_Source: RT Into the Storm, p. 195_
 
 ### DW Core Rulebook
 

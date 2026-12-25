@@ -39,4 +39,4 @@ You can only combine Child of the Creed with these choices, unless your GM allow
 
 Into the Storm alternative for the same place: [In Service to the Throne](in-service-to-the-throne.md).
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

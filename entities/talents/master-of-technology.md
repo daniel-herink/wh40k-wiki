@@ -3,7 +3,7 @@ title: "Master of Technology"
 slug: master-of-technology
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT taucharacterguide | 10 | official | Scholastic Lore (Tau Empire), Common Lore (War) |
+| RT Tau Character Guide | 10 | official | Scholastic Lore (Tau Empire), Common Lore (War) |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ The Tau Explorer has intricate knowledge of the machinery and equipment his cult
 
 The Explorer may spend a Fate Point to automatically succeed on any Tech-Use Test with a number of Degrees of Success equal to his Intelligence Bonus.
 
-_Source: RT taucharacterguide, p. 10_
+_Source: RT Tau Character Guide, p. 10_

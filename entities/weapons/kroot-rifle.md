@@ -3,7 +3,7 @@ title: "Kroot Rifle"
 slug: kroot-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dw, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-dh2]
 sources:
@@ -24,12 +24,12 @@ class: ["Basic", "Melee", "\u2014"]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT Core Rulebook | 129 | official | — | Basic | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | — | 6 kg | — | Extremely Rare |
 | RT Core Rulebook | 129 | official | Melee | Melee | — | — | 1d10 R | 0 | — | — | Balanced | — | — | — |
-| DW markofthexenos | 11 | official | — | Basic | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | — | — | — | — |
-| DW markofthexenos | 11 | official | Melee | Melee | — | — | 1d10 R | 0 | — | — | Balanced | — | — | — |
+| DW Mark of the Xenos | 11 | official | — | Basic | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | — | — | — | — |
+| DW Mark of the Xenos | 11 | official | Melee | Melee | — | — | 1d10 R | 0 | — | — | Balanced | — | — | — |
 | DH2 Enemies Without | 51 | official | — | Basic | 110m | † | † | † | † | † | – | 6 kg | — | Very Rare |
 | DH2 Enemies Without | 51 | official | Pulse round | — | — | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | – | – | — | — |
 | DH2 Enemies Without | 51 | official | Sniper round | — | — | S/–/– | 1d10+7 R | 5 | 1 | Half | Accurate | – | — | — |
-| DH1 40K Wepons Compilation | 1 | fan | – | Basic | 100m | S/-/- | 1d10+5 E | 2 | 5 | Full | – | 5 kg | 100 | Common |
+| DH1 40K Weapons Compilation | 1 | fan | – | Basic | 100m | S/-/- | 1d10+5 E | 2 | 5 | Full | – | 5 kg | 100 | Common |
 | DH1 40k Weapons and Ammo Descriptions | 2 | fan | — | — | — | — | — | — | — | — | — | — | — | — |
 
 ## Description

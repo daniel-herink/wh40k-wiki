@@ -42,7 +42,7 @@ sources:
 | [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | — |
 | xenos fighting knife | — | — | 1d5+4 R | 2 | — | — | — |
 
-_Source: RT thekoronusbestiary, p. 50_
+_Source: RT The Koronus Bestiary, p. 50_
 
 ## Description
 
@@ -50,4 +50,4 @@ The warriors of the Dark Reaper temple are among the most feared and mysterious 
 
 It is not entirely implausible that any number of spectacular attacks occurring across the Expanse may have been the work of Dark Reapers. Lord Veldire of House DeFrane, a Rogue Trader of dark reputation, was in the process of completing admittedly hostile negotiations with trapped Eldar dignitaries when his entire force was devastated by long-range cascading fire from a nearby tower. There were few survivors, and the attacking marksmen disappeared without a trace.
 
-_Source: RT thekoronusbestiary, p. 50_
+_Source: RT The Koronus Bestiary, p. 50_

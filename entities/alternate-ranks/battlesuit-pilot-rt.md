@@ -3,7 +3,7 @@ title: "Battlesuit Pilot (RT)"
 slug: battlesuit-pilot-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -63,4 +63,4 @@ Talents and traits introduced here: [Advanced Battlesuit Training](../talents/ad
 | [Disciple of Kauyon](../talents/disciple-of-kauyon.md) | 800 | Talent | Bonding Ritual |
 | [Veteran’s Reflexes](../talents/veterans-reflexes.md) | 1000 | Talent | Ag 45, Talented (Pilot) |
 
-_Source: RT taucharacterguide, p. 25, 26_
+_Source: RT Tau Character Guide, p. 25, 26_

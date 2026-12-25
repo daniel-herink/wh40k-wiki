@@ -3,7 +3,7 @@ title: "Unaligned Powers"
 slug: unaligned-powers
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [bc]
 tags: [psychic-discipline, line-bc]
 sources:
@@ -41,7 +41,7 @@ sources:
 
 - **BC:** Any Chaos sorcerer, aligned to a god or not (BC Core Rulebook, p. 213).
 - **BC:** Any Chaos sorcerer, aligned to a god or not (BC Tome of Fate, p. 45).
-- **BC:** The ready-made character Kastala; simplified rules (BC Broken Chains Additional Characters (High Res), p. 2).
+- **BC:** The ready-made character Kastala; simplified rules (BC Broken Chains: Additional Characters, p. 2).
 
 ## What each book says
 

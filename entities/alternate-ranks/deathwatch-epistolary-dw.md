@@ -3,7 +3,7 @@ title: "Deathwatch Epistolary (DW)"
 slug: deathwatch-epistolary-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -71,4 +71,4 @@ The following two new psychic powers are only available to Battle-Brothers who h
 | Lore: Forbidden (Mutants) +20 | 400 | Skill | Lore: Forbidden (Mutants) +10 |
 | Lore: Forbidden (Black Library) | 800 | Skill | — |
 
-_Source: DW ritesofbattle, p. 115, 116, 117_
+_Source: DW Rites of Battle, p. 115, 116, 117_

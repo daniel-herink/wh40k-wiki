@@ -64,13 +64,13 @@ As part of this order, the Commander must make a Challenging (+0) Command Test. 
 
 As part of this order, the Commander must make a Challenging (+0) Command Test. If he succeeds, Comrades swing wide to support their allies, firing from unexpected angles to pin down their targets in a crossfire. Until the end of the Round, each Player Character imposes a –10 penalty to Dodge and Parry Tests to avoid his attacks for each Comrade he has in Cohesion (to a maximum of –30).
 
-_Source: OW Hammer of The Emperor, p. 63–66_
+_Source: OW Hammer of the Emperor, p. 63–66_
 
 ## Errata and FAQ
 
 Multiple Comrades (Sidebar) (page 63): The second sentence of this sidebar reads “Further, he can only issue each Order relating to one of his Specialities or Advanced Specialities (past or present) to one Comrade each Turn.” It should instead read “Further, he can only issue each Order relating to one of his Specialities or Advanced Specialities (past or present) to one Comrade each Turn. This limit does not apply to Sweeping Orders, which instead follow all of their own usual limitations (see Sweeping Orders on page 106).”
 
-_Source: OW IGP03 Only War Living Errata v1 0 HQFIN (errata), p. 4_
+_Source: OW Living Errata v1.0 (errata), p. 4_
 
 ## Description
 
@@ -136,4 +136,4 @@ The greatest of these might even be granted the status of Saint, but rarely with
 
 In the Cadian Shock Trooper regiments, individuals granted heroic status are notable by the medals they wear, for Cadia is a supremely militaristic culture and maintains decorations for countless deeds. By way of contrast, the Catachans both value and reward those who exhibit archetypical heroic qualities, but at the same time they rarely accept any official honours that might be bestowed upon them. Thus, a mighty and charismatic leader who has won many victories, slaughtered many foes, or rescued many of his comrades might decline every promotion offered to him, remaining with his unit where he himself believes he can best serve. The warriors of the Death Korps of Krieg are notorious for their lack of individual identity, and this carries forward the regard they show to those that in any other regiment would be regarded as born leaders of their fellow soldiers. It is left to the ranks to recognise and reward their own. Even if the officers refuse to recognised their deeds, the troopers themselves certainly do, honouring with stoic dignity those in their midst who have performed great service to the regiment and to the Emperor.
 
-_Source: OW Hammer of The Emperor, p. 63–66_
+_Source: OW Hammer of the Emperor, p. 63–66_

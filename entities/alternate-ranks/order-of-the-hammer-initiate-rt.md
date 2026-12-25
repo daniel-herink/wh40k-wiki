@@ -3,7 +3,7 @@ title: "Order of the Hammer Initiate (RT)"
 slug: order-of-the-hammer-initiate-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -62,4 +62,4 @@ Talents and traits introduced here: [Convincing Rhetoric](../talents/convincing-
 | [Convincing Rhetoric](../talents/convincing-rhetoric.md) | 750 | Talent | Common Lore (Any One), Scholastic Lore (Any One), Trade (Any One), Total Recall |
 | [The Emperor Protects](../talents/the-emperor-protects.md) | 1000 | Talent | Pure Faith |
 
-_Source: RT faithandcoin, p. 79, 80_
+_Source: RT Faith and Coin, p. 79, 80_

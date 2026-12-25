@@ -271,13 +271,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 153 (described under “Aerial Pinion
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 66 | official | 1 kg | Near Unique |
+| RT Hostile Acquisitions | 66 | official | 1 kg | Near Unique |
 
 ### Description
 
 Using the forbidden artifice of Stryxis-tech adapted for human use, the lenses of aetherscrye goggles do not show the light of reality, but rather the hellish illumination of the warp, filtered by arcane devices within the housing of the lens so that this light does little harm to those who look upon it. Aetherscrye goggles can be used to look upon the warp and see the souls within the observer’s vicinity, allowing them to be targeted even when conventional means of location might otherwise fail. A character using aetherscrye goggles suffers no penalties for darkness, smoke or other mundane obstructions, and can perceive living creatures and warp entities through solid objects. In addition, a character can attempt Psyniscience Tests as if it was an untrained basic skill, or gains a +10 bonus to any Psyniscience Tests if they are trained in the skill. However, any character who rolls a double (33, 44, 55, etc) on any test made to spot someone through the lens gains an Insanity Point from the foul radiance of the Immaterium. If the wearer views a creature with the
 
-_Source: RT hostileacquisitions, p. 65_
+_Source: RT Hostile Acquisitions, p. 65_
 
 ## Almanac Astrae Divinitus
 
@@ -309,13 +309,13 @@ _No description in source._
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 25 kg | Very Rare |
+| RT Into the Storm | 139 | official | 25 kg | Very Rare |
 
 ### Description
 
 One of the sacred duties entrusted to all Rogue Trader expeditions into the unknown reaches beyond the Calixis Sector is to find the lost remnants of humanity and bring them back to the loving embrace of the Adeptus Ministorum, lest their souls be forever lost to the darkness. While this duty is undertaken with varying degrees of enthusiasm and diligence (often depending on how many Thrones will be gained in the process), those Explorers with close ties to the Ministorum often carry many of these impressive pylon-like apparatuses with them in their travels, as they cannot always tarry behind to see to these lost sheep. Each is planted into the ground using deep spike-anchors. They stand 10 meters tall, with the metallic symbol of the Imperium of Man perched at the top, illuminated day and night via internal batteries and solar cells. A variety of homing beacons, vox broadcasters, and recording auspex sensors operate inside the wide base to alert any passing Ministorum vessels that this flock is ready to receive its shepherds. Common Craftmanship versions will operate for five years without repairs, Good and Best Craftmanship versions operate two and three times as long, respectively.
 
-_Source: RT intothestorm, p. 136_
+_Source: RT Into the Storm, p. 136_
 
 ## Arms Coffer
 
@@ -349,7 +349,7 @@ _Source: DW Core Rulebook, p. 174_
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 146 | official | 3 | — |
+| DW Rites of Battle | 146 | official | 3 | — |
 
 ### Description
 
@@ -364,31 +364,31 @@ Astartes combat webbing consists of a sturdy web belt and detachable load-bearin
 - **Sidearm Holster:** Strapped to the thigh and attached to the belt via a quick-release strap, each holster is specifically tailored to fit a specific Deathwatch issue sidearm.
 - **Drop Pouch:** Attached to the combat webbing belt like the sidearm holster, the drop pouch is useful for spent magazines or samples and has a draw-string opening (soft) or a magnetic lock (hard). Game Masters or players should feel free to come up with any other speciality pouches as they see fit.
 
-_Source: DW ritesofbattle, p. 145_
+_Source: DW Rites of Battle, p. 145_
 
 ## Astartes Grapnel
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 146 | official | 3 | — |
+| DW Rites of Battle | 146 | official | 3 | — |
 
 ### Description
 
 Sometimes used by Space Marine Scout Squads in the field, a grapnel fires a hooked or magnetic grapnel from a bolt pistol, connected to the launcher with a thin but strong 100m wire. Once the grapnel attaches to the desired rock outcropping, gargoyle edifice or other anchor, the user can manually climb the line or activate a powered winch. In a pinch, a grapnel can also be used as a crude—and messy—projectile weapon, doing 1d10+2 R Damage with a Penetration of 2.
 
-_Source: DW ritesofbattle, p. 145_
+_Source: DW Rites of Battle, p. 145_
 
 ## Astartes Grav Chute
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 146 | official | 5 | — |
+| DW Rites of Battle | 146 | official | 5 | — |
 
 ### Description
 
 On occasion, Space Marine Scout Squads must deploy stealthily, unable to utilise more common methods like teleportation or drop pods. Under those unusual circumstances, the Scouts utilise an Astartes grav chute. Grav chutes rely on suspensor fields to counter gravity and slow descent. Unlike a jump pack, which allows the user to leap into the air, a grav chute’s lower power output only allows for a safe, guided fall such as a combat drop from a transport. It allows for a safe fall from any height.
 
-_Source: DW ritesofbattle, p. 145_
+_Source: DW Rites of Battle, p. 145_
 
 ## Astartes Signum
 
@@ -511,61 +511,61 @@ _Source: DH2 Core Rulebook, p. 176_
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 146 | official | 10 | — |
+| DW Rites of Battle | 146 | official | 10 | — |
 
 ### Description
 
 These bulky goggles (most often worn by Space Marine Scout snipers) provide the wearer with a number of vision enhancements. There are many models and variants of these goggles. Many of them combine the effects of photo-visors (no penalties due to darkness) and preysense (+20 to vision based Perception Tests at night or in the dark) sights, can detect and see a broad range of radioactivity frequencies, can record pict-captures, have a 5x optical enhancement, 5x micromagnification, and a number of coloured filters that can be flipped in and out of the view ports. These goggles also have an integral laser range finder that allows the wearer to act as a forward observer or fire controller for artillery and aerospace units by pinpointing targets, calculating firing solutions, and broadcasting the data to waiting units. When using the laser range finder to guide artillery or aerospace fire, the forward observer grants +20 to the allied unit’s Ballistic Skill Test.
 
-_Source: DW ritesofbattle, p. 145_
+_Source: DW Rites of Battle, p. 145_
 
 ## Beast Cage (Average)
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 66 | official | 50 kg | Common |
+| RT Hostile Acquisitions | 66 | official | 50 kg | Common |
 
 ### Description
 
 An invaluable tool for anyone who seeks to capture the great beasts and xenos monstrosities that exist on worlds across the Imperium, the most common cages are simple constructions of sturdy metal bars. More advanced versions tend to be fitted with potent shock generators or be reinforced with adamantium plating. The finest examples lack bars altogether, instead using stasis fields to contain dangerous creatures. These cages come in a variety of sizes, sufficient to contain many different creatures. Poor Craftsmanship cages, while suffering no mechanical defects, may break open at inopportune times due to shoddy construction. Good Craftsmanship cages are fitted with shock generators and adamantium bars, while the Best Craftsmanship versions use stasis fields to contain the creatures, freezing them in time and making them invulnerable to harm until the field is deactivated.
 
-_Source: RT hostileacquisitions, p. 66 (described under “Beast Cages”)_
+_Source: RT Hostile Acquisitions, p. 66 (described under “Beast Cages”)_
 
 ## Beast Cage (Enormous)
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 66 | official | 200 kg | Rare |
+| RT Hostile Acquisitions | 66 | official | 200 kg | Rare |
 
 ### Description
 
 An invaluable tool for anyone who seeks to capture the great beasts and xenos monstrosities that exist on worlds across the Imperium, the most common cages are simple constructions of sturdy metal bars. More advanced versions tend to be fitted with potent shock generators or be reinforced with adamantium plating. The finest examples lack bars altogether, instead using stasis fields to contain dangerous creatures. These cages come in a variety of sizes, sufficient to contain many different creatures. Poor Craftsmanship cages, while suffering no mechanical defects, may break open at inopportune times due to shoddy construction. Good Craftsmanship cages are fitted with shock generators and adamantium bars, while the Best Craftsmanship versions use stasis fields to contain the creatures, freezing them in time and making them invulnerable to harm until the field is deactivated.
 
-_Source: RT hostileacquisitions, p. 66 (described under “Beast Cages”)_
+_Source: RT Hostile Acquisitions, p. 66 (described under “Beast Cages”)_
 
 ## Beast Cage (Hulking)
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 66 | official | 100 kg | Scarce |
+| RT Hostile Acquisitions | 66 | official | 100 kg | Scarce |
 
 ### Description
 
 An invaluable tool for anyone who seeks to capture the great beasts and xenos monstrosities that exist on worlds across the Imperium, the most common cages are simple constructions of sturdy metal bars. More advanced versions tend to be fitted with potent shock generators or be reinforced with adamantium plating. The finest examples lack bars altogether, instead using stasis fields to contain dangerous creatures. These cages come in a variety of sizes, sufficient to contain many different creatures. Poor Craftsmanship cages, while suffering no mechanical defects, may break open at inopportune times due to shoddy construction. Good Craftsmanship cages are fitted with shock generators and adamantium bars, while the Best Craftsmanship versions use stasis fields to contain the creatures, freezing them in time and making them invulnerable to harm until the field is deactivated.
 
-_Source: RT hostileacquisitions, p. 66 (described under “Beast Cages”)_
+_Source: RT Hostile Acquisitions, p. 66 (described under “Beast Cages”)_
 
 ## Beast Cage (Massive)
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 66 | official | 400 kg | Rare |
+| RT Hostile Acquisitions | 66 | official | 400 kg | Rare |
 
 ### Description
 
 An invaluable tool for anyone who seeks to capture the great beasts and xenos monstrosities that exist on worlds across the Imperium, the most common cages are simple constructions of sturdy metal bars. More advanced versions tend to be fitted with potent shock generators or be reinforced with adamantium plating. The finest examples lack bars altogether, instead using stasis fields to contain dangerous creatures. These cages come in a variety of sizes, sufficient to contain many different creatures. Poor Craftsmanship cages, while suffering no mechanical defects, may break open at inopportune times due to shoddy construction. Good Craftsmanship cages are fitted with shock generators and adamantium bars, while the Best Craftsmanship versions use stasis fields to contain the creatures, freezing them in time and making them invulnerable to harm until the field is deactivated.
 
-_Source: RT hostileacquisitions, p. 66 (described under “Beast Cages”)_
+_Source: RT Hostile Acquisitions, p. 66 (described under “Beast Cages”)_
 
 ## Beetle Tent (3 Person)
 
@@ -607,20 +607,20 @@ _Source: DH1 The Inquisitor's Handbook, p. 153 (described under “Beetle Tent�
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 146 | official | 10 | Distinguished |
+| DW Rites of Battle | 146 | official | 10 | Distinguished |
 
 ### Description
 
 The hand is a frequent choice among Techmarines and other Adeptus Astartes who voluntarily give a part of themselves over to the Omnissiah. Common craftsmanship bionic hands function identically to the replaced appendage. Those of Exceptional craftsmanship provide the same +10 bonus to fine manipulation Tests as a bionic arm, but not the Strength bonus.
 
-_Source: DW ritesofbattle, p. 147_
+_Source: DW Rites of Battle, p. 147_
 
 ## Blessed Ammunition
 
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 192 | official | — | 50ea | Very Rare |
-| RT faithandcoin | 93 | official | — | — | Extremely Rare |
+| RT Faith and Coin | 93 | official | — | — | Extremely Rare |
 
 ### Description
 
@@ -632,31 +632,31 @@ _Source: DH1 The Inquisitor's Handbook, p. 191 (described under “Blessed Ammun
 
 The prayers and blessings of those with true faith in the Emperor of Mankind, coupled with the ancient lore of Ecclesiastic alchemistry, can turn mere mundane bullets into sacred rounds capable of harming the foul denizens of the Warp. Some rounds are forged from relics of ancient saints, tempered in the spilt blood of martyrs, or wrought with prayers to the Emperor to banish His foes. Effects: Blessed ammunition grants any weapon that fires it the Sanctified Quality. Used With: Any ranged weapon that has ammunition that can be consecrated.
 
-_Source: RT faithandcoin, p. 93_
+_Source: RT Faith and Coin, p. 93_
 
 ## Bloodlock Bolt
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 125 kg | Extremely Rare |
+| RT Into the Storm | 139 | official | 125 kg | Extremely Rare |
 
 ### Description
 
 Rogue Traders by their very nature deal with the extremely valuable and impossibly precious, items of irreplaceable worth beyond the dreams of mere planetary governors or Imperial warlords. Such things are of course to be guarded heavily, for between the time of taking possession to the time they are sold there could be many opportunities for others to steal them away. To keep such prizes safe, some explorers use the famed bloodlock bolt, a special chest combining stasis technology with sophisticated auspex medicae sensors. Once the chest is secured, the combination lock is set by dripping the user’s blood into the lock portal which sequences not only the exact blood makeup and gene-patterns, but also any other chemicals in the blood such as alcohol levels, drug types, and the like. By carefully dosing himself with an exact set of liquids and chemicals, the user essentially sets the exact combination to open the chest back up—for it will take not only his exact blood but also the exact combination of drugs and consumables as well. The stasis field, set within the chest, ensures that until the lock is properly opened the contents remain safe—if the lock is simply blown apart, the field collapses and destroys the contents.
 
-_Source: RT intothestorm, p. 136_
+_Source: RT Into the Storm, p. 136_
 
 ## Bomb Spray
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | .02 kg | Very Rare |
+| RT Into the Storm | 139 | official | .02 kg | Very Rare |
 
 ### Description
 
 Also known as Dry Death, this concoction of several liquids can be sprayed as an aerosol or even simply poured directly onto almost any surface. As long as it stays liquid it is safe, but once dry it will react to any sudden impact (such as a bullet strike or even a thrown rock) with a violent detonation. While not as powerful as regular manufactured explosives, it is very useful for setting surprise attacks or ambushes, or sabotaging a vehicle. Bomb Spray explosives inflict 1d5+3 X Damage per kilogram used, and a blast radius of two metres per their weight in kilograms.
 
-_Source: RT intothestorm, p. 136_
+_Source: RT Into the Storm, p. 136_
 
 ## Calculance Array
 
@@ -698,13 +698,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 153_
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 146 | official | 5 | –— |
+| DW Rites of Battle | 146 | official | 5 | –— |
 
 ### Description
 
 These thin, resilient tarpaulins are made of sheets of photosensitive, colour-shifting fabric that can take on the appearance of their surroundings. Issued in five metre by five metre sheets, cameleoline tarps can be hooked together to hide anything from a land speeder to a rhino to an entire encampment. Use of cameleoline tarps to hide vehicles and emplacements grants the user a +30 to all Concealment Tests.
 
-_Source: DW ritesofbattle, p. 146_
+_Source: DW Rites of Battle, p. 146_
 
 ## Camp Warders
 
@@ -801,17 +801,17 @@ _Source: DH1 Blood of Martyrs, p. 120_
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 146 | official | —* | Distinguished |
+| DW Rites of Battle | 146 | official | —* | Distinguished |
 
 ### Description
 
 A clavis is a special silvered vambrace, a piece of armour granted to Space Marines upon becoming a Deathwatch Keeper. Created during the Dark Age of Technology, the workings of the clavis are not fully understood by the Adeptus Mechanicus, but it is known that it interfaces with the Space Marine’s nervous system and monitors his vital signs. The clavis acts as a unique and complex key that contains a myriad of Inquisitional override codes and other, more arcane systems that allow it to bypass nearly any technological seal. The clavis communicates with light, vibration, and other, less-known means to unseal magnetic locks and shield barriers at the Keeper’s command. Servitors and other autodefences register the Keeper as a friend and stand down in his presence. The clavis is what allows a Keeper to walk his vigil undisturbed and reach nearly any secure zone. Effect: The clavis bypasses nearly any Imperial lock, seal, or automated defence system. If a roll is required, the clavis allows its wearer full use of the Security Skill even if he does not possess it, and in addition adds a +30 bonus to any Security Test. In addition, Medicae Tests used on the wearer of a clavis gain a +10 bonus due to the device’s ability to monitor its wearer’s vital information.
 
-_Source: DW ritesofbattle, p. 146_
+_Source: DW Rites of Battle, p. 146_
 
 ### Table notes
 
-- *Only issued to Deathwatch Keepers (DW ritesofbattle, p. 146)
+- *Only issued to Deathwatch Keepers (DW Rites of Battle, p. 146)
 
 ## Codex Astartes
 
@@ -1040,17 +1040,17 @@ _Source: DH2 Core Rulebook, p. 176_
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 146 | official | 25** | Distinguished |
+| DW Rites of Battle | 146 | official | 25** | Distinguished |
 
 ### Description
 
 This small, hand-held device contains a number of technological diagnostic tools and a small cogitator array that allows a Deathwatch Techmarine to diagnose what ails a machine’s spirit. It has a number of common plugs and adaptors that allow it to be plugged into nearly every machine of human manufacture, as well as sensors and scanners that can see through hulls and casings, detect microscopic cracks and material fatigue, and generally help the Techmarine in his daily obligations to the Omnissiah. A Techmarine using a machine-spirit Diagnostor gains a +20 bonus to all Tech-use Tests when diagnosing or repairing malfunctioning equipment.
 
-_Source: DW ritesofbattle, p. 146_
+_Source: DW Rites of Battle, p. 146_
 
 ### Table notes
 
-- **Only issued to Techmarines (DW ritesofbattle, p. 146)
+- **Only issued to Techmarines (DW Rites of Battle, p. 146)
 
 ## Diagnostor
 
@@ -1094,7 +1094,7 @@ _Source: DH1 Blood of Martyrs, p. 120_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 5 kg | Rare |
+| RT Into the Storm | 139 | official | 5 kg | Rare |
 | BC Core Rulebook | 187 | official | 1 kg | Rare |
 | DH2 Core Rulebook | 179 | official | 2 kg | Very Rare |
 
@@ -1102,7 +1102,7 @@ _Source: DH1 Blood of Martyrs, p. 120_
 
 There are many times when an Explorer may wish to conceal his appearance or take on the guise of another. Several Rogue Traders have even established rumours of their own demise then surreptitiously returned from the Expanse, the better to smuggle highly illegal goods. Disguise kits range from basic makeup and prosthetic flesh appliances to elaborate skin dyes, vocal augmenters, and even false dermal layering to fool gene scanners. Disguise Kits grant a +20 bonus to use of the Disguise Skill, with Best Craftsmanship versions granting +30 instead.
 
-_Source: RT intothestorm, p. 136_
+_Source: RT Into the Storm, p. 136_
 
 #### Black Crusade
 
@@ -1140,13 +1140,13 @@ _Source: DH1 Daemon Hunter, p. 74_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| OW Hammer of The Emperor | 126 | official | 25 kg | Rare |
+| OW Hammer of the Emperor | 126 | official | 25 kg | Rare |
 
 ### Description
 
 A drop canister is a device that can hold a single heavy weapon, along with bipod or tripod and ammunition, or a comparable amount of equipment, delivered via grav-chute to a squad in the field. The canister is heavily reinforced, and together with the decreased velocity accorded by the grav-chute array, drop canisters can be relied on to deliver equipment even in the harsh conditions of battle. A drop canister can be used to deliver arms and equipment to a unit already in position, or alongside troops deploying by grav chute. Deploying a drop canister from an aircraft requires an Ordinary (+10) Operate (Aeronautica) or Challenging (+0) Intelligence Test. If the character deploying the canister fails the Test, the drop canister lands a number of metres away from the intended location equal to ten times the Degrees of Failure, in a random direction.
 
-_Source: OW Hammer of The Emperor, p. 126_
+_Source: OW Hammer of the Emperor, p. 126_
 
 ## Eikon
 
@@ -1164,14 +1164,14 @@ _Source: DH1 Blood of Martyrs, p. 120_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 66 | official | 20 kg | Unique |
+| RT Hostile Acquisitions | 66 | official | 20 kg | Unique |
 | RT Eldar Character Guide (as “Grav Platform”) | 54 | fan | 20 kg | Unique |
 
 ### Description
 
 Commonly used by the Guardian forces of the mysterious Craftworld Eldar to carry heavy weaponry, grav-platforms seem to require no obvious power source in order to maintain their perpetual lift, and are quite capable of supporting considerable weights without suffering any particular detriment. While most commonly fitted with Eldar heavy weapons, a few Rogue Traders have “obtained” them during interactions with this xenos race. Two of Calligos Winterscale’s more militant captains have made a point of retrofitting these devices to mount obviously superior human weaponry. In any case, a heavy weapon mounted on a grav-platform always counts as braced, even if the platform moves. Eldar grav-platforms are directed from a simple and intuitive control box, allowing them to be moved around fairly swiftly—a grav-platform can move 6m as a single half action, taking no effort on the part of the operator. If an Eldar heavy weapon is mounted on the platform, it can also be operated from the control box, but the necessary customisation to allow non-Eldar devices to work on the platform prevents this function in any other situation. Eldar grav-platforms are average-sized targets with 15 AP. Any damage suffered by the grav-platform disables it, rendering it immobile. There are no mechanical benefits for different Craftsmanship levels in regard to this item. However, the better the Craftsmanship, the less it has been used and worn in the time since the grav-platform belonged to the Eldar.
 
-_Source: RT hostileacquisitions, p. 66_
+_Source: RT Hostile Acquisitions, p. 66_
 
 Same text in: RT Eldar Character Guide p. 52 (fan).
 
@@ -1179,13 +1179,13 @@ Same text in: RT Eldar Character Guide p. 52 (fan).
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 66 | official | 1 kg | Extremely Rare |
+| RT Hostile Acquisitions | 66 | official | 1 kg | Extremely Rare |
 
 ### Description
 
 Proscribed in the Koronus Expanse due to ancient compacts and treaties with the first Rogue Traders to open the Maw, elseways charts are folios full of ancient maps and warp-lore that allow a Navigator to plot a course without the aid of the Astronomicon, moving along hidden routes unknown to most. These dark and concealed routes are regarded with dread and foreboding by those who have heard of them, but a few are willing to brave such perilous paths in order to elude the authorities or reach some great prize more swiftly. When navigating the warp, the Navigator may use a set of elseways charts. If he does this, he may skip the normal requirement to locate the Astronomicon, so long as he passes a Difficult (–10) Forbidden Lore (Warp) Test. Success on this test means that a hidden route has been successfully located, adding +15 to any Navigation (Warp) Tests for this voyage for every degree of success. Failure means that the Navigator must search for the Astronomicon as normal. However, if elseways charts are used, the dangers along the route are more difficult to perceive, making it riskier to travel along. Each of the rolls for warp encounters during the voyage suffers a –20 penalty. Poor craftsmanship elseways charts require a Hard (–20) Forbidden Lore (Warp) Test to use. For good craftsmanship charts, this test becomes Challenging (+0), while the test becomes Ordinary (+10) if the charts are best craftsmanship.
 
-_Source: RT hostileacquisitions, p. 66_
+_Source: RT Hostile Acquisitions, p. 66_
 
 ## Elucidator
 
@@ -1203,13 +1203,13 @@ _Source: DW Core Rulebook, p. 176_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 10 kg | Scarce |
+| RT Into the Storm | 139 | official | 10 kg | Scarce |
 
 ### Description
 
 This heavy cloth can be formed into a very durable shelter with the simple addition of water, either from the user or from nature. When exposed to water (or most liquids) one side of the material stiffens into rockcrete, while a layer of silicasheet on the inside acts to keep the hab dry. Most kits come with simple support rods to provide shape to the cloth as it sets, allowing users to form a variety of hab shapes as desired, with room for up to three people. Needless to say, the cloth is stored in a very water-proof container (which can then double as a water bag). Good and Best Craftsmanship versions can contain four and six people, respectively.
 
-_Source: RT intothestorm, p. 136_
+_Source: RT Into the Storm, p. 136_
 
 ## Excruciator Kit
 
@@ -1249,50 +1249,50 @@ Same text in: DH2 Core Rulebook p. 177.
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 1 kg | Rare |
+| RT Into the Storm | 139 | official | 1 kg | Rare |
 
 ### Description
 
 Found primarily in the gas giants in systems near the Cauldron, this oily blue-green liquid is rather unremarkable except that it spontaneously bursts into a dark blue flame when exposed to oxygen. Rebel and recidivist strike forces sometimes use it in booby traps, or simply throw glass bottles of the liquid at their enemy. Firewater explosions inflict 1d10 E Damage per kilogram used, and a blast radius of two meters per the weight in kilograms. Those caught in the blast area must make an Agility Test or catch on fire. There is no Good or Best Craftsmanship version of this item.
 
-_Source: RT intothestorm, p. 137_
+_Source: RT Into the Storm, p. 137_
 
 ## Flak Spray
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 4 kg | Very Rare |
+| RT Into the Storm | 139 | official | 4 kg | Very Rare |
 
 ### Description
 
 This spay is often used by covert operatives, as it can be dispensed by a seemingly innocuous applicator. Sprayed onto regular fabric it bonds rapidly, turning it into impact armour strong enough to shield against most blows. The effects fade quickly, however, as body movement gradually breaks down the adhesion and the protection wears away. But for someone moving from a civilian event into a firefight (or taking a civilian into a fire-fight), it makes for a perfect accessory. Flak Spray makes any clothing act as Guard Flak Armour for 3d10 rounds.
 
-_Source: RT intothestorm, p. 136_
+_Source: RT Into the Storm, p. 136_
 
 ## Flex Tent
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 2 kg | Scarce |
+| RT Into the Storm | 139 | official | 2 kg | Scarce |
 
 ### Description
 
 This thin fabric turns utterly rigid when a small electrostatic charge is applied. It is part of many emergency shelter kits, as it is very light weight and needs no supports; users can simply unroll and activate to form a strong shelter against the elements. When the charge is deactivated, the fabric collapses and can be reused if needed, making it a popular item in long distance marches. Common Craftsmanship versions hold two people, Good and Best hold three and four people, respectively.
 
-_Source: RT intothestorm, p. 137_
+_Source: RT Into the Storm, p. 137_
 
 ## Flip-Belt
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 2 kg | Extremely Rare |
+| RT Into the Storm | 139 | official | 2 kg | Extremely Rare |
 | RT Eldar Character Guide | 54 | fan | 2 kg | Extremely Rare |
 
 ### Description
 
 Anti-grav Flip-belts are used by the decadent Eldar of the socalled Harlequin cult, in a sheer affront to the laws of physics. They allow the user to partially negate the effects of gravity; the impossibly acrobatic movements allowed by the belt along with the wearer’s natural agility and skill make the taunting xenos extremely difficult targets to hit despite their outlandish costumes and coloration. A flip-belt grants the Hover trait (6) and +20 on all Agility-based Tests, and requires the Pilot (Personal) Skill to use. All Flip-belts are at least Good Craftsmanship.
 
-_Source: RT intothestorm, p. 137_
+_Source: RT Into the Storm, p. 137_
 
 Same text in: RT Eldar Character Guide p. 52 (fan).
 
@@ -1329,13 +1329,13 @@ _No description in source._
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 25 kg | Extremely Rare |
+| RT Into the Storm | 139 | official | 25 kg | Extremely Rare |
 
 ### Description
 
 These large metallic folding wings are made of multiple flat plates resembling long feathers. Combined with suspensor fields, they allow the user to glide long distances and even fly for some time. When folded they are bulky and about half a metre thick on the user’s back; extended the wings are quite wide and very noticeable, especially when vain users adorn them with real feathers and colorful paint schemes. Glidewings grants the user the Flyer Trait (12), and require the Pilot (Personal) Skill to use. However the user must launch himself from an elevated position (at least 15 metres high) for them to be used. Best Craftsmanship Glidewings grant a +10 bonus to Skill Tests to use them.
 
-_Source: RT intothestorm, p. 137_
+_Source: RT Into the Storm, p. 137_
 
 ## Glow-Globe/Lamp
 
@@ -1450,25 +1450,25 @@ _Source: RT Core Rulebook, p. 145_
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 146 | official | 7 | — |
+| DW Rites of Battle | 146 | official | 7 | — |
 
 ### Description
 
 Fired from integral tube launchers, Grav-flares are used to light large swaths of terrain. With a small rocket motor to get it to altitude and a low-power grav-system similar to a grav plate to keep it there, these extremely high-intensity chemical flares can illuminate an area roughly ten kilometres across and lasts for 2d10 minutes. They come in red, white, green, gold, and blue.
 
-_Source: DW ritesofbattle, p. 147_
+_Source: DW Rites of Battle, p. 147_
 
 ## Gravity Generator
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 500 kg | Very Rare |
+| RT Into the Storm | 139 | official | 500 kg | Very Rare |
 
 ### Description
 
 Bulk versions of the standard grav plating found on all Imperial voidships and stations, gravity generators are huge squares of metal which can be laid out on the surface to replicate the feeling of Blessed Terra either by increasing or reducing the local gravity field. They are useful when operating in areas of much greater or lesser gravity than is the norm, for meeting with natives, negotiating trade accords, securing cargo, or other short-term dealings. They can also be used as portable restraining cells, keeping prisoners secure under very high gravitational restraint.
 
-_Source: RT intothestorm, p. 137_
+_Source: RT Into the Storm, p. 137_
 
 ## Grimoire of True Names
 
@@ -1510,13 +1510,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 145_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | not applicable | Extremely Rare |
+| RT Into the Storm | 139 | official | not applicable | Extremely Rare |
 
 ### Description
 
 Designed for speed of deployment and ease of assembly, these pre-fabricated units can be set into place by landing craft or even drop pods. Once in the desired location, rocket pinions anchor each unit into place, then each is connected into the larger overall base via enclosed corridors. Modular habs such as these (or the Phaeton pattern) can be used in a variety of environments including inhospitable or even toxic atmospheres. A Common Craftsmanship Modular Hab Base includes: one barracks for up to 40 people, commissary, medicae facility, command and communications hub (complete with vox and auspex arrays), two storage sheds, a small genatorium, and a prefab landing pad. Good Craftsmanship bases include a prefabricated bulwark, capable of surrounding the base, and two Sabre defence platforms armed with two twin-linked heavy stubbers. Best Craftsmanship versions also include a laboratory facility.
 
-_Source: RT intothestorm, p. 137 (described under “Jovian-pattern Modular Hab Base”)_
+_Source: RT Into the Storm, p. 137 (described under “Jovian-pattern Modular Hab Base”)_
 
 ## Hand-Held Targeter
 
@@ -1587,13 +1587,13 @@ _No description in source._
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 146 | official | 10 | Distinguished |
+| DW Rites of Battle | 146 | official | 10 | Distinguished |
 
 ### Description
 
 On rare occasions, a mission requires a Kill-team to deploy on a planet where the Tyranid threat rages unabated. Although the Adeptus Astartes are mighty indeed, the odds are not in their favour against numberless swarms of Tyranids. A battlebrother would never shirk from such a mission, but his life is too valuable to squander. To solve this problem, Magos Genetus Iyrzek (attached to the Mechanicus forces of the Achilus Crusade in the Jericho Reach) synthesised Infiltriol, which takes advantage of the strong scent receptors common in most Tyranids. Infiltriol uses essential pheromones extracted from members of the gaunt genus to mask the bio-signature of the subject receiving an application of this substance. Infiltriol is formulated for the chem-receptors of Hive Fleet Dagon only. It is currently completely unknown how it could be created for other Hive Fleets. When a battle-brother’s power armour is treated with Infiltriol enamel, most Tyranid organisms do not recognise him as an enemy. This allows him to walk through areas teeming with brood relatively unimpeded. However, drawing too close to more intelligent and perceptive species such as synapse creatures or vanguard organisms risks revealing the deception and bringing down the Tyranid’s wrath upon the intruder. A character must be inside an environmentally sealed unit (such as Astartes power armour) for the enamel to be effective. While bio-masked, a character does not warrant notice by members of the applicable Hive Fleet, remaining effectively “invisible” as long as he does not approach closer than 2 x Perception Bonus meters to a Tyranid creature. Once a character enters that range, any Tyranid creature the GM deems appropriate can make an Awareness Test to recognise the character as food. Such discovery by any Tyranid creature, or any attack on a member of the Hive Fleet, automatically reveals the character to all Tyranids in sight. An application of Infiltriol lasts 1d10+10 hours. Naturally, psyactive Tyranids (such as Hive Tyrants) are rarely fooled by such a deception, and thus gain a +20 bonus to their Awareness Test. Infiltriol reserves are most often dispensed by the mission authority separately from the other equipment Requisitioned for the Mission.
 
-_Source: DW ritesofbattle, p. 146_
+_Source: DW Rites of Battle, p. 146_
 
 ## Inhaler/Injector
 
@@ -1692,7 +1692,7 @@ _Source: DH2 Core Rulebook, p. 177_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT faithandcoin | 98 | official | 4 kg | Rare |
+| RT Faith and Coin | 98 | official | 4 kg | Rare |
 | BC Core Rulebook | 187 | official | 2 kg | Rare |
 | OW Core Rulebook | 202 | official | 4 kg | Scarce |
 | DH2 Core Rulebook | 179 | official | 4 kg | Scarce |
@@ -1701,7 +1701,7 @@ _Source: DH2 Core Rulebook, p. 177_
 
 Often incorporated into mono-tasked servo-skulls, servitor drones, or other minor attendants, or mounted onto a vehicle, laud hailers loudly proclaim the greatness and divinity of the Emperor of Mankind. Startlingly loud and strident, the ear-splitting testament booms forth in a thunderous voice meant to cow the hated foes of the Imperium of Mankind. An Explorer wearing a laud hailer can activate it as a Half Action. He gains the Fear (1) Trait for 1d5 Rounds as it blasts hateful hymns and spills righteous vitriol forth upon the hated enemies of humanity. Any character—friend or foe, including the wearer— within 5 metres of the laud hailer when he activates it must make a Routine (+20) Toughness Test or be Deafened for 1d5 Rounds.
 
-_Source: RT faithandcoin, p. 100_
+_Source: RT Faith and Coin, p. 100_
 
 #### Black Crusade
 
@@ -1731,7 +1731,7 @@ See also: [Monotask Servo-Skull (Loud Hailer)](#monotask-servo-skull-loud-hailer
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Blood of Martyrs | 121 | official | 10 kg | — | Issued Only |
-| RT faithandcoin | 98 | official | 1.5 kg | — | Extremely Rare |
+| RT Faith and Coin | 98 | official | 1.5 kg | — | Extremely Rare |
 
 ### Description
 
@@ -1743,19 +1743,19 @@ _Source: DH1 Blood of Martyrs, p. 120_
 
 Encompassing the wisdom of countless generations of Witch Hunters and Inquisitors, this tome provides priceless insight into the schemes and machinations of heretics, witches, psykers, and sorcerers. Armed with the knowledge contained in the pages of the Liber Heresius, those who seek to thwart the wicked are better prepared to expose and combat the devious servants of the Great Enemy. Of course, even possessing profane knowledge of such matters can erode all but the strongest of wills, and each glimpse of the terrible words engraved upon these pages grinds upon the soul itself. An Explorer in possession of a copy of the Liber Heresius gains a +30 bonus to Forbidden Lore (Daemonology, Heresy, Psykers, and The Warp) Tests. However, whenever an Explorer using the Liber Heresius fails one of these Tests by a number of Degrees of Failure greater than his Willpower Bonus, he gains 1 Corruption Point.
 
-_Source: RT faithandcoin, p. 101_
+_Source: RT Faith and Coin, p. 101_
 
 ## Lingua-Vox Servitor
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 2.5 kg | Very Rare |
+| RT Into the Storm | 139 | official | 2.5 kg | Very Rare |
 
 ### Description
 
 Useful to diplomats and explorers, a Lingua-Vox Servitor is a specially designed servo-skull equipped with an advanced linguistic cogitation engine. The Lingua-Vox hovers just over the shoulder of its master, aiding him in translating and understanding unfamiliar tongues. An Explorer with an active Lingui-Vox Servitor treats all Speak Language Skills as Basic Skills. Best Craftsmanship Linqua-Vox drones are capable of deciphering Secret Tongues.
 
-_Source: RT intothestorm, p. 137_
+_Source: RT Into the Storm, p. 137_
 
 ## Litanies of Faith
 
@@ -1801,13 +1801,13 @@ _Source: DW Core Rulebook, p. 176_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 175 kg | Very Rare |
+| RT Into the Storm | 139 | official | 175 kg | Very Rare |
 
 ### Description
 
 This is a larger and more powerful version of the hand-held auspex devices used by Imperial agents, usually mounted on a large, transportable chassis for added stability. Though bulky, it can scan huge areas of terrain as well as the sky above and the ground below to detect movement patterns, vox signals, seismic disturbances, and other programmed criteria. Its onboard cogitators analyse and display detected information. The Long-range Auspex counts as an Auspex in all respects, save its range is 5 kilometres and it can penetrate walls up to a metre thick. Good Craftsmanship versions increase the range to 10 kilometres, and Best versions grant a +30 to Awareness Tests made with the device, instead of a +20.
 
-_Source: RT intothestorm, p. 137 (described under “Locke-pattern Long-range Auspex”)_
+_Source: RT Into the Storm, p. 137 (described under “Locke-pattern Long-range Auspex”)_
 
 ## Lord-Captain's Baton
 
@@ -1825,13 +1825,13 @@ _Source: RT Core Rulebook, p. 146_
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 146 | official | 5 | — |
+| DW Rites of Battle | 146 | official | 5 | — |
 
 ### Description
 
 Roughly half the size of a standard bolt round, these high intensity beacons have two operating modes, steady and stroboscopic. In steady mode they are used for marking and illuminating, and can light an area five metres in diameter. In stroboscopic mode the Luminator Flare flashes on and off hundreds of times per minute and is typically used as a distress beacon. Unlike lamp packs or glow globes, Luminator Flares are one-use only—simply discarded when they run out of power. Luminators last 1d10 hours in steady mode, and 1d5 hours in stroboscopic mode.
 
-_Source: DW ritesofbattle, p. 147_
+_Source: DW Rites of Battle, p. 147_
 
 ## Magnoculars
 
@@ -2199,13 +2199,13 @@ _Source: DH1 The Radical's Handbook, p. 194_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | — | Very Rare |
+| RT Into the Storm | 139 | official | — | Very Rare |
 
 ### Description
 
 The origin of Nephitic Acid is one of the many secrets of the Adeptus Mechanicus. It is unknown whether this grey-green liquid was derived from a xenos breed or devised through the aid of ancient STC datavaults. It quickly dissolves most materials in seconds and then fades into an inert grey paste. Only pure silicate glass can hold it effectively and even the most airtight of bottles still emits the acid’s strong bitter odour. When applied to other materials, it deals 2d10+10 E Damage before becoming inert (the damage is applied once during a single Round). A single dose can eat through the equivalent of five centimetre thick square metre of adamantium in that time.
 
-_Source: RT intothestorm, p. 138 (described under “Nephitic Acid”)_
+_Source: RT Into the Storm, p. 138 (described under “Nephitic Acid”)_
 
 ## Nephium (1 month supply)
 
@@ -2264,13 +2264,13 @@ _Source: DH2 Core Rulebook, p. 178_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 66 | official | 15 kg | Near-Unique |
+| RT Hostile Acquisitions | 66 | official | 15 kg | Near-Unique |
 
 ### Description
 
 Used by certain Cold Traders to secretly transport small quantities of material, occlusive vaults are created from advanced and arcane technology and are extraordinarily rare. Normally taking the form of a large heavily-armoured chest, an occlusive vault conceals its true contents behind sophisticated holo-blinds and force barriers, projecting the appearance of false contents, controlled by a micro-cogitator. While not entirely flawless, the false imagery projected by an occlusive vault is good enough to deter most searches. Any character searching for items concealed within an occlusive vault suffers a –40 penalty on the Search Test. Best Craftsmanship versions impose a –50 penalty, while Poor Craftsmanship versions only impose a –30 penalty.
 
-_Source: RT hostileacquisitions, p. 67_
+_Source: RT Hostile Acquisitions, p. 67_
 
 ## Ork Pulsa-Mine
 
@@ -2288,25 +2288,25 @@ _Source: DH1 The Radical's Handbook, p. 203_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 175 kg per pylon | Very Rare |
+| RT Into the Storm | 139 | official | 175 kg per pylon | Very Rare |
 
 ### Description
 
 Used frequently on many newly-colonised planets, these systems are formed from dozens of large pylons bristling with power relay nodes, all linked together in line to form an invisible protective barrier around important installations or structures. They draw a great deal of power and can easily keep most native animals or civilians at bay, but will normally falter against aggressive attacks from armed forces or monstrous creatures. The field causes 2d10+6 E Damage with the Shocking quality. Good and Best Craftsmanship versions do an additional 1d10 damage.
 
-_Source: RT intothestorm, p. 138 (described under “Perimeter Defence System”)_
+_Source: RT Into the Storm, p. 138 (described under “Perimeter Defence System”)_
 
 ## Physik Kit
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 2 kg | Common |
+| RT Into the Storm | 139 | official | 2 kg | Common |
 
 ### Description
 
 Though indeed primitive, in skilled hands it can operate as effectively as any advanced medikit. Filled with basics such as needles, scalpels, bandages, antiseptics, gauze, pain-killers, synthetic flesh spray, wound glue, and more, it is ideal for most minor wounds suffered in combat. A Physik Kit grants +10 when using the Medicae skill for first-aid treatment. Best Craftsmanship versions grant +20 instead.
 
-_Source: RT intothestorm, p. 138_
+_Source: RT Into the Storm, p. 138_
 
 ## Pict Recorder
 
@@ -2371,13 +2371,13 @@ _Source: DH1 Blood of Martyrs, p. 121_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | — | Rare |
+| RT Into the Storm | 139 | official | — | Rare |
 
 ### Description
 
 This deadly poison is extracted from the neurotoxic sap of the widespread Calixian plaguewort plant’s crushed leaves. Skin contact causes numbing, and if introduced into the bloodstream (for example by coating a bladed weapon or spear with the sweet smelling liquid) it can lead to paralysis and death. Any weapon coated with this venom gains the Toxic quality for 1d5 Rounds of combat. In addition to the Toxic damage, if the target fails its Toughness Test, it suffers 1d10 Agility damage. There is no Good or Best Craftsmanship version of this item.
 
-_Source: RT intothestorm, p. 138_
+_Source: RT Into the Storm, p. 138_
 
 ## Poi-Savant
 
@@ -2395,13 +2395,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 154_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 15 kg | Near Unique |
+| RT Into the Storm | 139 | official | 15 kg | Near Unique |
 
 ### Description
 
 Many still refuse to believe these featureless flat planks exist. Power Boards are very much real, most older than many a starship but still gleaming and unmarked. Each allows the user to glide through the air, using anti-grav engines of unknown design. Internal power cells recharge slowly after use, but each charge can last hours depending on the speed and distance desired. Users operate a board with their own body orientation, and most affix footholds to prevent falls. Most users also decorate their boards with bold and colourful patterns and sayings, the better to advertise their reckless nature, as riding a board well is truly the mark of a skilful individual. A Power Board grants the user the Flyer (15) Trait, but any user must have the Pilot (Personal) Skill to use one.
 
-_Source: RT intothestorm, p. 138_
+_Source: RT Into the Storm, p. 138_
 
 ## Prognosticaon
 
@@ -2419,20 +2419,20 @@ _Source: DH1 The Radical's Handbook, p. 194_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 66 | official | 150 kg | Extremely Rare |
+| RT Hostile Acquisitions | 66 | official | 150 kg | Extremely Rare |
 
 ### Description
 
 The services of Navigators are not easily or cheaply secured, and many pirate vessels plying the warp beyond the Koronus Passage cannot obtain such rare and valuable individuals to guide their ships through the warp. While most warp-capable vessels are able to make short hops through the Immaterium, covering four or five light-years at a time along stable routes, some pirates and smugglers desire the means to travel farther and along the more dangerous routes to better elude those who hunt them. A prognosticator is a forbidden device using minor examples of blasphemous maletek to more accurately map and predict the tides and flows of the warp than conventional cogitators can, though not as precisely as a Navigator. Nobody knows for certain where they were created, although some suspect hereteks on Iniquity. Others whisper stories about a forgotten civilisation based on sorcery that exists within the heart of the Great Warp Storms of the Halo Margins, but few give this nonsense any credence. A character using a prognosticator can attempt Psyniscience and Navigation (Warp) Tests untrained in regards to navigating the warp, and may attempt to do so as if a Navigator, but they must pass a Challenging (+0) Willpower Test or gain 1d5 Insanity Points from brief glimpses of the Immaterium. Characters who already possess those skills gain no additional benefit.
 
-_Source: RT hostileacquisitions, p. 67_
+_Source: RT Hostile Acquisitions, p. 67_
 
 ## Promethium
 
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 179 | official | 1 kg | 60 | Scarce |
-| RT intothestorm | 139 | official | 1 kg | — | Abundant |
+| RT Into the Storm | 139 | official | 1 kg | — | Abundant |
 | BC Core Rulebook | 187 | official | 1 kg | — | Average |
 
 ### Description
@@ -2445,7 +2445,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 179_
 
 The common Imperial petrochemical-based liquid fuel, most often used to refer to the jelly-like chemical used to power most Imperial Flamer weapons. It can also be used to create anti-personnel explosives and bombs as it is often readily available in most war zones. Most voidships carry huge reserves as well, both to power many systems as well as for trading with local systems. Refined Promethium is valued across the stars, and is the basis for many bartering cultures. Promethium explosives inflict 1d10 Energy Damage per kilogram used, and a blast radius of four meters per their weight in kilograms. Those caught in the blast area must make an Agility Test or catch on fire. There is no Good or Best Craftsmanship version of this item.
 
-_Source: RT intothestorm, p. 138_
+_Source: RT Into the Storm, p. 138_
 
 #### Black Crusade
 
@@ -2516,13 +2516,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 192_
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 146 | official | 20 | Famed |
+| DW Rites of Battle | 146 | official | 20 | Famed |
 
 ### Description
 
 A psyber-raven is a common choice of familiar among the Adeptus Astartes, particularly with Librarians. These darkwinged creatures are excellent for scouting objectives, their keen eyes picking out enemy ambushes and relaying troop positions. The bird’s brooding appearance atop a shoulder pauldron and its occasional muttering of ominous phrases can be useful side effects as well.
 
-_Source: DW ritesofbattle, p. 147_
+_Source: DW Rites of Battle, p. 147_
 
 ## Psybolt Ammunition
 
@@ -2560,13 +2560,13 @@ _Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | .3 kg | Near Unique |
+| RT Into the Storm | 139 | official | .3 kg | Near Unique |
 
 ### Description
 
 These small, rare quartz-like crystals emit a soft purple glow when psychic energy is being used nearby, with the intensity varying depending on the degree of power released. They are found mostly on barren worlds devoid of life, an unquietly common phenomenon in the Expanse. Psycrystals perform best when used by non-psykers, paradoxically enough, giving off false indications or even causing mental distress when held by those who can channel the warp. Each crystal glows if psychic powers are being used by an individual within a short distance, usually five metres, or are targeting an individual within the same radius. There is no Good or Best Craftsmanship version of this item.
 
-_Source: RT intothestorm, p. 138_
+_Source: RT Into the Storm, p. 138_
 
 ## Psyflame Ammunition
 
@@ -2586,7 +2586,7 @@ _Source: DH1 Daemon Hunter, p. 76_
 |---|---|---|---|---|---|
 | DH1 Daemon Hunter | 75 | official | 1.5 kg | 1200 | Rare |
 | DH1 Blood of Martyrs | 121 | official | 2 kg | 3,000 | Very Rare |
-| RT faithandcoin | 92 | official | 1.5 kg | — | Extremely Rare |
+| RT Faith and Coin | 92 | official | 1.5 kg | — | Extremely Rare |
 | DH2 Enemies Beyond | 48 | official | 1.5 kg | — | Rare |
 
 ### Description
@@ -2605,7 +2605,7 @@ _Source: DH1 Blood of Martyrs, p. 121_
 
 The psyocculum uses psycho-sensitive crystal lenses to allow the user to track targets with Warp signatures. These eyepieces are often linked to weapons, to enable the operator to track psykers even in pitch darkness. Weapons fitted with a psyocculum grant a +10 bonus to the user’s Ballistic Skills Tests made to hit psykers and Daemons. The wielder ignores all penalties from Darkness, Fog, Mist, Shadow, Smoke, and other effects that would obscure his vision when these foes with his attacks with this weapon.
 
-_Source: RT faithandcoin, p. 93_
+_Source: RT Faith and Coin, p. 93_
 
 #### Dark Heresy (2nd ed.)
 
@@ -2735,20 +2735,20 @@ _Source: DH1 Blood of Martyrs, p. 121_
 
 | Source | Page | Authority | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|
-| RT faithandcoin | 95 | official | 1 kg | Very Rare | — | — |
-| DW ritesofbattle | 146 | official | — | — | N/A | — |
+| RT Faith and Coin | 95 | official | 1 kg | Very Rare | — | — |
+| DW Rites of Battle | 146 | official | — | — | N/A | — |
 
 ### Description
 
 An almost universally recognised symbol of the authority of the Adeptus Ministorum, the Rosarius is a potent icon borne by the favoured agents of the Ecclesiarchy. Usually worn prominently at the neck or waist on a chain, a simple cord, or a string of prayer beads, the Rosarius garners the wearer immediate respect and fear from those who live by the Imperial Creed and strike terror into the hearts of those who defy it. A Rosarius has an inbuilt Force Field with a Protection Rating of 45 (see Force Fields on page 90). Displaying a Rosarius provides the wearer with a +10 bonus on all Interaction Skill Tests with followers of the Imperial Creed (whether they are true believers or simply fear its power and authority).
 
-_Source: RT faithandcoin, p. 96_
+_Source: RT Faith and Coin, p. 96_
 
 #### Deathwatch
 
 More than a simply a field projector, a Rosarius is an icon of the Imperial Creed, and is often only entrusted to the highest officials in the Ecclesiarchy. Space Marine Chaplains are often entrusted with a Rosarius as a symbol of the link between the Ecclesiarchy and the role of a Chaplain. A Rosarius appears to be a square, stylised cross of adamantium or some other dense and durable metal, with a jewel or Ecclesiarchy symbol in the centre. It is worn around the neck or waist on a sash, a cord, or a string of prayer beads. However, within each is a powerful field mechanism. A Rosarius does not give off the same glow as a Refractor Field. However, they do convert some of the energy they observe into visible light, causing them to flash and spark when they are hit. Space Marine Chaplains are granted a Rosarius upon attaining that rank within the Chapter. Effect: The Rosarius is a force field (see page 166 in the DEATHWATCH Rulebook) with a rating of 50.
 
-_Source: DW ritesofbattle, p. 144_
+_Source: DW Rites of Battle, p. 144_
 
 ## Rule of Sororitas
 
@@ -2859,13 +2859,13 @@ _Source: DH2 Core Rulebook, p. 178_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 2 kg | Very Rare |
+| RT Into the Storm | 139 | official | 2 kg | Very Rare |
 
 ### Description
 
 This advanced item is a staple in many medikits. It uses sonic waves that penetrate deep into the flesh to staunch bleeding. Wrapped around a limb, it closes off arteries and can be tuned to stop bleeding without interfering with regular blood flow, thus preventing anoxia and possible loss of the limb. When used to stop blood loss, this device grants a +10 bonus to any Medicae Test. Good and Best Craftsmanship versions grant a +20 instead.
 
-_Source: RT intothestorm, p. 139_
+_Source: RT Into the Storm, p. 139_
 
 ## Seraphim Jump Pack
 
@@ -2947,13 +2947,13 @@ _Source: RT Core Rulebook, p. 147_
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 146 | official | 13 | — |
+| DW Rites of Battle | 146 | official | 13 | — |
 
 ### Description
 
 The siege auspex is a powerful scanner that can see through the densest materials to find their weak points. These items are used for finding stress fractures, reinforced or up-armoured areas, hidden passages, power conduits, and the numerous other items of interest to a siege engineer. The machine-spirits of a siege auspex, while canny, can only see so far through solid objects and have a fixed range of about 20 metres. Things like energy fields, thick bulkheads, iron, stone, armaplas, and plasteel can reduce the range of the unit or blind it all together. GM’s should take into consideration the materials being scanned and adjust the siege auspex’s range accordingly.
 
-_Source: DW ritesofbattle, p. 147_
+_Source: DW Rites of Battle, p. 147_
 
 ## Signal Jammer
 
@@ -2993,13 +2993,13 @@ _Source: DH1 Blood of Martyrs, p. 122_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | — | Scarce |
+| RT Into the Storm | 139 | official | — | Scarce |
 
 ### Description
 
 Skinplants are a more sophisticated version of the electoo— entire devices can be built just under the skin using crystal technology provided by the Machine Cult. Users can replicate electronic ID systems, lamplights, chronos, and a host of other non-mechanical items. Highly fashionable, they adorn the arms and hands of many of the sector’s wealthiest and most stylish individuals. Good and Best Craftsmanship versions are usually more detailed designs or more complex devices (at the GM’s discretion).
 
-_Source: RT intothestorm, p. 139_
+_Source: RT Into the Storm, p. 139_
 
 ## Sky Eye
 
@@ -3017,13 +3017,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 154_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| OW Hammer of The Emperor | 126 | official | 1 kg | Average |
+| OW Hammer of the Emperor | 126 | official | 1 kg | Average |
 
 ### Description
 
 Often used by veterans and snipers to defend forward firing positions, and typically deployed in groups, snare mines are simply grenades connected to proximity detonators. Placing a snare mine requires a Routine (+20) Tech-Use Test and requires one grenade (or other explosive). When a creature of Size (3) or larger approaches within a predetermined distance metres of a snare mine, the grenade detonates with its usual effect. The proximity detonator can be adjusted to trigger at a distance of 1, 2, or 3 metres and can be set with a delay from 0 to 5 Rounds. Detecting a planted snare mine (before triggering it) requires a Challenging (+0) Awareness Test with a –10 penalty for every Degree of Success the user scored on his Tech-Use Test to plant it.
 
-_Source: OW Hammer of The Emperor, p. 126 (described under “Snare Mine”)_
+_Source: OW Hammer of the Emperor, p. 126 (described under “Snare Mine”)_
 
 ## Soubirous Power Pack
 
@@ -3053,25 +3053,25 @@ _Source: DH1 The Radical's Handbook, p. 195_
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 146 | official | 8 | — |
+| DW Rites of Battle | 146 | official | 8 | — |
 
 ### Description
 
 Invisible to the naked eye, these small chemical markers can only be detected through photo or preysense sights or by those using auto-sense goggles. They allow Space Marines to mark trails and landing zones in ways difficult or impossible to detect by enemy forces.
 
-_Source: DW ritesofbattle, p. 147_
+_Source: DW Rites of Battle, p. 147_
 
 ## Stasis Pod
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 250 kg | Extremely Rare |
+| RT Into the Storm | 139 | official | 250 kg | Extremely Rare |
 
 ### Description
 
 While fabulously rare, the stasis pods produced by the forge world of Locke are exceedingly well crafted. Each will preserve one humanoid-sized item in a state of unchanging time for as long as power can be maintained. Though used infrequently given the more widely-available nature of saviour systems, stasis pods are ideal for containing dangerous xenos or animal life during transport without the risk of escape or damage. Rogue Traders who specialise in beast hunts may have many dozens of pods lining their cargo holds, containing everything from the nightmare creatures of Burnscour to savage Genestealers stolen from drifting space hulks.
 
-_Source: RT intothestorm, p. 138 (described under “Locke-pattern Stasis Pod”)_
+_Source: RT Into the Storm, p. 138 (described under “Locke-pattern Stasis Pod”)_
 
 ## Static Generator
 
@@ -3178,32 +3178,32 @@ _Source: DH1 The Radical's Handbook, p. 204_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 15 kg | Rare |
+| RT Into the Storm | 139 | official | 15 kg | Rare |
 
 ### Description
 
 A staple for many air and ground transports, the Ryboth kit is relatively lightweight and transportable (as many crashed pilots will need to quickly remove themselves from their wreckage to safety before enemy troops arrive). Typical kits contain basics such as fishing gear and animal snares, firestarter tabs, flares, compass and signal mirror, water purification tabs, antibiotic and detox pills, insect repellent, sunscreen gel, flextent shelter, limited med kit, exposure cloth depending on the projected travel locations, multitool, disposable handgun, a booklet on survival tips, prayer scrolls, vox hailer, combat blade, and more. Rations included are basic in the extreme but will keep body and soul in the Emperor’s Embrace until rescue can arrive. Ryboth kits grant a +10 bonus to Survival Tests, providing the tools (but not the knowledge) to aid the user in staying alive longer than he would otherwise. Good and Best Craftsmanship versions grant a +20 instead.
 
-_Source: RT intothestorm, p. 139 (described under “Ryboth Travel Survival Kit”)_
+_Source: RT Into the Storm, p. 139 (described under “Ryboth Travel Survival Kit”)_
 
 ## Tripod
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 146 | official | 3 | — |
+| DW Rites of Battle | 146 | official | 3 | — |
 
 ### Description
 
 When suspensors are not available, the tactically inferior but widely-available mode of bracing a heavy weapon is still quite viable: a tripod. The three-legged stand provides a simple, stable platform for bracing a weapon on any relatively flat surface. However, the tripod requires remaining in a stationary position and fixes the weapon in a 180-degree arc of fire. Therefore, its usefulness is limited outside of objective defence or ambush scenarios. Upgrades: Any Heavy Weapon.
 
-_Source: DW ritesofbattle, p. 145_
+_Source: DW Rites of Battle, p. 145_
 
 ## Ulumeathi Plasma Siphon
 
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Daemon Hunter | 75 | official | 10 kg | 8000 | Near Unique |
-| RT faithandcoin (as “Uluméathi Plasma Syphon”) | 98 | official | 2.5 kg | — | Extremely Rare |
+| RT Faith and Coin (as “Uluméathi Plasma Syphon”) | 98 | official | 2.5 kg | — | Extremely Rare |
 
 ### Description
 
@@ -3215,7 +3215,7 @@ _Source: DH1 Daemon Hunter, p. 77_
 
 A strange device created by a xenos race on the Eastern Fringe of the galaxy, the crystals of the plasma syphon resonate on frequencies that disrupt plasma weaponry, causing plasma guns to fire wildly off target and making it difficult to achieve any sort of accuracy with them. Few of these devices have made their way into the Koronus Expanse from the distant Uluméathic League, but those that have are in high demand. Characters who attempt to fire Plasma weapons within 30 metres of this device suffer a –30 penalty to their Ballistic Skill Tests. If a character fails a Ballistic Skill Test this way with a number of Degrees of Failure greater than his Ballistic Skill Bonus, the shot veers off at a catastrophic angle and the weapon Jams (or Overheats, if it has this Quality).
 
-_Source: RT faithandcoin, p. 102_
+_Source: RT Faith and Coin, p. 102_
 
 ## Unguents of Warding
 
@@ -3276,41 +3276,41 @@ _Source: RT Core Rulebook, p. 148_
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 146 | official | 35*** | Distinguished |
+| DW Rites of Battle | 146 | official | 35*** | Distinguished |
 
 ### Description
 
 Primarily a tool used by Deathwatch Techmarines and Apothecaries, especially those affiliated with the Magos Biologis, this wicked looking device is used mainly to maintain the ranks of Deathwatch servitors. Common in the forges and laboratories of the Techmarines in Watch Fortress Erioch, the vivisection gage is an elbow-length gauntlet composed of tightly interlocking plates of adamantine and ceramite. The hand itself contains augmentation similar to that of a cybernetic hand, and the fingers contain a number of laser cutters, bio-solvents, autoinjectors, shears and flensing instruments. While designed as a medical or scientific device, the vivisection gage can also be used as an extremely efficient interrogation device as well. When used by a Techmarine or Apothecary for the purposes of research or maintaining servitors, the vivsection gage grants the user a +10 bonus to all Medicae Tests. When pressed into service as an interrogation device, it grants the wearer +10 to Interrogation and Intimidation Tests, deals 1d5+5 R damage, and possesses the Tearing and Toxic Qualities.
 
-_Source: DW ritesofbattle, p. 147_
+_Source: DW Rites of Battle, p. 147_
 
 ### Table notes
 
-- *** Only issued to Apothecaries (DW ritesofbattle, p. 146)
+- *** Only issued to Apothecaries (DW Rites of Battle, p. 146)
 
 ## Voidbait (Augur)
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 66 | official | 40 kg | Rare |
+| RT Hostile Acquisitions | 66 | official | 40 kg | Rare |
 
 ### Description
 
 A common tactic of pirates is the use of a lure to entrap prey, conveying the false appearance of something desirable or of interest to the prey. Voidbait is a collective term for these lures, a range of devices that project false signals discernible by unsuspecting vessels. Fraudulent distress hymns, augur readings and even astropathic messages—though the latter requires particularly exotic and blasphemous technology—are all common tricks, easily replicated using the right systems and a suitably cunning heretek. A voidbait device can be set given an hour of work and a Hard (–20) Tech-Use Test, to send out a false signal of the Explorer’s choosing. This can be detected by starship augur systems up to 5 VUs away. It takes a Scrutiny Test, with a –10 penalty for every degree of success on the Tech-Use Test, to determine that the signal is false. More advanced versions (Good and Best Craftsmanship), crafted using blasphemous technology and scraps of the brains and blood of psykers, can send weak psychic signals, discernible by astropaths and Navigators from nearby star systems. The Tech-Use Test to craft the signal with these devices is Arduous (–40), and takes 1d5+1 hours, and it can be detected using a Psyniscience Test up to ten light years away. The test to determine whether or not the signal is a fake remains the same.
 
-_Source: RT hostileacquisitions, p. 67 (described under “Voidbait”)_
+_Source: RT Hostile Acquisitions, p. 67 (described under “Voidbait”)_
 
 ## Voidbait (Warp)
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 66 | official | 75 kg | Extremely Rare |
+| RT Hostile Acquisitions | 66 | official | 75 kg | Extremely Rare |
 
 ### Description
 
 A common tactic of pirates is the use of a lure to entrap prey, conveying the false appearance of something desirable or of interest to the prey. Voidbait is a collective term for these lures, a range of devices that project false signals discernible by unsuspecting vessels. Fraudulent distress hymns, augur readings and even astropathic messages—though the latter requires particularly exotic and blasphemous technology—are all common tricks, easily replicated using the right systems and a suitably cunning heretek. A voidbait device can be set given an hour of work and a Hard (–20) Tech-Use Test, to send out a false signal of the Explorer’s choosing. This can be detected by starship augur systems up to 5 VUs away. It takes a Scrutiny Test, with a –10 penalty for every degree of success on the Tech-Use Test, to determine that the signal is false. More advanced versions (Good and Best Craftsmanship), crafted using blasphemous technology and scraps of the brains and blood of psykers, can send weak psychic signals, discernible by astropaths and Navigators from nearby star systems. The Tech-Use Test to craft the signal with these devices is Arduous (–40), and takes 1d5+1 hours, and it can be detected using a Psyniscience Test up to ten light years away. The test to determine whether or not the signal is a fake remains the same.
 
-_Source: RT hostileacquisitions, p. 67 (described under “Voidbait”)_
+_Source: RT Hostile Acquisitions, p. 67 (described under “Voidbait”)_
 
 ## Vox-Caster
 

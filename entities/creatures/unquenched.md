@@ -45,7 +45,7 @@ sources:
 
 **Unending Thirst:** An Unquenched exists for the sole purpose of feeding on the fluids of all those it encounters, in a perverted parody of the Priest-Kings’ own relationship and control over the Waters of Vaporius. Even the touch of the Unquenched can be deadly and, given time, the creature can drain all moisture from even the most resistant of substances, reducing them to dust. Due to their unnatural energies, attacks from an Unquenched ignore Armour unless it is warded in some way against psychic attack. In addition, when an Unquenched inflicts critical damage on a foe, do not roll on the Critical table—instead reduce the victim’s Toughness by the amount of critical damage inflicted. If the Toughness reaches 0 or less, it is turned to dust and dies. Creatures which survive such an attack recover this lost Toughness at a rate of 10 per day provided they have access to sufficient fluids.
 
-_Source: RT thekoronusbestiary, p. 34_
+_Source: RT The Koronus Bestiary, p. 34_
 
 ## Description
 
@@ -69,4 +69,4 @@ The Unquenched are at their heart psychic creatures, warped by the foulness of t
 
 Unquenched are also said to inhabit the deep places and caves beneath the desert, where they burrow down into the sands in search of underground rivers and streams. Some say that this is also where they horde their vast accumulated treasures, the possessions of those they drain dry, safely stored away from desert raiders eager to quench their own thirsts. Such deposits would certainly sate even the most rapacious of Rogue Traders should they exist and be uncovered, leading several expeditions into the vast depths of sand and dust, all returning parched and empty, or not at all. The lack of success has lead some Explorers to suppose the Unquenched themselves are propagating these tales in a cunning effort to drive prey to themselves, which is perhaps more likely than surely fanciful stories of fabulous treasures in the desert.
 
-_Source: RT thekoronusbestiary, p. 33–34_
+_Source: RT The Koronus Bestiary, p. 33–34_

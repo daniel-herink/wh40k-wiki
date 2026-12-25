@@ -3,7 +3,7 @@ title: "Fire Support"
 slug: fire-support
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT taucharacterguide | 10 | official | Ballistic Skill 40, Fellowship 35 |
+| RT Tau Character Guide | 10 | official | Ballistic Skill 40, Fellowship 35 |
 
 ## Rules text
 
@@ -26,4 +26,4 @@ Once per encounter, provided he is in a location where such assets are available
 
 If he succeeds, 1d5 Rounds later, minus 1 Round for each additional Degree of Success he scored on the Test (to a minimum of 1 round), a Seeker missile strikes the target dealing 3d10+5 Explosive damage with a Penetration of 10.
 
-_Source: RT taucharacterguide, p. 10_
+_Source: RT Tau Character Guide, p. 10_

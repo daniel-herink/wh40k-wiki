@@ -30,7 +30,7 @@ From one stage to the next you may go to the choice straight below or to one bes
 | **[Contacts](contacts.md)** |  | [Battlefleet](battlefleet-warrant-path.md)<br>SP 12, PF 2 | [Adeptus Mechanicus](adeptus-mechanicus.md)<br>SP 10, PF 4 | [Missionaria Galaxia](missionaria-galaxia.md)<br>SP 8, PF 6 | [Merchant House](merchant-house.md)<br>SP 6, PF 8 | [Pirates](pirates.md)<br>SP 4, PF 10 |  |
 | **[Warrant Renown](warrant-renown.md)** |  |  | [Famous](famous.md)<br>SP 14, PF 4 | [Unknown](unknown.md)<br>SP 10, PF 8 | [Infamous](infamous.md)<br>SP 6, PF 12 |  |  |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_
 
 ## Rules
 
@@ -66,13 +66,13 @@ At the heart of every Rogue Trader’s operation is his vessel, a mighty starshi
 
 Add together the Ship Points gained from each selection on the chart. The total amount of Ship Points may be spent on either purchasing a customised ship or one of the quickstart vessels (see ROGUE TRADER page 193 for details on how to purchase a beginning ship with Ship Points, and pages 165-168 for additional quick-start vessels). Any Ship Points that are not spent are added directly to the group’s beginning Profit Factor on a 1:1 basis.
 
-_Source: RT intothestorm, p. 34_
+_Source: RT Into the Storm, p. 34_
 
 ## Archeotech and Xenostech
 
 Certain choices on the Ship and Warrant Path offer the unique opportunity to add special technology to the Rogue Trader starship. Archeotech is ancient, barely-understood technology from ages long past, often highly coveted by the Adeptus Mechanicus and usually far more efficient than most tech in use in the 41st Millennium. Xenostech is various systems, weapons, or other upgrades taken from alien civilisations, whether accepted in trade for some other valuable goods or claimed in battle from a vanquished foe.
 
-_Source: RT intothestorm, p. 36_
+_Source: RT Into the Storm, p. 36_
 
 ## Systems of Ambition
 
@@ -90,4 +90,4 @@ This option is perfect for a group that would prefer to minimize the involvement
 
 As it is often rightly said “In the Grim Darkness of the Far Future There is Only War,” and Rogue Traders sometimes have a part to play in the Imperium’s Wars, most particularly when an Imperial campaign or Crusade must strike out into xenos or renegade held space or into the uncharted void that is the Rogue Trader’s true domain. In this option the Rogue Trader is allied or attached to a wider and ongoing war effort, this allows the GM to have some very definite goals and missions in mind for the game, as well as offer assistance such as temporary forces, re-enforcements and repair to the Rogue Trader and crew easily without risking giving them too much, too soon and overbalancing their ongoing games. While this might seem like it does remove something of the Player Character’s freedom to act, this need not be the case, as there’s a lot of profit to be made (both legitimately and by other means) in the chaos of any war zone, not to mention long term friends and enemies alike. This option could also be used quite easily to start off a Rogue Trader campaign and serve to springboard a more open style of play once the Player Characters have settled in just as easily.
 
-_Source: RT intothestorm, p. 44_
+_Source: RT Into the Storm, p. 44_

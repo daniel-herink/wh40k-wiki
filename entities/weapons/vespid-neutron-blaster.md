@@ -3,7 +3,7 @@ title: "Vespid Neutron Blaster"
 slug: vespid-neutron-blaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [weapon, line-dw, no-description]
 sources:
@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos | 11 | official | Basic | 30m | S/–/– | 1d10+12 E | 8 | — | — | Toxic |
+| DW Mark of the Xenos | 11 | official | Basic | 30m | S/–/– | 1d10+12 E | 8 | — | — | Toxic |
 
 ## Description
 
@@ -25,4 +25,4 @@ _No description in source._
 
 ## Table notes
 
-- †† Neutron Blasters only function when wielded by a Vespid. (DW markofthexenos, p. 11)
+- †† Neutron Blasters only function when wielded by a Vespid. (DW Mark of the Xenos, p. 11)

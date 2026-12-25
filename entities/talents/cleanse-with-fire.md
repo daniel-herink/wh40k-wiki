@@ -3,7 +3,7 @@ title: "Cleanse with Fire"
 slug: cleanse-with-fire
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 39 | official | 2 | Ballistic Skill 40 | Willpower, Offence |
+| DH2 Enemies Within | 39 | official | 2 | Ballistic Skill 40 | Willpower, Offence |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ It is the charge of the Adepta Sororitas to scourge the wicked, and some take to
 
 Effect: When attacking with a weapon with the Flame quality, this character can re-roll any results lower than her Willpower bonus on damage rolls.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 39_
+_Source: DH2 Enemies Within, p. 39_

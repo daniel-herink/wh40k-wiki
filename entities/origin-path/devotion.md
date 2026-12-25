@@ -51,7 +51,7 @@ The ship is home, the crew is family, and the captain is its ruler. To those who
 
 Devotion may be selected in place of the Endurance or Renown entries on the standard Origin Path table. You go into the unknown not for yourself, but for something greater. You believe, and whether your belief is a religious one, a matter of personal loyalty, an absolute dedication to duty, or something else entirely, it gives you the strength to persevere when all seems lost. You will not rest, nor will you falter, while your faith remains intact. Others may question your devotion, unable to understand how someone could cleave so tightly to something as distant and abstract as duty, loyalty, honour, or faith, when other paths grant so much more...but you know better. You will not be swayed by those who comprehend nothing beyond themselves and their own ambitions. Select one of the following options:
 
-_Source: RT intothestorm, p. 26–27_
+_Source: RT Into the Storm, p. 26–27_
 
 ## Where Devotion fits on the Origin Path
 
@@ -78,4 +78,4 @@ You can only combine Devotion with these choices, unless your GM allows a free c
 |  | [Missionary](../careers/missionary-rt.md) | — |
 |  | [Seneschal](../careers/seneschal-rt.md) | — |
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

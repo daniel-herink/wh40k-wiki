@@ -53,7 +53,7 @@ A character may select In Service to the Throne instead of the Child of the Cree
 
 To serve the Emperor is to serve the ideal of conquest. Mankind is destined to rule the stars, so the preachers and missionaries say, and to reclaim worlds from the darkness between the stars is a bloody task indeed. In some way, shape or form, all who serve the Imperium directly contribute to its ongoing war of conquest and reclamation, a war that began a hundred centuries before and which has never truly ceased, though its form and pace have changed much with the ages. Select one of the following options:
 
-_Source: RT intothestorm, p. 20–21_
+_Source: RT Into the Storm, p. 20–21_
 
 ## Where In Service to the Throne fits on the Origin Path
 
@@ -79,4 +79,4 @@ You can only combine In Service to the Throne with these choices, unless your GM
 | Lure of the Void you can take next | [Zealot](zealot.md) | [New Horizons](new-horizons.md) |
 |  | [Chosen by Destiny](chosen-by-destiny.md) | [New Horizons](new-horizons.md) |
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

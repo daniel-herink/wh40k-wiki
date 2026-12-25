@@ -3,7 +3,7 @@ title: "Agent of the Throne (RT)"
 slug: agent-of-the-throne-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [elite-advance, line-rt]
 sources:
@@ -75,4 +75,4 @@ Special: There are a number of Common Lore skills on the Agent of the Throne Adv
 | Intimidate +10 | 500 | Skill | Intimidate |
 | [Air of Authority](../talents/air-of-authority.md) | 500 | Talent | Fel 30 |
 
-_Source: RT intothestorm, p. 104, 105_
+_Source: RT Into the Storm, p. 104, 105_

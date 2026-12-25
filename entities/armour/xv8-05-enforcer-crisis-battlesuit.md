@@ -27,7 +27,7 @@ _Variant of the [XV8 Crisis Battlesuit](xv8-crisis-battlesuit.md)._
 | Recommended Loadout | [Fusion blaster](../weapons/fusion-blaster-tau-battlesuit.md) or [plasma rifle](../weapons/plasma-rifle-tau-battlesuit.md) or [cyclic ion blaster](../weapons/cyclic-ion-blaster-tau-battlesuit.md), [burst cannon](../weapons/burst-cannon-tau-battlesuit.md) or [flamer](../weapons/flamer-tau-battlesuit.md), [target lock](tau-battlesuit-systems.md#target-lock-system), [shield generator](tau-battlesuit-systems.md#shield-generator) or [vectored retro-thrusters](tau-battlesuit-systems.md#vectored-retro-thrusters) |
 | Availability | Unique |
 
-_Source: RT taucharacterguide, p. 41. Systems: [Tau Battlesuit Systems](tau-battlesuit-systems.md)._
+_Source: RT Tau Character Guide, p. 41. Systems: [Tau Battlesuit Systems](tau-battlesuit-systems.md)._
 
 ## Description
 

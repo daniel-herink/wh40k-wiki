@@ -29,11 +29,11 @@ Part of [regiment creation](regiment-creation.md). Optional. No more than three 
 | [Scavengers](#scavengers) | 3 | standard kit | OW Core Rulebook, p. 68 |
 | [Warrior Weapons](#warrior-weapons) | 3 | Parry; standard kit | OW Core Rulebook, p. 68 |
 | [Well-Provisioned](#well-provisioned) | 3 | standard kit | OW Core Rulebook, p. 68 |
-| [Cavalry Mounts](#cavalry-mounts) | 5 | standard kit | OW Hammer of The Emperor, p. 44 |
-| [Covert Strike](#covert-strike) | 5 | standard kit; special rule | OW Hammer of The Emperor, p. 44 |
-| [Electro-Vox Warfare](#electro-vox-warfare) | 4 | standard kit | OW Hammer of The Emperor, p. 44 |
-| [Forward Observation](#forward-observation) | 4 | standard kit | OW Hammer of The Emperor, p. 44 |
-| [Vanguard](#vanguard) | 6 | standard kit | OW Hammer of The Emperor, p. 44 |
+| [Cavalry Mounts](#cavalry-mounts) | 5 | standard kit | OW Hammer of the Emperor, p. 44 |
+| [Covert Strike](#covert-strike) | 5 | standard kit; special rule | OW Hammer of the Emperor, p. 44 |
+| [Electro-Vox Warfare](#electro-vox-warfare) | 4 | standard kit | OW Hammer of the Emperor, p. 44 |
+| [Forward Observation](#forward-observation) | 4 | standard kit | OW Hammer of the Emperor, p. 44 |
+| [Vanguard](#vanguard) | 6 | standard kit | OW Hammer of the Emperor, p. 44 |
 | [Automated Artillery](#automated-artillery) | 2 | standard kit | OW Shield of Humanity, p. 36 |
 | [Bonded to the Machine Cult](#bonded-to-the-machine-cult) | 3 | standard kit | OW Shield of Humanity, p. 36 |
 | [Cyber-Enhanced](#cyber-enhanced) | 3 | standard kit | OW Shield of Humanity, p. 36 |
@@ -121,7 +121,7 @@ The regiment has been marked as a supply priority by the Munitorum, keeping them
 
 _Source: OW Core Rulebook, p. 68_
 
-## OW Hammer of The Emperor
+## OW Hammer of the Emperor
 
 The following Special Equipment Doctrines grant the members of a regiment access to new equipment for their Standard Regimental Kit.
 
@@ -133,7 +133,7 @@ The following Special Equipment Doctrines grant the members of a regiment access
 
 Each member of the regiment has a personal mount such as a horse, Grox, or other riding beast (see Mount Profiles on page 138). Along with the mount, the trooper has all the necessary equipment or “tack” required for riding and fighting from their mount, items such as saddles, saddlebags, hobbles, bit and bridle, harnesses, armour, and the like. Troopers are responsible for the care and feeding of their mounts, and typically form a bond with their animal as deep and lasting as between other types of Guardsmen and their squad mates.
 
-_Source: OW Hammer of The Emperor, p. 44_
+_Source: OW Hammer of the Emperor, p. 44_
 
 ### Covert Strike
 
@@ -145,7 +145,7 @@ _Source: OW Hammer of The Emperor, p. 44_
 
 This regiment’s missions require them to operate well behind enemy lines, often amongst the enemy soldiers themselves, and their equipment reflects their need for speed, stealth, and flexibility.
 
-_Source: OW Hammer of The Emperor, p. 44_
+_Source: OW Hammer of the Emperor, p. 44_
 
 ### Electro-Vox Warfare
 
@@ -155,7 +155,7 @@ _Source: OW Hammer of The Emperor, p. 44_
 
 Requiring an in-depth knowledge of the ins and outs of battlefield communication such as broadcast frequencies, electronic attack, cryptography, power generation, maintenance, and the dizzying array of communications gear fielded across the galaxy, electronic warfare is typically the purview of Operators, Tech-Priest Enginseers, and the occasional astute and tech-savvy Guardsman. No matter where they fight, these Guardsmen are equipped with some of the most sophisticated listening and broadcasting equipment issued by the Departmento Munitorum.
 
-_Source: OW Hammer of The Emperor, p. 44_
+_Source: OW Hammer of the Emperor, p. 44_
 
 ### Forward Observation
 
@@ -165,7 +165,7 @@ _Source: OW Hammer of The Emperor, p. 44_
 
 Forward Observers use stealth, speed, and knowledge of navigation and survival to observe the enemy and call in air strikes, orbital bombardment, or artillery barrages. This unit excels in directing indirect fire, and their special load-out helps them ensure their colleagues in the air and behind the lines hit what they are aiming for.
 
-_Source: OW Hammer of The Emperor, p. 44_
+_Source: OW Hammer of the Emperor, p. 44_
 
 ### Vanguard
 
@@ -175,11 +175,11 @@ _Source: OW Hammer of The Emperor, p. 44_
 
 **Errata:** Standard Regimental Kit (Vanguard Doctrine) (page 43): The Standard Regimental Kit for this Doctrine lists the “1 siege auspex per Squad.” This particular entry on the list should instead read “1 siege auspex (a Best Craftsmanship auspex with a range of 100m that can penetrate walls up to 100cm thick with its scans) per Squad.”
 
-_Source: OW IGP03 Only War Living Errata v1 0 HQFIN (errata), p. 4_
+_Source: OW Living Errata v1.0 (errata), p. 4_
 
 Considered elite among siege regiments, these regiments combine the deadly combat prowess of elite infantry with the cunning and technical acumen of siege engineers. Where the average siege engineer’s mission is more defensive, digging trenches, breaching walls, and building fortifications, a vanguard unit’s mission is more focused on offence and mayhem. These Guardsmen travel deep behind enemy lines, either on foot or mounted in well-equipped Chimeras, to destroy infrastructure, sabotage logistical and communication lines, and cause as many problems for the enemy as they can. Many of their missions are highly classified, and are often carried out in cooperation with Storm Trooper units.
 
-_Source: OW Hammer of The Emperor, p. 44_
+_Source: OW Hammer of the Emperor, p. 44_
 
 ## OW Shield of Humanity
 

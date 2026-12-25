@@ -3,7 +3,7 @@ title: "Plasma Cannon"
 slug: plasma-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dw, bc, ow]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -23,7 +23,7 @@ aliases: ["Astartes Plasma Cannon", "M31 Plasma Cannon", "Plasma Cannon (Ryza)"]
 
 **Plasma Weapons** (RT Core Rulebook, p. 124): Plasma weapons represent an almost-lost art for the Imperium, their secrets known to but a handful of the inner circle of the Adeptus Mechanicus and their tech-adept artisans. Existing weapons must be carefully maintained and passed down generation to generation with each operator carefully ensuring all proper blessings of the Machine God are bestowed before use. Plasma weapons work using hydrogen fuel suspended in a photonic state in either fuel flasks or backpack containers. As the fuel is fed into the miniature fusion core inside the weapon the hydrogen energises into a plasma state, held in the core by powerful magnetic confinement fields. When fired, the fields dilate open and the plasma is ejected via a linear magnetic accelerator in a bolt of superheated matter akin to a solar flare in appearance and temperature. For this reason plasma weapons are also known as “sun guns.” To use the various classes of plasma weapons a character must have the Pistol Training (Plasma), Basic Weapon Training (Plasma) or Heavy Weapon Training (Plasma) talents. _Same text in: OW Core Rulebook, p. 181._
 
-**Plasma Weapons** (RT faithandcoin, p. 84): Exploding with the power of a tiny, baleful sun, plasma weapons are the chosen arms of many warriors within the Koronus Expanse. Their renowned rarity and equally legendary lethality—to both their targets and their users—helps to cement the reputation of many Rogue Traders who carry them.
+**Plasma Weapons** (RT Faith and Coin, p. 84): Exploding with the power of a tiny, baleful sun, plasma weapons are the chosen arms of many warriors within the Koronus Expanse. Their renowned rarity and equally legendary lethality—to both their targets and their users—helps to cement the reputation of many Rogue Traders who carry them.
 
 **Plasma Weapons** (DW Core Rulebook, p. 148): The secrets of plasma technology are almost lost outside the Adeptus Astartes, amongst whose ranks these weapons are still uncommon. Plasma technology is frequently found in the hands of the Dark Angels, who have maintained a large number of such weapons and the art of their construction since their Founding. Plasma weapons work using hydrogen fuel suspended in a photonic state in either fuel flasks or backpack containers. As the fuel is fed into the miniature fusion core inside the weapon, the hydrogen energises into plasma, held in the core by powerful magnetic containment fields. When fired, the fields dilate open and the plasma is ejected via a linear magnetic accelerator in a bolt of superheated matter akin to a solar flare in appearance and temperature. For this reason plasma weapons are sometimes called “sun guns” by the common population. Plasma weapons tax their cooling systems considerably, and the Space Marines push the limits of their own resilience by using hydrogen in a higher quantum state than standard Imperial patterns. To use the various classes of plasma weapons a character must have the Pistol Training (Plasma), Basic Weapons Training (Plasma), or Heavy Weapon Training (Plasma) Talents.
 
@@ -34,11 +34,11 @@ aliases: ["Astartes Plasma Cannon", "M31 Plasma Cannon", "Plasma Cannon (Ryza)"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | official | Heavy | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5 Full | Overheats, Recharge, Unreliable | 38 kg | 8,500 | Very Rare | — | — |
-| RT faithandcoin (as “M31 Plasma Cannon”) | 84 | official | Heavy | 150m | S/–/– | 2d10+10 E | 8 | 20 | 5 Full | Blast (1), Overheat | 45 kg | — | Near Unique | — | — |
+| RT Faith and Coin (as “M31 Plasma Cannon”) | 84 | official | Heavy | 150m | S/–/– | 2d10+10 E | 8 | 20 | 5 Full | Blast (1), Overheat | 45 kg | — | Near Unique | — | — |
 | DW Core Rulebook (as “Astartes Plasma Cannon”) | 146 | official | Heavy | 150m | S/–/– | 2d10+11 E | 10 | 16 | 5 Full | Blast (1), Volatile | 70 kg | — | — | 30 | Distinguished |
 | BC Core Rulebook | 156 | official | Heavy | 150m | S/–/– | 2d10+12E | 10 | 16 | 5 Full | Blast (3), Maximal, Overheats | 40 kg | — | Very Rare | — | — |
 | OW Core Rulebook | 175 | official | Heavy | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5 Full | Blast (1), Maximal, Overheat | 40 kg | — | Extremely Rare | — | — |
-| DH1 40K Wepons Compilation | 2 | fan | Heavy | 160m | S/-/- | 2d10+6 E | 6 | 10 | 12 Full | Recharge, Overheats, Blast (3) | 50 kg | 7000 | Very Rare | — | — |
+| DH1 40K Weapons Compilation | 2 | fan | Heavy | 160m | S/-/- | 2d10+6 E | 6 | 10 | 12 Full | Recharge, Overheats, Blast (3) | 50 kg | 7000 | Very Rare | — | — |
 
 ### Description
 
@@ -52,7 +52,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 175_
 
 Last manufactured in the forges of Mars during the era of the Great Crusade, the plans for the M31 Pattern Plasma Cannon have been lost to the Imperium since the Schism of Mars and the destruction of Magma City. Yet in spite of this, examples of this venerable plasma cannon have been preserved through the ages, lovingly cared for by those who appreciate their exceptional qualities. Of the relatively few working M31 Pattern cannons that remain in existence, most undoubtedly remain in the hands of ancient traitor Space Marines, who have borne them over millennia in the service to the Ruinous Powers, or in the armouries of the older Founding Chapters, who have retained them as sacred relics from the days of the Great Crusade. However, a precious few—mostly those designed for use by lesser warriors than the Space Marines—have found their way into the hands of wealthy collectors, deadly mercenaries, and daring adventurers in the Koronus Expanse.
 
-_Source: RT faithandcoin, p. 84_
+_Source: RT Faith and Coin, p. 84_
 
 #### Deathwatch
 

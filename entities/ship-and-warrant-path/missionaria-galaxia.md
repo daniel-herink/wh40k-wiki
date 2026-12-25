@@ -26,7 +26,7 @@ Contacts within the Missionaria Galaxia can prove extremely useful, for this div
 
 The Missionaria does not lend its aid to just anyone however, and any preacher to whom a Rogue Trader is forced to turn for aid will only help him out after determining the individual’s morale purity. Even when aid is forthcoming, the preacher may well make demands in return, often including requests for support in his own mission or substantial donations to the mission of taking the Word of the Emperor to the ignorant souls beyond the fringes.
 
-_Source: RT intothestorm, p. 43_
+_Source: RT Into the Storm, p. 43_
 
 ## Where Missionaria Galaxia fits on the path
 
@@ -35,4 +35,4 @@ _Source: RT intothestorm, p. 43_
 | [Sanction](sanction.md): you can come from | [Angevin Crusade](angevin-crusade.md), [The Meritech Wars](the-meritech-wars.md), [Fall of the Tellurian Combine](fall-of-the-tellurian-combine.md) |
 | [Warrant Renown](warrant-renown.md): you can take next | [Famous](famous.md), [Unknown](unknown.md), [Infamous](infamous.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

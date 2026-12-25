@@ -3,7 +3,7 @@ title: "Malefic Curse"
 slug: malefic-curse
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [psychic-power, major-arcana, line-dh1]
 sources:
@@ -18,11 +18,11 @@ Discipline: [Major Arcana](../psychic-disciplines/major-arcana-discipline.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Disciples of The Dark Gods | 119 | official | — | — | Full Action | Threshold (16 Hex, 20 Blindness, 23 Death) | Line of Sight | No | — |
+| DH1 Disciples of the Dark Gods | 119 | official | — | — | Full Action | Threshold (16 Hex, 20 Blindness, 23 Death) | Line of Sight | No | — |
 
 ## Who can take it
 
-- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent; a Major power counts as two (DH1 Disciples of The Dark Gods, p. 118).
+- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent; a Major power counts as two (DH1 Disciples of the Dark Gods, p. 118).
 
 ## Rules text
 
@@ -32,4 +32,4 @@ You call upon a twisted conjunction of malign energies to blight and curse your 
 
 Overbleed: For every 5 points that the power’s Threshold is exceeded, the victim’s Test to resist the curse’s effects in worsened by one level to a maximum of Very Hard (–30). Special: Every time a curse is used, the sorcerer invoking it must pass a Challenging (+0) Willpower Test or suffer 1d5 Corruption Points.
 
-_Source: DH1 Disciples of The Dark Gods, p. 119_
+_Source: DH1 Disciples of the Dark Gods, p. 119_

@@ -3,7 +3,7 @@ title: "Salamanders Chapter Advances (DW)"
 slug: salamanders-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -37,4 +37,4 @@ Solo and Squad Mode abilities: [Salamanders](../mode-abilities/salamanders-solo-
 | [Talented (Intimidate)](../talents/talented.md) | 500 | Talent | – |
 | [Talented (Trade [Armourer])](../talents/talented.md) | 500 | Talent | – |
 
-_Source: DW firstfounding, p. 26_
+_Source: DW First Founding, p. 26_

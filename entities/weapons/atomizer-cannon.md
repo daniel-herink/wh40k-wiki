@@ -3,7 +3,7 @@ title: "Atomizer Cannon"
 slug: atomizer-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,14 +17,14 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 142 | official | Heavy | 50m | S/–/– | 4d10+4 E | 8 | 25 | 3 Full | Blast (5), Devastating (4) Volatile | 80 kg | 50 | Famed |
+| DW Rites of Battle | 142 | official | Heavy | 50m | S/–/– | 4d10+4 E | 8 | 25 | 3 Full | Blast (5), Devastating (4) Volatile | 80 kg | 50 | Famed |
 
 ## Description
 
 The atomizer cannon is a relic from the Dark Age of Technology. One of the more horrific weapons of war fielded by the Deathwatch Space Marines of the Jericho Reach, they resemble bulky multi-meltas with a heavily shielded backmounted power unit. The weapon fires a blast of heavily irradiated particles that effectively melts living creatures, blowing their individual cells apart and boiling them alive from the inside. Atomizer cannons have even been known to set fire to metals and ceramite momentarily before utterly disintegrating them. Only a handful of these frightening weapons exist among the Deathwatch, and their use against humans is heavily proscribed. Many chapters refuse to use them at all, claiming the technology used is deeply heretical and objecting on moral grounds. Along with their more obvious effects, atomizer cannons also irradiate everything in their blast area—this is reflected in the Toxic Special Quality as listed in the weapon’s profile.
 
-_Source: DW ritesofbattle, p. 138_
+_Source: DW Rites of Battle, p. 138_
 
 ## Category notes
 
-**Exotic Weapons** (DW ritesofbattle, p. 138): The Deathwatch’s armoury contains numerous exotic weapons, some of which were constructed by the Imperium and many other manufactured by alien races via bizarre means. Rarely, a Deathwatch Space Marine will choose to bear one of these strange (but highly effective) weapons during a mission to ensure victory.
+**Exotic Weapons** (DW Rites of Battle, p. 138): The Deathwatch’s armoury contains numerous exotic weapons, some of which were constructed by the Imperium and many other manufactured by alien races via bizarre means. Rarely, a Deathwatch Space Marine will choose to bear one of these strange (but highly effective) weapons during a mission to ensure victory.

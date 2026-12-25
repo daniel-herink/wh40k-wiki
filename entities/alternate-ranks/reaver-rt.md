@@ -3,7 +3,7 @@ title: "Reaver (RT)"
 slug: reaver-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -63,4 +63,4 @@ To become a Reaver is to fall nearly as low as possible. Such men could easily b
 | [Crippling Strike](../talents/crippling-strike.md) | 500 | Talent | WS 50 |
 | [Hatred (all)](../talents/hatred.md) | 1000 | Talent | — |
 
-_Source: RT hostileacquisitions, p. 43, 44_
+_Source: RT Hostile Acquisitions, p. 43, 44_

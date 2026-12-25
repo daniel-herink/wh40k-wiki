@@ -3,7 +3,7 @@ title: "Might Makes Right"
 slug: might-makes-right
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt, dw, ow]
 tags: [trait, creature-trait, line-rt, line-dw, line-ow]
 sources:
@@ -22,10 +22,10 @@ sources:
 | Source | Page | Authority |
 |---|---|---|
 | RT The Navis Primer | 53 | official |
-| RT thekoronusbestiary | 71 | official |
-| RT Warpstorm - 1 - The Frozen Reaches | 62 | official |
-| DW markofthexenos | 62 | official |
-| DW arkoflostsouls | 120 | official |
+| RT The Koronus Bestiary | 71 | official |
+| RT Warpstorm 1: The Frozen Reaches | 62 | official |
+| DW Mark of the Xenos | 62 | official |
+| DW Ark of Lost Souls | 120 | official |
 | OW Core Rulebook | 365 | official |
 
 ## Rules text
@@ -34,29 +34,29 @@ Amongst Orks, size and authority are synonymous. When dealing with other Greensk
 
 _Source: RT The Navis Primer, p. 53_
 
-### Rogue Trader – thekoronusbestiary
+### Rogue Trader – The Koronus Bestiary
 
 Amongst Orks, a Kaptin can use Intimidate whenever he must make a Command Test.
 
-_Source: RT thekoronusbestiary, p. 71_
+_Source: RT The Koronus Bestiary, p. 71_
 
-### Rogue Trader – Warpstorm - 1 - The Frozen Reaches
+### Rogue Trader – Warpstorm 1: The Frozen Reaches
 
 Amongst Orks, size and authority are synonymous, and an Ork is only “da boss” as long as he can crump any Orks who try to take his leadership role away from him. When dealing with other Greenskins, an Ork can use the Intimidate Skill to perform all the normal functions of the Command Skill, affecting a number of subordinate Greenskins equal to his Strength Bonus.
 
-_Source: RT Warpstorm - 1 - The Frozen Reaches, p. 62_
+_Source: RT Warpstorm 1: The Frozen Reaches, p. 62_
 
-### Deathwatch – markofthexenos
+### Deathwatch – Mark of the Xenos
 
 Amongst Orks, Intimidate can be substituted for Command Tests.
 
-_Source: DW markofthexenos, p. 62_
+_Source: DW Mark of the Xenos, p. 62_
 
-### Deathwatch – arkoflostsouls
+### Deathwatch – Ark of Lost Souls
 
 Orks may substitute Command Tests with Intimidate Tests.
 
-_Source: DW arkoflostsouls, p. 120_
+_Source: DW Ark of Lost Souls, p. 120_
 
 ### Only War
 

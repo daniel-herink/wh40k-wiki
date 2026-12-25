@@ -19,8 +19,8 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Airbursting Fragmentation Projector”) | 36 | official | Heavy | 60m | S/–/– | 2d10 X | 3 | 12 | 2 Full | Blast (4) | 20 kg | Near Unique |
-| DW markofthexenos (as “Airbursting Fragmentation Launcher”) | 11 | official | Heavy | 60m | S/–/– | 1d10+5 X | 4 | — | — | Arm Weapon Mounting, Blast (5), Devastating (2) | — | — |
+| RT Tau Character Guide (as “Airbursting Fragmentation Projector”) | 36 | official | Heavy | 60m | S/–/– | 2d10 X | 3 | 12 | 2 Full | Blast (4) | 20 kg | Near Unique |
+| DW Mark of the Xenos (as “Airbursting Fragmentation Launcher”) | 11 | official | Heavy | 60m | S/–/– | 1d10+5 X | 4 | — | — | Arm Weapon Mounting, Blast (5), Devastating (2) | — | — |
 
 ## Mounted on
 
@@ -32,15 +32,15 @@ Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](
 
 Recently cleared for field use, the airbursting fragmentation projector launches a proximity detonated, exploding projectile. Linked into a battlesuit’s sensor suite, a pilot is capable of determining the exact angle to fire at in order to achieve best results on any target in range. The projectile explodes in the air above the target, filling the area with lethal shards of shrapnel. This weapon has shown great success when deployed against massed infantry regiments and troops dug in behind cover. Attacks made with an airbursting fragmentation projector ignore all APs of Cover from which the target is benefitting.
 
-_Source: RT taucharacterguide, p. 37_
+_Source: RT Tau Character Guide, p. 37_
 
 ### Deathwatch
 
 This item of special issue equipment has been entrusted to a number of senior Fire Caste Commanders, and has undergone several improvements throughout its development. The weapon fires a proximity-fused explosive projectile, launched on a trajectory computed by an onboard drone intelligence. The warhead is fired at a high angle and explodes directly above the target, negating the effects of any cover the foe might be using. In Flamewing’s hands the weapon has proved effective against swarms of Tyranids because it can be fired over the centre of the horde where the targets are most densely packed. It has also proved useful against the more stealthy types of Tyranid construct, especially those that make intelligent use of cover and those gifted of chameleonic qualities that are hard to pinpoint. Another major advantage of the weapon is that it can be targeted on an enemy even if the user does not have a direct line of sight to it, because of its indirect fire trajectory.
 
-_Source: DW markofthexenos, p. 16_
+_Source: DW Mark of the Xenos, p. 16_
 
 ## Table notes
 
-- † Attacks from the Airbursting Fragmentation Launcher explode immediately above the target. As long as there is at least five metres of (DW markofthexenos, p. 11)
-- ‡ The bearer of these weapons need not be able to see his target to use them, but he must be aware of it. He does not suffer from the (DW markofthexenos, p. 11)
+- † Attacks from the Airbursting Fragmentation Launcher explode immediately above the target. As long as there is at least five metres of (DW Mark of the Xenos, p. 11)
+- ‡ The bearer of these weapons need not be able to see his target to use them, but he must be aware of it. He does not suffer from the (DW Mark of the Xenos, p. 11)

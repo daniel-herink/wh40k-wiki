@@ -3,7 +3,7 @@ title: "Veteran Comrade"
 slug: veteran-comrade
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 106 | official | 3 | Character Speciality that includes a Comrade | General, Leadership |
+| OW Hammer of the Emperor | 106 | official | 3 | Character Speciality that includes a Comrade | General, Leadership |
 
 ## Rules text
 
@@ -26,4 +26,4 @@ When a character selects this Talent, he must select one of his Comrades. That C
 
 If the original Comrade for whom the character purchased this Talent perishes, its effects can be applied to another Comrade (be that a new Comrade or a current one) when the character has a chance to request reinforcements and observe a suitable period of mourning.
 
-_Source: OW Hammer of The Emperor, p. 106_
+_Source: OW Hammer of the Emperor, p. 106_

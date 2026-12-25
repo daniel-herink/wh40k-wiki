@@ -45,7 +45,7 @@ sources:
 | [Big Shoota](../weapons/big-shoota.md) | 80m | S/3/10 | 1d10+6 I | 1 | 40 | Full | Inaccurate, Unreliable |
 | or [Choppa](../weapons/choppa.md) | — | — | 1d10+7 R | 2 | — | — | Unbalanced |
 
-_Source: RT thekoronusbestiary, p. 80_
+_Source: RT The Koronus Bestiary, p. 80_
 
 ## Description
 
@@ -75,4 +75,4 @@ Ork infestations can be notoriously hard to eradicate from a planet. At times de
 >
 > Burnas The pyromaniac Orks known as Burnas are classified as Terror Troops by the Imperial Guard (see subsection 7, ref: 53-vh905) and are to be considered threat level Xenos Majoris. Burnas delight in setting everything in their path ablaze with their scorchas as they make their way across the battlefield. In addition, Burnas have recently been found by various Imperial Captains within the Koronus Expanse to be lethal boarding troops. According to a recent interview I conducted with Rogue Trader Vin Speng, these troops were responsible for the loss of the escort vessel Indomitable Will. It appears that these xenos are able to alter their flamethrowers to function as a highpowered cutting torch as well, and used them to bypass a number of decks on the ship after a successful boarding action during battle. The Burnas had made their way into the engine room and during a prolonged shootout, they managed to set fire to the fuel reserves and cause a catastrophic explosion that tore the ship apart.
 
-_Source: RT thekoronusbestiary, p. 80–81_
+_Source: RT The Koronus Bestiary, p. 80–81_

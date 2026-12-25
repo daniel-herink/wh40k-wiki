@@ -3,7 +3,7 @@ title: "Fire Warrior (RT)"
 slug: fire-warrior-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -35,7 +35,7 @@ Tau war doctrine prizes mobility and tactical flexibility over all. Throughout t
 
 They achieve this either by overwhelming firepower, or rapid relocation via Devilfish or Barracuda transports. Technically, many tactical philosophies have been developed throughout the years, and innovative ones are written as the Tau encounter new races and fighting styles, but two ancient tactics in particular still influence Fire Warriors. Kauyon, or the art of the patient hunter, dictates using a single unit to lure an unsuspecting enemy into a carefully arranged trap. Such ambushes often have multiple layers, leaving the enemy reeling after every unexpected counter assault. Mont’ka, or the art of the killing blow, revolves around carefully identifying a key target before precisely assaulting it with overwhelming
 
-_Source: RT taucharacterguide, p. 12_
+_Source: RT Tau Character Guide, p. 12_
 
 ## Starting package
 
@@ -47,7 +47,7 @@ _Source: RT taucharacterguide, p. 12_
 
 **Starting Gear:** Good Craftsmanship pulse rifle or Good Craftsmanship pulse carbine, Best Craftsmanship pulse pistol, 3 Tau photon grenades, Tau combat armour with inbuilt micro-bead, translator unit, and blacksun filter.
 
-_Source: RT taucharacterguide, p. 12_
+_Source: RT Tau Character Guide, p. 12_
 
 ## Characteristic advances
 
@@ -289,7 +289,7 @@ Rank 8, 30,000–34,999 xp.
 | [Last Man Standing](../talents/last-man-standing.md) | 750 | Talent | Nerves of Steel |
 | [Through Unity, Devastation](../talents/through-unity-devastation.md) | 1000 | Talent | BS 45, Furious Fusillade, Command +20 |
 
-_Source: RT taucharacterguide, p. 13–17_
+_Source: RT Tau Character Guide, p. 13–17_
 
 ## Alternate ranks
 

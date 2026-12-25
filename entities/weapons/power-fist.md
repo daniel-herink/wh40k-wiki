@@ -3,7 +3,7 @@ title: "Power Fist"
 slug: power-fist
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -34,7 +34,7 @@ aliases: ["Power Fist (Mezoa)", "Powerfist"]
 | OW Core Rulebook | 186 | official | Melee | — | 2d10† E | 9 | Power Field, Unwieldy | 13 kg | — | Very Rare |
 | DH2 Core Rulebook | 160 | official | Melee | — | 2d10 E††† | 9 | Power Field, Unwieldy | 13 kg | — | Very Rare |
 | DH1 40k Weapons and Ammo Descriptions (as “Powerfist”) | 2 | fan | — | — | — | — | — | — | — | — |
-| DH1 40K Wepons Compilation (as “Powerfist”) | 3 | fan | Melee | – | 1d10+5 E | 6 | Power Field, Unwieldy, Heavy | 6.5 kg | 2750 | Very Rare |
+| DH1 40K Weapons Compilation (as “Powerfist”) | 3 | fan | Melee | – | 1d10+5 E | 6 | Power Field, Unwieldy, Heavy | 6.5 kg | 2750 | Very Rare |
 
 ### Description
 

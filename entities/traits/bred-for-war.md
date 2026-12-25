@@ -3,7 +3,7 @@ title: "Bred for War"
 slug: bred-for-war
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [bc, ow, dh2]
 tags: [trait, mount-trait, line-bc, line-ow, line-dh2]
 sources:
@@ -21,7 +21,7 @@ Applies to: mounts.
 | Source | Page | Authority |
 |---|---|---|
 | BC Tome of Excess | 46 | official |
-| OW Hammer of The Emperor | 138 | official |
+| OW Hammer of the Emperor | 138 | official |
 | DH2 Core Rulebook | 188 | official |
 
 ## Rules text
@@ -34,7 +34,7 @@ _Source: BC Tome of Excess, p. 46_
 
 The Imperium has been in a state of constant war for thousands of years. Over such a vast span of time the methods of breeding and training riding beasts have improved significantly, allowing riders to turn instinctual creatures into living weapons of war. This Mount is used to the rigours of combat and the din of battle, and thus automatically passes all Willpower Tests to avoid fleeing due to the Bestial Trait.
 
-_Source: OW Hammer of The Emperor, p. 138_
+_Source: OW Hammer of the Emperor, p. 138_
 
 ### Dark Heresy (2nd ed.)
 

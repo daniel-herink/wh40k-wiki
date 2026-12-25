@@ -3,7 +3,7 @@ title: "Deathwatch Forge Master (DW)"
 slug: deathwatch-forge-master-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -76,4 +76,4 @@ The Battle-Brother is adept at manufacturing weapons, armour and countless other
 
 †New Skill Group
 
-_Source: DW ritesofbattle, p. 119, 120_
+_Source: DW Rites of Battle, p. 119, 120_

@@ -26,7 +26,7 @@ Most Rogue Trader Houses undergo significant fluctuations in their fortunes, and
 
 The only real problem a Rogue Trader in such a position may find is that of jealous rivals. Few dynasties survive long without attracting the ire of their peers, whether they become engaged in bitter trade wars or actually exchange broadsides out in the void. A successful House may find its position coveted, with hidden hands at work against it. The most successful Rogue Traders are those who learn to anticipate, and deal with such enemies before the fortunes of their House can be affected.
 
-_Source: RT intothestorm, p. 38_
+_Source: RT Into the Storm, p. 38_
 
 ## Where Ascending fits on the path
 
@@ -35,4 +35,4 @@ _Source: RT intothestorm, p. 38_
 | [Warrant Age](warrant-age.md): you can come from | [Age of Apostasy](age-of-apostasy.md), [Age of Redemption](age-of-redemption.md), [The Waning](the-waning.md) |
 | [Acquisition](acquisition.md): you can take next | [Ministorum Bequest](ministorum-bequest.md), [Prize of War](prize-of-war.md), [Blackmail](blackmail.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

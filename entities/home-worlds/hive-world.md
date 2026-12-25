@@ -357,7 +357,7 @@ _Source: DH1 The Radical's Handbook, p. 32–33_
 
 Desoleum’s main hive exists in a tangled system of involute oaths, and for its denizens this has become an ingrained part of their mentality. If he gives his oathbond word, a character from this world gains a +10 bonus to Willpower-based tests involved in fulfilling that oath. If he ever goes back on his oathgiven word, however, he gains 1d5 Insanity Points.
 
-_Source: DH2 DH 2e - Forgotten Gods, p. 8_
+_Source: DH2 Forgotten Gods, p. 8_
 
 ### Snope’s World (DH2)
 
@@ -367,7 +367,7 @@ _Source: DH2 DH 2e - Forgotten Gods, p. 8_
 
 A character from Snope’s world starts with one rank of the Deceive skill and one rank of the Scrutiny skill. He also gains a +20 bonus to tests he makes to determine the warband’s Subtlety value.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 116_
+_Source: DH2 Enemies Within, p. 116_
 
 ### Vouxis Prime (DH2)
 

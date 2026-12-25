@@ -40,7 +40,7 @@ _Source: BC Core Rulebook, p. 57–58_
 
 Chosen: Starting Skills, Talents, and Gear (page 56): The Starting Talents subsection should be replaced with “Lightning Reflexes, Rapid Reload, Disarm or Double Team, Sure Strike or Deadeye Shot.”
 
-_Source: BC Black Crusade Errata English CS3 HQ (errata), p. 2_
+_Source: BC Errata (errata), p. 2_
 
 ## Description
 

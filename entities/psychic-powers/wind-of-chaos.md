@@ -3,7 +3,7 @@ title: "Wind of Chaos"
 slug: wind-of-chaos
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw, bc]
 tags: [psychic-power, chaos-psychic-powers, unaligned-powers, line-dw, line-bc]
 sources:
@@ -20,12 +20,12 @@ Discipline: [Chaos Psychic Powers](../psychic-disciplines/chaos-psychic-powers.m
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos | 128 | official | — | — | Half Action | Opposed | 5 metres x Psy Rating | No | — |
+| DW Mark of the Xenos | 128 | official | — | — | Half Action | Opposed | 5 metres x Psy Rating | No | — |
 | BC Core Rulebook | 215 | official | 300 | Corruption 30+ | Half Action | Opposed Challenging (+0) Corruption | 5 metres x Psy Rating | No | Attack, Concentration |
 
 ## Who can take it
 
-- **DW:** Not for player characters: Chaos Space Marine Sorcerers (DW markofthexenos, p. 128).
+- **DW:** Not for player characters: Chaos Space Marine Sorcerers (DW Mark of the Xenos, p. 128).
 - **BC:** Any Chaos sorcerer, aligned to a god or not (BC Core Rulebook, p. 213).
 
 ## Rules text
@@ -34,7 +34,7 @@ Discipline: [Chaos Psychic Powers](../psychic-disciplines/chaos-psychic-powers.m
 
 Reaching deep into the corruption within his soul, the Sorcerer unleashes a wave of energy that leaves devastation in its wake. Depending upon the devotions of the Sorcerer, the nature of this outpouring of corrupt power varies—those devoted to Nurgle produce a stream of bilious filth, while a rain of hypnotic light or glittering golden light characterises the powers of a Slaaneshi Sorcerer. Every Sorcerer’s Wind of Chaos is subtly different, coloured by their own prejudices and insanities. The Sorcerer produces a torrent of foul energy in a 30 degree cone out to the power’s range, similar to a weapon with the Flame Quality. Creatures caught within the spray may oppose the Focus Power Test with an Agility Test. Any creature that does not successfully avoid the power’s effects suffers 2d10+ Psy Rating Energy damage with the Felling (2) and Warp Weapon Qualities, plus a single additional Quality determined by the Sorcerer’s alignment. If used by a Tzeentchian Sorcerer, Wind of Chaos gains the Flame quality. If used by a Slaaneshi Sorcerer, Wind of Chaos gains the Shocking quality. If used by a Nurgle Sorcerer, Wind of Chaos gains the Toxic quality. If used by an Undivided Sorcerer, Wind of Chaos gains the Tearing quality.
 
-_Source: DW markofthexenos, p. 128_
+_Source: DW Mark of the Xenos, p. 128_
 
 ### Black Crusade
 

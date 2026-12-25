@@ -3,7 +3,7 @@ title: "Advanced Battlesuit Training"
 slug: advanced-battlesuit-training
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT taucharacterguide | 26 | official | Agility 40, Pilot (Personal) +10 |
+| RT Tau Character Guide | 26 | official | Agility 40, Pilot (Personal) +10 |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ To a skilled pilot, a battlesuit is like a second skin, providing its wearer wit
 
 This Explorer no longer grants a bonus to enemies attempting to hit him with attacks based on the Size Trait of any battlesuit he pilots.
 
-_Source: RT taucharacterguide, p. 26_
+_Source: RT Tau Character Guide, p. 26_

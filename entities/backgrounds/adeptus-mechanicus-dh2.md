@@ -40,7 +40,7 @@ Keepers of the ancient secrets of technology and the Imperium's most venerable a
 
 **Answer:** Yes. Keep in mind there is no “Tech-Priest” class, but instead the Adeptus Mechanicus background (page 52). This allows characters to be all manner of types from that organisation, from labourers who stoke the power plants to tech-outlaws existing in chem-wastes outside of the forges, as well as actual Tech-Priest too of course. All of these might be psykers, perhaps unknowingly or keeping it a secret from their fellow Machine Cultists.
 
-_Source: DH2 dark heresy 2nd ed faq v12 (errata), p. 8_
+_Source: DH2 Errata and FAQ v1.2 (errata), p. 8_
 
 ## Description
 

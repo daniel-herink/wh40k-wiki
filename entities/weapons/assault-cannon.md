@@ -3,7 +3,7 @@ title: "Assault Cannon"
 slug: assault-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, dw]
 tags: [weapon, line-dh1, line-dw]
 sources:
@@ -32,8 +32,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 176_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| DW emperorprotects | 121 | official | Mounted | 120m | –/–/10 | 3d10+6 I | 5 | 200† | 2 Full† | Tearing | 70 kg |
+| DW The Emperor Protects | 121 | official | Mounted | 120m | –/–/10 | 3d10+6 I | 5 | 200† | 2 Full† | Tearing | 70 kg |
 
 ### Table notes
 
-- †Clip and Reload times are for mobile versions of this weapon. The stationary assault cannons on the outer wall have effectively (DW emperorprotects, p. 121)
+- †Clip and Reload times are for mobile versions of this weapon. The stationary assault cannons on the outer wall have effectively (DW The Emperor Protects, p. 121)

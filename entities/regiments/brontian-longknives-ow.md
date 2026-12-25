@@ -51,7 +51,7 @@ Brontians seldom endure the horrors of the open sky or suffer the indignities of
 
 _Note: the book prints a total of 10, but these choices cost 12 by the creation rules._
 
-_Source: OW Hammer of The Emperor, p. 17–18_
+_Source: OW Hammer of the Emperor, p. 17–18_
 
 ## Description
 
@@ -83,4 +83,4 @@ Famous for leading the forlorn hope against the Ork stronghold on Tyrrea, Colone
 
 The soldiers of the Brontian 5th, informally called the “Scar-Sowers,” are proud examples of their world’s warriors, strong, quick, and deadly with a blade, loyal and unquestioning, and courageous in the face of the enemy. Their honour is without question and their knives without mercy for the enemies of the Imperium.
 
-_Source: OW Hammer of The Emperor, p. 17–18_
+_Source: OW Hammer of the Emperor, p. 17–18_

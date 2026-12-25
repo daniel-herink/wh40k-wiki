@@ -3,7 +3,7 @@ title: "Deathwatch Chaplain (DW)"
 slug: deathwatch-chaplain-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -88,4 +88,4 @@ Effect: All Battle-Brothers in Support Range of the Chaplain gain the Fearless T
 
 †New Skill Group
 
-_Source: DW ritesofbattle, p. 107, 108, 109_
+_Source: DW Rites of Battle, p. 107, 108, 109_

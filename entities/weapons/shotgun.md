@@ -3,7 +3,7 @@ title: "Shotgun"
 slug: shotgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -24,7 +24,7 @@ aliases: ["Lucius Shotgun"]
 
 **Solid Projectile Weapons** (RT Core Rulebook, p. 121): Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood.
 
-**Solid Projectile Weapons** (RT faithandcoin, p. 82): Beyond the bounds of the Imperium, ammunition can be an extraordinarily precious resource, and to a missionary travelling alone on a lost world, such scarcity can be a pressing factor indeed. While some individuals prefer to carry lasweapons when travelling on the fringes for their much larger ammunition capacities, others prefer the flexibility of solid projectile weapons. What they lack in clip size, these weapons can often more than compensate for in deadliness. Some solid projectile weapons can even fire rare consecrated rounds designed to destroy the witch and horrors even more dreadful.
+**Solid Projectile Weapons** (RT Faith and Coin, p. 82): Beyond the bounds of the Imperium, ammunition can be an extraordinarily precious resource, and to a missionary travelling alone on a lost world, such scarcity can be a pressing factor indeed. While some individuals prefer to carry lasweapons when travelling on the fringes for their much larger ammunition capacities, others prefer the flexibility of solid projectile weapons. What they lack in clip size, these weapons can often more than compensate for in deadliness. Some solid projectile weapons can even fire rare consecrated rounds designed to destroy the witch and horrors even more dreadful.
 
 **Solid Projectile Weapons** (BC Core Rulebook, p. 154): Commonly known as slug-throwers, these weapons are exceedingly common throughout the Vortex. Most alien races have their own versions as well, as it’s a fairly simple technology that is easy to manufacture. People of all types commonly carry one kind or another for their basic protection or livelihood.
 
@@ -76,10 +76,10 @@ _Source: DH2 Core Rulebook, p. 157_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 82 | official | Basic | 30m | S/3/– | 1d10+5 I | 0 | 8 | 2 Full | Scatter, Unreliable | 5.5 kg | Scarce |
+| RT Faith and Coin | 82 | official | Basic | 30m | S/3/– | 1d10+5 I | 0 | 8 | 2 Full | Scatter, Unreliable | 5.5 kg | Scarce |
 
 ### Description
 
 Produced on the forge world of Lucius for use by the Death Korps of Krieg, the Mk22c shotgun features an unusual 8-shell cylinder magazine and gas-operated, self-loading firing mechanism. Though the action on the revolver mechanism is prone to mechanical failure, the shotgun’s large gauge and high rate of fire make it deadly in close combat and a favourite among the Krieg Engineers Korps, as well as among Explorers in the Expanse who appreciate the weapon’s stopping power.
 
-_Source: RT faithandcoin, p. 82 (described under “Lucius-pattern Mk22c Shotgun”)_
+_Source: RT Faith and Coin, p. 82 (described under “Lucius-pattern Mk22c Shotgun”)_

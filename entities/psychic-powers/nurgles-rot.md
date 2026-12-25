@@ -3,7 +3,7 @@ title: "Nurgle's Rot"
 slug: nurgles-rot
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw, bc, dh2]
 tags: [psychic-power, chaos-psychic-powers, nurgle-powers, line-dw, line-bc, line-dh2]
 sources:
@@ -23,35 +23,35 @@ Discipline: [Chaos Psychic Powers](../psychic-disciplines/chaos-psychic-powers.m
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DW firstfounding | 86 | official | — | — | Half Action | Not opposed | 5 metres + Psy Rating radius | Yes | — |
-| DW achilusassault | 98 | official | — | — | Half Action | Not opposed | 5 metres + Psy Rating radius | Yes | — |
-| DW markofthexenos | 128 | official | — | — | Half Action | Not opposed | 5 metres + Psy Rating radius | Yes | — |
+| DW First Founding | 86 | official | — | — | Half Action | Not opposed | 5 metres + Psy Rating radius | Yes | — |
+| DW The Achilus Assault | 98 | official | — | — | Half Action | Not opposed | 5 metres + Psy Rating radius | Yes | — |
+| DW Mark of the Xenos | 128 | official | — | — | Half Action | Not opposed | 5 metres + Psy Rating radius | Yes | — |
 | BC Core Rulebook | 217 | official | 400 | Corruption 30+, Aligned Nurgle | Half Action | Challenging (+0) Corruption | 5 metres x Psy Rating radius | Half Action | Attack, Concentration |
 | DH2 Core Rulebook | 407 | official | — | — | Half Action | Difficult (–10) Willpower | 2 metres x Psy Rating | No | Attack |
 
 ## Who can take it
 
-- **DW:** Not for player characters: Chaos Space Marine sorcerers such as Ussax and Atum Sun (DW firstfounding, p. 86).
-- **DW:** Not for player characters: the Daemon Prince Mephidast the Plaguereaver (DW achilusassault, p. 98).
-- **DW:** Not for player characters: Chaos Space Marine Sorcerers (DW markofthexenos, p. 128).
+- **DW:** Not for player characters: Chaos Space Marine sorcerers such as Ussax and Atum Sun (DW First Founding, p. 86).
+- **DW:** Not for player characters: the Daemon Prince Mephidast the Plaguereaver (DW The Achilus Assault, p. 98).
+- **DW:** Not for player characters: Chaos Space Marine Sorcerers (DW Mark of the Xenos, p. 128).
 - **BC:** Heretics Aligned to Nurgle; a psyker who stops being Aligned keeps the power but cannot use it (BC Core Rulebook, p. 213).
 - **DH2:** Not for player characters: a psyker of a Nurgle cult (DH2 Core Rulebook, p. 407).
 
 ## Rules text
 
-### Deathwatch: firstfounding
+### Deathwatch: First Founding
 
 The grandest and most infamous of Nurgle’s contagions, Nurgle’s Rot is known by many names and has appeared on countless worlds, leaving entire populations desolated by this terrible daemonic pathogen. Nurgle-devoted Sorcerers take on all manner of diseases, serving as host to the creations of the Lord of Plagues. From this seething mass of decay and entropy, these devotees of pestilence summon forth the psychic echo of this paragon of plagues, inflicting it upon those nearby. The infectious gift of Nurgle is cast outwards to embrace all who stray too near to the Sorcerer. Creatures within range of the Sorcerer while this power remains in effect suffer 1d10 + Psy Rating damage, with the Toxic (1d10) quality. The damage from this power ignores Armour unless it is environmentally sealed. While this power remains in effect, the air within the power’s range is filled with a thick, acrid fog and swarms of massive bloated flies. Any creature within range that is not devoted to Nurgle suffers a –5 penalty to Intelligence, Perception and Fellowship Tests as the foul vapour and buzzing flies hinder their concentration and drive them to distraction. This effect is in addition to any normal Psychic Phenomena.
 
-_Source: DW firstfounding, p. 86_
+_Source: DW First Founding, p. 86_
 
-Same text in: DW markofthexenos, p. 128.
+Same text in: DW Mark of the Xenos, p. 128.
 
-### Deathwatch: achilusassault
+### Deathwatch: The Achilus Assault
 
 The grandest and most infamous of Nurgle’s contagions, Nurgle’s Rot is known by many names and has appeared on countless worlds, leaving entire populations desolated by this terrible daemonic pathogen. Nurgle-devoted Sorcerers take on all manner of diseases, serving as host to the creations of the Lord of Plagues. From this seething mass of decay and entropy, these devotees of pestilence summon forth the psychic echo of this paragon of plagues, inflicting it upon those nearby. The infectious gift of Nurgle is cast outwards to embrace all who stray too near to the Sorcerer. Creatures within range of the Sorcerer while this power remains in effect suffer 1d10 + Psy Rating damage, with the Toxic Quality. The damage from this power ignores Armour unless it is environmentally sealed. While this power remains in effect, the air within the power’s range is filled with a thick, acrid fog and swarms of massive bloated flies. Any creature within range that is not devoted to Nurgle suffers a –5 penalty to Intelligence, Perception and Fellowship Tests as the foul vapour and buzzing flies hinder their concentration and drive them to distraction. This effect is in addition to any normal Psychic Phenomena.
 
-_Source: DW achilusassault, p. 98_
+_Source: DW The Achilus Assault, p. 98_
 
 ### Black Crusade
 

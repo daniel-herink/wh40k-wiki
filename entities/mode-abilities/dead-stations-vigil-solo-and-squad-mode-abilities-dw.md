@@ -3,7 +3,7 @@ title: "Dead Stations Vigil Solo and Squad Mode Abilities (DW)"
 slug: dead-stations-vigil-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, vigil, line-dw]
 sources:
@@ -27,7 +27,7 @@ Battle-Brothers of the Dead Cabal face enemies that few of their peers even know
 
 **Improvement:** At Rank 4 the Battle-Brother increases the additional Penetration of the Attack by 4, raising it to 8. At Rank 7 the Battle-Brother does not suffer the –20 to hit normally associated with Called Shots when making this attack.
 
-_Source: DW outerreach, p. 32_
+_Source: DW The Outer Reach, p. 32_
 
 ## Squad Mode
 
@@ -49,7 +49,7 @@ Dead Station Vigilants must face some of the most powerful foes arrayed against 
 
 **Example:** Battle-Brother Pyras and his Kill-team are exploring a shadow-filled ruin in the depth of a tomb world when an unnamed horror bursts forth from the darkness. Without knowing the creature’s strengths or weaknesses, Brother Pyras uses the Kill Switch ability, attempting to slow it down and buy his men some time. As a Full Action he targets what looks like the creature’s legs and fires, making an unmodified Ballistic Skill Test. Passing the test he chooses to reduce the creature’s movement by half to reflect his tactic. Next, one of his Battle-Brothers uses Kill Switch to target its limbs with his chainsword, passing a Weapon Skill test and inflicting on it a –20 penalty to hit. With the foe reduced in speed and melee ability, the rest of the Kill-team now make normal attacks to finish it off.
 
-_Source: DW outerreach, p. 33_
+_Source: DW The Outer Reach, p. 33_
 
 ### Living Death
 
@@ -57,4 +57,4 @@ Secrets are not the only things which sustain a Dead Station Vigilant, and as pa
 
 **Improvement:** At Rank 4, the Battle-Brother increases the critical damage reduction granted by this ability by an additional 1, plus 1 for every Battle-Brother within Support Range. At Rank 7 the Battle-Brother can fight on after “death” for a number of Rounds equal to the number of Battle-Brothers within Support Range (determined in the round he was ‘killed”).
 
-_Source: DW outerreach, p. 33_
+_Source: DW The Outer Reach, p. 33_

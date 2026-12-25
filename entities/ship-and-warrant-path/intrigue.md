@@ -30,7 +30,7 @@ Perhaps worst of all, a powerful Rogue Trader might be accused of seeking to est
 
 In such a case, a rival might take power of an existing Warrant of Trade and all of the assets and rights associated with it. A new line is established and the old one slower dissolved until little or nothing of the former dynasty remains. No one knows how many Rogue Trader Houses have been established in this manner, but no doubt a significant number of Warrants have changed hands many times throughout the millennia.
 
-_Source: RT intothestorm, p. 39_
+_Source: RT Into the Storm, p. 39_
 
 ## Where Intrigue fits on the path
 
@@ -41,4 +41,4 @@ _Source: RT intothestorm, p. 39_
 
 The chart (p. 35) prints this choice as “Bribery”. The errata corrects the name to Intrigue.
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

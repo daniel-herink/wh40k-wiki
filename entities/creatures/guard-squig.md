@@ -38,7 +38,7 @@ sources:
 |---|---|---|---|
 | Bite | 1d10+6 R | 0 | Tearing |
 
-_Source: RT thekoronusbestiary, p. 83_
+_Source: RT The Koronus Bestiary, p. 83_
 
 ## Description
 
@@ -46,4 +46,4 @@ In addition to Orks and Gretchin, the lands of the greenskins are filled with sm
 
 Ork Kaptins have been breeding a form of Squig known as a Guard Squig, or Squig Hound to some. This creature has all the ferocity of an Attack Squig, but is bred to be utterly loyal to its master and to stay by his side and protect him at all costs. Squig Hounds can be almost affectionate with their keeper and tend to lie at his feet like a contented dog unless danger arises.
 
-_Source: RT thekoronusbestiary, p. 83_
+_Source: RT The Koronus Bestiary, p. 83_

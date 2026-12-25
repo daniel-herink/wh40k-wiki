@@ -3,7 +3,7 @@ title: "Shield"
 slug: shield
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -28,7 +28,7 @@ class: ["Melee"]
 | BC Core Rulebook | 166 | official | Melee | — | 1d10 I | 0 | Primitive (6), Defensive | 3 kg | — | Common |
 | OW Core Rulebook (as “Shields”) | 186 | official | Melee | — | 1d5 I | 0 | Defensive, Primitive (6) | 3 kg | — | Common |
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d5 I | 0 | Defensive | 3 kg | — | Common |
-| DH1 40K Wepons Compilation | 3 | fan | Melee | – | 1d5 R | 0 | Primitive, Defensive | 3 kg | 25 | Average |
+| DH1 40K Weapons Compilation | 3 | fan | Melee | – | 1d5 R | 0 | Primitive, Defensive | 3 kg | 25 | Average |
 
 ## Description
 

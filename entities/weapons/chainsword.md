@@ -3,7 +3,7 @@ title: "Chainsword"
 slug: chainsword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -24,7 +24,7 @@ aliases: ["Chain Sword", "Chain sword", "Chainsword (Hecate)", "Chainsword (Hydr
 
 **Chain Weapons** (RT Core Rulebook, p. 130): Chain weapons are popular as most races and planets have the basic technology to produce these brutal war-devices. They come in a variety of styles, but all feature fast moving chains with serrated metallic teeth running across what would normally be a weapon’s bladed edge. Once engaged the chain drive roars loudly to life, acting as a clear warning to all. Even the slightest impact can tear open flesh and solid blows can cut through most armour. To use chain weapons a character must have the Melee Weapon Training (Chain) talent. _Same text in: OW Core Rulebook, p. 186._
 
-**Chain Weapons** (RT hostileacquisitions, p. 56): Pirates in particular favour the brutal power of chain weapons, using their tell-tale sound and fearsome reputation to intimidate victims. Those who will not be cowed by a chainsword’s appearance are instead subjected to the weapon’s savage effects.
+**Chain Weapons** (RT Hostile Acquisitions, p. 56): Pirates in particular favour the brutal power of chain weapons, using their tell-tale sound and fearsome reputation to intimidate victims. Those who will not be cowed by a chainsword’s appearance are instead subjected to the weapon’s savage effects.
 
 **Chain Weapons** (DH2 Core Rulebook, p. 159): The roar of a chainsword is one of the signature sounds of the Imperium at war. Chain weapons have been found in human armies dating to the Great Crusades, when they helped unite Terra and then the galaxy under the rightful rule of the Emperor. They are brutal and horrific, using loops of rapidly moving metal teeth set along an edge to tear apart flesh and armour. Even with their engines stilled, the serrated chain can still be used to deadly effect.
 
@@ -35,7 +35,7 @@ aliases: ["Chain Sword", "Chain sword", "Chainsword (Hecate)", "Chainsword (Hydr
 | DH1 Core Rulebook | 140 | official | Melee | — | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | 275 | Rare |
 | OW Core Rulebook | 186 | official | Melee | — | 1d10+2 R | 2 | Tearing, Balanced | 6 kg | — | Average |
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | — | Average |
-| DH1 40K Wepons Compilation (as “Chain sword”) | 3 | fan | Melee | – | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | 275 | Rare |
+| DH1 40K Weapons Compilation (as “Chain sword”) | 3 | fan | Melee | – | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | 275 | Rare |
 
 ### Description
 
@@ -71,10 +71,10 @@ _Source: RT Core Rulebook, p. 130 (described under “Chainsword”)_
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 56 | official | Melee | – | 1d10+3 R | 2 | Tearing | 9 kg | Scarce |
+| RT Hostile Acquisitions | 56 | official | Melee | – | 1d10+3 R | 2 | Tearing | 9 kg | Scarce |
 
 ### Description
 
 Sometimes called a chain-cutlass, these short-bladed, curved chainswords are favoured by armsmen crew chiefs for their brutality. Their shorter length makes them easier to wield in the close confines of a starship corridor, while their more compact design conceals two parallel rows of teeth, allowing it to deal greater damage than its size might otherwise suggest, at the cost of poorly-distributed balance.
 
-_Source: RT hostileacquisitions, p. 56 (described under “Hydraphur-pattern Chainsword”)_
+_Source: RT Hostile Acquisitions, p. 56 (described under “Hydraphur-pattern Chainsword”)_

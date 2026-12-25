@@ -3,7 +3,7 @@ title: "Agoniser"
 slug: agoniser
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -20,7 +20,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm (as “Agonizer”) | 124 | official | Melee | — | — | 1d10+3 E | 6 | — | — | Tearing, Shocking | 8 kg | Very Rare |
+| RT Into the Storm (as “Agonizer”) | 124 | official | Melee | — | — | 1d10+3 E | 6 | — | — | Tearing, Shocking | 8 kg | Very Rare |
 | DH2 Enemies Without | 48 | official | Melee | 3m | – | 1d10+3 E | 6 | – | – | Flexible, Power Field, Tearing, Shocking | 2 kg | Extremely Rare |
 | RT Eldar Character Guide (as “Agonizer”) | 54 | fan | Melee | — | — | 1d10+3 E | 6 | — | — | Tearing, Shocking | 8 kg | Very Rare |
 
@@ -28,7 +28,7 @@ class: ["Melee"]
 
 One of the favoured melee weapons of the vicious Eldar pirates is the Agonizer, a deliberately cruel device often worn as a gauntlet or used as a whip. It acts similarly to a shock weapon, but the energy inflicted on the enemy can bleed through armour easily, causing even more intense pain and physical trauma. Even the mightiest of warriors can be brought low when in the grip of such a weapon.
 
-_Source: RT intothestorm, p. 125_
+_Source: RT Into the Storm, p. 125_
 
 Same text in: RT Eldar Character Guide p. 49 (fan).
 
@@ -40,4 +40,4 @@ _Source: DH2 Enemies Without, p. 47_
 
 ## Category notes
 
-**Exotic Melee Weapons** (RT intothestorm, p. 125): All manner of strange an exotic weapons can be found in the far reaches of the Koronus Expanse. Some are developed by lost human cultures, while others are designed by strange and terrible xenos empires. Their rarity and exotic nature often makes them a prized possession for a Rogue Trader and his crew.
+**Exotic Melee Weapons** (RT Into the Storm, p. 125): All manner of strange an exotic weapons can be found in the far reaches of the Koronus Expanse. Some are developed by lost human cultures, while others are designed by strange and terrible xenos empires. Their rarity and exotic nature often makes them a prized possession for a Rogue Trader and his crew.

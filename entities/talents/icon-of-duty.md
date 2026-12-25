@@ -3,7 +3,7 @@ title: "Icon of Duty"
 slug: icon-of-duty
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [talent, line-dw]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| DW ritesofbattle | 109 | official | — |
+| DW Rites of Battle | 109 | official | — |
 
 ## Rules text
 
@@ -26,4 +26,4 @@ Chaplains are the spiritual advisors of a Chapter as well as those responsible f
 - Fearsome Assault: While this ability is active, the Chaplain and all Battle-Brothers in his Kill-team gain the Fear (1) Trait. If the Chaplain or any of the Battle-Brothers already possess the Fear Trait, it is instead increased by one level to a maximum of 3.
 - Extreme Prejudice: The Chaplain whips his fellow Battle-Brothers into rage against a single type of foe. The Chaplain and any Battle-Brothers of his Kill-team in support range may re-roll a failed Weapon Skill Test against a foe during a charge. To gain this bonus, the Chaplain must possess a Hatred Talent against this enemy. All of these benefits last for the duration of single encounter once activated and only one effect may be active at any one time; should the Chaplain use a different ability it will immediately end the effects of the previous one.
 
-_Source: DW ritesofbattle, p. 109_
+_Source: DW Rites of Battle, p. 109_

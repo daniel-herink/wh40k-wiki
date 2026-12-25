@@ -3,7 +3,7 @@ title: "Shuriken Cannon"
 slug: shuriken-cannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -19,7 +19,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 54 | official | Heavy | 110m | –/–/6 | 2d10+6 R | 3 | 200 | 3 Full | Reliable | 25 kg | Extremely Rare |
+| RT Hostile Acquisitions | 54 | official | Heavy | 110m | –/–/6 | 2d10+6 R | 3 | 200 | 3 Full | Reliable | 25 kg | Extremely Rare |
 | DH2 Enemies Without | 48 | official | Heavy | 60m | –/–/10 | 1d10+6 R | 4 | 200 | 2 Full | Razor Sharp, Reliable | 18 kg | Extremely Rare |
 | RT Eldar Character Guide | 54 | fan | Heavy | 110m | –/–/6 | 2d10+6 R | 3 | 200 | 3 Full | Reliable, Auto-Stabilised | 25 kg | Extremely Rare |
 
@@ -27,7 +27,7 @@ class: ["Heavy"]
 
 To the Shuriken Catapult as the Heavy Bolter is to the Boltgun, Shuriken Cannons are a common support weapon amongst Eldar forces, variously carried by an Eldar warrior, mounted on a floating gun carriage or fitted to a vehicle. Extremely light for their size, Shuriken Cannons are capable of unleashing a deadly torrent of blades at speeds sufficient to dismember or decapitate men or to pierce the armoured hides of all but the toughest vehicles. Because of the Eldar mastery of anti-grav technology, some Shuriken Cannons are fitted with systems equivalent to the suspensors occasionally used on Imperial heavy weaponry. Weapons so upgraded are Extremely Rare, and count their operators as having the Auto-stabilised Trait—they are always considered to be braced and the weapon may be fired on semi- or full-auto as a Half Action. This weapon may use any specialist shuriken ammunition.
 
-_Source: RT hostileacquisitions, p. 54 (described under “Eldar Shuriken Cannon”)_
+_Source: RT Hostile Acquisitions, p. 54 (described under “Eldar Shuriken Cannon”)_
 
 Same text in: RT Eldar Character Guide p. 46 (fan).
 

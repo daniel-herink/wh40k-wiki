@@ -3,7 +3,7 @@ title: "Whispers of the Warp"
 slug: whispers-of-the-warp
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [psychic-power, minor-arcana, line-dh1]
 sources:
@@ -18,11 +18,11 @@ Discipline: [Minor Arcana](../psychic-disciplines/minor-arcana-discipline.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Disciples of The Dark Gods | 119 | official | — | — | Half Action | Threshold 11 | Earshot | Yes | — |
+| DH1 Disciples of the Dark Gods | 119 | official | — | — | Half Action | Threshold 11 | Earshot | Yes | — |
 
 ## Who can take it
 
-- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent (DH1 Disciples of The Dark Gods, p. 118).
+- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent (DH1 Disciples of the Dark Gods, p. 118).
 
 ## Rules text
 
@@ -32,4 +32,4 @@ The echoing whispers of the warp amplify your persuasive abilities to preternatu
 
 Overbleed: For every 10 points that the power’s Threshold is exceeded, a further +10 bonus to Skill Tests is gained to a maximum of +30. Special: This power requires no gesture or component other than that the victims must be able to hear and understand the sorcerer.
 
-_Source: DH1 Disciples of The Dark Gods, p. 119_
+_Source: DH1 Disciples of the Dark Gods, p. 119_

@@ -3,7 +3,7 @@ title: "Cybernetic Calibrations"
 slug: cybernetic-calibrations
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 98 | official | 3 | Two or more Cybernetics, Tech-Use +10, Cybernetic Boost | Intelligence, Tech |
+| OW Hammer of the Emperor | 98 | official | 3 | Two or more Cybernetics, Tech-Use +10, Cybernetic Boost | Intelligence, Tech |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ This character, either through initiation into the mysteries of the Omnissiah or
 
 All of this character’s Cybernetics count as being one level of Craftsmanship higher than their base Craftsmanship (so, for instance, a Poor Craftsmanship bionic arm would become Common Craftsmanship, or a Good Craftsmanship limb would become Best Craftsmanship).
 
-_Source: OW Hammer of The Emperor, p. 98_
+_Source: OW Hammer of the Emperor, p. 98_

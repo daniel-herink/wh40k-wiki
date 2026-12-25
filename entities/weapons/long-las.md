@@ -3,7 +3,7 @@ title: "Long-Las"
 slug: long-las
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -28,8 +28,8 @@ class: ["Basic"]
 | BC Core Rulebook | 155 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | Accurate, Reliable, Felling (4) | 4.5 kg | — | Scarce |
 | OW Core Rulebook | 175 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | Accurate, Reliable, Felling (4) | 4.5 kg | — | Scarce |
 | DH2 Core Rulebook | 153 | official | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | Accurate, Felling (4), Reliable | 4.5 kg | — | Scarce |
-| DH1 40K Wepons Compilation | 1 | fan | Basic | 150m | S/-/- | 1d10+3 E | 1 | 40 | Full | Accurate,Reliable | 4.5 kg | 100 | Scarce |
-| DH1 Las weapons3 | 5 | fan | Basic | 150m | S/-/- | by magazine | by magazine | Heavy Laspack or Heavy Sabot-rack | Full | Accurate, Reliable; uses 2 charges per shot | 7 kg | 450 | Scarce |
+| DH1 40K Weapons Compilation | 1 | fan | Basic | 150m | S/-/- | 1d10+3 E | 1 | 40 | Full | Accurate,Reliable | 4.5 kg | 100 | Scarce |
+| DH1 Las Weapons | 5 | fan | Basic | 150m | S/-/- | by magazine | by magazine | Heavy Laspack or Heavy Sabot-rack | Full | Accurate, Reliable; uses 2 charges per shot | 7 kg | 450 | Scarce |
 
 ## Description
 

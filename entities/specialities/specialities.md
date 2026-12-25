@@ -40,15 +40,15 @@ sources:
 
 | Speciality | Open to | New aptitudes | Advances | Source |
 |---|---|---|---|---|
-| [Brawler](brawler-ow.md) | Guardsmen | Agility, Finesse, Offence, Strength, Toughness, Weapon Skill | Two Against the Odds (400 xp), Watch My Back! (300 xp) | OW Hammer of The Emperor, p. 55 |
-| [Breacher](breacher-ow.md) | Guardsmen | Agility, Finesse, Intelligence, Tech, Toughness, Willpower | Steady Hand (300 xp), Volatile Surprise (400 xp) | OW Hammer of The Emperor, p. 59 |
-| [Commander](commander-ow.md) | Guardsmen | Fellowship, Intelligence, Leadership, Social, Toughness, Weapon Skill | Born Leader (400 xp), Back Them Up! (400 xp), Dig In (500 xp), Flank Them! (500 xp) | OW Hammer of The Emperor, p. 63 |
-| [Field Chirurgeon](field-chirurgeon-ow.md) | Guardsmen | Ballistic Skill, Defence, Fellowship, Intelligence, Knowledge, Willpower | Rapid Intervention (300 xp), It’s Not As Bad As All That... (600 xp) | OW Hammer of The Emperor, p. 67 |
-| [Master of Ordnance](master-of-ordnance-ow.md) | Guardsmen | Agility, Fellowship, Intelligence, Leadership, Offence, Perception | Mortar Strike (300 xp), Artillery Signal (600 xp) | OW Hammer of The Emperor, p. 71 |
-| [Scout](scout-ow.md) | Guardsmen | Agility, Fieldcraft, Strength, Perception, Offence, Weapon Skill | Terrain Expert (300 xp), Silent Ambush (400 xp) | OW Hammer of The Emperor, p. 75 |
-| [Sentry](sentry-ow.md) | Guardsmen | Ballistic Skill, Finesse, Intelligence, Perception, Offence, Toughness | Unblinking Watcher (400 xp), Hammering Storm (500 xp) | OW Hammer of The Emperor, p. 79 |
-| [Sharpshooter](sharpshooter-ow.md) | Guardsmen | Agility, Ballistic Skill, Fellowship, Finesse, Offence, Perception | Spotter (300 xp), Pinpoint Guidance (500 xp) | OW Hammer of The Emperor, p. 83 |
-| [Tank Ace](tank-ace-ow.md) | Guardsmen | Agility, Fellowship, Leadership, Perception, Tech, Willpower | Crack Manoeuvring (400 xp), Line Up the Shot (400 xp) | OW Hammer of The Emperor, p. 87 |
+| [Brawler](brawler-ow.md) | Guardsmen | Agility, Finesse, Offence, Strength, Toughness, Weapon Skill | Two Against the Odds (400 xp), Watch My Back! (300 xp) | OW Hammer of the Emperor, p. 55 |
+| [Breacher](breacher-ow.md) | Guardsmen | Agility, Finesse, Intelligence, Tech, Toughness, Willpower | Steady Hand (300 xp), Volatile Surprise (400 xp) | OW Hammer of the Emperor, p. 59 |
+| [Commander](commander-ow.md) | Guardsmen | Fellowship, Intelligence, Leadership, Social, Toughness, Weapon Skill | Born Leader (400 xp), Back Them Up! (400 xp), Dig In (500 xp), Flank Them! (500 xp) | OW Hammer of the Emperor, p. 63 |
+| [Field Chirurgeon](field-chirurgeon-ow.md) | Guardsmen | Ballistic Skill, Defence, Fellowship, Intelligence, Knowledge, Willpower | Rapid Intervention (300 xp), It’s Not As Bad As All That... (600 xp) | OW Hammer of the Emperor, p. 67 |
+| [Master of Ordnance](master-of-ordnance-ow.md) | Guardsmen | Agility, Fellowship, Intelligence, Leadership, Offence, Perception | Mortar Strike (300 xp), Artillery Signal (600 xp) | OW Hammer of the Emperor, p. 71 |
+| [Scout](scout-ow.md) | Guardsmen | Agility, Fieldcraft, Strength, Perception, Offence, Weapon Skill | Terrain Expert (300 xp), Silent Ambush (400 xp) | OW Hammer of the Emperor, p. 75 |
+| [Sentry](sentry-ow.md) | Guardsmen | Ballistic Skill, Finesse, Intelligence, Perception, Offence, Toughness | Unblinking Watcher (400 xp), Hammering Storm (500 xp) | OW Hammer of the Emperor, p. 79 |
+| [Sharpshooter](sharpshooter-ow.md) | Guardsmen | Agility, Ballistic Skill, Fellowship, Finesse, Offence, Perception | Spotter (300 xp), Pinpoint Guidance (500 xp) | OW Hammer of the Emperor, p. 83 |
+| [Tank Ace](tank-ace-ow.md) | Guardsmen | Agility, Fellowship, Leadership, Perception, Tech, Willpower | Crack Manoeuvring (400 xp), Line Up the Shot (400 xp) | OW Hammer of the Emperor, p. 87 |
 | [Architectus Magna](architectus-magna-ow.md) | [Tech-Priest Enginseer](tech-priest-enginseer-ow.md) | Agility, Ballistic Skill, Defence, Intelligence, Strength, Tech, Willpower | Rite of Synchronised Steel (300 xp), Stir, Spirits of Iron! (400 xp) | OW Shield of Humanity, p. 46 |
 | [Crimson Exemplar](crimson-exemplar-ow.md) | [Tech-Priest Enginseer](tech-priest-enginseer-ow.md) | Ballistic Skill, Intelligence, Offence, Strength, Tech, Toughness, Weapon Skill | Integrated Weapon Systems (300 xp), Target Lock (600 xp) | OW Shield of Humanity, p. 50 |
 | [Enginseer Prime](enginseer-prime-ow.md) | [Tech-Priest Enginseer](tech-priest-enginseer-ow.md) | Ballistic Skill, Intelligence, Perception, Knowledge, Toughness, Tech, Willpower | Redundant Systems (300 xp), Coordination Algorithms (400 xp), Machine Lord (600 xp) | OW Shield of Humanity, p. 54 |
@@ -99,7 +99,7 @@ Support Specialists are elite members of the Imperial Guard who possess advanced
 
 _Source: OW Core Rulebook, p. 76_
 
-### Gaining advanced specialities: OW Hammer of The Emperor
+### Gaining advanced specialities: OW Hammer of the Emperor
 
 Advanced Specialities represent the growth of a Guardsman as a soldier, and allow troopers to develop new abilities and tricks to add to their arsenal. The Advanced Specialities contained in this volume can only be selected by Guardsmen Player Characters (Heavy Gunner, Medic, Operator, Sergeant, Weapon Specialist, and any other Speciality designated for Guardsmen, such as on page 75 of the Only War Core Rulebook). Support Specialists cannot select these Advanced Specialities.
 
@@ -117,7 +117,7 @@ Alternatively, Guardsman Player Character can instead opt to select a new Guards
 
 Finally, any Player Character (both Guardsmen and Support Specialists) can choose to dedicate himself to his current Speciality when he reaches one of these Experience milestones instead of switching to a different Speciality. If he does so, he gains a permanent +5 to any Characteristic with which he shares an Aptitude, but cannot select a new Speciality or Advanced Speciality at this milestone.
 
-_Source: OW Hammer of The Emperor, p. 54_
+_Source: OW Hammer of the Emperor, p. 54_
 
 ### Gaining advanced specialities: OW Shield of Humanity
 

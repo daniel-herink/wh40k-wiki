@@ -3,7 +3,7 @@ title: "Deathwatch Dreadnought (DW)"
 slug: deathwatch-dreadnought-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -77,4 +77,4 @@ In addition to the Dreadnought-specific advance table above, Dreadnoughts can be
 | [Thunder Charge](../talents/thunder-charge.md) | 2000 | Talent | — |
 | [Whirlwind of Death](../talents/whirlwind-of-death.md) | 2000 | Talent | — |
 
-_Source: DW ritesofbattle, p. 111, 112, 113_
+_Source: DW Rites of Battle, p. 111, 112, 113_

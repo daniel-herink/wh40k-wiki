@@ -3,7 +3,7 @@ title: "Sanctioned Xenos (RT)"
 slug: sanctioned-xenos-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [elite-advance, line-rt]
 sources:
@@ -55,4 +55,4 @@ As rare as Sanctioning is, it is recognised in many of the more well-travelled p
 
 _This package has no advance table of its own._
 
-_Source: RT intothestorm, p. 108, 109_
+_Source: RT Into the Storm, p. 108, 109_

@@ -53,4 +53,4 @@ The unquestioned access and deference to the power of the Adepta Sororitas grant
 
 As the capital of Askellon, Juno is home to more wealth, aristocracy, dignitaries, and potentially damaging treachery than any other planet in the sector. Each day the sun sets on a thousand new alliances between families, traders, and rival powers. The Ordo Famulous maintains a sizeable monastery here to track the unending dealings and shifting tides of influence, and its monastery is a highly-sought destination for young Sisters wishing to prove themselves in even the most difficult of bureaucratic circumstances. Those who carve out a strong reputation might be recruited to execute the Emperor’s Will in even greater service.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 31–32_
+_Source: DH2 Enemies Within, p. 31–32_

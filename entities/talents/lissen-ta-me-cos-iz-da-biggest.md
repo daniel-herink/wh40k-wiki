@@ -3,7 +3,7 @@ title: "Lissen Ta Me, Cos I'z Da Biggest"
 slug: lissen-ta-me-cos-iz-da-biggest
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -17,17 +17,17 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT intothestorm | 66 | official | Ork, Might Makes Right, Intimidate +10 |
-| RT Warpstorm - 1 - The Frozen Reaches | 62 | official | — |
+| RT Into the Storm | 66 | official | Ork, Might Makes Right, Intimidate +10 |
+| RT Warpstorm 1: The Frozen Reaches | 62 | official | — |
 
 ## Rules text
 
 The Ork knows how to get his way and bully his way around, even amongst non-Orks. The Ork may use his Might Makes Right rule with any allies, not just Greenskins. Additionally, he may affect a number of creatures with Might Makes Right equal to ten times his Strength bonus.
 
-_Source: RT intothestorm, p. 66_
+_Source: RT Into the Storm, p. 66_
 
-### Rogue Trader – Warpstorm - 1 - The Frozen Reaches
+### Rogue Trader – Warpstorm 1: The Frozen Reaches
 
 This Ork can affect a number of Greenskins with Might Makes Right equal to 10 times his Strength Bonus.
 
-_Source: RT Warpstorm - 1 - The Frozen Reaches, p. 62_
+_Source: RT Warpstorm 1: The Frozen Reaches, p. 62_

@@ -50,7 +50,7 @@ Many Kaptins have Kustom Weapons and GMs should feel free to create modified ver
 
 **†Too ‘Ard Ta Care:** The Ork is simply unconcerned with trivial matters like extreme temperatures, hard vacuum, poison, disease or breathing. The character gains a +20 bonus on all Toughness Tests to resist the effects of heat, cold, vacuum, suffocation, disease, poison and any other adverse environmental conditions which require a Toughness Test to resist.
 
-_Source: RT thekoronusbestiary, p. 74_
+_Source: RT The Koronus Bestiary, p. 74_
 
 ## Description
 
@@ -76,4 +76,4 @@ The world of Tyrex IV hosted a small mining colony near the northern borders of 
 
 It is not often that Kaptins of Freebooter crews are also skilled in one of the various Odd Boyz disciplines. Most Kaptins concentrate their time on plundering and fighting, which leaves them little room for other pursuits. Rekka is one of those rare exceptions. He is a Mek that rose to command his own crew and ship. From the bridge of his Battle Kroozer, Gorkicus Meks, this cunning greenskin has carved a path of plunder throughout the southwestern segment of the Expanse all while continuing to create new Ork technology for his Boyz to use. One of his most notable claims to fame (among the other Freebooterz) is the development of a massive ship-mounted Shokk Attack Gun. Like its smaller, shoulder-mounted counterpart, this massive weapon opens a tunnel between two points through the warp. Rekka uses this weapon to send hordes of Boyz into enemy ships; the sudden appearance of scores of greenskins inside the secured areas of a ship catches the defenders off guard and gives the Freebooterz a decisive advantage. Rekka has also created special helmets for his warriors to wear that help shield them from the horrors of the warp tunnel, though often sending helmetless, crazed, warp-terrified Boyz into battle works just as well for him. This whirling doom has crippled at least three human warships, making Rekka one of the most wanted Freebooterz in the Expanse.
 
-_Source: RT thekoronusbestiary, p. 73–74_
+_Source: RT The Koronus Bestiary, p. 73–74_

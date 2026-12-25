@@ -21,14 +21,14 @@ Discipline: [Tyranid Powers](../psychic-disciplines/tyranid-powers.md)
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 371 | official | — | — | Half Action | — | 75 metres | No | — |
-| DW markofthexenos | 36 | official | — | — | Half | Not opposed | 75 metres | No | — |
-| DW jerichoreach | 196 | official | — | — | Half Action | — | 75 metres | No | — |
+| DW Mark of the Xenos | 36 | official | — | — | Half | Not opposed | 75 metres | No | — |
+| DW The Jericho Reach | 196 | official | — | — | Half Action | — | 75 metres | No | — |
 
 ## Who can take it
 
 - **DW:** Not for player characters: the Hive Tyrant (DW Core Rulebook, p. 371).
-- **DW:** Not for player characters: Tyranid psykers such as the Hive Tyrant, Broodlord and Zoanthrope (DW markofthexenos, p. 35).
-- **DW:** Not for player characters: Tyranid psykers such as the Tervigon (DW jerichoreach, p. 192), the Malanthrope (DW jerichoreach, p. 196) and “What Lies Beneath” (DW jerichoreach, p. 207).
+- **DW:** Not for player characters: Tyranid psykers such as the Hive Tyrant, Broodlord and Zoanthrope (DW Mark of the Xenos, p. 35).
+- **DW:** Not for player characters: Tyranid psykers such as the Tervigon (DW The Jericho Reach, p. 192), the Malanthrope (DW The Jericho Reach, p. 196) and “What Lies Beneath” (DW The Jericho Reach, p. 207).
 
 ## Rules text
 
@@ -38,14 +38,14 @@ As a Half Action, the Hive Tyrant may unleash a wave of horror that gnaws at the
 
 _Source: DW Core Rulebook, p. 371_
 
-### Deathwatch: markofthexenos
+### Deathwatch: Mark of the Xenos
 
 This power functions as described under the Hive Tyrant’s special rules on Deathwatch page 370.
 
-_Source: DW markofthexenos, p. 36_
+_Source: DW Mark of the Xenos, p. 36_
 
-### Deathwatch: jerichoreach
+### Deathwatch: The Jericho Reach
 
 As a Half Action, the Malanthrope may unleash a wave of horror that gnaws at the resolve of its enemies. This power may be used to target a Killteam within 75 metres. Each member of the Kill-team within the range of this power must take a Willpower test with a –30 modifier. The Kill-team takes one point of cohesion damage per member that fails this test. All other non-Tyranid (and non-Space Marine) NPCs within range of the Malanthrope must pass a fearbased Willpower Test with a –30 modifier or flee in panic.
 
-_Source: DW jerichoreach, p. 196_
+_Source: DW The Jericho Reach, p. 196_

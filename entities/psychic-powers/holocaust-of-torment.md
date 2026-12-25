@@ -3,7 +3,7 @@ title: "Holocaust of Torment"
 slug: holocaust-of-torment
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [psychic-power, unique-powers, line-dh1]
 sources:
@@ -18,11 +18,11 @@ Discipline: [Unique Powers](../psychic-disciplines/unique-powers.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Disciples of The Dark Gods | 128 | official | — | — | Full Action | Threshold 28 | 10 metre radius extending from the Maiden of Pain | Yes | — |
+| DH1 Disciples of the Dark Gods | 128 | official | — | — | Full Action | Threshold 28 | 10 metre radius extending from the Maiden of Pain | Yes | — |
 
 ## Who can take it
 
-- **DH1:** Not for player characters: a Maiden of Pain (DH1 Disciples of The Dark Gods, p. 128).
+- **DH1:** Not for player characters: a Maiden of Pain (DH1 Disciples of the Dark Gods, p. 128).
 
 ## Rules text
 
@@ -32,4 +32,4 @@ The agony and despair felt moment-by-moment by the victim of a Maiden of Pain (s
 
 Overbleed: For every 10 points that the power’s Threshold is exceeded, increase the effect radius by 10 metres.
 
-_Source: DH1 Disciples of The Dark Gods, p. 128_
+_Source: DH1 Disciples of the Dark Gods, p. 128_

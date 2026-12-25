@@ -38,7 +38,7 @@ Keepers of the Imperium's laws, who see that the rule of the Emperor is brought 
 
 **Answer:** They can be used separately. The Arbitrator does not need to do the re-roll to be able to substitute his Willpower bonus for his degree of success on the test.
 
-_Source: DH2 dark heresy 2nd ed faq v12 (errata), p. 8_
+_Source: DH2 Errata and FAQ v1.2 (errata), p. 8_
 
 ## Description
 

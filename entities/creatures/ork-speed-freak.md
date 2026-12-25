@@ -46,7 +46,7 @@ sources:
 
 **†Go Fasta!:** A Speed Freak gains a +20 bonus to any Pilot or Drive Skill Tests that do not decrease the Speed of his vessel or vehicle (including any Tests to Ram), but –20 to any Tests that decrease his Speed.
 
-_Source: RT thekoronusbestiary, p. 78_
+_Source: RT The Koronus Bestiary, p. 78_
 
 ## Description
 
@@ -60,4 +60,4 @@ If the life of an Ork is filled with fighting, noisy weapons and equipment, and 
 
 Near the Frozen Stars on the far side of the Accursed Demesne lies a massive asteroid belt known as the Shipbreaker Field due to the number of catastrophic wrecks that have taken place in and near this hazard. The asteroids of the field are prone to flying off from the gravitational fields that hold them in place and have smashed into many passing ships over the centuries. Most human and other xenos vessels avoid it entirely, as the risk of catastrophe damage is too high. With less activity in the vicinity of the asteroid field in the past centuries, it has become home to an event that draws Speed Freaks from all across the Expanse: the Shipbreaker Run. Once every year (or thereabouts, as Orks are not the best at telling time), this suicidal race is held to determine the best pilot in the empire of the Undred-Undred Teef. Over the course of three days, these insane pilots run a route deep through the heart of the asteroid field; careening around the constantly moving rocks and often exploding off of them. At the end of the race, only the best pilots remain alive, as any Ork not skilled enough to complete the track has found a permanent home inside the Shipbreaker Field. The winning Speed Freak is given a place of great honour amongst the other Orks of the Empire and is heavily sought after by Kaptins.
 
-_Source: RT thekoronusbestiary, p. 78_
+_Source: RT The Koronus Bestiary, p. 78_

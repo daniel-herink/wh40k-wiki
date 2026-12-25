@@ -3,7 +3,7 @@ title: "Storm Wardens Solo and Squad Mode Abilities (DW)"
 slug: storm-wardens-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -40,7 +40,7 @@ The Battle-Brother is skilled in the operation of heavy combat vehicles, from Rh
 
 **Improvements:** At Rank 5 and above, the Battle-Brother’s skill at firing on the move is such that all the vehicle’s weapons are considered to benefit from the Auto-Stabilised Trait. At Rank 7 and above, the Battle-Brother can deliver death from a tank’s weapons with remarkable precision, adding +10 to his Ballistic Skill when firing a vehicle-mounted weapon.
 
-_Source: DW honourthechapter, p. 26_
+_Source: DW Honour the Chapter, p. 26_
 
 ## Squad Mode
 

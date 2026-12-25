@@ -3,7 +3,7 @@ title: "Forging the Bond"
 slug: forging-the-bond
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [talent, line-dw]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| DW ritesofbattle | 227 | official | Adeptus Astartes, Deathwatch |
+| DW Rites of Battle | 227 | official | Adeptus Astartes, Deathwatch |
 
 ## Rules text
 
@@ -26,4 +26,4 @@ Cost: 500 xp The Space Marine is gifted at adapting to the fighting styles and t
 - At Rank 4–5, the Talent functions as above, but the cost is reduced to 2 additional Cohesion.
 - At Rank 6–8, the Talent functions as above, but the cost is reduced to 1 additional Cohesion.
 
-_Source: DW ritesofbattle, p. 227_
+_Source: DW Rites of Battle, p. 227_

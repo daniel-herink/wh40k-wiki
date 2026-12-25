@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 39 | official | 2 | Cleanse with Fire, Ballistic Skill 45 | Ballistic Skill, Offence |
+| DH2 Enemies Within | 39 | official | 2 | Cleanse with Fire, Ballistic Skill 45 | Ballistic Skill, Offence |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ Members of the Adepta Sororitas are filled with the light of the Emperor, inspir
 
 Effect: The first time in each combat that this character inflicts Righteous Fury upon an enemy, she regains 1 spent Fate point.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 39_
+_Source: DH2 Enemies Within, p. 39_

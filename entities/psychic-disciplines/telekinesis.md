@@ -3,7 +3,7 @@ title: "Telekinesis"
 slug: telekinesis
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [psychic-discipline, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -61,9 +61,9 @@ sources:
 ## Who can take them
 
 - **DH1:** Psykers who know the Telekinesis Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
-- **DH1:** Psykers who know the Telekinesis Discipline, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
+- **DH1:** Psykers who know the Telekinesis Discipline, when learning a new power (DH1 Disciples of the Dark Gods, p. 28).
 - **RT:** Psykers with the Telekinesis Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
-- **RT:** Astropaths; other psykers with the GM's permission (RT intothestorm, p. 194).
+- **RT:** Astropaths; other psykers with the GM's permission (RT Into the Storm, p. 194).
 - **RT:** Rogue Trader psykers who know the Telekinesis Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 - **BC:** Any psyker, whatever his species or allegiance (BC Core Rulebook, p. 213).
 - **OW:** Sanctioned Psykers only (OW Core Rulebook, p. 224).
@@ -95,11 +95,11 @@ The art of the Telekinetic Discipline is to translate mental energy into physica
 
 _Source: DH1 Core Rulebook, p. 177_
 
-### RT intothestorm
+### RT Into the Storm
 
 The power of telekinesis is commonly associated with the ability to lift and throw objects with one’s mind. However, when performed by a skilled psyker, it can do far more.
 
-_Source: RT intothestorm, p. 196_
+_Source: RT Into the Storm, p. 196_
 
 ### BC Core Rulebook
 

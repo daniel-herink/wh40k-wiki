@@ -19,7 +19,7 @@ class: ["Heavy", "Riptide", "\u2013"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Ion Accelerator”) | 36 | official | — | Heavy | 200m | S/3/6 | 3d10+5 E | 10 | 90 | 2 Full | Overcharge (8) | 45 kg | Near Unique |
+| RT Tau Character Guide (as “Ion Accelerator”) | 36 | official | — | Heavy | 200m | S/3/6 | 3d10+5 E | 10 | 90 | 2 Full | Overcharge (8) | 45 kg | Near Unique |
 | RT Fear and Loathing 1.5.2 (as “Ion Accelerator”) | 81 | fan | – | Riptide | 120m | S/3/- | 4d10+5E | 8 | — | — | – | — | Unique |
 | RT Fear and Loathing 1.5.2 (as “Ion Accelerator”) | 81 | fan | Overcharge | – | 120m | S/3/- | 5d10+7E | 8 | — | — | Overheats, Blast 5 | — | – |
 | RT Fear and Loathing 1.5.2 (as “Ion Accelerator”) | 81 | fan | Novacharge | – | 120m | S/3/- | 6d10+10E | 8 | — | — | Overheats, Blast 10 | — | – |
@@ -34,7 +34,7 @@ Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](
 
 Tau ion weapons shoot streams of high-energy particles that blast apart their targets, leaving smouldering holes in their wake. The ion accelerator’s blast, however, is more akin to a torrent, melting its targets entirely. This massive weapon rips through armoured fortifications with ease, and can amplify its killing power even further by drawing extra power from an XV104’s nova reactor. An ion accelerator is massive, and capable of turning entire squads of heavily armoured soldiers into molten slag in mere moments. It would be a fool’s errand to attempt to mount such a weapon on any frame or chassis smaller than an XV104 Riptide.
 
-_Source: RT taucharacterguide, p. 37_
+_Source: RT Tau Character Guide, p. 37_
 
 ### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 

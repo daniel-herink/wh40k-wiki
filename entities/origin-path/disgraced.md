@@ -50,10 +50,10 @@ Your family’s shame is an outrage you have struggled beneath your whole life. 
 
 Shame is your inheritance. Your family line is in shambles, its resources all but depleted, its connections severed and its reputation met with only scorn and pity. You grew up in dilapidated finery, constantly mocked by the wealth and prestige of generations past, and constantly reminded of the fact that you are yet another heir with nothing of worth to inherit. Now you stand at the forefront of your broken family, and must choose whether you will continue their disgrace or end it. Select one of the following options:
 
-_Source: RT intothestorm, p. 32_
+_Source: RT Into the Storm, p. 32_
 
 ## Where Disgraced fits on the Origin Path
 
 Lineage is optional and stands outside the chart. You can combine it with any other choice.
 
-_Source: RT intothestorm, p. 29–30_
+_Source: RT Into the Storm, p. 29–30_

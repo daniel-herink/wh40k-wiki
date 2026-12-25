@@ -3,7 +3,7 @@ title: "Plague Knife"
 slug: plague-knife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -18,7 +18,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos | 127 | official | Melee | — | — | 1d10 R | 2 | — | — | Toxic | — | — |
+| DW Mark of the Xenos | 127 | official | Melee | — | — | 1d10 R | 2 | — | — | Toxic | — | — |
 | BC Tome of Decay | 44 | official | Melee | – | — | 1d10 R | 2 | — | — | Felling (4), Toxic (3) | 2 kg | Extremely Rare |
 
 ## Description

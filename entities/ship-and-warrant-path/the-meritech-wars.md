@@ -31,7 +31,7 @@ Many of these Houses were newly raised, their Warrants of Trade granted thanks t
 
 The ensuing conflict raged for seventeen years, and saw the complete eradication of all life from the worlds of the Merates Cluster. The Meritech Clans fielded all manner of heretical technology, later found to have been supplied to them by a heretical tech-cult known as the Logicians. The Rogue Traders were at the forefront of much of the fighting, and although a great many of them were never to emerge from the wars, many others established the fortunes of future generations, acting as ruthless and highly dependable mercenaries for the Governess. Such dynasties are opportunist in nature, highly mercenary and able to bring to bear formidable military force in the pursuance of their fortunes.
 
-_Source: RT intothestorm, p. 41–42_
+_Source: RT Into the Storm, p. 41–42_
 
 ## Where The Meritech Wars fits on the path
 
@@ -40,4 +40,4 @@ _Source: RT intothestorm, p. 41–42_
 | [Acquisition](acquisition.md): you can come from | [Administratum Trade Mandate](administratum-trade-mandate.md), [Ministorum Bequest](ministorum-bequest.md), [Prize of War](prize-of-war.md) |
 | [Contacts](contacts.md): you can take next | [Adeptus Mechanicus](adeptus-mechanicus.md), [Missionaria Galaxia](missionaria-galaxia.md), [Merchant House](merchant-house.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

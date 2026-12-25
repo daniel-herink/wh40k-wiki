@@ -3,7 +3,7 @@ title: "Conversion Field"
 slug: conversion-field
 type: force-field
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt, bc, ow, dh2]
 tags: [force-field, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -19,7 +19,7 @@ sources:
 
 | Source | Page | Authority | Protection | Wt | Availability |
 |---|---|---|---|---|---|
-| RT intothestorm | 131 | official | 50 | 1 kg | Extremely Rare |
+| RT Into the Storm | 131 | official | 50 | 1 kg | Extremely Rare |
 | BC Core Rulebook | 180 | official | 50 | 1 1 | Extremely Rare |
 | OW Core Rulebook | 197 | official | 50 | 1 1 | Extremely Rare |
 | DH2 Core Rulebook | 170 | official | 50 | 1 kg | Extremely Rare |
@@ -28,7 +28,7 @@ sources:
 
 Conversion fields steal the force of an attack, rendering it less harmful, and then release that force in a blinding flash of light that can stun or disorientate nearby foes. Conversion fields
 
-_Source: RT intothestorm, p. 132 (described under “Conversion Field (Locke-pattern)”)_
+_Source: RT Into the Storm, p. 132 (described under “Conversion Field (Locke-pattern)”)_
 
 ### Black Crusade
 

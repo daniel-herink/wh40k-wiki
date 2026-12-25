@@ -17,7 +17,7 @@ Stage 6 of 6 of the [Ship and Warrant Path](ship-and-warrant-path.md).
 
 The last part of the process of creating your Rogue Trader Dynasty is to establish how well known it is. Rogue Traders enjoy the rarest of opportunities—the chance to be remembered for something. Just be sure not to squander the privilege!
 
-_Source: RT intothestorm, p. 45_
+_Source: RT Into the Storm, p. 45_
 
 ## Choices
 
@@ -29,4 +29,4 @@ In the order of the chart, left to right.
 | [Unknown](unknown.md) | 10 | 8 | — |
 | [Infamous](infamous.md) | 6 | 12 | — |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

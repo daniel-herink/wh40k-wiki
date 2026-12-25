@@ -51,7 +51,7 @@ Ancient technology, known as “archeotech,” has always fascinated you ever si
 
 A character may select New Horizons instead of the Zealot or Chosen by Destiny entries on the standard Origin Path table. There’s a whole galaxy out there that’s full of the unknown. A select few seek out the hidden knowledge of the cosmos and the truths of existence. They pore over ancient lore and texts, something deep within them driving them ever onward. Some seek out the technology of the past, hoping to seize it for their own use or for use by a powerful patron, as they traverse the galaxy studying ancient ruins and decrepit tombs. A rare few walk a dangerous line as they seek out and study knowledge and lore concerning the various works of the xenos. All of these endeavours are perilous, for in the Imperium knowledge can lead to a life of persecution, misery and insanity—but many are willing to brave the risks, for the rewards are great indeed. Select one of the following options:
 
-_Source: RT intothestorm, p. 23–24_
+_Source: RT Into the Storm, p. 23–24_
 
 ## Where New Horizons fits on the Origin Path
 
@@ -77,4 +77,4 @@ You can only combine New Horizons with these choices, unless your GM allows a fr
 | Trials and Travails you can take next | [Dark Voyage](dark-voyage.md) | [Lost Worlds](lost-worlds.md) |
 |  | [High Vendetta](high-vendetta.md) | [Darkness](darkness.md) |
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

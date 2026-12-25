@@ -3,7 +3,7 @@ title: "Recon Armour"
 slug: recon-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -18,14 +18,14 @@ aliases: ["Recon Armor"]
 
 | Source | Page | Authority | Locations | AP | Wt | Availability |
 |---|---|---|---|---|---|---|
-| RT taucharacterguide | 28 | official | All | 4 | 3 kg | Near Unique |
+| RT Tau Character Guide | 28 | official | All | 4 | 3 kg | Near Unique |
 | RT Fear and Loathing 1.5.2 (as “Recon Armor”) | 78 | fan | All | 4 | — | Very Rare |
 
 ## Description
 
 Recon amrour is a lighter version of the combat armour. The reduced weight diminishes the protection it provides, but the increased mobility it allows has proven popular with Tau Pathfinder teams. A comprehensive sensor suite mounted in the helmet allows for similar upgrades to the combat armour, and each helmet is fitted with a micro-bead. A character wearing Tau recon armour gains a +10 bonus to Concealment and Silent Move Tests.
 
-_Source: RT taucharacterguide, p. 28 (described under “Tau Recon Armour”)_
+_Source: RT Tau Character Guide, p. 28 (described under “Tau Recon Armour”)_
 
 ### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 

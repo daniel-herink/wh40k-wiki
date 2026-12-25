@@ -3,7 +3,7 @@ title: "Multi-Laser"
 slug: multi-laser
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow]
 sources:
@@ -30,9 +30,9 @@ aliases: ["M41 Multi-laser", "M41 Multilaser", "Multilaser"]
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | official | — | Heavy | 250m | –/–/10 | 3d10+3 E | 4 | 60 | 3 Full | — | 50kg† | 2,000 | Scarce |
-| DH1 40K Wepons Compilation (as “Multilaser”) | 1 | fan | — | Heavy | 120m | -/-/10 | 2d10+2 E | 2 | 60 | 2 Full | – | 40 kg | 2000 | Scarce |
+| DH1 40K Weapons Compilation (as “Multilaser”) | 1 | fan | — | Heavy | 120m | -/-/10 | 2d10+2 E | 2 | 60 | 2 Full | – | 40 kg | 2000 | Scarce |
 | DH1 40k Weapons and Ammo Descriptions (as “Multilaser”) | 2 | fan | — | — | — | — | — | — | — | — | — | — | — | — |
-| DH1 Las weapons3 | 6 | fan | — | Heavy | 400m | -/4/10 | by magazine | by magazine | Multi-Lasgenerator | 8 Full | Reliable, Inaccurate, Tripod, Flak plate | 65 kg | 6000 | Very Rare |
+| DH1 Las Weapons | 6 | fan | — | Heavy | 400m | -/4/10 | by magazine | by magazine | Multi-Lasgenerator | 8 Full | Reliable, Inaccurate, Tripod, Flak plate | 65 kg | 6000 | Very Rare |
 | RT The Fringe is Yours | 95 | fan | – | Heavy | 150m | -/-/5 | 2d10+10E | 2 | — | — | Reliable | — | — | Very Rare |
 
 ### Description

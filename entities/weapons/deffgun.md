@@ -3,7 +3,7 @@ title: "Deffgun"
 slug: deffgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -21,22 +21,22 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT thekoronusbestiary | 71 | official | — | Heavy | 90m | S/4/8 | 1d10+10 I | 2 | 50 | 2 Full | Inaccurate, Unreliable, Unwieldy, Storm | 45 kg | — | Extremely Rare |
-| RT intothestorm | 144 | official | — | Heavy | 90m | S/4/8 | 1d10+10 I | 2 | 50 | 2 Full | Inaccurate, Unreliable, Unwieldy, Storm | 45 kg | — | Extremely Rare/ Rare |
-| DH1 40K Wepons Compilation (as “Deff Gun”) | 4 | fan | – | Heavy | 240m | -/1d5/2d10 | 2d10+6 I | 5 | 200 | 2 Full | – | 50 kg | 100 Teef | Rare |
+| RT The Koronus Bestiary | 71 | official | — | Heavy | 90m | S/4/8 | 1d10+10 I | 2 | 50 | 2 Full | Inaccurate, Unreliable, Unwieldy, Storm | 45 kg | — | Extremely Rare |
+| RT Into the Storm | 144 | official | — | Heavy | 90m | S/4/8 | 1d10+10 I | 2 | 50 | 2 Full | Inaccurate, Unreliable, Unwieldy, Storm | 45 kg | — | Extremely Rare/ Rare |
+| DH1 40K Weapons Compilation (as “Deff Gun”) | 4 | fan | – | Heavy | 240m | -/1d5/2d10 | 2d10+6 I | 5 | 200 | 2 Full | – | 50 kg | 100 Teef | Rare |
 | DH1 40k Weapons and Ammo Descriptions | 4 | fan | — | — | — | — | — | — | — | — | — | — | — | — |
 
 ## Description
 
 Deffguns are cobbled-together shoulder-mounted weapons favoured by Ork Lootas, who pillage battlefields for as many different guns, ammo sources, and other weaponry as they can find, mashing them together indiscriminately to create these dangerous long-range guns.
 
-_Source: RT thekoronusbestiary, p. 69_
+_Source: RT The Koronus Bestiary, p. 69_
 
 ### Rogue Trader
 
 The favoured armaments of Lootas, deffguns are heavy weapons of exceptional size and potency. A deffgun is so large it must be mounted on a special firing rig strapped to an Ork’s broad shoulders. This cumbersome rig is needed to absorb bone-breaking recoil each time the deffgun is fired. It is impossible for a human to fit into a deffgun rig without heavy augmentics or thick slabs of vat-grown muscle.
 
-_Source: RT intothestorm, p. 143_
+_Source: RT Into the Storm, p. 143_
 
 ### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
 

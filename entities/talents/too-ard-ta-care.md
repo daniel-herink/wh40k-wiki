@@ -3,7 +3,7 @@ title: "Too 'Ard Ta Care"
 slug: too-ard-ta-care
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -18,7 +18,7 @@ sources:
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
 | RT The Navis Primer | 57 | official | Ork, ‘Ard, Toughness 50 |
-| RT intothestorm | 66 | official | Ork, ‘Ard, Toughness 50 |
+| RT Into the Storm | 66 | official | Ork, ‘Ard, Toughness 50 |
 
 ## Rules text
 
@@ -26,4 +26,4 @@ The Ork is simply unconcerned with trivial matters like extreme temperatures, ha
 
 _Source: RT The Navis Primer, p. 57_
 
-Same text in: RT intothestorm, p. 66.
+Same text in: RT Into the Storm, p. 66.

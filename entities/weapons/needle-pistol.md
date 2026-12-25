@@ -3,7 +3,7 @@ title: "Needle Pistol"
 slug: needle-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -25,7 +25,7 @@ class: ["Pistol"]
 | RT Core Rulebook | 129 | official | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | Accurate, Toxic | 1.5 kg | — | Very Rare |
 | OW Core Rulebook | 185 | official | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | Accurate, Toxic (5), Felling (1) | 1.5 kg | — | Very Rare |
 | DH2 Core Rulebook | 154 | official | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | Accurate, Felling (1), Toxic (5) | 1.5 kg | — | Very Rare |
-| DH1 40K Wepons Compilation | 3 | fan | Pistol | 30m | S/-/- | 1d10 R | 0 | 6 | Full | Accurate, Toxic | 1.5 kg | 1250 | Very Rare |
+| DH1 40K Weapons Compilation | 3 | fan | Pistol | 30m | S/-/- | 1d10 R | 0 | 6 | Full | Accurate, Toxic | 1.5 kg | 1250 | Very Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Firebrand's Call"
 slug: firebrands-call
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -16,10 +16,10 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT faithandcoin | 78 | official | Litany of Hate, Rage of the Zealot |
+| RT Faith and Coin | 78 | official | Litany of Hate, Rage of the Zealot |
 
 ## Rules text
 
 In battle, this Explorer is a blazing pyre of the Emperor’s wrath, smiting the enemies of humanity while crying out terrible words of detestation to inspire his allies to greater and greater acts of violence. Whenever this Explorer inflicts Righteous Fury upon a foe, he may spend a Fate Point and make a Challenging (+0) Fellowship Test. If he succeeds, allies within 30 metres inflict additional Damage equal to his Fellowship Bonus when attacking that foe until the beginning of the Explorer’s next Turn.
 
-_Source: RT faithandcoin, p. 78_
+_Source: RT Faith and Coin, p. 78_

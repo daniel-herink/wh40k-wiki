@@ -3,7 +3,7 @@ title: "Zone of Compulsion"
 slug: zone-of-compulsion
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt]
 tags: [psychic-power, telepathy, line-dh1, line-rt]
 sources:
@@ -19,12 +19,12 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Disciples of The Dark Gods | 31 | official | — | — | Half Action | Threshold 19 | (5 + Willpower Bonus) radius in Metres | No | — |
+| DH1 Disciples of the Dark Gods | 31 | official | — | — | Half Action | Threshold 19 | (5 + Willpower Bonus) radius in Metres | No | — |
 | RT Converted Dark Heresy Psychic Powers | 5 | fan | 300 | [Compel](compel.md) | Half Action | Opposed Willpower | 5m + 2 x Psy Rating | No | — |
 
 ## Who can take it
 
-- **DH1:** Psykers who know the Telepathy Discipline, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
+- **DH1:** Psykers who know the Telepathy Discipline, when learning a new power (DH1 Disciples of the Dark Gods, p. 28).
 - **RT:** Rogue Trader psykers who know the Telepathy Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 
 ## Rules text
@@ -35,7 +35,7 @@ You send out a wave of telepathic force that carries a single command. Every per
 
 Overbleed: For every 10 points by which the power’s Threshold is exceeded, you gain a +10 bonus on your Opposed Willpower Test.
 
-_Source: DH1 Disciples of The Dark Gods, p. 31_
+_Source: DH1 Disciples of the Dark Gods, p. 31_
 
 ### Rogue Trader
 

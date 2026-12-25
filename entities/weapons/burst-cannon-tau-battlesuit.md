@@ -21,7 +21,7 @@ class: ["Basic", "Crisis"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Burst Cannon”) | 36 | official | — | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full | — | 15 kg | Very Rare |
+| RT Tau Character Guide (as “Burst Cannon”) | 36 | official | — | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full | — | 15 kg | Very Rare |
 | RT Twilight Crusade (as “Burst Cannon”) | 77 | official | — | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full | — | — | — |
 | DW Core Rulebook (as “Burst Cannon”) | 367 | official | — | Basic | 60m | –/–/10 | 2d10+2 E | 4 | — | — | Mounted | — | — |
 | RT Fear and Loathing 1.5.2 (as “Burst Cannon”) | 81 | fan | – | Crisis | 60m | -/-/10 | 1d10+12E | 4 | — | — | – | — | Very Rare |
@@ -41,7 +41,7 @@ Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](
 
 Based off the same plasma pulse generation technology as the pulse rifle and its associated variants, the burst cannon is a multi-barrel assault weapon capable of very high rates of fire. Usually mounted on the Tau Stealth battlesuit, the relatively short range of this gun is outweighed by its capacity to inflict massive casualties on lighter armoured troops.
 
-_Source: RT taucharacterguide, p. 37_
+_Source: RT Tau Character Guide, p. 37_
 
 Same text in: RT Twilight Crusade p. 77.
 

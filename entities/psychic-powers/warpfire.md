@@ -3,7 +3,7 @@ title: "Warpfire"
 slug: warpfire
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt]
 tags: [psychic-power, sorcery-of-tzeentch, psykana-malifica, line-dh1, line-rt]
 sources:
@@ -20,12 +20,12 @@ Discipline: [Sorcery of Tzeentch](../psychic-disciplines/sorcery-of-tzeentch.md)
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Daemon Hunter | 102 | official | — | — | Half Action | Threshold 9 | 30m | No | — |
-| RT edgeoftheabyss | 85 | official | 200 | — | Half Action | Willpower | 5m x Psy Rating | No | — |
+| RT Edge of the Abyss | 85 | official | 200 | — | Half Action | Willpower | 5m x Psy Rating | No | — |
 
 ## Who can take it
 
 - **DH1:** Daemons of Tzeentch. A psyker who wants to learn them must treat them as a Discipline of their own (DH1 Daemon Hunter, p. 102).
-- **RT:** Explorers with the Wyrdling mutation, or with psychic powers from their Origin Path or from Sorcery talents. Astropaths only as an elite advance, if the GM allows it (RT edgeoftheabyss, p. 83).
+- **RT:** Explorers with the Wyrdling mutation, or with psychic powers from their Origin Path or from Sorcery talents. Astropaths only as an elite advance, if the GM allows it (RT Edge of the Abyss, p. 83).
 
 ## Rules text
 
@@ -41,4 +41,4 @@ _Source: DH1 Daemon Hunter, p. 102_
 
 The psyker ignites the very air with the power of the warp, hurling balls of multi-hued flame at his unfortunate target. The psyker makes a Willpower Test (the Focus Power Test) to hurl warpfire at a single target within range. The target may dodge the attack, but suffers a –10 penalty to the Dodge Test for every degree of success the psyker scores on his Focus Power Test. The attack deals 1d10 E damage with +1 Damage per Psy Rating. The target must also make an Agility Test or be set on fire.
 
-_Source: RT edgeoftheabyss, p. 85_
+_Source: RT Edge of the Abyss, p. 85_

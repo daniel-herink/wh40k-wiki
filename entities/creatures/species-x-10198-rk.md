@@ -42,7 +42,7 @@ sources:
 | Xenos “Clubs” | 1d10+3 R | 2 | Unwieldy |
 | Claws and Teeth | 1d5+3 R | 0 | Tearing |
 
-_Source: RT thekoronusbestiary, p. 28_
+_Source: RT The Koronus Bestiary, p. 28_
 
 ## Description
 
@@ -60,4 +60,4 @@ Precious little is known about the planet of Orn. Most comes from the Disciples 
 
 Now they only remember their final imperatives as imprinted behavioural patterns. Their desperate attempts to repair their ship and achieve a cure have become a worshipful devotion to their vessel and its technology. They gather about their ship as others might a chapel, making offerings and chanting with mangled speech that was once repair instructions. Defending their compound from what was conceivably a prelude to attack was twisted into murderous hatred of all other species, terrible in its extreme, and to hunger for their destruction. They have long forgotten how to use their own weapons, and carry the remains of extremely powerful energy rifles to use as simple mallets. Now the species, its true name long forgotten and undiscovered, is a woeful shade of its previous state. Clothing is worn out of barely-remembered habit, if at all. Their bodies are covered in fur, though this could either be due to Orn or part of their natural form. The radiation from the ship’s failed drive engines infests their bodies, but generations of exposure have left them relatively immune except for patches of furless skin that reveal scarred tissue. They are fast and aggressive, using their large ears to help locate prey, which they attack in artless waves of teeth and claws. In combat, they exist only as pure hatred, living only to kill anything they face. Clearly this world was not for man, even those blessed by the Machine God. Calculations predicted even their protected cranial augmentations might not be proof against Orn’s malignant blight. Thus the world was simply marked as unsuitable for mankind; the feral creatures themselves proved enough to dissuade almost all from further investigations. Orn still receives visitors, but few leave. Some perhaps are still alive, roaming the planet as new packs of feral creatures.
 
-_Source: RT thekoronusbestiary, p. 27–28_
+_Source: RT The Koronus Bestiary, p. 27–28_

@@ -24,7 +24,7 @@ sources:
 | Recommended Loadout | [Burst cannon](../weapons/burst-cannon-tau-battlesuit.md) or [fusion blaster](../weapons/fusion-blaster-tau-battlesuit.md), [target lock](tau-battlesuit-systems.md#target-lock-system) |
 | Availability | Near Unique |
 
-_Source: RT taucharacterguide, p. 39. Systems: [Tau Battlesuit Systems](tau-battlesuit-systems.md)._
+_Source: RT Tau Character Guide, p. 39. Systems: [Tau Battlesuit Systems](tau-battlesuit-systems.md)._
 
 ## Description
 

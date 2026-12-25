@@ -18,7 +18,7 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “High Yield Missile Pod”) | 36 | official | Heavy | 200m | S/–/6 | 3d10+3 X | 6 | 72 | 2 Full | Blast (3) | 40 kg | Near Unique |
+| RT Tau Character Guide (as “High Yield Missile Pod”) | 36 | official | Heavy | 200m | S/–/6 | 3d10+3 X | 6 | 72 | 2 Full | Blast (3) | 40 kg | Near Unique |
 
 ## Mounted on
 
@@ -30,4 +30,4 @@ Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](
 
 Even more potent than their smaller counterparts, highyield missile pods are capable of shattering heavier armoured vehicles and tearing aircraft from the sky.
 
-_Source: RT taucharacterguide, p. 38_
+_Source: RT Tau Character Guide, p. 38_

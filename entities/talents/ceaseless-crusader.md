@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 39 | official | 1 | Willpower 45 | Leadership, Willpower |
+| DH2 Enemies Within | 39 | official | 1 | Willpower 45 | Leadership, Willpower |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ When faced with the enemies of the Imperium, the Sisters of Battle have been kno
 
 Effect: As a free action, this character may spend a Fate point to ignore the effects of Fatigue until the end of the encounter. When she does so, each other friendly character within 30 metres removes 1 level of Fatigue.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 39_
+_Source: DH2 Enemies Within, p. 39_

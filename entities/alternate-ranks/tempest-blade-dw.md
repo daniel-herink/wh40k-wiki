@@ -60,4 +60,4 @@ Tempest Blades believe that the truest expression of a warrior’s existence is 
 | [Step Aside](../talents/step-aside.md) | 2,000 | Talent | Ag 40, Dodge |
 | [Wall of Steel](../talents/wall-of-steel.md) | 2,000 | Talent | Ag 35 |
 
-_Source: DW honourthechapter, p. 24, 25_
+_Source: DW Honour the Chapter, p. 24, 25_

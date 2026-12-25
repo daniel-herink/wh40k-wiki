@@ -3,7 +3,7 @@ title: "Marines Errant Chapter Advances (DW)"
 slug: marines-errant-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -33,4 +33,4 @@ Solo and Squad Mode abilities: [Marines Errant](../mode-abilities/marines-errant
 | [Peer (Imperial Navy)](../talents/peer.md) | 300 | Talent | Fel 30 |
 | [Talented (Pilot)](../talents/talented.md) | 500 | Talent | — |
 
-_Source: DW honourthechapter, p. 48_
+_Source: DW Honour the Chapter, p. 48_

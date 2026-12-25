@@ -20,7 +20,7 @@ class: ["Basic", "Crisis", "Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Missile Pod”) | 36 | official | — | Heavy | 200m | S/–/3 | 2d10+4 X | 6 | 36 | 2 Full | Blast (2) | 25 kg | Extremely Rare |
+| RT Tau Character Guide (as “Missile Pod”) | 36 | official | — | Heavy | 200m | S/–/3 | 2d10+4 X | 6 | 36 | 2 Full | Blast (2) | 25 kg | Extremely Rare |
 | DW Core Rulebook (as “Missile Pod”) | 367 | official | — | Basic | 90m | S/2/– | 2d10+6 X | 5 | — | — | Mounted | — | — |
 | RT Fear and Loathing 1.5.2 (as “Missile Pod”) | 81 | fan | – | Crisis | 90m | S/2/- | 3d10+8X | 6 | — | — | – | — | Extremely Rare |
 
@@ -34,7 +34,7 @@ Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](
 
 Mounted exclusively on Tau battlesuits, the missile pod weapon technology is used by the Tau to engage light vehicles. Although not as powerful as a krak warhead, and lacking the damage radius of frag missile, Tau missiles are nevertheless still very dangerous. Capable of rapid fire, they can shred infantry transports, skimmers, and other light vehicles with ease.
 
-_Source: RT taucharacterguide, p. 37_
+_Source: RT Tau Character Guide, p. 37_
 
 ### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 

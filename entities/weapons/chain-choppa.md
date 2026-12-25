@@ -3,7 +3,7 @@ title: "Chain Choppa"
 slug: chain-choppa
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [weapon, line-dh1, fan-made]
 authority: fan
@@ -15,13 +15,13 @@ class: ["Melee"]
 
 # Chain Choppa
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40K Wepons Compilation and DH1 40k Weapons and Ammo Descriptions.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40K Weapons Compilation and DH1 40k Weapons and Ammo Descriptions.
 
 ## Stats by game line
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 40K Wepons Compilation | 4 | fan | Melee | – | 1d10+4 R | 2 | Tearing | 6 kg | 40 Teef | Scarce |
+| DH1 40K Weapons Compilation | 4 | fan | Melee | – | 1d10+4 R | 2 | Tearing | 6 kg | 40 Teef | Scarce |
 | DH1 40k Weapons and Ammo Descriptions | 4 | fan | — | — | — | — | — | — | — | — |
 
 ## Description

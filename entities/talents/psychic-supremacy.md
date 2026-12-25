@@ -3,7 +3,7 @@ title: "Psychic Supremacy"
 slug: psychic-supremacy
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [dh1]
 tags: [talent, talent-group, line-dh1]
 sources:
@@ -16,14 +16,14 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| DH1 Disciples of The Dark Gods | 27 | official | Psi Rating 5, Discipline Focus Talent for the chosen Talent Group |
+| DH1 Disciples of the Dark Gods | 27 | official | Psi Rating 5, Discipline Focus Talent for the chosen Talent Group |
 
 ## Specialisations
 
-- **DH1 Disciples of The Dark Gods:** Biomancy, Divination, Pyromancy, Telekinetics, Telepathy
+- **DH1 Disciples of the Dark Gods:** Biomancy, Divination, Pyromancy, Telekinetics, Telepathy
 
 ## Rules text
 
 The levels of godlike power attained by the greatest psykers are enough to set themselves apart from their inferiors. This preeminence is not simply in terms of the raw force they wield, but the ease and subtlety that they are able to apply when they focus their minds to manifest their abilities not as a sledgehammer, but as a scalpel. When using half or less of their maximum possible Power Dice when manifesting a power from their chosen Discipline, the psyker ignores the first “9” rolled when determining if Psychic Phenomena are generated (although the number still counts towards beating the power’s Threshold, etc.). A second or subsequent “9” result in the same Power Roll generates phenomena as normal. Additionally, detecting or tracing a Psychic Power used in this way suffers a –10 Penalty.
 
-_Source: DH1 Disciples of The Dark Gods, p. 27_
+_Source: DH1 Disciples of the Dark Gods, p. 27_

@@ -3,7 +3,7 @@ title: "Bloody Fist"
 slug: bloody-fist
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [psychic-power, crimson-fists-powers, line-dw]
 sources:
@@ -18,11 +18,11 @@ Discipline: [Crimson Fists Powers](../psychic-disciplines/crimson-fists-powers.m
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DW honourthechapter | 66 | official | 1500 | WP 45+ | Half Action | Not opposed | Self | Yes | — |
+| DW Honour the Chapter | 66 | official | 1500 | WP 45+ | Half Action | Not opposed | Self | Yes | — |
 
 ## Who can take it
 
-- **DW:** Crimson Fists Librarians only (DW honourthechapter, p. 65).
+- **DW:** Crimson Fists Librarians only (DW Honour the Chapter, p. 65).
 
 ## Rules text
 
@@ -32,4 +32,4 @@ Crimson Fists Librarians have mastered powers which aid them in the destruction 
 
 **Example:** Crimson Fists Librarian Aeron uses the Bloody Fist power against an Ork, hitting the beast in the left arm with his power sword he fails to inflict enough Damage to cause any wounds after reduction for armour and Toughness bonus. Even though he did no Damage the Ork must make a Toughness Test with a penalty of –10 (+20 for a Routine test, but –30 for Aeron’s Psy Rating of 6 x –5). The Ork fails the Toughness Test and so Aeron rolls 1d5 on the Rending critical effects arm table to see the effects of the bloody fist. He rolls a 3, inflicting 2 levels of Fatigue on the Ork and causing it to drop whatever it was holding in that arm.
 
-_Source: DW honourthechapter, p. 66_
+_Source: DW Honour the Chapter, p. 66_

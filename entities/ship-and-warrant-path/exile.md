@@ -28,7 +28,7 @@ Such men and women as these are too dangerous to be allowed to gain the power th
 
 The solution is often to grant the troublesome Imperial servant a Warrant of Trade, giving him license to seek all the power he desires, but to do so far away from the Imperium.
 
-_Source: RT intothestorm, p. 40_
+_Source: RT Into the Storm, p. 40_
 
 ## Where Exile fits on the path
 
@@ -37,4 +37,4 @@ _Source: RT intothestorm, p. 40_
 | [Fortune & Fate](fortune-fate.md): you can come from | [Rising Star](rising-star.md) |
 | [Sanction](sanction.md): you can take next | [Halo Artefacts](halo-artefacts.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

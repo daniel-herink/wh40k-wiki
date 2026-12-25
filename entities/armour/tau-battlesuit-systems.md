@@ -12,7 +12,7 @@ sources:
 
 # Tau Battlesuit Systems
 
-_Source: RT taucharacterguide, pp. 31–36. Battlesuit weapons have their own pages; see the suit pages for each profile._
+_Source: RT Tau Character Guide, pp. 31–36. Battlesuit weapons have their own pages; see the suit pages for each profile._
 
 ## Overview
 

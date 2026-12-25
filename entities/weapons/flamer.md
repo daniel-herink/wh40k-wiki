@@ -3,7 +3,7 @@ title: "Flamer"
 slug: flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -31,7 +31,7 @@ aliases: ["Flamer (Mezoa)", "Hades Assault Flamer", "Voss Pattern", "Voss-patter
 
 **Flame Weapons** (OW Core Rulebook, p. 181): Flame weapons project fire upon their foes and generally use a fuel referred to as promethium, though it can also be a home-made concoction or other chemical brew depending on the local technology level. Most are a mono-propellant fuel that ignites via a smaller pilot flame at the tip of the barrel, though some flamers use binary hypergolic fuels. Once produced, the intense jet that spurts from the barrel creates a torrent of liquid fire, which spreads out in an inferno that burns even underwater, leaving enemies hard pressed to put out the fire. To use the various classes of flame weapons, a character must have the Weapon Training (Flame) Talent.
 
-**Flame Weapons** (OW Hammer of The Emperor, p. 114): Nothing quite expresses one’s fanatical piety to the God-Emperor of Mankind quite like bathing his foes in ignited prometheum, their echoing screams the last penance they can pay for their transgressions. As such, many representatives of the Adeptus Ministorum, including the Priests who serve alongside some regiments of the Imperial Guard, make frequent use of these weapons. Flame weapons are also particularly valuable for combat in close quarters, such as in dense jungles and urban environments. To use the flame weapon listed here, a character must have the Weapon Training (Flame) Talent.
+**Flame Weapons** (OW Hammer of the Emperor, p. 114): Nothing quite expresses one’s fanatical piety to the God-Emperor of Mankind quite like bathing his foes in ignited prometheum, their echoing screams the last penance they can pay for their transgressions. As such, many representatives of the Adeptus Ministorum, including the Priests who serve alongside some regiments of the Imperial Guard, make frequent use of these weapons. Flame weapons are also particularly valuable for combat in close quarters, such as in dense jungles and urban environments. To use the flame weapon listed here, a character must have the Weapon Training (Flame) Talent.
 
 **Flame Weapons** (DH2 Core Rulebook, p. 153): As the name suggests, flame weapons shoot gouts of fire at their targets. They are common in many factions of the Ecclesiarchy, as they not only kill, but also purify with cleansing flame. Each blast spreads into an inferno of liquid fire that burns even without air. Targets find themselves hard-pressed to extinguish the flames, and most perish while still attempting to bat out the blaze.
 
@@ -43,7 +43,7 @@ aliases: ["Flamer (Mezoa)", "Hades Assault Flamer", "Voss Pattern", "Voss-patter
 | BC Core Rulebook | 156 | official | — | Basic | 20m | S/–/– | 1d10+4E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Common |
 | OW Core Rulebook | 176 | official | — | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Scarce |
 | DH2 Core Rulebook | 153 | official | — | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Scarce |
-| DH1 40K Wepons Compilation | 2 | fan | — | Basic | 20m | S/-/- | 1d10+4 E | 3 | 3 | 2 Full | Flame | 6 kg | 300 | Scarce |
+| DH1 40K Weapons Compilation | 2 | fan | — | Basic | 20m | S/-/- | 1d10+4 E | 3 | 3 | 2 Full | Flame | 6 kg | 300 | Scarce |
 | RT The Fringe is Yours | 124 | fan | – | Basic | 20m | S/-/- | 1d10+4E | 2 | 6 | 2 Full | Flame, Spray | — | — | Scarce |
 
 ### Description
@@ -92,13 +92,13 @@ _Source: RT Core Rulebook, p. 125_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 113 | official | Basic | 20m | S/–/– | 1d10+4 E | 2 | 10 | 2 Full | Flame, Spray, Reliable | 12 kg | Scarce |
+| OW Hammer of the Emperor | 113 | official | Basic | 20m | S/–/– | 1d10+4 E | 2 | 10 | 2 Full | Flame, Spray, Reliable | 12 kg | Scarce |
 
 ### Description
 
 The Hades-pattern features a long, narrow barrel and nozzle connected by a sturdy cable to a fuel canister worn on the user’s back. This design grants an increased fuel reserve, while keeping the weapon itself light. This makes the Hades a perfect choice for squads requiring high mobility. The Hades’ simple construction has earned it a reputation for reliability and efficiency, and it is a favourite of many light infantry regiments that prefer the speed it allows to raw killing power.
 
-_Source: OW Hammer of The Emperor, p. 114 (described under “Hades-pattern Mkiii Assault Flamer”)_
+_Source: OW Hammer of the Emperor, p. 114 (described under “Hades-pattern Mkiii Assault Flamer”)_
 
 ## Voss-pattern Nightfire Flamer
 

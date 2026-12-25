@@ -19,7 +19,7 @@ class: ["Crisis", "Melee"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Fusion Blade”) | 36 | official | — | Melee | – | – | 2d10+8 E | 12 | – | – | Unstable | 10 kg | Unique |
+| RT Tau Character Guide (as “Fusion Blade”) | 36 | official | — | Melee | – | – | 2d10+8 E | 12 | – | – | Unstable | 10 kg | Unique |
 | RT Fear and Loathing 1.5.2 (as “Fusion Blade”) | 81 | fan | – | Crisis | Melee | – | 2d10+12E | 24 | — | — | Fast, Power Outage | — | Extremely Rare |
 
 ## Mounted on
@@ -32,7 +32,7 @@ Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](
 
 A rare relic only ever seen in the hands of the warriors of the Farsight Enclaves, a fusion blade allows a warrior to channel the effects of a fusion blaster in close quarters, searing apart an enemy with a deadly edge made of pure energy. Fusion blades have a dramatic effect, but are notoriously unreliable for Tau technology, often sputtering out in the midst of a deadly combat and leaving their wielders unarmed. A fusion blade can also be fired as a fusion blaster so long as it remains functional. If an Explorer fails a Weapon Skill Test with a Fusion Blade with a number of Degrees of Failure greater than his Weapon Skill Bonus, it ceases to function and cannot be used until repaired.
 
-_Source: RT taucharacterguide, p. 38_
+_Source: RT Tau Character Guide, p. 38_
 
 ### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 

@@ -54,7 +54,7 @@ When two or more characters within 10 metres of each other from this regiment ar
 | Drawback | [Condemned](../regiment-creation/drawbacks.md#condemned) |
 | Total Cost | 11 |
 
-_Source: OW Hammer of The Emperor, p. 23–24_
+_Source: OW Hammer of the Emperor, p. 23–24_
 
 ## Description
 
@@ -88,4 +88,4 @@ An oddity among the numerous Penal Legions serving the Imperial Guard, the 13th 
 
 Upon accepting Schaeffer’s offer, each new recruit is whisked off to a private, secret penal colony administered by Schaeffer for the sole purpose of raising his 13th Penal Legion. Once there, the recruits spend months training for every kind of mission in every kind of environment imaginable. If the recruit survives with body and wits intact, he is assigned to one of the many small clandestine units organised under the 13th Penal Legion’s aegis. These small units are deployed across the galaxy to fight a shadowy war rarely seen by the average Imperial Guardsman. Colonel Schaeffer has worked hard to hone the surviving Last Chancers into a deadly spear with which he can stab at the hearts of the enemies of humanity unopposed, when and where they least expect it.
 
-_Source: OW Hammer of The Emperor, p. 23–24_
+_Source: OW Hammer of the Emperor, p. 23–24_

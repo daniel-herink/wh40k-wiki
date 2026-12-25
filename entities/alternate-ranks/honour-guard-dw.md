@@ -3,7 +3,7 @@ title: "Honour Guard (DW)"
 slug: honour-guard-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -66,4 +66,4 @@ The Honour Guard represent the best and brightest of the Chapter, warriors who a
 | [Wall of Steel](../talents/wall-of-steel.md) | 800 | Talent | Ag 35 |
 | [Wisdom of the Ancients](../talents/wisdom-of-the-ancients.md) | 800 | Talent | Int 40 |
 
-_Source: DW firstfounding, p. 72, 73_
+_Source: DW First Founding, p. 72, 73_

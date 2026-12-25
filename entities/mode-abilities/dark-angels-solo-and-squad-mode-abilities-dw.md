@@ -3,7 +3,7 @@ title: "Dark Angels Solo and Squad Mode Abilities (DW)"
 slug: dark-angels-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -51,7 +51,7 @@ Search for the Lost: You came to the Jericho Reach on detachment from your Chapt
 
 The Trail Runs Cold: You were part of a Dark Angels strike force operating rimward of the Calixis Sector, and although not senior enough to be party to the details of the force’s mission, you knew that your Brothers were seeking enemies of the Chapter thought to be operating in the halo zones beyond that region. Your search took a detour as you picked up a trail leading through the warp gate and out of the Well of Night, to the other side of the galaxy. Ultimately, the trail ran cold and your small force was recalled, but you choose to remain in the Jericho Reach and take up the Long Watch at Erioch.
 
-_Source: DW firstfounding, p. 53_
+_Source: DW First Founding, p. 53_
 
 ## Squad Mode
 
@@ -76,7 +76,7 @@ The Dark Angels’ righteous disdain for their foes and their urgent fervour to 
 
 **Improvements:** If the Battle-Brother is Rank 4 or above, the penalty to Dodge and Parry Tests increases to –20.
 
-_Source: DW firstfounding, p. 54_
+_Source: DW First Founding, p. 54_
 
 ### Immovable Defence
 
@@ -92,4 +92,4 @@ While even a single Dark Angel still stands in defence of the Imperium, no enemy
 
 **Improvements:** If the Battle-Brother is Rank 5 or above, he and those in Support Range may also ignore the effects of any Critical Hit which does not cause gross physical trauma (loss of an eye or limb) or death.
 
-_Source: DW firstfounding, p. 54_
+_Source: DW First Founding, p. 54_

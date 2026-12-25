@@ -3,7 +3,7 @@ title: "Plasma Weapon Expertise"
 slug: plasma-weapon-expertise
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 102 | official | 2 | Ballistic Skill 40, Weapon Training (Plasma) | Ballistic Skill, Tech |
+| OW Hammer of the Emperor | 102 | official | 2 | Ballistic Skill 40, Weapon Training (Plasma) | Ballistic Skill, Tech |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ Plasma guns are incredibly lethal weapons, but are also somewhat notorious for g
 
 Whenever this character wields a plasma weapon (such as a plasma pistol, plasma gun, or plasma cannon) with the Overheats Quality, that weapon only Overheats on a roll of 96 or higher or on a Jam.
 
-_Source: OW Hammer of The Emperor, p. 102_
+_Source: OW Hammer of the Emperor, p. 102_

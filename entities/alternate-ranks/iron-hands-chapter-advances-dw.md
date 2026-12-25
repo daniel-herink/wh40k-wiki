@@ -3,7 +3,7 @@ title: "Iron Hands Chapter Advances (DW)"
 slug: iron-hands-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -33,4 +33,4 @@ Solo and Squad Mode abilities: [Iron Hands](../mode-abilities/iron-hands-solo-an
 | [The Flesh is Weak 2](../talents/the-flesh-is-weak.md) | 500 | Talent | Mechanicus Implants, The Flesh is Weak 1 |
 | [The Flesh is Weak 3](../talents/the-flesh-is-weak.md) | 500 | Talent | Mechanicus Implants, The Flesh is Weak 2 |
 
-_Source: DW firstfounding, p. 13_
+_Source: DW First Founding, p. 13_

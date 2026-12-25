@@ -3,7 +3,7 @@ title: "Discerning Eye"
 slug: discerning-eye
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -16,10 +16,10 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT faithandcoin | 74 | official | Intelligence 40, Evaluate +10 |
+| RT Faith and Coin | 74 | official | Intelligence 40, Evaluate +10 |
 
 ## Rules text
 
 The Explorer has an unparalleled ability to read the history of an item from every line in its moulding or dent in its frame. If there is anything worth knowing about a given object or artefact, this Explorer can find it. This Explorer may spend a Fate Point to automatically succeed on any Evaluate Test with a number of Degrees of Success equal to his Intelligence Bonus. Whenever he spends a Fate Point this way, he also gains some form of insight into the history of the item, either from relevant knowledge of his own, clues or signs hidden on the item itself, or some other source of the Game Master’s discretion.
 
-_Source: RT faithandcoin, p. 74_
+_Source: RT Faith and Coin, p. 74_

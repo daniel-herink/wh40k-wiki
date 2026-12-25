@@ -17,7 +17,7 @@ Stage 4 of 6 of the [Ship and Warrant Path](ship-and-warrant-path.md).
 
 Every Rogue Trader House is known by its deeds, many of which are intertwined with the rich history of the Calixis Sector and far beyond. By determining what your House is known for, you will be setting the tone for many great adventures yet to come.
 
-_Source: RT intothestorm, p. 41_
+_Source: RT Into the Storm, p. 41_
 
 ## Choices
 
@@ -31,4 +31,4 @@ In the order of the chart, left to right.
 | [Fall of the Tellurian Combine](fall-of-the-tellurian-combine.md) | 6 | 8 | — |
 | [Halo Artefacts](halo-artefacts.md) | 4 | 10 | One Xenostech Component may be purchased. |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

@@ -3,7 +3,7 @@ title: "Multi-melta"
 slug: multi-melta
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dw, bc, ow]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -33,7 +33,7 @@ aliases: ["Astartes Multi-melta (Maxima)", "Multi-Melta (Mars)"]
 | DW Core Rulebook (as “Astartes Multi-melta (Maxima)”) | 146 | official | Heavy | 60m | S/–/– | 4d10+6 E | 13 | 12 | 2 Full | Blast (1) | 72 kg | — | — | 35 | Respected |
 | BC Core Rulebook | 155 | official | Heavy | 60m | S/–/– | 2d10+16E | 12 | 12 | 2 Full | Melta, Blast (1) | 40 kg | — | Very Rare | — | — |
 | OW Core Rulebook | 175 | official | Heavy | 60m | S/–/– | 2d10+16 E | 12 | 12 | Full | Melta, Blast (1) | 40 kg | — | Extremely Rare | — | — |
-| DH1 40K Wepons Compilation | 2 | fan | Heavy | 40m | S/-/- | 2d10+8 E | 12 | 5 | 4 Full | – | 19 kg | 6500 | Very Rare | — | — |
+| DH1 40K Weapons Compilation | 2 | fan | Heavy | 40m | S/-/- | 2d10+8 E | 12 | 5 | 4 Full | – | 19 kg | 6500 | Very Rare | — | — |
 | DH1 40k Weapons and Ammo Descriptions | 2 | fan | — | — | — | — | — | — | — | — | — | — | — | — | — |
 
 ### Description

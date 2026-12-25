@@ -3,7 +3,7 @@ title: "Salamanders Solo and Squad Mode Abilities (DW)"
 slug: salamanders-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -29,7 +29,7 @@ The Salamanders speak of themselves as Fire-Born, referring not only to their vo
 
 **Improvement:** At Rank 3 and above, the Battle-Brother’s stoicism grants him an increased resistance to fire, he no longer suffers the effects of being lit on fire. At Rank 5 and above, the Battle-Brother becomes so self-reliant that his Kill-Team does not suffer any loss of Cohesion from any attack, effect, or event that affects him. At Rank 7 and above, all enemies successfully set on fire by an attack by the Battle-Brother take 2d10 Damage (with no reduction from armour) per round instead of the normal amount for being set on fire.
 
-_Source: DW firstfounding, p. 25_
+_Source: DW First Founding, p. 25_
 
 ## Squad Mode
 
@@ -44,7 +44,7 @@ The Salamanders are relentless on the attack, pushing forward inexorably to crus
 
 **Improvements:** If the Battle-Brother is Rank 3 or more, then both Standard Attacks may be exchanged for a single Semi Auto Burst or Full Auto Burst.
 
-_Source: DW firstfounding, p. 25_
+_Source: DW First Founding, p. 25_
 
 ### Unto the Anvil of War
 
@@ -52,4 +52,4 @@ A squad of Salamanders Space Marines in defence is an immovable object, standing
 
 **Improvements:** If the Battle-Brother is Rank 5 or more, then the Battle-Brother and those in Support Range are also immune to Fear, Pinning and Stunning, and their movement rate is no longer reduced.
 
-_Source: DW firstfounding, p. 26_
+_Source: DW First Founding, p. 26_

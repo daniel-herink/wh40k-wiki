@@ -3,7 +3,7 @@ title: "Enemy"
 slug: enemy
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -28,7 +28,7 @@ sources:
 | DH1 The Radical's Handbook | 147 | official | — | — | — |
 | RT Core Rulebook | 98 | official | — | — | — |
 | RT The Navis Primer | 56 | official | — | — | — |
-| RT intothestorm | 65 | official | — | — | — |
+| RT Into the Storm | 65 | official | — | — | — |
 | DW Core Rulebook | 117 | official | — | — | — |
 | BC Core Rulebook | 124 | official | 1 | None | — |
 | OW Core Rulebook | 144 | official | 1 | None | General, Social |
@@ -40,7 +40,7 @@ sources:
 - **DH1 The Radical's Handbook:** Academics, Adepta Sororitas, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Nobility, Underworld, Void Born, Workers
 - **RT Core Rulebook:** Academics, Adepta Sororitas, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Government, Imperial Guard, Imperial Navy, Inquisition, Military, Navigators, Nobility, Rogue Trader, Underworld, Workers
 - **RT The Navis Primer:** Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboyz, Painboyz, Runtherdz, Freebooterz
-- **RT intothestorm:** Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz
+- **RT Into the Storm:** Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz
 - **DW Core Rulebook:** Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Ecclesiarchy, Imperial Guard, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, PDF, Planetary Governors, Rogue Trader, Schola Progenium, Scholastica Psykana
 - **BC Core Rulebook:** Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Daemon Prince, Ecclesiarchy, Chartist Captains, Imperial Guard, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, Planetary Defence Forces, Planetary Governors or Warlords, Rogue Trader, Schola Progenium, Scholastica Psykana, Traitor Legions
 - **OW Core Rulebook:** Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Dark Mechanicus, Daemon Prince, Ecclesiarchy, Chartist Captains, Heretical Cult, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, Planetary Defence Force, Planetary Governors or Warlords, Rogue Traders, Schola Progenium, Scholastica Psykana, Traitor Legions
@@ -60,7 +60,7 @@ This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, bu
 
 _Source: RT The Navis Primer, p. 56_
 
-Same text in: RT intothestorm, p. 65.
+Same text in: RT Into the Storm, p. 65.
 
 ### Deathwatch
 

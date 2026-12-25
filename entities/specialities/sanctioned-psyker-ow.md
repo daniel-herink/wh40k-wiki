@@ -95,7 +95,7 @@ _Source: OW Core Rulebook, p. 95–96_
 
 **Answer:** Yes, a psyker can use both of these abilities to reroll a result on Table 7–2: Psychic Phenomena, and they resolve in the order that he chooses to activate them. Note that he can even spend a Fate Point to re-roll a result after using both of these abilities (although to re-roll the maximum number of times, he would have to use the Fate Point last, as the result of a re-roll from a Fate Point is always final).
 
-_Source: OW IGP03 Only War Living Errata v1 0 HQFIN (errata), p. 5_
+_Source: OW Living Errata v1.0 (errata), p. 5_
 
 ## Description
 

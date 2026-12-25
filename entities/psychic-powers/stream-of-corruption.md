@@ -3,7 +3,7 @@ title: "Stream of Corruption"
 slug: stream-of-corruption
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [psychic-power, chaos-psychic-powers, line-dw]
 sources:
@@ -18,11 +18,11 @@ Discipline: [Chaos Psychic Powers](../psychic-disciplines/chaos-psychic-powers.m
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DW achilusassault | 98 | official | — | — | Half Action | Not opposed | 5 metres x Psy Rating | No | — |
+| DW The Achilus Assault | 98 | official | — | — | Half Action | Not opposed | 5 metres x Psy Rating | No | — |
 
 ## Who can take it
 
-- **DW:** Not for player characters: the Daemon Prince Mephidast the Plaguereaver (DW achilusassault, p. 98).
+- **DW:** Not for player characters: the Daemon Prince Mephidast the Plaguereaver (DW The Achilus Assault, p. 98).
 
 ## Rules text
 
@@ -30,7 +30,7 @@ Discipline: [Chaos Psychic Powers](../psychic-disciplines/chaos-psychic-powers.m
 
 Reaching deep into the corruption within his soul, the sorcerer unleashes a stream of bilious filth that leaves devastation in its wake. The sorcerer produces a torrent of foul energy in a 30 degree cone out to the power’s range, similar to a weapon with the Flame Quality. Creatures caught within the spray may oppose the Focus Power Test with an Agility Test. Any creature that does not successfully avoid the power’s effects suffers 2d10+Psy Rating Energy damage with the Felling (2), Toxic, and Warp Weapon Qualities.
 
-_Source: DW achilusassault, p. 98_
+_Source: DW The Achilus Assault, p. 98_
 
 ## See also
 

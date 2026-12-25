@@ -29,12 +29,12 @@ Part of [regiment creation](regiment-creation.md). Optional. No more than three 
 | [Iron Discipline](#iron-discipline) | 3 | Aptitude: Willpower | OW Core Rulebook, p. 67 |
 | [Sharpshooters](#sharpshooters) | 4 | Aptitude: Ballistic Skill; [Deadeye Shot](../talents/deadeye-shot.md) | OW Core Rulebook, p. 67 |
 | [Survivalists](#survivalists) | 4 | Aptitude: Agility; special rule | OW Core Rulebook, p. 67 |
-| [Anti-Aircraft](#anti-aircraft) | 4 | Aptitude: Ballistic Skill; [Storm of Iron](../talents/storm-of-iron.md); special rule | OW Hammer of The Emperor, p. 42 |
-| [Anti-Armour](#anti-armour) | 4 | Common Lore (Tech); [Tank Hunter](../talents/tank-hunter.md); special rule | OW Hammer of The Emperor, p. 43 |
-| [Close Quarters Battle](#close-quarters-battle) | 5 | [Double Team](../talents/double-team.md) or [Combat Master](../talents/combat-master.md); standard kit; special rule | OW Hammer of The Emperor, p. 43 |
-| [Heavy Lancers](#heavy-lancers) | 5 | Aptitude: Weapon Skill; [Unstoppable Charge](../talents/unstoppable-charge.md); standard kit; special rule | OW Hammer of The Emperor, p. 43 |
-| [Infiltrators](#infiltrators) | 4 | Stealth; [Blind Fighting](../talents/blind-fighting.md); special rule | OW Hammer of The Emperor, p. 43 |
-| [Skirmishers](#skirmishers) | 4 | Aptitude: Agility; [Skilled Rider](../talents/skilled-rider.md) or [Ambush](../talents/ambush.md); special rule | OW Hammer of The Emperor, p. 43 |
+| [Anti-Aircraft](#anti-aircraft) | 4 | Aptitude: Ballistic Skill; [Storm of Iron](../talents/storm-of-iron.md); special rule | OW Hammer of the Emperor, p. 42 |
+| [Anti-Armour](#anti-armour) | 4 | Common Lore (Tech); [Tank Hunter](../talents/tank-hunter.md); special rule | OW Hammer of the Emperor, p. 43 |
+| [Close Quarters Battle](#close-quarters-battle) | 5 | [Double Team](../talents/double-team.md) or [Combat Master](../talents/combat-master.md); standard kit; special rule | OW Hammer of the Emperor, p. 43 |
+| [Heavy Lancers](#heavy-lancers) | 5 | Aptitude: Weapon Skill; [Unstoppable Charge](../talents/unstoppable-charge.md); standard kit; special rule | OW Hammer of the Emperor, p. 43 |
+| [Infiltrators](#infiltrators) | 4 | Stealth; [Blind Fighting](../talents/blind-fighting.md); special rule | OW Hammer of the Emperor, p. 43 |
+| [Skirmishers](#skirmishers) | 4 | Aptitude: Agility; [Skilled Rider](../talents/skilled-rider.md) or [Ambush](../talents/ambush.md); special rule | OW Hammer of the Emperor, p. 43 |
 | [Crusaders](#crusaders) | 3 | +2 Weapon Skill; [Frenzy](../talents/frenzy.md) and [Hatred](../talents/hatred.md) (Choose one) or [Peer](../talents/peer.md) (Ecclesiarchy) | OW Shield of Humanity, p. 34 |
 | [Defenders of the Faith](#defenders-of-the-faith) | 2 | +3 Willpower; Common Lore (Ecclesiarchy), Common Lore (Imperial Creed); [Unshakeable Faith](../talents/unshakeable-faith.md) | OW Shield of Humanity, p. 34 |
 | [Defenders of the Omnissiah](#defenders-of-the-omnissiah) | 3 | Aptitude: Tech | OW Shield of Humanity, p. 34 |
@@ -130,7 +130,7 @@ The regiment is skilled at surviving in the wilderness, and its soldiers are mas
 
 _Source: OW Core Rulebook, p. 67_
 
-## OW Hammer of The Emperor
+## OW Hammer of the Emperor
 
 The following Training Doctrines provide new options to reflect the particular skill sets and techniques that a regiment’s members are expected to learn, so that the unit can better serve its designated battlefield role.
 
@@ -146,7 +146,7 @@ The following Training Doctrines provide new options to reflect the particular s
 
 Using man-portable surface to air launchers, dedicated antiaircraft emplacements, and armoured vehicles like the Hydra flak tank, these eagle eyed Guardsmen keep the skies clear of enemy aerospace craft and flying beasts of all varieties. Whether assigned to a static anti-air battery protecting a field command centre or aboard a Hydra protecting an infantry regiment from the wanton depredations of Ork fightas, antiaircraft regiments are a very important part of the Imperial Guard’s order of battle.
 
-_Source: OW Hammer of The Emperor, p. 42_
+_Source: OW Hammer of the Emperor, p. 42_
 
 ### Anti-Armour
 
@@ -160,7 +160,7 @@ _Source: OW Hammer of The Emperor, p. 42_
 
 This regiment specialises in disabling and destroying enemy armoured vehicles. Typically composed of light or line infantry, they are instilled with an encyclopaedic knowledge of enemy armour and equipped with rocket and missile launchers, anti-tank mines, melta guns, and other destructive devices. These Guardsmen are frequently deployed on foot or mounted in a Chimera and can cripple an enemy’s armoured advance or mechanised units with nothing but a few well placed missiles.
 
-_Source: OW Hammer of The Emperor, p. 43_
+_Source: OW Hammer of the Emperor, p. 43_
 
 ### Close Quarters Battle
 
@@ -174,7 +174,7 @@ _Source: OW Hammer of The Emperor, p. 43_
 
 The deadly, winding underhive of Scintilla, endless mine shafts and tunnels deep below a planet’s surface, and the narrow corridors of a towering hab block: these are just a few examples of the environs where a close quarters battle regiment shines. Lightly armoured and armed with carbines, bullpups, and other short-barrelled weapons along with numerous deadly melee weapons, close quarters specialists are trained to move and fight effectively in confined spaces. These Guardsmen tend to be reckless enough to fight the vicious enemies of the Imperium up close, and perceptive and skilled enough to survive doing so—until their luck runs out, at least.
 
-_Source: OW Hammer of The Emperor, p. 43_
+_Source: OW Hammer of the Emperor, p. 43_
 
 ### Heavy Lancers
 
@@ -190,7 +190,7 @@ _Source: OW Hammer of The Emperor, p. 43_
 
 These soldiers are powerful units usually mounted on massive, powerful, fleet-footed beasts bred for the charge. Heavily armed and armoured, even the beasts they ride frequently wear thick protective plates to turn aside the blasts, bolts, and blades of the enemy. Such warriors specialise in breaking infantry lines, destroying vehicles, and demoralising nearly any foe. A terror to behold with their hunting lances levelled at full tilt, a lance charge ranks as one of the most awe-inspiring sights on the battlefield.
 
-_Source: OW Hammer of The Emperor, p. 43_
+_Source: OW Hammer of the Emperor, p. 43_
 
 ### Infiltrators
 
@@ -204,7 +204,7 @@ _Source: OW Hammer of The Emperor, p. 43_
 
 This regiment uses stealth, cunning, and every ruse de guerre known to military science to sow fear and havoc among the enemies of the Imperium. Well versed in clandestine warfare, infiltrators carry out missions that most hardened Storm Troopers would not undertake lightly.
 
-_Source: OW Hammer of The Emperor, p. 43_
+_Source: OW Hammer of the Emperor, p. 43_
 
 ### Skirmishers
 
@@ -218,7 +218,7 @@ _Source: OW Hammer of The Emperor, p. 43_
 
 Typically mounted on small, fierce, agile creatures, some regiments are specialise in using cover, terrain, weather, and darkness to shroud their movements. Skirmishers are trained to use every advantage to stealthily approach their quarry then overwhelm them in a single cascading assault. Once they strike, they disappear as quickly as they arrive, leaving shattered and confused enemy troops in their wake.
 
-_Source: OW Hammer of The Emperor, p. 43_
+_Source: OW Hammer of the Emperor, p. 43_
 
 ## OW Shield of Humanity
 

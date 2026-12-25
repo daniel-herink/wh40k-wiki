@@ -3,7 +3,7 @@ title: "Crossbow"
 slug: crossbow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -27,7 +27,7 @@ class: ["Basic"]
 | BC Core Rulebook | 155 | official | Basic | 30m | S/–/– | 1d10+1 R | 0 | 1 | 2 Full | Primitive (7) | 3 kg | — | Average |
 | OW Core Rulebook | 176 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | 2 Full | Primitive (7) | 3 kg | — | Common |
 | DH2 Core Rulebook | 153 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | 2 Full | Primitive (7) | 3 kg | — | Common |
-| DH1 40K Wepons Compilation | 2 | fan | Basic | 30m | S/-/- | 1d10 R | 0 | 1 | 2 Full | Primitive | 3 kg | 10 | Common |
+| DH1 40K Weapons Compilation | 2 | fan | Basic | 30m | S/-/- | 1d10 R | 0 | 1 | 2 Full | Primitive | 3 kg | 10 | Common |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Mask of Flesh"
 slug: mask-of-flesh
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [psychic-power, minor-arcana, line-dh1]
 sources:
@@ -18,11 +18,11 @@ Discipline: [Minor Arcana](../psychic-disciplines/minor-arcana-discipline.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Disciples of The Dark Gods | 118 | official | — | — | Full Action | Threshold 13 | You | Special | — |
+| DH1 Disciples of the Dark Gods | 118 | official | — | — | Full Action | Threshold 13 | You | Special | — |
 
 ## Who can take it
 
-- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent (DH1 Disciples of The Dark Gods, p. 118).
+- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent (DH1 Disciples of the Dark Gods, p. 118).
 
 ## Rules text
 
@@ -32,4 +32,4 @@ You call upon the powers of the warp to alter your flesh and change your physica
 
 Overbleed: For every 5 points that the power’s Threshold is exceeded, greater changes can be effected (by 5 points, detailed cosmetic changes—gang tattoos, brands, etc.; by 10 points, mass may be varied by up to 50% or cosmetic mutations imitated; by 15+ points, gender and apparent humanoid species may be altered. However, these changes are merely imitations and offer no biological function, i.e. the sorcerer could appear to be an Ork but would gain no associated Orkoid Traits). Special: If the Sorcerer suffers a Perils of the Warp event while using this power, he gains a random permanent Minor Mutation in addition any other effect (see page 334 of Dark Heresy).
 
-_Source: DH1 Disciples of The Dark Gods, p. 118_
+_Source: DH1 Disciples of the Dark Gods, p. 118_

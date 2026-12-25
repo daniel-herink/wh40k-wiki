@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 40 | official | 3 | Fellowship 35, Spirit of the Martyr | Fellowship, Offence |
+| DH2 Enemies Within | 40 | official | 3 | Fellowship 35, Spirit of the Martyr | Fellowship, Offence |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ As they are filled with mercy for the Emperor’s chosen, the Sisters of Battle 
 
 Effect: As a Free Action, this character may spend a Fate point and choose a foe. Until the end of the encounter, she and each of her allies within ten times her Willpower bonus in metres count as possessing the Hatred talent against that kind of enemy.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 40_
+_Source: DH2 Enemies Within, p. 40_

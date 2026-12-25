@@ -49,4 +49,4 @@ Each of the Lineage entries below consists of a description, defining the nature
 
 Nathan has created a character, Jequin Hos, a Rogue Trader from a family that has long held a powerful Warrant of Trade. He decides that he will purchase a Lineage option to reflect his character’s heritage, and selects A Proud Tradition, defining the Hos Warrant as having been held by a long line of respected Rogue Traders. He tmust then choose between the three options within A Proud Tradition: Heir Apparent, Uncertain Inheritance, or Shameful Offspring. Deciding that Jequin was one of many competing potential heirs, the one who finally triumphed over his siblings and rivals, Nathan selects Uncertain Inheritance, paying the xp cost and applying the benefits listed.
 
-_Source: RT intothestorm, p. 29–30_
+_Source: RT Into the Storm, p. 29–30_

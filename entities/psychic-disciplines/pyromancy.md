@@ -3,7 +3,7 @@ title: "Pyromancy"
 slug: pyromancy
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [psychic-discipline, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -55,7 +55,7 @@ sources:
 ## Who can take them
 
 - **DH1:** Psykers who know the Pyromancy Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
-- **DH1:** Psykers who know the Pyromancy Discipline, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
+- **DH1:** Psykers who know the Pyromancy Discipline, when learning a new power (DH1 Disciples of the Dark Gods, p. 28).
 - **RT:** Rogue Trader psykers who know the Pyromancy Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 - **BC:** Any psyker, devoted to Chaos or not (BC Tome of Fate, p. 45).
 - **OW:** Sanctioned Psykers only (OW Core Rulebook, p. 224).

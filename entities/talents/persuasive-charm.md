@@ -3,7 +3,7 @@ title: "Persuasive Charm"
 slug: persuasive-charm
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt, ow]
 tags: [talent, line-rt, line-ow]
 sources:
@@ -17,7 +17,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 102 | official | 2 | Fellowship 35, Charm | Fellowship, Social |
+| OW Hammer of the Emperor | 102 | official | 2 | Fellowship 35, Charm | Fellowship, Social |
 | RT The Fringe is Yours | 40 | fan | — | Fel 35, Charm | — |
 
 ## Rules text
@@ -26,7 +26,7 @@ Those individuals tasked with distributing supplies amongst the regiments of the
 
 Once per game session, before the Squad makes a Logistics Test, this character can make a Difficult (–10) Charm Test in an attempt to convince the regimental quartermaster or other distributor of supplies to assist the Squad. If he succeeds, the Squad gains a +5 bonus on the Logistics Test for every Degree of Success this character scores on the Charm Test, to a maximum of +30. At the Game Master’s discretion, the Charm Test might be harder, especially if the Squad has earned the ire of this particular representative in the past.
 
-_Source: OW Hammer of The Emperor, p. 102_
+_Source: OW Hammer of the Emperor, p. 102_
 
 ### Rogue Trader (fan)
 

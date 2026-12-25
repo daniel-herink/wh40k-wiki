@@ -3,7 +3,7 @@ title: "Displacer Field"
 slug: displacer-field
 type: force-field
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt, bc, ow, dh2]
 tags: [force-field, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -19,7 +19,7 @@ sources:
 
 | Source | Page | Authority | Protection | Wt | Availability |
 |---|---|---|---|---|---|
-| RT intothestorm | 131 | official | 55 | 2 kg | Near Unique |
+| RT Into the Storm | 131 | official | 55 | 2 kg | Near Unique |
 | BC Core Rulebook | 180 | official | 55 | 2 2 | Near Unique |
 | OW Core Rulebook | 197 | official | 55 | 2 2 | Near Unique |
 | DH2 Core Rulebook | 170 | official | 55 | 2 kg | Near Unique |
@@ -28,7 +28,7 @@ sources:
 
 Unlike most force fields which absorb and defect attacks, archeotech displacer field devices work by moving the wearer out of harm’s way. The wearer can activate the field manually, but the device also somehow detects incoming attacks and automatically activates a miniature warp-jump engine. This flicks the wearer out of the Materium to avoid the attack, restoring him to the Materium some distance away an instant later. These devices are considered hallowed artefacts by the Calixian Machine Cult, and few are known. Almost all of those are enshrined in forge world temples to the Omnissiah’s glory. If the field blocks an attack, roll for a random direction, then then roll 2d10 for the number of metres travelled—the wearer will always emerge on solid footing and in a suitable empty space. If all three dice come up with the same number (e.g. three sevens), then the user does not re-emerge for 1d5 Rounds and gains 1 Corruption point from exposure to strange energies. If the wearer was Surprised, he must forfeit his next Turn due to the shock. Protection Rating: 55
 
-_Source: RT intothestorm, p. 132 (described under “Displacer Field (Mars-pattern )”)_
+_Source: RT Into the Storm, p. 132 (described under “Displacer Field (Mars-pattern )”)_
 
 ### Black Crusade
 

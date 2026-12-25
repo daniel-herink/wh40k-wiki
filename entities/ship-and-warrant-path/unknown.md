@@ -26,7 +26,7 @@ For many Rogue Traders, the thought of their name going unremarked upon would be
 
 For many Rogue Trader dynasties, the condition of being unknown is likely to be only temporary. Most seek fame, even if, despite their best efforts, they ultimately earn only infamy.
 
-_Source: RT intothestorm, p. 45_
+_Source: RT Into the Storm, p. 45_
 
 ## Where Unknown fits on the path
 
@@ -34,4 +34,4 @@ _Source: RT intothestorm, p. 45_
 |---|---|
 | [Contacts](contacts.md): you can come from | [Adeptus Mechanicus](adeptus-mechanicus.md), [Missionaria Galaxia](missionaria-galaxia.md), [Merchant House](merchant-house.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

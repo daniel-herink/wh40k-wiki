@@ -19,12 +19,12 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Disciples of The Dark Gods | 31 | official | — | — | Full Action | Threshold 25 | 5 Metres x Willpower Bonus | No | — |
+| DH1 Disciples of the Dark Gods | 31 | official | — | — | Full Action | Threshold 25 | 5 Metres x Willpower Bonus | No | — |
 | RT Converted Dark Heresy Psychic Powers | 4 | fan | 400 | [Psychic Scream](psychic-scream.md) OR [Touch of Madness](touch-of-madness.md) | Full Action | Willpower | 10m x Psy Rating | No | — |
 
 ## Who can take it
 
-- **DH1:** Psykers who know the Telepathy Discipline, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
+- **DH1:** Psykers who know the Telepathy Discipline, when learning a new power (DH1 Disciples of the Dark Gods, p. 28).
 - **RT:** Rogue Trader psykers who know the Telepathy Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 
 ## Rules text
@@ -35,7 +35,7 @@ This baleful power slays the psyker’s enemies with an invisible splinter of an
 
 Overbleed: For every 10 points by which the power’s Threshold is exceeded, another splinter of force is created which may be directed at the same or a different target.
 
-_Source: DH1 Disciples of The Dark Gods, p. 31_
+_Source: DH1 Disciples of the Dark Gods, p. 31_
 
 ### Rogue Trader
 

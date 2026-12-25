@@ -3,7 +3,7 @@ title: "Psychic Scream"
 slug: psychic-scream
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt, dw, bc]
 tags: [psychic-power, telepathy, tyranid-powers, line-rt, line-dw, line-bc]
 sources:
@@ -24,14 +24,14 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md), [Tyranid Powers](.
 |---|---|---|---|---|---|---|---|---|---|
 | RT Core Rulebook | 165 | official | 300 | [Mind Probe](mind-probe.md) | Half Action | Willpower | 5m x Psy Rating | No | — |
 | DW Core Rulebook | 371 | official | — | — | Half Action | — | 20 metres | No | — |
-| DW markofthexenos | 36 | official | — | — | Half | Not opposed | 20 metre Radius | No | — |
+| DW Mark of the Xenos | 36 | official | — | — | Half | Not opposed | 20 metre Radius | No | — |
 | BC Core Rulebook | 225 | official | 300 | [Thought Sending](thought-sending.md) | Half Action | Hard (–20) Willpower | 5 metres per Psy Rating | No | Attack, Concentration |
 
 ## Who can take it
 
 - **RT:** Psykers with the Telepathy Discipline. Each [Psychic Technique](../talents/psychic-technique.md) advance gives one technique of equal or lower xp value (RT Core Rulebook, p. 160).
 - **DW:** Not for player characters: the Hive Tyrant (DW Core Rulebook, p. 371).
-- **DW:** Not for player characters: Tyranid psykers such as the Hive Tyrant, Broodlord and Zoanthrope (DW markofthexenos, p. 35).
+- **DW:** Not for player characters: Tyranid psykers such as the Hive Tyrant, Broodlord and Zoanthrope (DW Mark of the Xenos, p. 35).
 - **BC:** Any psyker, whatever his species or allegiance (BC Core Rulebook, p. 213).
 
 ## Rules text
@@ -48,11 +48,11 @@ As a Half Action, the Hive Tyrant may let forth a terrible silent scream that ec
 
 _Source: DW Core Rulebook, p. 371_
 
-### Deathwatch: markofthexenos
+### Deathwatch: Mark of the Xenos
 
 This power functions as described under the Hive Tyrant’s special rules on page 370 of the Deathwatch Rulebook.
 
-_Source: DW markofthexenos, p. 36_
+_Source: DW Mark of the Xenos, p. 36_
 
 ### Black Crusade
 

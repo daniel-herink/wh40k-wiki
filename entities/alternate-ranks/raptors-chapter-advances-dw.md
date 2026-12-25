@@ -3,7 +3,7 @@ title: "Raptors Chapter Advances (DW)"
 slug: raptors-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -34,4 +34,4 @@ Solo and Squad Mode abilities: [Raptors](../mode-abilities/raptors-solo-and-squa
 | [Death from Above](../talents/death-from-above.md) | 400 | Talent | Pilot (Personal) |
 | [Marksman](../talents/marksman.md) | 600 | Talent | BS 35 |
 
-_Source: DW honourthechapter, p. 88_
+_Source: DW Honour the Chapter, p. 88_

@@ -42,7 +42,7 @@ _Source: BC Core Rulebook, p. 67–68_
 
 Renegade: Starting Skills, Talents, and Gear (page 67): The Starting Talents subsection should be replaced with: “Jaded, Quick Draw, Rapid Reload, Weapon Training (Chain, Flame, Las, Primary, SP), Weapon Training (Bolt) or Weapon Training (Shock), Catfall or Combat Sense, Sure Strike or Deadeye Shot or Marksman, Double Team or Disarm or Takedown, Ambidextrous or Hip Shooting.” The Starting Gear subsection should also include two magazines for each of the selected ranged weapons.
 
-_Source: BC Black Crusade Errata English CS3 HQ (errata), p. 2_
+_Source: BC Errata (errata), p. 2_
 
 ## Description
 

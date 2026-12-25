@@ -3,7 +3,7 @@ title: "Final Judgement"
 slug: final-judgement
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 100 | official | 3 | Fellowship 45, Air of Authority, Deadeye Shot | Ballistic Skill, Leadership |
+| OW Hammer of the Emperor | 100 | official | 3 | Fellowship 45, Air of Authority, Deadeye Shot | Ballistic Skill, Leadership |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ Discipline within the Imperial Guard is harsh and, often, terminal. The Imperial
 
 Once per Combat Encounter after killing a target with a Ranged Attack, this character may spend a Fate Point and make a Challenging (+0) Command Test. If he succeeds, each of his allies within 10 metres gains a bonus equal to 5 times his Degrees of Success to the next Ballistic Skill or Weapon Skill Test he makes before the end of the encounter and each of his foes within 10 metres suffers a penalty equal to 5 times his Degrees of Success to the next Ballistic Skill or Weapon Skill Test he makes before the end of the encounter.
 
-_Source: OW Hammer of The Emperor, p. 100_
+_Source: OW Hammer of the Emperor, p. 100_

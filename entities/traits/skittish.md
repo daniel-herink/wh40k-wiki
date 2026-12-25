@@ -3,7 +3,7 @@ title: "Skittish"
 slug: skittish
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [bc, ow]
 tags: [trait, mount-trait, line-bc, line-ow]
 sources:
@@ -20,7 +20,7 @@ Applies to: mounts.
 | Source | Page | Authority |
 |---|---|---|
 | BC Tome of Excess | 46 | official |
-| OW Hammer of The Emperor | 138 | official |
+| OW Hammer of the Emperor | 138 | official |
 
 ## Rules text
 
@@ -32,4 +32,4 @@ _Source: BC Tome of Excess, p. 46_
 
 The Mount is nervous and takes flight easily when faced with unfamiliar or high-stress situations. A Mount with the Skittish Trait grants its rider a +20 bonus to Survival Tests to use the Evasive Riding and Sidestep Mounted Special Actions. However, it inflicts a –20 penalty to its rider’s Survival Tests to use the Crushing Charge and Soaring Leap Mounted Special Actions. A Mount with this Trait cannot be given the Irritable Trait.
 
-_Source: OW Hammer of The Emperor, p. 138_
+_Source: OW Hammer of the Emperor, p. 138_

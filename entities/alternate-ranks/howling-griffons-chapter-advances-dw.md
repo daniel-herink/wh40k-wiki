@@ -3,7 +3,7 @@ title: "Howling Griffons Chapter Advances (DW)"
 slug: howling-griffons-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -30,4 +30,4 @@ Solo and Squad Mode abilities: [Howling Griffons](../mode-abilities/howling-grif
 | [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md) | 500 | Talent | Iron Discipline |
 | [Wall of Steel](../talents/wall-of-steel.md) | 800 | Talent | Ag 35 |
 
-_Source: DW honourthechapter, p. 72_
+_Source: DW Honour the Chapter, p. 72_

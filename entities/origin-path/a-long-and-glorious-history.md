@@ -52,10 +52,10 @@ Your family has existed for a very long time, predating sectors of the Imperium 
 
 Select one of the following options:
 
-_Source: RT intothestorm, p. 30_
+_Source: RT Into the Storm, p. 30_
 
 ## Where A Long and Glorious History fits on the Origin Path
 
 Lineage is optional and stands outside the chart. You can combine it with any other choice.
 
-_Source: RT intothestorm, p. 29–30_
+_Source: RT Into the Storm, p. 29–30_

@@ -47,6 +47,7 @@ from page_io import snapshot, write_page  # noqa: E402
 LINE_ORDER = ["dh1", "rt", "dw", "bc", "ow", "dh2"]          # publication order of the core lines
 LINE_NAMES = {"dh1": "Dark Heresy (1st ed.)", "dh2": "Dark Heresy (2nd ed.)", "rt": "Rogue Trader",
               "dw": "Deathwatch", "bc": "Black Crusade", "ow": "Only War"}
+BOOK_TITLES = json.loads((Path(__file__).resolve().parent.parent / "data/book_titles.json").read_text())
 LINE_SHORT = {"dh1": "DH1", "dh2": "DH2", "rt": "RT", "dw": "DW", "bc": "BC", "ow": "OW"}
 REPRINT = 0.90
 
@@ -373,9 +374,12 @@ def collect(manifest, raw_dir: Path, only, aliases, skip_pages=None, overrides=N
 
 
 def source_label(a, book_meta) -> str:
+    """"RT The Koronus Bestiary": the book's real name, from data/book_titles.json where the file is named differently."""
     rec = book_meta[a["slug"]]
-    book = rec["path"].split("/")[-1].rsplit(".pdf", 1)[0].replace(".pdf", "")
-    return f"{LINE_SHORT[a['line']]} {book_short(book)}"
+    book = BOOK_TITLES.get(a["slug"]) or book_short(rec["path"].split("/")[-1].rsplit(".pdf", 1)[0].replace(".pdf", ""))
+    if re.match(r"[a-z]", book) or "_" in book:
+        raise SystemExit(f"{a['slug']}: {book!r} is a file name; add the book's name to data/book_titles.json")
+    return f"{LINE_SHORT[a['line']]} {book}"
 
 
 def cite(a, book_meta, page) -> str:

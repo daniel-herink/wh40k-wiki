@@ -3,7 +3,7 @@ title: "Exemplar of the Selfless Cause"
 slug: exemplar-of-the-selfless-cause
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT taucharacterguide | 10 | official | Bonding Ritual, Command +10 |
+| RT Tau Character Guide | 10 | official | Bonding Ritual, Command +10 |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ This Tau has learned to truly lead by example, and his very action inspires his 
 
 The Explorer gains the Follow My Lead Action, as per the Exemplar of Unity Classified Competency (see page 7). If he already possesses this ability, the bonus it provides increases to +20 (rather than +10).
 
-_Source: RT taucharacterguide, p. 10_
+_Source: RT Tau Character Guide, p. 10_

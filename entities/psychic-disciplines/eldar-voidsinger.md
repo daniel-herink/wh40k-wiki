@@ -3,7 +3,7 @@ title: "Eldar Voidsinger"
 slug: eldar-voidsinger
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [psychic-discipline, line-dw]
 sources:
@@ -24,12 +24,12 @@ sources:
 
 ## Who can take them
 
-- **DW:** Not for player characters: the Farseer Erandel Voidsinger (DW outerreach, p. 60).
+- **DW:** Not for player characters: the Farseer Erandel Voidsinger (DW The Outer Reach, p. 60).
 
 ## What each book says
 
-### DW outerreach
+### DW The Outer Reach
 
 Erandel Voidsinger has access to the following unique psychic powers.
 
-_Source: DW outerreach, p. 60_
+_Source: DW The Outer Reach, p. 60_

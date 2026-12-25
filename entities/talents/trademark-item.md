@@ -3,7 +3,7 @@ title: "Trademark Item"
 slug: trademark-item
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 105 | official | 3 | Fellowship 40, Command +10 | Fellowship, Social |
+| OW Hammer of the Emperor | 105 | official | 3 | Fellowship 40, Command +10 | Fellowship, Social |
 
 ## Rules text
 
@@ -28,4 +28,4 @@ If the character is able to issue Sweeping Orders, once per encounter, he may ma
 
 The character is quite attached to his Trademark Item, and must pass a Challenging (+0) Willpower Test in order to willingly abandon it, even in the face of life-threatening danger. If the character’s Trademark Item is somehow lost or destroyed, the character can select a new Trademark Item after a suitable mourning period, as determined by the GM.
 
-_Source: OW Hammer of The Emperor, p. 105_
+_Source: OW Hammer of the Emperor, p. 105_

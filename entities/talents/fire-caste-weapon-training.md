@@ -3,7 +3,7 @@ title: "Fire Caste Weapon Training"
 slug: fire-caste-weapon-training
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -17,13 +17,13 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT taucharacterguide | 10 | official | None |
+| RT Tau Character Guide | 10 | official | None |
 | RT Twilight Crusade | 113 | official | None |
 
 ## Rules text
 
 This Explorer is proficient in the use of all Tau weaponry, and can wield these weapons without suffering the penalty for untrained weapon use.
 
-_Source: RT taucharacterguide, p. 10_
+_Source: RT Tau Character Guide, p. 10_
 
 Same text in: RT Twilight Crusade, p. 113.

@@ -3,7 +3,7 @@ title: "Precognitive Dodge"
 slug: precognitive-dodge
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, bc]
 tags: [psychic-power, divination, line-dh1, line-bc]
 sources:
@@ -23,13 +23,13 @@ Discipline: [Divination](../psychic-disciplines/divination.md)
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 173 | official | — | — | Free Action | Threshold 11 | You | No | — |
 | BC Core Rulebook | 228 | official | 200 | [Precognition](precognition.md) | Reaction | Difficult (–10) Perception | Self | No | Concentration |
-| BC Broken Chains Additional Characters (High Res) | 2 | official | — | — | Reaction | Difficult (–10) Perception | Self | — | Concentration |
+| BC Broken Chains: Additional Characters | 2 | official | — | — | Reaction | Difficult (–10) Perception | Self | — | Concentration |
 
 ## Who can take it
 
 - **DH1:** Psykers who know the Divination Discipline. Each [Psychic Power](../talents/psychic-power.md) advance gives one power (DH1 Core Rulebook, p. 122).
 - **BC:** Any psyker, whatever his species or allegiance (BC Core Rulebook, p. 213).
-- **BC:** The ready-made character Kastala; simplified rules (BC Broken Chains Additional Characters (High Res), p. 2).
+- **BC:** The ready-made character Kastala; simplified rules (BC Broken Chains: Additional Characters, p. 2).
 
 ## Rules text
 
@@ -47,6 +47,6 @@ Also known as: Whispers of Fate, Prophet’s Escape.
 
 _Source: BC Core Rulebook, p. 228_
 
-### Black Crusade: Broken Chains Additional Characters (High Res)
+### Black Crusade: Broken Chains: Additional Characters
 
-_Source: BC Broken Chains Additional Characters (High Res), p. 2_
+_Source: BC Broken Chains: Additional Characters, p. 2_

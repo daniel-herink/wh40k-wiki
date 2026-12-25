@@ -3,7 +3,7 @@ title: "Acquisitionist (RT)"
 slug: acquisitionist-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -72,4 +72,4 @@ Careers: [Seneschal](../careers/seneschal-rt.md).
 | [Crippling Strike](../talents/crippling-strike.md) | 500 | Talent | WS 50 |
 | [Good Reputation (Choose one)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer |
 
-_Source: RT intothestorm, p. 73, 74_
+_Source: RT Into the Storm, p. 73, 74_

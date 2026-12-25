@@ -3,7 +3,7 @@ title: "Blood Angels Solo and Squad Mode Abilities (DW)"
 slug: blood-angels-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -40,7 +40,7 @@ Since their founding, the Blood Angels have employed attack craft like the Thund
 
 **Improvements:** At Rank 5 and above, the Battle-Brother’s first attack during the combat causes the target to be Stunned for 1 Round if the attack roll passes by 2 or more Degrees. At Rank 7 and above, on any round in which the Blood Angel has moved using his Jump Pack, enemies suffer a –20 penalty on all Attack Rolls against him.
 
-_Source: DW firstfounding, p. 45_
+_Source: DW First Founding, p. 45_
 
 ## Squad Mode
 
@@ -65,7 +65,7 @@ Since the Great Crusade, the Blood Angels have had a reputation as fearsome shoc
 
 **Improvements:** If the Battle-Brother is Rank 4 or above, then the Charge Move of the Battle-Brother and those in Support Range increases to 4 x Agility Bonus, instead of the normal 3 x Agility Bonus.
 
-_Source: DW firstfounding, p. 45_
+_Source: DW First Founding, p. 45_
 
 ### Feel No Pain
 
@@ -81,4 +81,4 @@ Sanguinius shared the Emperor’s vision for the future of Mankind, and even kno
 
 **Improvements:** If the Battle-Brother is Rank 4 or above, enemies attempting to charge a member of the Kill-Team must pass a Challenging (+0) Willpower Test or be forced to select the Battle-Brother as their target.
 
-_Source: DW firstfounding, p. 45_
+_Source: DW First Founding, p. 45_

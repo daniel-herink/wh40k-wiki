@@ -3,7 +3,7 @@ title: "Major Arcana"
 slug: major-arcana-discipline
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [psychic-discipline, line-dh1]
 sources:
@@ -46,14 +46,14 @@ sources:
 ## Who can take them
 
 - **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent. A psyker who has it may take Major Arcana as a Psychic Discipline (DH1 The Radical's Handbook, p. 171).
-- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent; a Major power counts as two (DH1 Disciples of The Dark Gods, p. 118).
+- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent; a Major power counts as two (DH1 Disciples of the Dark Gods, p. 118).
 
 ## What each book says
 
-### DH1 Disciples of The Dark Gods
+### DH1 Disciples of the Dark Gods
 
 #### Malediction
 
 Certain antithetical forces and energies, such as a starship’s Gellar Field, a pentagramatic ward, or some sorcerous attacks can have a powerful antithetical effect on creatures wholly or in part comprised of matter drawn from the warp, unravelling and disrupting them on a fundamental level. This destructive effect is called Malediction. An entity suffering Malediction suffers 1d10 Wounds as it occurs and each Round of exposure. Such Damage is not reduced by armour, incorporeality, or Toughness Bonus. Additionally it suffers a –10 to all Characteristic Tests and double the adverse effects of Warp Instability for 2d5 Rounds afterward. Further, having suffered Malediction, a daemon must pass a Difficult (–10) Willpower Test to directly attack or closely approach the source of the Malediction. Malediction can only affect beings with either the Daemonic or Warp Instability traits.
 
-_Source: DH1 Disciples of The Dark Gods, p. 119_
+_Source: DH1 Disciples of the Dark Gods, p. 119_

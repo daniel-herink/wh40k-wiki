@@ -3,7 +3,7 @@ title: "Legend of the Expanse (RT)"
 slug: legend-of-the-expanse-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -67,4 +67,4 @@ Talents and traits introduced here: [Legendary](../talents/legendary.md), [Watch
 | [Watchful For Betrayal](../talents/watchful-for-betrayal.md) | 500 | Talent | Awareness, Light Sleeper, Paranoia, Perception 40 |
 | [Legendary](../talents/legendary.md) | 1000 | Talent | — |
 
-_Source: RT intothestorm, p. 89, 90_
+_Source: RT Into the Storm, p. 89, 90_

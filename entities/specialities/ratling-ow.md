@@ -98,7 +98,7 @@ _Source: OW Core Rulebook, p. 93–94_
 
 **Answer:** No, the targeter applies only to the second choice (the sniper rifle).
 
-_Source: OW IGP03 Only War Living Errata v1 0 HQFIN (errata), p. 5_
+_Source: OW Living Errata v1.0 (errata), p. 5_
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Agony"
 slug: agony
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt]
 tags: [psychic-power, biomancy, line-dh1, line-rt]
 sources:
@@ -19,12 +19,12 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Disciples of The Dark Gods | 30 | official | — | — | Full Action | Threshold 13 | 10m | Yes | — |
+| DH1 Disciples of the Dark Gods | 30 | official | — | — | Full Action | Threshold 13 | 10m | Yes | — |
 | RT Converted Dark Heresy Psychic Powers | 12 | fan | 200 | [Bio-lightning](bio-lightning.md), [Inflict Pain](inflict-pain.md) | Full Action | Willpower | 5m x Psy Rating | Yes | — |
 
 ## Who can take it
 
-- **DH1:** Psykers who know the Biomancy Discipline, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
+- **DH1:** Psykers who know the Biomancy Discipline, when learning a new power (DH1 Disciples of the Dark Gods, p. 28).
 - **RT:** Rogue Trader psykers who know the Biomancy Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 
 ## Rules text
@@ -35,7 +35,7 @@ Reaching out with your power, you lash out at your enemies with acute and all-co
 
 Overbleed: For every 5 points by which the Threshold is exceeded, a second target within range and line of sight may be affected.
 
-_Source: DH1 Disciples of The Dark Gods, p. 30_
+_Source: DH1 Disciples of the Dark Gods, p. 30_
 
 ### Rogue Trader
 

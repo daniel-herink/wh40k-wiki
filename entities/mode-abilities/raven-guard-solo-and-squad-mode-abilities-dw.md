@@ -3,7 +3,7 @@ title: "Raven Guard Solo and Squad Mode Abilities (DW)"
 slug: raven-guard-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -39,7 +39,7 @@ The Fall of Voldorius: You participated in the siege on Mankarra in the final ho
 
 Survivor: You were part of a covert team dropped into a heavily contested warzone. The enemy knew you were coming, and your drop site was obliterated by artillery fire. Every single Battle-Brother you dropped with that day was killed in the hail of fire, but you miraculously made it out alive. You carry around a memento of your fallen brothers, honouring their memory with every battle.
 
-_Source: DW firstfounding, p. 18_
+_Source: DW First Founding, p. 18_
 
 ## Squad Mode
 
@@ -54,7 +54,7 @@ The Raven Guard use precise application of force to cripple their enemy. The squ
 
 **Improvement:** At Rank 5, singling out a target becomes a Free Action.
 
-_Source: DW firstfounding, p. 19_
+_Source: DW First Founding, p. 19_
 
 ### Evasive Manoeuvres
 
@@ -62,4 +62,4 @@ Battle-Brothers of the Raven Guard favour agilely avoiding their opponent’s ma
 
 **Improvement:** At Rank 3, all Battle-Brothers in Support Range are immune to the effects of Pinning.
 
-_Source: DW firstfounding, p. 19_
+_Source: DW First Founding, p. 19_

@@ -55,7 +55,7 @@ While most Imperial Guard regiments must make do with what the Departmento Munit
 | Doctrines | [Well-Provisioned](../regiment-creation/special-equipment-doctrines.md#well-provisioned) (included in the Extremely Abundant Resources Trait in the Regiment Rules) |
 | Total Cost | 11 |
 
-_Source: OW Hammer of The Emperor, p. 25–28_
+_Source: OW Hammer of the Emperor, p. 25–28_
 
 ## Description
 
@@ -107,4 +107,4 @@ Despite their reputation for avoiding the most brutal of conflicts in favour of 
 >
 > -Cellivar Gehan, Secondary Chronicler of Calixis Supply Route 4754a to the Attilan Rough Riders on Cepyrsk
 
-_Source: OW Hammer of The Emperor, p. 25–28_
+_Source: OW Hammer of the Emperor, p. 25–28_

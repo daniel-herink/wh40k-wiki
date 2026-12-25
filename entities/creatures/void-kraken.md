@@ -60,7 +60,7 @@ _This creature is printed with a starship profile and uses the rules for starshi
 - Void Kraken have no Morale rating like normal ships and are effectively fearless. Whenever a Void Kraken suffers damage to its Morale, this damage is ignored.
 - Void Kraken are fiendishly difficult to detect, as they are, in essence, living asteroids and only the most sophisticated sensors can reliably pinpoint them. When scanning for Void Kraken, vessels suffer a –30 penalty to all Detection Tests (–50 if they are not aware what they are looking for). Void Kraken more than 8VU away are completely undetectable. At the GM’s discretion, bonuses may be applied if it is obvious where the Kraken is (i.e. there are no asteroids or other debris in the area), though Kraken do not usually stray into zones where they have no cover.
 
-_Source: RT thekoronusbestiary, p. 38_
+_Source: RT The Koronus Bestiary, p. 38_
 
 ## Description
 
@@ -84,4 +84,4 @@ Sometimes a Kraken declines to consume a ship straight away, or, if it has fed e
 
 It is not an uncommon site for the remains of a onceproud vessel to make its way back to Port Wander, often needing the aid of several smaller system ships to push it into a docking area. The arrival of the cruiser Gilded Vision though made even veteran Rogue Traders come to the huge glassteel ports to view the wreckage. Huge rending tears scarred the hull, breaching deep into the ship. Most of the elaborate heraldry and iconography had been torn off, sheered away cleanly without the normal indications of explosive void weaponry. The entire starboard macrobattery array was ripped to shreds, with penetrating divots left behind to mark their previous location. It took long years for both the ship and captain to recover, but at last Jyntine Kerrell guided her vessel away from the port and back through the Maw. Some said only the promise of revenge kept her alive. Over the many years since her departure, the Guilded Vision has been sighted in the Expanse many times, bearing new but now familiar damage, as Kerrell seeks out a final reckoning with the beast that nearly killed her ship.
 
-_Source: RT thekoronusbestiary, p. 37–38_
+_Source: RT The Koronus Bestiary, p. 37–38_

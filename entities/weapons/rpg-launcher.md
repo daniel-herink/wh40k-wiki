@@ -3,7 +3,7 @@ title: "RPG Launcher"
 slug: rpg-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
@@ -19,7 +19,7 @@ class: ["Heavy"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 132 | official | Heavy | 120m | S/–/– | * | * | 1 | Full | * | 15 kg | 1,200 | Rare |
-| DH1 40K Wepons Compilation | 3 | fan | Heavy | 120m | S/-/- | * | * | 1 | Full | * | 15 kg | 1200 | Rare |
+| DH1 40K Weapons Compilation | 3 | fan | Heavy | 120m | S/-/- | * | * | 1 | Full | * | 15 kg | 1200 | Rare |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Shoota"
 slug: shoota
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -22,7 +22,7 @@ class: ["Basic"]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Creatures Anathema | 103 | official | — | Basic | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable | 4 kg | 200 | Scarce/Common† |
 | DH2 Enemies Without | 49 | official | — | Basic | 60m | S/3/– | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable† | 4 kg | — | Rare |
-| DH1 40K Wepons Compilation | 4 | fan | – | Basic | 60m | S/3/- | 1d10+5 I | 2 | 40 | Full | Reliable, Inaccurate | 10 kg | 15 Teef | Common |
+| DH1 40K Weapons Compilation | 4 | fan | – | Basic | 60m | S/3/- | 1d10+5 I | 2 | 40 | Full | Reliable, Inaccurate | 10 kg | 15 Teef | Common |
 | DH1 40k Weapons and Ammo Descriptions | 5 | fan | — | — | — | — | — | — | — | — | — | — | — | — |
 
 ## Description

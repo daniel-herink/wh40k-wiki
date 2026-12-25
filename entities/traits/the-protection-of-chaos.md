@@ -3,7 +3,7 @@ title: "The Protection of Chaos"
 slug: the-protection-of-chaos
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [dw]
 tags: [trait, creature-trait, line-dw]
 sources:
@@ -16,10 +16,10 @@ sources:
 
 | Source | Page | Authority |
 |---|---|---|
-| DW markofthexenos | 121 | official |
+| DW Mark of the Xenos | 121 | official |
 
 ## Rules text
 
 If the GM wishes, he may increase an Obliterator’s threat by adding the Protection of Chaos Trait: The Protection of Chaos is a Force Field (see page 166 in the Deathwatch Rulebook) with a rating of 35 that does not overload.
 
-_Source: DW markofthexenos, p. 121_
+_Source: DW Mark of the Xenos, p. 121_

@@ -25,7 +25,7 @@ sources:
 | Recommended Loadout | [Heavy burst cannon](../weapons/heavy-burst-cannon-tau-battlesuit.md) or [ion accelerator](../weapons/ion-accelerator-tau-battlesuit.md), [twin-linked smart missile system](../weapons/twin-linked-smart-missile-system-tau-battlesuit.md) or [twin-linked plasma rifle](../weapons/plasma-rifle-tau-battlesuit.md) (with the Twin-linked quality) or [twin-linked fusion blaster](../weapons/fusion-blaster-tau-battlesuit.md) (with the Twin-linked quality), [shield generator](tau-battlesuit-systems.md#shield-generator) |
 | Availability | Unique |
 
-_Source: RT taucharacterguide, p. 42. Systems: [Tau Battlesuit Systems](tau-battlesuit-systems.md)._
+_Source: RT Tau Character Guide, p. 42. Systems: [Tau Battlesuit Systems](tau-battlesuit-systems.md)._
 
 ## Description
 

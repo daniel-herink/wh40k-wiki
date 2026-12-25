@@ -3,7 +3,7 @@ title: "For the Greater Good!"
 slug: for-the-greater-good
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [trait, creature-trait, line-rt]
 sources:
@@ -17,7 +17,7 @@ sources:
 
 | Source | Page | Authority |
 |---|---|---|
-| RT taucharacterguide | 11 | official |
+| RT Tau Character Guide | 11 | official |
 | RT Twilight Crusade | 112 | official |
 
 ## Rules text
@@ -26,6 +26,6 @@ The Tau value the group over the self, and further trust their comrades and comm
 
 Once per encounter, a Tau Explorer may gain a +10 bonus to a Test made while directly following an order from another Tau character. Additionally, if this order places the Explorer into substantial danger to benefit the group as a whole, this bonus increases to +30 (GM’s discretion).
 
-_Source: RT taucharacterguide, p. 11_
+_Source: RT Tau Character Guide, p. 11_
 
 Same text in: RT Twilight Crusade, p. 112.

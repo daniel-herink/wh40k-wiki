@@ -3,7 +3,7 @@ title: "Detect Warp Breach"
 slug: detect-warp-breach
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [psychic-power, theosophamy, line-rt]
 sources:
@@ -18,11 +18,11 @@ Discipline: [Theosophamy](../psychic-disciplines/theosophamy.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 198 | official | with the Discipline | — | Full Action | Psyniscience | a 1 km x Psy Rating radius around the psyker | Varies by technique | — |
+| RT Into the Storm | 198 | official | with the Discipline | — | Full Action | Psyniscience | a 1 km x Psy Rating radius around the psyker | Varies by technique | — |
 
 ## Who can take it
 
-- **RT:** Astropaths (RT intothestorm, p. 198).
+- **RT:** Astropaths (RT Into the Storm, p. 198).
 
 ## Rules text
 
@@ -32,4 +32,4 @@ Theosophamers are able to detect the small and fragile cracks that exist between
 
 **Power Scale:** At Psy Rating 1–3, the psyker is able to detect psychic disruptions and warp disturbances, however the direction of these events are hazy and the psyker only knows that they are being used in the area around him. At Psy Rating 4–6, these feelings become clearer and the psyker is able to determine if they are coming from in front of him or behind him. At Psy Rating 7+, the psyker is able to pin–point the source of the disturbances with accuracy.
 
-_Source: RT intothestorm, p. 198_
+_Source: RT Into the Storm, p. 198_

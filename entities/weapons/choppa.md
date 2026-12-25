@@ -3,7 +3,7 @@ title: "Choppa"
 slug: choppa
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -22,7 +22,7 @@ class: ["Melee"]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Creatures Anathema | 103 | official | Melee | – | – | 1d10+1 R | 2 | – | – | Tearing, Unbalanced | 5 kg | 600 | Scarce/Common† |
 | DH2 Enemies Without | 49 | official | Melee | – | – | 1d10+1 R | 2 | – | – | Unbalanced | 1 kg | — | Rare |
-| DH1 40K Wepons Compilation | 4 | fan | Melee | – | — | 1d10+1 R | 0 | — | — | Primitive | 3 kg | 5 Teef | Plentiful |
+| DH1 40K Weapons Compilation | 4 | fan | Melee | – | — | 1d10+1 R | 0 | — | — | Primitive | 3 kg | 5 Teef | Plentiful |
 | DH1 40k Weapons and Ammo Descriptions | 4 | fan | — | — | — | — | — | — | — | — | — | — | — |
 
 ## Description

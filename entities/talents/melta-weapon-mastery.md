@@ -3,7 +3,7 @@ title: "Melta Weapon Mastery"
 slug: melta-weapon-mastery
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt, ow]
 tags: [talent, line-rt, line-ow]
 sources:
@@ -17,7 +17,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 101 | official | 3 | Ballistic Skill 50, Melta Weapon Expertise | Ballistic Skill, Offence |
+| OW Hammer of the Emperor | 101 | official | 3 | Ballistic Skill 50, Melta Weapon Expertise | Ballistic Skill, Offence |
 | RT Fear and Loathing 1.5.2 | 63 | fan | — | Fire Dragon Alternate Career | — |
 
 ## Rules text
@@ -26,6 +26,6 @@ When engaging vehicles or war engines of flesh and blood, Imperial Guardsmen loo
 
 Whenever this character makes an attack with a melta weapon (such as an inferno pistol, meltagun, and multi-melta), he deals +2 additional Penetration for every two Degrees of Success he scores on the Ballistic Skill Test beyond the first. This bonus applies after the doubling of Penetration for the Melta Quality whenever that Quality takes effect.
 
-_Source: OW Hammer of The Emperor, p. 101_
+_Source: OW Hammer of the Emperor, p. 101_
 
 Reprinted in shorter form in RT Fear and Loathing 1.5.2, p. 63 (fan). The fan book leaves out “beyond the first”, so Degrees of Success count from the first one.

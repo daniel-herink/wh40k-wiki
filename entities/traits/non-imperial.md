@@ -3,7 +3,7 @@ title: "Non-Imperial"
 slug: non-imperial
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [dh1, rt]
 tags: [trait, creature-trait, line-dh1, line-rt]
 sources:
@@ -20,8 +20,8 @@ sources:
 
 | Source | Page | Authority |
 |---|---|---|
-| RT taucharacterguide | 11 | official |
-| RT intothestorm | 47 | official |
+| RT Tau Character Guide | 11 | official |
+| RT Into the Storm | 47 | official |
 | RT The Soul Reaver | 98 | official |
 | DH1 Humanity's Shield (5-6-17) | 23 | fan |
 | RT The Fringe is Yours | 5 | fan |
@@ -32,6 +32,6 @@ This character was not raised among humans, and knows little about the culture a
 
 The character suffers a –10 penalty on all Common Lore, Forbidden Lore, and Scholastic Lore Tests relating to the Imperium of Man.
 
-_Source: RT taucharacterguide, p. 11_
+_Source: RT Tau Character Guide, p. 11_
 
-Same text in: RT intothestorm, p. 47; RT The Soul Reaver, p. 98; DH1 Humanity's Shield (5-6-17), p. 23 (fan); RT The Fringe is Yours, p. 5 (fan).
+Same text in: RT Into the Storm, p. 47; RT The Soul Reaver, p. 98; DH1 Humanity's Shield (5-6-17), p. 23 (fan); RT The Fringe is Yours, p. 5 (fan).

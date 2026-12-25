@@ -3,7 +3,7 @@ title: "Eldar Harlequin"
 slug: eldar-harlequin
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw, dh2]
 tags: [psychic-discipline, line-dw, line-dh2]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 ## Who can take them
 
-- **DW:** Not for player characters: Ailill Nuada (DW outerreach, p. 64).
+- **DW:** Not for player characters: Ailill Nuada (DW The Outer Reach, p. 64).
 - **DH2:** Not for player characters: the Harlequin Shadowseer (DH2 Enemies Without, p. 127).
 
 ## What each book says

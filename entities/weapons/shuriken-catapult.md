@@ -3,7 +3,7 @@ title: "Shuriken Catapult"
 slug: shuriken-catapult
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -24,7 +24,7 @@ class: ["Basic"]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT Core Rulebook | 129 | official | — | Basic | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | Reliable | 2.5 kg | — | Very Rare |
 | DH2 Enemies Without | 48 | official | — | Basic | 80m | S/3/10 | 1d10+4 R | 3 | 120 | Full | Razor Sharp, Reliable | 2.5 kg | — | Extremely Rare |
-| DH1 40K Wepons Compilation | 2 | fan | — | Basic | 75m | -/10/20 | 1d10 R | 4 | 80 | Full | Tearing | 4 kg | 500 | Common |
+| DH1 40K Weapons Compilation | 2 | fan | — | Basic | 75m | -/10/20 | 1d10 R | 4 | 80 | Full | Tearing | 4 kg | 500 | Common |
 | DH1 40k Weapons and Ammo Descriptions | 3 | fan | — | — | — | — | — | — | — | — | — | — | — | — |
 | RT Eldar Character Guide | 54 | fan | — | Basic | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | Reliable | 2.5 kg | — | Common |
 | RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 60m | S/3/10 | 1d10+4R | 6 | 100 | 2 Full | Reliable | — | — | Very Rare |

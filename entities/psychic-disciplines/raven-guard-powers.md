@@ -3,7 +3,7 @@ title: "Raven Guard Powers"
 slug: raven-guard-powers
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [psychic-discipline, line-dw]
 sources:
@@ -24,12 +24,12 @@ sources:
 
 ## Who can take them
 
-- **DW:** Raven Guard Librarians only (DW firstfounding, p. 19).
+- **DW:** Raven Guard Librarians only (DW First Founding, p. 19).
 
 ## What each book says
 
-### DW firstfounding
+### DW First Founding
 
 The following section presents a set of Psychic Powers unique to the Librarians of the Raven Guard Chapter. Details of how to use Psychic Powers may be found on page 189 of the deathwatch Rulebook. Only Raven Guard Librarians have access to Raven Guard Psychic Powers. These powers may be purchased with Experience Points, provided the Librarian meets the power’s Prerequisites and XP Cost as detailed on Table 1–8: Raven Guard Psychic Powers.
 
-_Source: DW firstfounding, p. 19_
+_Source: DW First Founding, p. 19_

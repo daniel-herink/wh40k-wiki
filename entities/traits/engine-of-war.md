@@ -3,7 +3,7 @@ title: "Engine of War"
 slug: engine-of-war
 type: trait
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [trait, creature-trait, line-dw]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority |
 |---|---|---|
-| DW ritesofbattle | 113 | official |
+| DW Rites of Battle | 113 | official |
 
 ## Rules text
 
@@ -28,4 +28,4 @@ When a Battle-Brother becomes a Dreadnought he is permanently changed and no lon
 - Dreadnoughts can only be healed (repaired) using the Tech-use Skill (this functions for all intents and purposes as the Medicae Skill for recovering lost wounds and repairing critical damage).
 - Dreadnoughts suffer a –30 penalty on all tests when attempting the following skills: Climb, Concealment, Shadowing, Silent Move, Wrangling. Dreadnoughts cannot use the following Skills at all and automatically fail them should they try: Acrobatics, Contortionist, Sleight of Hand, and Swim. Naturally, the GM is the final arbiter and may decide that any number of other applicable skills are also not suited for a Dreadnought and automatically fail.
 
-_Source: DW ritesofbattle, p. 113_
+_Source: DW Rites of Battle, p. 113_

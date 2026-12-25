@@ -3,7 +3,7 @@ title: "Calixian Privateer (RT)"
 slug: calixian-privateer-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -74,4 +74,4 @@ Careers: [Rogue Trader](../careers/rogue-trader-rt.md).
 | [Hard Bargain](../talents/hard-bargain.md) | 500 | Talent | — |
 | [Whispers](../talents/whispers.md) | 500 | Talent | Int 40, Fel 30 |
 
-_Source: RT intothestorm, p. 77, 78_
+_Source: RT Into the Storm, p. 77, 78_

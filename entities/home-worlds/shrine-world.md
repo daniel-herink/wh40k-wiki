@@ -190,4 +190,4 @@ _Source: DH2 Enemies Beyond, p. 90_
 
 The first time a character from Thaur suffers Critical damage each session, after determining and resolving the Critical Effect, he gains back one spent Fate Point (this cannot exceed his Fate threshold).
 
-_Source: DH2 DH 2e - Forgotten Gods, p. 110_
+_Source: DH2 Forgotten Gods, p. 110_

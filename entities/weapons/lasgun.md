@@ -3,7 +3,7 @@ title: "Lasgun"
 slug: lasgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -35,7 +35,7 @@ aliases: ["Accatran-pattern MkIV Lasgun", "Las Gun", "Lucius-pattern Lasgun", "M
 
 **Las Weapons** (OW Core Rulebook, p. 176): Laser or “las” weapons are the most numerous weapons found in the Imperium. Based on reliable technology, they are cheap to manufacture and easy to maintain. Las weapons work by emitting short, sharp pulses of laser energy from high-storage fast-discharge capacitors with a flash of light and a distinctive snap like the cracking of a whip. To use the various classes of las weapons, a character must have the Weapon Training (Las) Talent. In almost all cases, a las weapon is included as part of the Standard Regimental Kit. Virtually all members of the Imperial Guard are well versed in the operation of these armaments. Many soldiers develop a personal relationship with their weapons, as they spend every moment of every day with their trusted rifle in easy reach.
 
-**Las Weapons** (OW Hammer of The Emperor, p. 112): Las weaponry varies enormously across the galaxy, from the reliable and efficient lasgun to the mighty lascannons mounted on vehicles. The ammunition efficiency of the lasgun is particularly renowned, allowing the soldiers of the Imperial Guard to fight without the frequent interruption of reloading and thus letting them grind their foes to dust with an unhalting hail of fire. To use the various las weapons listed here, a character must have the Weapon Training (Las) Talent.
+**Las Weapons** (OW Hammer of the Emperor, p. 112): Las weaponry varies enormously across the galaxy, from the reliable and efficient lasgun to the mighty lascannons mounted on vehicles. The ammunition efficiency of the lasgun is particularly renowned, allowing the soldiers of the Imperial Guard to fight without the frequent interruption of reloading and thus letting them grind their foes to dust with an unhalting hail of fire. To use the various las weapons listed here, a character must have the Weapon Training (Las) Talent.
 
 **Las Weapons** (DH2 Core Rulebook, p. 154): Las weapons are perhaps as common across the Imperium as humanity itself. They are reliable, cheap to manufacture, and easy to maintain. Forges and factories across the galaxy generate untold billions each year to supply the massive armies of the Imperial Guard, with millions of the weapons making their way to criminal cartels, hive cults, and other sordid organisations as well. Each shot emits short, sharp pulses of laser energy from high-storage, fast-discharge capacitors, with a flash of light and a distinctive snap like the cracking of a whip. Las Weapon Variable Setting: The standard las weapon has a variable setting option, allowing it to fire higher-powered bursts. It may be set to overcharge mode, dealing +1 damage, but using two shots worth of ammunition per shot fired. Further, the weapon may be set to overload mode, dealing +2 damage and gaining +2 penetration. In this case, it uses four shots of ammunition per shot fired, loses Reliable, and gains Unreliable.
 
@@ -48,8 +48,8 @@ aliases: ["Accatran-pattern MkIV Lasgun", "Las Gun", "Lucius-pattern Lasgun", "M
 | DW Core Rulebook | 146 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | — | N/A | – |
 | BC Core Rulebook | 155 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | Common | — | — |
 | DH2 Core Rulebook | 153 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | Common | — | — |
-| DH1 40K Wepons Compilation (as “Las Gun”) | 1 | fan | Basic | 100m | S/3/- | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | 75 | Common | — | — |
-| DH1 Las weapons3 | 4 | fan | Basic | 100m | S/3/- | by magazine | by magazine | Laspack or Sabot-rack | Full | Reliable, Setting selector | 4 kg | 85 | Common | — | — |
+| DH1 40K Weapons Compilation (as “Las Gun”) | 1 | fan | Basic | 100m | S/3/- | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | 75 | Common | — | — |
+| DH1 Las Weapons | 4 | fan | Basic | 100m | S/3/- | by magazine | by magazine | Laspack or Sabot-rack | Full | Reliable, Setting selector | 4 kg | 85 | Common | — | — |
 
 ### Description
 
@@ -87,25 +87,25 @@ _Source: OW Core Rulebook, p. 176_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 112 | official | Basic | 80m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | Average |
+| OW Hammer of the Emperor | 112 | official | Basic | 80m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | Average |
 
 ### Description
 
 Often employed by Elysian Drop Troop regiments, the Accatran MkIV is a bullpup-style lasgun with an integrated lamp pack. The lamp pack is powered by the same power cell that provides the lasgun’s ammunition, but the power draw is so small as to be negligible. The compact design of the weapon is due in part to the power cell’s location in the stock. The smaller profile of the Accatran MkIV is perfectly suited to the drop missions Elysian regiments often undertake, easily manoeuvred at short range or fired from the hip. Further, its lighter design allows wielders to carry other equipment in place of the extra bulk, which can be particularly vital for regiments that favour grav-chutes as a means of deployment. When performing an attack with an Accatran MkIV Lasgun at the same time as another character due to the Delay or Overwatch Actions, a character using an Accatranpattern lasgun gains a +10 bonus to the Test to determine which character is able to act first. An Accatran MkIV Lasgun benefits from the Lasgun Variable Setting rule (see page 175 of the Only War Core Rulebook).
 
-_Source: OW Hammer of The Emperor, p. 112_
+_Source: OW Hammer of the Emperor, p. 112_
 
 ## Lucius-pattern Lasgun
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 112 | official | Basic | 100m | S/–/– | 1d10+5 E | 0 | 35 | Full | 5 kg | Average |
+| OW Hammer of the Emperor | 112 | official | Basic | 100m | S/–/– | 1d10+5 E | 0 | 35 | Full | 5 kg | Average |
 
 ### Description
 
 The signature weapon of the Death Korps of Krieg, the Lucius-pattern lasgun operates in the 21 megathoule range, but is designed to draw from a standard Munitorum-issue power pack. Consequently, the Lucius lasgun discharges a more powerful shot, but drains the power pack at a correspondingly increased rate. This also puts a great strain on the weapon, limiting the rate of fire and requiring such features as additional heat sink rings lining the exterior of the barrel. Even with such considerations, an over-taxed Lucius lasgun can quickly overheat. The added danger of the weapon overheating does not perturb the famously stoic Krieg. A Lucius lasgun benefits from the Lasgun Variable Setting rule (see page 175 of the Only War Core Rulebook). However, when fired in overcharge mode, a Lucius lasgun gains the Unreliable Quality. Further, it gains the Overheats and Unreliable Qualities when fired in overload mode.
 
-_Source: OW Hammer of The Emperor, p. 112 (described under “Lucius-pattern No. 98 Lasgun”)_
+_Source: OW Hammer of the Emperor, p. 112 (described under “Lucius-pattern No. 98 Lasgun”)_
 
 ## Mars-pattern Mark III Short Lasgun
 

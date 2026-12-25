@@ -38,4 +38,4 @@ You can only combine Prestige with these choices, unless your GM allows a free c
 
 Into the Storm alternative for the same place: [Exhilaration](exhilaration.md).
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

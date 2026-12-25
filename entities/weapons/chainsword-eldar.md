@@ -3,7 +3,7 @@ title: "Chainsword (Eldar)"
 slug: chainsword-eldar
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -19,17 +19,17 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 56 | official | Melee | – | 1d10+4 R | 3 | Balanced, Tearing | 3 kg | Near Unique |
+| RT Hostile Acquisitions | 56 | official | Melee | – | 1d10+4 R | 3 | Balanced, Tearing | 3 kg | Near Unique |
 | RT Eldar Character Guide (as “Eldar Chainsword”) | 54 | fan | Melee | — | 1d10+4 R | 3 | Balanced, Tearing | 3 kg | Very Rare |
 
 ## Description
 
 A seldom-seen weapon, Eldar chainswords bear only a superficial resemblance to the roaring, heavy blades of humans or Orks. Almost silent, they produce little more than a sibilant whisper as they tear through flesh and bone. Swiftly-cycling rows of mono-edged teeth cause considerable damage to any creature in their path.
 
-_Source: RT hostileacquisitions, p. 56 (described under “Eldar Chainsword”)_
+_Source: RT Hostile Acquisitions, p. 56 (described under “Eldar Chainsword”)_
 
 Same text in: RT Eldar Character Guide p. 47 (fan).
 
 ## Category notes
 
-**Chain Weapons** (RT hostileacquisitions, p. 56): Pirates in particular favour the brutal power of chain weapons, using their tell-tale sound and fearsome reputation to intimidate victims. Those who will not be cowed by a chainsword’s appearance are instead subjected to the weapon’s savage effects.
+**Chain Weapons** (RT Hostile Acquisitions, p. 56): Pirates in particular favour the brutal power of chain weapons, using their tell-tale sound and fearsome reputation to intimidate victims. Those who will not be cowed by a chainsword’s appearance are instead subjected to the weapon’s savage effects.

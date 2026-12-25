@@ -3,7 +3,7 @@ title: "Furious Zeal"
 slug: furious-zeal
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [dh2]
 tags: [talent, line-dh2]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 40 | official | 1 | Insanity 10, Hatred (Any One) | Weapon Skill, Offence |
+| DH2 Enemies Within | 40 | official | 1 | Insanity 10, Hatred (Any One) | Weapon Skill, Offence |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ The Sister of Battle wields her faith as she would a blade, slashing through all
 
 Effect: This character adds her Insanity bonus to damage she inflicts with melee attacks against targets included in one or more of her Hatred talents.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 40_
+_Source: DH2 Enemies Within, p. 40_

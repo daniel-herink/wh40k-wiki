@@ -46,7 +46,7 @@ Apostate: Starting Skills, Talents, and Gear (page 62): The Starting Gear subsec
 
 **Answer:** Yes, it does stack in that manner.
 
-_Source: BC Black Crusade Errata English CS3 HQ (errata), p. 2, 6_
+_Source: BC Errata (errata), p. 2, 6_
 
 ## Description
 

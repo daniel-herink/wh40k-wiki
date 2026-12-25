@@ -29,7 +29,7 @@ It is important to remember that the great merchant houses, particularly those w
 
 Merchant contacts have a great many uses, for they allow the Rogue Trader to tap into the vast web of influence and power of the merchant houses in question. This network will extend to the major settlements on almost every major world in the Calixis Sector and in many cases beyond. For a price, the Rogue Trader will be able to any service, from repair facilities for a damaged vessel to the services of the merchant house’s indentured mercenaries.
 
-_Source: RT intothestorm, p. 43–44_
+_Source: RT Into the Storm, p. 43–44_
 
 ## Where Merchant House fits on the path
 
@@ -38,4 +38,4 @@ _Source: RT intothestorm, p. 43–44_
 | [Sanction](sanction.md): you can come from | [The Meritech Wars](the-meritech-wars.md), [Fall of the Tellurian Combine](fall-of-the-tellurian-combine.md), [Halo Artefacts](halo-artefacts.md) |
 | [Warrant Renown](warrant-renown.md): you can take next | [Unknown](unknown.md), [Infamous](infamous.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

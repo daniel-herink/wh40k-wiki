@@ -50,10 +50,10 @@ Whether for good or ill, you have seen much that no human ever should. Esoteric 
 
 Your line is tainted, corrupted by some unspeakable foulness that has attracted the scorn and wrath of Inquisitors and Confessors and all manner of others over the generations. Like the Haarlock line of Rogue Traders (thought cursed by many) or the scions of the tainted houses of Malfi, many of your ancestors and predecessors were vile heretics, unrepentant blasphemers and twisted schemers whose evil is legendary, and more than a few of them burned for their sins. Now the burden of their infamy is yours to bear, and whether you choose to continue their legacy or strive to overcome remains to be seen. Select one of the following options:
 
-_Source: RT intothestorm, p. 31_
+_Source: RT Into the Storm, p. 31_
 
 ## Where Accursed Be Thy Name fits on the Origin Path
 
 Lineage is optional and stands outside the chart. You can combine it with any other choice.
 
-_Source: RT intothestorm, p. 29–30_
+_Source: RT Into the Storm, p. 29–30_

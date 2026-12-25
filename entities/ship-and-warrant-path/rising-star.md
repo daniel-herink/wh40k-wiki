@@ -26,7 +26,7 @@ Often only applicable to a newly created Rogue Trader House, the term ‘rising 
 
 Alternately, it is possible that the House is more established, but perhaps thanks to a succession in leadership is enjoying something of a resurgence in its fortunes. Perhaps an old, ineffectual or outright incompetent patriarch has been replaced with a younger, more dynamic progeny. Many decades, even centuries of stagnation may have been cast off as the dynasty looks forward to a new era of success and prosperity.
 
-_Source: RT intothestorm, p. 38_
+_Source: RT Into the Storm, p. 38_
 
 ## Where Rising Star fits on the path
 
@@ -35,4 +35,4 @@ _Source: RT intothestorm, p. 38_
 | [Warrant Age](warrant-age.md): you can come from | [Age of Redemption](age-of-redemption.md), [The Waning](the-waning.md) |
 | [Acquisition](acquisition.md): you can take next | [Prize of War](prize-of-war.md), [Blackmail](blackmail.md), [Exile](exile.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

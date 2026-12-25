@@ -28,7 +28,7 @@ A House that has fallen from grace might retain scant resources—perhaps just a
 
 Having fallen from grace does not imply permanent misfortune, however. Perhaps a very powerful Dynasty has suffered a reversal in political status, finding formally staunch allies turning their backs and fractious competitors aligning themselves against it. And so the Rogue Trader’s fortunes might turn full circle, the rising star falling from grace in the blink of an eye.
 
-_Source: RT intothestorm, p. 38_
+_Source: RT Into the Storm, p. 38_
 
 ## Where Fallen From Grace fits on the path
 
@@ -37,4 +37,4 @@ _Source: RT intothestorm, p. 38_
 | [Warrant Age](warrant-age.md): you can come from | [The Age of Rebirth](the-age-of-rebirth.md), [The Forging](the-forging.md) |
 | [Acquisition](acquisition.md): you can take next | [Reward](reward.md), [Intrigue](intrigue.md), [Administratum Trade Mandate](administratum-trade-mandate.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

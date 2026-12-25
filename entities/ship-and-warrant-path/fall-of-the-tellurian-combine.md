@@ -30,7 +30,7 @@ So intertwined was the Brotherhood within the power structures of the Calixis Se
 
 A great many of the Rogue Trader Houses with strong ties to the Tellurian Combine came under the scrutiny of the Inquisition. These profited greatly from the Combine’s mercantile operations, and are founded upon the commercial expertise learned during this period. Many houses toppled along with the Combine, and those that somehow survived the purges bear a terrible stigma even to this day. There are those who whisper that such Dynasties still harbour followers of the Brotherhood of the Horned Darkness, their influence growing and their heresies spreading into the Koronus Expanse with each planet they discover. Other dynasties rose to power as their rivals fell, aiding the Inquisition in their efforts and pursuing the traitors far beyond the Imperium’s borders.
 
-_Source: RT intothestorm, p. 42_
+_Source: RT Into the Storm, p. 42_
 
 ## Where Fall of the Tellurian Combine fits on the path
 
@@ -39,4 +39,4 @@ _Source: RT intothestorm, p. 42_
 | [Acquisition](acquisition.md): you can come from | [Ministorum Bequest](ministorum-bequest.md), [Prize of War](prize-of-war.md), [Blackmail](blackmail.md) |
 | [Contacts](contacts.md): you can take next | [Missionaria Galaxia](missionaria-galaxia.md), [Merchant House](merchant-house.md), [Pirates](pirates.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

@@ -3,7 +3,7 @@ title: "Ded 'Ard"
 slug: ded-ard
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -18,7 +18,7 @@ sources:
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
 | RT The Navis Primer | 56 | official | Ork, ‘Ard, Toughness 50 |
-| RT intothestorm | 65 | official | Ork, ‘Ard, Toughness 50 |
+| RT Into the Storm | 65 | official | Ork, ‘Ard, Toughness 50 |
 
 ## Rules text
 
@@ -26,4 +26,4 @@ The Ork is extremely resilient, to the point where even normally fatal wounds ba
 
 _Source: RT The Navis Primer, p. 56_
 
-Same text in: RT intothestorm, p. 65.
+Same text in: RT Into the Storm, p. 65.

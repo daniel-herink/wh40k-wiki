@@ -130,4 +130,4 @@ Additional standard kit items (page 69): The Item or Upgrade entry that reads �
 
 **Answer:** Yes. Certain intentional modifications were made to the equipment lists to reflect the nature of these regiments.
 
-_Source: OW IGP03 Only War Living Errata v1 0 HQFIN (errata), p. 2–6_
+_Source: OW Living Errata v1.0 (errata), p. 2–6_

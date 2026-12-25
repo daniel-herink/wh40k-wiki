@@ -3,7 +3,7 @@ title: "Psycho-Kinetic Shield"
 slug: psycho-kinetic-shield
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [psychic-power, telekinesis, line-rt]
 sources:
@@ -18,11 +18,11 @@ Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 197 | official | 300 | [Psycho-Kinetic Mist](psycho-kinetic-mist.md), [Precision Telekinesis](precision-telekinesis.md) | Full Action | Willpower | Personal/ 2m | Yes | — |
+| RT Into the Storm | 197 | official | 300 | [Psycho-Kinetic Mist](psycho-kinetic-mist.md), [Precision Telekinesis](precision-telekinesis.md) | Full Action | Willpower | Personal/ 2m | Yes | — |
 
 ## Who can take it
 
-- **RT:** Astropaths; other psykers with the GM's permission (RT intothestorm, p. 194).
+- **RT:** Astropaths; other psykers with the GM's permission (RT Into the Storm, p. 194).
 
 ## Rules text
 
@@ -30,4 +30,4 @@ Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 
 The psyker is able to mentally shape a psycho-kinetic mist into a barrier capable of withstanding physical attacks. The barrier only protects a 90 degree arc around a character (the psyker may move the barrier as a Half Action), but must be positioned in a way to protect the Psyker or a nearby ally within 2m. The psyker makes a Focus Power Test to call this shield into being. The shield provides a number of AP equal to the psyker’s Psy Rating. The barrier is not only effective against physical and ranged attacks, but also against psychic and daemonic attacks. It takes a Half Action to move the shield from either the psyker to an ally, or vice versa. Once the power expires, the shield evaporates completely.
 
-_Source: RT intothestorm, p. 197_
+_Source: RT Into the Storm, p. 197_

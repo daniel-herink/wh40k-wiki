@@ -18,7 +18,7 @@ sources:
 
 | Source | Page | Characteristics | Starting wounds | Fate points | Traits | Skills | Regiment points |
 |---|---|---|---|---|---|---|---|
-| RT intothestorm | 12 | +5 Ballistic Skill; +5 Willpower; –5 Intelligence; –5 Fellowship | Toughness Bonus x2, +1d5+1 | 3–4 | Hated Enemy, Constant Combat Training, Steel Nerve | the Secret Tongue (Military) (Int) and Common Lore (War) as trained Skills | — |
+| RT Into the Storm | 12 | +5 Ballistic Skill; +5 Willpower; –5 Intelligence; –5 Fellowship | Toughness Bonus x2, +1d5+1 | 3–4 | Hated Enemy, Constant Combat Training, Steel Nerve | the Secret Tongue (Military) (Int) and Common Lore (War) as trained Skills | — |
 | OW Core Rulebook | 60–61 | +3 to any two of Ballistic Skill, Willpower, Toughness | normal | — | Hated Enemy, Combat Doctrine, Bred for War | Common Lore (War), Common Lore (Imperium), Common Lore (Imperial Guard), and Linguistics (Low Gothic) | 3 |
 
 ## Rogue Trader
@@ -65,7 +65,7 @@ It’s not uncommon to have whole generations of a family in service to the Impe
 
 From the moment you could walk and hold a weapon, every waking moment of your life has been spent training to fight and kill the enemies of the God-Emperor. You know the basics of combat and military tactics. You are disciplined, honourable, loyal, and have the highest regard for integrity. However, the military doctrine that has surrounded you your whole life has also made you inflexible and dogmatic. You grew up in a fortress-city; your neighbours all served to keep the mighty bulwark of your world standing against the enemy. As a member of a Rogue Trader’s crew, you may serve as the ship ’s Master-at-Arms, or you may command a ship’s mighty armaments and military compliments as a Rogue Trader. In any case you know your knowledge and skills in warfare are put to good use. On the Origin Path chart, Fortress World may be taken instead of Forge World.
 
-_Source: RT intothestorm, p. 12_
+_Source: RT Into the Storm, p. 12_
 
 ## Only War
 

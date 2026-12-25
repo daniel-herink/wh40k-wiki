@@ -3,7 +3,7 @@ title: "Sling"
 slug: sling
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, ow]
 tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
@@ -23,7 +23,7 @@ class: ["Basic"]
 | DH1 Core Rulebook | 132 | official | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | Primitive | 0.5 kg | 10 | Plentiful |
 | RT Core Rulebook | 120 | official | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | Primitive | 0.5 kg | — | Plentiful |
 | OW Core Rulebook | 176 | official | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | Primitive (5) | 0.5 kg | — | Plentiful |
-| DH1 40K Wepons Compilation | 2 | fan | Basic | 15m | S/-/- | 1d10-2 I | 0 | 1 | Full | Primitive | .5 kg | 10 | Plentiful |
+| DH1 40K Weapons Compilation | 2 | fan | Basic | 15m | S/-/- | 1d10-2 I | 0 | 1 | Full | Primitive | .5 kg | 10 | Plentiful |
 
 ## Description
 

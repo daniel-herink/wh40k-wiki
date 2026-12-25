@@ -42,7 +42,7 @@ sources:
 
 **†Snots Mob:** Snotlings are rarely alone and are normally found in uncontrollable mobs often or more at a time forming a tightly massed swarm. The Mob makes a single attack against every Explorer it is engaged with each round, until falling to 5 wounds, at which time it reverts to Size (Puny), loses the Fearless Talent, and immediately runs away. The Mob is immune to being Grappled, Knocked Down, or Pinned.
 
-_Source: RT thekoronusbestiary, p. 84_
+_Source: RT The Koronus Bestiary, p. 84_
 
 ## Description
 
@@ -52,4 +52,4 @@ Imperial scholars and Magos Biologis adepts have debated the nature of the Snotl
 
 If a group of Snotlings makes its way on board a Rogue Trader’s vessel, it can cause all manner of problems for the crew and damage to the ship. Here are some possible ways a GM can have an infestation play out. What’s that sound? A group of Snotlings has made its way onboard, perhaps inside an unsecured cargo container. The miniature menaces quickly make their way inside access hatches and tunnels of the ship. For the first few days, the crew hears an occasional loud scratching, wild caterwauling, and other odd noises from inside the walls of the ship. The tiny creatures are too small for easy detection, and the ship may grow a reputation as being haunted by the warp-echoes of those who died aboard her. Should that light be flashing? Eventually the Snotlings make their way to a critical system and their poking and prodding breaks something, causing the ship’s engines to fail in interesting ways. This might happen when there are no other situations demanding the Explorers’ attention, so that they can properly investigate and exterminate the creatures, but perhaps not. It’s getting away! While working to eradicate an infestation, a small number of the Snotlings escape and make their way elsewhere in the ship. This could be especially troublesome should there be visiting dignitaries or captured prisoners aboard. A key to these encounters is keeping a fine balance between urgency and levity. At first glance, Snotlings are almost comical but the Explorers should soon realise that if they are not quickly dealt with they can become a major threat to a ship or ground installation. Snotlings can get almost anywhere, and the GM should not be hesitant in using them to infiltrate a ship’s warp drive, Gellar Field, or other vital components should the players show complacency.
 
-_Source: RT thekoronusbestiary, p. 84_
+_Source: RT The Koronus Bestiary, p. 84_

@@ -3,7 +3,7 @@ title: "Canis Salient Solo and Squad Mode Abilities (DW)"
 slug: canis-salient-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, salient, line-dw]
 sources:
@@ -37,7 +37,7 @@ Tau forces employ an unusual number of troops that are fully capable of flight. 
 
 **Improvement:** At Rank 4, the Space Marine has become so adept with this technique that after the initial Grapple is established, his opponent suffers a –20 penalty to any attempts to break the Grapple. At Rank 6, this penalty is increased to –40.
 
-_Source: DW jerichoreach, p. 83_
+_Source: DW The Jericho Reach, p. 83_
 
 ### Close Quickly
 
@@ -45,7 +45,7 @@ Tau units possess exceptionally deadly ranged attacks, but are often substantial
 
 **Improvement:** At Rank 4 or higher, the Space Marine has become so proficient at this using this movement that his Weapon Skill bonus on any Charge Action is increased to +20. At Rank 6 or higher, he does not lose his Reaction when executing such a Charge.
 
-_Source: DW jerichoreach, p. 83_
+_Source: DW The Jericho Reach, p. 83_
 
 ### Deny the Heresy
 
@@ -53,7 +53,7 @@ Any Imperial forces active within the Canis Salient are invariably forced to dea
 
 **Improvement:** Space Marines that learn this technique increase the bonus to +30 when they reach Rank 4. At Rank 6, the Battle-Brother has mastered the ability to the point that he may overcome other’s resistance, gaining a +20 bonus to any Intimidate Skill Tests.
 
-_Source: DW jerichoreach, p. 84_
+_Source: DW The Jericho Reach, p. 84_
 
 ### Legacy of Hate
 
@@ -61,7 +61,7 @@ After millennia of separation, many human cultures within the Jericho Reach forg
 
 **Improvement:** At Rank 5, this bonus increases to +40.
 
-_Source: DW jerichoreach, p. 84_
+_Source: DW The Jericho Reach, p. 84_
 
 ### Primarch's Guard
 
@@ -69,7 +69,7 @@ Because of the array of ranged armaments in use by the Tau forces within the Can
 
 **Improvement:** At Rank 5, this bonus increases to +3 Armour Points. At Rank 8, it increases to +4.
 
-_Source: DW jerichoreach, p. 84_
+_Source: DW The Jericho Reach, p. 84_
 
 ### Rend the Xenos
 
@@ -77,7 +77,7 @@ Forces of the Tau race are invariably equipped with advanced technology that is 
 
 **Improvement:** At Rank 5, Battle-Brothers with this ability do an extra 1d5 damage for each successful melee attack against foes in Primitive Armour. At Rank 7, this increases to 1d10.
 
-_Source: DW jerichoreach, p. 85_
+_Source: DW The Jericho Reach, p. 85_
 
 ### Sniper's Training
 
@@ -85,7 +85,7 @@ In any combat situation, an attacker who can freely target the enemy without fea
 
 **Improvement:** At Rank 6, the increased Ranged categories apply to all Astartes Weapons.
 
-_Source: DW jerichoreach, p. 85_
+_Source: DW The Jericho Reach, p. 85_
 
 ## Squad Mode
 
@@ -104,7 +104,7 @@ Because of their weapon technologies, Tau units tend to favour long-ranged comba
 
 **Improvement:** If the Battle-Brother is Rank 4 or higher, all characters receive a +10 bonus to their Manoeuvre Action. If he is Rank 6 or higher, all characters may add an additional 4 metres to the distance they move.
 
-_Source: DW jerichoreach, p. 86_
+_Source: DW The Jericho Reach, p. 86_
 
 ### Identify and Eliminate
 
@@ -112,7 +112,7 @@ The Tau are particularly adept at designing technological devices that are capab
 
 **Improvement:** If the Battle-Brother is Rank 5 or more, then the Weapon Skill and Ballistics Skill penalty is reduced by 10 for each degree of success on the Awareness Test.
 
-_Source: DW jerichoreach, p. 86_
+_Source: DW The Jericho Reach, p. 86_
 
 ### Terminate the Machine
 
@@ -120,7 +120,7 @@ Among their many heresies, the Tau also embrace the blasphemous notion of synthe
 
 **Improvement:** If the Battle-Brother is Rank 4 or higher, the Penetration value of all weapons fired against Drones is increased by 2.
 
-_Source: DW jerichoreach, p. 86_
+_Source: DW The Jericho Reach, p. 86_
 
 ### Brace for Charge
 
@@ -128,7 +128,7 @@ Some of the auxiliary units that work with the Tau forces are particularly focus
 
 **Improvement:** If the Battle-Brother is Rank 4 or higher, all acting characters gain the +20 Full Auto Burst attack bonus on the Suppressing Fire Action. If the Battle-Brother is Rank 6 or higher, the targets of the attack suffer a –5 penalty to their Pinning Test for each point of Magnitude eliminated by Suppressing Fire.
 
-_Source: DW jerichoreach, p. 87_
+_Source: DW The Jericho Reach, p. 87_
 
 ### Parlay Terms
 
@@ -136,7 +136,7 @@ Tau philosophical beliefs are, in many ways, opposed to unnecessary conflict. Wh
 
 **Improvement:** If the Battle-Brother is Rank 5 or more, the bonus for additional squad members is increased to +10. If the Rank 7 or more, the xenos suffer a –10 penalty to resist the interaction test.
 
-_Source: DW jerichoreach, p. 88_
+_Source: DW The Jericho Reach, p. 88_
 
 ### Virtue of Ignorance
 
@@ -144,4 +144,4 @@ The Tau always favour a strategy that preserves lives, often with the intention 
 
 **Improvement:** If the Battle-Brother is Rank 5 or higher, he may immediately issue a counter argument that attempts to persuade the xenos of the fallacy of their arguments. This counts as an Intimidate test, which receives a bonus of +5 for each squad member within Support Range. At Rank 7 or higher, the resistance bonus increases to +10 per squad member within Support Range.
 
-_Source: DW jerichoreach, p. 88_
+_Source: DW The Jericho Reach, p. 88_

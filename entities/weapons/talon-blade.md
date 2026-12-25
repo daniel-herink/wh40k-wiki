@@ -3,7 +3,7 @@ title: "Talon Blade"
 slug: talon-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [weapon, line-dw, no-description]
 sources:
@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| DW emperorprotects | 29 | official | Melee | – | – | 1d10 R | 0 | – | N/A | – | 1 kg |
+| DW The Emperor Protects | 29 | official | Melee | – | – | 1d10 R | 0 | – | N/A | – | 1 kg |
 
 ## Description
 

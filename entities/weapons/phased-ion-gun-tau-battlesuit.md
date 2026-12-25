@@ -20,7 +20,7 @@ class: ["Hazard", "Heavy"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Phased Ion Gun”) | 36 | official | — | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6) | 35 kg | Near Unique |
+| RT Tau Character Guide (as “Phased Ion Gun”) | 36 | official | — | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6) | 35 kg | Near Unique |
 | RT Twilight Crusade (as “Phased Ion Gun”) | 93 | official | — | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6)† | 35 kg | Near Unique |
 | RT Fear and Loathing 1.5.2 (as “Phased Ion Gun”) | 81 | fan | – | Hazard | 60m | -/-/10 | 1d10+5E | 5 | — | — | Tearing, Razor Sharp | — | Extremely Rare |
 
@@ -35,7 +35,7 @@ Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](
 
 Phased ion guns represent an attempt to downscale the vehiclemounted ion cannon and thus create a mass-production version of the cyclic ion blaster for use on battlesuits. These doublebarrelled guns are usually underslung from the XV9’s arms, and have proven deadly against armoured infantry and vehicles alike.
 
-_Source: RT taucharacterguide, p. 37_
+_Source: RT Tau Character Guide, p. 37_
 
 ### Rogue Trader
 

@@ -3,7 +3,7 @@ title: "Solid Projectile Weapon Expertise"
 slug: solid-projectile-weapon-expertise
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 104 | official | 2 | Ballistic Skill 35, Weapon Training (Solid Projectile) | Ballistic Skill, Finesse |
+| OW Hammer of the Emperor | 104 | official | 2 | Ballistic Skill 35, Weapon Training (Solid Projectile) | Ballistic Skill, Finesse |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ Though most Guardsmen wield some variant of the redoubtable lasgun, which many r
 
 When this character clears a jam from any Solid Projectile weapon (such as an autopistol, a shotgun, an autogun, or a vanquisher battle cannon), he may also reload the weapon as a Free Action as part of the Action to unjam it. Additionally, only one Round from the weapon’s current clip is lost instead of the entire clip.
 
-_Source: OW Hammer of The Emperor, p. 104_
+_Source: OW Hammer of the Emperor, p. 104_

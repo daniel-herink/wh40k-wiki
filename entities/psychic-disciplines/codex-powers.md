@@ -3,7 +3,7 @@ title: "Codex Powers"
 slug: codex-powers
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [psychic-discipline, line-dw]
 sources:
@@ -35,7 +35,7 @@ sources:
 ## Who can take them
 
 - **DW:** Librarians of any Chapter (DW Core Rulebook, p. 190).
-- **DW:** Librarians of a Codex Chapter made with this book's rules (DW honourthechapter, p. 103).
+- **DW:** Librarians of a Codex Chapter made with this book's rules (DW Honour the Chapter, p. 103).
 
 ## What each book says
 
@@ -49,8 +49,8 @@ Codex powers may be purchased with Experience Points, provided the Librarian mee
 
 _Source: DW Core Rulebook, p. 195_
 
-### DW honourthechapter
+### DW Honour the Chapter
 
 In addition to the Codex Psychic Discipline detailed in the DEATHWATCH Core Rulebook, Codex Battle-Brothers have access to the following new Codex psychic powers.
 
-_Source: DW honourthechapter, p. 103_
+_Source: DW Honour the Chapter, p. 103_

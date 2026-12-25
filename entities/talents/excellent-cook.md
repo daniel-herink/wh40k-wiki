@@ -3,7 +3,7 @@ title: "Excellent Cook"
 slug: excellent-cook
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 99 | official | 1 | Trade (Cook) +10 | Fieldcraft, General |
+| OW Hammer of the Emperor | 99 | official | 1 | Trade (Cook) +10 | Fieldcraft, General |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ Though the clerks of the Departmento Munitorum seemingly refuse to recognise the
 
 Once per game session, this character may make a Challenging (+0) Trade (Cook) Test. This Action requires at least several minutes. At the Game Master’s discretion, the character might gain a bonus to this Test for acquiring certain ingredients to truly enhance the meal. If he succeeds, all members of the Squad gain a +5 bonus to Willpower Tests to resist the effects of Fear and Pinning until the end of the next encounter. If the cook succeeds by five or more Degrees of Success, the first time each member of the Squad uses a Fate Point before the end of the next encounter, that character rolls 1d10. On a result of 10, that character still gains the benefit of using the Fate Point, but the Fate Point does not count as having been expended.
 
-_Source: OW Hammer of The Emperor, p. 99_
+_Source: OW Hammer of the Emperor, p. 99_

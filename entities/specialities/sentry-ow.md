@@ -47,7 +47,7 @@ As long as the Sentry’s Comrade is within Cohesion, the Sentry’s Overwatch a
 
 Coordinating their shots to tear away at a specific piece of armour or cover, the Sentry and his Comrade can hew through even mighty defences through raw and unadulterated volume of fire. On his next Semi-Auto Burst or Full Auto Burst Action before the end of his next Turn, each consecutive hit after the first hit that the Sentry inflicts with his weapon gains 1 additional Penetration (to a maximum of +5 Penetration for the sixth hit and any hits thereafter). The Sentry can only give this Order so long as his Comrade is within Cohesion.
 
-_Source: OW Hammer of The Emperor, p. 79–82_
+_Source: OW Hammer of the Emperor, p. 79–82_
 
 ## Description
 
@@ -109,4 +109,4 @@ Finally, the Maccabian Janissaries frequently use soldiers with this unique set 
 >
 > Lord-Colonel Xanatov IV
 
-_Source: OW Hammer of The Emperor, p. 79–82_
+_Source: OW Hammer of the Emperor, p. 79–82_

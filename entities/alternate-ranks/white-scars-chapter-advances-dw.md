@@ -3,7 +3,7 @@ title: "White Scars Chapter Advances (DW)"
 slug: white-scars-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -38,4 +38,4 @@ Solo and Squad Mode abilities: [White Scars](../mode-abilities/white-scars-solo-
 | [Talented (Drive [Ground Vehicle])](../talents/talented.md) | 500 | Talent | – |
 | [Wisdom of the Ancients](../talents/wisdom-of-the-ancients.md) | 1500 | Talent | Int 40 |
 
-_Source: DW firstfounding, p. 33_
+_Source: DW First Founding, p. 33_

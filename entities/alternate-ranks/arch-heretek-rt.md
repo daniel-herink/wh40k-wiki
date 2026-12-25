@@ -3,7 +3,7 @@ title: "Arch-Heretek (RT)"
 slug: arch-heretek-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -70,4 +70,4 @@ Talents and traits introduced here: [Apostate Mechanic](../talents/apostate-mech
 | [The Flesh is Weak 2](../talents/the-flesh-is-weak.md) | 900 | Talent | Mechanicus Implants, The Flesh is Weak 1 |
 | [Apostate Mechanic](../talents/apostate-mechanic.md) | 1000 | Talent | Tech-Use +10 |
 
-_Source: RT hostileacquisitions, p. 33, 34_
+_Source: RT Hostile Acquisitions, p. 33, 34_

@@ -40,7 +40,7 @@ _Tested on Terra:_ If the character takes the [Psyker](../elite-advances/psyker-
 
 **Answer:** Yes. This is also the case when using the Favoured by the Warp talent (page 127).
 
-_Source: DH2 dark heresy 2nd ed faq v12 (errata), p. 11_
+_Source: DH2 Errata and FAQ v1.2 (errata), p. 11_
 
 ## Description
 

@@ -19,7 +19,7 @@ class: ["Basic", "Crisis, Riptide Secondary"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide (as “Fusion Blaster”) | 36 | official | — | Basic | 20m | S/–/– | 2d10+8 E | 12 | 8 | 2 Full | — | 7.5 kg | Very Rare |
+| RT Tau Character Guide (as “Fusion Blaster”) | 36 | official | — | Basic | 20m | S/–/– | 2d10+8 E | 12 | 8 | 2 Full | — | 7.5 kg | Very Rare |
 | RT Fear and Loathing 1.5.2 (as “Fusion Blaster”) | 81 | fan | – | Crisis, Riptide Secondary | 40m | S/-/- | 2d10+15E | 12 | — | — | Melta | — | Extremely Rare |
 
 ## Mounted on
@@ -36,7 +36,7 @@ Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](
 
 Similar in design and effect to the Imperium’s melta weaponry, the fusion blaster agitates the sub-atomic particles of the target, causing a massive build-up of heat. Living targets are often completely vaporised and non-living targets reduced to molten slag. These weapons are often deployed on Stealthsuits, allowing Tau pilots to strike at the exposed rear armours of enemy vehicles or conduct lightning raids to destroy important fortifications.
 
-_Source: RT taucharacterguide, p. 38_
+_Source: RT Tau Character Guide, p. 38_
 
 ### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 

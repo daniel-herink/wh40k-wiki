@@ -3,7 +3,7 @@ title: "Slugga"
 slug: slugga
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, dh2]
 tags: [weapon, line-dh1, line-dh2]
 sources:
@@ -22,8 +22,8 @@ class: ["Melee", "Pistol"]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Creatures Anathema | 103 | official | — | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable | 2 kg | 100 | Scarce/Common† |
 | DH2 Enemies Without | 49 | official | — | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable† | 2 kg | — | Rare |
-| DH1 40K Wepons Compilation | 4 | fan | – | Pistol | 30m | S/2/- | 1d10+3 I | 2 | 10 | Half | Reliable, Inaccurate | 4 kg | 5 Teef | Plentiful |
-| DH1 40K Wepons Compilation | 4 | fan | Melee | Melee | – | – | 1d10 R | – | – | – | Primitive | 4 kg | 5 Teef | Common |
+| DH1 40K Weapons Compilation | 4 | fan | – | Pistol | 30m | S/2/- | 1d10+3 I | 2 | 10 | Half | Reliable, Inaccurate | 4 kg | 5 Teef | Plentiful |
+| DH1 40K Weapons Compilation | 4 | fan | Melee | Melee | – | – | 1d10 R | – | – | – | Primitive | 4 kg | 5 Teef | Common |
 | DH1 40k Weapons and Ammo Descriptions | 5 | fan | — | — | — | — | — | — | — | — | — | — | — | — |
 
 ## Description

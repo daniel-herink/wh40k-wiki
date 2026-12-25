@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Characteristics | Starting wounds | Regiment points | Traits | Skills |
 |---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 40 | +3 to any two of Agility, Perception, and Toughness | +1 | 3 | Acclimated to Darkness, Tunnel Rat, Unaccustomed to Light | Awareness, Common Lore (Tech), Linguistics (Low Gothic), and Tech-Use |
+| OW Hammer of the Emperor | 40 | +3 to any two of Agility, Perception, and Toughness | +1 | 3 | Acclimated to Darkness, Tunnel Rat, Unaccustomed to Light | Awareness, Common Lore (Tech), Linguistics (Low Gothic), and Tech-Use |
 
 ## Only War
 
@@ -46,4 +46,4 @@ Unfortunately, their subterranean lifestyle makes them incredibly sensitive to b
 
 Characters hailing from one of the Calixis Sector’s many mining colonies are a hardy breed, much used to the kind of privation and hard living found deep within the bowels of a planet. Their bodies and minds have adapted to a life of living underground and heavy toil, and the constant threat of accident and sudden death has sharpened their senses to a preternatural degree. These Guardsmen have an innate sense of direction, are accomplished in demolitions and the operation of heavy equipment, and have built up a resistance to the natural dangers found in mines. Regiments raised from mining colonies are typically Siege Infantry regiments.
 
-_Source: OW Hammer of The Emperor, p. 40_
+_Source: OW Hammer of the Emperor, p. 40_

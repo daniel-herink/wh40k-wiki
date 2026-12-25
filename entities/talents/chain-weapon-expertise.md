@@ -3,7 +3,7 @@ title: "Chain Weapon Expertise"
 slug: chain-weapon-expertise
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 98 | official | 2 | Weapon Skill 40 Weapon Training (Chain) | Weapon Skill, Offence |
+| OW Hammer of the Emperor | 98 | official | 2 | Weapon Skill 40 Weapon Training (Chain) | Weapon Skill, Offence |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ From the chainswords wielded by officers and other leadership figures to the evi
 
 When using a chain weapon with the Tearing Quality, this character rolls two additional dice for Damage (rather than the usual one die that the Tearing Quality grants) and discards the two lowest Damage dice results.
 
-_Source: OW Hammer of The Emperor, p. 98_
+_Source: OW Hammer of the Emperor, p. 98_

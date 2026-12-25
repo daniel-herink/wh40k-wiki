@@ -3,7 +3,7 @@ title: "Crimson Fists Powers"
 slug: crimson-fists-powers
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [psychic-discipline, line-dw]
 sources:
@@ -24,12 +24,12 @@ sources:
 
 ## Who can take them
 
-- **DW:** Crimson Fists Librarians only (DW honourthechapter, p. 65).
+- **DW:** Crimson Fists Librarians only (DW Honour the Chapter, p. 65).
 
 ## What each book says
 
-### DW honourthechapter
+### DW Honour the Chapter
 
 The following section presents a set of Psychic Powers unique to the Librarians of the Crimson Fists Chapter. Details of how to use Psychic Powers may be found on page 189 of the DEATHWATCH Core Rulebook. Only Crimson Fists Librarians have access to Crimson Fists Psychic Powers. These powers may be purchased with Experience Points, provided the Librarian meets the power’s Prerequisites and XP Cost as detailed on Table 1–24: Crimson Fists Psychic Powers.
 
-_Source: DW honourthechapter, p. 65_
+_Source: DW Honour the Chapter, p. 65_

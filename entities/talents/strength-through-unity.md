@@ -3,7 +3,7 @@ title: "Strength Through Unity"
 slug: strength-through-unity
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -17,7 +17,7 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT taucharacterguide | 10 | official | Fellowship 40, Bonding Ritual |
+| RT Tau Character Guide | 10 | official | Fellowship 40, Bonding Ritual |
 | RT Twilight Crusade | 113 | official | Bonding Ritual, Fel 40 |
 
 ## Rules text
@@ -26,6 +26,6 @@ Although normally weak in close combat, many Tau Warriors find additional streng
 
 When engaged in melee combat, for each ally with the Bonded Talent engaged with the same target, the Explorer gains an additional +5 bonus to Weapon Skill Tests and inflicts an additional 1 Damage with melee attacks.
 
-_Source: RT taucharacterguide, p. 10_
+_Source: RT Tau Character Guide, p. 10_
 
 Same text in: RT Twilight Crusade, p. 113.

@@ -3,7 +3,7 @@ title: "Xenographer (RT)"
 slug: xenographer-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -79,4 +79,4 @@ Thankfully, there are Xenographers who are not motivated by outright fascination
 | [Polyglot](../talents/polyglot.md) | 300 | Talent | Int 30, Fel 30 |
 | [Dark Soul](../talents/dark-soul.md) | 400 | Talent | — |
 
-_Source: RT intothestorm, p. 101, 102_
+_Source: RT Into the Storm, p. 101, 102_

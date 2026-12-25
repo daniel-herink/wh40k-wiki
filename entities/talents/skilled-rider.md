@@ -3,7 +3,7 @@ title: "Skilled Rider"
 slug: skilled-rider
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt, ow, dh2]
 tags: [talent, line-rt, line-ow, line-dh2]
 sources:
@@ -19,7 +19,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 104 | official | 2 | Survival +10 | Agility, Fieldcraft |
+| OW Hammer of the Emperor | 104 | official | 2 | Survival +10 | Agility, Fieldcraft |
 | DH2 Enemies Without | 65 | official | 1 | Rank 2 in any Operate skill | Agility, Fieldcraft |
 | RT The Fringe is Yours | 19 | fan | — | Wrangling +10 | — |
 | RT The Fringe is Yours | 25 | fan | — | Wrangling +10 | — |
@@ -30,7 +30,7 @@ The character is an accomplished rider, as home in the saddle as on his own two 
 
 If the character would be thrown from his Mount for any reason, he may make an Ordinary (+10) Survival Test. If he succeeds, he may either remain on his Mount or fall safely to the ground, landing on his feet. Additionally, this character can perform the Mount/Dismount Mounted Special Action as a Half Action.
 
-_Source: OW Hammer of The Emperor, p. 104_
+_Source: OW Hammer of the Emperor, p. 104_
 
 ### Dark Heresy (2nd ed.)
 

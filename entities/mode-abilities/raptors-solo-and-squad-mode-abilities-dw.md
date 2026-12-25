@@ -3,7 +3,7 @@ title: "Raptors Solo and Squad Mode Abilities (DW)"
 slug: raptors-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -28,7 +28,7 @@ Raptors have a reputation as skilled marksmen, part of the doctrines they have l
 
 **Improvement:** At Rank 4 the Battle-Brother has mastered sniping targets at range and gains a +20 to his Ballistic Skill Tests when making single shots at Long and Extreme range. At Rank 6 the Battle-Brother has become a veteran sniper and extends the range of any bolt weapon he uses by 20m; this increases the weapon’s short, long and extreme ranges accordingly.
 
-_Source: DW honourthechapter, p. 87_
+_Source: DW Honour the Chapter, p. 87_
 
 ## Squad Mode
 
@@ -43,7 +43,7 @@ In pairs or as a squad, Raptors can become even more proficient marksmen than no
 
 **Improvement:** At Rank 4 the Battle-Brother gains the benefits of re-rolls at Long and Extreme ranges with semi auto fire. At Rank 6 the Battle-Brother gains the benefits of re-rolls at Long and Extreme ranges with full auto fire. In both cases, the Battle-Brother may still only make single shots when benefiting from a spotter.
 
-_Source: DW honourthechapter, p. 87_
+_Source: DW Honour the Chapter, p. 87_
 
 ### Swift Withdrawal
 
@@ -51,4 +51,4 @@ Like the Raven Guard, the Raptors excel at hit and run tactics, striking and the
 
 **Improvement:** At Rank 5 the Battle-Brothers can each take a Half Action before making their retreat, which can be an attack against their foes.
 
-_Source: DW honourthechapter, p. 87_
+_Source: DW Honour the Chapter, p. 87_

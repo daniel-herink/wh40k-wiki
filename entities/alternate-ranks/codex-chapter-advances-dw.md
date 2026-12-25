@@ -3,7 +3,7 @@ title: "Codex Chapter Advances (DW)"
 slug: codex-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -44,4 +44,4 @@ Solo and Squad Mode abilities: [Codex Chapters](../mode-abilities/codex-solo-and
 | [Peer (any)](../talents/peer.md) | 750 | Talent | – |
 | [Talented (Command)](../talents/talented.md) | 750 | Talent | – |
 
-_Source: DW honourthechapter, p. 102_
+_Source: DW Honour the Chapter, p. 102_

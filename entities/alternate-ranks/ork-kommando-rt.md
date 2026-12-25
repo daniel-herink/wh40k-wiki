@@ -3,7 +3,7 @@ title: "Ork Kommando (RT)"
 slug: ork-kommando-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -70,4 +70,4 @@ Talents and traits introduced here: [Ded Sneaky](../talents/ded-sneaky.md).
 | [Two-Weapon Wielder (Ballistic)](../talents/two-weapon-wielder.md) | 500 | Talent | BS 35, Ag 35 |
 | [Unarmed Warrior](../talents/unarmed-warrior.md) | 500 | Talent | WS 35, Ag 35 |
 
-_Source: RT intothestorm, p. 93, 94_
+_Source: RT Into the Storm, p. 93, 94_

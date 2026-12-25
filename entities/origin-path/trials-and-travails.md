@@ -32,7 +32,7 @@ In the order of the chart. From one stage to the next you may go to the choice s
 
 The Core Rulebook choices are free. Those from Into the Storm cost xp.
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_
 
 ## About this stage
 
@@ -48,4 +48,4 @@ _Source: RT Core Rulebook, p. 28_
 
 The Explorers of ROGUE TRADER are far from average. The experiences they have endured help to shape them into what they are. Like the Trials and Travails options presented in the ROGUE TRADER Core Rulebook, the details of these new options have been left vague so that the players and GM can fill in the blanks as needed. They work identically to the Lure of the Void options presented above in terms of Experience Point costs and applications to the player’s Explorer.
 
-_Source: RT intothestorm, p. 24_
+_Source: RT Into the Storm, p. 24_

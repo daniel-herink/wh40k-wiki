@@ -34,7 +34,7 @@ Concerning the Desperado’s Move and Shoot role bonus (page 66):
 
 **Answer:** No, just one weapon. He could, however, use the Hip Shooting talent and the Two-Weapon Wielder talent together to achieve this.
 
-_Source: DH2 dark heresy 2nd ed faq v12 (errata), p. 8_
+_Source: DH2 Errata and FAQ v1.2 (errata), p. 8_
 
 **Recommended for these backgrounds:** [Adeptus Arbites](../backgrounds/adeptus-arbites-dh2.md), [Heretek](../backgrounds/heretek-dh2.md), [Imperial Guard](../backgrounds/imperial-guard-dh2.md), [Mutant](../backgrounds/mutant-dh2.md), [Outcast](../backgrounds/outcast-dh2.md), [Rogue Trader Fleet](../backgrounds/rogue-trader-fleet-dh2.md)
 

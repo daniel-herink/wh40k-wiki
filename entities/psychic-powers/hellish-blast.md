@@ -3,7 +3,7 @@ title: "Hellish Blast"
 slug: hellish-blast
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, bc]
 tags: [psychic-power, major-arcana, exalted-powers, line-dh1, line-bc]
 sources:
@@ -20,12 +20,12 @@ Discipline: [Major Arcana](../psychic-disciplines/major-arcana-discipline.md), [
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Disciples of The Dark Gods | 120 | official | — | — | Half Action | Threshold 22 | 5m × Willpower Bonus | No | — |
+| DH1 Disciples of the Dark Gods | 120 | official | — | — | Half Action | Threshold 22 | 5m × Willpower Bonus | No | — |
 | BC Core Rulebook | 222 | official | 600 | Psy Rating 5, [Hatred (any)](../talents/hatred.md) | Half Action | Challenging (+0) Willpower | 30 metres x Psy Rating | No | Attack, Concentration |
 
 ## Who can take it
 
-- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent; a Major power counts as two (DH1 Disciples of The Dark Gods, p. 118).
+- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent; a Major power counts as two (DH1 Disciples of the Dark Gods, p. 118).
 - **BC:** Heretics who are not aligned to any Chaos God (BC Core Rulebook, p. 221).
 
 ## Rules text
@@ -36,7 +36,7 @@ Use this power to hurl a burst of raw destructive energy channelled from the war
 
 Overbleed: For every 10 points that the power’s Threshold is exceeded, deal 1d10 additional Damage.
 
-_Source: DH1 Disciples of The Dark Gods, p. 120_
+_Source: DH1 Disciples of the Dark Gods, p. 120_
 
 ### Black Crusade
 

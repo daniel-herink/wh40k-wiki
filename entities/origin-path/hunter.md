@@ -51,7 +51,7 @@ Something stalks you: xenos, bounty hunter, or something from beyond. You know i
 
 A character may select Hunter instead of the Tainted or Renegade entries on the standard Origin Path table. Across the Calixis Sector and within the Koronus Expanse hunters come in all shapes and types. Some of them hunt down the creatures of death worlds, capturing them alive and bringing them back to “civilisation,” so that the beasts can be put to use entertaining the masses of the Imperium. Others prefer to hunt down and stalk the myriad xenos races that haunt and threaten humanity. Bounty hunters are at once reviled and honoured within Imperial society, for too often do those who are to face Imperial justice flee to parts unknown— beyond the reach of the Adeptus Arbites. When this happens, a bounty is posted and anyone willing to go forth and bring back the fugitive (dead or alive in many cases) can make a small fortune over time. Then there are those on the other side of the coin: they have become the hunted, whether by a member of the mysterious Officio Assassinorum, a bounty hunter, or some xenos agent. These unfortunates spend their days looking over their shoulders and nights sleeping with one eye open. Select one of the following options:
 
-_Source: RT intothestorm, p. 22–23_
+_Source: RT Into the Storm, p. 22–23_
 
 ## Where Hunter fits on the Origin Path
 
@@ -79,4 +79,4 @@ You can only combine Hunter with these choices, unless your GM allows a free cho
 
 The book disagrees with itself: its text (p. 22) says Hunter replaces Tainted or Renegade, its chart (p. 17) puts Hunter with Tainted and Duty Bound. The tables here follow the chart.
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

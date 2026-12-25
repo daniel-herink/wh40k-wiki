@@ -3,7 +3,7 @@ title: "Unique Powers"
 slug: unique-powers
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [psychic-discipline, line-dh1]
 sources:
@@ -22,6 +22,6 @@ sources:
 
 ## Who can take them
 
-- **DH1:** Not for player characters: a Maiden of Pain (DH1 Disciples of The Dark Gods, p. 128).
+- **DH1:** Not for player characters: a Maiden of Pain (DH1 Disciples of the Dark Gods, p. 128).
 
 ## What each book says

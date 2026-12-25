@@ -51,10 +51,10 @@ You know people who know people, and the people you know are well-placed indeed.
 
 Wealth, power, servants... your family has all of these things in abundance. For longer than you can recall, your family has always known the right people, had the most money, been able to obtain the finest things, and had the most dignified and skilful vassals. You were born to such means, and never wanted for anything. Some may call you spoiled, or unfairly lucky, but the challenges of having and maintaining wealth and power are far beyond the unfortunates who have never possessed such things. Now that wealth and power is yours to command, and it shall take you far. Select one of the following options:
 
-_Source: RT intothestorm, p. 32–33_
+_Source: RT Into the Storm, p. 32–33_
 
 ## Where Of Extensive Means fits on the Origin Path
 
 Lineage is optional and stands outside the chart. You can combine it with any other choice.
 
-_Source: RT intothestorm, p. 29–30_
+_Source: RT Into the Storm, p. 29–30_

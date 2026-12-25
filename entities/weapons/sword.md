@@ -27,7 +27,7 @@ class: ["Melee"]
 | BC Core Rulebook | 166 | official | Melee | — | 1d10 R | 0 | Balanced | 3 kg | — | Common |
 | OW Core Rulebook | 186 | official | Melee | — | 1d10 R | 0 | Balanced | 3 kg | — | Common |
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d10 R | 0 | Balanced | 3 kg | — | Common |
-| DH1 40K Wepons Compilation | 3 | fan | Melee | – | 1d10 R | 0 | Balanced, Primitive | 3 kg | 15 | Common |
+| DH1 40K Weapons Compilation | 3 | fan | Melee | – | 1d10 R | 0 | Balanced, Primitive | 3 kg | 15 | Common |
 
 ## Description
 

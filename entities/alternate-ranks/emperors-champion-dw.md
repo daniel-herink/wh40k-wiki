@@ -3,7 +3,7 @@ title: "Emperor's Champion (DW)"
 slug: emperors-champion-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -42,4 +42,4 @@ The duty of the Emperor’s Champion is not only to inspire through fervent pray
 
 _This package has no advance table of its own._
 
-_Source: DW honourthechapter, p. 14, 15_
+_Source: DW Honour the Chapter, p. 14, 15_

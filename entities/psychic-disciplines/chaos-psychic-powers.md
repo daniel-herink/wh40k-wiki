@@ -3,7 +3,7 @@ title: "Chaos Psychic Powers"
 slug: chaos-psychic-powers
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [psychic-discipline, line-dw]
 sources:
@@ -30,15 +30,15 @@ sources:
 
 ## Who can take them
 
-- **DW:** Not for player characters: Chaos Space Marine Sorcerers (DW markofthexenos, p. 128).
-- **DW:** Not for player characters: the Chaos sorcerer described there (DW emperorschosen, p. 142).
-- **DW:** Not for player characters: Chaos Space Marine sorcerers such as Ussax and Atum Sun (DW firstfounding, p. 86).
-- **DW:** Not for player characters: the Daemon Prince Mephidast the Plaguereaver (DW achilusassault, p. 98).
+- **DW:** Not for player characters: Chaos Space Marine Sorcerers (DW Mark of the Xenos, p. 128).
+- **DW:** Not for player characters: the Chaos sorcerer described there (DW The Emperor's Chosen, p. 142).
+- **DW:** Not for player characters: Chaos Space Marine sorcerers such as Ussax and Atum Sun (DW First Founding, p. 86).
+- **DW:** Not for player characters: the Daemon Prince Mephidast the Plaguereaver (DW The Achilus Assault, p. 98).
 
 ## What each book says
 
-### DW markofthexenos
+### DW Mark of the Xenos
 
 Listed below are some of the more common Sorcerous powers granted to Chaos Space Marine Sorcerers. These powers are often in addition to their own formidable psychic powers.
 
-_Source: DW markofthexenos, p. 128_
+_Source: DW Mark of the Xenos, p. 128_

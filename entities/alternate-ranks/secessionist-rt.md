@@ -3,7 +3,7 @@ title: "Secessionist (RT)"
 slug: secessionist-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -71,4 +71,4 @@ Those who secede from the Imperium face only death, for their judgement can come
 | [Into the Jaws of Hell](../talents/into-the-jaws-of-hell.md) | 750 | Talent | Iron Discipline |
 | [Grand Oratory](../talents/grand-oratory.md) | 1000 | Talent | Charm +10, Command +10, Master Orator |
 
-_Source: RT hostileacquisitions, p. 47, 48_
+_Source: RT Hostile Acquisitions, p. 47, 48_

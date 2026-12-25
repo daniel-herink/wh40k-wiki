@@ -3,7 +3,7 @@ title: "Musket"
 slug: musket
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -22,8 +22,8 @@ class: ["Basic"]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 132 | official | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 5 Full | Primitive, UnreliableInaccurate | 7 kg | 30 | Common |
 | RT Core Rulebook | 120 | official | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 5 Full | Primitive, Unreliable, Inaccurate | 7 kg | — | Common |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 2 Full | Inaccurate, Primitive (8), Unreliable | 7 kg | — | Common |
-| DH1 40K Wepons Compilation | 2 | fan | Basic | 30m | S/-/- | 1d10+2 I | 0 | 1 | 5 Full | Primitive, Unreliable, Inaccurate | 7 kg | 30 | Common |
+| DH2 Enemies Within | 44 | official | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 2 Full | Inaccurate, Primitive (8), Unreliable | 7 kg | — | Common |
+| DH1 40K Weapons Compilation | 2 | fan | Basic | 30m | S/-/- | 1d10+2 I | 0 | 1 | 5 Full | Primitive, Unreliable, Inaccurate | 7 kg | 30 | Common |
 
 ## Description
 
@@ -37,7 +37,7 @@ Same text in: RT Core Rulebook p. 125.
 
 An improvement on the arquebus, the musket suffers fewer drawbacks with recoil and reload, making it an ideal weapon for ranks of feudal soldiers. A musket counts as a staff when used in melee combat.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
+_Source: DH2 Enemies Within, p. 45_
 
 ## Category notes
 

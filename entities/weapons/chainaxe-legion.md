@@ -3,7 +3,7 @@ title: "Chainaxe (Legion)"
 slug: chainaxe-legion
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -19,14 +19,14 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos (as “Berzerker Axe”) | 127 | official | Melee | — | — | 1d10+4 R | 4 | — | — | Tearing | — | — |
+| DW Mark of the Xenos (as “Berzerker Axe”) | 127 | official | Melee | — | — | 1d10+4 R | 4 | — | — | Tearing | — | — |
 | BC Core Rulebook | 165 | official | Melee | — | — | 1d10+5 R | 3 | — | — | Tearing | 14 kg | Extremely Rare |
 
 ## Description
 
 Found mainly within the ranks of the Khorne Berzerkers, these chain axes are often thought to be possessed by a daemon of rage.
 
-_Source: DW markofthexenos, p. 127_
+_Source: DW Mark of the Xenos, p. 127_
 
 ### Black Crusade
 

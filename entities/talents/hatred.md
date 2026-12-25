@@ -3,7 +3,7 @@ title: "Hatred"
 slug: hatred
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -27,7 +27,7 @@ aliases: ["Hatred (Imperial Organisations)"]
 | DH1 Core Rulebook | 118 | official | — | — | — |
 | DH1 The Radical's Handbook | 148 | official | — | — | — |
 | RT Core Rulebook | 100 | official | — | — | — |
-| RT hostileacquisitions (as Hatred (Imperial Organisations)) | 48 | official | — | — | — |
+| RT Hostile Acquisitions (as Hatred (Imperial Organisations)) | 48 | official | — | — | — |
 | DW Core Rulebook | 120 | official | — | — | — |
 | BC Core Rulebook | 126 | official | 2 | None | — |
 | OW Core Rulebook | 146 | official | 2 | None | Weapon Skill, Social |
@@ -62,11 +62,11 @@ _Source: RT Core Rulebook, p. 100_
 
 Same text in: DW Core Rulebook, p. 120.
 
-### Rogue Trader – hostileacquisitions: Hatred (Imperial Organisations)
+### Rogue Trader – Hostile Acquisitions: Hatred (Imperial Organisations)
 
 In this instance, Imperial Organisations is a catch-all term for the following groups: the Adepta Sororitas, Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Imperial Guard, Imperial Navy, Inquisition and Navigators. Each time you select the Hatred (Imperial Organisations) advance, select one of the above listed organisations—this is the organisation subject to your hatred.
 
-_Source: RT hostileacquisitions, p. 48_
+_Source: RT Hostile Acquisitions, p. 48_
 
 ### Black Crusade
 

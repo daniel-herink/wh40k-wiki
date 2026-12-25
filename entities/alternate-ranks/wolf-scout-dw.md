@@ -3,7 +3,7 @@ title: "Wolf Scout (DW)"
 slug: wolf-scout-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -75,4 +75,4 @@ Under most circumstances, Wolf Scouts eschew their power armour in favour of the
 | [Patient Hunter](../talents/patient-hunter.md) | 1,000 | Talent | – |
 | [Sudden Attack](../talents/sudden-attack.md) | 1,500 | Talent | – |
 
-_Source: DW firstfounding, p. 60, 61, 62_
+_Source: DW First Founding, p. 60, 61, 62_

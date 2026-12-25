@@ -3,7 +3,7 @@ title: "Wolf Priest (DW)"
 slug: wolf-priest-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -82,4 +82,4 @@ Brothers within Support Range of the Wolf Priest gain the Fearless Talent, and t
 | [Scourge of Heretics](../talents/scourge-of-heretics.md) | 1,500 | Talent | – |
 | [Swift Attack](../talents/swift-attack.md) | 500 | Talent | WS 35 |
 
-_Source: DW firstfounding, p. 63, 64_
+_Source: DW First Founding, p. 63, 64_

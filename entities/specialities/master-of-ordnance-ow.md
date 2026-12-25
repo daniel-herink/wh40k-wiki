@@ -47,7 +47,7 @@ The Master of Ordinance’s Comrade often waits just out of sight, bringing down
 
 The Master of Ordinance can attempt to access ranged support fire from local artillery or even from mighty vessels in orbit, ordering his Comrade to fire a specific flare from his mortar to signal a strike. Once per encounter, so long as his Comrade is equipped with a weapon with the Indirect Quality and the Squad is in a place where an ordinance barrage is possible, the Master of Ordinance may have him fire one of these flares. The Master of Ordinance makes a Challenging (+0) Command Test in place of a Ballistic Skill Test for the attack. 1d5+5 Rounds later, minus one Round per Degree of Success he scored on the Command Test (to a minimum of 1 Round), an artillery strike with the following profile lands on the flare: 3d10+10 X; Pen 16; Blast (2d10+5), Concussive (3). The Master of Ordinance’s Comrade must be out of Cohesion to enact this Order. The Master of Ordinance cannot undertake any Actions with the Attack Subtype during any Turn in which he uses this Order.
 
-_Source: OW Hammer of The Emperor, p. 71–74_
+_Source: OW Hammer of the Emperor, p. 71–74_
 
 ## Description
 
@@ -113,4 +113,4 @@ Cadian Shock Trooper regiments make extensive use of Masters of Ordnance. So mil
 >
 > Confirmed “redemption” of General Pharthis personally. Possible status as a witch remains unverified. Sergeant Raddon has been taken into custody of advance operatives and recommended for “posthumous” promotion for his service to the God-Emperor. Sergeant Raddon to be assessed as a potential continuing asset.
 
-_Source: OW Hammer of The Emperor, p. 71–74_
+_Source: OW Hammer of the Emperor, p. 71–74_

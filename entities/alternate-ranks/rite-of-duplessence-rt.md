@@ -3,7 +3,7 @@ title: "Rite of Duplessence (RT)"
 slug: rite-of-duplessence-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [elite-advance, line-rt]
 sources:
@@ -41,4 +41,4 @@ Duplessence.
 
 _This package has no advance table of its own._
 
-_Source: RT intothestorm, p. 107, 108_
+_Source: RT Into the Storm, p. 107, 108_

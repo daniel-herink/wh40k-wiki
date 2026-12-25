@@ -3,7 +3,7 @@ title: "Deathwatch Champion (DW)"
 slug: deathwatch-champion-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -66,4 +66,4 @@ The Battle-Brother is skilled in incensing his foes in combat and goading them i
 | [Sound Constitution](../talents/sound-constitution.md) | 1000 | Talent | — |
 | [Wall of Steel](../talents/wall-of-steel.md) | 2000 | Talent | Ag 35 |
 
-_Source: DW ritesofbattle, p. 105, 106_
+_Source: DW Rites of Battle, p. 105, 106_

@@ -3,7 +3,7 @@ title: "Doom Siren"
 slug: doom-siren
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -19,14 +19,14 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos | 127 | official | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | Flame†† | — | — |
+| DW Mark of the Xenos | 127 | official | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | Flame†† | — | — |
 | BC Core Rulebook (as “Noise Marine Doom Siren”) | 162 | official | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | Spray | 18 kg | Extremely Rare |
 
 ## Description
 
 The Doom Siren is a dreaded weapon fitted to some Noise Marines. A complex arrangement of pipes and tubes that fits around the helmet to act as amplifiers, the device projects the Noise Marine’s horrific battle screams and terrifying howls of ecstatic pleasures into a manic wall of destruction across the field. The Doom Siren drives the screeched song over enemies and vehicles in an orgiastic scream of death and destruction.
 
-_Source: DW markofthexenos, p. 126_
+_Source: DW Mark of the Xenos, p. 126_
 
 ### Black Crusade
 
@@ -40,4 +40,4 @@ _Source: BC Core Rulebook, p. 161_
 
 ## Table notes
 
-- †† This weapon follows the rules for the Flame special quality except that it does not set targets on fire. (DW markofthexenos, p. 127)
+- †† This weapon follows the rules for the Flame special quality except that it does not set targets on fire. (DW Mark of the Xenos, p. 127)

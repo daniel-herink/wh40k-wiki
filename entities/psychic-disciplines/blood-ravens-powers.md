@@ -3,7 +3,7 @@ title: "Blood Ravens Powers"
 slug: blood-ravens-powers
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [psychic-discipline, line-dw]
 sources:
@@ -24,12 +24,12 @@ sources:
 
 ## Who can take them
 
-- **DW:** Blood Ravens Librarians only (DW honourthechapter, p. 34).
+- **DW:** Blood Ravens Librarians only (DW Honour the Chapter, p. 34).
 
 ## What each book says
 
-### DW honourthechapter
+### DW Honour the Chapter
 
 The following section presents a set of Psychic Powers unique to the Librarians of the Blood Ravens Chapter. Details of how to use Psychic Powers may be found on page 189 of the DEATHWATCH Core Rulebook. Only Blood Ravens Librarians have access to Blood Ravens Psychic Powers. These powers may be purchased with Experience Points, provided the Librarian meets the power’s Prerequisites and XP Cost as detailed on Table 1–8: Blood Ravens Psychic Powers.
 
-_Source: DW honourthechapter, p. 34_
+_Source: DW Honour the Chapter, p. 34_

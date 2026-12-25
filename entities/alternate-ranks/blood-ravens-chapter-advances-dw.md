@@ -3,7 +3,7 @@ title: "Blood Ravens Chapter Advances (DW)"
 slug: blood-ravens-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -35,4 +35,4 @@ Solo and Squad Mode abilities: [Blood Ravens](../mode-abilities/blood-ravens-sol
 
 †must be of the same kind as previously purchased.
 
-_Source: DW honourthechapter, p. 32_
+_Source: DW Honour the Chapter, p. 32_

@@ -3,7 +3,7 @@ title: "Plasma Gun"
 slug: plasma-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -28,7 +28,7 @@ aliases: ["Asandre Plasma Gun", "Mark III Sunfury", "Mars-pattern Mark III Sunfu
 
 **Plasma Weapons** (RT Core Rulebook, p. 124): Plasma weapons represent an almost-lost art for the Imperium, their secrets known to but a handful of the inner circle of the Adeptus Mechanicus and their tech-adept artisans. Existing weapons must be carefully maintained and passed down generation to generation with each operator carefully ensuring all proper blessings of the Machine God are bestowed before use. Plasma weapons work using hydrogen fuel suspended in a photonic state in either fuel flasks or backpack containers. As the fuel is fed into the miniature fusion core inside the weapon the hydrogen energises into a plasma state, held in the core by powerful magnetic confinement fields. When fired, the fields dilate open and the plasma is ejected via a linear magnetic accelerator in a bolt of superheated matter akin to a solar flare in appearance and temperature. For this reason plasma weapons are also known as “sun guns.” To use the various classes of plasma weapons a character must have the Pistol Training (Plasma), Basic Weapon Training (Plasma) or Heavy Weapon Training (Plasma) talents. _Same text in: OW Core Rulebook, p. 181._
 
-**Plasma Weapons** (RT faithandcoin, p. 84): Exploding with the power of a tiny, baleful sun, plasma weapons are the chosen arms of many warriors within the Koronus Expanse. Their renowned rarity and equally legendary lethality—to both their targets and their users—helps to cement the reputation of many Rogue Traders who carry them.
+**Plasma Weapons** (RT Faith and Coin, p. 84): Exploding with the power of a tiny, baleful sun, plasma weapons are the chosen arms of many warriors within the Koronus Expanse. Their renowned rarity and equally legendary lethality—to both their targets and their users—helps to cement the reputation of many Rogue Traders who carry them.
 
 **Plasma Weapons** (BC Core Rulebook, p. 159): Plasma weapons work using hydrogen fuel suspended in a photonic state in either fuel flasks or backpack containers. As the fuel is fed into the miniature fusion core inside the weapon, the hydrogen energises into a plasma state, held in the core by powerful magnetic confinement fields. When fired, the fields dilate open and the plasma is ejected via a linear magnetic accelerator in a bolt of superheated matter akin to a solar flare in appearance and temperature.
 
@@ -50,7 +50,7 @@ _Source: DH1 Ascension, p. 141_
 | BC Core Rulebook | 156 | official | — | Basic | 90m | S/2/– | 1d10+8E | 10 | 20 | 5 Full | Maximal, Overheats | 18 kg | — | Very Rare |
 | OW Core Rulebook | 175 | official | — | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheat | 18 kg | — | Very Rare |
 | DH2 Core Rulebook | 154 | official | — | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheats | 18 kg | — | Very Rare |
-| DH1 40K Wepons Compilation | 2 | fan | — | Basic | 90m | S/2/- | 1d10+6 E | 6 | 20 | 8 Full | Recharge, Overheats | 11 kg | 3000 | Very Rare |
+| DH1 40K Weapons Compilation | 2 | fan | — | Basic | 90m | S/2/- | 1d10+6 E | 6 | 20 | 8 Full | Recharge, Overheats | 11 kg | 3000 | Very Rare |
 | RT The Fringe is Yours | 124 | fan | – | Basic | 90m | S/2/- | 1d10+8E | 10 | 20 | 5 Full | Overheats, Maximal | — | — | Very Rare |
 
 ### Description
@@ -125,10 +125,10 @@ _Source: DH1 Ascension, p. 141 (described under “Ryza-pattern Military Plasma 
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 84 | official | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Overheat, Unstable | 18 kg | Very Rare |
+| RT Faith and Coin | 84 | official | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Overheat, Unstable | 18 kg | Very Rare |
 
 ### Description
 
 Following its acceptance of the Imperial Creed, the world of Asandre underwent a period of radical technological advancement as Jollus Marquette brought the planet into the fold of the Imperium of Man. With the help of adepts of the Mechanicus, Asandre’s already burgeoning industrial capacity was vastly improved and turned to manufacturing arms and military equipment. Among the weapons manufactured on Asandre are plasma guns modelled on the venerable Mezoa-pattern. Unfortunately, some defect in the plans and schematics provided by the Tech-Priests resulted in unforeseen fluctuations in the weapon’s power output, resulting in somewhat irregular blasts. The defect has been noted by the adepts assigned to Asandre, but the manufactorums continue to produce these plasma guns nevertheless.
 
-_Source: RT faithandcoin, p. 84_
+_Source: RT Faith and Coin, p. 84_

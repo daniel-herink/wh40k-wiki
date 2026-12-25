@@ -55,7 +55,7 @@ Perhaps you come from a long line of hereteks, steeped in the dark arts of tech-
 
 Many worlds in the Calixis Sector and Koronus Expanse have legitimate and underground blood sport arenas where death is dealt out to the delight of screaming crowds and jaded nobility. In many places throughout the sector, these fighters are highly respected and arena combat is considered a time-honoured tradition. Perhaps such a place is where you grew up—with pit-fighters and arena gladiators to keep you company and teach you to fight for coin and the entertainment of the crowds. Select one of the following options:
 
-_Source: RT intothestorm, p. 18–19_
+_Source: RT Into the Storm, p. 18–19_
 
 ## Where Fringe Survivor fits on the Origin Path
 
@@ -81,4 +81,4 @@ You can only combine Fringe Survivor with these choices, unless your GM allows a
 |  | [Zealot](zealot.md) | [New Horizons](new-horizons.md) |
 |  | [Chosen by Destiny](chosen-by-destiny.md) | [New Horizons](new-horizons.md) |
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

@@ -44,7 +44,7 @@ sources:
 
 **†Daemonic Presence:** All creatures within 20 metres take a –10 penalty to Willpower Tests.
 
-_Source: RT thekoronusbestiary, p. 14_
+_Source: RT The Koronus Bestiary, p. 14_
 
 ## Description
 
@@ -60,4 +60,4 @@ Khymerae are terrifying creatures, literally born from a person’s nightmares. 
 
 It is in this way they reproduce, using these terrifying attacks to spread new nightmares and other strongly emotional reactions, from which new Khymerae can emerge. Once they have glutted themselves on their kills, the Khymerae fade away, rejoining the warp which birthed them. While often found in the vicinity of open warp gates and similar manifestations, Khymerae can also appear far from any known Chaos incursions. There are many tales throughout the Expanse of cruel Eldar using these creatures as part of hunting packs or raiding parties, somehow controlling the unstoppable ferocity the beasts normally display. Some even quietly speculate these xenos may actually capture Khymerae in the depths of the warp or other shadowy realms, conquering their will and enslaving them to their new masters. Regardless of how they came to be under Eldar control, in these situations the beasts are even more dangerous than usual as their handlers can direct their fury to best advantage. Where they might normally rampage in wild pursuit, here they can be aimed at the foe so as to cause maximum carnage and casualties. They can also be used as tracking and hunting animals, loping across huge distances and warping in and out of real space with a tremendous pace. It is nearly impossible to hide from a Khymera on the hunt, as walls, bastions, bulkheads, and even voidship hulls do not slow them in their quest. Khymerae can also be found in the Expanse wherever powerful and long-lasting psychic impressions have been formed. Battlefields, places of massacre and slaughter, torture chambers, and similar locations all may have seen sufficient fear and suffering to cause the creation of one or more Khymerae. Some Inquisitors who covertly roam the Expanse have also reported tales of powerful psykers, especially those unstable nascents still lacking full control of their abilities, accidentally summoning newly-formed Khymerae from the warp. The psyker’s nightmares that resulted in the spawning of the warp creature are trivial compared to the actuality of the Khymera, now given physical form and eager to meet its creator.
 
-_Source: RT thekoronusbestiary, p. 13–14_
+_Source: RT The Koronus Bestiary, p. 13–14_

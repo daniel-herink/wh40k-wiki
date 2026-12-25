@@ -3,7 +3,7 @@ title: "Gland Warrior (RT)"
 slug: gland-warrior-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -63,4 +63,4 @@ Talents and traits introduced here: [Lostok Augmentation](../traits/lostok-augme
 | [Unarmed Warrior](../talents/unarmed-warrior.md) | 500 | Talent | Ag 35 |
 | [Autosangine](../talents/autosanguine.md) | 600 | Talent | — |
 
-_Source: RT intothestorm, p. 85, 86_
+_Source: RT Into the Storm, p. 85, 86_

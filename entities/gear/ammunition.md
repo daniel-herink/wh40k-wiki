@@ -204,25 +204,25 @@ _Source: DH2 Enemies Beyond, p. 45_
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT intothestorm | 129 | official | Very Rare |
+| RT Into the Storm | 129 | official | Very Rare |
 
 ### Description
 
 As the name suggests, these specialised shells contain vials of powerful acids, strong enough to eat through almost any material. Against armours they can dissolve deep into casings, greatly reducing any protection they might provide. Against exposed flesh they can melt tissue down to the bone in moments. Only extremely large-bore weapons can use these shells. Effects: Acid Shells cause 2d10 E Damage, 0 Penetration. If the target takes damage it suffers the same effects as being set on Fire. Each hit against an armoured target will reduce its AP value by 1 (down to a minimum of 0); any armour damaged in this way must be repaired to regain its effectiveness. Used With: Shotguns, pump-action shotguns, shotgun pistols, shotcannons, bolt pistols, and bolters.
 
-_Source: RT intothestorm, p. 129_
+_Source: RT Into the Storm, p. 129_
 
 ## Airtorch Canister
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT intothestorm | 129 | official | Extremely Rare |
+| RT Into the Storm | 129 | official | Extremely Rare |
 
 ### Description
 
 Whilst regular melta weapons are known for the tight focus of the superheated blasts they generate, Airtorch ammunition allows them to burn even hotter in a barely-controlled reaction that can almost set the air itself on fire. Indeed, the heat is so intense that it generally overwhelms the barrel allowing the blast to escape in a wide swath. Effects: Airtorch canisters fire in a wide swath and gain the Scatter quality, but cause the weapon to suffer from the Overheating quality, as the heat is more than most melta weapons can withstand safely. The more rapid dispersal halves the weapon’s Range as well. Used With: Inferno pistols and meltaguns.
 
-_Source: RT intothestorm, p. 129_
+_Source: RT Into the Storm, p. 129_
 
 ## Arrows
 
@@ -360,7 +360,7 @@ _No description in source._
 |---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 143 | official | 16/1 | Rare | — | — |
 | RT Core Rulebook | 136 | official | — | Rare | — | — |
-| RT hostileacquisitions | 61 | official | — | Rare | — | — |
+| RT Hostile Acquisitions | 61 | official | — | Rare | — | — |
 | DW Core Rulebook | 159 | official | — | — | N/A | – |
 | OW Core Rulebook | 193 | official | — | Rare | — | — |
 | DH1 40k Ammunitions and Upgrades | 1 | fan | 16/1 | Rare | — | — |
@@ -377,7 +377,7 @@ Same text in: RT Core Rulebook p. 137; OW Core Rulebook p. 194.
 
 Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation.
 
-_Source: RT hostileacquisitions, p. 51_
+_Source: RT Hostile Acquisitions, p. 51_
 
 #### Deathwatch
 
@@ -389,13 +389,13 @@ _Source: DW Core Rulebook, p. 159_
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 141 | official | 8 | Distinguished |
+| DW Rites of Battle | 141 | official | 8 | Distinguished |
 
 ### Description
 
 These shells are packed with tiny explosive pellets and are used to breach doors and hatches for hasty entry. They also make good (if short-ranged) anti-personnel rounds when fired into massed enemies. Effects: Changes the weapon’s damage type to Explosive (X) and reduces its range by half. Used With: Astartes Shotguns, Astartes Assault Shotguns.
 
-_Source: DW ritesofbattle, p. 141_
+_Source: DW Rites of Battle, p. 141_
 
 ## Bullets
 
@@ -467,13 +467,13 @@ _No description in source._
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT faithandcoin | 93 | official | Rare |
+| RT Faith and Coin | 93 | official | Rare |
 
 ### Description
 
 Intended to incapacitate rather than kill, capacitor rounds send a high voltage shock through their target. Frequently used by enforcers to put down riots among workers deemed too valuable for lethal measures, capacitor rounds have also found use among bounty hunters who desire to capture rather than kill their targets. Effects: Capacitor rounds grant a weapon the Shocking Quality and reduce its Damage by 4. Used With: Shotguns, bolt pistols, and bolters.
 
-_Source: RT faithandcoin, p. 93_
+_Source: RT Faith and Coin, p. 93_
 
 ## Cartridge
 
@@ -634,13 +634,13 @@ _No description in source._
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT faithandcoin | 93 | official | Very Rare |
+| RT Faith and Coin | 93 | official | Very Rare |
 
 ### Description
 
 Filled with superheated gas that explodes in a gout of flame, cover offers little protection from bolters spewing dragonfire rounds. While they are manufactured on several forge worlds in the segmentum, these bolts are still a rare commodity, sought after by Rogue Traders, militias, renegades, and pirates alike throughout the Koronus Expanse. Effects: Dragonfire bolts grant the weapon the Blast (2) Quality and reduce its Damage by 1. Any creature struck by a dragonfire bolt must make a Routine (+20) Agility Test or catch on fire (see pages 260–261 of the ROGUE TRADER Core Rulebook). Used With: Bolt pistols, bolters, and heavy bolters.
 
-_Source: RT faithandcoin, p. 93_
+_Source: RT Faith and Coin, p. 93_
 
 ## Dragonfire Shells
 
@@ -682,13 +682,13 @@ _No description in source._
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| OW Hammer of The Emperor | 124 | official | Scarce |
+| OW Hammer of the Emperor | 124 | official | Scarce |
 
 ### Description
 
 Though the practice is not officially sanctioned by the Departmento Munitorum, some Imperial Guard regiments find it effective to apply toxins or poisons to their weapons. While generally reserved for melee weapons, some regiments from feral worlds or death worlds apply venom from flora or fauna native to their home world to the ranged weapons utilised by their culture. Even some more “civilised” regiments have found this tactic effective for covert operations, where an envenomed arrow can incapacitate an enemy with almost complete silence and invisibility. To prepare such projectiles generally requires some expertise in chymistry, although Guardsmen hailing from death worlds often consider the application of poison to be a basic life skill. When preparing or wielding envenomed ammunition, a Guardsman must take great care, lest he inadvertently poison himself. Effect: The weapon gains the Toxic (2) Quality. Used with: Any Low-Tech ranged weapon.
 
-_Source: OW Hammer of The Emperor, p. 124_
+_Source: OW Hammer of the Emperor, p. 124_
 
 ## Executioner Shotgun Shells
 
@@ -868,25 +868,25 @@ _Source: OW Shield of Humanity, p. 129_
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT hostileacquisitions | 61 | official | Rare |
+| RT Hostile Acquisitions | 61 | official | Rare |
 
 ### Description
 
 Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised
 
-_Source: RT hostileacquisitions, p. 61_
+_Source: RT Hostile Acquisitions, p. 61_
 
 ## Flechette Shells (Toxic)
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT hostileacquisitions | 61 | official | Very Rare |
+| RT Hostile Acquisitions | 61 | official | Very Rare |
 
 ### Description
 
 Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised
 
-_Source: RT hostileacquisitions, p. 61 (described under “Flechette Shells”)_
+_Source: RT Hostile Acquisitions, p. 61 (described under “Flechette Shells”)_
 
 ## Fuel
 
@@ -953,25 +953,25 @@ Same text in: RT Core Rulebook p. 137; OW Core Rulebook p. 194.
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT hostileacquisitions | 61 | official | Very Rare |
+| RT Hostile Acquisitions | 61 | official | Very Rare |
 
 ### Description
 
 Difficult to manufacture, these bullets contain a small quantity of Fyceline, an explosive commonly used by the Imperial Guard, and are designed to detonate upon impact with a target. On smaller weapons, the tiny quantities have only a minor effect, but on the largest weapons, the increased lethality is particularly noticeable. Effect: The weapon’s damage type is changed to Explosive, and the weapon gains a damage bonus determined by its Class. Pistol-class weapons gain no bonus, Basicclass weapons increase their damage by 1, and Heavy-class weapons increase their damage by 3. Used With: Autoguns, autopistols, hand cannons, heavy stubbers, naval pistols, stub automatics and stub revolvers.
 
-_Source: RT hostileacquisitions, p. 61_
+_Source: RT Hostile Acquisitions, p. 61_
 
 ## Gas Rounds
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT hostileacquisitions | 61 | official | Special |
+| RT Hostile Acquisitions | 61 | official | Special |
 
 ### Description
 
 Replacing the conventional payload with a small capsule of compressed gas, these shells are designed to replicate the effects of larger gas grenades, allowing shotgun users to deploy debilitating or obscuring clouds of vapour at a distance without the need for a grenade launcher. The resultant clouds are smaller, as the shells can only contain a small quantity of gas. Effect: Instead of dealing normal damage, the shell’s effects are identical to those of Blind, Hallucinogen, Bloodfire, Choke, Stunner, Toxin or Scare grenades, though they only affect the target hit. Rules for Bloodfire, Choke, Stunner and Toxin grenades can be found in InTo The SToRm. Gas Rounds have the same Availability as the grenades whose effects they replicate. Used With: Shotguns (all kinds).
 
-_Source: RT hostileacquisitions, p. 61_
+_Source: RT Hostile Acquisitions, p. 61_
 
 ## Glittershells
 
@@ -1003,25 +1003,25 @@ _Source: OW Shield of Humanity, p. 130_
 
 ## Heavy Lasgenerator
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las Weapons.
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|
-| DH1 Las weapons3 | 8 | fan | 1d10+35E | 12 | Capacity 10 | 35 kg | 550 | Very Rare |
+| DH1 Las Weapons | 8 | fan | 1d10+35E | 12 | Capacity 10 | 35 kg | 550 | Very Rare |
 
 ### Description
 
 A large armoured generator typically configured as a chest to be carried by two men. The heavy lasgenerator contains kW batteries, capacitor couplings and hardened power cables that plug into a Lascannon, providing the massive power it needs to fire. Heavy Lasgenerators can be recharged, but only by plugging into an Imperial standard power system.
 
-_Source: DH1 Las weapons3, p. 8 (fan)_
+_Source: DH1 Las Weapons, p. 8 (fan)_
 
 ## Heavy Laspack
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las Weapons.
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|
-| DH1 Las weapons3 | 7 | fan | 1d10+4E | 3 | Capacity 30 | 0.5 kg | 50 | Scarce |
+| DH1 Las Weapons | 7 | fan | 1d10+4E | 3 | Capacity 30 | 0.5 kg | 50 | Scarce |
 
 ### Description
 
@@ -1041,25 +1041,25 @@ _Source: OW Shield of Humanity, p. 130_
 
 ## Heavy Multi-Lasgenerator
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las Weapons.
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|
-| DH1 Las weapons3 | 8 | fan | 1d10+8E | 4 | Capacity 200 | 35 kg | 550 | Very Rare |
+| DH1 Las Weapons | 8 | fan | 1d10+8E | 4 | Capacity 200 | 35 kg | 550 | Very Rare |
 
 ### Description
 
 A large armoured generator typically configured as a chest to be carried by two men. The heavy multi-lasgenerator contains kW batteries, capacitor couplings and hardened power cables that plug into a multilaser, providing the massive power it needs to fire. Heavy multi-lasgenerators can be recharged, but only by plugging into an Imperial standard power system.
 
-_Source: DH1 Las weapons3, p. 8 (fan)_
+_Source: DH1 Las Weapons, p. 8 (fan)_
 
 ## Heavy Pistol Laspack
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las Weapons.
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|
-| DH1 Las weapons3 | 6 | fan | 1d10+3E | 3 | Capacity 15 | 0.2 kg | 15 | Scarce |
+| DH1 Las Weapons | 6 | fan | 1d10+3E | 3 | Capacity 15 | 0.2 kg | 15 | Scarce |
 
 ### Description
 
@@ -1067,43 +1067,43 @@ _No description in source._
 
 ## Heavy Pistol Sabot Rack
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las Weapons.
 
 | Source | Page | Authority | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
-| DH1 Las weapons3 | 6 | fan | Capacity 15x Heavy Pistol Laspack (6) | 3kg (+Laspacks) | 85 | Scarce |
+| DH1 Las Weapons | 6 | fan | Capacity 15x Heavy Pistol Laspack (6) | 3kg (+Laspacks) | 85 | Scarce |
 
 ### Description
 
 The heavy pistol sabot rack is a belt or bandolier-mounted capacity housing. It can hold up to six heavy pistol laspacks, drawing their power off into a capacitor and transferring that to a laspistol via a hardened flex-cable that slots into the pistol’s usual laspack receiver. This allows a heavy laspistol to multiply its ammunition capacity by up to six times. Power is drawn from the saboted laspacks sequentially so they are drained in sequence. The cumbersome cabling unbalances the pistol making it Hefty.
 
-_Source: DH1 Las weapons3, p. 6 (fan)_
+_Source: DH1 Las Weapons, p. 6 (fan)_
 
 ## Heavy Sabot Rack
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las Weapons.
 
 | Source | Page | Authority | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
-| DH1 Las weapons3 | 7 | fan | Capacity 30x Heavy Laspack (6) | 7.5kg (+Laspacks) | 195 | Scarce |
+| DH1 Las Weapons | 7 | fan | Capacity 30x Heavy Laspack (6) | 7.5kg (+Laspacks) | 195 | Scarce |
 
 ### Description
 
 The heavy sabot rack is a belt or bandoliermounted capacity housing. It can hold up to six heavy laspacks, drawing their power off into a capacitor and transferring that to a heavy lasgun via a hardened flex-cable that slots into the weapon’s usual laspack receiver. This allows a heavy lasgun to multiply its ammunition capacity by up to six times. Power is drawn from the saboted heavy laspacks sequentially so they are drained in sequence. The cumbersome cabling unbalances the weapon making it Hefty.
 
-_Source: DH1 Las weapons3, p. 7 (fan)_
+_Source: DH1 Las Weapons, p. 7 (fan)_
 
 ## Hellfire Bolts
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT faithandcoin | 93 | official | Extremely Rare |
+| RT Faith and Coin | 93 | official | Extremely Rare |
 
 ### Description
 
 Created to combat threats far from the Koronus Expanse, hellfire rounds have proven their deadly effect on countless battlefields across the galaxy. Hellfire rounds are specially modified to replace the standard explosive shell with an extremely potent bio-acid capable of eating through flesh and bone with frightening efficiency. Effects: Hellfire bolts grant the weapon the Toxic Quality and reduce its Penetration by 2. However, so virulent are the poisons and bio-acids in the shell that targets suffer an additional –30 penalty to their Toughness Test to resist the weapon’s Toxic Quality. Used With: Bolt pistols, bolters, and heavy bolters.
 
-_Source: RT faithandcoin, p. 93_
+_Source: RT Faith and Coin, p. 93_
 
 ## Hellfire Round (0.75)
 
@@ -1153,13 +1153,13 @@ _Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT faithandcoin | 93 | official | Scarce |
+| RT Faith and Coin | 93 | official | Scarce |
 
 ### Description
 
 Replacing normal solid shot ammunition in autocannons, these shells are filled with high explosives that detonate on impact with a target. While not quite as effective as bolter rounds, high explosive rounds pack a serious punch. Effects: High explosive rounds change an autocannon’s Damage Type to Explosive, grant it the Blast (1) Quality, and reduce the weapon’s Penetration by 2. Used With: Autocannons.
 
-_Source: RT faithandcoin, p. 93_
+_Source: RT Faith and Coin, p. 93_
 
 ## Holy Stakes
 
@@ -1193,13 +1193,13 @@ _Source: DH1 Core Rulebook, p. 144_
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 141 | official | 10 | Famed |
+| DW Rites of Battle | 141 | official | 10 | Famed |
 
 ### Description
 
 Filled with a sticky, viscous chemical that bursts into flame upon contact with a target, these rounds turn a weapon into an ersatz flamer. Effects: Changes the weapon’s damage type to Energy (E). A target hit with Ignis Rounds must make an Agility Test or be set ablaze in addition to suffering damage as normal. Used With: Autoguns, Autopistols, Astartes Shotguns, Astartes Assault Shotguns.
 
-_Source: DW ritesofbattle, p. 141_
+_Source: DW Rites of Battle, p. 141_
 
 ## Implosion Shells
 
@@ -1217,13 +1217,13 @@ _Source: DW Core Rulebook, p. 160_
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT hostileacquisitions | 61 | official | Rare |
+| RT Hostile Acquisitions | 61 | official | Rare |
 
 ### Description
 
 These rounds are tipped with tiny quantities of hot-burning material that ignites as they fly towards the target. The heat can cause serious burns on a target, igniting flammable materials. Effect: When loaded with incendiary rounds, the weapon’s damage type changes to Energy. Used With: Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns.
 
-_Source: RT hostileacquisitions, p. 61_
+_Source: RT Hostile Acquisitions, p. 61_
 
 ## Inferno Round (0.75)
 
@@ -1304,14 +1304,14 @@ _No description in source._
 
 | Source | Page | Authority | Availability | Req | Renown |
 |---|---|---|---|---|---|
-| RT faithandcoin | 93 | official | Extremely Rare | — | — |
+| RT Faith and Coin | 93 | official | Extremely Rare | — | — |
 | DW Core Rulebook | 160 | official | — | 5 | – |
 
 ### Description
 
 With improved propellants and solid adamantine cores, kraken rounds are the first choice to crack even the thickest armour or toughest hide. Kraken bolts and penetrator rounds are produced by several foundries in the Calixis Sector, and though their use is outlawed on most “civilised” worlds, they are in demand beyond the Maw. Effects: Kraken bolts and penetrator rounds increase the weapon’s Penetration by 4 but reduce its Damage by 1. Used With: Any Solid Projectile or Bolt weapon.
 
-_Source: RT faithandcoin, p. 94 (described under “Kraken Bolts and Penetrator Rounds”)_
+_Source: RT Faith and Coin, p. 94 (described under “Kraken Bolts and Penetrator Rounds”)_
 
 #### Deathwatch
 
@@ -1321,25 +1321,25 @@ _Source: DW Core Rulebook, p. 160_
 
 ## Lasgenerator (MP)
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las Weapons.
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|
-| DH1 Las weapons3 | 7 | fan | 1d10+25E | 5 | Capacity 10 | 16 kg | 350 | Very Rare |
+| DH1 Las Weapons | 7 | fan | 1d10+25E | 5 | Capacity 10 | 16 kg | 350 | Very Rare |
 
 ### Description
 
 A large armoured generator typically configured as a backpack, the man-portable lasgenerator contains kW batteries, capacitor couplings and hardened power cables that plug into an MP Lascannon, providing the massive power it needs to fire. MP Lasgenerators can be recharged, but only by plugging into an Imperial standard power system. While wearing an MP Lasgenerator backpack, a character suffers a -20 penalty to all Agility tests.
 
-_Source: DH1 Las weapons3, p. 8 (fan)_
+_Source: DH1 Las Weapons, p. 8 (fan)_
 
 ## Laspack
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las Weapons.
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|
-| DH1 Las weapons3 | 7 | fan | 1d10+3E | 0 | Capacity 60 | 0.5 kg | 25 | Common |
+| DH1 Las Weapons | 7 | fan | 1d10+3E | 0 | Capacity 60 | 0.5 kg | 25 | Common |
 
 ### Description
 
@@ -1461,33 +1461,33 @@ _No description in source._
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT hostileacquisitions | 61 | official | Extremely Rare |
+| RT Hostile Acquisitions | 61 | official | Extremely Rare |
 
 ### Description
 
 An exceedingly rare creation, these tiny needles contain miniature explosive charges, which detonate a split second after they embed themselves in the target’s flesh. Some assassins prefer the explosive impact of these needles to the toxic payload of conventional needles, particularly against more resilient targets that may not be as easily felled by envenomed darts. Effect: When loaded with micro-blast needles, a Dartcaster, Needle Pistol, or Needle Rifle loses the Toxic quality, but increases its damage by 4, changes the damage type to Explosive, and gains the Tearing quality. Used With: Dartcasters, Needle Pistols and Needle Rifles.
 
-_Source: RT hostileacquisitions, p. 61_
+_Source: RT Hostile Acquisitions, p. 61_
 
 ## Microburst Flask
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT intothestorm | 129 | official | Extremely Rare |
+| RT Into the Storm | 129 | official | Extremely Rare |
 
 ### Description
 
 Filled with much higher concentrations of heavy ions, Microburst flasks allow a plasma weapon to fire smaller but denser bursts at farther ranges and with greater armour penetration. Microburst plasmas are cooler, however, but many users prefer it this way, given the normal thermal temperament of the weapon. Effects: Plasma weapons using Microburst ammo add -2 Damage, +2 Penetration and +10 metres to the weapon’s Range but cannot be fired in Maximal Mode. Using microburst ammo keeps the weapon from Overheating as well. Flasks add 1kg to the weapon weight. Used With: Plasma pistols and plasma guns.
 
-_Source: RT intothestorm, p. 129_
+_Source: RT Into the Storm, p. 129_
 
 ## Mini-Pistol Laspack
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las Weapons.
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|
-| DH1 Las weapons3 | 7 | fan | 1d10+1E | 1 | Capacity 15 | 0.1 kg | 10 | Average |
+| DH1 Las Weapons | 7 | fan | 1d10+1E | 1 | Capacity 15 | 0.1 kg | 10 | Average |
 
 ### Description
 
@@ -1509,45 +1509,45 @@ _Source: DH1 Bolters v2.2, p. 10 (fan)_
 
 ## Multi-Lasgenerator (MP)
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las Weapons.
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|
-| DH1 Las weapons3 | 8 | fan | 1d10+3E | 1 | Capacity 200 | 16 kg | 350 | Very Rare |
+| DH1 Las Weapons | 8 | fan | 1d10+3E | 1 | Capacity 200 | 16 kg | 350 | Very Rare |
 
 ### Description
 
 A large armoured generator typically configured as a backpack, the man-portable multi-lasgenerator contains kW batteries, capacitor couplings and hardened power cables that plug into an MP multi-laser, providing the massive power it needs to fire. MP Multi-Lasgenerators can be recharged, but only by plugging into an Imperial standard power system. While wearing an MP Multi-Lasgenerator backpack, a character suffers a -20 penalty to all Agility tests.
 
-_Source: DH1 Las weapons3, p. 8 (fan)_
+_Source: DH1 Las Weapons, p. 8 (fan)_
 
 ## Needle Laspack
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las Weapons.
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|
-| DH1 Las weapons3 | 7 | fan | 1d10+3E + Toxin | 0 | Capacity 8 | 0.5 kg | 235 | Very Rare |
+| DH1 Las Weapons | 7 | fan | 1d10+3E + Toxin | 0 | Capacity 8 | 0.5 kg | 235 | Very Rare |
 
 ### Description
 
 A needle laspack contains the basic lasenergy charge, but also a supply feed of toxic needles. Both feed into the needle lasgun. A needle pack is not rechargeable and must be discarded after use.
 
-_Source: DH1 Las weapons3, p. 7 (fan)_
+_Source: DH1 Las Weapons, p. 7 (fan)_
 
 ## Needle Pistol Laspack
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las Weapons.
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|
-| DH1 Las weapons3 | 7 | fan | 1d10+2E + Toxin | 0 | Capacity 10 | 0.4 kg | 155 | Very Rare |
+| DH1 Las Weapons | 7 | fan | 1d10+2E + Toxin | 0 | Capacity 10 | 0.4 kg | 155 | Very Rare |
 
 ### Description
 
 A needle pistol laspack contains the basic las-energy charge, but also a supply feed of toxic needles. Both feed into the needle laspistol. A needle pistol pack is not rechargeable and must be discarded after use.
 
-_Source: DH1 Las weapons3, p. 7 (fan)_
+_Source: DH1 Las Weapons, p. 7 (fan)_
 
 ## Needle Precipitator
 
@@ -1565,13 +1565,13 @@ _Source: DW Core Rulebook, p. 159_
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT intothestorm | 129 | official | Very Rare |
+| RT Into the Storm | 129 | official | Very Rare |
 
 ### Description
 
 Flame weapons use liquid fuel, commonly promethium. When promethium is laced with encapsulated nephium motes, a potent secondary ignition takes place a few seconds after the promethium is lit. Few groups make use of this knowledge,
 
-_Source: RT intothestorm, p. 129_
+_Source: RT Into the Storm, p. 129_
 
 ## Nitidus Rounds
 
@@ -1589,25 +1589,25 @@ _Source: DH2 Enemies Beyond, p. 45_
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT intothestorm | 129 | official | Extremely Rare |
+| RT Into the Storm | 129 | official | Extremely Rare |
 
 ### Description
 
 Where most ammunition types are designed to either kill or subdue, organgrinder shells are designed for a lingering, excruciatingly painful death. If the round penetrates into the flesh, spiralled ridges emerge and the shell slowly twists its way through the body, slicing tissue and bone in a pulp of viscera. There are rumours that this horrific ammunition was an attempt to recreate an actual xenos round, and those who have seen organgrinder shells in action know they are not in a hurry to meet anything that they might be patterned after. Effects: These shells do damage equal to the weapon’s regular damage. If the target takes Damage from this shell, after reduction for Armour and Toughness Bonus, he must make a Toughness Test with a -10 penalty for every point of Damage taken. Success means the shell has either failed or is not powerful enough to cause further injury. Failure deals an immediate 2d5 points of Rending Damage to the victim with no reduction from Armour or Toughness Bonus. Used With: Hand cannons, heavy stubbers, and any Bolt weapons.
 
-_Source: RT intothestorm, p. 129_
+_Source: RT Into the Storm, p. 129_
 
 ## Penetrator Rounds
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 141 | official | 6 | Distinguished |
+| DW Rites of Battle | 141 | official | 6 | Distinguished |
 
 ### Description
 
 Designed to punch through armour, these rounds feature a hardened-adamantine dart contained in a discarding sabot. Effects: Any weapon loaded with Penetrator Rounds increases its penetration by +5. Shotguns loaded with Penetrator Rounds lose their Scatter Quality. Used With: Autoguns, Autopistols, Astartes Shotguns, Astartes Assault Shotguns.
 
-_Source: DW ritesofbattle, p. 141_
+_Source: DW Rites of Battle, p. 141_
 
 ## Penetrator Slug
 
@@ -1623,11 +1623,11 @@ _Source: OW Shield of Humanity, p. 129_
 
 ## Pistol Laspack
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las Weapons.
 
 | Source | Page | Authority | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|
-| DH1 Las weapons3 | 6 | fan | 1d10+2E | 0 | Capacity 30 | 0.2 kg | 10 | Common |
+| DH1 Las Weapons | 6 | fan | 1d10+2E | 0 | Capacity 30 | 0.2 kg | 10 | Common |
 
 ### Description
 
@@ -1635,17 +1635,17 @@ _No description in source._
 
 ## Pistol Sabot Rack
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las Weapons.
 
 | Source | Page | Authority | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
-| DH1 Las weapons3 | 6 | fan | Capacity 30x Pistol Laspack (6) | 2.5kg (+Laspacks) | 65 | Average |
+| DH1 Las Weapons | 6 | fan | Capacity 30x Pistol Laspack (6) | 2.5kg (+Laspacks) | 65 | Average |
 
 ### Description
 
 The pistol sabot rack is a belt or bandoliermounted capacity housing. It can hold up to six Pistol laspacks, drawing their power off into a capacitor and transferring that to a laspistol via a hardened flex-cable that slots into the pistol’s usual laspack receiver. This allows a laspistol to multiply its ammunition capacity by up to six times. Power is drawn from the saboted laspacks sequentially so they are drained in sequence. The cumbersome cabling unbalances the pistol making it Hefty.
 
-_Source: DH1 Las weapons3, p. 6 (fan)_
+_Source: DH1 Las Weapons, p. 6 (fan)_
 
 ## Plasma Flask
 
@@ -1756,49 +1756,49 @@ _Source: DH2 Enemies Beyond, p. 45_
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT faithandcoin | 93 | official | Extremely Rare |
+| RT Faith and Coin | 93 | official | Extremely Rare |
 
 ### Description
 
 These long stakes are crafted from a silver-adamantium alloy and etched with prayers and invocations that are anathema to the witch and the Daemon alike. The barbed, diamantine tip of the stake breaks open upon impact and releases a well of holy water and sacred oils lethal to creatures bound to the Empyrean. Effects: Purgatus stake-bolts grant the weapon the Sanctified Quality. Further, whenever a Psyker or Warp entity is struck by a Purgatus stake-bolt, it must make a Challenging (+0) Willpower Test. If it fails, it immediately rolls on Table 6–3: Perils of the Warp and applies the result to itself (see page 161 of the ROGUE TRADER Core Rulebook). Used With: Crossbows.
 
-_Source: RT faithandcoin, p. 94_
+_Source: RT Faith and Coin, p. 94_
 
 ## Purgatus Stakes
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | official | Extremely Rare |
+| DH2 Enemies Within | 48 | official | Extremely Rare |
 
 ### Description
 
 Designed specifically for the Purgatus Crossbow, each handcrafted stake features runes and wards that affect the Immaterium on a fundamental level. Effect: A weapon using Purgatus stakes gains the Sanctified quality. Further, whenever a target with eithe the Psyker or Daemon trait is struck by a Purgatus stake-bolt, it must make a Challenging (+0) Willpower test. If it fails, it must immediately roll on Table 6–2: Psychic Phenomena (see page 197 of the DARK HERESY Core Rulebook). Used With: Purgatus Crossbow only.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
+_Source: DH2 Enemies Within, p. 48_
 
 ## Purity Bolts
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | official | Very Rare |
+| DH2 Enemies Within | 48 | official | Very Rare |
 
 ### Description
 
 Peculiar and ornate crossbow bolts rumoured to originate outside the Askellon Sector, these arcane devices contain a small haywire generator that activates on impact. Effect: A weapon using purity bolts gains the Haywire (2) quality. Used With: Crossbows.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
+_Source: DH2 Enemies Within, p. 48_
 
 ## Pyre Rounds
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT faithandcoin | 93 | official | Near Unique |
+| RT Faith and Coin | 93 | official | Near Unique |
 
 ### Description
 
 Bullets with a core created from the powdered bones of a nameless saint and with casings inscribed with words of detestation and abjuration of the witch, pyre rounds are incredibly rare shells created expressly for killing psykers. When a pyre round strikes a Warp-dabbler, it immolates the target, burning it alive in the flames of its own heresy. Effects: Pyre rounds grant the weapon the Cleansing Fire and Sanctified Qualities. Further, whenever a psyker is struck by a shot from the weapon, the psyker automatically counts as failing the Willpower Test from its Cleansing Fire Quality to avoid catching fire with 1d5 Degrees of Failure. Whenever the psyker attempts to use a Psychic Technique while ignited this way, he suffers an additional 1d10 Energy Damage, ignoring Armour and Toughness Bonus. Used With: Any Solid Projectile weapon.
 
-_Source: RT faithandcoin, p. 94_
+_Source: RT Faith and Coin, p. 94_
 
 ## Q'Sal Crystal Caster Shells
 
@@ -1816,39 +1816,39 @@ _Source: BC Tome of Fate, p. 41_
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 141 | official | 6 | Famed |
+| DW Rites of Battle | 141 | official | 6 | Famed |
 
 ### Description
 
 Razor webs originated in the Calixis Sector, and have made their way into Jericho Reach arsenals during the Crusade. Rather than using the typical sticky bonding agents that form normal webber ammunition, a razor-web is composed of the rare alloys produced in the unique astronomical and gravitic alignment of the Lathe forge worlds. This metal can be used to create super-thin threads that are adamantine-strong and singularly sharp. This deadly mesh is so fine that it is difficult to even see, but the victim’s slightest movements risk shredding him to ribbons. Effects: A webber loaded with razor-webs inflicts an additional –20 penalty on all attempts to escape it. Furthermore, each escape attempt, whether successful or not, deals 2d10 rending damage with a Penetration of 8. Used With: Webbers
 
-_Source: DW ritesofbattle, p. 141 (described under “Razor-web”)_
+_Source: DW Rites of Battle, p. 141 (described under “Razor-web”)_
 
 ## Sabot Rack
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las weapons3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Las Weapons.
 
 | Source | Page | Authority | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
-| DH1 Las weapons3 | 7 | fan | Capacity 60x Laspack (6) | 5.5kg (+Laspacks) | 145 | Average |
+| DH1 Las Weapons | 7 | fan | Capacity 60x Laspack (6) | 5.5kg (+Laspacks) | 145 | Average |
 
 ### Description
 
 The sabot rack is a belt or bandolier-mounted capacity housing. It can hold up to six laspacks, drawing their power off into a capacitor and transferring that to a lasgun via a hardened flex-cable that slots into the weapon’s usual laspack receiver. This allows a lasgun to multiply its ammunition capacity by up to six times. Power is drawn from the saboted laspacks sequentially so they are drained in sequence. The cumbersome cabling unbalances the weapon making it Hefty.
 
-_Source: DH1 Las weapons3, p. 7 (fan)_
+_Source: DH1 Las Weapons, p. 7 (fan)_
 
 ## Sanctified Ammunition
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | official | Rare |
+| DH2 Enemies Within | 48 | official | Rare |
 
 ### Description
 
 This specialised ammunition covers a broad spectrum of types, often handmade. Examples include shells laced with psychoconductive filaments, promethium purified through blessings and infusions of sacred oils, and arrowheads covered in microscopic etchings of warding and devotion. Effect: A weapon using this type of fuel or ammunition gains the Sanctified quality. Used With: Bows, Crossbows, Flame, Solid Projectile weapons.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
+_Source: DH2 Enemies Within, p. 48_
 
 ## Scatterscream Rounds
 
@@ -1930,25 +1930,25 @@ Same text in: RT Core Rulebook p. 136; OW Core Rulebook p. 193.
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 141 | official | 7 | Distinguished |
+| DW Rites of Battle | 141 | official | 7 | Distinguished |
 
 ### Description
 
 These rounds are packed with shards of razor sharp adamantine and are designed to penetrate light armour and mangle massed hordes. Effects: A shotgun loaded with Shredder Rounds increases its penetration by +1 and gains the Tearing Quality. Used With: Astartes Shotguns, Astartes Assault Shotguns.
 
-_Source: DW ritesofbattle, p. 141_
+_Source: DW Rites of Battle, p. 141_
 
 ## Shrieker Ammunition
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT hostileacquisitions | 61 | official | Unique |
+| RT Hostile Acquisitions | 61 | official | Unique |
 
 ### Description
 
 These barbed crystalline discs are hollow and filled with a virulent genetic toxin that turns a victim’s biochemistry against itself explosively. The ammunition gets its name from the harrowing noise the discs produce as air is dragged into the poison reservoir to replace the toxin as it floods into the target’s body. The toxin subverts the victim’s genetics, defiling tissues and causing organs to fail spectacularly. The resultant damage often causes the victim to detonate, spraying tainted blood and viscera everywhere—something quite distressing for his allies. Effect: The shot is considered to have the Toxic quality, with the following change: if the Toughness Test is failed, the weapon deals 3d10 Explosive damage. When using Shrieker Ammunition, all RoFs of the weapon (except single shot) are halved (so RoF –/–/6 would become –/–/3) Used With: Shuriken Cannons.
 
-_Source: RT hostileacquisitions, p. 62_
+_Source: RT Hostile Acquisitions, p. 62_
 
 ## Sickle Bolt Pistol Magazine
 
@@ -1994,13 +1994,13 @@ _Source: OW Shield of Humanity, p. 130_
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | official | Very Rare |
+| DH2 Enemies Within | 48 | official | Very Rare |
 
 ### Description
 
 Not nearly as potent as Purgatus stakes, these bolts still make a mockery of those who gain strength from the Warp. Effect: A weapon using silver stakes gains the Sanctified quality and inflicts an additional 1d10 damage against targets with the Daemonic or Psyker trait. Used With: Crossbows.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
+_Source: DH2 Enemies Within, p. 48_
 
 ## Sky Eagle Rocket
 
@@ -2018,44 +2018,44 @@ _Source: OW Shield of Humanity, p. 130_
 
 | Source | Page | Authority | Req | Renown |
 |---|---|---|---|---|
-| DW ritesofbattle | 141 | official | 4 | — |
+| DW Rites of Battle | 141 | official | 4 | — |
 
 ### Description
 
 A heavy, solid block of adamantine designed to deal massive damage and inflict as much trauma on a victim as possible. Slug rounds also make good close-range anti-materiel rounds. Effects: Shotguns loaded with Slug Rounds lose their Scatter Quality but gain both the Tearing and Felling (1) Qualities. Used With: Astartes Shotgun, Astartes Assault Shotguns.
 
-_Source: DW ritesofbattle, p. 141_
+_Source: DW Rites of Battle, p. 141_
 
 ## Snare Shells
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT intothestorm | 129 | official | Rare |
+| RT Into the Storm | 129 | official | Rare |
 
 ### Description
 
 These shells contain a fluid similar to that used in webber weapons, and on impact explode in a mass of ensnaring sticky filaments. Contact with air causes them to solidify, making it almost impossible for the target to escape. While not as capable as a proper web gun, snare shells are a handy accessory for any shotgun user as no extra training is needed to use them. Effects: Snare Shells decrease the weapon’s base damage by 2, but give the weapon the Snare Quality. Used With: Shotguns, pump-action shotguns, shotgun pistols, and shotcannons.
 
-_Source: RT intothestorm, p. 129_
+_Source: RT Into the Storm, p. 129_
 
 ## Solid Slugs
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT hostileacquisitions | 61 | official | Common |
-| OW Hammer of The Emperor | 124 | official | Common |
+| RT Hostile Acquisitions | 61 | official | Common |
+| OW Hammer of the Emperor | 124 | official | Common |
 
 ### Description
 
 Perhaps the most common alternate form of shotgun ammunition, a solid slug is literally just a solid lump of dense metal. While not quite as devastating at extremely close ranges, the slugs pack a considerable punch and are more effective at longer ranges than the normal cloud of shot. Effect: Shotguns loaded with solid slugs lose the Scatter quality, and increase Damage by 1 and Pen by 2. Used With: Shotguns (all kinds).
 
-_Source: RT hostileacquisitions, p. 62_
+_Source: RT Hostile Acquisitions, p. 62_
 
 #### Only War
 
 Solid slug rounds replace the scattershot of standard shotgun cartridges with a solid lead round, giving up spread for improved damage against both armour and flesh. Effect: A shotgun loaded with slug rounds increases its Damage by +1 and Penetration by +2. It loses the Scatter Quality. Used with: Any shotgun.
 
-_Source: OW Hammer of The Emperor, p. 124_
+_Source: OW Hammer of the Emperor, p. 124_
 
 ## Stalker Round (0.75)
 
@@ -2147,13 +2147,13 @@ _No description in source._
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT hostileacquisitions | 61 | official | Scarce |
+| RT Hostile Acquisitions | 61 | official | Scarce |
 
 ### Description
 
 Used by some enforcers, Arbitrators, bounty hunters and game hunters to subdue targets rather than kill them, these shells contain a small, single-use shock generator connected to a collection of sharp metal prongs. The shell discharges into an enemy struck, expending its entire charge in one go. Effect: Shotguns loaded with stun shells lose the Scatter quality, but gain the Shocking quality. Used With: Shotguns (all kinds).
 
-_Source: RT hostileacquisitions, p. 62_
+_Source: RT Hostile Acquisitions, p. 62_
 
 ## Tempest Bolt Shell
 
@@ -2181,37 +2181,37 @@ _Source: DH2 Core Rulebook, p. 167_
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | official | Very Rare |
+| DH2 Enemies Within | 48 | official | Very Rare |
 
 ### Description
 
 Rediscovered by the eccentric and outspoken Tech-Priest Magos Dahnnic Rhom, these bolts contain a proximity sensor that explodes a fraction of a second before impact. This detonation creates a micro-singularity that sends a concussive wave of unrelenting force in all directions. Effect: A weapon using this ammunition gains the Blast (5) and Concussive (5) qualities. Additionally, anyone within the blast radius must pass a Hard (–20) Strength test or be thrown 1d5 metres away from the centre of the blast and knocked Prone. Used With: Crossbows.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
+_Source: DH2 Enemies Within, p. 48_
 
 ## Theta-Pattern Shock Bolts
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | official | Very Rare |
+| DH2 Enemies Within | 48 | official | Very Rare |
 
 ### Description
 
 Another attempt by the Tech-Adepts of Core Theta to marry more advanced technology with the primitive nature of crossbows, these bolts embed several micro-electrical capacitors within a tungsten tip, creating a non-lethal charge designed to incapacitate anything up to a grox in size. Effect: A weapon using shock bolts gains the Shocking quality. In addition, if the target fails its Toughness test from the Shocking effect by three or more degrees, it becomes Unconscious instead of Stunned for a number of rounds equal to his degrees of failure.. Used With: Crossbows.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
+_Source: DH2 Enemies Within, p. 48_
 
 ## Toxic Shot
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT intothestorm | 129 | official | Scarce |
+| RT Into the Storm | 129 | official | Scarce |
 
 ### Description
 
 Some feudal cultures have the unpleasant habit of preparing shot with vermin poison, deadly spores, or worse. Many travellers in the Expanse adopt this practice with more modern weaponry, with horrifying results. Of course, utilising such dangerous substances can be just as risky to the wielder. Effects: The weapon gains the Toxic special quality. If the weapon ever jams, the wielder takes 1d5 damage, ignoring Armour and Toughness. Used With: Any Solid Projectile and Flame Weapons.
 
-_Source: RT intothestorm, p. 129_
+_Source: RT Into the Storm, p. 129_
 
 ## Toxin Slug
 
@@ -2229,37 +2229,37 @@ _Source: OW Shield of Humanity, p. 129_
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT hostileacquisitions | 61 | official | Rare |
+| RT Hostile Acquisitions | 61 | official | Rare |
 
 ### Description
 
 Dangerous toxic chemicals are mixed with weapons-grade promethium, intended to burn off and produce noxious fumes when a weapon filled with such fuel fires. These fumes are often as deadly as the flames themselves. Flamers loaded with this fuel are frequently used to scour the lower decks of starships of the vermin that often come to infest them, but they are commonly turned against enemies by ruthless armsmen and pirates. Effect: Flame weapons loaded with this fuel gain the Toxic quality. Used With: All Flame weapons.
 
-_Source: RT hostileacquisitions, p. 62_
+_Source: RT Hostile Acquisitions, p. 62_
 
 ## Tracer Rounds
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| OW Hammer of The Emperor | 124 | official | Common |
+| OW Hammer of the Emperor | 124 | official | Common |
 
 ### Description
 
 Tracer rounds are anointed with a pyrotechnic alchemical compound during construction, so that they burn brightly and visibly in flight, to allow for aiming corrections. Tracer rounds are usually interspersed with regular ammo, with every fourth or fifth round being a tracer. As a side effect of its luminescence, a tracer round can ignite highly combustible materials, and so certain precautions should be observed when firing them. Effect: When making a Full-Auto Attack, the character scores an additional number of Degrees of Success equal to one half of the initial Degrees of Success, rounding up. If a Player Character’s Comrade is equipped with tracer rounds, he adds an additional +5 to Ballistic Skill Tests when using the Ranged Volley Order (for a total of +10). At Point Blank Range, tracer rounds gain the Flame Quality. At the GM’s discretion, tracers may have a chance of igniting inflammable materials at longer ranges, as well. Used with: Any Solid Projectile weapon.
 
-_Source: OW Hammer of The Emperor, p. 124_
+_Source: OW Hammer of the Emperor, p. 124_
 
 ## Tracer Shells
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT intothestorm | 129 | official | Average |
+| RT Into the Storm | 129 | official | Average |
 
 ### Description
 
 Many heavy weapon teams favour special rounds designed to brightly flare once projected from their gun, the better to guide their aim when firing long, sustained bursts. Effects: The user gains a +5 to Ballistic Skill Tests when firing the weapon on Full Auto. On a turn where the user has fired Tracer Shells, all subsequent Ballistic Skill Tests made to hit the user in fog, mist, shadow, smoke, and darkness also gain a +5 as the user gives away his position. Used With: Any Solid Projectile and Bolt weapons.
 
-_Source: RT intothestorm, p. 130_
+_Source: RT Into the Storm, p. 130_
 
 ## Tzeentchian Inferno Bolts
 
@@ -2277,14 +2277,14 @@ _Source: BC Tome of Fate, p. 41_
 
 | Source | Page | Authority | Availability | Req | Renown |
 |---|---|---|---|---|---|
-| RT faithandcoin | 93 | official | Very Rare | — | — |
+| RT Faith and Coin | 93 | official | Very Rare | — | — |
 | DW Core Rulebook | 160 | official | — | 25 | Famed |
 
 ### Description
 
 Originally designed during the Great Scouring for use against Traitor Marines, Vengeance rounds are incredibly rare bolter shells that utilise unstable flux core technology. Inherently dangerous to discharge, they are nonetheless devastatingly effective at punching through armour and delivering gruesome injury to their target. Effects: A weapon using Vengeance Rounds gains the Unstable Quality and adds +3 to its Damage and Penetration. However, the weapon also gains the Overheats Quality. Used With: Bolt pistols, bolters, and heavy bolters.
 
-_Source: RT faithandcoin, p. 94_
+_Source: RT Faith and Coin, p. 94_
 
 #### Deathwatch
 
@@ -2308,34 +2308,34 @@ _Source: DW Core Rulebook, p. 161_
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | official | Rare |
+| DH2 Enemies Within | 48 | official | Rare |
 
 ### Description
 
 Although rare on feudal worlds, armoured vehicles are common throughout the Imperium. This ammunition attempts to solve the ineffectiveness of low-tech weapons against armour by fitting small melta charges and magnetic clamps to the front of crossbow bolts. The results are dangerous anti-tank rounds, but ones that suffer from inaccuracy due to weight. Effect: A weapon using thermal bolts loses the Primitive and Accurate qualities (if it has them), but gains +1d10 Energy damage, penetration 6, and the Melta and Inaccurate qualities. These bolts weigh twice as much as regular crossbow bolts. Used With: Crossbows.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 47_
+_Source: DH2 Enemies Within, p. 47_
 
 ## “Emperor's Wrath” Shard Bolts
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | official | Scarce |
+| DH2 Enemies Within | 48 | official | Scarce |
 
 ### Description
 
 A cruel device intended to cause maximum lingering damage, a shard bolt is made of a brittle metal that breaks apart after penetration. These shards twist further into the victim’s flesh and are excruciating to remove. Effect: A weapon using shard bolt ammunition gains the Crippling (2) quality. Used With: Crossbows.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
+_Source: DH2 Enemies Within, p. 48_
 
 ## “Heretic's Match” Incendiary Rounds
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | official | Scarce |
+| DH2 Enemies Within | 48 | official | Scarce |
 
 ### Description
 
 These ungainly shells and arrowheads are filled with promethium or other highly incendiary materials, and ignite with immolating fire on impact. Few heretics can withstand this fury of the righteous made manifest. Effect: A weapon using this ammunition gains the Flame and Unreliable qualities, and loses the Blast quality (if it had it). Used With: Bows, Crossbows, Shotguns.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
+_Source: DH2 Enemies Within, p. 48_

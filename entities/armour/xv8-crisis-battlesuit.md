@@ -26,7 +26,7 @@ sources:
 | Recommended Loadout | [Fusion blaster](../weapons/fusion-blaster-tau-battlesuit.md) or [plasma rifle](../weapons/plasma-rifle-tau-battlesuit.md) or [burst cannon](../weapons/burst-cannon-tau-battlesuit.md), [burst cannon](../weapons/burst-cannon-tau-battlesuit.md) or [flamer](../weapons/flamer-tau-battlesuit.md), [target lock](tau-battlesuit-systems.md#target-lock-system) or [vectored retro-thrusters](tau-battlesuit-systems.md#vectored-retro-thrusters) |
 | Availability | Near Unique |
 
-_Source: RT taucharacterguide, p. 40. Systems: [Tau Battlesuit Systems](tau-battlesuit-systems.md)._
+_Source: RT Tau Character Guide, p. 40. Systems: [Tau Battlesuit Systems](tau-battlesuit-systems.md)._
 
 ## Variants
 

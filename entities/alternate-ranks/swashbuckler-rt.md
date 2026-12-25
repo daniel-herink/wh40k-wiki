@@ -3,7 +3,7 @@ title: "Swashbuckler (RT)"
 slug: swashbuckler-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -65,4 +65,4 @@ Such an act (or is it true behaviour, or truer insanity?) is not without risk. T
 | [Iron Discipline](../talents/iron-discipline.md) | 750 | Talent | WP 30, Command |
 | [Wall of Steel](../talents/wall-of-steel.md) | 750 | Talent | Ag 35 |
 
-_Source: RT hostileacquisitions, p. 45, 46_
+_Source: RT Hostile Acquisitions, p. 45, 46_

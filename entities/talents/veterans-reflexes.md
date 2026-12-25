@@ -3,7 +3,7 @@ title: "Veteran's Reflexes"
 slug: veterans-reflexes
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT taucharacterguide | 26 | official | Agility 45, Talented (Pilot) |
+| RT Tau Character Guide | 26 | official | Agility 45, Talented (Pilot) |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ The greatest Tau battlesuit pilots can use their battlesuits in ways few others 
 
 This Explorer may use his Pilot (Personal) Skill in place of his Acrobatics, Dodge, and Parry Skills for any Test he is called upon to make while piloting a battlesuit.
 
-_Source: RT taucharacterguide, p. 26_
+_Source: RT Tau Character Guide, p. 26_

@@ -3,7 +3,7 @@ title: "Terrain Master"
 slug: terrain-master
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [bc, ow]
 tags: [trait, mount-trait, line-bc, line-ow]
 sources:
@@ -22,7 +22,7 @@ Applies to: mounts.
 |---|---|---|
 | BC Tome of Excess | 46 | official |
 | BC Tome of Blood | 49 | official |
-| OW Hammer of The Emperor | 138 | official |
+| OW Hammer of the Emperor | 138 | official |
 
 ## Rules text
 
@@ -40,4 +40,4 @@ _Source: BC Tome of Blood, p. 49_
 
 This Creature has large padded feet, widely splayed toes, doublejointed legs or even a preternatural ability to sense uneven ground. It suffers no penalties for moving over difficult terrain.
 
-_Source: OW Hammer of The Emperor, p. 138_
+_Source: OW Hammer of the Emperor, p. 138_

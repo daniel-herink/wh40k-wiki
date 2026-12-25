@@ -42,7 +42,7 @@ sources:
 | or [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
 | [Choppa](../weapons/choppa.md) | — | — | 1d10+7 R | 2 | — | — | Unbalanced |
 
-_Source: RT thekoronusbestiary, p. 75_
+_Source: RT The Koronus Bestiary, p. 75_
 
 ## Description
 
@@ -52,4 +52,4 @@ As a race, Orks are not known for their stealth, as they tend to barrel headfirs
 
 The planet of Feldarra, deep in the Ragged Worlds, came under attack by an unknown enemy nearly a century ago. It began with a series of grisly murders in the capital that targeted local PDF forces. These brave men and women were found dead in back alleys, outside their residences, and even at their duty posts. After nearly a month of nightly killings, the overall morale of the PDF was shattered. The terrified soldiers invented all manner of tales for what was striking at them; tales of horrid Tyranid monsters or daemonic beasts ran rampant. Finally, on the 43rd day since the attacks began, a massive explosion rocked the city, destroying a number of Leman Russ Battle Tanks and other fortifications. Silhouetted in the flames were hulking shapes that quickly vanished back into the smoke as the residents tried to battle the blaze. Within hours of the explosion, the skies were filled with Ork Kroozers and death rained down upon the world. The battered and exhausted defenders were no match for the savagery of the onslaught that was unleashed upon them. When the Imperial Navy arrived in system to answer the Feldarran distress calls, they found a blasted and burnt-out world crawling with xenos invaders.
 
-_Source: RT thekoronusbestiary, p. 75_
+_Source: RT The Koronus Bestiary, p. 75_

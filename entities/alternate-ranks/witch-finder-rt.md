@@ -3,7 +3,7 @@ title: "Witch Finder (RT)"
 slug: witch-finder-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -66,4 +66,4 @@ Talents and traits introduced here: [Mind Sight](../talents/mind-sight.md).
 | [Mind Sight](../talents/mind-sight.md) | 600 | Talent | Psyniscience |
 | [Purge the Unclean](../talents/purge-the-unclean.md) | 1000 | Talent | Pure Faith |
 
-_Source: RT faithandcoin, p. 71, 72_
+_Source: RT Faith and Coin, p. 71, 72_

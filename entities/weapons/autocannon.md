@@ -3,7 +3,7 @@ title: "Autocannon"
 slug: autocannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -22,7 +22,7 @@ aliases: ["M34 Autocannon"]
 
 ## Description
 
-**Solid Projectile Weapons** (RT faithandcoin, p. 82): Beyond the bounds of the Imperium, ammunition can be an extraordinarily precious resource, and to a missionary travelling alone on a lost world, such scarcity can be a pressing factor indeed. While some individuals prefer to carry lasweapons when travelling on the fringes for their much larger ammunition capacities, others prefer the flexibility of solid projectile weapons. What they lack in clip size, these weapons can often more than compensate for in deadliness. Some solid projectile weapons can even fire rare consecrated rounds designed to destroy the witch and horrors even more dreadful.
+**Solid Projectile Weapons** (RT Faith and Coin, p. 82): Beyond the bounds of the Imperium, ammunition can be an extraordinarily precious resource, and to a missionary travelling alone on a lost world, such scarcity can be a pressing factor indeed. While some individuals prefer to carry lasweapons when travelling on the fringes for their much larger ammunition capacities, others prefer the flexibility of solid projectile weapons. What they lack in clip size, these weapons can often more than compensate for in deadliness. Some solid projectile weapons can even fire rare consecrated rounds designed to destroy the witch and horrors even more dreadful.
 
 **Solid Projectile Weapons** (BC Core Rulebook, p. 154): Commonly known as slug-throwers, these weapons are exceedingly common throughout the Vortex. Most alien races have their own versions as well, as it’s a fairly simple technology that is easy to manufacture. People of all types commonly carry one kind or another for their basic protection or livelihood.
 
@@ -35,9 +35,9 @@ aliases: ["M34 Autocannon"]
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | official | — | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 20 | 2 Full | — | 55 kg | 1,000 | Scarce |
-| RT faithandcoin | 82 | official | — | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Reliable | 40 kg | — | Very Rare |
+| RT Faith and Coin | 82 | official | — | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Reliable | 40 kg | — | Very Rare |
 | DH2 Core Rulebook | 154 | official | — | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 24 | 2 Full | Reliable | 40 kg | — | Very Rare |
-| DH1 40K Wepons Compilation | 1 | fan | – | Heavy | 180m | -/-/6 | 2D10+6 I | 5 | 120 | 3 Full | – | 45 kg | 3000 | Rare |
+| DH1 40K Weapons Compilation | 1 | fan | – | Heavy | 180m | -/-/6 | 2D10+6 I | 5 | 120 | 3 Full | – | 45 kg | 3000 | Rare |
 | DH1 40k Weapons and Ammo Descriptions | 1 | fan | — | — | — | — | — | — | — | — | — | — | — | — |
 | RT The Fringe is Yours | 95 | fan | – | Heavy | 300m | S/3/- | 3d10+8I | 6 | — | — | Reliable | — | — | Very Rare |
 
@@ -53,7 +53,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 176_
 
 Autocannons are large-calibre support guns that fire dense, high-velocity solid shells designed to punch through armour. These heavy weapons see widespread service by the Imperial Guard, as well as by many planetary militias and renegade armies. Though unlikely to penetrate the adamantium and ceramite of power armour, they can devastate light and medium vehicles. Autocannons can also provide effective antiinfantry support, especially the shooter uses high explosive shells to augment their lethality against smaller targets. The M34 autocannon is an older version of a common Imperial Guard pattern used throughout the Calixis Sector and uses a tripod mount. It can be manned by one person, though it ideally employs a crew of two to move, set up, and assist with reloading the weapon. If it has a second crew member, he can spend his Actions to Reload the autocannon.
 
-_Source: RT faithandcoin, p. 83_
+_Source: RT Faith and Coin, p. 83_
 
 #### Dark Heresy (2nd ed.)
 

@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Characteristics | Starting wounds | Fate points | Traits | Skills |
 |---|---|---|---|---|---|---|
-| RT intothestorm | 13 | +5 Willpower; +3 Fellowship; –5 Perception | Toughness Bonus x2, +1d5 | 3–4 | Officer on Deck, Void-Born Ancestry, Ship-Bound Fighter | Common Lore (Imperial Navy) (Int), and Speak Language (Battlefleet War Cant) (Int) as Trained Skills |
+| RT Into the Storm | 13 | +5 Willpower; +3 Fellowship; –5 Perception | Toughness Bonus x2, +1d5 | 3–4 | Officer on Deck, Void-Born Ancestry, Ship-Bound Fighter | Common Lore (Imperial Navy) (Int), and Speak Language (Battlefleet War Cant) (Int) as Trained Skills |
 
 See also: [Void Born](void-born.md).
 
@@ -60,4 +60,4 @@ Members of the battlefleets are also more respected for their role as humanity�
 
 You were born to a life aboard ship. Nothing stirs your blood more than sailing the void or facing pirate ships with gun batteries locked. Yours is a tradition of bravery, honour, sacrifice, and adventure. The void is where you truly feel alive. You have grown up within the confines of the Battlefleet and as such you are confident , arrogant , loud , and brash—with the skills to back it up. You see yourself as born leader and commander, and a Rogue Trader’s ship offers both a desired challenge and a chance to write your legacy amongst the stars. On the Origin Path chart, Battlefleet may be taken instead of Hive World.
 
-_Source: RT intothestorm, p. 13_
+_Source: RT Into the Storm, p. 13_

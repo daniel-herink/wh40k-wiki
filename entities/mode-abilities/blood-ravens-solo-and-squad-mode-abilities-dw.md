@@ -3,7 +3,7 @@ title: "Blood Ravens Solo and Squad Mode Abilities (DW)"
 slug: blood-ravens-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -29,7 +29,7 @@ Blood Ravens covet knowledge and use it as a weapon in battle to predict and cou
 
 **Improvement:** At Rank 3, the Battle-Brother increases the bonuses made on Tests against a target of Foreknowledge to +20 on all Tests for that Turn or +20 on any Dodge and Parry Tests made against attacks from the foe until the start of his next Turn. At Rank 7 the Battle-Brother can negate the Reaction of a single foe as a Free Action rather than a Half Action.
 
-_Source: DW honourthechapter, p. 32_
+_Source: DW Honour the Chapter, p. 32_
 
 ## Squad Mode
 
@@ -46,7 +46,7 @@ Blood Ravens Librarians are skilled in using their abilities to predict the acti
 
 **Example:** Tyros, a Blood Ravens Tactical Marine, has activated the Psychic Conclave ability for his squad, which contains two Librarian Battle-Brothers, Davri and Komyr, and an Assault Marine Torsh. At the start of his own Turn, Davri manifests the Iron Arm psychic power, which normally would only affect himself (as it has a range of Self). Using the Psychic Conclave, he instead chooses to confer the power on Torsh, activating the power as normal (making a Focus Power Test, etc.). During his turn Torsh then benefits fully from the effects of Iron Arm. At the start of his next Turn Davri can then choose to either confer the power to Torsh again, shift it to Komyr or Tyros, or use it for himself (provided of course he chooses to sustain the power for more than one Round).
 
-_Source: DW honourthechapter, p. 33_
+_Source: DW Honour the Chapter, p. 33_
 
 ### Battle Knowledge
 
@@ -54,4 +54,4 @@ The Blood Ravens are masters of counter attack and counter defence, reacting wit
 
 **Improvement:** At Rank 4, if Battle-Brothers are forced to make a Challenging (+0) Opposed Agility Test to see if they go before an enemy also using the Delay Action, they gain a +30 bonus to their roll.
 
-_Source: DW honourthechapter, p. 33_
+_Source: DW Honour the Chapter, p. 33_

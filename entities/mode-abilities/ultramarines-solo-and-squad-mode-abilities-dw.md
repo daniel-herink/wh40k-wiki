@@ -3,7 +3,7 @@ title: "Ultramarines Solo and Squad Mode Abilities (DW)"
 slug: ultramarines-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -40,7 +40,7 @@ The Battle-Brother is well-versed in the writings of Guilliman and generations o
 
 **Improvements:** At Rank 5 and above, the number of rerolls increases to his Intelligence Bonus plus the number of Degrees of Success scored. At Rank 7 and above, the Battle-Brother may exchange three of those re-rolls to automatically pass a Skill Test during the combat, passing by a number of Degrees of Success equal to his Intelligence Bonus.
 
-_Source: DW firstfounding, p. 74_
+_Source: DW First Founding, p. 74_
 
 ## Squad Mode
 
@@ -67,7 +67,7 @@ All warriors can fight alone, but it is a point of particular pride amongst the 
 
 **Improvements:** If the Battle-Brother is Rank 4 or above, the bonus to damage rolls increases to +5.
 
-_Source: DW firstfounding, p. 74_
+_Source: DW First Founding, p. 74_
 
 ### Synchronised Assault
 
@@ -75,7 +75,7 @@ The Ultramarines prize fluid tactics and adaptability, understanding that the ti
 
 **Improvements:** If the Battle-Brother is Rank 4 or above, they may exchange initiative rolls freely at the start of each round instead of only at the start of the combat.
 
-_Source: DW firstfounding, p. 74_
+_Source: DW First Founding, p. 74_
 
 ### Rally Cry
 
@@ -91,7 +91,7 @@ Where some Chapters cannot abide the idea of retreating in the face of the enemy
 
 **Improvements:** If the Battle-Brother is Rank 5 or above, the distance moved is increased to twice their Agility Bonus in metres.
 
-_Source: DW firstfounding, p. 74_
+_Source: DW First Founding, p. 74_
 
 ### Considered Defence
 
@@ -99,4 +99,4 @@ The Ultramarines are disinclined to stubborn, costly defence, preferring instead
 
 **Improvements:** If the Battle-Brother is Rank 3 or above, the choice of benefit may be changed as a Free Action.
 
-_Source: DW firstfounding, p. 74_
+_Source: DW First Founding, p. 74_

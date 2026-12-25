@@ -236,6 +236,11 @@ def main() -> int:
         # the profile's own heading may repeat the name of the next section: only stop at the section itself
         rows = [(p, x) for p, x in P[i + 1:j] if p <= e.get("last", 10**6) and (b, p) not in notes]
         where = f"{name}, {lab(b)} p. {e['page']}"
+        for a, new in e.get("edit", []):
+            at = [n for n, (_, x) in enumerate(rows) if a in x]
+            if len(at) != 1:
+                raise SystemExit(f"{where}: edit found {len(at)} times: {a!r}")
+            rows[at[0]] = (rows[at[0]][0], rows[at[0]][1].replace(a, new))
         first, last = P[i][0], rows[-1][0]
         parts, rules, prof, shared = [["", []]], [], None, []
         if "common" in e:

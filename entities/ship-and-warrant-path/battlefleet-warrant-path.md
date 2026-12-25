@@ -26,7 +26,7 @@ Many Rogue Traders maintain contacts in the battlefleets of the Imperial Navy, f
 
 Out beyond the fringes such contacts transcend the cordialities of the officers’ mess and take on a far more serious aspect. A Rogue Trader vessel that comes to grief fighting alien raiders might hold little hope of help ever arriving, but there are countless tales of such vessels being rescued by the timely arrival of a long range navy patrol vessel, the master of which happened to recognize the cipher attached to a distress call and was willing to divert and offer aid. Of course, this works both ways, and many are the times a Rogue Trader has been obliged to set aside his own mission to bolster the forces of a naval squadron against one of the many enemies that lurk in the cold void of the Expanse.
 
-_Source: RT intothestorm, p. 43_
+_Source: RT Into the Storm, p. 43_
 
 ## Where Battlefleet fits on the path
 
@@ -35,4 +35,4 @@ _Source: RT intothestorm, p. 43_
 | [Sanction](sanction.md): you can come from | [Age of Plunder](age-of-plunder.md), [Angevin Crusade](angevin-crusade.md) |
 | [Warrant Renown](warrant-renown.md): you can take next | [Famous](famous.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

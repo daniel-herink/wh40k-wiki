@@ -26,7 +26,7 @@ sources:
 | DW Core Rulebook | 121 | official | — | Iron Discipline | — |
 | BC Core Rulebook | 127 | official | 3 | Iron Discipline, Fellowship 50 | — |
 | OW Core Rulebook | 147 | official | 3 | Iron Discipline, Fellowship 50 | Fellowship, Leadership |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 58 | official | 3 | Adamantium Faith, Halo of Command, Will of the Inquisitor | Leadership, Willpower |
+| DH2 Enemies Within | 58 | official | 3 | Adamantium Faith, Halo of Command, Will of the Inquisitor | Leadership, Willpower |
 
 ## Rules text
 
@@ -62,4 +62,4 @@ _Source: OW Core Rulebook, p. 147_
 
 The Inquisitor’s strength of conviction and faith in the Emperor— or perhaps the fear of his retribution—inspire those at his side to fight on, even in the face of overwhelming odds and the terrors of the galaxy. Servants and allies within 10 metres can subtract the Inquisitor’s Fellowship bonus from their degrees of failure on a failed Fear or Pinning test, so long as the Inquisitor passes the test. If this reduces the degrees of failure to 0 or less, a character counts as having passed the test with 1 degree of success. The effects of this talent apply to Acolytes in the Inquisitor’s warband and to other servants of the Imperium fighting under the Inquisitor’s orders, as well as others at the GM’s discretion.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 58_
+_Source: DH2 Enemies Within, p. 58_

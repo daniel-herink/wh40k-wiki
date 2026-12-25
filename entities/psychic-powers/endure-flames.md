@@ -3,7 +3,7 @@ title: "Endure Flames"
 slug: endure-flames
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt]
 tags: [psychic-power, minor-psychic-powers, pyromancy, line-dh1, line-rt]
 sources:
@@ -19,12 +19,12 @@ Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.m
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Disciples of The Dark Gods | 28 | official | — | — | Half Action | Threshold 8 | You | Yes | — |
+| DH1 Disciples of the Dark Gods | 28 | official | — | — | Half Action | Threshold 8 | You | Yes | — |
 | RT Converted Dark Heresy Psychic Powers | 8 | fan | 300 | [Burning Fist](burning-fist.md) | Half Action | Willpower | Self | Yes | — |
 
 ## Who can take it
 
-- **DH1:** Any psyker, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
+- **DH1:** Any psyker, when learning a new power (DH1 Disciples of the Dark Gods, p. 28).
 - **RT:** Rogue Trader psykers who know the Pyromancy Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 
 ## Rules text
@@ -33,7 +33,7 @@ Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.m
 
 You can endure the most severe flames, allowing you to walk unscathed through fire. You are immune to Damage from fire and Flame weaponry and reduce the Damage inflicted on you by Plasma or Melta type weapons by half before reduction for armour and Toughness Bonus. The effects of this power extend to your clothing and equipment.
 
-_Source: DH1 Disciples of The Dark Gods, p. 28_
+_Source: DH1 Disciples of the Dark Gods, p. 28_
 
 ### Rogue Trader
 

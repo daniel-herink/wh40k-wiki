@@ -3,7 +3,7 @@ title: "Eldar Sunrifle"
 slug: eldar-sunrifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,7 +20,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 121 | official | — | Basic | 90m | S/4/8 | 1d10+6 E | 4 | 60 | Full | Reliable, Storm | 4 kg | Unique |
+| RT Into the Storm | 121 | official | — | Basic | 90m | S/4/8 | 1d10+6 E | 4 | 60 | Full | Reliable, Storm | 4 kg | Unique |
 | RT Eldar Character Guide | 54 | fan | — | Basic | 90m | S/4/8 | 1d10+6 E | 4 | 60 | Full | Reliable, Storm | 4 kg | Unique |
 | RT Fear and Loathing 1.5.2 (as “Sunrifle”) | 86 | fan | – | Basic | 90m | S/4/8 | 1d10+6E | 7 | 60 | Full | Reliable, Storm | — | Unique |
 
@@ -28,7 +28,7 @@ class: ["Basic"]
 
 A more advanced version of the Lasblaster, a Sunrifle sacrifices a longer range for even more firepower. Each discharge fires as many bolts of energy as a squad of Imperial guardsmen.
 
-_Source: RT intothestorm, p. 120_
+_Source: RT Into the Storm, p. 120_
 
 Same text in: RT Eldar Character Guide p. 48 (fan).
 

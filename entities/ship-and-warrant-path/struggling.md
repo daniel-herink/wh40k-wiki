@@ -26,7 +26,7 @@ A Rogue Trader dynasty might fall upon hard times for a wide range of reasons, f
 
 Another reason a House might find itself struggling is when it comes to rely too heavily on a particular field of exploitation or revenue, only to find that resource has suddenly dried up. It is not uncommon for Rogue Traders to open up exclusive trade routes into distant regions, but if those regions should fall to alien invasion or a host of other perils, the source of so many riches might disappear overnight. If the dynasty has invested too heavily in the operation, as might be the case with a smaller or newly established House, then all will be lost. Nevertheless, Rogue Traders are uniquely optimistic individuals, even in the face of the myriad horrors and misfortunes of the galaxy. Many are at their best when faced with a nigh insurmountable challenge—some would have it no other way.
 
-_Source: RT intothestorm, p. 38_
+_Source: RT Into the Storm, p. 38_
 
 ## Where Struggling fits on the path
 
@@ -35,4 +35,4 @@ _Source: RT intothestorm, p. 38_
 | [Warrant Age](warrant-age.md): you can come from | [The Age of Rebirth](the-age-of-rebirth.md), [The Forging](the-forging.md), [Age of Apostasy](age-of-apostasy.md) |
 | [Acquisition](acquisition.md): you can take next | [Intrigue](intrigue.md), [Administratum Trade Mandate](administratum-trade-mandate.md), [Ministorum Bequest](ministorum-bequest.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

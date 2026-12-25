@@ -3,7 +3,7 @@ title: "Quill Blaster"
 slug: quill-blaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,10 +17,10 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 121 | official | Basic | 50m | S/–/6 | 1d10 R | 2 | 50 | 2 Full | Tearing, Overheats | 5 kg | Near Unique |
+| RT Into the Storm | 121 | official | Basic | 50m | S/–/6 | 1d10 R | 2 | 50 | 2 Full | Tearing, Overheats | 5 kg | Near Unique |
 
 ## Description
 
 Unlike most other solid projectile weapons, this archeotech device fires thin needles of liquefied metal. It can operate with almost any raw material; the user simply feeds metallic chunks or pellets into a large hopper at the rear of the gun, and its internal batteries melt them into an ammunition reservoir. When discharged, the weapon accelerates a thin beam along the barrel, firing short lances of super-hot, super-sharp metal in bursts of 4-6 spines.
 
-_Source: RT intothestorm, p. 120_
+_Source: RT Into the Storm, p. 120_

@@ -3,7 +3,7 @@ title: "Hand Flamer"
 slug: hand-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -25,7 +25,7 @@ aliases: ["Footfall Hand Flamer", "Hand Flamer (Mezoa)"]
 
 **Flame Weapons** (RT Core Rulebook, p. 124): As the name suggests these weapons operate by firing gouts of flame at the target, not only an effective means of smiting the enemy but also serving as a very visual reminder of the cleansing flames brought forth in the Emperor’s name. As such they are a favoured weapon amongst the zealots of the Imperial Creed, as well as many fringe cults and gangs to be found in Imperial space. Flame weapons use a fuel generically referred to as promethium, though it can also be homemade concoctions or other chemical brews depending on the local technology level. Most are a mono-propellant fuel which ignites via a smaller pilot flame at the tip of the barrel, though some flamers use binary hypergolic fuels. Once produced, the intense jet that spurts from the barrel creates a torrent of liquid fire, which spreads out in an inferno that burns even underwater, leaving enemies hard pressed to put out the fire. To use the various classes of flame weapons a character must have the Pistol Training (Flame), Basic Weapon Training (Flame) or Heavy Weapon Training (Flame) talents.
 
-**Flame Weapons** (RT faithandcoin, p. 85): Many faithful fanatics of the Imperial Creed wield flame weapons. The more reflective amongst these individuals might see the fires as a symbol of their all-consuming piety; others simply enjoy watching their foes burn alive.
+**Flame Weapons** (RT Faith and Coin, p. 85): Many faithful fanatics of the Imperial Creed wield flame weapons. The more reflective amongst these individuals might see the fires as a symbol of their all-consuming piety; others simply enjoy watching their foes burn alive.
 
 **Flame Weapons** (BC Core Rulebook, p. 159): Flame weapons project fire upon their foes and use a fuel generically referred to as promethium, though it can also be a home-made concoction or other chemical brew depending on the local technology level. Most are a mono-propellant fuel which ignites via a smaller pilot flame at the tip of the barrel, though some flamers use binary hypergolic fuels. Once produced, the intense jet that spurts from the barrel creates a torrent of liquid fire, which spreads out in an inferno that burns even underwater, leaving enemies hard pressed to put out the fire.
 
@@ -41,7 +41,7 @@ aliases: ["Footfall Hand Flamer", "Hand Flamer (Mezoa)"]
 | BC Core Rulebook | 156 | official | Pistol | 10m | S/–/– | 1d10+4E | 2 | 2 | Full | Flame, Spray | 3.5 kg | — | Scarce |
 | OW Core Rulebook | 176 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame, Spray | 3.5 kg | — | Rare |
 | DH2 Core Rulebook | 153 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame, Spray | 3.5 kg | — | Rare |
-| DH1 40K Wepons Compilation | 2 | fan | Pistol | 10m | S/-/- | 1d10+4 E | 2 | 2 | 2 Full | Flame | 3.5 kg | 200 | Rare |
+| DH1 40K Weapons Compilation | 2 | fan | Pistol | 10m | S/-/- | 1d10+4 E | 2 | 2 | 2 Full | Flame | 3.5 kg | 200 | Rare |
 
 ### Description
 
@@ -83,10 +83,10 @@ _Source: RT Core Rulebook, p. 125_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 84 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame, Toxic | 4 kg | Very Rare |
+| RT Faith and Coin | 84 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame, Toxic | 4 kg | Very Rare |
 
 ### Description
 
 Manufactured in Footfall by some of the unsavoury inhabitants of that unruly place these small flamers are weapons of terror, designed for definitively settling disputes and making an example of anyone who stands in the user’s way. Using a blend of refined promethium and toxic chemicals, this flamer not only burns its target but also fills the air with noxious fumes, leaving any survivors of the flames gasping for breath as the poison fills their lungs. Though he himself never wielded one, Jollus Marquette’s guards were known for carrying these vicious weapons to bring down the Emperor’s wrath upon their leader’s foes. Some members of organisations still devoted to Marquette, such as the Choir of the Betrayed on Humility, still maintain these weapons to this day. The versions that Marquette’s associates carried are identical to standard Good Craftsmanship Footfall “Repentance” Hand Flamers, but inflict 1d5 Willpower Damage to any target that suffers Damage (after reductions from Armour and Toughness Bonus) from their Flame Quality.
 
-_Source: RT faithandcoin, p. 85 (described under “Footfall “Repentance” Hand Flamer”)_
+_Source: RT Faith and Coin, p. 85 (described under “Footfall “Repentance” Hand Flamer”)_

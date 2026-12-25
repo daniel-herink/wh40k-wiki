@@ -59,4 +59,4 @@ Sword Brothers are veterans of many battles, with the proven ability and accumul
 | [Signature Wargear](../talents/signature-wargear.md) | 600 | Talent | – |
 | [Sound Constitution](../talents/sound-constitution.md) | 1,000 | Talent | – |
 
-_Source: DW honourthechapter, p. 12, 13_
+_Source: DW Honour the Chapter, p. 12, 13_

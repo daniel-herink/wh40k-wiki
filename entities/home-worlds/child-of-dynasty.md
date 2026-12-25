@@ -17,7 +17,7 @@ sources:
 
 | Source | Page | Characteristics | Starting wounds | Fate points | Traits | Skills |
 |---|---|---|---|---|---|---|
-| RT intothestorm | 15–16 | –3 Toughness; +3 Intelligence; –5 Willpower; +5 Fellowship | Toughness Bonus x2, +1d5 | 2–4 | Dynastic Warrant, Honour Amongst One’s Peers, Unseen Enemy | The Child of Dynasty character begins with Literacy (Int), and Speak (High Gothic) as trained Skills. |
+| RT Into the Storm | 15–16 | –3 Toughness; +3 Intelligence; –5 Willpower; +5 Fellowship | Toughness Bonus x2, +1d5 | 2–4 | Dynastic Warrant, Honour Amongst One’s Peers, Unseen Enemy | The Child of Dynasty character begins with Literacy (Int), and Speak (High Gothic) as trained Skills. |
 
 See also: [Noble Born](noble-born.md).
 
@@ -67,4 +67,4 @@ Oftentimes, a rival family member covets the throne at the expense of all else. 
 
 You are the child of a family gifted with a Warrant of Trade. Your dynasty may be thousands of years old, or perhaps your parents were awarded their own Warrant and your dynasty is considered to be an upstart. Whatever the case may be, you have been given the training needed to keep your family’s dynasty alive for at least another generation. You are the chosen son or daughter of a powerful Rogue Trader. You may have been granted the immense responsibility of inheriting your dynasty’s Warrant of Trade, in which case you have assumed the coveted title of Rogue Trader. However, it is just as likely that you saw the Warrant passed on to one of your siblings, and you are either expected to support them in their Endeavours, or plunge into the unknown to make your fortune and earn glory for your family with your own resourcefulness. How you do this is up to you and whatever abilities you may possess, and you may even go so far as to sign on with a different Rogue Trader to grasp the opportunities you seek. You have been gifted with immense rank and privilege, and the immense responsibilities to go with them. Trained in command and the intricacies of commerce, you are ambitious and perhaps even a bit devious. However, duplicity is the trademark of a child of your dynasty, and you know your trade well. You will use every shred of ingenuity to ensure your family’s name survives in the cruel and uncaring world of the 41st Millennium. On the Origin Path chart, Child of Dynasty may be taken instead of Noble Born.
 
-_Source: RT intothestorm, p. 15–16_
+_Source: RT Into the Storm, p. 15–16_

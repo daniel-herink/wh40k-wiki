@@ -3,7 +3,7 @@ title: "Acheros Salient Solo and Squad Mode Abilities (DW)"
 slug: acheros-salient-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, salient, line-dw]
 sources:
@@ -35,7 +35,7 @@ Though no two daemons are quite identical, they are not native to the physical r
 
 **Improvement:** By Rank 4, characters with this Solo Mode ability have become particularly experienced in dealing with daemonic attacks. When facing daemons, they may take a Dodge or Parry Reaction against every attack they suffer. There is no upper limit to the number of these actions that they take. Note, however, that they may only use their reroll on the first Reaction attempt failed each turn. Further, no additional special abilities may be combined with these extra Reactions.
 
-_Source: DW jerichoreach, p. 25_
+_Source: DW The Jericho Reach, p. 25_
 
 ### Deny the Call
 
@@ -43,7 +43,7 @@ Within the Acheros Salient, Chaos forces constantly attempt to undermine Crusade
 
 **Improvement:** At Rank 5, the character’s soul is completely hardened against the call of heresy. A character using this ability is completely immune to any Interaction skills employed by agents of the Ruinous Powers. Note that this resistance applies even if the Space Marine is unaware that the opponent is an agent of Chaos.
 
-_Source: DW jerichoreach, p. 25_
+_Source: DW The Jericho Reach, p. 25_
 
 ### Purge the Betrayer
 
@@ -51,7 +51,7 @@ Members of the Traitor Legions possess the same enhanced physiology and are equi
 
 **Improvement:** At Rank 6, characters may expand the types of armour that they affect with this ability. In addition to working against the standard iterations of power armour, the technique is also effective against Artificer and even Terminator Armour.
 
-_Source: DW jerichoreach, p. 25_
+_Source: DW The Jericho Reach, p. 25_
 
 ### Sense Corruption
 
@@ -59,7 +59,7 @@ Space Marines active within the Acheros Salient must continuously deal with huma
 
 **Improvement:** When a Battle-Brother with this ability reaches Rank 6, he becomes even more aware of the subtle cues that accompany the Chaos taint. Any time that he socially interacts with a human character, he may choose to make a Scrutiny Test with a +20 bonus against the target’s Deceive. On success, he immediately becomes aware if the target has any sympathies towards the Ruinous Powers.
 
-_Source: DW jerichoreach, p. 26_
+_Source: DW The Jericho Reach, p. 26_
 
 ### Slaughter the Unclean
 
@@ -67,7 +67,7 @@ While there are vast numbers of daemons and a substantial presence of Chaos Spac
 
 **Improvement:** At Rank 3, the Battle-Brother also increases his Toughness bonus by +4 to resist attacks made by human hordes.
 
-_Source: DW jerichoreach, p. 26_
+_Source: DW The Jericho Reach, p. 26_
 
 ### Steel Thy Mind
 
@@ -75,7 +75,7 @@ Those who continue to battle within the Acheros Salient are exposed to the dange
 
 **Improvement:** At Rank 6, the Space Marine becomes further hardened, and reduces the Degree of Fear by two degrees. At Rank 8, this reduction increases to three degrees.
 
-_Source: DW jerichoreach, p. 26_
+_Source: DW The Jericho Reach, p. 26_
 
 ## Squad Mode
 
@@ -96,7 +96,7 @@ While this power is in effect, all Battle-Brothers automatically confirm Righteo
 
 **Improvement:** If the Battle-Brother is Rank 5 or more, then both he and his Kill-team may re-roll a single damage die on each successful attack while this power is in effect. The value on the re-roll stands, even if it is lower than the initial roll.
 
-_Source: DW jerichoreach, p. 27_
+_Source: DW The Jericho Reach, p. 27_
 
 ### Overlapping Fire
 
@@ -104,7 +104,7 @@ Chaos Space Marines are equipped with armour that is capable of dramatically red
 
 **Improvement:** If the Battle-Brother is Rank 4 or higher, all characters receive a +10 bonus to their Called Shot Action.
 
-_Source: DW jerichoreach, p. 28_
+_Source: DW The Jericho Reach, p. 28_
 
 ### Perdition's Hand
 
@@ -114,7 +114,7 @@ Such devotion extends to the Adeptus Astartes as well. While not subject to the 
 
 **Improvement:** If the Battle-Brother is Rank 3 or higher, the bonus damage increases to 2d10. If the Battle-Brother is Rank 6 or higher, all squad members within Support Range may make an extra melee attack, which counts as a free action, the moment the ability is activated.
 
-_Source: DW jerichoreach, p. 28_
+_Source: DW The Jericho Reach, p. 28_
 
 ### Fury Preserves Us
 
@@ -122,7 +122,7 @@ Everywhere that the followers of Chaos venture, they sow corruption, deceit, and
 
 **Improvement:** If the Battle-Brother is Rank 4 or higher, the Protection Rating becomes equal to Willpower. At Rank 6 or higher, the Overload Roll is reduced to 01–05.
 
-_Source: DW jerichoreach, p. 28_
+_Source: DW The Jericho Reach, p. 28_
 
 ### Closed Minds
 
@@ -130,7 +130,7 @@ Many of the worlds within the Acheros Salient are contaminated by the infections
 
 **Improvement:** If the Battle-Brother is Rank 3 of higher, the stabilization continues for one hour after the squad stops sustaining the ability. At Rank 6 or higher, the duration increases to one day after the squad stops sustaining it.
 
-_Source: DW jerichoreach, p. 29_
+_Source: DW The Jericho Reach, p. 29_
 
 ### Vengeance of the True
 
@@ -138,4 +138,4 @@ The worlds of the Acheros Salient are littered with Chaos Space Marines. More th
 
 **Improvement:** If the Battle-Brother is Rank 4 or higher, the Standard Attack action does not require the expenditure of an available Reaction.
 
-_Source: DW jerichoreach, p. 29_
+_Source: DW The Jericho Reach, p. 29_

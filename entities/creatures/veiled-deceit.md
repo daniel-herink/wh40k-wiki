@@ -49,7 +49,7 @@ sources:
 
 **†††Glossolalia:** When a Veiled Deceit speaks, each individual listener hears it talking in their native tongue.
 
-_Source: RT thekoronusbestiary, p. 124_
+_Source: RT The Koronus Bestiary, p. 124_
 
 ## Description
 
@@ -79,4 +79,4 @@ Our thoughts were immediately of a breach, and Yanto ran from his port batteries
 
 –Rogue Trader Grellin Knox, The Golden Star, under berth at Port Wander
 
-_Source: RT thekoronusbestiary, p. 123–124_
+_Source: RT The Koronus Bestiary, p. 123–124_

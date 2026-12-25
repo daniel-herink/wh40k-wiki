@@ -3,7 +3,7 @@ title: "Creative Killer"
 slug: creative-killer
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 98 | official | 2 | Street Fighting | Intelligence, Offence |
+| OW Hammer of the Emperor | 98 | official | 2 | Street Fighting | Intelligence, Offence |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ This character sees everything as a potential weapon, and can kill while wieldin
 
 When this character attacks with an improvised weapon, it uses the following profile instead of the default profile: Melee; 1d10–1 I; Pen 0; Ogryn-Proof, Unbalanced.
 
-_Source: OW Hammer of The Emperor, p. 98_
+_Source: OW Hammer of the Emperor, p. 98_

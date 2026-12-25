@@ -44,7 +44,7 @@ _Source: BC Core Rulebook, p. 69–70_
 
 Psyker: Starting Skills, Talents, and Gear (page 69): The Starting Gear subsection should also include two magazines for the selected ranged weapon.
 
-_Source: BC Black Crusade Errata English CS3 HQ (errata), p. 2_
+_Source: BC Errata (errata), p. 2_
 
 ## Description
 

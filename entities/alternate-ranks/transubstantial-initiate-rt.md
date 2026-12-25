@@ -3,7 +3,7 @@ title: "Transubstantial Initiate (RT)"
 slug: transubstantial-initiate-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -83,4 +83,4 @@ Careers: [Astropath Transcendent](../careers/astropath-transcendent-rt.md).
 | [Psychic Discipline](../talents/psychic-discipline.md) | 750 | Talent | Psy Rating |
 | [Unshakeable Faith](../talents/unshakeable-faith.md) | 500 | Talent | — |
 
-_Source: RT intothestorm, p. 97, 98_
+_Source: RT Into the Storm, p. 97, 98_

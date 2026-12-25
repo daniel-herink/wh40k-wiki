@@ -3,7 +3,7 @@ title: "Augmenticist (RT)"
 slug: augmenticist-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -68,4 +68,4 @@ Talents and traits introduced here: [Physical Perfection](../talents/physical-pe
 | [Total Recall](../talents/total-recall.md) | 500 | Talent | Int 30 |
 | [Physical Perfection x3](../talents/physical-perfection.md) | 500 | Talent | Augmenticist Alternate Career |
 
-_Source: RT intothestorm, p. 75, 76_
+_Source: RT Into the Storm, p. 75, 76_

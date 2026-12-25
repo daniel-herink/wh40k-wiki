@@ -47,7 +47,7 @@ The Sharpshooter’s Comrade carries magnoculars and other tools to help line up
 
 The Sharpshooter’s Comrade uses his equipment and experience to help the Sharpshooter set up a deadly shot with any weapon a Sharpshooter might be assigned. For the Sharpshooter’s next single shot Ranged Attack, his weapon counts as having the Accurate Quality. The Sharpshooter’s Comrade must be in Cohesion to enact this Order. This Order cannot be used for weapons with the Blast, Haywire, Inaccurate, Indirect, Scatter, Spray, Storm, or Twin-Linked Qualities, and does not add Damage for weapons that do not normally deal Damage.
 
-_Source: OW Hammer of The Emperor, p. 83–86_
+_Source: OW Hammer of the Emperor, p. 83–86_
 
 ## Description
 
@@ -121,4 +121,4 @@ Sharpshooters provide critical support in regiments of all sorts. Some are issue
 >
 > Anyway, the best shot you can make is to hit the driver, if you can see him. With an Ork, it’s best to hit it in the head, even if those are pretty thick. Hitting an Ork in the arm or leg just slows it down. Hitting it in the chest just makes it angry. Well, it might bleed out in the long run, but in the short run, it’s just angry and you’re the one who shot it. If you can’t hit the driver, though, you want to go back to finding the fuel line. It’s usually between at least two of the smoking parts, but [the note runs off the page here]
 
-_Source: OW Hammer of The Emperor, p. 83–86_
+_Source: OW Hammer of the Emperor, p. 83–86_

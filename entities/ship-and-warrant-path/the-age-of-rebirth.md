@@ -29,7 +29,7 @@ The Age of Rebirth is so-called because it marked the first chapter in the annal
 
 To bear a Warrant of Trade issued during this august period is to rank amongst the very highest of the Imperium’s servants. The bearer’s antecedents will have held, and exercised almost total free reign in the execution of their charter, and gone on to achieve great things indeed in the name of Humanity.
 
-_Source: RT intothestorm, p. 36_
+_Source: RT Into the Storm, p. 36_
 
 ## Where The Age of Rebirth fits on the path
 
@@ -37,4 +37,4 @@ _Source: RT intothestorm, p. 36_
 |---|---|
 | [Fortune & Fate](fortune-fate.md): you can take next | [Fallen From Grace](fallen-from-grace.md), [Struggling](struggling.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

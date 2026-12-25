@@ -3,7 +3,7 @@ title: "The Flesh is Weak"
 slug: the-flesh-is-weak
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [dh1, rt, dw, ow]
 tags: [talent, line-dh1, line-rt, line-dw, line-ow]
 sources:
@@ -25,7 +25,7 @@ aliases: ["The Flesh is Weak (X)"]
 | DH1 Ascension | 123 | official | — | Mechanicus Implants | — |
 | RT Core Rulebook | 108 | official | — | Mechanicus Implants | — |
 | DW Core Rulebook | 129 | official | — | Mechanicus or Techmarine Implants | — |
-| OW Hammer of The Emperor | 105 | official | 3 | Two or more Cybernetics, Tech-Use +10 | Tech, Toughness |
+| OW Hammer of the Emperor | 105 | official | 3 | Two or more Cybernetics, Tech-Use +10 | Tech, Toughness |
 
 ## Rules text
 
@@ -55,4 +55,4 @@ The character’s body has undergone significant bionic replacement, trading fra
 
 This character gains the Machine (X) Trait, where X is equal to half of the number of Cybernetics he possesses (rounded up), to a maximum of an amount equal to his Toughness Bonus. If he gains a new Cybernetic, the value of the Trait increases to reflect the new Cybernetic. Note that this only applies to Cybernetics such as bionic replacement limbs and organ replacements, sub-systems, and mechadendrites (see page 204 of the Only War Core Rulebook), and not to Traits and Talents that grant similar effects.
 
-_Source: OW Hammer of The Emperor, p. 105_
+_Source: OW Hammer of the Emperor, p. 105_

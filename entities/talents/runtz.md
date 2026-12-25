@@ -3,7 +3,7 @@ title: "Runtz"
 slug: runtz
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -18,7 +18,7 @@ sources:
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
 | RT The Navis Primer | 57 | official | Ork |
-| RT intothestorm | 66 | official | Ork |
+| RT Into the Storm | 66 | official | Ork |
 
 ## Rules text
 
@@ -26,4 +26,4 @@ The Ork is constantly followed by slaves and pets, some of which may even have b
 
 _Source: RT The Navis Primer, p. 57_
 
-Same text in: RT intothestorm, p. 66.
+Same text in: RT Into the Storm, p. 66.

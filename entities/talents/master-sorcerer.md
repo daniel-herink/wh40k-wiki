@@ -3,7 +3,7 @@ title: "Master Sorcerer"
 slug: master-sorcerer
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [dh1, rt]
 tags: [talent, line-dh1, line-rt]
 sources:
@@ -18,15 +18,15 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| DH1 Disciples of The Dark Gods | 118 | official | Intelligence 40, Willpower 50, Sorcerer |
+| DH1 Disciples of the Dark Gods | 118 | official | Intelligence 40, Willpower 50, Sorcerer |
 | DH1 The Radical's Handbook | 170 | official | Intelligence 40+, Willpower 50+, Sorcerer, Forbidden Lore (Demonology or Warp) +20 |
-| RT edgeoftheabyss | 86 | official | Sorcerer, Intelligence 45, Forbidden Lore (Warp or Daemonology)+10, Scholastic Lore (Occult)+10 |
+| RT Edge of the Abyss | 86 | official | Sorcerer, Intelligence 45, Forbidden Lore (Warp or Daemonology)+10, Scholastic Lore (Occult)+10 |
 
 ## Rules text
 
 Your mastery of the dark arts is great, and you have learned to avoid the pitfalls that beset lesser practitioners of the craft, channeling far more raw power than most. You count as having an effective Psy Rating of 4 (roll 4d10, etc.), a +10 bonus to Daemonic Mastery Tests, and are immune to the effects of Daemonic Presence. Master sorcerers are extraordinarily rare, rarer perhaps even than alpha-level psykers, and with good reason, as few possess the dedication and strength of mind to enact their will on the warp in this way. Most are destroyed before they attain such skill. If a character with a normal Psy Rating gains this Talent, it works differently (see page 119).
 
-_Source: DH1 Disciples of The Dark Gods, p. 118_
+_Source: DH1 Disciples of the Dark Gods, p. 118_
 
 ### Dark Heresy (1st ed.) – The Radical's Handbook
 
@@ -38,4 +38,4 @@ _Source: DH1 The Radical's Handbook, p. 170_
 
 The Explorer has become a master of the forbidden arts. When using his sorcerous powers, he may use them as if he is a Psyker with a Psy Rating equal to his full unmodified Intelligence Bonus.
 
-_Source: RT edgeoftheabyss, p. 86_
+_Source: RT Edge of the Abyss, p. 86_

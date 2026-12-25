@@ -3,7 +3,7 @@ title: "Bolt of Change"
 slug: bolt-of-change
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, dw, bc]
 tags: [psychic-power, tzeentch-powers, chaos-psychic-powers, line-dh1, line-dw, line-bc]
 sources:
@@ -22,13 +22,13 @@ Discipline: [Tzeentch Powers](../psychic-disciplines/tzeentch-powers.md), [Chaos
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Ascension | 207 | official | — | — | — | Threshold 27 | 45 metres | No | — |
-| DW markofthexenos | 128 | official | — | — | Half Action | — | 50m x PR | No | — |
+| DW Mark of the Xenos | 128 | official | — | — | Half Action | — | 50m x PR | No | — |
 | BC Core Rulebook | 219 | official | 500 | Mark of Tzeentch, WP 50+, Psy Rating 5 | Half Action | Challenging (+0) Willpower | 10 metres x Psy Rating | No | Attack, Concentration |
 
 ## Who can take it
 
 - **DH1:** Not for player characters: the greatest Daemons of Tzeentch (DH1 Ascension, p. 207).
-- **DW:** Not for player characters: Chaos Space Marine Sorcerers (DW markofthexenos, p. 128).
+- **DW:** Not for player characters: Chaos Space Marine Sorcerers (DW Mark of the Xenos, p. 128).
 - **BC:** Heretics Aligned to Tzeentch; a psyker who stops being Aligned keeps the power but cannot use it (BC Core Rulebook, p. 213).
 
 ## Rules text
@@ -47,7 +47,7 @@ _Source: DH1 Ascension, p. 207_
 
 The Sorcerer hurls a roiling ball of coruscating energy at the target. This blast is formed of the raw magic of primal Chaos, and its touch brings rapid mutation and death. Victims of the Bolt of Change are torn apart as their bodies rebel against the blasphemous energies that warp them. The bolt does 1d10 x Psy Rating E damage. Additionally, a victim of the Bolt of Change must pass a Challenging (+0) Willpower Test. Failure by 5 degrees or more indicates that the victim is either violently torn apart by the uncontrolled power or mutated into a mewling spawn of Chaos that rapidly expires. (In either case, the victim instantly dies unless he burns a Fate Point, which also prevents mutation in the case of a Battle-Brother.) If the victim passes the Test, or fails by less than 5 degrees, there is no additional effect.
 
-_Source: DW markofthexenos, p. 128_
+_Source: DW Mark of the Xenos, p. 128_
 
 ### Black Crusade
 

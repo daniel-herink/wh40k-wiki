@@ -45,7 +45,7 @@ sources:
 
 **††Gulp Attack:** If the Bane’s attack succeeds and gains three or more Degrees of Success, it may instead swallow its target whole rather than determining damage. The prey must be of a Size at least one level smaller than the Bane (for example, Hulking for a Bane of Enormous Size). The victim is now inside the belly of the beast and immobilised as if struck by a weapon with the Snare quality until he frees himself (by making an Arduous (–40) Strength Test), or is rescued. Any subsequent attacks that do Damage to the Bane’s Body location deal a quarter of that Damage to the victim as well. Whilst interred, the victim suffers from Suffocation (see page 261 of the ROGUE TRADER Core Rulebook).
 
-_Source: RT thekoronusbestiary, p. 16_
+_Source: RT The Koronus Bestiary, p. 16_
 
 ## Description
 
@@ -67,4 +67,4 @@ The creature gained its now infamous name many years ago, when Rogue Trader Augu
 
 Theories vary if the mysterious device had somehow summoned the beast from the depths, or was designed to help him vanquish it, or perhaps protect him somehow. He was simply gone in a moment as the beast dove back into its dank home, the massive tail carelessly shattering the power field generators and plasteel tents surrounding the panicked crowd. Some insisted that Killian glowed an unearthly metallic sheen in the brief moment before he was engulfed, but this was never substantiated in the vid-captures. House Killian was suddenly ruined in a single day, losing not only their master but also the ancient and invaluable Warrant of Trade he had always famously carried in a small stasis cylinder on his wide sash as a point of pride. Many Explorers have since also lost their lives attempting to find the creature, knowing that inside is not only what could be a priceless device but also an actual Warrant, which would allow them to establish their own dynasty. The tale spread through Port Wander’s many taverns and from there into the Calixis Sector, and soon the notoriety made it a creature in high demand for the illicit fighting pits and beast arenas across the region. Seeing their favourite gladiators eaten alive, and then betting if they can escape before perishing, is often the highlight of many such affairs.
 
-_Source: RT thekoronusbestiary, p. 15–16_
+_Source: RT The Koronus Bestiary, p. 15–16_

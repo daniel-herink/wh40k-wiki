@@ -31,7 +31,7 @@ There are those Rogue Trader Dynasties that are built entirely upon the acquisit
 
 Of course, the risks are as great as the rewards. Though Rogue Traders exist outside of the mainstream of the Imperium’s laws, they can nonetheless make powerful enemies in the Inquisition and other bodies should their activities be discovered. Many such Rogue Traders have met with an unpleasant end at the hands of an Inquisition kill team, far beyond any hope of aid, while others lead a life of paranoia and distrust, looking over their shoulder whenever they return to the domains of the Imperium.
 
-_Source: RT intothestorm, p. 42_
+_Source: RT Into the Storm, p. 42_
 
 ## Where Halo Artefacts fits on the path
 
@@ -40,4 +40,4 @@ _Source: RT intothestorm, p. 42_
 | [Acquisition](acquisition.md): you can come from | [Prize of War](prize-of-war.md), [Blackmail](blackmail.md), [Exile](exile.md) |
 | [Contacts](contacts.md): you can take next | [Merchant House](merchant-house.md), [Pirates](pirates.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

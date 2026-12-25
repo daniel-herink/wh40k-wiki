@@ -52,7 +52,7 @@ A character may select A Product of Upbringing instead of the Press-Ganged or Sh
 
 Of course, noble families are always trying to gain the advantage over one another, and thus earn the favour of their lords. They scheme and plot in the hopes that one day their plans will come to fruition and they will be elevated in status and gain even more power and wealth. Aside from the direct bloodlines and heirs, there are those family members who are associated by marriage, and those who have been brought into the family for some potent ability they possess. These scions typically form the backbone of the nobility and help keep the lines viable for future generations. Select one of the following options:
 
-_Source: RT intothestorm, p. 25_
+_Source: RT Into the Storm, p. 25_
 
 ## Where Product of Upbringing fits on the Origin Path
 
@@ -80,4 +80,4 @@ You can only combine Product of Upbringing with these choices, unless your GM al
 |  | [Renown](renown.md) | [Devotion](devotion.md) |
 |  | [Pride](pride.md) | [Knowledge](knowledge.md) |
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

@@ -3,7 +3,7 @@ title: "Howling Griffons Solo and Squad Mode Abilities (DW)"
 slug: howling-griffons-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -29,7 +29,7 @@ Keen of mind and shrewd tacticians all, the Howling Griffons are able to make th
 
 **Example:** Tibero and Armanos are engaged in combat with a Tyranid Lictor. They all roll Initiative with the Lictor getting a 16, Tibero a 10, and Armanos a 5. After the Lictor takes its turn, Tibero takes his and uses Tactical Assessment to swap positions in the Initiative Order with the Lictor. Tibero now has an Initiative of 16, while the Lictor has a 10. Now that Tibero’s last action is completed, his Turn is over and the Initiative Order proceeds to Armanos at Initiative 5. After Armanos’ Turn, the Initiative Order will continue from the top with Tibero, followed by the Lictor and so on.
 
-_Source: DW honourthechapter, p. 72_
+_Source: DW Honour the Chapter, p. 72_
 
 ## Squad Mode
 
@@ -46,7 +46,7 @@ Calling upon years of training using the doctrines of the Codex Astartes and the
 
 **Example:** Tibero, Jilantis and Armanos are using the Synchronised Assault ability and have just been attacked by a group of Tau Fire Warriors. They each roll imitative with Tibero getting an 8, Jilantis a 6, and Armanos an 11, while the Tau get a 7. Armanos goes first but chooses to grant his initiative to Jilantis so he can spray the Tau with his heavy bolter before they get to act. This means that Jilantis now has an initiative of 11 and Armanos an initiative of 6. Tibero is next, he cannot give his initiative to Jilantis as his squad mate has already acted this turn but could give it to Armanos, meaning Armanos would act before the Tau and Tibero would act last.
 
-_Source: DW honourthechapter, p. 73_
+_Source: DW Honour the Chapter, p. 73_
 
 ### Staggered Defence
 
@@ -54,4 +54,4 @@ Just as a well-executed attack can be devastating when every Battle-Brother work
 
 **Improvement:** At Rank 5 the bonus to Dodge attempts increases to +20.
 
-_Source: DW honourthechapter, p. 73_
+_Source: DW Honour the Chapter, p. 73_

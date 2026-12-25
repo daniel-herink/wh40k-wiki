@@ -3,7 +3,7 @@ title: "Ork Freebooter (RT)"
 slug: ork-freebooter-rt
 type: career
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [career, career-path, line-rt]
 sources:
@@ -31,7 +31,7 @@ they can be found on their own, highly sought-after as mercenaries, their great 
 
 Sometimes their resilience even surpasses the mighty warriors of the Adeptus Astartes.
 
-_Source: RT intothestorm, p. 67_
+_Source: RT Into the Storm, p. 67_
 
 ## Starting package
 
@@ -43,7 +43,7 @@ _Source: RT intothestorm, p. 67_
 
 **Starting Gear:** Common-Craftsmanship Shoota, or Good-Craftsmanship Slugga, plus one Best-Craftsmanship Choppa or Good-Craftsmanship Big Choppa. Ork style void suit, Squig-hide Coat and Squig-hide Leggings. Helmet or skull taken from fallen foe. 1d5 Teef.
 
-_Source: RT intothestorm, p. 67_
+_Source: RT Into the Storm, p. 67_
 
 ## Characteristic advances
 
@@ -263,7 +263,7 @@ Rank 8, 30,000–34,999 xp.
 | [Unarmed Master](../talents/unarmed-master.md) | 500 | Talent | WS 45, Ag 40, Unarmed Warrior |
 | [WAAAGH!](../talents/waaagh.md) | 500 | Talent | Ork, Berserk Charge, Furious Assault, WS 40 |
 
-_Source: RT intothestorm, p. 68–70_
+_Source: RT Into the Storm, p. 68–70_
 
 ## Alternate ranks
 

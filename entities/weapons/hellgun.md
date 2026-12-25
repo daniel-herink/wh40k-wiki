@@ -36,7 +36,7 @@ aliases: ["D'laku Hellgun", "Hellgun (Lucius)", "Hot-shot Lasgun"]
 | DH1 The Inquisitor's Handbook | 178 | official | Basic | 110m | S/3/– | 1d10+4 E | 3 | 40 | 3 Full | — | 6kg† | 180 | Rare |
 | OW Core Rulebook (as “Hot-shot Lasgun”) | 175 | official | Basic | 60m | S/3/– | 1d10+4 E | 7 | 30 | 2 Full | — | 6 kg | — | Rare |
 | DH2 Core Rulebook (as “Hot-shot Lasgun”) | 153 | official | Basic | 60m | S/3/– | 1d10+4 E | 7 | 30 | 2 Full | — | 6 kg | — | Rare |
-| DH1 40K Wepons Compilation | 1 | fan | Basic | 100m | S/3/- | 1d10+3 E | 4 | 60 | Full | – | 6 kg | 400 | Scarce |
+| DH1 40K Weapons Compilation | 1 | fan | Basic | 100m | S/3/- | 1d10+3 E | 4 | 60 | Full | – | 6 kg | 400 | Scarce |
 | DH1 40k Weapons and Ammo Descriptions | 1 | fan | — | — | — | — | — | — | — | — | — | — | — |
 
 ### Description

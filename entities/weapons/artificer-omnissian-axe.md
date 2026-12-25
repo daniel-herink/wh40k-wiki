@@ -3,7 +3,7 @@ title: "Artificer Omnissian Axe"
 slug: artificer-omnissian-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,10 +17,10 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|
-| DW firstfounding | 100 | official | Melee | 1d10+9 E | 7 | Power Field, Unbalanced | 10 kg | 25 | Distinguished |
+| DW First Founding | 100 | official | Melee | 1d10+9 E | 7 | Power Field, Unbalanced | 10 kg | 25 | Distinguished |
 
 ## Description
 
 Among the cog-toothed power axes of the Tech-Marines there also exist rare and ancient examples of artificer tech. These potent weapons combine all the brutal power of the Astartes Pattern Omnissian Axe with forgotten forgings and flawless craftsmanship. In addition to its improved profile, an Artificer Omnissian Axe is also always a master-crafted melee weapon and adds +10 to Fellowship Tests when dealing with members of the Machine Cult. Like an Astartes Pattern Omnissian Axe it also counts as a Combi-Tool.
 
-_Source: DW firstfounding, p. 99 (described under “Artificer Omnissian Axe (Deathwatch)”)_
+_Source: DW First Founding, p. 99 (described under “Artificer Omnissian Axe (Deathwatch)”)_

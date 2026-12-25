@@ -47,7 +47,7 @@ So long as his Comrade is within Cohesion, the Breacher reduces his Degrees of F
 
 The Breacher can send his Comrade to plant explosives for him while he deals with other problems. As long as his Comrade is within range of communication, the Breacher may perform Tech-Use Tests for the Demolitions Special Use through him at a –10 penalty.
 
-_Source: OW Hammer of The Emperor, p. 59–62_
+_Source: OW Hammer of the Emperor, p. 59–62_
 
 ## Description
 
@@ -107,4 +107,4 @@ The Catachan Jungle Fighters make extensive use of troopers armed with demolitio
 
 The Scintillan Fusiliers also make significant use of soldiers trained in demolitions techniques. Clever traps, such as buildings rigged to collapse upon entry and vast mine fields, suit the spire-born nobles. These deadly ruses allow them to watch their foolish and unworthy enemies burn from afar without even sullying their hands to fire a shot.
 
-_Source: OW Hammer of The Emperor, p. 59–62_
+_Source: OW Hammer of the Emperor, p. 59–62_

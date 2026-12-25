@@ -3,7 +3,7 @@ title: "Glimpse from Beyond (RT)"
 slug: glimpse-from-beyond-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [elite-advance, line-rt]
 sources:
@@ -51,4 +51,4 @@ Some endure with their minds clear, possessed of a strength and focus that is of
 | [Strong-Minded](../talents/strong-minded.md) | 500 | Talent | WP 30, Resistance (Psychic Techniques) |
 | [From Beyond](../traits/from-beyond.md) | 800 | Trait | — |
 
-_Source: RT intothestorm, p. 106_
+_Source: RT Into the Storm, p. 106_

@@ -3,7 +3,7 @@ title: "Doom"
 slug: doom
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [psychic-power, eldar-farseer, line-rt]
 sources:
@@ -22,14 +22,14 @@ Discipline: [Eldar Farseer](../psychic-disciplines/eldar-farseer.md)
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | RT The Navis Primer | 128 | official | — | — | Half Action | Opposed Willpower | 20m x Psy Rating | Yes | — |
-| RT Warpstorm - 3 - Fallen Suns | 64 | official | — | — | Half Action | Opposed Willpower | — | Yes | — |
+| RT Warpstorm 3: Fallen Suns | 64 | official | — | — | Half Action | Opposed Willpower | — | Yes | — |
 | RT Lure of the Expanse | 134 | official | — | — | Half Action | Opposed Willpower | — | Yes | — |
 | RT Eldar Character Guide | 58 | fan | 500 | — | Half Action | Opposed Willpower | 20m x Psy Rating | Yes | — |
 
 ## Who can take it
 
 - **RT:** Not for player characters: Eldar Farseers (RT The Navis Primer, p. 127).
-- **RT:** Not for player characters: Eldar Farseers (RT Warpstorm - 3 - Fallen Suns, p. 64).
+- **RT:** Not for player characters: Eldar Farseers (RT Warpstorm 3: Fallen Suns, p. 64).
 - **RT:** Not for player characters: Eldar Farseers (RT Lure of the Expanse, p. 134).
 - **RT:** Eldar Seers with this discipline, through the Eldar Psychic Power talent (RT Eldar Character Guide (fan), p. 55).
 
@@ -43,11 +43,11 @@ _Source: RT The Navis Primer, p. 128_
 
 Same text in: RT Eldar Character Guide (fan), p. 58.
 
-### Rogue Trader: Warpstorm - 3 - Fallen Suns
+### Rogue Trader: Warpstorm 3: Fallen Suns
 
 The Farseer chooses a target within a range of 5m x Psy Rating. Both the target and the Farseer make an opposed Willpower test. If the target wins, the power has no further effect. If the target fails, all attacks directed against him and any additional enemies within a number of metres equal to the Farseers psy rating gain a bonus amount of damage equal to the Farseer’s Psy Rating.
 
-_Source: RT Warpstorm - 3 - Fallen Suns, p. 64_
+_Source: RT Warpstorm 3: Fallen Suns, p. 64_
 
 ### Rogue Trader: Lure of the Expanse
 

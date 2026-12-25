@@ -50,10 +50,10 @@ Burdened by expectations of glory and succession, you quickly sought the first e
 
 You are the latest in a long line to take up this profession, an heir to a proud and prestigious lineage. The pressure of expectation and the weight of responsibility have always been your companions and your burden, and while you may have acted out against them as a callow youth, you are now the head of the household, the one whose name is synonymous with that of your line and your profession. For better or worse, the prestige of your lineage is now yours to carry. Select one of the following options:
 
-_Source: RT intothestorm, p. 31_
+_Source: RT Into the Storm, p. 31_
 
 ## Where A Proud Tradition fits on the Origin Path
 
 Lineage is optional and stands outside the chart. You can combine it with any other choice.
 
-_Source: RT intothestorm, p. 29–30_
+_Source: RT Into the Storm, p. 29–30_

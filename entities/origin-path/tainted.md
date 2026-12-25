@@ -24,7 +24,7 @@ Choose one of the following results and apply it to your character.
 
 **Errata:** For Mutant, only results of 74 or lower may be selected.
 
-_Source: RT Rogue Trader Errata v. 1.4 HQ (errata), p. 2_
+_Source: RT Living Errata v1.4 (errata), p. 2_
 
 ## Background
 
@@ -45,4 +45,4 @@ You can only combine Tainted with these choices, unless your GM allows a free ch
 
 Into the Storm alternative for the same place: [Hunter](hunter.md).
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

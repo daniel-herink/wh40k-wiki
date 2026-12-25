@@ -3,7 +3,7 @@ title: "Genetor (RT)"
 slug: genetor-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -76,4 +76,4 @@ Talents and traits introduced here: [A Machine of Flesh](../talents/a-machine-of
 | [A Machine of Flesh x3](../talents/a-machine-of-flesh.md) | 500 | Talent | — |
 | [Master Chirurgeon](../talents/master-chirurgeon.md) | 500 | Talent | Medicae +10 |
 
-_Source: RT intothestorm, p. 83, 84_
+_Source: RT Into the Storm, p. 83, 84_

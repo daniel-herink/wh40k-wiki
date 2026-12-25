@@ -30,7 +30,7 @@ As the crusades of the Age of Redemption ground on into centuries and the centur
 
 The scion of a Rogue Trader House established during this age will be steeped in duty and zeal, ever determined to take the word of the Imperial Creed to those who would deny it.
 
-_Source: RT intothestorm, p. 37_
+_Source: RT Into the Storm, p. 37_
 
 ## Where Age of Redemption fits on the path
 
@@ -38,4 +38,4 @@ _Source: RT intothestorm, p. 37_
 |---|---|
 | [Fortune & Fate](fortune-fate.md): you can take next | [Stable](stable.md), [Ascending](ascending.md), [Rising Star](rising-star.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

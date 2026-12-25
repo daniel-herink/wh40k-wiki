@@ -3,7 +3,7 @@ title: "Daemon Wrack"
 slug: daemon-wrack
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [psychic-power, major-arcana, line-dh1]
 sources:
@@ -18,11 +18,11 @@ Discipline: [Major Arcana](../psychic-disciplines/major-arcana-discipline.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Disciples of The Dark Gods | 119 | official | — | — | Full Action | Threshold 23 | 50 metres | No | — |
+| DH1 Disciples of the Dark Gods | 119 | official | — | — | Full Action | Threshold 23 | 50 metres | No | — |
 
 ## Who can take it
 
-- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent; a Major power counts as two (DH1 Disciples of The Dark Gods, p. 118).
+- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent; a Major power counts as two (DH1 Disciples of the Dark Gods, p. 118).
 
 ## Rules text
 
@@ -32,4 +32,4 @@ By weaving a pattern of warp energies, the sorcerer may attempt to repel or ensn
 
 Overbleed: For every 5 points that the power’s Threshold is exceeded, add +10 to the Opposed Willpower and Daemonic Mastery Tests to a maximum of +30. Special: This power only affects entities with both the Daemonic and Warp Instability traits.
 
-_Source: DH1 Disciples of The Dark Gods, p. 119_
+_Source: DH1 Disciples of the Dark Gods, p. 119_

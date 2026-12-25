@@ -3,7 +3,7 @@ title: "Knife"
 slug: knife
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -27,7 +27,7 @@ class: ["Melee, Thrown", "Melee,Thrown", "Melee/ Thrown", "Melee/Thrown"]
 | BC Core Rulebook | 166 | official | Melee/ Thrown | — | 1d5 R | 0 | — | 1 kg | — | Plentiful |
 | OW Core Rulebook | 186 | official | Melee/Thrown | 5m | 1d5 R | 0 | — | 1 kg | — | Plentiful |
 | DH2 Core Rulebook | 160 | official | Melee/ Thrown | 5m | 1d5 R | 0 | — | 1 kg | — | Plentiful |
-| DH1 40K Wepons Compilation | 3 | fan | Melee,Thrown | 3m | 1d5 R | 0 | Primitive | .5 kg | 5 | Abundant |
+| DH1 40K Weapons Compilation | 3 | fan | Melee,Thrown | 3m | 1d5 R | 0 | Primitive | .5 kg | 5 | Abundant |
 
 ## Description
 

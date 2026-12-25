@@ -3,7 +3,7 @@ title: "Drusian Charlatan (RT)"
 slug: drusian-charlatan-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -65,4 +65,4 @@ Talents and traits introduced here: [Cold Reading](../talents/cold-reading.md).
 | [Polyglot](../talents/polyglot.md) | 600 | Talent | Int 40, Fel 30 |
 | [Hard Bargain](../talents/hard-bargain.md) | 750 | Talent | — |
 
-_Source: RT hostileacquisitions, p. 37, 38_
+_Source: RT Hostile Acquisitions, p. 37, 38_

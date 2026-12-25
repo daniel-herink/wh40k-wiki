@@ -3,7 +3,7 @@ title: "Sorcerous Power"
 slug: sorcerous-power
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -16,10 +16,10 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT edgeoftheabyss | 86 | official | Sorcerer |
+| RT Edge of the Abyss | 86 | official | Sorcerer |
 
 ## Rules text
 
 The Explorer has mastered another forbidden sorcerous power. He may choose any one Psychic Technique, paying the xp cost listed in the technique plus any additional costs (see the sidebar Becoming a Sorcerer) as the cost of the Talent. However, he must follow any prerequisites for the Psychic Technique. The Focus Power Test for this power becomes Intelligence for the Explorer. If the Test was Opposed Willpower originally, the Explorer will use his Intelligence, although his opponents use Willpower.
 
-_Source: RT edgeoftheabyss, p. 86_
+_Source: RT Edge of the Abyss, p. 86_

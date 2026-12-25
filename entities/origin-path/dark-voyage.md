@@ -41,4 +41,4 @@ You can only combine Dark Voyage with these choices, unless your GM allows a fre
 
 Into the Storm alternative for the same place: [Lost Worlds](lost-worlds.md).
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

@@ -3,7 +3,7 @@ title: "Deathwing Terminator (DW)"
 slug: deathwing-terminator-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -66,4 +66,4 @@ Deathwing Terminators are renowned for always taking to the field in their bone-
 | [Deathwing Assault](../talents/deathwing-assault.md) | 500 | Talent | – |
 | [Call to Vengeance](../talents/call-to-vengeance.md) | 1,000 | Talent | Fel 40 |
 
-_Source: DW firstfounding, p. 51, 52_
+_Source: DW First Founding, p. 51, 52_

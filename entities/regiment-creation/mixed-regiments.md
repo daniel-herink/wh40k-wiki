@@ -96,7 +96,7 @@ The second Component Regiment is a Rough Rider regiment with a Phlegmatic Comman
 
 Players can create characters from either Component Regiment when creating an initial character from this Mixed Regiment. Squads and troopers from both elements are assigned the Standard Regimental Kit of the Attilan Rough Riders (since it is the Core Regiment).
 
-_Source: OW Hammer of The Emperor, p. 49–51_
+_Source: OW Hammer of the Emperor, p. 49–51_
 
 ### Note printed on p. 51
 
@@ -128,7 +128,7 @@ _Source: OW Hammer of The Emperor, p. 49–51_
 >
 > -Cellivar Gehan, Secondary Chronicler of Calixis Supply Route 4754a to the Attilan Rough Riders on Cepyrsk
 
-_Source: OW Hammer of The Emperor, p. 51_
+_Source: OW Hammer of the Emperor, p. 51_
 
 ## Abhumans and other auxiliaries
 

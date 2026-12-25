@@ -3,7 +3,7 @@ title: "Minor Psychic Powers"
 slug: minor-psychic-powers
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, dh2]
 tags: [psychic-discipline, line-dh1, line-dh2]
 sources:
@@ -83,10 +83,10 @@ sources:
 ## Who can take them
 
 - **DH1:** Any Psyker. Each [Minor Psychic Power](../talents/minor-psychic-power.md) advance gives one minor power (DH1 Core Rulebook, p. 165).
-- **DH1:** Any psyker, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
+- **DH1:** Any psyker, when learning a new power (DH1 Disciples of the Dark Gods, p. 28).
 - **DH1:** Any psyker (DH1 The Radical's Handbook, p. 149).
 - **DH1:** Printed as a new minor psychic power; the Verminspeaker rank buys it as an advance (DH1 Creatures Anathema, p. 71).
-- **DH2:** Any character with a psy rating of 1 or higher; these powers are in no discipline tree (DH2 Dark Heresy Second Edtiion - Enemies Within, p. 60).
+- **DH2:** Any character with a psy rating of 1 or higher; these powers are in no discipline tree (DH2 Enemies Within, p. 60).
 
 ## What each book says
 
@@ -108,7 +108,7 @@ The Adept Career Path presented in the Dark Heresy Rulebook includes Advances in
 
 _Source: DH1 The Radical's Handbook, p. 150_
 
-### DH2 Dark Heresy Second Edtiion - Enemies Within
+### DH2 Enemies Within
 
 “I was just a boy when I first heard the voices. Imagine my surprise when I discovered that they listened back. And what they could do.”
 
@@ -116,16 +116,16 @@ _Source: DH1 The Radical's Handbook, p. 150_
 
 The sanctioned psykers of the Adeptus Astra Telepathica undergo rigorous testing and training before they ever receive the opportunity to put their powers to use for the good of the Imperium. An integral part of this training involves learning to structure their innate power in approved applications set down millennia ago, known as disciplines—an appropriate name, for these predetermined uses, rather than dangerous experimentation and openness, reinforce the discipline necessary to avoid the predations of the Warp. Some psykers exhibit powers outside of the disciplines, often without consciously intending to. Such minor powers are most often the purview of the witch and wyrd, those who have not received the training of the Scholastica Psykana. These rogue psykers often exhibit such powers early in life, and many are not even aware of doing so. Some sanctioned psykers learn to forget such abilities during their training, or have the capability forcefully burned from their minds. However, even some sanctioned psykers begin to display such abilities after a time, perhaps as a response to the unexpected and versatile needs of service to an Inquisitor.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 60_
+_Source: DH2 Enemies Within, p. 60_
 
 #### Gaining Minor Psychic Powers
 
 As with other psychic powers, a character must purchase a minor psychic power before he can use it. Any character with a psy rating of 1 or higher can purchase minor psychic powers by spending the amount of experience points listed in the power’s entry, so long as he meets all prerequisites. Note that, unlike the psychic powers in the DARK HERESY Core Rulebook, minor psychic powers do not belong to any psychic discipline, and so are not organized into a discipline tree or trees.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 60_
+_Source: DH2 Enemies Within, p. 60_
 
 #### Minor Psychic Power Descriptions
 
 The following minor psychic powers are available to any character with a psy rating, although they are most frequently the province of rogue psykers who lack the training and skill necessary to manifest the disciplines of the Adeptus Astra Telepathica.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 60_
+_Source: DH2 Enemies Within, p. 60_

@@ -3,7 +3,7 @@ title: "Power Field (Personal)"
 slug: power-field-personal
 type: force-field
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt, bc, ow, dh2]
 tags: [force-field, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -19,7 +19,7 @@ sources:
 
 | Source | Page | Authority | Protection | Wt | Availability |
 |---|---|---|---|---|---|
-| RT intothestorm | 131 | official | 80 | 50 kg | Near Unique |
+| RT Into the Storm | 131 | official | 80 | 50 kg | Near Unique |
 | BC Core Rulebook | 180 | official | 80 | 50 50 | Near Unique |
 | OW Core Rulebook | 197 | official | 80 | 50 50 | Near Unique |
 | DH2 Core Rulebook | 170 | official | 80 | 50 kg | Near Unique |
@@ -28,7 +28,7 @@ sources:
 
 While most personal force fields are small and unobtrusive, power fields are heavy, cumbersome devices ranging from backpacksized generators for personal use to large field emplacements for protecting important installations or vehicles. They all work by projecting a force wall to deflect away incoming kinetic and energy-based attacks. This wall can be varied in strength and size, but drains power at a prodigious rate—a personal unit can only be active for an hour before burning out its generator. So cumbersome are Power Field generators that any personal unit automatically encumbers the wearer.
 
-_Source: RT intothestorm, p. 132 (described under “Power Field (Ryza-pattern)”)_
+_Source: RT Into the Storm, p. 132 (described under “Power Field (Ryza-pattern)”)_
 
 ### Black Crusade
 

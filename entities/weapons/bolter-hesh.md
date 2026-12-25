@@ -3,7 +3,7 @@ title: "Bolter (Hesh)"
 slug: bolter-hesh
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,14 +17,14 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 142 | official | Basic | 50m | S/2/4 | 2d10+5 X | 5 | 28 | Full | Tearing, Accurate, Reliable | 15 kg | Special** | Special** |
+| DW Rites of Battle | 142 | official | Basic | 50m | S/2/4 | 2d10+5 X | 5 | 28 | Full | Tearing, Accurate, Reliable | 15 kg | Special** | Special** |
 
 ## Description
 
 The Hesh-pattern bolter first appeared in Deathwatch armouries in M36. It was initially designed by Magos Cymbry Jamis, an adherent of the Omnissiah, and gifted to Deathwatch in appreciation for services rendered to the Mechanicus and Holy Mars. These bolters are of exceptional craftsmanship, and more compact than typical weapons of their type. Thanks to their relatively smaller size and ease of use, Hesh-pattern bolters are well suited to close-quarters combat, such as in buildings or aboard voidships, and are favoured by vehicle crews, Tactical Marines specialising in close combat, and, to a lesser degree, Assault Marines. Along with their fine craftsmanship, these bolters also have an integral folding stock, motion predictor, and preysense sight. Hesh-pattern Bolters are automatically of best Craftsmanship (all bonuses have already been added into the weapon’s statistics).
 
-_Source: DW ritesofbattle, p. 135 (described under “Hesh-pattern Bolter”)_
+_Source: DW Rites of Battle, p. 135 (described under “Hesh-pattern Bolter”)_
 
 ## Category notes
 
-**Bolt Weapons** (DW ritesofbattle, p. 135): Bolt weapons fire a mass-reactive, self-propelled shell that penetrates a target before exploding, destroying the opposition with lethal (and often messy) results.
+**Bolt Weapons** (DW Rites of Battle, p. 135): Bolt weapons fire a mass-reactive, self-propelled shell that penetrates a target before exploding, destroying the opposition with lethal (and often messy) results.

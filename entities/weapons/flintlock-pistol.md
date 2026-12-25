@@ -26,8 +26,8 @@ class: ["Pistol"]
 | RT Core Rulebook | 120 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive, Unreliable, Inaccurate | 4 kg | — | Common |
 | BC Core Rulebook | 155 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive (8), Innacurate, Unreliable | 3 kg | — | Common |
 | OW Core Rulebook | 176 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive (8), Inaccurate, Unreliable | 3 kg | — | Common |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | Inaccurate, Primitive (8), Unreliable | 3 kg | — | Common |
-| DH1 40K Wepons Compilation | 2 | fan | Pistol | 15m | S/-/- | 1d10+2 I | 0 | 1 | 3 Full | Primitive, Unreliable, Inaccurate | 4 kg | 10 | Common |
+| DH2 Enemies Within | 44 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | Inaccurate, Primitive (8), Unreliable | 3 kg | — | Common |
+| DH1 40K Weapons Compilation | 2 | fan | Pistol | 15m | S/-/- | 1d10+2 I | 0 | 1 | 3 Full | Primitive, Unreliable, Inaccurate | 4 kg | 10 | Common |
 
 ## Description
 
@@ -47,7 +47,7 @@ _Source: BC Core Rulebook, p. 156_
 
 Exceptionally basic in both construction and operation, flintlocks are surprisingly common throughout the Imperium due the level of prestige attached to them. Finely-crafted flintlocks pass through Askellian generations as heirlooms, and some fetch enormous prices among high nobles and Rogue Traders alike. This pistol counts as a truncheon when used in melee combat.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 43_
+_Source: DH2 Enemies Within, p. 43_
 
 ## Category notes
 

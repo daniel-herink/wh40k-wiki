@@ -3,7 +3,7 @@ title: "Blastmaster (Hail of Noise)"
 slug: blastmaster-hail-of-noise
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -19,14 +19,14 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos | 127 | official | Basic | 150m | S/2/– | 1d10+12 E | 6 | — | — | Devastating (1), Storm | — | — |
+| DW Mark of the Xenos | 127 | official | Basic | 150m | S/2/– | 1d10+12 E | 6 | — | — | Devastating (1), Storm | — | — |
 | BC Core Rulebook (as “Noise Marine Blastmaster (Hail of Noise)”) | 162 | official | Basic | 150m | S/2/– | 1d10+12E | 6 | — | — | Devastating (1), Storm | 41 kg | Near Unique |
 
 ## Description
 
 Focusing a thrumming bass note that builds to a crescendo of explosive intensity, the Blastmaster is a heavy weapon employed by Noise Marines. This sound is capable of bursting and rupturing organs. Armour offers little protection as it tends to act as a resonator, enhancing the already deadly frequencies, liquefying the bones and organs of those encased within. Armoured vehicles are similarly wrecked, as they crack and shatter under the atonal assault. The Blastmaster has two settings: by altering the frequency being used, the weapon can either fire off a withering hail of discordant noise, or a single, massive infernal blast.
 
-_Source: DW markofthexenos, p. 126 (described under “Blastmaster”)_
+_Source: DW Mark of the Xenos, p. 126 (described under “Blastmaster”)_
 
 ### Black Crusade
 

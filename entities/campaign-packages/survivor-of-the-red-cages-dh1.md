@@ -3,7 +3,7 @@ title: "Survivor of the Red Cages (DH1)"
 slug: survivor-of-the-red-cages-dh1
 type: campaign-package
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [campaign-package, line-dh1]
 sources:
@@ -53,4 +53,4 @@ Note: When a player is creating a new character and using an Elite Campaign Pack
 | [Resistance (Fear)](../talents/resistance.md) | 200 | Talent | — |
 | [True Grit](../talents/true-grit.md) | 200 | Talent | T 40 |
 
-_Source: DH1 Haarlock's Legacy 01 - Tattered Fates, p. 67, 68_
+_Source: DH1 Haarlock's Legacy 1: Tattered Fates, p. 67, 68_

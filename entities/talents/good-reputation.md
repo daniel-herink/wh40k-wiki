@@ -3,7 +3,7 @@ title: "Good Reputation"
 slug: good-reputation
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [dh1, rt, dw]
 tags: [talent, talent-group, line-dh1, line-rt, line-dw]
 sources:
@@ -28,9 +28,9 @@ aliases: ["Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)"]
 | DH1 Ascension | 113 | official | Fellowship 50, Peer (of that group) |
 | DH1 The Radical's Handbook | 147 | official | — |
 | RT Core Rulebook | 100 | official | Fellowship 50, Peer |
-| RT hostileacquisitions (as Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)) | 48 | official | — |
+| RT Hostile Acquisitions (as Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)) | 48 | official | — |
 | RT The Navis Primer | 56 | official | — |
-| RT intothestorm | 66 | official | — |
+| RT Into the Storm | 66 | official | — |
 | DW Core Rulebook | 120 | official | Fellowship 50, Peer (of that group) |
 
 ## Specialisations
@@ -39,7 +39,7 @@ aliases: ["Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)"]
 - **DH1 Ascension:** Academics, Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Cult (specific), Death Worlders, Ecclesiarchy, Enforcers, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Navigators, Nobility, Officio Assassinorum, PDF, Pilgrims, Planet (specific), Recidivist Organisation (specific), Rogue Trader, Underworld, Void Born, Workers
 - **RT Core Rulebook:** Academics, Adeptus Arbites, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Classes, Nobility, the Insane, Underworld, Void Born, Workers, Underworld
 - **RT The Navis Primer:** Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboyz, Painboyz, Runtherdz, Freebooterz
-- **RT intothestorm:** Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz
+- **RT Into the Storm:** Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites, Mekboys, Painboys, Runtherdz, Freebooterz
 - **DW Core Rulebook:** Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Ecclesiarchy, Imperial Guard, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, PDF, Planetary Governors, Rogue Trader, Schola Progenium, Scholastica Psykana
 
 ## Rules text
@@ -70,11 +70,11 @@ The Explorer’s reputation precedes him in interactions with a specific group o
 
 _Source: RT Core Rulebook, p. 100_
 
-### Rogue Trader – hostileacquisitions: Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)
+### Rogue Trader – Hostile Acquisitions: Peer (Seceded Worlds) and Good Reputation (Seceded Worlds)
 
 These talents apply specifically to the world or worlds that the Explorer has led from the rule of the Imperium; Secessionist leaders are often loved by their people.
 
-_Source: RT hostileacquisitions, p. 48_
+_Source: RT Hostile Acquisitions, p. 48_
 
 ### Rogue Trader – The Navis Primer
 
@@ -82,4 +82,4 @@ This Talent functions exactly as described in the ROGUE TRADER Core Rulebook, bu
 
 _Source: RT The Navis Primer, p. 56_
 
-Same text in: RT intothestorm, p. 66.
+Same text in: RT Into the Storm, p. 66.

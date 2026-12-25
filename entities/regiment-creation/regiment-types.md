@@ -31,11 +31,11 @@ Part of [regiment creation](regiment-creation.md). Choose one. It counts as one 
 | [Line Infantry](#line-infantry) | 2 | +3 Strength, –3 Intelligence; Athletics; [Rapid Reload](../talents/rapid-reload.md); standard kit | OW Core Rulebook, p. 66 |
 | [Mechanised Infantry](#mechanised-infantry) | 3 | +3 Agility, –3 Perception; Operate (Surface); [Rapid Reload](../talents/rapid-reload.md); standard kit | OW Core Rulebook, p. 66 |
 | [Siege Infantry](#siege-infantry) | 2 | +3 Toughness, –3 Intelligence; Tech-Use; [Nerves of Steel](../talents/nerves-of-steel.md); standard kit | OW Core Rulebook, p. 66 |
-| [Artillery Regiment](#artillery-regiment) | 4 | +3 Ballistic Skill, –3 Toughness; Operate (Surface); [Bombardier](../talents/bombardier.md); standard kit | OW Hammer of The Emperor, p. 41 |
-| [Guerrilla Regiment](#guerrilla-regiment) | 4 | +3 Perception, –3 Fellowship; Stealth; [Ambush](../talents/ambush.md); standard kit | OW Hammer of The Emperor, p. 41 |
-| [Grenadiers](#grenadiers) | 4 | +3 Ballistic Skill, +3 Toughness, –3 Perception; Tech-Use; [Bombardier](../talents/bombardier.md); standard kit | OW Hammer of The Emperor, p. 41 |
-| [Heavy Reconnaissance Regiment](#heavy-reconnaissance-regiment) | 8 | +6 Agility, –6 Toughness; Operate (Surface), Tech-Use; [Push the Limit](../talents/push-the-limit.md), [Tank Hunter](../talents/tank-hunter.md); standard kit | OW Hammer of The Emperor, p. 41 |
-| [Rough Rider Regiment](#rough-rider-regiment) | 5 | +3 Agility, –3 Ballistic Skill; Survival; [Catfall](../talents/catfall.md); standard kit | OW Hammer of The Emperor, p. 42 |
+| [Artillery Regiment](#artillery-regiment) | 4 | +3 Ballistic Skill, –3 Toughness; Operate (Surface); [Bombardier](../talents/bombardier.md); standard kit | OW Hammer of the Emperor, p. 41 |
+| [Guerrilla Regiment](#guerrilla-regiment) | 4 | +3 Perception, –3 Fellowship; Stealth; [Ambush](../talents/ambush.md); standard kit | OW Hammer of the Emperor, p. 41 |
+| [Grenadiers](#grenadiers) | 4 | +3 Ballistic Skill, +3 Toughness, –3 Perception; Tech-Use; [Bombardier](../talents/bombardier.md); standard kit | OW Hammer of the Emperor, p. 41 |
+| [Heavy Reconnaissance Regiment](#heavy-reconnaissance-regiment) | 8 | +6 Agility, –6 Toughness; Operate (Surface), Tech-Use; [Push the Limit](../talents/push-the-limit.md), [Tank Hunter](../talents/tank-hunter.md); standard kit | OW Hammer of the Emperor, p. 41 |
+| [Rough Rider Regiment](#rough-rider-regiment) | 5 | +3 Agility, –3 Ballistic Skill; Survival; [Catfall](../talents/catfall.md); standard kit | OW Hammer of the Emperor, p. 42 |
 | [Close Assault Regiment](#close-assault-regiment) | 3 | +3 Weapon Skill, –3 Intelligence; Dodge or Parry; [Lightning Reflexes](../talents/lightning-reflexes.md); standard kit; special rule | OW Shield of Humanity, p. 33 |
 | [Mechanised Reconnaissance Regiment](#mechanised-reconnaissance-regiment) | 3 | +3 Perception, –3 Toughness; Awareness; [Lightning Reflexes](../talents/lightning-reflexes.md); standard kit | OW Shield of Humanity, p. 33 |
 | [Rapid Reconnaissance Regiment](#rapid-reconnaissance-regiment) | 8 | +3 Agility, –3 Toughness; Operate (Surface), Tech-Use; [Combat Sense](../talents/combat-sense.md) or [Accelerated Repairs](../talents/accelerated-repairs.md); standard kit | OW Shield of Humanity, p. 33 |
@@ -176,7 +176,7 @@ Similar to line infantry, siege infantry form a solid mass of troops, specifical
 
 _Source: OW Core Rulebook, p. 66_
 
-## OW Hammer of The Emperor
+## OW Hammer of the Emperor
 
 The following new Regiment Types allows for Game Masters and players to build new kinds of regiments beyond the options available in the Only War Core Rulebook.
 
@@ -194,7 +194,7 @@ The following new Regiment Types allows for Game Masters and players to build ne
 
 Artillerymen operate the numerous towed and self-propelled artillery pieces fielded by the Imperial Guard such as the Basilisk, the Medusa Siege Gun, and the Griffon Heavy Mortar Platform. Whether stationed well behind the front lines in a Basilisk battalion or operating in a mortar section in support of an offensive push, Imperial artillery supplies precision, medium and long-range indirect fire in support of infantry and armoured regiments. Artillery units also operate the Guard’s anti-aircraft weapons, including the Hydra flak tank and the Deathstrike missile launcher vehicle. Infantry regiments tend to have somewhat adversarial but nonetheless codependent relationships with the artillery regiments who support them. Even if indirect fire has a tendency to be whimsically inaccurate at times, despite the presence of forward observers and orbital telemetry, most Guardsmen owe their lives at least once to a well timed artillery barrage, and thus treat artillerymen with grudging respect.
 
-_Source: OW Hammer of The Emperor, p. 41_
+_Source: OW Hammer of the Emperor, p. 41_
 
 ### Guerrilla Regiment
 
@@ -210,7 +210,7 @@ _Source: OW Hammer of The Emperor, p. 41_
 
 These Guardsmen are light infantry units trained in covert warfare tactics and deployed against the Imperium’s enemies as infiltrators, assassins, and saboteurs. Stealthy and dangerous, these soldiers spend much of their time well behind enemy lines carrying out clandestine, top-secret missions behind enemy lines or even on worlds entirely held by foes. They tend to show more initiative and creative thinking in the field than the average Guardsman. Indeed, it is this ability to think on their feet and adapt to quickly changing tactical situations that keeps them alive and allows them to carry out their dangerous missions successfully. Experts at asymmetric warfare, their missions typically include killing or capturing enemy leaders, interrogation, and deep infiltration strikes via grav chute or other aeronautica against enemy installations and infrastructure.
 
-_Source: OW Hammer of The Emperor, p. 41_
+_Source: OW Hammer of the Emperor, p. 41_
 
 ### Grenadiers
 
@@ -226,7 +226,7 @@ _Source: OW Hammer of The Emperor, p. 41_
 
 These Guardsmen are highly trained heavy infantry specialists trained in the use of grenades, grenade launchers, and the other numerous types of deployable explosive devices used by the Imperial Guard. These heavy-hitting soldiers work either in their own units as powerful heavy shock troopers or in mixed infantry units as heavy support troopers, using their heavy weapons to deny areas, defend their comrades, destroy lightly armoured fighting vehicles, and shatter close-packed groups of enemy infantry.
 
-_Source: OW Hammer of The Emperor, p. 41_
+_Source: OW Hammer of the Emperor, p. 41_
 
 ### Heavy Reconnaissance Regiment
 
@@ -242,7 +242,7 @@ _Source: OW Hammer of The Emperor, p. 41_
 
 While most regiments dedicated to forward scouting are equipped as normal forward infantry supported by no more than a single Sentinel walker, some rare regiments are formed entirely of soldiers dedicated to piloting and maintaining these light walkers. Though some commanders view such formations as gratuitous use of heavy machinery in the field, the effect of several walkers stomping out of the foliage or across a hilltop at breakneck pace, tearing apart any light vehicles or structures in their path to clear the way for their force’s advance is undeniable.
 
-_Source: OW Hammer of The Emperor, p. 41–42_
+_Source: OW Hammer of the Emperor, p. 41–42_
 
 ### Rough Rider Regiment
 
@@ -258,7 +258,7 @@ _Source: OW Hammer of The Emperor, p. 41–42_
 
 While they might seem a strange anachronism in a military force that fields enough firepower both on the ground and in space to annihilate an entire planet, the Imperial Guard’s Rough Riders are as dangerous as any armoured or mechanised regiment. Possessed of a flexibility and speed nearly unrivalled among the numerous regiments of the Guard, different groups of Rough Riders ride a myriad of different beasts, from hardy, war-hardened common horses to lumbering grox to creatures even more exotic like small carnosaurs or winged felines. Rough Riders are typically raised from low technology level feral and feudal worlds where nomadic or cavalry centric societies are the norm, though some, like the Death Riders of Krieg hail from more developed worlds. Rough Riders are lightly armed and armoured, drilled in close-range combat and anti-armour tactics. They wear light flak armour and carry their unique, multi-purpose hunting lances, laspistols, a handful of grenades, and precious little else. While their mounts grant the troopers great speed and manoeuvrability, they also limit the type and amount of equipment that can be carried in the field. Due to this, most Rough Riders are accomplished at fieldcraft and survival, able to live, if not comfortably, then at least reasonably off the land in nearly any environment. In theatre, they are deployed as scouts, skirmishers, and guerrilla fighters, in squads of four to nine troopers led by a sergeant. Their mounts allow them to move quickly and stealthily far from Imperial supply lines and through terrain difficult or impossible to cross for heavy mechanised and armoured units. This makes them hard for enemies to counter, and Rough Riders use this to their advantage in their unique hit-and-run style of combat.
 
-_Source: OW Hammer of The Emperor, p. 42_
+_Source: OW Hammer of the Emperor, p. 42_
 
 ## OW Shield of Humanity
 

@@ -3,7 +3,7 @@ title: "Plasma Pistol"
 slug: plasma-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -26,7 +26,7 @@ aliases: ["Plasma Pistol (Ryza)", "Ryza-pattern Plasma Pistol", "Wrath Plasma Pi
 
 **Plasma Weapons** (RT Core Rulebook, p. 124): Plasma weapons represent an almost-lost art for the Imperium, their secrets known to but a handful of the inner circle of the Adeptus Mechanicus and their tech-adept artisans. Existing weapons must be carefully maintained and passed down generation to generation with each operator carefully ensuring all proper blessings of the Machine God are bestowed before use. Plasma weapons work using hydrogen fuel suspended in a photonic state in either fuel flasks or backpack containers. As the fuel is fed into the miniature fusion core inside the weapon the hydrogen energises into a plasma state, held in the core by powerful magnetic confinement fields. When fired, the fields dilate open and the plasma is ejected via a linear magnetic accelerator in a bolt of superheated matter akin to a solar flare in appearance and temperature. For this reason plasma weapons are also known as “sun guns.” To use the various classes of plasma weapons a character must have the Pistol Training (Plasma), Basic Weapon Training (Plasma) or Heavy Weapon Training (Plasma) talents. _Same text in: OW Core Rulebook, p. 181._
 
-**Plasma Weapons** (RT intothestorm, p. 115): Superheated bolts of starstuff make for an extremely dangerous weapon, for both the target and the wielder.
+**Plasma Weapons** (RT Into the Storm, p. 115): Superheated bolts of starstuff make for an extremely dangerous weapon, for both the target and the wielder.
 
 **Plasma Weapons** (BC Core Rulebook, p. 159): Plasma weapons work using hydrogen fuel suspended in a photonic state in either fuel flasks or backpack containers. As the fuel is fed into the miniature fusion core inside the weapon, the hydrogen energises into a plasma state, held in the core by powerful magnetic confinement fields. When fired, the fields dilate open and the plasma is ejected via a linear magnetic accelerator in a bolt of superheated matter akin to a solar flare in appearance and temperature.
 
@@ -48,7 +48,7 @@ _Source: DH1 Ascension, p. 141_
 | BC Core Rulebook | 156 | official | Pistol | 40m | S/2/– | 1d10+7E | 8 | 10 | 3 Full | Maximal, Overheats | 4 kg | — | Very Rare |
 | OW Core Rulebook | 175 | official | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Maximal, Overheat | 4 kg | — | Very Rare |
 | DH2 Core Rulebook | 154 | official | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Maximal, Overheats | 4 kg | — | Very Rare |
-| DH1 40K Wepons Compilation | 2 | fan | Pistol | 30m | S/-/- | 1d10+6 E | 6 | 10 | 4 Full | Recharge, Overheats | 2.5 kg | 7500 | Very Rare |
+| DH1 40K Weapons Compilation | 2 | fan | Pistol | 30m | S/-/- | 1d10+6 E | 6 | 10 | 4 Full | Recharge, Overheats | 2.5 kg | 7500 | Very Rare |
 
 ### Description
 
@@ -97,12 +97,12 @@ _Source: RT Core Rulebook, p. 124_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | official | Pistol | 40m | S/–/– ※ | 1d10+8 E | 6 | 8 | 3 Full | Overheat, Accurate | 5 kg | Extremely Rare |
+| RT Into the Storm | 114 | official | Pistol | 40m | S/–/– ※ | 1d10+8 E | 6 | 8 | 3 Full | Overheat, Accurate | 5 kg | Extremely Rare |
 
-_※ RT intothestorm p. 114: RoF printed as “1/–/–”, corrected to “S/–/–” (printing error)._
+_※ RT Into the Storm p. 114: RoF printed as “1/–/–”, corrected to “S/–/–” (printing error)._
 
 ### Description
 
 The Wrath is a duellist’s plasma pistol, made in limited numbers in the Calixis Sector and popular amongst the nobility there. Finely crafted (and correspondingly rare) these weapons are longer-ranged and higher-powered than Ryza’s typical plasma pistols. The lack of a semi-automatic fire setting is regarded as unimportant—a proper duellist is expected to drop his target with his first shot. This weapon may be equipped with any plasma pistol ammo.
 
-_Source: RT intothestorm, p. 115 (described under “Ryza-pattern “Wrath” Plasma Pistol”)_
+_Source: RT Into the Storm, p. 115 (described under “Ryza-pattern “Wrath” Plasma Pistol”)_

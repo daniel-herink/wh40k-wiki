@@ -3,7 +3,7 @@ title: "Hammer"
 slug: hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, bc]
 tags: [weapon, line-dh1, line-bc]
 sources:
@@ -21,7 +21,7 @@ class: ["Melee"]
 |---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | official | Melee | — | 1d10+1 I | 0 | Primitive, Unbalanced | 4 kg | 10 | Common |
 | BC Core Rulebook | 166 | official | Melee | — | 1d10+1 I | 0 | Primitive (9), Unbalanced | 4 kg | — | Common |
-| DH1 40K Wepons Compilation | 3 | fan | Melee | – | 1d10+1 I | 0 | Primitive, Unbalanced | 4 kg | 10 | Common |
+| DH1 40K Weapons Compilation | 3 | fan | Melee | – | 1d10+1 I | 0 | Primitive, Unbalanced | 4 kg | 10 | Common |
 
 ## Description
 

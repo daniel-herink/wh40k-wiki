@@ -21,9 +21,9 @@ sources:
 
 | Source | Page | Characteristics | Starting wounds | Fate points | Traits | Skills | Regiment points | Aptitude |
 |---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 10 | +5 Strength; –5 Intelligence | Toughness Bonus x2, +1d5+2 | 2–3 | Tough as Grox-Hide, Leery of Outsiders, Tenacious Survivalist, Xenos Interaction | Survival (Int) and Wrangling (Int) as trained Skills | — | — |
-| OW Hammer of The Emperor | 39–40 | +3 to any two of Agility, Ballistic Skill, and Perception | normal | — | Life on the Verge, Independent Operation, Distrustful of Authority | Awareness, Linguistics (Low Gothic), Navigate (Surface), and Survival | 4 | — |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 29–30 | + Ballistic Skill, + Perception, –Fellowship | 7+1d5 | 3 (Emperor’s Blessing 7+) | Rely on None but Yourself | — | — | Ballistic Skill |
+| RT Into the Storm | 10 | +5 Strength; –5 Intelligence | Toughness Bonus x2, +1d5+2 | 2–3 | Tough as Grox-Hide, Leery of Outsiders, Tenacious Survivalist, Xenos Interaction | Survival (Int) and Wrangling (Int) as trained Skills | — | — |
+| OW Hammer of the Emperor | 39–40 | +3 to any two of Agility, Ballistic Skill, and Perception | normal | — | Life on the Verge, Independent Operation, Distrustful of Authority | Awareness, Linguistics (Low Gothic), Navigate (Surface), and Survival | 4 | — |
+| DH2 Enemies Within | 29–30 | + Ballistic Skill, + Perception, –Fellowship | 7+1d5 | 3 (Emperor’s Blessing 7+) | Rely on None but Yourself | — | — | Ballistic Skill |
 
 Named worlds that change these rules: [Temperance](#temperance-dh2).
 
@@ -75,7 +75,7 @@ Though poorly educated, those who are raised upon a frontier world have learned 
 
 The world you come from is every bit as varied as the people on it. You are as rugged and tough as grox-hide leather, with excellent survival instincts that have been honed through years of harsh, bare-bones existence. The town you grew up in was a rough-and-tumble place where only the toughest and canniest survived. At times, rivals would try to cause trouble, but you, your neighbours, and your family would band together and fight them off. On occasion a traveller from beyond the stars would arrive and bring all manner of strange and exotic wonders for you to see. Sometimes these travellers would be human, other times not. Whatever they were, once you met them and smelled the odour of a thousand different worlds, you knew you were meant to travel amongst the stars. You have a distrustful and gruff exterior—at least to those you don’t know. Most people aren’t worth your time, but those who are gain your respect and gratitude for life. The prejudice of humans from other worlds confuses you; you’ve had dealings with xenos and mutants before and suffered no ill effects. You are also known for your toughness and tenacity and you always try your utmost to finish what you start. When you give your word, it’s as iron-clad as any written contract and you will go to any lengths to honour it. On the Origin Path chart, Frontier World may be taken instead of Death World.
 
-_Source: RT intothestorm, p. 10_
+_Source: RT Into the Storm, p. 10_
 
 ## Only War
 
@@ -105,7 +105,7 @@ Though they are valued for their ability to act independently, frontier worlders
 
 Frontier worlders are rugged survivalists, and many frontier worlds are chosen for the founding of Imperial Guard regiments because of the relentless drive to endure and practical ingenuity that their harsh home worlds breed.
 
-_Source: OW Hammer of The Emperor, p. 39–40_
+_Source: OW Hammer of the Emperor, p. 39–40_
 
 ## Dark Heresy (2nd ed.)
 
@@ -151,7 +151,7 @@ Isolated along a rough Warp-route at Thule’s far rimward edges, Marnine has fe
 
 Living on a frontier world is often an exercise in daily survival: an existence not as extreme as that on a death world, but still fraught with peril. Those who do survive learn to rely on themselves, but can still go on to act as part of a wider society in the Imperium. Given the scarcity of any clearly worthwhile resources, even raw manpower, most of these planets are tithed at a relatively low grade. Raising new Imperial Guard regiments might only happen once a generation. For many, the only regular contact with the Imperium might be visitations from the Adeptus Astra Telepathica and its League of Black Ships. Where proper Imperial oversight or societal watchfulness is lax, unculled psykers can exist or breed with impunity for years before discovery, giving them time to increase in power and danger. This also is true for those twisted in body as well as mind, with physical mutants both subtle and gross untamed, especially in wilderness areas. Combatting these deviations, missionaries of the Ecclesiarchy often flock to these worlds to bring the faith and fire of the Emperor to those who have strayed. Many become martyrs to their holy causes, and their offspring may perhaps be called to the Schola Progenium and become excellent Arbitrators on other worlds across the Imperium. Others natives, though, retain their sense of self-reliance and refrain from becoming part of any organisation, living for themselves according to their own code as countless other frontier worlders do each day.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 29–30_
+_Source: DH2 Enemies Within, p. 29–30_
 
 ## Named worlds
 
@@ -165,4 +165,4 @@ Each uses the rules above for its game line, with the changes given here.
 
 Due to the constant threat of mindmould infestation, every Temperance citizen masters the use of flame weapons from an early age. A character from this world begins with the [Weapon Training](../talents/weapon-training.md) (Flame) talent.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 123_
+_Source: DH2 Enemies Within, p. 123_

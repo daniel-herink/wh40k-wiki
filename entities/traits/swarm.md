@@ -3,7 +3,7 @@ title: "Swarm"
 slug: swarm
 type: trait
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt, bc]
 tags: [trait, creature-trait, line-rt, line-bc]
 sources:
@@ -18,7 +18,7 @@ sources:
 
 | Source | Page | Authority |
 |---|---|---|
-| RT faithandcoin | 143 | official |
+| RT Faith and Coin | 143 | official |
 | RT Shedding Light | 20 | official |
 | BC Core Rulebook | 144 | official |
 
@@ -34,7 +34,7 @@ Some creatures move in ravenous, overwhelming swarms, washing over and devouring
 - A creature with the Swarm Trait’s Size Trait varies based on its remaining Wounds as follows: an Average Size Swarm has 10 Wounds, and for every 20 full additional Wounds the Swarm creature has, its Size increases to the next category.
 - A creature with the Swarm Trait makes one additional melee attack as part of its Standard Attack Action for every 10 full Wounds it has remaining.
 
-_Source: RT faithandcoin, p. 143_
+_Source: RT Faith and Coin, p. 143_
 
 ### Rogue Trader – Shedding Light
 

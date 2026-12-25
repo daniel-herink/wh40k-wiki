@@ -3,7 +3,7 @@ title: "Torchbearer (RT)"
 slug: torchbearer-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -72,4 +72,4 @@ Talents and traits introduced here: [Survival Master](../talents/survival-master
 | [Thrown Weapon Training (Universal)](../talents/thrown-weapon-training.md) | 500 | Talent | — |
 | [Unarmed Warrior](../talents/unarmed-warrior.md) | 500 | Talent | WS 35, Ag 35 |
 
-_Source: RT intothestorm, p. 99, 100_
+_Source: RT Into the Storm, p. 99, 100_

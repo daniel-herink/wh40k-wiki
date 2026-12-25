@@ -26,7 +26,7 @@ sources:
 | Recommended Loadout | Two [fusion cascades](../weapons/fusion-cascade-tau-battlesuit.md) or two [twin-linked burst cannons](../weapons/burst-cannon-tau-battlesuit.md) (with the Twin-linked quality) or two [phased ion guns](../weapons/phased-ion-gun-tau-battlesuit.md), [vectored retrothrusters](tau-battlesuit-systems.md#vectored-retro-thrusters), [drone controller](tau-battlesuit-systems.md#drone-controller-system) or [target lock](tau-battlesuit-systems.md#target-lock-system) |
 | Availability | Near Unique |
 
-_Source: RT taucharacterguide, p. 40. Systems: [Tau Battlesuit Systems](tau-battlesuit-systems.md)._
+_Source: RT Tau Character Guide, p. 40. Systems: [Tau Battlesuit Systems](tau-battlesuit-systems.md)._
 
 ## Description
 

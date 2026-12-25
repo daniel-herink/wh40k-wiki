@@ -20,8 +20,8 @@ sources:
 
 | Source | Page | Characteristics | Starting wounds | Regiment points | Traits | Skills | Fate points | Aptitude |
 |---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 38–39 | +3 to any two of Weapon Skill, Strength, Toughness | +1 | 3 | Fluency, Fealty, Suspicious of Machine Spirits | Athletics and Common Lore (War) | — | — |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 27–28 | + Perception, + Weapon Skill, – Intelligence | 9+1d5 | — | At Home in Armour | — | 3 (Emperor’s Blessing 6+) | Weapon Skill |
+| OW Hammer of the Emperor | 38–39 | +3 to any two of Weapon Skill, Strength, Toughness | +1 | 3 | Fluency, Fealty, Suspicious of Machine Spirits | Athletics and Common Lore (War) | — | — |
+| DH2 Enemies Within | 27–28 | + Perception, + Weapon Skill, – Intelligence | 9+1d5 | — | At Home in Armour | — | 3 (Emperor’s Blessing 6+) | Weapon Skill |
 
 Named worlds that change these rules: [Hrax](#hrax-dh2).
 
@@ -53,7 +53,7 @@ The beliefs and general understanding of the galaxy possessed by the average feu
 
 Woefully primitive by Imperial standards, feudal worlds are home to low-technology, largely pre-gun powder societies with a population made up largely of peasants and serfs ruled over by warrior aristocracies. While nominally part of the Imperium, they are generally of little use to the Adeptus Terra due to their lack of technical acumen, their isolation, and their often heterodox beliefs. They do, however, pay tithes to the Imperium, and due to their largely agricultural society they are often converted into agri-worlds. Despite the fact that the sword, the spear, and the crossbow are considered state of the art weapons on most feudal worlds, regiments are occasionally raised on these worlds. In fact, one of the best known feudal worlds, Attila, is home to the vaunted Attilan Rough Riders. Guardsmen hailing from feudal worlds are known for their honour, their courage in battle, and their tendency to challenge others to bloody duels at the slightest provocation, a trait that the Departmento Munitorum has been unable to train out of them.
 
-_Source: OW Hammer of The Emperor, p. 38–39_
+_Source: OW Hammer of the Emperor, p. 38–39_
 
 ## Dark Heresy (2nd ed.)
 
@@ -101,7 +101,7 @@ Feudal worlders can range from peasants expert at raising crops, to artisans and
 
 Most feudal worlds owe minor agricultural or mineral tithes, with raw manpower their most important Imperial offering. Feudal worlds often experience culture shock when the Imperium contacts them; once this is overcome and the threats humanity faces are translated into forms the natives can understand, they can become strong sources for Imperial Guard recruitment. Mounted feudal warriors, used in combat on steeds ranging from near-Terran equines, reptilian lizards, or huge, flightless avians, provide for some of the most famous shock troops in the Imperium. Feudal worlders often venerate personal combat and honour, and some of their planets might become recruiting grounds or even fortress-monasteries for Chapters of the Adeptus Astartes. War is not the only area feudal worlders might excel at, for without advanced technologies, their reliance on memorisation and mental organisation can make for strong fittings within the Adeptus Administratum. Many turn their devotion to the newlyrevealed Imperial Creed, displaying veneration sufficient to join the Ecclesiarchy or even possibly the Adepta Sororitas. Despite unauthorised pogroms and burnings, witches are still captured as per Imperial dictate. Those brought to the Black Ships, though, might go on to serve their Emperor directly, or provide aid against the very forces that spawned their unholy and unwelcome powers.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 27–28_
+_Source: DH2 Enemies Within, p. 27–28_
 
 ## Named worlds
 
@@ -115,4 +115,4 @@ Each uses the rules above for its game line, with the changes given here.
 
 The first time a character from Hrax inflicts damage on a target with a bladed melee weapon each encounter, he gains a +10 bonus to Weapon Skill tests to attack that target with that weapon until the end of the encounter.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 81_
+_Source: DH2 Enemies Within, p. 81_

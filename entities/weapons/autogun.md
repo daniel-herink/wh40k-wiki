@@ -3,7 +3,7 @@ title: "Autogun"
 slug: autogun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -44,7 +44,7 @@ aliases: ["Alcher Mark IV", "Alcher Mark IV Combat Autogun"]
 | BC Core Rulebook | 155 | official | — | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — | — |
 | OW Core Rulebook | 175 | official | — | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — | — |
 | DH2 Core Rulebook | 154 | official | — | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — | — |
-| DH1 40K Wepons Compilation | 1 | fan | – | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | – | 3.5 kg | 100 | Average | — | — |
+| DH1 40K Weapons Compilation | 1 | fan | – | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | – | 3.5 kg | 100 | Average | — | — |
 
 ### Description
 

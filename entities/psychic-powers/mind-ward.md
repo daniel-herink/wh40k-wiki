@@ -3,7 +3,7 @@ title: "Mind Ward"
 slug: mind-ward
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [psychic-power, telepathy, line-rt]
 sources:
@@ -18,11 +18,11 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 195 | official | 100 | — | Half Action | Willpower | Self | Yes | — |
+| RT Into the Storm | 195 | official | 100 | — | Half Action | Willpower | Self | Yes | — |
 
 ## Who can take it
 
-- **RT:** Astropaths; other psykers with the GM's permission (RT intothestorm, p. 194).
+- **RT:** Astropaths; other psykers with the GM's permission (RT Into the Storm, p. 194).
 
 ## Rules text
 
@@ -40,4 +40,4 @@ There are many ways to gain entry into the mind of another person. With this pow
 | 3 | Psychic attacks that attack the mind of the psyker with a Psy Rating of 4 or less are negated. |
 | 4+ | Psychic attacks that attack the mind of the psyker with a Psy Rating of 5 or less are negated. In addition to this, the psyker is also immune to the effects of Fear as long as the power is maintained. |
 
-_Source: RT intothestorm, p. 195_
+_Source: RT Into the Storm, p. 195_

@@ -29,7 +29,7 @@ Every Rogue Trader will have faced pirates in battle, and some will have had cau
 
 Even those Rogue Traders who would never condescend to fight alongside a pirate may often find themselves in contact with them at one of the many border stations and outlaw trading posts both will have occasion to visit in the course of their operations. The most successful of pirates comport themselves as petty kings or foppish princes, and trait the share with many Rogue Traders.
 
-_Source: RT intothestorm, p. 44–45_
+_Source: RT Into the Storm, p. 44–45_
 
 ## Where Pirates fits on the path
 
@@ -38,4 +38,4 @@ _Source: RT intothestorm, p. 44–45_
 | [Sanction](sanction.md): you can come from | [Fall of the Tellurian Combine](fall-of-the-tellurian-combine.md), [Halo Artefacts](halo-artefacts.md) |
 | [Warrant Renown](warrant-renown.md): you can take next | [Infamous](infamous.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

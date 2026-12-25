@@ -3,7 +3,7 @@ title: "Firestorm Multi-melta"
 slug: firestorm-multi-melta
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,14 +17,14 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 142 | official | Heavy | 100m | S/2/– | 5d10+5 E | 15 | 6 | 2 Full | Blast (2), Recharge, Volatile | 70 kg | 65 | Distinguished |
+| DW Rites of Battle | 142 | official | Heavy | 100m | S/2/– | 5d10+5 E | 15 | 6 | 2 Full | Blast (2), Recharge, Volatile | 70 kg | 65 | Distinguished |
 
 ## Description
 
 Created millennia ago by a forgotten Deathwatch Techmarine as a field modification of a damaged Maxima-pattern multimelta, firestorm multi-meltas trade higher energy consumption and shorter range for higher damage yield and the ability to fire short bursts. Although modifications of this kind are typically frowned upon by the Mechanicus, the Deathwatch Techmarines of Watch Station Erioch have received special dispensation to perform this operation on limited numbers of existing weapons. If an attack roll using a firestorm multimelta fails by five or more levels, the weapon flares out, dealing damage equal to the number of charges left in the fuel canister to an area equal to the weapon’s blast radius.
 
-_Source: DW ritesofbattle, p. 136_
+_Source: DW Rites of Battle, p. 136_
 
 ## Category notes
 
-**Melta Weapons** (DW ritesofbattle, p. 136): Melta weapons fire a beam of ravening heat, formed of gases ignited into a sub-molecular state. This beam can cut through the thickest armour plate, making them useful anti-vehicle weapons.
+**Melta Weapons** (DW Rites of Battle, p. 136): Melta weapons fire a beam of ravening heat, formed of gases ignited into a sub-molecular state. This beam can cut through the thickest armour plate, making them useful anti-vehicle weapons.

@@ -3,7 +3,7 @@ title: "Astartes Chainsword"
 slug: astartes-chainsword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -21,7 +21,7 @@ class: ["Melee"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 155 | official | Melee | — | — | 1d10+3 R | 4 | — | — | Balanced, Tearing | 10 kg | — | 5 | – |
-| DW finalsanction (as “Chainsword”) | 20 | official | — | — | — | 1d10+3 | 4 | — | ­— | Balanced, Tearing | — | — | — | — |
+| DW Final Sanction (as “Chainsword”) | 20 | official | — | — | — | 1d10+3 | 4 | — | ­— | Balanced, Tearing | — | — | — | — |
 | BC Core Rulebook (as “Chainsword (Legion)”) | 165 | official | Melee | — | — | 1d10+3 R | 3 | — | — | Tearing, Balanced | 10 kg | Extremely Rare | — | — |
 
 ## Description
@@ -30,7 +30,7 @@ The Chainsword has served many a Battle-Brother during his time in an Assault Sq
 
 _Source: DW Core Rulebook, p. 154_
 
-Same text in: DW finalsanction p. 19.
+Same text in: DW Final Sanction p. 19.
 
 ### Black Crusade
 

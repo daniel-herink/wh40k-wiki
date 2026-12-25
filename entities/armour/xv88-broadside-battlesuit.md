@@ -25,7 +25,7 @@ sources:
 | Recommended Loadout | [Twin-linked heavy rail rifle](../weapons/twin-linked-heavy-rail-rifle-tau-battlesuit.md) or [twin-linked high-yield missile pod](../weapons/high-yield-missile-pod-tau-battlesuit.md) (with the Twin-linked quality), [twinlinked smart missile system](../weapons/twin-linked-smart-missile-system-tau-battlesuit.md) or [twin-linked plasma rifle](../weapons/plasma-rifle-tau-battlesuit.md) (with the Twin-linked quality), [target lock](tau-battlesuit-systems.md#target-lock-system) or [velocity tracker](tau-battlesuit-systems.md#velocity-tracker) |
 | Availability | Near Unique |
 
-_Source: RT taucharacterguide, p. 42. Systems: [Tau Battlesuit Systems](tau-battlesuit-systems.md)._
+_Source: RT Tau Character Guide, p. 42. Systems: [Tau Battlesuit Systems](tau-battlesuit-systems.md)._
 
 ## Description
 

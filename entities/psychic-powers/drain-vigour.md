@@ -3,7 +3,7 @@ title: "Drain Vigour"
 slug: drain-vigour
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt]
 tags: [psychic-power, biomancy, line-dh1, line-rt]
 sources:
@@ -19,12 +19,12 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Disciples of The Dark Gods | 30 | official | — | — | Half Action | Threshold 20 | 20m | Yes | — |
+| DH1 Disciples of the Dark Gods | 30 | official | — | — | Half Action | Threshold 20 | 20m | Yes | — |
 | RT Converted Dark Heresy Psychic Powers | 13 | fan | 300 | [Constrict](constrict.md), [Open Wounds](open-wounds.md) | Half Action | Willpower | 10m x Psy Rating | Yes | — |
 
 ## Who can take it
 
-- **DH1:** Psykers who know the Biomancy Discipline, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
+- **DH1:** Psykers who know the Biomancy Discipline, when learning a new power (DH1 Disciples of the Dark Gods, p. 28).
 - **RT:** Rogue Trader psykers who know the Biomancy Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 
 ## Rules text
@@ -33,7 +33,7 @@ Discipline: [Biomancy](../psychic-disciplines/biomancy.md)
 
 You drain the vigour and energy of a living creature, sapping its vitality and strength, and ultimately incapacitating or even killing it. The target must pass a Difficult (–10) Willpower Test or its Strength, Toughness and Agility Characteristics are all reduced by 1d10 (roll once for all characteristics). In addition, if the victim fails the Willpower Test, it must Test again in the following Round, risking more Characteristic Damage. This process continues until it passes the Test or dies (one of its Characteristics reaches zero). The effects of this Characteristic loss last for the power’s duration plus 1d10 Rounds. This power has no effect on unliving matter.
 
-_Source: DH1 Disciples of The Dark Gods, p. 30_
+_Source: DH1 Disciples of the Dark Gods, p. 30_
 
 ### Rogue Trader
 

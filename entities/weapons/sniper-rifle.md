@@ -3,7 +3,7 @@ title: "Sniper Rifle"
 slug: sniper-rifle
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt, ow, dh2]
 tags: [weapon, line-rt, line-ow, line-dh2]
 sources:
@@ -19,7 +19,7 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | official | Basic | 220m | S/–/– | 1d10+4 I | 0 | 6 | Full | Accurate | 4 kg | Rare |
+| RT Into the Storm | 114 | official | Basic | 220m | S/–/– | 1d10+4 I | 0 | 6 | Full | Accurate | 4 kg | Rare |
 | OW Core Rulebook | 175 | official | Basic | 200m | S/–/– | 1d10+4 I | 3 | 20 | Full | Accurate, Reliable | 5 kg | Scarce |
 | DH2 Core Rulebook | 154 | official | Basic | 200m | S/–/– | 1d10+4 I | 3 | 20 | Full | Accurate, Reliable | 5 kg | Scarce |
 
@@ -27,7 +27,7 @@ class: ["Basic"]
 
 Less advanced than the standard military needle sniper rifle, this solid projectile weapon is more easily obtainable and very effective against lightly armoured targets. Complete with a tripod brace, silencer, and telescopic sight, in the hands of a skilled marksman it can quickly crush insurrections, put down rebellious natives, or quash labour revolts. The integral noise baffles built into the rifle make it very quiet. Any attempts to detect the sound of a shot fired by this weapon require a Hard (–20) Awareness Check. This weapon may be equipped with any autogun ammo.
 
-_Source: RT intothestorm, p. 112 (described under ““A Bsolution” Sniper Rifle”)_
+_Source: RT Into the Storm, p. 112 (described under ““A Bsolution” Sniper Rifle”)_
 
 ### Only War
 
@@ -43,7 +43,7 @@ _Source: DH2 Core Rulebook, p. 157_
 
 ## Category notes
 
-**Solid Projectile Weapons** (RT intothestorm, p. 112): The technology for solid projectile weapons dates back to the earliest history of ancient Terra and beyond.
+**Solid Projectile Weapons** (RT Into the Storm, p. 112): The technology for solid projectile weapons dates back to the earliest history of ancient Terra and beyond.
 
 **Solid Projectile Weapons** (OW Core Rulebook, p. 178): Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent.
 

@@ -3,7 +3,7 @@ title: "Shredder"
 slug: shredder
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -18,14 +18,14 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 54 | official | Basic | 60m | S/–/– | 3d10+5 R | 2 | 12 | 2 Full | Reliable, Blast (4), Tearing | 2 kg | Near Unique |
+| RT Hostile Acquisitions | 54 | official | Basic | 60m | S/–/– | 3d10+5 R | 2 | 12 | 2 Full | Reliable, Blast (4), Tearing | 2 kg | Near Unique |
 | RT The Soul Reaver | 111 | official | Basic | 60m | S/–/– | 2d10+5 R | 2 | 12 | 2 Full | Reliable, Blast (3), Tearing | 2 kg | Rare |
 
 ## Description
 
 Similar to the Deathspinner, but significantly smaller, the Shredder fires clusters of barbed monofilament wire that rapidly unfurl to envelop groups of enemies and eviscerate them. Their compact construction allows them to be wielded in one hand without the normal penalty.
 
-_Source: RT hostileacquisitions, p. 54 (described under “Dark Eldar Shredder”)_
+_Source: RT Hostile Acquisitions, p. 54 (described under “Dark Eldar Shredder”)_
 
 ### Rogue Trader
 

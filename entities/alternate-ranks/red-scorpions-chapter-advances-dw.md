@@ -3,7 +3,7 @@ title: "Red Scorpions Chapter Advances (DW)"
 slug: red-scorpions-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -33,4 +33,4 @@ Solo and Squad Mode abilities: [Red Scorpions](../mode-abilities/red-scorpions-s
 | [Scourge of Heretics](../talents/scourge-of-heretics.md) | 500 | Talent | – |
 | [Slayer of Daemons](../talents/slayer-of-daemons.md) | 500 | Talent | – |
 
-_Source: DW honourthechapter, p. 40_
+_Source: DW Honour the Chapter, p. 40_

@@ -3,7 +3,7 @@ title: "Solid Projectile Weapon Mastery"
 slug: solid-projectile-weapon-mastery
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 104 | official | 3 | Ballistic Skill 45, Solid Projectile Weapon Expertise | Ballistic Skill, Finesse |
+| OW Hammer of the Emperor | 104 | official | 3 | Ballistic Skill 45, Solid Projectile Weapon Expertise | Ballistic Skill, Finesse |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ Some troopers hone their skills with solid projectile weapons despite their appa
 
 When this character fires a Solid Projectile weapon (such as an autopistol, a shotgun, an autogun, or a vanquisher battle cannon), it gains the Proven (X) Quality, where X is equal to half of his Ballistic Skill Bonus (rounded up).
 
-_Source: OW Hammer of The Emperor, p. 104_
+_Source: OW Hammer of the Emperor, p. 104_

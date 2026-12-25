@@ -45,7 +45,7 @@ sources:
 
 **††Unnatural Physiology:** Explorers using scanners such as an Auspex can only detect a Fossil Horror by passing a Very Hard (–30) Tech-Use Test.
 
-_Source: RT thekoronusbestiary, p. 112_
+_Source: RT The Koronus Bestiary, p. 112_
 
 ## Description
 
@@ -67,4 +67,4 @@ There is no knowledge regarding what motivates these constructs. They are capabl
 
 While they readily eliminate sentient life when they encounter it, there is no evidence that Fossil Horrors feed upon the remaining bodies. As constructs, it is believed that these creations do not need to eat, relying instead upon some unholy Yu’Vath power source. Their victims’ remains are typically displayed in a gruesome fashion, perhaps as some sort of warning. Further, some believe that the patterns utilised in these horrific displays of blood and tissue may be consistent with the xenos iconography observed at some ancient Yu’Vath sites. This suggests that the constructs might have a malicious intelligence, but this could also be an isolated function that their creators deliberately provided to these constructs. While this activity provides an effective deterrent to additional intruders, it seems an exceptionally complex solution. If they eliminate all life forms they encounter merely to fulfil a biological imperative, then that inherent nature has not yet been determined. Legends among voidsmen in the Expanse claim that Fossil Horrors exist to protect valuable treasures of precious ores and valuable crystals, left behind by the Yu’Vath for reasons unknown. Such deadly and powerful guardians must, as the logic goes, be guarding only the finest of riches. These tales invariably include countless deaths and the rich triumph of a sole survivor who recovers a portion of the treasures. However, there are no confirmed reports that directly support these stories. Most of these constructs have been discovered through the course of mining operations or massive archeological expeditions, but there has never been any indication that what was found within were anything but regular naturally occurring ores or other unremarkable materials. If Fossil Horrors were assigned by their long-dead masters to protect refined or constructed assets, it seems more likely that those assets may have succumbed to the vagaries of time far faster than their unholy guardians.
 
-_Source: RT thekoronusbestiary, p. 111–112_
+_Source: RT The Koronus Bestiary, p. 111–112_

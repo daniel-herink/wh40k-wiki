@@ -3,7 +3,7 @@ title: "Astartes Bolt Pistol"
 slug: astartes-bolt-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -21,7 +21,7 @@ class: ["Pistol"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 146 | official | Pistol | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | Tearing | 5.5 kg | — | 5† | – |
-| DW finalsanction (as “Bolt Pistol”) | 20 | official | — | 30m | S/2/– | 2d10+5 | 5 | 14 | Full | Tearing | — | — | — | — |
+| DW Final Sanction (as “Bolt Pistol”) | 20 | official | — | 30m | S/2/– | 2d10+5 | 5 | 14 | Full | Tearing | — | — | — | — |
 | BC Core Rulebook (as “Legion Bolt Pistol”) | 155 | official | Pistol | 30m | S/2/– | 1d10+9X | 4 | 8 | Full | Tearing | 5.5 kg | Extremely Rare | — | — |
 
 ## Description
@@ -40,7 +40,7 @@ _Source: BC Core Rulebook, p. 158_
 
 **Bolt Weapons** (DW Core Rulebook, p. 147): If common Imperial citizens picture power armour when they think of a Space Marine’s profile, then they picture bolt weapons when they think of his fury. Powerful and flexible, bolters are the favoured weapon of the Adeptus Astartes, and every recruit is issued one as soon as he becomes a Scout. Most bolter models have their roots with the Space Marines, despite smaller, inferior adaptations treasured by Imperial officers and nobles. Loud and brutal, bolt weapons are terrifying to witness in any hand, but none wield them with such deadly proficiency as the Adeptus Astartes. Bolters fire self-propelled mass-reactive shells called bolts, set to explode just after penetration for maximum lethality. Overall they are superb if temperamental devices, requiring skilled maintenance using only the most proper rituals and blessings. The standard bolter round is .75 calibre with a super-dense metallic core and diamantine tip. The Deathwatch makes frequent use of variant shells for specialised purposes, such as penetrating armour plating or silently eliminating a target without revealing one’s position. To use the various classes of bolt weapons, a character must have the Pistol Training (Bolt), Basic Weapon Training (Bolt) or Heavy Weapon Training (Bolt) Talents.
 
-**Ranged Weapons** (DW finalsanction, p. 19): If common Imperial citizens picture power armour when they think of a Space Marine’s profile, then they picture bolt weapons when they think of his fury. Powerful and flexible, bolters are the favoured weapon of the Adeptus Astartes. Most bolter models have their roots with the Space Marines, despite smaller, inferior adaptations treasured by Imperial officers and nobles. Loud and brutal, bolt weapons are terrifying to witness in any hand, but none wield them with such deadly proficiency as the Adeptus Astartes. Bolters fire self-propelled mass-reactive shells called bolts, set to explode just after penetration for maximum lethality. Overall they are superb if temperamental devices, requiring skilled maintenance using only the most proper rituals and blessings. The standard bolter round is .75 calibre with a super-dense metallic core and diamantine tip.
+**Ranged Weapons** (DW Final Sanction, p. 19): If common Imperial citizens picture power armour when they think of a Space Marine’s profile, then they picture bolt weapons when they think of his fury. Powerful and flexible, bolters are the favoured weapon of the Adeptus Astartes. Most bolter models have their roots with the Space Marines, despite smaller, inferior adaptations treasured by Imperial officers and nobles. Loud and brutal, bolt weapons are terrifying to witness in any hand, but none wield them with such deadly proficiency as the Adeptus Astartes. Bolters fire self-propelled mass-reactive shells called bolts, set to explode just after penetration for maximum lethality. Overall they are superb if temperamental devices, requiring skilled maintenance using only the most proper rituals and blessings. The standard bolter round is .75 calibre with a super-dense metallic core and diamantine tip.
 
 **Bolt Weapons** (BC Core Rulebook, p. 157): Bolters are bulky assault weapons which fire self-propelled massreactive shells called bolts, set to explode just after penetration for maximum lethality. Bolter ammunition is expensive and difficult to manufacture, and there are many warlords who carry bolt weapons but never fire them due to the scarcity of ammo, especially within the Vortex. The standard bolter round is .75 calibre with a super-dense metallic core and diamantine tip; other variant shells exist for specialised purposes, such as penetrating armour plating or conducting silent assassinations.
 

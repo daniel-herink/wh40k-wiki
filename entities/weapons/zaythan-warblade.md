@@ -3,7 +3,7 @@ title: "Zaythan Warblade"
 slug: zaythan-warblade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,10 +17,10 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 56 | official | Melee | – | 2d10+6 E | 6 | Power Field, Tearing, Unbalanced | 9 kg | Very Rare |
+| RT Hostile Acquisitions | 56 | official | Melee | – | 2d10+6 E | 6 | Power Field, Tearing, Unbalanced | 9 kg | Very Rare |
 
 ## Description
 
 Large and deadly chainblades, these two-handed swords are wreathed with a flickering power field that significantly increases their effectiveness. Favoured by the greatest clan warriors of the city-engines of Zayth, these weapons are relics of a lost age, and bear a resemblance to a number of advanced chainblades from the very earliest days of the Imperium, fuelling theories amongst Explorators of the ‘synchronism of the holy mechanism’ and ‘convergent design’. This weapon requires two hands to wield.
 
-_Source: RT hostileacquisitions, p. 57_
+_Source: RT Hostile Acquisitions, p. 57_

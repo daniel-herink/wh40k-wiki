@@ -28,7 +28,7 @@ Also found in the Calyx Expanse were scores of privateers and pirates, including
 
 A Rogue Trader Dynasty that rose to power during the region’s Age of Plunder may have founded its fortunes upon barbarous acts of piracy, while other Houses were established amidst counter-pirate operations, making their fortunes on the bounties offered for the heads of the most notorious of the Imperium’s outcasts. Some of the most infamous turned there coats and often more than once, becoming pirate and sanctioned pirate-hunter in turn. Though such houses as came up in these turbulent times may now be considered honourable and noble, there will often still linger echoes of a less than glorious past as well as the scars of old rivalries and vendettas.
 
-_Source: RT intothestorm, p. 41_
+_Source: RT Into the Storm, p. 41_
 
 ## Where Age of Plunder fits on the path
 
@@ -37,4 +37,4 @@ _Source: RT intothestorm, p. 41_
 | [Acquisition](acquisition.md): you can come from | [Reward](reward.md), [Intrigue](intrigue.md), [Administratum Trade Mandate](administratum-trade-mandate.md) |
 | [Contacts](contacts.md): you can take next | [Battlefleet](battlefleet-warrant-path.md), [Adeptus Mechanicus](adeptus-mechanicus.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

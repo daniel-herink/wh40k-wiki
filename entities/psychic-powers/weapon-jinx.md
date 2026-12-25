@@ -3,7 +3,7 @@ title: "Weapon Jinx"
 slug: weapon-jinx
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dh2]
 tags: [psychic-power, minor-psychic-powers, telekinesis, line-dh1, line-rt, line-dh2]
 sources:
@@ -22,13 +22,13 @@ Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.m
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 169 | official | — | — | Full Action | Threshold 8 | 50m | No | — |
 | RT Converted Dark Heresy Psychic Powers | 6 | fan | 200 | [Precision Telekinesis](precision-telekinesis.md) | Half Action | Willpower | 25m x Psy Rating | No | — |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 62 | official | 200 | Intelligence 35 | Half Action | Difficult (–10) Willpower | 5 metres x psy rating | No | Concentration |
+| DH2 Enemies Within | 62 | official | 200 | Intelligence 35 | Half Action | Difficult (–10) Willpower | 5 metres x psy rating | No | Concentration |
 
 ## Who can take it
 
 - **DH1:** Any Psyker. Each [Minor Psychic Power](../talents/minor-psychic-power.md) advance gives one minor power (DH1 Core Rulebook, p. 165).
 - **RT:** Rogue Trader psykers who know the Telekinesis Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
-- **DH2:** Any character with a psy rating of 1 or higher; these powers are in no discipline tree (DH2 Dark Heresy Second Edtiion - Enemies Within, p. 60).
+- **DH2:** Any character with a psy rating of 1 or higher; these powers are in no discipline tree (DH2 Enemies Within, p. 60).
 
 ## Rules text
 
@@ -52,4 +52,4 @@ The psyker reaches out with his power, fouling the mechanisms of nearby weapons.
 
 The psyker chooses a number of ranged weapons within range up to the psyker’s psy rating, with each Best craftsmanship weapon counting as two weapons for the purposes of this power. Affected weapons count as Poor craftsmanship until repaired. If the psyker’s degrees of success on the Focus Power test exceed the psy rating of the power, then the affected weapons also jam immediately. Should the psyker fail the test with 2 or more degrees of failure, his own ranged weapons jam immediately.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 62_
+_Source: DH2 Enemies Within, p. 62_

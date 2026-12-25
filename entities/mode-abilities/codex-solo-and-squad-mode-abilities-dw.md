@@ -3,7 +3,7 @@ title: "Codex Solo and Squad Mode Abilities (DW)"
 slug: codex-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, codex, line-dw]
 sources:
@@ -86,7 +86,7 @@ When fighting alongside the more celebrated Chapters, some Space Marines are dri
 
 **Improvement:** Every second subsequent rank the Battle-Brother attains (i.e, Ranks 2, 4, 6 and 8), the chances of the regaining a Fate Point increases by 1. For example, at Rank 5 the character’s Fate Points are returned on the roll of 8+.
 
-_Source: DW honourthechapter, p. 103_
+_Source: DW Honour the Chapter, p. 103_
 
 ## Squad Mode
 

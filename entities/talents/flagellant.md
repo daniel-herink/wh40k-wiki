@@ -19,8 +19,8 @@ sources:
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
 | DH1 Core Rulebook | 117 | official | — | — | — |
-| RT intothestorm | 28 | official | — | — | — |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 58 | official | 1 | Willpower 30 | Offence, Toughness |
+| RT Into the Storm | 28 | official | — | — | — |
+| DH2 Enemies Within | 58 | official | 1 | Willpower 30 | Offence, Toughness |
 
 ## Rules text
 
@@ -28,10 +28,10 @@ You have dedicated your pain to the service of the Emperor. Each day, you must s
 
 _Source: DH1 Core Rulebook, p. 117_
 
-Same text in: RT intothestorm, p. 28.
+Same text in: RT Into the Storm, p. 28.
 
 ### Dark Heresy (2nd ed.)
 
 The Acolyte knows that pain is cleansing, and regularly mortifies his own flesh to atone for his sins. As a Full Action, the character can inflict some suitable punishment on his own body, suffering 1d5–2 levels of Fatigue (to a minimum of 1). He then gains a +10 bonus on Willpower tests to resist Fear, Pinning, psychic powers, or suffering Corruption, for one hour or until the end of the current encounter. If the Acolyte also possesses the Frenzy talent, he can enter a Frenzied state as a Free Action while under the effects of this talent.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 58_
+_Source: DH2 Enemies Within, p. 58_

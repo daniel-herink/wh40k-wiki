@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Characteristics | Starting wounds | Fate points | Traits | Skills |
 |---|---|---|---|---|---|---|
-| RT intothestorm | 14 | –5 Willpower; +5 Perception; +5 Toughness; –5 Fellowship | Toughness Bonus x2, +1d5+1 | 2–4 | Syndicate, Criminal, Nightmares, Underground Resources | Security (Ag) as an untrained Basic Skill; they also have a choice of either Deceive (Fel) or Intimidate (S) as a trained Skill |
+| RT Into the Storm | 14 | –5 Willpower; +5 Perception; +5 Toughness; –5 Fellowship | Toughness Bonus x2, +1d5+1 | 2–4 | Syndicate, Criminal, Nightmares, Underground Resources | Security (Ag) as an untrained Basic Skill; they also have a choice of either Deceive (Fel) or Intimidate (S) as a trained Skill |
 
 See also: [Penal Colony](penal-colony.md).
 
@@ -68,4 +68,4 @@ The populace tends to be hardened, ruthless, shifty, and untrustworthy. However,
 
 You have been sentenced for crimes against the Imperium of Man—or maybe your parents were, and you were just unlucky enough to be born here. Every day was a struggle to stay alive and stay one step ahead of the predators and guards that stalked you through the dank pits and filthy shantytowns of your home. You’ve learned to be resourceful and cunning, but you are also considered a criminal—even if you didn’t start out that way. As such, you are thought to be untrustworthy, and perhaps it is even true. However, trying to survive has also hardened you, and made you ruthless. You have witnessed your planet serve as dumping ground for the numerous Rogue Traders and Chartist captains to leave their wretched filth behind, and as a place for salvation when they return to fill their holds with new crew and take them away from their wretched existence. On the Origin Path chart, Penal world may be taken instead of Imperial World.
 
-_Source: RT intothestorm, p. 14_
+_Source: RT Into the Storm, p. 14_

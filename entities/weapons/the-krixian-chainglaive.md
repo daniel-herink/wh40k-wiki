@@ -3,7 +3,7 @@ title: "The Krixian Chainglaive"
 slug: the-krixian-chainglaive
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,10 +17,10 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 161 | official | Melee | — | — | 1d10+8 R | 4 | — | N/A | Tearing | 18 kg | 35 | Famed |
+| DW Rites of Battle | 161 | official | Melee | — | — | 1d10+8 R | 4 | — | N/A | Tearing | 18 kg | 35 | Famed |
 
 ## Description
 
 The Krixian Chainglaive combines the power of a long, curved, two-handed blade with the rending teeth of a chain weapon on its cutting edge. The design was produced secretly during the Keflan IX Techno-schism, by an unsanctioned forge-complex in the Krixis system. The templates were subsequently declared unsound, and removed to Adeptus Mechanicus stasis-vaults. This is thought to be the last actual example surviving. The Krixian Chainglaive’s profile is given in Table 3–14. It requires two hands to wield.
 
-_Source: DW ritesofbattle, p. 160_
+_Source: DW Rites of Battle, p. 160_

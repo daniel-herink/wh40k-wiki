@@ -3,7 +3,7 @@ title: "Thunder Hammer"
 slug: thunder-hammer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -20,7 +20,7 @@ class: ["Melee"]
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Daemon Hunter | 71 | official | Melee | — | 2d10+4 E | 10 | Power Field, Unwieldly | 18 kg | 5000 | Very Rare |
-| RT intothestorm | 124 | official | Melee | — | 2d10+4 E | 10 | Power Field, Unwieldy | 15 kg | — | Very Rare |
+| RT Into the Storm | 124 | official | Melee | — | 2d10+4 E | 10 | Power Field, Unwieldy | 15 kg | — | Very Rare |
 | DH2 Enemies Beyond | 43 | official | Melee | – | 2d10+4 E† | 10 | Concussive (2), Power Field, Unwieldy | 16 kg | — | Very Rare |
 
 ## Description
@@ -33,7 +33,7 @@ _Source: DH1 Daemon Hunter, p. 71_
 
 Huge hammers featuring oversized heads, these weapons store energy and then release it in a violent explosion upon impact. The tremendous concussive force released is equivalent to a concentrated grenade explosion, strong enough to punch holes in vehicles and knock those nearby to the ground. Though extremely cumbersome to wield, they are often used by Ministorum priests to both smite the wicked and invigorate the faithful. Mezoa patterns are lighter than most Imperial versions, designed for use by unaugmented humans. They also have only a single concussive front.
 
-_Source: RT intothestorm, p. 125_
+_Source: RT Into the Storm, p. 125_
 
 ### Dark Heresy (2nd ed.)
 
@@ -43,7 +43,7 @@ _Source: DH2 Enemies Beyond, p. 44_
 
 ## Category notes
 
-**Power Weapons** (RT intothestorm, p. 125): Power weapons surround their blades in a disruptive field of crackling energy, amplifying their destructive force far beyond what a simple melee weapon can do. To use power weapons the character must have the Melee Weapon Training (Power) Talent, or the Thrown Weapon Training (Power) Talent, depending on the weapon.
+**Power Weapons** (RT Into the Storm, p. 125): Power weapons surround their blades in a disruptive field of crackling energy, amplifying their destructive force far beyond what a simple melee weapon can do. To use power weapons the character must have the Melee Weapon Training (Power) Talent, or the Thrown Weapon Training (Power) Talent, depending on the weapon.
 
 ## Table notes
 

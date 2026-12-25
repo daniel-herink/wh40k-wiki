@@ -3,7 +3,7 @@ title: "Laspistol"
 slug: laspistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -29,7 +29,7 @@ aliases: ["Accatran-pattern MkII Heavy Laspistol", "Fury", "Las Pistol", "Mark I
 
 **Las Weapons** (RT Core Rulebook, p. 118): Produced by the millions on countless forge-worlds, laser or “las” weapons are by far the most numerous type of weapon in the Imperium as they are the basic tool of the countless soldiers of the Imperial Guard. While somewhat complex to manufacture, their STC template is well known and their extreme ruggedness and ease of use makes them the perfect weapon for the Hammer of the Emperor. Las weapons can be found on almost any planet even outside the Imperium, and amongst many xeno mercenary tribes. Las weapons work by emitting short, sharp pulses of laser energy from high capacity fast-discharge generators, with a flash of light and a distinctive snap like the cracking of a whip as the trigger is pulled. Though they are produced in a multitude of different styles and patterns depending on the home world of manufacture, most use a very common Departmento Munitorum sanctioned power pack. The liquid metal core of the pack stores vast amounts of energy, and can be recharged from standard power sources or even via exposure to intense light or heat in a pinch. In emergencies they can even be recharged by placing them in an open fire, though this diminishes the lifespan of the pack and increases its failure rate. To use the various classes of las weapons a character must have the Pistol Training (Las), Basic Weapon Training (Las) or Heavy Weapon Training (Las) talents.
 
-**Las Weapons** (RT intothestorm, p. 111): Las weapons are common within the Imperium, due to their simple, reliable mechanisms, and the ease with which they can be supplied with ammunition. Many las weapons can be recharged from almost any power source, some even from the sun’s light or fire’s warmth.
+**Las Weapons** (RT Into the Storm, p. 111): Las weapons are common within the Imperium, due to their simple, reliable mechanisms, and the ease with which they can be supplied with ammunition. Many las weapons can be recharged from almost any power source, some even from the sun’s light or fire’s warmth.
 
 **Las Weapons** (DW Core Rulebook, p. 150): Laser or “las” weapons are by far the most numerous types of weapons found in the Imperium as they are the basic tool of the Imperial Guard’s countless soldiers. Their STC template is well known and their extreme ruggedness and ease of use makes them the perfect weapon for the Hammer of the Emperor. Las weapons can be found on almost any planet, even outside the Imperium and among many xenos tribes. Even with the Adeptus Astartes’ access to mankind’s most sophisticated weapons, they still use this staple technology to limited but devastating effect. Las weapons work by emitting short, sharp pulses of laser energy from high capacity fast-discharge generators, with a flash of light and a distinctive snap like the cracking of a whip as the trigger is pulled. Though they are produced in a multitude of styles and patterns depending on the home world of manufacture, most use a very common Departmento Munitorum sanctioned power pack. The liquid metal core of the pack stores vast amounts of energy, and can be recharged from standard power sources with a successful Tech-Use Test. In emergencies they can even be recharged by placing them in an open fire, though this diminishes the lifespan of the pack and increases its failure rate. To use the various classes of las weapons a character must have the Pistol Training (Las), Basic Weapon Training (Las), or Heavy Weapon Training (Las) Talents.
 
@@ -37,7 +37,7 @@ aliases: ["Accatran-pattern MkII Heavy Laspistol", "Fury", "Las Pistol", "Mark I
 
 **Las Weapons** (OW Core Rulebook, p. 176): Laser or “las” weapons are the most numerous weapons found in the Imperium. Based on reliable technology, they are cheap to manufacture and easy to maintain. Las weapons work by emitting short, sharp pulses of laser energy from high-storage fast-discharge capacitors with a flash of light and a distinctive snap like the cracking of a whip. To use the various classes of las weapons, a character must have the Weapon Training (Las) Talent. In almost all cases, a las weapon is included as part of the Standard Regimental Kit. Virtually all members of the Imperial Guard are well versed in the operation of these armaments. Many soldiers develop a personal relationship with their weapons, as they spend every moment of every day with their trusted rifle in easy reach.
 
-**Las Weapons** (OW Hammer of The Emperor, p. 112): Las weaponry varies enormously across the galaxy, from the reliable and efficient lasgun to the mighty lascannons mounted on vehicles. The ammunition efficiency of the lasgun is particularly renowned, allowing the soldiers of the Imperial Guard to fight without the frequent interruption of reloading and thus letting them grind their foes to dust with an unhalting hail of fire. To use the various las weapons listed here, a character must have the Weapon Training (Las) Talent.
+**Las Weapons** (OW Hammer of the Emperor, p. 112): Las weaponry varies enormously across the galaxy, from the reliable and efficient lasgun to the mighty lascannons mounted on vehicles. The ammunition efficiency of the lasgun is particularly renowned, allowing the soldiers of the Imperial Guard to fight without the frequent interruption of reloading and thus letting them grind their foes to dust with an unhalting hail of fire. To use the various las weapons listed here, a character must have the Weapon Training (Las) Talent.
 
 **Las Weapons** (DH2 Core Rulebook, p. 154): Las weapons are perhaps as common across the Imperium as humanity itself. They are reliable, cheap to manufacture, and easy to maintain. Forges and factories across the galaxy generate untold billions each year to supply the massive armies of the Imperial Guard, with millions of the weapons making their way to criminal cartels, hive cults, and other sordid organisations as well. Each shot emits short, sharp pulses of laser energy from high-storage, fast-discharge capacitors, with a flash of light and a distinctive snap like the cracking of a whip. Las Weapon Variable Setting: The standard las weapon has a variable setting option, allowing it to fire higher-powered bursts. It may be set to overcharge mode, dealing +1 damage, but using two shots worth of ammunition per shot fired. Further, the weapon may be set to overload mode, dealing +2 damage and gaining +2 penetration. In this case, it uses four shots of ammunition per shot fired, loses Reliable, and gains Unreliable.
 
@@ -51,8 +51,8 @@ aliases: ["Accatran-pattern MkII Heavy Laspistol", "Fury", "Las Pistol", "Mark I
 | BC Core Rulebook | 155 | official | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | Reliable | 1.5 kg | — | Common | — | — |
 | OW Core Rulebook | 175 | official | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | Reliable | 1.5 kg | — | Common | — | — |
 | DH2 Core Rulebook | 153 | official | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | Reliable | 1.5 kg | — | Common | — | — |
-| DH1 40K Wepons Compilation (as “Las Pistol”) | 1 | fan | Pistol | 30m | S/-/- | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5 kg | 50 | Common | — | — |
-| DH1 Las weapons3 | 3 | fan | Pistol | 30m | S/-/- | by magazine | by magazine | Pistol Laspack or Pistol Sabot-rack | Full | Reliable, Setting selector | 1.5 kg | 50 | Common | — | — |
+| DH1 40K Weapons Compilation (as “Las Pistol”) | 1 | fan | Pistol | 30m | S/-/- | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5 kg | 50 | Common | — | — |
+| DH1 Las Weapons | 3 | fan | Pistol | 30m | S/-/- | by magazine | by magazine | Pistol Laspack or Pistol Sabot-rack | Full | Reliable, Setting selector | 1.5 kg | 50 | Common | — | — |
 
 ### Description
 
@@ -94,25 +94,25 @@ _Source: DH2 Core Rulebook, p. 154_
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 112 | official | Pistol | 40m | S/2/– | 1d10+3 E | 0 | 60 | Full | Reliable | 2 kg | Average |
+| OW Hammer of the Emperor | 112 | official | Pistol | 40m | S/2/– | 1d10+3 E | 0 | 60 | Full | Reliable | 2 kg | Average |
 
 ### Description
 
 Favoured by officers of the Elysian Drop Troop regiments, the Accatran MkII emits a more powerful discharge than other laspistol models. In order to meet the needs of the powerhungry sidearm, the MkII is designed to accept standard Departmento Munitorum lasgun power packs. As such, the weapon is heavier than most las pistols, but its destructive power can make all the difference in a close-quarters encounter. The Accatran MkII benefits from the Lasgun Variable Setting rule (see page 175 of the Only War Core Rulebook).
 
-_Source: OW Hammer of The Emperor, p. 112 (described under “Accatran-pattern Mk II Laspistol”)_
+_Source: OW Hammer of the Emperor, p. 112 (described under “Accatran-pattern Mk II Laspistol”)_
 
 ## Mark IV “Dervish” Laspistol
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm (as “Mark IV “Dervish””) | 114 | official | Pistol | 25m | S/4/– | 1d10+3 E | 0 | 20 | 1 Full | Reliable | 1.5 kg | Scarce |
+| RT Into the Storm (as “Mark IV “Dervish””) | 114 | official | Pistol | 25m | S/4/– | 1d10+3 E | 0 | 20 | 1 Full | Reliable | 1.5 kg | Scarce |
 
 ### Description
 
 The Dervish laspistol was originally created by the Hox Conglomerate in the Calixis Sector as viable las-weapon alternative to the cheap and reliable slug-weapons produced in Gunmetal City on Scintilla. Although the weapon never truly caught on amongst the criminal underclasses, it did find a market amongst those travelling to Frontier worlds or unexplored locations. The Dervish offers them a combination of reliability and power that is appealing to those who do not have access to a steady supply of bullets.
 
-_Source: RT intothestorm, p. 111 (described under “Mark Iv “Dervish” Laspistol”)_
+_Source: RT Into the Storm, p. 111 (described under “Mark Iv “Dervish” Laspistol”)_
 
 ## Mars-pattern Mark IV Command Laspistol
 

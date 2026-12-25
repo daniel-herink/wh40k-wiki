@@ -3,7 +3,7 @@ title: "Imperial Fists Solo and Squad Mode Abilities (DW)"
 slug: imperial-fists-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -31,7 +31,7 @@ The Imperial Fists are recognised as amongst the finest practitioners of the art
 
 **Improvements:** At Rank 5 or more, the Battle-Brother may re-roll failed to hit rolls when firing at enemies in cover.
 
-_Source: DW ritesofbattle, p. 50_
+_Source: DW Rites of Battle, p. 50_
 
 ### Indomitable Defense
 
@@ -39,7 +39,7 @@ The Imperial Fists are known for their determination and their ability to stand 
 
 **Improvements:** At Rank 5 and above, Indomitable Defense also grants an additional +10 to all Tests to Dodge and Parry while active. At Rank 7 and above, Indomitable Defense increases the character’s Unnatural Toughness by two levels.
 
-_Source: DW firstfounding, p. 56_
+_Source: DW First Founding, p. 56_
 
 ## Squad Mode
 
@@ -56,7 +56,7 @@ The Imperial Fists are every bit as effective in the attack as the most ferociou
 
 **Improvements:** If the Battle-Brother is Rank 3 or more, all Battle-Brothers benefiting from this ability gain a +10 to BS when firing a bolt pistol, bolter, heavy bolter, or storm bolter.
 
-_Source: DW ritesofbattle, p. 50_
+_Source: DW Rites of Battle, p. 50_
 
 ### Unto the Breach
 
@@ -64,7 +64,7 @@ For the Imperial Fists, a siege is not simply a military operation. It is the su
 
 **Improvements:** If the Battle-Brother is Rank 5 or more, he and all members of the Kill-team within Support Range also gain one “free” Fate Point for the duration of their assault on the enemy position (as determined by the GM).
 
-_Source: DW firstfounding, p. 57_
+_Source: DW First Founding, p. 57_
 
 ### Hold at All Costs
 
@@ -72,7 +72,7 @@ The Imperial Fists hold numerous battle honours for actions in which they have h
 
 **Improvements:** This ability cannot be improved.
 
-_Source: DW ritesofbattle, p. 50_
+_Source: DW Rites of Battle, p. 50_
 
 ### Exemplar of Stoicism
 
@@ -80,4 +80,4 @@ In holding the line against seemingly impossible odds, the character assumes the
 
 **Improvements:** This ability cannot be improved.
 
-_Source: DW firstfounding, p. 57_
+_Source: DW First Founding, p. 57_

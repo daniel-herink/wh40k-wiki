@@ -3,7 +3,7 @@ title: "Cryptos Possession"
 slug: cryptos-possession
 type: trait
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [trait, creature-trait, line-dh1]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority |
 |---|---|---|
-| DH1 Disciples of The Dark Gods | 96 | official |
+| DH1 Disciples of the Dark Gods | 96 | official |
 
 ## Rules text
 
@@ -40,4 +40,4 @@ The Cryptos takes complete control, binding itself to its victim’s mind and ne
 
 The Cryptos is cast out of a victim as soon as it suffers Critical Damage or if the victim is subject to a powerful electrical shock. A Cryptos cast out in this manner is left with only 1 Wound remaining. The Cryptos can also leave its victim at any time and return to its incorporeal state, although leaving a body inflicts 1d5 Wounds on the Cryptos. A Cryptos cannot be driven out using methods that specifically effect daemons and other unclean spirits, as they are not warp entities.
 
-_Source: DH1 Disciples of The Dark Gods, p. 96_
+_Source: DH1 Disciples of the Dark Gods, p. 96_

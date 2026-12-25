@@ -3,7 +3,7 @@ title: "Open Wounds"
 slug: open-wounds
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt]
 tags: [psychic-power, minor-psychic-powers, biomancy, line-dh1, line-rt]
 sources:
@@ -19,12 +19,12 @@ Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.m
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Disciples of The Dark Gods | 28 | official | — | — | Half Action | Threshold 9 | 10m | No | — |
+| DH1 Disciples of the Dark Gods | 28 | official | — | — | Half Action | Threshold 9 | 10m | No | — |
 | RT Converted Dark Heresy Psychic Powers | 12 | fan | 200 | [Spasm](spasm.md), [Inflict Pain](inflict-pain.md), [Wither](wither.md) | Half Action | Willpower | 5m x Psy Rating | No | — |
 
 ## Who can take it
 
-- **DH1:** Any psyker, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
+- **DH1:** Any psyker, when learning a new power (DH1 Disciples of the Dark Gods, p. 28).
 - **RT:** Rogue Trader psykers who know the Biomancy Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 
 ## Rules text
@@ -33,7 +33,7 @@ Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.m
 
 You can cause a previously injured victim’s wounds to burst open and gush with blood, rapidly exsanguinating them in an extremely messy fashion. The victim must pass a Difficult (–10) Toughness Test or suffer 1d5 R Damage, bypassing their Toughness Bonus and armour (applied to their most recently wounded Location). Additionally, if the target is Heavily Wounded, it immediately suffers Blood Loss (see page 211 of Dark Heresy). This power is useless against an unwounded or unliving target.
 
-_Source: DH1 Disciples of The Dark Gods, p. 28_
+_Source: DH1 Disciples of the Dark Gods, p. 28_
 
 ### Rogue Trader
 

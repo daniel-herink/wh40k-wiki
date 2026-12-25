@@ -47,7 +47,7 @@ The Brawler’s Comrade is used to fighting long odds with his partner. So long 
 
 The Brawler shouts for his Comrade to step in, covering his blind spots as he moves to strike. Until the start of his next Turn, all enemies suffer a –10 penalty to Weapon Skill Tests to hit the Brawler. The Brawler may make one additional Dodge or Parry Reaction before the start of his next Turn. The Brawler’s Comrade must be within communication range for him to enact this Order.
 
-_Source: OW Hammer of The Emperor, p. 55–58_
+_Source: OW Hammer of the Emperor, p. 55–58_
 
 ## Description
 
@@ -121,4 +121,4 @@ Many Tallarn regiments are known to make use of skilled melee fighters. For the 
 >
 > It was because of the bloody example set by Trooper Arden that the 301st exceeded all expectations and not only successfully blocked the advance of an entire arm of the Ork horde but began to push it back. Trooper Arden was to be found at the leading edge of the advance, where reports credit him with killing between twelve and twenty-three brutal Ork warriors in hand-to-hand combat. Trooper Arden is confirmed to have served in at least eight other major encounters with the Catachan 301st before vanishing during an assault on an Ork Warboss’ camp. However, persistent rumours in the 301st place him in no fewer than thirteen other major campaigns after his supposed disappearance. Whether these are the tall tales of soldiers or an intervention by the will of the God-Emperor has been to this point unverified, but I hope to put the matter to rest with the testimonies found through the remainder of this report.
 
-_Source: OW Hammer of The Emperor, p. 55–58_
+_Source: OW Hammer of the Emperor, p. 55–58_

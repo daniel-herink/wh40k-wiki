@@ -47,7 +47,7 @@ The Tank Ace and his Comrade work together with the smooth ease of practice, one
 
 The Tank Ace and his Comrade bark updates back and forth, giving the driver key information to help him bring the vehicle into the perfect position for a gutting salvo against a single target. The Tank Ace chooses a single target, and as a Free Action, the driver (who can be the Tank Ace) makes a Challenging (+0) Operate Test. If the vehicle has undertaken any Movement Action other than Tactical Manoeuvring during this Round, this Test is Very Hard (–30) instead. If the driver succeeds on his Test, the vehicle’s weapons gain a +2 bonus to their Penetration for every Degree of Success the driver scored on his Operate Test when firing on the chosen target. This bonus persists until either vehicle moves. Both the Tank Ace and his Comrade must be within the vehicle to enact this Order.
 
-_Source: OW Hammer of The Emperor, p. 87–90_
+_Source: OW Hammer of the Emperor, p. 87–90_
 
 ## Description
 
@@ -109,4 +109,4 @@ Breakout: The unit is given a special task, its duty to escort a high-ranking of
 
 Conversely, some regiments from Krieg and Valhalla are notorious for assigning new recruits to armoured formations with little or no training or preparation and throwing them at the enemy in wave after wave. Charging forward like the armoured cavalry of the Imperium’s feudal worlds, gunners firing weapons they are barely able to operate, these waves are intended to crush any enemy that stands before them. Behind these waves are often to be found entire companies of tanks painted in the ominous black of the Commissariat. These ensure that no vehicles attempt to turn back and that those crews forced to bail out of crippled vehicles replace fallen crew on still functioning vehicles rather than attempt to flee for the rear. Those vehicles and crews that survive such battles very quickly become masters of armoured warfare and are often hailed as heroes of their home world, examples to which the populace can aspire when they themselves are tithed to serve the Emperor. Those that fall are equally venerated, as nameless martyrs to the eternal wars of the God-Emperor’s glorious and eternal dominion.
 
-_Source: OW Hammer of The Emperor, p. 87–90_
+_Source: OW Hammer of the Emperor, p. 87–90_

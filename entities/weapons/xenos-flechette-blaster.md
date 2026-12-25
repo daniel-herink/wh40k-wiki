@@ -3,7 +3,7 @@ title: "Xenos Flechette Blaster"
 slug: xenos-flechette-blaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,10 +17,10 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 121 | official | Basic | 20m | S/–/– | 3d10 R | 2 | 40 | 2 Full | Tearing, Blast (2) | 2 kg | Very Rare |
+| RT Into the Storm | 121 | official | Basic | 20m | S/–/– | 3d10 R | 2 | 40 | 2 Full | Tearing, Blast (2) | 2 kg | Very Rare |
 
 ## Description
 
 Flechette Blasters are terrifyingly effective xenos weapons of uncertain origin that can be found in the Koronus Expanse in the hands of those with a taste for carnage. They fire bursts containing millions of razor-sharp strands that tear flesh into a pulpy mass. Though short-ranged and slow to reload, the power of this indiscriminate weapon to cause terror is prized by many.
 
-_Source: RT intothestorm, p. 122_
+_Source: RT Into the Storm, p. 122_

@@ -3,7 +3,7 @@ title: "Lock On"
 slug: lock-on
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt, ow]
 tags: [talent, line-rt, line-ow]
 sources:
@@ -17,7 +17,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 101 | official | 3 | Perception 40, Vigilant | Offence, Perception |
+| OW Hammer of the Emperor | 101 | official | 3 | Perception 40, Vigilant | Offence, Perception |
 | RT Fear and Loathing 1.5.2 | 8 | fan | — | — | — |
 
 ## Rules text
@@ -26,7 +26,7 @@ This character is known for a steely, unflinching gaze and an uncanny ability to
 
 The character may make Dodge Reactions while maintaining an Aim Action or Overwatch Action without losing the benefits of the Action.
 
-_Source: OW Hammer of The Emperor, p. 101_
+_Source: OW Hammer of the Emperor, p. 101_
 
 ### Rogue Trader (fan)
 

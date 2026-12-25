@@ -3,7 +3,7 @@ title: "Dead Station Vigilant (DW)"
 slug: dead-station-vigilant-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -81,4 +81,4 @@ Necrons and their ancient civilisation are among the least understood of all the
 
 †New Skill speciality.
 
-_Source: DW outerreach, p. 29, 30, 31_
+_Source: DW The Outer Reach, p. 29, 30, 31_

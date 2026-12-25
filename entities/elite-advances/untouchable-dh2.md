@@ -62,7 +62,7 @@ Untouchable Special Rules (page 91): Replace the title of the first Prerequisite
 
 **Answer:** Yes, unless the GM determines otherwise based on the situation and nature of the test.
 
-_Source: DH2 dark heresy 2nd ed faq v12 (errata), p. 2, 8_
+_Source: DH2 Errata and FAQ v1.2 (errata), p. 2, 8_
 
 ## Description
 

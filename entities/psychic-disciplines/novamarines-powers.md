@@ -3,7 +3,7 @@ title: "Novamarines Powers"
 slug: novamarines-powers
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [psychic-discipline, line-dw]
 sources:
@@ -24,12 +24,12 @@ sources:
 
 ## Who can take them
 
-- **DW:** Novamarines Librarians only (DW honourthechapter, p. 82).
+- **DW:** Novamarines Librarians only (DW Honour the Chapter, p. 82).
 
 ## What each book says
 
-### DW honourthechapter
+### DW Honour the Chapter
 
 The following section presents a set of Psychic Powers unique to the Librarians of the Novamarines Chapter. Details of how to use Psychic Powers may be found on page 189 of the DEATHWATCH Core Rulebook. Only Novamarines Librarians have access to Novamarines Psychic Powers. These powers may be purchased with Experience Points, provided the Librarian meets the power’s Prerequisites and XP Cost as detailed on Table 1–32: Novamarines Psychic Powers.
 
-_Source: DW honourthechapter, p. 82_
+_Source: DW Honour the Chapter, p. 82_

@@ -3,7 +3,7 @@ title: "Drone Handler (RT)"
 slug: drone-handler-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -69,4 +69,4 @@ Talents and traits introduced here: [Priority Fire](../talents/priority-fire.md)
 
 †Tau Gun Drone Handlers ignore the usual Mechanicus Implants Trait Prerequisite for the Gun Blessing Talent.
 
-_Source: RT taucharacterguide, p. 22, 23_
+_Source: RT Tau Character Guide, p. 22, 23_

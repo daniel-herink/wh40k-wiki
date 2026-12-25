@@ -3,7 +3,7 @@ title: "Carcharodons Chapter Advances (DW)"
 slug: carcharodons-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -32,4 +32,4 @@ Solo and Squad Mode abilities: [Carcharodons](../mode-abilities/carcharodons-sol
 | [Frenzy](../talents/frenzy.md) | 250 | Talent | – |
 | [Mental Rage](../talents/mental-rage.md) | 500 | Talent | – |
 
-_Source: DW honourthechapter, p. 96_
+_Source: DW Honour the Chapter, p. 96_

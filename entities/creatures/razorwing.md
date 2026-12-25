@@ -40,7 +40,7 @@ sources:
 | Beak & Claws | 1d10+3 R | 2 | Tearing |
 | Wings | 1d10+3 | 0 | Razor Sharp, Tearing |
 
-_Source: RT thekoronusbestiary, p. 22_
+_Source: RT The Koronus Bestiary, p. 22_
 
 ## Description
 
@@ -66,4 +66,4 @@ While a skilled predator, the Razorwing is also eerily beautiful. Its plumage ta
 
 Razorwings were first reported in the Expanse by the inhabitants of Oradum only some sixty years ago. They have been sighted on other worlds since, and most savants believe they have actually existed in the Expanse for a much longer time. It is assumed that they are carried to new planets by those who use them in hunts, and that many of those flocks sighted represent specimens either released or that have successfully turned on their masters and escaped. Wherever they are, Razorwings become major threats to most of the native fauna, especially slow-moving grazing beasts. They seem to prefer hunting fresh prey instead of scavenging for meals, and as such, when a flock goes on a hunt, the bloodsoaked remains of their dining can soon be found dotting the landscape. On some worlds, small packs of scavenging vermin follow the Razorwing flocks to dine on the scant remains the avians leave behind. Few planets have other species that can compete with these predatory avians once they establish a foothold in a compatible ecosystem, and Razorwings often become apex predators within a few short generations. Their presence has severely cut into the profits of many merchants who rely on meat-supplying beasts on several worlds, leading to many attempts to cull this xenos harshly and investigations as to if they are being used as biological weapons by rival traders. Most agree that should this invasive species continue encroaching onto further planetary environments, they could wipe out whole foodstuff species that the Sector needs to survive.
 
-_Source: RT thekoronusbestiary, p. 21–22_
+_Source: RT The Koronus Bestiary, p. 21–22_

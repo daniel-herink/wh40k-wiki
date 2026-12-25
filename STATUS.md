@@ -8,7 +8,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 
 - 302 files in the collection, 125 included (104 official, 6 errata, 15 fan).
 - 3817 pages in entities/. Lint: 3817 pages checked, 0 problems, 57 possible description bleeds.
-- Waiting for the user's review: the 55 trial pages in entities/creatures/.
+- Nothing is waiting for the user's review.
 
 ## Pages
 
@@ -33,7 +33,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Regiments (OW) | 23, plus an index | build_regiment_pages.py | done; printed point totals checked against the options |
 | Regiment creation (OW) | 8 pages: 9 officers, 18 regiment types, 39 doctrines, 19 drawbacks, kit, mixed regiments, rules | build_regiment_option_pages.py | done |
 | Specialities (OW) | 12, plus 22 advanced and an index | build_speciality_pages.py | done |
-| Creatures | 55 from The Koronus Bestiary, plus an index | build_creature_pages.py | trial, other books to follow |
+| Creatures | 55 from The Koronus Bestiary, plus an index | build_creature_pages.py | approved, other books to follow |
 | Ship and Warrant Path (RT) | 30 choices, 6 stage pages, 1 rules page | build_ship_path_pages.py | done |
 | Background packages (DH1) | 64, plus an index | build_background_pages.py | done: 49 official, 15 fan |
 | Rogue Trader Origin Path | 43 choices, 5 stage pages | build_origin_pages.py | done |
@@ -55,10 +55,10 @@ For the errata phase: DW Living Errata p7 adds to Psychic Scream that its damage
 ## Next
 
 1. The Nemesis Path (Hostile Acquisitions p111 on) is a GM tool.
-2. Creatures and NPCs: surveyed (about 1,800 profiles); layout approved (decisions in docs/PLAN.md). The Koronus Bestiary is built as a trial; waiting for the user to check it before the other books. scripts/survey_profiles.py is the first reader for the five older lines; DH2 boxes need their own.
+2. Creatures and NPCs: surveyed (about 1,800 profiles); layout approved (decisions in docs/PLAN.md). The Koronus Bestiary is built and approved by the user. Next: Creatures Anathema (DH1) and Mark of the Xenos (DW), then the other books. scripts/survey_profiles.py is the first reader for the five older lines; DH2 boxes need their own.
 3. Skills, weapon-quality glossary, general psychic rules, starships.
 4. Errata overlay.
-5. Clean-up and beautify pass, at the very end. Review the lore paragraphs then: remove or improve set dressing such as the notes under "Note printed on p. N" on the Only War pages (kept for now, user is ambivalent). Book names in the source lines that come from file names ("RT thekoronusbestiary") should be written properly.
+5. Clean-up and beautify pass, at the very end. Review the lore paragraphs then: remove or improve set dressing such as the notes under "Note printed on p. N" on the Only War pages (kept for now, user is ambivalent).
    Also review the rules language we wrote ourselves (summaries, notes, index introductions, "Open to" lines and the like; most of it is in the scripts/build_*.py texts), as opposed to text quoted from the books. Each sentence must be clear on its own: no "one", "it" or "they" with an unclear referent, say who or what is compared, use the books' own terms, and check it against the source. Example that prompted this: "about as strong as a beginning one with 3,600 more experience points" in archetypes.md (fixed).
 
 ## Known gaps

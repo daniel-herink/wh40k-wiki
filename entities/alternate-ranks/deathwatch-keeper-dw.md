@@ -3,7 +3,7 @@ title: "Deathwatch Keeper (DW)"
 slug: deathwatch-keeper-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -85,4 +85,4 @@ A Keeper holds a special place within the ranks of the Deathwatch and has direct
 
 †New Talent
 
-_Source: DW ritesofbattle, p. 121, 122, 123_
+_Source: DW Rites of Battle, p. 121, 122, 123_

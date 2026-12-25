@@ -3,7 +3,7 @@ title: "Reliquarist (RT)"
 slug: reliquarist-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -72,4 +72,4 @@ Talents and traits introduced here: [Discerning Eye](../talents/discerning-eye.m
 | [Nerves of Steel](../talents/nerves-of-steel.md) | 400 | Talent | — |
 | [Discerning Eye](../talents/discerning-eye.md) | 500 | Talent | Int 40, Evaluate +10 |
 
-_Source: RT faithandcoin, p. 73, 74_
+_Source: RT Faith and Coin, p. 73, 74_

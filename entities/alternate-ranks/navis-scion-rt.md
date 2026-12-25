@@ -3,7 +3,7 @@ title: "Navis Scion (RT)"
 slug: navis-scion-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -78,4 +78,4 @@ Careers: [Navigator](../careers/navigator-rt.md).
 | [Good Reputation (choose one)](../talents/good-reputation.md) | 500 | Talent | Fel 50, Peer |
 | [Hard Bargain](../talents/hard-bargain.md) | 500 | Talent | — |
 
-_Source: RT intothestorm, p. 91, 92_
+_Source: RT Into the Storm, p. 91, 92_

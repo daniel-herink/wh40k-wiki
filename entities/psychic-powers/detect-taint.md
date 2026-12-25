@@ -3,7 +3,7 @@ title: "Detect Taint"
 slug: detect-taint
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [psychic-power, divination, line-rt]
 sources:
@@ -18,11 +18,11 @@ Discipline: [Divination](../psychic-disciplines/divination.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 196 | official | 100 | — | Half Action | Psyniscience | 1m x Psy Rating | No | — |
+| RT Into the Storm | 196 | official | 100 | — | Half Action | Psyniscience | 1m x Psy Rating | No | — |
 
 ## Who can take it
 
-- **RT:** Astropaths; other psykers with the GM's permission (RT intothestorm, p. 194).
+- **RT:** Astropaths; other psykers with the GM's permission (RT Into the Storm, p. 194).
 
 ## Rules text
 
@@ -40,4 +40,4 @@ Psykers, by their very nature, are attuned to the warp. They channel the power o
 | 4 | The psyker can determine the nature of a person’s relationship with the warp. It can detect if they are a psyker, sorcerer, or possessed. |
 | 5+ | The psyker can now discern the nature of any person, place, or object’s connection with the warp. It can detect the presence of warp gates, Dark Pacts, possession, etc. |
 
-_Source: RT intothestorm, p. 196_
+_Source: RT Into the Storm, p. 196_

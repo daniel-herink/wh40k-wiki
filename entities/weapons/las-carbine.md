@@ -3,7 +3,7 @@ title: "Las Carbine"
 slug: las-carbine
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow]
 sources:
@@ -35,8 +35,8 @@ aliases: ["Lascarbine", "Lascarbine (Locke)"]
 | DH1 Core Rulebook | 131 | official | Basic | 60m | S/2/– | 1d10+2 E | 0 | 40 | Full | Reliable | 3 kg | 75 | Common |
 | BC Core Rulebook | 155 | official | Basic | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | Reliable | 2.5 kg | — | Common |
 | OW Core Rulebook | 175 | official | Basic | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | Reliable | 2.5 kg | — | Common |
-| DH1 40K Wepons Compilation | 1 | fan | Basic | 60m | S/2/- | 1d10+2 E | 0 | 40 | Full | Reliable | 3 kg | 75 | Common |
-| DH1 Las weapons3 (as “Lascarbine”) | 4 | fan | Basic | 60m | S/2/- | by magazine | by magazine | Laspack or Sabot-rack | Full | Reliable, Setting selector | 3 kg | 75 | Common |
+| DH1 40K Weapons Compilation | 1 | fan | Basic | 60m | S/2/- | 1d10+2 E | 0 | 40 | Full | Reliable | 3 kg | 75 | Common |
+| DH1 Las Weapons (as “Lascarbine”) | 4 | fan | Basic | 60m | S/2/- | by magazine | by magazine | Laspack or Sabot-rack | Full | Reliable, Setting selector | 3 kg | 75 | Common |
 
 ### Description
 

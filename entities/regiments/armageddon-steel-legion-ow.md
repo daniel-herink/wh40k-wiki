@@ -52,13 +52,13 @@ The people of Armageddon spend their lives in the shadows of massive spires and 
 | Doctrines | [Favoured Foe](../regiment-creation/training-doctrines.md#favoured-foe) (Orks) |
 | Total Cost | 11 points |
 
-_Source: OW Hammer of The Emperor, p. 9–12_
+_Source: OW Hammer of the Emperor, p. 9–12_
 
 ## Errata
 
 Equipment of the 808th Armageddon Steel Legion Regiment (Sidebar) (page 11): The description of the toxicresistant trenchcoat should end with the sentence: “The toxicresistant trenchcoat uses the profile for the flak coat (see page 195 of the Only War Core Rulebook) with the above-listed modifications.”
 
-_Source: OW IGP03 Only War Living Errata v1 0 HQFIN (errata), p. 4_
+_Source: OW Living Errata v1.0 (errata), p. 4_
 
 ## Description
 
@@ -134,4 +134,4 @@ This regiment first attracted attention when it became engaged in a bitter and v
 
 The 808th recently saw action in a bizarre engagement on the planet of Sisk. Originally meant as a training exercise, a Steel Legion convoy of Chimeras was on patrol in the outer fringes of the northern continent when they encountered a band of rogue psykers and mutants led by a hulking figure in spiked power armour. The battle that followed was nightmarish— dramatic seismic upheavals rendered many of the Chimeras useless, and the Steel Legion was forced to dismount. The Armageddon troopers fought through the enemy’s psychic projections, crossing trenches of living fire and enduring assaults by ambulatory slime. The mutants and the warband’s commander inflicted severe casualties on the Steel Legion, but the regiments’ ability to withstand toxic environments enabled them to survive the onslaught and press on to claim a pyrrhic victory. Few other Guardsmen could have accomplished such a feat, and the banner of the 808th received a blessing from Sisk’s high cleric in honour of their bravery.
 
-_Source: OW Hammer of The Emperor, p. 9–12_
+_Source: OW Hammer of the Emperor, p. 9–12_

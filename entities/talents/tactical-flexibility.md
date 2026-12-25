@@ -3,7 +3,7 @@ title: "Tactical Flexibility"
 slug: tactical-flexibility
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -17,7 +17,7 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT taucharacterguide | 11 | official | Sprint, Scholastic Lore (Tau Empire) |
+| RT Tau Character Guide | 11 | official | Sprint, Scholastic Lore (Tau Empire) |
 | RT Twilight Crusade | 113 | official | None |
 
 ## Rules text
@@ -26,6 +26,6 @@ Unlike many other races that the Tau Empire has encountered, the Tau find no fau
 
 Once per encounter, as a Half Action, the Explorer may make a Challenging (+0) Scholastic Lore (Tau Empire) Test. If he succeeds, he and each other Tau ally within 20 metres may immediately make a Disengage Action as a Free Action.
 
-_Source: RT taucharacterguide, p. 11_
+_Source: RT Tau Character Guide, p. 11_
 
 Same text in: RT Twilight Crusade, p. 113.

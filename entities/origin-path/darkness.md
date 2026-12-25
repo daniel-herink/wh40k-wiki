@@ -51,7 +51,7 @@ There’s a secret you carry with you that, if known by others, could destroy yo
 
 A character may select Darkness instead of The Hand of War or High Vendetta entries on the standard Origin Path table. The galaxy is a dark and unforgiving place; anyone who says otherwise is a fool! As happens in the universe, some are selected by things dark and terrible. Their exposure to such things has left its mark upon their souls. Some study forbidden tomes and texts in the hopes of learning some arcane or esoteric lore. Others have been victim to a warpincursion, a tear in the barrier between the material universe and the Realm of Chaos. A rare few have been touched by something wicked, even possessed by it, and now carry the burden of that encounter—seeking to rid themselves of the affliction before they either succumb to it or are found out by their peers or the authorities. Select one of the following options.
 
-_Source: RT intothestorm, p. 24–25_
+_Source: RT Into the Storm, p. 24–25_
 
 ## Where Darkness fits on the Origin Path
 
@@ -75,4 +75,4 @@ You can only combine Darkness with these choices, unless your GM allows a free c
 | Motivation you can take next | [Pride](pride.md) | [Knowledge](knowledge.md) |
 |  | [Prestige](prestige.md) | [Exhilaration](exhilaration.md) |
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

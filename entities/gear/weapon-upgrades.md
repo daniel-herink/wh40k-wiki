@@ -3,7 +3,7 @@ title: "Weapon Upgrades"
 slug: gear/weapon-upgrades
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, weapon-upgrades] 
 sources:
@@ -146,13 +146,13 @@ sources:
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT faithandcoin | 92 | official | 1 kg | Rare |
+| RT Faith and Coin | 92 | official | 1 kg | Rare |
 
 ### Description
 
 More than a simple crossguards or quillons, some sword hilts provide significant protection to the hand that wields them. The best of these are basket-hilt guards crafted from adamantium alloys that effectively shield the whole hand. Some hilts are elaborately fashioned with intricate designs, effigies of Imperial saints, or even the noble visage of the Emperor Himself. Melee weapons with adamantine hilt guards grant an additional two Degrees of Success on successful Weapon Skill Tests when using the Disarm Talent and grant 2 additional Armour Points to the arm wielding the sword.
 
-_Source: RT faithandcoin, p. 92_
+_Source: RT Faith and Coin, p. 92_
 
 ## Ammo Glutton
 
@@ -255,13 +255,13 @@ _Source: DH2 Core Rulebook, p. 163_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| OW Hammer of The Emperor | 122 | official | +2.0 kg | Scarce |
+| OW Hammer of the Emperor | 122 | official | +2.0 kg | Scarce |
 
 ### Description
 
 A cut-down shotgun holding a single cartridge can be affixed to a lasgun or similar weapon, which the user can fire instead of the primary weapon. These upgrades are particularly favoured for city fighting, where the additional closerange stopping power is invaluable when encountering an unexpected enemy at close-quarters. The added weight and cumbersome nature of an auxiliary shotgun are considered well worth it in such conditions, where long-range fire fights are comparatively rare. The auxiliary shotgun can be fired instead of shooting with the weapon as normal (but both cannot be fired in the same turn), with the profile of a shotgun with a Clip of 1 (see page 174 of the Only War Core Rulebook). Upgrades: Any Basic Las, Solid Projectile, or Bolt Weapon.
 
-_Source: OW Hammer of The Emperor, p. 122_
+_Source: OW Hammer of the Emperor, p. 122_
 
 ## Backpack Ammo Supply
 
@@ -306,25 +306,25 @@ _Source: DH1 40k Weapons and Ammo Descriptions, p. 5 (fan)_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT faithandcoin | 92 | official | — | Very Rare |
+| RT Faith and Coin | 92 | official | — | Very Rare |
 
 ### Description
 
 A melee weapon can be consecrated, dipped in sacred oils and unguents or inscribed with tiny, immaculate marks of purity. It might even have the tooth of a martyred saint worked in an ornate reliquary on its hilt, or be wrapped in pages of scripture when not in use. Regardless of the methods the smiths and priests who labour over this weapon employ, the end result is a melee weapon meant to devastate the foes of humanity wherever they might lurk. A melee weapon with this upgrade gains the Sanctified Quality.
 
-_Source: RT faithandcoin, p. 92_
+_Source: RT Faith and Coin, p. 92_
 
 ## Calamity Vent
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 128 | official | .5 kg | Very Rare |
+| RT Into the Storm | 128 | official | .5 kg | Very Rare |
 
 ### Description
 
 One attempt to compensate for the dangers of plasma weaponry (or other weapons that overheat or overload), socalled “calamity vents” are emergency purge vents designed to direct the superheated exhaust away from the firer. They have never become widely popular, as their new and somewhat inferior design interferes with the ancient and superior workings of certain weapons, such as plasma weaponry (sometimes with disastrous results). If a weapon with a Calamity Vent overheats and the bearer chooses not to drop it, roll 1d10. On a 4 or higher, the vent operates as designed. The bearer takes no damage, and the weapon does not need to spend a round cooling. On a 3 or lower, however, the bearer counts as being hit with a shot from the weapon in his body, as the vent misdirects the backblast. Unlike regular overheating, this hit has a Pen equal to the Pen of the weapon, not 0. The weapon still does not need to spend a round cooling. This may be equipped to any weapon with the Overheat Quality.
 
-_Source: RT intothestorm, p. 128_
+_Source: RT Into the Storm, p. 128_
 
 ## Carbine
 
@@ -356,13 +356,13 @@ _Source: BC Core Rulebook, p. 170_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| OW Hammer of The Emperor | 122 | official | +3 kg | Scarce |
+| OW Hammer of the Emperor | 122 | official | +3 kg | Scarce |
 
 ### Description
 
 Many Imperial Guard regiments are trained to affix their standard issue combat knives to their lasguns as bayonets. Some veteran formations and particularly well-equipped regiments are able to mount chain-blades on their primary weapon, allowing them to be used in close combat with nearly the effectiveness of a chainsword, without requiring the user to switch weapons. This extra moment can make all the difference in desperate close-quarters combat. A weapon with a chain attachment can be used in close combat with the profile of a chain knife (see page 116). Upgrades: Any Basic weapon.
 
-_Source: OW Hammer of The Emperor, p. 122_
+_Source: OW Hammer of the Emperor, p. 122_
 
 ## Combi-Weapon
 
@@ -417,25 +417,25 @@ _Source: DH2 Core Rulebook, p. 163_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT faithandcoin | 92 | official | 1 kg | Rare |
+| RT Faith and Coin | 92 | official | 1 kg | Rare |
 
 ### Description
 
 This small canister can be attached to almost any flamer and contains scared oils and blessed promethium consecrated by the Ecclesiarchy. A single shot from a flamer with this attachment can unleash a torrent of holy fire, searing not only the flesh, but the soul of its target as well. A character wielding a flamer equipped with a consecrated filter canister can use it to have the weapon gain the Cleansing Fire and Sanctified Qualities for 1d5 Rounds. Once used, the canister must be replaced before it can be fired again this way.
 
-_Source: RT faithandcoin, p. 92_
+_Source: RT Faith and Coin, p. 92_
 
 ## Counterfeit Xenos Weapon
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 58 | official | +0 | Special |
+| RT Hostile Acquisitions | 58 | official | +0 | Special |
 
 ### Description
 
 The work of aliens is looked upon by some with envy, rather than the scorn the Imperium would prefer. Because of the scarcity of alien weapons, those who regard them with greed must often satisfy themselves with copies of human manufacture, inferior to the exotic and blasphemous technologies that make the originals so deadly. The more scarce and sophisticated a weapon, the more lacking the counterfeit version will be. All counterfeit xenos weapons have one or more of the penalties listed below, dependent on their normal availability rating. Very Rare weapons suffer one penalty, Extremely Rare weapons suffer two penalties, Near Unique weapons suffer three penalties,
 
-_Source: RT hostileacquisitions, p. 58_
+_Source: RT Hostile Acquisitions, p. 58_
 
 ## Cursed Metal
 
@@ -511,13 +511,13 @@ _Source: DW Core Rulebook, p. 158_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT faithandcoin | 92 | official | 1 kg | Scarce |
+| RT Faith and Coin | 92 | official | 1 kg | Scarce |
 
 ### Description
 
 A relatively simply device that can be affixed to nearly any melee weapon, a discharge pack is little more than a primary cell and electrode. With a flip of a switch, the user can charge the weapon with a potentially lethal surge of electricity. A character wielding a melee weapon equipped with a discharge pack can use it to have the weapon gain the Shocking Quality for 1d5 Rounds. Once used, the discharge pack is drained and must be replaced or recharged (a process that takes a suitable power source or an ability such as the Luminen Charge Talent) before it can be used again.
 
-_Source: RT faithandcoin, p. 93_
+_Source: RT Faith and Coin, p. 93_
 
 ## Duellist's Grip
 
@@ -590,7 +590,7 @@ _Source: DH1 Humanity's Shield (5-6-17), p. 60 (fan)_
 | Source | Page | Authority | Can Upgrade | Wt | Availability |
 |---|---|---|---|---|---|
 | BC Core Rulebook | 170 | official | Any Pistol or Basic weapon | — | — |
-| OW Hammer of The Emperor | 122 | official | — | +3 kg | Scarce |
+| OW Hammer of the Emperor | 122 | official | — | +3 kg | Scarce |
 | DH2 Core Rulebook (as “Expanded Magazine”) | 165 | official | — | +1kg | Scarce |
 
 ### Description
@@ -603,7 +603,7 @@ _Source: BC Core Rulebook, p. 170_
 
 Preferred by some for their visceral recoil, intimidating sound, and ammunition options, solid projectile weapons are ever at a disadvantage to las weapons in the issue of ammunition capacity. This can be partially remedied by the use of an extended magazine, which, while increasing the weight and possibly throwing off the balance of a gun, requires the user to reload less frequently. Solid projectile weapons are already seldom issued to the Imperial Guard. As such, few regiments have cause to use extended magazines, and so, these deceptively basic upgrades are in fact quite amongst the forces of the Imperial Guard. A weapon with an extended magazine increases its Clip Size by half and increases its weight by one quarter. Upgrades: Autopistol, stub automatic, autogun, or shotgun.
 
-_Source: OW Hammer of The Emperor, p. 122_
+_Source: OW Hammer of the Emperor, p. 122_
 
 #### Dark Heresy (2nd ed.)
 
@@ -638,13 +638,13 @@ _Source: DH2 Core Rulebook, p. 164_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 128 | official | 1 kg | Common |
+| RT Into the Storm | 128 | official | 1 kg | Common |
 
 ### Description
 
 Many of the more zealous religious warriors of the Imperium use an Exterminator Cartridge affixed to their regular weapons. This small device contains a small one-shot flamer weapon. It functions in much the same manner as a Combi-Weapon,
 
-_Source: RT intothestorm, p. 128_
+_Source: RT Into the Storm, p. 128_
 
 ## Extra Grip
 
@@ -786,37 +786,37 @@ _Source: DH2 Core Rulebook, p. 164_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| OW Hammer of The Emperor | 122 | official | +2 kg | Scarce |
+| OW Hammer of the Emperor | 122 | official | +2 kg | Scarce |
 
 ### Description
 
 Grapnels are an incredibly useful tool, allowing soldiers to climb sheer surfaces or descend long drops safely, alongside countless other uses on the battlefield. Some Guardsmen take this to heart, even mounting them on their weapons so as not to have to carry a separate device. A weapon with a grapnel mounting counts as being a grapnel and line (see page 201 of the Only War Core Rulebook) in addition to being a weapon. Upgrades: Any Basic or Pistol weapon.
 
-_Source: OW Hammer of The Emperor, p. 122_
+_Source: OW Hammer of the Emperor, p. 122_
 
 ## Gun Carriage
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| OW Hammer of The Emperor | 122 | official | +25 kg | Common |
+| OW Hammer of the Emperor | 122 | official | +25 kg | Common |
 
 ### Description
 
 Usually paired with a gun shield, a gun carriage provides a wheeled platform for moving the weapon and stable bracing for firing. A character who has mounted a heavy weapon on a gun carriage need not heft it, allowing him to reposition it more easily. As a Half Action, a character can “lock” a Heavy weapon into a gun carriage (or remove it from the gun carriage). While it is “locked” in, it has a 45-degree firing arc and counts as being Braced. A Player Character or Comrade can move the gun carriage with him as part of any Full Move Action, but may not make Reactions in any Round in which he does so. Upgrades: Any Heavy Las, Solid Projectile, Bolter, Melta, or Launcher weapon.
 
-_Source: OW Hammer of The Emperor, p. 122_
+_Source: OW Hammer of the Emperor, p. 122_
 
 ## Gun Shield
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| OW Hammer of The Emperor | 122 | official | +15 kg | Common |
+| OW Hammer of the Emperor | 122 | official | +15 kg | Common |
 
 ### Description
 
 Heavy weapons teams are often integral to a commander’s battle plans, as outside of battle tanks and artillery, only they have the firepower to threaten some of the vehicles and alien monstrosities faced by the Imperial Guard. Lacking the mobility of other infantry, some regiments defend their heavy weapons with heavy plasteel shields mounted atop and around their guns. Due to the added weight, the shield must be paired with a gun carriage in order for the heavy weapon team to have any mobility whatsoever. A gun shield provides 4 APs of Cover to the gunner and up to one other individual entrenched behind it. Upgrades: Any Heavy Las, Solid Projectile, Bolter, Melta, or Launcher weapon.
 
-_Source: OW Hammer of The Emperor, p. 122_
+_Source: OW Hammer of the Emperor, p. 122_
 
 ## Hellgun Capacitor
 
@@ -858,49 +858,49 @@ _Source: BC Core Rulebook, p. 172_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 58 | official | +0 | Unique |
+| RT Hostile Acquisitions | 58 | official | +0 | Unique |
 
 ### Description
 
 The gun’s spirit rebels against those who attempt to wield it, save for its one true owner. Arcane nomen-augurs use a variety of means to discern the wielder’s identity, allowing the spirit to choose whether or not it will operate for the current wielder. While many legitimate examples of weapons with loyalty spirits exist, numerous crude versions adorn the weapons of pirate-lords and similarly paranoid men, and alien species such as the Eldar are known to employ similar technologies on some of their weapons. The simplest of these devices are controlled by a vox receiver or dermiprint, using the wielder’s voice commands or the shapes on the skin of their hand to identify them. More advanced versions sample the wielder’s genes to determine his identity, or even commune with the spirits of the wielder’s powered armour to glean this information. The rarest and most advanced use methods that defy easy explanation, the result of technologies long lost to the Imperium. They simply know when their master wields them. Whatever the method, the end result is the same—the weapon will not function in the hands of any but the weapon’s owner. Bypassing them requires a Difficult (–10) Tech Use Test or Hard (–20) Security Test, with the tests gaining an additional –10 penalty for each additional Availability Level beyond Scarce (vox), so dermiprint Loyalty Spirits would impose an additional –10, while genelock Loyalty Spirits would impose an additional –20. Arcane loyalty spirits cannot be bypassed. Upgrades: Any non-Primitive ranged weapon. This upgrade can only be applied to a Xenos weapon by characters from the species that made the weapon.
 
-_Source: RT hostileacquisitions, p. 58 (described under “Loyalty Spirit”)_
+_Source: RT Hostile Acquisitions, p. 58 (described under “Loyalty Spirit”)_
 
 ## Loyalty Spirit (Dermprint)
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 58 | official | +0 | Rare |
+| RT Hostile Acquisitions | 58 | official | +0 | Rare |
 
 ### Description
 
 The gun’s spirit rebels against those who attempt to wield it, save for its one true owner. Arcane nomen-augurs use a variety of means to discern the wielder’s identity, allowing the spirit to choose whether or not it will operate for the current wielder. While many legitimate examples of weapons with loyalty spirits exist, numerous crude versions adorn the weapons of pirate-lords and similarly paranoid men, and alien species such as the Eldar are known to employ similar technologies on some of their weapons. The simplest of these devices are controlled by a vox receiver or dermiprint, using the wielder’s voice commands or the shapes on the skin of their hand to identify them. More advanced versions sample the wielder’s genes to determine his identity, or even commune with the spirits of the wielder’s powered armour to glean this information. The rarest and most advanced use methods that defy easy explanation, the result of technologies long lost to the Imperium. They simply know when their master wields them. Whatever the method, the end result is the same—the weapon will not function in the hands of any but the weapon’s owner. Bypassing them requires a Difficult (–10) Tech Use Test or Hard (–20) Security Test, with the tests gaining an additional –10 penalty for each additional Availability Level beyond Scarce (vox), so dermiprint Loyalty Spirits would impose an additional –10, while genelock Loyalty Spirits would impose an additional –20. Arcane loyalty spirits cannot be bypassed. Upgrades: Any non-Primitive ranged weapon. This upgrade can only be applied to a Xenos weapon by characters from the species that made the weapon.
 
-_Source: RT hostileacquisitions, p. 58 (described under “Loyalty Spirit”)_
+_Source: RT Hostile Acquisitions, p. 58 (described under “Loyalty Spirit”)_
 
 ## Loyalty Spirit (Genelock)
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 58 | official | +0 | Extremely Rare |
+| RT Hostile Acquisitions | 58 | official | +0 | Extremely Rare |
 
 ### Description
 
 The gun’s spirit rebels against those who attempt to wield it, save for its one true owner. Arcane nomen-augurs use a variety of means to discern the wielder’s identity, allowing the spirit to choose whether or not it will operate for the current wielder. While many legitimate examples of weapons with loyalty spirits exist, numerous crude versions adorn the weapons of pirate-lords and similarly paranoid men, and alien species such as the Eldar are known to employ similar technologies on some of their weapons. The simplest of these devices are controlled by a vox receiver or dermiprint, using the wielder’s voice commands or the shapes on the skin of their hand to identify them. More advanced versions sample the wielder’s genes to determine his identity, or even commune with the spirits of the wielder’s powered armour to glean this information. The rarest and most advanced use methods that defy easy explanation, the result of technologies long lost to the Imperium. They simply know when their master wields them. Whatever the method, the end result is the same—the weapon will not function in the hands of any but the weapon’s owner. Bypassing them requires a Difficult (–10) Tech Use Test or Hard (–20) Security Test, with the tests gaining an additional –10 penalty for each additional Availability Level beyond Scarce (vox), so dermiprint Loyalty Spirits would impose an additional –10, while genelock Loyalty Spirits would impose an additional –20. Arcane loyalty spirits cannot be bypassed. Upgrades: Any non-Primitive ranged weapon. This upgrade can only be applied to a Xenos weapon by characters from the species that made the weapon.
 
-_Source: RT hostileacquisitions, p. 58 (described under “Loyalty Spirit”)_
+_Source: RT Hostile Acquisitions, p. 58 (described under “Loyalty Spirit”)_
 
 ## Loyalty Spirit (Vox)
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 58 | official | +0 | Scarce |
+| RT Hostile Acquisitions | 58 | official | +0 | Scarce |
 
 ### Description
 
 The gun’s spirit rebels against those who attempt to wield it, save for its one true owner. Arcane nomen-augurs use a variety of means to discern the wielder’s identity, allowing the spirit to choose whether or not it will operate for the current wielder. While many legitimate examples of weapons with loyalty spirits exist, numerous crude versions adorn the weapons of pirate-lords and similarly paranoid men, and alien species such as the Eldar are known to employ similar technologies on some of their weapons. The simplest of these devices are controlled by a vox receiver or dermiprint, using the wielder’s voice commands or the shapes on the skin of their hand to identify them. More advanced versions sample the wielder’s genes to determine his identity, or even commune with the spirits of the wielder’s powered armour to glean this information. The rarest and most advanced use methods that defy easy explanation, the result of technologies long lost to the Imperium. They simply know when their master wields them. Whatever the method, the end result is the same—the weapon will not function in the hands of any but the weapon’s owner. Bypassing them requires a Difficult (–10) Tech Use Test or Hard (–20) Security Test, with the tests gaining an additional –10 penalty for each additional Availability Level beyond Scarce (vox), so dermiprint Loyalty Spirits would impose an additional –10, while genelock Loyalty Spirits would impose an additional –20. Arcane loyalty spirits cannot be bypassed. Upgrades: Any non-Primitive ranged weapon. This upgrade can only be applied to a Xenos weapon by characters from the species that made the weapon.
 
-_Source: RT hostileacquisitions, p. 58 (described under “Loyalty Spirit”)_
+_Source: RT Hostile Acquisitions, p. 58 (described under “Loyalty Spirit”)_
 
 ## M40 Targeting System
 
@@ -933,13 +933,13 @@ _Source: BC Core Rulebook, p. 170_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 58 | official | +2 | Very Rare |
+| RT Hostile Acquisitions | 58 | official | +2 | Very Rare |
 
 ### Description
 
 Thanks to technologies no longer commonplace on such small devices, these projectile weapons are not reliant on the chemical reactions that normally propel bullets and shells, instead using powerful magnetic fields to hurl projectiles at great speed. The Adeptus Mechanicus Magos of the Lathes are scornful of those who attempt to create such weapons without the guidance of STC designs, condemning these artificers as hereteks and confiscating the devices they create. However, certain agents of the Disciples of Thule eagerly seek out these items, uncaring that their actions contradict their nominal superiors. This upgrade increases the range of the weapon by +10 metres, and adds +1 to the weapon’s damage. However, due to the weapon’s power consumption, it requires a charge pack that must be frequently replaced, adding an additional Full Action to the weapon’s reload time. Upgrades: Any Solid Projectile weapon.
 
-_Source: RT hostileacquisitions, p. 58_
+_Source: RT Hostile Acquisitions, p. 58_
 
 ## Manual Operation
 
@@ -990,13 +990,13 @@ _Source: DH2 Core Rulebook, p. 164_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 58 | official | +1/4 | Extremely Rare |
+| RT Hostile Acquisitions | 58 | official | +1/4 | Extremely Rare |
 
 ### Description
 
 Extremely small examples of conventional weaponry, these devices are beyond the skills of all but the most talented artisan to create, be they sanctioned or heretical. Allowing a pistol-sized weapon to unleash firepower equivalent to a rifle, such technology is desired by warriors in either side of the law. This upgrade reduces the range and weight of the weapon to one-quarter its normal value, but also reduces the damage by 2. In addition, a Basic-class weapon with this upgrade becomes a Pistol-class weapon instead, and weapons with this upgrade instead impose a –30 penalty on all relevant tests to find them if concealed. However, the reduced size of the ammunition used makes it far more difficult to obtain, increasing the Rarity of the ammunition by two steps (Rare would become Extremely Rare, for example). Upgrades: Any Pistol or Basic Las, Solid Projectile, Flame, Bolt or Plasma weapon.
 
-_Source: RT hostileacquisitions, p. 59_
+_Source: RT Hostile Acquisitions, p. 59_
 
 ## Modified Stock
 
@@ -1062,13 +1062,13 @@ _Source: DH2 Core Rulebook, p. 164_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 58 | official | +1 | Scarce |
+| RT Hostile Acquisitions | 58 | official | +1 | Scarce |
 
 ### Description
 
 A mono-sight consists of an augmetic monocle connected by a thick cable to a pict-thief attached in place of a weapon’s sight. This device allows a warrior to fire his weapon without exposing himself to enemy fire, using the pict-thief to aim from the weapon’s perspective. A character using a mono-sight may aim and fire at a target that he cannot directly see with his own eyes by using the pict-thief. It requires at least a half action Aim in order to benefit from this sight. Upgrades: Any Basic-class Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A monosight counts as a sight and a gun can only have one sight.
 
-_Source: RT hostileacquisitions, p. 59_
+_Source: RT Hostile Acquisitions, p. 59_
 
 ## More Dakka
 
@@ -1229,7 +1229,7 @@ _Source: RT Core Rulebook, p. 135 (described under “Photo Sight”)_
 
 | Source | Page | Authority | Can Upgrade | Wt | Availability |
 |---|---|---|---|---|---|
-| RT hostileacquisitions | 58 | official | — | +.5 | Scarce |
+| RT Hostile Acquisitions | 58 | official | — | +.5 | Scarce |
 | BC Core Rulebook | 170 | official | Any Basic weapon | — | — |
 | DH2 Core Rulebook | 165 | official | — | — | Rare |
 
@@ -1237,7 +1237,7 @@ _Source: RT Core Rulebook, p. 135 (described under “Photo Sight”)_
 
 A fairly ubiquitous upgrade, this simply modifies a weapon to add an extra (or ‘pistol’) grip to a Basic ranged weapon. This allows the weapon to be wielded in one hand without suffering the usual –20 penalty. However, when wielding a Basic weapon with a pistol grip one-handed, the weapon’s range is halved. Note that the weapon can still be wielded two-handed without the penalty. The GM has final say as to what weapons can benefit from a pistol grip. However, certain Basic weapons that are either particularly heavy (such as melta weapons and plasma weapons) or particularly unwieldy (such as a long-las or sniper rifle) are not able to be wielded one-handed even with a pistol grip, though they certainly may have one for aesthetic purposes.
 
-_Source: RT hostileacquisitions, p. 59_
+_Source: RT Hostile Acquisitions, p. 59_
 
 #### Black Crusade
 
@@ -1308,13 +1308,13 @@ _Source: RT Core Rulebook, p. 135 (described under “Preysense Sight”)_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 58 | official | +0.5 | Rare |
+| RT Hostile Acquisitions | 58 | official | +0.5 | Rare |
 
 ### Description
 
 An adaptation to the nozzle of the weapon, this upgrade focuses and contains the blast of heat more tightly, allowing it to affect targets much farther away. However, the process is inefficient, requiring much more fuel to generate the same effect. The weapon gains +10 metres range, but halves its clip size. Upgrades: Any Melta weapon.
 
-_Source: RT hostileacquisitions, p. 59_
+_Source: RT Hostile Acquisitions, p. 59_
 
 ## Quick-Release
 
@@ -1353,26 +1353,26 @@ _Source: RT The Fringe is Yours, p. 149 (fan)_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 58 | official | +1.5 | Rare |
+| RT Hostile Acquisitions | 58 | official | +1.5 | Rare |
 
 ### Description
 
 The sophisticated targeting cogitator built into this advanced telescopic sight can swiftly determine the distance to a target and assist the wielder’s aim accordingly, allowing him to hit targets much farther away than would normally be possible. A weapon using a rangefinder ignores the normal penalties for long and extreme range, and may fire at targets up to five times the weapon’s listed range away, counting targets at such distances as being at Extreme Range. This requires that the shooter spends a Full Action to Aim. Upgrades: Any Basic-class Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A Rangefinder counts as a sight and a gun can only have one sight.
 
-_Source: RT hostileacquisitions, p. 59_
+_Source: RT Hostile Acquisitions, p. 59_
 
 ## Recoil Baffling
 
 | Source | Page | Authority | Can Upgrade | Req | Renown |
 |---|---|---|---|---|---|
-| DW firstfounding | 102 | official | — | 10 | — |
+| DW First Founding | 102 | official | — | 10 | — |
 | BC Core Rulebook | 170 | official | Any weapon with a Full Auto rate of fire | — | — |
 
 ### Description
 
 Iron Father Erastus is among the Iron Hands accompanying the Achilus Crusade in its assault of the Jericho Reach. The Iron Father is well known for the ancient upgrades and modification techniques he has learned throughout his long life. Among these is Recoil Baffling, a combination of compensation servos and suspensor cushions to make rapid fire weapons easier to control and easier to fire on the move. After seeing the looming threat Hive Fleet Dagon poses, Erastus decided to share this technology with the Deathwatch in the Jericho Reach, believing that only they could truly stand in the way of the Great Devourer. Recoil Baffling is a weapon upgrade which can be used on any weapon with a semi-auto or full auto rate of fire. A Battle-Brother can fire a weapon with Recoil Baffling on semi auto or full auto and move up to his Agility Bonus in metres without penalty.
 
-_Source: DW firstfounding, p. 104 (described under “Recoil Baffling (Iron Hands)”)_
+_Source: DW First Founding, p. 104 (described under “Recoil Baffling (Iron Hands)”)_
 
 #### Black Crusade
 
@@ -1607,25 +1607,25 @@ _Source: BC Core Rulebook, p. 171_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 58 | official | +6 | Scarce |
+| RT Hostile Acquisitions | 58 | official | +6 | Scarce |
 
 ### Description
 
 This powered, articulated metal arm extends from a bulky and awkward harness, supporting a weapon’s weight and spreading it across the wielder’s body. The harness is difficult to move around in, and difficult to remove. Often used as a cheap alternative to the extremely rare suspensors, they allow warriors to wield heavy weaponry with some degree of mobility, and prevent them from being easily disarmed. When using a weapon affixed to a stabiliser harness, the operator counts as having the Bulging Biceps talent, regardless of whether they meet the prerequisite, and cannot be disarmed. However, the operator also suffers a –10 penalty on all movement-related tests while the harness is worn. Upgrades: Any Heavy weapon.
 
-_Source: RT hostileacquisitions, p. 59_
+_Source: RT Hostile Acquisitions, p. 59_
 
 ## Starflare Vents
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 58 | official | +0.5 | Very Rare |
+| RT Hostile Acquisitions | 58 | official | +0.5 | Very Rare |
 
 ### Description
 
 These dangerous modifications alter the muzzles of plasma weapons, lessening the magnetic containment that allows coherent bolts of plasma to form. Instead, these weapons project short, intense jets of superheated, ionised gas, operating in a
 
-_Source: RT hostileacquisitions, p. 59_
+_Source: RT Hostile Acquisitions, p. 59_
 
 ## Storm Field
 
@@ -1687,13 +1687,13 @@ _Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| OW Hammer of The Emperor | 122 | official | + 0.2 kg | Scarce |
+| OW Hammer of the Emperor | 122 | official | + 0.2 kg | Scarce |
 
 ### Description
 
 This upgrade covers various adornments made to show deference to the Omnissiah, in the hopes that the weapon’s machine spirit might repay the respect it has been shown with its loyalty in times of need and darkness. These marks of reverence range from small, blinking devices to inscribed prayers to wax seals bearing the cogwheel of the Machine Cult. Some Enginseers in the Spinward Front give these to Guardsmen who frequently find themselves in conflict with their firearms, assuring them that the Omnissiah watches over the machine spirits of weapons with his mark. The first time that a weapon with a symbol of sanctity Jams during a game session, its wielder can immediately attempt to clear that Jam as a Free Action. Upgrades: Any ranged weapon.
 
-_Source: OW Hammer of The Emperor, p. 123_
+_Source: OW Hammer of the Emperor, p. 123_
 
 ## Targeter
 
@@ -1771,7 +1771,7 @@ _Source: DH2 Core Rulebook, p. 166_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 128 | official | .75 kg | Rare |
+| RT Into the Storm | 128 | official | .75 kg | Rare |
 | OW Core Rulebook | 189 | official | +0.75kg | Rare |
 | DH2 Core Rulebook | 165 | official | +0.75kg | Rare |
 
@@ -1779,7 +1779,7 @@ _Source: DH2 Core Rulebook, p. 166_
 
 The custom of lining a blade with deadly toxins has been with humanity since the dawn of recorded time. Although smearing a poison on the blade has the advantage of simplicity, technology has since provided a better solution. A series of micro-dispensers allow a wielder to coat his weapon with poisons by simply pushing a button. As a free action, a character with a weapon equipped with a tox dispenser may cause his weapon to gain the Toxic Quality for one Round. Most Tox Dispensers may be used 10 times before requiring refilling. This may be equipped to any Primitive or Chain melee weapon.
 
-_Source: RT intothestorm, p. 128_
+_Source: RT Into the Storm, p. 128_
 
 Same text in: OW Core Rulebook p. 190.
 
@@ -1890,7 +1890,7 @@ _Source: BC Core Rulebook, p. 171_
 | Source | Page | Authority | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|
 | RT Core Rulebook | 134 | official | +0.5 kg | Rare | — | — |
-| DW ritesofbattle | 146 | official | — | — | 5 | Distinguished |
+| DW Rites of Battle | 146 | official | — | — | 5 | Distinguished |
 | OW Core Rulebook | 189 | official | +0.5kg | Rare | — | — |
 | DH2 Core Rulebook | 165 | official | +0.5kg | Rare | — | — |
 
@@ -1906,7 +1906,7 @@ Same text in: OW Core Rulebook p. 191.
 
 This upgrade integrates specifically-coded vox receivers into the weapon’s trigger mechanisms, so that the user can operate it by voice if needed. Users can also operate the shot selector and switch firing modes if applicable merely by speaking the appropriate command. For security reasons each receiver is usually keyed to just one voice pattern. Additionally, if the weapon is equipped with a fire selector, the clip may also be selected simply by speaking aloud. Upgrades: Any Pistol, Basic, Grenade, or Heavy weapon.
 
-_Source: DW ritesofbattle, p. 145_
+_Source: DW Rites of Battle, p. 145_
 
 #### Dark Heresy (2nd ed.)
 
@@ -1930,10 +1930,10 @@ _Source: DH2 Enemies Beyond, p. 46_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 58 | official | +0.5 | Rare |
+| RT Hostile Acquisitions | 58 | official | +0.5 | Rare |
 
 ### Description
 
 As many Imperial Guardsmen are quick to attest, one of the greatest difficulties of using las-weapons is their visibility. Where projectile weapons can have their report dampened with relative ease, the distinctive luminescence and familiar crack of a lasgun are not so easily concealed. The mercenary Whisper-bolt weapons require a replacement for the emitters in the barrel, discharging las-blasts that are all but invisible and which create a far less noticeable sound. Perception-based Tests to notice shots made from a las weapon with this upgrade suffer an additional –20 penalty, and can only be attempted at half the normal distance. However, the necessary changes mean that the discharges are less intense and less deadly, reducing the weapon’s damage by 1. Upgrades: Any Pistol- or Basic-class Las weapon.
 
-_Source: RT hostileacquisitions, p. 61_
+_Source: RT Hostile Acquisitions, p. 61_

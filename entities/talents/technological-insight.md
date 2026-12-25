@@ -3,7 +3,7 @@ title: "Technological Insight"
 slug: technological-insight
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT taucharacterguide | 11 | official | Scholastic Lore (Tau Empire), Tech-Use +10 |
+| RT Tau Character Guide | 11 | official | Scholastic Lore (Tau Empire), Tech-Use +10 |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ Innovation and study of strange new technologies is second nature to the Tau, an
 
 When wielding a weapon for which he lacks the Ranged Weapon Training, Melee Weapon Training, or Exotic Weapon Training Talent, this character may make a Challenging (+0) Tech-Use Test as a Half Action. If he succeeds, he can operate the weapon without penalty (as if he had the appropriate Talent) for one Round, plus one additional Round per Degree of Success he scores on the Test.
 
-_Source: RT taucharacterguide, p. 11_
+_Source: RT Tau Character Guide, p. 11_

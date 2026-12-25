@@ -28,7 +28,7 @@ A Rogue Trader House established in the midst of this turbulent period will have
 
 In the immediate aftermath of the Age of Apostasy, it is said that the Houses established by the hand of Vandire were required to renew their oaths, in person, to Sebastian Thor, the figurehead of the movement that overthrew him. Some of those charters were revoked, it is suggested, for they were judged to have been granted for deeds later found contrary to the good of the Imperium. Others were ratified, the recipients bending knee before Thor and pledging the fealty of their Houses for all eternity.
 
-_Source: RT intothestorm, p. 36_
+_Source: RT Into the Storm, p. 36_
 
 ## Where Age of Apostasy fits on the path
 
@@ -36,4 +36,4 @@ _Source: RT intothestorm, p. 36_
 |---|---|
 | [Fortune & Fate](fortune-fate.md): you can take next | [Struggling](struggling.md), [Stable](stable.md), [Ascending](ascending.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

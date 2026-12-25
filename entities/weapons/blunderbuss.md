@@ -3,7 +3,7 @@ title: "Blunderbuss"
 slug: blunderbuss
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -20,7 +20,7 @@ class: ["Basic"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 96 | official | Basic | 10m | S/–/– | 1d10+1 I | 0 | 1 | 5 Full | Inaccurate, Primitive, Scatter, Unreliable | 4 kg | 35 | Rare |
-| RT intothestorm | 114 | official | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | Primitive, Unreliable, Inaccurate | 4 kg | — | Plentiful |
+| RT Into the Storm | 114 | official | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | Primitive, Unreliable, Inaccurate | 4 kg | — | Plentiful |
 
 ## Description
 
@@ -34,8 +34,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 94 (described under “Iocanthos Blun
 
 This makeshift weapon is most commonly used by hive scum or even lowly xenos breeds who cannot manufacture or steal anything better. Simple and crude (often a mirror of its user), it fires whatever can be rammed down the flaring muzzle—nails, shrapnel, bits of metal, and even rocks or bone fragments. The blunderbuss may be equipped with any musket ammo.
 
-_Source: RT intothestorm, p. 115_
+_Source: RT Into the Storm, p. 115_
 
 ## Category notes
 
-**Primitive Weapons** (RT intothestorm, p. 115): “Primitive” is a catch-all term referring to the makeshift weapons of feral tribes or those without access to modern materials.
+**Primitive Weapons** (RT Into the Storm, p. 115): “Primitive” is a catch-all term referring to the makeshift weapons of feral tribes or those without access to modern materials.

@@ -67,13 +67,13 @@ Members of this regiment must pass a Difficult (–10) Willpower Test to refuse 
 | Drawback | [Honour Bound](../regiment-creation/drawbacks.md#honour-bound) |
 | Total Cost | 12 |
 
-_Source: OW Hammer of The Emperor, p. 13–16_
+_Source: OW Hammer of the Emperor, p. 13–16_
 
 ## Errata
 
 Regimental Rules (Attilan Rough Riders) (page 13): The Attilan Rough Riders Starting Talents option lists “Champion or Double Team” as an option. This should instead read “Double Team or Duelist.” The Duelist Talent is found on page 98.
 
-_Source: OW IGP03 Only War Living Errata v1 0 HQFIN (errata), p. 4_
+_Source: OW Living Errata v1.0 (errata), p. 4_
 
 ## Description
 
@@ -125,4 +125,4 @@ Unfortunately, in recent months, the campaign has ground to a halt thanks to a n
 >
 > -Cellivar Gehan, Secondary Chronicler of Calixis Supply Route 4754a to the Imperial Guard forces on Cepyrsk
 
-_Source: OW Hammer of The Emperor, p. 13–16_
+_Source: OW Hammer of the Emperor, p. 13–16_

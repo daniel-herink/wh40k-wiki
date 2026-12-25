@@ -3,7 +3,7 @@ title: "Meltagun"
 slug: meltagun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -39,7 +39,7 @@ aliases: ["Meltagun (Mars)", "Meltagun (Mezoa)", "Ultimo", "Voss-pattern Mark II
 | BC Core Rulebook | 155 | official | — | Basic | 20m | S/–/– | 2d10+10E | 12 | 5 | 2 Full | Melta | 15 kg | — | Very Rare |
 | OW Core Rulebook | 175 | official | — | Basic | 20m | S/–/– | 2d10+10 E | 12 | 5 | Full | Melta | 15 kg | — | Very Rare |
 | DH2 Core Rulebook | 153 | official | — | Basic | 20m | S/–/– | 2d10+10 E | 12 | 5 | Full | Melta | 15 kg | — | Very Rare |
-| DH1 40K Wepons Compilation | 2 | fan | — | Basic | 20m | S/-/- | 2d10+4 E | 12 | 5 | 2 Full | – | 8 kg | 4000 | Very Rare |
+| DH1 40K Weapons Compilation | 2 | fan | — | Basic | 20m | S/-/- | 2d10+4 E | 12 | 5 | 2 Full | – | 8 kg | 4000 | Very Rare |
 | RT The Fringe is Yours | 95 | fan | – | Basic | 20m | S/-/- | 2d10+10E | 12 | — | — | Melta | — | — | Very Rare |
 | RT The Fringe is Yours | 124 | fan | – | Basic | 20m | S/-/- | 2d10+10E | 12 | 5 | Full | Melta | — | — | Very Rare |
 

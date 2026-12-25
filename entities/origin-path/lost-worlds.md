@@ -50,7 +50,7 @@ You have always been an explorer, travelling to places beyond the edges of the m
 
 A character may select Lost Worlds instead of the Calamity or Dark Voyage entries on the standard Origin Path table. There are long-lost worlds being discovered all the time by members of the Imperium. The Explorator fleets of the Adeptus Mechanicus chart and record planets, sending that information back to be analysed. Some are worlds that were once part of a Rogue Trader dynasty, now lost to antiquity. Some are bizarre and upset the laws of physics: rogue worlds torn from their stars to float in the voids, alien constructs, space hulks of enormous size, and other equally strange phenomena. Those who choose to catalogue and explore these lost worlds sometimes return with wealth or knowledge undreamt of; others come back changed, as if they passed beyond the material universe. Select one of the following options:
 
-_Source: RT intothestorm, p. 26_
+_Source: RT Into the Storm, p. 26_
 
 ## Where Lost Worlds fits on the Origin Path
 
@@ -78,4 +78,4 @@ You can only combine Lost Worlds with these choices, unless your GM allows a fre
 |  | [Pride](pride.md) | [Knowledge](knowledge.md) |
 |  | [Prestige](prestige.md) | [Exhilaration](exhilaration.md) |
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

@@ -3,7 +3,7 @@ title: "Furious Fusillade"
 slug: furious-fusillade
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT taucharacterguide | 10 | official | Ballistic Skill 40, Crack Shot |
+| RT Tau Character Guide | 10 | official | Ballistic Skill 40, Crack Shot |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ Tau war doctrine encourages unrelenting hails of precision ranged fire to bring 
 
 Whenever this character succeeds on the Ballistic Skill Test for a Semi-Auto Attack Action or Full Auto Attack Action while benefitting from an Aim Action, he automatically scores an additional Degree of Success on the Test.
 
-_Source: RT taucharacterguide, p. 10_
+_Source: RT Tau Character Guide, p. 10_

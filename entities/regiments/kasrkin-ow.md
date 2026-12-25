@@ -56,7 +56,7 @@ When a Squad from this regiment requests reinforcements (to replace fallen Comra
 | Drawback | [The Few](../regiment-creation/drawbacks.md#the-few) |
 | Total Cost | 12 |
 
-_Source: OW Hammer of The Emperor, p. 21–22_
+_Source: OW Hammer of the Emperor, p. 21–22_
 
 ## Description
 
@@ -92,4 +92,4 @@ The Kasrkin’s superior firepower and training counted for naught against a tid
 
 The few survivors of Lorn V tell a grim tale. According to these after-action reports, General Sturnn and his men were betrayed by the Eldar in the end and cut down in a hail of shuriken fire. The Farseer’s deceit cost the Imperial Guard forces dearly—the 412th Cadian Shock Troopers Regiment was driven from the planet and the Titan declared lost. To this day, the banner of the 412th bears a black ribbon to mark this defeat.
 
-_Source: OW Hammer of The Emperor, p. 21–22_
+_Source: OW Hammer of the Emperor, p. 21–22_

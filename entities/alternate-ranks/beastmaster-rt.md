@@ -3,7 +3,7 @@ title: "Beastmaster (RT)"
 slug: beastmaster-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -68,4 +68,4 @@ The ROGUE TRADER Core Rulebook contains the Grapplehawk, an augmented, cyberneti
 | [Bestial Minion (x3)](../talents/bestial-minion.md) | 500 | Talent | Wrangling |
 | [Coordinated Strike](../talents/coordinated-strike.md) | 500 | Talent | Wrangling +10, Bestial Minion |
 
-_Source: RT faithandcoin, p. 69, 70_
+_Source: RT Faith and Coin, p. 69, 70_

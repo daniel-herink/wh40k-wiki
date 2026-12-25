@@ -3,7 +3,7 @@ title: "Shuriken Pistol"
 slug: shuriken-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -26,7 +26,7 @@ class: ["Pistol"]
 | DH1 Creatures Anathema | 86 | official | — | Pistol | 20m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable | 1.2 kg | 5,000 | Very Rare |
 | RT Core Rulebook | 129 | official | — | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable | 1.2 kg | — | Very Rare |
 | DH2 Enemies Without | 48 | official | — | Pistol | 30m | S/3/– | 1d10+4 R | 3 | 60 | Full | Razor Sharp, Reliable | 1.2 kg | — | Very Rare |
-| DH1 40K Wepons Compilation | 2 | fan | — | Pistol | 2m | -/5/10 | 1d10 R | 4 | 40 | Full | Tearing | 2 kg | 250 | Common |
+| DH1 40K Weapons Compilation | 2 | fan | — | Pistol | 2m | -/5/10 | 1d10 R | 4 | 40 | Full | Tearing | 2 kg | 250 | Common |
 | DH1 40k Weapons and Ammo Descriptions | 3 | fan | — | — | — | — | — | — | — | — | — | — | — | — |
 | RT Eldar Character Guide | 54 | fan | — | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable | 1.2 kg | — | Common |
 | RT Fear and Loathing 1.5.2 | 86 | fan | – | Pistol | 30m | S/3/5 | 1d10+2R | 4 | 40 | 2 Full | Reliable | — | — | Very Rare |

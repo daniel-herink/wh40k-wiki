@@ -92,7 +92,7 @@ _Source: OW Core Rulebook, p. 97–98_
 
 **Answer:** Yes. As described in the entry for this item on page 176, the 10 kg backpack power supply comes with the weapon. This power supply provides it with the Clip value found in Table 6–9: Ranged Weapons, on page 174.
 
-_Source: OW IGP03 Only War Living Errata v1 0 HQFIN (errata), p. 5_
+_Source: OW Living Errata v1.0 (errata), p. 5_
 
 ## Description
 

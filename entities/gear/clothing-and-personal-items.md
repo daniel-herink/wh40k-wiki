@@ -3,7 +3,7 @@ title: "Clothing and Personal Items"
 slug: gear/clothing-and-personal-items
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, clothing-and-personal-items] 
 sources:
@@ -76,13 +76,13 @@ sources:
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| OW Hammer of The Emperor | 125 | official | 0.1 kg | Very Rare |
+| OW Hammer of the Emperor | 125 | official | 0.1 kg | Very Rare |
 
 ### Description
 
 The near-mythical warriors of the Adeptus Astartes are the Emperor’s Angels of Death, the ultimate champions of humanity and the greatest fear of the enemies of Mankind. Most Imperial Guardsmen go their entire lives without ever witnessing a Space Marine in action, but those who do are likely to be deeply moved by the experience. In the wake of an assault by these legendary figures, Guardsmen sometimes collect the bolt casings left behind as sacred relics that mark the passing of the Emperor’s chosen warriors. Though most meaningful to those Guardsmen who witnessed the event, even a second-hand bolt casing left by the warriors of the Adeptus Astartes is a powerful reminder of the might of the Imperium, and all that the Emperor has done for Mankind. A character carrying one or more Adeptus Astartes bolt casings gains a +5 bonus to Willpower Tests to resist Fear and Pinning.
 
-_Source: OW Hammer of The Emperor, p. 125_
+_Source: OW Hammer of the Emperor, p. 125_
 
 ## Axe-Rake
 
@@ -141,13 +141,13 @@ _Source: BC Core Rulebook, p. 180_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 134 | official | .5 kg | Common |
+| RT Into the Storm | 134 | official | .5 kg | Common |
 
 ### Description
 
 Simple in design but essential in many situations, blast goggles serve two main purposes. The first is eye protection, essential in many close quarters fire-fights when small shrapnel may be flying in all directions. The glassteel lenses can withstand fragments that would puncture many armours and keeps the user from falling prey to threats to his vision. The other main purpose is in diminishing the effects of high intensity bursts of light, such as close range lasgun fire or even photon flash grenade blasts. Overall blast goggles are part of many the gear for both boarding raiders or defending armsmen.
 
-_Source: RT intothestorm, p. 134_
+_Source: RT Into the Storm, p. 134_
 
 ## Cameleoline Cloak
 
@@ -155,7 +155,7 @@ _Source: RT intothestorm, p. 134_
 |---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 147 | official | 0.5 kg | 500 | Rare | — | — |
 | RT Core Rulebook | 141 | official | 0.5 kg | — | Rare | — | — |
-| DW ritesofbattle | 146 | official | — | — | — | 20 | — |
+| DW Rites of Battle | 146 | official | — | — | — | 20 | — |
 | BC Core Rulebook | 182 | official | 1 kg | — | Rare | — | — |
 | OW Core Rulebook (as “Chameleoline Cloak”) | 198 | official | 0.5 kg | — | Rare | — | — |
 | DH2 Core Rulebook (as “Chameleoline Cloak”) | 171 | official | 0.5 kg | — | Rare | — | — |
@@ -292,14 +292,14 @@ _Source: DH2 Core Rulebook, p. 171_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 139 | official | 2 kg | Scarce |
+| RT Into the Storm | 139 | official | 2 kg | Scarce |
 | DH2 Core Rulebook | 171 | official | 1 kg | Average |
 
 ### Description
 
 It is a fact that very little can move faster than a deal gone bad, so many traders incorporate hidden holsters with fast-action draws to aid in the expeditious and favourable settlement of such negotiations. Basic models attach simply to the small of the back, ankle, or under robes or coat. Fancier models include mechanical rapid-access devices to quickly slam a pistol into the hand from a forearm or bicep mounting, granting a lightning-quick response to the situation. Such holsters can only be used with compact pistol weapons. A Common or Good Craftsmanship concealed holster imposes a –20 to all tests (Awareness, Scrutiny, or Search) to discover the weapon on the person. A Best Craftsmanship version also allows the wielder to draw the weapon in the holster as a Free Action.
 
-_Source: RT intothestorm, p. 136_
+_Source: RT Into the Storm, p. 136_
 
 #### Dark Heresy (2nd ed.)
 
@@ -327,32 +327,32 @@ Same text in: OW Core Rulebook p. 198; DH2 Core Rulebook p. 171.
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT faithandcoin | 95 | official | 0.1 kg | Extremely Rare |
+| RT Faith and Coin | 95 | official | 0.1 kg | Extremely Rare |
 
 ### Description
 
 Traditionally given to the aristocratic youth of Nazhdureyah at the age of maturity, the Djesset is a talisman that was worn by that world’s psychic nobility. Taking the form of a single stylised eye, most often inlaid with precious rubies or carnelian, the Djesset was the outward symbol of the supremacy of psykers. The precise origins of the talisman are unclear, but it seems to represent the all-seeing eye of their Crimson God, through whom the ruling class of Nazhdureyah claimed to derive their supernatural powers. Though a hated symbol of tyranny on Nazhdureyah, Djesset talismans are occasionally seen elsewhere as objects of curiosity, and it is rumoured that the few surviving psykers of the ancient Nazhdureyah nobility still wear the Djesset in secret. Djesset talismans act as a psy-focus (see page 146 of the ROGUE TRADER Core Rulebook). Further, its wearer counts as being trained in the Psyniscience Skill.
 
-_Source: RT faithandcoin, p. 96_
+_Source: RT Faith and Coin, p. 96_
 
 ## Eos Star Amulet
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT faithandcoin | 95 | official | 0.5 kg | Extremely Rare |
+| RT Faith and Coin | 95 | official | 0.5 kg | Extremely Rare |
 
 ### Description
 
 Made from phosphorescent crystals gathered from the remnants of a small comet that struck Asandre just prior to the arrival of Jollus Marquette, Eos shards are highly valued among the people of Asandre. The Eos star, as the comet was later named, is said to have heralded a new dawn for the whole world. Folk belief holds that wearing one of these golden, glowing shards against the bare skin grants one the golden tongue of the Marquette. Whether or not this is true, of course, is up to debate, but many individuals of wealth and influence on Asandre choose to carry these amulets nonetheless. An Explorer wearing an Eos star amulet may re-roll one failed Interaction Skill Test per game session.
 
-_Source: RT faithandcoin, p. 96_
+_Source: RT Faith and Coin, p. 96_
 
 ## Explosive collar
 
 | Source | Page | Authority | Wt | Cost | Availability |
 |---|---|---|---|---|---|
 | DH1 Core Rulebook | 147 | official | 1 kg | 55 | Rare |
-| OW Hammer of The Emperor | 125 | official | 0.5 kg | — | Scarce |
+| OW Hammer of the Emperor | 125 | official | 0.5 kg | — | Scarce |
 | DH2 Core Rulebook | 171 | official | 3 kg | — | Scarce |
 
 ### Description
@@ -365,7 +365,7 @@ _Source: DH1 Core Rulebook, p. 148_
 
 Sometimes used to ensure cooperation from the most unruly of penal legionnaires, an explosive collar leaves the Guardsman with little choice. Fitted around the penal legionnaire’s neck, an explosive collar detonates when triggered remotely, or should it be tampered with. The small, directed charge is more than enough to remove the insubordinate’s head, but inflicts only minor collateral damage. The range of the remote trigger is typically up to 10 km, though conditions can sometimes limit this. When the collar explodes, it instantly kills the wearer and inflicts 1d10 Explosive Damage to anyone within three metres. The remote trigger can also be used to disarm and remove the collar. Removing the collar without the trigger requires a Hard (–20) Tech-Use Test; if the character attempting to remove it fails by three or more Degrees of Failure, the collar explodes.
 
-_Source: OW Hammer of The Emperor, p. 125_
+_Source: OW Hammer of the Emperor, p. 125_
 
 #### Dark Heresy (2nd ed.)
 
@@ -690,13 +690,13 @@ _Source: DH2 Core Rulebook, p. 172_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 134 | official | 30 kg | Scarce |
+| RT Into the Storm | 134 | official | 30 kg | Scarce |
 
 ### Description
 
 Void suits are protective suits worn by the workers who make their livelihoods mining asteroids, carving comets for ice, cold ship repair work, or any of the other dangerous but lucrative professions to be found in the void. Unlike most heavy void suits, the “Rockhound” is lighter and allows more user dexterity, an essential trait given the nature of their work. The models feature a solid torso carapace over layers of thin but tough voidproof fabrics with extra padding on the knees and elbows. The helmet is large, and completely clear. It sports a backpack to provide a re-breather and power supply. The main feature of the suit is the cold-gas micro-jets which surround the torso carapace, to be used for locomotion in limited or absent gravity. Each suit also has a variety of storage pouches, attachment points, and belts for carrying any and all of the tools and supplies a void worker might need. Most users customise their suits in a variety of eye-catching
 
-_Source: RT intothestorm, p. 134 (described under “Lathe-pattern “Rockhound” Voidsuit”)_
+_Source: RT Into the Storm, p. 134 (described under “Lathe-pattern “Rockhound” Voidsuit”)_
 
 ## Salvation Auger (Basic)
 
@@ -726,25 +726,25 @@ _Source: DH1 The Inquisitor's Handbook, p. 128 (described under “Salvation Aug
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT faithandcoin | 95 | official | 1.5 kg | Very Rare |
+| RT Faith and Coin | 95 | official | 1.5 kg | Very Rare |
 
 ### Description
 
 Worn by the self-titled Adherents of Aleynikov, these symbolic aprons, which hang front and back from the shoulders, outwardly represent the wearer’s commitment to that missionary’s cause. They were adopted by the Adherents of Aleynikov within a century after her untimely demise. Embroidered with sacred symbols of the Imperial Cult and a badge that represents Aleynikov—a burning reed—the Scapular Incorruptus is believed to provide potent proof against disease. Whether this is actually the case or whether faith alone sustains Aleynikov’s followers, her disciples do seem to have an unnatural resistance to the illnesses that plague the rest of humanity. Any Explorer with the Pure Faith Talent who wears a Scapular Incorruptus may spend a Fate Point to automatically pass any single Test to resist the effects of a poison, disease, or radiation with 1d5 Degrees of Success.
 
-_Source: RT faithandcoin, p. 96_
+_Source: RT Faith and Coin, p. 96_
 
 ## Slip Suit
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 134 | official | 7.5 kg | Very Rare |
+| RT Into the Storm | 134 | official | 7.5 kg | Very Rare |
 
 ### Description
 
 Made of a leathery, faded yellow material of unknown origin, and sometimes found for trade on Footfall, slip suits have a greasy texture and are nearly frictionless to the touch. They are rare but sought after by many thieves and some bloodsport pit fighters for the benefits they provide in melee combats. The tough fabric is most often stitched into capes or vests. This item gives a +10 bonus to any attempts to break free from a Grapple action, and opponents Grappling the wearer suffer a –10 penalty.
 
-_Source: RT intothestorm, p. 134_
+_Source: RT Into the Storm, p. 134_
 
 ## Survival Suit
 
@@ -823,13 +823,13 @@ _Source: DH2 Core Rulebook, p. 173_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 134 | official | .02 kg | Very Rare |
+| RT Into the Storm | 134 | official | .02 kg | Very Rare |
 
 ### Description
 
 For a Rogue Trader, image is everything, both in terms of what it projects and what it conceals. A Targeting Monocle does both—it gives the impression of someone more willing to wear a cumbersome affectation than receive normal ocular augmentics, while secretly providing a dazzling display of information to the user via translucent projections directly to the eye. Distances, wind velocity, infra-red detections, target movement, and more are visible overlaying the normal visual image. Advanced models can link into specially upgraded guns to also include precise firing solutions, ammunition count, and weapon status. A targeting monocle can either be a Motion Predictor, Photo Sight, Preysense Sight, or Telescopic Sight (this is determined when the monocle is acquired). However, it requires a Very Hard (–30) Scrutiny Test to determine this is anything but a Monocle. The Monocle must be linked (usually via a low-power vox connection) with a weapon, and counts as a weapon’s sight.
 
-_Source: RT intothestorm, p. 134_
+_Source: RT Into the Storm, p. 134_
 
 ## Trophy Rack
 
@@ -847,13 +847,13 @@ _Source: BC Core Rulebook, p. 182_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| OW Hammer of The Emperor | 125 | official | 1 kg | Average |
+| OW Hammer of the Emperor | 125 | official | 1 kg | Average |
 
 ### Description
 
 On rare occasions, some Imperial Guard squads are issued helmet- or shoulder-mounted vid-casters, allowing a dispersed squad to coordinate their activities much more accurately than verbal communication alone would allow. In many cases, however, the truth is that vid-casters allow a commanding officer to lead a dangerous mission, perhaps a suicide mission, from the safety of his command bunker. The other half of the vid-relay system consists of a receiver, which can take the form of a helmet-mounted visor or “flip-out” eyepiece. Common-Craftsmanship vid-relays have a maximum range of about 10 km, while Good-Craftsmanship units can often reach 50 km or more. Best-craftsmanship units can maintain a connection between a planetary surface and a ship in orbit, with only minor delay. The effective range of a vid-relay, and the quality of the signal, can be greatly impacted by dense, intervening material or environmental conditions (such as operating underground or in the midst of a gravitic storm.) Vid-relays are usually accompanied by a vox-system. If a Player Character and his Comrade are equipped with a vid-relay, the Player Character gains a +10 bonus to Awareness Tests. Additionally, the Player Character might be able to issue certain instructions or Orders to his Comrade while outside of Cohesion, at the GM’s discretion.
 
-_Source: OW Hammer of The Emperor, p. 125_
+_Source: OW Hammer of the Emperor, p. 125_
 
 ## Void Suit
 
@@ -959,10 +959,10 @@ _Source: DH1 The Inquisitor's Handbook, p. 129_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT faithandcoin | 95 | official | 1.5 kg | Rare |
+| RT Faith and Coin | 95 | official | 1.5 kg | Rare |
 
 ### Description
 
 Frequently worn by thieves and assassins, whisper boots contain sound dampeners in their soles, which hush the wearer’s footsteps. Though regulated on several planets in the Calixis Sector, whisper boots are popular in the Expanse among those who prefer not to attract too much attention. Whisper boots grant their wearer an additional two Degrees of Success on successful Silent Move Tests.
 
-_Source: RT faithandcoin, p. 96_
+_Source: RT Faith and Coin, p. 96_

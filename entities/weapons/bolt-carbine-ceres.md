@@ -3,7 +3,7 @@ title: "Bolt Carbine (Ceres)"
 slug: bolt-carbine-ceres
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -17,14 +17,14 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 50 | official | Basic | 90m | S/2/– | 1d10+5 X | 4 | 12 | 2 Full | Reliable, Tearing | 5 kg | Very Rare |
+| RT Hostile Acquisitions | 50 | official | Basic | 90m | S/2/– | 1d10+5 X | 4 | 12 | 2 Full | Reliable, Tearing | 5 kg | Very Rare |
 
 ## Description
 
 Relatively uncommon weapons (the design was said to have been rescued from a space hulk and pressed into production specifically for the long ago Angevin Crusade), Bolt Carbines are typically easier to wield than full-size Boltguns, due to lighter, simpler construction and a lower rate of fire. Without the multiround burst ability common to many patterns of Bolter, a Bolt Carbine is incapable of the wholesale slaughter that characterise volleys of bolter fire. However, their simpler design means that they misfire less frequently and are much easier to maintain. Bolt carbines may use any special bolter ammunition
 
-_Source: RT hostileacquisitions, p. 51_
+_Source: RT Hostile Acquisitions, p. 51_
 
 ## Category notes
 
-**Bolt Weapons** (RT hostileacquisitions, p. 51): Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation.
+**Bolt Weapons** (RT Hostile Acquisitions, p. 51): Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation.

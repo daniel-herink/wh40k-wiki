@@ -3,7 +3,7 @@ title: "Refractor Field"
 slug: refractor-field
 type: force-field
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt, bc, ow, dh2]
 tags: [force-field, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -19,7 +19,7 @@ sources:
 
 | Source | Page | Authority | Protection | Wt | Availability |
 |---|---|---|---|---|---|
-| RT intothestorm | 131 | official | 30 | 2 kg | Very Rare |
+| RT Into the Storm | 131 | official | 30 | 2 kg | Very Rare |
 | BC Core Rulebook | 180 | official | 30 | 2 2 | Very Rare |
 | OW Core Rulebook | 197 | official | 30 | 2 2 | Very Rare |
 | DH2 Core Rulebook | 170 | official | 30 | 2 kg | Very Rare |
@@ -28,7 +28,7 @@ sources:
 
 Refractor field devices see service with highly ranked and trusted Imperial agents of all kinds. No smaller than a pistol ammunition clip, they disperse the energy of an attack throughout the total area of the field effect. They are noticeable when activated as they surround the user with a hazy glow of light, making them easily detectible in low lighting or at night. Many are fashioned in the shape of a gorget and worn around the neck. Protection Rating: 30
 
-_Source: RT intothestorm, p. 132 (described under “Refractor Field (Mars-pattern)”)_
+_Source: RT Into the Storm, p. 132 (described under “Refractor Field (Mars-pattern)”)_
 
 ### Black Crusade
 

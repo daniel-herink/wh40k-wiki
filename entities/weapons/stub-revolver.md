@@ -3,7 +3,7 @@ title: "Stub Revolver"
 slug: stub-revolver
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -27,7 +27,7 @@ class: ["Pistol"]
 | BC Core Rulebook | 155 | official | — | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1.5 kg | — | Plentiful |
 | OW Core Rulebook | 175 | official | — | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1.5 kg | — | Plentiful |
 | DH2 Core Rulebook | 154 | official | — | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1.5 kg | — | Plentiful |
-| DH1 40K Wepons Compilation | 1 | fan | – | Pistol | 30 | S/-/- | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1 kg | 40 | Plentiful |
+| DH1 40K Weapons Compilation | 1 | fan | – | Pistol | 30 | S/-/- | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1 kg | 40 | Plentiful |
 
 ## Description
 

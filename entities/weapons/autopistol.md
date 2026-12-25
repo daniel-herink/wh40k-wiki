@@ -3,7 +3,7 @@ title: "Autopistol"
 slug: autopistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -44,7 +44,7 @@ aliases: ["Orthlack Mark IV Thollos Autopistol", "Orthlak Mark IV"]
 | BC Core Rulebook | 155 | official | — | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — | — |
 | OW Core Rulebook | 175 | official | — | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — | — |
 | DH2 Core Rulebook | 154 | official | — | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — | — |
-| DH1 40K Wepons Compilation | 1 | fan | – | Pistol | 30m | S/-/6 | 1d10+2 I | 0 | 18 | Full | – | 2.5 kg | 75 | Common | — | — |
+| DH1 40K Weapons Compilation | 1 | fan | – | Pistol | 30m | S/-/6 | 1d10+2 I | 0 | 18 | Full | – | 2.5 kg | 75 | Common | — | — |
 
 ### Description
 

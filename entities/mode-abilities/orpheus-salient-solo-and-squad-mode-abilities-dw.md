@@ -3,7 +3,7 @@ title: "Orpheus Salient Solo and Squad Mode Abilities (DW)"
 slug: orpheus-salient-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, salient, line-dw]
 sources:
@@ -34,7 +34,7 @@ Tyranid forces are extremely dependent upon their link to the Hive Mind for coor
 
 **Improvement:** At Rank 6, the Battle-Brother increases his charge bonus on a Crucial Target attack to +30. At Rank 8, he gains an additional Reaction for use during the same turn that he made the initial charge.
 
-_Source: DW jerichoreach, p. 146_
+_Source: DW The Jericho Reach, p. 146_
 
 ### Distract Thy Enemy
 
@@ -42,7 +42,7 @@ The Tyranid ecosystem is filled with creatures that epitomise animal ferocity. T
 
 **Improvement:** At Rank 6, the Battle-Brother becomes particularly adept at parrying Tyranid attacks after taking a Defensive Stance Action. All parry attempts against Tyranids receive a +20 bonus until the character’s next action.
 
-_Source: DW jerichoreach, p. 146_
+_Source: DW The Jericho Reach, p. 146_
 
 ### Embrace the Shadows
 
@@ -50,7 +50,7 @@ During a planetary assault, the Tyranid Swarm often quickly dominates much of a 
 
 **Improvement:** At Rank 5, the Space Marine’s study has extended to identifying consumables within the Tyrnaid environs. When working behind Hive Fleet Dagon lines, these Battle-Brothers gain a +20 to all Survival Tests.
 
-_Source: DW jerichoreach, p. 146_
+_Source: DW The Jericho Reach, p. 146_
 
 ### Immunity of Faith
 
@@ -58,7 +58,7 @@ While the forces of Hive Fleet Dagon are more than capable of physically overwhe
 
 **Improvement:** At Rank 6 or higher, the Space Marine’s biology has begun to effectively identify and adapt to expected variations of the Tyranid toxin families. At this point, the toxin resistance bonus is increased to +40.
 
-_Source: DW jerichoreach, p. 146_
+_Source: DW The Jericho Reach, p. 146_
 
 ### Know Thy Foe
 
@@ -66,7 +66,7 @@ Hive Fleet Dagon employs a seemingly endless variety of different Tyranid strain
 
 **Improvement:** At Rank 6, this technique becomes increasingly precise. At that rank or higher, any time the Battle-Brother successfully takes a Called Shot action against a Tyranid creature, the target’s armour for the region hit is halved (rounding up).
 
-_Source: DW jerichoreach, p. 147_
+_Source: DW The Jericho Reach, p. 147_
 
 ### Prepare for Thy Enemy
 
@@ -76,7 +76,7 @@ As these horrors expand throughout the planet, they are able to launch their att
 
 **Improvement:** At Rank 4, it becomes a Challenging (+0) Awareness Test. At Rank 6, characters who use this Solo Mode are immune to Surprise.
 
-_Source: DW jerichoreach, p. 147_
+_Source: DW The Jericho Reach, p. 147_
 
 ## Squad Mode
 
@@ -95,7 +95,7 @@ The forces of Hive Fleet Dagon often employ overwhelming numbers in the course o
 
 **Improvement:** If the Battle-Brother is Rank 4 or more, the difficulty for targets lit on fire by this action to act normally is increased to a Hard (–20) Willpower Test. If the Battle-Brother is Rank 6 or higher, the field of fire for all of the flame weapons used in this attack is increased to 45 degrees.
 
-_Source: DW jerichoreach, p. 148_
+_Source: DW The Jericho Reach, p. 148_
 
 ### Selective Targeting
 
@@ -103,7 +103,7 @@ Under the influence of the Hive Mind, the lesser xenos among the Tyranid swarm b
 
 **Improvement:** If the Battle-Brother is Rank 4 or more, all weapons used for this attack receive +4 Penetration during the action instead. If the Battle-Brother is Rank 6 or more, characters may choose to make a Full Auto Burst, Semi-Auto Burst, or All Out Attack instead of a Standard Attack for this action.
 
-_Source: DW jerichoreach, p. 148_
+_Source: DW The Jericho Reach, p. 148_
 
 ### Tunnel Advance
 
@@ -111,7 +111,7 @@ Many of the forces of the Tyranid swarm spawn and dwell deep beneath the surface
 
 **Improvement:** If the Battle-Brother is Rank 4 or higher, the Kill-team has become so adept at battling within these tight confines that they receive a +10 Weapon Skill bonus to any attacks within a tunnel. At Rank 6 or higher, the squad members become immune to Surprise when fighting in tunnels.
 
-_Source: DW jerichoreach, p. 148_
+_Source: DW The Jericho Reach, p. 148_
 
 ### Fire by Ranks
 
@@ -119,7 +119,7 @@ In order to maintain a constant and high rate of fire against the incoming swarm
 
 **Improvement:** If the Battle-Brother is Rank 4 or higher, all characters receive an additional +10 bonus to the Ballistic Skill Test on the Full Auto Burst action. If the Battle-Brother is Rank 6 or higher, characters attacked must resist Pinning.
 
-_Source: DW jerichoreach, p. 149_
+_Source: DW The Jericho Reach, p. 149_
 
 ### Hold the Line
 
@@ -129,7 +129,7 @@ When a Battle-Brother activates this ability, he and any squad members within Su
 
 **Improvement:** If the Battle-Brother is Rank 4 or higher, all squad members receive +10 to their Agility Tests. At Rank 6, all characters may take a single Reaction each round that Hold the Line is active.
 
-_Source: DW jerichoreach, p. 149_
+_Source: DW The Jericho Reach, p. 149_
 
 ### Lure
 
@@ -137,4 +137,4 @@ Because of the Hive Mind, knowledge is readily shared between different members 
 
 **Improvement:** If the Battle-Brother is Rank 5 or higher, the bonus to the Deceive Test increases to +10 for each squad member within Support Range. If Rank 7 or higher, all characters receive a +20 bonus to their next Reaction test, due to their expectation of attack in this situation.
 
-_Source: DW jerichoreach, p. 149_
+_Source: DW The Jericho Reach, p. 149_

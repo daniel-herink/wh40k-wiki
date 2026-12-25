@@ -28,7 +28,7 @@ The deeds for which a Warrant of Trade will be rewarded are many and varied, and
 
 There is a darker side to a Warrant of Trade rewarded for such deeds however. The sponsor of the granting—the individual who lobbied the powers that be for the recipient to be rewarded in such a manner—will often expect some form of recompense, some favour that might not be called in for many decades. But called in it will be, and almost certainly at the most inconvenient time for the Rogue Trader.
 
-_Source: RT intothestorm, p. 39_
+_Source: RT Into the Storm, p. 39_
 
 ## Where Reward fits on the path
 
@@ -37,4 +37,4 @@ _Source: RT intothestorm, p. 39_
 | [Fortune & Fate](fortune-fate.md): you can come from | [Fallen From Grace](fallen-from-grace.md) |
 | [Sanction](sanction.md): you can take next | [Age of Plunder](age-of-plunder.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

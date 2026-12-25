@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 39 | official | 2 | Ceaseless Crusader, Shielding Faith | Leadership, Willpower |
+| DH2 Enemies Within | 39 | official | 2 | Ceaseless Crusader, Shielding Faith | Leadership, Willpower |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ Battle Sisters fight with the firm conviction that their souls are secure, prote
 
 Effect: Whenever this character burns Fate threshold to survive a mortal blow, each other friendly character who witnesses her miraculous survival regains 1 spent Fate point. When this character dies in battle, each other friendly character who witnesses her glorious demise regains all spent Fate points.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 39_
+_Source: DH2 Enemies Within, p. 39_

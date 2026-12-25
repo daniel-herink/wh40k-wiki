@@ -26,7 +26,7 @@ It is not uncommon for the paths of Rogue Traders and Explorators to cross, part
 
 Nonetheless, many Rogue Traders maintain ties with Explorators they have worked alongside in the past. By doing so, the Rogue Trader can utilise information the Explorators have gathered, gaining exclusive access to systems the Explorators have discovered. Frequently, an Explorator Fleet will pass through a system, exploring and cataloguing it but classifying it as having little or no interest to the Adeptus Mechanicus. A Rogue Trader with contacts with the Explorator Fleets will know of such worlds long before his rivals, and have a unique opportunity to investigate them for opportunities from which his House might profit.
 
-_Source: RT intothestorm, p. 43_
+_Source: RT Into the Storm, p. 43_
 
 ## Where Adeptus Mechanicus fits on the path
 
@@ -35,4 +35,4 @@ _Source: RT intothestorm, p. 43_
 | [Sanction](sanction.md): you can come from | [Age of Plunder](age-of-plunder.md), [Angevin Crusade](angevin-crusade.md), [The Meritech Wars](the-meritech-wars.md) |
 | [Warrant Renown](warrant-renown.md): you can take next | [Famous](famous.md), [Unknown](unknown.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

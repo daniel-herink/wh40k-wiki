@@ -47,7 +47,7 @@ As long as the Scout’s Comrade is within Cohesion, the Scout gains a +10 bonus
 
 Striking together, the Scout and his Comrade can quickly eliminate almost any lone infantry target without rustling a single leaf or letting a single scream slip out. As long as the Scout’s Comrade is within Cohesion, the next time the Scout makes a Melee Attack against an Unaware target, the attack inflicts an additional 1d10 Damage and gains the Concussive (2) Quality.
 
-_Source: OW Hammer of The Emperor, p. 75–78_
+_Source: OW Hammer of the Emperor, p. 75–78_
 
 ## Description
 
@@ -111,4 +111,4 @@ There are plenty of other regiments that make extensive use of troopers skilled 
 
 Regardless of the terrain in which they were raised, scouts are primarily experts in adaptation, their core skill being the ability to transpose their expertise from one warzone to the next. In so doing, they not only keep their comrades alive for longer, but ensure the regiment becomes a veteran, even elite formation capable of facing any foe the galaxy can throw at it.
 
-_Source: OW Hammer of The Emperor, p. 75–78_
+_Source: OW Hammer of the Emperor, p. 75–78_

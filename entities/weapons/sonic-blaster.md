@@ -3,7 +3,7 @@ title: "Sonic Blaster"
 slug: sonic-blaster
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
@@ -19,14 +19,14 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos | 127 | official | Basic | 100m | S/2/4 | 1d10+9 E | 4 | — | — | — | — | — |
+| DW Mark of the Xenos | 127 | official | Basic | 100m | S/2/4 | 1d10+9 E | 4 | — | — | — | — | — |
 | BC Core Rulebook (as “Noise Marines Sonic Blaster”) | 162 | official | Basic | 100m | S/2/4 | 1d10+9 E | 4 | — | — | — | 21 kg | Extremely Rare |
 
 ## Description
 
 A Sonic Blaster unleashes wave after wave of crippling and distorted harmonics of sound to rip targets apart. Many Noise Marines equipped with such weapons use them with manic intensity. They run up and down through the various chords and sliding scales so that these devices perpetually howl with a mixture of agony and ecstasy.
 
-_Source: DW markofthexenos, p. 126_
+_Source: DW Mark of the Xenos, p. 126_
 
 ### Black Crusade
 

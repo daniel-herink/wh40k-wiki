@@ -32,7 +32,7 @@ In the order of the chart. From one stage to the next you may go to the choice s
 
 The Core Rulebook choices are free. Those from Into the Storm cost xp.
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_
 
 ## About this stage
 
@@ -50,4 +50,4 @@ The Imperium is a vast place, and within it there are countless thousands of lif
 
 Each of the new Birthrights in this section can be substituted for those from the Character Creation section in the ROGUE TRADER Core Rulebook, taking its place on the Origin Path. Unlike those in the core rulebook, these entries are more detailed and each contains three distinct options under a single broad heading, each of which has an xp cost associated with its benefits. When choosing one of the new entries, pick a single option from amongst those presented for that Birthright, and pay the listed amount of xp.
 
-_Source: RT intothestorm, p. 18_
+_Source: RT Into the Storm, p. 18_

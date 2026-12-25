@@ -3,7 +3,7 @@ title: "Pugilist"
 slug: pugilist
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 103 | official | 1 | Strength 30 | Offense, Strength |
+| OW Hammer of the Emperor | 103 | official | 1 | Strength 30 | Offense, Strength |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ When facing down the terrible foes of the Imperium, most soldiers prefer to be s
 
 This character may make a Feint Action as a Free Action when making an unarmed All-Out Attack Action or Standard Attack Action. Additionally, he may make Called Shot Actions as a Half Action when making unarmed attacks.
 
-_Source: OW Hammer of The Emperor, p. 103_
+_Source: OW Hammer of the Emperor, p. 103_

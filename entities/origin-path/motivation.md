@@ -34,7 +34,7 @@ The Core Rulebook choices are free. Those from Into the Storm cost xp.
 
 [Fear](fear-motivation.md) (Into the Storm) can replace any of these.
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_
 
 ## About this stage
 
@@ -48,4 +48,4 @@ It is not sufficient merely to possess the means and opportunity to venture beyo
 
 The following new Motivations can be substituted for one of those from the Character Creation section in the ROGUE TRADER Core Rulebook, taking its place on the Origin Path. Unlike those in the core rulebook, these entries are more detailed. Every new Motivation consists of three distinct options under a single broad heading, each of which has an xp cost associated with its benefits. When choosing one of the new entries, pick a single option from amongst those presented for that Motivation, and pay the listed amount of xp.
 
-_Source: RT intothestorm, p. 26_
+_Source: RT Into the Storm, p. 26_

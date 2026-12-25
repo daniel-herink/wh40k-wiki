@@ -3,7 +3,7 @@ title: "MP Lascannon"
 slug: mp-lascannon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [weapon, line-dh1, no-description]
 sources:
@@ -19,7 +19,7 @@ class: ["Heavy"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | official | Heavy | 300m | S/–/– | 5d10+10 E | 10 | 5 | 2 Full | — | 55 kg | 5,000 | Very Rare |
-| DH1 40K Wepons Compilation | 1 | fan | Heavy | 300m | S/-/- | 5d10+10 E | 10 | 5 | 2 Full | – | 55 kg | 5000 | Very Rare |
+| DH1 40K Weapons Compilation | 1 | fan | Heavy | 300m | S/-/- | 5d10+10 E | 10 | 5 | 2 Full | – | 55 kg | 5000 | Very Rare |
 
 ## Description
 

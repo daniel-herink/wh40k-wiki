@@ -3,7 +3,7 @@ title: "Novamarines Solo and Squad Mode Abilities (DW)"
 slug: novamarines-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -28,7 +28,7 @@ Novamarines are extensively travelled and the collective knowledge and experienc
 
 **Improvement:** At Rank 6 the Battle-Brother’s knowledge becomes even more extensive and he can gains an additional degree of success if he passes any Lore: Common, Scholastic, or Forbidden Skill Test.
 
-_Source: DW honourthechapter, p. 81_
+_Source: DW Honour the Chapter, p. 81_
 
 ## Squad Mode
 
@@ -43,7 +43,7 @@ Novamarines can use their extensive knowledge of foes to predict weak spots in t
 
 **Improvement:** At Rank 4 the Battle-Brother suffers no penalty when making Called Shots. At Rank 7 the Battle-Brother increases the bonus Critical Damage from a called shot to +3.
 
-_Source: DW honourthechapter, p. 81_
+_Source: DW Honour the Chapter, p. 81_
 
 ### Tactical Reassessment
 
@@ -51,4 +51,4 @@ Part of having an adaptable combat doctrine is the ability to change tactics at 
 
 **Improvement:** At Rank 5 the Battle-Brother has more control over his movement and when using this ability may return to any point within 5m of his original position.
 
-_Source: DW honourthechapter, p. 81_
+_Source: DW Honour the Chapter, p. 81_

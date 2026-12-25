@@ -47,7 +47,7 @@ The Field Chirurgeon sends his Comrade to keep an individual stable until he can
 
 With a reassuring word, the Field Chirurgeon and his Comrade set about stitching up lacerations, splinting broken bones, and shovelling intestines back into their proper place. The Field Chirurgeon chooses a character currently suffering from Critical Damage and makes a Challenging (+0) Medicae Test to as a part of this Order. If he succeeds, the character gains a number of temporary Wounds equal to the Field Chirurgeon’s Intelligence Bonus, plus one additional temporary Wound for every Degree of Success he scores on the Test. These temporary Wounds are separate from the character’s normal Wounds. Gaining these temporary Wounds does not remove Critical Damage or any Critical Effects the character is currently suffering. However, when the character suffers Damage, these temporary Wounds are removed before Damage is applied to the character’s normal Wounds. This Order cannot be used on the patient again until he has removed all Critical Damage (and then subsequently suffered Critical Damage once again). The Field Chirurgeon’s Comrade must be within Cohesion for him to enact this Order.
 
-_Source: OW Hammer of The Emperor, p. 67–70_
+_Source: OW Hammer of the Emperor, p. 67–70_
 
 ## Description
 
@@ -111,4 +111,4 @@ Far closer to standard practice—at least as far as such a thing can be defined
 >
 > Alrice Keffel, third aide to Lord Marshall Ghanzorik, Supreme Commander of the God-Emperor’s august forces in the Spinward Front
 
-_Source: OW Hammer of The Emperor, p. 67–70_
+_Source: OW Hammer of the Emperor, p. 67–70_

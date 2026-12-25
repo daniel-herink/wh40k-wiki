@@ -28,7 +28,7 @@ Yet even in such a turbulent age, the High Lords have continued to grant new War
 
 Many of these charters are little more than political tools, granted in the hope that the Rogue Traders will have the drive to succeed or at least wear down an enemy where depleted local forces either had failed, or been redeployed away to more vital duties, leading some Rogue Traders of more ancient pedigree to mockingly name them “suicide notes.” Countless Rogue Traders lost all they owned, including their lives and souls, in the attempt to satisfy the nigh impossible demands placed on them in the granting of these Warrants. Yet, some do succeed and claw back both territory and millions of lost souls from the darkness. The most exceptional of these individuals have gone on to found the mightiest of the Rogue Trader Houses active at the present time. Though young in comparison to the ten thousand year old Imperium of Man, these upstart houses now rank above many older lines, for they were forged in the fires of adversity and driven by a will to endure rarely seen before or since.
 
-_Source: RT intothestorm, p. 37_
+_Source: RT Into the Storm, p. 37_
 
 ## Where The Waning fits on the path
 
@@ -36,4 +36,4 @@ _Source: RT intothestorm, p. 37_
 |---|---|
 | [Fortune & Fate](fortune-fate.md): you can take next | [Ascending](ascending.md), [Rising Star](rising-star.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

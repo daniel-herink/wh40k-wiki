@@ -44,7 +44,7 @@ sources:
 
 **†Bestial Fury:** If the Fiend suffers one or more Wounds in a previous Round, it automatically gains the Frenzy and Lightning Attack Talents for the remainder of the combat.
 
-_Source: RT thekoronusbestiary, p. 10_
+_Source: RT The Koronus Bestiary, p. 10_
 
 ## Description
 
@@ -62,4 +62,4 @@ The body of a Clawed Fiend is an amalgamation of the most predatory aspects of n
 
 Another theory is that a Clawed Fiend enters a hyper-aware state when injured, releasing extreme amounts of endorphins, adrenaline, and other chemicals to course through its body and initiating such terrifying carnage. Some studies of recovered corpses suggest that the creature is actually angered by the scent of its own blood, which contains a series of pheromones that enrage the creature. More disquieting studies go so far as to wonder if this behaviour is even due to natural evolution, or perhaps the result of careful breeding or gene-engineering. Veterans of encounters with a Fiend know simply to strive to kill it with the first shot and, if that fails, be prepared for fury beyond imagining. The beast’s habitat is a matter of some dispute to those in the Expanse. While many assume that it originally came from Burnscour, given the famously deadly nature of both the beast and that world, variants of the xenos have also been found on several other planets including Gallant and Vaporius. A whitefurred Fiend was even killed on Lucin’s Breath and its pelt sold for a small fortune. There are numerous theories as to how this might have happened, such as the creatures being left on various worlds accidently during transport to Carnivoriums throughout the sector, or perhaps an unknown xenos menace has been using the creature to pacify targeted planets by killing off any native threats, be they sentient or bestial. There is even talk of them being able to warp-walk to other planets, although this theory is given no credit by any serious Biologis. Few know the truth, that the creature actually hails from the remote Donorian sector, far away from the Expanse or even the Calixis Sector. This secret is known only to a handful of xenologists, senior Rogue Traders, and others who guard the deepest mysteries of the Expanse for their own hidden reasons. What is known about the Clawed Fiend and its role in its ecology is certain. This creature, no matter where it is, rapidly rises to the position of an alpha predator. It eats anything when it is hungry, and it kills or destroys whatever gets in between it and its chosen prey.
 
-_Source: RT thekoronusbestiary, p. 9–10_
+_Source: RT The Koronus Bestiary, p. 9–10_

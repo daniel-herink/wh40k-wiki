@@ -3,7 +3,7 @@ title: "Unstoppable Charge"
 slug: unstoppable-charge
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt, ow]
 tags: [talent, line-rt, line-ow]
 sources:
@@ -17,7 +17,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 106 | official | 2 | Weapon Skill 40, Survival +10 | Fieldcraft, Weapon Skill |
+| OW Hammer of the Emperor | 106 | official | 2 | Weapon Skill 40, Survival +10 | Fieldcraft, Weapon Skill |
 | RT The Fringe is Yours | 19 | fan | — | WS40, Wrangling +20 | — |
 
 ## Rules text
@@ -26,7 +26,7 @@ Experienced Rough Riders are true masters of mounted warfare, often able to end 
 
 When the character makes a melee attack as part of a Charge Action or a Crushing Charge Mounted Special Action, his attack gains the Felling (X) Quality, where X is equal to half of his Weapon Skill Bonus (rounded up) (see Mounted Combat on page 132). In addition, whenever this character makes a melee attack as part of a Crushing Charge Mounted Special Action, he deals additional Damage equal to his mount’s Strength Bonus.
 
-_Source: OW Hammer of The Emperor, p. 106_
+_Source: OW Hammer of the Emperor, p. 106_
 
 ### Rogue Trader (fan)
 

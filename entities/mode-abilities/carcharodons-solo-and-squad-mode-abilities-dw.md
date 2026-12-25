@@ -3,7 +3,7 @@ title: "Carcharodons Solo and Squad Mode Abilities (DW)"
 slug: carcharodons-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -28,7 +28,7 @@ The Carcharodons excel in brutal close combat and value the ability to do as muc
 
 **Improvements:** At Rank 3, the Battle-Brother’s additional Damage becomes equal to his full unmodified Willpower Bonus. At Rank 5, he gains the choice; instead of the usual bonus for Carnage, he may choose to have one hit (not attack) in melee or Point Blank Range deal additional magnitude Damage to a Horde equal to his unmodified Willpower Bonus. At Rank 7, when the Battle-Brother is benefiting from Carnage, he may take the Multiple Attacks Action to make two melee attacks against every opponent in melee range with him. These attacks benefit from the Carnage Damage bonus.
 
-_Source: DW honourthechapter, p. 96_
+_Source: DW Honour the Chapter, p. 96_
 
 ## Squad Mode
 
@@ -43,7 +43,7 @@ The Carcharodons are known for their bloody hitand-fade attacks, only committing
 
 **Improvement:** If the Battle-Brother is Rank 4 or higher, activating this Ability takes a Half Action, and the additional Damage bonus increases to 10.
 
-_Source: DW honourthechapter, p. 96_
+_Source: DW Honour the Chapter, p. 96_
 
 ### Bleed Them Dry
 
@@ -51,4 +51,4 @@ The other half of the Carcharodons’ strategy is the ability to withdraw quickl
 
 **Improvement:** If the Battle-Brother is Rank 4 or higher, the Battle-Brother and all allies within Support Range gain a +20 to Agility while this Squad Mode is sustained in addition to the aforementioned bonus. This improves their Movement Speed, as well as any Agility-based Tests.
 
-_Source: DW honourthechapter, p. 96_
+_Source: DW Honour the Chapter, p. 96_

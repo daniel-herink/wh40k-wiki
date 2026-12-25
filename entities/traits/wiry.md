@@ -3,7 +3,7 @@ title: "Wiry"
 slug: wiry
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [bc, ow]
 tags: [trait, mount-trait, line-bc, line-ow]
 sources:
@@ -20,7 +20,7 @@ Applies to: mounts.
 | Source | Page | Authority |
 |---|---|---|
 | BC Tome of Excess | 46 | official |
-| OW Hammer of The Emperor | 138 | official |
+| OW Hammer of the Emperor | 138 | official |
 
 ## Rules text
 
@@ -32,4 +32,4 @@ _Source: BC Tome of Excess, p. 46_
 
 Thin-limbed and nimble, the steed is mostly made up of tightly bound muscle groups and cartilage. This usually makes such creatures strong combatants and fast runners, but limits their endurance and ability to carry large amounts of equipment. This Mount can only carry its rider plus the rider’s basic equipment and weapons. It cannot carry passengers or any additional equipment, but it counts its Agility Bonus as being two higher for the purposes of movement. A Mount with this Trait cannot be given the Enduring Trait.
 
-_Source: OW Hammer of The Emperor, p. 138_
+_Source: OW Hammer of the Emperor, p. 138_

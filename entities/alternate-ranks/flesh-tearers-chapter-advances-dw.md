@@ -3,7 +3,7 @@ title: "Flesh Tearers Chapter Advances (DW)"
 slug: flesh-tearers-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -28,4 +28,4 @@ Solo and Squad Mode abilities: [Flesh Tearers](../mode-abilities/flesh-tearers-s
 | [Mental Rage](../talents/mental-rage.md) | 600 | Talent | Frenzy |
 | [Whirlwind of Death](../talents/whirlwind-of-death.md) | 1000 | Talent | – |
 
-_Source: DW honourthechapter, p. 56_
+_Source: DW Honour the Chapter, p. 56_

@@ -3,7 +3,7 @@ title: "Revelation of Truth"
 slug: revelation-of-truth
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [psychic-power, minor-arcana, line-dh1]
 sources:
@@ -18,11 +18,11 @@ Discipline: [Minor Arcana](../psychic-disciplines/minor-arcana-discipline.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Disciples of The Dark Gods | 157 | official | — | — | Half Action | Threshold 13 | 20 metre radius | Yes | — |
+| DH1 Disciples of the Dark Gods | 157 | official | — | — | Half Action | Threshold 13 | 20 metre radius | Yes | — |
 
 ## Who can take it
 
-- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent (DH1 Disciples of The Dark Gods, p. 118).
+- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent (DH1 Disciples of the Dark Gods, p. 118).
 
 ## Rules text
 
@@ -32,4 +32,4 @@ The sorcerer bends reality around himself, warping time and filling the air with
 
 Overbleed: For every 5 points by which the Threshold is beaten, the radius of the power extends by 5 metres.
 
-_Source: DH1 Disciples of The Dark Gods, p. 157_
+_Source: DH1 Disciples of the Dark Gods, p. 157_

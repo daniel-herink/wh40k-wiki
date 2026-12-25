@@ -3,7 +3,7 @@ title: "Blessing of the Ethereals"
 slug: blessing-of-the-ethereals
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -17,7 +17,7 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT taucharacterguide | 9 | official | Willpower 40 |
+| RT Tau Character Guide | 9 | official | Willpower 40 |
 | RT Twilight Crusade | 113 | official | WP 40 |
 
 ## Rules text
@@ -26,6 +26,6 @@ At some point in life, this Explorer was blessed by an Ethereal for some worthy 
 
 Whenever the Explorer is suffering from Critical Damage, he is immune to the effects of Fear and Pinning, but disengaging from combat or backing down from a fight without a direct order from a superior requires a Challenging (+0) Willpower Test.
 
-_Source: RT taucharacterguide, p. 9_
+_Source: RT Tau Character Guide, p. 9_
 
 Same text in: RT Twilight Crusade, p. 113.

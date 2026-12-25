@@ -3,7 +3,7 @@ title: "Bonding Ritual"
 slug: bonding-ritual
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -17,7 +17,7 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT taucharacterguide | 9 | official | Willpower 35 |
+| RT Tau Character Guide | 9 | official | Willpower 35 |
 | RT Twilight Crusade | 113 | official | WP 35 |
 
 ## Rules text
@@ -26,6 +26,6 @@ The ancient Fire caste ritual of Ta’lissera is often performed amongst close-k
 
 As long as the Explorer is in a group containing another individual with this Talent, he feels empowered to fight on no matter the cost. The first time the Explorer suffers Critical Damage each encounter, if there is another character with this Talent within 20 metres, this Explorer automatically passes any Tests he is required to make by the Critical Effect and ignores any non-permanent effects that the Critical Effect would have (such as gaining Levels of Fatigue or being knocked Prone, but not losing a limb or being slain outright).
 
-_Source: RT taucharacterguide, p. 9_
+_Source: RT Tau Character Guide, p. 9_
 
 Same text in: RT Twilight Crusade, p. 113.

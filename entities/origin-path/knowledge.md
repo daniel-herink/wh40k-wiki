@@ -51,7 +51,7 @@ There is no worth in knowledge if everyone possesses it; if knowledge is commonp
 
 Knowledge may be selected in place of the Vengeance or Pride entries on the standard Origin Path table. You crave understanding, desire comprehension, and value knowledge above all else. It is not something to be shared or given freely, but something to be unearthed and drawn close, held secure within the vaults of your mind. In a very real sense, knowledge is power, for those who possess it have the means to overcome things against which the ignorant would falter. It can be a shield against the greatest of foes, or a tool to uncover yet greater secrets, or even a holy thing in its own right... but it can also be damning. Those who seek knowledge must be wary, for their greed and curiosity can lead them down treacherous paths. Some things, after all, are not meant to be known. Select one of the following options:
 
-_Source: RT intothestorm, p. 27–28_
+_Source: RT Into the Storm, p. 27–28_
 
 ## Where Knowledge fits on the Origin Path
 
@@ -79,4 +79,4 @@ You can only combine Knowledge with these choices, unless your GM allows a free 
 |  | [Seneschal](../careers/seneschal-rt.md) | — |
 |  | [Navigator](../careers/navigator-rt.md) | — |
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

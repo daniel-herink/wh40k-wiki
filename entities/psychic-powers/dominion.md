@@ -19,13 +19,13 @@ Discipline: [Tyranid Powers](../psychic-disciplines/tyranid-powers.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos | 35 | official | — | — | Half | Not opposed | Special | Yes | — |
-| DW jerichoreach | 192 | official | — | — | Half | Not opposed | Special | Yes | — |
+| DW Mark of the Xenos | 35 | official | — | — | Half | Not opposed | Special | Yes | — |
+| DW The Jericho Reach | 192 | official | — | — | Half | Not opposed | Special | Yes | — |
 
 ## Who can take it
 
-- **DW:** Not for player characters: Tyranid psykers such as the Hive Tyrant, Broodlord and Zoanthrope (DW markofthexenos, p. 35).
-- **DW:** Not for player characters: Tyranid psykers such as the Tervigon (DW jerichoreach, p. 192), the Malanthrope (DW jerichoreach, p. 196) and “What Lies Beneath” (DW jerichoreach, p. 207).
+- **DW:** Not for player characters: Tyranid psykers such as the Hive Tyrant, Broodlord and Zoanthrope (DW Mark of the Xenos, p. 35).
+- **DW:** Not for player characters: Tyranid psykers such as the Tervigon (DW The Jericho Reach, p. 192), the Malanthrope (DW The Jericho Reach, p. 196) and “What Lies Beneath” (DW The Jericho Reach, p. 207).
 
 ## Rules text
 
@@ -33,6 +33,6 @@ Discipline: [Tyranid Powers](../psychic-disciplines/tyranid-powers.md)
 
 The Tyranid creature reaches into the depths of the Hive Mind and strengthens its links to the indomitable alien will, projecting a blanket of control and purpose through its synapse to all Tyranid bio-forms nearby. While this power is in effect, the Tyranid creature’s Synapse range (see Deathwatch page 135) is doubled. In addition, the hardened resolve of the Hive Mind gives both the creature and all other creatures with the Tyranid Trait affected by the power +10 to all Willpower test for its duration.
 
-_Source: DW markofthexenos, p. 35_
+_Source: DW Mark of the Xenos, p. 35_
 
-Same text in: DW jerichoreach, p. 192.
+Same text in: DW The Jericho Reach, p. 192.

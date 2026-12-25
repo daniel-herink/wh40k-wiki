@@ -44,7 +44,7 @@ sources:
 
 **†Arboreal:** The Creature is an expert at manoeuvring through foliage and climbing up and down tree trunks. It may use its normal Movement when making any Climb action and not suffer any penalties for movement through forest or jungle terrain. It can also utilise dense foliage rather than the ground for movement purchase.
 
-_Source: RT thekoronusbestiary, p. 30_
+_Source: RT The Koronus Bestiary, p. 30_
 
 ## Description
 
@@ -64,4 +64,4 @@ The Terrorax is a quiet and patient hunter, scuttling without any sound across t
 
 Once the quarry is in an ideal location, the Terrorax slowly moves into place, one leg rising and falling at a time with deliberate and unnerving grace for a creature of its size. When it is ready, it springs down with speed and agility that belies its bulk. It can run down a stalk faster than it would fall, but can also simply leap down if the prey is too far from a trunk. Sometimes it refuses to wait for the prey to attain such a position, especially if it is overcome by hunger or an especially worthy morsel presents itself. In such cases, the Terrorax simply accelerates and goes for a faster but more risky attack. Claws are quickly extended and ideally seize the prey with a deadly embrace; this is usually enough to kill or sufficiently wound the victim. The talon legs can also be used as part of the attack, and are able to easily puncture skin and many armours with deeply penetrating wounds. The Terrorax prefers to make lightning fast strikes designed to cripple the prey, but if needed can fight on the ground against a determined foe. If the victim puts up too much of a fight, the Terrorax often temporarily retreats back into the trees and makes ready for another attack. Captured prey, either dead or still alive, is quickly taken back up the stalks to be safely consumed away from other possible predators. Few can withstand the power of its claws, and the grounds below Terrorax lairs are strewn with cracked carapace plates and ruined power armour. After the claws crack apart the victim, meat is serrated and fed into the maw, where powerful jaws and teeth devour the flesh. Once fed, a Terrorax often climbs into a secluded location in the trees to digest its meal, but stays on constant guard as most predators know this is the time when it would be most vulnerable. Even in this state, however, only the most desperate or foolhardy would dare attack a Terrorax. Burnscour is littered with the corpses of those, both animal and human, who thought themselves ready to face this monster.
 
-_Source: RT thekoronusbestiary, p. 29–30_
+_Source: RT The Koronus Bestiary, p. 29–30_

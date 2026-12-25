@@ -3,7 +3,7 @@ title: "First Company Veteran (DW)"
 slug: first-company-veteran-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -71,4 +71,4 @@ The veteran Battle-Brothers of the First Company have a wealth of battlefield ex
 
 †New Talent
 
-_Source: DW ritesofbattle, p. 131, 132, 133_
+_Source: DW Rites of Battle, p. 131, 132, 133_

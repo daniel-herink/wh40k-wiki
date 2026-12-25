@@ -72,49 +72,49 @@ _Source: BC Core Rulebook, p. 178_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | official | +4 kg | Very Rare |
+| DH2 Enemies Within | 50 | official | +4 kg | Very Rare |
 
 ### Description
 
 Some devoted Imperial servants wrap their armour in heavy links, the added weight acting as a reminder of the burdens Mankind must shoulder on the path to righteousness. The chains also act as a secondary defensive measure, breaking weapons that strike them. Effect: When an enemy uses a melee weapon to strike a character wearing this armour, if the 1s digit of his attack roll is a 1, the weapon is destroyed unless it has the Power Field or Warp Weapon quality, or is otherwise immune to being destroyed (such as being granted by the Natural Weapons trait). This upgrade imposes a –5 penalty on the upgraded armour’s Maximum Agility rating due to its bulk. Used With: Any armour.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
+_Source: DH2 Enemies Within, p. 50_
 
 ## Advanced Materials
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 65 | official | +0 | Very Rare |
+| RT Hostile Acquisitions | 65 | official | +0 | Very Rare |
 
 ### Description
 
 Plasteel, adamantium, armourplas, synth-leather and other sophisticated materials are used for all sorts of purposes within the Imperium, and are typically far more resilient than their archaic equivalents. Archaic styles of armour are seldom effective against advanced weapons, and rarely used in any case, but many of those who hail from primitive cultures favour the styles of wargear they are accustomed to. Wrought from plasteel and armourplas instead of bronze, iron and steel, a suit of chain or plate can be a quite effective defence, often the equal of more modern armours. However, archaic armour created using modern materials is rare and expensive, often more so than most modern armour, making it an extravagant luxury rather than something practical. Effect: Armour with this upgrade is no longer Primitive Upgrades: Any Primitive armour.
 
-_Source: RT hostileacquisitions, p. 64_
+_Source: RT Hostile Acquisitions, p. 64_
 
 ## Auto-Senses
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | official | +2 kg | Very Rare |
+| DH2 Enemies Within | 50 | official | +2 kg | Very Rare |
 
 ### Description
 
 Consisting of a complicated array of sensors and scanners networked into the user’s helmet, Auto-Senses both aid in tracking targets and detecting ambushing foes. Effect: As long as the user wears the upgraded helmet, the wearer gains a +5 bonus to his Ballistic Skill and a +10 bonus to all Awareness tests based on Sight and Hearing. Used With: Power armour.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
+_Source: DH2 Enemies Within, p. 50_
 
 ## Brazier of Saint Roberto
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | official | +10 kg | Common |
+| DH2 Enemies Within | 50 | official | +10 kg | Common |
 
 ### Description
 
 A common item among Ecclesiarchy priests, Sisters of Battle, and devoted Inquisitors of the Ordo Hereticus, braziers serve little practical purpose, but act as beacons of inspiration for the faithful. Most Askellian braziers include the iconography of Saint Roberto—a martyred priest said to have faced down an army of mutants with nothing but a knife and his faith—and feature either his holy seal or a representation of his blade. Effect: A brazier must be affixed to a backpack, helmet, or similarly worn item. Setting it aflame requires a Half Action and it can burn for 2 hours. Whilst alight, it acts as a glow-globe and grants a +30 bonus to all Charm and Command tests, a +10 bonus to Intimidate tests, and a –40 penalty to all Stealth tests. If the wearer is ever knocked Prone while it is lit, he must pass an Ordinary (+10) Agility test to avoid setting himself on fire. Used With: Any armour, helmet, or backpack.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
+_Source: DH2 Enemies Within, p. 50_
 
 ## Ceramite
 
@@ -132,101 +132,101 @@ _Source: BC Core Rulebook, p. 178_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | official | +2 kg | Rare |
+| DH2 Enemies Within | 50 | official | +2 kg | Rare |
 
 ### Description
 
 Ceramite protects against heat-based attacks, granting the wearer greater levels of protection against those who would turn fire against him. Effect: Armour upgraded with ceramite plating provides an additional 3 Armour points of protection against attacks with the Flame or Melta qualities and other heat-based attacks. Used With: Carapace and power armour.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
+_Source: DH2 Enemies Within, p. 50_
 
 ## Concealed Weapon
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 65 | official | + Weight of Weapon | Special |
+| RT Hostile Acquisitions | 65 | official | + Weight of Weapon | Special |
 
 ### Description
 
 Hidden within vambraces, pauldrons or other easily-accessible locations, a small back-up weapon is valuable for all manner of criminals, giving them a last-ditch tool to use against their enemies when all else has failed. Pirates, assassins, and bounty hunters in particular are renowned for their tendency to be festooned with weapons, overt and concealed alike, to serve them in almost any situation. Some examples of this upgrade are simply well concealed compartments hiding an otherwise normal weapon. Others are more ingenious still, working the mechanism into the structure of the armour, as retractable blades or cunningly hidden pistols linked to inconspicuous triggers. Effect: Select a single compact pistol, any micro-weapon, or a melee weapon the size of a knife. The weapon is hidden within the construction of the armour, either secreted away within a compartment or built completely into the armour. Enemies attempting to locate the weapon suffer a –30 penalty on all tests to do so. The availability of this upgrade is onestep more difficult than the availability of the weapon being concealed, or Rare, whichever is worse. Upgrades: Any suit of armour that covers all locations, any Carapace Armour, any Power Armour.
 
-_Source: RT hostileacquisitions, p. 64_
+_Source: RT Hostile Acquisitions, p. 64_
 
 ## Deflective Construction
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 65 | official | +1 | Scarce |
+| RT Hostile Acquisitions | 65 | official | +1 | Scarce |
 
 ### Description
 
 The shape of this armour is oddly angular, not conforming to the natural shapes of the wearer. Whether made of hard plates wrought into unusual shapes, or semi-flexible material stretched over a customised framework, this armour deflects blades and blasts through the odd angles and curves of its design. Effect: This upgrade grants a suit of armour 2 additional armour points against any attack with the Explosive or Rending damage types. Upgrades: Any non-primitive armour.
 
-_Source: RT hostileacquisitions, p. 64_
+_Source: RT Hostile Acquisitions, p. 64_
 
 ## Devotional Iconography
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | official | +1 kg | Common |
+| DH2 Enemies Within | 50 | official | +1 kg | Common |
 
 ### Description
 
 Devotional iconography takes many forms, including sanctified scrolls, purity seals, large metal halos, and even entire suits of armour covered in barely visible micro-etching. Effect: The wearer gains a +10 bonus to Command tests when dealing with those faithful to the Imperium, but suffers a –10 penalty to Fellowship tests when dealing with those not loyal to the Emperor. Used With: Any armour.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
+_Source: DH2 Enemies Within, p. 50_
 
 ## Drug Injector Unit (Power Armour)
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour.
 
 | Source | Page | Authority | Cost | Availability |
 |---|---|---|---|---|
-| DH1 Power Armour3 | 7 | fan | 125 | Very Rare |
+| DH1 Power Armour | 7 | fan | 125 | Very Rare |
 
 ### Description
 
 The suit has an inbuilt drug auto-injector which holds 10 doses. Each dose is a full action to administer.
 
-_Source: DH1 Power Armour3, p. 7 (fan)_
+_Source: DH1 Power Armour, p. 7 (fan)_
 
 ## Hexagrammatic Wards
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | official | — | Extremely Rare |
+| DH2 Enemies Within | 50 | official | — | Extremely Rare |
 
 ### Description
 
 This upgrade uses powerful wards and a latticework of nullcircuitry to protect not just the wearer’s body, but also his soul. Effect: The wearer gains a +20 bonus to tests made to resist any psychic attack or manipulation directed at him. The upgraded armour’s Armour points are doubled against hits inflicted by psychic attacks. The Warp Weapon quality does not ignore the AP provided by this armour. Used With: Carapace and power armour.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
+_Source: DH2 Enemies Within, p. 50_
 
 ## Impact Gel Cells
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 65 | official | +0.5 | Rare |
+| RT Hostile Acquisitions | 65 | official | +0.5 | Rare |
 
 ### Description
 
 Durable cells of impact-dispersing gel are concealed within the structure of the armour, spreading the shock of impact more evenly, reducing its influence upon the armour’s wearer. The cells are tough enough to remain intact amidst the pressures they are subjected to, preventing the gel from leaking out or being exposed to the atmosphere. Effect: This upgrade grants a suit of armour 2 additional armour points against any attack with the Impact damage type. Upgrades: Any non-primitive armour.
 
-_Source: RT hostileacquisitions, p. 64_
+_Source: RT Hostile Acquisitions, p. 64_
 
 ## Infra-Red Optic Overlays (Power Armour)
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour.
 
 | Source | Page | Authority | Cost | Availability |
 |---|---|---|---|---|
-| DH1 Power Armour3 | 7 | fan | 275 | Very Rare |
+| DH1 Power Armour | 7 | fan | 275 | Very Rare |
 
 ### Description
 
 The suit auto-senses gain the effects of IR goggles (p147).
 
-_Source: DH1 Power Armour3, p. 7 (fan)_
+_Source: DH1 Power Armour, p. 7 (fan)_
 
 ## Insulated
 
@@ -242,67 +242,67 @@ _Source: BC Core Rulebook, p. 179_
 
 ## Lamp (Power Armour)
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour.
 
 | Source | Page | Authority | Cost | Availability |
 |---|---|---|---|---|
-| DH1 Power Armour3 | 7 | fan | 45 | Very Rare |
+| DH1 Power Armour | 7 | fan | 45 | Very Rare |
 
 ### Description
 
 The suit has a mounted lamp pack (p150) that runs off the suit’s power and so never needs recharging.
 
-_Source: DH1 Power Armour3, p. 7 (fan)_
+_Source: DH1 Power Armour, p. 7 (fan)_
 
 ## Lathe-wrought
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 65 | official | X 1/2 | Near-Unique |
+| RT Hostile Acquisitions | 65 | official | X 1/2 | Near-Unique |
 
 ### Description
 
 The astronomical and gravitational alignment of the Lathe worlds creates the conditions for the production of metal alloys of rare and singular properties. Lathe armour is strong and light, flexible enough to withstand the most powerful blows, and even resistant to intense heat or the crackling edge of a power weapon. The cost and rarity of such armour is beyond the means of most individuals, with maybe only half a dozen suits of Lathe-wrought armour constructed in a decade, each created under commission for a specific wearer. Effect: A suit of Lathe-wrought armour weighs half the normal amount and increases the AP by 1, as each suit of Lathewrought armour is inherently of Best Craftsmanship. In addition, the Pen value of any attack made against a character wearing a suit of Lathe-wrought armour is halved, rounding up. The improved AP from this upgrade does not count for purposes of armour penalties to Silent Move and Concealment Tests. Upgrades: Any Carapace or Power Armour.
 
-_Source: RT hostileacquisitions, p. 64_
+_Source: RT Hostile Acquisitions, p. 64_
 
 ## Lumen-heraldry
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 65 | official | +0 | Scarce |
+| RT Hostile Acquisitions | 65 | official | +0 | Scarce |
 
 ### Description
 
 The surface of the armour is covered in shifting, dynamic patterns of luminescent colour, creating shapes and images that flow as the wearer moves and fights. Beloved by the ostentatious and those who seek to leave a strong impression, lumen-heraldry depicts animated murals of grand or terrifying imagery. Effect: The imagery on the armour grants the wearer a +10 bonus to Intimidate and Command Tests, but also imposes a –30 penalty on Concealment Tests, as the luminous shapes make it difficult to hide. The heraldry contains a power source, which must be recharged after 5 days of use (if the armour already has a power source, it can be connected to that instead with no noticeable drawback). Upgrades: Any armour.
 
-_Source: RT hostileacquisitions, p. 64_
+_Source: RT Hostile Acquisitions, p. 64_
 
 ## Magnetic Boots (Power Armour)
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour.
 
 | Source | Page | Authority | Cost | Availability |
 |---|---|---|---|---|
-| DH1 Power Armour3 | 7 | fan | 250 | Very Rare |
+| DH1 Power Armour | 7 | fan | 250 | Very Rare |
 
 ### Description
 
 The suit is upgraded with magnetic boot soles that can be turned on or off at will. They allow the wearer to walk across metal surfaces (such as the outside of a starship) as normal.
 
-_Source: DH1 Power Armour3, p. 7 (fan)_
+_Source: DH1 Power Armour, p. 7 (fan)_
 
 ## Nightshroud Layer
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 65 | official | +2 | Scarce |
+| RT Hostile Acquisitions | 65 | official | +2 | Scarce |
 
 ### Description
 
 Crafted in a similar way to Night Cloaks (see page 140 in the Rogue TRadeR rulebook), this armour’s surface absorbs almost all ambient light, while the undersuit contains almost all the wearer’s body heat. When the armour is completely sealed, the user can disappear into the dark, hidden even from
 
-_Source: RT hostileacquisitions, p. 64_
+_Source: RT Hostile Acquisitions, p. 64_
 
 ## Pentagramatic Wards
 
@@ -320,25 +320,25 @@ _Source: DH2 Enemies Beyond, p. 45_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 65 | official | +15 | Very Rare |
+| RT Hostile Acquisitions | 65 | official | +15 | Very Rare |
 
 ### Description
 
 The armour’s weight is carried by a complex array of supports and servos, which boost the wearer’s strength and allow him to carry weightier loads. Similar to power armour to an extent, this upgrade is significantly less advanced, and normally added to a suit of armour for some utilitarian purpose, such as heightening the strength of labourers wearing engine-plate. Effect: Armour with this upgrade adds +10 to the wearer’s Strength characteristic, and the weight of the armour does not count for calculating the wearer’s normal carrying limit. However, the armour requires a power supply, normally carried in a backpack. A standard civilian power supply lasts for 1d5 hours before it needs to be replaced or recharged. Upgrades: Any non-primitive suit of armour that covers all locations, with the exception of Power Armour.
 
-_Source: RT hostileacquisitions, p. 65_
+_Source: RT Hostile Acquisitions, p. 65_
 
 ## Reflec Coating
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 65 | official | +0 | Rare |
+| RT Hostile Acquisitions | 65 | official | +0 | Rare |
 
 ### Description
 
 Made immediately obvious by the silvery sheen of the coating, reflec is used to disrupt and disperse attacks from las-weaponry. Effect: Armour with this upgrade increases its AP by 2 against all Las-weapons. Upgrades: Any armour.
 
-_Source: RT hostileacquisitions, p. 65_
+_Source: RT Hostile Acquisitions, p. 65_
 
 ## Refractory
 
@@ -354,17 +354,17 @@ _Source: BC Core Rulebook, p. 179_
 
 ## Replacement Power Cell Rack (Power Armour)
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour.
 
 | Source | Page | Authority | Cost | Availability |
 |---|---|---|---|---|
-| DH1 Power Armour3 | 7 | fan | 350 | Very Rare |
+| DH1 Power Armour | 7 | fan | 350 | Very Rare |
 
 ### Description
 
 A replacement power cell rack for the suit.
 
-_Source: DH1 Power Armour3, p. 7 (fan)_
+_Source: DH1 Power Armour, p. 7 (fan)_
 
 ## Robes of Torment
 
@@ -382,27 +382,27 @@ _Source: BC Tome of Excess, p. 40_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 65 | official | +1 | Rare |
+| RT Hostile Acquisitions | 65 | official | +1 | Rare |
 
 ### Description
 
 Many of the most cumbersome suits of armour are a hindrance to fine dexterity, the bulky gauntlets hindering the ability to perform precise tasks. While this is seldom a concern for most warriors, those who wear armour for reasons other than combat must often make a compromise between protection and dexterity, or make use of additional tools to compensate for the difficulties. Such tools are commonly known as servo-manipulators, consisting of an array of probes, micro-claws, magno-clamps and tool connectors on omnidirectional articulated arms, operated by a control unit that tracks the user’s eye movements and facial muscles, and responds to vox commands. Effect: A set of servo-manipulators remove any penalty to fine manipulation caused by armour. Upgrades: Any armour which imposes a penalty to agility tests or tests to fine manipulation.
 
-_Source: RT hostileacquisitions, p. 65_
+_Source: RT Hostile Acquisitions, p. 65_
 
 ## Sonar Auspex Emitter (Power Armour)
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour.
 
 | Source | Page | Authority | Cost | Availability |
 |---|---|---|---|---|
-| DH1 Power Armour3 | 7 | fan | 500 | Very Rare |
+| DH1 Power Armour | 7 | fan | 500 | Very Rare |
 
 ### Description
 
 The suit auto-senses gain the ‘sonar sense’ trait (p332).
 
-_Source: DH1 Power Armour3, p. 7 (fan)_
+_Source: DH1 Power Armour, p. 7 (fan)_
 
 ## Sonic Shrieker
 
@@ -444,13 +444,13 @@ _Source: BC Core Rulebook, p. 179_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 65 | official | +0.1 | Common |
+| RT Hostile Acquisitions | 65 | official | +0.1 | Common |
 
 ### Description
 
 Many voidmen and pirates make use of an array of tools, and to save space and give easier access, many of those tools end up mounted on voidsuits, engine-plate and other suits of armour. For convenience, the tools are normally mounted on retractable frames, allowing them to be locked forward when in use and pulled back when not needed. Effect: A tool mount allows any small tool, or any compact or micro ranged weapon, to be fitted onto the outside of the armour. The tool or weapon must be acquired separately. Upgrades: Any armour.
 
-_Source: RT hostileacquisitions, p. 65_
+_Source: RT Hostile Acquisitions, p. 65_
 
 ## Truesilver Filigree
 
@@ -478,28 +478,28 @@ _Source: BC Core Rulebook, p. 179_
 
 ## Void Thrusters (Power Armour)
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour.
 
 | Source | Page | Authority | Cost | Availability |
 |---|---|---|---|---|
-| DH1 Power Armour3 | 7 | fan | 750 | Very Rare |
+| DH1 Power Armour | 7 | fan | 750 | Very Rare |
 
 ### Description
 
 The suit incorporates small directional thrusters allowing it to manoeuvre through the Void or on airless, zero-gravity worlds. These move the suit a walking pace and require an Acrobatics skill test to change direction.
 
-_Source: DH1 Power Armour3, p. 7 (fan)_
+_Source: DH1 Power Armour, p. 7 (fan)_
 
 ## Vox Caster (Power Armour)
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour3.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 Power Armour.
 
 | Source | Page | Authority | Cost | Availability |
 |---|---|---|---|---|
-| DH1 Power Armour3 | 7 | fan | 350 | Very Rare |
+| DH1 Power Armour | 7 | fan | 350 | Very Rare |
 
 ### Description
 
 The suit has an integral vox caster (p151).
 
-_Source: DH1 Power Armour3, p. 7 (fan)_
+_Source: DH1 Power Armour, p. 7 (fan)_

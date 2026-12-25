@@ -50,7 +50,7 @@ Whatever the pleasure, you have indulged in it. Your hedonism defines you, your 
 
 Exhilaration may be selected in place of the Fortune or Prestige entries on the standard Origin Path table. What joy is there in the mundane? What pleasure can be found in experiences already oft-tasted? To your mind, there is little if any excitement left in civilised realms. For you, the unexplored is a source of endless amusement, the rush of battle a sensation to be relished anew each time. New horizons and thrills are your aim and your goal, and everything else is simply a means to that end. But you grow worried, in the quiet moments, for what will you do once you’ve had it all? What joys remain for one who has seen and done everything? Select one of the following options:
 
-_Source: RT intothestorm, p. 29_
+_Source: RT Into the Storm, p. 29_
 
 ## Where Exhilaration fits on the Origin Path
 
@@ -77,4 +77,4 @@ You can only combine Exhilaration with these choices, unless your GM allows a fr
 |  | [Navigator](../careers/navigator-rt.md) | — |
 |  | [Rogue Trader](../careers/rogue-trader-rt.md) | — |
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

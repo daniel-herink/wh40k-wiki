@@ -3,7 +3,7 @@ title: "Phase Sword"
 slug: phase-sword
 type: weapon
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [weapon, line-dh1, fan-made]
 authority: fan
@@ -15,14 +15,14 @@ class: ["Melee"]
 
 # Phase Sword
 
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40K Wepons Compilation and DH1 40k Weapons and Ammo Descriptions.
+> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40K Weapons Compilation and DH1 40k Weapons and Ammo Descriptions.
 
 ## Stats by game line
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
 | DH1 40k Weapons and Ammo Descriptions | 2 | fan | — | — | — | — | — | — | — | — |
-| DH1 40K Wepons Compilation | 4 | fan | Melee | – | 1d10+5 E | 10 | Power Field, Phase, Balanced | 2 kg | NA | Unique |
+| DH1 40K Weapons Compilation | 4 | fan | Melee | – | 1d10+5 E | 10 | Power Field, Phase, Balanced | 2 kg | NA | Unique |
 
 ## Description
 

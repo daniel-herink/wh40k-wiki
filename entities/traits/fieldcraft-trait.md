@@ -3,7 +3,7 @@ title: "Fieldcraft"
 slug: fieldcraft-trait
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt, dw]
 tags: [trait, creature-trait, line-rt, line-dw]
 sources:
@@ -20,14 +20,14 @@ Some books print this as a talent: [Fieldcraft](../talents/fieldcraft.md).
 
 | Source | Page | Authority |
 |---|---|---|
-| RT intothestorm | 50 | official |
-| DW markofthexenos | 21 | official |
-| DW risingtempest | 120 | official |
+| RT Into the Storm | 50 | official |
+| DW Mark of the Xenos | 21 | official |
+| DW Rising Tempest | 120 | official |
 
 ## Rules text
 
 Kroot gain a +10 bonus to all Concealment, Shadowing, and Silent Move Tests. In addition, Kroot treat forests, jungles, and similar environments as open terrain.
 
-_Source: RT intothestorm, p. 50_
+_Source: RT Into the Storm, p. 50_
 
-Same text in: DW markofthexenos, p. 21; DW risingtempest, p. 120.
+Same text in: DW Mark of the Xenos, p. 21; DW Rising Tempest, p. 120.

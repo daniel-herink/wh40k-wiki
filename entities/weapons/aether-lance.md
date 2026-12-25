@@ -3,7 +3,7 @@ title: "Aether Lance"
 slug: aether-lance
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -20,7 +20,7 @@ class: ["Melee"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Radical's Handbook | 202 | official | Melee | — | — | 2d5 E | 0 | — | — | Unwieldy | 3.5 kg | 50,000 | Very Rare |
-| RT edgeoftheabyss (as “Æther Lance”) | 80 | official | Melee | — | — | 2d5 | 0 | — | — | Unwieldy | 5 kg | — | Near Unique† |
+| RT Edge of the Abyss (as “Æther Lance”) | 80 | official | Melee | — | — | 2d5 | 0 | — | — | Unwieldy | 5 kg | — | Near Unique† |
 
 ## Description
 
@@ -32,8 +32,8 @@ _Source: DH1 The Radical's Handbook, p. 201_
 
 Often confused with the elegance of Eldar technology, Æther Blades are actually quite exquisite—especially for a race of vile and disgusting xenos as the Stryxis. The hafts of these weapons appear to have been grown, not manufactured, and resemble some type of blue–grey alloy. The energy blade projected appears to be ghostly and ethereal; almost like mist or smoke that dances and flickers. These blades will pass through almost all solid matter, including flesh and bone, and leave no marks. However, these blades are quite fragile when pitted against psychic barriers and blanks, shutting down for days when coming into contact with them. Why this happens is a matter of much speculation.
 
-_Source: RT edgeoftheabyss, p. 80_
+_Source: RT Edge of the Abyss, p. 80_
 
 ## Table notes
 
-- † When sold by Stryxis merchants they are Extremely Rare. (RT edgeoftheabyss, p. 80)
+- † When sold by Stryxis merchants they are Extremely Rare. (RT Edge of the Abyss, p. 80)

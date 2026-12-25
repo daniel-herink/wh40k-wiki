@@ -29,7 +29,7 @@ Even newly recruited Flesh Tearers must learn to turn their Chapter’s flaws to
 
 **Improvement:** At Rank 4 the Battle-Brother becomes more adept at channelling his rage and adds +2 to any Damage rolls made during the turn he charges. At Rank 7 the Battle-Brother is even swifter to attack once he senses the blood of his prey and adds 7m to his charge distance.
 
-_Source: DW honourthechapter, p. 56_
+_Source: DW Honour the Chapter, p. 56_
 
 ## Squad Mode
 
@@ -44,7 +44,7 @@ The Flesh Tearers are well known for their bloodthirsty assaults and the heedles
 
 **Improvement:** At Rank 4 the Battle-Brother increases his chance to hit when Charging by +10, this is in addition to the normal bonus to Weapon Skill for charging. At Rank 7 the Battle-Brother adds an additional 1d10 to Damage for the first attack made during a charge.
 
-_Source: DW honourthechapter, p. 56_
+_Source: DW Honour the Chapter, p. 56_
 
 ### Feast of Flesh
 
@@ -54,4 +54,4 @@ When a Flesh Tearer is wounded it fuels his rage, the pain of the injury and the
 
 **Example:** Caeld, a Flesh Tearers Battle-Brother, is struck in combat by a Genestealer for 24 points of Damage. Caelds has 6 points of armour (after reduction for the Genestealers penetration with its claws) and a Toughness Bonus of 8, for a total reduction of 14 points, making the Damage he suffers 10 points. Caeld, under the effects of the Feast of Flesh ability, then spends his Reaction to translate this Damage into a bonus to his next Damage roll. In his own turn Caeld then strikes the Genestealer with his chainsword, adding a further 10 Damage to whatever Damage he would normally inflict should his blow connect.
 
-_Source: DW honourthechapter, p. 57_
+_Source: DW Honour the Chapter, p. 57_

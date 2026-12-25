@@ -3,7 +3,7 @@ title: "Time Distortion"
 slug: time-distortion
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [psychic-power, major-arcana, line-dh1]
 sources:
@@ -18,11 +18,11 @@ Discipline: [Major Arcana](../psychic-disciplines/major-arcana-discipline.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Disciples of The Dark Gods | 157 | official | — | — | Full Action | Threshold 20 | Self | Yes | — |
+| DH1 Disciples of the Dark Gods | 157 | official | — | — | Full Action | Threshold 20 | Self | Yes | — |
 
 ## Who can take it
 
-- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent; a Major power counts as two (DH1 Disciples of The Dark Gods, p. 118).
+- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent; a Major power counts as two (DH1 Disciples of the Dark Gods, p. 118).
 
 ## Rules text
 
@@ -32,4 +32,4 @@ The sorcerer sets himself fractionally out of phase with the flow of reality and
 
 Overbleed: For each 5 points by which the Threshold is beaten, the power’s effect lasts for an additional Round after the sorcerer fails to sustain it. Special: If the sorcerer suffers a Perils of the Warp effect, the temporal backlash tears into him instead, inflicting 3d10 E Damage.
 
-_Source: DH1 Disciples of The Dark Gods, p. 157_
+_Source: DH1 Disciples of the Dark Gods, p. 157_

@@ -3,7 +3,7 @@ title: "Psychokinetic Storm"
 slug: psychokinetic-storm
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt]
 tags: [psychic-power, telekinesis, line-dh1, line-rt]
 sources:
@@ -19,12 +19,12 @@ Discipline: [Telekinesis](../psychic-disciplines/telekinesis.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Disciples of The Dark Gods | 30 | official | — | — | Half Action | Threshold 12 | 10 Metre Radius from the Psyker | Yes | — |
+| DH1 Disciples of the Dark Gods | 30 | official | — | — | Half Action | Threshold 12 | 10 Metre Radius from the Psyker | Yes | — |
 | RT Converted Dark Heresy Psychic Powers | 6 | fan | 100 | — | — | Willpower | 5m x Psy Rating | Yes | — |
 
 ## Who can take it
 
-- **DH1:** Psykers who know the Telekinesis Discipline, when learning a new power (DH1 Disciples of The Dark Gods, p. 28).
+- **DH1:** Psykers who know the Telekinesis Discipline, when learning a new power (DH1 Disciples of the Dark Gods, p. 28).
 - **RT:** Rogue Trader psykers who know the Telekinesis Discipline (RT Converted Dark Heresy Psychic Powers (fan), p. 1).
 
 ## Rules text
@@ -35,7 +35,7 @@ This power manifests an uncontrolled storm of unleashed psychokinetic potential 
 
 Overbleed: For every 10 points by which the power’s Threshold is exceeded, the radius of the storm is doubled.
 
-_Source: DH1 Disciples of The Dark Gods, p. 30_
+_Source: DH1 Disciples of the Dark Gods, p. 30_
 
 ### Rogue Trader
 

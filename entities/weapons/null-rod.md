@@ -3,7 +3,7 @@ title: "Null Rod"
 slug: null-rod
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -19,7 +19,7 @@ class: ["Melee"]
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Daemon Hunter | 71 | official | Melee | — | 1d10+4 I | 6 | Power Field | 3 kg | 9000 | Very Rare |
-| RT intothestorm | 124 | official | Melee | — | 1d10+5 E | 4 | Power Field | 3 kg | — | Near Unique |
+| RT Into the Storm | 124 | official | Melee | — | 1d10+5 E | 4 | Power Field | 3 kg | — | Near Unique |
 
 ## Description
 
@@ -31,8 +31,8 @@ _Source: DH1 Daemon Hunter, p. 70_
 
 For those who must face psykers without any psychic ability of their own, a null rod is extremely useful. These strange devices force any psykers within 10 meters to take all tests to use any psychic powers at a -30 Penalty. They also offer personal protection from psychic attacks by granting a +30 bonus to resist any psychic power that directly affects the bearer. Writhing with energies baneful to those who channel powers from the Warp, a null rod contains such furious force that it acts as a power weapon when used as a club or truncheon.
 
-_Source: RT intothestorm, p. 126_
+_Source: RT Into the Storm, p. 126_
 
 ## Category notes
 
-**Exotic Melee Weapons** (RT intothestorm, p. 125): All manner of strange an exotic weapons can be found in the far reaches of the Koronus Expanse. Some are developed by lost human cultures, while others are designed by strange and terrible xenos empires. Their rarity and exotic nature often makes them a prized possession for a Rogue Trader and his crew.
+**Exotic Melee Weapons** (RT Into the Storm, p. 125): All manner of strange an exotic weapons can be found in the far reaches of the Koronus Expanse. Some are developed by lost human cultures, while others are designed by strange and terrible xenos empires. Their rarity and exotic nature often makes them a prized possession for a Rogue Trader and his crew.

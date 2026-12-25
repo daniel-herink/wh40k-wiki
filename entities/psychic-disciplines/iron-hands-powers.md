@@ -3,7 +3,7 @@ title: "Iron Hands Powers"
 slug: iron-hands-powers
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [psychic-discipline, line-dw]
 sources:
@@ -24,12 +24,12 @@ sources:
 
 ## Who can take them
 
-- **DW:** Iron Hands Librarians only (DW firstfounding, p. 14).
+- **DW:** Iron Hands Librarians only (DW First Founding, p. 14).
 
 ## What each book says
 
-### DW firstfounding
+### DW First Founding
 
 The following section presents a set of Psychic Powers unique to the Librarians of the Iron Hands Chapter. Details of how to use Psychic Powers may be found on page 189 of the deathwatch Rulebook. Only Iron Hands Librarians have access to Iron Hands Psychic Powers. These powers may be purchased with Experience Points, provided the Librarian meets the power’s Prerequisites and XP Cost as detailed on Table 1–4: Iron Hands Psychic Powers.
 
-_Source: DW firstfounding, p. 14_
+_Source: DW First Founding, p. 14_

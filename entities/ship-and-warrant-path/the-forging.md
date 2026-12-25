@@ -28,7 +28,7 @@ A Warrant granted during the Forging is likely to have been issued as part of th
 
 Many of the Rogue Trader Houses created during the Forging went on to establish entire realms at the Imperium’s borders. These in time became formalized sectors, the line of the original bearer becoming a ruling nobility with power over dozens of worlds. The majority of these ancient houses have long since moved away from the traditional role of the Rogue Trader, though they still hold a charter, even if its powers have not been exercised in untold generations. Yet, even these great Houses might harbour an obscure line, a long lost scion who still plies the regions beyond the Imperium’s borders, a pariah who refuses to settle down and instead desires only to pierce the benighted void as his fathers and forefathers have before him.
 
-_Source: RT intothestorm, p. 36_
+_Source: RT Into the Storm, p. 36_
 
 ## Where The Forging fits on the path
 
@@ -36,4 +36,4 @@ _Source: RT intothestorm, p. 36_
 |---|---|
 | [Fortune & Fate](fortune-fate.md): you can take next | [Fallen From Grace](fallen-from-grace.md), [Struggling](struggling.md), [Stable](stable.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

@@ -3,7 +3,7 @@ title: "Black Shield (DW)"
 slug: black-shield-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -79,4 +79,4 @@ Part of being a Black Shield means keeping your Chapter and your origins a secre
 | [Astartes Weapon Specialisation](../talents/astartes-weapon-specialisation.md) | 1500 | Talent | Signature Gear |
 | [Sound Constitution (x3)](../talents/sound-constitution.md) | 1000 | Talent | — |
 
-_Source: DW ritesofbattle, p. 101, 102, 103, 104_
+_Source: DW Rites of Battle, p. 101, 102, 103, 104_

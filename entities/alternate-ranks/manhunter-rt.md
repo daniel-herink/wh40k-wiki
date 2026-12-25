@@ -3,7 +3,7 @@ title: "Manhunter (RT)"
 slug: manhunter-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -66,4 +66,4 @@ Talents and traits introduced here: [Killer's Eye](../talents/killers-eye.md), [
 | [Take Them Alive](../talents/take-them-alive.md) | 750 | Talent | Per 35, Sure Strike or Deadeye Shot |
 | [Fearful Reputation](../traits/fearful-reputation.md) | 1500 | Trait | Good Reputation (Underworld), Intimidate +20 |
 
-_Source: RT hostileacquisitions, p. 41, 42_
+_Source: RT Hostile Acquisitions, p. 41, 42_

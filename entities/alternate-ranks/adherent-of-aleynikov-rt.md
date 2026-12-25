@@ -3,7 +3,7 @@ title: "Adherent of Aleynikov (RT)"
 slug: adherent-of-aleynikov-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -62,4 +62,4 @@ Talents and traits introduced here: [Faith Healing](../talents/faith-healing.md)
 | [Divine Ministration](../talents/divine-ministration.md) | 500 | Talent | Pure Faith |
 | [Faith Healing](../talents/faith-healing.md) | 600 | Talent | Medicae +10, Pure Faith |
 
-_Source: RT faithandcoin, p. 75, 76_
+_Source: RT Faith and Coin, p. 75, 76_

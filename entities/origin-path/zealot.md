@@ -43,4 +43,4 @@ You can only combine Zealot with these choices, unless your GM allows a free cho
 
 Into the Storm alternative for the same place: [New Horizons](new-horizons.md).
 
-_Source: RT Core Rulebook, p. 16–17; RT intothestorm, p. 17_
+_Source: RT Core Rulebook, p. 16–17; RT Into the Storm, p. 17_

@@ -3,7 +3,7 @@ title: "Speak Not Unto the Alien"
 slug: speak-not-unto-the-alien
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [trait, creature-trait, line-rt]
 sources:
@@ -19,8 +19,8 @@ sources:
 
 | Source | Page | Authority |
 |---|---|---|
-| RT taucharacterguide | 11 | official |
-| RT intothestorm | 47 | official |
+| RT Tau Character Guide | 11 | official |
+| RT Into the Storm | 47 | official |
 | RT The Soul Reaver | 99 | official |
 | RT The Fringe is Yours | 5 | fan |
 
@@ -30,17 +30,17 @@ This creature is a member of an alien species that is viewed with a mixture of f
 
 This creature suffers a –20 penalty on all Fellowship-based Tests when dealing with humans, and imposes the same penalty on humans. These penalties do not apply when dealing with individuals who have become familiar with him. Finally, the presence of any xenos aboard a human vessel is unsettling for the crew. The continued presence of one or more xenos Explorers aboard a human ship reduces its morale by 2.
 
-_Source: RT taucharacterguide, p. 11_
+_Source: RT Tau Character Guide, p. 11_
 
 Same text in: RT The Fringe is Yours, p. 5 (fan).
 
-### Rogue Trader – intothestorm
+### Rogue Trader – Into the Storm
 
 This character is a member of an alien species, viewed with a mixture of fear and loathing by those of other species, and so is essentially different in form and thought that any kind of social interaction is a significant challenge.
 
 This creature counts all Fellowship-based tests as being two steps more difficult when dealing with creatures of a species other than its own. Additionally, those of other species treat their Fellowship-based tests as being two steps more difficult when dealing with him. These penalties do not apply when dealing with individuals who have come to trust the xenos player character, for whatever reason (although the final arbitrator of this is the GM). Finally, the presence of any xenos aboard a human vessel is unsettling for the crew, and as rumours spread, discontent over the alien in their midst becomes noticeable. The continued presence of one or more xenos player characters aboard a ship reduces its Morale by 2.
 
-_Source: RT intothestorm, p. 47_
+_Source: RT Into the Storm, p. 47_
 
 ### Rogue Trader – The Soul Reaver
 

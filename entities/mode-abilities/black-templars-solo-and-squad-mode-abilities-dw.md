@@ -3,7 +3,7 @@ title: "Black Templars Solo and Squad Mode Abilities (DW)"
 slug: black-templars-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -41,7 +41,7 @@ The fervent anger and indomitable determination of the Black Templars often driv
 
 **Improvements:** At Rank 5 and above, the penalty imposed upon the enemy attack is increased to –20. At Rank 7 and above, the maximum distance he can move is increased to twice the Battle-Brother’s Agility Bonus in metres.
 
-_Source: DW honourthechapter, p. 16_
+_Source: DW Honour the Chapter, p. 16_
 
 ## Squad Mode
 
@@ -66,7 +66,7 @@ The Black Templars regard themselves as judge and executioner for all those who 
 
 **Improvements:** If the Battle-Brother is Rank 3 or above, he may invoke the Judgement of Sigismund again upon a different enemy as a Free Action and with no Cohesion cost as soon as the previous enemy is slain.
 
-_Source: DW honourthechapter, p. 17_
+_Source: DW Honour the Chapter, p. 17_
 
 ### Armour of Faith
 
@@ -82,4 +82,4 @@ The Black Templars will never allow a slight to go unpunished, nor see a challen
 
 **Improvements:** If the Battle-Brother is Rank 4 or above, he may also use Immediate Retribution if a member of his squad is hit by a ranged attack.
 
-_Source: DW honourthechapter, p. 17_
+_Source: DW Honour the Chapter, p. 17_

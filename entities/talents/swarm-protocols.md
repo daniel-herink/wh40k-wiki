@@ -3,7 +3,7 @@ title: "Swarm Protocols"
 slug: swarm-protocols
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT taucharacterguide | 23 | official | Intelligence 45, Trade (Technomat) |
+| RT Tau Character Guide | 23 | official | Intelligence 45, Trade (Technomat) |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ A truly skilful Drone Controller can direct his charges with such finesse and ke
 
 Whenever this Explorer takes an Action that gives directions to one or more of his drones, he may have it affect a number of drones up to his Intelligence Bonus instead.
 
-_Source: RT taucharacterguide, p. 23_
+_Source: RT Tau Character Guide, p. 23_

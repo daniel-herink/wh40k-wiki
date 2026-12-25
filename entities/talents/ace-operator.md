@@ -3,7 +3,7 @@ title: "Ace Operator"
 slug: ace-operator
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 97 | official | 2 | Operate (Any) +10 | Agility, Tech |
+| OW Hammer of the Emperor | 97 | official | 2 | Operate (Any) +10 | Agility, Tech |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ The character is known for maintaining masterful control of his vehicle through 
 
 Whenever the character fails an Operate Test, he may spend a Fate Point to reduce his Degrees of Failure on the Test by his Agility Bonus.
 
-_Source: OW Hammer of The Emperor, p. 97_
+_Source: OW Hammer of the Emperor, p. 97_

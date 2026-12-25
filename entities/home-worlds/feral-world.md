@@ -24,7 +24,7 @@ sources:
 | Source | Page | Characteristics | Starting wounds | Fate points | Skills | Traits | Regiment points | Aptitude |
 |---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 15–16 | +5 Strength, +5 Toughness, –5 Willpower, –5 Fellowship (against the usual 2d10+20) | 1d5+9 | 1–2 | Speak Language (Tribal Dialect) | Iron Stomach, Primitive, Rite of Passage, Wilderness Savvy | — | — |
-| OW Hammer of The Emperor | 38 | +3 to any two of Agility, Strength, and Weapon Skill | +2 | — | Awareness, Parry, and Intimidate or Sleight of Hand | Fluency, Brutal Warrior, Violence Answers All, Suspicious of Machine Spirits | 4 | — |
+| OW Hammer of the Emperor | 38 | +3 to any two of Agility, Strength, and Weapon Skill | +2 | — | Awareness, Parry, and Intimidate or Sleight of Hand | Fluency, Brutal Warrior, Violence Answers All, Suspicious of Machine Spirits | 4 | — |
 | DH2 Core Rulebook | 33–34 | + Strength, + Toughness, – Influence | 9+1d5 | 2 (Emperor’s Blessing 3+) | — | The Old Ways | — | Toughness |
 
 Named worlds that change these rules: [Dusk](#dusk-dh1), [Rund](#rund-dh2), [Gregorn](#gregorn-dh2).
@@ -138,7 +138,7 @@ On most feral worlds where any technology remains, the few artefacts that persis
 
 Lawless and terrifying, feral worlds are realms of unrepentant violence, where power begins and ends with the sword. Feral worlds frequently house deadly environments, from boiling seas and blistering winters to deadly rad-zones that swallow entire continents to the broken shells of long-forgotten hives still spewing toxins into the choked skies. However, unlike death worlds, the greatest dangers of feral worlds lie not in the shifting earth or polluted skies, but in one’s fellow humans. Some feral worlds are dominated by reaver tribes who clash over hunting grounds or the small tracts of arable land, while others are dominated by massive gangs of transient warriors who travel on technological mounts their ancestors forgot how to build or maintain long ages ago. Feral worlds are the source of many of the most violent and dangerous warriors across the Imperium, and some contribute to regiments of the Imperial Guard. Though soldiers from many other regiments tend not to trust feral worlders for their violent and opportunistic tendencies, these same traits can make feral worlders incredibly dedicated and lethal warriors for the God-Emperor of Mankind.
 
-_Source: OW Hammer of The Emperor, p. 38_
+_Source: OW Hammer of the Emperor, p. 38_
 
 ## Dark Heresy (2nd ed.)
 
@@ -242,7 +242,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 23_
 
 Characters from Rund start with the [Hatred](../talents/hatred.md) (Heretics) talent. They also count as having the Hatred talents possessed by any clearly identified member of the Adeptus Ministorum within 10 metres.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 105_
+_Source: DH2 Enemies Within, p. 105_
 
 ### Gregorn (DH2)
 

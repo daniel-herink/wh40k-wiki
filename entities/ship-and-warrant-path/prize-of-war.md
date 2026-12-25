@@ -28,7 +28,7 @@ Occasionally, the prize is not won, but taken. A powerful servant of the Imperiu
 
 Or perhaps an existing Warrant has been prized from an established Dynasty, a new line taking control of an ancient Rogue Trader House as the culmination of years of plotting and scheming.
 
-_Source: RT intothestorm, p. 40_
+_Source: RT Into the Storm, p. 40_
 
 ## Where Prize of War fits on the path
 
@@ -37,4 +37,4 @@ _Source: RT intothestorm, p. 40_
 | [Fortune & Fate](fortune-fate.md): you can come from | [Stable](stable.md), [Ascending](ascending.md), [Rising Star](rising-star.md) |
 | [Sanction](sanction.md): you can take next | [The Meritech Wars](the-meritech-wars.md), [Fall of the Tellurian Combine](fall-of-the-tellurian-combine.md), [Halo Artefacts](halo-artefacts.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

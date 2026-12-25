@@ -35,7 +35,7 @@ aliases: ["Hellpistol (Lucius)", "Hot-shot Laspistol"]
 | DH1 The Inquisitor's Handbook | 178 | official | Pistol | 35m | S/2/– | 1d10+3 E | 3 | 20 | 2 Full | — | 4kg† | 140 | Rare |
 | OW Core Rulebook (as “Hot-shot Laspistol”) | 175 | official | Pistol | 20m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | — | 4 kg | — | Rare |
 | DH2 Core Rulebook (as “Hot-shot Laspistol”) | 153 | official | Pistol | 20m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | — | 4 kg | — | Rare |
-| DH1 40K Wepons Compilation | 1 | fan | Pistol | 30m | S/-/- | 1d10+2 E | 4 | 39 | Full | – | 4 kg | 150 | Scarce |
+| DH1 40K Weapons Compilation | 1 | fan | Pistol | 30m | S/-/- | 1d10+2 E | 4 | 39 | Full | – | 4 kg | 150 | Scarce |
 | DH1 40k Weapons and Ammo Descriptions | 1 | fan | — | — | — | — | — | — | — | — | — | — | — |
 
 ### Description

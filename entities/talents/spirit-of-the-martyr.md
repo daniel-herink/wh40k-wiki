@@ -18,7 +18,7 @@ sources:
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
 | DH1 Blood of Martyrs | 105 | official | — | Pure Faith, Blessed Ignorance | — |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 40 | official | 2 | Insanity 20, Furious Zeal | Willpower, Defence |
+| DH2 Enemies Within | 40 | official | 2 | Insanity 20, Furious Zeal | Willpower, Defence |
 
 ## Rules text
 
@@ -34,4 +34,4 @@ The Battle Sister asks for the protection of the Emperor, that she might shrug o
 
 Effect: As a free action, this character may spend a Fate point to gain additional Armour points on all locations equal to her Insanity bonus until the end of her next turn.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 40_
+_Source: DH2 Enemies Within, p. 40_

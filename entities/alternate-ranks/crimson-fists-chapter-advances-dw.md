@@ -3,7 +3,7 @@ title: "Crimson Fists Chapter Advances (DW)"
 slug: crimson-fists-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -30,4 +30,4 @@ Solo and Squad Mode abilities: [Crimson Fists](../mode-abilities/crimson-fists-s
 | [Hunter of Aliens](../talents/hunter-of-aliens.md) | 500 | Talent | – |
 | [True Grit](../talents/true-grit.md) | 600 | Talent | T 40 |
 
-_Source: DW honourthechapter, p. 64_
+_Source: DW Honour the Chapter, p. 64_

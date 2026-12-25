@@ -64,7 +64,7 @@ sources:
 | 9 | Weapon gains Blast (2) quality (add +1 to Blast radius if weapon already has this quality). |
 | 10 | Job’s a Bad ‘Un! The weapon has the same Damage and Penetration as a Grot Blasta. |
 
-_Source: RT thekoronusbestiary, p. 77_
+_Source: RT The Koronus Bestiary, p. 77_
 
 ## Description
 
@@ -74,4 +74,4 @@ _Source: RT thekoronusbestiary, p. 77_
 
 Ork technology has been the subject of much study and debate throughout the Imperium, and entire teams of the Adeptus Mechanicus have dedicated years of their lives to researching it. How it functions—when all laws of science say it should not—is something that only the Mekboyz can ever truly know. The life of a Mek is a perilous one filled with excitement, danger, and often death—for one cannot have amazing technological advances without risks. Ork Kaptins and Warbosses know this fact all too well and make sure that Mek workshops and foundries are located a safe distance from the rest of the warband. The hustle and bustle of these areas in an Ork encampment are both fascinating and terrifying at the same time as hundreds of Grots scurry to and fro dragging supplies to their masters. The crackle of electricity, the hum of the plasma coils, and the whine of the saws all blend together into a symphony of crazed invention. The machines of war created by a Mek are truly unique creations embodying the Ork way of life.
 
-_Source: RT thekoronusbestiary, p. 77_
+_Source: RT The Koronus Bestiary, p. 77_

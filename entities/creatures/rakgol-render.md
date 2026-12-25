@@ -40,7 +40,7 @@ sources:
 |---|---|---|---|
 | Implanted monoblades | 1d10+15 R | 4 | Tearing |
 
-_Source: RT thekoronusbestiary, p. 91_
+_Source: RT The Koronus Bestiary, p. 91_
 
 ## Description
 
@@ -48,4 +48,4 @@ The Rak’Gol, as a race, have deeply embraced the ways of the warp. However, ev
 
 Alternatively, it might be that some of the additional cybernetics were used to transform a Marauder into a Render. Previous studies suggest that Rak’Gol may be capable of biological change in response to cultural pressures. It may be that the presence of so many cybernetic components— particularly those associated with increased sensory awareness—could trigger a physiological change comparable to that associated with the Abomination variant. It is unclear if Renders might be created deliberately in this manner or if their presence could be an inadvertent side effect involved in developing additional Abominations. Reports indicate that these specimens are almost universally encountered at the forefront of Rak’Gol voidship attacks. In most instances, fewer than ten Renders are present. Their additional implants and muscle mass serve them well as they present the largest targets in such conflicts. However, the Renders seem to have less technical aptitude than even the most primitive of Rak’Gol. These savage beasts appear capable of little more than melee combat and may be incapable of such basic tasks as opening an unlocked portal to continue pursuit of their prey. This might be a significant vulnerability if it were not for the fact that these xenos are typically capable of smashing their way through most walls.
 
-_Source: RT thekoronusbestiary, p. 91_
+_Source: RT The Koronus Bestiary, p. 91_

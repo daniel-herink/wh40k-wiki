@@ -3,7 +3,7 @@ title: "Overwhelming"
 slug: overwhelming
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [dw]
 tags: [trait, horde-trait, line-dw]
 sources:
@@ -20,7 +20,7 @@ Applies to: Hordes.
 | Source | Page | Authority |
 |---|---|---|
 | DW Core Rulebook | 134 | official |
-| DW finalsanction | 16 | official |
+| DW Final Sanction | 16 | official |
 
 ## Rules text
 
@@ -28,4 +28,4 @@ The creatures that make up the horde are capable of swarming over enemies and ri
 
 _Source: DW Core Rulebook, p. 134_
 
-Same text in: DW finalsanction, p. 16.
+Same text in: DW Final Sanction, p. 16.

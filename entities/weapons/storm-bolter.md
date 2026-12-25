@@ -3,7 +3,7 @@ title: "Storm Bolter"
 slug: storm-bolter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -30,7 +30,7 @@ aliases: ["Godwyn-De'az Storm Bolter", "Ryza-pattern Storm Bolter", "Storm Bolte
 
 **Bolt Weapons** (DH2 Core Rulebook, p. 152): Fear acts to keep the Imperium of Man a rightfully dominant force across the galaxy, and few things are as fearsome as bolt weapons. They fire devastating, self-propelled shells, known as bolts, which explode violently on target penetration. Bolters are a horrific mix of advanced technology and deliberate brutality, and have helped the Imperium survive for over ten thousand years. Bolt weapons are superb, if temperamental, devices requiring skilled maintenance using the correct rituals and blessings. Many are centuries old, passed down along family or warrior lines through the long years, and have accumulated as many legends as their users. Though primarily the signature weapon of the mighty Adeptus Astartes, other, more human servants of the Emperor also have been blessed to use them, though their versions are much smaller and less massive. Bolter ammunition is equally as rare and difficult to manufacture, and few have the means to obtain it. The standard round has a super-dense metallic core with a diamantine tip, but more specialised shells can be used to deal with even greater threats.
 
-**Godwyn-de’az Bolt Weapons** (DH2 Dark Heresy Second Edtiion - Enemies Within, p. 43): The expertly crafted Godwyn-De’az line of bolters are more than just weapons of war. They are handcrafted artefacts—their components sanctified and blessed at every step of construction— and icons of devotion. Untold billions of heretics have fallen before the howl of these holy weapons, and they remain fearful symbols of the Adepta Sororitas across the Imperium. Such weapons are normally only available to Acolytes with the Adepta Sororitas background—those without it must provide a rationale to their GM when attempting to acquire these items.
+**Godwyn-de’az Bolt Weapons** (DH2 Enemies Within, p. 43): The expertly crafted Godwyn-De’az line of bolters are more than just weapons of war. They are handcrafted artefacts—their components sanctified and blessed at every step of construction— and icons of devotion. Untold billions of heretics have fallen before the howl of these holy weapons, and they remain fearful symbols of the Adepta Sororitas across the Imperium. Such weapons are normally only available to Acolytes with the Adepta Sororitas background—those without it must provide a rationale to their GM when attempting to acquire these items.
 
 ## Storm Bolter
 
@@ -38,7 +38,7 @@ aliases: ["Godwyn-De'az Storm Bolter", "Ryza-pattern Storm Bolter", "Storm Bolte
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | OW Core Rulebook | 175 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing | 9 kg | — | Extremely Rare |
 | DH2 Core Rulebook | 153 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing | 9 kg | — | Extremely Rare |
-| DH1 40K Wepons Compilation | 1 | fan | Basic | 90m | -/4/8 | 1d10+5 X | 4 | 60 | Full | – | 12 kg | 750 | Very Rare |
+| DH1 40K Weapons Compilation | 1 | fan | Basic | 90m | -/4/8 | 1d10+5 X | 4 | 60 | Full | – | 12 kg | 750 | Very Rare |
 | DH1 40k Weapons and Ammo Descriptions | 4 | fan | — | — | — | — | — | — | — | — | — | — | — |
 
 ### Description
@@ -74,7 +74,7 @@ Same text as [Storm Bolter](#storm-bolter).
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Blood of Martyrs | 115 | official | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Reliable, Tearing, Storm | 12 kg | 9,000 | Extremely Rare |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Basic | 80m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Reliable, Storm, Tearing | 8 kg | — | Near Unique |
+| DH2 Enemies Within | 44 | official | Basic | 80m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Reliable, Storm, Tearing | 8 kg | — | Near Unique |
 
 ### Description
 

@@ -3,7 +3,7 @@ title: "Sacred Flame"
 slug: sacred-flame
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 104 | official | 3 | Willpower 40, Cleanse and Purify | Offence, Willpower |
+| OW Hammer of the Emperor | 104 | official | 3 | Willpower 40, Cleanse and Purify | Offence, Willpower |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ Fire is a strong metaphor for piety to the God-Emperor of Mankind; it sears away
 
 This character inflicts Righteous Fury on a result of 9 or 10 on Damage Rolls from weapons with the Flame Quality.
 
-_Source: OW Hammer of The Emperor, p. 104_
+_Source: OW Hammer of the Emperor, p. 104_

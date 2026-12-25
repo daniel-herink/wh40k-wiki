@@ -51,7 +51,7 @@ sources:
 
 **†Void Gear:** Corsairs wear specialised void gear as part of their armour, providing full life support as well as long-ranged vox and auspex. This also grants the user Flyer (12) in zero gravity.
 
-_Source: RT thekoronusbestiary, p. 62_
+_Source: RT The Koronus Bestiary, p. 62_
 
 ## Description
 
@@ -69,4 +69,4 @@ Eldar Guardians make up the bulk of the armies of Craftworld Kaelor and consist 
 
 The corsairs of the Expanse are Eldar which have chosen to turn away from the Paths embraced by their Craftworld kin and ply the void in tight-knit clans aboard graceful ships of solar sail and wraithbone. Considered pirates by the Imperium and usually seen as indistinguishable from other kinds of Eldar, Corsairs, while not common by any stretch, are the most frequently encountered Eldar within the Expanse. Any who travel beyond Footfall or systems clustered around the mouth of the Maw run the risk of encountering either Crow Spirits or Twilight Swords, clans known to ply the void throughout the Koronus Expanse. While they are often tarred with the same brush as human pirates or their own sadistic dark kin the Dark Eldar (a detail lost on most void-farers), the Eldar Corsairs of the Expanse do seem to possess a greater degree of honour and purpose than would seem necessary for simple piracy. Though this is a distinction mostly irrelevant to the crews of the ships which fall prey to them, it is one that certain captains and Rogue Traders especially have taken advantage of, making deals with Corsairs or even enlisting their aid against greater foes. It is also a mistake to think of Eldar Corsairs as outcasts or pariahs from the Craftworld kin; they seem equally as invested in their race’s survival, and just as interested in the pillaging of Eldar ruins or events which would adversely affect any of their people, whether they are part of their Corsair clan or not. This all contributes to make the motives of Eldar Corsairs mysterious at best, and while they might seem to be simple pirates, plundering alien and Imperial shipping alike, there are usually deeper motives at work. For all the seeming randomness of Corsair raids, they are usually following a well-laid plan with far-reaching consequences.
 
-_Source: RT thekoronusbestiary, p. 61–62_
+_Source: RT The Koronus Bestiary, p. 61–62_

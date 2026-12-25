@@ -73,7 +73,7 @@ _Source: BC Core Rulebook, p. 49_
 
 Chaos Space Marine Starting Abilities (page 48): The Starting Equipment paragraph should be replaced with “Legion Power Armour, Legion Bolter or Legion Bolt Pistol, Legion Combat Knife, four magazines for starting weapons.”
 
-_Source: BC Black Crusade Errata English CS3 HQ (errata), p. 2_
+_Source: BC Errata (errata), p. 2_
 
 ### Chaos Space Marine implants
 
@@ -127,4 +127,4 @@ _Source: BC Core Rulebook, p. 54_
 
 **Answer:** No.
 
-_Source: BC Black Crusade Errata English CS3 HQ (errata), p. 5_
+_Source: BC Errata (errata), p. 5_

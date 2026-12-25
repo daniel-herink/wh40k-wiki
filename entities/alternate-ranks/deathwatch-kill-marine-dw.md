@@ -3,7 +3,7 @@ title: "Deathwatch Kill-Marine (DW)"
 slug: deathwatch-kill-marine-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -79,4 +79,4 @@ Bersitor is located in what is now the Orpheus Salient. During the Crusade’s f
 
 †New Talent
 
-_Source: DW ritesofbattle, p. 124, 125, 126_
+_Source: DW Rites of Battle, p. 124, 125, 126_

@@ -60,7 +60,7 @@ When a Squad from this regiment requests reinforcements (to replace fallen Comra
 | Drawback | [The Few](../regiment-creation/drawbacks.md#the-few) |
 | Total Cost | 12 |
 
-_Source: OW Hammer of The Emperor, p. 19–20_
+_Source: OW Hammer of the Emperor, p. 19–20_
 
 ## Description
 
@@ -82,4 +82,4 @@ Lord Marshal Ghanzorik has used the few Death Rider units he has to great effect
 
 Recognising the usefulness of the Uhlans, the Lord Marshal has pushed them hard, throwing them into battle after battle and giving them precious little time to rest and resupply. While the hearts of the Kreig martyrs in the 9th Uhlans rejoice at this unrelenting pace, the men themselves and their mounts are beginning to tire and take more casualties due to fatigue and miscommunication on the field.
 
-_Source: OW Hammer of The Emperor, p. 19–20_
+_Source: OW Hammer of the Emperor, p. 19–20_

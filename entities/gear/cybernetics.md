@@ -129,13 +129,13 @@ sources:
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT hostileacquisitions (as “Ætheric Wave-spars”) | 69 | official | Very Rare |
+| RT Hostile Acquisitions (as “Ætheric Wave-spars”) | 69 | official | Very Rare |
 
 ### Description
 
 Grafted to the spine and affixed by thick cables to heavy metal vambraces, these metre-long poles are designed to conduct psychic energy, allowing a psyker to channel more greedily and aggressively, bleeding away some of the excess power. Implants of this sort have been extensively tested by the Calixian Adeptus Astra Telepathica, but it has been found that the power and utility they provide is dangerously unstable, and they are now banned by the decree of none other than Lord Inquisitor Caiden. When a character with this implant Pushes a psychic power, he may add a +1 bonus to his total Psy Rating. Poor ætheric wave-spars also add a further +10 to all rolls on the Psychic Phenomena table. Good-craftsmanship ætheric wavespars instead reduce all rolls on the Psychic Phenomena table by –10, calculated after all other modifiers.
 
-_Source: RT hostileacquisitions, p. 69_
+_Source: RT Hostile Acquisitions, p. 69_
 
 ## Alatus-Pattern Jump Pack
 
@@ -546,13 +546,13 @@ _Source: BC Core Rulebook, p. 191 (described under “Black Blood (Autosanguine)
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT intothestorm | 142 | official | Very Rare |
+| RT Into the Storm | 142 | official | Very Rare |
 
 ### Description
 
 Some or all of the user’s bones are wrapped with a lattice of plasteel to strengthen them and prevent damage. This implant is commonly provided for fingers, forearms, shins, and ribs both to offer a stronger punch as well as grant more protection in combat. A character with this Implant gains the Bulging Biceps and Iron Jaw Talents, and gains a +2 bonus to Damage for all unarmed attacks.
 
-_Source: RT intothestorm, p. 142_
+_Source: RT Into the Storm, p. 142_
 
 ## Blade-tines
 
@@ -883,13 +883,13 @@ _Source: BC Core Rulebook, p. 192_
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT intothestorm | 142 | official | Scarce |
+| RT Into the Storm | 142 | official | Scarce |
 
 ### Description
 
 This replaces the stomach and intestinal tract with a mechanized digestive system, allowing the user to digest almost any organic material and even many non-organic materials, so long as there are nutrients to be found. It will handle most dangerous poisons and harmful bio-motes as well. This implant allows the user to ignore the effects of any ingested toxic foodstuffs or poisons. Best craftmanship implants allow the user to survive by eating anything organic (although they may not enjoy doing so, as the bionics do not protect against flavours, textures, spines, spikes, or splinters).
 
-_Source: RT intothestorm, p. 142_
+_Source: RT Into the Storm, p. 142_
 
 ## Hermetic Infusion (Common)
 
@@ -919,25 +919,25 @@ _Source: DH1 The Inquisitor's Handbook, p. 139 (described under “Hermetic Infu
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| OW Hammer of The Emperor | 127 | official | Scarce |
+| OW Hammer of the Emperor | 127 | official | Scarce |
 
 ### Description
 
 A character with a cybernetic limb such as a bionic arm that does not already have a weapon installed in it can have an inbuilt weapon installed in the limb. If the inbuilt power blade is of Best Craftsmanship, then it is concealed within the bionic limb when not active. Observers must pass a Hard (–20) Scrutiny Test to notice it when searching for concealed weapons. The inbuilt blade counts as a Low-Tech Weapon and has the following profile: Melee; 1d10 R; Balanced. The inbuilt blade is a part of the cybernetic limb, and does not count as a separate cybernetic system. If the cybernetic limb becomes unpowered for any reason, the mechanism controlling the blade also becomes unpowered.
 
-_Source: OW Hammer of The Emperor, p. 127_
+_Source: OW Hammer of the Emperor, p. 127_
 
 ## Inbuilt Pistol
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| OW Hammer of The Emperor | 127 | official | Varies (see description)† |
+| OW Hammer of the Emperor | 127 | official | Varies (see description)† |
 
 ### Description
 
 A character with a cybernetic limb such as a bionic arm that does not already have a weapon installed in it can have an inbuilt weapon installed in the limb. An inbuilt weapon can be any Pistolclass weapon with the Compact Upgrade. If the inbuilt pistol is of Best Craftsmanship, then it is concealed within the bionic limb when not active. Observers must pass a Hard (–20) Scrutiny Test to notice it when searching for concealed weapons. The inbuilt pistol is a part of the cybernetic limb, and does not count as a separate cybernetic system. If the cybernetic limb becomes unpowered for any reason, the mechanism controlling the pistol also becomes unpowered. An inbuilt pistol has the same profile as the weapon normally would, but its Clip Size is halved. An inbuilt pistol cannot fire if separated from the cybernetic appendage. The Availability of an inbuilt pistol is the same as that of the normal version of the weapon.
 
-_Source: OW Hammer of The Emperor, p. 127_
+_Source: OW Hammer of the Emperor, p. 127_
 
 ## Injector Rig
 
@@ -971,37 +971,37 @@ Same text in: OW Core Rulebook p. 208; DH2 Core Rulebook p. 183.
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT hostileacquisitions | 69 | official | Scarce |
+| RT Hostile Acquisitions | 69 | official | Scarce |
 
 ### Description
 
 These implants consist of additional layers built into the cornea of the recipient, whether gene-altered organic matter just beneath the surface, or advanced photo-augur technology implanted over the surface of the eye. Regardless of the source, the implant enhances the vision of the recipient, allowing him to see in ways he would otherwise be unable to. Small and simple to implant, interkeratic implants tend not to be as obvious in appearance as true bionic eyes, and thus tend to be favoured by those who would prefer not to have their appearance marred by obvious augmetics. Characters with interkeratic implants gain the Dark Sight Trait and are immune to the effects of photon flash grenades.
 
-_Source: RT hostileacquisitions, p. 70_
+_Source: RT Hostile Acquisitions, p. 70_
 
 ## Internal Blade
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT intothestorm | 142 | official | Very Rare |
+| RT Into the Storm | 142 | official | Very Rare |
 
 ### Description
 
 Mounted inside the forearm is a long blade, which can spring from a skin vent along the back of the hand to act as a shortsword or dagger, an ideal surprise for a foe who believes an individual unarmed. In some versions, the entire hand is augmetic, folding to form a hilt for the revealed blade. The internal blade has the same characteristics as a monoknife, and may gain any weapon upgrades appropriate for its type. Some rare internal blades are power weapons or possess internal reservoirs of poison with which to coat the blade. Good craftmanship Internal Blades possess the Toxic Quality, while Best craftmanship Internal Blades gain +2 damage, +2 Pen, and the Power Field Quality.
 
-_Source: RT intothestorm, p. 142_
+_Source: RT Into the Storm, p. 142_
 
 ## Internal Power Cell
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT intothestorm | 142 | official | Very Rare |
+| RT Into the Storm | 142 | official | Very Rare |
 
 ### Description
 
 These implanted power cells use body heat and movement to recharge, requiring a day to gain a charge roughly equivalent to a lasgun power pack. Unlike a Potentia Coil implant, this does not generate enough power to operate complex machinery but is smaller, more easily concealed, and still useful in an emergency. Wiring leads to ports in the skin that accept most standard power conduits. The Power Cell can act as an ammo charge pack for a standard Lasgun or Hellgun and will take a full day to recharge after use.
 
-_Source: RT intothestorm, p. 142_
+_Source: RT Into the Storm, p. 142_
 
 ## Internal Reservoir
 
@@ -1378,13 +1378,13 @@ _Source: BC Core Rulebook, p. 194_
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| OW Hammer of The Emperor | 127 | official | Extremely Rare |
+| OW Hammer of the Emperor | 127 | official | Extremely Rare |
 
 ### Description
 
 More specialised than regular cybernetic senses, an ocular sight typically replaces one eye with a system carefully calibrated for use with ballistic weapons. Cybernetic sights are particularly valuable for sharpshooters who are expected to operate multiple different weapons in the course of their duties rather than a single rifle or other firearm with which they intimately familiar. An ocular sight is an implant that grants the same benefits as a cybernetic eye (see cybernetic senses on page 206 of the Only War Core Rulebook). Until it is activated, this is the only mechanical benefit it provides. A character with an ocular sight can activate (or deactivate) its combat mode as a Half Action. When he does, he gains the Unnatural Ballistic Skill (1) Trait (or the Unnatural Ballistic Skill (2) Trait if the cybernetic sight is of Best Craftsmanship) but suffers a –20 penalty to Awareness Tests while it is active as his vision tunnels in to focus on his targets. Further, while it is active, he cannot benefit from any sight attached to his gun.
 
-_Source: OW Hammer of The Emperor, p. 127_
+_Source: OW Hammer of the Emperor, p. 127_
 
 ## Optical Mechadendrite
 
@@ -1423,13 +1423,13 @@ _Source: OW Core Rulebook, p. 209_
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT intothestorm | 142 | official | Rare |
+| RT Into the Storm | 142 | official | Rare |
 
 ### Description
 
 The pain ward implant redirects incapacitating levels of pain to other regions of the brain, causing the sufferer to experience that pain as colours, hallucinations, or tastes. The implanted character can ignore Stun effects and involuntary actions or penalties resulting from the pain of critical damage, being on fire, drowning, and so on. Involuntary actions and restrictions caused by the mechanics of a particular injury still occur as normal.
 
-_Source: RT intothestorm, p. 142_
+_Source: RT Into the Storm, p. 142_
 
 ## Perinetus-Pattern Servo-Harness
 
@@ -1525,7 +1525,7 @@ _Source: DH2 Core Rulebook, p. 186_
 | Source | Page | Authority | Availability |
 |---|---|---|---|
 | BC Core Rulebook | 193 | official | Extremely Rare |
-| OW Hammer of The Emperor | 127 | official | Very Rare |
+| OW Hammer of the Emperor | 127 | official | Very Rare |
 
 ### Description
 
@@ -1537,7 +1537,7 @@ _Source: BC Core Rulebook, p. 194_
 
 Enginseers must often operate under less-than-optimal conditions, in the thick of battle and far from a proper machine temple. While Enginseers are often assisted by servitors, many find it beneficial to be as prepared as possible for any eventuality. A servo-arm allows a lone Tech-Priest to fulfil the functions of an entire repair bay, allowing him to even lift a Chimera armoured transport on its side so as to repair a broken tread link. A properly constructed and implanted servo-arm has stabilization and support systems running throughout the Enginseer’s body, allowing him to achieve such feats without harming himself in the process. A servo-arm can extend up to 1.5 m from its shoulder or back mounting and has a fixed Strength value of 75 with the Unnatural Strength (7) Trait—the servo-arm always uses this value, regardless of the character’s Strength Characteristic or Talents. Though incapable of fine manipulation, the servoarm’s powerful claw can be used to lift heavy objects or tether the user to a suitable anchor as a Free Action. In combat, the character can use the servo-arm to make a Standard Attack Action or strike with it as his Reaction for the Round (so long as he only uses it once per Round). A servo-arm has the following profile: Melee; 2d10+14 I; Pen 10; Unwieldy. Best Craftsmanship servo-arms have a Strength of 85 with the Unnatural Strength (7) Trait (increasing Damage to 2d10+15). To use an installed servo-arm, a character must have the Mechadendrite Use (Utility) Talent. To use it as a weapon, a character must also have the Mechadendrite Use (Weapon) Talent.
 
-_Source: OW Hammer of The Emperor, p. 127_
+_Source: OW Hammer of the Emperor, p. 127_
 
 ## Servo-Claw
 
@@ -1562,13 +1562,13 @@ _Source: OW Shield of Humanity, p. 132_
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT hostileacquisitions | 69 | official | Scarce |
+| RT Hostile Acquisitions | 69 | official | Scarce |
 
 ### Description
 
 Crude bionic limbs fitted with heavy industrial tools are common in the depths of hive cities, forced upon heavy bond-labourers and other unfortunates for whom normal tools are insufficient. These tools are often repurposed into crude weapons and used in brutal pit-fights. A servo-limb is a bionic arm with no hand, and consequently cannot be used for fine manipulation or any task that requires holding an object with that hand (or, for that matter, both hands). The heavy tool—most commonly a buzz-saw, pneumo-hammer, rock-drill, a set of monoshears, a chainsaw or other dangerous object—is in all cases a melee weapon dealing 1d10+4 damage (damage type is Rending or Impact, as appropriate for the tool, chosen at the time of implantation), with a Pen of 2 and the Tearing and Unbalanced Qualities.
 
-_Source: RT hostileacquisitions, p. 69_
+_Source: RT Hostile Acquisitions, p. 69_
 
 ## Skeletal Petrifaction
 
@@ -1666,13 +1666,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 141_
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT hostileacquisitions | 69 | official | Scarce |
+| RT Hostile Acquisitions | 69 | official | Scarce |
 
 ### Description
 
 A simple skinplant, a thief ’s light is a simple luminescent panel housed in the palm of the hand, almost invisible until activated. When switched on, usually through squeezing the hand shut for a few moments, the panel glows with a soft light, enough to illuminate objects within a few centimetres clearly enough to perform intricate tasks without producing
 
-_Source: RT hostileacquisitions, p. 69_
+_Source: RT Hostile Acquisitions, p. 69_
 
 ## Tox Nails
 
@@ -1688,13 +1688,13 @@ _No description in source._
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT hostileacquisitions | 69 | official | Very Rare |
+| RT Hostile Acquisitions | 69 | official | Very Rare |
 
 ### Description
 
 A complex network of micro-servos and subskin synth-flesh dispensers, twitch-masks allow the user to adjust his facial features at will, altering shape and texture in a matter of moments. Rare and difficult to implant, they are nonetheless favoured by confidence tricksters and any others for whom being recognised is a liability. A character with a twitch-mask gains a +10 bonus on all Disguise Tests. Poor craftsmanship versions are painful and slow to use, causing a level of fatigue every time the character changes his appearance. Good quality versions incorporate pigment glands and vox-manipulators, allowing for more thorough changes, instead granting a +20 bonus on all Disguise Tests.
 
-_Source: RT hostileacquisitions, p. 70_
+_Source: RT Hostile Acquisitions, p. 70_
 
 ## Utility Mechadendrite
 
@@ -1745,13 +1745,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 141 (described under “Vehicle Inter
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT intothestorm | 142 | official | Rare |
+| RT Into the Storm | 142 | official | Rare |
 
 ### Description
 
 This is simply an emergency life support system built into the chest and wired into the spine, intended to sustain fragile flesh when it fails. It can oxygenate blood via electrolytic microfabric implanted in the lungs, keep blood circulating via backup pumps, and send necessary electrical stimulus to the rest of the body when it senses catastrophic injury. While it won’t last for longer than a few hours, the actions of the Vitae Supplacement are usually sufficient to prevent death until the medicae arrive. Vitae Supplacement grants the Autosanguine Talent and, at the GM’s discretion, may give a 50% chance of not dying due to blood loss or other normally fatal consequences of severe wounds. Common Craftsmanship versions can preserve someone for up to four hours, Good and Best versions double and triple this time, respectively.
 
-_Source: RT intothestorm, p. 142 (described under “Vitae Supplacement”)_
+_Source: RT Into the Storm, p. 142 (described under “Vitae Supplacement”)_
 
 ## Vocal Implant
 
@@ -1826,10 +1826,10 @@ _Source: RT Core Rulebook, p. 153_
 
 | Source | Page | Authority | Availability |
 |---|---|---|---|
-| RT hostileacquisitions | 69 | official | Rare |
+| RT Hostile Acquisitions | 69 | official | Rare |
 
 ### Description
 
 An articulated, powered network of cables, hydraulic support struts and locking mechanisms are built up the recipient’s arm, beneath the skin and connecting between both muscle and bone all the way up to the shoulder and upper back. All the way along, but concentrated mostly on the forearms and hands, are magnetic clamps that push up beneath or even through the skin, and can affix to specially-altered weapons. The reinforcement spreads the weight of the gun along the arm and absorbs the shock of firing. The system requires no external power source—it runs off of the heat generated by the recipient’s own body—and can accommodate almost any rifle-sized weapon, though ones rebuilt to better fit the bracing (clamping the weapon to the forearm, and relocating the gun’s grip and trigger farther forward) can take better advantage of the structure. A character fitted with weapon bracing can spend a full action connecting a pistol or basic weapon to the external mounts. An affixed weapon can be used in one hand without any penalty that might normally apply, and gains a +20 bonus on all Weapon Skill Tests to resist being disarmed.
 
-_Source: RT hostileacquisitions, p. 69_
+_Source: RT Hostile Acquisitions, p. 69_

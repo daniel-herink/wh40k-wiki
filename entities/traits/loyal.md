@@ -3,7 +3,7 @@ title: "Loyal"
 slug: loyal
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [bc, ow]
 tags: [trait, mount-trait, line-bc, line-ow]
 sources:
@@ -20,7 +20,7 @@ Applies to: mounts.
 | Source | Page | Authority |
 |---|---|---|
 | BC Tome of Excess | 46 | official |
-| OW Hammer of The Emperor | 138 | official |
+| OW Hammer of the Emperor | 138 | official |
 
 ## Rules text
 
@@ -32,4 +32,4 @@ _Source: BC Tome of Excess, p. 46_
 
 Over time, some creatures develop a sense of loyalty to their riders, expressing this in both a willingness to perform dangerous actions and in the way they will stay with their masters to the bitter end, often waiting with the body of a fallen rider, unaware that their companion is seriously injured or even dead. Loyal Mounts do not leave their riders when they are Thrown from the saddle. Further, Riders gain a +10 bonus to Survival Tests when attempting to control a Mount with this Trait.
 
-_Source: OW Hammer of The Emperor, p. 138_
+_Source: OW Hammer of the Emperor, p. 138_

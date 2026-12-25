@@ -3,7 +3,7 @@ title: "Castigator Heavy Crossbow"
 slug: castigator-heavy-crossbow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,14 +17,14 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Heavy | 70m | S/–/– | 1d10+6 I | 1 | 14 | 2 Full | Concussive (2), Reliable | 12 kg | Scarce |
+| DH2 Enemies Within | 44 | official | Heavy | 70m | S/–/– | 1d10+6 I | 1 | 14 | 2 Full | Concussive (2), Reliable | 12 kg | Scarce |
 
 ## Description
 
 Something of an oddity for a forge world with a reputation for advanced technology, this ostentatious device fires bolts almost a full metre in length and can put a man on the ground with even a glancing hit. Whenever a Castigator inflicts damage (after reductions for Armour and Toughness bonus) on a target that has the Size trait with a value of 5 or lower, that target is knocked Prone.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45 (described under “Selvanus-pattern “Castigator” Heavy Crossbow”)_
+_Source: DH2 Enemies Within, p. 45 (described under “Selvanus-pattern “Castigator” Heavy Crossbow”)_
 
 ## Table notes
 
-- †The damage, penetration, and special qualities of these weapons are dependent upon the ammunition used. (DH2 Dark Heresy Second Edtiion - Enemies Within, p. 44)
+- †The damage, penetration, and special qualities of these weapons are dependent upon the ammunition used. (DH2 Enemies Within, p. 44)

@@ -3,7 +3,7 @@ title: "Red Scorpions Solo and Squad Mode Abilities (DW)"
 slug: red-scorpions-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -29,7 +29,7 @@ Red Scorpions are fanatical about the purity of their Chapter and their loyalty 
 
 **Improvement:** At Rank 4 the Battle-Brother becomes even more adept at detecting flaws in others and can detect corruption in NPCs with 10 or more Corruption Points. At Rank 7 the Battle-Brother can pre-empt the betrayal of an ally turning the tables on them; if he passes his Awareness Test he not only is not surprised but gains a surprise round against the ally.
 
-_Source: DW honourthechapter, p. 40_
+_Source: DW Honour the Chapter, p. 40_
 
 ## Squad Mode
 
@@ -44,7 +44,7 @@ The Red Scorpions revere the Codex Astartes as a religious text, sacred orders l
 
 **Improvement:** At Rank 4 activating this ability becomes a Half Action. At Rank 6 this ability costs 1 less point of Cohesion to activate.
 
-_Source: DW honourthechapter, p. 41_
+_Source: DW Honour the Chapter, p. 41_
 
 ### Corruption Resistance
 
@@ -52,4 +52,4 @@ Red Scorpions are naturally resistant to corruption and daemonic influence, thei
 
 **Improvement:** At Rank 4 the bonus to resist Corruption and Opposed Tests with daemonic creatures increases to +20, at Rank 7 Corruption Points are reduced by a further 1 point (meaning Battle-Brothers receive 2 less Corruption Points or 3 less Corruption Points if they are Red Scorpions).
 
-_Source: DW honourthechapter, p. 41_
+_Source: DW Honour the Chapter, p. 41_

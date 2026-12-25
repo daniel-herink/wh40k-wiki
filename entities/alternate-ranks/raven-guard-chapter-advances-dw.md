@@ -3,7 +3,7 @@ title: "Raven Guard Chapter Advances (DW)"
 slug: raven-guard-chapter-advances-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [chapter-advances, line-dw]
 sources:
@@ -34,4 +34,4 @@ Solo and Squad Mode abilities: [Raven Guard](../mode-abilities/raven-guard-solo-
 | [Hard Target](../talents/hard-target.md) | 500 | Talent | AG 40 |
 | [Sure Strike](../talents/sure-strike.md) | 500 | Talent | WS 30 |
 
-_Source: DW firstfounding, p. 19_
+_Source: DW First Founding, p. 19_

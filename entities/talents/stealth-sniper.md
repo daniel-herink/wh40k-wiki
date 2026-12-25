@@ -3,7 +3,7 @@ title: "Stealth Sniper"
 slug: stealth-sniper
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt, ow]
 tags: [talent, line-rt, line-ow]
 sources:
@@ -17,7 +17,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 104 | official | 2 | Stealth +10 | Ballistic Skill, Fieldcraft |
+| OW Hammer of the Emperor | 104 | official | 2 | Stealth +10 | Ballistic Skill, Fieldcraft |
 | RT Fear and Loathing 1.5.2 | 8 | fan | — | — | — |
 
 ## Rules text
@@ -26,7 +26,7 @@ This character knows the value of staying hidden even after battle has been join
 
 Whenever this character makes a Standard Ranged Attack Action or Ranged Called Shot Action against an enemy while he is in Cover or otherwise Concealed, he may make a Challenging (+0) Opposed Stealth Test, opposed by the Awareness Skill of any foes who might hear or see the shot. If he succeeds, he remains hidden from his enemies. The GM should adjust the Difficulty of the character’s Stealth Test or the enemy’s Awareness Test depending on the noise made by the weapon the character uses and any other environmental factors.
 
-_Source: OW Hammer of The Emperor, p. 104_
+_Source: OW Hammer of the Emperor, p. 104_
 
 ### Rogue Trader (fan)
 

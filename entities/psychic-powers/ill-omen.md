@@ -3,7 +3,7 @@ title: "Ill Omen"
 slug: ill-omen
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh2]
 tags: [psychic-power, minor-psychic-powers, line-dh2]
 sources:
@@ -18,11 +18,11 @@ Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.m
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 61 | official | 200 | Rank 1 (Known) in the Psyniscience skill | Full Action | Difficult (–10) Willpower | 10 metres x psy rating | No | Concentration |
+| DH2 Enemies Within | 61 | official | 200 | Rank 1 (Known) in the Psyniscience skill | Full Action | Difficult (–10) Willpower | 10 metres x psy rating | No | Concentration |
 
 ## Who can take it
 
-- **DH2:** Any character with a psy rating of 1 or higher; these powers are in no discipline tree (DH2 Dark Heresy Second Edtiion - Enemies Within, p. 60).
+- **DH2:** Any character with a psy rating of 1 or higher; these powers are in no discipline tree (DH2 Enemies Within, p. 60).
 
 ## Rules text
 
@@ -32,4 +32,4 @@ Drawing on Mankind’s natural, and often quite justified, superstitious fears, 
 
 The psyker chooses a single target within range and line of sight, who opposes this power with a Challenging (+0) Logic test. If the power is used during structured time and the target fails to resist, he suffers a –10 penalty to all tests for PR rounds. If used during narrative time, the psyker instead chooses a time within the next PR hours for the target to experience the omen. The GM determines the effects on the target’s behaviour, but a likely result is that the target rethinks his current course of action or direction he is travelling. The GM should use the psyker’s degrees of success and PR, as well as his suggestion for the form of the omen, in determining the outcome.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 61_
+_Source: DH2 Enemies Within, p. 61_

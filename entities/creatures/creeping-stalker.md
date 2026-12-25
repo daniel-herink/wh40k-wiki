@@ -46,7 +46,7 @@ sources:
 
 **††Cold Dweller:** Whilst stationary in ice or snow, the Creeping Stalker gains +20 to Concealment Tests. It also ignores penalties for moving over ice, snow, and other difficult terrain. Energy weapons, however, do an extra 1d10 of damage to the creature.
 
-_Source: RT thekoronusbestiary, p. 12_
+_Source: RT The Koronus Bestiary, p. 12_
 
 ## Description
 
@@ -72,4 +72,4 @@ In order to conserve energy, Creeping Stalkers remain motionless while hunting, 
 
 While the Stalker seems uniquely suited to the impossibly cold biome of Lucin’s Breath, other disturbingly similar creatures have been found on other worlds. Adapted to far warmer climates, they prowl underhives, the lower decks of void ships, the fetid swamps of feral worlds, and similar locales. There is much debate as to whether this represents parallel evolution or artificial breeding programmes by parties unknown. The skins of Creeping Stalkers, provided they are kept at reasonable temperatures, are of value to collectors of exotic lifeforms. Even more so are the Stalker’s crystalline teeth, which are in great demand among the aristocracy of certain planets as ornaments and art objects.
 
-_Source: RT thekoronusbestiary, p. 11–12_
+_Source: RT The Koronus Bestiary, p. 11–12_

@@ -3,7 +3,7 @@ title: "Hawk's Talon"
 slug: hawks-talon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [weapon, line-rt]
 sources:
@@ -20,8 +20,8 @@ class: ["Basic", "Melee"]
 
 | Source | Page | Authority | Mode | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 54 | official | — | Basic | 100m | S/3/10 | 2d10+2 E | 4 | 60 | Full | Reliable | 4 kg | Unique |
-| RT hostileacquisitions | 54 | official | Melee | Melee | – | – | 1d10+3 E | 7 | – | – | Power Field, Unbalanced | – | – |
+| RT Hostile Acquisitions | 54 | official | — | Basic | 100m | S/3/10 | 2d10+2 E | 4 | 60 | Full | Reliable | 4 kg | Unique |
+| RT Hostile Acquisitions | 54 | official | Melee | Melee | – | – | 1d10+3 E | 7 | – | – | Power Field, Unbalanced | – | – |
 | RT Eldar Character Guide (as “Eldar Hawk's Talon”) | 54 | fan | — | Basic | 100m | S/3/10 | 2d10+2 E | 4 | 50 | Full | Reliable | 4 kg | Unique |
 | RT Eldar Character Guide (as “Eldar Hawk's Talon”) | 54 | fan | Melee | Melee | — | — | 1d10+3 E | 7 | — | — | Power Field, Unbalanced | — | n/a |
 | RT Fear and Loathing 1.5.2 | 86 | fan | – | Basic | 90m | S/5/10 | 2d10+3E | 4 | 80 | Full | Reliable, Storm | — | Unique |
@@ -30,7 +30,7 @@ class: ["Basic", "Melee"]
 
 Capable of unleashing a withering torrent of powerful lasblasts, Hawk’s Talons are ancient and powerful precursors to the lasblasters used by a variety of Eldar warriors. Reserved for the deadliest combatants, these weapons are incredibly rare, and the Eldar will show no mercy to those they find bearing the relics of their kind. Many Hawk’s Talons mount a small powered blade in the stock or beneath the barrels, allowing the wielder to strike down his foes as easily in melee as he can at range.
 
-_Source: RT hostileacquisitions, p. 54 (described under “Eldar Hawk’s Talon”)_
+_Source: RT Hostile Acquisitions, p. 54 (described under “Eldar Hawk’s Talon”)_
 
 Same text in: RT Eldar Character Guide p. 48 (fan).
 

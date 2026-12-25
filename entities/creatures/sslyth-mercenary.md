@@ -45,7 +45,7 @@ sources:
 | punch claw | — | — | 1d10 R | 1 | — | — | — |
 | Fangs | — | — | 1d10+3 | 0 | — | — | — |
 
-_Source: RT thekoronusbestiary, p. 94_
+_Source: RT The Koronus Bestiary, p. 94_
 
 ## Description
 
@@ -65,4 +65,4 @@ The Sslyth are intelligent and most xenologists believe they can understand and 
 
 Storytellers in the Expanse tell that they are an ancient xenos culture that fell to darkness long ago, but then that is a common way to speak of almost every xenos race in these unlawful regions. There are those who speak of the Sslyth in the same breath as the Rak’Gol and whisper their name alongside such foul things as the Yu’Vath, but this would seem an overly aggressive assessment of the threat they pose. Though there are few properly documented accounts, the Sslyth seem to function as dedicated fighters, well able to defend their employers in combat. Several pic-captures show them using multiple weapons at the same time and even reloading one weapon whilst firing another. In close-quarters fighting, their extra limbs can wield several barbed swords in a whirling shield of blades that few can penetrate. Most importantly, they are either well paid or extremely loyal; some accounts have them fiercely holding ground to allow their masters to safely escape a conflict. There is little data concerning the race’s origins, or how they came to be in the Koronus Expanse. To date they have not been sighted in the Calixis Sector, though it is very possible that none have survived such encounters to report them. Their presence in this area, like their motivations, remains yet another mystery of the Expanse.
 
-_Source: RT thekoronusbestiary, p. 93–94_
+_Source: RT The Koronus Bestiary, p. 93–94_

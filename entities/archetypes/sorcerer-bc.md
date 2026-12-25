@@ -42,7 +42,7 @@ _Source: BC Core Rulebook, p. 61–62_
 
 Sorcerer: Starting Skills, Talents, and Gear (page 60): The Starting Talents subsection should be replaced with “Psy Rating (2), Up to 500 xp worth of Psychic Powers chosen from the Unaligned, Divination, Telepathy, or Telekinesis Disciplines (see Chapter VI: The Powers of the Warp), Meditation or Mimic.” The Starting Gear subsection should be replaced with “Legion Bolt Pistol, Force Staff or Force Sword, two Legion Bolt Pistol magazines.”
 
-_Source: BC Black Crusade Errata English CS3 HQ (errata), p. 2_
+_Source: BC Errata (errata), p. 2_
 
 ## Description
 

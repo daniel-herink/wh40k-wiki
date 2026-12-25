@@ -16,10 +16,10 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 58 | official | 3 | Ballistic Skill 45, Willpower 35 | Finesse |
+| DH2 Enemies Within | 58 | official | 3 | Ballistic Skill 45, Willpower 35 | Finesse |
 
 ## Rules text
 
 Those who hunt the witch and mutant often prefer to use cleansing fire to purify their unclean enemies. As if to further demonstrate the cleansing power of flame, some such blessed warriors even use flamers and similar weapons when their allies are in the line of fire, yet miraculously leave them unaffected. If a supposed ally does succumb to the flames, surely that is only evidence of concealed heresy. When the Acolyte attacks using a weapon with the Spray quality, it only strikes enemies within the area of effect; the attack does not harm allies.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 58_
+_Source: DH2 Enemies Within, p. 58_

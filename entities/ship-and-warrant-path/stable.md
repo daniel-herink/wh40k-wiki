@@ -26,7 +26,7 @@ Stability is a luxury rarely afforded to most Rogue Trader Houses, and one that 
 
 There are some Houses however that come to attain such a state. These wealthy and powerful Houses appear capable of absorbing almost any loss while still generating astronomical profits. These are in the main the very oldest of the dynasties, those whose risks are spread out across a vast web of investment and patronage and for whom a disastrous expedition that might bankrupt a smaller, less well established House is offset by a dozen other, more successful and less risk-laden undertakings.
 
-_Source: RT intothestorm, p. 38_
+_Source: RT Into the Storm, p. 38_
 
 ## Where Stable fits on the path
 
@@ -35,4 +35,4 @@ _Source: RT intothestorm, p. 38_
 | [Warrant Age](warrant-age.md): you can come from | [The Forging](the-forging.md), [Age of Apostasy](age-of-apostasy.md), [Age of Redemption](age-of-redemption.md) |
 | [Acquisition](acquisition.md): you can take next | [Administratum Trade Mandate](administratum-trade-mandate.md), [Ministorum Bequest](ministorum-bequest.md), [Prize of War](prize-of-war.md) |
 
-_Source: RT intothestorm, p. 34–35; names corrected by RT Rogue Trader Errata v. 1.4 HQ (errata), p. 8_
+_Source: RT Into the Storm, p. 34–35; names corrected by RT Living Errata v1.4 (errata), p. 8_

@@ -3,7 +3,7 @@ title: "Drake's Claw"
 slug: drakes-claw
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh2]
 tags: [weapon, line-dh2]
 sources:
@@ -17,10 +17,10 @@ class: ["Heavy"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Heavy | 200m | S/–/– | 1d10+2 X | 2 | 1 | — | Blast (3), Crippling (1), Inaccurate, Primitive (7), Tearing | 6 kg | Rare |
+| DH2 Enemies Within | 44 | official | Heavy | 200m | S/–/– | 1d10+2 X | 2 | 1 | — | Blast (3), Crippling (1), Inaccurate, Primitive (7), Tearing | 6 kg | Rare |
 
 ## Description
 
 This primitive rocket fires a thin-shelled warhead, and is named for the Rogue Trader who scoffed at its outlandish appearance. The direct damage is minimal, but as Drake discovered, the payload breaks into viciously lethal splinters that are horrific to remove. This rocket is a single use item and cannot be reloaded.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 43 (described under ““Drake’s Claw” Launcher”)_
+_Source: DH2 Enemies Within, p. 43 (described under ““Drake’s Claw” Launcher”)_

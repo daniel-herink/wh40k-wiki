@@ -3,7 +3,7 @@ title: "Ranged Weapon Expert"
 slug: ranged-weapon-expert
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [ow]
 tags: [talent, talent-group, line-ow]
 sources:
@@ -16,11 +16,11 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 103 | official | 3 | Ballistic Skill 50, Weapon Training (Chosen Group) | Finesse, Ballistic Skill |
+| OW Hammer of the Emperor | 103 | official | 3 | Ballistic Skill 50, Weapon Training (Chosen Group) | Finesse, Ballistic Skill |
 
 ## Specialisations
 
-- **OW Hammer of The Emperor:** Bolt, Flame, Heavy, Las, Launcher, Melta, Plasma, Low Tech, and Solid Projectile
+- **OW Hammer of the Emperor:** Bolt, Flame, Heavy, Las, Launcher, Melta, Plasma, Low Tech, and Solid Projectile
 
 ## Rules text
 
@@ -30,4 +30,4 @@ Once per combat encounter, this character may take an Aim Action as a Free Actio
 
 A character must possess the corresponding Weapon Training in order to select this Talent. A character can select this Talent more than once, each time with a different specialisation.
 
-_Source: OW Hammer of The Emperor, p. 103_
+_Source: OW Hammer of the Emperor, p. 103_

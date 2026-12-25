@@ -61,4 +61,4 @@ Talents and traits introduced here: [Rage of the Zealot](../talents/rage-of-the-
 | [Rage of the Zealot](../talents/rage-of-the-zealot.md) | 600 | Talent | Hatred (Any One) |
 | [Firebrand’s Call](../talents/firebrands-call.md) | 750 | Talent | Litany of Hate, Rage of the Zealot |
 
-_Source: RT faithandcoin, p. 77, 78_
+_Source: RT Faith and Coin, p. 77, 78_

@@ -3,7 +3,7 @@ title: "Linebreaker"
 slug: linebreaker
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [weapon, line-dw]
 sources:
@@ -17,14 +17,14 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW honourthechapter | 133 | official | Basic | 30m | S/2/– | 1d10+12 I | 6 | 18 | 2 Full | Felling (1), Scatter, †† | 12 kg | 30 | Famed |
+| DW Honour the Chapter | 133 | official | Basic | 30m | S/2/– | 1d10+12 I | 6 | 18 | 2 Full | Felling (1), Scatter, †† | 12 kg | 30 | Famed |
 
 ## Description
 
 The Astartes shotgun is commonly thought of as a weapon for the Scout Companies, but the death toll wrought on enemy forces by the veterans who have wielded Linebreaker speak to its effectiveness in other hands. The weapon’s specially crafted, short barrel is reinforced to withstand a unique shot made of super-dense alloys. Even a grain of this ammunition impacts with it the force of a slug from a lesser weapon, allowing for a devastating spread of fire. Linebreaker is an Astartes shotgun with the Felling (1) Quality. Its unique ammo allows it to count ranges out to 10 metres as if they were point-blank for the purposes of extra hits from Scatter. However, it cannot use standard or special-issue shotgun rounds. The requisition cost for Linebreaker includes 3 spare clips, and any further clips must be acquired at a cost of 10 Requisition each.
 
-_Source: DW honourthechapter, p. 130 (described under “Linebreaker (Marines Errant)”)_
+_Source: DW Honour the Chapter, p. 130 (described under “Linebreaker (Marines Errant)”)_
 
 ## Table notes
 
-- †† See relic description (DW honourthechapter, p. 133)
+- †† See relic description (DW Honour the Chapter, p. 133)

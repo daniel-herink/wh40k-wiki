@@ -3,7 +3,7 @@ title: "Chain Axe"
 slug: chain-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -24,9 +24,9 @@ class: ["Melee"]
 |---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | official | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | 450 | Very Rare |
 | RT Core Rulebook | 132 | official | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | — | Average |
-| OW Hammer of The Emperor (as “Chainaxe”) | 117 | official | Melee | — | 1d10+3 R | 2 | Tearing, Unbalanced | 11 kg | — | Rare |
+| OW Hammer of the Emperor (as “Chainaxe”) | 117 | official | Melee | — | 1d10+3 R | 2 | Tearing, Unbalanced | 11 kg | — | Rare |
 | DH2 Core Rulebook (as “Chainaxe”) | 160 | official | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | — | Scarce |
-| DH1 40K Wepons Compilation | 3 | fan | Melee | – | 1d10+4 R | 2 | Tearing, Unwieldy, Heavy | 13 kg | 450 | Very Rare |
+| DH1 40K Weapons Compilation | 3 | fan | Melee | – | 1d10+4 R | 2 | Tearing, Unwieldy, Heavy | 13 kg | 450 | Very Rare |
 
 ## Description
 
@@ -44,7 +44,7 @@ _Source: RT Core Rulebook, p. 130_
 
 Rarely seen amongst the Imperial Guard, but not uncommonly wielded by renegades and traitors, the chainaxe forgoes the defensive capabilities and balance of the chain sword in favour of raw destructive potential. The broad head of a chainaxe, filled with whirring rows of monomolecular-edged teeth, is easily capable of lopping off limbs and splitting open even the strongest body armour. A chainaxe is a one-handed melee weapon, but if its user wields it in two hands, it gains +2 Penetration, loses the Unbalanced Quality, and gains the Unwieldy Quality.
 
-_Source: OW Hammer of The Emperor, p. 117_
+_Source: OW Hammer of the Emperor, p. 117_
 
 ### Dark Heresy (2nd ed.)
 
@@ -58,7 +58,7 @@ _Source: DH2 Core Rulebook, p. 159_
 
 **Chain Weapons** (RT Core Rulebook, p. 130): Chain weapons are popular as most races and planets have the basic technology to produce these brutal war-devices. They come in a variety of styles, but all feature fast moving chains with serrated metallic teeth running across what would normally be a weapon’s bladed edge. Once engaged the chain drive roars loudly to life, acting as a clear warning to all. Even the slightest impact can tear open flesh and solid blows can cut through most armour. To use chain weapons a character must have the Melee Weapon Training (Chain) talent.
 
-**Chain Weapons** (OW Hammer of The Emperor, p. 117): Many Guardsmen are accustomed to the distinctive whirr of a chain weapon, as these devastating weapons are a favourite of many commanders and Commissars alike. While the righteous soldiers of the Imperium wield chain weapons to slaughter the heretic and xenos, mockeries of Imperial chain weapons are often used by vile xenos such as the Orks and Eldar. Even worse are the once-noble chain weapons profaned by the use of traitors and the disciples of the dark Gods. To use the various chain weapons listed here, a character must have the Weapon Training (Chain) Talent.
+**Chain Weapons** (OW Hammer of the Emperor, p. 117): Many Guardsmen are accustomed to the distinctive whirr of a chain weapon, as these devastating weapons are a favourite of many commanders and Commissars alike. While the righteous soldiers of the Imperium wield chain weapons to slaughter the heretic and xenos, mockeries of Imperial chain weapons are often used by vile xenos such as the Orks and Eldar. Even worse are the once-noble chain weapons profaned by the use of traitors and the disciples of the dark Gods. To use the various chain weapons listed here, a character must have the Weapon Training (Chain) Talent.
 
 **Chain Weapons** (DH2 Core Rulebook, p. 159): The roar of a chainsword is one of the signature sounds of the Imperium at war. Chain weapons have been found in human armies dating to the Great Crusades, when they helped unite Terra and then the galaxy under the rightful rule of the Emperor. They are brutal and horrific, using loops of rapidly moving metal teeth set along an edge to tear apart flesh and armour. Even with their engines stilled, the serrated chain can still be used to deadly effect.
 

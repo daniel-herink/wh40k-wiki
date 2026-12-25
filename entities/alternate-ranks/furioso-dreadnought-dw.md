@@ -3,7 +3,7 @@ title: "Furioso Dreadnought (DW)"
 slug: furioso-dreadnought-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -119,4 +119,4 @@ A Furioso Dreadnought may only purchase new Skills and Talents from Table 2–1:
 | [Fearless](../talents/fearless.md) | 1,000 | Talent | – |
 | [Frenzy](../talents/frenzy.md) | 1,000 | Talent | – |
 
-_Source: DW firstfounding, p. 40, 41, 42, 43_
+_Source: DW First Founding, p. 40, 41, 42, 43_

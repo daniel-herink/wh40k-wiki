@@ -56,7 +56,7 @@ Only a character with the Inquisitor elite advance can buy these.
 
 **Answer:** Yes, as he is not spending experience to gain ranks—the additional rank comes from another talent.
 
-_Source: DH2 dark heresy 2nd ed faq v12 (errata), p. 8, 13_
+_Source: DH2 Errata and FAQ v1.2 (errata), p. 8, 13_
 
 ## Description
 

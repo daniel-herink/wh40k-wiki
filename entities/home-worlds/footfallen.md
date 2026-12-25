@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Characteristics | Starting wounds | Fate points | Traits | Skills |
 |---|---|---|---|---|---|---|
-| RT intothestorm | 11 | –5 Ballistic Skill; –5 Toughness; +5 Agility; +5 Fellowship | Toughness Bonus x2, +1d5 | 2–4 | Street Knowledge, Web of Contacts, Port of Call, Sixth Sense | Common Lore (Koronus Expanse) (Int) as a trained Skill |
+| RT Into the Storm | 11 | –5 Ballistic Skill; –5 Toughness; +5 Agility; +5 Fellowship | Toughness Bonus x2, +1d5 | 2–4 | Street Knowledge, Web of Contacts, Port of Call, Sixth Sense | Common Lore (Koronus Expanse) (Int) as a trained Skill |
 
 ## Rogue Trader
 
@@ -64,4 +64,4 @@ The Footfallen are often referred to as “the true children of the Expanse.” 
 
 You have spent your entire life living within the walls and habitats that make up the settlement of Footfall, or another human settlement within the Koronus Expanse. Wherever you have grown up, you have learned that it’s not necessarily survival of the fittest, but survival of the smartest. You are cunning , devious , and perhaps a little deceitful . You have learned to embrace these traits, however, because this is how you survived—relying on your wits and charm rather than the hollow protection of a gun. You have spent your entire life socialising with both the bottom rungs and upper tiers of society, building a web of contacts that may extend across the entire Expanse. You consider yourself to be a peerless dealer in secrets and information, and perhaps that is how you made it out of the cesspit that was your home. You may be serving—or commanding—a Rogue Trader’s ship because of your peerless knowledge of the Expanse and the dark secrets that dwell within it. Or you may simply be along for the ride, acting as a guide to the unexplored corners of the far void. On the Origin Path chart, Footfallen may be taken instead of Void Born.
 
-_Source: RT intothestorm, p. 11_
+_Source: RT Into the Storm, p. 11_

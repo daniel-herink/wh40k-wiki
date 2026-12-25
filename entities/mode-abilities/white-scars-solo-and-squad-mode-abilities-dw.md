@@ -3,7 +3,7 @@ title: "White Scars Solo and Squad Mode Abilities (DW)"
 slug: white-scars-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -29,7 +29,7 @@ The White Scars are renowned for their lightning assaults, their attacks deliver
 
 **Improvements:** At Rank 3 and above, the Battle-Brother’s swift and sudden attacks grant him an additional +10 to hit and +2 damage against Surprised or Unaware enemies. At Rank 5 and above, the White Scar maintains a swift pace at all times, counting his Agility Bonus as 1 higher for the purposes of movement and increasing the Tactical Speed of any vehicle he uses by 1m (this bonus to movement speed remains active even when the Battle-Brother is not in Solo Mode). At Rank 7 and above, the Battle-Brother may make a Full Move, or move his vehicle’s full Tactical Speed, after making a ranged attack.
 
-_Source: DW firstfounding, p. 32_
+_Source: DW First Founding, p. 32_
 
 ## Squad Mode
 
@@ -44,7 +44,7 @@ When attacking, the White Scars are swift and deadly, advancing quickly and mano
 
 **Improvements:** If the Battle-Brother is Rank 4 or more, then enemies attacked by the Battle-Brother or any other member of the Kill-Team in Support Range suffer a –10 penalty on Dodge and Parry Tests, as they struggle to defend themselves against the fast-moving Astartes.
 
-_Source: DW firstfounding, p. 33_
+_Source: DW First Founding, p. 33_
 
 ### Sudden Withdrawal
 
@@ -52,4 +52,4 @@ The White Scars are quick to withdraw their forces, their sudden attacks typical
 
 **Improvements:** If the Battle-Brother is Rank 5 or more, he may call for a Sudden Withdrawal as a Half Action instead of a Full Action.
 
-_Source: DW firstfounding, p. 33_
+_Source: DW First Founding, p. 33_

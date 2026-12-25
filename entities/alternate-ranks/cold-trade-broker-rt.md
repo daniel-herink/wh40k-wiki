@@ -3,7 +3,7 @@ title: "Cold Trade Broker (RT)"
 slug: cold-trade-broker-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -71,4 +71,4 @@ Talents and traits introduced here: [Cold Trader](../traits/cold-trader.md).
 | [Hard Bargain](../talents/hard-bargain.md) | 500 | Talent | — |
 | [Strong Mind](../talents/strong-minded.md) | 500 | Talent | WP 30, Resistance (Psychic Techniques) |
 
-_Source: RT hostileacquisitions, p. 35, 36_
+_Source: RT Hostile Acquisitions, p. 35, 36_

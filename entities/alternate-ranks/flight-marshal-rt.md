@@ -3,7 +3,7 @@ title: "Flight Marshal (RT)"
 slug: flight-marshal-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -68,4 +68,4 @@ Talents and traits introduced here: [Best of the Best](../talents/best-of-the-be
 | [Talented (Command)](../talents/talented.md) | 500 | Talent | — |
 | [Void Tactician](../talents/void-tactician.md) | 500 | Talent | Int 35 |
 
-_Source: RT intothestorm, p. 81, 82_
+_Source: RT Into the Storm, p. 81, 82_

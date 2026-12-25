@@ -47,7 +47,7 @@ sources:
 
 **††Energy Lash:** The Crystalwisp draws the power for its Energy Lash from the warp. Its ammunition is functionally limitless.
 
-_Source: RT thekoronusbestiary, p. 110_
+_Source: RT The Koronus Bestiary, p. 110_
 
 ## Description
 
@@ -63,4 +63,4 @@ The tools of the xenos do not always depend upon darkness. Some present the fals
 
 As these constructs travel through the dark passages of Yu’Vath worlds, the arcs of energy that they emit often give off a characteristic crackling sound. Many of those who have seen them and lived (and remembered) to tell of their encounters warn to flee when they hear the noise that they describe as “zzt-tk-tk-tk.” Strangely, all who have heard the sound say and record it with the same vocalisation and letters, and it may be that those who hear it become psychically imprinted with the unique noise. While a Crystalwisp is hardy, it is not indestructible. There are several confirmed reports of individuals that have successfully eliminated one of these specimens. In all known cases, encounters concluded when the largest crystal shattered and its energetic aura faded. In some of these reports, the remaining crystalline components broke down into fine dustlike granules within moments. In others, the crystals remained intact, but darkly clouded. At least two analysts have used cogitators and auspex systems to attempt to recover data from these crystals, but no such attempts have met with success. If the information that the Crystalwisp steals is contained within its crystalline form, recovering it may be beyond Imperial technology. Even so, members of certain groups within the Adeptus Mechanicus pay hefty prices for the crystalline shards from a slain Crystalwisp, in the hopes that they might recover stolen knowledge from eons past. And this is to say nothing of the dark whispers occasionally heard of Heretek sects that claim the key to prying out the knowledge is to take one of these horrifying specimens alive.
 
-_Source: RT thekoronusbestiary, p. 109–110_
+_Source: RT The Koronus Bestiary, p. 109–110_

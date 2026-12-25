@@ -3,7 +3,7 @@ title: "‘Ard Hat"
 slug: ard-hat
 type: armour
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [armour, line-rt]
 sources:
@@ -16,10 +16,10 @@ sources:
 
 | Source | Page | Authority | Locations | AP | Wt | Availability |
 |---|---|---|---|---|---|---|
-| RT intothestorm | 146 | official | Head | 2 | 3 kg | Scarce/Common |
+| RT Into the Storm | 146 | official | Head | 2 | 3 kg | Scarce/Common |
 
 ## Description
 
 Made from a slab of metal beaten into a rough bowl shape and embellished with rivets, an ‘ard hat complements the protection offered by the Ork’s legendarily thick skull.
 
-_Source: RT intothestorm, p. 146_
+_Source: RT Into the Storm, p. 146_

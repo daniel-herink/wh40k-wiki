@@ -3,7 +3,7 @@ title: "Drusian Adherent (RT)"
 slug: drusian-adherent-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -74,4 +74,4 @@ Adherent of high standing there is a charlatan eager to exploit the faithful for
 | [Frenzy](../talents/frenzy.md) | 500 | Talent | — |
 | [Unshakeable Faith](../talents/unshakeable-faith.md) | 500 | Talent | — |
 
-_Source: RT intothestorm, p. 79, 80_
+_Source: RT Into the Storm, p. 79, 80_

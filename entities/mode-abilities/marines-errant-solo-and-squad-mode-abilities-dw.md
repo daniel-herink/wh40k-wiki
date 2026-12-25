@@ -3,7 +3,7 @@ title: "Marines Errant Solo and Squad Mode Abilities (DW)"
 slug: marines-errant-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -29,7 +29,7 @@ Marines Errant train extensively for ship based combats and are skilled in board
 
 **Improvement:** At Rank 4 the Battle-Brother has perfected his zero-gravity fighting skills and ignores all penalties to tests caused by space environments. At Rank 7 the Battle-Brother not only is no longer impeded by space environments and variable gravity but has learnt to use it to his advantage and never suffers a reduction to his movement from such environments.
 
-_Source: DW honourthechapter, p. 48_
+_Source: DW Honour the Chapter, p. 48_
 
 ## Squad Mode
 
@@ -44,7 +44,7 @@ Squads of Marines Errant are often required to fight in the close confines of sh
 
 **Improvement:** At Rank 4 Battle-Brothers gain the ability to aid each other in melee combat even though they may not be able to reach their foes; any Battle-Brother making a melee attack can gain a Ganging Up bonus (see page 248 of the DEATHWATCH Core Rulebook) for other Battle-Brothers which are adjacent to him even if they cannot make melee attacks on his foe. At Rank 7 Battle-Brothers using this Squad Mode ability do not reduce their movement when fighting within confided spaces.
 
-_Source: DW honourthechapter, p. 49_
+_Source: DW Honour the Chapter, p. 49_
 
 ### Protect the Fallen
 
@@ -52,4 +52,4 @@ The preservation of their Chapter’s gene-seed means that Marines Errant must b
 
 **Improvement:** A Rank 5 Battle-Brothers using this ability may move up to four times their Agility Bonus to reach a fallen or critically wounded squad member.
 
-_Source: DW honourthechapter, p. 49_
+_Source: DW Honour the Chapter, p. 49_

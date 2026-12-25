@@ -3,7 +3,7 @@ title: "Big Choppa"
 slug: big-choppa
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:
@@ -19,21 +19,21 @@ class: ["Melee"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT thekoronusbestiary | 71 | official | Melee | — | — | 2d10 R | 2 | — | — | Tearing, Unbalanced | 10 kg | Rare |
-| RT intothestorm | 145 | official | Melee | - | — | 2d10 R | 2 | — | — | Tearing, Unbalanced | 10 kg | Rare/Average |
+| RT The Koronus Bestiary | 71 | official | Melee | — | — | 2d10 R | 2 | — | — | Tearing, Unbalanced | 10 kg | Rare |
+| RT Into the Storm | 145 | official | Melee | - | — | 2d10 R | 2 | — | — | Tearing, Unbalanced | 10 kg | Rare/Average |
 | DH2 Enemies Without | 49 | official | Melee | – | – | 2d10 R | 2 | – | – | Tearing, Unbalanced | 10 kg | Extremely Rare |
 
 ## Description
 
 “Choppa” is the term applied to a multitude of basic Ork closecombat weapons, and Big Choppas are the huge two-handed variant of this staple device. These can be whirring chainaxes, massive meat cleavers, oversized weighted pipes, or many other large kinds of crude but effective implements of death.
 
-_Source: RT thekoronusbestiary, p. 70_
+_Source: RT The Koronus Bestiary, p. 70_
 
 ### Rogue Trader
 
 Larger and fiercer looking than the common Choppa, Big Choppas are brutal two-handed weapons.
 
-_Source: RT intothestorm, p. 145_
+_Source: RT Into the Storm, p. 145_
 
 ### Dark Heresy (2nd ed.)
 

@@ -3,7 +3,7 @@ title: "Iron Hands Solo and Squad Mode Abilities (DW)"
 slug: iron-hands-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -28,7 +28,7 @@ Space Marines of the Iron Hands Chapter find strength in bolstering their bodies
 
 **Improvements:** At Rank 3, the Battle-Brother gains the Sturdy Trait; the Battle-Brother must possess at least 4 cybernetics. At Rank 5, all Interaction Skill Tests used against the Battle-Brother suffer a –30 penalty; the Battle-Brother must possess at least 5 cybernetics. At Rank 7, the Battle-Brother gains the Undying Trait; the Battle-Brother must possess at least 6 cybernetics. Note: For this Solo Mode Ability, The Flesh Is Weak Talent counts its level as an equal number of cybernetics. Thus, a Space Marine with The Flesh Is Weak 3 and 2 cybernetics would count as having 5 cybernetics for the purposes of this Solo Mode Ability.
 
-_Source: DW firstfounding, p. 13_
+_Source: DW First Founding, p. 13_
 
 ## Squad Mode
 
@@ -43,7 +43,7 @@ The Iron Hands are renowned for their implacable methods of war, able to capture
 
 **Improvement:** If the Battle-Brother is Rank 4 or more, activating this ability becomes a Free Action.
 
-_Source: DW firstfounding, p. 13_
+_Source: DW First Founding, p. 13_
 
 ### Strength of Iron
 
@@ -53,4 +53,4 @@ The cold fury of the Iron Hands Space Marine Chapter makes them exceptionally go
 
 † Good Reputation (Adeptus Mechanicus) 500 Talent Fel 50, Peer (Adeptus Mechanicus) The Flesh is Weak 1 500 Talent Mechanicus Implants The Flesh is Weak 2 500 Talent Mechanicus Implants, The Flesh is Weak 1 The Flesh is Weak 3 500 Talent Mechanicus Implants, The Flesh is Weak 2 † Iron Hands characters may substitute Intelligence for Fellowship to qualify for the pre-requisites of Peer and Good Reputation with the Adeptus Mechanicus.
 
-_Source: DW firstfounding, p. 13_
+_Source: DW First Founding, p. 13_

@@ -3,7 +3,7 @@ title: "Convincing Rhetoric"
 slug: convincing-rhetoric
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -16,10 +16,10 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT faithandcoin | 80 | official | Common Lore (Any One), Scholastic Lore (Any One), Trade (Any One), Total Recall |
+| RT Faith and Coin | 80 | official | Common Lore (Any One), Scholastic Lore (Any One), Trade (Any One), Total Recall |
 
 ## Rules text
 
 This Explorer’s practiced speech is carefully crafted, helping him to turn allies to his cause through carefully calculated appeals to emotion and reason alike. This character may use his Intelligence Characteristic in place of his Fellowship Characteristic for Charm, Command, Blather, Performer (Storyteller) Tests.
 
-_Source: RT faithandcoin, p. 80_
+_Source: RT Faith and Coin, p. 80_

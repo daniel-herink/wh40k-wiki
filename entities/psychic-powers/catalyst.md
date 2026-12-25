@@ -22,15 +22,15 @@ Discipline: [Tyranid Powers](../psychic-disciplines/tyranid-powers.md)
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
 | DW Core Rulebook | 371 | official | — | — | Half Action | — | 75 metres | No | — |
-| DW markofthexenos | 35 | official | — | — | Half | Not opposed | 75 metres | No | — |
-| DW jerichoreach | 192 | official | — | — | Half | Not opposed | 75 metres | No | — |
-| DW jerichoreach | 207 | official | — | — | Half Action | — | 75 metres | No | — |
+| DW Mark of the Xenos | 35 | official | — | — | Half | Not opposed | 75 metres | No | — |
+| DW The Jericho Reach | 192 | official | — | — | Half | Not opposed | 75 metres | No | — |
+| DW The Jericho Reach | 207 | official | — | — | Half Action | — | 75 metres | No | — |
 
 ## Who can take it
 
 - **DW:** Not for player characters: the Hive Tyrant (DW Core Rulebook, p. 371).
-- **DW:** Not for player characters: Tyranid psykers such as the Hive Tyrant, Broodlord and Zoanthrope (DW markofthexenos, p. 35).
-- **DW:** Not for player characters: Tyranid psykers such as the Tervigon (DW jerichoreach, p. 192), the Malanthrope (DW jerichoreach, p. 196) and “What Lies Beneath” (DW jerichoreach, p. 207).
+- **DW:** Not for player characters: Tyranid psykers such as the Hive Tyrant, Broodlord and Zoanthrope (DW Mark of the Xenos, p. 35).
+- **DW:** Not for player characters: Tyranid psykers such as the Tervigon (DW The Jericho Reach, p. 192), the Malanthrope (DW The Jericho Reach, p. 196) and “What Lies Beneath” (DW The Jericho Reach, p. 207).
 
 ## Rules text
 
@@ -40,16 +40,16 @@ As a Half Action, the Hive Tyrant may send out a signal from the Hive Mind that 
 
 _Source: DW Core Rulebook, p. 371_
 
-### Deathwatch: markofthexenos
+### Deathwatch: Mark of the Xenos
 
 This power functions as described under the Hive Tyrant’s special rules in Deathwatch page 370.
 
-_Source: DW markofthexenos, p. 35_
+_Source: DW Mark of the Xenos, p. 35_
 
-Same text in: DW jerichoreach, p. 192.
+Same text in: DW The Jericho Reach, p. 192.
 
-### Deathwatch: jerichoreach
+### Deathwatch: The Jericho Reach
 
 As a Half Action, “What Lies Beneath” may send out a signal from the Hive Mind that infuses lesser Tyranid creatures with an unnatural vitality. This power may be used on a single Tyranid Horde within 75 metres: until the beginning of the “What Lies Beneath”’s next turn, the Horde gains 10+1d10 Magnitude.
 
-_Source: DW jerichoreach, p. 207_
+_Source: DW The Jericho Reach, p. 207_

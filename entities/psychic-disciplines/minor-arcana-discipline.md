@@ -3,7 +3,7 @@ title: "Minor Arcana"
 slug: minor-arcana-discipline
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [psychic-discipline, line-dh1]
 sources:
@@ -25,12 +25,12 @@ sources:
 
 ## Who can take them
 
-- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent (DH1 Disciples of The Dark Gods, p. 118).
+- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent (DH1 Disciples of the Dark Gods, p. 118).
 
 ## What each book says
 
-### DH1 Disciples of The Dark Gods
+### DH1 Disciples of the Dark Gods
 
 There are limitless possibilities to which the reality-twisting powers of the warp can be put to use by sorcery’s insane practitioners. Here are but a few:
 
-_Source: DH1 Disciples of The Dark Gods, p. 118_
+_Source: DH1 Disciples of the Dark Gods, p. 118_

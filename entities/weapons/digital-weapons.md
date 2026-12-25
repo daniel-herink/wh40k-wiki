@@ -3,7 +3,7 @@ title: "Digital Weapons"
 slug: digital-weapons
 type: weapon
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
@@ -30,7 +30,7 @@ aliases: ["Digi-Weapon", "Digi-flamer", "Digi-las", "Digi-laser", "Digi-melta", 
 | DH1 Daemon Hunter | 68 | official | Pistol | 4m | S/–/– | 1d10+3 E | 7 | 1 | Special | Reliable | 0.1 kg | 9000 | Unique |
 | DH1 Ascension (as “Digi-las”) | 138 | official | Pistol | 3m | S/–/– | 2d5+5 E | 5 | 1 | Special | — | 0.1 kg | — | Extremely Rare |
 | RT Core Rulebook (as “Digi-laser”) | 129 | official | Pistol | 3m | S/–/– | 1d10+3 E | 7 | 1 | Full | Reliable | 0.5 kg | — | Extremely Rare |
-| DH1 Las weapons3 | 3 | fan | Pistol | 10m | S/-/- | by magazine | by magazine | Internal micro-charge | N/A | Reliable, Inaccurate, Recharge | 0 kg | 35,000 | Very Rare |
+| DH1 Las Weapons | 3 | fan | Pistol | 10m | S/-/- | by magazine | by magazine | Internal micro-charge | N/A | Reliable, Inaccurate, Recharge | 0 kg | 35,000 | Very Rare |
 
 Equivalent weapon: [Hellpistol (Lucius)](hellpistol.md#hellpistol-lucius).
 
@@ -40,11 +40,11 @@ Digital Lasers, or digi-weapons as they are commonly known, are miniaturized gun
 
 _Source: DH1 Daemon Hunter, p. 68_
 
-#### Dark Heresy (1st ed.) – Las weapons3 (fan)
+#### Dark Heresy (1st ed.) – Las Weapons (fan)
 
 The digital laser is a very rare object, possibly of Xenos origin (particularly the Jokaero). The digital laser appears indistinguishable from a robust finger ring; an item of ostentatious jewellery that makes if highly concealable. It contains an unlimited internal powergenerator that continually recharges from atmospheric static and the thermal energy absorbed from direct contact with living flesh.
 
-_Source: DH1 Las weapons3, p. 3 (fan)_
+_Source: DH1 Las Weapons, p. 3 (fan)_
 
 ## Digi-flamer
 

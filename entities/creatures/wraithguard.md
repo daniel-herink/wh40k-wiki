@@ -43,7 +43,7 @@ sources:
 
 **†Wraithcannon:** When a target is hit by a Wraithcannon, roll 2d10. This is the amount of Damage the Wraithcannon inflicts, ignoring Armour and Toughness. In addition, if the Damage result is 19-20, the target is destroyed outright, regardless of the number of wounds it possesses (Fate Points may be burned as normal). If the Damage result is 2-10, the target takes Damage and is teleported a number of metres equal to the result in a random direction (see page 248 of the ROGUE TRADER Core Rulebook). If the target is teleported into the same space as another object, move the target into the closest available space; the target then takes 1d5 additional Damage, ignoring Armour or Toughness. As long as the Wraithguard is active, the weapon never runs out of power. If removed from the user, it falls silent forever.
 
-_Source: RT thekoronusbestiary, p. 57_
+_Source: RT The Koronus Bestiary, p. 57_
 
 ## Description
 
@@ -53,4 +53,4 @@ Rarely seen by humans, the Wraithguard are thought to be very uncommon to the Ex
 
 Wraithguard and Wraithlords are vessels animated by the soulstones of long-dead Eldar warriors and can sometimes lose their focus in the mortal realm if left unattended. If there is a friendly Eldar psyker such as a Farseer or Warlock within line of sight of the vessel, then it may act normally. If the vessel is alone, however, then it must make a Challenging (+0) Perception Test. If successful it may act normally. Otherwise, it moves off in a random direction (see page 248 of the ROGUE TRADER Core Rulebook) at its normal Move (i.e., not running), and takes no other actions until the next Round when it may attempt another Perception Test.
 
-_Source: RT thekoronusbestiary, p. 57_
+_Source: RT The Koronus Bestiary, p. 57_

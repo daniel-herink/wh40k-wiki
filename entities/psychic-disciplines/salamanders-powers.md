@@ -3,7 +3,7 @@ title: "Salamanders Powers"
 slug: salamanders-powers
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [psychic-discipline, line-dw]
 sources:
@@ -25,12 +25,12 @@ sources:
 
 ## Who can take them
 
-- **DW:** Salamanders Librarians only (DW firstfounding, p. 26).
+- **DW:** Salamanders Librarians only (DW First Founding, p. 26).
 
 ## What each book says
 
-### DW firstfounding
+### DW First Founding
 
 The following section presents a set of Psychic Powers unique to the Librarians of the Salamanders Chapter. Details of how to use Psychic Powers may be found on page 189 of the deathwatch Rulebook. Only Salamanders Librarians have access to Salamanders Psychic Powers. These powers may be purchased with Experience Points, provided the Librarian meets the power’s Prerequisites and XP Cost as detailed on Table 1–12: Salamanders Psychic Powers.
 
-_Source: DW firstfounding, p. 26_
+_Source: DW First Founding, p. 26_

@@ -24,19 +24,19 @@ Part of [regiment creation](regiment-creation.md). Optional. One drawback, which
 
 | Option | Extra points | Gives | Source |
 |---|---|---|---|
-| [Cloud of Suspicion](#cloud-of-suspicion) | 3 | [Enemy](../talents/enemy.md) (Adeptus Arbites) or Enemy (Inquisition) or Enemy (Other), [Paranoia](../talents/paranoia.md); Untimely Inquiries | OW Hammer of The Emperor, p. 45 |
-| [Condemned](#condemned) | 6 | Choose one of the following: [Berserk Charge](../talents/berserk-charge.md), [Cold Hearted](../talents/cold-hearted.md), [Frenzy](../talents/frenzy.md), or [Paranoia](../talents/paranoia.md); Beyond Redemption | OW Hammer of The Emperor, p. 45 |
-| [Cult of Chivalry](#cult-of-chivalry) | 3 | Code of Honour | OW Hammer of The Emperor, p. 46 |
-| [Dishonoured](#dishonoured) | 3 | Seeking Redemption | OW Hammer of The Emperor, p. 46 |
-| [Doomed](#doomed) | 7 | Dead Soldiers Walking | OW Hammer of The Emperor, p. 46 |
-| [Honour Bound](#honour-bound) | 4 | Pride Over Life | OW Hammer of The Emperor, p. 46 |
-| [Incompetent Leadership](#incompetent-leadership) | 5 | Orders of Fools | OW Hammer of The Emperor, p. 46 |
-| [Lost Home World](#lost-home-world) | 5 | [Hatred](../talents/hatred.md) (Choose one†); Survivor’s Guilt, Last Survivors | OW Hammer of The Emperor, p. 47 |
-| [Mistrusted](#mistrusted) | 3 | Bad Reputation | OW Hammer of The Emperor, p. 47 |
-| [Poorly Provisioned](#poorly-provisioned) | 4 | Overworked and Underfed | OW Hammer of The Emperor, p. 48 |
-| [Regimental Rivalry](#regimental-rivalry) | 2 | [Hatred](../talents/hatred.md) (Choose one†) and [Enemy](../talents/enemy.md) (Choose one†) | OW Hammer of The Emperor, p. 48 |
-| [Scarred by Loss](#scarred-by-loss) | 2 or 4 | Mental Trauma | OW Hammer of The Emperor, p. 48 |
-| [The Few](#the-few) | 5 | Limited Numbers | OW Hammer of The Emperor, p. 48 |
+| [Cloud of Suspicion](#cloud-of-suspicion) | 3 | [Enemy](../talents/enemy.md) (Adeptus Arbites) or Enemy (Inquisition) or Enemy (Other), [Paranoia](../talents/paranoia.md); Untimely Inquiries | OW Hammer of the Emperor, p. 45 |
+| [Condemned](#condemned) | 6 | Choose one of the following: [Berserk Charge](../talents/berserk-charge.md), [Cold Hearted](../talents/cold-hearted.md), [Frenzy](../talents/frenzy.md), or [Paranoia](../talents/paranoia.md); Beyond Redemption | OW Hammer of the Emperor, p. 45 |
+| [Cult of Chivalry](#cult-of-chivalry) | 3 | Code of Honour | OW Hammer of the Emperor, p. 46 |
+| [Dishonoured](#dishonoured) | 3 | Seeking Redemption | OW Hammer of the Emperor, p. 46 |
+| [Doomed](#doomed) | 7 | Dead Soldiers Walking | OW Hammer of the Emperor, p. 46 |
+| [Honour Bound](#honour-bound) | 4 | Pride Over Life | OW Hammer of the Emperor, p. 46 |
+| [Incompetent Leadership](#incompetent-leadership) | 5 | Orders of Fools | OW Hammer of the Emperor, p. 46 |
+| [Lost Home World](#lost-home-world) | 5 | [Hatred](../talents/hatred.md) (Choose one†); Survivor’s Guilt, Last Survivors | OW Hammer of the Emperor, p. 47 |
+| [Mistrusted](#mistrusted) | 3 | Bad Reputation | OW Hammer of the Emperor, p. 47 |
+| [Poorly Provisioned](#poorly-provisioned) | 4 | Overworked and Underfed | OW Hammer of the Emperor, p. 48 |
+| [Regimental Rivalry](#regimental-rivalry) | 2 | [Hatred](../talents/hatred.md) (Choose one†) and [Enemy](../talents/enemy.md) (Choose one†) | OW Hammer of the Emperor, p. 48 |
+| [Scarred by Loss](#scarred-by-loss) | 2 or 4 | Mental Trauma | OW Hammer of the Emperor, p. 48 |
+| [The Few](#the-few) | 5 | Limited Numbers | OW Hammer of the Emperor, p. 48 |
 | [Conscripts](#conscripts) | 3 | Unwilling | OW Shield of Humanity, p. 37 |
 | [Iconoclasts](#iconoclasts) | 3 | In the Shadows of the Ecclesiarchy’s Light | OW Shield of Humanity, p. 38 |
 | [Primitive](#primitive) | 5 | Hopelessly Primitive, Waste of Resources | OW Shield of Humanity, p. 38 |
@@ -44,7 +44,7 @@ Part of [regiment creation](regiment-creation.md). Optional. One drawback, which
 | [Traitors](#traitors) | 5 | [Enemy](../talents/enemy.md) (Imperial Guard) plus one [Peer](../talents/peer.md) Talent appropriate to the regiment’s situation; Enemies of the Imperium | OW Shield of Humanity, p. 39 |
 | [Warp-Delayed](#warp-delayed) | 4 | Officially Nonexistent, Lost Time | OW Shield of Humanity, p. 39 |
 
-## OW Hammer of The Emperor
+## OW Hammer of the Emperor
 
 “By the Throne, what a disaster. Who is leading that rabble?”
 
@@ -62,7 +62,7 @@ The Regiment Creation Rules presented on page 26 of the Only War Core Rulebook g
 
 Whether justified or not, this regiment as come under close scrutiny. The members of this regiment know that their movements are being watched by someone, and that the someone does not like them. A siege mentality has spread throughout the regiment, along with paranoia and anxiety. Officers see spies and informants everywhere and newly conscripted guardsmen are viewed with deep suspicion and hostility as their new squad mates assume they are undercover agents with sinister purposes.
 
-_Source: OW Hammer of The Emperor, p. 45_
+_Source: OW Hammer of the Emperor, p. 45_
 
 ### Condemned
 
@@ -74,7 +74,7 @@ _Source: OW Hammer of The Emperor, p. 45_
 
 Either due to pernicious acts unbefitting a chosen soldier of the Imperial Guard, incompetence and failure, cowardice in the face of the enemy, unfair accusations, or simple, terrible luck, this regiment has been condemned to die on the battlefield as penance for its sins. Though many regiments seek death on the battlefield, these soldiers are not merely sent into incredibly dangerous situations but are placed against outright suicidal odds, even if there is little to be gained from their deaths besides the semihonourable and convenient disposal of troops who cannot be trusted or forgiven. Departmento Munitorum support for such regiments is token at best, and they receive the most dangerous missions that command can concoct for them.
 
-_Source: OW Hammer of The Emperor, p. 45–46_
+_Source: OW Hammer of the Emperor, p. 45–46_
 
 ### Cult of Chivalry
 
@@ -84,7 +84,7 @@ _Source: OW Hammer of The Emperor, p. 45–46_
 
 This regiment holds itself to an aggressive standard, believing firmly that work done in the name of the God-Emperor must be undertaken in a certain way or it is not work in His name at all. To members of such regiments, certain lines must never be crossed, even in war, and certain tactics are never acceptable. Such warriors see deception as synonymous with dishonour, and try to avoid it at all costs, even to their own detriment.
 
-_Source: OW Hammer of The Emperor, p. 46_
+_Source: OW Hammer of the Emperor, p. 46_
 
 ### Dishonoured
 
@@ -94,7 +94,7 @@ _Source: OW Hammer of The Emperor, p. 46_
 
 This regiment suffered a humiliating defeat or otherwise had its reputation tarnished by a failure of some kind. Although it has suffered no direct sanctions or punishments as a result, each member of the regiment still feels the sting of stumbling when put to the test. As such, they are driven to succeed at all costs, that they might rid themselves of the shame of failing the God-Emperor.
 
-_Source: OW Hammer of The Emperor, p. 46_
+_Source: OW Hammer of the Emperor, p. 46_
 
 ### Doomed
 
@@ -104,7 +104,7 @@ _Source: OW Hammer of The Emperor, p. 46_
 
 Luck is a fickle mistress, and for some unknown reason she seems to have turned her back on this regiment. Nothing ever seems to go right for these hard-luck troopers, and they are the very definition of the old military aphorism, “Every plan is a good plan until first contact with the God-Emperor’s foes.” Much needed materiel and reinforcements arrive late, incorrect, or not at all, orders are incomplete, intelligence is nearly always wrong and battlefield conditions are worse than expected, and there are a higher number of accidents and foul-ups while in the field.
 
-_Source: OW Hammer of The Emperor, p. 46_
+_Source: OW Hammer of the Emperor, p. 46_
 
 ### Honour Bound
 
@@ -114,7 +114,7 @@ _Source: OW Hammer of The Emperor, p. 46_
 
 A man or woman’s honour is every bit as important to the members of this regiment as food, water, and oxygen— perhaps even more so. Various regiments across the galaxy believe that no slight to one’s honour can go unanswered. Often, as is the case with unintentional slights or insults, a simple apology or retraction is enough to satisfy the individual whose honour was impugned, but occasionally the insult is so grave or an accusation so unanswerable that the parties involved can only satisfy their honour through a duel. Duelling among the officers and enlisted men of such regiments is common, and their members often earn a deserved reputation as hot-headed and quick to anger.
 
-_Source: OW Hammer of The Emperor, p. 46_
+_Source: OW Hammer of the Emperor, p. 46_
 
 ### Incompetent Leadership
 
@@ -124,7 +124,7 @@ _Source: OW Hammer of The Emperor, p. 46_
 
 This regiment is a disaster from the top down, affecting the regiment’s morale and causing an excess of grief and frustration among the enlisted men. Incompetent leadership could take the form of ignorant and inexperienced field officers, general officers more interested in their own personal political goals, indolent, permissive, or particularly savage squad leaders, thieving logistics officers, or any combination thereof. No matter its root cause, or causes as is often the case, the end result is always the same—loss of efficiency and combat effectiveness, muddled orders, poor communications, higher than usual casualties, and even mutiny and desertion.
 
-_Source: OW Hammer of The Emperor, p. 46–47_
+_Source: OW Hammer of the Emperor, p. 46–47_
 
 ### Lost Home World
 
@@ -140,7 +140,7 @@ _Source: OW Hammer of The Emperor, p. 46–47_
 
 It is a common aphorism among Guardsmen that the Imperial Guard is the only home they have. For those men and women from lost home worlds, this is a sad and literal truth. In an age when swarms of slavering life forms from beyond the galaxy consume whole star systems unopposed, and when a middling fleet of voidships commands enough destructive power to reduce a planet to cinders in the blink of an eye, the loss of a single planet in a sector is unremarkable. Unremarkable, that is, except to the men and women who called the world home. Some are consumed by Tyranids or Chaos forces, some are burned in the holy fires of Exterminatus or laid waste with virus bombs, and others simply succumb to the death of their star or some other freak celestial accident. Whatever the case, this regiment is among the last survivors of a dead world, a fact that marks the survivors indelibly. Regiments from lost home worlds become of the Imperial Guard, keeping a handful of traditions but accepting the battlefields of the galaxy as their home instead of the world upon which they were born. There is little commonality among these regiments, save for a haunted look and a tendency to suffer from crushing survivor’s guilt.
 
-_Source: OW Hammer of The Emperor, p. 47_
+_Source: OW Hammer of the Emperor, p. 47_
 
 ### Mistrusted
 
@@ -150,7 +150,7 @@ _Source: OW Hammer of The Emperor, p. 47_
 
 This regiment has a bad reputation throughout the Imperial Guard. Similar to the Cloud of Suspicion, the reasons for the mistrust might be legitimate—incompetence among officers or laziness among the enlisted are two sure-fire ways to ruin a regiment’s reputation—or could be the product of over-active imaginations or the mendaciousness of rivals. Mistrusted regiments are viewed with a deep suspicion and disapprobation when they appear on a battlefield. Many commanders flatly refuse orders to work with regiments possessed of a particularly scabrous reputation. As such, mistrusted regiments are commonly given the worst missions, those that involve extremely distasteful or dangerous work, or are shuffled off to garrison duty on some unpleasant or out of the way world where they can cause little trouble.
 
-_Source: OW Hammer of The Emperor, p. 47_
+_Source: OW Hammer of the Emperor, p. 47_
 
 ### Poorly Provisioned
 
@@ -162,7 +162,7 @@ _Source: OW Hammer of The Emperor, p. 47_
 
 While the officials in the Departmento Munitorum are known far and wide for their fecklessness and capriciousness, and while every unit that has ever born arms in the Emperor’s service has suffered supply shortages and incorrect shipments at their hands, the poorly provisioned regiment is worse off than most. Perhaps the regiment is stationed on a planet far off the normal resupply lines, or they have been embroiled in their campaign for so long and at so great a cost that they are reduced to throwing chunks of rockcrete at their enemies and messing on grass and boiled boot leather. Whatever the case, this regiment has precious little of what it needs to operate in theatre and what equipment they do possess is in a sad state of disrepair. Poorly provisioned regiments can rarely, if ever, get resupplied in any meaningful way, suffer a loss of morale and combat effectiveness due to hunger and lack of working equipment, and many turn to thieving and raiding to fill their bellies and their empty weapon magazines.
 
-_Source: OW Hammer of The Emperor, p. 48_
+_Source: OW Hammer of the Emperor, p. 48_
 
 ### Regimental Rivalry
 
@@ -174,7 +174,7 @@ _Source: OW Hammer of The Emperor, p. 48_
 
 Rivalries exist between nearly all units in the Imperial Guard. On the whole, these are mainly friendly rivalries between brothers-in-arms that express themselves in drinking contests, braggadocio, contests of escalation, and even the occasional good-natured brawl. Unfortunately, some regimental rivalries are carried too far and become less a friendly rivalry and more a seething hatred accompanied by an increasingly bitter series of confrontations and betrayals. Regimental rivalries can exist between discreet units within larger regiments such as squads or platoons, or can encompass entire regiments from the Regimental Commander all the way down to the greenest conscript. Regimental rivals take any opportunity to undermine or sabotage one another, stealing supplies, tampering with orders, duelling, spreading lies, and framing opponents for crimes. These rivalries can even, as was the case with the deadly rivalry between the Tanith 1st Light Infantry regiment and the Jantine Patricians during parts of the Sabbat Worlds Crusade, go so far as outright betrayal and murder.
 
-_Source: OW Hammer of The Emperor, p. 48_
+_Source: OW Hammer of the Emperor, p. 48_
 
 ### Scarred by Loss
 
@@ -186,7 +186,7 @@ _Note: 2 is the value the book itself uses. The Belladon 81st (p. 32) take this 
 
 This regiment has suffered extreme casualty rates in recent memory, and a large portion of its active troopers are survivors of terrible battles that caused its numbers to dwindle dangerously low. Even if it has been reinforced by a new founding or by being combined with another understrength regiment, the physical and mental scars of the losses remain in its troopers. Soldiers from such regiments often find themselves irritable, distracted from sleep and war alike by memories unbidden.
 
-_Source: OW Hammer of The Emperor, p. 48_
+_Source: OW Hammer of the Emperor, p. 48_
 
 ### The Few
 
@@ -196,7 +196,7 @@ _Source: OW Hammer of The Emperor, p. 48_
 
 This regiment is surprisingly small, whether because of its specialist doctrines, its harsh training methods, a dearth of potential soldiers on its founding world, or grievous battlefield losses. Whatever the reason, it continues to operate despite having far fewer soldiers than many other regiments, and thus cannot rely on the brute force tactics for which many great regiments are so renowned. Instead of assaulting in massive, overwhelming waves of soldiers, this regiment’s troopers must strike in smaller units. Each soldier must rely on the competence of close squad mates rather than the raw might of the regiment itself.
 
-_Source: OW Hammer of The Emperor, p. 48_
+_Source: OW Hammer of the Emperor, p. 48_
 
 ## OW Shield of Humanity
 

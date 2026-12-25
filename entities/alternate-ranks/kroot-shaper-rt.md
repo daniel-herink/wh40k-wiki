@@ -3,7 +3,7 @@ title: "Kroot Shaper (RT)"
 slug: kroot-shaper-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -70,4 +70,4 @@ Benefit:You gain the Instinctual Understanding and Shamanic Powers Traits.
 | [Blood of the Stalker](../talents/blood-of-the-stalker.md) | 500 | Talent | Shamanic Powers |
 | [Ancestral Blessing](../talents/ancestral-blessing.md) | 500 | Talent | Shamanic Powers |
 
-_Source: RT intothestorm, p. 87, 88_
+_Source: RT Into the Storm, p. 87, 88_

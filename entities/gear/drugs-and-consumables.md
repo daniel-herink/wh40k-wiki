@@ -172,13 +172,13 @@ _Source: BC Core Rulebook, p. 182_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT faithandcoin | 97 | official | 0.5 kg | Scarce |
+| RT Faith and Coin | 97 | official | 0.5 kg | Scarce |
 
 ### Description
 
 The root of the aletheias plant is well-known to have certain narcotic effects. While relatively short-acting and not particularly addictive, the aletheias root can be distilled into a virtually tasteless substance used by some in the Expanse as a truth serum. If properly administered, aletheias root can lower a person’s inhibitions to such a degree that he spills his deepest secrets and confesses his wickedest sins. Distilling the root into tasteless, odourless form requires a Routine (+20) Trade (Chymist) Test that requires at least ten minutes, and administering it in the correct dose requires a Challenging (+0) Chem-Use Test. Attempts to detect the drug in food or drink suffer a –30 penalty. Once ingested by or injected into an individual, that character must make a Hard (–20) Toughness Test or suffer a –20 penalty to Opposed Interaction Tests for one minute, plus one additional minute per Degree of Failure by which he failed the Test.
 
-_Source: RT faithandcoin, p. 97_
+_Source: RT Faith and Coin, p. 97_
 
 ## Amasec
 
@@ -217,25 +217,25 @@ _Source: DH2 Core Rulebook, p. 173_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 135 | official | — | Very Rare |
+| RT Into the Storm | 135 | official | — | Very Rare |
 
 ### Description
 
 This drug induces a state of near monomania, allowing the user to totally focus their concentration on a single subject. It is not to be used carelessly; if the mind wanders while the drug takes effect there is no telling what topic may become the fixation. Still, when a deadly puzzle must be solved or an ancient scroll deciphered it can literally become a lifesaver. Users taking the drug must first take a Difficult (-10) Willpower Test to see if they successfully focus on the desired topic. If they succeed, then they take all Intelligence-based tests at +30 bonus for 3d10 rounds. If they fail however, for the same period of time they take all tests at a -20 penalty, perhaps concentrating more on an attractive shipmate or the pattern or the stars through the glassteel void portals.
 
-_Source: RT intothestorm, p. 135_
+_Source: RT Into the Storm, p. 135_
 
 ## Azure Cap
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT faithandcoin | 97 | official | 1 kg | Rare |
+| RT Faith and Coin | 97 | official | 1 kg | Rare |
 
 ### Description
 
 A peculiar fungus native to a few oases on Sideria II, azure cap has bizarre hallucinogenic and physiological effects on humans. Consumed by certain tribes of the indigenous population as part of spiritual or religious rituals, the strange aftereffects of eating the brightly-hued blue mushroom have been noted by certain traders who have visited the world. Any Explorer who ingests a dose of azure cap must make a Difficult (–10) Toughness Test or suffer severe hallucinations. Roll on Table 5–5: Hallucinogen Effects (see page 126 of the ROGUE TRADER Core Rulebook) to see how the character behaves for the next 1d10 Rounds. Any Explorer who ingests azure cap gains a +20 bonus to all Strength Tests and suffers a –10 penalty on all Perception Tests for 1d5 hours, regardless of whether any hallucinogenic effects occur. When the effects of the azure cap wear off, the user gains 1d5 levels of Fatigue.
 
-_Source: RT faithandcoin, p. 97_
+_Source: RT Faith and Coin, p. 97_
 
 ## Barkweed Juice
 
@@ -253,14 +253,14 @@ _Source: BC Tome of Excess, p. 42_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 68 | official | – | Rare |
+| RT Hostile Acquisitions | 68 | official | – | Rare |
 | BC Tome of Excess | 42 | official | – | Rare |
 
 ### Description
 
 A particularly nasty combat drug favoured by the mercenary slavers of the Korath Combine (although not so popular amongst their indentured soldiers), Barrage has extremely nasty side-effects. It bombards the user’s metabolism with chemicals that enhance muscle strength, pain tolerance and sensory acuity, bolstering them considerably. However, the strain these chemicals place upon the body damages the same functions it enhances with each use. A single dose of Barrage grants the user the Unnatural Perception (x2), Unnatural Strength (x2) and Unnatural Toughness (x2) talents for 1d5 rounds. However, each round the user is under the effects of the drug, the user permanently loses 1 point from each of Strength, Toughness and Perception.
 
-_Source: RT hostileacquisitions, p. 67_
+_Source: RT Hostile Acquisitions, p. 67_
 
 #### Black Crusade
 
@@ -312,25 +312,25 @@ _Source: BC Core Rulebook, p. 182_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 135 | official | — | Rare |
+| RT Into the Storm | 135 | official | — | Rare |
 
 ### Description
 
 This intoxicating drink is made from a rare small yellow fruit found on some worlds on the rimward edges of the Calixis Sector. Fermented properly in raw stone vats, it gives a very pleasant glowing feeling when imbibed. This glow is quite literal—as intoxication sets in, the drinker actually emits a soft reddish hue that diminishes as the effects fade and sobriety sets back in. Popular amongst debauched young nobles, it is a favourite drink at their parties, where they compete to see who can glow the brightest before passing out.
 
-_Source: RT intothestorm, p. 134_
+_Source: RT Into the Storm, p. 134_
 
 ## Burnscour Rain
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 68 | official | – | Very Rare |
+| RT Hostile Acquisitions | 68 | official | – | Very Rare |
 
 ### Description
 
 Almost everything on the death world of Burnscour is inimical to non-native life, and even the water is highly caustic and filled with toxic spores, yet purity augurs and tox-wands struggle to locate these lethal impurities. Carefully stored and contained, it can be used as a debilitating and potent poison. A creature exposed to Burnscour Rain must pass a Difficult (–10) Toughness Test or immediately suffer 1d5 Strength and Toughness damage (roll separately for each), and an additional 1d5 Strength and Toughness damage for every Degree of Failure on the test. However, so dangerous is this poison that it takes a Difficult (–10) Chem-Use Test to successfully apply it to a weapon, load it into a dispenser or otherwise handle a dose. Failure means that the character has been exposed to the poison and must test to resist its effects as noted above.
 
-_Source: RT hostileacquisitions, p. 67 (described under “Burnscour Rain (Poison)”)_
+_Source: RT Hostile Acquisitions, p. 67 (described under “Burnscour Rain (Poison)”)_
 
 ## Cast Spray
 
@@ -364,13 +364,13 @@ _Source: DH1 Book of Judgement, p. 71_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 135 | official | — | Rare |
+| RT Into the Storm | 135 | official | — | Rare |
 
 ### Description
 
 As long as Ghostfire has been used to produce Frenzon and many of the other combat stimulants in Calixis, there has been the refined extract commonly called Cold Fire. While Frenzon induces a near-suicidal state of aggression (which is fine for Penal Legionaries), Cold Fire allows for more self-control, although it is still illegal unless issued by regimental commanders. Users gain the Battle Rage Talent, lasting for 3d10 rounds per dose.
 
-_Source: RT intothestorm, p. 135_
+_Source: RT Into the Storm, p. 135_
 
 ## Coral Paste
 
@@ -491,13 +491,13 @@ _Source: DH2 Core Rulebook, p. 173_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT faithandcoin | 97 | official | 0.5 kg | Rare |
+| RT Faith and Coin | 97 | official | 0.5 kg | Rare |
 
 ### Description
 
 Extracted from the bark of the apate tree of Biryonox Prime, deadfall had a peculiar toxic effect. If ingested in the proper dosage, deadfall can place a person in a comatose state, slowing their heart rate, breathing, and other vital signs so as to be virtually indistinguishable from death. An Explorer who ingests deadfall must make a Hard (–20) Toughness Test; if he fails, he immediately falls into a temporary, death-like state for 3d10 hours. Tests made to find any signs of life in the imbiber (Awareness, Medicae, or Scrutiny) suffer a –30 penalty. If an Explorer wishes to awaken a character under the effects of deadfall, he can do so by making a Hard (–20) Medicae Test. If he succeeds, the target awakens immediately; if he fails, the target continues to slumber. This Test can be repeated once per hour on a given character.
 
-_Source: RT faithandcoin, p. 97_
+_Source: RT Faith and Coin, p. 97_
 
 ## Deadlock (Toxin)
 
@@ -664,13 +664,13 @@ _Source: DH2 Core Rulebook, p. 174_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 68 | official | – | Very Rare |
+| RT Hostile Acquisitions | 68 | official | – | Very Rare |
 
 ### Description
 
 A psycho-reactive compound derived from ghostfire pollen harvested on Iocanthos and combined with a pre-existing psycho-active drug known as Spook, Geist is known for its ability to boost the powers of psykers. Geist is extraordinarily dangerous when used on non-psykers, who lack the necessary
 
-_Source: RT hostileacquisitions, p. 67_
+_Source: RT Hostile Acquisitions, p. 67_
 
 ## Genophage (Toxin)
 
@@ -704,13 +704,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 185 (described under “Ghostfire Pol
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 68 | official | – | Rare |
+| RT Hostile Acquisitions | 68 | official | – | Rare |
 
 ### Description
 
 A particularly unusual narcotic, Glimmer is a mildly toxic substance which seems to have no other discernible effects when injected, inhaled or ingested. However, when light is filtered through a small quantity of this orange-red fluid, it induces a state of extreme relaxation and apparent intoxication upon any who are exposed to the light. The chemical dries up after a few moments of exposure to bright light, but the resultant luminescence lingers for far longer. Most users are known to share the drug, setting up mirrored rooms and loading glass filters filled with the fluid into the front of glow-lamps. The diffuse ruddy glow of these rooms leaves its occupants in a dreamlike state for around an hour after initial exposure. Addicts often go a step further, applying the substance as eye-drops and taking in the filtered light directly, experiencing the effects far more swiftly and more strongly. Those who use in this way soon become blind, as the substance damages their eyes beyond repair. Using Glimmer imposes a –1d10 penalty to Perception and Willpower for about an hour, and users must make a Challenging (+0) Toughness Test or become unconscious (fall asleep). Nobody is entirely certain of where Glimmer comes from; it simply appeared on the black markets on several worlds about five years ago, proving to be particularly popular amongst the light-obsessed nobles of Scintilla. Rumours persist that vast lakes of the substance exist on a world deep in the Koronus Expanse, under the faint light of an old and dying star. Of similar concern is the fact that the drug seems to have no discernible effects on any creatures except humans.
 
-_Source: RT hostileacquisitions, p. 68_
+_Source: RT Hostile Acquisitions, p. 68_
 
 ## Glimmerdust
 
@@ -756,13 +756,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 185_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 68 | official | – | Rare |
+| RT Hostile Acquisitions | 68 | official | – | Rare |
 
 ### Description
 
 Though this drug is not as common as Obscura, Haze dealers nonetheless become extremely prosperous within the Calixis Sector’s many hive worlds, and other locations where crime is rife. Normally inhaled or ingested, Haze can produce an addictive delirium that lasts for hours. A single dose of Haze causes 1d5 Intelligence, Perception and Willpower damage, rolled separately for each. After regaining all the lost characteristic points, the character becomes irritable and sensitive to bright lights and loud noises for 1d5 hours.
 
-_Source: RT hostileacquisitions, p. 68_
+_Source: RT Hostile Acquisitions, p. 68_
 
 ## Heartfire
 
@@ -950,13 +950,13 @@ _Source: BC Tome of Excess, p. 42_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT faithandcoin | 97 | official | 4 kg | Very Rare |
+| RT Faith and Coin | 97 | official | 4 kg | Very Rare |
 
 ### Description
 
 Prized by those who tend to the sick and wounded, the medicus ministorum is a superb medikit containing some of the finest medicae supplies the Imperium can offer. An Explorer using a medicus ministorum scores an additional 2 Degrees of Success on successful Medicae Tests and reduces his Degrees of Failure on failed Medicae Tests by 2 (to a minimum of a failed Test with 0 Degrees of Failure).
 
-_Source: RT faithandcoin, p. 97_
+_Source: RT Faith and Coin, p. 97_
 
 ## Medikit (Advanced)
 
@@ -999,7 +999,7 @@ _Source: RT The Soul Reaver, p. 117_
 | Source | Page | Authority | Wt | Availability | Req | Renown |
 |---|---|---|---|---|---|---|
 | DW Core Rulebook | 173 | official | 5 kg | — | 10 | – |
-| OW Hammer of The Emperor | 126 | official | 3 kg | Rare | — | — |
+| OW Hammer of the Emperor | 126 | official | 3 kg | Rare | — | — |
 
 ### Description
 
@@ -1011,7 +1011,7 @@ _Source: DW Core Rulebook, p. 174_
 
 A sophisticated wrist-mounted medi-pack, a narthecium includes three auto-injectors and a powerful, diamantinetipped saw for cutting through armour to provide emergency treatment to a wounded Guardsman. Consequently, narthecium are typically reserved for very well-supplied regiments, or medics attendant to an officer and his command squad. As well as providing all the benefits of a Good-Craftsmanship medi-pack, the user of a narthecium may administer a dose of a drug from one of the auto-injectors as a Free Action, when done in conjunction with a Medicae Test. Each auto-injector can be used to store a different type of drug. Though not authorised for such use, a narthecium may be used in melee with the profile of a chain knife (see page 116 with the Unwieldy Quality.
 
-_Source: OW Hammer of The Emperor, p. 126_
+_Source: OW Hammer of the Emperor, p. 126_
 
 ## Night Dust
 
@@ -1170,13 +1170,13 @@ _Source: DH1 The Inquisitor's Handbook, p. 130 (described under “The Wines of 
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 135 | official | — | Scarce |
+| RT Into the Storm | 135 | official | — | Scarce |
 
 ### Description
 
 Raenka is a highly prized brandy made from fermented Ploin juice and crafted through careful distillation in used amasec barrels. On several feudal worlds, it is a main export and secures a great percentage of yearly revenues. Prized for its rich dark yellow hue and subtle bouquet, raenka connoisseurs eagerly watch for news each season on the stages of ageing and which areas are releasing their vintages. Many traders make a small but tidy profit carrying barrels by special request from fermentation yards to impatient buyers willing to circumvent the normal flow of the liqueur.
 
-_Source: RT intothestorm, p. 135_
+_Source: RT Into the Storm, p. 135_
 
 ## Rainbow
 
@@ -1316,13 +1316,13 @@ _Source: BC Core Rulebook, p. 184_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT faithandcoin | 97 | official | 0.5 kg | Scarce |
+| RT Faith and Coin | 97 | official | 0.5 kg | Scarce |
 
 ### Description
 
 Distilled from the rhodopis plant that grows on Everharvest, this strange brew has peculiar effects on human physiology. Quickening the neurotransmission of synaptic impulses and increasing the levels of serotonin in the brain, rhodopis juice can temporarily increase the mental acuity and memory retention of the imbiber, as well as alter his social interactions with others, generally in a positive (albeit slightly more aggressive) manner. However, a peculiar fugue state and general sense of malaise tends to follow, and long-term use of rhodopis juice can lead to addiction. An Explorer under the effects of rhodopis juice scores an additional 2 Degrees of Success on any successful Fellowship and Intelligence Tests for 1d5 hours after ingesting it. However, when the effects of the juice wear off, the user must make a Challenging (+0) Toughness Tests or suffer a –20 penalty to Perception Tests for 1d5 hours. If the user fails this Test by three or more Degrees of Failure, he is struck particularly hard by his cravings for the substance and suffers an additional –20 penalty to Willpower Tests for 1d5 hours (or until he receives another dose of the drug).
 
-_Source: RT faithandcoin, p. 97_
+_Source: RT Faith and Coin, p. 97_
 
 ## Rose
 
@@ -1477,13 +1477,13 @@ _Source: RT The Soul Reaver, p. 117_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 68 | official | – | Near Unique |
+| RT Hostile Acquisitions | 68 | official | – | Near Unique |
 
 ### Description
 
 A rare example of a machine-poison, Silver Anathema’s discovery quickly resulted in it being banned by the Mechanicus leaders of every Forge world in the Calixis Sector, The method by which it functions is a secret known only to very few within the Cult of the Machine, but what can be determined from rumour and hearsay is that it somehow reacts with the victim’s body, leaving metallic thorns protruding from their body where it has done its deadly work. A creature exposed to silver anathema must pass a Hard (–20) Toughness Test or suffer 3d10 wounds, with no reduction for Toughness Bonus or Armour, as the poison reacts and tears through the creature’s tissues with sharp metallic growths.
 
-_Source: RT hostileacquisitions, p. 68 (described under “Silver Anathema (Poison)”)_
+_Source: RT Hostile Acquisitions, p. 68 (described under “Silver Anathema (Poison)”)_
 
 ## Sisk-Ash
 
@@ -1572,13 +1572,13 @@ _Source: RT The Soul Reaver, p. 118_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 68 | official | – | Extremely Rare |
+| RT Hostile Acquisitions | 68 | official | – | Extremely Rare |
 
 ### Description
 
 Another deadly substance from Burnscour, the sap of the Spinebark tree is an extremely potent neurotoxin. The Spinebark tree, from which this sap exudes, proceeds to grow over and consume the paralysed, still-living victim. A contact poison, Spinebark Sap must be handled extremely carefully: it takes a Difficult (–10) Chem-Use Test to successfully apply it to a weapon, load it into a dispenser or otherwise handle a dose of Spinebark Sap. Failure means that the character has been exposed to the poison and must test to resist its effects. A creature exposed to Spinebark Sap must pass a Hard (–20) Toughness Test or suffer 1d10 Strength damage, plus an additional 1d10 Strength damage for every degree of failure.
 
-_Source: RT hostileacquisitions, p. 68 (described under “Spinebark Sap (Poison)”)_
+_Source: RT Hostile Acquisitions, p. 68 (described under “Spinebark Sap (Poison)”)_
 
 ## Spirit Tonic
 
@@ -1638,14 +1638,14 @@ _Source: DH2 Core Rulebook, p. 175_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 135 | official | — | Scarce |
+| RT Into the Storm | 135 | official | — | Scarce |
 | BC Core Rulebook | 184 | official | — | Average |
 
 ### Description
 
 A common drug for those who live by the sword, spur infuses the user with boundless energy until he feels ready to tackle any situation. The powerful stimulant increases reaction times
 
-_Source: RT intothestorm, p. 135_
+_Source: RT Into the Storm, p. 135_
 
 #### Black Crusade
 
@@ -1756,13 +1756,13 @@ _Source: RT Core Rulebook, p. 144 (described under “Theosophist’s Philtre”
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT hostileacquisitions | 68 | official | 0.1 kg | Scarce |
+| RT Hostile Acquisitions | 68 | official | 0.1 kg | Scarce |
 
 ### Description
 
 A tiny device that vaguely resembles a hypo-spray unit, toxmisters convert liquid poisons into sprays of mist that quickly disperse and evaporate, making them effective tools for delivering a poison swiftly at close range and leaving little evidence behind. The small size and portability of the device makes it a valuable tool for assassins, and a useful last-ditch weapon for pirates and other ruthless criminals. A tox-mister contains a tiny replaceable reservoir that can be filled with any liquid; these reservoirs are sealed and easily interchangeable, allowing a would-be poisoner to switch quickly between payloads. A tox-mister can only deliver a poison up to a metre away, creating a tiny cloud of droplets that hang in the air momentarily. A tox-mister can be used to administer poisons even in close combat, requiring a Weapon Skill Test as normal for any attack performed at such a short range, though the spray from a tox-mister cannot be parried, only dodged. A creature caught within the spray must then test to resist the poison used.
 
-_Source: RT hostileacquisitions, p. 68_
+_Source: RT Hostile Acquisitions, p. 68_
 
 ## Toxin Wands
 
@@ -1838,25 +1838,25 @@ _Source: RT The Soul Reaver, p. 119_
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 135 | official | — | Rare |
+| RT Into the Storm | 135 | official | — | Rare |
 
 ### Description
 
 An addictive and illegal drug mostly found amid front line units entrenched in seemingly endless combat, White Void creates a beatific feeling of well being. Common methods of usage involve either sprinkling the powder onto damp lho sticks, or immersing the sticks in dissolved powder then smoking them once dry. Long-term usage slowly removes coloration from the eye, eventually leaving a small black dot surrounded by white. Users gain +20 WP for 1d10 minutes per dose. If used more than twice in a week long period, the user must make a Hard (–20) Willpower Test or become addicted, unable to fight his cravings and ingesting the drug on a daily basis.
 
-_Source: RT intothestorm, p. 135_
+_Source: RT Into the Storm, p. 135_
 
 ## Wideawake
 
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
-| RT intothestorm | 135 | official | — | Plentiful |
+| RT Into the Storm | 135 | official | — | Plentiful |
 
 ### Description
 
 A simple drug made in numerous styles from many different ingredients, Wideawake acts to ward off feelings of drowsiness and keeps the user alert for many hours beyond his normal limit. While multiple doses will keep the user awake even longer, once the effects wear off the resulting collapse will last much longer and lead to feelings of listlessness for several days. Wideawake allows the user to stay awake and alert, ignoring one level of Fatigue for 1d5 hours. Additional doses prolong the affect, but do not counteract more than one Fatigue level. fter the drug wears off the user suffers an additional level of Fatigue.
 
-_Source: RT intothestorm, p. 135_
+_Source: RT Into the Storm, p. 135_
 
 ## Zumthorian Greyve
 

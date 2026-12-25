@@ -3,7 +3,7 @@ title: "Crimson Fists Solo and Squad Mode Abilities (DW)"
 slug: crimson-fists-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -29,7 +29,7 @@ The Crimson Fists record against the Orks and other xenos is impressive, their l
 
 **Improvement:** At Rank 5 the Battle-Brother also becomes adept at picking out weak points in an Ork’s armour, places where ragged plates fail to meet or provide little protection. The Battle-Brother increases the Pen of any ranged or melee attack against an Ork by 4.
 
-_Source: DW honourthechapter, p. 64_
+_Source: DW Honour the Chapter, p. 64_
 
 ## Squad Mode
 
@@ -46,7 +46,7 @@ Squads of Crimson Fists, and the Kill-teams they are part of, are especially ski
 
 **Example:** Avados and his Kill-team consisting of Travan, Korsh, and Eyran are all using the Dedicated Kill-team Squad Mode ability. Avados as squad leader triggers the ability and then makes an attack against a Tyranid Warrior. As he has the Hunter of Aliens Talent his attack gains a +10 to Weapon Skill and a +2 to Damage. Next Travan, who also has the Hunter of Aliens Talent, attacks the same Tyranid Warrior combining his bonuses with those of Avados for a +20 to Weapon Skill and a +4 to Damage. Then Korsh attacks the Warrior as well, though he does not have the Hunter of Aliens Talent so only gains the current bonus of +20 to Weapon Skill and +4 to Damage. Finally Eyran attacks the same creature, and as he has the Hunter of Aliens Talent the bonus rises to +30 to Weapon Skill and +6 to Damage. At the start of Avados’ next turn these bonuses are all lost and start again from the beginning.
 
-_Source: DW honourthechapter, p. 65_
+_Source: DW Honour the Chapter, p. 65_
 
 ### Last Stand
 
@@ -54,4 +54,4 @@ Every Battle-Brother that falls to the foe is a great tragedy and a blow to the 
 
 **Improvement:** At Rank 4 a fallen Battle-Brother provides the group with 4 additional Fate Points. At Rank 7 a Fallen Battle-Brother provides his Kill-team with 5 additional Fate Points.
 
-_Source: DW honourthechapter, p. 65_
+_Source: DW Honour the Chapter, p. 65_

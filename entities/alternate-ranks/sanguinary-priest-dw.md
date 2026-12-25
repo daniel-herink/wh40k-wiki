@@ -3,7 +3,7 @@ title: "Sanguinary Priest (DW)"
 slug: sanguinary-priest-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -44,4 +44,4 @@ Within the veins of every Sanguinary Priest runs the blood of Sanguinius, so tha
 | [Duty Unto Death](../talents/duty-unto-death.md) | 800 | Talent | WP 45 |
 | [Exemplar of Honour](../talents/exemplar-of-honour.md) | 800 | Talent | – |
 
-_Source: DW firstfounding, p. 44, 45_
+_Source: DW First Founding, p. 44, 45_

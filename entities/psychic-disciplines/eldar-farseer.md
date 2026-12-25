@@ -3,7 +3,7 @@ title: "Eldar Farseer"
 slug: eldar-farseer
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt, dw]
 tags: [psychic-discipline, line-rt, line-dw]
 sources:
@@ -38,9 +38,9 @@ sources:
 
 - **RT:** Not for player characters: Eldar Farseers (RT The Navis Primer, p. 127).
 - **RT:** Not for player characters: Eldar Farseers (RT Lure of the Expanse, p. 134).
-- **RT:** Not for player characters: Eldar Farseers (RT Warpstorm - 3 - Fallen Suns, p. 64).
+- **RT:** Not for player characters: Eldar Farseers (RT Warpstorm 3: Fallen Suns, p. 64).
 - **RT:** Eldar Seers with this discipline, through the Eldar Psychic Power talent (RT Eldar Character Guide (fan), p. 55).
-- **DW:** Not for player characters: the Eldar Farseer (DW fallingstar, p. 18).
+- **DW:** Not for player characters: the Eldar Farseer (DW Falling Star, p. 18).
 
 ## What each book says
 

@@ -3,7 +3,7 @@ title: "Tyrannic War Stratagem"
 slug: tyrannic-war-stratagem
 type: talent
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [talent, talent-group, line-dw]
 sources:
@@ -16,11 +16,11 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| DW firstfounding | 71 | official | — |
+| DW First Founding | 71 | official | — |
 
 ## Specialisations
 
-- **DW firstfounding:** Bulwark, Cleansing Flame, Grenadier, Master of Venoms, Slaughter the Swarm, Withdraw
+- **DW First Founding:** Bulwark, Cleansing Flame, Grenadier, Master of Venoms, Slaughter the Swarm, Withdraw
 
 ## Rules text
 
@@ -33,4 +33,4 @@ The Battle-Brother’s hard-won experience against the Tyranids has resulted in 
 - **Slaughter the Swarm:** The seething, endless tides of lesser Tyranids are a struggle to deal with even using massive firepower, but the Battle-Brother has learned to place his shots for maximum effect. When calculating the number of hits inflicted against a Horde, the Battle-Brother scores a number of bonus hits (after all other modifiers) equal to either his Intelligence Bonus or his Perception Bonus (whichever is higher).
 - **Withdraw:** The terrifying onslaught of swift creatures such as Genestealers is deadly even to the Astartes, and many warriors have fallen to the razor-sharp talons of these creatures. Those who survive such attacks learn the value of evasion at all costs, hurling themselves beyond the reach of those deadly claws. The Battle-Brother, if engaged in melee, may attempt to disengage from combat when Dodging by taking a –20 penalty on the Dodge Test. If the Test is successful, the Battle-Brother moves his Agility Bonus in metres and is prone, but no longer in melee.
 
-_Source: DW firstfounding, p. 71_
+_Source: DW First Founding, p. 71_

@@ -3,7 +3,7 @@ title: "Disposable Launcher"
 slug: disposable-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
@@ -20,7 +20,7 @@ class: ["Heavy"]
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | official | Heavy | 175m | S/–/– | † | † | 1 | — | † | 30 kg | 800 | Rare |
-| RT intothestorm | 114 | official | Heavy | 200m | S/-/- | 3d10+3 X | 4 | 1 | N/A | — | 10 kg | — | Rare |
+| RT Into the Storm | 114 | official | Heavy | 200m | S/-/- | 3d10+3 X | 4 | 1 | N/A | — | 10 kg | — | Rare |
 
 ## Description
 
@@ -34,11 +34,11 @@ _Source: DH1 The Inquisitor's Handbook, p. 175_
 
 A one-shot version of the standard rocket auncher pre-loaded with a single Super-Krak Missile. It is cheaper, but of course can only be used once. This weapon may not use unusual ammo.
 
-_Source: RT intothestorm, p. 116_
+_Source: RT Into the Storm, p. 116_
 
 ## Category notes
 
-**Launchers** (RT intothestorm, p. 116): Launchers are a very broad category of weapons designed to fire a wide variety of projectiles, from explosives to stun rounds to poison gas.
+**Launchers** (RT Into the Storm, p. 116): Launchers are a very broad category of weapons designed to fire a wide variety of projectiles, from explosives to stun rounds to poison gas.
 
 ## Table notes
 

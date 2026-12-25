@@ -17,10 +17,10 @@ class: ["Basic"]
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | official | Basic | 50m | S/2/– | 1d10+3 I | 0 | 8 | 2 Full | Inaccurate, Overheats, Primitive (8), Unreliable | 45 kg | Very Rare |
+| DH2 Enemies Within | 44 | official | Basic | 50m | S/2/– | 1d10+3 I | 0 | 8 | 2 Full | Inaccurate, Overheats, Primitive (8), Unreliable | 45 kg | Very Rare |
 
 ## Description
 
 Found only on a few Askellian worlds, the Snapper Repeating Rifle represents the pinnacle of black powder engineering. Functionally similar to a musket, the Snapper features a rotating cylinder that holds eight individual shots to lessen the need for reloading. If a Snapper’s wielder uses it as an improvised melee weapon and scores two or more degrees of failure on the Weapon Skill test, its mechanisms snap and it is damaged.
 
-_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
+_Source: DH2 Enemies Within, p. 45_

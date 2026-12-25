@@ -3,7 +3,7 @@ title: "Pathfinder (RT, alternate rank)"
 slug: pathfinder-rt-alternate-rank
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -71,4 +71,4 @@ Talents and traits introduced here: [Guided Precision](../talents/guided-precisi
 | [Talented (Silent Move)](../talents/talented.md) | 500 | Talent | — |
 | [Opportunist’s Evasion](../talents/opportunists-evasion.md) | 600 | Talent | Ag 45, Hard Target |
 
-_Source: RT taucharacterguide, p. 20, 21_
+_Source: RT Tau Character Guide, p. 20, 21_

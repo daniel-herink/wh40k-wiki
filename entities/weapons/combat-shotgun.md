@@ -3,7 +3,7 @@ title: "Combat Shotgun"
 slug: combat-shotgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, ow]
 tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
@@ -20,7 +20,7 @@ aliases: ["Shotgun (Persecutor)", "Vox Legi-pattern Arbites Combat Shotgun"]
 
 **Solid Projectile Weapons** (DH1 Core Rulebook, p. 133): Solid projectile weapons, or slug-throwers, are almost as plentiful in the Imperium as las weapons. Popular with Imperial servants and renegades alike, they are prized for their ease of manufacture and versatility, not to mention the satisfying sound they make when fired. No other class of weapon boasts as many varieties. Slug-throwers can offer a weapon for all occasions. To use the various classes of SP weapons you must have the Pistol Training (SP), Basic Weapon Training (SP) or Heavy Weapon Training (SP) talents.
 
-**Solid Projectile Weapons** (RT hostileacquisitions, p. 49): Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective.
+**Solid Projectile Weapons** (RT Hostile Acquisitions, p. 49): Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective.
 
 **Solid Projectile Weapons** (OW Core Rulebook, p. 178): Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent.
 
@@ -43,13 +43,13 @@ Same text in: OW Core Rulebook p. 178.
 
 | Source | Page | Authority | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 50 | official | Basic | 35m | S/3/– | 1d10+4 I | 0 | 20 | Full | Reliable, Scatter | 6 kg | Rare |
+| RT Hostile Acquisitions | 50 | official | Basic | 35m | S/3/– | 1d10+4 I | 0 | 20 | Full | Reliable, Scatter | 6 kg | Rare |
 
 ### Description
 
 Favoured by Arbitrators sent to space-born postings such as voidstations within the Calixis Sector, particularly those expecting close quarters combat, the Persecutor Combat Shotgun is a solid, reliable weapon, designed to withstand the rigours of battle. To better support the needs of an Arbitrator in combat, there is a retractable shock-prod mounted beneath the muzzle, allowing some of the utility of a shock maul without needing to stow the shotgun. A Persecution-pattern Combat Shotgun may be used as a Shock Staff in close combat. Persecutor-pattern Combat Shotguns may use any special shotgun ammunition.
 
-_Source: RT hostileacquisitions, p. 51 (described under “Persecutor Combat Shotgun”)_
+_Source: RT Hostile Acquisitions, p. 51 (described under “Persecutor Combat Shotgun”)_
 
 ## Vox Legi-pattern Arbites Combat Shotgun
 

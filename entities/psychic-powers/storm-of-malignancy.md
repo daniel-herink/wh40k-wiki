@@ -3,7 +3,7 @@ title: "Storm of Malignancy"
 slug: storm-of-malignancy
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [psychic-power, major-arcana, line-dh1]
 sources:
@@ -18,11 +18,11 @@ Discipline: [Major Arcana](../psychic-disciplines/major-arcana-discipline.md)
 
 | Source | Page | Authority | XP cost | Prerequisites | Action | Focus Power | Range | Sustained | Subtype |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Disciples of The Dark Gods | 131 | official | — | — | Full Action | Threshold 18 | 50 metre radius | Yes | — |
+| DH1 Disciples of the Dark Gods | 131 | official | — | — | Full Action | Threshold 18 | 50 metre radius | Yes | — |
 
 ## Who can take it
 
-- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent; a Major power counts as two (DH1 Disciples of The Dark Gods, p. 118).
+- **DH1:** Characters with the [Sorcerer](../talents/sorcerer.md) talent; a Major power counts as two (DH1 Disciples of the Dark Gods, p. 118).
 
 ## Rules text
 
@@ -32,4 +32,4 @@ Drawing on psychically echoed waves of malice, paranoia, and hatred from the war
 
 Overbleed: For every 10 points that the power’s Threshold is exceeded, double the radius of the power.
 
-_Source: DH1 Disciples of The Dark Gods, p. 131_
+_Source: DH1 Disciples of the Dark Gods, p. 131_

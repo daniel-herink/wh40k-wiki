@@ -3,7 +3,7 @@ title: "Push the Limit"
 slug: push-the-limit
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt, ow, dh2]
 tags: [talent, line-rt, line-ow, line-dh2]
 sources:
@@ -18,7 +18,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 103 | official | 1 | Operate (Any One), Technical Knock | Agility, Tech |
+| OW Hammer of the Emperor | 103 | official | 1 | Operate (Any One), Technical Knock | Agility, Tech |
 | DH2 Enemies Without | 65 | official | 3 | Rank 2 in Survival or any Operate skill, Tech-Use | Perception, Tech |
 | RT The Fringe is Yours | 39 | fan | — | Pilot or Drive (Any), Technical Knock | — |
 
@@ -28,7 +28,7 @@ This character has devised a method for operating the controls of a vehicles tha
 
 Once per Round as part of a Vehicle Movement Action (see pages 272–273 of the Only War Core Rulebook), the character may choose to add a +10 bonus to the associated Test. However, if he fails the Test, his vehicle loses 1 point of Structural Integrity (ignoring Armour) per Degree of Failure.
 
-_Source: OW Hammer of The Emperor, p. 103_
+_Source: OW Hammer of the Emperor, p. 103_
 
 ### Dark Heresy (2nd ed.)
 

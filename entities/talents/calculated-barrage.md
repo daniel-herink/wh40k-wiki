@@ -3,7 +3,7 @@ title: "Calculated Barrage"
 slug: calculated-barrage
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [ow]
 tags: [talent, line-ow]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Tier | Prerequisites | Aptitudes |
 |---|---|---|---|---|---|
-| OW Hammer of The Emperor | 98 | official | 1 | Intelligence 35 | Ballistic Skill, Knowledge |
+| OW Hammer of the Emperor | 98 | official | 1 | Intelligence 35 | Ballistic Skill, Knowledge |
 
 ## Rules text
 
@@ -24,4 +24,4 @@ This character is exceptionally good at conceptualizing the battlefield and pick
 
 Whenever this character or his Comrade fires a weapon with the Indirect Quality, if at least one hit lands within a number of metres equal to his Intelligence Bonus of an enemy, that target must make a Routine (+20) Pinning Test (see page 255 of the Only War Core Rulebook).
 
-_Source: OW Hammer of The Emperor, p. 98_
+_Source: OW Hammer of the Emperor, p. 98_

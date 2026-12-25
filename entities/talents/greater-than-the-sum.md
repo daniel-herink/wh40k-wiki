@@ -3,7 +3,7 @@ title: "Greater Than the Sum"
 slug: greater-than-the-sum
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 lines: [rt]
 tags: [talent, line-rt]
 sources:
@@ -17,7 +17,7 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| RT taucharacterguide | 10 | official | Fellowship 45, New Allies |
+| RT Tau Character Guide | 10 | official | Fellowship 45, New Allies |
 | RT Twilight Crusade | 113 | official | Fel 45 |
 
 ## Rules text
@@ -26,6 +26,6 @@ The Tau doctrine of the Greater Good prescribes that each individual submits the
 
 Once per session, the Explorer may spend a Fate Point and either gain the benefits of a Talent an ally possesses or grant the benefits of a Talent he possesses to an ally. The character temporarily receiving the effects of the Talent need not meet its Prerequisites to benefit from it. This effect persists until the end of the encounter.
 
-_Source: RT taucharacterguide, p. 10_
+_Source: RT Tau Character Guide, p. 10_
 
 Same text in: RT Twilight Crusade, p. 113.
