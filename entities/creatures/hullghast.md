@@ -13,7 +13,7 @@ sources:
 
 # Hullghast
 
-**Group:** [Mutants](creatures.md#mutants)
+**Group:** [Mutants](../creature-categories/mutants.md)
 
 ## Profile
 
@@ -34,6 +34,8 @@ sources:
 **Armour:** None
 
 **Threat Rating:** Hereticus Minoris
+
+**Weapons:** Club or sharpened bone, bite and claws
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

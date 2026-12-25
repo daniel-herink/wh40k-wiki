@@ -12,7 +12,7 @@ sources:
 
 # Big Mek Wurrzog
 
-**Group:** [Orks](npcs.md#orks)
+**Group:** [Orks](../creature-categories/orks.md)
 
 ## Profile
 

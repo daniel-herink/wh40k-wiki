@@ -13,7 +13,7 @@ sources:
 
 # Avatar of Khaine
 
-**Group:** [Eldar](creatures.md#eldar)
+**Group:** [Eldar](../creature-categories/eldar.md)
 
 ## Profile
 

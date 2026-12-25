@@ -12,7 +12,7 @@ sources:
 
 # Kyrus the Chantleader
 
-**Group:** [Chaos Space Marines](npcs.md#chaos-space-marines)
+**Group:** [Chaos Space Marines](../creature-categories/chaos-space-marines.md)
 
 ## Profile
 

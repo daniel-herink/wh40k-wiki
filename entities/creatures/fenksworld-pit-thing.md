@@ -14,7 +14,7 @@ sources:
 
 # Fenksworld Pit Thing
 
-**Group:** [Beasts and monsters](creatures.md#beasts-and-monsters)
+**Group:** [Beasts and monsters](../creature-categories/beasts-and-monsters.md)
 
 ## Profile
 
@@ -35,6 +35,8 @@ sources:
 **Armour:** None
 
 **Threat Rating:** Xenos Minoris
+
+**Weapons:** Bite or claws
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

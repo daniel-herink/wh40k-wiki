@@ -12,7 +12,7 @@ sources:
 
 # Mad Dok
 
-**Group:** [Orks](creatures.md#orks)
+**Group:** [Orks](../creature-categories/orks.md)
 
 ## Profile
 
@@ -36,10 +36,12 @@ sources:
 
 **Gear:** 2 Ammo clips, 2d10 Ork teeth (“teef ”), Grot Orderly (adds +5 to any Medicae Skill Tests)
 
+**Weapons:** Slugga or Shoota, Dok’s Tools, Urty Syringe
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| or [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
+| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
 | Dok’s Tools | — | — | 1d10+8 I | 2 | — | — | Tearing |
 | Urty Syringe | — | — | 1d10+4 R | 3 | — | — | Tearing, Toxic |
 

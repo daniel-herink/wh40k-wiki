@@ -16,7 +16,7 @@ sources:
 
 # Ork Boy
 
-**Group:** [Orks](creatures.md#orks)
+**Group:** [Orks](../creature-categories/orks.md)
 
 ## At a glance
 
@@ -52,10 +52,12 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Threat Rating:** Xenos Minoris
 
+**Weapons:** Slugga or Shoota, choppa
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| or [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
+| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
 | [choppa](../weapons/choppa.md) | — | — | 1d10+5 R | 2 | — | — | Tearing, Unbalanced |
 
 _Includes Strength Bonus._
@@ -102,12 +104,14 @@ _Source: DH1 Creatures Anathema, p. 99_
 
 **Gear:** 2 Ammo clips, shiny bitz, 1d10 Ork teeth (“teef ”)
 
+**Weapons:** Slugga, Shoota, Big Shoota, or Choppa
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
 | [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
 | [Big Shoota](../weapons/big-shoota.md) | 80m | S/3/10 | 1d10+6 I | 1 | 40 | Full | Inaccurate, Unreliable |
-| or [Choppa](../weapons/choppa.md) | — | — | 1d10+7 R | 2 | — | — | Unbalanced |
+| [Choppa](../weapons/choppa.md) | — | — | 1d10+7 R | 2 | — | — | Unbalanced |
 
 _Source: RT The Koronus Bestiary, p. 80_
 
@@ -165,10 +169,12 @@ _Source: RT The Koronus Bestiary, p. 80–81_
 
 **Threat Rating:** Troop
 
+**Weapons:** Slugga or Shoota, choppa
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+9 I | 2 | 18 | Full | Inaccurate, Unreliable |
-| or [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+8 I | 2 | — | Full | Inaccurate, Unreliable |
+| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+8 I | 2 | — | Full | Inaccurate, Unreliable |
 | [choppa](../weapons/choppa.md) | — | — | 1d10+7 R | 2 | — | — | Tearing, Unbalanced |
 
 #### Special rules

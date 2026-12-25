@@ -14,7 +14,7 @@ sources:
 
 # Battle Servitor
 
-**Group:** [Servitors and servo-skulls](creatures.md#servitors-and-servo-skulls)
+**Group:** [Servitors and servo-skulls](../creature-categories/servitors-and-servo-skulls.md)
 
 ## At a glance
 
@@ -47,17 +47,19 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Gear:** Internal vox-bead, ammo hopper equivalent to four clips for each weapon, red dot laser sight for its primary ranged weapon, systems sealed to the void, inbuilt mag-boots
 
+**Weapons:** Servo-fist, either chain axe or shock glove, and either a flamer, autogun, hellgun, heavy bolter, plasma cannon or multi-melta
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Servo-fist | — | — | 1d5+8 | — | — | — | Primitive |
-| either [chain axe](../weapons/chain-axe.md) | — | — | 1d10+12 R | — | — | — | Tearing |
-| or [shock glove](../weapons/shock-glove.md) | — | — | 1d10+8 I | — | — | — | Shocking |
-| and either a [flamer](../weapons/flamer.md) | 20m | S/–/– | 1d10+4 E | 2 | 12 | 3Full | Flame |
+| [chain axe](../weapons/chain-axe.md) | — | — | 1d10+12 R | — | — | — | Tearing |
+| [shock glove](../weapons/shock-glove.md) | — | — | 1d10+8 I | — | — | — | Shocking |
+| [flamer](../weapons/flamer.md) | 20m | S/–/– | 1d10+4 E | 2 | 12 | 3Full | Flame |
 | [autogun](../weapons/autogun.md) | 90m | S/3/10 | 1d10+3 I | 0 | 30 | 2Full | — |
 | [hellgun](../weapons/hellgun.md) | 110m | S/3/– | 1d10+4 E | 7 | 40 | 2Full | — |
 | [heavy bolter](../weapons/heavy-bolter.md) | 120m | –/–/10 | 2d10+2 X | 5 | 60 | Full | Tearing |
 | [plasma cannon](../weapons/plasma-cannon.md) | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5Full | Blast (1), Overheat, Unreliable |
-| or [multi-melta](../weapons/multi-melta.md) | 90m | S/–/– | 4d10+5 E | 13 | 10 | 2Full | Blast (1) |
+| [multi-melta](../weapons/multi-melta.md) | 90m | S/–/– | 4d10+5 E | 13 | 10 | 2Full | Blast (1) |
 
 _Source: RT Core Rulebook, p. 376_
 

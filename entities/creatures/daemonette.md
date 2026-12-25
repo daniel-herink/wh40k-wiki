@@ -12,7 +12,7 @@ sources:
 
 # Daemonette
 
-**Group:** [Daemons of Slaanesh](creatures.md#daemons-of-slaanesh)
+**Group:** [Daemons of Slaanesh](../creature-categories/daemons-of-slaanesh.md)
 
 ## Profile
 

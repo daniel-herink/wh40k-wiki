@@ -14,7 +14,7 @@ sources:
 
 # Tau Ethereal
 
-**Group:** [Tau Empire](creatures.md#tau-empire)
+**Group:** [Tau Empire](../creature-categories/tau-empire.md)
 
 ## Profile
 
@@ -36,10 +36,12 @@ sources:
 
 **Threat Rating:** Master
 
+**Weapons:** Staff of office or Honour Blade
+
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | Staff of office | 1d10+3 I | — | Balanced, requires two hands |
-| or Honour Blade | 1d10+3 R | 2 | Balanced, requires two hands |
+| Honour Blade | 1d10+3 R | 2 | Balanced, requires two hands |
 
 ### Special rules
 

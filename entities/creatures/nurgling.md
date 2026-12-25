@@ -13,7 +13,7 @@ sources:
 
 # Nurgling
 
-**Group:** [Daemons of Nurgle](creatures.md#daemons-of-nurgle)
+**Group:** [Daemons of Nurgle](../creature-categories/daemons-of-nurgle.md)
 
 ## Profile
 
@@ -35,11 +35,11 @@ sources:
 
 **Threat Rating:** Malleus Minima
 
+**Weapons:** Teeth; A victim who suffers damage from a Nurgling’s bite must pass an Ordinary (+10) Toughness Test or contract a virulent disease (The nature of the disease is at the GM’s discretion). A diseased victim loses 1d5 points of Toughness permanently
+
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | Teeth | 1d10+1 R | — | Toxic |
-| A victim who suffers damage from a Nurgling’s bite must pass an Ordinary | — | — | +10) Toughness Test or contract a virulent disease (The nature of the disease is at the GM’s discretion |
-| A diseased victim loses 1d5 points of Toughness permanently | — | — | — |
 
 _Includes Strength Bonus._
 

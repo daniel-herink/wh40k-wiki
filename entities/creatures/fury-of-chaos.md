@@ -12,7 +12,7 @@ sources:
 
 # Fury of Chaos
 
-**Group:** [Daemons, unaligned](creatures.md#daemons-unaligned)
+**Group:** [Daemons, unaligned](../creature-categories/daemons-unaligned.md)
 
 ## Profile
 

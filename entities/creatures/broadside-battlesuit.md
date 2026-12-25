@@ -13,7 +13,7 @@ sources:
 
 # Broadside Battlesuit
 
-**Group:** [Tau Empire](creatures.md#tau-empire)
+**Group:** [Tau Empire](../creature-categories/tau-empire.md)
 
 ## Profile
 
@@ -35,12 +35,14 @@ sources:
 
 **Threat Rating:** Elite
 
+**Weapons:** Twin-linked Broadside Railgun or Twin-linked Ion Cannon, Smart Missile System or Twin-linked Plasma Rifle
+
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
 | Twin-linked [Broadside Railgun](../weapons/broadside-railgun.md) | 500m | S/–/– | 3d10+30 I | 15 | Mounted, Twin-linked |
-| or Twin-linked [Ion Cannon](../weapons/ion-cannon.md) | 200m | S/–/3 | 3d10+10 E | 9 | Mounted, Twin-linked |
+| Twin-linked [Ion Cannon](../weapons/ion-cannon.md) | 200m | S/–/3 | 3d10+10 E | 9 | Mounted, Twin-linked |
 | [Smart Missile System](../weapons/smart-missile-system-tau-battlesuit.md) | 90m | –/–/4 | 1d10+12 X | 4 | Arm Weapon Mounting |
-| or Twin-linked [Plasma Rifle](../weapons/plasma-rifle-tau-battlesuit.md) | 90m | S/2/– | 2d10+9 E | 10 | Arm Weapon Mounting, Tearing, Twin-linked |
+| Twin-linked [Plasma Rifle](../weapons/plasma-rifle-tau-battlesuit.md) | 90m | S/2/– | 2d10+9 E | 10 | Arm Weapon Mounting, Tearing, Twin-linked |
 
 _Source: DW Mark of the Xenos, p. 12_
 

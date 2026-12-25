@@ -14,7 +14,7 @@ sources:
 
 # Schismatical Convert
 
-**Group:** [Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs)
+**Group:** [Tech-heresy and constructs](../creature-categories/tech-heresy-and-constructs.md)
 
 ## Profile
 

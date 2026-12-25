@@ -14,7 +14,7 @@ sources:
 
 # Commander Flamewing
 
-**Group:** [Tau Empire](npcs.md#tau-empire)
+**Group:** [Tau Empire](../creature-categories/tau-empire.md)
 
 ## Profile
 

@@ -12,7 +12,7 @@ sources:
 
 # Mekboy
 
-**Group:** [Orks](creatures.md#orks)
+**Group:** [Orks](../creature-categories/orks.md)
 
 ## Profile
 
@@ -36,10 +36,12 @@ sources:
 
 **Gear:** 2 Ammo clips, 2d10 Ork teeth (“teef ”), Kustom Force Field†††, Mekboy tools, Grot Assistant (carries 3 extra ammo clips)
 
+**Weapons:** Slugga or Shoota, Kustom Blasta, Power Hamma
+
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Slugga](../weapons/slugga.md) | — | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| or [Shoota](../weapons/shoota.md) | — | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
+| [Shoota](../weapons/shoota.md) | — | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
 | [Kustom Blasta](../weapons/kustom-blasta.md) | Basic | 100m | S/2/– | 2d10+5 E | 6 | 10 | 1 Full | Inaccurate, Scatter, Tearing |
 | Power Hamma | — | — | — | 1d10+10 I | 6 | — | — | Power Field, Unwieldy |
 

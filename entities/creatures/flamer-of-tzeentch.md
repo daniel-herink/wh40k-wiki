@@ -13,7 +13,7 @@ sources:
 
 # Flamer of Tzeentch
 
-**Group:** [Daemons of Tzeentch](creatures.md#daemons-of-tzeentch)
+**Group:** [Daemons of Tzeentch](../creature-categories/daemons-of-tzeentch.md)
 
 ## Profile
 

@@ -12,7 +12,7 @@ sources:
 
 # Rak’Gol Abomination
 
-**Group:** [Rak’Gol](creatures.md#rakgol)
+**Group:** [Rak’Gol](../creature-categories/rakgol.md)
 
 ## Profile
 
@@ -36,12 +36,14 @@ sources:
 
 **Gear:** Bionic respiratory system (Good Craftsmanship), implanted vox, photovisor, suicide device (as bomb collar, self-detonated), bomb-collar remote detonation system (for underlings)
 
+**Weapons:** Rak’Gol Intimidator or Rak’Gol Rad Axe, Rak’Gol Howler Rifle or Rak’Gol Razor Gun, 3 frag grenades, 1 krak grenade
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Rak’Gol Intimidator](../weapons/rakgol-intimidator.md) | — | — | 1d10+14 E | 2 | — | — | Shocking |
-| or [Rak’Gol Rad Axe](../weapons/rakgol-rad-axe.md) | — | — | 1d10+18 E | 7 | — | — | Power Field, Toxic, Unbalanced |
+| [Rak’Gol Rad Axe](../weapons/rakgol-rad-axe.md) | — | — | 1d10+18 E | 7 | — | — | Power Field, Toxic, Unbalanced |
 | Rak’Gol [Howler Rifle](../weapons/howler-rifle.md) | 30m | –/–/12 | 1d10+3 I | 4 | 600 | 2 Full | Storm |
-| or [Rak’Gol Razor Gun](../weapons/rakgol-razor-gun.md) | 40m | S/–/– | 1d10+5 R | 0 | 10 | Full | — |
+| [Rak’Gol Razor Gun](../weapons/rakgol-razor-gun.md) | 40m | S/–/– | 1d10+5 R | 0 | 10 | Full | — |
 | 3 frag grenades | — | — | — | — | — | — | — |
 | 1 krak grenade | — | — | — | — | — | — | — |
 

@@ -12,7 +12,7 @@ sources:
 
 # Warp Spider
 
-**Group:** [Eldar](creatures.md#eldar)
+**Group:** [Eldar](../creature-categories/eldar.md)
 
 ## Profile
 

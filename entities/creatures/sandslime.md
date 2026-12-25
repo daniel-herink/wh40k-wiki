@@ -13,7 +13,7 @@ sources:
 
 # Sandslime
 
-**Group:** [Yu’Vath](creatures.md#yuvath)
+**Group:** [Yu’Vath](../creature-categories/yuvath.md)
 
 ## Profile
 

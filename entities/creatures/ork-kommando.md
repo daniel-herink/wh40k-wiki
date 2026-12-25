@@ -12,7 +12,7 @@ sources:
 
 # Ork Kommando
 
-**Group:** [Orks](creatures.md#orks)
+**Group:** [Orks](../creature-categories/orks.md)
 
 ## Profile
 
@@ -36,10 +36,12 @@ sources:
 
 **Gear:** 2 Ammo clips, Shiny bitz, 1d10 Ork teeth (“teef ”), gas mask
 
+**Weapons:** Slugga or Shoota, Choppa
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| or [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
+| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
 | [Choppa](../weapons/choppa.md) | — | — | 1d10+7 R | 2 | — | — | Unbalanced |
 
 _Source: RT The Koronus Bestiary, p. 75_

@@ -13,7 +13,7 @@ sources:
 
 # Autarch
 
-**Group:** [Eldar](creatures.md#eldar)
+**Group:** [Eldar](../creature-categories/eldar.md)
 
 ## Profile
 
@@ -37,30 +37,22 @@ sources:
 
 **Gear:** Personal Forceshield†, 2 clips of shuriken pistol ammunition, 2 extra clips of ammunition for his other chosen weapon, xenos-crafted medikit, waystone gem, scanner, and helm (incorporating re-breather, photo-visor, and microbead). He may also choose two additional items: a Banshee Mask or Mandiblasters, and either Swooping Hawk Wings, a Warp Jump Generator, or a Spectre Jet Pack
 
-| Weapon | Range | RoF | Damage | Pen | Clip | Reload |
-|---|---|---|---|---|---|---|
-| [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full |
-| xenos fighting knife | — | — | 1d5+4 R | 2 | — | — |
-| 2 Plasma Grenades | — | — | — | — | — | — |
-
-The Autarch may choose one of the following melee weapons:
-
-| Weapon | Damage | Pen | Special |
-|---|---|---|---|
-| [Banshee Power Sword](../weapons/banshee-power-sword.md) | 1d10+9 E | 6 | Power Field, Balanced |
-| [Diresword](../weapons/diresword.md) | 1d10+3 E | 6 | Best Quality, Balanced, target must pass a Challenging (+0) Willpower Test or suffer additional 2d10 wounds ignoring Toughness or Armour, ignores the effects of enemy power fields |
-| or [Scorpion Chainsword](../weapons/scorpion-chainsword.md) | 1d10+6 R | 2 | Tearing, Balanced |
-
-He may also take one of the following ranged weapons:
+**Weapons:** Shuriken Pistol, xenos fighting knife, 2 Plasma Grenades. The Autarch may choose one of the following melee weapons: Banshee Power Sword, Diresword, or Scorpion Chainsword. He may also take one of the following ranged weapons: Avenger Shuriken Catapult, Death Spinner, Fusion Gun, Lasblaster, Reaper Launcher, or Prism Rifle
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | — |
+| xenos fighting knife | — | — | 1d5+4 R | 2 | — | — | — |
+| 2 Plasma Grenades | — | — | — | — | — | — | — |
+| [Banshee Power Sword](../weapons/banshee-power-sword.md) | — | — | 1d10+9 E | 6 | — | — | Power Field, Balanced |
+| [Diresword](../weapons/diresword.md) | — | — | 1d10+3 E | 6 | — | — | Best Quality, Balanced, target must pass a Challenging (+0) Willpower Test or suffer additional 2d10 wounds ignoring Toughness or Armour, ignores the effects of enemy power fields |
+| [Scorpion Chainsword](../weapons/scorpion-chainsword.md) | — | — | 1d10+6 R | 2 | — | — | Tearing, Balanced |
 | [Avenger Shuriken Catapult](../weapons/avenger-shuriken-catapult.md) | 80m | S/3/10 | 1d10+4 R | 4 | 30 | Full | Reliable, Tearing |
 | Death Spinner | 30m | S/3/– | 1d10+6 R | 0 | 20 | Full | Reliable |
 | [Fusion Gun](../weapons/fusion-gun.md) | 20m | S/–/– | 2d10+9 E | 13 | 6 | Full | Reliable |
 | [Lasblaster](../weapons/lasblaster.md) | 100m | S/2/4 | 1d10+3 E | 4 | 60 | Full | Reliable |
 | [Reaper Launcher](../weapons/reaper-launcher.md) | 275m | –/–/6 | 2d10+2 X | 7 | 60 | 2 Full | Reliable |
-| or [Prism Rifle](../weapons/prism-rifle.md) | 30m | S/–/– | 2d10+4 E | 12 | 60 | Full | Reliable |
+| [Prism Rifle](../weapons/prism-rifle.md) | 30m | S/–/– | 2d10+4 E | 12 | 60 | Full | Reliable |
 
 ### Special rules
 

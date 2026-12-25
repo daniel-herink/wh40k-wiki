@@ -13,7 +13,7 @@ sources:
 
 # Tyranid Warrior Prime
 
-**Group:** [Tyranids](creatures.md#tyranids)
+**Group:** [Tyranids](../creature-categories/tyranids.md)
 
 ## Profile
 
@@ -37,16 +37,18 @@ sources:
 
 **Threat Rating:** Master
 
+**Weapons:** Scything Talons, or Rending Claws, or two Boneswords, or Bonesword and Lashwhip, Devourer or Death Spitter, or Spine Fists
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Scything Talons](../weapons/scything-talons.md) | — | — | 1d10+14 R | 3 | — | — | — |
-| or [Rending Claws](../weapons/rending-claws.md) | — | — | 1d10+12 R | 5 | — | — | Razor Sharp |
-| or two [Boneswords](../weapons/bonesword.md) | — | — | 1d10+12 R | 6 | — | — | Drain Life |
-| or [Bonesword](../weapons/bonesword.md) | — | — | 1d10+12 R | 6 | — | — | Drain Life |
-| and [Lashwhip](../weapons/lash-whip.md) | — | — | 1d10+15 R | 3 | — | — | Flexible, Snare |
+| [Rending Claws](../weapons/rending-claws.md) | — | — | 1d10+12 R | 5 | — | — | Razor Sharp |
+| [Boneswords](../weapons/bonesword.md) | — | — | 1d10+12 R | 6 | — | — | Drain Life |
+| [Bonesword](../weapons/bonesword.md) | — | — | 1d10+12 R | 6 | — | — | Drain Life |
+| [Lashwhip](../weapons/lash-whip.md) | — | — | 1d10+15 R | 3 | — | — | Flexible, Snare |
 | [Devourer](../weapons/devourer.md) | 30m | –/–/6 | 1d10+6 R | 0 | — | — | Living Ammunition, Storm, Tearing |
-| or [Death Spitter](../weapons/deathspitter.md) | 40m | S/3/– | 1d10+6 E | 4 | — | — | Living Ammunition, Tearing |
-| or [Spine Fists](../weapons/spine-fist.md) | 20m | S/2/– | 1d10+12 R | 2 | — | — | — |
+| [Death Spitter](../weapons/deathspitter.md) | 40m | S/3/– | 1d10+6 E | 4 | — | — | Living Ammunition, Tearing |
+| [Spine Fists](../weapons/spine-fist.md) | 20m | S/2/– | 1d10+12 R | 2 | — | — | — |
 
 ### Special rules
 

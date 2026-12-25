@@ -12,7 +12,7 @@ sources:
 
 # Rak’Gol Render
 
-**Group:** [Rak’Gol](creatures.md#rakgol)
+**Group:** [Rak’Gol](../creature-categories/rakgol.md)
 
 ## Profile
 

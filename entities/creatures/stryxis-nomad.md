@@ -12,7 +12,7 @@ sources:
 
 # Stryxis Nomad
 
-**Group:** [Stryxis](creatures.md#stryxis)
+**Group:** [Stryxis](../creature-categories/stryxis.md)
 
 ## Profile
 
@@ -36,11 +36,13 @@ sources:
 
 **Gear:** Assorted trinkets from other races, three ammunition clips, and xenos ration packs
 
+**Weapons:** Light Pistol, Truncheon or Parrying Dagger
+
 | Weapon | Class | Range | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Light Pistol | — | 30m | 1d10+2 E | 0 | 30 | Full | Accurate |
 | [Truncheon](../weapons/truncheon.md) | Melee | — | 1d10+3 | 0 | — | — | — |
-| or [Parrying Dagger](../weapons/parrying-dagger.md) | — | — | 1d5+3 R | 0 | — | — | Defensive |
+| [Parrying Dagger](../weapons/parrying-dagger.md) | — | — | 1d5+3 R | 0 | — | — | Defensive |
 
 _Source: RT The Koronus Bestiary, p. 98_
 

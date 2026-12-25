@@ -13,7 +13,7 @@ sources:
 
 # Tyranid Warrior
 
-**Group:** [Tyranids](creatures.md#tyranids)
+**Group:** [Tyranids](../creature-categories/tyranids.md)
 
 ## Profile
 
@@ -37,12 +37,14 @@ sources:
 
 **Threat Rating:** Elite
 
+**Weapons:** Scything Talons, or Rending Claws, Devourer or Death Spitter
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Scything Talons](../weapons/scything-talons.md) | — | — | 1d10+14 R | 3 | — | — | — |
-| or [Rending Claws](../weapons/rending-claws.md) | — | — | 1d10+12 | 5 | — | — | Razor Sharp |
+| [Rending Claws](../weapons/rending-claws.md) | — | — | 1d10+12 | 5 | — | — | Razor Sharp |
 | [Devourer](../weapons/devourer.md) | 30m | –/–/10 | 1d10+6 R | 0 | — | — | Living Ammunition, Storm, Tearing |
-| or [Death Spitter](../weapons/deathspitter.md) | 40m | S/3/– | 1d10+6 E | 4 | — | — | Living Ammunition, Tearing |
+| [Death Spitter](../weapons/deathspitter.md) | 40m | S/3/– | 1d10+6 E | 4 | — | — | Living Ammunition, Tearing |
 
 ### Special rules
 

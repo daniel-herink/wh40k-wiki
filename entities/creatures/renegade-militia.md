@@ -12,7 +12,7 @@ sources:
 
 # Renegade Militia
 
-**Group:** [Heretics and cultists](creatures.md#heretics-and-cultists)
+**Group:** [Heretics and cultists](../creature-categories/heretics-and-cultists.md)
 
 ## Profile
 
@@ -36,11 +36,13 @@ sources:
 
 **Threat Rating:** Troop
 
+**Weapons:** Combat Knife, Autogun or Lasgun,
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Combat Knife](../weapons/combat-knife.md) | — | — | 1d5+6 R | — | — | — | Primitive |
 | [Autogun](../weapons/autogun.md) | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — |
-| or [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable |
+| [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable |
 
 ### Special rules
 

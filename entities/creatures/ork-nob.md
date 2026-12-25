@@ -13,7 +13,7 @@ sources:
 
 # Ork Nob
 
-**Group:** [Orks](creatures.md#orks)
+**Group:** [Orks](../creature-categories/orks.md)
 
 ## At a glance
 
@@ -48,12 +48,14 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Threat Rating:** Xenos Majoris
 
+**Weapons:** Slugga or shoota, choppa. Particularly flash Nobz might have snazzguns instead
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| or [shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
+| [shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
 | [choppa](../weapons/choppa.md) | — | — | 1d10+9 R | 2 | — | — | Tearing, Unbalanced |
-| Particularly flash Nobz might have [snazzguns](../weapons/snazzgun.md) instead | — | — | — | — | — | — | — |
+| [snazzguns](../weapons/snazzgun.md) | — | — | — | — | — | — | — |
 
 _Includes Strength Bonus._
 
@@ -95,11 +97,13 @@ _Source: DH1 Creatures Anathema, p. 100_
 
 **Gear:** 2 Ammo clips, 2d10 Ork teeth (“teef ”), shiny bitz, pet attack squig
 
+**Weapons:** Snazzgun, or Slugga, or Shoota; Choppa
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Snazzgun](../weapons/snazzgun.md) | 100m | S/2/– | 2d10 I or E | 1d10 | — | — | Inaccurate, Overheats, Unreliable |
-| or [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
-| or [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
+| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
+| [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
 | [Choppa](../weapons/choppa.md) | — | — | 1d10+11 R | 2 | — | — | Unbalanced |
 
 _Source: RT The Koronus Bestiary, p. 72_

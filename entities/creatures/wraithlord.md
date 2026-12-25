@@ -12,7 +12,7 @@ sources:
 
 # Wraithlord
 
-**Group:** [Eldar](creatures.md#eldar)
+**Group:** [Eldar](../creature-categories/eldar.md)
 
 ## Profile
 
@@ -34,17 +34,14 @@ sources:
 
 **Traits:** [Auto-Stabilised](../traits/auto-stabilised.md), [From Beyond](../traits/from-beyond.md), [Machine](../traits/machine.md) (13), [Natural Weapons](../traits/natural-weapons.md), [Size](../traits/size.md) (Massive), [Strange Physiology](../traits/strange-physiology.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x3), [Unnatural Senses](../traits/unnatural-senses.md) (Sight, Sound), [Wraithsight](../traits/wraithsight.md)
 
+**Weapons:** Shuriken Catapult, Flamer, two Wraithlord Fists or one Wraithlord Fist and one Wraithsword. The Wraithlord can also choose a single weapon from the following options: Bright Lance, Eldar Missile Launcher, Scatter Laser, Shuriken Cannon, Starcannon
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Shuriken Catapult](../weapons/shuriken-catapult.md) | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | — |
 | [Flamer](../weapons/flamer.md) | 25m | S/–/– | 1d10+4 E | — | 10 | 2 Full | — |
-| two Wraithlord Fists | — | — | each 2d10+18 I | 10 | — | — | — |
-| or one Wraithlord Fist and one Wraithsword | — | — | 2d10+22 E | 10 | — | — | Power Field, Balanced |
-
-The Wraithlord can also choose a single weapon from the following options:
-
-| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
-|---|---|---|---|---|---|---|---|
+| Wraithlord Fists | — | — | each 2d10+18 I | 10 | — | — | — |
+| Wraithlord Fist and one Wraithsword | — | — | 2d10+22 E | 10 | — | — | Power Field, Balanced |
 | Bright Lance | 120m | S/–/– | 4d10+10 E | 13 | 35 | 2 Full | — |
 | Eldar Missile Launcher | 280m | S/–/– | 1d10+6 E | 6 | 5 | 2 Full | Blast (3) |
 | Scatter Laser | 100m | –/–/12 | 1d10+7 E | 2 | 120 | 2 Full | — |

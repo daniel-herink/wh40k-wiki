@@ -13,7 +13,7 @@ sources:
 
 # Tau Pathfinder
 
-**Group:** [Tau Empire](creatures.md#tau-empire)
+**Group:** [Tau Empire](../creature-categories/tau-empire.md)
 
 ## Profile
 
@@ -35,10 +35,12 @@ sources:
 
 **Threat Rating:** Troop
 
+**Weapons:** Pulse Carbine (with integral Markerlight and underslung photon grenade launcher) or Rail Rifle
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Pulse Carbine](../weapons/pulse-carbine.md) | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised) (with integral Markerlight and underslung photon grenade launcher |
-| or [Rail Rifle](../weapons/rail-rifle.md) | 150m | S/–/– | 2d10+10 I | 9 | 16 | Full | Devastating [1], Overheats |
+| [Rail Rifle](../weapons/rail-rifle.md) | 150m | S/–/– | 2d10+10 I | 9 | 16 | Full | Devastating [1], Overheats |
 
 _Source: DW Mark of the Xenos, p. 31_
 

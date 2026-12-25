@@ -13,7 +13,7 @@ sources:
 
 # Assessor of the Black Tontine
 
-**Group:** [Heretics and cultists](creatures.md#heretics-and-cultists)
+**Group:** [Heretics and cultists](../creature-categories/heretics-and-cultists.md)
 
 ## Profile
 

@@ -13,7 +13,7 @@ sources:
 
 # Ravener
 
-**Group:** [Tyranids](creatures.md#tyranids)
+**Group:** [Tyranids](../creature-categories/tyranids.md)
 
 ## Profile
 
@@ -37,13 +37,15 @@ sources:
 
 **Threat Rating:** Elite
 
+**Weapons:** Scything Talons or Rending Claws, or Devourer or Death Spitter, or Spine Fists
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Scything Talons](../weapons/scything-talons.md) | — | — | 1d10+14 R | 3 | — | — | — |
-| or [Rending Claws](../weapons/rending-claws.md) | — | — | 1d10+12 R | 5 | — | — | Razor Sharp |
-| or [Devourer](../weapons/devourer.md) | 30m | –/–/6 | 1d10+6 R | 0 | — | — | Living Ammunition, Storm, Tearing |
-| or [Death Spitter](../weapons/deathspitter.md) | 40m | S/3/– | 1d10+6 E | 4 | — | — | Living Ammunition, Tearing |
-| or [Spine Fists](../weapons/spine-fist.md) | 20m | S/2/4 | 1d10+12 R | 2 | — | — | — |
+| [Rending Claws](../weapons/rending-claws.md) | — | — | 1d10+12 R | 5 | — | — | Razor Sharp |
+| [Devourer](../weapons/devourer.md) | 30m | –/–/6 | 1d10+6 R | 0 | — | — | Living Ammunition, Storm, Tearing |
+| [Death Spitter](../weapons/deathspitter.md) | 40m | S/3/– | 1d10+6 E | 4 | — | — | Living Ammunition, Tearing |
+| [Spine Fists](../weapons/spine-fist.md) | 20m | S/2/4 | 1d10+12 R | 2 | — | — | — |
 
 ### Special rules
 

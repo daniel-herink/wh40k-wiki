@@ -13,7 +13,7 @@ sources:
 
 # Gretchin
 
-**Group:** [Orks](creatures.md#orks)
+**Group:** [Orks](../creature-categories/orks.md)
 
 ## At a glance
 
@@ -95,10 +95,12 @@ _Source: DH1 Creatures Anathema, p. 101_
 
 **Gear:** 1 Ammo clip, shiny bitz, 1d5-2 Ork teeth (“teef ”)
 
+**Weapons:** Grot Blasta or Slugga, sneaky boot knife
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Grot Blasta](../weapons/grot-blasta.md) | 30m | S/–/– | 1d10+3 I | 0 | 5 | 2 Full | Inaccurate, Unreliable |
-| or [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
+| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
 | sneaky boot knife | — | — | 1d5+1 R | 0 | — | — | — |
 
 _Source: RT The Koronus Bestiary, p. 82_

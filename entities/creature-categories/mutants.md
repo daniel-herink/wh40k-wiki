@@ -1,0 +1,39 @@
+---
+title: "Mutants"
+slug: mutants
+type: creature-category
+created: 2026-12-25
+updated: 2026-12-25
+lines: [dh1, rt]
+tags: [creature-category, line-dh1, line-rt]
+sources:
+  - "dh1/dh1-creatures-anathema p7"
+---
+
+# Mutants
+
+## Creatures
+
+- [Hullghast](../creatures/hullghast.md) (DH1)
+- [Mutant Outcast](../creatures/mutant-outcast.md) (RT)
+- [Transfigured](../creatures/transfigured.md) (DH1)
+
+## Named characters
+
+- [Archimedes Noxt](../npcs/archimedes-noxt.md) (DH1)
+
+## Dark Heresy (1st ed.)
+
+### Mutation
+
+Twisted in flesh is twisted in soul.
+
+–Abbess Sevencia of Sisk
+
+Mutants, also known as twists and chem-dregs, can be found on almost any human world in the galaxy, and are often a fact of life that Imperial authorities (and most Imperial citizens) would rather ignore. In its most basic sense, mutation is the changing of the divine physical form of mankind into something unnatural or even alien. This twisting occurs within a person’s very genes, warping them at the deepest level and ensuring that their progeny will be tainted with mutation as well. The Magos Biologios has long striven to determine the causes of mutation, often with varying levels of success. The most accomplished Tech-priests theorize that mutation is the result of extreme environmental conditions, radiation, or toxins. It is certainly true that the largest concentrations of mutants can be found in the rad-sumps beneath hives or on heavily polluted worlds such as Solomon. However, families have lived in the blighted Interior Zones of Solomon for generations without exhibiting mutation, and some of the wealthiest spire-families on Scintilla have abominations in their family trees hidden away behind locked doors. In the Calixis Sector, as with the Imperium as a whole, mutants are dealt with in one of two ways. If they are not exterminated, they are oppressed and controlled. Most worlds, hive worlds in particular, have sizable mutant underclasses that are emplolyed as serfs or indentured labourers. They are often responsible for handling the jobs no one else will take, and work in hellish conditions with little in the way of rest or recompense. It is no surprise that while the Ecclesiarchy preaches that the mutant should beg forgiveness for their sins of mutation, many mutants rebel against this line of reasoning. Some mutants take pride in their deformities, dubbing themselves the next step in human evolution. This is dangerous for the Imperium, for once a mutant believes itself superior to ‘true’ humans, it is but a short step before it actively resents its position in Imperial society. Such resentment can breed insurrection and all-out rebellion. These bitter, merciless wars are usually fought to the total annihilation of one side or the other, for the mutant knows better than to expect mercy from the Imperium, and the Imperium knows mutantkind is eager to extract retribution for a lifetime of oppression.
+
+#### Using Mutation in Your Game
+
+Corruption is a strong theme in Dark Heresy, and mutation is one outward method to illustrate it. The lot of a mutant is a sorry one, filled with guilt imposed by the Ecclesiarchy for whatever sin may have caused his body to twist and change. However, it is important to remember that mutants, while bizarrely altered by their cursed “gift,” are essentially humans, and the kinship between mutantkind and mankind can be a potent story element.
+
+_Source: DH1 Creatures Anathema, p. 7_

@@ -13,7 +13,7 @@ sources:
 
 # Flesh Hound of Khorne
 
-**Group:** [Daemons of Khorne](creatures.md#daemons-of-khorne)
+**Group:** [Daemons of Khorne](../creature-categories/daemons-of-khorne.md)
 
 ## At a glance
 

@@ -14,7 +14,7 @@ sources:
 
 # Magos Phayzarus
 
-**Group:** [Tech-heresy and constructs](npcs.md#tech-heresy-and-constructs)
+**Group:** [Tech-heresy and constructs](../creature-categories/tech-heresy-and-constructs.md)
 
 ## Profile
 

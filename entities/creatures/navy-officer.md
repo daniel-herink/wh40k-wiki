@@ -12,7 +12,7 @@ sources:
 
 # Navy Officer
 
-**Group:** [People of the Imperium](creatures.md#people-of-the-imperium)
+**Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
 ## Profile
 
@@ -32,11 +32,13 @@ sources:
 
 **Gear:** 2 spare naval pistol clips, personal vox, officer’s seal, respirator
 
+**Weapons:** Naval pistol, mono-sword or officer’s cutlass
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Naval pistol](../weapons/naval-pistol.md) | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full | Tearing |
 | mono-sword | — | — | 1d10+3 R | 2 | — | — | — |
-| or [officer’s cutlass](../weapons/officers-cutlass.md) | — | — | 1d10+3 R | — | — | — | Shocking |
+| [officer’s cutlass](../weapons/officers-cutlass.md) | — | — | 1d10+3 R | — | — | — | Shocking |
 
 _Source: RT Core Rulebook, p. 373_
 

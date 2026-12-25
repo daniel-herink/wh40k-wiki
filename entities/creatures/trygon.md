@@ -13,7 +13,7 @@ sources:
 
 # Trygon
 
-**Group:** [Tyranids](creatures.md#tyranids)
+**Group:** [Tyranids](../creature-categories/tyranids.md)
 
 ## Profile
 

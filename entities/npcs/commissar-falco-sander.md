@@ -12,7 +12,7 @@ sources:
 
 # Commissar Falco Sander
 
-**Group:** [People of the Imperium](npcs.md#people-of-the-imperium)
+**Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
 ## Profile
 

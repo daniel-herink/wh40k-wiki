@@ -13,7 +13,7 @@ sources:
 
 # Purestrain Genestealer
 
-**Group:** [Tyranids](creatures.md#tyranids)
+**Group:** [Tyranids](../creature-categories/tyranids.md)
 
 ## Profile
 

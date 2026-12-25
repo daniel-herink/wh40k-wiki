@@ -13,7 +13,7 @@ sources:
 
 # Vespid Stingwing
 
-**Group:** [Tau Empire](creatures.md#tau-empire)
+**Group:** [Tau Empire](../creature-categories/tau-empire.md)
 
 ## Profile
 

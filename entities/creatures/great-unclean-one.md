@@ -13,7 +13,7 @@ sources:
 
 # Great Unclean One
 
-**Group:** [Daemons of Nurgle](creatures.md#daemons-of-nurgle)
+**Group:** [Daemons of Nurgle](../creature-categories/daemons-of-nurgle.md)
 
 ## Profile
 

@@ -12,7 +12,7 @@ sources:
 
 # Renegade (Opponent)
 
-**Group:** [Outlaws and renegades](creatures.md#outlaws-and-renegades)
+**Group:** [Outlaws and renegades](../creature-categories/outlaws-and-renegades.md)
 
 ## Profile
 
@@ -32,15 +32,17 @@ sources:
 
 **Gear:** Tattered miss-matched clothing, spare ammunition for weapons, and either a hand vox and respirator, or gruesome trophies, human meat, and skins. Void pirates will also be equipped in armoured void suits
 
+**Weapons:** Knife, hand cannon, and either a sword or chainsword, autopistol, autogun, or pumpaction shotgun
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Knife](../weapons/knife.md) | — | — | 1d5+3 R | — | — | — | Primitive |
 | [hand cannon](../weapons/hand-cannon.md) | 30m | S/–/– | 1d10+4 | 2 | 5 | 2Full | — |
-| and either a [sword](../weapons/sword.md) | — | — | 1d10+3 R | — | — | — | Balanced, Primitive |
-| or [chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | — | — | — | Balanced, Tearing |
+| [sword](../weapons/sword.md) | — | — | 1d10+3 R | — | — | — | Balanced, Primitive |
+| [chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | — | — | — | Balanced, Tearing |
 | [autopistol](../weapons/autopistol.md) | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — |
 | [autogun](../weapons/autogun.md) | 90m | S/3/10 | 1d10+4 I | 0 | 30 | 2Full | — |
-| or [pumpaction shotgun](../weapons/pump-action-shotgun.md) | 30m | S/–/– | 1d10+4 | 0 | 8 | 2Full | Scatter |
+| [pumpaction shotgun](../weapons/pump-action-shotgun.md) | 30m | S/–/– | 1d10+4 | 0 | 8 | 2Full | Scatter |
 
 _Source: RT Core Rulebook, p. 374_
 

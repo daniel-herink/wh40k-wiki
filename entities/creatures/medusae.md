@@ -13,7 +13,7 @@ sources:
 
 # Medusae
 
-**Group:** [Beasts and monsters](creatures.md#beasts-and-monsters)
+**Group:** [Beasts and monsters](../creature-categories/beasts-and-monsters.md)
 
 ## Profile
 

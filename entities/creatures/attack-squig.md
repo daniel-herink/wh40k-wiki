@@ -13,7 +13,7 @@ sources:
 
 # Attack Squig
 
-**Group:** [Orks](creatures.md#orks)
+**Group:** [Orks](../creature-categories/orks.md)
 
 ## At a glance
 

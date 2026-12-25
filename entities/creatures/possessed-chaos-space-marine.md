@@ -13,7 +13,7 @@ sources:
 
 # Possessed Chaos Space Marine
 
-**Group:** [Chaos Space Marines](creatures.md#chaos-space-marines)
+**Group:** [Chaos Space Marines](../creature-categories/chaos-space-marines.md)
 
 ## Profile
 

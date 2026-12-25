@@ -14,7 +14,7 @@ sources:
 
 # Ulthyr Ellarion
 
-**Group:** [Eldar](npcs.md#eldar)
+**Group:** [Eldar](../creature-categories/eldar.md)
 
 ## Profile
 

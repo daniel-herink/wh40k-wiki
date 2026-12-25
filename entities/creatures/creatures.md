@@ -20,6 +20,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Beasts and monsters
 
+About this group: [Beasts and monsters](../creature-categories/beasts-and-monsters.md)
+
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Clawed Fiend](clawed-fiend.md) | RT | — | 48 | 5/10/15/30 | RT The Koronus Bestiary, p. 9 |
@@ -55,6 +57,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Eldar
 
+About this group: [Eldar](../creature-categories/eldar.md)
+
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Dark Reaper](dark-reaper.md) | RT | — | 18 | 5/10/15/30 | RT The Koronus Bestiary, p. 50 |
@@ -74,6 +78,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 | [Eldar Corsair](eldar-corsair.md) | RT | — | 12 | 5/10/15/30 | RT Core Rulebook, p. 377 |
 
 ## Orks
+
+About this group: [Orks](../creature-categories/orks.md)
 
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
@@ -101,6 +107,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Rak’Gol
 
+About this group: [Rak’Gol](../creature-categories/rakgol.md)
+
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Rak’Gol Abomination](rakgol-abomination.md) | RT | — | 35 | 5/10/15/30 | RT The Koronus Bestiary, p. 90 |
@@ -108,11 +116,15 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Sslyth
 
+About this group: [Sslyth](../creature-categories/sslyth.md)
+
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Sslyth Mercenary](sslyth-mercenary.md) | RT | — | 25 | 4/8/12/24 | RT The Koronus Bestiary, p. 93 |
 
 ## Stryxis
+
+About this group: [Stryxis](../creature-categories/stryxis.md)
 
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
@@ -121,6 +133,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 | [Stryxis Vat-Labourer](stryxis-vat-labourer.md) | RT | — | 12 | 3/6/9/18 | RT The Koronus Bestiary, p. 101 |
 
 ## Yu’Vath
+
+About this group: [Yu’Vath](../creature-categories/yuvath.md)
 
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
@@ -131,6 +145,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Daemons of Nurgle
 
+About this group: [Daemons of Nurgle](../creature-categories/daemons-of-nurgle.md)
+
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Beast of Nurgle](beast-of-nurgle.md) | RT | — | 25 | 2/4/6/12 | RT The Koronus Bestiary, p. 119 |
@@ -139,6 +155,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 | [Plaguebearer](plaguebearer.md) | DW | Elite | 30 | 3/6/9/18 | DW Mark of the Xenos, p. 113 |
 
 ## Daemons of Khorne
+
+About this group: [Daemons of Khorne](../creature-categories/daemons-of-khorne.md)
 
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
@@ -149,6 +167,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 | [Bloodletter](bloodletter.md) | DW | Elite | 25 | 4/8/12/24 | DW Mark of the Xenos, p. 110 |
 
 ## Daemons, unaligned
+
+About this group: [Daemons, unaligned](../creature-categories/daemons-unaligned.md)
 
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
@@ -165,6 +185,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Daemons of Tzeentch
 
+About this group: [Daemons of Tzeentch](../creature-categories/daemons-of-tzeentch.md)
+
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Screamer of Tzeentch](screamer-of-tzeentch.md) | RT | — | 15 | 8/16/24/48 | RT The Koronus Bestiary, p. 122 |
@@ -174,6 +196,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Mutants
 
+About this group: [Mutants](../creature-categories/mutants.md)
+
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Hullghast](hullghast.md) | DH1 | Hereticus Minoris | 18 | 3/6/9/18 | DH1 Creatures Anathema, p. 10 |
@@ -181,6 +205,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 | [Mutant Outcast](mutant-outcast.md) | RT | — | 12 | 2/4/6/12 | RT Core Rulebook, p. 372 |
 
 ## Tech-heresy and constructs
+
+About this group: [Tech-heresy and constructs](../creature-categories/tech-heresy-and-constructs.md)
 
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
@@ -198,6 +224,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Other xenos
 
+About this group: [Other xenos](../creature-categories/other-xenos.md)
+
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Enoulian Warrior](enoulian-warrior.md) | DH1 | Xenos Minoris | 12 | 3/6/9/18 | DH1 Creatures Anathema, p. 87 |
@@ -208,6 +236,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 | [Bruul Parasite](bruul-parasite.md) | DW | — | — | — | DW Mark of the Xenos, p. 66 |
 
 ## Tyranids
+
+About this group: [Tyranids](../creature-categories/tyranids.md)
 
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
@@ -232,6 +262,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Heretics and cultists
 
+About this group: [Heretics and cultists](../creature-categories/heretics-and-cultists.md)
+
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Assessor of the Black Tontine](assessor-of-the-black-tontine.md) | DH1 | Malleus Minoris | 15 | 3/6/9/18 | DH1 Creatures Anathema, p. 110 |
@@ -243,6 +275,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Daemons of Slaanesh
 
+About this group: [Daemons of Slaanesh](../creature-categories/daemons-of-slaanesh.md)
+
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Ruination of Imperfect Beauty](ruination-of-imperfect-beauty.md) | DH1 | Malleus Minoris | 25 | 4/8/12/24 | DH1 Creatures Anathema, p. 129 |
@@ -250,6 +284,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 | [Daemonette](daemonette.md) | DW | Elite | 20 | 5/10/15/30 | DW Mark of the Xenos, p. 111 |
 
 ## Tau Empire
+
+About this group: [Tau Empire](../creature-categories/tau-empire.md)
 
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
@@ -272,6 +308,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Chaos Space Marines
 
+About this group: [Chaos Space Marines](../creature-categories/chaos-space-marines.md)
+
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Chaos Space Marine Sorcerer](chaos-space-marine-sorcerer.md) | DW | Elite | 30 | 5/10/15/30 | DW Mark of the Xenos, p. 114 |
@@ -283,6 +321,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 | [Chaos Space Marine](chaos-space-marine.md) | DW | Elite | 29 | 5/10/15/30 | DW Core Rulebook, p. 364 |
 
 ## People of the Imperium
+
+About this group: [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
@@ -299,12 +339,16 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Outlaws and renegades
 
+About this group: [Outlaws and renegades](../creature-categories/outlaws-and-renegades.md)
+
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Renegade (Opponent)](renegade-opponent.md) | RT | — | 12 | 3/6/9/18 | RT Core Rulebook, p. 374 |
 | [Void Pirate Captain](void-pirate-captain.md) | RT | — | 15 | 3/6/9/18 | RT Core Rulebook, p. 374 |
 
 ## Servitors and servo-skulls
+
+About this group: [Servitors and servo-skulls](../creature-categories/servitors-and-servo-skulls.md)
 
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|

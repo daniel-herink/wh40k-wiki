@@ -12,7 +12,7 @@ sources:
 
 # Striking Scorpion
 
-**Group:** [Eldar](creatures.md#eldar)
+**Group:** [Eldar](../creature-categories/eldar.md)
 
 ## Profile
 

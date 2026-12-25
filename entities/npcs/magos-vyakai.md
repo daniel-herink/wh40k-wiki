@@ -12,7 +12,7 @@ sources:
 
 # Magos Vyakai
 
-**Group:** [People of the Imperium](npcs.md#people-of-the-imperium)
+**Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
 ## Profile
 
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Infernus Pistol | 10m | S/–/– | 2d10+4 E | 12 | 12 | Full | [belt flask] |
+| [Infernus Pistol](../weapons/inferno-pistol.md) | 10m | S/–/– | 2d10+4 E | 12 | 12 | Full | [belt flask] |
 | Las-Scalpel | — | — | 1d10 E | 5 | — | — | — |
 | Mechanised hands | — | — | 1d5+6 I | — | — | — | Primitive |
 

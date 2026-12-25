@@ -13,7 +13,7 @@ sources:
 
 # Stryxis Master
 
-**Group:** [Stryxis](creatures.md#stryxis)
+**Group:** [Stryxis](../creature-categories/stryxis.md)
 
 ## Profile
 

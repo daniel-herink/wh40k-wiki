@@ -12,7 +12,7 @@ sources:
 
 # Tau Fire Warrior
 
-**Group:** [Tau Empire](creatures.md#tau-empire)
+**Group:** [Tau Empire](../creature-categories/tau-empire.md)
 
 ## Profile
 
@@ -35,6 +35,8 @@ sources:
 **Gear:** Micro-bead, photo-visor
 
 **Threat Rating:** Troop
+
+**Weapons:** Pulse Rifle or Pulse Carbine
 
 | Weapon | Damage | Pen |
 |---|---|---|

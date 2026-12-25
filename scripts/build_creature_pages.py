@@ -21,6 +21,7 @@ from build_background_pages import names  # noqa: E402
 from build_item_pages import LINE_NAMES, LINE_ORDER, not_official, slugify, source_label  # noqa: E402
 from build_origin_pages import front, load, spaced  # noqa: E402
 from build_talent_pages import key, title as nice  # noqa: E402
+import creature_categories  # noqa: E402
 from creature_profile import assemble, parse  # noqa: E402
 from page_io import snapshot, write_page  # noqa: E402
 
@@ -57,7 +58,7 @@ def headings_apart(x):
 # Names in the profiles that differ from the title of the page they belong to. Checked by hand: the Ethereal's Honour Blade,
 # the Eldar Missile Launcher and the Loxatl Flechette blaster are other weapons than the pages with similar names.
 WEAPON_PAGES = {
-    "Tau Pulse Rifle": "pulse-rifle", "Astartes Bolter": "astartes-bolter-godwyn", "neutron blaster": "vespid-neutron-blaster", "power claw": "power-klaw", "powersword": "eldar-power-sword",
+    "Tau Pulse Rifle": "pulse-rifle", "Infernus Pistol": "inferno-pistol", "Astartes Bolter": "astartes-bolter-godwyn", "neutron blaster": "vespid-neutron-blaster", "power claw": "power-klaw", "powersword": "eldar-power-sword",
     "Plasma Rifle": "plasma-rifle-tau-battlesuit", "missile pod": "missile-pod-tau-battlesuit", "Smart Missile System": "smart-missile-system-tau-battlesuit", "Broadside Railgun": "broadside-railgun",
     "Ion Cannon": "ion-cannon", "Noise Marine Blastmaster": "blastmaster-hail-of-noise", "Noise Marine Doom Siren": "doom-siren", "Noise Marine Sonic Blaster": "sonic-blaster", "Astartes Chain Axe": "chain-axe",
     "Conversion Beamer": "astartes-conversion-beamer", "Digi-Laser": "digital-weapons", "Eviscerator Chainblade": "eviscerator", "Plasma Cannon": "plasma-cannon", "Howler Rifle": "howler-rifle",
@@ -125,7 +126,27 @@ def weapon_cells(name, inside):
     return [name, *c.values(), ", ".join(special)]
 
 
-def weapon_block(text, link):
+CHOICE = re.compile(r"\b(?:either|or|one of)\b")
+STATS = re.compile(r" ?\((?=[^()]*(?:\d[dD]\d|Pen\b|\d+m\b|Special\b))(?:[^()]|\([^()]*\))*\)")
+EXTRA = re.compile(r"^If equipped with a howdah, then (?=a )|^Particularly flash Nobz might have (?=.* instead)| will be mounted$|(?<=\)) instead$")
+LEAD = re.compile(r"^(?:(?:and|or|plus|either|an?|one|two|may replace their .*? with)\b ?)+(?=[\[A-Za-z(])")
+
+
+def weapon_choice(text, link):
+    """Where the book lets one choose: its own list first, without the numbers, then the numbers of every weapon by name."""
+    plain = re.sub(r"\s+([,.;])", r"\1", STATS.sub("", text)).strip()
+    if not CHOICE.search(re.sub(r"\([^()]*\)", "", plain)):
+        return weapon_block(text, link)
+    rows = []
+    for x in weapon_block(text, link, one_table=True):
+        cell = x.split(" | ")[0].removeprefix("| ")
+        if x.startswith("| ") and not cell.startswith("or, "):
+            x = "| " + LEAD.sub("", EXTRA.sub("", cell)) + x[len(cell) + 2:]
+        rows.append(x)
+    return [f"**Weapons:** {plain.rstrip('. ')}", ""] + rows
+
+
+def weapon_block(text, link, one_table=False):
     """Rows for "Name (numbers)", plain text for whole sentences between them."""
     out, rows = [], []
 
@@ -139,8 +160,9 @@ def weapon_block(text, link):
     while text:
         m = re.match(r"([A-Z][^.()]*(?:\([^()]*\)[^.()]*)*?(?: weapons?| options)?): (?=[A-Z])", text)
         if m and re.search(r"\b(?:may|can)\b", m[1]):              # "He may also take one of the following ranged weapons:"
-            flush()
-            out.extend([m[1] + ":", ""])
+            if not one_table:
+                flush()
+                out.extend([m[1] + ":", ""])
             text = text[m.end():]
             continue
         parts = split_top(text, ",;")
@@ -158,8 +180,10 @@ def weapon_block(text, link):
             if tail := re.fullmatch(r"(.*?) ?(\(.*\d*d\d.*\)) (with .*|will be mounted)", one):        # "Plasma Pistol (30m; ...) with Red-Dot Laser Sight"
                 one = f"{tail[1]} {tail[3]} {tail[2]}"
             m = re.fullmatch(r"(.*?) ?\((.*)\)", one)
-            if re.match(r"Many |He |The ", one) and not (m and re.search(r"\d", m[2])):
+            if re.match(r"Many |He |The |A victim ", one) and not (m and re.search(r"\d+m|\dd\d", m[2])):
                 flush()
+                if one_table:
+                    return out
                 out.extend([head + ("; " + rest if rest else "") + ("" if (head + rest).endswith(".") else "."), ""])
                 return out
             only = re.match(r"((?:or |and )?\([A-Z][a-z]+ only\)) (.*) \((.*)\)$", one)
@@ -200,7 +224,7 @@ def main() -> int:
     cite = lambda b, p, q: f"_Source: {lab(b)}, p. {p}" + (f"–{q}" if q != p else "") + "_"                          # noqa: E731
     keys = lambda d: {key(re.sub(r" \((?:Trait|Talent)\)$", "", n)): t for n, t in names(args.out / d).items()}      # noqa: E731
     talents, traits, weapons = keys("talents"), keys("traits"), keys("weapons")
-    taken = {p.stem: p for p in args.out.rglob("*.md") if p.parent not in (folder, args.out / "npcs")}
+    taken = {p.stem: p for p in args.out.rglob("*.md") if p.parent not in (folder, args.out / "npcs", args.out / creature_categories.FOLDER)}
     sizes, done = {}, []
 
     def listed(text, first, second, noted, where):
@@ -285,7 +309,7 @@ def main() -> int:
         if f.get("Weapons", "").rstrip(". ") == "None":
             out += ["**Weapons:** None", ""]
             f["Weapons"] = ""
-        w = weapon_block(f["Weapons"], weapon_link) if f.get("Weapons") else []
+        w = weapon_choice(f["Weapons"], weapon_link) if f.get("Weapons") else []
         have = re.sub(r"[^a-z0-9]", "", re.sub(r"\]\([^)]*\)", "]", " ".join(w)).lower())
         for t in re.findall(r"[A-Za-z0-9]+", f.get("Weapons", "")):
             if t.lower() not in have and t not in ("Reload", "Rld", "Clip", "Shots", "Damage", "Range"):
@@ -555,13 +579,12 @@ def main() -> int:
         group = next((x["group"] for x in es if x["kind"] == "creature" and "body_tables" in x), e["group"])
         for x in es:
             x["group"] = group
-        index = "npcs" if e["kind"] == "npc" else FOLDER
         slug, lines = e["slug"], [meta[x["book"]]["line"] for x in es]
         if slug in taken or d / f"{slug}.md" in pages or len(set(lines)) != len(lines):
             raise SystemExit(f"{title}: file name taken by {taken.get(slug)}, or two entries of one game line")
         src = [f"{meta[x['book']]['line']}/{x['book']} p{p}" for x in es for p in sorted({*range(x["first"], x["last"] + 1), *x.get("notes", [])})]
         out = front(title, slug, e["kind"], [e["kind"], slugify(group)], lines, src, today)
-        out += [f"# {title}", "", f"**Group:** [{group}]({index}.md#{re.sub(r'[^a-z0-9 -]', '', group.lower()).replace(' ', '-')})", ""]
+        out += [f"# {title}", "", f"**Group:** [{group}](../{creature_categories.FOLDER}/{slugify(group)}.md)", ""]
         if len(es) > 1:
             out += ["## At a glance", "", "| Game line | " + " | ".join(CHARS) + " | Wounds | Movement | Armour | Threat Rating |", "|" + "---|" * 14]
             out += [f"| {meta[x['book']]['line'].upper()} | " + " | ".join(x["row"] + [x["threat"]]) + " |" for x in es]
@@ -582,18 +605,26 @@ def main() -> int:
         out = front(head, index, "index", [kind, "index"], sorted({meta[e["book"]]["line"] for e in flat}), sorted({f"{meta[e['book']]['line']}/{e['book']}" for e in flat}), today)
         out += [f"# {head}", "", intro, ""]
         for g in dict.fromkeys(es[0]["group"] for es in mine):
-            out += [f"## {g}", "", "| Name | Game line | Threat Rating | Wounds | Movement | Source |", "|---|---|---|---|---|---|"]
+            out += [f"## {g}", "", f"About this group: [{g}](../{creature_categories.FOLDER}/{slugify(g)}.md)", "", "| Name | Game line | Threat Rating | Wounds | Movement | Source |", "|---|---|---|---|---|---|"]
             for es in mine:
                 if es[0]["group"] == g:
                     out += [f"| [{e['title']}]({e['slug']}.md) | {meta[e['book']]['line'].upper()} | {e.get('threat', '—')} | {sizes[e['name']][0].rstrip('.')} | {sizes[e['name']][1].rstrip('.')} | {lab(e['book'])}, p. {e['page']} |" for e in es]
             out.append("")
         pages[args.out / index / f"{index}.md"] = out
 
-    previous = snapshot([folder, args.out / "npcs"])
-    for d in (folder, args.out / "npcs"):
+    def load_book(b):
+        if b not in books:
+            books[b] = load(args.raw_dir, meta[b])
+        return [(p, y) for p, x in books[b] for y in (headings_apart(book_names(x)) if b == "dw-markofthexenos" else [x])]
+
+    ours = (folder, args.out / "npcs", args.out / creature_categories.FOLDER)
+    pages.update(creature_categories.pages(ROOT, args.out, books, load_book, meta, by_title, maxims, drops, (front, spaced, nice, key, slugify, cite, LINE_NAMES, LINE_ORDER, today)))
+    previous = snapshot(list(ours))
+    for d in ours:
         shutil.rmtree(d, ignore_errors=True)                 # only now: a failed check leaves the old pages alone
     for f_, x in pages.items():
         write_page(f_, re.sub(r"\n{3,}", "\n\n", "\n".join(x)).rstrip() + "\n", previous.get(f_))
+    review += [f"category pages, p. {p}: joined {a!r} + {b!r}" for p, a, b in creature_categories.joined]
     args.review.write_text("\n".join(review) + "\n")
     print(f"{sum(es[0]['kind'] == 'creature' for es in by_title.values())} creatures, {sum(es[0]['kind'] == 'npc' for es in by_title.values())} named characters, {sum(len(es) > 1 for es in by_title.values())} in several game lines, 2 index pages; {len(review)} remarks -> {args.review}")
     return 0

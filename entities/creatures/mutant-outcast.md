@@ -13,7 +13,7 @@ sources:
 
 # Mutant Outcast
 
-**Group:** [Mutants](creatures.md#mutants)
+**Group:** [Mutants](../creature-categories/mutants.md)
 
 ## Profile
 

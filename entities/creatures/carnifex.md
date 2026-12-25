@@ -14,7 +14,7 @@ sources:
 
 # Carnifex
 
-**Group:** [Tyranids](creatures.md#tyranids)
+**Group:** [Tyranids](../creature-categories/tyranids.md)
 
 ## Profile
 

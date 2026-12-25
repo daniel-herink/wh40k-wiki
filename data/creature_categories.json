@@ -1,0 +1,387 @@
+{
+ "_comment": "General text about whole groups of creatures, for scripts/creature_categories.py. Every group of the creature entries gets a page, also without text. covers = groups that belong under this page. sections: heading on that page of the book, up to stop (a heading) or the end of page last. moves = [book, page, paragraph, heading it belongs under]: text the layout put behind a box. edits = [book, page, text, new text], a line break sets a paragraph apart. order = [book, page, paragraph, paragraph it follows]. apart = [book, page, paragraph] that starts anew although the one before has no full stop.",
+ "categories": {
+  "Xenos": {
+   "covers": [
+    "Eldar",
+    "Orks",
+    "Tau Empire",
+    "Tyranids",
+    "Rak’Gol",
+    "Sslyth",
+    "Stryxis",
+    "Yu’Vath",
+    "Other xenos"
+   ],
+   "sections": [
+    {
+     "book": "dh1-creatures-anathema",
+     "page": 77,
+     "start": "Chapter V: Xenos",
+     "stop": "Eldar"
+    },
+    {
+     "book": "rt-corerulebook",
+     "page": 377,
+     "start": "The Xenos",
+     "stop": "eldaR coRsaIR"
+    },
+    {
+     "book": "rt-thekoronusbestiary",
+     "page": 43,
+     "start": "Chapter II: Aliens of the Expanse",
+     "stop": "NEW TALENT:"
+    },
+    {
+     "book": "dw-markofthexenos",
+     "page": 9,
+     "start": "CHAPTER I: The Alien Threat",
+     "stop": "The Tau Empire"
+    }
+   ]
+  },
+  "Chaos": {
+   "covers": [
+    "Daemons, unaligned",
+    "Daemons of Khorne",
+    "Daemons of Nurgle",
+    "Daemons of Slaanesh",
+    "Daemons of Tzeentch",
+    "Chaos Space Marines",
+    "Heretics and cultists"
+   ],
+   "sections": [
+    {
+     "book": "dh1-creatures-anathema",
+     "page": 109,
+     "start": "Chapter VI: Forces of Chaos",
+     "last": 109
+    },
+    {
+     "book": "rt-corerulebook",
+     "page": 379,
+     "start": "From Beyond",
+     "stop": "WaRP PRedatoR (eBoN geIst)"
+    },
+    {
+     "book": "rt-thekoronusbestiary",
+     "page": 117,
+     "start": "Chapter III: Denizens of the Warp",
+     "last": 118
+    },
+    {
+     "book": "rt-thekoronusbestiary",
+     "page": 125,
+     "start": "USING CREATURES OF CHAOS IN GAMES",
+     "last": 125
+    },
+    {
+     "book": "dw-corerulebook",
+     "page": 362,
+     "start": "Chaos",
+     "stop": "DAEMON PRINCE (MASTER)"
+    },
+    {
+     "book": "dw-markofthexenos",
+     "page": 99,
+     "start": "CHAPTER III: THE FORCES OF CHAOS",
+     "last": 100
+    }
+   ]
+  },
+  "Mutants": {
+   "sections": [
+    {
+     "book": "dh1-creatures-anathema",
+     "page": 7,
+     "start": "Chapter I: Mutation",
+     "last": 7
+    }
+   ]
+  },
+  "Tech-heresy and constructs": {
+   "sections": [
+    {
+     "book": "dh1-creatures-anathema",
+     "page": 16,
+     "start": "Chapter II: Forbidden Science",
+     "last": 16
+    },
+    {
+     "book": "dh1-creatures-anathema",
+     "page": 15,
+     "start": "Tech-Heresy of the Calixis Sector",
+     "last": 15
+    }
+   ]
+  },
+  "Beasts and monsters": {
+   "sections": [
+    {
+     "book": "dh1-creatures-anathema",
+     "page": 39,
+     "start": "Chapter III: Death Worlds",
+     "last": 39
+    },
+    {
+     "book": "dh1-creatures-anathema",
+     "page": 51,
+     "start": "Chapter IV: Vermin & Predators",
+     "last": 51
+    },
+    {
+     "book": "rt-thekoronusbestiary",
+     "page": 7,
+     "start": "Chapter I: Beasts and Monsters",
+     "last": 8
+    },
+    {
+     "book": "rt-thekoronusbestiary",
+     "page": 39,
+     "start": "Using Xenos Creatures in Adventures",
+     "last": 41
+    }
+   ]
+  },
+  "Eldar": {
+   "sections": [
+    {
+     "book": "dh1-creatures-anathema",
+     "page": 78,
+     "start": "Eldar",
+     "last": 78
+    },
+    {
+     "book": "rt-thekoronusbestiary",
+     "page": 44,
+     "start": "The Eldar",
+     "last": 49
+    },
+    {
+     "book": "rt-thekoronusbestiary",
+     "page": 65,
+     "start": "ELDAR ADVENTURE SEEDS",
+     "last": 65
+    }
+   ]
+  },
+  "Orks": {
+   "sections": [
+    {
+     "book": "dh1-creatures-anathema",
+     "page": 97,
+     "start": "Orks",
+     "last": 98
+    },
+    {
+     "book": "rt-thekoronusbestiary",
+     "page": 66,
+     "start": "The Orks",
+     "last": 71
+    },
+    {
+     "book": "rt-thekoronusbestiary",
+     "page": 85,
+     "start": "ORK ADVENTURE SEEDS",
+     "last": 85
+    },
+    {
+     "book": "dw-markofthexenos",
+     "page": 61,
+     "start": "Orks",
+     "last": 62,
+     "stop": "ORK TRAITS"
+    }
+   ]
+  },
+  "Tau Empire": {
+   "sections": [
+    {
+     "book": "dw-corerulebook",
+     "page": 366,
+     "start": "The Tau",
+     "stop": "TAU COMMANDER (MASTER)"
+    },
+    {
+     "book": "dw-markofthexenos",
+     "page": 9,
+     "start": "The Tau Empire",
+     "stop": "tau MarkerlIghts"
+    }
+   ]
+  },
+  "Tyranids": {
+   "sections": [
+    {
+     "book": "dw-corerulebook",
+     "page": 370,
+     "start": "Tyranids",
+     "stop": "HIVE TYRANT (MASTER)"
+    },
+    {
+     "book": "dw-markofthexenos",
+     "page": 34,
+     "start": "Tyranids",
+     "stop": "NEW TYRANID WEAPONS"
+    }
+   ]
+  },
+  "Rak’Gol": {
+   "sections": [
+    {
+     "book": "rt-thekoronusbestiary",
+     "page": 86,
+     "start": "The Rak’Gol",
+     "last": 89
+    },
+    {
+     "book": "rt-thekoronusbestiary",
+     "page": 92,
+     "start": "RAK’GOL ADVENTURE SEEDS",
+     "last": 92
+    }
+   ]
+  },
+  "Stryxis": {
+   "sections": [
+    {
+     "book": "rt-thekoronusbestiary",
+     "page": 95,
+     "start": "The Stryxis",
+     "stop": "STRYXIS NOMAD"
+    },
+    {
+     "book": "rt-thekoronusbestiary",
+     "page": 101,
+     "start": "STRYXIS SLAVES",
+     "last": 102
+    }
+   ]
+  },
+  "Yu’Vath": {
+   "sections": [
+    {
+     "book": "rt-thekoronusbestiary",
+     "page": 103,
+     "start": "The Yu’Vath",
+     "last": 106
+    },
+    {
+     "book": "rt-thekoronusbestiary",
+     "page": 115,
+     "start": "YU’VATH ADVENTURE SEEDS",
+     "last": 115
+    }
+   ]
+  },
+  "Other xenos": {
+   "sections": [
+    {
+     "book": "dw-markofthexenos",
+     "page": 66,
+     "start": "Other Xenos",
+     "stop": "bRUUL PARASITE"
+    },
+    {
+     "book": "dw-markofthexenos",
+     "page": 67,
+     "start": "On the Presence of the Unseen Enemy",
+     "last": 67
+    }
+   ]
+  },
+  "Heretics and cultists": {
+   "sections": [
+    {
+     "book": "dw-markofthexenos",
+     "page": 77,
+     "start": "CHAPTER II: RADICALS AND HERETICS",
+     "last": 77
+    }
+   ]
+  },
+  "People of the Imperium": {
+   "sections": [
+    {
+     "book": "rt-corerulebook",
+     "page": 371,
+     "start": "Allies, Enemies and Rivals",
+     "stop": "coloNIst"
+    },
+    {
+     "book": "dw-corerulebook",
+     "page": 375,
+     "start": "Non-player Characters",
+     "stop": "CHAPTER SERF"
+    }
+   ]
+  }
+ },
+ "moves": [
+  [
+   "rt-thekoronusbestiary",
+   47,
+   "Of more concern to the Imperium",
+   "ELDAR CLANS AND CRAFTWORLDS"
+  ],
+  [
+   "rt-thekoronusbestiary",
+   48,
+   "The suspended souls",
+   "SPIRIT STONES"
+  ],
+  [
+   "rt-thekoronusbestiary",
+   40,
+   "Knowledge is Power",
+   "Using Xenos Creatures in Adventures"
+  ],
+  [
+   "rt-thekoronusbestiary",
+   41,
+   "Purge the Deviants",
+   "Using Xenos Creatures in Adventures"
+  ]
+ ],
+ "edits": [
+  [
+   "dh1-creatures-anathema",
+   16,
+   "#### Using Forbidden Science",
+   "#### Using Forbidden Science in Your Game"
+  ],
+  [
+   "dh1-creatures-anathema",
+   16,
+   "#### in Your Game",
+   ""
+  ],
+  [
+   "dh1-creatures-anathema",
+   78,
+   "’s ’s own",
+   "’s own"
+  ],
+  [
+   "dw-markofthexenos",
+   10,
+   "To Codicier Taelon, by",
+   "#### A Letter on the Tau\nTo Codicier Taelon, by"
+  ]
+ ],
+ "order": [
+  [
+   "dw-markofthexenos",
+   10,
+   "is partly due to",
+   "other regions but yet"
+  ]
+ ],
+ "apart": [
+  [
+   "dh1-creatures-anathema",
+   78,
+   "The Eldar are a rare and mysterious"
+  ]
+ ]
+}

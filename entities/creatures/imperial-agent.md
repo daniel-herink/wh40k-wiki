@@ -12,7 +12,7 @@ sources:
 
 # Imperial Agent
 
-**Group:** [People of the Imperium](creatures.md#people-of-the-imperium)
+**Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
 ## Profile
 

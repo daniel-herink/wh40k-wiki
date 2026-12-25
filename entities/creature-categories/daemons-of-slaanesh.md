@@ -1,0 +1,22 @@
+---
+title: "Daemons of Slaanesh"
+slug: daemons-of-slaanesh
+type: creature-category
+created: 2026-12-25
+updated: 2026-12-25
+lines: [dh1, dw]
+tags: [creature-category, line-dh1, line-dw]
+sources:
+  - "dh1/dh1-creatures-anathema"
+  - "dw/dw-markofthexenos"
+---
+
+# Daemons of Slaanesh
+
+**Part of:** [Chaos](chaos.md)
+
+## Creatures
+
+- [Daemonette](../creatures/daemonette.md) (DW)
+- [Keeper of Secrets](../creatures/keeper-of-secrets.md) (DW)
+- [Ruination of Imperfect Beauty](../creatures/ruination-of-imperfect-beauty.md) (DH1)

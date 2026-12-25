@@ -12,7 +12,7 @@ sources:
 
 # Servitor Drone
 
-**Group:** [Servitors and servo-skulls](creatures.md#servitors-and-servo-skulls)
+**Group:** [Servitors and servo-skulls](../creature-categories/servitors-and-servo-skulls.md)
 
 ## Profile
 

@@ -12,7 +12,7 @@ sources:
 
 # Bomb Squig
 
-**Group:** [Orks](creatures.md#orks)
+**Group:** [Orks](../creature-categories/orks.md)
 
 ## Profile
 

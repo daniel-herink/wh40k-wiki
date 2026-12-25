@@ -13,7 +13,7 @@ sources:
 
 # Ork Kaptin
 
-**Group:** [Orks](creatures.md#orks)
+**Group:** [Orks](../creature-categories/orks.md)
 
 ## Profile
 
@@ -37,14 +37,14 @@ sources:
 
 **Gear:** 2 Ammo clips, 4d10 Ork teeth (“teef ”), scavenged metal and components, two ammo clips his weapons, wildly ostentatious (for an Ork) clothing
 
+**Weapons:** Shoota; Power Klaw, or Choppa, or Big Choppa. Many Kaptins have Kustom Weapons and GMs should feel free to create modified versions of Ork weapons befitting the biggest and toughest Ork aboard
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
 | [Power Klaw](../weapons/power-klaw.md) | — | — | 2d10+12 E | 9 | — | — | Power Field, Unwieldy |
-| or [Choppa](../weapons/choppa.md) | — | — | 1d10+15 R | 2 | — | — | Unbalanced |
-| or [Big Choppa](../weapons/big-choppa.md) | — | — | 2d10+15 R | 2 | — | — | Tearing, Unbalanced |
-
-Many Kaptins have Kustom Weapons and GMs should feel free to create modified versions of Ork weapons befitting the biggest and toughest Ork aboard.
+| [Choppa](../weapons/choppa.md) | — | — | 1d10+15 R | 2 | — | — | Unbalanced |
+| [Big Choppa](../weapons/big-choppa.md) | — | — | 2d10+15 R | 2 | — | — | Tearing, Unbalanced |
 
 ### Special rules
 

@@ -12,7 +12,7 @@ sources:
 
 # Pyrexia
 
-**Group:** [Outlaws and renegades](npcs.md#outlaws-and-renegades)
+**Group:** [Outlaws and renegades](../creature-categories/outlaws-and-renegades.md)
 
 ## Profile
 

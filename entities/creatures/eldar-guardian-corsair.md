@@ -13,7 +13,7 @@ sources:
 
 # Eldar Guardian/Corsair
 
-**Group:** [Eldar](creatures.md#eldar)
+**Group:** [Eldar](../creature-categories/eldar.md)
 
 ## Profile
 
@@ -37,12 +37,14 @@ sources:
 
 **Gear:** 3 spare ammunition clips, Waystone gem, Jump Pack (Corsairs only), Void Gear† (Corsairs only)
 
+**Weapons:** Shuriken Catapult or Shuriken Pistol and Xeno–crafted Chainsword or (Corsair only) Lasblaster, 2 Plasma Grenades, 2 Blind Grenades, xenos fighting knife
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Shuriken Catapult](../weapons/shuriken-catapult.md) | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | Reliable |
-| or [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable |
-| and Xeno–crafted [Chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | Tearing |
-| or (Corsair only) [Lasblaster](../weapons/lasblaster.md) | 100m | S/2/4 | 1d10+3 E | 4 | 60 | Full | Reliable |
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable |
+| Xeno–crafted [Chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | Tearing |
+| (Corsair only) [Lasblaster](../weapons/lasblaster.md) | 100m | S/2/4 | 1d10+3 E | 4 | 60 | Full | Reliable |
 | 2 Plasma Grenades | — | — | — | — | — | — | — |
 | 2 Blind Grenades | — | — | — | — | — | — | — |
 | xenos fighting knife | — | — | 1d5+4 R | 2 | — | — | — |

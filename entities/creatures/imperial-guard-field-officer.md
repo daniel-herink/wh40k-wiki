@@ -12,7 +12,7 @@ sources:
 
 # Imperial Guard Field Officer
 
-**Group:** [People of the Imperium](creatures.md#people-of-the-imperium)
+**Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
 ## Profile
 
@@ -34,12 +34,14 @@ sources:
 
 **Gear:** Personal comm-link, respirator
 
+**Weapons:** Boltgun, Bolt Pistol, Power Sword or Chainsword
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Boltgun](../weapons/boltgun.md) | 90m | S/2/– | 1d10+5 X | 4 | 24 | Full | Tearing |
 | [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing |
 | [Power Sword](../weapons/power-sword.md) | — | — | 1d10+8 E | 6 | — | — | Balanced, Power Field |
-| or [Chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
+| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
 
 _Source: DW Core Rulebook, p. 376_
 

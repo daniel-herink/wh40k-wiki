@@ -13,7 +13,7 @@ sources:
 
 # Archimedes Noxt
 
-**Group:** [Mutants](npcs.md#mutants)
+**Group:** [Mutants](../creature-categories/mutants.md)
 
 ## Profile
 

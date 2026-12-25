@@ -13,7 +13,7 @@ sources:
 
 # Sslyth Mercenary
 
-**Group:** [Sslyth](creatures.md#sslyth)
+**Group:** [Sslyth](../creature-categories/sslyth.md)
 
 ## Profile
 

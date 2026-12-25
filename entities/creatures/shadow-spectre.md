@@ -12,7 +12,7 @@ sources:
 
 # Shadow Spectre
 
-**Group:** [Eldar](creatures.md#eldar)
+**Group:** [Eldar](../creature-categories/eldar.md)
 
 ## Profile
 

@@ -16,7 +16,7 @@ sources:
 
 # Lictor
 
-**Group:** [Tyranids](creatures.md#tyranids)
+**Group:** [Tyranids](../creature-categories/tyranids.md)
 
 ## At a glance
 

@@ -13,7 +13,7 @@ sources:
 
 # Void Pirate Captain
 
-**Group:** [Outlaws and renegades](creatures.md#outlaws-and-renegades)
+**Group:** [Outlaws and renegades](../creature-categories/outlaws-and-renegades.md)
 
 ## Profile
 

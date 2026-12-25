@@ -13,7 +13,7 @@ sources:
 
 # Enoulian Warrior
 
-**Group:** [Other xenos](creatures.md#other-xenos)
+**Group:** [Other xenos](../creature-categories/other-xenos.md)
 
 ## Profile
 

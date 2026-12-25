@@ -13,7 +13,7 @@ sources:
 
 # Khorne Berzerker
 
-**Group:** [Chaos Space Marines](creatures.md#chaos-space-marines)
+**Group:** [Chaos Space Marines](../creature-categories/chaos-space-marines.md)
 
 ## Profile
 
@@ -37,12 +37,14 @@ sources:
 
 **Threat Rating:** Elite
 
+**Weapons:** Astartes Chainsword or Berzerker Axe, Astartes Bolt Pistol or Astartes Plasma Pistol
+
 | Weapon | Range | RoF | Damage | Pen | Reload | Special |
 |---|---|---|---|---|---|---|
 | [Astartes Chainsword](../weapons/astartes-chainsword.md) | — | — | 1d10+14 R | 4 | — | Balanced, Tearing |
-| or Berzerker Axe | — | — | 1d10+18 R | 4 | — | Tearing |
+| Berzerker Axe | — | — | 1d10+18 R | 4 | — | Tearing |
 | [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | Full | Clip12, Tearing |
-| or [Astartes Plasma Pistol](../weapons/astartes-plasma-pistol.md) | 30m | S/2/– | 2d10+6 E | 6 | 3Full | Clip10, Overheat |
+| [Astartes Plasma Pistol](../weapons/astartes-plasma-pistol.md) | 30m | S/2/– | 2d10+6 E | 6 | 3Full | Clip10, Overheat |
 
 _Source: DW Mark of the Xenos, p. 116_
 

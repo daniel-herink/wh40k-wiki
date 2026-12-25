@@ -14,7 +14,7 @@ sources:
 
 # Inquisitor Thaddeus Hakk
 
-**Group:** [Inquisition](npcs.md#inquisition)
+**Group:** [Inquisition](../creature-categories/inquisition.md)
 
 ## Profile
 
