@@ -5,7 +5,7 @@ type: creature
 created: 2026-12-25
 updated: 2026-12-25
 lines: [dh1]
-tags: [creature, daemons-no-single-god, line-dh1]
+tags: [creature, daemon-unaligned, line-dh1]
 sources:
   - "dh1/dh1-creatures-anathema p65"
   - "dh1/dh1-creatures-anathema p66"
@@ -13,7 +13,7 @@ sources:
 
 # Skin Taker (Warp Daemon)
 
-**Group:** [Daemons, no single god](creatures.md#daemons-no-single-god)
+**Group:** [Daemon, unaligned](creatures.md#daemon-unaligned)
 
 ## Profile
 

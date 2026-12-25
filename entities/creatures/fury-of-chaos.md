@@ -5,14 +5,14 @@ type: creature
 created: 2026-12-24
 updated: 2026-12-25
 lines: [rt]
-tags: [creature, daemons-no-single-god, line-rt]
+tags: [creature, daemon-unaligned, line-rt]
 sources:
   - "rt/rt-thekoronusbestiary p121"
 ---
 
 # Fury of Chaos
 
-**Group:** [Daemons, no single god](creatures.md#daemons-no-single-god)
+**Group:** [Daemon, unaligned](creatures.md#daemon-unaligned)
 
 ## Profile
 

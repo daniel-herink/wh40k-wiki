@@ -257,7 +257,7 @@
   },
   {
    "title": "Skin Taker (Warp Daemon)",
-   "group": "Daemons, no single god",
+   "group": "Daemon, unaligned",
    "kind": "creature",
    "book": "dh1-creatures-anathema",
    "page": 65,
@@ -447,7 +447,7 @@
   },
   {
    "title": "Alley Reaper",
-   "group": "Daemons, no single god",
+   "group": "Daemon, unaligned",
    "kind": "creature",
    "book": "dh1-creatures-anathema",
    "page": 112,
@@ -459,7 +459,7 @@
   },
   {
    "title": "Burning One",
-   "group": "Daemons, no single god",
+   "group": "Daemon, unaligned",
    "kind": "creature",
    "book": "dh1-creatures-anathema",
    "page": 114,
@@ -473,7 +473,7 @@
   },
   {
    "title": "Daemonic Ammunition",
-   "group": "Daemons, no single god",
+   "group": "Daemon, unaligned",
    "kind": "creature",
    "book": "dh1-creatures-anathema",
    "page": 116,
@@ -523,7 +523,7 @@
   },
   {
    "title": "Lady of the Voids",
-   "group": "Daemons, no single god",
+   "group": "Daemon, unaligned",
    "kind": "creature",
    "book": "dh1-creatures-anathema",
    "page": 123,
@@ -547,7 +547,7 @@
   },
   {
    "title": "Praedatoris of the Starry Order",
-   "group": "Daemons, no single god",
+   "group": "Daemon, unaligned",
    "kind": "creature",
    "book": "dh1-creatures-anathema",
    "page": 127,
