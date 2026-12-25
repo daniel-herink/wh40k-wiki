@@ -3,7 +3,7 @@ title: "Acolyte of Abraxas (RT)"
 slug: acolyte-of-abraxas-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:
@@ -18,7 +18,9 @@ sources:
 
 “Heresy is a word invented by small minds who wish to keep Mankind forever in the dark. Knowledge can only be gained by opening the mind to the wonders bestowed on the universe by the Omnissiah, who in his wisdom gave knowledge not just to Man but to many races across the galaxy. We must awaken our minds to this knowledge—by whatever means necessary—and partake of the Omnissiah’s majesty. This, and so much more, the device has revealed to me.”
 
-–Heretek Magos Decius Abraxas E he Logicians and other renegades have long plagued the Koronus Expanse, and Magos Decius Abraxas was yet another heretek who once sojourned beyond the Maw in search of wicked secrets of races long dead. While some stray Tech-Priests even consort with xenos and their blasphemous technology, Abraxas’s tech-heresy knew no bounds. Once a disciple of Paracelcus Thule, Abraxas became convinced that the Omnissiah’s greatest truths were hidden beyond the Calyx Expanse, claiming that these mysteries were evident in the psycho-technology of certain xenos races, notably the dreaded Yu’Vath. Defying the tenets of the Mechanicus, Abraxas sought to unlock the ultimate secrets of the universe by awakening the psychic potential sleeping in the relics of dead empires.
+–Heretek Magos Decius Abraxas
+
+The Logicians and other renegades have long plagued the Koronus Expanse, and Magos Decius Abraxas was yet another heretek who once sojourned beyond the Maw in search of wicked secrets of races long dead. While some stray Tech-Priests even consort with xenos and their blasphemous technology, Abraxas’s tech-heresy knew no bounds. Once a disciple of Paracelcus Thule, Abraxas became convinced that the Omnissiah’s greatest truths were hidden beyond the Calyx Expanse, claiming that these mysteries were evident in the psycho-technology of certain xenos races, notably the dreaded Yu’Vath. Defying the tenets of the Mechanicus, Abraxas sought to unlock the ultimate secrets of the universe by awakening the psychic potential sleeping in the relics of dead empires.
 
 For more than a century, Abraxas explored the Expanse, from the Heathen Stars to the Accursed Demesne and beyond into the Unbeholden Reaches and Alenic Depths, delving into the darkest recesses in search of artefacts resonant with psychic power. Amassing a hoard of xenotechnology, Abraxas and his disciples undertook some of the most heinous experiments imaginable (at least in the eyes of the Mechanicus), integrating proscribed alien artefacts into their own bodies and fusing the machine-spirits of their holy augmetics with these profane xenos devices. Though unsubstantiated by any verifiable eye-witness accounts, rumours abound that Abraxas and his acolytes were able to channel the psychic energies of these artefacts through dormant areas of their minds and manifest abilities akin to those of the most potent psykers in the Imperium. While Abraxas himself disappeared into the Rifts of Hecaton nearly seven decades ago, several of his students still wander the Expanse, following in their master’s footsteps. Guided by whispered rumours and ancient star charts, these peculiar Explorators seek out xenos artefacts with a connection to the Warp. From the dead maze cities of the Egarian Dominion to forgotten outposts of the Eldar and the Yu’Vath to the caravan ships of the Stryxis, these acolytes continue Abraxas’s work, hunting always for the elusive and deadly machines that might unlock the secrets they believe the Omnissiah has hidden away for those with the will to claim them.
 
@@ -37,8 +39,6 @@ Talents and traits introduced here: [Unhallowed Discovery](../talents/unhallowed
 ## Force (weapon quality)
 
 Force weapons are unique in that they only function properly when wielded by a true psyker, whose mental energies turn these ordinary-looking weapons into devices of terrifying power. They can take the form of almost any normal hand weapon such as a sword, axe, halberd or hammer, and in the hands of a non-psyker they would function as such. When a psyker directs his powers through them though, such a weapon can multiply his strength to superhuman levels. Force weapons have special rules when used by a psyker and otherwise count as a Best Craftsmanship Mono variant of the standard Primitive weapon. In the hands of a psyker, the weapon deals bonus Damage and gains bonus Penetration equal to the psyker’s Psy Rating (so Psy Rating 3 would grant +3 Damage and +3 Penetration) and the Damage type changes to Energy. In addition, whenever a psyker Damages an opponent with a Force Weapon, he may make a Focus Power Test (Opposed Willpower) as a Free Action. For each Degree by which he wins the Opposed Willpower Test, the Force Weapon’s wielder deals an additional 1d10 Energy Damage, ignoring Armour or Toughness Bonus. Force Weapons cannot be destroyed by weapons with the Power Field Quality. Navigators gain no bonuses for wielding Force Weapons, as they do not have a Psy Rating.
-
-2T`]jeV`W2ScRiRd2UgR_TVd
 
 Special: The Explorer receives the Enemy (Adeptus Mechanicus) and Rival (Adeptus Mechanicus) Talents when taking this Alternate Career Rank.
 

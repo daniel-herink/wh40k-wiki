@@ -3,7 +3,7 @@ title: "Sword Brother (DW)"
 slug: sword-brother-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -31,9 +31,7 @@ Sword Brethren gain a chainsword and either a second Chapter Trapping or a Charm
 
 ## Sword brethren special ability: veteran of the endless crusade
 
-Sword Brothers are veterans of many battles, with the proven ability and accumulated glory that comes only from facing the enemies of the Imperium on countless battlefields under countless alien suns. Through long years of battle and bloodshed, they have acquired a wealth of combat experience and learnt a variety of deaths to inflict upon the mutant, the alien, the heretic, and the daemon. Further, they have the ambition and
-
-ERS]V "¶"+ Dh`cU 3c`eYVc 2UgR_TVd personal drive to keep striving for martial perfection, unwilling to cease their personal quest to attain victory and glory for themselves, their Chapter, and the Emperor. To reflect this combat experience, Sword Brethren may choose one of the following special abilities during the Preparation phase of each Mission. These abilities represent the skills and experience gained through their years of endless warfare. Once chosen, the special ability cannot be changed until the Mission is completed and the Battle-Brother takes part in another Preparation phase.
+Sword Brothers are veterans of many battles, with the proven ability and accumulated glory that comes only from facing the enemies of the Imperium on countless battlefields under countless alien suns. Through long years of battle and bloodshed, they have acquired a wealth of combat experience and learnt a variety of deaths to inflict upon the mutant, the alien, the heretic, and the daemon. Further, they have the ambition and personal drive to keep striving for martial perfection, unwilling to cease their personal quest to attain victory and glory for themselves, their Chapter, and the Emperor. To reflect this combat experience, Sword Brethren may choose one of the following special abilities during the Preparation phase of each Mission. These abilities represent the skills and experience gained through their years of endless warfare. Once chosen, the special ability cannot be changed until the Mission is completed and the Battle-Brother takes part in another Preparation phase.
 
 - Righteous Rage: The Sword Brother’s hearts burn with the fury of one who has seen many of the horrors of the galaxy and learned only to detest them. His passion for the extinction of all that is not human knows no bounds and is only barely restrained by the stoic determination typical of those who descend from Rogal Dorn. The Sword Brother gains the Frenzy Talent and, while in a frenzied state, increases the bonus gained from the Hatred Talent (including any temporarily conferred onto the Sword Brother by the Litany of Hate Talent) to +20.
 - Eternal Crusader: The Sword Brother has endured much and triumphed in spite of it, and possesses a deep understanding for the necessity and righteousness of the Black Templars’ Crusade. While he still draws

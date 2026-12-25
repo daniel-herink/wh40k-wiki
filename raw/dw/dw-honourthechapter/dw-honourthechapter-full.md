@@ -29,57 +29,57 @@ TM
 
 <!-- page 3 -->
 
-=VRU5VgV]`aVc Tim Flanders
+Lead Developer Tim Flanders
 
-#### HcZeZ_XR_U5VgV]`a^V_e
+#### Writing and Development
 
 Owen Barnes, Tim Cox, John Dunn, Andrew Fischer, Jeff Hall, Andy Hoare, and Sam Stewart
 
-6UZeZ_X Graham Davey
+Editing Graham Davey
 
-Ac``WcVRUZ_X Dave Johnson and Julija Petkus
+Proofreading Dave Johnson and Julija Petkus
 
-8cRaYZT5VdZX_ Brian Schomburg and Shaun Boyke
+Graphic Design Brian Schomburg and Shaun Boyke
 
-4`gVc2ce Michael Phillippi
+Cover Art Michael Phillippi
 
-#### :_eVcZ`c2ce
+#### Interior Art
 
 Dimitri Bielak, Alberto Bontempi, Matt Bradbury, Kevin Childress, Kevin T. Chin, David Griffith, Anton Kokarev, Jason Juta, Jorge Maese, Ameen Naksewee, David Auden Nash, Mark W. Smith, Florian Stitz, Aidan Wilson
 
->R_RXZ_X2ce5ZcVTe`c Andrew Navaro
+Managing Art Director Andrew Navaro
 
-2ce5ZcVTeZ`_ Mike Linnemann
+Art Direction Mike Linnemann
 
-Ac`UfTeZ`_>R_RXV^V_e Eric Knight
+Production Management Eric Knight
 
-=ZTV_dZ_XR_U5VgV]`a^V_e4``cUZ_Re`c Deb Beck
+Licensing and Development Coordinator Deb Beck
 
 ## CREDITS
 
-6iVTfeZgV8R^V5VdZX_Vc Corey Konieczka
+Executive Game Designer Corey Konieczka
 
-6iVTfeZgVAc`UfTVc Michael Hurley
+Executive Producer Michael Hurley
 
-AfS]ZdYVc Christian T. Petersen
+Publisher Christian T. Petersen
 
 ### Games Workshop
 
-=ZTV_dZ_X>R_RXVcd John French and Andy Hall
+Licensing Managers John French and Andy Hall
 
-9VRU`W=ZTV_dZ_X Jon Gillard
+Head of Licensing Jon Gillard
 
-9VRU`W=ZTV_dZ_X=VXR]R_U DecReVXZTAc`[VTed Andy Jones
+Head of Licensing, Legal and Strategic Projects Andy Jones
 
-9VRU`W:_eV]]VTefR]Ac`aVcej Alan Merrett
+Head of Intellectual Property Alan Merrett
 
-#### DaVTZR]EYR_\d
+#### Special Thanks
 
 Playtest Coordinator Ronald DeValk, Benn Williams, Matthew ‘H.B.M.C.’ Eustace, Trevor Stamper, Mike Jett, “The Librarians” Pim Mauve with Gerlof Woudstra, Keesjan Kleef, Jan-Cees Voogd, and Joris Voogd; “Unrepentant” Lachlan ‘Raith’ Conley with Brad Twaddell, Fiona Coath, Jordan Dixon, and Mark McLaughlin; “No Guts No Glory!” Sean Connor with Stephen Pitson, Adam Lloyd, and Ben Newman.
 
 <!-- page 4 -->
 
-## 4`_eV_ed
+## Contents
 
 #### Introduction 4
 
@@ -89,11 +89,11 @@ Gene-Seed.......................................................................
 
 <!-- page 5 -->
 
-## :_ec`UfTeZ`_ E
+## Introduction
 
-he Space Marines of the Adeptus Astartes are the champions of Humanity—the strongest, bravest, purest and best equipped warriors of the Imperium. Yet, even within this elite warrior brotherhood there exists a company of brethren, each of whom has foregone the fellowship of his kin in order to stand the Long Watch. These are the brethren of the Deathwatch, the elite of the elite, the very best the thousand and more Chapters of the Adeptus Astartes can produce. While many Battle-Brothers are drawn from the most wellknown Chapters—the Blood Angels, the Space Wolves, the Ultramarines, and others of the so-called First Founding—still more hail from lesser known bodies, the Successors of the great Legions. Some of these Chapters are every bit as famous as their celebrated progenitors, while others are all but unheralded. In a small number of cases, the brethren standing the Long Watch might in fact represent the last of their line, their Chapter long lost to the incessant wars of the 41st Millennium.
+The Space Marines of the Adeptus Astartes are the champions of Humanity—the strongest, bravest, purest and best equipped warriors of the Imperium. Yet, even within this elite warrior brotherhood there exists a company of brethren, each of whom has foregone the fellowship of his kin in order to stand the Long Watch. These are the brethren of the Deathwatch, the elite of the elite, the very best the thousand and more Chapters of the Adeptus Astartes can produce. While many Battle-Brothers are drawn from the most wellknown Chapters—the Blood Angels, the Space Wolves, the Ultramarines, and others of the so-called First Founding—still more hail from lesser known bodies, the Successors of the great Legions. Some of these Chapters are every bit as famous as their celebrated progenitors, while others are all but unheralded. In a small number of cases, the brethren standing the Long Watch might in fact represent the last of their line, their Chapter long lost to the incessant wars of the 41st Millennium.
 
-#### HYRe»dZ_ eYZdS``\0 9
+#### What’s in this book? H
 
 ONOUR THE CHAPTER provides a wealth of options for players who want to play characters drawn from one of the numerous Chapters created during the Second or subsequent Foundings. New character creation rules are provided, along with a wealth of relics unique to each Chapter. In addition, the book provides Game Masters with guidance and adventure seeds, utilising the material presented throughout.
 
@@ -117,9 +117,9 @@ The last chapter in the book is a wealth of information, guidance, and ideas for
 
 <!-- page 6 -->
 
-## EYVDVT`_U 7`f_UZ_X 3
+## The Second Founding
 
-y far the most celebrated of the Space Marine Chapters are those that were created during the First Founding. These represent the inheritors of the original Legions, twenty of which were created by the Emperor himself at the dawn of the Great Crusade. As history records, half of the Emperor’s sons—the Primarchs— turned against him, leading their Legions against those that remained loyal to Humanity. Of two Legions, no records survive, while the remaining nine that turned to the service of Chaos plague the Imperium of Man to this day. Of the loyalists, another nine Legions survived the galactic civil war that was the Horus Heresy, and in its aftermath these were divided so that no single martial body could ever again wield such power as to bring not just the Imperium, but Mankind itself, to the very brink of destruction. The nine Legions were each split into bodies of around a thousand Battle-Brothers, sometimes according to existing internal structures, sometimes according to varying doctrines at large within the Legion. The smaller of the Legions, in particular the Salamanders, emerged from the cauldron of civil war with dramatically reduced numbers, though was ever as numerous as other Legions. The Salamanders were divided fewer times, when compared to other Legions. Most notably the Ultramarines, who had always been a most prolific legion, were divided into several bodies. This event became known as the Second Founding, and it created a second generation of Space Marine formations known as Chapters. Each inherited much of the nature of its “progenitor” and while many remained true to the traditions and doctrines of their sires, others struck out on their own to carve their own legends in the annals of the Imperium’s history. Ten thousand years after the Second Founding, it remains a mystery exactly how many Chapters were created. This is in no small part due to the nature of the Imperium itself. The Emperor’s domains consist of an unknowable number of settled worlds and a greater number still of other planets claimed but barely trod by human feet. The Imperium is a supremely superstitious realm scattered across an unimaginable volume of space, and travel and communication between each cluster of worlds is only possible by way of what amounts to witchery. As such, it is difficult to maintain coherent records, and such a task is made all but impossible by the continuous, apocalyptic ebb and flow of planet-razing war. Accounts of the number of Chapters vary wildly and the names and natures of them all remain a mystery guarded by time and forgotten by human memory. Some Second Founding Chapters exist in name only, their deeds interwoven with legend and myth despite there being no material evidence of their existence. It may be that all that remains of some Second Founding Chapters is a tattered banner in a forgotten shrine. Such relics of a long forgotten age hold honours earned in places that no longer exist and name battles in which millions of forgotten heroes might have given all for the God-Emperor of Mankind.
+By far the most celebrated of the Space Marine Chapters are those that were created during the First Founding. These represent the inheritors of the original Legions, twenty of which were created by the Emperor himself at the dawn of the Great Crusade. As history records, half of the Emperor’s sons—the Primarchs— turned against him, leading their Legions against those that remained loyal to Humanity. Of two Legions, no records survive, while the remaining nine that turned to the service of Chaos plague the Imperium of Man to this day. Of the loyalists, another nine Legions survived the galactic civil war that was the Horus Heresy, and in its aftermath these were divided so that no single martial body could ever again wield such power as to bring not just the Imperium, but Mankind itself, to the very brink of destruction. The nine Legions were each split into bodies of around a thousand Battle-Brothers, sometimes according to existing internal structures, sometimes according to varying doctrines at large within the Legion. The smaller of the Legions, in particular the Salamanders, emerged from the cauldron of civil war with dramatically reduced numbers, though was ever as numerous as other Legions. The Salamanders were divided fewer times, when compared to other Legions. Most notably the Ultramarines, who had always been a most prolific legion, were divided into several bodies. This event became known as the Second Founding, and it created a second generation of Space Marine formations known as Chapters. Each inherited much of the nature of its “progenitor” and while many remained true to the traditions and doctrines of their sires, others struck out on their own to carve their own legends in the annals of the Imperium’s history. Ten thousand years after the Second Founding, it remains a mystery exactly how many Chapters were created. This is in no small part due to the nature of the Imperium itself. The Emperor’s domains consist of an unknowable number of settled worlds and a greater number still of other planets claimed but barely trod by human feet. The Imperium is a supremely superstitious realm scattered across an unimaginable volume of space, and travel and communication between each cluster of worlds is only possible by way of what amounts to witchery. As such, it is difficult to maintain coherent records, and such a task is made all but impossible by the continuous, apocalyptic ebb and flow of planet-razing war. Accounts of the number of Chapters vary wildly and the names and natures of them all remain a mystery guarded by time and forgotten by human memory. Some Second Founding Chapters exist in name only, their deeds interwoven with legend and myth despite there being no material evidence of their existence. It may be that all that remains of some Second Founding Chapters is a tattered banner in a forgotten shrine. Such relics of a long forgotten age hold honours earned in places that no longer exist and name battles in which millions of forgotten heroes might have given all for the God-Emperor of Mankind.
 
 Of the Second Founding Chapters that remain in existence, some retain close links with their progenitors, while others barely acknowledge any kinship at all. Where the two share some inherited genetic abnormality, as is the case with the Blood Angels, the progenitor and its offspring are likely to remain close to one another, sometimes working together to overcome whatever afflicts them. In the case of the scions of the Ultramarines Legion, many Second Founding Chapters have chosen to maintain close links with their sires because they share a common martial code and ancient traditions. So closely knit are the Ultramarines and their Successor Chapters that the entire group often refers to itself as the Primogenitor—the First Born—Chapters.
 
@@ -145,25 +145,25 @@ BLACK TEMPLARS s STORM WARDENS s BLOOD RAVENS s RED SCORPIONS s MARINES ERRANT s
 
 <!-- page 9 -->
 
-## 4YRaeVc:+EYV 6^aVc`c»d 7Z_Vde
+## Chapter I: The Emperor’s Finest
 
 “Today we face those who betrayed our predecessors. Today we bring death to those who turned from the light of the Emperor and broke faith with their brothers. Today we bring honour to those who came before us as we lay low these traitors! For Vilamus! For Guilliman! For the Emperor!”
 
-–Brother-Captain Haeron of the Marines Errant E
+–Brother-Captain Haeron of the Marines Errant
 
-he Space Marines of the Adeptus Astartes comprise the greatest military force the galaxy has ever seen. In the days of the Great Crusade, the Legions of the Adeptus Astartes brought the light of the Emperor to countless worlds. It has been ten-thousand years since that time and the Imperium is still made safe by the labours of the Space Marines. Most well-known are the Chapters of the First Founding; the Chapters formed directly from the Legions of old. Alongside them now fight hundreds of Chapters, created from the gene-seed of the original Chapters. The Battle-Brothers of these later Foundings
+The Space Marines of the Adeptus Astartes comprise the greatest military force the galaxy has ever seen. In the days of the Great Crusade, the Legions of the Adeptus Astartes brought the light of the Emperor to countless worlds. It has been ten-thousand years since that time and the Imperium is still made safe by the labours of the Space Marines. Most well-known are the Chapters of the First Founding; the Chapters formed directly from the Legions of old. Alongside them now fight hundreds of Chapters, created from the gene-seed of the original Chapters. The Battle-Brothers of these later Foundings
 
 are every bit as mighty as their predecessors, holding to a tradition of duty, honour, and glory ten-thousand years in the making. In this section of HONOUR THE CHAPTER the most lauded Space Marine Chapters of the Second and subsequent foundings are covered in great detail. The history, dogma, and combat doctrines of these Chapters is described alongside the relevant information players need to create characters belonging to each Chapter. The two Space Marine Chapters introduced in the DEATHWATCH Core Rulebook which were not created in the First Founding, the Black Templars and the Storm Wardens, are covered below as well. Each of those two Chapters has additional information for players, including Solo-mode and Squadmode Abilities, new Oaths and Chapter Pasts, as well as new Chapter-specific Advanced Specialities.
 
 <!-- page 10 -->
 
-## 3]RT\EV^a]Rcd
+## Black Templars
 
 “Zeal makes all things possible, duty makes all things simple.”
 
-–Sigismund of the Imperial Fists Chapter E
+–Sigismund of the Imperial Fists Chapter
 
-he Black Templars are the best-known example of a crusading Chapter in the whole Imperium; their doctrines, traditions, and organisation reflect their particular approach to prosecuting the Imperium’s wars. The Chapter is divided into a variable number of selfcontained and highly mobile forces known as Crusades, each commanded by a Marshal, whose only superior is the High Marshal of the Chapter himself. Under most circumstances, the Chapter is divided into no more than three separate Crusade forces, though during especially calamitous times the number has risen to several times more. Crusade forces are such large and powerful bodies that they are usually sub-divided into tactical bodies known as Fighting Companies, and each of these is led by a Castellan. With the successful conclusion of a war for which a Crusade force has been raised, the various Fighting Companies within it are likely to be assigned a new mission, redeployed piecemeal to bolster other Crusades already in the field, or sometimes amalgamated into the High Marshal’s household until such time as a new Crusade force is mustered. Each Crusade force is raised from available Fighting Companies in order to prosecute a particular foe, purge a specific region of space or attain a definite goal. Many of these wars are planned and undertaken by the Chapter itself, according to the wisdom of its current High Marshal and other highly ranked Chapter officers, but others are undertaken as a result of petitions from other institutions within the Imperium. In the main, the High Marshal of the Black Templars is likely to receive only the highestranked petitioners, generally those with a warrant from the Senate Imperialis itself and therefore speaking with the direct authority of the High Lords of Terra and the Emperor himself. On occasion, however, the High Marshal might agree to hear the petitions of especially highly placed Inquisitors or even well-regarded Rogue Traders, though he is under no obligation to offer such men any aid. Many times in its glorious history, the Chapter has gone to war alongside other august bodies, and a complex web of mutual obligation and honour has evolved. The Chapter’s propensity for launching such crusades is not merely a point of history or tradition, but something deeply rooted in its psyche. The Chapter was formed during the Second Founding from those Battle Brothers of the Imperial Fists Legion most disposed towards aggressive and bold styles of warfare and, furthermore, in whom the events of the Horus Heresy had imprinted an unstoppable drive to continue the Great Crusade and avenge the treacheries committed by the Traitor Legions. Perhaps these Battle-Brothers were the most recently recruited of the old Legion, their raw zeal yet to be tempered by the experience born of duty for which the Imperial Fists were so honoured. Regardless, the drive of those original Black Templars
+The Black Templars are the best-known example of a crusading Chapter in the whole Imperium; their doctrines, traditions, and organisation reflect their particular approach to prosecuting the Imperium’s wars. The Chapter is divided into a variable number of selfcontained and highly mobile forces known as Crusades, each commanded by a Marshal, whose only superior is the High Marshal of the Chapter himself. Under most circumstances, the Chapter is divided into no more than three separate Crusade forces, though during especially calamitous times the number has risen to several times more. Crusade forces are such large and powerful bodies that they are usually sub-divided into tactical bodies known as Fighting Companies, and each of these is led by a Castellan. With the successful conclusion of a war for which a Crusade force has been raised, the various Fighting Companies within it are likely to be assigned a new mission, redeployed piecemeal to bolster other Crusades already in the field, or sometimes amalgamated into the High Marshal’s household until such time as a new Crusade force is mustered. Each Crusade force is raised from available Fighting Companies in order to prosecute a particular foe, purge a specific region of space or attain a definite goal. Many of these wars are planned and undertaken by the Chapter itself, according to the wisdom of its current High Marshal and other highly ranked Chapter officers, but others are undertaken as a result of petitions from other institutions within the Imperium. In the main, the High Marshal of the Black Templars is likely to receive only the highestranked petitioners, generally those with a warrant from the Senate Imperialis itself and therefore speaking with the direct authority of the High Lords of Terra and the Emperor himself. On occasion, however, the High Marshal might agree to hear the petitions of especially highly placed Inquisitors or even well-regarded Rogue Traders, though he is under no obligation to offer such men any aid. Many times in its glorious history, the Chapter has gone to war alongside other august bodies, and a complex web of mutual obligation and honour has evolved. The Chapter’s propensity for launching such crusades is not merely a point of history or tradition, but something deeply rooted in its psyche. The Chapter was formed during the Second Founding from those Battle Brothers of the Imperial Fists Legion most disposed towards aggressive and bold styles of warfare and, furthermore, in whom the events of the Horus Heresy had imprinted an unstoppable drive to continue the Great Crusade and avenge the treacheries committed by the Traitor Legions. Perhaps these Battle-Brothers were the most recently recruited of the old Legion, their raw zeal yet to be tempered by the experience born of duty for which the Imperial Fists were so honoured. Regardless, the drive of those original Black Templars
 
 became instilled in the new Chapter from the beginning. The processes by which its gene-stock was cultivated imbued it in future generations on a genetic level. By a combination of raw zeal, genetic enhancement, relentless psycho-conditioning and the continuous reinforcement of the Chapter’s histories and battle honours, each Battle Brother is an exemplar of the crusading warrior-knight, fired with righteous anger and driven to avenge every wrong ever done to the Imperium of Man by every traitor, fiend, and alien ever to have existed.
 
@@ -207,7 +207,7 @@ Sword Brothers are veterans of many battles, with the proven ability and accumul
 
 <!-- page 13 -->
 
-ERS]V "¶"+ Dh`cU 3c`eYVc 2UgR_TVd
+Table 1–1: Sword Brother Advances
 
 Advance Cost Type Prerequisites Command 400 Skill – Command +10 50 0 Skill Command Dodge +10 400 Skill Dodge Intimidate +10 400 Skill Intimidate Intimidate +20 40 0 Skill Intimidate +10 Lore: Common (any) 200 Skill – Survival 200 Skill – Survival +10 300 Skill Survival Tactics (any) 400 Skill – Berserk Charge 600 Talent – Bolter Drill 1,000 Talent – Counter Attack 600 Talent WS 40 Detestation 1,500 Talent Hatred (any) Furious Assault 600 Talent WS 35 Hatred (any) 500 Talent – Hip Shooting 600 Talent BS 40, Ag 40 Signature Wargear 600 Talent – Sound Constitution 1,000 Talent –
 
@@ -251,7 +251,7 @@ The duty of the Emperor’s Champion is not only to inspire through fervent pray
 
 <!-- page 16 -->
 
-ERS]V "¶#+ 3]RT\ EV^a]Rcd 2UUZ eZ `_R]ARded
+Table 1–2: Black Templars Addi ti onalPasts
 
 1d5 Result Past Experience
 
@@ -357,13 +357,13 @@ Squad Mode Abilities: Bolter Assault, Furious Charge, Regroup.
 
 <!-- page 18 -->
 
-## De`c^HRcUV_d
+## Storm Wardens
 
 “What threat might require an entire Chapter of the Adeptus Astartes to guard against it? I for one sleep no sounder at night knowing that such warriors guard our Imperium, for my nightmares are haunted all the more by what enemies they watch for.”
 
-–Lord Sector Marius Hax H
+–Lord Sector Marius Hax
 
-hile many of the Chapters serving in the Acheros Crusade are well known across the Imperium, the Storm Wardens are one of the hundreds of Chapters in existence whose deeds go largely unrecorded, whose activities are confined to a relatively contained theatre of operations, or whose histories are as yet largely unwritten. In the case of the Storm Wardens, there is an additional reason why their name is not more well known, a tale of calamity known as the Nemesis Incident, of which few outside of the Battle-Brethren have any inkling. But it is not just the events of the Nemesis Incident that have kept the Storm Wardens from becoming the celebrated heroes of the Imperium that they arguably deserve to be. Some would say that they have inherited much of the taciturn, even dour nature of the tribesmen of Sacris from whom they recruit Aspirants, and this would certainly go a long way towards explaining why the Storm Wardens appear to shun the laurels they are undoubtedly due. Sacris is a world forbidden to all but the Storm Wardens, and its
+While many of the Chapters serving in the Acheros Crusade are well known across the Imperium, the Storm Wardens are one of the hundreds of Chapters in existence whose deeds go largely unrecorded, whose activities are confined to a relatively contained theatre of operations, or whose histories are as yet largely unwritten. In the case of the Storm Wardens, there is an additional reason why their name is not more well known, a tale of calamity known as the Nemesis Incident, of which few outside of the Battle-Brethren have any inkling. But it is not just the events of the Nemesis Incident that have kept the Storm Wardens from becoming the celebrated heroes of the Imperium that they arguably deserve to be. Some would say that they have inherited much of the taciturn, even dour nature of the tribesmen of Sacris from whom they recruit Aspirants, and this would certainly go a long way towards explaining why the Storm Wardens appear to shun the laurels they are undoubtedly due. Sacris is a world forbidden to all but the Storm Wardens, and its
 
 warring clans exist at the very precipice of survival. They are distrustful of outsiders and utterly relentless in war. The Storm Wardens have inherited these, and many more aspects of the culture of the tribes of Sacris, granting them a unique blend of qualities. One of the most obvious manifestations of the Chapter’s desire to keep much of its identity and its deeds secret is to be found in the manner in which it administers its home world of Sacris. This gloomy world is located within the borders of the Calixis Sector, but those gazetteers that even list it describe it as a Forbidden World. Beyond its name, most Navigators and Free Captains have no knowledge of the world, and no need to approach it. Were they to do so, they would be challenged by an outer ring of automated defence monitors, dire warnings against proceeding any further looped over and over and transmitted into the void. Any foolish enough to proceed into the system’s inner zone find something entirely unexpected – hostile patrols of Space Marine vessels. Sadly for the intruders, the Storm Wardens do not repeat the warnings transmitted by the automated monitors, opening fire immediately and with deadly effect. So deep is the Chapter’s desire to remain isolated from the other worlds of the Calixis Sector that very few authorities or institutions are even aware that a Space Marine Chapter exists in their midst. Exactly how many know of the Storm Wardens is unclear, but certainly the fact is not common knowledge, even in the highest echelons of the Administratum mission in the sector. Lord Marius Hax, the Administratum’s highest ranked potentate in the sector, does know of them, but how many of his underlings do is unknown. Furthermore, it seems unbelievable that the Ordos
 
@@ -445,7 +445,7 @@ own skill at parrying or avoiding enemy attacks, some becoming adept at utilisin
 
 <!-- page 25 -->
 
-ERS]V "¶$+ EV^aVde 3]RUV2UgR_ TVd
+Table 1–3: Tempest BladeAdvan ces
 
 Advance Cost Type Prerequisites
 
@@ -473,7 +473,7 @@ The Storm Wardens have fought many wars over their long and occluded history, an
 
 <!-- page 26 -->
 
-ERS]V"¶%+ De`c^ HRcUV_d2UU ZeZ`_R]ARded
+Table 1–4: Storm War densAdd itional Pasts
 
 1d5 Result Past Experience
 
@@ -511,13 +511,13 @@ Squad Mode Abilities: Furious Charge, Soak Fire, Tank Hunter
 
 <!-- page 27 -->
 
-## 3]``UCRgV_d
+## Blood Ravens
 
 “Follow the plan! The traitors shall fall; the Emperor granted us a vision of triumph.”
 
-–Librarian Ibrahim, at the Battle of Gravitas 2
+–Librarian Ibrahim, at the Battle of Gravitas
 
-s much as they are known for their bravery and combat efficiency, the Blood Ravens Chapter is also renowned for its obsession with recovering lost information and technology. These Battle-Brothers have repeatedly shown a willingness to accept non-traditional techniques and extreme approaches so that some lost relic or tome could be recovered and secured within their vaults. Their tendency to rely heavily upon a higher than normal number of psychically talented Space Marines only serves to further differentiate the Blood Ravens from most other Chapters. Some members of the Adeptus Administratum believe that this reliance upon their psykers is a potential disaster, while others respect and fear the advantages these talented Battle-Brothers have repeatedly provided to their Chapter.
+As much as they are known for their bravery and combat efficiency, the Blood Ravens Chapter is also renowned for its obsession with recovering lost information and technology. These Battle-Brothers have repeatedly shown a willingness to accept non-traditional techniques and extreme approaches so that some lost relic or tome could be recovered and secured within their vaults. Their tendency to rely heavily upon a higher than normal number of psychically talented Space Marines only serves to further differentiate the Blood Ravens from most other Chapters. Some members of the Adeptus Administratum believe that this reliance upon their psykers is a potential disaster, while others respect and fear the advantages these talented Battle-Brothers have repeatedly provided to their Chapter.
 
 ## HISTORY
 
@@ -575,7 +575,7 @@ information thoroughly analysed. The analysis process may take days or even week
 
 <!-- page 31 -->
 
-ERS]V "¶&+ 3]``U CRgV_d ARded
+Table 1–5: Blood Ravens Pasts
 
 1d5 Result Past Experience
 
@@ -601,7 +601,7 @@ Marked by the Inquisition: No one can hunt forbidden knowledge without eventuall
 
 At times, the Blood Ravens willingly make concessions from standard Codex directives when creating their complex strategies. In those circumstances where they have additional information or an unusual piece of wargear, they willingly make such items a cornerstone of their plans. In this way, the Chapter maintains the belief that they follow the philosophy and general directives of the Codex Astartes without being constrained by the fact that the text is 10,000 years in age. For though these Battle-Brothers believe that their secrets must be carefully preserved, they also believe that their resources must be appropriately exploited in order to overcome their foes with a minimum of risk. Since the ascension of Gabriel Angelos to the role of Chapter Master, the Blood Ravens have become intensely focused on the identification and elimination of the Traitor Legions and those allied with the Warp. In several instances, Imperial pleas for assistance with other threats have gone unanswered so that the Blood Ravens could continue to pursue their own agenda. It is too early to tell if this is a long-term change of the Chapter’s outlook or simply a shorter term strategy necessitated by extraordinary circumstance.
 
-ERS]V" ¶'+ 3] `` UCRgV_?R^Vd
+Table1 –6: Blood Raven Names
 
 1d10 Result Name 1 Thra nis 2 Or anian 3 Palan 4 Hyrion 5 Apollis 6 Tyhous 7 Gaelan 8 Polyos 9 Ta rcain 10 Al onious
 
@@ -615,7 +615,7 @@ The Blood Ravens do not know the name or the lineage of their Primarch and so fa
 
 <!-- page 32 -->
 
-ERS]V"¶(+ 3]``U CRgV_d 4YRaeVc 2UgR_TV^ V_e
+Table 1–7: Blood Ravens Chapter Advancement
 
 Advance Cost Type Prerequisites Lore: Common (any two) 100 Skill – Lore: Common (any two) +10 200 Skill Lore: Common (any two)† Lore : Common (any two) +20 300 Skill Lore: Common (any two) +10 † Lore: Forbidden (any two) 100 Skill – Lore : Forbidden (any two) +10 20 0 Skill Lore: Forbidden (any two )† Lore: Forbidden (any two) +2 0 300 Skill Lore: Forbidden (any two) +1 0† Lore: Scholastic (any two) 100 Skill – Lore: Scholastic (any two) +10 200 Skill Lore: Scholastic (any two)† Lore: Scholastic (any two) +20 300 Skill Lore: Scholastic (any two) +10† Foresight 400 Talent Int 30 Polyglot 400 Talent Int 30, Fel 30 Wisdom of the Ancients 600 Talent Int 40 †must be of the same kind as previously purchased.
 
@@ -645,7 +645,7 @@ Action: Half Action Cost: 2 Sustained: Yes Effects: Blood Ravens Librarians are 
 
 Tyros, a Blood Ravens Tactical Marine, has activated the Psychic Conclave ability for his squad, which contains two Librarian Battle-Brothers, Davri and Komyr, and an Assault Marine Torsh. At the start of his own Turn, Davri manifests the Iron Arm psychic power, which normally would only affect himself (as it has a range of Self). Using the Psychic Conclave, he instead chooses to confer the power on Torsh, activating the power as normal (making a Focus Power Test, etc.). During his turn Torsh then benefits fully from the effects of Iron Arm. At the start of his next Turn Davri can then choose to either confer the power to Torsh again, shift it to Komyr or Tyros, or use it for himself (provided of course he chooses to sustain the power for more than one Round).
 
-ERS]V"¶ )+ 3]` `U CRgV_d AdjTYZT A`hVcd
+Table 1– 8: Blood Ravens Psychic Powers
 
 Power XP Cost Prerequisites Battle Sight 1500 Int 40 Truth Seeker 1000 – Warp Whispers 10 00 WP 40
 
@@ -683,13 +683,13 @@ Blood Ravens Battle-Brothers have access to vast amounts of knowledge from the v
 
 <!-- page 35 -->
 
-## CVUDT`caZ`_d
+## Red Scorpions
 
 “It is only through our purity that we can know that we are the servants of the God-Emperor. Those who lack purity have no basis to identify the mutant, the alien, or the traitor.”
 
-–Captain Domnik Mornay E
+–Captain Domnik Mornay
 
-he origins of the Red Scorpions Chapter is clouded in mystery and undoubtedly lost to the passage of time. Their recorded history extends across five millennia, but there are numerous indications that it may extend further than that. Throughout their existence, its members have been intently focused on maintaining the purity of the Imperium and protecting humanity from any possible contamination. They believe strongly in the divinity of the God-Emperor and see their ongoing quest for mental, spiritual, and physical purity as a divine mandate.
+The origins of the Red Scorpions Chapter is clouded in mystery and undoubtedly lost to the passage of time. Their recorded history extends across five millennia, but there are numerous indications that it may extend further than that. Throughout their existence, its members have been intently focused on maintaining the purity of the Imperium and protecting humanity from any possible contamination. They believe strongly in the divinity of the God-Emperor and see their ongoing quest for mental, spiritual, and physical purity as a divine mandate.
 
 ## HISTORY
 
@@ -751,7 +751,7 @@ In spite of their obsession with dogma, the Red Scorpions are more than capable 
 
 1d5 Result Past Experience
 
-Touched by Taint: At some point in the past you were suspected of taint or genetic impurity by your Battle -Brothers. It was only the merest suspicion and groundless (otherwise you would not be here), but it has left a mark on your name and even now command ers and fellow Space Marines look at you differently than your peers.
+Touched by Taint: At some point in the past you were suspected of taint or genetic impurity by your Battle -Brothers. It was only the merest suspicion and groundless (otherwise you would not be here), but it has left a mark on your name and even now commanders and fellow Space Marines look at you differently than your peers.
 
 1
 
@@ -779,13 +779,13 @@ The Red Scorpions Chapter background provides a solid basis for defining your ch
 
 The Red Scorpions hold themselves to the highest of standards and consider their loyalty second to none when compared to other servants of the God-Emperor and soldiers of the Imperium. Part of this pride and their unswerving adherence to the Codex and its teachings is justified in the purity of their gene-seed and the glorious record of wars and battles won in the Emperor’s name, though more cynical minds might wonder if the mysteries of the Red Scorpions past and their origins might also have something to do with their fanatical desire to prove their loyalty and that they are beyond the reproach of their peers. Whatever the cause, the end result is a strong distrust in allies fostered by many Red Scorpions which can become more acute over time until many of the Chapter come to believe that none among the followers or children of the Emperor share their own purity and strength of loyalty, and can never be fully trusted. Level 1 (Only the Pure): The Battle-Brother has come to question the purity of all the servants of the God-Emperor and
 
-ERS]V "¶"!+ CVU DT`caZ`_d ?R^Vd
+Table 1–10: Red Scorpions Names
 
 1d10 Result Name 1 Creon 2 To ln 3 Aneon 4 Reyate 5 Oyron 6 Verins 7 Cular 8 Da enas 9 Ur yson 10 He reon
 
 <!-- page 40 -->
 
-ERS]V"¶"" + CVU DT`caZ `_ d 4YRaeVc2UgR _TV^V_e
+Table 1–11 : Red Scorpions Chapter Ad va ncement
 
 Advance Cost Type Prerequisites Tactics (Armoured Tactics) 100 Skill – Tactics (Armoured Tactics) +10 200 Skill Tactics (Armoured Tactics) Tactics (Armoured Tactics) +20 300 Skill Tactics (Armoured Tactics) +10 Tactics (Assault Doctrine) 10 0 Skill – Tactics (Assault Doctrine) +10 20 0 Skill Tactics (Assault Doctrine) Tactics (Assault Doctrine) +20 300 Skill Tactics (Assault Doctrine) +10 Tactics (Defensive Doctrine) 100 Skill – Tactics (Defensive Doctrine) +10 200 Skill Tactics (Defensive Doctrine) Tactics (Defensive Doctrine) +20 300 Skill Tactics (Defensive Doctrine) +10 Abhor the Witch 600 Talent – Scourge of Heretics 500 Talent – Slayer of Daemons 500 Talent –
 
@@ -829,7 +829,7 @@ Action: Half Action Opposed: No Range: Self Sustained: Yes Description: The Red 
 
 Action: Half Action Opposed: Yes Range: 20m x Psy Rating Sustained: No Description: The Librarian focuses on his foe’s flawed physiology and corrupted spirit turning it against them. The enemy’s flesh will literally rebel against its owner as it twists, oozes, and bursts, fleeing the taint which saturates it. This power is only effective on foes which either have 1 or more Corruption Points, a mutation, or the Daemonic trait. If the Librarian’s target fails a Challenging (+0) Opposed Willpower Test, it will suffer Damage equal to 2 x the Librarian’s Psy Rating and an additional point of Damage per ten Corruption Points possessed by the target. In the case of those with mutations, the target suffers (2 x Psy Rating) +5 points of Damage per mutation. Targets with the Daemonic Trait suffer Damage equal to (2 x Psy Rating) +10. For targets with a combination of Corruption Points, mutations, and/or the Daemonic Trait use the one which would result in the most Damage being inflicted. Damage from this power ignores armour but is reduced by Toughness Bonus as normal.
 
-ERS]V "¶"#+ CVUDT`caZ`_d AdjTYZT A`hVcd
+Table 1–12: Red Scorpions Psychic Powers
 
 Power XP Cost Prerequisites Bone Breaker 1000 Str 45+ Tormented Flesh 10 00 WP 40+ Word of the Codex Astartes 1500 Fel 40+
 
@@ -847,13 +847,13 @@ The Red Scorpions often adorn their wargear with an engraved image of their Chap
 
 <!-- page 43 -->
 
-## >RcZ_Vd6ccR_e
+## Marines Errant
 
 “Just as there are no limits to the Emperor’s grace and mercy, there must be no limits to humanity’s domain. We must persevere so that the crusade to expand the Imperium may never end.”
 
-–Captain Magnar Tytus, Marines Errant Fourth Company 4
+–Captain Magnar Tytus, Marines Errant Fourth Company
 
-onstantly on Crusade, the Marines Errant Chapter is devoted to destroying the Imperium’s enemies, wherever they might be found. Over the millennia since their founding, the Chapter’s Battle-Brothers have been active throughout the entirety of the Imperium and often far beyond its borders. The Chapter has shown a tremendous resilience and flexibility so that it can participate in such a broad range of crusades while continuing to fervently follow the Codex Astartes.
+Constantly on Crusade, the Marines Errant Chapter is devoted to destroying the Imperium’s enemies, wherever they might be found. Over the millennia since their founding, the Chapter’s Battle-Brothers have been active throughout the entirety of the Imperium and often far beyond its borders. The Chapter has shown a tremendous resilience and flexibility so that it can participate in such a broad range of crusades while continuing to fervently follow the Codex Astartes.
 
 ## HISTORY
 
@@ -931,7 +931,7 @@ As a proud Successor to the Ultramarines Legion, the Marines Errant Chapter foll
 
 <!-- page 47 -->
 
-ERS]V "¶"$ + >RcZ_Vd 6ccR_e ARded
+Table 1–13 : Marines Errant Pasts
 
 1d5 Result Past Experience
 
@@ -957,7 +957,7 @@ Ship Gunner: Just as many Marines Errant serve as officers, others also learn th
 
 would dare to battle the Imperium of Man. This approach does leave the Chapter less capable against some foes than members of a Chapter that had focused tightly on learning the most effective means to overcome a particular target. However, it offers the advantage that they are less expectant of a particular enemy strategy or predisposed to use a specific—and potentially predictable—strategy of their own. Due to the losses that the Marines Errant Chapter has sustained, they are often conservative of their equipment. Heavy tanks, Dreadnoughts, and the rarest wargear items are only used when absolutely required by a given situation. The Chapter has sustained significant losses through the course of its many crusades and can ill-afford to sustain additional ones. In some cases, this may leave the Space Marines in the field less well-equipped than would be ideal for a given circumstance. However, through their devotion and understanding of the Codex Astartes, the Marines Errant are confident in their abilities to overcome any opponent. It is clear that the Marines Errant go to extreme measures to repair any equipment that suffers Damage in the field, due to the expertise of their Techmarines. A few fortunate discoveries
 
-ERS]V "¶"%+ >RcZ_Vd6ccR_e?R^Vd
+Table 1–14: Marines Errant Names
 
 1d10 Result Name 1 Tulius 2 Fali nae 3 Eurani us 4 Clad us 5 Nacran 6 Ludnae 7 Pers nus 8 Haeron 9 Odye rus 10 Ferrae
 
@@ -973,7 +973,7 @@ The Marines Errant are devoted servants of the Emperor and never refuse the call
 
 <!-- page 48 -->
 
-ERS]V"¶"&+ >RcZ_Vd6ccR _e 4YRaeVc 2UgR_TV^V_e
+Table 1–15: Marines Errant Chapter Advancement
 
 Advance Cost Type Prerequisites Command 100 Skill — Command +10 200 Skill Command Command +20 300 Skill Command +10 Navigation (Stellar) 100 Skill — Navigation (Stellar) +10 200 Skill Navigation (Stellar) Navigation (Stellar) +20 300 Skill Navigation (Stellar) +10 Pilot (Space Craft) 100 Skill — Pilot (Space Craft) +10 200 Skill Pilot (Space Craft) Pilot (Space Craft) +20 300 Skill Pilot (Space Craft) +1 0 Good Reputation (Imperial Navy) 300 Talent Fel 50, Peer (Imperial Navy) Peer (Imperial Navy) 300 Talent Fel 30 Talented (Pilot) 500 Talent —
 
@@ -1007,7 +1007,7 @@ would affect both the Battle-Brother and the squad member he is trying to protec
 
 The following section presents a set of Psychic Powers unique to the Librarians of the Marines Errant Chapter. Details of how to use Psychic Powers may be found on page 189 of the DEATHWATCH Core Rulebook. Only Marines Errant Librarians have access to Marines Errant Psychic Powers. These powers may be purchased with Experience Points, provided the Librarian meets the power’s Prerequisites and XP Cost as detailed on Table 1–16: Marines Errant Psychic Powers.
 
-ERS]V "¶"'+>RcZ_Vd 6ccR _e AdjTYZT A`hVcd
+Table 1–16: Marines Errant Psychic Powers
 
 Power XP Cost Prerequisites Darkness Gate 1500 Per 40+ Shadows in the Stars 1000 — Void Hammer 2000 WP 40+
 
@@ -1035,13 +1035,13 @@ Many members of the Marines Errant have been part of an Imperial crusade at some
 
 <!-- page 51 -->
 
-## 7]VdYEVRcVcd
+## Flesh Tearers
 
 “Do not fear the Black Rage, for it is a part of your essence. Learn to embrace the fury that comes with it, so that you may direct the savagery toward those foes of the Imperium who deserve our ire. This is our beloved Primarch’s parting gift, and as with all he granted us, it must be proudly accepted.”
 
-–Carnarvon, High Chaplain of the Death Company E
+–Carnarvon, High Chaplain of the Death Company
 
-he cursed Space Marines of the Flesh Tearers seem doomed to watch the ongoing collapse of their beloved Chapter. Even as they revel in the destruction of the Emperor’s foes, they must also watch as their comrades give in to the curse of Sanguinius’s gene-seed. In spite of this, they remain valiant servants of the Imperium. Rather than give in to woe and despair, they constantly strive to fight against the curse as bravely as they fight those who oppose mankind. As true tragic heroes, the Flesh Tearers remain devoted to their cause, even in the face of ultimate defeat.
+The cursed Space Marines of the Flesh Tearers seem doomed to watch the ongoing collapse of their beloved Chapter. Even as they revel in the destruction of the Emperor’s foes, they must also watch as their comrades give in to the curse of Sanguinius’s gene-seed. In spite of this, they remain valiant servants of the Imperium. Rather than give in to woe and despair, they constantly strive to fight against the curse as bravely as they fight those who oppose mankind. As true tragic heroes, the Flesh Tearers remain devoted to their cause, even in the face of ultimate defeat.
 
 ## HISTORY
 
@@ -1103,7 +1103,7 @@ behind, as many sergeants are reluctant to hold their units at range long enough
 
 <!-- page 55 -->
 
-ERS]V "¶"( + 7]VdY EVRcVcdARded
+Table 1–17 : Flesh Tearers Pasts
 
 1d5 Result Past Experience
 
@@ -1129,7 +1129,7 @@ Shadow of Hope: Some Flesh Tearers cope with the curse of their Primarch better 
 
 eliminate any foes that stand before them. Tragically, this results in an unacceptably high incidence of death among the pilots of these machines, but this does have the benefit of freeing sarcophagi for the use of other Battle-Brothers that fall prey to the Black Rage. As the Flesh Tearers often charge into battle, they have taken a number of specialised measures to assist them as they charge. The Flesh Tearers also have an unique battle cry that they let loose as they attack their foes. While the cry is created by the Space Marines’ vocal cords, it is enhanced and amplified by their power armour’s vox-systems. First hand reports confirm that opponents are often stunned into immediate submission when they hear the terrible sound as defenders come face to face with the savagery of these Battle-Brothers.
 
-ERS]V "¶ ")+7]VdYEVRcVcd?R^Vd
+Table 1– 18: Flesh Tearers Names
 
 1d10 Result Name 1 Calesh 2 Torox 3 Terath 4 De lath 5 Pa rin 6 Celedan 7 Aaerin 8 Gorlin 9 Tanr im 10 Fl aen
 
@@ -1143,7 +1143,7 @@ Like the Blood Angels and many of their other successor Chapters, the Flesh Tear
 
 <!-- page 56 -->
 
-ERS]V"¶"*+ 7]VdY EVRcVcd 4YRaeVc 2UgR_TV^ V_e
+Table 1–19: Flesh Tearers Chapter Ad vancem ent
 
 Advance Cost Type Prerequisites Frenzy 400 Talent – Berserk Charge 600 Talent – Fearless 500 Talent – Battle Rage 500 Talent Frenzy Furious Assault 600 Talent WS 35 Mental Rage 60 0 Talent Frenzy Whirlwind of Death 1000 Talent –
 
@@ -1169,7 +1169,7 @@ Action: Free Action Cost: 2 Sustained: Yes Effects: The Flesh Tearers are well k
 
 well schooled in such vicious attacks, which often disregard the more prudent and considered assaults as laid out by the Codex Astartes. When the Battle-Brother and other members of his Kill-team within Support Range make a Charge Action they may choose for it to be a Reckless Assault. A Reckless Assault follows all the normal rules for Charging (as described on page 238 of the DEATHWATCH Core Rulebook), however, if he managed to kill his foe with his Charge attack he may immediately make another Charge Action as a Free Action provided there is another foe within charge range. A Battle-Brother may only make one additional charge as part of a Reckless Assault even if he manages to also slay his second foe with his attack. The drawback of making a Reckless Assault is that the Battle-Brother completely ignores any kind of defence against his foes and as a result loses his Reaction for that turn. Improvement: At Rank 4 the Battle-Brother increases his chance to hit when Charging by +10, this is in addition to the normal bonus to Weapon Skill for charging. At Rank 7 the Battle-Brother adds an additional 1d10 to Damage for the first attack made during a charge.
 
-YZT A` hVcd
+hic Powers
 
 Power XP Cost Prerequisites Depths of Rage 500 – Flensing 1000 – Razor Blades 1500 WP35+
 
@@ -1211,13 +1211,13 @@ While all Space Marine Chapters have been known to collect trophies from their v
 
 <!-- page 59 -->
 
-## 4cZ^d`_7Zded
+## Crimson Fists
 
 “Brothers, today we have come to reclaim that which is ours and defend the Imperium as the Primarch instructed. Show these greenskins no mercy, for they are nothing but a pox upon the galaxy.”
 
-–Chaplain Jorge Martinez, Crimson Fists 4th Company E
+–Chaplain Jorge Martinez, Crimson Fists 4th Company
 
-hough they originated as a fleet-based Chapter, the Crimson Fists have become well-established as defenders of the Loki Sector in Segmentum Tempestus. There are countless Ork empires active in the region, which represent an ever-present threat to the Imperium’s interests. Over time, the Crimson Fists have become particularly adept at combating these savage xenos, though they have also engaged in countless battles against a broad spectrum of opponents across the span of the galaxy. As successors of the Imperial Fists, they proudly maintain that legacy while also holding true to the teachings of the Codex Astartes.
+Though they originated as a fleet-based Chapter, the Crimson Fists have become well-established as defenders of the Loki Sector in Segmentum Tempestus. There are countless Ork empires active in the region, which represent an ever-present threat to the Imperium’s interests. Over time, the Crimson Fists have become particularly adept at combating these savage xenos, though they have also engaged in countless battles against a broad spectrum of opponents across the span of the galaxy. As successors of the Imperial Fists, they proudly maintain that legacy while also holding true to the teachings of the Codex Astartes.
 
 ## HISTORY
 
@@ -1279,7 +1279,7 @@ Their millennia of active crusading also necessitated that the Crimson Fists wou
 
 <!-- page 63 -->
 
-ERS]V "¶ #" + 4cZ^d`_ 7Zded ARded
+Table 1– 21 : Crimson Fists Pasts
 
 1d5 Result Past Experience
 
@@ -1313,13 +1313,13 @@ Like their founding Chapter, the Crimson Fists are more than willing to fight to
 
 this can come too late. When the Battle-Brother wishes to retreat from a combat he must pass a Challenging (+0) Willpower Test to do so. If the there is clearly no chance of victory, the GM may grant the Battle-Brother a +10 to +30 bonus on this Test. If he fails the Test to retreat he may not Test against until either himself or one of his brothers is wounded. Level 2 (Suffer not Defeat): Defeat is a bitter pill to swallow for the Battle-Brother and he would rather die fighting than accept that he has failed. This can lead to reckless behaviour as he throws himself into the fray or takes on excessive odds to win when prudence and tactical reason would dictate he withdraw. If the Battle-Brother suffers more than 10 points of Damage (after reduction for armour or Toughness) or if one of the members of his Kill-team is incapacitated or killed, he will renew the vigour of his attacks and launch himself into the foe. In this circumstance he must attack, seeking out the most able or dangerous of his foes. In his following turn, and each subsequent turn, he is allowed to make a Challenging (+0) Willpower Test to retreat or change his tactics if he chooses.
 
-ERS]V"¶##+ 4cZ^d`_7Zde ?R^Vd
+Table 1–22: Crimson Fist Names
 
 1d10 Result Name 1 Alrovez 2 Calremus 3 Aaerov 4 Ganicus 5 Palan 6 Ashmaus 7 Morraus 8 Sanchev 9 Oranis 10 Drak aus
 
 <!-- page 64 -->
 
-ERS]V "¶ #$+ 4cZ^d`_ 7Zded 4YRaeVc 2UgR_TV^ V_e
+Table 1– 23: Crimson Fists Chapter Ad vancem ent
 
 Advance Cost Type Prerequisites Lore: Forbidden (Xenos) 10 0 Skill – Lore : Forbidden (Xenos ) +1 0 200 Skill Lore: Forbidden (Xenos) Lore: Forbidden (Xenos ) +20 300 Skill Lore: Forbidden (Xenos) +10 Call to Vengeance 60 0 Talent Fel 30 Die Hard 60 0 Talent WP 40 Duty Unto Death 60 0 Talent WP45 Hatred (Orks) 40 0 Talent – Hunter of Aliens 500 Talent – True Grit 600 Talent T 40
 
@@ -1373,7 +1373,7 @@ Crimson Fists Librarian Aeron uses the Bloody Fist power against an Ork, hitting
 
 Action: Free Action Opposed: No Range: 5m x Psy Rating Sustained: Yes Description: Duty is paramount to a Crimson Fists Space Marine and even when the shadow of death falls upon him or his companions he will continue to fight on to the end. The Librarian steels his own spirit or that of one of his companions to fight on to the end, even when the body should have given up and all hope is gone. Either the Librarian or a single ally within range can be the target of enduring duty. While the power is maintained, the target can fight on for a number of turns equal to Psy Rating after he suffers a critical result which will kill him and ignores any levels of Fatigue gained as a result of Critical Damage. At the end of this time he dies as normal (though he
 
-ERS]V "¶#%+4cZ^d` _ 7ZdedAdjTYZT A`hVcd
+Table 1–24: Crimson Fists Psychic Powers
 
 Power XP Cost Prerequisites Bloody Fist 1500 WP45+ Enduring Duty 1000 – Hammer of Man 1500 WP35+
 
@@ -1393,11 +1393,11 @@ Ork teeth and skulls are a common sight among the trophy rooms for the Crimson F
 
 <!-- page 67 -->
 
-## 9`h]Z_X 8cZWW`_d
+## Howling Griffons
 
 “The enemies of the Imperium are vast. No matter how vigilant we remain, there may always be one who acts against us. Remember your devotion and your duty, but ignore your own needs. We rest only when the Emperor grants his mercy.”
 
-–Chaplain Dreadnought Titus 2
+–Chaplain Dreadnought Titus A
 
 successor of the Ultramarines, the Howling Griffons Chapter is devoted to defending the Imperium using the techniques laid out in the Codex Astartes. Throughout their extensive history, these Battle-Brothers have engaged in warfare without end throughout the entirety of the Imperium. Their roll of honour ranks among the most accomplished, even by the standards of the Adeptus Astartes. These Space Marines never shirk from a battle and always concentrate on taking a central role at the forefront of every engagement.
 
@@ -1465,7 +1465,7 @@ When preparing for an engagement, the Howling Griffons adhere strictly to the te
 
 <!-- page 71 -->
 
-ERS]V "¶#& + 9`h]Z_X 8cZWW`_dARded
+Table 1–25 : Howling Gr iffonsPasts
 
 1d5 Result Past Experience
 
@@ -1501,13 +1501,13 @@ In the year 220.M38 the Howling Griffons Chapter suffered its darkest day at the
 
 Chapter Master Orlando Furioso and the Chapter’s first company were ambushed in the void by Lord Periclitor and his Word Bearers. In the bitter struggle that followed, the first company and Orlando were slain, the Howling Griffon’s Chapter Master lashed to his own Thunderhawk and left to drift in orbit as a final insult to the Howling Griffons. Since that day, the Chapter has fostered and nurtured a deep and unrelenting hatred of the Word Bearers, and a vow to seek retribution against them and their lord Periclitor no matter the cost. It is a hatred which simmers in the heart of every Howling Griffon Battle-Brother but one which can spill over in times of madness and consume them and their every thought. Level 1 (The Price of Treachery): The Battle-Brother has become increasing obsessed with the Word Bearers treachery and relives their fateful ambush in his mind over and over again. While this spurs him on to
 
-ERS]V"¶#'+9`h]Z_X 8cZWW` _d ?R^Vd
+Table 1–26: Howling Griffons Names
 
 1d10 Result Name 1 Torl eno 2 Ho lmand 3 Lucena 4 Tibero 5 Jilantis 6 Armanos 7 Rege nus 8 Tenparo 9 Darianus 10 Pa latis
 
 <!-- page 72 -->
 
-ERS]V"¶#(+ 9`h]Z_X 8cZWW`_d 4YRaeVc 2UgR_TV^V _e
+Table 1–27: Howling Griffons Chapter Advancement
 
 Advance Cost Type Prerequisites Lore: Scholastic (Codex Astartes ) +10 200 Skill – Lore : Scholastic (Codex Astartes) +20 300 Skill Lore: Scholastic (Codex Astartes) +10 Tactics (any one) 200 Skill – Bl adem aster 600 Talent WS 30, Melee Weapon Training (any) Bolter Drill 500 Talent – Combat Master 600 Talent WS 30 Iron Discipline 400 Talent WP 30, Command Into the Jaws of Hell 500 Talent Iron Discipline Wall of Steel 800 Talent Ag 35
 
@@ -1557,7 +1557,7 @@ Action: Full Action Opposed: No Range: Self Sustained: No Description: Librarian
 
 Action: Half Action Opposed: No Range: 10m x Psy Rating Radius Sustained: No Description: The Librarian calls to the Warp and draws forth a mighty cry like a diving bird of prey to cow his foes with fear and shatter their resolve. This cry is also a potent weapon against Warp spawn and can shake the ties which bind them to the material plane sending them back from whence they came. When this power is manifested, a number of targets up to the
 
-ERS]V "¶ #)+ 9` h] Z_X 8cZWW`_d AdjTYZTA`hVcd
+Table 1– 28: Howling Griffons Psychic Powers
 
 Power XP Cost Prerequisites Blood Oath 500 – Griffon’s Howl 1500 – Periclitor’s Bane 15 00 WP40+
 
@@ -1577,13 +1577,13 @@ In certain circumstances, a Chapter may be permitted to make use of variant live
 
 <!-- page 75 -->
 
-## ?`gR^RcZ_Vd
+## Novamarines
 
 “The galaxy is scarcely large enough for humanity’s needs. The xenos must be cleansed so that we can claim what is ours by divine mandate.”
 
-–Chaplain Gustus Fiore 7
+–Chaplain Gustus Fiore
 
-ounded in the aftermath of the Great Heresy, the Novamarines chose to focus on the teachings of Primarch Guilliman and of building towards the future rather than focusing on the Imperium’s state of crisis. Through the millennia, the Chapter has remained true to this focus. They constantly strive to fulfil their obligations and to assist the remainder of the Imperium as true and noble successors to the Ultramarines Legion.
+Founded in the aftermath of the Great Heresy, the Novamarines chose to focus on the teachings of Primarch Guilliman and of building towards the future rather than focusing on the Imperium’s state of crisis. Through the millennia, the Chapter has remained true to this focus. They constantly strive to fulfil their obligations and to assist the remainder of the Imperium as true and noble successors to the Ultramarines Legion.
 
 ## HISTORY
 
@@ -1657,7 +1657,7 @@ The Novamarines Chapter stays extremely focused on maintaining the letter and in
 
 <!-- page 79 -->
 
-ERS]V "¶#* + ?`gR^RcZ_Vd ARded
+Table 1–29 : Novamarines Pasts
 
 1d5 Result Past Experience
 
@@ -1683,7 +1683,7 @@ Brothers of Ultramar: Novamarines maintain close ties with their founding Chapte
 
 In spite of their extensive history of engagements, the Novamarines Chapter has successfully maintained a substantially well equipped armoury. This includes a number of pieces of wargear and numerous vehicles that have been maintained since the time of their founding. Some of this equipment has been preserved intact and functional since the time of the Great Crusade. While not all of these are used on a regular basis, their supply of Terminator armour is sufficient to equip the entirety of their 1st company. Similarly, the Chapter has a large enough supply of Dreadnoughts that they have been able to preserve the living memories of many of the Chapter’s most worthy Battle-Brothers. The Chapter’s forge continuously spends its time maintaining and reconstructing this reserve, so that they are never found wanting in times of dire need.
 
-ERS]V "¶$!+ ?` gR^RcZ_Vd?R^Vd
+Table 1–30: Novamarines Names
 
 1d10 Result Name 1 Tarlock 2 Ba eror 3 Ha da rr 4 Karnek 5 Ulroar 6 Wa enor 7 Kaidan 8 Dranar 9 Ka broc 10 Besner
 
@@ -1695,7 +1695,7 @@ The Novamarines Chapter background provides a solid basis for defining your char
 
 <!-- page 80 -->
 
-ERS]V "¶$" + ?`gR^RcZ _Vd 4YRaeVc 2UgR_TV^ V_e
+Table 1–31 : Novamarines Chapter Advancement
 
 Advance Cost Type Prerequisites Lore: Common (any two) 100 Skill – Lore: Common (any two) +10 100 Skill Lore: Common (any two) Lore : Common (any two) +20 100 Skill Lore: Common (any two) +10 Infused Knowledge (any) 600 Talent Int 40 Talented (any) 600 Talent –
 
@@ -1741,7 +1741,7 @@ Action: Full Action Opposed: No Range: Self Sustained: Yes Description: Drawing 
 
 Action: Half Action Opposed: No Range: 200m x Psy Rating Radius Sustained: Yes Description: The Novamarine Librarian lifts in consciousness and gazes down upon a battlefield from on high picking out details on the ground that even the most sophisticated of sensors might miss. However, while he is gazing at the battlefield, his mind is elsewhere and he is vulnerable to attack and unable to adequately defend himself. While this power is active, the Librarian may use a Full Action to shift his perspective to a vantage point up to 100m times his Psy Rating above or below his current position anywhere within range. For the purpose of all his senses (sight, sounds, smell, etc.) he is considered to be standing in the new location though his body does not move. His senses are also enhanced by this power and while using Sky-Sight to transfer his consciousness to a new location he
 
-ERS]V"¶$#+ ?`gR ^RcZ _Vd AdjTYZTA`hVcd
+Table 1–32: Novamarines Psychic Powers
 
 Power XP Cost Prerequisites Ancestral Strength 1500 WP 40+ Sky-sight 10 00 – Vulnerability 15 00 WP 40+
 
@@ -1761,7 +1761,7 @@ Part of the close ties between the Novamarines and the Ultramarines includes a d
 
 <!-- page 83 -->
 
-## CRae`cd
+## Raptors
 
 “Stop blindly obeying the words of the book and look at the situation. You have completed your training, but you must now learn to apply it. Regurgitation is not the answer, simple analysis and thought must be used to solve the problem!”
 
@@ -1821,7 +1821,7 @@ Flexibility and willingness to adapt to their situation represents the core of t
 
 <!-- page 86 -->
 
-ERS]V"¶$$+ CRae`cd ARded
+Table 1–33: Raptors Pasts
 
 1d5 Result Past Experience
 
@@ -1851,7 +1851,7 @@ The Raptors Chapter background provides a solid basis for defining your characte
 
 Raptors are as intensely loyal as any of the Chapters of the Adeptus Astartes and do not take their duty lightly nor the oaths they take to the Emperor or the Deathwatch. Regardless, however, they retain a fatalism which can cling to them even in their most triumphant moments. Unlike the stubborn adherence to duty that other Chapters might possess, which would see a battle-brother fight on until claimed by death, the Raptors have instead a grim determination to do their duty. This is not so much a desire to die
 
-ERS]V"¶$%+ CRae`cd?R^Vd
+Table 1–34: Raptors Names
 
 1d 10 Result Name 1 Alisan 2 Losis 3 Yilani 4 Eiar an 5 Asani 6 Serlar 7 Hein 8 Corlis 9 Soluni 10 Phesan
 
@@ -1883,7 +1883,7 @@ Action: Reaction Cost: 3 Sustained: No Effect: Like the Raven Guard, the Raptors
 
 <!-- page 88 -->
 
-ERS]V"¶$&+ CRae`cd 4YRaeVc 2UgR_TV^V_e
+Table 1–35: Raptors Chapter Advancement
 
 Advance Cost Type Prerequisites Acrobatics 100 Skill – Concealment 100 Skill – Concealment +10 200 Skill Concealment Concealment +2 0 300 Skill Concealment +10 Silent Move 100 Skill – Silent Move +10 20 0 Skill Silent Move Silent Move +20 300 Skill Silent Move +10 Tactics (Recon and Stealth) 100 Skill – Tactics (Recon and Stealth) +1 0 20 0 Skill Tactics (Recon and Stealth) Tactics (Recon and Stealth) +20 300 Skill Tactics (Recon and Stealth ) +10 Assassin Strike 400 Talent Ag 40, Acrobatics Death from Above 400 Talent Pilot (Personal) Marksman 60 0 Talent BS 35
 
@@ -1897,7 +1897,7 @@ The following section presents a set of Psychic Powers unique to the Librarians 
 
 Action: Half Action Opposed: No Range: Self Sustained: Yes The Librarian calls upon his psychic gifts to enhance his vision and grant himself a hunter’s gaze which can use to sweep across the battlefield to find targets. This keen sight not only
 
-ERS]V "¶$' + CRae`cd AdjTYZT A` hVcd
+Table 1–36 : Raptors Psychic Powers
 
 Power XPCost Prerequisites Librarian’s Farsight 10 00 – Raptor’s Wings 2000 WP40+ Screaming Eagles 15 00 WP 35+
 
@@ -1925,9 +1925,9 @@ increases the Range value of any pistol to which it is attached by 10 metres and
 
 <!-- page 90 -->
 
-## 4RcTYRc`U`_d :
+## Carcharodons
 
-n a galaxy that trades more in myths and apocryphal stories than hard truths, the legend of the Carcharodons deserves special mention. The Founding of this Space Marine Chapter remains shrouded in the mists of long-lost antiquity, thousands of years in the past. This alone would not be enough to warrant special consideration, but the Carcharodons’ mystery has not lessened in recent centuries. Rather it has grown with each bloody deed and unexpected strike the Carcharodons perform. Now, the very name of this Chapter is synonymous with the cold, dark depths of the void and the hungry predators that lurk within.
+In a galaxy that trades more in myths and apocryphal stories than hard truths, the legend of the Carcharodons deserves special mention. The Founding of this Space Marine Chapter remains shrouded in the mists of long-lost antiquity, thousands of years in the past. This alone would not be enough to warrant special consideration, but the Carcharodons’ mystery has not lessened in recent centuries. Rather it has grown with each bloody deed and unexpected strike the Carcharodons perform. Now, the very name of this Chapter is synonymous with the cold, dark depths of the void and the hungry predators that lurk within.
 
 ## HISTORY
 
@@ -2009,7 +2009,7 @@ Those few who observe a Carcharodon assault and live would be forgiven for assum
 
 <!-- page 95 -->
 
-ERS]V "¶$( + 4RcTYRc`U`_d ARded
+Table 1–37 : Carcharodons Pasts
 
 1d5 Result Past Experience
 
@@ -2035,7 +2035,7 @@ Stalker of Foes: While he served his chapter as a Scout Initiate, the Carcharodo
 
 Carcharodon forces hit these points with overwhelming attacks, eschewing preparatory bombardments or armoured spearheads in favour of complete and overwhelming surprise. They may use drop pods, thunderhawks, or massed teleportation to make these attacks, and the assaulting forces are often a mix of Tactical and Assault Marines, as well as Terminator veterans. Depending on the success of these assaults, the Carcharodons usually follow two responses. If the targeted positions prove well defended, the Carcharodons withdraw. These withdrawals happen almost as quickly as the prior assault, the Carcharodons fading from the battlefield like ghosts. They patiently re-evaluate the enemy positions, then launch another lightning assault at a different point. Eventually, one of these assaults succeeds, and then the Carcharodons press the attack to the hilt. Once they commit fully, they dig deep into the enemy’s vitals, endeavouring to do as much damage as possible (especially to vulnerable rear areas) as quickly as possible. At this point, the full fury of the Carcharodons is all too apparent, and little survives this stage
 
-ERS]V "¶$)+ 4RcTYRc`U`_d?R^Vd
+Table 1–38: Carcharodons Names
 
 1d10 Result Name 1 Ascylos 2 Arsynos 3 Erakle ides 4 Hyrodion 5 Ky ros 6 Lykurgon 7 Nykanor 8 Phokas 9 Ph yros 10 Tychon
 
@@ -2051,7 +2051,7 @@ The Carcharodons are an insular and taciturn bunch, and this only becomes more p
 
 <!-- page 96 -->
 
-ERS]V"¶$*+ 4RcTYRc`U`_d2UgR_TVd
+Table 1–39: CarcharodonsAdvances
 
 Advance Cost Type Prerequisites Swim 100 Skill – Concealment 200 Skill – Lore: Common (Imperial Creed) 200 Skill – Lore: Scholastic (Imperial Creed) 200 Skill – Silent Move 200 Skill – Speak Language (High Gothic) +10 200 Skill Speak Langauge (High Gothic) Concealment+10 500 Skill Concealment Silent Move+10 500 Skill Silent Move Flesh Render 250 Talent – Frenzy 250 Talent – Mental Rage 500 Talent –
 
@@ -2095,7 +2095,7 @@ Action: Half Opposed: Yes Range: 5 metre radius x PR Sustained: No Description: 
 
 Action: Full Action Opposed: No Range: 10 metres x PR Sustained: No Description: The Librarian calls forth the avatar of a great oceanic predator whose maw erupts from the very ground beneath the enemy. The very stones and earth reform into the shape of jaws and teeth that snap shut, consuming all within in a shower of gore. The Librarian makes a Focus Power Test. If he is successful, he centres a blast with a radius equal to his Psy Rating anywhere
 
-ERS]V"¶%!+4RcTYRc`U`_d AdjTYZT A`hVcd
+Table 1–40: Carcharodons Psychic Powers
 
 Power XP Cost Prerequisites
 
@@ -2117,21 +2117,21 @@ CODEX CHARACTER CREATION RULES s BLOOD ANGELS SUCCESSORS s DARK ANGELS SUCCESSOR
 
 <!-- page 99 -->
 
-## 4YRaeVc::+ =VXRTj`W 8]`cj
+## Chapter II: Legacy of Glory
 
 of the Macharian Crusade, where scores of Space Marine Masters swore their duty to what turned out to be one of the most successful crusades in the Imperium’s history, over a thousand worlds being taken in around seven years. When Chapter Masters gather, it is not unusual for Chapters thought long since lost or destroyed to appear unheralded, or for others never before recorded to come before their peers. Equally, there are Chapters not represented at gatherings for thousands of years, no clue as their fate to be found, while others, known to be highly active, eschew the company of their peers. The names of some Chapters, especially the very oldest, are known the length and breadth of the Imperium, while the very existence of others is all but unknown. The deeds and nature of the First Founding Chapters are, in the main, well known, though most of the tales told of them take the form of myths and legends. Those created during the Second Founding are generally less well known, some having vanished from the annals of the Imperium entirely. Many Chapters created in the Second and subsequent Foundings exist in the shadows of their progenitors and must fight all the harder to carve their place in the Imperium’s rolls of honour. The Chapters of the Adeptus Astartes can display a high degree of variety, despite all using the same range of arms, armour and equipment. In many cases the differences are largely superficial, especially in the case of Chapter heraldry. The most divergent of Chapters are often those that draw heavily on the culture of the world or worlds they recruit from, inheriting a broad range of highly idiosyncratic traditions and practices. Given that the Imperium’s peoples range from barbaric primitives living in huts made from the skin and bones of their defeated enemies, to effete nobles existing in undreamed-of luxury high atop glittering hive spires, this variation is perhaps inevitable.
 
 “They shall be pure of heart and strong of body, untainted by doubt and unsullied by vainglory. They will be bright stars in the firmament of battle. Angels of Death whose shining wings bring swift annihilation to the enemies of Man. So shall it be for a thousand times a thousand years, unto the very end of eternity and the extinction of mortal flesh.”
 
-–Roboute Guilliman, Primarch of the Ultramarines :
+–Roboute Guilliman, Primarch of the Ultramarines
 
-t is generally held that there are around a thousand Chapters of the Adeptus Astartes active in the Imperium in the 41st Millennium. The exact number is impossible to determine, for with the galaxy consumed by war, the Imperium’s bureaucracy crumbling to dust, and the nature of Warp travel making the concept of universal time entirely irrelevant, the actual number could be far higher or far lower. On rare occasions, great convocations of the Imperium’s mightiest lords are called and great deeds proposed in the name of the Emperor. At such times, the most powerful Lords Militant, Ecclesiarchy hierarchs, Inquisitor Lords, and Rogue Traders preach glorious crusades or the defeat of the most terrible of foes. If the council is especially blessed, it might be attended by the Chapter Masters of the Adeptus Astartes or by their envoys. One of the greatest of this type of gathering occurred at the outset
+It is generally held that there are around a thousand Chapters of the Adeptus Astartes active in the Imperium in the 41st Millennium. The exact number is impossible to determine, for with the galaxy consumed by war, the Imperium’s bureaucracy crumbling to dust, and the nature of Warp travel making the concept of universal time entirely irrelevant, the actual number could be far higher or far lower. On rare occasions, great convocations of the Imperium’s mightiest lords are called and great deeds proposed in the name of the Emperor. At such times, the most powerful Lords Militant, Ecclesiarchy hierarchs, Inquisitor Lords, and Rogue Traders preach glorious crusades or the defeat of the most terrible of foes. If the council is especially blessed, it might be attended by the Chapter Masters of the Adeptus Astartes or by their envoys. One of the greatest of this type of gathering occurred at the outset
 
 <!-- page 100 -->
 
-## 4`UVi 4YRcRTeVc 4cVReZ`_Cf]Vd E
+## Codex Character Creation Rules
 
-his chapter is split into two sections. The first presents a means of creating a character drawn not from one of the Chapters described in the DEATHWATCH Core Rulebook, but one from what might be considered a “Codex Chapter”—i.e., one adhering to a greater or lesser extent to the template set down in Roboute Guilliman’s great work on the organisation, deployment and traditions of the Adeptus Astartes. Having these rules available opens up the range of Chapters that players can use for their Deathwatch Battle-Brothers, providing a template on which they can build their character according to their own tastes. The second part presents details of a number of Chapters drawn from the Second Founding, as well as several other (often unknown) Foundings. These present additional character creation details that are layered on top of the process described in the first part of the chapter, rounding a character out and making him truly part of his parent Chapter.
+This chapter is split into two sections. The first presents a means of creating a character drawn not from one of the Chapters described in the DEATHWATCH Core Rulebook, but one from what might be considered a “Codex Chapter”—i.e., one adhering to a greater or lesser extent to the template set down in Roboute Guilliman’s great work on the organisation, deployment and traditions of the Adeptus Astartes. Having these rules available opens up the range of Chapters that players can use for their Deathwatch Battle-Brothers, providing a template on which they can build their character according to their own tastes. The second part presents details of a number of Chapters drawn from the Second Founding, as well as several other (often unknown) Foundings. These present additional character creation details that are layered on top of the process described in the first part of the chapter, rounding a character out and making him truly part of his parent Chapter.
 
 ## CREATING A CODEX DEATHWATCH SPACE MARINE
 
@@ -2167,7 +2167,7 @@ Needless to say, Stage 7 remains as presented in the Core Rulebook. However, the
 
 <!-- page 101 -->
 
-ERS]V #¶"+ 4`UVi 4YRaeVcARd ed
+Table 2–1: Codex ChapterPas ts
 
 1 d 1 0 Result Past Experience
 
@@ -2229,7 +2229,7 @@ The Chapter places great value on the deeds of past heroes, whether those from i
 
 <!-- page 102 -->
 
-ERS]V#¶#+ 4`UVi 2UgR_TVd
+Table 2–2: Codex Advances
 
 Advance Cost Type Prerequisites Awareness 200 Skill – Awareness +10 400 Skill Awareness Awareness +20 60 0 Skill Awareness +10 Command 200 Skill – Command +1 0 40 0 Skill Command Command +20 600 Skill Command +10 Dodge 200 Skill – Dodge +10 400 Skill Dodge Dodge +20 800 Skill Dodge +10 Lore: Forbidden (Adeptus Astartes) 200 Skill – Lore: Forbidden (Adeptus Astartes) +10 400 Skill Lore: Forbidden (Adeptus Astartes) Lore: Forbidden (Adeptus Astartes) +20 600 Skill Lore: Forbidden (Adeptus Astartes) +10 Tactics (any) 200 Skill – Tactics (any) +10 400 Skill Tactics (any) Tactics (any) +20 600 Skill Tactics (any) +10 Battle Rage 800 Talent – Bolter Drill 10 00 Talent Adeptus Astartes Weapon Training Fearless 1000 Talent – Combat Master 75 0 Talent WS 30 Good Reputation (any ) 1000 Talent Fel 50, Peer (same group) Hatred (any) 750 Talent – Peer (any) 750 Talent – Talented (Command) 750 Talent –
 
@@ -2249,7 +2249,7 @@ stretch even the prodigious mental and spiritual strength of a Space Marine, tho
 
 <!-- page 103 -->
 
-ERS]V #¶$+ 4`UVi AdjTYZT A`hVcd
+Table 2–3: Codex Psychic Powers
 
 Power XP Cost Prerequisites The Quickening 1000 – Storm of the 1000 – Emperor’s Wrath
 
@@ -2281,13 +2281,13 @@ Action: Half Opposed: No Range: 50 metres plus PR Sustained: Yes Description: Wi
 
 <!-- page 104 -->
 
-## 3]``U2_XV]d DfTTVdd`cd
+## Blood Angels Successors
 
 “Ours is the blood of Sanguinius and ours is the honour of the Angels.”
 
-–Brother Captain Vitaro of the Angels Sanguine 2
+–Brother Captain Vitaro of the Angels Sanguine
 
-s with most of the Chapters of the First Founding, the Blood Angels have divided their ranks among a number of Successor Chapters. Save for the Angels Vermillion, these Chapters hold a deep respect and loyalty for the Blood Angels and stand united with their brethren with an intensity rarely found among the Successors of other Chapters. Born of the gene-seed of Sanguinius, these Chapters all bear the curse of their forefathers to varying degrees. Some, like the Blood Drinkers appear to have nearly overcome the violent rages which plague their brothers, while others, such as the Flesh Tearers, are all but lost to blood lust. Whatever their state, the Successor Chapters of the Blood Angels are an honour to the pride and glory of their ancestors.
+As with most of the Chapters of the First Founding, the Blood Angels have divided their ranks among a number of Successor Chapters. Save for the Angels Vermillion, these Chapters hold a deep respect and loyalty for the Blood Angels and stand united with their brethren with an intensity rarely found among the Successors of other Chapters. Born of the gene-seed of Sanguinius, these Chapters all bear the curse of their forefathers to varying degrees. Some, like the Blood Drinkers appear to have nearly overcome the violent rages which plague their brothers, while others, such as the Flesh Tearers, are all but lost to blood lust. Whatever their state, the Successor Chapters of the Blood Angels are an honour to the pride and glory of their ancestors.
 
 ## ANGELS ENCARMINE
 
@@ -2337,11 +2337,11 @@ Angels Sanguine
 
 <!-- page 107 -->
 
-## 5Rc\2_XV]d DfTTVdd`cd
+## Dark Angels Successors
 
 “You stand before this brotherhood as a renegade and a traitor. Your actions have brought shame on the Primarch and on the Unforgiven. Your suffering shall be but a beginning to your penance and your screams shall be the harbinger of your contrition.”
 
-–Interrogator-Chaplain Uzrael to an unnamed member of the Fallen 4
+–Interrogator-Chaplain Uzrael to an unnamed member of the Fallen C
 
 ollectively known as the Unforgiven, the Successors of the Dark Angels Legion seek to atone for the sin of their ancient predecessors. In their own ways, each Chapter strives to wipe clean all traces of their shame and dishonour. Some seek, like the Dark Angels themselves, to eradicate all those who betrayed the Lion, while others seek to wash away their guilt with the draught of glory and victory in the name of their Chapter. In their ancient shame, all of the Unforgiven bear a heavy burden of responsibilty to their progenitors; a responsibility that none shall set aside until their task is complete.
 
@@ -2387,9 +2387,9 @@ the Imperium’s outer frontiers for many hundreds of light years, and none can 
 
 <!-- page 110 -->
 
-## 4`UVi DfTTVdd`c 4YRaeVcd 2
+## Codex Successor Chapters
 
-s many and varied as the Chapters which are their heritage, the Successor Chapters of the Adeptus Astartes form the bulk of the Space Marines’ might. The Battle-Brothers of each Successor Chapter are heirs to their own traditions as much as those of their forebears and each warrior stands beside his brothers as a symbol of the strength and wisdom of their Chapter’s particular way of waging war.
+As many and varied as the Chapters which are their heritage, the Successor Chapters of the Adeptus Astartes form the bulk of the Space Marines’ might. The Battle-Brothers of each Successor Chapter are heirs to their own traditions as much as those of their forebears and each warrior stands beside his brothers as a symbol of the strength and wisdom of their Chapter’s particular way of waging war.
 
 ## DOOM EAGLES
 
@@ -2571,9 +2571,9 @@ which the Invaders were forced to take to their remaining star ships as a space-
 
 <!-- page 120 -->
 
-## EYV=VXZ`_`W eYV5R^_VU E
+## The Legion of the Damned
 
-he Legion of the Damned is a mysterious force of ghostly Space Marines that appear as from nowhere to intervene when others of the Adeptus Astartes are hardest pressed. None can say what force they represent, what uncanny will drives them nor where they will appear next. Numerous legends are told of beleaguered Space Marine forces making bold, if doomed last stands against far more numerous foes, only for the black clad Legion of the Damned, their armour bedecked in flame and bone, to appear and carry the day. These deliverers unlooked-for fight in silence and never respond to any attempt at communication. As the battle draws to an end and the force they appear to be aiding launches its counter-attack, the Legion of the Damned disappear as inexplicably as they arrived, leaving behind them nothing more than the corpses of the fallen enemies of the Emperor.
+The Legion of the Damned is a mysterious force of ghostly Space Marines that appear as from nowhere to intervene when others of the Adeptus Astartes are hardest pressed. None can say what force they represent, what uncanny will drives them nor where they will appear next. Numerous legends are told of beleaguered Space Marine forces making bold, if doomed last stands against far more numerous foes, only for the black clad Legion of the Damned, their armour bedecked in flame and bone, to appear and carry the day. These deliverers unlooked-for fight in silence and never respond to any attempt at communication. As the battle draws to an end and the force they appear to be aiding launches its counter-attack, the Legion of the Damned disappear as inexplicably as they arrived, leaving behind them nothing more than the corpses of the fallen enemies of the Emperor.
 
 ## LEGION OF THE DAMNED IN DEATHWATCH
 
@@ -2617,19 +2617,19 @@ body (or at least the gene-seed) of the fallen and as if that were not enough, a
 
 <!-- page 125 -->
 
-## 4YRaeVc:::+ EYVGRf]e`W CV]ZTd
+## Chapter III: The Vault of Relics
 
 “This is the Hand of Retribution, a relic of my Chapter. It was the Hand of Retribution that held the banner of victory on Rynn’s World at the end of the Vortigern Crusade, heralding our claim to the planet. It was the Hand of Retribution that crushed the witch-barbed armour of the Corsair Prince Finruil. It was the Hand of Retribution that choked the life from the Ork warlord Gorwazza. And if I serve my Chapter well, one day my deeds will be added to the roll of those who have wielded this weapon, as a footnote to the mighty heroes who preceded me, and I will be content.”
 
-–Captain Hector Tereus of the Crimson Fists E
+–Captain Hector Tereus of the Crimson Fists
 
-he armouries of Watch-Fortress Erioch are filled with wondrous and terrible tools of war and death, the likes of which few forces in the Imperium can match. Many of these armaments are the sacred relics of various Space Marine Chapters, and the numerous Successor Chapters of the Adeptus Astartes have provided a collection of some of the most fearsome implements of war-making in the Jericho Reach. This Chapter details some of these mighty weapons, armour, and tools, now in the Deathwatch’s arsenal.
+The armouries of Watch-Fortress Erioch are filled with wondrous and terrible tools of war and death, the likes of which few forces in the Imperium can match. Many of these armaments are the sacred relics of various Space Marine Chapters, and the numerous Successor Chapters of the Adeptus Astartes have provided a collection of some of the most fearsome implements of war-making in the Jericho Reach. This Chapter details some of these mighty weapons, armour, and tools, now in the Deathwatch’s arsenal.
 
-## EYV CV]ZbfRcZf^
+## The Reliquarium
 
-“Five hundred and twelve warriors of the Ork force at Graal IV. …the so-called Seer Council of Nalathien, numbering five-and-two-score. …Gaius Beregil, the Screaming Prophet of Falkata. …Gervhardt of the Seven Sigils, Warlord of the Iron Warriors.” –A selection of the recorded kills of the weapon “Red Dawn.” E
+“Five hundred and twelve warriors of the Ork force at Graal IV. …the so-called Seer Council of Nalathien, numbering five-and-two-score. …Gaius Beregil, the Screaming Prophet of Falkata. …Gervhardt of the Seven Sigils, Warlord of the Iron Warriors.” –A selection of the recorded kills of the weapon “Red Dawn.”
 
-he following is a list of Relics for nearly fifty Successor Chapters, including their histories and powers. As with all Chapter Relics, they are only ever provided to a member of the Chapter to which they belong. Unless specified otherwise, all the following Relics should be assumed to be Master-Crafted examples of their type.
+The following is a list of Relics for nearly fifty Successor Chapters, including their histories and powers. As with all Chapter Relics, they are only ever provided to a member of the Chapter to which they belong. Unless specified otherwise, all the following Relics should be assumed to be Master-Crafted examples of their type.
 
 #### ANMAEL’S REACH (ANGELS OF VENGEANCE)
 
@@ -2931,7 +2931,7 @@ In many Chapters, the mighty chainfist is a weapon that sees use only in the dir
 
 This storm shield is of great antiquity, and is said to contain fragments of the original storm shield wielded by the hero Orar in the Great Crusade. Those who have held it claim they felt their Chapter’s spiritual patriarch watching and guiding them from afar. Some scoff at this legend, but none doubt that anyone bearing the shield is able to achieve great deeds. Valiant Legacy is an Astartes storm shield with a Protection Rating of 55 and an Overload Roll of 01. Its inspirational effects allow the wielder to benefit from triggering a Demeanour an additional time each session. This may include Improvements when appropriate.
 
-ERS] V$¶%+CV]ZT7`cTV7ZV]UdR_UHRcXVRc
+Table 3–4: Relic Force Fields and Wargear
 
 #### VICTORY’S PRICE (LAMENTERS)
 
@@ -2971,21 +2971,21 @@ The flat head of this power-maul is lined with a miniature grav-plate, similar t
 
 <!-- page 139 -->
 
-## 4YRaeVc:G+ EYV4YRaeVc»d 5fV
+## Chapter IV: The Chapter’s Due
 
 “The bonds of brotherhood, forged in battle in the Emperor’s name, are unbreakable.”
 
-–Sergeant Darius, Deathwatch Kill-team Epsilon 2
+–Sergeant Darius, Deathwatch Kill-team Epsilon
 
-cross the galaxy, uncountable threats to the Imperium are met head on by the Adeptus Astartes wherever and whenever they are needed. With bolter, chainsword, and undying devotion, the enemies of the Emperor are put down to safeguard humanity’s place in the cosmos. When the situation is especially dire and the Deathwatch is called upon, ancient oaths ensure that brothers from many Space Marine Chapters answer this call. But when these mighty teams come together, how do their ancient beliefs, training, and even feuds affect their service? This chapter explores the mind set and roleplaying opportunities for players and Game Masters to bring their characters’ past experiences into play as they begin their tenure with the Deathwatch. The guidelines and advice given here are simply that—a way for GMs to incorporate the rich history and details set forth for each Chapter into their games if they choose. The varied beliefs that each Space Marine Chapter has can bring exciting options for how a Deathwatch team operates and interacts. A great role-playing game is more than just killing the xenos. Delving into what drives each character is just as exciting as killing the Ork Warboss, do not be afraid to tackle the challenge.
+Across the galaxy, uncountable threats to the Imperium are met head on by the Adeptus Astartes wherever and whenever they are needed. With bolter, chainsword, and undying devotion, the enemies of the Emperor are put down to safeguard humanity’s place in the cosmos. When the situation is especially dire and the Deathwatch is called upon, ancient oaths ensure that brothers from many Space Marine Chapters answer this call. But when these mighty teams come together, how do their ancient beliefs, training, and even feuds affect their service? This chapter explores the mind set and roleplaying opportunities for players and Game Masters to bring their characters’ past experiences into play as they begin their tenure with the Deathwatch. The guidelines and advice given here are simply that—a way for GMs to incorporate the rich history and details set forth for each Chapter into their games if they choose. The varied beliefs that each Space Marine Chapter has can bring exciting options for how a Deathwatch team operates and interacts. A great role-playing game is more than just killing the xenos. Delving into what drives each character is just as exciting as killing the Ork Warboss, do not be afraid to tackle the challenge.
 
 #### DIVERSITY AS COMPLEXITY
 
 When creating the party in DEATHWATCH, a GM should consider the disparate backgrounds and use them to create interesting and engaging interactions between the players. A newly arrived Ultramarine who has taken the oaths of the Deathwatch is preparing to train with his new squad-mates. The GM can use this opportunity to start forging the Kill-team into a true band of brothers. By focusing on how the Ultramarine trains and approaches combat, compared to the other members of the team, he can begin to bring the personality of the character to life. The GM can role-play through a few rounds of mock combat between the Ultramarine and one of the members of the squad—perhaps someone with a vastly different approach like a Space Wolf or Blood Angel.
 
-## EYV>VRdfcV `WR>R_ E
+## The Measure of a Man
 
-he recruitment processes for the Chapters of the Adeptus Astartes are as varied as the heraldry on their power armour. Some recruit exclusively from the lands of their home world while other Chapters utilise a wide swathe of planets for finding new Battle-Brothers, drawing from worlds scattered throughout the Chapter’s dominion. No matter where the initiates are recruited from, one thing remains the same—the new Space Marine will undergo a long, rigourous series of challenges and trials before he is fully one of the Emperor’s Finest. It is through these tests and trials that the bonds of brotherhood are first forged for the Space Marines. The time spent learning the beliefs and battle doctrines of the Chapter shapes the mind-set of the Battle-Brother and how he views his duty to the Imperium and Chapter. These fundamentals beliefs are so strongly ingrained into the Battle-Brother that they can bring him into conflict with other Imperial servants who have a different world view from the Chapter. These are the challenges all members of the Deathwatch must overcome if they are to serve their ancient oaths successfully.
+The recruitment processes for the Chapters of the Adeptus Astartes are as varied as the heraldry on their power armour. Some recruit exclusively from the lands of their home world while other Chapters utilise a wide swathe of planets for finding new Battle-Brothers, drawing from worlds scattered throughout the Chapter’s dominion. No matter where the initiates are recruited from, one thing remains the same—the new Space Marine will undergo a long, rigourous series of challenges and trials before he is fully one of the Emperor’s Finest. It is through these tests and trials that the bonds of brotherhood are first forged for the Space Marines. The time spent learning the beliefs and battle doctrines of the Chapter shapes the mind-set of the Battle-Brother and how he views his duty to the Imperium and Chapter. These fundamentals beliefs are so strongly ingrained into the Battle-Brother that they can bring him into conflict with other Imperial servants who have a different world view from the Chapter. These are the challenges all members of the Deathwatch must overcome if they are to serve their ancient oaths successfully.
 
 <!-- page 140 -->
 

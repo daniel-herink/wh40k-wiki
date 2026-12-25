@@ -289,13 +289,11 @@ FIX = {
     "dw-ritesofbattle": [(52, "Sustained: x ", "Sustained: not given (the book prints “x”) ")],
 }
 # headings in a font without a letter map: (book, page) -> (how the heading starts, what it says)
-HEADS = {("rt-the-navis-primer", 101): ("## CV_VXRUV", "## Renegade Psyker Techniques"), ("rt-the-navis-primer", 105): ("## @c", "## Ork Psychic Techniques"),
-         ("rt-the-navis-primer", 141): ("## 5RV", "## Daemon Techniques")}
 UNWRAP = {("rt-intothestorm", 198)}                          # every line came out as a paragraph
 # boxes inside a power: they stay with the power above them
 INSIDE = {"example", "worminfestation", "charmersgaze", "lashofwarpflame"}
 # paragraphs that belong to no power: pieces of tables and of the DH2 discipline tree
-JUNK = re.compile(r"(?:#+ )?Table \d+\s*[–—-]\s*\d+\s*:|ERS\]|YZT ?A|Power XP|Degrees of Success (?:Results?|Protection)|<!--|Name (?:Threshold|Focus)|Time$|[\w’' -]*?\d+ (?:(?:Half|Full|Free) Action|Reaction) (?:Yes|No)\b|Name Focus|Rounds of Contact|"
+JUNK = re.compile(r"(?:#+ )?Table \d+\s*[–—-]\s*\d+\s*:|hic Powers$|Power XP|Degrees of Success (?:Results?|Protection)|<!--|Name (?:Threshold|Focus)|Time$|[\w’' -]*?\d+ (?:(?:Half|Full|Free) Action|Reaction) (?:Yes|No)\b|Name Focus|Rounds of Contact|"
                   r"Degrees of Effect|Astrotelepathy Range$|Degrees? of Success Result|Rounds Result|(?i:DoS Result)$|\d+(?:\+|[–-]\d+)?$")
 SKIP = {
     "dh1-disciples-of-the-dark-gods": {119: ["#### Malediction", "Certain antithetical"]},      # sidebar, shown with Daemon Wrack's discipline
@@ -438,9 +436,6 @@ def paragraphs(raw, rec):
             raise SystemExit(f"FIX {rec['slug']} p{page}: text not found: {a[:40]!r}")
         md = md[:i] + md[i:j].replace(a, b) + md[j:]
     out = [(int(p), x.strip()) for p, b in re.findall(r"(?s)<!-- page (\d+) -->(.*?)(?=<!-- page \d+ -->|\Z)", md) for x in b.split("\n\n") if x.strip()]
-    for (slug, page), (a, b) in HEADS.items():
-        if slug == rec["slug"]:
-            out[next(n for n, (p, x) in enumerate(out) if p == page and x.startswith(a))] = (page, b)
     if any(b == rec["slug"] for b, _ in UNWRAP):
         joined = []
         for p, x in out:

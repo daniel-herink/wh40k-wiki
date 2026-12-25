@@ -3,7 +3,7 @@ title: "Lathesmaster (DH1)"
 slug: lathesmaster-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -38,72 +38,6 @@ Talents and traits introduced here: [Rite of Ignition](../talents/rite-of-igniti
 ## Rugged genetics
 
 Lathesmasters are naturally strong and quite sturdy, and tend to get stronger as they grow older. They also have a natural affinity for technology, a trait needed for the role they play in the Adeptus Mechanicus. Lathesmasters do not use Table 2–8 Scum Characteristic Advances from page 83 of the DARK HERESY Core Rulebook, but instead use Table 2-2: Lathesmaster Characteristic Advances on page 50..
-
-## Table22:lathesmastercharacteristicadvances
-
-Ballistic Skill 250 500 750 1,000
-
-Strength 100 25 0 500 750
-
-Toughness 100 250 500 750
-
-Agility 500 75 0 1,000 2, 500
-
-Intelligence 100 25 0 500 750
-
-Perception 250 500 750 1, 000
-
-Willpower 250 500 750 1,000
-
-Fellowship 500 750 1,000 2,500
-
-=ReYVd^RdeVc 2UgR_TVd Advance Cost Type Prerequisites Intimidate Skill 100 —
-
-Trade (Any One) † Skill 100 —
-
-Trade (Any One) +10 † Skill 100 The same Trade Skill
-
-Basic Weapon Training (Las) Talent 100 —
-
-Blind Fighting Talent 100 Perception 30
-
-Bulging Biceps Talent 100 Strength 45
-
-Die Hard Talent 100 Willpower 40
-
-Hardy Talent 100 Toughness 40
-
-Pistol Training (Las) Talent 10 0 —
-
-Resistance (Cold) Talent 100 —
-
-Resistance (He at) Talent 100 —
-
-Resistance (Po is on) Talent 100 —
-
-Rite of Ignition Talent 100 —
-
-Sound Constitution †† Talent 100 —
-
-Strength of the Lathes Talent 100 —
-
-Talented (Trade) (Any One) † Talent 100 The same Trade Skill
-
-True Grit Talent 100 Toughness 40
-
-Awareness Skill 200 —
-
-Demolition Skill 200 —
-
-Logic Skill 200 —
-
-Trade (Pick One) +20 † Skill 200 The same Trade Skill +10
-
-Binary Chatter Talent 200 —
-
-Crushing Blow Talent 20 0 Strength 40
-
-The Flesh is Weak †† Talent 200 —
 
 †May be taken up to 4 times at this rank.
 

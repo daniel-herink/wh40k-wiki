@@ -267,6 +267,10 @@ def body_of(e, talents):
         rows = re.findall(r"\b\d[\d ]{1,5} (?:S|T|Skill|Talent)\b", x)       # rows of the table left in the text
         if len(rows) > 1 or rows and len(x) < 120 or re.match(r"Table \d", x) and len(x) < 90:
             continue
+        # rows and headers of an advance table, one per paragraph (The Lathe Worlds)
+        if len(x) < 120 and re.search(r"(?<!Weapon )(?<!Ballistic )\b(?:Skill|Talent) \d[\d ,]{1,5}(?: |$)|Advances Advance Cost Type\b", x) and not re.search(r"[.!?]$", x) \
+                or re.fullmatch(r"(?:Weapon Skill|Ballistic Skill|Strength|Toughness|Agility|Intelligence|Perception|Willpower|Fellowship)(?: (?:N/A|\d[\d,]*)){3,}", x):
+            continue
         # cut before each label; finditer takes the longest one ("Other Requirements", not "Requirements")
         cuts = [0] + [m.start() for m in re.finditer(rf"\b{LABEL}\s*:", x)] + [len(x)]
         asks = False

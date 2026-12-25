@@ -3,7 +3,7 @@ title: "Other Gear"
 slug: gear/other-gear
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, other-gear] 
 sources:
@@ -61,7 +61,6 @@ sources:
 | [Advanced Helmet Systems](#advanced-helmet-systems) | RT |
 | [Advanced Targeting System](#advanced-targeting-system) | RT |
 | [Aetheroscope](#aetheroscope) | RT |
-| [Alatus-Pattern Jump Pack](#alatus-pattern-jump-pack) | DH1, OW |
 | [Aleynikov's Star Chart](#aleynikovs-star-chart) | RT |
 | [Almace's Tactica](#almaces-tactica) | RT |
 | [Amputator Shell](#amputator-shell) | DH2, RT, BC, OW |
@@ -196,7 +195,6 @@ sources:
 | [Emergency Rations](#emergency-rations) | DH1 |
 | [Empyrean Brain Mine](#empyrean-brain-mine) | DH2 |
 | [Enfeeble](#enfeeble) | BC |
-| [Enhanced Potentia Coil](#enhanced-potentia-coil) | DH1 |
 | [Enhanced Targeting Array](#enhanced-targeting-array) | RT |
 | [Eternity Gate Boltgun](#eternity-gate-boltgun) | DW |
 | [Ether Crystal](#ether-crystal) | RT |
@@ -276,7 +274,6 @@ sources:
 | [Krytron-plasma Detonator](#krytron-plasma-detonator) | RT |
 | [Kustom Job](#kustom-job) | RT |
 | [Lathe Blade](#lathe-blade) | DH1 |
-| [Lathes Mechadendrite Stabilisers](#lathes-mechadendrite-stabilisers) | DH1 |
 | [Lesser](#lesser) | DH1 |
 | [Libris Anomalus](#libris-anomalus) | DW |
 | [Light-bringer Torch](#light-bringer-torch) | RT |
@@ -333,7 +330,6 @@ sources:
 | [Parasite Removal](#parasite-removal) | DH1 |
 | [Pendant of Slaanesh](#pendant-of-slaanesh) | BC |
 | [Penitent Engine](#penitent-engine) | DH1 |
-| [Perinetus-Pattern Servo-Harness](#perinetus-pattern-servo-harness) | DH1 |
 | [Personal Grooming Kit](#personal-grooming-kit) | DH1 |
 | [Phase Shifter](#phase-shifter) | RT |
 | [Phylactery](#phylactery) | RT |
@@ -392,7 +388,6 @@ sources:
 | [Sentinel Array](#sentinel-array) | DH1 |
 | [Servitor (Battle)](#servitor-battle) | DW |
 | [Servitor (Monotask)](#servitor-monotask) | DW |
-| [Servo-Claw](#servo-claw) | DH1, OW |
 | [Servo-Hunter](#servo-hunter) | DH1 |
 | [Servo-skull](#servo-skull) | RT, DW |
 | [Shadow Field](#shadow-field) | RT |
@@ -626,25 +621,6 @@ _Source: RT Fear and Loathing 1.5.2, p. 82 (fan)_
 The Necrons are cut off from the Warp, but this does not mean they cannot see and control it. The Aetheroscope grants the Psyniscience skill to the bearer, but all tests are one step harder in difficulty.
 
 _Source: RT Fear and Loathing 1.5.2, p. 94 (fan)_
-
-## Alatus-Pattern Jump Pack
-
-| Source | Page | Authority | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Lathe Worlds | 67 | official | 3,000 | Adeptus Mechanicus |
-| OW Shield of Humanity | 132 | official | — | Extremely Rare |
-
-### Description
-
-Broad and baroque in design, the Alatus-pattern Jump Pack differs from other, similar, devices due to the way it is surgically attached to the user and draws its power internally from their Potentia Coil. Plugs and connections from the unit link directly into the user’s nervous system, allowing them to control the Jump Pack’s movements with the slightest thought. Often taking the form of a sweeping pair of mechanical wings, the Alatus-pattern Jump Pack is a common sight among the elite Celerii formations of the Crimson Guard—the personal bodyguards of the Venatorii commanders. The Alatus-pattern Jump Pack doubles the user’s base movement value, or can be used to gain the Flyer (12) Trait for up to one minute. Extended flights tend to drain Potentia Coils far quicker than short jumps, so the user must pass a Challenging (+0) Toughness Test after using the jump pack to gain the Flyer Trait or gain one level of Fatigue. The mechanical wings grant the user the Fear (1) Trait, and can be used to buffet the enemy in combat, granting the user a +10 to all Parry Tests. The Pilot (Alatus Jump Pack) Skill, and the Mechanicus Implants Trait are required to use an Alatus-pattern Jump Pack.
-
-_Source: DH1 The Lathe Worlds, p. 66_
-
-#### Only War
-
-Drawing power directly from a potentia coil, the Alatuspattern jump pack links directly into the user’s nervous system allowing for far greater control than more mundane jump packs. Often taking the form of a sweeping pair of intimidating mechanical wings, the Alatus is a common sight among the elite of the Crimson Guard and it is a frightening sight indeed to see even a single Crimson Guardsman darting about the battlefield with such lethal precision. The Alatus-pattern jump pack doubles the user’s base movement value and can be used to gain the Flyer (12) Trait for up to one minute. Extended flights tend to drain potentia coils far quicker than short jumps, so the user must pass a Challenging (+0) Toughness Test after using the Flyer Trait or gain one level of Fatigue. The mechanical wings grant the user the Fear (1) Trait, and can be used to buffet the enemy in combat, granting the user a +10 to all Parry Tests. Use of the Alatus-pattern jump pack requires the Operate (Aeronautica) Skill and the Mechanicus Implants Trait.
-
-_Source: OW Shield of Humanity, p. 132_
 
 ## Aleynikov's Star Chart
 
@@ -2407,27 +2383,6 @@ Enfeeble is a brutal malady that slowly corrodes the victim’s bones into dust.
 
 _Source: BC Tome of Decay, p. 47_
 
-## Enhanced Potentia Coil
-
-| Source | Page | Authority | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Lathe Worlds | 67 | official | 6,000 | Adeptus Mechanicus |
-
-### Description
-
-Designed as a more heavy-duty replacement for standard internal power units, the Enhanced Potentia Coil can be taxed at a far greater level in order to enhance the many abilities common to members of the Machine Cult. Installation of an Enhanced Potentia Coil involves difficult and invasive surgery, and thus the time taken to add the Enhanced Potentia Coil is 1d5+1 weeks. Poor-Quality Enhanced Potentia Coils leave the user with a noticeably hunched form, permanently reducing their Agility by 1d10. An Enhanced Potentia Coil can be used for all of the following benefits:
-
-- Luminen Blast/Luminen Flare: Gain +1d10 Damage, a Penetration value equal to the user’s Willpower Bonus, and the Shocking Quality.
-- Luminen Shock/Luminen Surge: Gain a Penetration value equal to the user’s Willpower Bonus as well as the Shocking and Tearing Qualities.
-- Luminen Shield/Luminen Barrier: Can be activated as a Reaction.
-- Luminen Charge: Tests are 2 steps easier (i.e. Hard (–20) Test becomes a Challenging (+0) Test).
-- Maglev Grace/Maglev Transcendence: Maintaining these abilities becomes a Free Action. Maglev Grace can be performed once every 6 hours. Maglev Transcendence can be performed twice every 6 hours.
-- Electrical Succour: Takes half a minute to conduct and becomes an Easy (+30) Toughness Test.
-- Ferric Lure/Ferric Summons: Become Free Actions.
-- Integrated Weapon: The weapon gains the Reliable Weapon Quality.
-
-_Source: DH1 The Lathe Worlds, p. 67_
-
 ## Enhanced Targeting Array
 
 > **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
@@ -3522,18 +3477,6 @@ The astronomical and gravitic alignment of the Lathe worlds creates the conditio
 
 _Source: DH1 The Inquisitor's Handbook, p. 148 (described under “Lathe Blade (Weapon Upgrade)”)_
 
-## Lathes Mechadendrite Stabilisers
-
-| Source | Page | Authority | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Lathe Worlds | 67 | official | 300 | Adeptus Mechanicus |
-
-### Description
-
-The Lathes are known for mysterious and frequent gravity shifts, which can overcome even experienced Tech-Priests when they are in areas not properly shielded with additional grav plating. Years of study indicated that replating the myriad facilities would be impractical, so many in the far edges of the system began surreptitiously developing a radical mechadendrite design to aid in their work. Instead of adding additional manipulation capabilities, pairs of gyroscopically stabilised, heavily clawed talons can anchor a Tech-Priest firmly onto a surface, where he can conduct his furtive research more peacefully. Though somewhat heretical, more and more are appearing across the Lathe Worlds. Lathes Stabilisers require a Half Action to activate or deactivate. Once active, if the Acolyte remains in place, he counts as being Braced and gains the Sturdy Trait. The Acolyte also ignores modifiers to his Movement in areas of High, Low, or Zero Gravity and in areas with Tremors or other uncertain stability, as well as gaining a bonus to Climb Tests. The Mechadendrite Use (Utility) Talent applies to this Mechadendrite.
-
-_Source: DH1 The Lathe Worlds, p. 67_
-
 ## Lesser
 
 | Source | Page | Authority | Cost | Availability |
@@ -4346,18 +4289,6 @@ Although most heretics are executed out of hand, and some are made into arco-fla
 
 _Source: DH1 Blood of Martyrs, p. 125_
 
-## Perinetus-Pattern Servo-Harness
-
-| Source | Page | Authority | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Lathe Worlds | 67 | official | 1,500 | Adeptus Mechanicus |
-
-### Description
-
-As one of the main voidship construction and repair facilities within the Calixis Sector, forge world Perinetus has developed numerous adaptive technologies to make working in zero-gravity environments easier and more efficient. One such device is the Perinetus-Pattern Servo-Harness, a large, backpack-like cybernetic that gives its user the ability to carry and use more tools simultaneously as they float around damaged and unfinished vessels. Additionally, small manoeuvring thrusters sprout from various points across the harness, allowing for greater control in environments without gravity. At a minimum, each Perinetus-Pattern Servo-Harness consists of one Manipulator Mechadendrite, one Utility Mechadendrite, a Combi-tool, a Fyceline Torch, and a Plasma Cutter. The torch is identical to a Flamer. The plasma cutter can burn through a metre of adamantine plating up to 20 centimetres thick every minute (thinner material can be cut through faster); it may also be used as a Plasma Pistol with a Range of 10m. A Perinetus-pattern Servo-Harness also has several manoeuvring thrusters, that grant the user the Flyer (6) Trait when used in areas with very low or no gravity. A character with Talents that allow him to make Multiple Attacks may use any weapon (or equivalent) on his Perinetus-Pattern Servo-Harness for any of the attacks he would normally be allowed, subject to all normal limitations including weapon Class. Additionally, the user may use his normal Reaction to make a single shot or strike with any one weapon on the harness. The attachments on the Perinetus-pattern Servo-Harness can be swapped out for other items, such as other forms of Mechadendrites, Bulkhead Cutters, and even full-sized Servo-Arms. The Talents Mechadendrite Use (Manipulator) and (Utility) are required in order to use a Perinetus-pattern Servo-Harness, and the user must possess the Mechanicus Implants Trait.
-
-_Source: DH1 The Lathe Worlds, p. 67_
-
 ## Personal Grooming Kit
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -5135,25 +5066,6 @@ _Source: DW Core Rulebook, p. 179 (described under “Servitors A”)_
 servitor is an automaton whose controlling components are organic and mostly human in origin. Some are grown in vats, while others are formed from failed recruits or civilian criminals whose sentence is an un-life of service to the Imperium’s heroes. The process of creating a servitor purges higher brain functions and psychic patterns of the subject, rendering him a blank slate for reprogramming. Like all machines, Servitors fall into the domain of the Techmarines to oversee. The most common form of servitor are mindless labour drones, dedicated to the most menial tasks needed to maintain a Chapter’s equipment and fitted with the devices necessary to their toil. Other varieties can be found serving the Space Marines and the rest of the Imperium as pilots, heavy lifters, veritable guns on legs, and in countless other roles where little thought is required, or given. The right programming and equipment makes servitors and servoskulls effective as cyber-familiars, medical assistants, scribes, proclaimers, scroll-carriers, or virtually any other task where a light hand and simple, obedient mind is all that is required.
 
 _Source: DW Core Rulebook, p. 179 (described under “Servitors A”)_
-
-## Servo-Claw
-
-| Source | Page | Authority | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Lathe Worlds | 67 | official | 600 | Adeptus Mechanicus |
-| OW Shield of Humanity | 132 | official | — | Very Rare |
-
-### Description
-
-A large number of Mechanicum technologies, such as Manipulator Mechadendrites and Servo-Arms, are designed for a specific practical purpose; whatever use they have as a weapon is often secondary and incidental. The Servo-Claw is the opposite, a form of Mechadendrite designed purely for its combat applications that can also be used as a makeshift tool. Consisting of tightly wound bundles of synthetic muscle fibres contained within a small metal framework, the Servo-Claw ends in a sharp, serrated claw that can cut through armour and snap bones with remarkable ease, leaving the user’s hands free for other matters. A Servo-Claw is usually mounted at waist height, as not to interfere with the movement of the arms or any other Mechadendrites. It can be used to make any normal Attack Action as if it were a regular Melee weapon, or can be used to make a Standard Attack as a Reaction (but never both in the same Round). This attack is made with the user’s Weapon Skill, and deals 1d10+10 Rending Damage with a Penetration of 4 and the Tearing Quality. The servo-claw never adds the Strength of the user to its Damage. It can be used to grip and lift objects using its Strength of 50 and Unnatural Strength (x2) Trait, and can be used as a makeshift Manipulator Mechadendrite, with a –10 penalty to all associated Tests. The Mechadendrite Use (Manipulator) Talent applies to this Mechadendrite.
-
-_Source: DH1 The Lathe Worlds, p. 68_
-
-#### Only War
-
-The designs of most Mechanicum technologies, such as manipulator mechadendrites and servo-arms, have a specific practical purpose in mind and any use they might have as a weapon is often incidental. The servo-claw is the opposite of that, a form a mechadendrite designed purely for its combat. Consisting of tightly wound bundles of synthetic muscle fibres, the small metal frame ends in a sharp serrated claw that can cut through armour and snap bones with remarkable ease. A servo-claw is usually mounted at waist height as not to interfere with the movement of the arms or any other mechadendrites. A servo-claw has the following profile: Melee; 1d10+10 I; Pen 4; Tearing. The user can use it to make attack actions as normal. He can also spend a Reaction to make a Standard Melee Attack Action with the servo-claw. The servo-claw never adds the user’s strength to its Damage. The servo-claw can lift objects using its Strength of 50 and Unnatural Strength (+5) Trait. The Mechadendrite Use (Manipulator) Talent applies to the servo-claw.
-
-_Source: OW Shield of Humanity, p. 132_
 
 ## Servo-Hunter
 

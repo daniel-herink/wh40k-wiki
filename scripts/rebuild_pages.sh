@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# rebuild_pages.sh -- build every page in entities/ again from raw/ and data/, in the order the links need.
+#
+#   scripts/rebuild_pages.sh              on this machine
+#   scripts/rebuild_pages.sh --farm       as an LSF job; waits for it
+#
+# Prose and tables are not extracted again (extract_prose.py, extract_tables.py). Stops at the first script that fails.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+PY=${PY:-/proj/staq6cana0/design_azp_01/devel/c78636/pyve-3.12.13/bin/python}
+if [ "${1:-}" = --farm ]; then
+  set +eu; . /pkg/lsf/azp/conf/profile.lsf; set -eu
+  rm -f logs/rebuild_pages.log
+  code=0; bsub -K -q short -n 4 -R "select[ostype==el9] span[hosts=1]" -o logs/rebuild_pages.log scripts/rebuild_pages.sh > /dev/null 2>&1 || code=$?
+  for _ in $(seq 30); do [ -s logs/rebuild_pages.log ] && break; sleep 2; done      # the file system shows it late
+  sed '/^Sender: LSF/,$d' logs/rebuild_pages.log
+  exit $code
+fi
+IN="--manifest data/extraction_manifest.json --raw-dir raw"
+step() { echo "== $1"; "$PY" scripts/"$@" 2>&1 | tail -4; }
+step link_descriptions.py $IN --workers 4 --report logs/descriptions_report.txt
+step extract_talents.py $IN
+step extract_traits.py $IN
+step build_item_pages.py $IN --out entities --clean
+for s in battlesuit talent trait career rank mode rank power origin background ship_path dh2 archetype regiment_option regiment speciality; do
+  step build_${s}_pages.py $IN --out entities
+done
+step lint_item_pages.py --entities entities --bleed-report logs/description_bleed_review.txt

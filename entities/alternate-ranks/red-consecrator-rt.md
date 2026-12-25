@@ -3,7 +3,7 @@ title: "Red Consecrator (RT)"
 slug: red-consecrator-rt
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [rt]
 tags: [alternate-rank, line-rt]
 sources:

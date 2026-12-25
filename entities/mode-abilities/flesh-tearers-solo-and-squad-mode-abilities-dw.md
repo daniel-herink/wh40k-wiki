@@ -3,7 +3,7 @@ title: "Flesh Tearers Solo and Squad Mode Abilities (DW)"
 slug: flesh-tearers-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:

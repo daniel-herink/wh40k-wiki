@@ -39,7 +39,7 @@ PAGES = {
 STAT = re.compile(r"(?:Chapter: (?P<chapter>[A-Z][\w ]+?) )?(?:Cost: (?P<xp>\d+ XP) )?(?:Type: (?P<type>Active|Passive|Varies[^R]*?) )?"
                   r"(?:Action: (?P<action>[\w ]+?) )?(?:(?:Activation )?Cost: (?P<cost>\d+) Sustained: (?P<sustained>Yes|No)|"
                   r"Required Rank: (?P<rank>\d))\s*(?:Effects?:\s*)?")
-JUNK = re.compile(r"YZT A|Table \d|<!--|\||\d+( \d+)?$|Advance Cost|Power XP|1?d5 Result|ERS\]")
+JUNK = re.compile(r"hic Powers$|Table \d|<!--|\||\d+( \d+)?$|Advance Cost|Power XP|1?d5 Result")
 
 
 # where the text goes on, if not in the next paragraph that starts in lower case

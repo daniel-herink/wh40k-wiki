@@ -31,53 +31,53 @@ ST 41 DARKNESS OF THE MILLENNIUM
 
 <!-- page 3 -->
 
-=VRU5VgV]`aVc Tim Huckelbery
+Lead Developer Tim Huckelbery
 
-#### HcZeZ_XR_U5VgV]`a^V_e
+#### Writing and Development
 
 Matthew Boles, Max Brooke, Kendall Butner, Andy Chambers, Craig Gallant, Andy Hoare, & Ross Watson
 
-6UZeZ_XR_UAc``WcVRUZ_X Andrew Kenrick and Matthew Harkrader
+Editing and Proofreading Andrew Kenrick and Matthew Harkrader
 
-5Rc\9VcVdj5VdZX_ Owen Barnes, Kate Flack, and Mike Mason
+Dark Heresy Design Owen Barnes, Kate Flack, and Mike Mason
 
-8cRaYZT5VdZX_ Shaun Boyke
+Graphic Design Shaun Boyke
 
-4`gVc2ce Matt Bradbury
+Cover Art Matt Bradbury
 
-#### :_eVcZ`c2ce
+#### Interior Art
 
 Alberto Bontempi, Alex Boyd, John Blanche, Matt Bradbury, Robin Carey, Bryce Cook, Paul Dainton, Vincent Devault, Jan Doležálek, Wayne England, Dave Gallagher, Stéphane Gantiez, Diego Gisbert, Jes Goodwin, David Griffith, Nikolaus Ingeneri, Jeff Lee Johnson, Karl Kopinski, Chun Lo, Fares Maese, Michał Miłkowski, Mark Molnar, Marco Morte, Ameen Naksewee, Adrian Smith, Nicholas Stohlman, & Wibben
 
->R_RXZ_X2ce5ZcVTe`c Andrew Navaro
+Managing Art Director Andrew Navaro
 
-2ce5ZcVTeZ`_ Mike Linnemann
+Art Direction Mike Linnemann
 
-Ac`UfTeZ`_>R_RXV^V_e Eric Knight
+Production Management Eric Knight
 
 ### FANTASY FLIGHT GAMES
 
 ## CREDITS
 
-=ZTV_dZ_X5VgV]`a^V_e4``cUZ_Re`c Deb Beck
+Licensing & Development Coordinator Deb Beck
 
-6iVTfeZgV8R^V5VdZX_Vc Corey Konieczka
+Executive Game Designer Corey Konieczka
 
-6iVTfeZgV8R^VAc`UfTVc Michael Hurley
+Executive Game Producer Michael Hurley
 
-AfS]ZdYVc Christian T. Petersen
+Publisher Christian T. Petersen
 
 #### GAMES WORKSHOP
 
-=ZTV_dZ_X>R_RXVcd John French, Andy Hall, & Owen Rees
+Licensing Managers John French, Andy Hall, & Owen Rees
 
-9VRU`W=ZTV_dZ_X Jon Gillard
+Head of Licensing Jon Gillard
 
-9VRU`W=ZTV_dZ_X=VXR] R_UDecReVXZTAc`[VTed Andy Jones
+Head of Licensing, Legal, and Strategic Projects Andy Jones
 
-9VRU`W:_eV]]VTefR]Ac`aVcej Alan Merrett
+Head of Intellectual Property Alan Merrett
 
-#### DaVTZR]EYR_\d
+#### Special Thanks
 
 Playtest Coordinator Ronald DeValk; “The Librarians” Pim Mauve with Gerlof Woudstra, Keesjan Kleef, Jan-Cees Voogd, Joris Voogd; “No Guts No Glory!” Sean Connor with Stephen Pitson, Adam Lloyd, Ben Newman; “Veterans of a Psychic War” Benn Williams with Chris Lancaster, Aric Wieder, Rebecca Williams, and Eric Young; Trevor Stamper with Brian Gilkison, John Olszewski, Caitlin Stamper, Steve Harmon, Jake Harmon, Dave Boruch; Ryan Powell.
 
@@ -93,7 +93,7 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 <!-- page 4 -->
 
-## 4`_eV_ed
+## Contents
 
 Introduction What’s in this book? ...............................................................4
 
@@ -115,13 +115,13 @@ GM’s Brief ...................................................................
 
 <!-- page 5 -->
 
-## :_ec`UfTeZ`_
+## Introduction
 
 “Hail the Omnissiah! He is the God in the Machine, the Source of All Knowledge.”
 
-–Magos-Lector Vad Kapellax, at the first Convocation of the Lathes :
+–Magos-Lector Vad Kapellax, at the first Convocation of the Lathes
 
-n the Imperium of Man, while technology is commonplace it is also mysterious and unfathomable. Such knowledge is the carefully guarded domain of the Adeptus Mechanicus, and has been for thousands of years. They are the Cult of the Machine God, worshipping the Emperor as their Omnissiah, the Perfect Sum of All Knowledge. Their Explorator fleets search across the galaxy for lost knowledge from ages long ago. Their mechanically augmented Tech-Priests on thousands of forge worlds strive to preserve what precious little data they retain. Both quests, though are mere flickering candles against the oppressive darkness of stagnation and ignorance. With each century, actual understanding descends to dogma, rote instruction, and myth, as priceless knowledge is lost forever. Within the Calixis Sector, the Adeptus Mechanicus is centred on the Lathe Worlds, and from these three planets the Mechanicum oversees its domains of forge worlds, research stations, orbitals, and even entire systems. From these worlds, precious knowledge and holy technology flow throughout the Sector, while the Cult Mechanicus carefully hoards even greater secrets for its own, inscrutable purposes.
+In the Imperium of Man, while technology is commonplace it is also mysterious and unfathomable. Such knowledge is the carefully guarded domain of the Adeptus Mechanicus, and has been for thousands of years. They are the Cult of the Machine God, worshipping the Emperor as their Omnissiah, the Perfect Sum of All Knowledge. Their Explorator fleets search across the galaxy for lost knowledge from ages long ago. Their mechanically augmented Tech-Priests on thousands of forge worlds strive to preserve what precious little data they retain. Both quests, though are mere flickering candles against the oppressive darkness of stagnation and ignorance. With each century, actual understanding descends to dogma, rote instruction, and myth, as priceless knowledge is lost forever. Within the Calixis Sector, the Adeptus Mechanicus is centred on the Lathe Worlds, and from these three planets the Mechanicum oversees its domains of forge worlds, research stations, orbitals, and even entire systems. From these worlds, precious knowledge and holy technology flow throughout the Sector, while the Cult Mechanicus carefully hoards even greater secrets for its own, inscrutable purposes.
 
 ## WHAT’S IN THIS BOOK?
 
@@ -151,13 +151,13 @@ MARS s MECHANICUM HIERARCHY s THE QUEST FOR KNOWLEDGE s MECHANICUM IN THE CALIXI
 
 <!-- page 7 -->
 
-## 4YRaeVc:+ EYV4f]e >VTYR_ZTfd
+## Chapter I: The Cult Mechanicus
 
 “Knowledge is power, and power is dangerous.”
 
-–Unknown :
+–Unknown
 
-n the 41st Millennium, it is said that the mighty Imperium of Mankind spans a million worlds. The vast fleets and billions-strong armies of the God-Emperor wage an unceasing war against aliens, traitors and heretics from the Halo Stars to the galactic core. The Imperium itself is a grim and uncompromising authority where any form of autonomy is the highest privilege. Among the Administratum of the Adeptus Terra, departments exist to oversee, monitor and control the countless souls within the Imperial domain. A hundred centuries of civil wars, heresies, pogroms, and coups have created a bureaucracy highly attuned to the dangers of granting too much independence to its citizens, whether they are planetary governors or lowly serfs. However, there is one organisation in the Imperium that stands apart and virtually independent of the Adepts of Terra. This organisation’s red-robed agents appear on every Imperial world and aboard all its ships. It holds entire worlds beneath its sole authority, it controls virtually all of the facilities necessary for the Imperium to make war, and yet it retains unprecedented autonomy and control. This organisation is called the Adeptus Mechanicus, and it has a history fully as long and as tumultuous as that of the Imperium itself. In an age when so much knowledge has been lost, it is the Adeptus Mechanicus that supplies technical expertise to the Imperium. The Tech-Priests manufacture and maintain a myriad of essential items, from the mightiest plasma reactors to the humblest vox sets to the Golden Throne of Terra itself. The Tech-Priests are the ones who preserve knowledge from ages past and explore new sciences for the future. By Imperial decree, every new discovery made belongs to the Tech-Priests, whether it might be a reclaimed data-vault or a salvaged spaceship.
+In the 41st Millennium, it is said that the mighty Imperium of Mankind spans a million worlds. The vast fleets and billions-strong armies of the God-Emperor wage an unceasing war against aliens, traitors and heretics from the Halo Stars to the galactic core. The Imperium itself is a grim and uncompromising authority where any form of autonomy is the highest privilege. Among the Administratum of the Adeptus Terra, departments exist to oversee, monitor and control the countless souls within the Imperial domain. A hundred centuries of civil wars, heresies, pogroms, and coups have created a bureaucracy highly attuned to the dangers of granting too much independence to its citizens, whether they are planetary governors or lowly serfs. However, there is one organisation in the Imperium that stands apart and virtually independent of the Adepts of Terra. This organisation’s red-robed agents appear on every Imperial world and aboard all its ships. It holds entire worlds beneath its sole authority, it controls virtually all of the facilities necessary for the Imperium to make war, and yet it retains unprecedented autonomy and control. This organisation is called the Adeptus Mechanicus, and it has a history fully as long and as tumultuous as that of the Imperium itself. In an age when so much knowledge has been lost, it is the Adeptus Mechanicus that supplies technical expertise to the Imperium. The Tech-Priests manufacture and maintain a myriad of essential items, from the mightiest plasma reactors to the humblest vox sets to the Golden Throne of Terra itself. The Tech-Priests are the ones who preserve knowledge from ages past and explore new sciences for the future. By Imperial decree, every new discovery made belongs to the Tech-Priests, whether it might be a reclaimed data-vault or a salvaged spaceship.
 
 ## THE FORGE WORLDS
 
@@ -165,9 +165,9 @@ The forge worlds of the Tech-Priests are enormous weapon shops for the Imperium�
 
 As mighty and powerful as a forge world can be, one left alone would quickly find itself in a dangerous position without the support and protection of its surrounding worlds and other forces. Without resources and manpower to draw upon, the Tech-Priests would be forced to concentrate solely on protecting their accumulated knowledge from scavengers and opportunists. Seclusion, while it might offer a forge world safety from attack, offers its own dangers. Warp storms have isolated many a forge world, causing some to develop various peculiarities, often leading to heresies unimagined generations earlier. Protection and trade from the Imperium allow the Tech-Priests to dedicate themselves fully to their true calling: The quest for knowledge. To a Tech-Priest, knowledge is the supreme manifestation of divinity and striving for comprehension of it is an act of worship. Preservation and re-discovery of past knowledge is the most sacred act of all and a motivating spark for any member of the Adeptus Mechanicus.
 
-#### >Rcd :
+#### Mars
 
-n the current age, Mars has evolved into the workshop of the Adeptus Mechanicus. Its factory hives produce the bulk of the most sophisticated technical equipment used in the Imperium. Starships and other specialised constructs are fabricated at the orbital manufactorums that spin around the equatorial belt. Ships of Warfleet Solar are based in these huge floating docks, and other vessels from all over the Imperium visit what are thought to be the largest man-made objects in the entire galaxy. The Martian factory hives are some of the first hives ever built, and all are at least partially ruined. Some districts are well maintained, and contain many areas of new construction, while areas that are no longer in use are simply allowed to rot. A journey through the internal travel tubes of Mars would allow a visitor to view areas of rising towers of plasteel and crystal, marking new construction on vast tracts of industrial wasteland. The travel lines weave between shining new building columns with nets of spun steel bracings like the rigging of sailing ships, to darkened older zones where broken condensation traps spill their vaporous contents and enmesh speeding tram liners in a perpetual fog. Wastelands cover vast parts of the cities, deserts of broken plasteel slabs and twisted girders, with the occasional solitary tower pointing purposelessly towards the pink Martian sky. The beliefs of the Tech-Priests have been handed down from their earliest forebears in the form of data-stacks and illumined holo-scrolls, but sure knowledge of the days prior to their rise is fragmentary and conflicting. It is said that before the beginning of currently recorded history, there existed an age of technological marvels unequalled in later millennia. This time is called the Dark Age of Technology by archaeo-historians, and it began Man’s conquest of the stars. Mars was allegedly the first planet to be terraformed in this golden age. The Red Planet was gifted with atmosphere, and its arid deserts made fertile by the titanic technological prowess of the men of those times. However, as the Tech-Priests tell it, agriculture was never very significant to early Mars. Rather its true wealth lay beneath the surface in the form of gems, minerals and metal ores.
+In the current age, Mars has evolved into the workshop of the Adeptus Mechanicus. Its factory hives produce the bulk of the most sophisticated technical equipment used in the Imperium. Starships and other specialised constructs are fabricated at the orbital manufactorums that spin around the equatorial belt. Ships of Warfleet Solar are based in these huge floating docks, and other vessels from all over the Imperium visit what are thought to be the largest man-made objects in the entire galaxy. The Martian factory hives are some of the first hives ever built, and all are at least partially ruined. Some districts are well maintained, and contain many areas of new construction, while areas that are no longer in use are simply allowed to rot. A journey through the internal travel tubes of Mars would allow a visitor to view areas of rising towers of plasteel and crystal, marking new construction on vast tracts of industrial wasteland. The travel lines weave between shining new building columns with nets of spun steel bracings like the rigging of sailing ships, to darkened older zones where broken condensation traps spill their vaporous contents and enmesh speeding tram liners in a perpetual fog. Wastelands cover vast parts of the cities, deserts of broken plasteel slabs and twisted girders, with the occasional solitary tower pointing purposelessly towards the pink Martian sky. The beliefs of the Tech-Priests have been handed down from their earliest forebears in the form of data-stacks and illumined holo-scrolls, but sure knowledge of the days prior to their rise is fragmentary and conflicting. It is said that before the beginning of currently recorded history, there existed an age of technological marvels unequalled in later millennia. This time is called the Dark Age of Technology by archaeo-historians, and it began Man’s conquest of the stars. Mars was allegedly the first planet to be terraformed in this golden age. The Red Planet was gifted with atmosphere, and its arid deserts made fertile by the titanic technological prowess of the men of those times. However, as the Tech-Priests tell it, agriculture was never very significant to early Mars. Rather its true wealth lay beneath the surface in the form of gems, minerals and metal ores.
 
 <!-- page 8 -->
 
@@ -209,13 +209,13 @@ it be reproduced. Even their copies of thousand year-old machines are inferior a
 
 <!-- page 11 -->
 
-## >VTYR_ZTf^ 9ZVcRcTYj
+## Mechanicum Hierarchy
 
 “A man may die and still endure if his work enters the greater work, for time is carried upon a current of forgotten deeds, and events of great moment are but the culmination of a single carefully placed thought. As all men must thank progenitors obscured by the past, so we must endure the present, so that those who follow may continue the endeavour.”
 
-–The Chime of Eons, Garba Mojaro Techno-Magos of the Adeptus Mechanicus E
+–The Chime of Eons, Garba Mojaro Techno-Magos of the Adeptus Mechanicus
 
-he head of the Adeptus Mechanicus is the Fabricator General of Mars. He holds a position as a High Lord of Terra, and also leads the entire Cult Mechanicus in his capacity as the Magos Mechanicus. The hierarchies on individual forge worlds may vary, but they generally fall into common patterns familiar to any member of the Adeptus Mechanicus. The Fabricator General of a particular forge world is supported by a council of senior Tech-Priests selected from the world’s population. The most frequently seen council is a form of gerontocracy where the oldest Tech-Priests hold sway over the forge world by dint of their superior knowledge and insight into their chosen fields. In some instances a meritocracy may be used to promote the most brilliant and upcoming Tech-Priests into positions of authority on the council. Isolated or socially degraded Adeptus Mechanicus societies might have councils that take the form of aristocracies, democracies, or even lotteries.
+The head of the Adeptus Mechanicus is the Fabricator General of Mars. He holds a position as a High Lord of Terra, and also leads the entire Cult Mechanicus in his capacity as the Magos Mechanicus. The hierarchies on individual forge worlds may vary, but they generally fall into common patterns familiar to any member of the Adeptus Mechanicus. The Fabricator General of a particular forge world is supported by a council of senior Tech-Priests selected from the world’s population. The most frequently seen council is a form of gerontocracy where the oldest Tech-Priests hold sway over the forge world by dint of their superior knowledge and insight into their chosen fields. In some instances a meritocracy may be used to promote the most brilliant and upcoming Tech-Priests into positions of authority on the council. Isolated or socially degraded Adeptus Mechanicus societies might have councils that take the form of aristocracies, democracies, or even lotteries.
 
 ## THE HIGH TECH-PRIESTS
 
@@ -281,11 +281,11 @@ The Skitarii are the ubiquitous warriors of the Adeptus Mechanicus, and the term
 
 The Centurio Ordinatus is the branch of the Adeptus Mechanicus responsible for the huge siege machines known as Ordinati. Most of the Ordinati were built during the Horus Heresy, when the Mechanicum turned their most heinous technologies upon each other, and represent a level of sophistication unachievable by later generations. After the Heresy many of the giant weapons were lost or abandoned, while others were purposefully hidden in secret armouries or remote locations. The Centurio Ordinatus is responsible for the recovery and operation of all surviving Ordinati. The rediscovery of an Ordinatus often triggers local civil wars over its possession due to its incredible power. In these circumstances it is the duty of the Centurio Ordinatus to secure the weapon using any means necessary. Each Ordinati is a unique weapon of destruction, constructed for a specific purpose or even for a single battle. The Ordinati are named after the planet where they were built to fight, and always carry that name with them in the rare instances they are transported from one world to another. One example is Ordinatus Armageddon, which was constructed during the First Armageddon War to destroy Titans with a single hyper-powered shot from its nova cannon. Another is Ordinatus Mars, which was built during the Horus Heresy to level the walls of Jericho Castellum with the pounding of sonic waves. Not all of the Ordinati are giant weapons; Ordinatus Priam was made to bypass defences by tunnelling directly through the planet’s crust, for example.
 
-## EYV BfVdeW`c <_`h]VUXV
+## The Quest for Knowledge
 
 “The universe is not like a puzzle-box that you can take apart and put back together again and so solve its secrets. It is a shifting, uncertain thing which changes as you consider it, which is changed by the very act of observation. A powerful man is not a man who dissects the universe like a puzzle box, examining it piece by piece and measuring each piece with scientific precision. A powerful man has only to look upon the universe to change it.”
 
-–Techno-Magos Gaelos :
+–Techno-Magos Gaelos I
 
 ndividually and collectively, the Adeptus Mechanicus is driven by what the Tech-Priests refer to as “the Quest for Knowledge.” The Quest can take many forms, such as research and exploration, or scouring ancient worlds for archeotech, but its ultimate embodiment is in the pursuit of ancient, near mythological devices known as STC systems. STC systems were created at the height of the Dark Age of Technology, when humanity was thought to have colonised many hundreds of worlds. Some colonies prospered, some failed, and others failed to achieve more than a subsistencelevel existence. However, all of the ancient colonies consistently maintained a high level of technology, thanks to a huge database of information they carried from Terra. This massive storehouse of technical knowledge was called the Standard Template Construction (STC) system. The STCs are believed to hold the sum total of human knowledge in the fields of technical accomplishment and material sciences. The system included designs for every imaginable device, from simple agricultural machinery to data-cores and nuclear power-grids; in theory, every possible advancement a growing colony might need or eventually aspire to. However, the early colonists’ needs were simple, and fulfilled with more conventional power sources and low level technologies, so these form the majority of the STC data the Adeptus Mechanicus have retrieved. Little, if any, of the advanced theoretical knowledge contained in the STC databanks was ever transcribed into the fragmentary physical copies that have survived the intervening thousands of years. No intact STC system has survived into the 41st Millennium, and very few examples of first-generation STC design schematics exist. Even so, the vast majority of the most common weapons, vehicles, and systems in use throughout the Imperium have been faithfully copied from ancient STC information. Where such information exists, it is precious and sacred to its keepers, an artefact that has been passed down over hundreds of generations. Magos Arkhan Land is still remembered and celebrated thousands of years after his death for his discovery of a single STC fragment in the 31st Millennium. That single fragment yielded construction templates for the famous Land Raider battle tank and Land Speeder aerial attack vehicle, both named in honour of their discoverer.
 
@@ -303,7 +303,7 @@ The Quest for Knowledge has long carried the Tech-Priests far into the depths of
 
 <!-- page 15 -->
 
-## >VTYR_ZTf^ `WeYV4R]ZiZd DVTe`c
+## Mechanicum of the Calixis Sector
 
 #### THE FIFTH UNIVERSAL LAW
 
@@ -311,9 +311,9 @@ The Quest for Knowledge has long carried the Tech-Priests far into the depths of
 
 “These worlds were entrusted to us by the Omnissiah—the Machine God’s breath is in every gravitic ebb and flow. It is the will of the Omnissiah that we continue the Quest for Knowledge through all travails and all tragedies; the Calixis Sector is the Machine God testing us, my brethren, and we shall not be found wanting.”
 
-–High Fabricator Castellar >
+–High Fabricator Castellar
 
-ost agencies of the Imperium in the Calixis Sector view the Adeptus Mechanicus as a singular, monolithic organization that thinks and acts with one logical mind, each Tech-Priest moving in lockstep with the others towards the inscrutable goals set down by the Cult of the Machine God. However, the truth is something more complex. In the Calixis Sector, the Adeptus Mechanicus has many internecine challenges of its own. Over the centuries since the Sector’s founding, the Calixian Mechanicus has been riven by factionalism and rarely has been truly united. It is said that even the machine altars of the Calixis forge worlds conspire and whisper with secrets amongst the formulae and schematics normally transmitted from one to the other. Despite these difficulties, the Adeptus Mechanicus is nevertheless firmly entrenched in the Calixis Sector, a vital part of the operations of nearly every planet, and a distinct, significant power of its own that commands respect. This is due in no small part to the strong leadership that has guided the Calixian Mechanicus over a millennia, centred around the influential and tradition-bound Forge Masters of the Lathe Worlds.
+Most agencies of the Imperium in the Calixis Sector view the Adeptus Mechanicus as a singular, monolithic organization that thinks and acts with one logical mind, each Tech-Priest moving in lockstep with the others towards the inscrutable goals set down by the Cult of the Machine God. However, the truth is something more complex. In the Calixis Sector, the Adeptus Mechanicus has many internecine challenges of its own. Over the centuries since the Sector’s founding, the Calixian Mechanicus has been riven by factionalism and rarely has been truly united. It is said that even the machine altars of the Calixis forge worlds conspire and whisper with secrets amongst the formulae and schematics normally transmitted from one to the other. Despite these difficulties, the Adeptus Mechanicus is nevertheless firmly entrenched in the Calixis Sector, a vital part of the operations of nearly every planet, and a distinct, significant power of its own that commands respect. This is due in no small part to the strong leadership that has guided the Calixian Mechanicus over a millennia, centred around the influential and tradition-bound Forge Masters of the Lathe Worlds.
 
 ## PERSONALITIES OF THE LATHES
 
@@ -485,13 +485,13 @@ One of the major power blocks for the Calixian Mechanicus, the Auxilia Myrmidon 
 
 <!-- page 25 -->
 
-## EVTY9VcVdj
+## Tech-Heresy
 
 “Heresy, they call it. They are fools. The heresy is to have the technology to achieve your will, and to renounce it in favour of politics and outdated traditions. I spit upon the Opus Machina, and I am damned in the eyes of the Omnissiah. I am strangely content, knowing that.”
 
--Magos Vathek, infamous heretek known as the Unkillable E
+-Magos Vathek, infamous heretek known as the Unkillable
 
-hroughout the tumultuous history of the Calixis Sector, the spectre of tech-heresy has often plagued the Adeptus Mechanicus of the Lathe Worlds. Threads of tech-heresy have spread from the far reaches of the Sleef Outworld to the centre of Scintilla itself. The halls of the Panopticon have often rung with binary-cant curses and dire oaths against the pernicious hereteks that infest the Sector. The reasons behind the prevalence of such tech-heresy in the Calixis Sector are many, but one theory from Arch-Magos Korvikal Quietus was that the Sector’s remote location, far from the centre of Imperial control, is a major factor. Others claim that the opportunities the Koronus Passage provides and the unique features of the nearby Jericho Warp gate have drawn hereteks like moths to a flame. Whatever the truth, the Lords Dragon have ruthlessly sought out and crushed tech-heresy wherever it can be found, often working alongside the Inquisition—though the Iron Wall of Silence sharply limits such cooperation. Amongst the most notable groups tasked with eliminating and purging hereteks are the militant sects of the Adeptus Mechanicus, such as the Myrmidons and the Divine Light of Sollex—but there are other groups also highly interested in keeping tech-heresy from corrupting the pure knowledge of the Omnissiah. These organizations include the Magos Juris and, indirectly, the Lathe-Covenant Council itself.
+Throughout the tumultuous history of the Calixis Sector, the spectre of tech-heresy has often plagued the Adeptus Mechanicus of the Lathe Worlds. Threads of tech-heresy have spread from the far reaches of the Sleef Outworld to the centre of Scintilla itself. The halls of the Panopticon have often rung with binary-cant curses and dire oaths against the pernicious hereteks that infest the Sector. The reasons behind the prevalence of such tech-heresy in the Calixis Sector are many, but one theory from Arch-Magos Korvikal Quietus was that the Sector’s remote location, far from the centre of Imperial control, is a major factor. Others claim that the opportunities the Koronus Passage provides and the unique features of the nearby Jericho Warp gate have drawn hereteks like moths to a flame. Whatever the truth, the Lords Dragon have ruthlessly sought out and crushed tech-heresy wherever it can be found, often working alongside the Inquisition—though the Iron Wall of Silence sharply limits such cooperation. Amongst the most notable groups tasked with eliminating and purging hereteks are the militant sects of the Adeptus Mechanicus, such as the Myrmidons and the Divine Light of Sollex—but there are other groups also highly interested in keeping tech-heresy from corrupting the pure knowledge of the Omnissiah. These organizations include the Magos Juris and, indirectly, the Lathe-Covenant Council itself.
 
 ## A CLEAR AND PRESENT HERESY
 
@@ -559,21 +559,21 @@ ALTERNATE CAREER RANKS s ELITE ADVANCE PACKAGES s NEW SKILLS AND TALENTS s MECHA
 
 <!-- page 29 -->
 
-## 4YRaeVc::+ DVcgR_ed `WeYV @^_ZddZRY
+## Chapter II: Servants of the Omnissiah
 
 “Your banal chattering is unnecessary. Are you able to grasp the importance of my experiments? Begone from my sensory range, lest I have you disassembled for servitor parts.”
 
-–Malatek identified only as “The Fabricator” E
+–Malatek identified only as “The Fabricator”
 
-o most within the Calixis Sector, the domains of the Adeptus Mechanicus appear as a single, impenetrable edifice. To the outside observer, they seem to be a unified organisation whose presence and influence is felt almost everywhere. Those privy to the secrets of the Mechanicus, though, know all too well of the overlapping layers of military might, of the conciliators who promise things beyond imagination, and of the factions that cast out any who fail to conform. Some even know of the darker side of the Mechanicus—the watchers and assassins who bring swift and unyielding punishment to the enemies of the Mechanicus. Some choose to reject the institutions of the Machine Cult, forming rival cults to oppose them. Others are born directly into the system, their lives an endless torrent of work and toil from birth to death. It is a horrific system, one not understood by many, but one that is vital to all.
+To most within the Calixis Sector, the domains of the Adeptus Mechanicus appear as a single, impenetrable edifice. To the outside observer, they seem to be a unified organisation whose presence and influence is felt almost everywhere. Those privy to the secrets of the Mechanicus, though, know all too well of the overlapping layers of military might, of the conciliators who promise things beyond imagination, and of the factions that cast out any who fail to conform. Some even know of the darker side of the Mechanicus—the watchers and assassins who bring swift and unyielding punishment to the enemies of the Mechanicus. Some choose to reject the institutions of the Machine Cult, forming rival cults to oppose them. Others are born directly into the system, their lives an endless torrent of work and toil from birth to death. It is a horrific system, one not understood by many, but one that is vital to all.
 
-## 2]eVc_ReV 4RcVVcCR_\d
+## Alternate Career Ranks
 
 “Keep your voices down! You don’t want the Lords Dragon to hear, do you? They spy on everyone!”
 
-–Talsia Yantor, Agent of the Lords Dragon E
+–Talsia Yantor, Agent of the Lords Dragon
 
-he following section details a number of Ranks that may be taken during a character’s Career progression as alternatives to the normal path of his Career. These Alternate Ranks change the character’s potential abilities and direction, and in some cases their prior history. A player does not swap his character’s Career Path, but rather his character’s fate takes an unusual detour for one Rank along the way. These Alternate Career Ranks serve two functions: the first is to offer players the opportunity to personalise his character, and the second is to give characters a very definite place within the Adeptus Mechanicus within the Calixis Sector.
+The following section details a number of Ranks that may be taken during a character’s Career progression as alternatives to the normal path of his Career. These Alternate Ranks change the character’s potential abilities and direction, and in some cases their prior history. A player does not swap his character’s Career Path, but rather his character’s fate takes an unusual detour for one Rank along the way. These Alternate Career Ranks serve two functions: the first is to offer players the opportunity to personalise his character, and the second is to give characters a very definite place within the Adeptus Mechanicus within the Calixis Sector.
 
 ## TAKING AN ALTERNATE RANK
 
@@ -637,7 +637,7 @@ Benefits: Cogs Within Cogs (Talent)
 
 <!-- page 33 -->
 
-2TfZe`c>VTY2ddRddZ_ 2UgR_TVd
+Acuitor Mech-Assassin Advances
 
 Advance Cost Type Prerequisites Concealment 100 Skill — Contortionist 100 Skill — Deceive 100 Skill — Demolition 100 Skill — Security 100 Skill — Silent Move 100 Skill — Sleight of Hand 100 Skill — Shadowing 100 Skill — Tracking 100 Skill — Arms Master 100 Talent BS 30, Basic Weapon Training (any two) Blind Fighting 100 Talent Per 30 Deadeye Shot 100 Talent BS 30 Marksman 100 Talent BS 35 Mimic 100 Talent — Orthoproxy 10 0 Talent — Paranoia 10 0 Talent — Quick Draw 100 Talent — Sure Strike 100 Talent WS 30 Silent Move +10 100 Skill Silent Move Tech-Use +10 100 Skill Tech-Use Battle Rage 100 Talent Frenzy Exotic Weapon Training (Any One) 10 0 Talent — Frenzy 200 Talent — Whisper of Samadhi 300 Talent Int 35, Mimic, Deceive
 
@@ -671,7 +671,7 @@ Like the Inquisition, the Lords Dragon are quite cautious when it comes to whom 
 
 <!-- page 36 -->
 
-#### 2XV_e`WeYV=`cUd 5cRX`_2UgR_TVd
+#### Agent of the LordsDragon Advances
 
 Advance Cost Type Prerequisites Common Lore (Machine Cult) 100 Skill — Common Lore (Machine Cult) +10 10 0 Skill Common Lore (Machine Cult) Common Lore (Tech) 100 Skill — Common Lore (Tech) +10 100 Skill Common Lore (Tech) Deceive 100 Skill — Inquiry 100 Skill — Interrogation 100 Skill — Scrutiny 100 Skill — Search 100 Skill — Shadowing 100 Skill — Silent Move 10 0 Skill — Tech-Use 100 Skill — Hatred (Tech-Heretics) 100 Talent — Resistance (Fear) 100 Talent — Resistance (Psychic Powers) 100 Talent — Strong-Minded 100 Talent Willpower 30, Resistance (Psychic Powers) Deceive +10 200 Skill Deceive Forbidden Lore (Adeptus Mechanicus) 200 Skill — Forbidden Lore (Adeptus Mechanicus ) +10 200 Skill Forbidden Lore (Adeptus Mechanicus) Forbidden Lore (Heresy) 200 Skill — Forbidden Lore (Inquisition) 200 Skill — Inquiry +10 200 Skill Inquiry Interrogation +10 200 Skill Interrogation Scrutiny +10 200 Skill Scrutiny Search +10 200 Skill Search Shadowing +10 200 Skill Shadowing Silent Move +10 20 0 Skill Silent Move Tech-Use +10 200 Skill Tech-Use All-Seeing Eye 200 Talent Willpower 40, Tech-Use Mental Fortress 200 Talent Willpower 50, Strong-Minded Metal Fatigue 200 Talent Interrogation Peer (Adeptus Mechanicus) 200 Talent Fellowship 30
 
@@ -699,7 +699,7 @@ There is no set process for a Tech-Priest of the Lathes System or from the Lathe
 
 <!-- page 38 -->
 
-4R]ZiZR_>R]ReV\ 2UgR_TVd
+Calixian Malatek Advances
 
 Advance Cost Type Prerequisites Deceive 100 Skill —
 
@@ -797,13 +797,13 @@ It is likely that as the Acolyte spends experience on this Alternative Career, h
 
 The Venatorii differ from the Imperial Guard in virtually every way, and as a result the skill sets and personality traits that they bring into combat are quite removed from the norm. Crimson Guard do not use Table 2–6 Guardsman Characteristic Advances from page 69 of the DARK HERESY Core Rulebook, but instead use Table 2-1: Crimson Guard Characteristic Advances below.
 
-#### ERS]V # "+ 4cZ^d`_ 8fRcU 4YRcRTeVcZdeZT 2UgR_TVd
+#### Table 2- 1: Crimson Guard Characteristic Advances
 
 Characteristic Simple Intermediate Trained Expert Weapon Skill 100 250 500 750 Ballistic Skill 100 250 500 750 Strength 250 500 750 1,000 Toughness 100 250 50 0 750 Agility 50 0 750 1,000 2,500 Intelligence 10 0 250 500 750 Perception 500 750 1,000 2,500 Willpower 250 500 750 1,000 Fellowship N/A N/A N/A N/A
 
 <!-- page 42 -->
 
-4cZ^d`_8fRcU2UgR_TVd Advance Cost Type Prerequisites
+Crimson Guard Advances Advance Cost Type Prerequisites
 
 Awareness 100 Skill —
 
@@ -927,7 +927,7 @@ public face of the cult, the Reformed are a large, sector-spanning network. They
 
 <!-- page 45 -->
 
-4f]e`WeYVAfcV7`c^ 2UgR_TVd
+Cult of the Pure Form Advances
 
 Advance Cost Type Prerequisites Blather 100 Skill — Charm 100 Skill — Ciphers (Cult of the Pure Form) 100 Skill — Common Lore (Ecclesiarchy) 10 0 Skill — Common Lore (Imperial Creed) 100 Skill — Basic Weapon Training (Primitive) 10 0 Talent — Flagellant 100 Talent — Hatred (Adeptus Mechanicus) 100 Talent — Peer (Ecclesiarchy) 100 Talent Fellowship 30 Pistol Training (Primitive) 100 Talent — Command 200 Skill — Common Lore (Machine Cult) 200 Skill — Deceive 200 Skill — Intimidate 200 Skill — Basic Weapon Training (Melta) 200 Talent — Air of Authority 200 Talent Fellowship 30 Iron Discipline 200 Talent Willpower 30, Command Pistol Training (Melta) 200 Talent — Medicae 30 0 Skill — Litany of Hate 300 Talent Hatred Peer (Inquisition) 300 Talent Fellowship 30 Gift of Purity † Free Talent — Purity of Flesh † Free Talent — Reformed Skin † Special Talent Gift of Purity or Purity of Flesh †Can only be taken under specific circumstances. See page 43 for details.
 
@@ -955,7 +955,7 @@ Lathes instead trains a small portion of its initiates to read the muddy and ins
 
 <!-- page 47 -->
 
-7RTe`c`WeYV=ReYVd 2UgR_TVd
+Factor of the Lathes Advances
 
 Advance Cost Type Prerequisites
 
@@ -1019,7 +1019,7 @@ Lathesmasters are naturally strong and quite sturdy, and tend to get stronger as
 
 <!-- page 51 -->
 
-#### ERS]V##+=ReYVd^ RdeVc4YRcRTeVcZdeZT 2UgR_TVd
+#### Table 2-2: Lathesmaster Characteristic Advances
 
 Characteristic Simple Intermediate Trained Expert Weapon Skill 250 500 750 1,000
 
@@ -1039,7 +1039,7 @@ Willpower 250 500 750 1,000
 
 Fellowship 500 750 1,000 2,500
 
-=ReYVd^RdeVc 2UgR_TVd Advance Cost Type Prerequisites Intimidate Skill 100 —
+Lathesmaster Advances Advance Cost Type Prerequisites Intimidate Skill 100 —
 
 Survival +10 Skill 100 Survival
 
@@ -1099,13 +1099,13 @@ The Flesh is Weak †† Talent 200 —
 
 <!-- page 52 -->
 
-## 6]ZeV2UgR_TV ART\RXVd
+## Elite Advance Packages
 
 “Travelling is a brutality. It forces you to mix with heretics, and lose sight of all the calming structure of the Lathes. You are constantly off balance. Even the essentials of air, the land, and the waters are not yours. All that you have is your soul and your unshakable faith in the Omnissiah. And that, my pupil, can be enough to last you.”
 
-–Arch-Magos Pavese, to his most recent recruit for Cistron training :
+–Arch-Magos Pavese, to his most recent recruit for Cistron training
 
-n Advanced Character Creation, Alternate Careers allow a change in a character’s advancement by way of his ongoing experience. Beyond, this there are also things that can dramatically change a character’s motivations or his base behaviours that have little or nothing to do with his Career. This may be due to a character’s personal philosophy, a traumatic occurrence in their past, or possibly a twist of fate that has made the character something more than just his Career. Whatever the reason, the character is now looking at other options for personal advancement. One way of reflecting these occurrences is by the use of Elite Advance packages. These build on the rules for Elite Advances (see sidebar below), which allow an Acolyte to spend his xp outside the usual development found in his Career Path. This allows the character to gain unusual Skills or Talents to which he otherwise would not have access. Regardless of how the character’s xp is spent, he advances through the Ranks of his Career path normally. For every potential life-altering event that can happen to an Acolyte, there is a corresponding Elite Advance Package, and as such a GM should use Elite Packages as a kind of campaign toolbox, a framework to show off his creativity and customise the development of his campaign and the Player Characters. There are no exact rules for creating Elite Advance Packages; it is up to the GM to decide what these packages should cost relative to their abilities or the potential advances that they grant. While trying to create such a package, the GM should keep in mind that in the 41st Millennium, nothing can be gained without paying a real price. This does not mean just the xp cost, but also costs to an Acolyte’s sanity, his Characteristics, and possibly even the degradation of his very soul. This means that Insanity Points, Characteristic Point loss, and Corruption Points are all on the table for Elite Advance Package creation. There can also be other costs such as restrictions on behaviour, dress codes, food or drink intake, medicinal use, or others. These packages can also have hitherto-unknown personal enemies or masters that the Acolyte must now recognise, and quite possibly, confront. To develop other, unique packages, players should look to the Character options shown in Chapter 2 and the examples that follow for ideas. Other Elite Advance Packages can be found in other DARK HERESY books, such as THE INQUISITOR’S HANDBOOK. The rules for Dark Pacts (see page 241 of the
+In Advanced Character Creation, Alternate Careers allow a change in a character’s advancement by way of his ongoing experience. Beyond, this there are also things that can dramatically change a character’s motivations or his base behaviours that have little or nothing to do with his Career. This may be due to a character’s personal philosophy, a traumatic occurrence in their past, or possibly a twist of fate that has made the character something more than just his Career. Whatever the reason, the character is now looking at other options for personal advancement. One way of reflecting these occurrences is by the use of Elite Advance packages. These build on the rules for Elite Advances (see sidebar below), which allow an Acolyte to spend his xp outside the usual development found in his Career Path. This allows the character to gain unusual Skills or Talents to which he otherwise would not have access. Regardless of how the character’s xp is spent, he advances through the Ranks of his Career path normally. For every potential life-altering event that can happen to an Acolyte, there is a corresponding Elite Advance Package, and as such a GM should use Elite Packages as a kind of campaign toolbox, a framework to show off his creativity and customise the development of his campaign and the Player Characters. There are no exact rules for creating Elite Advance Packages; it is up to the GM to decide what these packages should cost relative to their abilities or the potential advances that they grant. While trying to create such a package, the GM should keep in mind that in the 41st Millennium, nothing can be gained without paying a real price. This does not mean just the xp cost, but also costs to an Acolyte’s sanity, his Characteristics, and possibly even the degradation of his very soul. This means that Insanity Points, Characteristic Point loss, and Corruption Points are all on the table for Elite Advance Package creation. There can also be other costs such as restrictions on behaviour, dress codes, food or drink intake, medicinal use, or others. These packages can also have hitherto-unknown personal enemies or masters that the Acolyte must now recognise, and quite possibly, confront. To develop other, unique packages, players should look to the Character options shown in Chapter 2 and the examples that follow for ideas. Other Elite Advance Packages can be found in other DARK HERESY books, such as THE INQUISITOR’S HANDBOOK. The rules for Dark Pacts (see page 241 of the
 
 #### ELITE ADVANCES RULE SUMMARY
 
@@ -1131,7 +1131,7 @@ Cistrons are the hidden Mechanicum agents who are rumoured to be seeded all thro
 
 <!-- page 54 -->
 
-#### ERS]V#¶$+4Zdec`_2UgR_TVd
+#### Table 2–3: Cistron Advances
 
 Advance Cost Type Concealment 100 Skill Contortionist 100 Skill Deceive 100 Skill Disguise 100 Skill Inquiry 100 Skill Logic 100 Skill Search 100 Skill Shadowing 100 Skill Silent Move 100 Skill Tech–Use 100 Skill Basic Weapon Training (choose one) 100 Talent Melee Weapon Training (choose one) 100 Talent Pistol Weapon Training (choose one) 100 Talent
 
@@ -1177,7 +1177,7 @@ Denormal Fault: A Discordant suffers a –10 Penalty to all Fellowship Tests inv
 
 <!-- page 56 -->
 
-#### ERS]V#¶%+>RTYZ_VDaZ cZe 5ZdT`cUZR
+#### Table 2–4: Machine Spirit Discordia
 
 Machine Spirit Level Slight (simple bionics, lasgun, chainsword) 13 Common (simple cogitators, auspex, power 12 armour, explosive collar)
 
@@ -1195,9 +1195,9 @@ Things were not going well for Karinne Tarydo. The last ambush should have slice
 
 <!-- page 57 -->
 
-## ?VhD\Z]]d R_UER]V_ed E
+## New Skills and Talents
 
-he ways of the Cult Mechanicus are many, and even the most proficient of Tech-Priests knows that there can be no perfection other than the Omnissiah. Through training and study, the weak flesh is improved so that it can better defend itself, convince others of the correctness of the Mechanicum, bring down the unfaithful, and even predict the future.
+The ways of the Cult Mechanicus are many, and even the most proficient of Tech-Priests knows that there can be no perfection other than the Omnissiah. Through training and study, the weak flesh is improved so that it can better defend itself, convince others of the correctness of the Mechanicum, bring down the unfaithful, and even predict the future.
 
 ## SKILLS
 
@@ -1219,7 +1219,7 @@ Much like the celebrated Electro-Priests, the Acolyte can draw upon all of his p
 
 <!-- page 58 -->
 
-ERS]V#¶&+=`XZdAc` aYVdjdZ_X6iR^a]Vd Test Difficulty Example
+Table 2–5: Logis Prophesysing Examples Test Difficulty Example
 
 Determining the location of a Servitor drone on the following day after studying its schedule for several Easy (+30) weeks; picking the system a transport vi sits next based on reviewing passenger manifests of the last year.
 
@@ -1257,13 +1257,13 @@ The Acolyte’s body has undergone significant bionic replacement, to the point 
 
 <!-- page 59 -->
 
-## >VTYR_ZTf^ 2c^`fcj
+## Mechanicum Armoury
 
 “Ah yes, I remember these! It has been many long decades since I last saw one. They really don’t construct them like they once did.”
 
-–Venerable Technomancer Kasmus Zhef >
+–Venerable Technomancer Kasmus Zhef
 
-asters of technology and the guardians of knowledge, the Tech-Priests of the Lathe Worlds are responsible for the weapons, wargear, ships, vehicles, and even the most basic tools that every citizen of the Calixis Sector uses. Each year, fragmented data from ancient designs are recovered from Lathe-Het, and the forges of Lathe-Hesh are put to work building them. Across the sector, starships are repaired and components constructed at the immense Perinetus shipyards, and strange technologies are studied and replicated within the Cyclopean research stations. Some forge worlds have items they are famous for, such as the stasis technology of Belacane, whereas others, like Lathe-Hadd, build whatever they can to maintain their faltering position in the Mechanicus hierarchy. There is no end to the patterns and peculiarities of Calixian technology, and the Adeptus Mechanicus toils constantly and without rest to uncover the next great technological marvel, or to rediscover a lost piece of archeotech that could turn the tide for the Imperium. This section covers a range of some of the greatest creations and darkest technological secrets of the Lathe Worlds. New weapons, wargear, servitors, and even ancient pieces of Archeotech are all presented here for GMs and players, as well as the new weapon Qualities that govern their use.
+Masters of technology and the guardians of knowledge, the Tech-Priests of the Lathe Worlds are responsible for the weapons, wargear, ships, vehicles, and even the most basic tools that every citizen of the Calixis Sector uses. Each year, fragmented data from ancient designs are recovered from Lathe-Het, and the forges of Lathe-Hesh are put to work building them. Across the sector, starships are repaired and components constructed at the immense Perinetus shipyards, and strange technologies are studied and replicated within the Cyclopean research stations. Some forge worlds have items they are famous for, such as the stasis technology of Belacane, whereas others, like Lathe-Hadd, build whatever they can to maintain their faltering position in the Mechanicus hierarchy. There is no end to the patterns and peculiarities of Calixian technology, and the Adeptus Mechanicus toils constantly and without rest to uncover the next great technological marvel, or to rediscover a lost piece of archeotech that could turn the tide for the Imperium. This section covers a range of some of the greatest creations and darkest technological secrets of the Lathe Worlds. New weapons, wargear, servitors, and even ancient pieces of Archeotech are all presented here for GMs and players, as well as the new weapon Qualities that govern their use.
 
 ## INTEGRATED WEAPONS
 
@@ -1547,7 +1547,7 @@ Although the more stringent members of the Mechanicus Priesthood consider it her
 
 The Scatter-Caster is an exceptionally heretical device, that the Tech-Priests of the Lathe Worlds despise for the way it disrupts their control over servitors and Servo-Skulls. Also known as binary bombs or cant grenades throughout the low echelons of Enginseers, these heavy generators pump out discordant frequencies, lingua technis gibberish, and invalid scrapcode, blanketing a wide area in disruptive white noise that sounds like static to most people, but is unbearable to those of the Mechanicum. A Scatter-Caster has a range of 25 metres, and anyone with Mechanicus Implants suffers a –10 to all Tests whilst they remain within this area. Giving orders to servitors, Servo-Skulls and other familiars becomes next to impossible, imposing a –50 penalty to all Tests to control them. Good Quality scatter-casters have a range of 50 metres, and Best-Quality scatter-casters have a range of 100 metres.
 
-ERS]V#"%+HRcXVRcR_ U 6bfZa^V_e
+Table 2-14: Wargear and Equipment
 
 <!-- table: gear (structured; see tables/*-tables.json) -->
 
@@ -1566,7 +1566,7 @@ Broad and baroque in design, the Alatus-pattern Jump Pack differs from other, si
 
 <!-- page 67 -->
 
-ERS]V#"&+4jSVc_VeZTd
+Table 2-15: Cybernetics
 
 Only
 
@@ -1642,7 +1642,7 @@ Movement: 4/8/12/24 Wounds: 10 Skills: Awareness (Per), Medicae (Int) +20. Talen
 
 <!-- page 69 -->
 
-ERS]V#"'+DVcgZe`cdR_ U5c`_Vd
+Table 2-16: Servitors and Drones
 
 <!-- table: gear (structured; see tables/*-tables.json) -->
 
@@ -1736,25 +1736,25 @@ THE FOUNDING OF THE LATHES s TAMING OF THE LATHES s POWER FACTIONS AND SECTS s T
 
 <!-- page 73 -->
 
-## 4YRaeVc:::+ 5`^Z_Z`_d`W eYV=ReYVd
+## Chapter III: Dominions of the Lathes
 
 “The Imperium is a vast and divine machine, with each cog, wheel, belt, and pin serving all the others in a complex and sanctified pavane of advantage and support. Today, we usher in a new era of cooperation and prosperity for all within the domains and demesnes of this newly established Calixis Sector, as we cede these worlds to our brothers of the Adeptus Mechanicus, to hold and bend to their will in perpetuity, to the betterment of all.”
 
-–Imperial Governor Drusus addressing the first Cynod of the Lathes 7
+–Imperial Governor Drusus addressing the first Cynod of the Lathes
 
-ound near the centre of the Sector, along the border of the Golgenna Reach and the Drusus Marches, is an entire system the Adeptus Mechanicus dominate and rule: the Lathes. Its three main planets, ceded to the Adeptus Mechanicus during the final stages of the Angevin Crusade and since transformed into massive forge worlds in their own right, have been vigourous furnaces of production and research at the core of the Sector for over two thousand years. Since their founding, the Mechanicum of the Lathes have converted nearly every object in the system to the purposes of the Machine God. They have occupied almost every stable
+Found near the centre of the Sector, along the border of the Golgenna Reach and the Drusus Marches, is an entire system the Adeptus Mechanicus dominate and rule: the Lathes. Its three main planets, ceded to the Adeptus Mechanicus during the final stages of the Angevin Crusade and since transformed into massive forge worlds in their own right, have been vigourous furnaces of production and research at the core of the Sector for over two thousand years. Since their founding, the Mechanicum of the Lathes have converted nearly every object in the system to the purposes of the Machine God. They have occupied almost every stable
 
 anchor point in the system with research stations, agrodomes, and Skitarii garrison bases. Reaching out from the central system, the Magos of the Lathes have stretched their power and influence across the Sector using all manner of coercion and manipulation. From the Lords Dragon conducting their diligent interrogations on the prison planet of Sheol-17 to the Magos Biologis of the Hippocrasian Agglomeration labouring over the churned devastation of Morwen VI, the Adeptus Mechanicus has spread throughout Calixis, and the Arch-Magos of the Lathe-Covenant drive to maintain firm control over their far-flung holdings. These Lathe Worlds, the common title given to the various stations, planets, and systems the Adeptus Mechanicus of the Lathes claim rule over, represent an enormous power within the Calixis Sector. Unfortunately for the Arch-Magos of the Covenant, controlling the ambition and thirst for knowledge of countless adepts, scattered widely over the vastness of the Sector, is nearly impossible. Factions and sects vie for control of their own individual fiefdoms, secret research cabals operate with furtive aims, and forbidden experiments occur wherever the endless desire for knowledge overrides control or sanity. Added to this litany of difficulties are the caprices of Astropathic communication and the insurmountable vagaries of Warp travel, as countless stellar phenomena and other, stranger anomalies wreak havoc with all attempts at interstellar command, often rendering even the most careful and diligent leadership efforts completely fruitless. Entire tech-heresies might rise, Explorator ships become lost in their travels and forgotten, and research outposts fall to disuse and decay, and worse, as the Lathes strive in this impossible task.
 
 <!-- page 74 -->
 
-## EYV7`f_UZ_X `WeYV=ReYVd
+## The Founding of the Lathes
 
 “Like three glowing jewels within the crown of the Mechanicus are the Lathes. Their power is manifest, their importance is paramount, and their logical attraction beyond compare. Without these worlds the Calixis Sector would not exist, and without them it could not continue to exist today.”
 
-–Fabricator-General Castellar at the Convocation of the 2431st Conclave of the Lathe-Covenant 2
+–Fabricator-General Castellar at the Convocation of the 2431st Conclave of the Lathe-Covenant
 
-s the Angevin Crusade ground on into its fourth standard decade, the Imperial forces pushing towards the planet Orendal through the Adrantis region met with greater and greater resistance, contending with more and more severe Warp storms and incurring staggering losses. Essential to those victories that were achieved were the Explorator fleets of the Adeptus Mechanicus, bravely providing reconnaissance and resupply services across all fronts. As the situation within the Calyx Expanse grew more and more grim, supply and support challenges for the forces of the Imperium were mounting. Mechanicus legends speak of the saviours of the crusade, the sudden appearance of a massive Adeptus Mechanicus fleet, complete with ancient Latheclass Fabricator vessels and full deca-legions of Skitarii. Supported with no less than a demi-legio of medium and light Titans to bolster the war machines of the Legio Venator already present, these forces proved indispensable for the final push to meet Lord Militant Angevin and his forces at Orendal. Arch-Magos Mat Aleph Xenon, commanding the enormous might of the reinforced fleets and armies of the Adeptus Mechanicus, requested as reward for his efforts the stewardship of a small system, Pondus Impare, just inside the borders of the Imperial stronghold of the Golgenna Reach. The erratic orbits of its planets and the strange behaviour of gravity within the system rendered it nearly useless to most colonisation or mining plans. However, situated as it was in the borderlands between the pacified Imperial regions and the half-tamed expanse of Adrantis, and given the role of the requester himself, the Lord Militant did not hesitate to grant this request. Having a massive friendly force garrisoning a system so close to the embattled frontier was ideal for the Imperial generals. The Lord Militant himself, sorely grieved with the terrible losses suffered in the latest push, had withdrawn from all command decisions, leaving his forces in disarray and confusion. General Drusus, rising to command the Crusade, maintained a strong relationship with Xenon, and the forces of the Adeptus Mechanicus continued to serve reliably throughout the remaining phases of the war. During the remainder of the Crusade three massive Fabricator ships landed on the three primary planets of the Pondus system, and began to churn out infrastructure needed to supply the material needs of the crusade through the final stages. The needs of the forces tasked with the pacification and policing of an entire fledgling Sector were vast, and only fully developed forge worlds would be able to meet the growing and desperate demand.
+As the Angevin Crusade ground on into its fourth standard decade, the Imperial forces pushing towards the planet Orendal through the Adrantis region met with greater and greater resistance, contending with more and more severe Warp storms and incurring staggering losses. Essential to those victories that were achieved were the Explorator fleets of the Adeptus Mechanicus, bravely providing reconnaissance and resupply services across all fronts. As the situation within the Calyx Expanse grew more and more grim, supply and support challenges for the forces of the Imperium were mounting. Mechanicus legends speak of the saviours of the crusade, the sudden appearance of a massive Adeptus Mechanicus fleet, complete with ancient Latheclass Fabricator vessels and full deca-legions of Skitarii. Supported with no less than a demi-legio of medium and light Titans to bolster the war machines of the Legio Venator already present, these forces proved indispensable for the final push to meet Lord Militant Angevin and his forces at Orendal. Arch-Magos Mat Aleph Xenon, commanding the enormous might of the reinforced fleets and armies of the Adeptus Mechanicus, requested as reward for his efforts the stewardship of a small system, Pondus Impare, just inside the borders of the Imperial stronghold of the Golgenna Reach. The erratic orbits of its planets and the strange behaviour of gravity within the system rendered it nearly useless to most colonisation or mining plans. However, situated as it was in the borderlands between the pacified Imperial regions and the half-tamed expanse of Adrantis, and given the role of the requester himself, the Lord Militant did not hesitate to grant this request. Having a massive friendly force garrisoning a system so close to the embattled frontier was ideal for the Imperial generals. The Lord Militant himself, sorely grieved with the terrible losses suffered in the latest push, had withdrawn from all command decisions, leaving his forces in disarray and confusion. General Drusus, rising to command the Crusade, maintained a strong relationship with Xenon, and the forces of the Adeptus Mechanicus continued to serve reliably throughout the remaining phases of the war. During the remainder of the Crusade three massive Fabricator ships landed on the three primary planets of the Pondus system, and began to churn out infrastructure needed to supply the material needs of the crusade through the final stages. The needs of the forces tasked with the pacification and policing of an entire fledgling Sector were vast, and only fully developed forge worlds would be able to meet the growing and desperate demand.
 
 In less than two decades, the unceasing efforts of the Fabricator ships had laid the foundations for three independent forge worlds: Het, Hesh, and Hadd, named after the ancient ships now permanently residing on each world. With singleminded purpose, their inhabitants bent their every fibre towards the production of weapons, vehicles, and ammunition to feed the ravenous beast that was the Imperial war machine. Enormous autofactories stripped the planet surfaces for raw materials, crawling their slow, implacable way across the planets, leaving nothing but dry, ruined desolation in their wakes. Imperial soldiers and naval personnel, manning the vast cargo ships sent to collect the equipment and ship it to the front lines, could only stare in awe at the incredible changes being wrought upon the planets in such a short time. Upon seeing the vast canyon systems the criss-crossing pattern of the autofactories had knurled into the surface of the planets, many commented that they appeared to have indeed been turned on a lathe. Arch-Magos Xenon referred to his new domain as “The System where the Lathes Dwell,” to honour the venerated machine-spirits bound within the ancient and powerful artefacts, but this proved to be cumbersome for official documentation. Soon the name was shortened to “The System of the Lathes,” and then simply “The Lathes System” towards the end of the Angevin Crusade. However, the tendency of Imperial personnel to refer to the planets, rather than the system, caused it to appear as the Lathes on most star charts. Over the course of the intervening centuries, even the Adeptus Mechanicus itself has come to refer to its domains across the entire Calixis Sector as the Lathe Worlds.
 
@@ -1782,13 +1782,13 @@ Fabricator General and his deputy, Arch-Magos Ralwure. While the bureaucracy of 
 
 <!-- page 77 -->
 
-## ER^Z_X`W eYV=ReYVd
+## Taming of the Lathes
 
 “We have before us the rawest of diamonds, my brothers. But with the diligence and dedication you have shown in all things, this system will soon be the most glorious jewel in the crown of the Mechanicus Calixis.”
 
-–Arch-Magos Mat Aleph Xenon addressing the first Conclave of the Lathe-Covenant 7
+–Arch-Magos Mat Aleph Xenon addressing the first Conclave of the Lathe-Covenant
 
-or their assistance in the prosecution of the Angevin Crusade, the Adeptus Mechanicus was gifted with the Pondus Impare system, eventually renamed the Lathe Worlds. It was in this system that three ancient Fabricator ships were sacrificed to the war effort. The massive vessels, constructed in the orbital shipyards around Mars thousands of years before, had never been intended to enter a planet’s atmosphere. However, it was decided that they would be incapable of feeding the hunger of the Imperial war machine if they remained in orbit. In a concerted effort involving almost the entire Adeptus Mechanicus fleet, each of the three primary planets received one of the priceless artefact ships, lowered into the gravity well on the glaring plumes of countless retro-jets and ancient gravitic plates. Immediately, the three Fabricator ships began to construct the massive mobile mining/factory crawlers that would harvest the planets’ resources for the war effort. Before the final thrust into what would one day become the Drusus Marches, the Cynod of the Mechanicus and High General Drusus signed the Pact of Blood and Oil, outlining the rights and responsibilities of the forces of Mars within the Calixis Sector in perpetuity. Ultimately, the loyal forces of the High General, wielding weapons the Adeptus Mechanicus of the Pondus System provided for them, were able to defeat the enemies of the Imperium. The three planets, each housing an irreplaceable artefact of the Dark Age of Technology, had churned out enough weapons, machines of war, and ammunition to drown the enemies of Man. The surface of each planet had been scoured clean in the endeavour, the crawling manufactories chewing through the land and transforming it into the materials of war. More and more advanced factories, warehouses, templums, and hab-blocks grew across the planets as the skeletal structures of true forge worlds were laid down in concentric circles around each of the grounded Fabricator ships. The effort of transforming the Lathe Worlds into their present forge world status was the work of many centuries. Layer by layer, building by building, the planets evolved. The viscera of pipelines, tram-tracks, and transportation tunnels were laid amidst the bones of evolving infrastructure. Higher and higher into the darkening atmosphere rose towering structures, the Cog Mechanicus glaring down from scaffoldenshrouded factories, research facilities, and worshipping centres alike. Carbon poisons saturated atmospheres as the native inhabitants migrated into sealed habitats beneath the surfaces of the planets, or slowly died of stubborn pride. As the Lathes System developed, so too did the Mechanicus holdings throughout the newborn Calixis Sector.
+For their assistance in the prosecution of the Angevin Crusade, the Adeptus Mechanicus was gifted with the Pondus Impare system, eventually renamed the Lathe Worlds. It was in this system that three ancient Fabricator ships were sacrificed to the war effort. The massive vessels, constructed in the orbital shipyards around Mars thousands of years before, had never been intended to enter a planet’s atmosphere. However, it was decided that they would be incapable of feeding the hunger of the Imperial war machine if they remained in orbit. In a concerted effort involving almost the entire Adeptus Mechanicus fleet, each of the three primary planets received one of the priceless artefact ships, lowered into the gravity well on the glaring plumes of countless retro-jets and ancient gravitic plates. Immediately, the three Fabricator ships began to construct the massive mobile mining/factory crawlers that would harvest the planets’ resources for the war effort. Before the final thrust into what would one day become the Drusus Marches, the Cynod of the Mechanicus and High General Drusus signed the Pact of Blood and Oil, outlining the rights and responsibilities of the forces of Mars within the Calixis Sector in perpetuity. Ultimately, the loyal forces of the High General, wielding weapons the Adeptus Mechanicus of the Pondus System provided for them, were able to defeat the enemies of the Imperium. The three planets, each housing an irreplaceable artefact of the Dark Age of Technology, had churned out enough weapons, machines of war, and ammunition to drown the enemies of Man. The surface of each planet had been scoured clean in the endeavour, the crawling manufactories chewing through the land and transforming it into the materials of war. More and more advanced factories, warehouses, templums, and hab-blocks grew across the planets as the skeletal structures of true forge worlds were laid down in concentric circles around each of the grounded Fabricator ships. The effort of transforming the Lathe Worlds into their present forge world status was the work of many centuries. Layer by layer, building by building, the planets evolved. The viscera of pipelines, tram-tracks, and transportation tunnels were laid amidst the bones of evolving infrastructure. Higher and higher into the darkening atmosphere rose towering structures, the Cog Mechanicus glaring down from scaffoldenshrouded factories, research facilities, and worshipping centres alike. Carbon poisons saturated atmospheres as the native inhabitants migrated into sealed habitats beneath the surfaces of the planets, or slowly died of stubborn pride. As the Lathes System developed, so too did the Mechanicus holdings throughout the newborn Calixis Sector.
 
 Surveyor maniples conducted an exhaustive survey of the entire system. Each item found within was assayed for its best value to the efforts of the Mechanicus, assigned relevant resources, and the taming of the Lathes begun. Harbinger stations and Scrutinatus platforms were pushed throughout the system. In the earliest days thousands of adepts died studying the system’s star and watching over the entangled loops of the intertwining asteroid belts. Many more adepts perished in the efforts to catalogue the system, but centuries of disasters, looting, misfiling, and simple neglect means that only the most cursory reports survive. Several strange, notable anomalies can still be found in the data remnants kept deep beneath the Nidus Omega on Lathe-Het. Records show several celestial bodies that apparently no longer exist, but are referenced in several different entries, such as an entire cometary fragment, originally of some importance, that was either misidentified or mislabelled and thus lost to the mists of time. A legion of blank-faced servitors bears the responsibility of digging through these partial data scraps in the incense-laced darkness of the Elogium beneath the Nidus. The efforts of these fallen servants is tireless, and yet the High Fabricator and his fellow Forge Masters hold little hope to see more than a single reconstituted datum over the course of a lifetime. One of the most infamous info-gaps is that there are no early records to show the existence of the planet now designated Cella. Because of the partial nature of the records, it is impossible to know if Cella was, in fact, present all along, or whether those early adepts, who struggled to bring an entire system into the Mechanicus fold, actually constructed it. Several archaeological expeditions have been suggested, but the High Fabricators have denied every request for time or resources throughout the millennia. If the rocky bones of a natural planet are present, however, there is no way to tell now without such an effort. Layer after layer of storage space, warehouses, stasisvaults, and data-tombs have accumulated over the entire planet’s surface and deep into its mantle and core as well. Most adepts merely assume that it is an artificial construct, taking pride in the Mechanicus Calixis and its ability to craft worlds out of nothingness. Those few outsiders who have visited the system, however, often express serious doubt that a planet nearly the size of Terra itself could have been constructed artificially. One of the most important mandates delivered to the legions of adepts reforming the system was the need for the Adeptus Mechanicus within the Lathes System to be as independent as possible. This was a policy dictated from the high towers of Mars itself, despite the close ties between the Imperium and the Mechanicus. To this end, the adepts instituted a web of life that stretched across the system, connecting those few regions of stable gravity to each other with a pipeline of transportation routes, agrodome stations, and transfer points, that would ensure that all the Omnissiah’s servants requiring food would have it, without the need for importation from Imperial worlds. The Rustica Mandate required the largest deployment of independent stations in the system, and is one of the most ambitious engineering feats to be seen throughout the Lathe Worlds.
 
@@ -1804,13 +1804,13 @@ The Lathe Worlds comprise every planet the Mechanicus claim rule over within the
 
 <!-- page 79 -->
 
-## A`hVc7RTeZ`_d R_UDVTed
+## Power Factions and Sects
 
 “Put three of them in a sealed chamber and you would find no less than five factions and two secret sects. I swear to you, I believe I have met Tech-Priests whose left brain and right brain belonged to two different splinter groups.”
 
-–Rogue Trader Choras Donagal, First Trader of the Golgenna Reach E
+–Rogue Trader Choras Donagal, First Trader of the Golgenna Reach
 
-he Lathe Worlds are, in theory, one seamless, perfect mechanism where all serve in unity of purpose under the rule of the Lathes. On a practical level, however, they are nothing more than a loose conglomeration of factions, each consisting of millions of insular, isolated adepts, most far distant from their masters. Each adept pursues their own Quest for Knowledge with which to enrich the Omnissiah and the greater glory of the Adeptus Mechanicus. Occasionally, they find themselves capable of working in unison towards their disparate goals. However, quiet often, Tech-Priests across the Sector find themselves at odds with their brethren, with those for whom they should maintain the highest esteem. It is in those moments, when loyalty to the Omnissiah, loyalty to one’s self, and loyalty to one’s faction or chosen sect collide, that the true measure of an adept is often known. History is replete with examples of adepts who have pursued their own Quests for Knowledge against the better judgement of their peers. The False Fabricator of Cyclopea and his elaborate Servitor army, the dangerous allure of the Pharrian Profanation, and of course, Arch-Magos Malygris himself, all stand as ready examples of the danger that can be posed from abjuring the teachings of the Omnissiah in favour of personal advancement or power. It is, therefore, extremely important for any adept entering the crucible of the Lathes to exercise a certain amount of awareness towards the various factions and sects that comprise the Lathes System and the diverse feudal holdings of the Lathe Worlds.
+The Lathe Worlds are, in theory, one seamless, perfect mechanism where all serve in unity of purpose under the rule of the Lathes. On a practical level, however, they are nothing more than a loose conglomeration of factions, each consisting of millions of insular, isolated adepts, most far distant from their masters. Each adept pursues their own Quest for Knowledge with which to enrich the Omnissiah and the greater glory of the Adeptus Mechanicus. Occasionally, they find themselves capable of working in unison towards their disparate goals. However, quiet often, Tech-Priests across the Sector find themselves at odds with their brethren, with those for whom they should maintain the highest esteem. It is in those moments, when loyalty to the Omnissiah, loyalty to one’s self, and loyalty to one’s faction or chosen sect collide, that the true measure of an adept is often known. History is replete with examples of adepts who have pursued their own Quests for Knowledge against the better judgement of their peers. The False Fabricator of Cyclopea and his elaborate Servitor army, the dangerous allure of the Pharrian Profanation, and of course, Arch-Magos Malygris himself, all stand as ready examples of the danger that can be posed from abjuring the teachings of the Omnissiah in favour of personal advancement or power. It is, therefore, extremely important for any adept entering the crucible of the Lathes to exercise a certain amount of awareness towards the various factions and sects that comprise the Lathes System and the diverse feudal holdings of the Lathe Worlds.
 
 ## THE LATHE-COVENANT
 
@@ -1876,13 +1876,13 @@ Over a decade ago, a schism erupted within the adepts of the Hippocrasian Sect, 
 
 <!-- page 83 -->
 
-## EYVEYcVV =ReYVd
+## The Three Lathes
 
 “There are no greater treasures in the Calixis Sector than the Lathes. Without the power and production of the Lathes, the Sector would never have been conquered. Without the wisdom and the guidance of the Lathes, the Sector could never have been held. Only a fool would deny the eminence of the Omnissiah in the Order of the Sector.”
 
-–Omniprophet Alea Jhet addressing the Civil Council on Scintilla E
+–Omniprophet Alea Jhet addressing the Civil Council on Scintilla
 
-he spiritual core of the Lathes System, and, in fact, all the Mechanicus Calixis, are the three forge worlds built upon the bones of ancient Fabricator ships landed thousands of years ago. Now consisting of layer after layer of construction and infrastructure, the original topography of each planet is hopelessly buried to time. Wreathed in the noxious fumes of a thousand thousand factories, unaugmented humans are barely capable of surviving upon their surfaces, but the servants of the Machine God toil ceaselessly for the Glory of the Omnissiah and the Lathes, and anything else is triviality to be ignored.
+The spiritual core of the Lathes System, and, in fact, all the Mechanicus Calixis, are the three forge worlds built upon the bones of ancient Fabricator ships landed thousands of years ago. Now consisting of layer after layer of construction and infrastructure, the original topography of each planet is hopelessly buried to time. Wreathed in the noxious fumes of a thousand thousand factories, unaugmented humans are barely capable of surviving upon their surfaces, but the servants of the Machine God toil ceaselessly for the Glory of the Omnissiah and the Lathes, and anything else is triviality to be ignored.
 
 ## LATHE-HET
 
@@ -1990,13 +1990,13 @@ Traits: Dark Sight, Mechanicus Implants, Natural Weapon (Servo-Fist), Sturdy. Ar
 
 <!-- page 89 -->
 
-## EYV=ReYVd DjdeV^
+## The Lathes System
 
 “The Lathes would present a solid-seeming veil of common purpose to the Calixis Sector at large, but their fractured reality is far from the monolithic, unified face they project to all outsiders.”
 
-–Margrave Francesca Gryval, First Imperial Consul to the Lord Sector Calixis E
+–Margrave Francesca Gryval, First Imperial Consul to the Lord Sector Calixis
 
-he Sentanim system is home to much more than the Lathes themselves. Veiled in mystery, the aberrant nature of space and time itself protect secretive adepts as they pursue their manifold projects and agendas, far from the prying eyes of outsiders. Should an agent manage to pierce the security of the outer system, they find gravity itself turned against them, as local spacial anomalies make it almost impossible to navigate without inside aid. Gravitic shears and storms, congested lanes of transport tying each planet or region tightly together, and the countless assorted detritus and debris of two thousand years of expansion clutter the system further, forming a nearly insurmountable maze to any outsider attempting to enter.
+The Sentanim system is home to much more than the Lathes themselves. Veiled in mystery, the aberrant nature of space and time itself protect secretive adepts as they pursue their manifold projects and agendas, far from the prying eyes of outsiders. Should an agent manage to pierce the security of the outer system, they find gravity itself turned against them, as local spacial anomalies make it almost impossible to navigate without inside aid. Gravitic shears and storms, congested lanes of transport tying each planet or region tightly together, and the countless assorted detritus and debris of two thousand years of expansion clutter the system further, forming a nearly insurmountable maze to any outsider attempting to enter.
 
 ## SENTANIM
 
@@ -2102,13 +2102,13 @@ Message Source: Agent Obitus-12, Identity N-23 (Adept 7) Initial Signal Source: 
 
 <!-- page 95 -->
 
-## EYV=ReYV H`c]Ud
+## The Lathe Worlds
 
 “With each new planet we claim, with each new forge we light, we move closer to our unstoppable Grand Design for the Lathes.”
 
-–Fragmented data-scrap found amidst the ruins of Kyber III E
+–Fragmented data-scrap found amidst the ruins of Kyber III
 
-he Lathes System is the undisputed centre of the Cult Mechanicus within the Calixis Sector, the font of all blessed technology in this region. The rule of the Adeptus Mechanicus reaches far beyond this one system, though, to hundreds of planets, thousands of orbitals and research stations, and unknown numbers of Explorator vessels across the region and beyond. They are all still collectively known as the Lathe Worlds, those places where the Mechanicum holds sway or owns outright. Most are huge industrial forge worlds, generating gigatonnes of material to drive the Calixis Sector from one day to the next, and fuelling the colossal war effort of the Spinward Front and its other battles across the region. Others range from isolated research facilities, orbital void stations, and far-flung Explorator fleets, to data-crypt worlds, failed experimental colonies, and other unique emplacements. Outsiders assume each is under the firm control of the Lathes, all part of a sector-wide, singular machine of unified thought dedicated to the Glory of the Omnissiah. Like many other such beliefs concerning the Adeptus Mechanicus within the Sector, they are woefully ignorant of the actual truth. The various sub-factions underneath the Lathe-Covenant councils oversee the administration of the various Mechanicum holdings across the Sector. Areas that entire manufactorums once occupied on Lathe-Het are now devoted to such bureaucratic functions, something that has become a strongly fractious point within the higher ranking Magos-sects. Here the obsessive zeal for gathering and recording data most lower Tech-Adepts display has gone unchecked, creating endless information tombs for the reports, directives, proclamations, regulations, and other records each world generates, as well as those heavily edited Praecursator Grid monitor-streams that filter down to this level. So much data is gathered and kept that it has become impossible to perform any meaningful analysis or even organisation, as the Lexmechanics struggle just to sort and file the incoming waves of information that unceasingly crash over them. Bands of servitors mindlessly ferry data-stacks across the planet, weaving patterns of information like ant-trails, the goal of preserving ancient knowledge more important than actually utilising it.
+The Lathes System is the undisputed centre of the Cult Mechanicus within the Calixis Sector, the font of all blessed technology in this region. The rule of the Adeptus Mechanicus reaches far beyond this one system, though, to hundreds of planets, thousands of orbitals and research stations, and unknown numbers of Explorator vessels across the region and beyond. They are all still collectively known as the Lathe Worlds, those places where the Mechanicum holds sway or owns outright. Most are huge industrial forge worlds, generating gigatonnes of material to drive the Calixis Sector from one day to the next, and fuelling the colossal war effort of the Spinward Front and its other battles across the region. Others range from isolated research facilities, orbital void stations, and far-flung Explorator fleets, to data-crypt worlds, failed experimental colonies, and other unique emplacements. Outsiders assume each is under the firm control of the Lathes, all part of a sector-wide, singular machine of unified thought dedicated to the Glory of the Omnissiah. Like many other such beliefs concerning the Adeptus Mechanicus within the Sector, they are woefully ignorant of the actual truth. The various sub-factions underneath the Lathe-Covenant councils oversee the administration of the various Mechanicum holdings across the Sector. Areas that entire manufactorums once occupied on Lathe-Het are now devoted to such bureaucratic functions, something that has become a strongly fractious point within the higher ranking Magos-sects. Here the obsessive zeal for gathering and recording data most lower Tech-Adepts display has gone unchecked, creating endless information tombs for the reports, directives, proclamations, regulations, and other records each world generates, as well as those heavily edited Praecursator Grid monitor-streams that filter down to this level. So much data is gathered and kept that it has become impossible to perform any meaningful analysis or even organisation, as the Lexmechanics struggle just to sort and file the incoming waves of information that unceasingly crash over them. Bands of servitors mindlessly ferry data-stacks across the planet, weaving patterns of information like ant-trails, the goal of preserving ancient knowledge more important than actually utilising it.
 
 Adepts watching over their worlds furiously construct new datum-vaults to contain it all, each quarrelling with each other over the relative importance of their charges and the data they generate. Massive shrine-vaults score the surface, devoted to the premier forge worlds or research facilities, some so layered in consecryptions that few, if any, are able to gain access. Many other vaults fall into disrepair as rival Adepts re-route their maintenance servitors to other repositories, or are even razed to make room for more privileged or powerful monitorsects. Other crypts are destroyed in deliberate data-purges after regime changes in the ruling councils, or razed as their worlds are condemned for harbouring tech-heresies. More still simply fall to the predations of time and are forgotten, eventually collapsing into dusty ruin and destroying centuries of history. This is but a fraction of the difficulties the Lathes face. Just as Holy Terra and the Administratum nominally oversee the Imperium, a surely impossible task considering the difficulties of reliable Astropathic communication and Warp travel, so the Lathes also strive but fail to control their own empire within the Sector. Even with perfect monitoring, understanding, and compliance, the Lathe Worlds would be ungovernable. Often, change happens faster than the Lathes can react or plan. Planets revolt to overthrow their Tech-Priest masters, to be crushed into subservience or reborn as hostile regimes. Records of entire systems are lost in data-quakes, their existence erased and their oaths of knowledge-tithes forgotten. Techheresies fester across the Sector only to burst like rotten fruit, despoiling the minds of once-loyal Mechanicum servants against the Omnissiah’s proper worship. Explorator fleets vanish from Imperial space, never to be seen again or worse to return with unholy technologies and heretical xenos wisdom. Commonly punitive fleets arrive to correct wayward Lathe Worlds, only to find their target long since destroyed, absorbed into a rival Calixian sect, reformed in their ways, or simply no longer where the outdated records indicated it should be. Astropathic communications between the Lathes and their dominions go unheeded, misinterpreted, or simply ignored. This is exacerbated as the Lathe-Covenants and the Astropathic Choirs of Lathe-Het hold each other in barely restrained contempt for the dogmatic, outdated, and inefficient belief-patterns the other holds. Even with the mysterious Praecursator Grid aiding their efforts, and frequent loyalty programming engram-branded into their servants, the Arch-Magos of the Lathes are often only able to give the illusion of oversight and control over their worlds. So it is that the Lathes turn, striving in their impossible goal of perfect control over their dominions within the Calixis Sector. The great cogwheel of the Opus Machina is raised upon all of the worlds, yet it is in actuality a mere symbol of unity for the Cult Mechanicus. The Magos of the Lathes issue decrees and orders to their charges, designed to enforce the tenets of the Machine God the prosperity of the Mechanicum, with enough power behind their binary directives to encourage compliance. These orders are followed, ignored, lost in Astropathic translation, misunderstood, or transformed into myth, depending on the recipients. The sheer inertia of these processes maintains much of this Empire of the Machine in the Calixis Sector through the millennia, its massive geared teeth grinding endlessly, but with each year wearing away more and more.
 
@@ -2668,21 +2668,21 @@ GM'S BRIEF s COMETARY FRAGMENT Ø-777 s INTO THE DARK s MACHINA INFERNUS s WHAT 
 
 <!-- page 125 -->
 
-## 4YRaeVc:G+ EYV=ZXYe`W CVRd`_
+## Chapter IV: The Light of Reason
 
 “The Aquila, inverted. The Navigator, bound by the Machine. The Acolyte ascendant, his path marked by shadow and death. The tarot is clear on all these things, but there is more… yes, I see it… and it sees me! The black light shall shine in the outer void, lest the seal can be closed ‘ere it is breached…”
 
-–Reading of the Emperor’s Tarot, three days ago E
+–Reading of the Emperor’s Tarot, three days ago
 
-hose who serve the Omnissiah are dedicated to uncovering and utilising the wisdom of the ancients through pursuing the Quest for Knowledge. A vast body of law and precedent imposes all manner of dire restraints upon those who seek to expand the frontiers of Mankind’s knowledge, however, lest they repeat the doom that befell the humanity during the all but forgotten Age of Strife. There are ever those for whom the lure of forbidden knowledge is too strong to resist. In stripping themselves of mind, body, and soul of the biological, some Tech-Priests remove themselves from the lure of the Warp in order to prevent such disasters, or so they hope. In truth, even the machine can be polluted with the essence of Chaos. There are countless factions and sects within the Adeptus Mechanicus that have not strayed so far into heresy as to openly proclaim the worship of the Ruinous Powers, yet to an outsider might appear just a step away from doing so. Many are fuelled by the raw thirst for knowledge that animates all true servants of the Omnissiah, while others have allowed hubris or greed to be their master. For a few, the excision of biological matter does nothing to lessen the taint of Chaos and instead hastens its corruption, for as the mortal self is cut away, there remains no immortal soul to rail against the insidious intrusion of the Warp. Deep within the cometary cloud of the Lathes System, one such group labours to bring its heretical pursuits to fruition. An extreme sub-sect of the Brotherhood of Steel has, for decades, sought one thing—the ability to breach the Warp and to draw upon its limitless depths without the use of psychic powers wielded by a weak, biological mind. To the Brotherhood, such a thing would make all flesh obsolete, and allow the machine to ascend to its true place as master of humanity. Vessels could cross the Warp without the steersmen of the Navis Nobilite. Thoughts could be transmitted across the trackless void without recourse to the Astropathic Choirs of the Adeptus Astra Telepathica. Perhaps the very thoughts of the teeming multitudes of humanity could be controlled, the mental capacity of trillions turned to a single cause. What awesome war machines might be constructed by those able to breach the wall between reality and the Warp, and wield the impossible powers dammed beyond? With each scrap of their biological inheritance they cut away, the Brotherhood loses another chance to realise the horrible error they are making. In those whose bodies are all but metal and
+Those who serve the Omnissiah are dedicated to uncovering and utilising the wisdom of the ancients through pursuing the Quest for Knowledge. A vast body of law and precedent imposes all manner of dire restraints upon those who seek to expand the frontiers of Mankind’s knowledge, however, lest they repeat the doom that befell the humanity during the all but forgotten Age of Strife. There are ever those for whom the lure of forbidden knowledge is too strong to resist. In stripping themselves of mind, body, and soul of the biological, some Tech-Priests remove themselves from the lure of the Warp in order to prevent such disasters, or so they hope. In truth, even the machine can be polluted with the essence of Chaos. There are countless factions and sects within the Adeptus Mechanicus that have not strayed so far into heresy as to openly proclaim the worship of the Ruinous Powers, yet to an outsider might appear just a step away from doing so. Many are fuelled by the raw thirst for knowledge that animates all true servants of the Omnissiah, while others have allowed hubris or greed to be their master. For a few, the excision of biological matter does nothing to lessen the taint of Chaos and instead hastens its corruption, for as the mortal self is cut away, there remains no immortal soul to rail against the insidious intrusion of the Warp. Deep within the cometary cloud of the Lathes System, one such group labours to bring its heretical pursuits to fruition. An extreme sub-sect of the Brotherhood of Steel has, for decades, sought one thing—the ability to breach the Warp and to draw upon its limitless depths without the use of psychic powers wielded by a weak, biological mind. To the Brotherhood, such a thing would make all flesh obsolete, and allow the machine to ascend to its true place as master of humanity. Vessels could cross the Warp without the steersmen of the Navis Nobilite. Thoughts could be transmitted across the trackless void without recourse to the Astropathic Choirs of the Adeptus Astra Telepathica. Perhaps the very thoughts of the teeming multitudes of humanity could be controlled, the mental capacity of trillions turned to a single cause. What awesome war machines might be constructed by those able to breach the wall between reality and the Warp, and wield the impossible powers dammed beyond? With each scrap of their biological inheritance they cut away, the Brotherhood loses another chance to realise the horrible error they are making. In those whose bodies are all but metal and
 
 silicon, almost nothing of the soul they were born with remains. Where any other mortal creature would either flee in terror or surrender itself entirely to the power of the Warp, the Brotherhood continues blithely on, unaware of the storm of Chaos that rages all about them. While Chaos might find little to anchor itself to in the soulless Brotherhood, the pursuits of the Brotherhood endanger Mankind far more than they can possibly imagine. A hollowed-out comet in the outer reaches of the Lathes System hosts an empty heart bearing a device utterly inimical to nature—the Paradox Reactor. In ages past, Explorators discovered a machine remnant of an extinct xenos species encased in the rock and ice. Some claim the species that made the relic were the long-lost Yu’Vath, others that it was some other race entirely. For long centuries it was studied, before the Brotherhood claimed it. They have been slowly piecing it together, reconstructing something that, in all likelihood, was deliberately hidden, and are now approaching the final stages of their work. The Brotherhood hopes that, when activated, this device will punch a hole right through the thin skein separating reality from the Warp, and allow them to channel its power as previously only a psyker could. The Brotherhood know that their device is likely to unleash such power that every scrap of biological matter in the entire system, if not the sub-sector, will be scoured to ash or dragged into the Warp when the Paradox Reactor device goes online, but that only confirms their belief that the flesh is weak and must be purged. The countdown to the activation of the Paradox Reactor has begun, and doom stalks the Lathes. Should the Lathes fall, surely Calixis would not be long to follow.
 
 <!-- page 126 -->
 
-## 8>»d3cZVW E
+## GM’s Brief
 
-he Light of Reason is a DARK HERESY adventure that pits the Acolytes against a powerful and extreme faction within the Adeptus Mechanicus. The Brotherhood of Steel has unearthed tainted technology, with which they hope to harness the raw potential of the Warp using only the power of the machine. Such things have been forbidden to Mankind since time immemorial, and undreamed of destruction lurks within the cometary cloud of the Lathes System. The adventure explores many of the themes presented throughout this book. It throws into stark relief the teachings of the Cult Mechanicus and illustrates the perils that await Mankind should they be transgressed. The Acolytes find themselves confronted with the very worst kind of tech-heresy, and ultimately discover, as so many have before them, that all forms of blasphemy lead humanity to damnation, as Chaos consumes all. Should they prove equal to the task, the Acolytes are presented with the opportunity to end the heresies of the Brotherhood of Steel. In so doing, they must face all manner of foes, from the dreadful servants of the Brotherhood itself to the fell denizens of the Warp unleashed as the Paradox Reactor is activated. Should they fail to stifle the Brotherhood’s foul works, then the fate of the Lathes and the surrounding sub-sector may hang in the balance.
+The Light of Reason is a DARK HERESY adventure that pits the Acolytes against a powerful and extreme faction within the Adeptus Mechanicus. The Brotherhood of Steel has unearthed tainted technology, with which they hope to harness the raw potential of the Warp using only the power of the machine. Such things have been forbidden to Mankind since time immemorial, and undreamed of destruction lurks within the cometary cloud of the Lathes System. The adventure explores many of the themes presented throughout this book. It throws into stark relief the teachings of the Cult Mechanicus and illustrates the perils that await Mankind should they be transgressed. The Acolytes find themselves confronted with the very worst kind of tech-heresy, and ultimately discover, as so many have before them, that all forms of blasphemy lead humanity to damnation, as Chaos consumes all. Should they prove equal to the task, the Acolytes are presented with the opportunity to end the heresies of the Brotherhood of Steel. In so doing, they must face all manner of foes, from the dreadful servants of the Brotherhood itself to the fell denizens of the Warp unleashed as the Paradox Reactor is activated. Should they fail to stifle the Brotherhood’s foul works, then the fate of the Lathes and the surrounding sub-sector may hang in the balance.
 
 ## INTRODUCING THE ADVENTURE
 
@@ -2700,9 +2700,9 @@ The Acolytes could become involved in the events of the adventure as part of a m
 
 If one or more of the Acolytes are servants of the Adeptus Mechanicus, a great way to introduce the adventure would be for them to be contacted by a group of their brethren, asking their aide in what they know is likely to be a difficult affair involving a renegade faction within their order. How much the powers that be in the Lathes System actually know of what is going on in the outskirts of their realm should remain an open question, and one that can be followed up in any future adventures set there.
 
-## Dj_`adZd E
+## Synopsis
 
-he Light of Reason is divided into three main sections. Broadly speaking, these cover the Acolytes locating and infiltrating Cometary Fragment Ø-777, exploring it and discovering the Paradox Reactor, and finally halting (or at least surviving!) the culmination of the Brotherhood of Steel’s heretical endeavour.
+The Light of Reason is divided into three main sections. Broadly speaking, these cover the Acolytes locating and infiltrating Cometary Fragment Ø-777, exploring it and discovering the Paradox Reactor, and finally halting (or at least surviving!) the culmination of the Brotherhood of Steel’s heretical endeavour.
 
 ## PART 1: INTO THE DARK
 
@@ -2718,9 +2718,9 @@ In Part 3, the Brotherhood of Steel activate the Paradox Reactor. The Acolytes m
 
 <!-- page 127 -->
 
-## 4`^VeRcj 7cRX^V_e ((( E
+## Cometary Fragment -777
 
-he location within which the Brotherhood of Steel is pursuing their blasphemous endeavour was once categorised in the annals of the Lathes System’s astrographics registry as Cometary Fragment Ø-777. Soon after the first Explorator arrived though, it vanished from the registry, purged by a deepcore datakiller protocol. It was what the explorers discovered at the heart of the fragment that lead to this extreme reaction, the consequences of which are even now becoming manifest. Upon setting foot on the surface of the fragment, the explorers quickly determined that it was no natural object—it had been created deliberately. Following the winding honeycomb of tunnels that bore into the comet, the explorers eventually came upon a vast central chamber, with a massive shaft skewering the heart. Suspended in a null-gravity state at the very centre of the chamber was an arcane fragment of xenos technology. Though obviously ruined, the object pulsed with black light, and writhed with a hideous vitality that stretched their sanity to the breaking point. In an instant, the explorers turned upon one another. Despite having excised much of their emotional dependencies, some were consumed with the desire to own the thing for themselves, others with soul-wrenching terror at its sheer unnatural presence. The truth of what occurred in that dark-lit central chamber was never fully understood, but when a recovery mission was launched to investigate what had befallen the first group of explorers, only a handful of survivors were brought back to the Explorator vessel. Subsequent investigations, carried out under the strictest of contact protocols, determined that the object in the comet must have been placed there deliberately as some form of quarantine. All knowledge of the discovery was purged from the Lathes’ data-mills, and further investigation entrusted only to those of the highest authority. Further study indicated that the remnant had been placed there not to protect it, but to protect everything else from it. Debate escalated as to whether or not the object itself be investigated further, and if so, to what end? Ordinarily, the matter might have been resolved through rational discourse, but this was not to be. One of the senior magos harboured sympathies for the Brotherhood of Steel. Seeing the xenos remnant as a means of furthering the sect's aims, the magos enacted a brutal coup. In a single night of remorseless fratricide, all those with knowledge of the comet were slain. By morn, Cometary Fragment Ø-777 was in the hands of the Brotherhood, and a new phase in its history had begun. Throughout the centuries that followed, the sect undertook to determine exactly what the object represented. Exposure to the remnant drove many utterly insane, until it was found that the less biological matter a Tech-Priest had remaining in him, the lesser the effect. In time, those with little more than a scrap of grey matter remaining to betray their heritage came to dominate the research, only serving to confirm the Brotherhood's utter belief in the weakness of the flesh and the ascendancy of the machine.
+The location within which the Brotherhood of Steel is pursuing their blasphemous endeavour was once categorised in the annals of the Lathes System’s astrographics registry as Cometary Fragment Ø-777. Soon after the first Explorator arrived though, it vanished from the registry, purged by a deepcore datakiller protocol. It was what the explorers discovered at the heart of the fragment that lead to this extreme reaction, the consequences of which are even now becoming manifest. Upon setting foot on the surface of the fragment, the explorers quickly determined that it was no natural object—it had been created deliberately. Following the winding honeycomb of tunnels that bore into the comet, the explorers eventually came upon a vast central chamber, with a massive shaft skewering the heart. Suspended in a null-gravity state at the very centre of the chamber was an arcane fragment of xenos technology. Though obviously ruined, the object pulsed with black light, and writhed with a hideous vitality that stretched their sanity to the breaking point. In an instant, the explorers turned upon one another. Despite having excised much of their emotional dependencies, some were consumed with the desire to own the thing for themselves, others with soul-wrenching terror at its sheer unnatural presence. The truth of what occurred in that dark-lit central chamber was never fully understood, but when a recovery mission was launched to investigate what had befallen the first group of explorers, only a handful of survivors were brought back to the Explorator vessel. Subsequent investigations, carried out under the strictest of contact protocols, determined that the object in the comet must have been placed there deliberately as some form of quarantine. All knowledge of the discovery was purged from the Lathes’ data-mills, and further investigation entrusted only to those of the highest authority. Further study indicated that the remnant had been placed there not to protect it, but to protect everything else from it. Debate escalated as to whether or not the object itself be investigated further, and if so, to what end? Ordinarily, the matter might have been resolved through rational discourse, but this was not to be. One of the senior magos harboured sympathies for the Brotherhood of Steel. Seeing the xenos remnant as a means of furthering the sect's aims, the magos enacted a brutal coup. In a single night of remorseless fratricide, all those with knowledge of the comet were slain. By morn, Cometary Fragment Ø-777 was in the hands of the Brotherhood, and a new phase in its history had begun. Throughout the centuries that followed, the sect undertook to determine exactly what the object represented. Exposure to the remnant drove many utterly insane, until it was found that the less biological matter a Tech-Priest had remaining in him, the lesser the effect. In time, those with little more than a scrap of grey matter remaining to betray their heritage came to dominate the research, only serving to confirm the Brotherhood's utter belief in the weakness of the flesh and the ascendancy of the machine.
 
 #### THE YU’VATH THREAT
 
@@ -2756,9 +2756,9 @@ It would be many more centuries before the Brotherhood found a way to utilise th
 
 Ø-777 is a honeycomb of winding tunnels, hollowed out by whoever, or whatever, had sought to hide the fragment of Yu’Vath technology from the galaxy. Over the centuries since it took ownership, the Brotherhood has massively augmented the interior, so that its tunnels are lined with all manner of machine devices from pulsing conduits to shrieking pistons. The Tech-Priests and their servitors have little difficulty traversing this machine hell, but those unused to such a hostile environment are likely to find it dangerous in the extreme. One thing that mortal Acolytes almost immediately perceive, and which is hidden from the Brotherhood of Steel because they have so little in the way of soul to sense it, is the all-pervading sense of dread that permeates the very stone. The closer one gets to the heart of the comet the more overpowering this impression becomes, until an intruder is forced to flee or prostrate himself before the Yu’Vath remnant.
 
-## ARce:+:_e` eYV5Rc\ E
+## Part I: Into the Dark
 
-he Light of Reason begins with the Acolytes entering the Lathes System’s cometary cloud aboard the Lysithea, a small but highly capable gun cutter that their master has made available to them. The vessel has only a small crew and is outfitted for speed and stealth rather than offensive action. The task of locating Cometary Fragment Ø-777 must fall primarily to the Acolytes. There are several ways of opening the adventure, but a suitably engaging one is to have the Acolytes called to the vessel's bridge, as its captain announces that they have entered the region of space in which the comet is believed to be lurking. The pitch of the engines changes to a low hum as the vessel’s systems are switched over to silent running, the captain looking up from his command terminal as the Acolytes step on to the cramped, dark bridge.
+The Light of Reason begins with the Acolytes entering the Lathes System’s cometary cloud aboard the Lysithea, a small but highly capable gun cutter that their master has made available to them. The vessel has only a small crew and is outfitted for speed and stealth rather than offensive action. The task of locating Cometary Fragment Ø-777 must fall primarily to the Acolytes. There are several ways of opening the adventure, but a suitably engaging one is to have the Acolytes called to the vessel's bridge, as its captain announces that they have entered the region of space in which the comet is believed to be lurking. The pitch of the engines changes to a low hum as the vessel’s systems are switched over to silent running, the captain looking up from his command terminal as the Acolytes step on to the cramped, dark bridge.
 
 ## OBJECTIVES
 
@@ -2778,7 +2778,7 @@ Hull: Highly modified, rapid patrol ship/gun cutter Class: Zephyr Dimensions: 49
 
 While there is no reason the crew of the Acolyte’s gun cutter could not be entrusted with the task of locating the comet, a far more satisfying course of action would be to allow the Player Characters a chance to do so. The captain has every reason to assume that the Acolytes know what they are looking for, so he defers to them in this matter unless they specifically order otherwise. There are several ways the Acolytes might go about locating the source, and the Game Master should be open to any suggestions the players themselves might propose. The most obvious solution is to use the vessel’s own augury arrays, but this should only be attempted by a Tech-Priest Player Character as botching it could lead to the Brotherhood of Steel becoming instantly aware of the approaching vessel. A Sanctioned Psyker could attempt to use his powers to locate the source, though this too has its risks (such as a psychic incursion caused through a failed attempt to manipulate the Warp). A variety of skills can be used, from Tech-Use in the case of the Tech-Priest, to Psyniscience in the case of any character with the appropriate psychic ability. It should take several attempts to complete the search, and there is a price to pay should an attempt go badly awry. The GM must determine the Difficulty, depending on the Test, who is taking it, and how it is to be used, but each should be at least Difficult (–10).Whichever skill is used for each test, five such attempts must be passed before the location is narrowed down sufficiently that the vessel’s captain may initiate a final approach. Each time a Test is failed, note the Degree of Failure and reference Table 4–1: Failed Detection to determine what, if any, consequences such a failure might entail. Of course, the players should not be made aware that they need to pass a test five times before they successfully locate their target. Game Masters should use the aforementioned table without the players knowing what they are up to and should use the opportunity to make the players sweat a little!
 
-ERS]V %¶"+ 7RZ ]VU 5VeV TeZ`_
+Table 4–1: Failed Detection
 
 Degree Consequence of Failure
 
@@ -2852,9 +2852,9 @@ Much of the machinery covering the surface serves a vital purpose, and as such i
 
 Many planetbound make the mistake of assuming that the void is empty and lifeless, while the Voidborn know full well that space is, in actual fact, host to all manner of strange and often disturbing life forms. One such creature, known as the void-fluke within the Malfian Sub-sector, attaches itself to objects rich in iron ore and slowly breaks them down by way of its highly specialised digestive tract. These metre-long creatures infest asteroids and orbitals across the sub-sector, and while usually harmless, can be dangerous if encountered in large numbers, or when they are seeking a new food source. Right now, Ø-777 is infested with large numbers of void-flukes eager for meals. This complication can be played on the Acolytes whenever they are on or near the surface, where the creatures might sense and seek out new sources of nutrition. Once attracted they latch onto the source; in a matter of minutes the creatures’ lamprey-like mouths can bore quickly through most substances, their unique saliva breaking down the minerals. Anyone unfortunate enough to have a void-fluke attach itself to his space suit had better find an airlock very quickly indeed, for his life must surely be measured in minutes if he cannot. The profile for the void-flukes is presented on page 142. Initially, the Acolytes face only a single specimen, but each Round they fail to slay the first, another quickly arrives. The main danger the vile creatures present lies in the risk of explosive decompression should their teeth penetrate a Player Character’s void suit. Should an Acolyte suffer Damage from a void fluke, use the special rules for Vacuum Damage found on page 210 of the DARK HERESY Core Rulebook.
 
-## ARce::+ >RTYZ_R :_WVc_fd :
+## Part II: Machina Infernus
 
-n Part 2 of the adventure, the Acolytes infiltrate the Brotherhood of Steel’s hellish realm in order to determine exactly what heresies are being conducted within. Unaware of the intrusion, the renegade Tech-Priests continue the countdown towards activating the Paradox Reactor, with disaster drawing nearer with every passing second. It concludes as the countdown reaches zero, by which point the Player Characters should have discovered something of the awful truth of what is about to transpire.
+In Part 2 of the adventure, the Acolytes infiltrate the Brotherhood of Steel’s hellish realm in order to determine exactly what heresies are being conducted within. Unaware of the intrusion, the renegade Tech-Priests continue the countdown towards activating the Paradox Reactor, with disaster drawing nearer with every passing second. It concludes as the countdown reaches zero, by which point the Player Characters should have discovered something of the awful truth of what is about to transpire.
 
 ## LOCATIONS WITHIN THE COMET
 
@@ -2896,7 +2896,7 @@ All but one of the cells are empty, though even these contain stains and scraps 
 
 Ballis Aleene provides the Game Master with a useful means of making the players aware of any information they may have missed or misinterpreted. Too much exposition can make the players feel as if their efforts are secondary to the plot, so GMs are encouraged to roleplay any conversations and to resolve them with an Interaction Test (see page 230 of the DARK HERESY Core rulebook) to ascertain how much information is gleaned. Appropriate tests include Charm, Deceive, Command, and Interrogation. The Navigator begins the conversion at Disdainful/Resentful/Suspicious/Brave, meaning the test is Difficult (–10). Each time a Test is failed, he gets one level harder to interact with. Each time one is passed, reference Table 4–2 Navigator Interaction and the Degrees of Success to determine the information gleaned.
 
-ERS] V%¶#+ ?RgZXRe`c:_eVcRTeZ `_
+Table 4–2: Navigator Interaction
 
 Degree Consequence of Success
 
@@ -3028,9 +3028,9 @@ At this point, the Brotherhood of Steel activates the Paradox Reactor, and the Y
 
 <!-- page 140 -->
 
-## ARce:::+ HYRe=ZVd 3Vj`_U E
+## Part III: What Lies Beyond
 
-he Paradox Reactor has been activated and the Brotherhood of Steel has unleashed the fell power of the Warp, but now they are to discover how far down the path to damnation they have travelled without even perceiving their souls’ demise. Instead of a Warp beacon to rival the Astronomican, the Brotherhood of Steel has opened a Warp gate, through which a full-scale daemonic incursion is about to be unleashed. Depending on exactly where they are when the reactor is activated, the Acolytes experience the breaching of the Warp in a slightly different manner. Because of the sealing off of the various areas within the comet as the countdown towards activation progressed, the Acolytes are likely to be somewhere fairly close to the core when the reactor is activated, but if they are not, the climax can be altered easily enough to accommodate this.
+The Paradox Reactor has been activated and the Brotherhood of Steel has unleashed the fell power of the Warp, but now they are to discover how far down the path to damnation they have travelled without even perceiving their souls’ demise. Instead of a Warp beacon to rival the Astronomican, the Brotherhood of Steel has opened a Warp gate, through which a full-scale daemonic incursion is about to be unleashed. Depending on exactly where they are when the reactor is activated, the Acolytes experience the breaching of the Warp in a slightly different manner. Because of the sealing off of the various areas within the comet as the countdown towards activation progressed, the Acolytes are likely to be somewhere fairly close to the core when the reactor is activated, but if they are not, the climax can be altered easily enough to accommodate this.
 
 ## THE BREACHING OF THE WARP
 
@@ -3064,9 +3064,9 @@ What ensues in the aftermath of the adventure should be largely up to the GM to 
 
 In addition to the standard xp rewards as described in the DARK HERESY Core Rulebook, the Game Master should consider rewarding players for their conduct leading up to and during the activation of the Paradox Reactor. If the players worked out that the Powers of Chaos were manipulating the Brotherhood then they should gain an additional 50 xp, and if they took steps to combat it in any way, a further 50 xp is appropriate. The key event of the adventure is the breaching of the Warp, and the players should receive additional rewards depending how they acted at this moment. Any characters that used the additional special rules relating to their own character class in order to close the portal or assist another character in doing so should receive at least an additional 100 xp.
 
-## 2aaV_UZi+ ?A4dR_U 2_eRX`_Zded E
+## Appendix: NPCs and Antagonists
 
-he majority of character types referenced throughout The Light of Reason are to be found in this book. In addition to these, several others are to be found in the DARK HERESY Core Rulebook Adversaries chapter, and two unique ones are presented here.
+The majority of character types referenced throughout The Light of Reason are to be found in this book. In addition to these, several others are to be found in the DARK HERESY Core Rulebook Adversaries chapter, and two unique ones are presented here.
 
 ## MAGUS ACTURAN DINETH
 

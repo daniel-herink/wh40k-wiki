@@ -61,7 +61,16 @@ def caslon_gid_to_unicode(gid: int) -> str | None:
 
 
 # (span font-name pattern, glyph id -> unicode)
-REPAIRS = [(TNR_FONT_RE, tnr_gid_to_unicode), (COLUMBUS_FONT_RE, columbus_gid_to_unicode), (CASLON_FONT_RE, caslon_gid_to_unicode)]
+# REQUIEM Inquisitor (chapter titles and drop capitals; RT Koronus Bestiary, RT Navis Primer, DW Honour the Chapter, DH1 Lathe Worlds):
+# unicode - 15. Read off the titles, which the running text and the table of contents repeat.
+REQUIEM_FONT_RE = re.compile(r"^REQUIEM-Inquisitor$")
+
+
+def requiem_gid_to_unicode(gid: int) -> str | None:
+    return {0x20: " ", 0x9F: "Æ", 0xB6: "–", 0xBA: "’", 0xBB: "’"}.get(gid) or (chr(gid + 15) if 17 <= gid <= 107 else None)
+
+
+REPAIRS = [(REQUIEM_FONT_RE, requiem_gid_to_unicode), (TNR_FONT_RE, tnr_gid_to_unicode), (COLUMBUS_FONT_RE, columbus_gid_to_unicode), (CASLON_FONT_RE, caslon_gid_to_unicode)]
 
 
 def _repair_for(font: str):

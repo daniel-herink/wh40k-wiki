@@ -3,7 +3,7 @@ title: "Cistron (DH1)"
 slug: cistron-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [elite-advance, line-dh1]
 sources:
@@ -34,8 +34,6 @@ Career: Any career can take this Elite Advance, but it may be the most rewarding
 ## Anyone, anywhere, and waiting to awaken
 
 Cistrons are the hidden Mechanicum agents who are rumoured to be seeded all throughout the Calixis Sector. These agents of the Lords Dragon are in place for a number of reasons. Some are believed to be there to record and bring back information about the other factions of the Imperium who may not want the Mechanicus to further its pursuits. Others are thought to exist to execute intricate plans to remove stubborn obstacles to the Quest for Knowledge and the increased glory of the Lathes, in the name of the Omnissiah. Some Cistrons are in place as insurance against outside attacks, watching and waiting for the correct activation cant-protocol to send them out against those who would threaten the Lathes.
-
-## Table2¶3:cistronadvances
 
 While this shadowy world of intrigue and espionage is dangerous, there are things in the Cistron’s own psyche that are even more frightening. While the technotic conditioning and other engram implants are usually foolproof, occasionally one of these extremely well trained and talented individuals finds their true self fighting against their false past to gain dominance again. A Cistron’s Minder is drilled to recognise the signs of an unplanned awakening and to bring the agent in for retraining, or neutralise the agent outright. Occasionally though, a Minder misses the signs, or the Cistron has lost his Minder, and the agent is now awakening without knowledge of what is true about the Cistron’s past, or what the Cistron should do next. Once the awakening has begun, the Cistron is now fighting a war on two fronts. The Cistron’s very identity is being torn in different directions, and only time will tell which persona will prove dominant. Another worry to those who may be in the vicinity of a rogue Cistron is that some agents were conditioned against their will. Now this trained and conditioned operative, who may or may not believe in the path that was laid out in the his indoctrination, is looking for closure, or maybe revenge.
 

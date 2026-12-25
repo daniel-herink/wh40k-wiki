@@ -25,29 +25,29 @@ ST 41 DARKNESS OF THE MILLENNIUM
 
 <!-- page 3 -->
 
-=VRU5VgV]`aVc Max Brooke
+Lead Developer Max Brooke
 
-#### HcZeZ_XR_U5VgV]`a^V_e
+#### Writing and Development
 
 Nathan Dowdell, John Dunn, Robert Grayston, Andy Hoare, Gregory Koteles, Jason Marker, Dylan Owen, C.Y. Reid, Joe Sleboda, Ross Watson
 
-6UZeZ_XR_UAc``WcVRUZ_X Graham Davey and David Johnson
+Editing and Proofreading Graham Davey and David Johnson
 
-8cRaYZT5VdZX_ WiL Springer
+Graphic Design WiL Springer
 
-4`gVc2ce Wayne Reynolds
+Cover Art Wayne Reynolds
 
-#### :_eVcZ`c2ce
+#### Interior Art
 
 John Blanche, Alberto Bontempi, Matt Bradbury, Bryce Cook, Alexandre Dainche, Mauro Dal Bo, Vincent Devault, Piotr Foksowicz, Mariusz Gandzel, Zach Graves, Jeff Lee Johnson, Toni Justamante Jacobs, Jason Juta, Clint Langley, Michał Miłkowski, Mark Molnar, Marco Morte, Ameen Naksewee, Asahi, Wayne Reynolds, Chase Toole
 
->R_RXZ_X2ce5ZcVTe`c Andrew Navaro
+Managing Art Director Andrew Navaro
 
-2ce5ZcVTeZ`_ Mike Linnemann
+Art Direction Mike Linnemann
 
-Ac`UfTeZ`_>R_RXV^V_e Eric Knight
+Production Management Eric Knight
 
-=ZTV_dZ_X5VgV]`a^V_e4``cUZ_Re`c Deb Beck
+Licensing & Development Coordinator Deb Beck
 
 ### FANTASY FLIGHT GAMES
 
@@ -55,23 +55,23 @@ TM
 
 ## CREDITS
 
-6iVTfeZgV8R^V5VdZX_Vc Corey Konieczka
+Executive Game Designer Corey Konieczka
 
-6iVTfeZgVAc`UfTVc Michael Hurley
+Executive Producer Michael Hurley
 
-AfS]ZdYVc Christian T. Petersen
+Publisher Christian T. Petersen
 
 #### GAMES WORKSHOP
 
-=ZTV_dZ_X>R_RXVcd John French, Andy Hall, and Owen Rees
+Licensing Managers John French, Andy Hall, and Owen Rees
 
-9VRU`W=ZTV_dZ_X Jon Gillard
+Head of Licensing Jon Gillard
 
-9VRU`W=ZTV_dZ_X=VXR] R_UDecReVXZTAc`[VTed Andy Jones
+Head of Licensing, Legal, and Strategic Projects Andy Jones
 
-9VRU`W:_eV]]VTefR]Ac`aVcej Alan Merrett
+Head of Intellectual Property Alan Merrett
 
-#### DaVTZR]EYR_\d
+#### Special Thanks
 
 Playtest Coordinator Ronald DeValk. “The Librarians” Pim Mauve with Gerlof Woudstra, Keesjan Kleef, Jan-Cees Voogd, and Joris Voogd; “Unrepentant” Lachlan ‘Raith’ Conley with Brad Twaddell, Mark McLaughlin, Fiona Coath, and Jordan Dixon; “Furnace of Destiny” Ryan Powell with Max Hardenbrook; “The Good Guys” Blake ‘HTMC’ Bennett with Aaron ‘25hour’ Kaufman, Jesse ‘da Robo-Squig’ Huston, Kory Hook, and Matt Armstrong.
 
@@ -87,7 +87,7 @@ For more information about the Rogue Trader line, free downloads, answers to rul
 
 <!-- page 4 -->
 
-## 4`_eV_ed
+## Contents
 
 #### Chapter I: Scions of the Immaterium
 
@@ -97,13 +97,13 @@ Colchite Servo-Master ...................................................... 72 
 
 <!-- page 5 -->
 
-## :_ec`UfTeZ`_
+## Introduction
 
 “Of course humanity was meant to cross the void between the stars. It is our destiny, and it is for this purpose, the God-Emperor has seen fit to grant us the power necessary to ply the roiling Warp. The Navigator guides us by His light. The Astropath carries His torch to the darkest corners of space. We go in His Name, by His Will, for His Glory. And, of course, for the tidy profit we earn for our efforts in His grandest of plans.”
 
-–Rogue Trader Raol Straud C
+–Rogue Trader Raol Straud
 
-ogue Traders make their fortune by travelling the cold gaps between the light of the stars. To do this, they require the assistance of Navigators, specialized, sanctioned mutants who use their pineal eye to guide vessels through the hostile Sea of Souls that is the Immaterium. They also call upon the services of Astropaths, who can cast their mind-voice through the stormy Warp to distant stars. There are also countless other creatures with connections to the Warp that a Rogue Trader might encounter, from the savage Ork psykers known as “Weirdboyz” to the mysterious Eldar Warlocks and Farseers to the capricious denizens of the Immaterium.
+Rogue Traders make their fortune by travelling the cold gaps between the light of the stars. To do this, they require the assistance of Navigators, specialized, sanctioned mutants who use their pineal eye to guide vessels through the hostile Sea of Souls that is the Immaterium. They also call upon the services of Astropaths, who can cast their mind-voice through the stormy Warp to distant stars. There are also countless other creatures with connections to the Warp that a Rogue Trader might encounter, from the savage Ork psykers known as “Weirdboyz” to the mysterious Eldar Warlocks and Farseers to the capricious denizens of the Immaterium.
 
 ## WHAT’S IN THIS BOOK?
 
@@ -139,25 +139,25 @@ Some of the adversaries presented here are extremely dangerous individuals, mean
 
 <!-- page 7 -->
 
-## 4YRaeVc:+ DTZ`_d `WeYV :^^ReVcZf^
+## Chapter I: Scions of the Immaterium
 
 “What grand jest is it, that the very means of Mankind’s journey to the stars should be the very stuff of his worst nightmares? The Warp! Always there. Always struggling to get out. Only a thought away! The Daemon populace ever ready to liberate themselves from the netherworld and take possession of ours. Measured by the years of a man’s life, the Imperium is eternal. And so, therefore, must be our vigil. If we slip in our duty, the end will surely dawn and an eternity of darkness shall reign!”
 
-–Inquisitor Silas Hand, Ordo Malleus. E
+–Inquisitor Silas Hand, Ordo Malleus.
 
-here are few laws that apply across every one of the million and more worlds of the Imperium of Man, and those that do are mostly concerned with the duties and responsibilities of its subjects and never with their rights. Aside from veneration of the Emperor and obedience to His duly appointed representatives, each planetary commander must ensure his world renders the proper tithes or else be stripped of office and replaced by one who can do so. Perhaps the most onerous requirement is that every Imperial commander must conduct regular and painstaking sweeps of his world’s population for those born into psychic powers. Those caught up in these regular pogroms are dragged away to the most secure of psi-shielded holding facilities, to be carried off when next one of the dreaded Black Ships appears ominously in orbit. Many of those found to have some latent ability are judged too weak to control it, their minds potential gateways through which the slavering denizens of the Warp might burst forth at any moment and bring about the planetary doom of Daemonic incursion. Many more are allowed to live only so long as the Black Ship takes to complete its grand circuit of the Emperor’s realm and return to Terra. There, following ritual preparation, they take their place amongst the countless thousands of other psykers rendered up to the Emperor to fuel the psychic beacon that is the Astronomican. A scant few, a handful from the multitudes of wailing, filthy creatures dragged forth from the bleak holds, are judged worthy of life, albeit one in service to the Imperium as a Sanctioned Psyker or as an Astropath. While the vast majority of those with the capacity to touch or behold the fearsome power of the Warp come into what is at once their vocation and their damnation in this way, for a rare class it is a matter of birthright and genetics. These are the Navigators, a unique strain of Humanity gifted with a third eye through which they can peer into the Warp without being driven utterly insane. By looking upon the Warp and reading the ebb and flow of its shifting, unknowable tides, Navigators can guide starships across impossible gulfs of
+There are few laws that apply across every one of the million and more worlds of the Imperium of Man, and those that do are mostly concerned with the duties and responsibilities of its subjects and never with their rights. Aside from veneration of the Emperor and obedience to His duly appointed representatives, each planetary commander must ensure his world renders the proper tithes or else be stripped of office and replaced by one who can do so. Perhaps the most onerous requirement is that every Imperial commander must conduct regular and painstaking sweeps of his world’s population for those born into psychic powers. Those caught up in these regular pogroms are dragged away to the most secure of psi-shielded holding facilities, to be carried off when next one of the dreaded Black Ships appears ominously in orbit. Many of those found to have some latent ability are judged too weak to control it, their minds potential gateways through which the slavering denizens of the Warp might burst forth at any moment and bring about the planetary doom of Daemonic incursion. Many more are allowed to live only so long as the Black Ship takes to complete its grand circuit of the Emperor’s realm and return to Terra. There, following ritual preparation, they take their place amongst the countless thousands of other psykers rendered up to the Emperor to fuel the psychic beacon that is the Astronomican. A scant few, a handful from the multitudes of wailing, filthy creatures dragged forth from the bleak holds, are judged worthy of life, albeit one in service to the Imperium as a Sanctioned Psyker or as an Astropath. While the vast majority of those with the capacity to touch or behold the fearsome power of the Warp come into what is at once their vocation and their damnation in this way, for a rare class it is a matter of birthright and genetics. These are the Navigators, a unique strain of Humanity gifted with a third eye through which they can peer into the Warp without being driven utterly insane. By looking upon the Warp and reading the ebb and flow of its shifting, unknowable tides, Navigators can guide starships across impossible gulfs of
 
 space. Without Navigators, Warp voyages of more than a few light years are impossible and vessels are doomed to become hopelessly lost, all souls on board consumed by the hungering things that scratch and claw at the hull. Without the capacity to voyage further than the nearest star, the Imperium would be no more than a scattering of worlds, each cowering in isolation from the formless things that gibber and writhe in the dark voids where only the oldest starlight falls. Navigators are not the only humans with an innate connection to the Warp who are invaluable to humanity. Astropaths are also vital to the continued existence of the Imperium. These individuals are psykers and can cast their thoughts across the void to communicate with their kin on worlds far distant. But such communications are far from conventional, transmitting not words, but notions, emotions, and impressions. Even the strongest of astrotelepathic signals is little more than ritual and might very well cost the sender and the recipient their very souls. Both attempt to form a communion across gulfs of space haunted by soul-devouring monstrosities, formless minds as bloated as long-dead stars, and the death knell mind-echoes of alien empires turned to dust when the galaxy itself was still young. No law of reason or science governs such a process and it is only used when necessity dictates. Astropathic messages are hideously difficult to understand and sometimes even the greatest of Astropaths cannot unravel the layer upon layer of obscure allegorical allusion. Yet, aside from delivering messages by interstellar spacecraft, there is no other means by which the scattered worlds of the Imperium can remain in contact. Usually, they simply do not, marshalling their astrotelepathic resources for times of greatest desperation.
 
 <!-- page 8 -->
 
-## EYVG`ZU 3Vj`_U
+## The Void Beyond
 
 “Mankind stands upon the brink; on one hand lies a realm of unimaginable power, on the other awaits darkness, death, and utter damnation. Only those that follow the guiding light of the Emperor may save their souls.”
 
-–Inquisitor Damarn, Ordo Malleus H
+–Inquisitor Damarn, Ordo Malleus
 
-hile Navigators and Astropaths are critical to the continued existence of the cyclopean edifices of the Imperium, they are an order of magnitude more vital to those who seek to voyage beyond its borders. For Rogue Traders, Explorators, and others, exploration beyond those sectors the Imperium controls would be all but impossible. To plunge blindly into the abyss between worlds without the aid of the most skilled of Navigators is utter madness, risking a hundred thousand souls being cast adrift on the Warp for all eternity. Communication with the Imperium’s outposts or with other explorers would be impossible too, the travellers passing into history the moment they leave port. In the depths of the Koronus Expanse, as within the borders of the Imperium, psykers and Navigators are a necessary evil without which Mankind has no hope of fulfilling the destiny of which the Emperor so long ago dreamed. Every Warpcapable vessel numbers amongst its crew a cadre of Astropaths, generally formed into an Astropathic Choir and led by a Choir-Master Telepathica. Certain Astropaths are chosen to journey into the unknown void aboard Rogue Trader vessels; these are individuals able to face the awful void far from Terra without being driven utterly insane. To travel beyond the haven of the Emperor’s light is, for an Astropath, a dreadful prospect, for the ever present song of so many other, similarly attuned minds is replaced with a limitless void, where the cold, alien thoughts of unknowable xenos species, some aeons dead, resound. Most vessels carry as many Astropaths as their masters can secure from the Adeptus Telepathica, for the majority inevitably perish or go mad amongst the alien stars beyond the Imperium’s reach. Also numbered amongst the crew of any significantly sized voidship is a cabal of Navigators, the senior among them known as a Navigator Primaris or Warp Guide. So exacting is the process of steering a vessel through the Warp for any length of time, especially beyond the relatively well known, if still perilous, routes within Imperial space, that no single individual is equal to the task. Instead, the Warp Guide undertakes the most dangerous portions of the voyage, such as the transition to and from the Warp as well as the navigation of particularly tumultuous regions within the Sea of Souls. Without the most skilled and experienced of Navigators, a thousand fates might befall a voidship and there are numerous tales of ships lost beyond the Maw. Most simply vanish, the merest of echoes discernible by others touched with the psyker’s gift, hinting of a bad death far beyond the Emperor’s grace. Some vessels break up upon dense stellar clusters, while others stray too near to a black hole or similar phenomenon. Some are becalmed within the Empyrean, the crews driven beyond sanity by the voices in the
+While Navigators and Astropaths are critical to the continued existence of the cyclopean edifices of the Imperium, they are an order of magnitude more vital to those who seek to voyage beyond its borders. For Rogue Traders, Explorators, and others, exploration beyond those sectors the Imperium controls would be all but impossible. To plunge blindly into the abyss between worlds without the aid of the most skilled of Navigators is utter madness, risking a hundred thousand souls being cast adrift on the Warp for all eternity. Communication with the Imperium’s outposts or with other explorers would be impossible too, the travellers passing into history the moment they leave port. In the depths of the Koronus Expanse, as within the borders of the Imperium, psykers and Navigators are a necessary evil without which Mankind has no hope of fulfilling the destiny of which the Emperor so long ago dreamed. Every Warpcapable vessel numbers amongst its crew a cadre of Astropaths, generally formed into an Astropathic Choir and led by a Choir-Master Telepathica. Certain Astropaths are chosen to journey into the unknown void aboard Rogue Trader vessels; these are individuals able to face the awful void far from Terra without being driven utterly insane. To travel beyond the haven of the Emperor’s light is, for an Astropath, a dreadful prospect, for the ever present song of so many other, similarly attuned minds is replaced with a limitless void, where the cold, alien thoughts of unknowable xenos species, some aeons dead, resound. Most vessels carry as many Astropaths as their masters can secure from the Adeptus Telepathica, for the majority inevitably perish or go mad amongst the alien stars beyond the Imperium’s reach. Also numbered amongst the crew of any significantly sized voidship is a cabal of Navigators, the senior among them known as a Navigator Primaris or Warp Guide. So exacting is the process of steering a vessel through the Warp for any length of time, especially beyond the relatively well known, if still perilous, routes within Imperial space, that no single individual is equal to the task. Instead, the Warp Guide undertakes the most dangerous portions of the voyage, such as the transition to and from the Warp as well as the navigation of particularly tumultuous regions within the Sea of Souls. Without the most skilled and experienced of Navigators, a thousand fates might befall a voidship and there are numerous tales of ships lost beyond the Maw. Most simply vanish, the merest of echoes discernible by others touched with the psyker’s gift, hinting of a bad death far beyond the Emperor’s grace. Some vessels break up upon dense stellar clusters, while others stray too near to a black hole or similar phenomenon. Some are becalmed within the Empyrean, the crews driven beyond sanity by the voices in the
 
 #### STYGIAN FUTURE
 
@@ -199,7 +199,7 @@ swallowing gullet. When a Warp storm comes into being, however, gods themselves 
 
 <!-- page 12 -->
 
-## ?RgZXRe`c 9`fdVd`W eYV6iaR_dV
+## Navigator Houses of the Expanse
 
 “The Warp is a strange and terrible place. You might as well throw a traveller into a sea of sharks and tell him to swim as send him through the Warp unprotected. Better it is not to let the common man travel through the stars. Better still, let him not know such a thing is feasible.”
 
@@ -245,7 +245,7 @@ One of the most ancient Houses operating in the Koronus Expanse, House Visscher 
 
 Character Creation: Navigators from House Visscher are created using the rules for Magisterial Houses given on page 176 of the ROGUE TRADER Core Rulebook. In addition, they gain the following Talents and abilities: Extensive Contacts: The Navigator starts play with the Peer (Ma’Kao Dynasty), Good Reputation (House Cassini), Rival (House Ortellius), and Rival (Winterscale Dynasty) Talents. A Tangled Web: House Visscher has provided services to numerous Rogue Trader Dynasties operating in the Koronus Expanse, some of whom they have doublecrossed and others they have served faithfully. When the Explorers first encounter a potential rival with a Warrant of Trade or a member of another major Imperial organisation (excluding those covered by Talents), the House Visscher Explorer rolls on Table 1–1: Debts and Betrayals. Signature Ritual: The Navigators of House Visscher favour a specific ritual, casting drops of their own blood and certain dyes into water and reading the coloured ripples to predict the influence of the Warp upon a prospective journey. When attempting to determine the status of a Warp route as described in Stage 1: Divining the Auguries on page 28, a Navigator of House Visscher adds a bonus of 2d10 to his Psyniscience Test if he performed this ritual beforehand.
 
-ERS]V"¶"+5VSedR_U3VecRjR]d
+Table 1–1: Debts and Betrayals
 
 1d10 Roll Effect
 
@@ -359,13 +359,13 @@ contract and the consummation of a grand alliance. Astronomical sums are investe
 
 <!-- page 23 -->
 
-## 4Y`Zcd`WeYV 2dec`aReYd
+## Choirs of the Astropaths
 
 “I see an angel in red, his eyes plucked from his skull and his wings torn from his shoulders. A hot wind blows from the north, bringing with it the scent of crushed lotus and rancid iron. I hear the drone of the blood wasp and the whisper of the third mad son. I see… I see… a warning!”
 
-–Auto-crytaesthesicon transcript of the last words of Astropath Xhora, slain in a Chaos reaver attack hours later 2
+–Auto-crytaesthesicon transcript of the last words of Astropath Xhora, slain in a Chaos reaver attack hours later
 
-stropathic Dedications are a way of adding additional detail to an Astropath’s background. They flesh out a prior stage in the character’s history, a period when he was part of a larger Astropathic Choir and not yet fully able to perform an astrotelepathic sending on his own—certainly not over the vast distances of an uncharted region like the Koronus Expanse. Most Astropaths who survive their tenure in an Astropathic Choir go on to perform a more specialised role. Some ascend in the ranks and become masters at directing the mind-voices of their choirs. Others are scattered across the galaxy to serve as the personal Astropaths and advisors of powerful Adepts such as Inquisitors or Praefects, or are seconded to organisations such as the Administratum, the Adeptus Arbites, the Imperial Guard, or even the Adeptus Astartes. A very few return to Terra to take up a role in the Scholastica Psykana, mentoring other would-be Astropaths and teaching them the inner secrets of their order’s vocation. Most Astropaths serving Rogue Traders in the Koronus Expanse come from amongst those serving in a Choir on the fringes of the Imperium. Such choirs are generally those found aboard Imperial Navy defence stations guarding the outer marches, or perhaps those sitting on the very fringes, in the anarchic grey area between the frontiers and the lawless wastes. Serving in Choirs in such places, Astropaths inevitably pick up on what is variably thought of as the psionic background field, the echoes of the death cries of long dead species or the resonant thoughts of slumbering things that bear no relation to humanity’s field of existence. Service in frontier Astropathic Choirs exposes the Astropath to numerous dangers, not least of which is constant low-level exposure to half-heard alien whispers that drive many to burn out or break down. Those able to survive, however, are considered ideal candidates to serve as Astropaths aboard Rogue Trader vessels.
+Astropathic Dedications are a way of adding additional detail to an Astropath’s background. They flesh out a prior stage in the character’s history, a period when he was part of a larger Astropathic Choir and not yet fully able to perform an astrotelepathic sending on his own—certainly not over the vast distances of an uncharted region like the Koronus Expanse. Most Astropaths who survive their tenure in an Astropathic Choir go on to perform a more specialised role. Some ascend in the ranks and become masters at directing the mind-voices of their choirs. Others are scattered across the galaxy to serve as the personal Astropaths and advisors of powerful Adepts such as Inquisitors or Praefects, or are seconded to organisations such as the Administratum, the Adeptus Arbites, the Imperial Guard, or even the Adeptus Astartes. A very few return to Terra to take up a role in the Scholastica Psykana, mentoring other would-be Astropaths and teaching them the inner secrets of their order’s vocation. Most Astropaths serving Rogue Traders in the Koronus Expanse come from amongst those serving in a Choir on the fringes of the Imperium. Such choirs are generally those found aboard Imperial Navy defence stations guarding the outer marches, or perhaps those sitting on the very fringes, in the anarchic grey area between the frontiers and the lawless wastes. Serving in Choirs in such places, Astropaths inevitably pick up on what is variably thought of as the psionic background field, the echoes of the death cries of long dead species or the resonant thoughts of slumbering things that bear no relation to humanity’s field of existence. Service in frontier Astropathic Choirs exposes the Astropath to numerous dangers, not least of which is constant low-level exposure to half-heard alien whispers that drive many to burn out or break down. Those able to survive, however, are considered ideal candidates to serve as Astropaths aboard Rogue Trader vessels.
 
 ## USING ASTROPATHIC DEDICATIONS
 
@@ -429,7 +429,7 @@ WARP TRAVEL s MAP OF THE KORONUS EXPANSE s WARP ROUTES OF THE EXPANSE s NAVIGATO
 
 <!-- page 27 -->
 
-## 4YRaeVc::+ A]jZ_XeYV HRca
+## Chapter II: Plying the Warp
 
 “We trespass on a realm of fever dreams, and hope that we are not lost in sickened sleep. We sail an ocean of insanity and hope that the things beneath the waves do not deign to notice us.”
 
@@ -437,7 +437,7 @@ WARP TRAVEL s MAP OF THE KORONUS EXPANSE s WARP ROUTES OF THE EXPANSE s NAVIGATO
 
 The Warp is anathema to the servants of the eternal Emperor, who strive to protect Mankind from its soul-tearing influence. Yet the very existence of the Imperium depends upon this swirling maelstrom of chaotic energy that boils beneath the surface of realspace. Travel across the unfathomable distances between Imperial worlds would normally be a practical impossibility. However, by entering the realm of the Immaterium, where time and space cease to exist as meaningful concepts, vessels can potentially travel between distant worlds in the blink of an eye. High technology and sanctioned sorcery combine to make Warp travel possible. The Warp engines that allow vessels to shift from real space into the madness of the void and back again are barely understood constructs from the Dark Age of Technology, as is the Gellar Field that protects a Warp-borne ship’s hull from being breached by the destructive essence of the æther. Machines alone, however, cannot ensure safe passage through the Warp. The mystical skill and psychic resilience of a Navigator is needed to pilot a ship through the æther and to deliver it safely to its destination. Without a Navigator’s third eye for guidance, a vessel might blunder unprotected into the many dangers that await those who traverse these nightmarish wastes. The Warp also influences communication between worlds spanning the Imperium and between vessels travelling between these worlds. This is the domain of the Astropaths, who stretch their minds deep into the Immaterium to connect with the psychic resonance of their own kind throughout the Imperium to pass information, messages, or warnings in an instant. Decades of training and the torment of the Soul Binding ritual strengthen the will of these psykers to withstand penetrating the terrors of the Warp.
 
-#### :_e`eYVeYVc
+#### Into the Æther
 
 The order to enter Warp space is the most dangerous command a starship’s captain can give. Even a successful transition through the Warp can exact a horrific toll on the minds and bodies of the crew, and so a journey through the Warp is never undertaken lightly.
 
@@ -455,7 +455,7 @@ Charts plotting routes through the Immaterium are not at all like conventional c
 
 <!-- page 28 -->
 
-ERS]V#¶"+C`feVDeRSZ]ZejR_UCZd\d
+Table 2–1: Route Stability and Risks
 
 1d10 Roll Effect 1–3 Stable Route: The Navigator gains a +10 bonus on any Tests to chart this route for future use (see page 34). 4–5 Indirect Path: Double the GM’s Calculation of Duration.
 
@@ -467,7 +467,7 @@ Surly Route: Double the GM’s Calculation of Duration and the Navigator suffers
 
 As soon as the captain declares his intention to travel the Warp, the GM secretly determines the approximate time the journey takes. He also determines the stability of the route, whether the Astronomican can be located during the journey, and whether the route has been charted or not. The approximate duration for the main known Warp routes in the Koronus Expanse are given on pages 38-40. If the GM has to find this duration himself, he can roll on Table 2–2: GM’s Calculation of Duration or choose a duration of his own devising. This calculation of duration represents the approximate journey length. Note that voyage lengths within the Warp do not correspond with the actual distance in realspace between the physical points connected by the Warp route. For example, a star system many light years away might be reached via the Immaterium in a matter of days in real time, but a planet in an adjacent system might take months to reach by Warp travel. The journey one way through a Warp route might not take the same time the other way, so the GM should determine the approximate duration again for a return journey. Note that this approximation is not the actual duration of the voyage, but instead the most correct approximation of the length of the journey that a skilled Navigator could make under the best of circumstances (see Divining the Auguries on page 28). The actual duration of the voyage is determined as a function of this approximation and the Navigator’s success leading the vessel through the Warp (see page 30).
 
-ERS]V#¶#+8>»d4R]Tf]ReZ`_`W5fcReZ`_
+Table 2–2: GM’s Calculation of Duration
 
 1d10 Roll GM’s Calculation of Journey Duration 1–2 1d5 days 3– 4 1d5 +5 days 5–6 2d10+10 days 7–8 3d10+50 days 9 4d10+150 days 10 5d10+250 days
 
@@ -489,7 +489,7 @@ Before a captain orders his ship to enter the Warp, his Navigator must perform a
 
 If any of the dice the Navigator rolls for his Psyniscience Test result in a 9, the Navigator senses a Warp storm brewing nearby. The captain can decide to purify the vessel with sigils and alchemical incense to prepare it against the wrath of the Sea of Souls, which this takes 1d5 days. If the captain insists on translation without these precautions, the vessel translates in the fury of a Warp storm (see page 29). After any purification rites, the Navigator must again read the auspices.
 
-ERS]V#¶$+?RgZXRe`c»d6deZ^ReV`W 5fcReZ`_
+Table 2–3: Navigator’s Estimate of Duration
 
 #### NAVIGATOR CLAN RITUALS
 
@@ -551,7 +551,7 @@ All characters must make a Willpower Test as soon as their ship translates to th
 
 <!-- page 31 -->
 
-ERS]V#¶%+G`jRXV5fcReZ `_
+Table 2–4: Voyage Duration
 
 Result of Test Actual Duration of Passage 3+ Degrees of Success 1/4 x GM’s Calculation of Duration (including changes from Table 2–1: Route Stability and Risks) 2 Degrees of Success 1/2 x GM’s Calculation of Duration (including changes from Table 2– 1: Route Stability and Risks) 1 Degree of Success 3/4 x GM’s Calculation of Duration (including changes from Table 2–1: Route Stability and Risks) Success GM’s Calculation of Duration (including changes from Table 2–1: Route Stability and Risks) Failure 2 x GM’s Calculation of Duration (including changes from Table 2–1: Route Stability and Risks) 1 Degree of Failure 3 x GM’s Calculation of Duration (including changes from Table 2–1: Route Stability and Risks) 2+ Degree of Failure 4 x GM’s Calculation of Duration (including changes from Table 2–1: Route Stability and Risks)
 
@@ -579,7 +579,7 @@ As the vessel passes through the Immaterium, the Navigator psychically roves the
 
 <!-- page 32 -->
 
-ERS]V#¶&+HRcaEcRgV]9R]]fTZ _ReZ`_d
+Table 2–5: Warp Travel Hallucinations
 
 Roll Result
 
@@ -609,7 +609,7 @@ Infernal Delusion: The character believes he has become possessed by a Daemon an
 
 171+
 
-ERS]V #¶'+HRca EcRgV]6_T`f_eVcd
+Table 2–6: Warp Travel Encounters
 
 1d100 Encounter Type
 
@@ -655,7 +655,7 @@ A Navigator who detects a physical encounter in time can use his navigational sk
 
 When a Navigator faces a psychic encounter, the GM rolls on Table 2–7: Trials of the Soul to find what he must endure. The GM should run a psychic encounter from the perspective of how the Navigator perceives the Warp. For example, the Navigator’s mind might rationalise the Warp as a dark forest of tall trees. He might have to run through this forest, perhaps searching for a way out, while being hunted by a pack of ravenous, mutated wolves. He can either try to flee or stand and fight, or trick his way to safety. The wolves might represent the Daemonic entities of the Warp, attempting to wear down the Navigator’s psyche, so they can breach the physical reality of the ship. The GM should keep these encounters short, perhaps with a single obstacle that the Navigator must overcome to achieve his task, otherwise the other players in the group risk becoming observers for an entire session. Alternatively, to get the others involved, the GM can rule that the Navigator has actualised the presence of his shipmates to help him on his quest. The
 
-ERS]V #¶(+EcZR]d`WeYVD`f]
+Table 2–7: Trials of the Soul
 
 1d100 Roll Trial 01–25 Temptation 26–50 Contest of Strength 51–75 Trial of Endurance 76–100 Conundrum
 
@@ -675,7 +675,7 @@ The Warp constructs itself in the Navigator’s perception as a bleak, inhospita
 
 <!-- page 34 -->
 
-ERS]V#¶)+HRca:_TfcdZ`_d
+Table 2–8: Warp Incursions
 
 1d100 Roll Incursion
 
@@ -729,7 +729,7 @@ If the Navigator’s estimate is equal to the actual duration of passage, then t
 
 If the Navigator’s estimate is more than half and less than double the actual duration of passage, the Navigator has veered slightly off course. If he can perceive the Astronomican, it can guide him to his desired destination; he needs to make a Hard (–20) Navigation (Warp) Test and, if he passes, he counts as being on target, arriving as described above. If he fails the Test, or cannot perceive the Astronomican, the GM should roll on Table 2–9: Inaccurate Re-entry to determine the exact location and time of arrival of the vessel.
 
-ERS]V#¶*+:_RTTfcReVCV6_ecj
+Table 2–9: Inaccurate Re-Entry
 
 Roll Final Point of Arrival 01–25 1d5 days of realspace travel from destination. 26–50 1d10 days of realspace travel from destination. 51–75 Nearest significant location neighbouring the destination. 76–100 Randomly determined location within the same region. 101–120 Randomly determined location in a randomly determined neighbouring region.
 
@@ -773,19 +773,19 @@ This is extremely risky and many starfarers would say it is tantamount to suicid
 
 <!-- page 39 -->
 
-## HRcaC`feVd EYc`fXYeYV <`c`_fd 6iaR_dV
+## Warp Routes Through the Koronus Expanse
 
 “A safe route!? A safe Warp route!? Better to ask me for an Ork who can pass for Scintillan Nobility, for I am far more likely to find one of those! No Warp route is safe. But some are merely dangerous, unpredictable, and a peril to the very soul, and those are the ones we seek.”
 
-–Navigator Tiresias K’nal of House Mercator :
+–Navigator Tiresias K’nal of House Mercator
 
-t is impossible to plot the many Warp routes that connect the planets of the Koronus Expanse, as these passages through the Immaterium do not exist in reality and the normal concepts of linearity, time, and location have no bearing on them. Only a Navigator could visualise these routes, and in terms that he could not describe to a human who does not share his unique and supernatural abilities. The approximate position of these routes has been rendered on the map on previous pages in a manner that the human mind can comprehend, though this crude two-dimensional attempt bears no true resemblance to how they exist in unreality. The information below details the known Warp routes that connect the major locations in the Koronus Expanse. There are dozens of other less well-known routes and even more to be discovered, so Explorers should not be limited to the ones described below. If they want to explore a Warp route not mentioned here, then the route’s stability, the presence of the Astronomican, the existence of charts, and the duration of the voyage are determined by the GM as described in the following section, unless noted otherwise in the table for each region.
+It is impossible to plot the many Warp routes that connect the planets of the Koronus Expanse, as these passages through the Immaterium do not exist in reality and the normal concepts of linearity, time, and location have no bearing on them. Only a Navigator could visualise these routes, and in terms that he could not describe to a human who does not share his unique and supernatural abilities. The approximate position of these routes has been rendered on the map on previous pages in a manner that the human mind can comprehend, though this crude two-dimensional attempt bears no true resemblance to how they exist in unreality. The information below details the known Warp routes that connect the major locations in the Koronus Expanse. There are dozens of other less well-known routes and even more to be discovered, so Explorers should not be limited to the ones described below. If they want to explore a Warp route not mentioned here, then the route’s stability, the presence of the Astronomican, the existence of charts, and the duration of the voyage are determined by the GM as described in the following section, unless noted otherwise in the table for each region.
 
 ## NAVIGATING THE KORONUS PASSAGE
 
 The Koronus Passage is the only known Warp route into and out of the Koronus Expanse. See page 341 of the ROGUE TRADER Core Rulebook for more information on the Koronus Passage. Entry Points: Port Wander; Footfall. Stability: Stable. Astronomican: The Astronomican is normally visible in this region unless obscured by the caprices of the Warp. Charts: All Navigator Houses who ply the Koronus Expanse
 
-ERS]V#¶"!+HZ_eVcdTR]V»d CVR]^C`feVd
+Table 2–10: Winterscale’s Realm Routes
 
 own highly accurate charts of the Koronus Passage. These charts are Rare if for any reason a Navigator needs to acquire a copy at a port of call. Rough Duration: 5 days in either direction. The Great Warp Storms: When a Navigator is divining the auguries for this route, if any of the dice he rolls for his Psyniscience Test score an odd number, the ship translates directly into a Warp storm, on account of the close proximity to the Great Warp Storms. All Willpower Tests to avoid the Effects of Translation suffer a –20 penalty (see page 29). The Stations of Passage: At any time during this journey, a Navigator can drop from the Warp at one of the Stations of Passage described on page 342 of ROGUE TRADER Core Rulebook. To reach one of these stations from this Warp route, the Navigator must pass a Hard (–20) Navigation (Warp) Test. If he passes the Test, he can choose which Station of Passage he translates near, otherwise the GM decides the point of arrival. A Navigator can do this up to four times during the journey, but cannot visit the same Station of Passage more than once during the same journey. The Navigator can lead the vessel back into the Warp to continue its journey from where it left off; he must make an Ordinary (+10) Navigation (Warp) Test and for each Degree of Failure, the Navigator’s blunder adds one day to the journey.
 
@@ -797,7 +797,7 @@ Starting Location: To Footfall To Burnscour To The Egarian Dominion To Jerazol F
 
 <!-- page 40 -->
 
-ERS]V#¶""+7`f_U]Z_XH`c]UdC`feVd
+Table 2–11: Foundling Worlds Routes
 
 Starting Location To Footfall To Grace To Rain To Iniquity To Damaris Footfall — 90 days 60 days 90 days 150 days Grace 60 days — 8 days 4 days 40 days Rain 120 days 5 days — 50 days 75 days Iniquity 90 days 40 days 2 days — 60 days Damaris 200 days 25 days No Route 3 days —
 
@@ -805,7 +805,7 @@ Starting Location To Footfall To Grace To Rain To Iniquity To Damaris Footfall �
 
 Even known routes in this region are prone to sudden violent Warp storms, and so the Foundling Worlds are often called cursed, despite their proximity to the Koronus Passage. These worlds play host to a myriad of strange and unique phenomena, time and space twisting because of the whirl of the Cauldron, a nearby Warp storm. See pages 345-347 of the ROGUE TRADER Core Rulebook for more information on the Foundling Worlds. Entry Points: Footfall; Grace; Rain; Iniquity. Stability: A route to or from Footfall is treacherous, on account of its proximity to the Warp storm known as the Cauldron. For any other route in this region, roll randomly to determine stability each time it is travelled, even if it is charted. Astronomican: The presence of the Cauldron sometimes obscures the presence of the Astronomican in this region. Roll 1d10 each time that the Explorers travel in this region. On a roll of 9, the Astronomican is obscured for this journey. Charts: Only the most powerful of the Navigator Houses who ply the Koronus Expanse possess charts of this region; the charts are Extremely Rare, but any member of House Visscher, House Ortellius, or House Cassini treats them as Rare instead. Navigators without these charts count all routes in this region as uncharted. Any route taken other than the ones described here count as uncharted and may be unchartable at the GM’s discretion. Cursed Endeavours: A journey into this region always inspires Omens amongst the crew, regardless of the results captain’s Test to prevent this (see page 29). The Charnel Stars: A route to the Charnel Stars has never been discovered. Thus, any attempt at reaching these stars involves travelling a Lightless Path (see Table 2–1: Route Stability and Risks on page 27) for which no charts exist. Any attempted journey to this area has a duration of 1d100 + 250 days.
 
-ERS]V#¶"#+2TTfcdVU5V^Vd_VC`feVd
+Table 2–12: Accursed Demesne Routes
 
 ## NAVIGATING THE ACCURSED DEMESNE
 
@@ -815,7 +815,7 @@ Starting Location To Footfall To Lathimon’s Death To Dolorium To Processional 
 
 <!-- page 41 -->
 
-ERS]V#¶"$+9VReYV_DeRcd C`feVd
+Table 2–13: Heathen Stars Routes
 
 Starting Location To Jerazol To Agusia To Naduesh To Zayth To Raakta To Vaporius Jerazol – No Route 120 days 120 days No Route No Route Agusia No Route – 10 days 5 days 6 days 10 days Naduesh 90 days 4 days – 2 days 2 days 30 days Zayth 60 days 6 days 40 days – 50 days 20 days Raakta No Route 4 days 2 days 3 days – 10 days Vaporius No Route 8 days 3 days 3 days 20 days –
 
@@ -827,7 +827,7 @@ Tenuous routes have been discovered from Winterscale’s Realm to this mysteriou
 
 Very few visit this region that is connected by legend to the mysterious Disciples of Thule, and the only known routes through the Unbeholden Reaches are described below. See page 351 of the ROGUE TRADER Core Rulebook for more information on the Unbeholden Reaches. Entry Points: Dolorium; Concanid; Illisk; Orn. Stability: A route to or from Dolorium is a Surly Route (see Table 2–1: Route Stability and Risks on page 27). A route to or from Illisk is a Haunted Passage, on account of its proximity to the Rifts of Hecaton. All of the other known routes are Stable. Astronomican: When travelling to or from Illisk, roll 1d10; on a roll of 6 or higher, the Astronomican is obscured by
 
-ERS]V#¶"%+F_SVY`]UV_CVRTYVdC`feVd
+Table 2–14: Unbeholden Reaches Routes
 
 Warp activity from the Rifts of Hecaton. For all other known routes, the Astronomican is normally visible. Charts: Only those Navigators who possess the charts of the Disciples of Thule can make use of the known routes in this region. These charts are Near Unique, although they are ingrained in the data-tracks of most members of the Disciples of Thule. Any member of House Malaspina already possesses a copy of these charts. Navigators without these charts count all routes in this region as Uncharted.
 
@@ -839,13 +839,13 @@ Starting Location To Dolorium To Concanid To Illisk To Orn Dolorium – 50 days 
 
 <!-- page 42 -->
 
-## ?RgZXRe`c 5fV]d
+## Navigator Duels
 
 “I thank you for this lavish meal and for all of your hospitality this evening. As such, I regret—most deeply regret—that I must put forth this filthy accusation of duplicity against your most illustrious House. I am afraid that nothing short of a challenge to a duel of honour will sate my House now. You have until Scarus eclipses the Banestar to select the champion who will most certainly exonerate you.”
 
-–Aristide de Balafrer, before his 23rd victorious honour duel ?
+–Aristide de Balafrer, before his 23rd victorious honour duel
 
-avigator Houses are highly secretive, highly competitive organisations. They jealously guard the knowledge of safe Warp routes from each other. A House’s fame and fortune depends on its ability to safely guide vessels through the Warp and the reputation for doing so that it maintains. The greater its reputation, the more influence and wealth its clients possess. The Imperial Navy, the Space Marine Chapters, and other Imperial organisations seek the services of the most reliable Houses. Rogue Traders also demand only the finest Navigators. Each House’s reputation is dependent on the Warp charts it has recorded and amassed over millennia and each House protects these charts from their rivals. The various Houses employ entire private armies and servitor security systems to protect the data secured deep within the bowels of a major Navigator House’s headquarters. Still, various individuals and organisations still occasionally attempt to steal from rival groups, even if few actually succeed, and many Houses employ agents skilled at such subterfuge. Rival Houses also employ more insidious means of undermining each other. In the loftiest spires, the palaces, and courts of the highest echelons of Imperial society, whispered rumours and hints of dark secrets can bring one Navigator House to its knees and raise a rival in its place. The sullied reputation of a single Navigator can stain his entire line. Sometimes, however, back-room dealings and silent wars are not enough, one Navigator House openly challenges another in some fashion. In the Calixis Sector and the Koronus Expanse, this often takes the form of a Navigator duel—a contest between two massive organisations, settled by two individuals. Though the exact origin of Navigator duels is unknown, the practice of using them to settle disputes between Houses became common in the Calixis Sector during the rise of the so-called Elutrian Confederacy. During this time, Navigator Houses associated with the Elutrian Confederacy, such as House Typhon, claimed that they alone knew the true path to perfection and the champions of this movement began calling for Navigator duels to prove their supposed superiority. When the Elutrian Confederacy was disgraced and House Typhon fell into ruin, the traditions that they had established for Navigator duels remained prevalent in the region and are still used to settle many of the disputes between the Navigator Houses of the Calixis Sector. First comes the formal challenge—Navigator duels are public affairs within the secretive realm of the Calixis Navigator Houses and a family loses much face if it does not accept the
+Navigator Houses are highly secretive, highly competitive organisations. They jealously guard the knowledge of safe Warp routes from each other. A House’s fame and fortune depends on its ability to safely guide vessels through the Warp and the reputation for doing so that it maintains. The greater its reputation, the more influence and wealth its clients possess. The Imperial Navy, the Space Marine Chapters, and other Imperial organisations seek the services of the most reliable Houses. Rogue Traders also demand only the finest Navigators. Each House’s reputation is dependent on the Warp charts it has recorded and amassed over millennia and each House protects these charts from their rivals. The various Houses employ entire private armies and servitor security systems to protect the data secured deep within the bowels of a major Navigator House’s headquarters. Still, various individuals and organisations still occasionally attempt to steal from rival groups, even if few actually succeed, and many Houses employ agents skilled at such subterfuge. Rival Houses also employ more insidious means of undermining each other. In the loftiest spires, the palaces, and courts of the highest echelons of Imperial society, whispered rumours and hints of dark secrets can bring one Navigator House to its knees and raise a rival in its place. The sullied reputation of a single Navigator can stain his entire line. Sometimes, however, back-room dealings and silent wars are not enough, one Navigator House openly challenges another in some fashion. In the Calixis Sector and the Koronus Expanse, this often takes the form of a Navigator duel—a contest between two massive organisations, settled by two individuals. Though the exact origin of Navigator duels is unknown, the practice of using them to settle disputes between Houses became common in the Calixis Sector during the rise of the so-called Elutrian Confederacy. During this time, Navigator Houses associated with the Elutrian Confederacy, such as House Typhon, claimed that they alone knew the true path to perfection and the champions of this movement began calling for Navigator duels to prove their supposed superiority. When the Elutrian Confederacy was disgraced and House Typhon fell into ruin, the traditions that they had established for Navigator duels remained prevalent in the region and are still used to settle many of the disputes between the Navigator Houses of the Calixis Sector. First comes the formal challenge—Navigator duels are public affairs within the secretive realm of the Calixis Navigator Houses and a family loses much face if it does not accept the
 
 challenge. This, and the fact that the loser is expected to pay a hefty fine of money, resources, and knowledge to the winner, means that duels are never issued for frivolous reasons. After the challenge has been issued, each House then has a number of days to select a champion to upkeep their honour and choose a second to act as witness and potential replacement. It is considered a great honour to be chosen as a duellist and a chance for a young Navigator to increase his standing among his family and other Navigator clans. The location of the duel is remote, such as an abandoned spire, the bridge of an empty ship moored in deep space, or a windswept mountaintop on a wilderness planet. The only witnesses are the duellists’ seconds. The Navigators prefer to cloak themselves with an aura of mystique, and also prefer that no one outside their secretive society witnesses the full force of their powers. The duel takes place with careful formality. The participants bow to each other and then slowly uncover their third eye. At a prearranged signal from the seconds, the duellists unleash the full force of their powers, locked together as they gaze unflinchingly into each other’s Warp eye, enduring the horror of the boiling chaos. It is a duel of physical and mental strength, as each tries to subdue the other with their horrific gaze, and can last seconds or hours. The first to succumb on bent knee yields victory to his opponent. The duel is rarely to the death, for the lives of most Navigators are precious even to their bitter rivals. Even so, one or both duellists might face long months of recovery, their minds wracked by the strain. When the duellists return to their respective Houses, the seconds report the results of the duel and a representative of the losing House must attend a feast held in the victor’s honour, where he formally signs over the promised compensation. His House suffers loss of face and a besmirched reputation, which may have vast repercussions.
 
@@ -855,9 +855,9 @@ Each Navigator uses their Lidless Stare power (see page 180 of the ROGUE TRADER 
 
 <!-- page 43 -->
 
-## 23VRT`_Z_ eYVG`ZU E
+## A Beacon in the Void
 
-he cold depths of the void far beyond the outer limits of Imperial space are a lonely place indeed. Were a ship to rely only on mere technology, it would be isolated; even the strongest vox-caster would take years, decades, or longer to transmit a signal, and its reception, if it arrived at all, might be faint or garbled from astral interference or void anomalies. Therefore, the Imperium must resort to more esoteric practices to enable the long-range communication that is vital to its survival. Just as the Warp provides a dimensional short cut between planetary systems, so it provides a link between the distant worlds and galaxies that comprise the sprawling Imperium of Mankind. Astropaths reach their minds across the madness of the æther, relaying messages to each other across unthinkable distances, and their minds must be strong, for always the denizens of the Warp scrabble for a handhold that allows them to slither into reality, bringing Chaos and woe in their wake. Rogue Traders consider Astropaths essential members of their crew. Operating beyond the protective wings of Imperial space, the Astropath is a Rogue Trade’s only link to Imperial civilisation. A Rogue Trader’s forays into the unknown are usually the first tentative steps of Imperial rule into uncharted space and it is vital that the secrets he unveils find their way back to the authorities so that they can plan the annexation of new worlds for the glory of the Emperor. It is also important for a Rogue Trader to keep tabs on his holdings back home and instruct his proxies how to divert crises or deal with challenges to his influence. No doubt his rivals seek to undermine his business interests and political influence while he is gone. In addition, keeping the officers and crew abreast with matters from home is good for their morale. If one severs that link, despair very often settles upon a ship—a captain should broadcast news of the Imperium’s latest victories to his crew to keep their spirits high when possible. Finally, in times of extreme danger, the Astropath is the ship’s only means to summon help. Aid might never be forthcoming because of the vast distances from Imperial space that Rogue Trader vessels often operate, but at least the Astropath can give hope to an otherwise doomed ship. It might take many months, or even years, for a stricken ship to be rescued, but a captain and his crew can cling on to that desperate chance of survival. At the very least, the Rogue Trader can send out warnings to other would-be explorers of what perils they might face should they attempt the same passage. The rules found in this section for the sending of astrotelepathic messages are meant to augment those that describe the Psychic Technique Astral Telepathy found on page 162 of the ROGUE TRADER Core Rulebook. At any time, for especially difficult messages, or simply when dramatically appropriate, these rules can be used in place of the ones provided for that power to deepen the experience for GMs and players alike.
+The cold depths of the void far beyond the outer limits of Imperial space are a lonely place indeed. Were a ship to rely only on mere technology, it would be isolated; even the strongest vox-caster would take years, decades, or longer to transmit a signal, and its reception, if it arrived at all, might be faint or garbled from astral interference or void anomalies. Therefore, the Imperium must resort to more esoteric practices to enable the long-range communication that is vital to its survival. Just as the Warp provides a dimensional short cut between planetary systems, so it provides a link between the distant worlds and galaxies that comprise the sprawling Imperium of Mankind. Astropaths reach their minds across the madness of the æther, relaying messages to each other across unthinkable distances, and their minds must be strong, for always the denizens of the Warp scrabble for a handhold that allows them to slither into reality, bringing Chaos and woe in their wake. Rogue Traders consider Astropaths essential members of their crew. Operating beyond the protective wings of Imperial space, the Astropath is a Rogue Trade’s only link to Imperial civilisation. A Rogue Trader’s forays into the unknown are usually the first tentative steps of Imperial rule into uncharted space and it is vital that the secrets he unveils find their way back to the authorities so that they can plan the annexation of new worlds for the glory of the Emperor. It is also important for a Rogue Trader to keep tabs on his holdings back home and instruct his proxies how to divert crises or deal with challenges to his influence. No doubt his rivals seek to undermine his business interests and political influence while he is gone. In addition, keeping the officers and crew abreast with matters from home is good for their morale. If one severs that link, despair very often settles upon a ship—a captain should broadcast news of the Imperium’s latest victories to his crew to keep their spirits high when possible. Finally, in times of extreme danger, the Astropath is the ship’s only means to summon help. Aid might never be forthcoming because of the vast distances from Imperial space that Rogue Trader vessels often operate, but at least the Astropath can give hope to an otherwise doomed ship. It might take many months, or even years, for a stricken ship to be rescued, but a captain and his crew can cling on to that desperate chance of survival. At the very least, the Rogue Trader can send out warnings to other would-be explorers of what perils they might face should they attempt the same passage. The rules found in this section for the sending of astrotelepathic messages are meant to augment those that describe the Psychic Technique Astral Telepathy found on page 162 of the ROGUE TRADER Core Rulebook. At any time, for especially difficult messages, or simply when dramatically appropriate, these rules can be used in place of the ones provided for that power to deepen the experience for GMs and players alike.
 
 ## RITES OF THE SOUL-BOUND
 
@@ -869,7 +869,7 @@ Ideally, the Astropath should remove himself to a quiet retreat to prepare for t
 
 <!-- page 44 -->
 
-ERS]V#¶"&+2dec`aReYZT DZX_R]d R_U3c`RUTRded
+Table 2–15: Astropathic Signals and Broadcasts
 
 Time Distance to Recipient Required PR Base Difficulty (Focused) Base Difficulty (Broadcast) Instant Orbit 2 Routine (+20) Challenging (+0) 1d5 Rounds Nearby Solar 2 Ordinary (+10) Difficult (–10) 1d10 Rounds Distant Solar 3 Challenging (+0) Hard (–20) 1d10 Minutes Nearby System 6 Difficult (–10) Very Hard (–30) 1d5 Hours Sub Sector 10 Hard (–20) Arduous (–40) 1d5 Weeks Sector 15 Very Hard (–30) Punishing (–50) 1d5 Months Segmentum 18 Arduous (– 40) Hellish (–60)
 
@@ -909,7 +909,7 @@ The signal strength of a broadcast message is equal to the Psy Rating used to se
 
 Once the Astropath has completed his preparations, he can launch his mind-missive into the Warp, hopefully into the waiting consciousness of an ally and not an enemy. He must make a Focus Power Test. The difficulty of this test is defined by his distance from the intended recipient (or the area he wishes to cover with the message) as described on Table 2–15: Astropathic Signals and Broadcasts (see page 43). If the Astropath has not performed the necessary rituals of contemplation, then he suffers a –20 penalty on the Focus Power Test on top of the base difficulty. If the Immaterium in the area from which he sends his message is particularly unstable or is suffering the effects of a Warp storm, the Astropath suffers a –10 penalty on his Focus Power Test in addition to any other penalties.
 
-ERS]V#¶"'+HRca6WWVTed
+Table 2–16: Warp Effects
 
 1d100 Result
 
@@ -957,7 +957,7 @@ The Astropath’s body begins to rise and levitates on the spot, lifting 1d5 met
 
 <!-- page 46 -->
 
-ERS]V#¶"(+>VddRXV 4`YVcV_Tj
+Table 2–17: Message Coherency
 
 Test Results Coherency of Astrotelepathic Message 2+ Degrees of Success
 
@@ -991,7 +991,7 @@ The Astropath manifests psychic phenomena as normal (Table 6–2: Psychic Phenom
 
 There is a chance that the message might be intercepted by malign forces. Frequently, these are Warp entities, but sometimes mortal agents such as sorcerous renegade psykers or even other Astropaths might attempt to intercept a message. If the Astropath shrouds his message and he fails his Focus
 
-ERS]V#¶")+>VddRXV:_eVcTVaeZ `_
+Table 2–18: Message Interception
 
 Results of Opposed Test Effect on Message Interceptor wins by 2+ Degrees of Success
 
@@ -1029,7 +1029,7 @@ If a focused message gets through to the intended recipient (after an amount of 
 
 In contrast to a focused message, a broadcast message is sent to every possible recipient within the range of the signal’s strength. Unless a recipient is specifically awaiting a broadcast signal, he has only one chance to receive it and must pass a Challenging (+0) Psyniscience Test to sense the pattern of the message in the randomness of the Immaterium (see Table 2–15: Astropathic Signals and Broadcasts on page 43). If he fails this Test, he simply never recognises the message as such, dismissing it as more meaningless static bubbling up from the depths of the Warp. If he is expecting a broadcast message of some sort from a particular individual or place, he may repeat his search once per day, as with focused messages, until he either receives the signal or fails the Test by 3 or more Degrees of Failure and the signal dissipates. If the recipient is in a meditative state when he attempts this Test, the recipient receives a +20 bonus. If he personally knows the sender, he receives an additional +10 bonus. In contrast, if
 
-ERS]V#¶"*+5VTZaYVcZ_XEYV>VddRXV
+Table 2–19: Deciphering The Message
 
 Test Results Time Required/Other Effects
 
@@ -1053,7 +1053,7 @@ Test Results Time Required/Other Effects
 
 The Explorers might send a broadcast message— especially an urgent call for help—in regions unknown to both the players and the GM. If an Astropath Explorer attempts to broadcast a signal but the GM has no idea how far it is to the nearest recipient or even who that might be, he can roll on Table 2–20: First Responders, adding the Psy Rating used by the Astropath for his Focus Power Test (and an additional +20 bonus if the Explorers are within a populated area) to decide if anyone is within range. If the potential recipient is farther away than the signal strength allows, then the message simply fades in the lonely void. Whether the responder is friendly—or hungry—is up to the GM.
 
-ERS]V#¶#!+ 7ZcdeCVda`_UVcd
+Table 2–20: First Responders
 
 1d100 Roll Time Elapsed Recipient is... 01-10 1d5 months ...in a nearby segmentum 11-25 1d5 weeks ...in a nearby sector 26-40 1d5 hours ...in a nearby sub -sector 41-60 1d10 minutes ...in a nearby system 61-80 1d10 Rounds ...in a distant solar system 81-100 1d5 Rounds ...in a nearby solar system 101+ Instant ...in the same orbit
 
@@ -1069,15 +1069,15 @@ An Astropath who picks up the signal may still not understand the message encryp
 
 <!-- page 49 -->
 
-## 492AE6C:::+ AReY`WeYV >Z_U
+## CHAPTER III: Path of the Mind
 
 “In the end, the mind is our greatest weapon. Like any other weapon, we must bolster it, that it not shatter against the anvil of war, and hone it, that we may use to lay low the enemies of the Emperor.”
 
-–Jeros the Sage, Chief Astropath of the Brand of Terra e
+–Jeros the Sage, Chief Astropath of the Brand of Terra t
 
 his chapter contains new character options related to those granted the gift of the Warp in the Koronus Expanse. It includes the Ork Weirdboy Career, plus Alternate Career Ranks and Elite Advances for psykers and non-psykers alike, and contains options tailored for Explorers of all kinds, from those who wish to exploit the incalculable might of the Immaterium to those who would see it eradicated forever to those who delve into forbidden, tenebrous places to unlock its secrets. The power of the Warp is compelling, and there is a great deal of profit to be made by using it or exploiting those who can, for those daring—and some say reckless—Rogue Traders willing to take the required risks, gambling their very souls in the name of ultimate gain and glory.
 
-## @c\HVZcUS`jk
+## Ork Weirdboyz
 
 “Too much noise! Too much! I fink I’z gunna… I’z gunna… WAAAGH!”
 
@@ -1137,7 +1137,7 @@ Orks are strong, resilient, enthusiastic, and aggressive. They are alien creatur
 
 As with human characters, characteristics are generated one at a time for Orks. However, where human characteristics are all generated in the same way, by rolling 2d10 and adding 25 to the total, Orks have different basic values for each characteristic. These are detailed in Table 3–1: Ork Characteristics.
 
-ERS]V$¶"+@c\4YRcRTeVcZdeZTd
+Table 3–1: Ork Characteristics
 
 Characteristic 2d10+ Weapon Skill 25 Ballistic Skill 10 Strength 30 Toughness 30 Agility 20 Intelligence 15 Perception 20 Willpower 20 Fellowship 15
 
@@ -1197,7 +1197,7 @@ This creature is a member of an alien species, viewed with a mixture of fear and
 
 <!-- page 55 -->
 
-## D\Z]]dR_U ER]V_ed
+## Skills and Talents
 
 “Ere’s ‘ow it’z gunna go! I’z got da power of da Waaagh! and you’z all gotta deal wif it!”
 
@@ -1405,11 +1405,11 @@ Snotlings are too “puny an’ squishy” to warrant a full profile. They count
 
 <!-- page 59 -->
 
-## AVcZ]d`W5R HRRRXY E
+## Perils of Da Waaagh!
 
-he powers of Weirdboyz are unpredictable at best, and commonly produce bizarre side effects, particularly where the Weirdboy himself cannot properly control those powers. Numerous possible effects have been observed, from bizarre lights and sounds to bizarre telekinetic displays and a dizzying sense of unease. In the worst cases, the
+The powers of Weirdboyz are unpredictable at best, and commonly produce bizarre side effects, particularly where the Weirdboy himself cannot properly control those powers. Numerous possible effects have been observed, from bizarre lights and sounds to bizarre telekinetic displays and a dizzying sense of unease. In the worst cases, the
 
-ERS]V$¶#+HVZcU 7Z_Xd
+Table 3–2: Weird Fings
 
 Roll Effect 01 -05 Oo-er…: The Weirdboy has a really, really bad feeling about something.
 
@@ -1463,7 +1463,7 @@ Manifest Violence: Insubstantial green hands drift around, shoving and grabbing 
 
 <!-- page 60 -->
 
-ERS]V$¶$+º6RUSR_X
+Table 3–3: ’Eadbang
 
 Roll Effect
 
@@ -1529,7 +1529,7 @@ Kaboom!: The Weirdboy’s head detonates with a loud boom and a small green mush
 
 <!-- page 61 -->
 
-## @c\HVZcUS`j 4RcVVcAReY
+## Ork Weirdboy Career Path
 
 #### STARTING SKILLS, TALENTS,
 
@@ -1539,61 +1539,61 @@ Starting Skills: Awareness (Per), Common Lore (War) (Int), Psyniscience, Speak L
 
 “Dere’s dis fing, see, what comes from all Orks. It goes round us an’ through us, and keeps da kosmos togevva. It’s called da Waaagh!, an’ it makes Orks Orky. It gets bigga when we does, and gets stronger when we’s fightin’ an’ winnin’. An’ when dere’s enuff of it, lots and lots of it, see, den speshul fings ‘appen. Like really ‘uge wars!”
 
-–Ogbad, Ork Warphead ?
+–Ogbad, Ork Warphead N
 
 either Orks nor psykers are known for their predictability, and Ork Weirdboyz combine the most volatile traits of both Greenskins and those gifted with the power of the Warp. The Waaagh! energy that flows through all Orks makes itself manifest through Weirdboyz, granting them powers that stand in stark contrast to the rigid discipline of the techniques employed by Imperial Astropaths and other Sanctioned Psykers. Instead of focusing on total mastery over certain aspects of their power, Weirdboyz often simply allow their abilities to manifest, guided only by the strength of their will and the fortune they are granted by Gork (or possibly Mork). Of course, Weirdboyz are not exempt from the consequences of using psychic powers unrestrained; though their abilities do not attract Warp predators in the same manner as those of human or Eldar psykers, Ork Weirdboyz have been known to combust spontaneously, explode, or even become disconnected from space and time itself while using their powers. These risks do little to discourage them from channelling the Waaagh! recklessly, however, and some Weirdboyz have even been seen using their abilities in the hopes of triggering bizarre new effects. Weirdboyz draw their power from other Orks, and thus become more powerful in the presence of rampaging hordes of their allies. However, most Rogue Traders take a dim view of such things aboard their vessels, and so those rare Weirdboyz in the Koronus Expanse who end up on Rogue Trader ships must usually make due with only their Minderz and a few scattered allies. Whether this provides a sense of relief to be away from the clanging masses or frustration at the limits of his powers depends on the individual Weirdboy and his particular mood at the time.
 
 <!-- page 62 -->
 
-@c\HVZcUS`j4YRcRTeVcZd eZT2UgR_TVd
+Ork Weirdboy Characteristic Advances
 
 Characteristic Simple Intermediate Trained Expert Weapon Skill 250 500 750 1,000 Ballistic Skill 500 750 1,000 2,500 Strength 100 250 500 750 Toughness 100 250 500 75 0 Agility 500 750 1,000 2,500 Intelligence 250 500 750 1,00 0 Perception 250 500 750 1,00 0 Willpower 100 250 500 750 Fellowship 500 750 1,000 2,500
 
-CR_\"@c\HVZcUS`j2UgR_TVd
+Rank 1 Ork Weirdboy Advances
 
 Advance Cost Type Prerequisites Peer (Any Ork) 10 0 Skill Common Lore (Koronus Expanse) 200 Skill Psyniscience 200 Skill Heightened Senses (Smell) 200 Talent Psychic Techniques (x2) 200 Talent Resistance (Cold) 200 Talent Resistance (Heat) 200 Talent Resistance (Poison) 200 Talent Runtz 200 Talent Ork Make It Stop 500 Talent Ork, Da Power of Waaagh! Melee Weapon Training (Universal) 500 Talent Minderz (x2) 500 Talent Ork, Da Power of Waaagh!
 
-CR_\#@c\HVZcUS`j2UgR_TVd
+Rank 2 Ork Weirdboy Advances
 
 Advance Cost Type Prerequisites Carouse 100 Skill Speak Language (Ork) +10 100 Skill Speak Language (Ork) Common Lore (Imperium) 200 Skill Dodge 200 Skill Drive (Ground Vehicle) 20 0 Skill Forbidden Lore (Xenos) 200 Skill Psyniscience +10 200 Skill Psyniscience Exotic Weapon Training (Any One Ork) 200 Talent Sound Constitution (x2) 200 Talent Disturbing Voice 300 Talent Nerves of Steel 300 Talent Psychic Technique (x2) 300 Talent Quick Draw 300 Talent Sparky Squigs 400 Talent Ork, Da Power of Waaagh!, Runtz Brutal Charge 500 Trait
 
 <!-- page 63 -->
 
-CR_\$@c\HVZcUS`j2UgR_TVd
+Rank 3 Ork Weirdboy Advances
 
 Advance Cost Type Prerequisites Awareness +10 100 Skill Awareness Common Lore (Ork) +10 100 Skill Common Lore (Ork) Common Lore (War) +10 100 Skill Common Lore (War) Intimidate +10 200 Skill Intimidate Psyniscience +20 200 Skill Psyniscience +10 Die Hard 200 Talent WP 40 Hardy 200 Talent T 40 Psy Rating 2 200 Talent Psy Rating 1 Da Nekst Best Fing 300 Talent Ork, Mob Rule Psychic Technique 300 Talent Resistance (Fear) 300 Talent Runtz 300 Talent Ork Sound Constitution (x2) 300 Talent Crushing Blow 500 Talent S 40 Throo Da Kosmos 500 Talent Ork, Power of Da Waaagh!, Psyniscience +10 Lotsa Powa! 500 Talent Ork, Power of Da Waaagh!, Willpower 40 Too ‘Ard Ta Care 500 Talent Ork, ‘Ard, T 50
 
-CR_\%@c\HVZcUS`j2UgR_TVd
+Rank 4 Ork Weirdboy Advances
 
 Advance Cost Type Prerequisites Common Lore (Orks) +20 200 Skill Common Lore (Orks) +10 Common Lore (War) +20 200 Skill Common Lore (War) +1 0 Forbidden Lore (Psykers) 200 Skill Forbidden Lore (Warp) 200 Skill Forbidden Lore (Xenos) +10 200 Skill Forbidden Lore (Xenos) Speak Language (Ork) +20 200 Skill Speak Language (Ork) +10 Command 300 Skill Annuva Powa 300 Talent Ork, Da Power of Waaagh!, Da Nekst Best Fing Sound Constitution (x2) 300 Talent Oh Zog! 400 Talent Ork, Da Power of Waaagh!, Runtz Psychic Technique (x2) 400 Talent Da Big Shout 500 Talent Ork, Da Power of Waaagh!, Psy Rating 2, WP 35 Ded ‘Ard 500 Talent Ork, ‘Ard, T 50 Minderz (x2) 500 Talent Ork, The Power of Da Waaagh!
 
-CR_\& @c\HVZcUS`j 2UgR_TVd
+Rank 5 Ork Weirdboy Advances
 
 Advance Cost Type Prerequisites Awareness +20 200 Skill Awareness +10 Dodge +10 200 Skill Dodge Drive (Ground Vehicles) +10 200 Skill Drive (Ground Vehicles) Intimidate +20 200 Skill Intimidate +10 Speak Language (Low Gothic) +10 200 Skill Speak Language (Low Gothic) Resistance (Psychic Techniques) 200 Talent Runtz 300 Talent Ork Sound Constitution (x2) 300 Talent Hulking 300 Trait Glowy Stick 500 Talent Ork, Da Power of Waaagh!, WS 45, WP 35 Psy Rating 3 500 Talent Psy Rating 2 Psychic Technique 500 Talent
 
 <!-- page 64 -->
 
-CR_\'@c\HVZcUS`j2UgR_TVd
+Rank 6 Ork Weirdboy Advances
 
 Advance Cost Type Prerequisites Climb 100 Skill Common Lore (Imperium) +10 200 Skill Forbidden Lore (Xenos) +20 200 Skill Jaded 200 Talent WP 30 Sound Constitution (x2) 200 Talent Talented (Psyniscience) 200 Talent Peer (Any Ork) 300 Skill Warp Sense 300 Talent Psy Rating, Psyniscience, Per 30 Bastion of Iron Will 500 Talent Psy Rating, Strong Minded, WP 40 Berserk Charge 500 Talent Glowy Bubble 500 Talent Ork, The Power of Da Waaagh!, WP 40 Iron Discipline 500 Talent WP 30, Command Psychic Technique (x2) 500 Talent Strong Minded 500 Talent WP 30, Resistance (Psychic Techniques) Unnatural Strength x2 800 Trait Hulking
 
-CR_\(@c\HVZcUS`j 2UgR_TVd
+Rank 7 Ork Weirdboy Advances
 
 Advance Cost Type Prerequisites Swim 100 Skill Peer (Any Ork) 20 0 Talent Peer (The Insane) 200 Talent Command +10 300 Skill Command Combat Sense 300 Talent Per 40 Crippling Strike 500 Talent WS 50 Improved Warp Sense 500 Talent Warp Sense Lightning Reflexes 500 Talent Psy Rating 4 500 Talent Psy Rating 3 Psychic Technique 500 Talent Runtz 500 Talent Ork Sound Constitution (x2) 500 Talent Swift Attack 500 Talent Fear (1) 1000 Trait Hulking, Unnatural Strength, Intimidate +10
 
-CR_\)@c\HVZcUS`j2UgR_TVd
+Rank 8 Ork Weirdboy Advances
 
 Advance Cost Type Prerequisites Climb +10 200 Skill Climb Command +20 200 Skill Command +10 Swim +10 200 Skill Swim Sprint 200 Talent Blather 300 Skill Common Lore (Imperium) +20 300 Skill Common Lore (Imperium) +10 Counter Attack 500 Talent WS 40 Into the Jaws of Hell 500 Talent Iron Discipline Lightning Attack 500 Talent Swift Attack Psychic Technique (x2) 500 Talent Runtz 500 Talent Sound Constitution (x2) 500 Talent Unarmed Master 500 Talent WS 45, Ag 40, Unarmed Warrior Warphead 1000 Talent Ork, Da Power of Waaagh!, Psy Rating 4, 20+ Insanity Points
 
 <!-- page 65 -->
 
-## 2]eVc_ReV 4RcVVcCR_\d
+## Alternate Career Ranks
 
 “A sword cannot be swayed, reasoned with, or convinced. It feels no fear, no pity, and no mercy. I give myself over to the Emperor to be His sword of wrath.”
 
-–Alar Kumanis, Defender of the Fourth Cipher E
+–Alar Kumanis, Defender of the Fourth Cipher
 
-he Koronus Expanse harbours many individuals with powers beyond the physical. This section assists players in supplementing abilities of their characters, whether or not those characters wield the powers of the Warp, seek to unlock their secrets, or must merely live around those who meddle with such abilities beyond the ken of any mortal.
+The Koronus Expanse harbours many individuals with powers beyond the physical. This section assists players in supplementing abilities of their characters, whether or not those characters wield the powers of the Warp, seek to unlock their secrets, or must merely live around those who meddle with such abilities beyond the ken of any mortal.
 
 ## HOW ALTERNATE CAREER RANKS WORK
 
@@ -1611,13 +1611,13 @@ The Missionary Aeodatus Dae finds the idea of becoming a Defender of the Fourth 
 
 <!-- page 66 -->
 
-## 2T`]jeV`W 2ScRiRd
+## Acolyte of Abraxas
 
 “Heresy is a word invented by small minds who wish to keep Mankind forever in the dark. Knowledge can only be gained by opening the mind to the wonders bestowed on the universe by the Omnissiah, who in his wisdom gave knowledge not just to Man but to many races across the galaxy. We must awaken our minds to this knowledge—by whatever means necessary—and partake of the Omnissiah’s majesty. This, and so much more, the device has revealed to me.”
 
-–Heretek Magos Decius Abraxas E
+–Heretek Magos Decius Abraxas
 
-he Logicians and other renegades have long plagued the Koronus Expanse, and Magos Decius Abraxas was yet another heretek who once sojourned beyond the Maw in search of wicked secrets of races long dead. While some stray Tech-Priests even consort with xenos and their blasphemous technology, Abraxas’s tech-heresy knew no bounds. Once a disciple of Paracelcus Thule, Abraxas became convinced that the Omnissiah’s greatest truths were hidden beyond the Calyx Expanse, claiming that these mysteries were evident in the psycho-technology of certain xenos races, notably the dreaded Yu’Vath. Defying the tenets of the Mechanicus, Abraxas sought to unlock the ultimate secrets of the universe by awakening the psychic potential sleeping in the relics of dead empires.
+The Logicians and other renegades have long plagued the Koronus Expanse, and Magos Decius Abraxas was yet another heretek who once sojourned beyond the Maw in search of wicked secrets of races long dead. While some stray Tech-Priests even consort with xenos and their blasphemous technology, Abraxas’s tech-heresy knew no bounds. Once a disciple of Paracelcus Thule, Abraxas became convinced that the Omnissiah’s greatest truths were hidden beyond the Calyx Expanse, claiming that these mysteries were evident in the psycho-technology of certain xenos races, notably the dreaded Yu’Vath. Defying the tenets of the Mechanicus, Abraxas sought to unlock the ultimate secrets of the universe by awakening the psychic potential sleeping in the relics of dead empires.
 
 For more than a century, Abraxas explored the Expanse, from the Heathen Stars to the Accursed Demesne and beyond into the Unbeholden Reaches and Alenic Depths, delving into the darkest recesses in search of artefacts resonant with psychic power. Amassing a hoard of xenotechnology, Abraxas and his disciples undertook some of the most heinous experiments imaginable (at least in the eyes of the Mechanicus), integrating proscribed alien artefacts into their own bodies and fusing the machine-spirits of their holy augmetics with these profane xenos devices. Though unsubstantiated by any verifiable eye-witness accounts, rumours abound that Abraxas and his acolytes were able to channel the psychic energies of these artefacts through dormant areas of their minds and manifest abilities akin to those of the most potent psykers in the Imperium. While Abraxas himself disappeared into the Rifts of Hecaton nearly seven decades ago, several of his students still wander the Expanse, following in their master’s footsteps. Guided by whispered rumours and ancient star charts, these peculiar Explorators seek out xenos artefacts with a connection to the Warp. From the dead maze cities of the Egarian Dominion to forgotten outposts of the Eldar and the Yu’Vath to the caravan ships of the Stryxis, these acolytes continue Abraxas’s work, hunting always for the elusive and deadly machines that might unlock the secrets they believe the Omnissiah has hidden away for those with the will to claim them.
 
@@ -1633,7 +1633,7 @@ Force weapons are unique in that they only function properly when wielded by a t
 
 <!-- page 68 -->
 
-2T`]jeV`W2ScRiRd2UgR_TVd
+Acolyte of Abraxas Advances
 
 Advance Cost Type Prerequisites Scholastic Lore (Occult) 100 Skill Trade (Archaeologist) 100 Skill Common Lore (Koronus Expanse) 200 Skill Common Lore (Koronus Expanse) +10 200 Skill Common Lore (Koronus Expanse) Common Lore (Tech) +20 200 Skill Common Lore (Tech) +10 Forbidden Lore (Adeptus Mechanicus) +20 200 Skill Forbidden Lore (Adeptus Mechanicus) Forbidden Lore (Archeotech) +20 200 Skill Forbidden Lore (Archeotech) +10 Forbidden Lore (Xenos) 200 Skill Forbidden Lore (Xenos) +10 200 Skill Forbidden Lore (Xenos) Scholastic Lore (Legend) 200 Skill Trade (Archaeologist) +10 200 Skill Trade (Archaeologist) Trade (Archaeologist) +20 200 Skill Trade (Archaeologist) +10 Dark Soul 30 0 Talent Infused Knowledge 300 Talent Int 40 Resistance (Psychic Techniques) 400 Talent Strong Minded 400 Talent WP 30, Resistance (Psychic Techniques) Corrupted Charge 500 Talent Int 45, 2+ Xenos Artefacts Unhallowed Discovery (x3) 500 Talent Int 40, Xenos Artefact Warp Conduit 500 Talent Psy Rating, Strong Minded, WP 50 Maglev Transcendence 600 Talent Maglev Grace, Mechanicus Implants
 
@@ -1657,19 +1657,19 @@ By integrating psychically charged xenos artefacts into his bionic form through 
 
 <!-- page 69 -->
 
-## 2hR\V_VU Adj\Vc
+## Awakened Psyker
 
 “Nobody can run forever.”
 
-–From The Boons of Saint Alys E
+–From The Boons of Saint Alys
 
-o be a psyker within the bounds of the Imperium is to be burdened with a terrifying, unpredictable power and persecuted for possessing it. Even those psykers who survive the brutal sanctioning process and then are deemed useful enough to the Imperium to serve within it are eternally outsiders, never fully trusted by those who rely on them to communicate over vast distances, ply the stars, and keep the Imperium’s crumbling infrastructure grinding forward for yet another day. Stories abound of psykers who sought to escape their fate, hiding from the Black Ships in dark corners of the Imperium. These tales play upon the primal fear that, no matter how socially influential, connected, or pious a person is, he could always discover the mark of the witch in himself. One particularly pervasive legend describes the daughter of a planetary governor who awakened late to her psychic potential and was hidden for some time by her father’s vast but dwindling resources and contacts before being discovered. In what many call a sign of the Emperor’s eternal grace, however, she was not chosen as a sacrifice, survived her sanctioning, and eventually received a chance to atone and repay her debt to the Emperor when pressed into service in the Imperial Guard. Most often, this story is told as a morality tale, of how the Emperor’s mercy is limitless and one cannot fight one’s part in His grand plan. Few true stories of unsanctioned psykers end this happily, however—far more often, the final act involves a bolt pistol in a back alley, a mob of the faithful and a screaming death upon a pyre, or else the claws and teeth of hellish monstrosities. On the lawless frontiers of the Koronus Expanse, however, unsanctioned psykers can survive and even thrive beyond the grasp of the dreaded Black Ships. In this vastness of unsettled space, unsanctioned psykers can choose their own path—but beyond the Emperor’s guiding light, most of these shadowed causeways lead to a swift death, or to fates too terrible to contemplate. The powers of unsanctioned psykers vary even more wildly than those of their sanctioned counterparts. Some develop abilities that are startlingly similar to the powers of a sanctioned psyker, divining the future, moving objects with their minds, or keeping the powers of frost and flame at their beck and call. Others walk stranger paths, wielding bizarre, chaotic, or utterly alien abilities learned in the shadowed realms of the Koronus Expanse. Some cleave to the Emperor, despite hiding from his more zealous servants, others dedicate themselves to the Ruinous Powers, and many more forswear such allegiances and trust only in their own strength. Unsanctioned psykers are a group as diverse as the worlds of the Koronus Expanse and share only one thing in remaining there: their desire to avoid the Imperium’s baleful gaze and thus continue living without the shackles it places on all those touched by the Warp.
+To be a psyker within the bounds of the Imperium is to be burdened with a terrifying, unpredictable power and persecuted for possessing it. Even those psykers who survive the brutal sanctioning process and then are deemed useful enough to the Imperium to serve within it are eternally outsiders, never fully trusted by those who rely on them to communicate over vast distances, ply the stars, and keep the Imperium’s crumbling infrastructure grinding forward for yet another day. Stories abound of psykers who sought to escape their fate, hiding from the Black Ships in dark corners of the Imperium. These tales play upon the primal fear that, no matter how socially influential, connected, or pious a person is, he could always discover the mark of the witch in himself. One particularly pervasive legend describes the daughter of a planetary governor who awakened late to her psychic potential and was hidden for some time by her father’s vast but dwindling resources and contacts before being discovered. In what many call a sign of the Emperor’s eternal grace, however, she was not chosen as a sacrifice, survived her sanctioning, and eventually received a chance to atone and repay her debt to the Emperor when pressed into service in the Imperial Guard. Most often, this story is told as a morality tale, of how the Emperor’s mercy is limitless and one cannot fight one’s part in His grand plan. Few true stories of unsanctioned psykers end this happily, however—far more often, the final act involves a bolt pistol in a back alley, a mob of the faithful and a screaming death upon a pyre, or else the claws and teeth of hellish monstrosities. On the lawless frontiers of the Koronus Expanse, however, unsanctioned psykers can survive and even thrive beyond the grasp of the dreaded Black Ships. In this vastness of unsettled space, unsanctioned psykers can choose their own path—but beyond the Emperor’s guiding light, most of these shadowed causeways lead to a swift death, or to fates too terrible to contemplate. The powers of unsanctioned psykers vary even more wildly than those of their sanctioned counterparts. Some develop abilities that are startlingly similar to the powers of a sanctioned psyker, divining the future, moving objects with their minds, or keeping the powers of frost and flame at their beck and call. Others walk stranger paths, wielding bizarre, chaotic, or utterly alien abilities learned in the shadowed realms of the Koronus Expanse. Some cleave to the Emperor, despite hiding from his more zealous servants, others dedicate themselves to the Ruinous Powers, and many more forswear such allegiances and trust only in their own strength. Unsanctioned psykers are a group as diverse as the worlds of the Koronus Expanse and share only one thing in remaining there: their desire to avoid the Imperium’s baleful gaze and thus continue living without the shackles it places on all those touched by the Warp.
 
 Of course, any loyal citizen of the Imperium, even one settling a world in a region such as the Koronus Expanse, knows to abhor the witch. Even worlds not visited by the Black Ships of the Imperium must maintain their controls on unsanctioned psykers, lest they risk the entire planet by showing mercy to a single individual. Human worlds that do not follow the Imperial Creed are little better, and those that do not brutally exploit or suppress psykers are usually ruled by Warp-touched individuals who dislike competition. To avoid the endless forms of persecution, many unsanctioned psykers in the Koronus Expanse avoid settling in one place, seeking their destinies amidst the stars. The vast majority are consumed by their own unchecked power within a short time of awakening, but those rare few who can conceal (and survive) their unique talents often find themselves in positions of considerable influence aboard the ships of Rogue Traders who ply the Koronus Expanse. After all, what captain would not want a Void-Master who can evade before the enemy even fires, or a Seneschal whose hunches about investment futures are never wrong?
 
 <!-- page 70 -->
 
-2hR\V_VUAdj\Vc2UgR_TVd
+Awakened Psyker Advances
 
 Advance Cost Type Prerequisites Awareness 100 Skill Concealment 100 Skill Forbidden Lore (Psykers) 100 Skill Psyniscience 100 Skill Charm 200 Skill Concealment +10 200 Skill Concealment Deceive 200 Skill Forbidden Lore (Heresy) 200 Skill Forbidden Lore (The Warp) 200 Skill Psyniscience +10 200 Skill Psyniscience Blind Fighting 200 Talent Per 30 Dark Soul 200 Talent Light Sleeper 20 0 Talent Per 30 Paranoia 200 Talent Disturbing Voice 300 Talent Jaded 300 Talent WP 30 Heightened Senses (Choose One) 400 Talent Sprint 400 Talent Polyglot 500 Talent Int 40, Fel 30 Psychic Technique (x4) 500 Talent Warp Affinity 500 Talent Psyniscience Warp Sense 500 Talent Psy Rating, Psyniscience Skill, Per 30
 
@@ -1691,19 +1691,19 @@ Other Requirements: Explorers with the Untouchable Trait may never select this A
 
 <!-- page 71 -->
 
-## 3`_VecRUVc
+## Bonetrader
 
 “Yes, the device pulses with a wicked light, is of obvious xenos construction, and was found by a mad Astropath on a world with no name in the Unbeholden Reaches, but I’m sure it’s perfectly safe. It is obviously a vessel of some sort, so it must be safe. I think its creators may have used it as a drinking cup. Touch it? Ah, well, I wouldn’t...”
 
-–Paul Morgenus of Footfall, Bonetrader E
+–Paul Morgenus of Footfall, Bonetrader
 
-he Koronus Expanse is strewn with the bones of alien races long forgotten. For most Rogue Traders, these ruins are curiosities at best and grim reminders of a shadowed time before the Emperor’s light spilled through the Koronus Passage and into the Expanse at worst. Most Cold Traders make their living sorting through the debris of forgotten species and passing on the baubles they uncover to the bored nobility of the Calixis Sector in exchange for vast sums of money. Of course, sometimes the alien devices and artefacts that Cold Traders salvage have greater purposes and powers than one might guess, and thus have unforeseen consequences upon their buyers. The dread Halo Artefacts are such cursed objects, and many of the lost races of the Koronus Expanse left behind equally wicked machines in the most innocuous of packages. While certain nobles will pay a great deal for any object of alien manufacture, there are those within the Imperium, and some say beyond, who do not wish to see the most dangerous of these artefacts entering the Calixis Sector. Several decades ago, the Rogue Trader Aaroj Beleroph arrived in the Koronus Expanse representing his dynasty and established a minor trade office at Footfall. Officially, the purpose of this office is to trade in certain biomaterials native to the Koronus Expanse, and it does indeed purchase vast quantities of Gravebloom, Kerraxin, and Viperleaf. However, certain representatives of this strangely unsung dynasty are known by Cold Traders at Footfall to demand truly exorbitant prices for their wares— but only certain wares, namely those that are psychically resonant. Such things are fleetingly rare already, but the new interest in this particular property of some alien artefacts has driven many to explore the ways in which one can employ psykers to find such devices. In response to these rumours, several other Rogue Trader dynasties have also set up seemingly innocuous trade offices at Footfall for similar purposes. Whispers fly about the reason that the Beleroph Dynasty seeks out psychically resonant devices; some say they are Chaos worshippers allied to Karrad Vall, while others claim that the organisation has ties to the Navis Nobilite, the Inquisition, or truly represents a mysterious alien called “Ba’luithe.” Though none are certain what the newly arrived Beleroph Dynasty truly wants with these artefacts of psychic persuasion, representatives of other Rogue Trader dynasties will hardly allow
+The Koronus Expanse is strewn with the bones of alien races long forgotten. For most Rogue Traders, these ruins are curiosities at best and grim reminders of a shadowed time before the Emperor’s light spilled through the Koronus Passage and into the Expanse at worst. Most Cold Traders make their living sorting through the debris of forgotten species and passing on the baubles they uncover to the bored nobility of the Calixis Sector in exchange for vast sums of money. Of course, sometimes the alien devices and artefacts that Cold Traders salvage have greater purposes and powers than one might guess, and thus have unforeseen consequences upon their buyers. The dread Halo Artefacts are such cursed objects, and many of the lost races of the Koronus Expanse left behind equally wicked machines in the most innocuous of packages. While certain nobles will pay a great deal for any object of alien manufacture, there are those within the Imperium, and some say beyond, who do not wish to see the most dangerous of these artefacts entering the Calixis Sector. Several decades ago, the Rogue Trader Aaroj Beleroph arrived in the Koronus Expanse representing his dynasty and established a minor trade office at Footfall. Officially, the purpose of this office is to trade in certain biomaterials native to the Koronus Expanse, and it does indeed purchase vast quantities of Gravebloom, Kerraxin, and Viperleaf. However, certain representatives of this strangely unsung dynasty are known by Cold Traders at Footfall to demand truly exorbitant prices for their wares— but only certain wares, namely those that are psychically resonant. Such things are fleetingly rare already, but the new interest in this particular property of some alien artefacts has driven many to explore the ways in which one can employ psykers to find such devices. In response to these rumours, several other Rogue Trader dynasties have also set up seemingly innocuous trade offices at Footfall for similar purposes. Whispers fly about the reason that the Beleroph Dynasty seeks out psychically resonant devices; some say they are Chaos worshippers allied to Karrad Vall, while others claim that the organisation has ties to the Navis Nobilite, the Inquisition, or truly represents a mysterious alien called “Ba’luithe.” Though none are certain what the newly arrived Beleroph Dynasty truly wants with these artefacts of psychic persuasion, representatives of other Rogue Trader dynasties will hardly allow
 
 the competition to gain an edge because of it. As a result, the price of psychically attuned xenos relics at Footfall, and in the Koronus Expanse at large, has increased dramatically, and a group of specialists within the population of Cold Traders have moved to supply the new demand for these artefacts. These cursed devices are the primary interest of socalled Bonetraders, merchants, and grave-robbers who traffic specifically in psychically resonant objects left behind by careless or malicious precursors. For Bonetraders, psykers are an integral part of business. Only a psyker can be relied upon to separate valuable caches of buried artefacts from the detritus of dead empires scattered across the Koronus Expanse. However, as any successful trader knows, trust is a luxury, and a particularly expensive one at that when one is dealing with those touched by the Warp. A Bonetrader may need a psyker—or indeed, a great many psykers—to carry out his business, but he must also know how to handle the trouble that any given psyker could bring down upon him if he is not cautious. Beyond the usual perils of the Koronus Expanse, anyone who relies on taking psykers into potentially dangerous situations must be prepared to clean up the messes that follow.
 
 <!-- page 72 -->
 
-3`_VecRUVc2UgR_TVd
+Bonetrader Advances
 
 Advance Cost Type Prerequisites Awareness 100 Skill Blather 100 Skill Ciphers (Underworld) 100 Skill Concealment 200 Skill Deceive 200 Skill Dodge 200 Skill Evaluate 200 Skill
 
@@ -1737,7 +1737,7 @@ The Explorer has trained his intellect to be like a steel trap, and it snaps shu
 
 <!-- page 73 -->
 
-## 4`]TYZeV DVcg`>RdeVc
+## Colchite Servo-Master
 
 ## BECOMING A COLCHITE SERVO-MASTER
 
@@ -1745,13 +1745,13 @@ Though the use of xenotechnology is proscribed by Imperial Decree, there are man
 
 “Some men are born leaders, able to bend others to their will or lead them to extraordinary feats of superhuman skill and endurance; for others, there are always servitors.”
 
-–attributed to Sebastian Winterscale 2
+–attributed to Sebastian Winterscale
 
-t the frontier of Mankind’s vast dominion, life is cheap but labour is valued at a premium. Without vast hive worlds to provide an endless source of manpower, the unquestioning labour of servitors is even more valuable in the Koronus Expanse than within the Imperium proper. Servitors are a common enough sight in the Koronus Expanse, from simple drones shuffling about the vessels of Rogue Traders to labour units handling cargo to battle servitors guarding Machine Cult shrines and patrolling the corridors of voidships. Though ideal servants and labourers, servitors’ inability to think or react with anything but rudimentary intelligence make them of somewhat limited use to Explorers on the frontier. A few clever—some would say foolish—individuals have found ways around these limitations, however, at least for those who can afford it and are willing to deal with the nefarious Stryxis. These peculiar xenos have long made use of their own variety of fleshy creations, which they grow in vats and trade or sell to the highest bidder. In addition to selling their fleshworks, the Stryxis have also created (or more probably scavenged or stolen) a method of controlling servitors with the mind. For a price, an Explorer can have a psychocerebral motivation device called a “Colchite” implanted at the base of his cerebellum, which provides a link to the simple minds of servitors who have been specially modified to incorporate the same xenos device. By directly controlling the servitors’ actions, virtually anyone with enough mental acumen can turn these otherwise simple and clumsy drones into virtual extensions of themselves. Though many a warrior would scoff at the idea of hiding behind servitors and letting flesh automatons do their fighting for them, there are others in the Expanse for whom the idea has great merit. So long as the Cold Trade continues, there will be a ready market for Stryxis technology.
+At the frontier of Mankind’s vast dominion, life is cheap but labour is valued at a premium. Without vast hive worlds to provide an endless source of manpower, the unquestioning labour of servitors is even more valuable in the Koronus Expanse than within the Imperium proper. Servitors are a common enough sight in the Koronus Expanse, from simple drones shuffling about the vessels of Rogue Traders to labour units handling cargo to battle servitors guarding Machine Cult shrines and patrolling the corridors of voidships. Though ideal servants and labourers, servitors’ inability to think or react with anything but rudimentary intelligence make them of somewhat limited use to Explorers on the frontier. A few clever—some would say foolish—individuals have found ways around these limitations, however, at least for those who can afford it and are willing to deal with the nefarious Stryxis. These peculiar xenos have long made use of their own variety of fleshy creations, which they grow in vats and trade or sell to the highest bidder. In addition to selling their fleshworks, the Stryxis have also created (or more probably scavenged or stolen) a method of controlling servitors with the mind. For a price, an Explorer can have a psychocerebral motivation device called a “Colchite” implanted at the base of his cerebellum, which provides a link to the simple minds of servitors who have been specially modified to incorporate the same xenos device. By directly controlling the servitors’ actions, virtually anyone with enough mental acumen can turn these otherwise simple and clumsy drones into virtual extensions of themselves. Though many a warrior would scoff at the idea of hiding behind servitors and letting flesh automatons do their fighting for them, there are others in the Expanse for whom the idea has great merit. So long as the Cold Trade continues, there will be a ready market for Stryxis technology.
 
 <!-- page 74 -->
 
-4`]TYZeVDVcg`>RdeVc2UgR_TVd
+Colchite Servo-Master Advances
 
 Advance Cost Type Prerequisites Awareness 100 Skill Ciphers (Underworld) 100 Skill Speak Language (Techna Lingua) 100 Skill Concealment 200 Skill Deceive 200 Skill Dodge 200 Skill Forbidden Lore (Xenos) 200 Skill Intimidate 200 Skill Shadowing 200 Skill Binary Chatter 200 Talent Sprint 200 Talent Tech-Use 300 Skill Double Team 300 Talent Hard Target 300 Talent Ag 40 Jaded 300 Talent WP 30 Unremarkable 300 Talent Technical Knock 40 0 Talent Int 30 Combat Formation 500 Talent Int 40 Mastermind (x5) 500 Talent Int 30, WP 30, Implanted Colchite Device Step Aside 500 Talent Ag 40, Dodge Whispers 500 Talent Int 40, Fel 30
 
@@ -1771,19 +1771,19 @@ surgery to put the device in place. He must also possess at least one servitor w
 
 <!-- page 75 -->
 
-## 5VWV_UVc`W eYV7`fceY 4ZaYVc
+## Defender of the Fourth Cipher
 
 “If the Emperor deems these creatures necessary, I shall stand by His Word and protect them by my blade and my life. But they have more to fear from me than any scum of Chaos should they fall from His light.”
 
-– Koric Lex, Founder of The Vigil of the Fourth Cipher :
+– Koric Lex, Founder of The Vigil of the Fourth Cipher
 
-t began with a single Missionary: Koric Lex, a lifelong devotee of the God-Emperor and scourge of His enemies across the Koronus Expanse. However, after a lifetime of battle against the enemies of Mankind, and most especially against unsanctioned psykers who sought to flee to the Expanse, Lex found his faith faltering. Putting aside his initial urge to redeem himself for this heresy with his sword, he instead travelled to the Calixis Sector. It is said that he found his answer on the hive world of Scintilla. The tale goes that Lex was locked in deadly combat with a talented psyker from the world’s festering underhive, and found his own faith to be lacking once again. Blinded by the psyker’s power, stumbling through the fetid streets, he collapsed upon a broken pedestal. When he awoke, he found himself looking up at the forgotten shrine of a minor saint—Numeri IV—and the sight of the crumbling statue on the altar rekindled the fires of his faith. He shook off the psyker’s malediction, tracked his quarry down, and then sent the heretic to meet with the Emperor—or to whatever fate awaited him after death. Lex then went on to found the Vigil of the Fourth Cipher, an order dedicated to watching over the psykers on the fringes of the Imperium and making sure that those who stray from the Emperor’s light return to his embrace, one way or another.
+It began with a single Missionary: Koric Lex, a lifelong devotee of the God-Emperor and scourge of His enemies across the Koronus Expanse. However, after a lifetime of battle against the enemies of Mankind, and most especially against unsanctioned psykers who sought to flee to the Expanse, Lex found his faith faltering. Putting aside his initial urge to redeem himself for this heresy with his sword, he instead travelled to the Calixis Sector. It is said that he found his answer on the hive world of Scintilla. The tale goes that Lex was locked in deadly combat with a talented psyker from the world’s festering underhive, and found his own faith to be lacking once again. Blinded by the psyker’s power, stumbling through the fetid streets, he collapsed upon a broken pedestal. When he awoke, he found himself looking up at the forgotten shrine of a minor saint—Numeri IV—and the sight of the crumbling statue on the altar rekindled the fires of his faith. He shook off the psyker’s malediction, tracked his quarry down, and then sent the heretic to meet with the Emperor—or to whatever fate awaited him after death. Lex then went on to found the Vigil of the Fourth Cipher, an order dedicated to watching over the psykers on the fringes of the Imperium and making sure that those who stray from the Emperor’s light return to his embrace, one way or another.
 
 Lex is long dead, but his legacy lives on. Each member of the Vigil is known as a Defender—the only rank available to anyone in the Vigil of the Fourth Cipher. There is no advancement within the organisation for a simple reason; these stoic individuals share a single belief, that the necessary evil of psyker witchcraft enables the Imperium to function and protect itself, and that they have been tasked with watching over these cursed individuals, as both shepherd and executioner. Members of the Vigil seek to live simply, as their founder Lex and the saint who inspired him did, and some even give up their names in exchange for designations or codenames. For a Rogue Trader, a Defender of the Fourth Cipher is a valuable member of their crew, a constant in a morass of talents, personalities, and risks that are ever in flux during their long voyage around the Koronus Expanse. The reason for this is twofold—first, an individual with the ability to lead others both in prayer and in combat is invaluable, when crew morale comes into question during periods of great stress. Second, they are trained anti-psyker weapons and will face enemies and comrades alike without fear or remorse. This is the grim, quiet side to a Defender of the Fourth Cipher. Although some consider them guardians of those with psychic gifts, they are also extremely devoted killers, should a time come where their ward is no longer stable and thus poses a threat to others. These warriors are able to dispatch psykers in combat more easily than others and are formidable foes, striking without hesitation or mercy at the first hint of corruption or mental instability.
 
 <!-- page 76 -->
 
-5VWV_UVc`WeYV 7`fceY4ZaYVc2UgR_TVd
+Defender of the Fourth Cipher Advances
 
 Advance Cost Type Prerequisite Awareness +20 200 Skill Awareness +10 Climb 200 Skill Common Lore (Imperium) 200 Skill Common Lore (Imperium) +10 200 Skill Common Lore (Imperium) Common Lore (Mercenaries) 200 Skill Forbidden Lore (Psykers) 200 Skill Forbidden Lore (Psykers) +20 200 Skill Forbidden Lore (Psykers) Intimidate 200 Skill Intimidate +10 200 Skill Intimidate Tracking 200 Skill Tracking +10 200 Skill Tracking Light Sleeper 200 Talent Per 30 Paranoia 200 Talent Quick Draw 200 Talent Rapid Reaction 200 Talent Deadeye Shot 300 Talent BS 30 Resistance (Psychic Techniques) 300 Talent Unarmed Warrior 300 Talent Duty Unto Death 500 Talent WP 45 Eternal Vigilance 500 Talent Per 35, Paranoia Strong Minded 500 Talent WP 30, Resistance (Psychic Techniques) Crack Shot 60 0 Talent BS 40 Sure Strike 600 Talent WS 30 Pure Faith 700 Talent
 
@@ -1809,19 +1809,19 @@ The Explorer’s is well aware that his vigil never ends, and remains ready to s
 
 <!-- page 77 -->
 
-## 6]fecZR_ 5Vg`eVV
+## Elutrian Devotee
 
 “Ours is the path to the future of humanity. We are its destiny and you are too blind to see it, your soul too weighed down by dogma to open the eye of truth. Only we have the power to lead our species into the light!”
 
-–Final words of Ors of House Typhon, executed by Inquisitor Schuld on Scintilla H
+–Final words of Ors of House Typhon, executed by Inquisitor Schuld on Scintilla
 
-ith lineages and pedigrees tracing back into the murky depths of human history, the hereditary Houses of the Navis Nobilite take great pride in the importance of their place in the Imperium. They are uniquely tied to the Warp by their third eye and this grants them a power that humanity relies upon to travel between the points of light in the vast darkness. Without the Navigators, the Imperium could never function. Most Navigators take a great deal of pride in their gifts, but while many keep their own importance in view, some lose perspective on their place in the galaxy. The Elutrian Confederacy most assuredly belongs to the latter group. An order tied to certain Navigator Houses within the Calixis Sector and Koronus Expanse, this sinister group takes its name from the High Gothic word for washing away impurities. While individual members vary wildly in their fanaticism, all are enthralled by the idea that Navigators represent not merely a valuable part of the Imperium, but are in fact the Emperor’s intended chosen guides, meant to lead the benighted masses of humanity to perfection. The Members of the Confederacy have penned countless tracts debating the specifics of the matter, all of them proscribed by the Ordos of the Inquisition and condemned by the Paternova of the Navis Nobilite. This belief also brought the Confederacy into direct conflict with the Seekers of the Daybreak, a heretical group founded around the idea that psykers—and, ultimately, Chaos—are the destiny of humanity that had taken hold amongst the nobility of Scintilla several centuries earlier. Because of their violently conflicting goals, and because of various aggressive personalities at the center of the conflict, each group quickly made the extermination of the other a priority, and so a silent war of assassinations, spiretop raids, and lightning strikes began. The conflict left bloody webs of conspiracy hanging between the hive worlds of the Calixis Sector, and both the Elutrian Confederacy and the Seekers of the Daybreak grew dangerously extreme in their methods as ideology became a facade to justify private wars of revenge. Navigators are ever aware of the perils that it presents to every single human soul. Psykers, who surge with the power of the Warp and even act as living conduits of its power, therefore stand out like blazing flames in their sight. While the vast majority of Navigators take no particular interest in psykers besides perhaps giving them a bit of extra berth while they use their powers, the Elutrian Confederacy
+With lineages and pedigrees tracing back into the murky depths of human history, the hereditary Houses of the Navis Nobilite take great pride in the importance of their place in the Imperium. They are uniquely tied to the Warp by their third eye and this grants them a power that humanity relies upon to travel between the points of light in the vast darkness. Without the Navigators, the Imperium could never function. Most Navigators take a great deal of pride in their gifts, but while many keep their own importance in view, some lose perspective on their place in the galaxy. The Elutrian Confederacy most assuredly belongs to the latter group. An order tied to certain Navigator Houses within the Calixis Sector and Koronus Expanse, this sinister group takes its name from the High Gothic word for washing away impurities. While individual members vary wildly in their fanaticism, all are enthralled by the idea that Navigators represent not merely a valuable part of the Imperium, but are in fact the Emperor’s intended chosen guides, meant to lead the benighted masses of humanity to perfection. The Members of the Confederacy have penned countless tracts debating the specifics of the matter, all of them proscribed by the Ordos of the Inquisition and condemned by the Paternova of the Navis Nobilite. This belief also brought the Confederacy into direct conflict with the Seekers of the Daybreak, a heretical group founded around the idea that psykers—and, ultimately, Chaos—are the destiny of humanity that had taken hold amongst the nobility of Scintilla several centuries earlier. Because of their violently conflicting goals, and because of various aggressive personalities at the center of the conflict, each group quickly made the extermination of the other a priority, and so a silent war of assassinations, spiretop raids, and lightning strikes began. The conflict left bloody webs of conspiracy hanging between the hive worlds of the Calixis Sector, and both the Elutrian Confederacy and the Seekers of the Daybreak grew dangerously extreme in their methods as ideology became a facade to justify private wars of revenge. Navigators are ever aware of the perils that it presents to every single human soul. Psykers, who surge with the power of the Warp and even act as living conduits of its power, therefore stand out like blazing flames in their sight. While the vast majority of Navigators take no particular interest in psykers besides perhaps giving them a bit of extra berth while they use their powers, the Elutrian Confederacy
 
 came to view psykers as a threat to the future they seek for humanity, their resentment fuelled by generations of bloody conflict with the Seekers of the Daybreak. The most devoted of their members see even the sanctioned psykers of the Imperium as catastrophes waiting to happen, fools who would try to master the ineffable insanity of the Empyrean and risk damning themselves and, more importantly, everyone else around them. During this period, the Navigators of the Elutrian Confederacy developed techniques to combat psykers. The Seekers of the Daybreak were ultimately purged from Scintilla by the Ordo Calixis, but the Elutrian Confederacy’s distrust of psykers was well-cemented by that time, for many of its finest scions had fallen in pitched battles and other quiet but brutal conflicts with members of the Chaos-influenced cult. Despite the annihilation of their foes by agents of the Inquisition, however, the fall of House Typhon struck a significant blow against the Elutrian Confederacy. House Typhon was declared renegade by the Paternova and the Elutrian Confederacy was suppressed, but members of both groups cling to the shadowy corners of the Calixis Sector, or have shifted their activities to the Koronus Expanse, to avoid persecution by the Ordo Calixis—and other Navigators.
 
 <!-- page 78 -->
 
-6]fecZR_5Vg`eVV2UgR_TVd
+Elutrian Devotee Advances
 
 Advance Cost Type Prerequisites Awareness 100 Skill Forbidden Lore (Navigators) +10 100 Skill Forbidden Lore (Navigators) Forbidden Lore (Psykers) 100 Skill Forbidden Lore (The Warp) +10 100 Skill Forbidden Lore (The Warp) Scholastic Lore (Navis Nobilite) 100 Skill Hatred (Daemons) 100 Talent Hatred (Psykers) 100 Talent Awareness +10 200 Skill Awareness Deceive 200 Skill Psyniscience +10 200 Skill Psyniscience Psyniscience +20 200 Skill Psyniscience +10 Scrutiny 200 Skill Heightened Senses (Choose One) 200 Talent Paranoia 200 Talent Dark Soul 300 Talent Jaded 300 Talent WP 30 Litany of Hate 30 0 Talent Hatred Resistance (Psychic Techniques) 300 Talent Strong Minded 400 Talent WP 30, Resistance (Psychic Techniques) Warp Sense 400 Talent Navigator, Psyniscience Skill, Per 30 Improved Warp Sense 600 Talent Warp Sense
 
@@ -1841,13 +1841,13 @@ By gazing directly into the mind of a psyker, the Navigator is able to pierce th
 
 <!-- page 79 -->
 
-## Adj]R\Zd HRcUVc
+## Psylakis Warder
 
 “Yes, the Emperor protects… and out beyond the Maw, he protects those who protect themselves best.”
 
-–Rogue Trader Godric Jol :
+–Rogue Trader Godric Jol
 
-n the treacherous Koronus Expanse, few commodities are worth more than a good Navigator or Astropath, and it is not uncommon for Rogue Traders plying the frontier to go to great lengths to keep them safe. While some turn to the Tutors of the Red Schola to provide mindlessly loyal bodyguards or even hire Kroot mercenaries to protect their most valuable living assets, others favour a more subtle and more certain approach. For those willing to pay the price, the Brotherhood of Psylakis offers a unique solution. It is uncertain exactly when the Brotherhood first appeared in Footfall or from whence they came, but the peculiar order has quietly gone about its business in the shadow of the great statue of the Emperor for at least two centuries. Thought by some to be a sect practicing an unorthodox offshoot of the Imperial Creed and by others to be a heretical cult of xenophiles or even a cabal of psykers in league with the Ruinous Powers, the Brotherhood has become invaluable to certain Rogue Traders who ply the Expanse, by providing a means to ensure the safety of their Navigators and Astropaths—the Warders. Exactly how the Brotherhood trains the Warders is a secret known to very few, as is the mysterious ritual that telepathically links them with those they are bound to guard. Warders and those they are charged to protect are bound by sacred oaths—whether sworn on holy relics or something more sinister—not to reveal the details of the Ritual of Psylakis, and most shy away from discussing the psychic bond shared between them. One inexplicable but persistent rumour circulates in their wake: all Warders of Psylakis are said to partake of the rare but largely unremarkable viperleaf that grows on certain worlds of the Expanse, and many of their charges take to using the herb, chewed or in lho sticks, as well. Whether this is a part of their ritual initiation, a social convention, or merely an odd habit that has developed in their ranks, only the Warders can say. Whatever the methods, the results are undeniably effective, and Warders are prized throughout the Expanse for their loyalty, dogged sense of duty, and astounding ability to keep their
+In the treacherous Koronus Expanse, few commodities are worth more than a good Navigator or Astropath, and it is not uncommon for Rogue Traders plying the frontier to go to great lengths to keep them safe. While some turn to the Tutors of the Red Schola to provide mindlessly loyal bodyguards or even hire Kroot mercenaries to protect their most valuable living assets, others favour a more subtle and more certain approach. For those willing to pay the price, the Brotherhood of Psylakis offers a unique solution. It is uncertain exactly when the Brotherhood first appeared in Footfall or from whence they came, but the peculiar order has quietly gone about its business in the shadow of the great statue of the Emperor for at least two centuries. Thought by some to be a sect practicing an unorthodox offshoot of the Imperial Creed and by others to be a heretical cult of xenophiles or even a cabal of psykers in league with the Ruinous Powers, the Brotherhood has become invaluable to certain Rogue Traders who ply the Expanse, by providing a means to ensure the safety of their Navigators and Astropaths—the Warders. Exactly how the Brotherhood trains the Warders is a secret known to very few, as is the mysterious ritual that telepathically links them with those they are bound to guard. Warders and those they are charged to protect are bound by sacred oaths—whether sworn on holy relics or something more sinister—not to reveal the details of the Ritual of Psylakis, and most shy away from discussing the psychic bond shared between them. One inexplicable but persistent rumour circulates in their wake: all Warders of Psylakis are said to partake of the rare but largely unremarkable viperleaf that grows on certain worlds of the Expanse, and many of their charges take to using the herb, chewed or in lho sticks, as well. Whether this is a part of their ritual initiation, a social convention, or merely an odd habit that has developed in their ranks, only the Warders can say. Whatever the methods, the results are undeniably effective, and Warders are prized throughout the Expanse for their loyalty, dogged sense of duty, and astounding ability to keep their
 
 charges secure. The claim that nobody under the protection of a Psylakis Warder has ever suffered an unnatural demise is assuredly an exaggeration, but there is little doubt that the Brotherhood provides some of the best security money can buy. For many Rogue Traders, not to mention their Astropaths and Navigators, such an investment is worth every Throne Gelt.
 
@@ -1857,7 +1857,7 @@ While the training and conditioning of potential Warders is long and arduous, an
 
 <!-- page 80 -->
 
-Adj]R\ZdHRcUVc2UgR_TVd
+Psylakis Warder Advances
 
 Advance Cost Type Prerequisites Awareness 100 Skill Awareness +10 200 Skill Awareness Medicae 200 Skill Silent Move 200 Skill Scrutiny 200 Skill Scrutiny +10 200 Skill Scrutiny Search +10 200 Skill Search Blind Fighting 200 Talent Per 30 Combat Sense 200 Talent Per 40 Heightened Senses (Choose One) 200 Talent Light Sleeper 200 Talent Per 30 Paranoia 200 Talent Security 300 Skill Shadowing 300 Skill Disarm 300 Talent Ag 30 Leap Up 300 Talent Ag 30 Takedown 30 0 Talent Combat Master 400 Talent WS 30 Duty Unto Death 400 Talent WP 45 Guardian 500 Talent Ag 40 Lightning Reflexes 500 Talent Rapid Reaction 500 Talent Ag 40
 
@@ -1877,7 +1877,7 @@ Other Requirements: The Explorer may not have a Psy Rating or the Untouchable Tr
 
 <!-- page 81 -->
 
-## HZe_Vdd`W 5fd\
+## Witness of Dusk
 
 The controversy led to a decision by Chief Astropath Xiao in 799.M41 to formally denounce the Dusk Witnesses, making them quite unwelcome in the greater Imperial structure of the Calixis Sector. Since then, many members of the order have slowly made their way into the Koronus Expanse, often gaining the patronage of Rogue Traders in search of an edge. It is widely rumoured that the tempestuous Rogue Trader Aoife Armengarde has granted passage to a number of their order, and it is said that she has taken some of them as far as the distant Sargos Sector.
 
@@ -1889,7 +1889,7 @@ The Dusk Witnesses, also sometimes called Obscuriate Watchers, are a group of As
 
 <!-- page 82 -->
 
-HZe_Vdd`W5fd\2UgR_TVd
+Witness of Dusk Advances
 
 Advance Cost Type Prerequisites Common Lore (Rogue Traders) 100 Skill Forbidden Lore (Warp) 100 Skill Forbidden Lore (Psykers) 100 Skill Forbidden Lore (Heresy) 100 Skill Intimidate 100 Skill Literacy 100 Skill Scholastic Lore (Occult) 100 Skill Secret Tongue (Rogue Trader) 100 Skill Combat Sense 10 0 Talent Foresight 10 0 Talent Common Lore (Rogue Traders) +10 200 Skill Common Lore (Rogue Traders) Forbidden Lore (Heresy) +10 200 Skill Forbidden Lore (Heresy) Intimidate +10 200 Skill Intimidate Melee Weapon Training (Primitive) 200 Talent Common Lore (Rogue Traders) +2 0 300 Skill Common Lore (Rogue Traders) +10 Dodge 300 Skill Intimidate +20 300 Skill Intimidate +10 Forbidden Lore (Heresy) +20 300 Skill Forbidden Lore (Heresy) +10 Melee Weapon Training (Universal) 300 Talent Unnatural Senses (30m) Trait 750 Trait Unnatural Perception x2 Trait 750 Trait
 
@@ -1907,13 +1907,13 @@ Other Requirements: The Explorer must have a history with the Witnesses of Dusk,
 
 <!-- page 83 -->
 
-## HYReRcV6]ZeV 2UgR_TVd0
+## What are Elite Advances?
 
 “The Koronus Expanse demands great things of a man. He must be bold, for the Expanse does not reward timidity. He must be swift, for the Expanse punishes those too slow to act when the time is right. He must be perceptive, for the Expanse hides many secrets. Above all, he must be strong, for the Expanse shows no mercy to the weak.”
 
-–Calligos Winterscale 7
+–Calligos Winterscale
 
-or any given player character, his chosen Career and Advances are just parts of the whole—they represent an array of pre-chosen abilities themed to a specific kind of character. These Advances are understood to be part of the character’s expected lifestyle and assumed training, the qualities that the character is likely to gain simply by following their occupation or calling. For example, an Arch-Militant, simply by the virtue of being an Arch-Militant, is assumed to gain proficiency in the art of war. Similarly, an Explorator can be expected to have an expanded knowledge of technology and lore. However, unexpected encounters, new opportunities, and life-changing experiences can all have an undeniable influence on a character’s development, allowing for the concept of Advances beyond those provided by a character’s Career Path. These special Advances are known as Elite Advances and are described in detail on page 39 of the ROGUE TRADER Core Rulebook. Used effectively, Elite Advances can help create memorable characters that grow far beyond the broad archetypes laid out by each character’s Career Path.
+For any given player character, his chosen Career and Advances are just parts of the whole—they represent an array of pre-chosen abilities themed to a specific kind of character. These Advances are understood to be part of the character’s expected lifestyle and assumed training, the qualities that the character is likely to gain simply by following their occupation or calling. For example, an Arch-Militant, simply by the virtue of being an Arch-Militant, is assumed to gain proficiency in the art of war. Similarly, an Explorator can be expected to have an expanded knowledge of technology and lore. However, unexpected encounters, new opportunities, and life-changing experiences can all have an undeniable influence on a character’s development, allowing for the concept of Advances beyond those provided by a character’s Career Path. These special Advances are known as Elite Advances and are described in detail on page 39 of the ROGUE TRADER Core Rulebook. Used effectively, Elite Advances can help create memorable characters that grow far beyond the broad archetypes laid out by each character’s Career Path.
 
 ## USING ELITE ADVANCES
 
@@ -2021,21 +2021,21 @@ NEW NAVIGATOR POWERS s ASTROPATH VOIDFROST DISCIPLINE s ASTROPATH SOUL WARD DISC
 
 <!-- page 89 -->
 
-## 4YRaeVc:G+ >V_eR] 2cdV_R]
+## Chapter IV: Mental Arsenal
 
 “We arm ourselves as you do, Master-at-Arms.. Our weapons are not so obvious as yours, perhaps, but they are no less deadly.”
 
-–Searn Kelris, Senior Astropath of the Emperor’s Charge E
+–Searn Kelris, Senior Astropath of the Emperor’s Charge
 
-his section contains new Navigator abilities and new psychic powers to expand and bolster the arsenals of Astropaths, Ork Weirdboyz, and other psykers in the Koronus Expanse and beyond its shadowy bounds.
+This section contains new Navigator abilities and new psychic powers to expand and bolster the arsenals of Astropaths, Ork Weirdboyz, and other psykers in the Koronus Expanse and beyond its shadowy bounds.
 
-#### ?Vh?RgZXRe`c A`hVcd
+#### New Navigator Powers
 
 “Oh, the things I could show you—just look into my eye…”
 
-–Syomil Dakkar, exiled Navigator E
+–Syomil Dakkar, exiled Navigator
 
-he powers of the Navis Nobilite are little understood by any but the most esoteric of scholars, and the Navigators themselves, of course. Rumours tell that they can curse a man with a glance or hold back the march of time with but a thought, though this is surely conjecture. Most would consider them only marginally better than mutants, although necessary all the same for their ability to steer a vessel safely through the Warp. Presented here is a selection of new powers that Navigators may gain, according to the rules on page 178 in the ROGUE TRADER Core Rulebook. The bonuses for Adept and Master levels should be applied to all Tests the Navigator makes for these powers, with the exception of Toughness Tests and other Tests the Navigator must make to avoid negative effects.
+The powers of the Navis Nobilite are little understood by any but the most esoteric of scholars, and the Navigators themselves, of course. Rumours tell that they can curse a man with a glance or hold back the march of time with but a thought, though this is surely conjecture. Most would consider them only marginally better than mutants, although necessary all the same for their ability to steer a vessel safely through the Warp. Presented here is a selection of new powers that Navigators may gain, according to the rules on page 178 in the ROGUE TRADER Core Rulebook. The bonuses for Adept and Master levels should be applied to all Tests the Navigator makes for these powers, with the exception of Toughness Tests and other Tests the Navigator must make to avoid negative effects.
 
 #### AETHER DOLDRUMS
 
@@ -2091,13 +2091,13 @@ Navigators must be ever watchful for danger when guiding a vessel through the Wa
 
 <!-- page 92 -->
 
-## ?Vh?RgZXRe`c DYZaS`RcU 2TeZ`_d
+## New Navigator Shipboard Actions
 
 “A good Navigator can steer her ship to dance through the insanity of the Immaterium, rolling off the Sea of Souls without sinking beneath the waves of madness. I guarantee you’ve never meet a bad Navigator, and if you do, that poor soul is likely to be among the last you meet.”
 
-–Melfira, Envoy of House Mercator E
+–Melfira, Envoy of House Mercator
 
-he following actions can be used in starship combat by a Navigator. Any Navigator can perform these actions— although some do have required prerequisites that the Navigator must meet before being able to enact them. Each Action counts as an Extended Action in Starship Combat.
+The following actions can be used in starship combat by a Navigator. Any Navigator can perform these actions— although some do have required prerequisites that the Navigator must meet before being able to enact them. Each Action counts as an Extended Action in Starship Combat.
 
 #### EMERGENCY JUMP
 
@@ -2113,7 +2113,7 @@ A Navigator leads his vessel in between the invisible skeins of the twisting Imm
 
 <!-- page 93 -->
 
-## ?Vh2dec`aReY 5ZdTZa]Z_Vd
+## New Astropath Disciplines
 
 “We act under the guidance of the God-Emperor, only through the grace of his protection and blessing. You have no authority to question us.”
 
@@ -2157,7 +2157,7 @@ Focus Power Time: Half Action Focus Power Test: Psyniscience Range: 2 VU x Psy R
 
 those Astropaths who man facilities that are distant from all of humanity. As these characters continue to extend their minds into the void, they become ever more capable at identifying any signs of sentient life—including the minds of xenos. A psyker who activates this power extends his mind deeply into the void, searching for any other active minds. With a successful Focus Power Test, the direction and distance to any concentrations of sentient life within range are immediately identified, regardless of any shielding or attempts at concealment. Refer to Table 4–2: Quest Results for specific results. Note also that the psyker becomes vulnerable while using this ability and suffers a –20 penalty to resist any invasive Psychic Techniques.
 
-ERS]V%¶#+BfVdeCVdf]ed
+Table 4–2: Quest Results
 
 Degrees of Success Results
 
@@ -2253,7 +2253,7 @@ Every Astropath enjoys the grace of the God-Emperor as a consequence of his spir
 
 Activation Time: Full Action Maintainable: Yes Range: 10m x Psy Rating Focus Power Test: Psyniscience Power Scale: At Psy Rating 1–3, the psyker is capable of drawing upon his connection to the Emperor at all times as a source of calm in the face of even the direst situations. At Psy Rating 4–6, the psyker often glows with the light of the Emperor when activating a power. Some may hear the blessed choir of the Astronomican as abilities are used, and any of the Emperor’s sacred sigils near the psyker may glow with faint light. At Psy Rating 7+, allies feel as though they are in the very presence of the God-Emperor when the psyker grants his blessing upon them. Any Imperial insignia within Psy Rating metres of the psyker glow with glorious light any time the psyker uses a Technique from the Soul Ward Discipline. Technique Trees: Divine Grace
 
-ERS]V %¶ $+D`f] HR cU 5ZgZ_V 8cRTV EVTY_ZbfVd
+Table 4– 3: Soul Ward Divine Grace Techniques
 
 #### Basic Technique: The Emperor’s Guidance
 
@@ -2351,9 +2351,9 @@ Focus Power Time: Half Action Focus Power Test: Willpower Range: 2m x Psy Rating
 
 <!-- page 100 -->
 
-## ?Vh2dec`aReY DYZaS`RcU 2TeZ`_d E
+## New Astropath Shipboard Actions
 
-he following actions can be used in starship combat by an Astropath. Any Astropath or Astropathic Choir aboard a vessel can perform these actions provided that the primary Astropath meets the individual prerequisites. Each lists a Focus Power Test; this Test may only be made at the Unfettered or Push levels, given the scale of power required to have a noticeable effect in the cataclysmic battles between voidships. Each Action counts as an Extended Action in Starship Combat, and each Action causes the Astropaths involved to gain 1d5–1 levels of Fatigue (to a minimum of 0) from the strain.
+The following actions can be used in starship combat by an Astropath. Any Astropath or Astropathic Choir aboard a vessel can perform these actions provided that the primary Astropath meets the individual prerequisites. Each lists a Focus Power Test; this Test may only be made at the Unfettered or Push levels, given the scale of power required to have a noticeable effect in the cataclysmic battles between voidships. Each Action counts as an Extended Action in Starship Combat, and each Action causes the Astropaths involved to gain 1d5–1 levels of Fatigue (to a minimum of 0) from the strain.
 
 #### CONTROL THE WEAK MIND
 
@@ -2393,7 +2393,7 @@ The Astropath dampens the crews’ primal instincts with psychic energy, making 
 
 <!-- page 101 -->
 
-## CV_VXRUV Adj\Vc EVTY_ZbfVd
+## Renegade Psyker Techniques
 
 “The heretic who meddles with the Warp without the guidance of the God-Emperor is already damned. We purify with flame to save his soul as well as our own.”
 
@@ -2423,7 +2423,7 @@ Focus Power Time: Half Action Focus Power Test: Opposed Willpower Range: Touch S
 
 <!-- page 102 -->
 
-ERS]V%¶%+CV_VXRUV Adj\VcEVTY_ZbfVd
+Table 4–4: Renegade Psyker Techniques
 
 Name Focus Time Sustain xp Value Focus Power Test Mental Force Half Action No 100 Willpower Defraud Half Action No 100 Opposed Willpower Mind’s Shadow Half Action Yes 100 Willpower Alter Memories Full Action No 200 Opposed Willpower Ætheric Appendage Half Action Yes 20 0 Willpower Desperate Full Action No 200 Willpower Transmogrification
 
@@ -2529,7 +2529,7 @@ Focus Power Time: Full Action Focus Power Test: Willpower Range: Self Sustained:
 
 <!-- page 105 -->
 
-## @c\AdjTYZT EVTY_ZbfVd
+## Ork Psychic Techniques
 
 “Must da Boss be on ‘is own in bein’ da biggest an’ da baddest? Nah, ‘cause, da Boss’ Waaagh! is da Waaagh! of all da Boyz ‘oo follow ‘im. So ya’ see, da Boss is neva’ alone!”
 
@@ -2547,7 +2547,7 @@ Activation Time: Always active Maintainable: Varies by Technique Range: 1m x Psy
 
 Torrents of unstable energy periodically erupt from a Weirdboy’s mind, surging forth to smash nearby obstacles, reinvigorate the psyker, or allow him to achieve feats that would otherwise be impossible for him. While veteran Weirdboyz who have survived their own abilities for a time can choose the powers they use (sometimes), newer Ork psykers simply unleash the Waaagh! and hope for the best. Once per Round as a Full Action (in lieu of using a Psychic Technique that he has mastered), the psyker may release the might of the Waaagh! Roll on Table 4–5: Powa’ Burst Effects. If the result is a Psychic Technique, the Weirdboy immediately makes a Focus Power Test to manifest that power, even if he has not mastered it.
 
-ERS]V%¶&+A`hR»3fcde6WWVTed
+Table 4–5: Powa’ Burst Effects
 
 1d100 Roll Effect
 
@@ -2669,13 +2669,13 @@ Focus Power: Opposed Willpower Focus Power Time: Full Action Range: 1m x Psy Rat
 
 <!-- page 109 -->
 
-## AdjTYZT 7R^Z]ZRcd
+## Psychic Familiars
 
 “Eh, why’re that bilge-rat’s eyes glowing?”
 
-–Last words of Able Voidsman Varne E
+–Last words of Able Voidsman Varne
 
-he Imperium makes use of domesticated animals for a variety of purposes. Grox are harvested for their meat and used as beasts of burden, whilst gene-enhanced mastiffs provide scent hounds for aristocratic hunting parties and vox-implanted avians are used as couriers. In more esoteric roles, too, a number of creatures are sought after, and few are more iconic than the psyber-eagle which accompanies high-ranking individuals such as Imperial Inquisitors. These Familiars can boost the abilities of people with psychic powers and are used by all manner of psykers, from the battle-hardened Librarians of the Adeptus Astartes to the unsanctioned Warp witches of the Koronus Expanse.
+The Imperium makes use of domesticated animals for a variety of purposes. Grox are harvested for their meat and used as beasts of burden, whilst gene-enhanced mastiffs provide scent hounds for aristocratic hunting parties and vox-implanted avians are used as couriers. In more esoteric roles, too, a number of creatures are sought after, and few are more iconic than the psyber-eagle which accompanies high-ranking individuals such as Imperial Inquisitors. These Familiars can boost the abilities of people with psychic powers and are used by all manner of psykers, from the battle-hardened Librarians of the Adeptus Astartes to the unsanctioned Warp witches of the Koronus Expanse.
 
 ## FAMILIARS IN THE KORONUS EXPANSE
 
@@ -2749,7 +2749,7 @@ There are several little-understood but oft-followed methods for creating a Fami
 
 When it comes to the availability of Familiars, the better the quality, the more difficult they are to acquire or create. Generally speaking, the creation of a Familiar will take place in narrative time and take a shorter amount of time in a more technical environment. For example, a Forge World or Adeptus Mechanicus Explorator vessel can produce a Psychic Familiar faster than a Feral World or a pirate sloop. This should be left to GM’s discretion, as there is no exact method in creating a Psychic Familiar and different artisans have different methods. Table 4–7: Familiar Availabililty below shows the abilities and availability of different Craftsmanship Qualities of Familiar. Familiars can never receive the same Temperament or Feature twice. Reroll any duplicate results.
 
-ERS]V%¶(+7R^Z]ZRc2gRZ]RSZ]Zej
+Table 4–7: Familiar Availability
 
 Quality Capability Overview Availability
 
@@ -2777,7 +2777,7 @@ Extremely Rare
 
 Best
 
-ERS]V%¶)+EV^ aVcR^V_e
+Table 4–8: Temperament
 
 1d100 Roll Type
 
@@ -2805,7 +2805,7 @@ Paranoid: The Familiar is un likely to trust anyone but its master, and even tha
 
 <!-- page 112 -->
 
-ERS]V%¶*+5ZdeZ_TeZgV7VRefcVd
+Table 4–9: Distinctive Features
 
 1d100 Roll Feature
 
@@ -2851,7 +2851,7 @@ Psychic features are an important part of a Familiar, and are what ultimately di
 
 <!-- page 113 -->
 
-ERS]V%¶"!+AdjTYZT7VRefcVd
+Table 4–10: Psychic Features
 
 1d100 Roll Feature
 
@@ -2939,17 +2939,17 @@ Movement: 2/4/8/12 Wounds: 11 Armour: None Total TB: 4 Skills: Awareness (Per) +
 
 <!-- page 115 -->
 
-## 4YRaeVcG+ AdjTYZT 2UgVcdRcZVd
+## Chapter V: Psychic Adversaries
 
 “Oh, there are monsters out in the night beyond the Imperium, to be sure. And, of course, there are monsters back within the bounds of its light, too. The trick is to walk between them without attracting attention.”
 
-–Able Voidsman Nithroc, of the Night Raven E
+–Able Voidsman Nithroc, of the Night Raven
 
-his section contains information on foes who carry the gift of the witch—and those who would see it stamped out forever, for the glory of the God-Emperor or otherwise.
+This section contains information on foes who carry the gift of the witch—and those who would see it stamped out forever, for the glory of the God-Emperor or otherwise.
 
-#### HZeTY9f_eVcd 4
+#### Witch Hunters
 
-ountless generations of indoctrination and propagandising and endless depredation by various xenos and Warp-spawned horrors have created a society based on fear and xenophobia. Psykers are easily manipulated by these terrors, and can even be transformed into unwilling portals to the twisting nightmare realm of the Immaterium, should their powers go unchecked. As such, the citizens of the Imperium are taught to shun the witch; while certain psykers, such as Astropaths and Imperial Sanctioned Psykers, are tolerated in certain places, fear and violence run rampant on many worlds of the Imperium.
+Countless generations of indoctrination and propagandising and endless depredation by various xenos and Warp-spawned horrors have created a society based on fear and xenophobia. Psykers are easily manipulated by these terrors, and can even be transformed into unwilling portals to the twisting nightmare realm of the Immaterium, should their powers go unchecked. As such, the citizens of the Imperium are taught to shun the witch; while certain psykers, such as Astropaths and Imperial Sanctioned Psykers, are tolerated in certain places, fear and violence run rampant on many worlds of the Imperium.
 
 Within the bounds of the Imperium itself, organisations exist to brutally suppress unsanctioned psykers and thus turn their powers to necessary ends. The Black Ships fly from world to world, scouring Imperial planets for psykers and delivering them to their fate. In the Koronus Expanse, however, even Imperial-held worlds police themselves and control the psykers within the population lest catastrophe occur. From time to time, Inquisitors take it upon themselves to travel the Koronus Expanse, rousing planetary populations to scourge the witch, rebuke the mutant, and purge the heretic. In the frequent absence of such firebrands, and most certainly in their presence, Imperial populations in the Expanse often rise up in violent action against any who they see as a threat.
 
@@ -2981,7 +2981,7 @@ Movement: 4/8/12/24 Wounds: 21 Armour: Custom Carapace (5 All). Total TB: 5 Fate
 
 Most often these bloodthirsty mobs form spontaneously, as a reaction to the actions, real or perceived, of psykers. The Holy Ordos know the power of zealotry en masse, however, and Inquisitors on the shadowed borders of the Imperium often rouse mobs of angry colonials to assist in their work when grander tools about the Emperor’s justice are unavailable.
 
-ERS]V&¶"+>`SDecV_XeY
+Table 5–1: Mob Strength
 
 #### Torch-Wielding Mob
 
@@ -3039,13 +3039,13 @@ of negative psychic energy, they are incredibly lethal to psykers as well as Dae
 
 <!-- page 119 -->
 
-## C`XfVAdj\Vcd
+## Rogue Psykers
 
 “I need no one’s blessing, no one’s sanction to be who I am and live the life I choose. Not yours, and certainly not that of a half-living corpse a galaxy away.”
 
-–Pallas Merchaum, Rogue Psyker ?
+–Pallas Merchaum, Rogue Psyker
 
-ot all psykers enjoy the God-Emperor’s blessing. Indeed, there are many on the fringes of the Imperium blessed with psychic abilities who go their whole lives without ever realizing their true potential. Some are held in esteem in their cultures as soothsayers, oracles, and wise men. Most, however, are hunted down as witches and harbingers of doom, burned alive or consumed by angry mobs. Those who are not killed outright by the superstitious or overzealous more often than not succumb to the darkness and corruption of Chaos. Nevertheless, there are those who are able to rise to great heights despite not knowing His blessing. The following are just a few of the Rogue Psykers that can be found operating at large in the Koronus Expanse.
+Not all psykers enjoy the God-Emperor’s blessing. Indeed, there are many on the fringes of the Imperium blessed with psychic abilities who go their whole lives without ever realizing their true potential. Some are held in esteem in their cultures as soothsayers, oracles, and wise men. Most, however, are hunted down as witches and harbingers of doom, burned alive or consumed by angry mobs. Those who are not killed outright by the superstitious or overzealous more often than not succumb to the darkness and corruption of Chaos. Nevertheless, there are those who are able to rise to great heights despite not knowing His blessing. The following are just a few of the Rogue Psykers that can be found operating at large in the Koronus Expanse.
 
 ## WYRD GUNSLINGER
 
@@ -3091,13 +3091,13 @@ Movement: 4/8/12/24 Wounds: 15 Armour: Curse-Carved Void Suit (All 2). Total TB:
 
 <!-- page 121 -->
 
-## 6]URc
+## Eldar
 
 “A warrior may become as skilled with a blade as he wishes, but he is still subject to the fickle whim of his destiny, and his doom. We who walk the Path of the Seer take destiny into our own hands, and wield doom as our blade.”
 
-–Spiritseer Baluithe of Craftworld Kaelor E
+–Spiritseer Baluithe of Craftworld Kaelor
 
-he Eldar of the Craftworlds live their lives in rigid cycles of intense devotion to a particular field of study. Only with these strict controls in place can these xenos hope to maintain a society that would not bow before the power of the Chaos God Slaanesh. Each of these disciplines is referred to as a path. Arguably the most challenging of these is the Path of the Seer, which calls upon its followers to develop their psychic abilities. Key to these abilities for all Eldar is the nature of runic symbolism and their alien forms of divination. As their psychic powers continue to develop, they are often haunted by visions of the future and the horrible doom of their race. Even within this path, there is further stratification. Some Eldar may master one aspect of the Path of the Seer, only to embark upon a different path at a later point in their lives. Others might never travel this path, choosing to focus their talents in a more mundane fashion. There are numerous specialisations within the Path of the Seer, but all of those who walk it endanger their very souls for the good of their people, pitting their wills against the hungering doom that awaits all Eldar in the Sea of Souls.
+The Eldar of the Craftworlds live their lives in rigid cycles of intense devotion to a particular field of study. Only with these strict controls in place can these xenos hope to maintain a society that would not bow before the power of the Chaos God Slaanesh. Each of these disciplines is referred to as a path. Arguably the most challenging of these is the Path of the Seer, which calls upon its followers to develop their psychic abilities. Key to these abilities for all Eldar is the nature of runic symbolism and their alien forms of divination. As their psychic powers continue to develop, they are often haunted by visions of the future and the horrible doom of their race. Even within this path, there is further stratification. Some Eldar may master one aspect of the Path of the Seer, only to embark upon a different path at a later point in their lives. Others might never travel this path, choosing to focus their talents in a more mundane fashion. There are numerous specialisations within the Path of the Seer, but all of those who walk it endanger their very souls for the good of their people, pitting their wills against the hungering doom that awaits all Eldar in the Sea of Souls.
 
 ## ELDAR WARLOCK
 
@@ -3117,7 +3117,7 @@ Movement: 5/10/15/30 Wounds: 14 Armour: Eldar Rune Armour (All 6). Total TB: 3 S
 
 <!-- page 122 -->
 
-ERS]V&¶#+6]URcHRc]`T\EVTY_ZbfVd
+Table 5–2: Eldar Warlock Techniques
 
 Name Focus Time Sustain Focus Power Test Destructor Half Action No Willpower bolden Half Action Yes Willpower eal Half Action Yes Psyniscience e Half Action Yes Willpower er Full Action Yes Willpower
 
@@ -3242,7 +3242,7 @@ Farseers carry countless trinkets, esoteric devices, and runes to assist in thei
 
 Craftworld Eldar carry empty spirit stones to capture their spirits as their essence departs their bodies, snatching them from the thirsting maw of Slaanesh. These empty spirit stones have no effect besides providing this psychic assurance to the wearer. Farseers carry spirit stones that have taken on the spirits of their powerful predecessors into battle, so that they may call upon the psychic might of those who came before them in battle. Because spirit stones contain the essence of revered ancestors and represent the only way for an Eldar spirit to evade the incomprehensibly agonising embrace of Slaanesh, the Eldar value spirit stones in a way that most species cannot truly understand and do not hesitate to kill members of “lesser” species with the gall or bad fortune to come into possession of these treasured relics. Once per combat encounter, the wearer may tap into the power of his spirit stones during his Turn to use one of his Psychic Techniques as a Free Action.
 
-ERS]V&¶&+6]URcAdjTYZT6bfZa^
+Table 5–5: Eldar Psychic Equipm
 
 <!-- table: gear (structured; see tables/*-tables.json) -->
 
@@ -3274,7 +3274,7 @@ Movement: 5/10/15/30 Wounds: 30 Armour: Rune Armour, Ghosthelm (All 6). Total TB
 
 <!-- page 127 -->
 
-ERS]V&¶'+6]URc7RcdVVcEVTY_ZbfVd
+Table 5–6: Eldar Farseer Techniques
 
 Name Focus Time Sustain Focus Power Test Fortune Half Action Yes Psyniscience Battle Fate Half Action Yes Psyniscience Force of Asuryan Full Action Yes Psyniscience Crystal Seer Full Action No Psyniscience Eldritch Storm Half Action No Willpower Phoenix Spirit Full Action No Willpower Temporal Exile Full Action No Psyniscience Doom Half Action Yes Opposed Willpower
 
@@ -3360,7 +3360,7 @@ Focus Power Time: Full Action Focus Power Test: Psyniscience Range: 5m x Psy Rat
 
 Focus Power Time: Half Action Focus Power Test: Willpower Range: 5m x Psy Rating Radius Sustained: Yes The Spirit Shield technique allows the Void Dreamer to use his unique powers to protect himself and his allies against the depredations of enemy psykers and Daemons.
 
-ERS]V&¶(+6]URcG`ZU 5cVR ^VcEVTY_ZbfVd
+Table 5–7: Eldar Void Dreamer Techniques
 
 Upon activation, the power creates a powerful disruptive aura centred on the psyker. As long as the psyker sustains this power, each ally within range may use the Void Dreamer’s Willpower Characteristic instead of his own for Opposed Willpower Tests and Tests to resist Fear and Pinning.
 
@@ -3376,13 +3376,13 @@ Name Focus Time Sustain Focus Power Test Empyrean Hunter Full Action Yes Psynisc
 
 <!-- page 131 -->
 
-## @c\Adj\Vcd
+## Ork Psykers
 
 “Orkz is made fer fightin’! An’ dis is da fastest way to get to da fight! Now get in da Warp rift, ya grot! Two of da last three made it throo! Gork, I’ll showz ya—it’z safe!”
 
-–Final Words of Weirdboy Gazgrug E
+–Final Words of Weirdboy Gazgrug
 
-he Orks are an innately psychic species and they unconsciously generate a considerable amount of psychic “background noise,” an energy field known simply as “Da Waaagh!” This field grows more potent and more intense when the Orks themselves are excited, particularly during battle, creating an almost palpable tension that accompanies Ork hordes.
+The Orks are an innately psychic species and they unconsciously generate a considerable amount of psychic “background noise,” an energy field known simply as “Da Waaagh!” This field grows more potent and more intense when the Orks themselves are excited, particularly during battle, creating an almost palpable tension that accompanies Ork hordes.
 
 ## ORK WEIRDBOY
 
@@ -3468,13 +3468,13 @@ Movement: 3/6/9/18 Wounds: 30 Armour: Fancy kustom armour (All 6). Total TB: 10 
 
 <!-- page 134 -->
 
-CR\»8`]
+## Rak’Gol
 
 “You thought they couldn’t exist. You thought that the stories your squadmates told you were just meant to entertain you between engagements on long campaigns. You were wrong. They’re here now, and that means we are already dead. Dead!”
 
-–Sgt. Voran, speaking to his squad moments before leaping out a void-lock unshielded 2
+–Sgt. Voran, speaking to his squad moments before leaping out a void-lock unshielded
 
-n encounter with the Rak’Gol is an encounter with nightmares brought to waking life. A trio of hunters in a remote cave system or hundreds of the beasts crewing a voidship—either spells horrifying, panic-filled doom for the unfortunates who the Rak’Gol have marked for death. It is a rare event to stumble into a chance meeting with members of the Rak’Gol race. They do not talk to other races or trade with them. They hunt them. They harvest them for their technology and their knowledge. Other races are used to sharpen the murderous skills of the Rak’Gol, to enhance their capabilities, and to lead them ever closer to caches of Yu’Vath artefacts. In short, a confrontation with the Rak’Gol means that their prey has something the creatures want, and terror, fear, and savage destruction can help the hunters get it.
+An encounter with the Rak’Gol is an encounter with nightmares brought to waking life. A trio of hunters in a remote cave system or hundreds of the beasts crewing a voidship—either spells horrifying, panic-filled doom for the unfortunates who the Rak’Gol have marked for death. It is a rare event to stumble into a chance meeting with members of the Rak’Gol race. They do not talk to other races or trade with them. They hunt them. They harvest them for their technology and their knowledge. Other races are used to sharpen the murderous skills of the Rak’Gol, to enhance their capabilities, and to lead them ever closer to caches of Yu’Vath artefacts. In short, a confrontation with the Rak’Gol means that their prey has something the creatures want, and terror, fear, and savage destruction can help the hunters get it.
 
 ## TECHNO-SHAMANS
 
@@ -3514,7 +3514,7 @@ Focus Power Time: Half Action Focus Power Test: Willpower Range: 3m x Psy Rating
 
 <!-- page 136 -->
 
-ERS]V&¶*+EVTY_`DYR^R_EVTY_ZbfVd
+Table 5–9: Techno-Shaman Techniques
 
 Name Focus Time Sustain Focus Power Test Seize the Machine Full Action Yes Willpower Telekinetic Sledge Half Action No Willpower Distort Function Full Action Yes Willpower Reap the Flesh Half Action No Willpower Reweave Full Action No Willpower Open the Mind’s Eye Full Action No Opposed Willpower Flay Reality Full Action No Opposed Willpower
 
@@ -3536,7 +3536,7 @@ Focus Power Time: Full Action Focus Power Test: Opposed Willpower Range: 1m x Ps
 
 <!-- page 137 -->
 
-## DVcgR_ed`W eYVCfZ_`fd A`hVcd
+## Servants of the Ruinous Powers
 
 ## T’ZAR THE BROKER— HERALD OF TZEENTCH
 
@@ -3612,7 +3612,7 @@ Movement: 9/18/27/54 Wounds: 15 Armour: Daemonic Hide (All 4). Total TB: 8 Skill
 
 <!-- page 141 -->
 
-## 5RV^`_ EVTY_ZbfVd
+## Daemon Techniques
 
 “Steel thy soul against their blandishments. For if thou art pure, they hold no power over you. The Emperor protects His own.”
 
@@ -3636,7 +3636,7 @@ Focus Power Time: Full Action Focus Power Test: Opposed Willpower Range: 10m x P
 
 <!-- page 142 -->
 
-ERS]V&¶"!+5RV^`_ZTEVTY_ZbfVd
+Table 5–10: Daemonic Techniques
 
 Name Focus Time Sustain Focus Power Test Siren’s Whisper Half Action Yes Opposed Willpower Call to Ecstasy Full Action Yes Opposed Willpower Realm of Decay Half Action Yes Willpower Breath of the Plaguelord Full Action No Willpower Sorcerer’s Tribute Half Action No Willpower Fires of Revelation Full Action Yes Opposed Willpower
 
@@ -3678,7 +3678,7 @@ Prerequisites: Daemonic Trait
 
 Focus Power Time: Half Action Focus Power Test: Willpower Range: 20m x Psy Rating Sustained: No Some Daemons are capable of inflicting the twisting nature of the Warp directly upon their material targets. Those subjected to such attacks may become dramatically transformed by the Warp energy that wreathes them. Often, such an attack may appear as a searing blast of Warp-flame, symbolic of the many-coloured fires of Tzeentch. The Daemon activates this Technique by selecting a target within range and making a Focus Power Test. The attack deals 1d10 Energy Damage with a Pen of 5, plus an additional 1d10 Energy Damage per two Degrees of Success on the Focus Power Test. Any living creature affected by the Technique must immediately make a Challenging (+0)
 
-ERS]V&¶""+7ZcVd`WCVgV] ReZ`_EcR_dW`c^ReZ`_d
+Table 5–11: Fires of Revelation Transformations
 
 Psy Rating Extent of Mental Change 1–2 Minor preference, e.g. eat ing habit, common stylistic choice. 3–4 Strong preference, e.g. attitudes towards others , philosophical outlook. 5–6 Priority, e.g. goals, plans, visceral reactions. 7–8 Deep seated value, e.g. allegiance, ingrained cultural nature. 9+ Core Belief, e.g. faith, dreams, desires.
 
@@ -3692,11 +3692,13 @@ Focus Power Time: Full Action Focus Power Test: Opposed Willpower Range: 2m x Ps
 
 <!-- page 144 -->
 
-4YRcRTeVc_R^V
+Character name
 
-5VdTcZaeZ`_
+Rank Clan
 
-### 4YRcRTeVcZdeZTd
+Description
+
+### Characteristics
 
 Weapon Skill (WS)
 
@@ -3716,9 +3718,9 @@ Adv. Taken
 
 Adv. Taken
 
-ER]V_edEcRZed
+Talents & Traits
 
-### D\Z]]d
+### Skills
 
 ‘Ard Brutal Charge Da Power of Waaagh! Iron Jaw Make It Work Melee Weapon Training (Universal) Might Makes Right Mob Rule Non-Imperial Peer (Own Clan) Psy Rating 1 Sturdy Speak Not Unto the Alien True Grit Unnatural Toughness (x2) Xenos Weapon Training (Ork) _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________
 
@@ -3726,9 +3728,9 @@ BONUS
 
 Acrobatics (Ag) ________ Awareness (Per) _______ Barter (Fel) ___________ Blather (Fel) __________ Carouse (T) ___________ Charm (Fel) __________ Chem-Use (Int) ________ Ciphers (Int) __________ Climb (S) ____________ Command (Fel) ________ Commerce (Fel) _______ Common Lore (Int) (Orks) ______________ (War) ______________ __________________ __________________ Concealment (Ag) ______ Contortionist (Ag) ______ Deceive (Fel) __________ Demolition (Int) _______ Disguise (Fel) _________ Dodge (Ag) ___________ Drive (Ag)____________ __________________ Evaluate (Int) _________ Forbidden Lore (Int) __________________ __________________ __________________ __________________ Gamble (Int) __________ Inquiry (Fel) __________ Interrogation (WP) _____ Intimidate (S) _________ Invocation (WP) _______
 
-## HVZcUS`j4YRcRTeVcDYVVe
+## Weirdboy Character Sheet
 
-A]RjVc_R^V
+Player name
 
 Intelligence (Int)
 
@@ -3748,17 +3750,17 @@ Adv. Taken
 
 Adv. Taken
 
-### D\Z]]d4`_e
+### Skills (Cont.)
 
 BONUS
 
 Literacy (Int) __________ Logic (Int) ___________ Medicae (Int) _________ Navigation (Int) _______ (Surface) ____________ (Warp) _____________ Performer (Fel) __________________ Pilot (Ag) ____________ __________________ __________________ Psyniscience (Per) ______ Scholastic Lore (Int) __________________ __________________ __________________ __________________ Scrutiny (Per) _________ Search (Per) __________ Secret Tongue (Int) _____ Security (Ag) __________ Shadowing (Ag) _______ Silent Move (Ag) _______ Sleight of Hand (Ag) ____ Speak Language (Int) (Low Gothic) ________ (Ork) ______________ __________________ __________________ Survival (Int) __________ Swim (S) _____________ Tech-Use (Int)_________ Tracking (Int) _________ Trade (Int) ___________ __________________
 
-6iaVcZV_TVA`Z_ed Ac`Ãe7RTe`c
+Experience Points ProÃt Factor
 
 XP to Spend Total XP Spent
 
-@c\HVZcUS`jA`hVcDTR]V
+Ork Weirdboy Power Scale
 
 Starting_________________ Current _________________ Misfortunes ______________
 
@@ -3776,9 +3778,9 @@ Permission granted to photocopy for personal use. © Games Workshop Ltd 2012. Ch
 
 <!-- page 145 -->
 
-## HVZcUS`j4YRcRTeVcDYVVe
+## Weirdboy Character Sheet
 
->`gV^V_e
+Movement
 
 Half Move Full Move Charge Run Base Leap Base Jump
 
@@ -3800,17 +3802,17 @@ Adv. Taken
 
 Adv. Taken
 
-#### H62A@?
+#### WEAPON
 
 Name_______________________________________________ Class___________ Damage__________ Type______ Pen______ Range__________ RoF__________ Clip______ Reload______ Special Rules_________________________________________ ___________________________________________________
 
-#### H62A@?
+#### WEAPON
 
 Name_______________________________________________ Class___________ Damage__________ Type______ Pen______ Range__________ RoF__________ Clip______ Reload______ Special Rules_________________________________________ ___________________________________________________
 
-=ZWeZ_X Lift Carry Push
+Lifting Lift Carry Push
 
-7ReVA`Z_ed
+Fate Points
 
 Total Current
 
@@ -3818,9 +3820,9 @@ Roll Effect Mastered? 1–5 Anticlimactic Fizzle! (No effect) N/A 6–20 Frazzle
 
 Waaagh! Overload! Choose another 100 result and roll on Table 3–3: N/A ‘Eadbang (see page 59)
 
-"% %
+14 4
 
-4YRcRTeVcZdeZTd
+Characteristics
 
 Agility (Ag)
 
@@ -3842,45 +3844,45 @@ Adv. Taken
 
 Adv. Taken
 
-#### 8VRc
+#### Gear
 
 _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________
 
-2TbfZdZeZ`_d
+Acquisitions
 
 _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________
 
-:_dR_Zej
+Insanity
 
 Current Points ____________ Current _________________ ________________________ ________________________ ________________________
 
-2c^`fc
+Armour
 
 _________________________ _________________________ _________________________ _________________________ _________________________ _________________________
 
-H`f_Ud
+Wounds
 
 Total ___________________ Current __________________ Critical Damage ___________ Fatigue __________________
 
 Armour Weight
 
-9VRU 1-10
+Head 1-10
 
-TYPE: CZXYe2c^ 11-20
+TYPE: Right Arm 11-20
 
-=VWe2c^ 21-30
-
-TYPE:
+Left Arm 21-30
 
 TYPE:
 
-3`Uj 31-70
+TYPE:
+
+Body 31-70
 
 TYPE:
 
-CZXYe=VX 71-85
+Right Leg 71-85
 
-=VWe=VX 86-100
+Left Leg 86-100
 
 TYPE:
 

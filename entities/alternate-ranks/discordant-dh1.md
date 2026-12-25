@@ -3,7 +3,7 @@ title: "Discordant (DH1)"
 slug: discordant-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [elite-advance, line-dh1]
 sources:
@@ -36,8 +36,6 @@ Discordants are truly rare individuals, who can suppress a machine spirit and ef
 ## Effects
 
 Denormal Fault: A Discordant suffers a –10 Penalty to all Fellowship Tests involving any character who has bionics or any implanted machinery in his body.
-
-## Table2¶4:machinespiritdiscordia
 
 Machine Spirit Level Slight (simple bionics, lasgun, chainsword) 13 Common (simple cogitators, auspex, power 12 armour, explosive collar)
 

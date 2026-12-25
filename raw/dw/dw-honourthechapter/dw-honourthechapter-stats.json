@@ -1,7 +1,7 @@
 {
  "slug": "dw-honourthechapter",
  "pages": 146,
- "chars": 655451,
+ "chars": 655520,
  "avg_chars": 4489,
  "empty_pages": [
   2,
@@ -9,14 +9,14 @@
  ],
  "body_font_size": 10.0,
  "glyphs": 672332,
- "dup_dropped": 24811,
+ "dup_dropped": 24861,
  "rotated_dropped": 12027,
- "table_dropped": 3295,
- "running_dropped": 0,
- "drop_caps": 0,
+ "table_dropped": 3293,
+ "running_dropped": 139,
+ "drop_caps": 21,
  "tables_rendered": 4,
  "lig_joins": 0,
- "dup_ratio": 0.0369,
- "seconds": 30.7,
+ "dup_ratio": 0.037,
+ "seconds": 31.7,
  "error": null
 }

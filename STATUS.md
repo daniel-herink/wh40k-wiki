@@ -37,7 +37,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Background packages (DH1) | 64, plus an index | build_background_pages.py | done: 49 official, 15 fan |
 | Rogue Trader Origin Path | 43 choices, 5 stage pages | build_origin_pages.py | done |
 
-Build order: items, battlesuits, talents, traits, careers, ranks, modes, ranks again (for the links), powers, origins, background packages, ship and warrant path, DH2 options, BC archetypes, OW regiment options, regiments (link to the options) and specialities (read_tilted_notes.py first). Build the traits before the careers, which link to the Ascended Traits. scripts/run_pipeline.sh covers only tables, prose, descriptions and item pages.
+Build order: items, battlesuits, talents, traits, careers, ranks, modes, ranks again (for the links), powers, origins, background packages, ship and warrant path, DH2 options, BC archetypes, OW regiment options, regiments (link to the options) and specialities (read_tilted_notes.py first). Build the traits before the careers, which link to the Ascended Traits. scripts/rebuild_pages.sh runs all of this in order (--farm: as an LSF job, about 3 minutes) and is the check after every change to the prose. scripts/run_pipeline.sh covers only tables, prose, descriptions and item pages.
 
 ## Checks
 

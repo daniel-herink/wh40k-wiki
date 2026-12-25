@@ -3,7 +3,7 @@ title: "Crimson Guard (DH1)"
 slug: crimson-guard-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -55,10 +55,6 @@ It is likely that as the Acolyte spends experience on this Alternative Career, h
 ## Forge training
 
 The Venatorii differ from the Imperial Guard in virtually every way, and as a result the skill sets and personality traits that they bring into combat are quite removed from the norm. Crimson Guard do not use Table 2–6 Guardsman Characteristic Advances from page 69 of the DARK HERESY Core Rulebook, but instead use Table 2-1: Crimson Guard Characteristic Advances below.
-
-## Table21:crimsonguardcharacteristicadvances
-
-4cZ^d`_8fRcU2UgR_TVd Advance Cost Type Prerequisites
 
 †May be taken up to 2 times at this Rank.
 
