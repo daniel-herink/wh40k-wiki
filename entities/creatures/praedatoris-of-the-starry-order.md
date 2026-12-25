@@ -5,7 +5,7 @@ type: creature
 created: 2026-12-25
 updated: 2026-12-25
 lines: [dh1]
-tags: [creature, daemon-unaligned, line-dh1]
+tags: [creature, daemons-unaligned, line-dh1]
 sources:
   - "dh1/dh1-creatures-anathema p127"
   - "dh1/dh1-creatures-anathema p128"
@@ -13,7 +13,7 @@ sources:
 
 # Praedatoris of the Starry Order
 
-**Group:** [Daemon, unaligned](creatures.md#daemon-unaligned)
+**Group:** [Daemons, unaligned](creatures.md#daemons-unaligned)
 
 ## Profile
 

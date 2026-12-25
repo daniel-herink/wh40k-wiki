@@ -68,6 +68,8 @@ DROP = {("dw-corerulebook", "mechanicus implants"): "or outnumbers them", ("rt-c
 KEEP = {("rt-eldar-character-guide", "eldritch mastery"): 5, ("bc-core-rulebook", "warp weapons"): 1, ("ow-core-rulebook", "warp weapons"): 1, ("dw-corerulebook", "warp weapon"): 1,
         ("dh2-core-rulebook", "stuff of nightmares"): 1, ("dh2-core-rulebook", "daemonic (x)"): 1,
         ("dh1-haarlock-s-legacy-01-tattered-fates", "improved natural weapons"): 1,
+        ("dh1-haarlock-s-legacy-02-damned-cities", "improved natural weapons"): 1,              # then the footnote of the Daemon Shade, p. 59
+        ("dh1-core-rulebook", "mechanicus implants"): 13,                                       # then the example of choosing a Career Path
         ("dh1-humanity-s-shield-5-6-17", "not quite human"): 2, ("dh1-humanity-s-shield-5-6-17", "clumsy"): 1,
         ("dh1-the-lathe-worlds", "improved natural weapons"): 1, ("dh1-the-lathe-worlds", "labourer build"): 1,
         ("dh2-enemies-beyond", "blessing of tzeentch"): 4, ("dh2-enemies-beyond", "soporific musk"): 4,

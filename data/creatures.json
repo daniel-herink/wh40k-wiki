@@ -642,7 +642,7 @@
   },
   {
    "name": "Fury of Chaos",
-   "group": "Daemon, unaligned",
+   "group": "Daemons, unaligned",
    "book": "rt-thekoronusbestiary",
    "page": 121,
    "stop": "Screamer of Tzeentch",
@@ -663,7 +663,7 @@
   },
   {
    "name": "Veiled Deceit",
-   "group": "Daemon, unaligned",
+   "group": "Daemons, unaligned",
    "book": "rt-thekoronusbestiary",
    "page": 123,
    "stop": "USING CREATURES OF CHAOS IN GAMES",
