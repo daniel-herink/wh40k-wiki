@@ -13,7 +13,7 @@ sources:
 
 # Dire Avenger
 
-[Eldar](creatures.md#eldar). Dark Heresy (1st ed.).
+**Group:** [Eldar](creatures.md#eldar)
 
 ## Profile
 
@@ -35,7 +35,7 @@ sources:
 
 **Gear:** 2 clips of shuriken catapult ammunition, 2 clips of shuriken pistol ammunition, xenos–craft medikit, waystone gem, scanner, and helm incorporating re–breather, photo– visors and micro-bead
 
-**Threat Rating:** Xenos Minoris.
+**Threat Rating:** Xenos Minoris
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

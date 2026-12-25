@@ -13,7 +13,7 @@ sources:
 
 # Zoanthrope
 
-[Tyranids](creatures.md#tyranids). Deathwatch. Elite.
+**Group:** [Tyranids](creatures.md#tyranids)
 
 ## Profile
 
@@ -34,6 +34,8 @@ sources:
 **Armour:** Reinforced Chitin (All 6)
 
 **Gear:** None
+
+**Threat Rating:** Elite
 
 | Weapon | Damage | Pen |
 |---|---|---|

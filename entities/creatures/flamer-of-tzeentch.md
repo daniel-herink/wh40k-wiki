@@ -13,7 +13,7 @@ sources:
 
 # Flamer of Tzeentch
 
-[Daemons of Tzeentch](creatures.md#daemons-of-tzeentch). Dark Heresy (1st ed.).
+**Group:** [Daemons of Tzeentch](creatures.md#daemons-of-tzeentch)
 
 ## Profile
 
@@ -35,7 +35,7 @@ sources:
 
 **Armour:** None
 
-**Threat Rating:** Malleus Minoris.
+**Threat Rating:** Malleus Minoris
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

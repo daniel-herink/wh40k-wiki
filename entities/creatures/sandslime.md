@@ -3,7 +3,7 @@ title: "Sandslime"
 slug: sandslime
 type: creature
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 lines: [rt]
 tags: [creature, yuvath, line-rt]
 sources:
@@ -13,7 +13,7 @@ sources:
 
 # Sandslime
 
-[Yu’Vath](creatures.md#yuvath). Rogue Trader.
+**Group:** [Yu’Vath](creatures.md#yuvath)
 
 ## Profile
 

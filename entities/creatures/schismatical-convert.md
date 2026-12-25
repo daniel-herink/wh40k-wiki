@@ -14,7 +14,7 @@ sources:
 
 # Schismatical Convert
 
-[Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs). Dark Heresy (1st ed.).
+**Group:** [Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs)
 
 ## Profile
 
@@ -36,7 +36,7 @@ sources:
 
 **Gear:** Basic MIU interface, optical mechadendrite, manipulator mechadendrite, schismatical cogitator, microbead data communicator, dataline cables, 2 laspistol clips
 
-**Threat Rating:** Hereticus Terminus.
+**Threat Rating:** Hereticus Terminus
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

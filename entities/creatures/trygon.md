@@ -13,7 +13,7 @@ sources:
 
 # Trygon
 
-[Tyranids](creatures.md#tyranids). Deathwatch. Master.
+**Group:** [Tyranids](creatures.md#tyranids)
 
 ## Profile
 
@@ -32,6 +32,8 @@ sources:
 **Traits:** [Burrower](../traits/burrower.md) (3), [Crawler](../traits/crawler.md), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 4 (Terrifying), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Scything Talons), [Instinctive Behaviour](../traits/instinctive-behaviour.md) (Feed), [Multiple Arms](../traits/multiple-arms.md), [Natural Armour](../traits/natural-armour.md) (Thickened scales), [Size](../traits/size.md) (Massive), [Unnatural Strength](../traits/unnatural-characteristic.md) (x3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Unnatural Senses](../traits/unnatural-senses.md) (Ground sense), [Tyranid](../traits/tyranid.md)
 
 **Armour:** Thickened Scales (All 10)
+
+**Threat Rating:** Master
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|

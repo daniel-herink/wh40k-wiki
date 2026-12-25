@@ -12,7 +12,7 @@ sources:
 
 # Kyrus the Chantleader
 
-[Chaos Space Marines](npcs.md#chaos-space-marines). Deathwatch. Master.
+**Group:** [Chaos Space Marines](npcs.md#chaos-space-marines)
 
 ## Profile
 
@@ -31,6 +31,8 @@ sources:
 **Traits:** [From Beyond](../traits/from-beyond.md), [Size](../traits/size.md) (Hulking), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
 **Armour:** Corrupted power armour (Body 10, Arms and Legs 8, Head 8)
+
+**Threat Rating:** Master
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|

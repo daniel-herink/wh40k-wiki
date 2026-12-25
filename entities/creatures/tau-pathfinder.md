@@ -13,7 +13,7 @@ sources:
 
 # Tau Pathfinder
 
-[Tau Empire](creatures.md#tau-empire). Deathwatch. Troop.
+**Group:** [Tau Empire](creatures.md#tau-empire)
 
 ## Profile
 
@@ -32,6 +32,8 @@ sources:
 **Armour:** Tau Pathfinder Armour (Head 7, Body 7)
 
 **Gear:** Micro-bead, photo-visor and magnoculars incorporated into helmet
+
+**Threat Rating:** Troop
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

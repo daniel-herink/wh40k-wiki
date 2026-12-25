@@ -14,7 +14,7 @@ sources:
 
 # Ruination of Imperfect Beauty
 
-[Daemons of Slaanesh](creatures.md#daemons-of-slaanesh). Dark Heresy (1st ed.).
+**Group:** [Daemons of Slaanesh](creatures.md#daemons-of-slaanesh)
 
 ## Profile
 
@@ -32,7 +32,7 @@ sources:
 
 **Armour:** None
 
-**Threat Rating:** Malleus Minoris.
+**Threat Rating:** Malleus Minoris
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

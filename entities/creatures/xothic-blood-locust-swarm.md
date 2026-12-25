@@ -13,7 +13,7 @@ sources:
 
 # Xothic Blood Locust Swarm
 
-[Beasts and monsters](creatures.md#beasts-and-monsters). Dark Heresy (1st ed.).
+**Group:** [Beasts and monsters](creatures.md#beasts-and-monsters)
 
 ## Profile
 
@@ -33,7 +33,7 @@ sources:
 
 **Armour:** None
 
-**Threat Rating:** Xenos Majoris.
+**Threat Rating:** Xenos Majoris
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

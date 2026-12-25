@@ -13,7 +13,7 @@ sources:
 
 # Irradial Cogitator
 
-[Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs). Deathwatch. Master.
+**Group:** [Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs)
 
 ## Profile
 
@@ -35,9 +35,9 @@ sources:
 
 **Gear:** None
 
-| Weapon | Damage | Pen |
-|---|---|---|
-| None | — | — |
+**Threat Rating:** Master
+
+**Weapons:** None
 
 ### Special rules
 

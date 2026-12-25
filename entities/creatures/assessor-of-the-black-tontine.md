@@ -13,7 +13,7 @@ sources:
 
 # Assessor of the Black Tontine
 
-[Heretics and cultists](creatures.md#heretics-and-cultists). Dark Heresy (1st ed.).
+**Group:** [Heretics and cultists](creatures.md#heretics-and-cultists)
 
 ## Profile
 
@@ -35,7 +35,7 @@ sources:
 
 **Armour:** None
 
-**Threat Rating:** Malleus Minoris.
+**Threat Rating:** Malleus Minoris
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

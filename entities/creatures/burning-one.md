@@ -13,7 +13,7 @@ sources:
 
 # Burning One
 
-[Daemons, no single god](creatures.md#daemons-no-single-god). Dark Heresy (1st ed.).
+**Group:** [Daemons, no single god](creatures.md#daemons-no-single-god)
 
 ## Profile
 
@@ -35,7 +35,7 @@ sources:
 
 **Armour:** None
 
-**Threat Rating:** Malleus Extremis.
+**Threat Rating:** Malleus Extremis
 
 | Weapon | Damage | Pen |
 |---|---|---|

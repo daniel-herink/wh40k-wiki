@@ -13,7 +13,7 @@ sources:
 
 # Vespid Stingwing
 
-[Tau Empire](creatures.md#tau-empire). Deathwatch. Troop.
+**Group:** [Tau Empire](creatures.md#tau-empire)
 
 ## Profile
 
@@ -34,6 +34,8 @@ sources:
 **Armour:** Chitin (All 3)
 
 **Gear:** Strain Leader has Communion Helm
+
+**Threat Rating:** Troop
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|

@@ -13,7 +13,7 @@ sources:
 
 # Maw-fluke
 
-[Beasts and monsters](creatures.md#beasts-and-monsters). Dark Heresy (1st ed.).
+**Group:** [Beasts and monsters](creatures.md#beasts-and-monsters)
 
 ## Profile
 
@@ -33,7 +33,7 @@ sources:
 
 **Armour:** None (Head 7, Body 7, Legs 0)
 
-**Threat Rating:** Xenos Minoris.
+**Threat Rating:** Xenos Minoris
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

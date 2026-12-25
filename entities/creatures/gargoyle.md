@@ -12,7 +12,7 @@ sources:
 
 # Gargoyle
 
-[Tyranids](creatures.md#tyranids). Deathwatch. Troop.
+**Group:** [Tyranids](creatures.md#tyranids)
 
 ## Profile
 
@@ -33,6 +33,8 @@ sources:
 **Armour:** Chitinous Carapace (All 3)
 
 **Gear:** None
+
+**Threat Rating:** Troop
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

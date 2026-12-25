@@ -13,7 +13,7 @@ sources:
 
 # Venomthrope
 
-[Tyranids](creatures.md#tyranids). Deathwatch. Elite.
+**Group:** [Tyranids](creatures.md#tyranids)
 
 ## Profile
 
@@ -32,6 +32,8 @@ sources:
 **Traits:** [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 3 (Horrifying), [Hoverer](../traits/hoverer.md) (6), [Instinctive Behaviour](../traits/instinctive-behaviour.md) (Feed), [Multiple Arms](../traits/multiple-arms.md), [Natural Armour](../traits/natural-armour.md) (Reinforced Chitin), [Size](../traits/size.md) (Enormous), Spore Cloud, [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), Toxic Miasma, [Tyranid](../traits/tyranid.md)
 
 **Armour:** Reinforced Chitin (All 4)
+
+**Threat Rating:** Elite
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

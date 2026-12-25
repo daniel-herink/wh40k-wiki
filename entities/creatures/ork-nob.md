@@ -13,14 +13,14 @@ sources:
 
 # Ork Nob
 
-[Orks](creatures.md#orks). Dark Heresy (1st ed.), Rogue Trader.
+**Group:** [Orks](creatures.md#orks)
 
 ## At a glance
 
-| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 | 46 | 19 | 49 (8) | 47 (8) | 39 | 29 | 34 | 32 | 34 | 21 | 3/6/9/18 | Flak armour (Body 2) |
-| RT | 46 | 19 | 49 (8) | 47 (8) | 39 | 29 | 34 | 32 | 34 | 21 | 3/6/9/18 | Flak armour (Body 2) |
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 46 | 19 | 49 (8) | 47 (8) | 39 | 29 | 34 | 32 | 34 | 21 | 3/6/9/18 | Flak armour (Body 2) | Xenos Majoris |
+| RT | 46 | 19 | 49 (8) | 47 (8) | 39 | 29 | 34 | 32 | 34 | 21 | 3/6/9/18 | Flak armour (Body 2) | — |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -46,7 +46,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Gear:** 2d10 Ork teeth (“Teef ”), shiny bitz; some lucky Nobz have a pet Attack Squig
 
-**Threat Rating:** Xenos Majoris.
+**Threat Rating:** Xenos Majoris
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

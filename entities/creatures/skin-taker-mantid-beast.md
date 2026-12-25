@@ -13,7 +13,7 @@ sources:
 
 # Skin Taker (Mantid Beast)
 
-[Beasts and monsters](creatures.md#beasts-and-monsters). Dark Heresy (1st ed.).
+**Group:** [Beasts and monsters](creatures.md#beasts-and-monsters)
 
 ## Profile
 
@@ -33,7 +33,7 @@ sources:
 
 **Armour:** None (Head 2, Body 2, Legs 2)
 
-**Threat Rating:** Obscuro Majoris.
+**Threat Rating:** Obscuro Majoris
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

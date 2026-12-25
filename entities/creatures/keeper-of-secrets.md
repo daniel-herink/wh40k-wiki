@@ -13,7 +13,7 @@ sources:
 
 # Keeper of Secrets
 
-[Daemons of Slaanesh](creatures.md#daemons-of-slaanesh). Deathwatch. Master.
+**Group:** [Daemons of Slaanesh](creatures.md#daemons-of-slaanesh)
 
 ## Profile
 
@@ -30,6 +30,8 @@ sources:
 **Talents:** [Counter Attack](../talents/counter-attack.md), [Crippling Strike](../talents/crippling-strike.md), [Heightened Senses](../talents/heightened-senses.md) (All), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Psy Rating](../talents/psy-rating.md) (8), [Precise Blow](../talents/precise-blow.md), [Preternatural Speed](../talents/preternatural-speed.md), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md), [Wall of Steel](../talents/wall-of-steel.md)
 
 **Traits:** Aura of Acquiescence, [Daemonic](../traits/daemonic.md) (TB 14), Daemonic Presence, [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 4 (Terrifying), [From Beyond](../traits/from-beyond.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Daemonic Claws), [Multiple Arms](../traits/multiple-arms.md), [Size](../traits/size.md) (Massive), [Unnatural Fellowship](../traits/unnatural-characteristic.md) (x2), [Unnatural Strength](../traits/unnatural-characteristic.md) (x3), [Strong Minded](../talents/strong-minded.md), [The Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (3), [Warp Instability](../traits/warp-instability.md), [Warp Weapon](../traits/warp-weapons.md)
+
+**Threat Rating:** Master
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

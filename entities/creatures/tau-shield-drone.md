@@ -14,7 +14,7 @@ sources:
 
 # Tau Shield Drone
 
-[Tau Empire](creatures.md#tau-empire). Deathwatch.
+**Group:** [Tau Empire](creatures.md#tau-empire)
 
 ## Profile
 

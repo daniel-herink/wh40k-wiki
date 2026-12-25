@@ -12,7 +12,7 @@ sources:
 
 # Knarloc
 
-[Tau Empire](creatures.md#tau-empire). Deathwatch. Elite.
+**Group:** [Tau Empire](creatures.md#tau-empire)
 
 ## Profile
 
@@ -27,6 +27,8 @@ sources:
 **Skills:** Awareness (Per) +10
 
 **Traits:** [Bestial](../traits/bestial.md) (only applies if rider is killed), [Fieldcraft](../traits/fieldcraft-trait.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Weapon](../traits/natural-weapons.md) (Beak), [Size](../traits/size.md) (Hulking), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2)
+
+**Threat Rating:** Elite
 
 | Weapon | Damage | Pen |
 |---|---|---|

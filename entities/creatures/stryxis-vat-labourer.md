@@ -3,7 +3,7 @@ title: "Stryxis Vat-Labourer"
 slug: stryxis-vat-labourer
 type: creature
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 lines: [rt]
 tags: [creature, stryxis, line-rt]
 sources:
@@ -12,7 +12,7 @@ sources:
 
 # Stryxis Vat-Labourer
 
-[Stryxis](creatures.md#stryxis). Rogue Trader.
+**Group:** [Stryxis](creatures.md#stryxis)
 
 ## Profile
 

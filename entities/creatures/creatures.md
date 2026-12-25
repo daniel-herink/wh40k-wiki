@@ -18,7 +18,7 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Beasts and monsters
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Clawed Fiend](clawed-fiend.md) | RT | — | 48 | 5/10/15/30 | RT The Koronus Bestiary, p. 9 |
 | [Creeping Stalker](creeping-stalker.md) | RT | — | 12 | 1/1/1/1 | RT The Koronus Bestiary, p. 11 |
@@ -35,25 +35,25 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 | [Unquenched](unquenched.md) | RT | — | 20 | 4/8/12/24 | RT The Koronus Bestiary, p. 33 |
 | [Ur-Ghul](ur-ghul.md) | RT | — | 16 | 4/8/12/24 | RT The Koronus Bestiary, p. 35 |
 | [Void Kraken](void-kraken.md) | RT | — | 50 hull integrity | ship rules | RT The Koronus Bestiary, p. 37 |
-| [Vore-Weapon](vore-weapon.md) | DH1 | — | 5 | 5/10/15/30 | DH1 Creatures Anathema, p. 36 |
-| [Ripper Whip](ripper-whip.md) | DH1 | — | 40 | 1/1/1/1 | DH1 Creatures Anathema, p. 40 |
-| [Phyrr Cat](phyrr-cat.md) | DH1 | — | 19 | 10/20/30/60 | DH1 Creatures Anathema, p. 43 |
-| [Osedex](osedex.md) | DH1 | — | 35 | 4/8/12/24 | DH1 Creatures Anathema, p. 45 |
-| [Ambull](ambull.md) | DH1 | — | 22 | 5/10/15/30 | DH1 Creatures Anathema, p. 52 |
-| [Cruorian War Beast](cruorian-war-beast.md) | DH1 | — | 20 | 6/12/18/36 | DH1 Creatures Anathema, p. 54 |
-| [Fenksworld Pit Thing](fenksworld-pit-thing.md) | DH1 | — | 30 | 8/16/24/48 | DH1 Creatures Anathema, p. 56 |
-| [Gloomhaunt](gloomhaunt.md) | DH1 | — | 9 | 2/4/8/12 | DH1 Creatures Anathema, p. 59 |
-| [Maw-fluke](maw-fluke.md) | DH1 | — | 11 | 3/6/9/18 | DH1 Creatures Anathema, p. 61 |
-| [Sinophian Bore Worm](sinophian-bore-worm.md) | DH1 | — | 3 | 2/4/8/12 | DH1 Creatures Anathema, p. 63 |
-| [Skin Taker (Mantid Beast)](skin-taker-mantid-beast.md) | DH1 | — | 15 | 6/12/18/36 | DH1 Creatures Anathema, p. 65 |
-| [Stenchbeast](stenchbeast.md) | DH1 | — | 25 | 4/8/12/24 | DH1 Creatures Anathema, p. 67 |
-| [Xothic Blood Locust Swarm](xothic-blood-locust-swarm.md) | DH1 | — | 60 | 4/8/12/24 | DH1 Creatures Anathema, p. 73 |
+| [Vore-Weapon](vore-weapon.md) | DH1 | Xenos Minoris | 5 | 5/10/15/30 | DH1 Creatures Anathema, p. 36 |
+| [Ripper Whip](ripper-whip.md) | DH1 | Xenos Minoris | 40 | 1/1/1/1 | DH1 Creatures Anathema, p. 40 |
+| [Phyrr Cat](phyrr-cat.md) | DH1 | Xenos Minoris | 19 | 10/20/30/60 | DH1 Creatures Anathema, p. 43 |
+| [Osedex](osedex.md) | DH1 | Xenos Majoris | 35 | 4/8/12/24 | DH1 Creatures Anathema, p. 45 |
+| [Ambull](ambull.md) | DH1 | Xenos Minoris | 22 | 5/10/15/30 | DH1 Creatures Anathema, p. 52 |
+| [Cruorian War Beast](cruorian-war-beast.md) | DH1 | Xenos Minoris | 20 | 6/12/18/36 | DH1 Creatures Anathema, p. 54 |
+| [Fenksworld Pit Thing](fenksworld-pit-thing.md) | DH1 | Xenos Minoris | 30 | 8/16/24/48 | DH1 Creatures Anathema, p. 56 |
+| [Gloomhaunt](gloomhaunt.md) | DH1 | Xenos Minima | 9 | 2/4/8/12 | DH1 Creatures Anathema, p. 59 |
+| [Maw-fluke](maw-fluke.md) | DH1 | Xenos Minoris | 11 | 3/6/9/18 | DH1 Creatures Anathema, p. 61 |
+| [Sinophian Bore Worm](sinophian-bore-worm.md) | DH1 | Xenos Minoris | 3 | 2/4/8/12 | DH1 Creatures Anathema, p. 63 |
+| [Skin Taker (Mantid Beast)](skin-taker-mantid-beast.md) | DH1 | Obscuro Majoris | 15 | 6/12/18/36 | DH1 Creatures Anathema, p. 65 |
+| [Stenchbeast](stenchbeast.md) | DH1 | Malleus Minoris | 25 | 4/8/12/24 | DH1 Creatures Anathema, p. 67 |
+| [Xothic Blood Locust Swarm](xothic-blood-locust-swarm.md) | DH1 | Xenos Majoris | 60 | 4/8/12/24 | DH1 Creatures Anathema, p. 73 |
 | [Crotalid](crotalid.md) | DW | Troop | 20 | 4/8/12/24 | DW Mark of the Xenos, p. 68 |
 | [Diablodon](diablodon.md) | DW | Elite | 75 | 6/12/18/36 | DW Mark of the Xenos, p. 70 |
 
 ## Eldar
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Dark Reaper](dark-reaper.md) | RT | — | 18 | 5/10/15/30 | RT The Koronus Bestiary, p. 50 |
 | [Fire Dragon](fire-dragon.md) | RT | — | 16 | 5/10/15/30 | RT The Koronus Bestiary, p. 51 |
@@ -67,27 +67,27 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 | [Autarch](autarch.md) | RT | — | 38 | 6/12/18/36 | RT The Koronus Bestiary, p. 59 |
 | [Eldar Guardian/Corsair](eldar-guardian-corsair.md) | RT | — | 12 | 5/10/15/30 | RT The Koronus Bestiary, p. 61 |
 | [Avatar of Khaine](avatar-of-khaine.md) | RT | — | 145 | 8/16/24/48 | RT The Koronus Bestiary, p. 63 |
-| [Dire Avenger](dire-avenger.md) | DH1 | — | 15 | 5/10/15/30 | DH1 Creatures Anathema, p. 79 |
-| [Eldar Ranger](eldar-ranger.md) | DH1 | — | 11 | 5/10/15/30 | DH1 Creatures Anathema, p. 81 |
+| [Dire Avenger](dire-avenger.md) | DH1 | Xenos Minoris | 15 | 5/10/15/30 | DH1 Creatures Anathema, p. 79 |
+| [Eldar Ranger](eldar-ranger.md) | DH1 | Xenos Minoris | 11 | 5/10/15/30 | DH1 Creatures Anathema, p. 81 |
 
 ## Orks
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
-| [Ork Nob](ork-nob.md) | DH1 | — | 21 | 3/6/9/18 | DH1 Creatures Anathema, p. 100 |
+| [Ork Nob](ork-nob.md) | DH1 | Xenos Majoris | 21 | 3/6/9/18 | DH1 Creatures Anathema, p. 100 |
 | [Ork Nob](ork-nob.md) | RT | — | 21 | 3/6/9/18 | RT The Koronus Bestiary, p. 72 |
 | [Ork Kaptin](ork-kaptin.md) | RT | — | 50 | 4/8/12/24 | RT The Koronus Bestiary, p. 73 |
 | [Ork Kommando](ork-kommando.md) | RT | — | 15 | 3/6/12/18 | RT The Koronus Bestiary, p. 75 |
 | [Mad Dok](mad-dok.md) | RT | — | 25 | 3/6/9/18 | RT The Koronus Bestiary, p. 76 |
 | [Mekboy](mekboy.md) | RT | — | 22 | 3/6/9/18 | RT The Koronus Bestiary, p. 77 |
 | [Ork Speed Freak](ork-speed-freak.md) | RT | — | 15 | 3/6/12/18 | RT The Koronus Bestiary, p. 78 |
-| [Ork Boy](ork-boy.md) | DH1 | — | 12 | 3/6/12/18 | DH1 Creatures Anathema, p. 99 |
+| [Ork Boy](ork-boy.md) | DH1 | Xenos Minoris | 12 | 3/6/12/18 | DH1 Creatures Anathema, p. 99 |
 | [Ork Boy](ork-boy.md) | RT | — | 12 | 3/6/12/18 | RT The Koronus Bestiary, p. 80 |
 | [Ork Boy](ork-boy.md) | DW | Troop | 15 | 3/6/9/18 | DW Mark of the Xenos, p. 63 |
-| [Gretchin](gretchin.md) | DH1 | — | 7 | 4/8/12/24 | DH1 Creatures Anathema, p. 101 |
+| [Gretchin](gretchin.md) | DH1 | Xenos Minima | 7 | 4/8/12/24 | DH1 Creatures Anathema, p. 101 |
 | [Gretchin](gretchin.md) | RT | — | 7 | 3/6/12/18 | RT The Koronus Bestiary, p. 82 |
 | [Runtherd](runtherd.md) | RT | — | 15 | 3/6/12/18 | RT The Koronus Bestiary, p. 82 |
-| [Attack Squig](attack-squig.md) | DH1 | — | 12 | 3/6/9/24 | DH1 Creatures Anathema, p. 102 |
+| [Attack Squig](attack-squig.md) | DH1 | Xenos Minima | 12 | 3/6/9/24 | DH1 Creatures Anathema, p. 102 |
 | [Attack Squig](attack-squig.md) | RT | — | 12 | 3/6/9/24 | RT The Koronus Bestiary, p. 83 |
 | [Bomb Squig](bomb-squig.md) | RT | — | 10 | 3/6/9/24 | RT The Koronus Bestiary, p. 83 |
 | [Guard Squig](guard-squig.md) | RT | — | 15 | 3/6/9/24 | RT The Koronus Bestiary, p. 83 |
@@ -97,20 +97,20 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Rak’Gol
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Rak’Gol Abomination](rakgol-abomination.md) | RT | — | 35 | 5/10/15/30 | RT The Koronus Bestiary, p. 90 |
 | [Rak’Gol Render](rakgol-render.md) | RT | — | 33 | 5/10/15/30 | RT The Koronus Bestiary, p. 91 |
 
 ## Sslyth
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Sslyth Mercenary](sslyth-mercenary.md) | RT | — | 25 | 4/8/12/24 | RT The Koronus Bestiary, p. 93 |
 
 ## Stryxis
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Stryxis Nomad](stryxis-nomad.md) | RT | — | 13 | 4/8/12/24 | RT The Koronus Bestiary, p. 98 |
 | [Stryxis Master](stryxis-master.md) | RT | — | 16 | 4/8/12/24 | RT The Koronus Bestiary, p. 99 |
@@ -118,7 +118,7 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Yu’Vath
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Bone Conqueror](bone-conqueror.md) | RT | — | 62 | 3/6/9/18 | RT The Koronus Bestiary, p. 107 |
 | [Crystalwisp](crystalwisp.md) | RT | — | 25 | 4/8/12/24 | RT The Koronus Bestiary, p. 109 |
@@ -127,63 +127,63 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Daemons of Nurgle
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Beast of Nurgle](beast-of-nurgle.md) | RT | — | 25 | 2/4/6/12 | RT The Koronus Bestiary, p. 119 |
-| [Nurgling](nurgling.md) | DH1 | — | 6 | 1/2/4/8 | DH1 Creatures Anathema, p. 125 |
+| [Nurgling](nurgling.md) | DH1 | Malleus Minima | 6 | 1/2/4/8 | DH1 Creatures Anathema, p. 125 |
 | [Great Unclean One](great-unclean-one.md) | DW | Master | 273 | 4/8/12/24 | DW Mark of the Xenos, p. 103 |
 | [Plaguebearer](plaguebearer.md) | DW | Elite | 30 | 3/6/9/18 | DW Mark of the Xenos, p. 113 |
 
 ## Daemons of Khorne
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
-| [Flesh Hound of Khorne](flesh-hound-of-khorne.md) | DH1 | — | 15 | 7/14/28/56 | DH1 Creatures Anathema, p. 120 |
+| [Flesh Hound of Khorne](flesh-hound-of-khorne.md) | DH1 | Malleus Minoris | 15 | 7/14/28/56 | DH1 Creatures Anathema, p. 120 |
 | [Flesh Hound of Khorne](flesh-hound-of-khorne.md) | RT | — | 15 | 8/16/24/48 | RT The Koronus Bestiary, p. 120 |
-| [Juggernaut of Khorne](juggernaut-of-khorne.md) | DH1 | — | 20 | 6/12/18/36 | DH1 Creatures Anathema, p. 121 |
+| [Juggernaut of Khorne](juggernaut-of-khorne.md) | DH1 | Malleus Majoris | 20 | 6/12/18/36 | DH1 Creatures Anathema, p. 121 |
 | [Bloodthirster](bloodthirster.md) | DW | Master | 192 | 7/14/21/42 | DW Mark of the Xenos, p. 101 |
 | [Bloodletter](bloodletter.md) | DW | Elite | 25 | 4/8/12/24 | DW Mark of the Xenos, p. 110 |
 
 ## Daemons, no single god
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Fury of Chaos](fury-of-chaos.md) | RT | — | 15 | 4/8/12/24 | RT The Koronus Bestiary, p. 121 |
 | [Veiled Deceit](veiled-deceit.md) | RT | — | 10 | N/A | RT The Koronus Bestiary, p. 123 |
-| [Skin Taker (Warp Daemon)](skin-taker-warp-daemon.md) | DH1 | — | 15 | 4/8/12/24 | DH1 Creatures Anathema, p. 65 |
-| [Alley Reaper](alley-reaper.md) | DH1 | — | 15 | 4/8/12/24 | DH1 Creatures Anathema, p. 112 |
-| [Burning One](burning-one.md) | DH1 | — | 30 | 2/4/8/12 | DH1 Creatures Anathema, p. 114 |
-| [Daemonic Ammunition](daemonic-ammunition.md) | DH1 | — | 20 | 5/10/15/30 | DH1 Creatures Anathema, p. 116 |
-| [Lady of the Voids](lady-of-the-voids.md) | DH1 | — | 20 | 3/6/9/18 | DH1 Creatures Anathema, p. 123 |
-| [Praedatoris of the Starry Order](praedatoris-of-the-starry-order.md) | DH1 | — | 20 | 4/8/12/24 | DH1 Creatures Anathema, p. 127 |
+| [Skin Taker (Warp Daemon)](skin-taker-warp-daemon.md) | DH1 | Malleus Majoris | 15 | 4/8/12/24 | DH1 Creatures Anathema, p. 65 |
+| [Alley Reaper](alley-reaper.md) | DH1 | Malleus Minoris | 15 | 4/8/12/24 | DH1 Creatures Anathema, p. 112 |
+| [Burning One](burning-one.md) | DH1 | Malleus Extremis | 30 | 2/4/8/12 | DH1 Creatures Anathema, p. 114 |
+| [Daemonic Ammunition](daemonic-ammunition.md) | DH1 | Malleus Minoris | 20 | 5/10/15/30 | DH1 Creatures Anathema, p. 116 |
+| [Lady of the Voids](lady-of-the-voids.md) | DH1 | Malleus Majoris | 20 | 3/6/9/18 | DH1 Creatures Anathema, p. 123 |
+| [Praedatoris of the Starry Order](praedatoris-of-the-starry-order.md) | DH1 | Malleus Majoris | 20 | 4/8/12/24 | DH1 Creatures Anathema, p. 127 |
 
 ## Daemons of Tzeentch
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Screamer of Tzeentch](screamer-of-tzeentch.md) | RT | — | 15 | 8/16/24/48 | RT The Koronus Bestiary, p. 122 |
-| [Flamer of Tzeentch](flamer-of-tzeentch.md) | DH1 | — | 11 | 8/16/24/48 | DH1 Creatures Anathema, p. 118 |
+| [Flamer of Tzeentch](flamer-of-tzeentch.md) | DH1 | Malleus Minoris | 11 | 8/16/24/48 | DH1 Creatures Anathema, p. 118 |
 | [Lord of Change](lord-of-change.md) | DW | Master | 180 | 8/16/24/48 | DW Mark of the Xenos, p. 107 |
 | [Pink Horror](pink-horror.md) | DW | Elite | 18 | 3/6/9/18 | DW Mark of the Xenos, p. 112 |
 
 ## Mutants
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
-| [Hullghast](hullghast.md) | DH1 | — | 18 | 3/6/9/18 | DH1 Creatures Anathema, p. 10 |
-| [Transfigured](transfigured.md) | DH1 | — | 14 | 2/4/6/12 | DH1 Creatures Anathema, p. 12 |
+| [Hullghast](hullghast.md) | DH1 | Hereticus Minoris | 18 | 3/6/9/18 | DH1 Creatures Anathema, p. 10 |
+| [Transfigured](transfigured.md) | DH1 | Hereticus Extremis | 14 | 2/4/6/12 | DH1 Creatures Anathema, p. 12 |
 
 ## Tech-heresy and constructs
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
-| [Bronze Malifect](bronze-malifect.md) | DH1 | — | 20 | 3/6/9/18 | DH1 Creatures Anathema, p. 17 |
-| [Dreaming Dead](dreaming-dead.md) | DH1 | — | 20 | 3/6/9/18 | DH1 Creatures Anathema, p. 20 |
-| [False-Man of Nomen Ryne](false-man-of-nomen-ryne.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Creatures Anathema, p. 22 |
-| [Logos Daemonis](logos-daemonis.md) | DH1 | — | 30 | 6/12/18/36 | DH1 Creatures Anathema, p. 24 |
-| [Obliviate](obliviate.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Creatures Anathema, p. 27 |
-| [Schismatical Convert](schismatical-convert.md) | DH1 | — | 12 (Tech-priest) / 12 (Schismatical) | 3/6/9/18 | DH1 Creatures Anathema, p. 30 |
-| [Warp-tainted Servitor](warp-tainted-servitor.md) | DH1 | — | 16 | 2/4/6/12 | DH1 Creatures Anathema, p. 33 |
+| [Bronze Malifect](bronze-malifect.md) | DH1 | Malleus Minoris | 20 | 3/6/9/18 | DH1 Creatures Anathema, p. 17 |
+| [Dreaming Dead](dreaming-dead.md) | DH1 | Malleus Minoris | 20 | 3/6/9/18 | DH1 Creatures Anathema, p. 20 |
+| [False-Man of Nomen Ryne](false-man-of-nomen-ryne.md) | DH1 | Hereticus Minoris | 12 | 3/6/9/18 | DH1 Creatures Anathema, p. 22 |
+| [Logos Daemonis](logos-daemonis.md) | DH1 | Malleus Majoris | 30 | 6/12/18/36 | DH1 Creatures Anathema, p. 24 |
+| [Obliviate](obliviate.md) | DH1 | Hereticus Minoris | 10 | 3/6/9/18 | DH1 Creatures Anathema, p. 27 |
+| [Schismatical Convert](schismatical-convert.md) | DH1 | Hereticus Terminus | 12 (Tech-priest) / 12 (Schismatical) | 3/6/9/18 | DH1 Creatures Anathema, p. 30 |
+| [Warp-tainted Servitor](warp-tainted-servitor.md) | DH1 | Hereticus Minoris | 16 | 2/4/6/12 | DH1 Creatures Anathema, p. 33 |
 | [Irradial Cogitator](irradial-cogitator.md) | DW | Master | — | — | DW Mark of the Xenos, p. 89 |
 | [Samech Redemption Servitor](samech-redemption-servitor.md) | DW | Elite | 25 | 5/10/15/30 | DW Mark of the Xenos, p. 91 |
 | [Slinnar War Machine](slinnar-war-machine.md) | DW | Elite | 30 | 5/10/15/30 | DW Mark of the Xenos, p. 93 |
@@ -191,20 +191,20 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Other xenos
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
-| [Enoulian Warrior](enoulian-warrior.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Creatures Anathema, p. 87 |
-| [Enslaver](enslaver.md) | DH1 | — | 25 | 2/4/8/12 | DH1 Creatures Anathema, p. 89 |
-| [Simulacrum](simulacrum.md) | DH1 | — | 15 | 4/8/12/24 | DH1 Creatures Anathema, p. 105 |
+| [Enoulian Warrior](enoulian-warrior.md) | DH1 | Xenos Minoris | 12 | 3/6/9/18 | DH1 Creatures Anathema, p. 87 |
+| [Enslaver](enslaver.md) | DH1 | Xenos Terminus | 25 | 2/4/8/12 | DH1 Creatures Anathema, p. 89 |
+| [Simulacrum](simulacrum.md) | DH1 | Xenos Minoris | 15 | 4/8/12/24 | DH1 Creatures Anathema, p. 105 |
 | [Lacrymole](lacrymole.md) | DW | Elite | 30 | 5/10/15/30 | DW Mark of the Xenos, p. 72 |
 | [Loxatl Mercenary](loxatl-mercenary.md) | DW | Troop | 28 | 8/16/24/48 | DW Mark of the Xenos, p. 74 |
 
 ## Tyranids
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
-| [Genestealer](genestealer.md) | DH1 | — | 16 | 12/24/36/72 | DH1 Creatures Anathema, p. 91 |
-| [Lictor](lictor.md) | DH1 | — | 25 | 6/12/18/36 | DH1 Creatures Anathema, p. 94 |
+| [Genestealer](genestealer.md) | DH1 | Xenos Majoris | 16 | 12/24/36/72 | DH1 Creatures Anathema, p. 91 |
+| [Lictor](lictor.md) | DH1 | Xenos Terminus | 25 | 6/12/18/36 | DH1 Creatures Anathema, p. 94 |
 | [Lictor](lictor.md) | DW | Elite | 40 | 6/12/18/36 | DW Mark of the Xenos, p. 43 |
 | [Carnifex](carnifex.md) | DW | Elite | 100 | 5/10/15/30 | DW Mark of the Xenos, p. 36 |
 | [Dagon Overlord](dagon-overlord.md) | DW | Master | 180 | 7/14/21/42 | DW Mark of the Xenos, p. 39 |
@@ -220,23 +220,23 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Heretics and cultists
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
-| [Assessor of the Black Tontine](assessor-of-the-black-tontine.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Creatures Anathema, p. 110 |
+| [Assessor of the Black Tontine](assessor-of-the-black-tontine.md) | DH1 | Malleus Minoris | 15 | 3/6/9/18 | DH1 Creatures Anathema, p. 110 |
 | [Apostate Cardinal](apostate-cardinal.md) | DW | Master | 23 | 3/6/9/18 | DW Mark of the Xenos, p. 81 |
 | [Pontifex Guard](pontifex-guard.md) | DW | Elite | 25 | 4/8/12/24 | DW Mark of the Xenos, p. 84 |
 
 ## Daemons of Slaanesh
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
-| [Ruination of Imperfect Beauty](ruination-of-imperfect-beauty.md) | DH1 | — | 25 | 4/8/12/24 | DH1 Creatures Anathema, p. 129 |
+| [Ruination of Imperfect Beauty](ruination-of-imperfect-beauty.md) | DH1 | Malleus Minoris | 25 | 4/8/12/24 | DH1 Creatures Anathema, p. 129 |
 | [Keeper of Secrets](keeper-of-secrets.md) | DW | Master | 180 | 8/16/24/48 | DW Mark of the Xenos, p. 105 |
 | [Daemonette](daemonette.md) | DW | Elite | 20 | 5/10/15/30 | DW Mark of the Xenos, p. 111 |
 
 ## Tau Empire
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Broadside Battlesuit](broadside-battlesuit.md) | DW | Elite | 30 | 4/8/12/28 | DW Mark of the Xenos, p. 12 |
 | [Tau Ethereal](tau-ethereal.md) | DW | Master | 20 | 3/6/9/18 | DW Mark of the Xenos, p. 17 |
@@ -252,7 +252,7 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 
 ## Chaos Space Marines
 
-| Name | Game line | Tier | Wounds | Movement | Source |
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Chaos Space Marine Sorcerer](chaos-space-marine-sorcerer.md) | DW | Elite | 30 | 5/10/15/30 | DW Mark of the Xenos, p. 114 |
 | [Khorne Berzerker](khorne-berzerker.md) | DW | Elite | 30 | 5/10/15/30 | DW Mark of the Xenos, p. 116 |

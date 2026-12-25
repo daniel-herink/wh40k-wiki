@@ -13,14 +13,14 @@ sources:
 
 # Gretchin
 
-[Orks](creatures.md#orks). Dark Heresy (1st ed.), Rogue Trader.
+**Group:** [Orks](creatures.md#orks)
 
 ## At a glance
 
-| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 | 18 | 34 | 18 | 19 (2) | 36 | 33 | 37 | 22 | 24 | 7 | 4/8/12/24 | None |
-| RT | 18 | 34 | 18 | 19 (2) | 44 | 33 | 37 | 22 | 24 | 7 | 3/6/12/18 | None |
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 18 | 34 | 18 | 19 (2) | 36 | 33 | 37 | 22 | 24 | 7 | 4/8/12/24 | None | Xenos Minima |
+| RT | 18 | 34 | 18 | 19 (2) | 44 | 33 | 37 | 22 | 24 | 7 | 3/6/12/18 | None | — |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -44,7 +44,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Armour:** None
 
-**Threat Rating:** Xenos Minima.
+**Threat Rating:** Xenos Minima
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

@@ -13,7 +13,7 @@ sources:
 
 # Purestrain Genestealer
 
-[Tyranids](creatures.md#tyranids). Deathwatch. Elite.
+**Group:** [Tyranids](creatures.md#tyranids)
 
 ## Profile
 
@@ -32,6 +32,8 @@ sources:
 **Traits:** [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 2 (Frightening), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Rending Claws), [Multiple Arms](../traits/multiple-arms.md), [Natural Armour](../traits/natural-armour.md) (Reinforced Chitin), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2), [Unnatural Speed](../traits/unnatural-speed.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Tyranid](../traits/tyranid.md)
 
 **Armour:** Reinforced Chitin (All 4)
+
+**Threat Rating:** Elite
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

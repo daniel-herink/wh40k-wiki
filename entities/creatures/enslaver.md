@@ -13,7 +13,7 @@ sources:
 
 # Enslaver
 
-[Other xenos](creatures.md#other-xenos). Dark Heresy (1st ed.).
+**Group:** [Other xenos](creatures.md#other-xenos)
 
 ## Profile
 
@@ -35,11 +35,9 @@ sources:
 
 **Armour:** None
 
-**Threat Rating:** Xenos Terminus.
+**Threat Rating:** Xenos Terminus
 
-| Weapon | Damage | Pen |
-|---|---|---|
-| None | — | — |
+**Weapons:** None
 
 ### Special rules
 

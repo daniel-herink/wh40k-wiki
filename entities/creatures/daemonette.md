@@ -12,7 +12,7 @@ sources:
 
 # Daemonette
 
-[Daemons of Slaanesh](creatures.md#daemons-of-slaanesh). Deathwatch. Elite.
+**Group:** [Daemons of Slaanesh](creatures.md#daemons-of-slaanesh)
 
 ## Profile
 
@@ -29,6 +29,8 @@ sources:
 **Talents:** [Fearless](../talents/fearless.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
 
 **Traits:** [Daemonic](../traits/daemonic.md) (TB 6), Daemonic Presence, [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Weapons](../traits/natural-weapons.md) (Claws), [Preternatural Speed](../traits/preternatural-speed-trait.md), [Strange Physiology](../traits/strange-physiology.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2), [Warp Instability](../traits/warp-instability.md)
+
+**Threat Rating:** Elite
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

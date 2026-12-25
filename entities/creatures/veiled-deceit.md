@@ -3,7 +3,7 @@ title: "Veiled Deceit"
 slug: veiled-deceit
 type: creature
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 lines: [rt]
 tags: [creature, daemons-no-single-god, line-rt]
 sources:
@@ -13,7 +13,7 @@ sources:
 
 # Veiled Deceit
 
-[Daemons, no single god](creatures.md#daemons-no-single-god). Rogue Trader.
+**Group:** [Daemons, no single god](creatures.md#daemons-no-single-god)
 
 ## Profile
 

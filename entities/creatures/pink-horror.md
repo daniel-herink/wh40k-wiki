@@ -12,7 +12,7 @@ sources:
 
 # Pink Horror
 
-[Daemons of Tzeentch](creatures.md#daemons-of-tzeentch). Deathwatch. Elite.
+**Group:** [Daemons of Tzeentch](creatures.md#daemons-of-tzeentch)
 
 ## Profile
 
@@ -29,6 +29,8 @@ sources:
 **Talents:** [Fearless](../talents/fearless.md)
 
 **Traits:** [Daemonic](../traits/daemonic.md) (TB 6), Daemonic Presence, [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Weapons](../traits/natural-weapons.md) (Claws), [Strange Physiology](../traits/strange-physiology.md), [Warp Instability](../traits/warp-instability.md)
+
+**Threat Rating:** Elite
 
 | Weapon | Range | RoF | Damage | Pen |
 |---|---|---|---|---|

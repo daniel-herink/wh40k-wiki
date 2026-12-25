@@ -3,7 +3,7 @@ title: "Autarch"
 slug: autarch
 type: creature
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 lines: [rt]
 tags: [creature, eldar, line-rt]
 sources:
@@ -13,7 +13,7 @@ sources:
 
 # Autarch
 
-[Eldar](creatures.md#eldar). Rogue Trader.
+**Group:** [Eldar](creatures.md#eldar)
 
 ## Profile
 

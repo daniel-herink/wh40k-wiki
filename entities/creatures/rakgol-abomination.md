@@ -3,7 +3,7 @@ title: "Rak\u2019Gol Abomination"
 slug: rakgol-abomination
 type: creature
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 lines: [rt]
 tags: [creature, rakgol, line-rt]
 sources:
@@ -12,7 +12,7 @@ sources:
 
 # Rak’Gol Abomination
 
-[Rak’Gol](creatures.md#rakgol). Rogue Trader.
+**Group:** [Rak’Gol](creatures.md#rakgol)
 
 ## Profile
 

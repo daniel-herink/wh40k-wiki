@@ -16,14 +16,14 @@ sources:
 
 # Lictor
 
-[Tyranids](creatures.md#tyranids). Dark Heresy (1st ed.), Deathwatch.
+**Group:** [Tyranids](creatures.md#tyranids)
 
 ## At a glance
 
-| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 | 65 | — | 63 (12) | 60 | 50 (10) | 25 | 45 (8) | 45 | — | 25 | 6/12/18/36 | None (Head 2, Arms 2, Body 2, Legs 2) |
-| DW (Elite) | 65 | — | 65 (12) | 40 (8) | 40 (8) | 25 | 45 (8) | 45 | — | 40 | 6/12/18/36 | Reinforced Chitin (All 6) |
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 65 | — | 63 (12) | 60 | 50 (10) | 25 | 45 (8) | 45 | — | 25 | 6/12/18/36 | None (Head 2, Arms 2, Body 2, Legs 2) | Xenos Terminus |
+| DW | 65 | — | 65 (12) | 40 (8) | 40 (8) | 25 | 45 (8) | 45 | — | 40 | 6/12/18/36 | Reinforced Chitin (All 6) | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -47,7 +47,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Armour:** None (Head 2, Arms 2, Body 2, Legs 2)
 
-**Threat Rating:** Xenos Terminus.
+**Threat Rating:** Xenos Terminus
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
@@ -106,6 +106,8 @@ _Source: DH1 Creatures Anathema, p. 94–96_
 **Armour:** Reinforced Chitin (All 6)
 
 **Gear:** None
+
+**Threat Rating:** Elite
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

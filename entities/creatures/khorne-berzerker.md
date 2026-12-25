@@ -13,7 +13,7 @@ sources:
 
 # Khorne Berzerker
 
-[Chaos Space Marines](creatures.md#chaos-space-marines). Deathwatch. Elite.
+**Group:** [Chaos Space Marines](creatures.md#chaos-space-marines)
 
 ## Profile
 
@@ -34,6 +34,8 @@ sources:
 **Armour:** Astartes power armour (Head 8, Arms 8, Body 10, Legs 8)
 
 **Gear:** 2 bolt pistol magazines, frag grenades
+
+**Threat Rating:** Elite
 
 | Weapon | Range | RoF | Damage | Pen | Reload | Special |
 |---|---|---|---|---|---|---|

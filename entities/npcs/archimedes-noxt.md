@@ -13,7 +13,7 @@ sources:
 
 # Archimedes Noxt
 
-[Mutants](npcs.md#mutants). Dark Heresy (1st ed.).
+**Group:** [Mutants](npcs.md#mutants)
 
 ## Profile
 
@@ -45,7 +45,7 @@ sources:
 
 **Gear:** 4 Hand cannon ammunition clips (mix of man-stopper and dumdum), functional but well-made loose clothing, large tinted eyeglasses, 12 lho-sticks, makeup kit, 4 different ident slates, lascutter, manacles, multikey, micro-bead, 3d10 Throne Gelt, 100xd10 Throne Gelt in hidden belt pouch, concealed pouch with precious gems or metals (worth 50xd10 Gelt)
 
-**Threat Rating:** Hereticus Minoris.
+**Threat Rating:** Hereticus Minoris
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

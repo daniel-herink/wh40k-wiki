@@ -3,7 +3,7 @@ title: "Ork Kaptin"
 slug: ork-kaptin
 type: creature
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 lines: [rt]
 tags: [creature, orks, line-rt]
 sources:
@@ -13,7 +13,7 @@ sources:
 
 # Ork Kaptin
 
-[Orks](creatures.md#orks). Rogue Trader.
+**Group:** [Orks](creatures.md#orks)
 
 ## Profile
 

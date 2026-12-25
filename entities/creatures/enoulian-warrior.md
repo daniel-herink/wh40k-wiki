@@ -13,7 +13,7 @@ sources:
 
 # Enoulian Warrior
 
-[Other xenos](creatures.md#other-xenos). Dark Heresy (1st ed.).
+**Group:** [Other xenos](creatures.md#other-xenos)
 
 ## Profile
 
@@ -35,7 +35,7 @@ sources:
 
 **Gear:** Bandolier, boots, 6 ammunition crystals, food rations and canteen of liquid (both mildly poisonous to humans), medikit (xeno), unknown xeno device (multi-use tool)
 
-**Threat Rating:** Xenos Minoris.
+**Threat Rating:** Xenos Minoris
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

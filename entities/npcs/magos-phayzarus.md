@@ -14,7 +14,7 @@ sources:
 
 # Magos Phayzarus
 
-[Tech-heresy and constructs](npcs.md#tech-heresy-and-constructs). Deathwatch. Master.
+**Group:** [Tech-heresy and constructs](npcs.md#tech-heresy-and-constructs)
 
 ## Profile
 
@@ -35,6 +35,8 @@ sources:
 **Armour:** The Bones of Subversion (All 9, total 12 including The Flesh is Weak)
 
 **Gear:** Auspex, Teleportation Net
+
+**Threat Rating:** Master
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

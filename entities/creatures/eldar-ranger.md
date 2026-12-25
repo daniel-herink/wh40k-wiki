@@ -13,7 +13,7 @@ sources:
 
 # Eldar Ranger
 
-[Eldar](creatures.md#eldar). Dark Heresy (1st ed.).
+**Group:** [Eldar](creatures.md#eldar)
 
 ## Profile
 
@@ -35,7 +35,7 @@ sources:
 
 **Gear:** Cameleoline cloak, 2 clips of Ranger Long Rifle ammunition, 2 clips of Shuriken Pistol ammunition, xeno– craft magnoculars, waystone gem, token of a xenos deity
 
-**Threat Rating:** Xenos Minoris.
+**Threat Rating:** Xenos Minoris
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

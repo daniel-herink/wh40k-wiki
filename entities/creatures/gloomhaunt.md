@@ -12,7 +12,7 @@ sources:
 
 # Gloomhaunt
 
-[Beasts and monsters](creatures.md#beasts-and-monsters). Dark Heresy (1st ed.).
+**Group:** [Beasts and monsters](creatures.md#beasts-and-monsters)
 
 ## Profile
 
@@ -30,7 +30,7 @@ sources:
 
 **Armour:** None
 
-**Threat Rating:** Xenos Minima.
+**Threat Rating:** Xenos Minima
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

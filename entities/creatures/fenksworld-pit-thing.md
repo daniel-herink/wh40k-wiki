@@ -14,7 +14,7 @@ sources:
 
 # Fenksworld Pit Thing
 
-[Beasts and monsters](creatures.md#beasts-and-monsters). Dark Heresy (1st ed.).
+**Group:** [Beasts and monsters](creatures.md#beasts-and-monsters)
 
 ## Profile
 
@@ -34,7 +34,7 @@ sources:
 
 **Armour:** None
 
-**Threat Rating:** Xenos Minoris.
+**Threat Rating:** Xenos Minoris
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

@@ -13,7 +13,7 @@ sources:
 
 # Lord of Change
 
-[Daemons of Tzeentch](creatures.md#daemons-of-tzeentch). Deathwatch. Master.
+**Group:** [Daemons of Tzeentch](creatures.md#daemons-of-tzeentch)
 
 ## Profile
 
@@ -30,6 +30,8 @@ sources:
 **Talents:** [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Lightning Attack](../talents/lightning-attack.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Swift Attack](../talents/swift-attack.md), [Strong Minded](../talents/strong-minded.md)
 
 **Traits:** [Daemonic](../traits/daemonic.md), Daemonic Presence (TB 12), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 4 (Terrifying), [Flyer](../traits/flyer.md) (10), [From Beyond](../traits/from-beyond.md), [Size](../traits/size.md) (Massive), [The Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Claws and Beak), [Unnatural Strength](../traits/unnatural-characteristic.md) (x3), [Unnatural Intelligence](../traits/unnatural-characteristic.md) (x3), [Unnatural Willpower](../traits/unnatural-characteristic.md) (x2), [Warp Instability](../traits/warp-instability.md)
+
+**Threat Rating:** Master
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

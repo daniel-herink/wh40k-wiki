@@ -12,7 +12,7 @@ sources:
 
 # Kroot Hound
 
-[Tau Empire](creatures.md#tau-empire). Deathwatch. Troop.
+**Group:** [Tau Empire](creatures.md#tau-empire)
 
 ## Profile
 
@@ -29,6 +29,8 @@ sources:
 **Talents:** [Heightened Senses](../talents/heightened-senses.md) (Hearing, Smell), [Sprint](../talents/sprint.md), [Takedown](../talents/takedown.md)
 
 **Traits:** [Bestial](../traits/bestial.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Weapon](../traits/natural-weapons.md) (Kroot Beak), [Quadruped](../traits/quadruped.md)
+
+**Threat Rating:** Troop
 
 | Weapon | Damage | Pen |
 |---|---|---|

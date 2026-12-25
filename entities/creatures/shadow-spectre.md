@@ -3,7 +3,7 @@ title: "Shadow Spectre"
 slug: shadow-spectre
 type: creature
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 lines: [rt]
 tags: [creature, eldar, line-rt]
 sources:
@@ -12,7 +12,7 @@ sources:
 
 # Shadow Spectre
 
-[Eldar](creatures.md#eldar). Rogue Trader.
+**Group:** [Eldar](creatures.md#eldar)
 
 ## Profile
 

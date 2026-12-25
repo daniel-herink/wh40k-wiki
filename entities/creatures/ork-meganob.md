@@ -12,7 +12,7 @@ sources:
 
 # Ork Meganob
 
-[Orks](creatures.md#orks). Deathwatch. Elite.
+**Group:** [Orks](creatures.md#orks)
 
 ## Profile
 
@@ -33,6 +33,8 @@ sources:
 **Armour:** Mega-armour (Body 14, Arms and Legs 10, Head 6)
 
 **Gear:** 5d10 Ork Teeth (“teef ”), lots of shiny bitz, small pet hair Squig
+
+**Threat Rating:** Elite
 
 | Weapon | Range | RoF | Damage | Pen | Reload | Special |
 |---|---|---|---|---|---|---|

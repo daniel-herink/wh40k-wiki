@@ -13,7 +13,7 @@ sources:
 
 # Nurgling
 
-[Daemons of Nurgle](creatures.md#daemons-of-nurgle). Dark Heresy (1st ed.).
+**Group:** [Daemons of Nurgle](creatures.md#daemons-of-nurgle)
 
 ## Profile
 
@@ -33,7 +33,7 @@ sources:
 
 **Armour:** None
 
-**Threat Rating:** Malleus Minima.
+**Threat Rating:** Malleus Minima
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

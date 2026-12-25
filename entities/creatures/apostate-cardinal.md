@@ -14,7 +14,7 @@ sources:
 
 # Apostate Cardinal
 
-[Heretics and cultists](creatures.md#heretics-and-cultists). Deathwatch. Master.
+**Group:** [Heretics and cultists](creatures.md#heretics-and-cultists)
 
 ## Profile
 
@@ -33,6 +33,8 @@ sources:
 **Armour:** Concealed xeno-mesh (Body, Legs 3)
 
 **Gear:** Ornate robes of office, various blasphemous and highly damning texts
+
+**Threat Rating:** Master
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

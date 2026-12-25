@@ -13,7 +13,7 @@ sources:
 
 # Great Unclean One
 
-[Daemons of Nurgle](creatures.md#daemons-of-nurgle). Deathwatch. Master.
+**Group:** [Daemons of Nurgle](creatures.md#daemons-of-nurgle)
 
 ## Profile
 
@@ -30,6 +30,8 @@ sources:
 **Talents:** [True Grit](../talents/true-grit.md), [Strong Minded](../talents/strong-minded.md), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Die Hard](../talents/die-hard.md)
 
 **Traits:** [Crawler](../traits/crawler.md), [Daemonic](../traits/daemonic.md) (TB 14), Daemonic Presence, [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 4 (Terrifying), [From Beyond](../traits/from-beyond.md), [Regeneration](../traits/regeneration.md) (5), [Size](../traits/size.md) (Massive), [Unnatural Strength](../traits/unnatural-characteristic.md) (x3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Unnatural Willpower](../traits/unnatural-characteristic.md) (x2), [Warp Instability](../traits/warp-instability.md)
+
+**Threat Rating:** Master
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

@@ -14,7 +14,7 @@ sources:
 
 # Tau Ethereal
 
-[Tau Empire](creatures.md#tau-empire). Deathwatch. Master.
+**Group:** [Tau Empire](creatures.md#tau-empire)
 
 ## Profile
 
@@ -33,6 +33,8 @@ sources:
 **Armour:** None
 
 **Gear:** Ornate robes, various symbols of office, micro-bead
+
+**Threat Rating:** Master
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

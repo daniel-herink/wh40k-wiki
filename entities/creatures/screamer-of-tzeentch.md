@@ -3,7 +3,7 @@ title: "Screamer of Tzeentch"
 slug: screamer-of-tzeentch
 type: creature
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 lines: [rt]
 tags: [creature, daemons-of-tzeentch, line-rt]
 sources:
@@ -12,7 +12,7 @@ sources:
 
 # Screamer of Tzeentch
 
-[Daemons of Tzeentch](creatures.md#daemons-of-tzeentch). Rogue Trader.
+**Group:** [Daemons of Tzeentch](creatures.md#daemons-of-tzeentch)
 
 ## Profile
 

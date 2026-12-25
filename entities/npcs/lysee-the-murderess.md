@@ -14,7 +14,7 @@ sources:
 
 # Lysee the Murderess
 
-[Tech-heresy and constructs](npcs.md#tech-heresy-and-constructs). Dark Heresy (1st ed.).
+**Group:** [Tech-heresy and constructs](npcs.md#tech-heresy-and-constructs)
 
 ## Profile
 
@@ -34,7 +34,7 @@ sources:
 
 **Gear:** Charms, chalk, salves, servitor-slaver needles, fragment of the Tome of Ammicus Tole, array of minor tech-devices, 2 hand flamer canisters, 2 warp-tainted manufactory servitors
 
-**Threat Rating:** Hereticus Minoris.
+**Threat Rating:** Hereticus Minoris
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

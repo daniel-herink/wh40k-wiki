@@ -13,7 +13,7 @@ sources:
 
 # Tyrant Guard
 
-[Tyranids](creatures.md#tyranids). Deathwatch. Elite.
+**Group:** [Tyranids](creatures.md#tyranids)
 
 ## Profile
 
@@ -34,6 +34,8 @@ sources:
 **Armour:** Bonded Exoskeleton (All 10)
 
 **Gear:** None
+
+**Threat Rating:** Elite
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

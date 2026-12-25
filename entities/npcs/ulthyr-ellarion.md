@@ -14,7 +14,7 @@ sources:
 
 # Ulthyr Ellarion
 
-[Eldar](npcs.md#eldar). Dark Heresy (1st ed.).
+**Group:** [Eldar](npcs.md#eldar)
 
 ## Profile
 
@@ -36,7 +36,7 @@ sources:
 
 **Gear:** 2 clips of Shuriken Pistol ammunition, 2d10 coins from an unknown culture, 1d5 rare and beautiful jewels, waystone gem, xenos–craft medkit
 
-**Threat Rating:** Xenos Majoris.
+**Threat Rating:** Xenos Majoris
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload |
 |---|---|---|---|---|---|---|

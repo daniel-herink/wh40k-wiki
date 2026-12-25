@@ -13,7 +13,7 @@ sources:
 
 # Bloodthirster
 
-[Daemons of Khorne](creatures.md#daemons-of-khorne). Deathwatch. Master.
+**Group:** [Daemons of Khorne](creatures.md#daemons-of-khorne)
 
 ## Profile
 
@@ -32,6 +32,8 @@ sources:
 **Traits:** [Brutal Charge](../traits/brutal-charge.md), [Daemonic](../traits/daemonic.md) (TB 12), Daemonic Presence, [Fear](../traits/fear.md) 4 (Terrifying), [Dark Sight](../traits/dark-sight.md), [Flyer](../traits/flyer.md) (10), [From Beyond](../traits/from-beyond.md), [Size](../traits/size.md) (Massive), [Unnatural Strength](../traits/unnatural-characteristic.md) (x3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Strong Minded](../talents/strong-minded.md), [The Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (3), [Warp Instability](../traits/warp-instability.md), [Warp Weapon](../traits/warp-weapons.md)
 
 **Armour:** Iron Hide (All 13)
+
+**Threat Rating:** Master
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

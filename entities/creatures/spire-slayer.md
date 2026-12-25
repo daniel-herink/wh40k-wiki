@@ -14,7 +14,7 @@ sources:
 
 # Spire Slayer
 
-[Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs). Deathwatch. Master.
+**Group:** [Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs)
 
 ## Profile
 
@@ -35,6 +35,8 @@ sources:
 **Armour:** Warded Adamantine Shell (All 9)
 
 **Gear:** Twin Force Fields (Protection Rating: 35, Overload Roll 01–10)
+
+**Threat Rating:** Master
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

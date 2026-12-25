@@ -12,7 +12,7 @@ sources:
 
 # Juggernaut of Khorne
 
-[Daemons of Khorne](creatures.md#daemons-of-khorne). Dark Heresy (1st ed.).
+**Group:** [Daemons of Khorne](creatures.md#daemons-of-khorne)
 
 ## Profile
 
@@ -32,7 +32,7 @@ sources:
 
 **Armour:** None (All 6)
 
-**Threat Rating:** Malleus Majoris.
+**Threat Rating:** Malleus Majoris
 
 | Weapon | Damage | Pen |
 |---|---|---|

@@ -15,7 +15,7 @@ sources:
 
 # Kroot Carnivore
 
-[Tau Empire](creatures.md#tau-empire). Deathwatch. Troop.
+**Group:** [Tau Empire](creatures.md#tau-empire)
 
 ## Profile
 
@@ -36,6 +36,8 @@ sources:
 **Armour:** Hide Armour (Body 2; Primitive)
 
 **Gear:** Cut meat of varying freshness, bandolier of 30 charges for the Kroot Rifle, fetish pouch
+
+**Threat Rating:** Troop
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

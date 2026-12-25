@@ -13,7 +13,7 @@ sources:
 
 # Loxatl Mercenary
 
-[Other xenos](creatures.md#other-xenos). Deathwatch. Troop.
+**Group:** [Other xenos](creatures.md#other-xenos)
 
 ## Profile
 
@@ -34,6 +34,8 @@ sources:
 **Armour:** Slimy Hide (All 2, Horde 2)
 
 **Gear:** 3 flechette blaster reloads
+
+**Threat Rating:** Troop
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

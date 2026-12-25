@@ -14,7 +14,7 @@ sources:
 
 # Genestealer
 
-[Tyranids](creatures.md#tyranids). Dark Heresy (1st ed.).
+**Group:** [Tyranids](creatures.md#tyranids)
 
 ## Profile
 
@@ -36,7 +36,7 @@ sources:
 
 **Gear:** None
 
-**Threat Rating:** Xenos Majoris.
+**Threat Rating:** Xenos Majoris
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

@@ -16,15 +16,15 @@ sources:
 
 # Ork Boy
 
-[Orks](creatures.md#orks). Dark Heresy (1st ed.), Rogue Trader, Deathwatch.
+**Group:** [Orks](creatures.md#orks)
 
 ## At a glance
 
-| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 | 37 | 19 | 46 | 44 (8) | 30 | 24 | 32 | 26 | 21 | 12 | 3/6/12/18 | Flak armour (Body 2) |
-| RT | 37 | 19 | 46 | 44 (8) | 30 | 24 | 32 | 26 | 21 | 12 | 3/6/12/18 | Flak armour (Body 2) |
-| DW (Troop) | 40 | 20 | 46 | 45 (8) | 30 | 20 | 25 | 25 | 20 | 15 | 3/6/9/18 | Flak armour (Body 2) |
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 37 | 19 | 46 | 44 (8) | 30 | 24 | 32 | 26 | 21 | 12 | 3/6/12/18 | Flak armour (Body 2) | Xenos Minoris |
+| RT | 37 | 19 | 46 | 44 (8) | 30 | 24 | 32 | 26 | 21 | 12 | 3/6/12/18 | Flak armour (Body 2) | — |
+| DW | 40 | 20 | 46 | 45 (8) | 30 | 20 | 25 | 25 | 20 | 15 | 3/6/9/18 | Flak armour (Body 2) | Troop |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -50,7 +50,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Gear:** Shiny bitz, really small squig
 
-**Threat Rating:** Xenos Minoris.
+**Threat Rating:** Xenos Minoris
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
@@ -162,6 +162,8 @@ _Source: RT The Koronus Bestiary, p. 80–81_
 **Armour:** Flak armour (Body 2)
 
 **Gear:** Shiny bitz, really small Squig
+
+**Threat Rating:** Troop
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

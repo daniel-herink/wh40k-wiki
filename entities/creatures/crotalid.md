@@ -13,7 +13,7 @@ sources:
 
 # Crotalid
 
-[Beasts and monsters](creatures.md#beasts-and-monsters). Deathwatch. Troop.
+**Group:** [Beasts and monsters](creatures.md#beasts-and-monsters)
 
 ## Profile
 
@@ -32,6 +32,8 @@ sources:
 **Traits:** [Crawler](../traits/crawler.md), [Dark Sight](../traits/dark-sight.md), [Natural Weapons.](../traits/natural-weapons.md) (jaws, claws), [Quadruped](../traits/quadruped.md), [Natural Armour](../traits/natural-armour.md) (Scaly hide), [Size](../traits/size.md) (hulking)
 
 **Armour:** Scaly hide (All 3, Horde 3)
+
+**Threat Rating:** Troop
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

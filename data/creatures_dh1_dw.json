@@ -1,7 +1,6 @@
 {
  "_comment": "Entries of Creatures Anathema (DH1) and Mark of the Xenos (DW), for the multi-line version of scripts/build_creature_pages.py; to be merged into data/creatures.json. Entries with the same title share a page. start = section heading, profile = heading of the profile, stop = heading that ends the entry where the next entry does not, shared = the section holds several profiles, bonus = raised numbers by measured position. maxims = one-line sayings at the foot of pages, which belong to no entry and are left out. moves = [book, page, paragraph, paragraph it continues]: sentence ends the layout put into another section.",
  "open_questions": [
-  "Genestealer (DH1) and Purestrain Genestealer (DW): one creature or two?",
   "Bruul Parasite (Mark of the Xenos p66) has no characteristics row and is not in this list."
  ],
  "creatures": [

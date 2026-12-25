@@ -14,7 +14,7 @@ sources:
 
 # Simulacrum
 
-[Other xenos](creatures.md#other-xenos). Dark Heresy (1st ed.).
+**Group:** [Other xenos](creatures.md#other-xenos)
 
 ## Profile
 
@@ -34,7 +34,7 @@ sources:
 
 **Armour:** Any appropriate for its current shape
 
-**Threat Rating:** Xenos Minoris.
+**Threat Rating:** Xenos Minoris
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

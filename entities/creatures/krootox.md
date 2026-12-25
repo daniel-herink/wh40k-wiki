@@ -14,7 +14,7 @@ sources:
 
 # Krootox
 
-[Tau Empire](creatures.md#tau-empire). Deathwatch. Elite.
+**Group:** [Tau Empire](creatures.md#tau-empire)
 
 ## Profile
 
@@ -31,6 +31,8 @@ sources:
 **Talents:** [Furious Assault](../talents/furious-assault.md), [Leap Up](../talents/leap-up.md), [Resistance](../talents/resistance.md) (Fear)
 
 **Traits:** [Auto-stabilised](../traits/auto-stabilised.md), [Brutal Charge](../traits/brutal-charge.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Weapons](../traits/natural-weapons.md) (Beak, Fists), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (Hulking), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+**Threat Rating:** Elite
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

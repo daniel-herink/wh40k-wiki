@@ -13,7 +13,7 @@ sources:
 
 # Great Knarloc
 
-[Tau Empire](creatures.md#tau-empire). Deathwatch. Elite.
+**Group:** [Tau Empire](creatures.md#tau-empire)
 
 ## Profile
 
@@ -28,6 +28,8 @@ sources:
 **Skills:** Awareness (Per)
 
 **Traits:** [Fieldcraft](../traits/fieldcraft-trait.md), [Unnatural Strength](../traits/unnatural-characteristic.md) x3, [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Size](../traits/size.md) (Enormous), [Stampede](../traits/stampede.md)
+
+**Threat Rating:** Elite
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

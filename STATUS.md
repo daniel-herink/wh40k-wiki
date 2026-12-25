@@ -56,7 +56,7 @@ For the errata phase: DW Living Errata p7 adds to Psychic Scream that its damage
 ## Next
 
 1. The Nemesis Path (Hostile Acquisitions p111 on) is a GM tool.
-2. Creatures and NPCs: surveyed (about 1,800 profiles); layout approved (decisions in docs/PLAN.md). The Koronus Bestiary (approved by the user), Creatures Anathema and Mark of the Xenos are built. Next: the core rulebooks and the other books. Open: are Genestealer (DH1) and Purestrain Genestealer (DW) one creature; Bruul Parasite (Mark of the Xenos p. 66) has no characteristics row and no page yet; the general Tyranid psychic powers (Mark of the Xenos p. 36) are not on the creature pages. scripts/survey_profiles.py is the first reader for the five older lines; DH2 boxes need their own.
+2. Creatures and NPCs: surveyed (about 1,800 profiles); layout approved (decisions in docs/PLAN.md). The Koronus Bestiary (approved by the user), Creatures Anathema and Mark of the Xenos are built. Next: the core rulebooks and the other books. Open: Bruul Parasite (Mark of the Xenos p. 66) has no characteristics row and no page yet; the general Tyranid psychic powers (Mark of the Xenos p. 36) are not on the creature pages. scripts/survey_profiles.py is the first reader for the five older lines; DH2 boxes need their own.
 3. Skills, weapon-quality glossary, general psychic rules, starships.
 4. Errata overlay.
 5. Clean-up and beautify pass, at the very end. Review the lore paragraphs then: remove or improve set dressing such as the notes under "Note printed on p. N" on the Only War pages (kept for now, user is ambivalent).

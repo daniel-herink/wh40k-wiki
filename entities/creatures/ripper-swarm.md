@@ -13,7 +13,7 @@ sources:
 
 # Ripper Swarm
 
-[Tyranids](creatures.md#tyranids). Deathwatch. Troop.
+**Group:** [Tyranids](creatures.md#tyranids)
 
 ## Profile
 
@@ -32,6 +32,8 @@ sources:
 **Traits:** [Burrower](../traits/burrower.md) (1), [Crawler](../traits/crawler.md), [Dark Sight](../traits/dark-sight.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Mandibles), [Instinctive Behaviour](../traits/instinctive-behaviour.md) (Feed), [Natural Armour](../traits/natural-armour.md) (Exoskeleton), [Size](../traits/size.md) (Puny), [Tyranid](../traits/tyranid.md)
 
 **Armour:** Exoskeleton (All 2, Horde 2)
+
+**Threat Rating:** Troop
 
 | Weapon | Damage | Pen |
 |---|---|---|

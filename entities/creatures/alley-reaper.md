@@ -13,7 +13,7 @@ sources:
 
 # Alley Reaper
 
-[Daemons, no single god](creatures.md#daemons-no-single-god). Dark Heresy (1st ed.).
+**Group:** [Daemons, no single god](creatures.md#daemons-no-single-god)
 
 ## Profile
 
@@ -35,7 +35,7 @@ sources:
 
 **Armour:** None
 
-**Threat Rating:** Malleus Minoris.
+**Threat Rating:** Malleus Minoris
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

@@ -13,7 +13,7 @@ sources:
 
 # Eldar Guardian/Corsair
 
-[Eldar](creatures.md#eldar). Rogue Trader.
+**Group:** [Eldar](creatures.md#eldar)
 
 ## Profile
 

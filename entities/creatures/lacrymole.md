@@ -13,7 +13,7 @@ sources:
 
 # Lacrymole
 
-[Other xenos](creatures.md#other-xenos). Deathwatch. Elite.
+**Group:** [Other xenos](creatures.md#other-xenos)
 
 ## Profile
 
@@ -34,6 +34,8 @@ sources:
 **Armour:** Hardened Hide (All 6)
 
 **Gear:** Whatever is normally carried by the creature the Lacrymole has slain and replaced
+
+**Threat Rating:** Elite
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

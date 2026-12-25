@@ -13,7 +13,7 @@ sources:
 
 # Broadside Battlesuit
 
-[Tau Empire](creatures.md#tau-empire). Deathwatch. Elite.
+**Group:** [Tau Empire](creatures.md#tau-empire)
 
 ## Profile
 
@@ -32,6 +32,8 @@ sources:
 **Armour:** XV-88 Broadside Suit (All 12)
 
 **Gear:** Broadside Battlesuit, micro-bead and xenos-crafted auspex. May be accompanied by one or two Shield Drones
+
+**Threat Rating:** Elite
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|

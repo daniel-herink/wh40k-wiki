@@ -14,7 +14,7 @@ sources:
 
 # Commander Flamewing
 
-[Tau Empire](npcs.md#tau-empire). Deathwatch. Master.
+**Group:** [Tau Empire](npcs.md#tau-empire)
 
 ## Profile
 
@@ -35,6 +35,8 @@ sources:
 **Armour:** XV-8 Crisis Suit (All 9)
 
 **Gear:** Crisis Battlesuit incorporating Command and Control Node, Experimental Battlesuit Shield Generator, Ejection System (see page 366 of the Deathwatch Rulebook), mirco-bead, xenos-crafted auspex
+
+**Threat Rating:** Master
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|

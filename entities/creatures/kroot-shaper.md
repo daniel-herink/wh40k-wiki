@@ -15,7 +15,7 @@ sources:
 
 # Kroot Shaper
 
-[Tau Empire](creatures.md#tau-empire). Deathwatch. Master.
+**Group:** [Tau Empire](creatures.md#tau-empire)
 
 ## Profile
 
@@ -36,6 +36,8 @@ sources:
 **Armour:** Hide Armour (Body 2; Primitive)
 
 **Gear:** Fetishes and talismans, 3 clips of Pulse Rifle ammunition
+
+**Threat Rating:** Master
 
 | Weapon | Range | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|

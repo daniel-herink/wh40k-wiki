@@ -3,7 +3,7 @@ title: "Mad Dok"
 slug: mad-dok
 type: creature
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 lines: [rt]
 tags: [creature, orks, line-rt]
 sources:
@@ -12,7 +12,7 @@ sources:
 
 # Mad Dok
 
-[Orks](creatures.md#orks). Rogue Trader.
+**Group:** [Orks](creatures.md#orks)
 
 ## Profile
 

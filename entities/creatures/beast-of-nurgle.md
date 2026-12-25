@@ -3,7 +3,7 @@ title: "Beast of Nurgle"
 slug: beast-of-nurgle
 type: creature
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 lines: [rt]
 tags: [creature, daemons-of-nurgle, line-rt]
 sources:
@@ -12,7 +12,7 @@ sources:
 
 # Beast of Nurgle
 
-[Daemons of Nurgle](creatures.md#daemons-of-nurgle). Rogue Trader.
+**Group:** [Daemons of Nurgle](creatures.md#daemons-of-nurgle)
 
 ## Profile
 

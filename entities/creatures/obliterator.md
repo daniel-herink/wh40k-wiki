@@ -13,7 +13,7 @@ sources:
 
 # Obliterator
 
-[Chaos Space Marines](creatures.md#chaos-space-marines). Deathwatch. Elite.
+**Group:** [Chaos Space Marines](creatures.md#chaos-space-marines)
 
 ## Profile
 
@@ -34,6 +34,8 @@ sources:
 **Armour:** Warped Mechanical Flesh (12 All)
 
 **Gear:** None
+
+**Threat Rating:** Elite
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

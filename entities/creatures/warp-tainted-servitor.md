@@ -14,7 +14,7 @@ sources:
 
 # Warp-tainted Servitor
 
-[Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs). Dark Heresy (1st ed.).
+**Group:** [Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs)
 
 ## Profile
 
@@ -36,7 +36,7 @@ sources:
 
 **Gear:** Internal micro-bead, binding sigils, parchment charms, embedded servitor-slaver needles
 
-**Threat Rating:** Hereticus Minoris.
+**Threat Rating:** Hereticus Minoris
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|

@@ -12,7 +12,7 @@ sources:
 
 # Plaguebearer
 
-[Daemons of Nurgle](creatures.md#daemons-of-nurgle). Deathwatch. Elite.
+**Group:** [Daemons of Nurgle](creatures.md#daemons-of-nurgle)
 
 ## Profile
 
@@ -29,6 +29,8 @@ sources:
 **Talents:** [Crippling Strike](../talents/crippling-strike.md), [Fearless](../talents/fearless.md)
 
 **Traits:** [Daemonic](../traits/daemonic.md) (TB 10), Daemonic Presence, [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Weapons](../traits/natural-weapons.md) (Claws), [Regeneration](../traits/regeneration.md) (1), [Strange Physiology](../traits/strange-physiology.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Warp Instability](../traits/warp-instability.md)
+
+**Threat Rating:** Elite
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

@@ -13,7 +13,7 @@ sources:
 
 # Transfigured
 
-[Mutants](creatures.md#mutants). Dark Heresy (1st ed.).
+**Group:** [Mutants](creatures.md#mutants)
 
 ## Profile
 
@@ -35,7 +35,7 @@ sources:
 
 **Gear:** Tech-adept robes, strange trinkets of twisted metal, chemical vials, lesser tech-devices, scrawled parchment of maddening ciphers
 
-**Threat Rating:** Hereticus Extremis.
+**Threat Rating:** Hereticus Extremis
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

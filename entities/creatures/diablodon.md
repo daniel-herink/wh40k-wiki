@@ -13,7 +13,7 @@ sources:
 
 # Diablodon
 
-[Beasts and monsters](creatures.md#beasts-and-monsters). Deathwatch. Elite.
+**Group:** [Beasts and monsters](creatures.md#beasts-and-monsters)
 
 ## Profile
 
@@ -34,6 +34,8 @@ sources:
 **Armour:** Thick Scales (All 5)
 
 **Gear:** None. Massive Jaws cannot be parried
+
+**Threat Rating:** Elite
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

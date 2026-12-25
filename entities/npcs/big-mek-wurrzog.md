@@ -12,7 +12,7 @@ sources:
 
 # Big Mek Wurrzog
 
-[Orks](npcs.md#orks). Deathwatch. Master.
+**Group:** [Orks](npcs.md#orks)
 
 ## Profile
 
@@ -33,6 +33,8 @@ sources:
 **Armour:** ‘Eavy armour (Body 6, Arms and Legs 4, Head 6)
 
 **Gear:** Speshul Force Field (see sidebar below), set of brutishly effective tools, 30 Ork Teeth (“teef ”), lots of shiny bitz, six oil cans
+
+**Threat Rating:** Master
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

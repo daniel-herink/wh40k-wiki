@@ -13,7 +13,7 @@ sources:
 
 # Phyrr Cat
 
-[Beasts and monsters](creatures.md#beasts-and-monsters). Dark Heresy (1st ed.).
+**Group:** [Beasts and monsters](creatures.md#beasts-and-monsters)
 
 ## Profile
 
@@ -31,7 +31,7 @@ sources:
 
 **Traits:** [Bestial](../traits/bestial.md), [Natural Weapon](../traits/natural-weapons.md) (Fangs and Claws), Psychic Hunter, [Quadruped](../traits/quadruped.md), [Sturdy](../traits/sturdy.md), [Toxic](../traits/toxic.md)
 
-**Threat Rating:** Xenos Minoris.
+**Threat Rating:** Xenos Minoris
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

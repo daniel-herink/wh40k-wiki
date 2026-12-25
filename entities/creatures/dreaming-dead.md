@@ -13,7 +13,7 @@ sources:
 
 # Dreaming Dead
 
-[Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs). Dark Heresy (1st ed.).
+**Group:** [Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs)
 
 ## Profile
 
@@ -35,7 +35,7 @@ sources:
 
 **Gear:** Long knife made of a sharpened fan-blade
 
-**Threat Rating:** Malleus Minoris.
+**Threat Rating:** Malleus Minoris
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

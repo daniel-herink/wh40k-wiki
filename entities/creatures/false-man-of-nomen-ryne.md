@@ -13,7 +13,7 @@ sources:
 
 # False-Man of Nomen Ryne
 
-[Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs). Dark Heresy (1st ed.).
+**Group:** [Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs)
 
 ## Profile
 
@@ -35,7 +35,7 @@ sources:
 
 **Gear:** Basic MIU interface, up to three other cybernetic devices—such as mechadendrites—appropriate to a fleshless being, tools, dataslate, personal cogitator, 2 laspistol clips
 
-**Threat Rating:** Hereticus Minoris.
+**Threat Rating:** Hereticus Minoris
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

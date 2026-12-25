@@ -14,7 +14,7 @@ sources:
 
 # Dagon Overlord
 
-[Tyranids](creatures.md#tyranids). Deathwatch. Master.
+**Group:** [Tyranids](creatures.md#tyranids)
 
 ## Profile
 
@@ -35,6 +35,8 @@ sources:
 **Armour:** Bonded Exoskeleton (All 10)
 
 **Gear:** None
+
+**Threat Rating:** Master
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

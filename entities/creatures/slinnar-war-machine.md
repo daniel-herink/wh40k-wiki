@@ -13,7 +13,7 @@ sources:
 
 # Slinnar War Machine
 
-[Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs). Deathwatch. Elite.
+**Group:** [Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs)
 
 ## Profile
 
@@ -34,6 +34,8 @@ sources:
 **Armour:** Obsidian shell (All 8)
 
 **Gear:** None
+
+**Threat Rating:** Elite
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

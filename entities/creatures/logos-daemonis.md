@@ -14,7 +14,7 @@ sources:
 
 # Logos Daemonis
 
-[Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs). Dark Heresy (1st ed.).
+**Group:** [Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs)
 
 ## Profile
 
@@ -34,7 +34,7 @@ sources:
 
 **Armour:** None
 
-**Threat Rating:** Malleus Majoris.
+**Threat Rating:** Malleus Majoris
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

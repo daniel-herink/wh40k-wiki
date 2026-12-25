@@ -13,7 +13,7 @@ sources:
 
 # Hullghast
 
-[Mutants](creatures.md#mutants). Dark Heresy (1st ed.).
+**Group:** [Mutants](creatures.md#mutants)
 
 ## Profile
 
@@ -33,7 +33,7 @@ sources:
 
 **Armour:** None
 
-**Threat Rating:** Hereticus Minoris.
+**Threat Rating:** Hereticus Minoris
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

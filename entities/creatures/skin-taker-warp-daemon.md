@@ -13,7 +13,7 @@ sources:
 
 # Skin Taker (Warp Daemon)
 
-[Daemons, no single god](creatures.md#daemons-no-single-god). Dark Heresy (1st ed.).
+**Group:** [Daemons, no single god](creatures.md#daemons-no-single-god)
 
 ## Profile
 
@@ -33,7 +33,7 @@ sources:
 
 **Armour:** None
 
-**Threat Rating:** Malleus Majoris.
+**Threat Rating:** Malleus Majoris
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

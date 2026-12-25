@@ -13,14 +13,14 @@ sources:
 
 # Attack Squig
 
-[Orks](creatures.md#orks). Dark Heresy (1st ed.), Rogue Trader.
+**Group:** [Orks](creatures.md#orks)
 
 ## At a glance
 
-| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 | 35 | — | 34 | 22 (4) | 33 | 10 | 28 | 28 | — | 12 | 3/6/9/24 | — |
-| RT | 40 | — | 36 | 25 (4) | 33 | 10 | 32 | 28 | — | 12 | 3/6/9/24 | None |
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 35 | — | 34 | 22 (4) | 33 | 10 | 28 | 28 | — | 12 | 3/6/9/24 | — | Xenos Minima |
+| RT | 40 | — | 36 | 25 (4) | 33 | 10 | 32 | 28 | — | 12 | 3/6/9/24 | None | — |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -42,7 +42,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Traits:** [Bestial](../traits/bestial.md), [Natural Weapons](../traits/natural-weapons.md) (Bite), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
-**Threat Rating:** Xenos Minima.
+**Threat Rating:** Xenos Minima
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

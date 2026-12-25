@@ -12,7 +12,7 @@ sources:
 
 # Ork Warboss
 
-[Orks](creatures.md#orks). Deathwatch. Master.
+**Group:** [Orks](creatures.md#orks)
 
 ## Profile
 
@@ -33,6 +33,8 @@ sources:
 **Armour:** ‘Eavy armour (Body 6, Arms and Legs 4, Head 6)
 
 **Gear:** 1d5 Space Marine Helmet trophies, 1d5 other trophies, crude banner, 1d5x10 Ork Teeth (“teef ”), lots of shiny bitz. Some warbosses also own pet attack squigs
+
+**Threat Rating:** Master
 
 | Weapon | Range | RoF | Damage | Pen | Reload | Special |
 |---|---|---|---|---|---|---|

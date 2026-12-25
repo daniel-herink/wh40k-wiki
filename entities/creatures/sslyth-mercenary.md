@@ -3,7 +3,7 @@ title: "Sslyth Mercenary"
 slug: sslyth-mercenary
 type: creature
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 lines: [rt]
 tags: [creature, sslyth, line-rt]
 sources:
@@ -13,7 +13,7 @@ sources:
 
 # Sslyth Mercenary
 
-[Sslyth](creatures.md#sslyth). Rogue Trader.
+**Group:** [Sslyth](creatures.md#sslyth)
 
 ## Profile
 

@@ -13,14 +13,14 @@ sources:
 
 # Flesh Hound of Khorne
 
-[Daemons of Khorne](creatures.md#daemons-of-khorne). Dark Heresy (1st ed.), Rogue Trader.
+**Group:** [Daemons of Khorne](creatures.md#daemons-of-khorne)
 
 ## At a glance
 
-| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 | 45 | — | 45 (8) | 40 (8) | 30 | 15 | 60 | 40 | 09 | 15 | 7/14/28/56 | None (All 4) |
-| RT | 49 | — | 45 (8) | 40 (8) | 30 (6) | 15 | 60 | 40 | 10 | 15 | 8/16/24/48 | None (all 4) |
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 45 | — | 45 (8) | 40 (8) | 30 | 15 | 60 | 40 | 09 | 15 | 7/14/28/56 | None (All 4) | Malleus Minoris |
+| RT | 49 | — | 45 (8) | 40 (8) | 30 (6) | 15 | 60 | 40 | 10 | 15 | 8/16/24/48 | None (all 4) | — |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -44,7 +44,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Armour:** None (All 4)
 
-**Threat Rating:** Malleus Minoris.
+**Threat Rating:** Malleus Minoris
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

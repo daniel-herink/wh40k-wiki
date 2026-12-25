@@ -232,6 +232,9 @@ def main() -> int:
         cells = [v.replace("––", "—").replace("–", "—") if not v.isdigit() else v + (f" ({bonus[c]})" if c in bonus else "") for c, v in zip(CHARS, vals)]
         noted = {key(n) for _, n, _ in own}
         out = ["| " + " | ".join(CHARS) + " |", "|" + "---|" * 9, "| " + " | ".join(cells) + " |", ""]
+        if e.get("tier"):                                    # Deathwatch's Troops, Elite and Master stand where Dark Heresy has its Threat Rating
+            f["Threat Rating"] = e["tier"].removesuffix("s")
+        e["threat"] = f.get("Threat Rating", "—").rstrip(". ")
         for h, v in f.items():
             if h == "Weapons":
                 continue
@@ -239,10 +242,13 @@ def main() -> int:
                 v = listed(v, talents, traits, noted, where)
             elif h == "Traits":
                 v = listed(v, traits, talents, noted, where)
-            elif h in ("Armour", "Gear"):
+            elif h in ("Armour", "Gear", "Threat Rating"):
                 v = v.rstrip(". ")
             out += [f"**{h}:** {v.rstrip('. ') if h == 'Skills' else v}", ""]
-        w = weapon_block(f.get("Weapons", ""), weapon_link)
+        if f.get("Weapons", "").rstrip(". ") == "None":
+            out += ["**Weapons:** None", ""]
+            f["Weapons"] = ""
+        w = weapon_block(f["Weapons"], weapon_link) if f.get("Weapons") else []
         have = re.sub(r"[^a-z0-9]", "", re.sub(r"\]\([^)]*\)", "]", " ".join(w)).lower())
         for t in re.findall(r"[A-Za-z0-9]+", f.get("Weapons", "")):
             if t.lower() not in have and t not in ("Reload", "Rld", "Clip", "Damage", "Range"):
@@ -493,11 +499,10 @@ def main() -> int:
             raise SystemExit(f"{title}: file name taken by {taken.get(slug)}, or two entries of one game line")
         src = [f"{meta[x['book']]['line']}/{x['book']} p{p}" for x in es for p in sorted({*range(x["first"], x["last"] + 1), *x.get("notes", [])})]
         out = front(title, slug, e["kind"], [e["kind"], slugify(group)], lines, src, today)
-        tier = f" {e['tier'].removesuffix('s')}." if len(es) == 1 and e.get("tier") else ""
-        out += [f"# {title}", "", f"[{group}]({index}.md#{re.sub(r'[^a-z0-9 -]', '', group.lower()).replace(' ', '-')}). {', '.join(LINE_NAMES[x] for x in lines)}.{tier}", ""]
+        out += [f"# {title}", "", f"**Group:** [{group}]({index}.md#{re.sub(r'[^a-z0-9 -]', '', group.lower()).replace(' ', '-')})", ""]
         if len(es) > 1:
-            out += ["## At a glance", "", "| Game line | " + " | ".join(CHARS) + " | Wounds | Movement | Armour |", "|" + "---|" * 13]
-            out += [f"| {meta[x['book']]['line'].upper()}{' (' + x['tier'].removesuffix('s') + ')' if x.get('tier') else ''} | " + " | ".join(x["row"]) + " |" for x in es]
+            out += ["## At a glance", "", "| Game line | " + " | ".join(CHARS) + " | Wounds | Movement | Armour | Threat Rating |", "|" + "---|" * 14]
+            out += [f"| {meta[x['book']]['line'].upper()} | " + " | ".join(x["row"] + [x["threat"]]) + " |" for x in es]
             out += ["", "A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.", ""]
         for x in es:
             deep = "#" if len(es) > 1 else ""
@@ -515,10 +520,10 @@ def main() -> int:
         out = front(head, index, "index", [kind, "index"], sorted({meta[e["book"]]["line"] for e in flat}), sorted({f"{meta[e['book']]['line']}/{e['book']}" for e in flat}), today)
         out += [f"# {head}", "", intro, ""]
         for g in dict.fromkeys(es[0]["group"] for es in mine):
-            out += [f"## {g}", "", "| Name | Game line | Tier | Wounds | Movement | Source |", "|---|---|---|---|---|---|"]
+            out += [f"## {g}", "", "| Name | Game line | Threat Rating | Wounds | Movement | Source |", "|---|---|---|---|---|---|"]
             for es in mine:
                 if es[0]["group"] == g:
-                    out += [f"| [{e['title']}]({e['slug']}.md) | {meta[e['book']]['line'].upper()} | {(e.get('tier') or '—').removesuffix('s')} | {sizes[e['name']][0].rstrip('.')} | {sizes[e['name']][1].rstrip('.')} | {lab(e['book'])}, p. {e['page']} |" for e in es]
+                    out += [f"| [{e['title']}]({e['slug']}.md) | {meta[e['book']]['line'].upper()} | {e.get('threat', '—')} | {sizes[e['name']][0].rstrip('.')} | {sizes[e['name']][1].rstrip('.')} | {lab(e['book'])}, p. {e['page']} |" for e in es]
             out.append("")
         pages[args.out / index / f"{index}.md"] = out
 

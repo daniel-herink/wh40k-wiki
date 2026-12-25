@@ -13,7 +13,7 @@ sources:
 
 # Samech Redemption Servitor
 
-[Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs). Deathwatch. Elite.
+**Group:** [Tech-heresy and constructs](creatures.md#tech-heresy-and-constructs)
 
 ## Profile
 
@@ -34,6 +34,8 @@ sources:
 **Armour:** Armour Plating (All 6, 10 including Machine Trait)
 
 **Gear:** Force shield (Protection Rating: 40; Overload Roll: 1–15), Reclaimation Cavity full of assorted scrap
+
+**Threat Rating:** Elite
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

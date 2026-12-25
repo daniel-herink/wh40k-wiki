@@ -3,7 +3,7 @@ title: "Medusae"
 slug: medusae
 type: creature
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -13,7 +13,7 @@ sources:
 
 # Medusae
 
-[Beasts and monsters](creatures.md#beasts-and-monsters). Rogue Trader.
+**Group:** [Beasts and monsters](creatures.md#beasts-and-monsters)
 
 ## Profile
 

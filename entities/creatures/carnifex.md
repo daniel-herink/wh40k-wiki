@@ -14,7 +14,7 @@ sources:
 
 # Carnifex
 
-[Tyranids](creatures.md#tyranids). Deathwatch. Elite.
+**Group:** [Tyranids](creatures.md#tyranids)
 
 ## Profile
 
@@ -33,6 +33,8 @@ sources:
 **Traits:** [Brutal Charge](../traits/brutal-charge.md), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 3 (Horrifying), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Scything Talons), [Multiple Arms](../traits/multiple-arms.md), [Natural Armour](../traits/natural-armour.md) (Bonded Exoskeleton), [Regeneration](../traits/regeneration.md) (5), [Size](../traits/size.md) (Massive), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Tyranid](../traits/tyranid.md)
 
 **Armour:** Bonded Exoskeleton (All 10)
+
+**Threat Rating:** Elite
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

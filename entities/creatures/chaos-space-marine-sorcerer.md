@@ -13,7 +13,7 @@ sources:
 
 # Chaos Space Marine Sorcerer
 
-[Chaos Space Marines](creatures.md#chaos-space-marines). Deathwatch. Elite.
+**Group:** [Chaos Space Marines](creatures.md#chaos-space-marines)
 
 ## Profile
 
@@ -38,6 +38,8 @@ sources:
 **Armour:** Astartes Power Armour (Head 8, Arms 8, Body 10, Legs 8)
 
 **Gear:** 4 bolt pistol magazines, Sorcerer Robes, Pendant or Emblem with mark of sworn Chaos God
+
+**Threat Rating:** Elite
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

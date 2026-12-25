@@ -13,7 +13,7 @@ sources:
 
 # Pontifex Guard
 
-[Heretics and cultists](creatures.md#heretics-and-cultists). Deathwatch. Elite.
+**Group:** [Heretics and cultists](creatures.md#heretics-and-cultists)
 
 ## Profile
 
@@ -32,6 +32,8 @@ sources:
 **Armour:** Carapace (All 6), Storm Shield
 
 **Gear:** Ornate ceremonial robes
+
+**Threat Rating:** Elite
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
