@@ -19,7 +19,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Race:** Chaos Space Marine ([starting abilities](archetypes.md#chaos-space-marine-starting-abilities))
 
-**Advanced archetype:** about as strong as a beginning Chaos Space Marine character with 3,600 more experience points. The book advises against further starting experience.
+**Advanced archetype:** a character made with this archetype is roughly equivalent to a newly created Chaos Space Marine character who has received an additional 3,600 experience points. The GM is advised to grant no additional starting experience.
 
 **Characteristic Bonus:** A Noise Marine gains +5 Perception, +5 Ballistic Skill, 15 Corruption Points, and +9 Infamy
 

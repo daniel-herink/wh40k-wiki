@@ -32,7 +32,7 @@ A Black Crusade character has one race and one archetype. The archetype adds to 
 
 ## Advanced archetypes of the four Tomes
 
-These stand for veterans of Chaos: a Chaos Space Marine is about as strong as a beginning one with 3,600 more experience points, a Human as one with 4,600 more. The books advise the GM not to give them further starting experience, and he may limit their use.
+These archetypes represent veterans of Chaos, so they start out stronger than other new characters. A Chaos Space Marine made with one of them is roughly equivalent to a newly created Chaos Space Marine who has received an additional 3,600 experience points. A Human made with one is roughly equivalent to a newly created Human who has received an additional 4,600. For this reason the books recommend that the GM grant these characters no additional starting experience. The GM may also limit the use of these archetypes.
 
 | Archetype | Race | Characteristic bonus | Starting alignment | Wounds | Special abilities | Source |
 |---|---|---|---|---|---|---|

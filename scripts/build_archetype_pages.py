@@ -160,7 +160,7 @@ def main() -> int:
         out = front(title, slug(name), "bc-archetype", ["archetype"], ["bc"], [f"bc/{b} p{p}" for p in range(e["first"], e["last"] + 1)] + ([f"bc/{ERRATA}"] if e.get("errata") else []), today)
         out += [f"# {title}", "", f"Black Crusade [archetype]({FOLDER}.md).", "", "## Rules", "", f"**Race:** {race} ([starting abilities]({FOLDER}.md#{slugify(race)}-starting-abilities))", ""]
         if b in advanced:
-            out += [f"**Advanced archetype:** about as strong as a beginning {race} character with {int(advanced[b][race].replace(',', '')):,} more experience points. The book advises against further starting experience.", ""]
+            out += [f"**Advanced archetype:** a character made with this archetype is roughly equivalent to a newly created {race} character who has received an additional {int(advanced[b][race].replace(',', '')):,} experience points. The GM is advised to grant no additional starting experience.", ""]
         for h in FIELDS:
             if h in f:
                 v = talent(f[h]) if h == "Starting Talents" else trait(f[h]) if h == "Starting Traits" else f[h]
@@ -195,7 +195,7 @@ def main() -> int:
     for head, keep in (("Archetypes of the Core Rulebook", True), ("Advanced archetypes of the four Tomes", False)):
         out += [f"## {head}", ""]
         if not keep:
-            out += ["These stand for veterans of Chaos: a Chaos Space Marine is about as strong as a beginning one with 3,600 more experience points, a Human as one with 4,600 more. The books advise the GM not to give them further starting experience, and he may limit their use.", ""]
+            out += ["These archetypes represent veterans of Chaos, so they start out stronger than other new characters. A Chaos Space Marine made with one of them is roughly equivalent to a newly created Chaos Space Marine who has received an additional 3,600 experience points. A Human made with one is roughly equivalent to a newly created Human who has received an additional 4,600. For this reason the books recommend that the GM grant these characters no additional starting experience. The GM may also limit the use of these archetypes.", ""]
         out += ["| Archetype | Race | Characteristic bonus | " + ("" if keep else "Starting alignment | ") + "Wounds | Special abilities | Source |", "|---|---|---|" + ("" if keep else "---|") + "---|---|---|"]
         for e in data["entries"]:
             if (e["book"] == CORE) == keep:

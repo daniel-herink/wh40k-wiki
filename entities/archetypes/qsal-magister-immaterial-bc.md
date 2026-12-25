@@ -19,7 +19,7 @@ Black Crusade [archetype](archetypes.md).
 
 **Race:** Human ([starting abilities](archetypes.md#human-starting-abilities))
 
-**Advanced archetype:** about as strong as a beginning Human character with 4,600 more experience points. The book advises against further starting experience.
+**Advanced archetype:** a character made with this archetype is roughly equivalent to a newly created Human character who has received an additional 4,600 experience points. The GM is advised to grant no additional starting experience.
 
 **Characteristic Bonus:** +5 Intelligence, +5 Willpower, and +5 Fellowship, +15 Corruption, +9 Infamy
 

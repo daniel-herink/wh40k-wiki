@@ -58,6 +58,7 @@ For the errata phase: DW Living Errata p7 adds to Psychic Scream that its damage
 3. Skills, weapon-quality glossary, general psychic rules, starships.
 4. Errata overlay.
 5. Clean-up and beautify pass, at the very end. Review the lore paragraphs then: remove or improve set dressing such as the notes under "Note printed on p. N" on the Only War pages (kept for now, user is ambivalent).
+   Also review the rules language we wrote ourselves (summaries, notes, index introductions, "Open to" lines and the like; most of it is in the scripts/build_*.py texts), as opposed to text quoted from the books. Each sentence must be clear on its own: no "one", "it" or "they" with an unclear referent, say who or what is compared, use the books' own terms, and check it against the source. Example that prompted this: "about as strong as a beginning one with 3,600 more experience points" in archetypes.md (fixed).
 
 ## Known gaps
 
