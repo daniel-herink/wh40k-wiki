@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""read_tilted_notes.py -- data/ow_notes.json: hand-written and typed notes that Only War (and one page of The Koronus Bestiary) prints at a slight angle.
+"""read_tilted_notes.py -- data/ow_notes.json: hand-written and typed notes that Only War (and three bestiaries of other lines) prints at a slight angle.
 
 The normal extraction reads the page in horizontal bands and mixes the lines of such a note. Here the letters are put in
 order along the angle of the note itself.
@@ -21,11 +21,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_origin_pages import load  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-H, S, K = "ow-hammer-of-the-emperor", "ow-shield-of-humanity", "rt-thekoronusbestiary"
+H, S, K, A, M = "ow-hammer-of-the-emperor", "ow-shield-of-humanity", "rt-thekoronusbestiary", "dh1-creatures-anathema", "dw-markofthexenos"
 TM, MC, CO = "TreasureMap", "MonotypeCorsiva", "Courier"
 NOTES = [(H, 8, TM), (H, 16, TM), (H, 28, TM), (H, 51, TM), (H, 54, TM), (H, 56, CO), (H, 68, "SnellRoundhand"), (H, 72, CO), (H, 80, TM), (H, 84, TM), (H, 84, "Apple-Chancery"), (H, 91, TM),
          (S, 8, TM), (S, 9, MC), (S, 13, MC), (S, 45, CO), (S, 48, MC), (S, 52, MC), (S, 57, CO), (S, 61, MC), (S, 77, MC), (S, 82, CO), (S, 86, MC), (S, 89, MC), (S, 93, MC), (S, 98, "DominicanItalic"), (S, 99, MC),
-         (K, 79, CO)]
+         (K, 79, CO),
+         *((A, p, "AquilineTwo") for p in (8, 11, 25, 32, 41, 47, 53, 55, 60, 65, 68, 88, 90, 106, 117, 119, 122, 123, 130)), (A, 62, "AcademyEngraved"), (A, 84, "ColumbusMT"), (A, 96, "CupandTalon"),
+         (M, 23, MC), (M, 25, MC), (M, 52, "ColumbusMT-Italic"), (M, 96, MC)]
 BODY = re.compile(r"Columbus|Celestia|REQUIEM")
 # read off the page images
 FIX = {(H, 80): [("Lord-Colonel Xanatov IVFusilier Kharno Lobb - 17th Platoon, E Company Fusilier", "93rd Landunder Gunners Form A.47.B4.9001. By Order Of: Lord-Colonel Xanatov IV. Trooper for Processing: Fusilier Kharno Lobb - 17th Platoon, E Company. Purpose: Commendation.\n\nFusilier")],
@@ -84,8 +86,8 @@ def main() -> int:
     meta = {r["slug"]: r for r in json.loads(args.manifest.read_text())}
     out, unused = [], {(k, a) for k, v in FIX.items() for a, _ in v}
     letters = lambda x: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKC", x).lower())                          # noqa: E731
-    docs = {b: fitz.open(args.collection_dir / meta[b]["path"]) for b in (H, S, K)}
-    raw = {b: load(args.raw_dir, meta[b]) for b in (H, S, K)}
+    docs = {b: fitz.open(args.collection_dir / meta[b]["path"]) for b in (H, S, K, A, M)}
+    raw = {b: load(args.raw_dir, meta[b]) for b in (H, S, K, A, M)}
     for book, page, font in NOTES:
         pg = docs[book][page - 1]
         lines = read(pg, font)
@@ -97,7 +99,10 @@ def main() -> int:
                 text = text.replace(a, new)
                 unused.discard(((book, page), a))
         # paragraphs of the normal extraction that come from the note: no run of their letters stands in the body text
-        body = letters("".join(s["text"] for b in pg.get_text("dict")["blocks"] for l in b.get("lines", []) for s in l["spans"] if BODY.search(s["font"])))
+        # (Creatures Anathema and Mark of the Xenos use many typefaces: there everything that is not the note itself counts as body)
+        level = lambda l: abs(l["dir"][1]) < 0.01                                                                   # noqa: E731
+        is_body = (lambda l, f: level(l) or font not in f) if book in (A, M) else (lambda l, f: BODY.search(f))
+        body = letters("".join(s["text"] for b in pg.get_text("dict", flags=fitz.TEXT_PRESERVE_LIGATURES | fitz.TEXT_PRESERVE_WHITESPACE)["blocks"] for l in b.get("lines", []) for s in l["spans"] if is_body(l, s["font"])))
         def share(y):
             at = range(0, max(1, len(y) - 13), 5)
             return sum(y[n:n + 14] in body for n in at) / len(at)
