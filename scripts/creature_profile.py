@@ -33,7 +33,15 @@ def parse(text):
         notes.append(m[1] + ".")
         return " "
     text = NOTE.sub(note, text)
-    hits = list(FIELD.finditer(text))
+    text = re.sub(r"Armour, Weapons (?:&|and) Gear: None\.?", "Armour: None. Weapons: None. Gear: None.", text)
+    t = re.search(r"(?:^|\s)Traits ?: ?", text)
+    if t:                                                    # "Traits: ..., Lesser Contagion. ... Lesser Contagion: Touching ..."
+        def mark(m):
+            name = m[1]
+            before = text[t.end():t.end() + m.start()]
+            return f"† {name}: " if name not in LABELS and name in before else m[0]
+        text = text[:t.end()] + re.sub(r"(?<=[.!)] )([A-Z][\w’'!-]*(?: [\w’'!-]+){0,5}): (?=[A-Z])", mark, text[t.end():])
+    hits = [m for m in FIELD.finditer(text) if not (m["label"] in ("Insanity Points", "Corruption Points") and t and m.start() > t.start())]
     fields, rules = {}, []
     for m, z in zip(hits, hits[1:] + [None]):
         v = clean(text[m.end():z.start() if z else len(text)])

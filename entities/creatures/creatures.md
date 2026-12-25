@@ -3,123 +3,260 @@ title: "Creatures"
 slug: creatures
 type: index
 created: 2026-12-24
-updated: 2026-12-24
-lines: [rt]
-tags: [creature, index, line-rt]
+updated: 2026-12-25
+lines: [dh1, dw, rt]
+tags: [creature, index, line-dh1, line-dw, line-rt]
 sources:
+  - "dh1/dh1-creatures-anathema"
+  - "dw/dw-markofthexenos"
   - "rt/rt-thekoronusbestiary"
 ---
 
 # Creatures
 
-Creatures and kinds of opponents, sorted by group.
+Creatures and kinds of opponents, sorted by group. Named individuals are under [Named characters](../npcs/npcs.md).
 
 ## Beasts and monsters
 
-| Creature | Game line | Wounds | Movement | Source |
-|---|---|---|---|---|
-| [Clawed Fiend](clawed-fiend.md) | RT | 48 | 5/10/15/30 | RT The Koronus Bestiary, p. 9 |
-| [Creeping Stalker](creeping-stalker.md) | RT | 12 | 1/1/1/1 | RT The Koronus Bestiary, p. 11 |
-| [Khymera](khymera.md) | RT | 21 | 12/24/36/72 | RT The Koronus Bestiary, p. 13 |
-| [Killian’s Bane](killians-bane.md) | RT | 41 | 6/12/18/32 | RT The Koronus Bestiary, p. 15 |
-| [Medusae](medusae.md) | RT | 6 | 4/8/12/24 | RT The Koronus Bestiary, p. 17 |
-| [Mukaali](mukaali.md) | RT | 21 | 8/16/24/48 | RT The Koronus Bestiary, p. 19 |
-| [Razorwing](razorwing.md) | RT | 10 | 4/8/12/24 | RT The Koronus Bestiary, p. 21 |
-| [Sand Tiger](sand-tiger.md) | RT | 18 | 3/6/9/18 | RT The Koronus Bestiary, p. 23 |
-| [Shadowkith](shadowkith.md) | RT | 9 | 3/6/9/18 | RT The Koronus Bestiary, p. 25 |
-| [Species x-10198.rk](species-x-10198-rk.md) | RT | 14 | 4/8/12/24 | RT The Koronus Bestiary, p. 27 |
-| [Terrorax](terrorax.md) | RT | 28 | 8/16/24/48 | RT The Koronus Bestiary, p. 29 |
-| [Thornmaw](thornmaw.md) | RT | 12 | 1/2/3/6 | RT The Koronus Bestiary, p. 31 |
-| [Unquenched](unquenched.md) | RT | 20 | 4/8/12/24 | RT The Koronus Bestiary, p. 33 |
-| [Ur-Ghul](ur-ghul.md) | RT | 16 | 4/8/12/24 | RT The Koronus Bestiary, p. 35 |
-| [Void Kraken](void-kraken.md) | RT | 50 hull integrity | ship rules | RT The Koronus Bestiary, p. 37 |
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Clawed Fiend](clawed-fiend.md) | RT | — | 48 | 5/10/15/30 | RT The Koronus Bestiary, p. 9 |
+| [Creeping Stalker](creeping-stalker.md) | RT | — | 12 | 1/1/1/1 | RT The Koronus Bestiary, p. 11 |
+| [Khymera](khymera.md) | RT | — | 21 | 12/24/36/72 | RT The Koronus Bestiary, p. 13 |
+| [Killian’s Bane](killians-bane.md) | RT | — | 41 | 6/12/18/32 | RT The Koronus Bestiary, p. 15 |
+| [Medusae](medusae.md) | RT | — | 6 | 4/8/12/24 | RT The Koronus Bestiary, p. 17 |
+| [Mukaali](mukaali.md) | RT | — | 21 | 8/16/24/48 | RT The Koronus Bestiary, p. 19 |
+| [Razorwing](razorwing.md) | RT | — | 10 | 4/8/12/24 | RT The Koronus Bestiary, p. 21 |
+| [Sand Tiger](sand-tiger.md) | RT | — | 18 | 3/6/9/18 | RT The Koronus Bestiary, p. 23 |
+| [Shadowkith](shadowkith.md) | RT | — | 9 | 3/6/9/18 | RT The Koronus Bestiary, p. 25 |
+| [Species x-10198.rk](species-x-10198-rk.md) | RT | — | 14 | 4/8/12/24 | RT The Koronus Bestiary, p. 27 |
+| [Terrorax](terrorax.md) | RT | — | 28 | 8/16/24/48 | RT The Koronus Bestiary, p. 29 |
+| [Thornmaw](thornmaw.md) | RT | — | 12 | 1/2/3/6 | RT The Koronus Bestiary, p. 31 |
+| [Unquenched](unquenched.md) | RT | — | 20 | 4/8/12/24 | RT The Koronus Bestiary, p. 33 |
+| [Ur-Ghul](ur-ghul.md) | RT | — | 16 | 4/8/12/24 | RT The Koronus Bestiary, p. 35 |
+| [Void Kraken](void-kraken.md) | RT | — | 50 hull integrity | ship rules | RT The Koronus Bestiary, p. 37 |
+| [Vore-Weapon](vore-weapon.md) | DH1 | — | 5 | 5/10/15/30 | DH1 Creatures Anathema, p. 36 |
+| [Ripper Whip](ripper-whip.md) | DH1 | — | 40 | 1/1/1/1 | DH1 Creatures Anathema, p. 40 |
+| [Phyrr Cat](phyrr-cat.md) | DH1 | — | 19 | 10/20/30/60 | DH1 Creatures Anathema, p. 43 |
+| [Osedex](osedex.md) | DH1 | — | 35 | 4/8/12/24 | DH1 Creatures Anathema, p. 45 |
+| [Ambull](ambull.md) | DH1 | — | 22 | 5/10/15/30 | DH1 Creatures Anathema, p. 52 |
+| [Cruorian War Beast](cruorian-war-beast.md) | DH1 | — | 20 | 6/12/18/36 | DH1 Creatures Anathema, p. 54 |
+| [Fenksworld Pit Thing](fenksworld-pit-thing.md) | DH1 | — | 30 | 8/16/24/48 | DH1 Creatures Anathema, p. 56 |
+| [Gloomhaunt](gloomhaunt.md) | DH1 | — | 9 | 2/4/8/12 | DH1 Creatures Anathema, p. 59 |
+| [Maw-fluke](maw-fluke.md) | DH1 | — | 11 | 3/6/9/18 | DH1 Creatures Anathema, p. 61 |
+| [Sinophian Bore Worm](sinophian-bore-worm.md) | DH1 | — | 3 | 2/4/8/12 | DH1 Creatures Anathema, p. 63 |
+| [Skin Taker (Mantid Beast)](skin-taker-mantid-beast.md) | DH1 | — | 15 | 6/12/18/36 | DH1 Creatures Anathema, p. 65 |
+| [Stenchbeast](stenchbeast.md) | DH1 | — | 25 | 4/8/12/24 | DH1 Creatures Anathema, p. 67 |
+| [Xothic Blood Locust Swarm](xothic-blood-locust-swarm.md) | DH1 | — | 60 | 4/8/12/24 | DH1 Creatures Anathema, p. 73 |
+| [Crotalid](crotalid.md) | DW | Troop | 20 | 4/8/12/24 | DW Mark of the Xenos, p. 68 |
+| [Diablodon](diablodon.md) | DW | Elite | 75 | 6/12/18/36 | DW Mark of the Xenos, p. 70 |
 
 ## Eldar
 
-| Creature | Game line | Wounds | Movement | Source |
-|---|---|---|---|---|
-| [Dark Reaper](dark-reaper.md) | RT | 18 | 5/10/15/30 | RT The Koronus Bestiary, p. 50 |
-| [Fire Dragon](fire-dragon.md) | RT | 16 | 5/10/15/30 | RT The Koronus Bestiary, p. 51 |
-| [Howling Banshee](howling-banshee.md) | RT | 15 | 5/10/15/30 | RT The Koronus Bestiary, p. 52 |
-| [Shadow Spectre](shadow-spectre.md) | RT | 18 | 5/10/15/30 | RT The Koronus Bestiary, p. 53 |
-| [Striking Scorpion](striking-scorpion.md) | RT | 18 | 5/10/15/30 | RT The Koronus Bestiary, p. 54 |
-| [Swooping Hawk](swooping-hawk.md) | RT | 15 | 5/10/15/30 | RT The Koronus Bestiary, p. 55 |
-| [Warp Spider](warp-spider.md) | RT | 16 | 5/10/15/30 | RT The Koronus Bestiary, p. 56 |
-| [Wraithguard](wraithguard.md) | RT | 20 | 4/8/12/24 | RT The Koronus Bestiary, p. 57 |
-| [Wraithlord](wraithlord.md) | RT | 70 | 6/12/18/36 | RT The Koronus Bestiary, p. 58 |
-| [Autarch](autarch.md) | RT | 38 | 6/12/18/36 | RT The Koronus Bestiary, p. 59 |
-| [Eldar Guardian/Corsair](eldar-guardian-corsair.md) | RT | 12 | 5/10/15/30 | RT The Koronus Bestiary, p. 61 |
-| [Avatar of Khaine](avatar-of-khaine.md) | RT | 145 | 8/16/24/48 | RT The Koronus Bestiary, p. 63 |
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Dark Reaper](dark-reaper.md) | RT | — | 18 | 5/10/15/30 | RT The Koronus Bestiary, p. 50 |
+| [Fire Dragon](fire-dragon.md) | RT | — | 16 | 5/10/15/30 | RT The Koronus Bestiary, p. 51 |
+| [Howling Banshee](howling-banshee.md) | RT | — | 15 | 5/10/15/30 | RT The Koronus Bestiary, p. 52 |
+| [Shadow Spectre](shadow-spectre.md) | RT | — | 18 | 5/10/15/30 | RT The Koronus Bestiary, p. 53 |
+| [Striking Scorpion](striking-scorpion.md) | RT | — | 18 | 5/10/15/30 | RT The Koronus Bestiary, p. 54 |
+| [Swooping Hawk](swooping-hawk.md) | RT | — | 15 | 5/10/15/30 | RT The Koronus Bestiary, p. 55 |
+| [Warp Spider](warp-spider.md) | RT | — | 16 | 5/10/15/30 | RT The Koronus Bestiary, p. 56 |
+| [Wraithguard](wraithguard.md) | RT | — | 20 | 4/8/12/24 | RT The Koronus Bestiary, p. 57 |
+| [Wraithlord](wraithlord.md) | RT | — | 70 | 6/12/18/36 | RT The Koronus Bestiary, p. 58 |
+| [Autarch](autarch.md) | RT | — | 38 | 6/12/18/36 | RT The Koronus Bestiary, p. 59 |
+| [Eldar Guardian/Corsair](eldar-guardian-corsair.md) | RT | — | 12 | 5/10/15/30 | RT The Koronus Bestiary, p. 61 |
+| [Avatar of Khaine](avatar-of-khaine.md) | RT | — | 145 | 8/16/24/48 | RT The Koronus Bestiary, p. 63 |
+| [Dire Avenger](dire-avenger.md) | DH1 | — | 15 | 5/10/15/30 | DH1 Creatures Anathema, p. 79 |
+| [Eldar Ranger](eldar-ranger.md) | DH1 | — | 11 | 5/10/15/30 | DH1 Creatures Anathema, p. 81 |
 
 ## Orks
 
-| Creature | Game line | Wounds | Movement | Source |
-|---|---|---|---|---|
-| [Ork Nob](ork-nob.md) | RT | 21 | 3/6/9/18 | RT The Koronus Bestiary, p. 72 |
-| [Ork Kaptin](ork-kaptin.md) | RT | 50 | 4/8/12/24 | RT The Koronus Bestiary, p. 73 |
-| [Ork Kommando](ork-kommando.md) | RT | 15 | 3/6/12/18 | RT The Koronus Bestiary, p. 75 |
-| [Mad Dok](mad-dok.md) | RT | 25 | 3/6/9/18 | RT The Koronus Bestiary, p. 76 |
-| [Mekboy](mekboy.md) | RT | 22 | 3/6/9/18 | RT The Koronus Bestiary, p. 77 |
-| [Ork Speed Freak](ork-speed-freak.md) | RT | 15 | 3/6/12/18 | RT The Koronus Bestiary, p. 78 |
-| [Ork Boy](ork-boy.md) | RT | 12 | 3/6/12/18 | RT The Koronus Bestiary, p. 80 |
-| [Gretchin](gretchin.md) | RT | 7 | 3/6/12/18 | RT The Koronus Bestiary, p. 82 |
-| [Runtherd](runtherd.md) | RT | 15 | 3/6/12/18 | RT The Koronus Bestiary, p. 82 |
-| [Attack Squig](attack-squig.md) | RT | 12 | 3/6/9/24 | RT The Koronus Bestiary, p. 83 |
-| [Bomb Squig](bomb-squig.md) | RT | 10 | 3/6/9/24 | RT The Koronus Bestiary, p. 83 |
-| [Guard Squig](guard-squig.md) | RT | 15 | 3/6/9/24 | RT The Koronus Bestiary, p. 83 |
-| [Snotling Mob](snotling-mob.md) | RT | 50 | 4/8/12/24 | RT The Koronus Bestiary, p. 84 |
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Ork Nob](ork-nob.md) | DH1 | — | 21 | 3/6/9/18 | DH1 Creatures Anathema, p. 100 |
+| [Ork Nob](ork-nob.md) | RT | — | 21 | 3/6/9/18 | RT The Koronus Bestiary, p. 72 |
+| [Ork Kaptin](ork-kaptin.md) | RT | — | 50 | 4/8/12/24 | RT The Koronus Bestiary, p. 73 |
+| [Ork Kommando](ork-kommando.md) | RT | — | 15 | 3/6/12/18 | RT The Koronus Bestiary, p. 75 |
+| [Mad Dok](mad-dok.md) | RT | — | 25 | 3/6/9/18 | RT The Koronus Bestiary, p. 76 |
+| [Mekboy](mekboy.md) | RT | — | 22 | 3/6/9/18 | RT The Koronus Bestiary, p. 77 |
+| [Ork Speed Freak](ork-speed-freak.md) | RT | — | 15 | 3/6/12/18 | RT The Koronus Bestiary, p. 78 |
+| [Ork Boy](ork-boy.md) | DH1 | — | 12 | 3/6/12/18 | DH1 Creatures Anathema, p. 99 |
+| [Ork Boy](ork-boy.md) | RT | — | 12 | 3/6/12/18 | RT The Koronus Bestiary, p. 80 |
+| [Ork Boy](ork-boy.md) | DW | Troop | 15 | 3/6/9/18 | DW Mark of the Xenos, p. 63 |
+| [Gretchin](gretchin.md) | DH1 | — | 7 | 4/8/12/24 | DH1 Creatures Anathema, p. 101 |
+| [Gretchin](gretchin.md) | RT | — | 7 | 3/6/12/18 | RT The Koronus Bestiary, p. 82 |
+| [Runtherd](runtherd.md) | RT | — | 15 | 3/6/12/18 | RT The Koronus Bestiary, p. 82 |
+| [Attack Squig](attack-squig.md) | DH1 | — | 12 | 3/6/9/24 | DH1 Creatures Anathema, p. 102 |
+| [Attack Squig](attack-squig.md) | RT | — | 12 | 3/6/9/24 | RT The Koronus Bestiary, p. 83 |
+| [Bomb Squig](bomb-squig.md) | RT | — | 10 | 3/6/9/24 | RT The Koronus Bestiary, p. 83 |
+| [Guard Squig](guard-squig.md) | RT | — | 15 | 3/6/9/24 | RT The Koronus Bestiary, p. 83 |
+| [Snotling Mob](snotling-mob.md) | RT | — | 50 | 4/8/12/24 | RT The Koronus Bestiary, p. 84 |
+| [Ork Meganob](ork-meganob.md) | DW | Elite | 35 | 3/6/9/18 | DW Mark of the Xenos, p. 63 |
+| [Ork Warboss](ork-warboss.md) | DW | Master | 55 | 4/8/12/24 | DW Mark of the Xenos, p. 64 |
 
 ## Rak’Gol
 
-| Creature | Game line | Wounds | Movement | Source |
-|---|---|---|---|---|
-| [Rak’Gol Abomination](rakgol-abomination.md) | RT | 35 | 5/10/15/30 | RT The Koronus Bestiary, p. 90 |
-| [Rak’Gol Render](rakgol-render.md) | RT | 33 | 5/10/15/30 | RT The Koronus Bestiary, p. 91 |
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Rak’Gol Abomination](rakgol-abomination.md) | RT | — | 35 | 5/10/15/30 | RT The Koronus Bestiary, p. 90 |
+| [Rak’Gol Render](rakgol-render.md) | RT | — | 33 | 5/10/15/30 | RT The Koronus Bestiary, p. 91 |
 
 ## Sslyth
 
-| Creature | Game line | Wounds | Movement | Source |
-|---|---|---|---|---|
-| [Sslyth Mercenary](sslyth-mercenary.md) | RT | 25 | 4/8/12/24 | RT The Koronus Bestiary, p. 93 |
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Sslyth Mercenary](sslyth-mercenary.md) | RT | — | 25 | 4/8/12/24 | RT The Koronus Bestiary, p. 93 |
 
 ## Stryxis
 
-| Creature | Game line | Wounds | Movement | Source |
-|---|---|---|---|---|
-| [Stryxis Nomad](stryxis-nomad.md) | RT | 13 | 4/8/12/24 | RT The Koronus Bestiary, p. 98 |
-| [Stryxis Master](stryxis-master.md) | RT | 16 | 4/8/12/24 | RT The Koronus Bestiary, p. 99 |
-| [Stryxis Vat-Labourer](stryxis-vat-labourer.md) | RT | 12 | 3/6/9/18 | RT The Koronus Bestiary, p. 101 |
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Stryxis Nomad](stryxis-nomad.md) | RT | — | 13 | 4/8/12/24 | RT The Koronus Bestiary, p. 98 |
+| [Stryxis Master](stryxis-master.md) | RT | — | 16 | 4/8/12/24 | RT The Koronus Bestiary, p. 99 |
+| [Stryxis Vat-Labourer](stryxis-vat-labourer.md) | RT | — | 12 | 3/6/9/18 | RT The Koronus Bestiary, p. 101 |
 
 ## Yu’Vath
 
-| Creature | Game line | Wounds | Movement | Source |
-|---|---|---|---|---|
-| [Bone Conqueror](bone-conqueror.md) | RT | 62 | 3/6/9/18 | RT The Koronus Bestiary, p. 107 |
-| [Crystalwisp](crystalwisp.md) | RT | 25 | 4/8/12/24 | RT The Koronus Bestiary, p. 109 |
-| [Fossil Horror](fossil-horror.md) | RT | 40 | 4/8/12/24 | RT The Koronus Bestiary, p. 111 |
-| [Sandslime](sandslime.md) | RT | 54 | 3/6/9/18 | RT The Koronus Bestiary, p. 113 |
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Bone Conqueror](bone-conqueror.md) | RT | — | 62 | 3/6/9/18 | RT The Koronus Bestiary, p. 107 |
+| [Crystalwisp](crystalwisp.md) | RT | — | 25 | 4/8/12/24 | RT The Koronus Bestiary, p. 109 |
+| [Fossil Horror](fossil-horror.md) | RT | — | 40 | 4/8/12/24 | RT The Koronus Bestiary, p. 111 |
+| [Sandslime](sandslime.md) | RT | — | 54 | 3/6/9/18 | RT The Koronus Bestiary, p. 113 |
 
 ## Daemons of Nurgle
 
-| Creature | Game line | Wounds | Movement | Source |
-|---|---|---|---|---|
-| [Beast of Nurgle](beast-of-nurgle.md) | RT | 25 | 2/4/6/12 | RT The Koronus Bestiary, p. 119 |
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Beast of Nurgle](beast-of-nurgle.md) | RT | — | 25 | 2/4/6/12 | RT The Koronus Bestiary, p. 119 |
+| [Nurgling](nurgling.md) | DH1 | — | 6 | 1/2/4/8 | DH1 Creatures Anathema, p. 125 |
+| [Great Unclean One](great-unclean-one.md) | DW | Master | 273 | 4/8/12/24 | DW Mark of the Xenos, p. 103 |
+| [Plaguebearer](plaguebearer.md) | DW | Elite | 30 | 3/6/9/18 | DW Mark of the Xenos, p. 113 |
 
 ## Daemons of Khorne
 
-| Creature | Game line | Wounds | Movement | Source |
-|---|---|---|---|---|
-| [Flesh Hound of Khorne](flesh-hound-of-khorne.md) | RT | 15 | 8/16/24/48 | RT The Koronus Bestiary, p. 120 |
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Flesh Hound of Khorne](flesh-hound-of-khorne.md) | DH1 | — | 15 | 7/14/28/56 | DH1 Creatures Anathema, p. 120 |
+| [Flesh Hound of Khorne](flesh-hound-of-khorne.md) | RT | — | 15 | 8/16/24/48 | RT The Koronus Bestiary, p. 120 |
+| [Juggernaut of Khorne](juggernaut-of-khorne.md) | DH1 | — | 20 | 6/12/18/36 | DH1 Creatures Anathema, p. 121 |
+| [Bloodthirster](bloodthirster.md) | DW | Master | 192 | 7/14/21/42 | DW Mark of the Xenos, p. 101 |
+| [Bloodletter](bloodletter.md) | DW | Elite | 25 | 4/8/12/24 | DW Mark of the Xenos, p. 110 |
 
 ## Daemons, no single god
 
-| Creature | Game line | Wounds | Movement | Source |
-|---|---|---|---|---|
-| [Fury of Chaos](fury-of-chaos.md) | RT | 15 | 4/8/12/24 | RT The Koronus Bestiary, p. 121 |
-| [Veiled Deceit](veiled-deceit.md) | RT | 10 | N/A | RT The Koronus Bestiary, p. 123 |
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Fury of Chaos](fury-of-chaos.md) | RT | — | 15 | 4/8/12/24 | RT The Koronus Bestiary, p. 121 |
+| [Veiled Deceit](veiled-deceit.md) | RT | — | 10 | N/A | RT The Koronus Bestiary, p. 123 |
+| [Skin Taker (Warp Daemon)](skin-taker-warp-daemon.md) | DH1 | — | 15 | 4/8/12/24 | DH1 Creatures Anathema, p. 65 |
+| [Alley Reaper](alley-reaper.md) | DH1 | — | 15 | 4/8/12/24 | DH1 Creatures Anathema, p. 112 |
+| [Burning One](burning-one.md) | DH1 | — | 30 | 2/4/8/12 | DH1 Creatures Anathema, p. 114 |
+| [Daemonic Ammunition](daemonic-ammunition.md) | DH1 | — | 20 | 5/10/15/30 | DH1 Creatures Anathema, p. 116 |
+| [Lady of the Voids](lady-of-the-voids.md) | DH1 | — | 20 | 3/6/9/18 | DH1 Creatures Anathema, p. 123 |
+| [Praedatoris of the Starry Order](praedatoris-of-the-starry-order.md) | DH1 | — | 20 | 4/8/12/24 | DH1 Creatures Anathema, p. 127 |
 
 ## Daemons of Tzeentch
 
-| Creature | Game line | Wounds | Movement | Source |
-|---|---|---|---|---|
-| [Screamer of Tzeentch](screamer-of-tzeentch.md) | RT | 15 | 8/16/24/48 | RT The Koronus Bestiary, p. 122 |
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Screamer of Tzeentch](screamer-of-tzeentch.md) | RT | — | 15 | 8/16/24/48 | RT The Koronus Bestiary, p. 122 |
+| [Flamer of Tzeentch](flamer-of-tzeentch.md) | DH1 | — | 11 | 8/16/24/48 | DH1 Creatures Anathema, p. 118 |
+| [Lord of Change](lord-of-change.md) | DW | Master | 180 | 8/16/24/48 | DW Mark of the Xenos, p. 107 |
+| [Pink Horror](pink-horror.md) | DW | Elite | 18 | 3/6/9/18 | DW Mark of the Xenos, p. 112 |
+
+## Mutants
+
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Hullghast](hullghast.md) | DH1 | — | 18 | 3/6/9/18 | DH1 Creatures Anathema, p. 10 |
+| [Transfigured](transfigured.md) | DH1 | — | 14 | 2/4/6/12 | DH1 Creatures Anathema, p. 12 |
+
+## Tech-heresy and constructs
+
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Bronze Malifect](bronze-malifect.md) | DH1 | — | 20 | 3/6/9/18 | DH1 Creatures Anathema, p. 17 |
+| [Dreaming Dead](dreaming-dead.md) | DH1 | — | 20 | 3/6/9/18 | DH1 Creatures Anathema, p. 20 |
+| [False-Man of Nomen Ryne](false-man-of-nomen-ryne.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Creatures Anathema, p. 22 |
+| [Logos Daemonis](logos-daemonis.md) | DH1 | — | 30 | 6/12/18/36 | DH1 Creatures Anathema, p. 24 |
+| [Obliviate](obliviate.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Creatures Anathema, p. 27 |
+| [Schismatical Convert](schismatical-convert.md) | DH1 | — | 12 (Tech-priest) / 12 (Schismatical) | 3/6/9/18 | DH1 Creatures Anathema, p. 30 |
+| [Warp-tainted Servitor](warp-tainted-servitor.md) | DH1 | — | 16 | 2/4/6/12 | DH1 Creatures Anathema, p. 33 |
+| [Irradial Cogitator](irradial-cogitator.md) | DW | Master | — | — | DW Mark of the Xenos, p. 89 |
+| [Samech Redemption Servitor](samech-redemption-servitor.md) | DW | Elite | 25 | 5/10/15/30 | DW Mark of the Xenos, p. 91 |
+| [Slinnar War Machine](slinnar-war-machine.md) | DW | Elite | 30 | 5/10/15/30 | DW Mark of the Xenos, p. 93 |
+| [Spire Slayer](spire-slayer.md) | DW | Master | 80 | 12/24/36/72 | DW Mark of the Xenos, p. 95 |
+
+## Other xenos
+
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Enoulian Warrior](enoulian-warrior.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Creatures Anathema, p. 87 |
+| [Enslaver](enslaver.md) | DH1 | — | 25 | 2/4/8/12 | DH1 Creatures Anathema, p. 89 |
+| [Simulacrum](simulacrum.md) | DH1 | — | 15 | 4/8/12/24 | DH1 Creatures Anathema, p. 105 |
+| [Lacrymole](lacrymole.md) | DW | Elite | 30 | 5/10/15/30 | DW Mark of the Xenos, p. 72 |
+| [Loxatl Mercenary](loxatl-mercenary.md) | DW | Troop | 28 | 8/16/24/48 | DW Mark of the Xenos, p. 74 |
+
+## Tyranids
+
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Genestealer](genestealer.md) | DH1 | — | 16 | 12/24/36/72 | DH1 Creatures Anathema, p. 91 |
+| [Lictor](lictor.md) | DH1 | — | 25 | 6/12/18/36 | DH1 Creatures Anathema, p. 94 |
+| [Lictor](lictor.md) | DW | Elite | 40 | 6/12/18/36 | DW Mark of the Xenos, p. 43 |
+| [Carnifex](carnifex.md) | DW | Elite | 100 | 5/10/15/30 | DW Mark of the Xenos, p. 36 |
+| [Dagon Overlord](dagon-overlord.md) | DW | Master | 180 | 7/14/21/42 | DW Mark of the Xenos, p. 39 |
+| [Gargoyle](gargoyle.md) | DW | Troop | 9 | 4/8/12/24 | DW Mark of the Xenos, p. 42 |
+| [Purestrain Genestealer](purestrain-genestealer.md) | DW | Elite | 20 | 8/16/24/48 | DW Mark of the Xenos, p. 45 |
+| [Ravener](ravener.md) | DW | Elite | 40 | 7/14/21/42 | DW Mark of the Xenos, p. 47 |
+| [Ripper Swarm](ripper-swarm.md) | DW | Troop | 10 | 2/4/6/12 | DW Mark of the Xenos, p. 49 |
+| [Trygon](trygon.md) | DW | Master | 160 | 4/8/16/32 | DW Mark of the Xenos, p. 51 |
+| [Tyranid Warrior Prime](tyranid-warrior-prime.md) | DW | Master | 80 | 7/14/21/42 | DW Mark of the Xenos, p. 53 |
+| [Tyrant Guard](tyrant-guard.md) | DW | Elite | 45 | 6/12/18/36 | DW Mark of the Xenos, p. 55 |
+| [Venomthrope](venomthrope.md) | DW | Elite | 40 | 6/12/18/36 | DW Mark of the Xenos, p. 57 |
+| [Zoanthrope](zoanthrope.md) | DW | Elite | 32 | 3/6/9/24 | DW Mark of the Xenos, p. 59 |
+
+## Heretics and cultists
+
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Assessor of the Black Tontine](assessor-of-the-black-tontine.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Creatures Anathema, p. 110 |
+| [Apostate Cardinal](apostate-cardinal.md) | DW | Master | 23 | 3/6/9/18 | DW Mark of the Xenos, p. 81 |
+| [Pontifex Guard](pontifex-guard.md) | DW | Elite | 25 | 4/8/12/24 | DW Mark of the Xenos, p. 84 |
+
+## Daemons of Slaanesh
+
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Ruination of Imperfect Beauty](ruination-of-imperfect-beauty.md) | DH1 | — | 25 | 4/8/12/24 | DH1 Creatures Anathema, p. 129 |
+| [Keeper of Secrets](keeper-of-secrets.md) | DW | Master | 180 | 8/16/24/48 | DW Mark of the Xenos, p. 105 |
+| [Daemonette](daemonette.md) | DW | Elite | 20 | 5/10/15/30 | DW Mark of the Xenos, p. 111 |
+
+## Tau Empire
+
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Broadside Battlesuit](broadside-battlesuit.md) | DW | Elite | 30 | 4/8/12/28 | DW Mark of the Xenos, p. 12 |
+| [Tau Ethereal](tau-ethereal.md) | DW | Master | 20 | 3/6/9/18 | DW Mark of the Xenos, p. 17 |
+| [Tau Shield Drone](tau-shield-drone.md) | DW | — | 15 | — (Flying 12) | DW Mark of the Xenos, p. 17 |
+| [Kroot Carnivore](kroot-carnivore.md) | DW | Troop | 12 | 4/8/12/24 | DW Mark of the Xenos, p. 20 |
+| [Kroot Shaper](kroot-shaper.md) | DW | Master | 35 | 5/10/15/30 | DW Mark of the Xenos, p. 20 |
+| [Krootox](krootox.md) | DW | Elite | 80 | 3/6/9/18 | DW Mark of the Xenos, p. 24 |
+| [Knarloc](knarloc.md) | DW | Elite | 50 | 8/16/24/48 | DW Mark of the Xenos, p. 26 |
+| [Great Knarloc](great-knarloc.md) | DW | Elite | 120 | 6/12/18/36 | DW Mark of the Xenos, p. 27 |
+| [Kroot Hound](kroot-hound.md) | DW | Troop | 18 | 8/16/24/48 | DW Mark of the Xenos, p. 29 |
+| [Tau Pathfinder](tau-pathfinder.md) | DW | Troop | 12 | 3/6/9/18 | DW Mark of the Xenos, p. 30 |
+| [Vespid Stingwing](vespid-stingwing.md) | DW | Troop | 15 | 4/8/12/28 | DW Mark of the Xenos, p. 32 |
+
+## Chaos Space Marines
+
+| Name | Game line | Tier | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Chaos Space Marine Sorcerer](chaos-space-marine-sorcerer.md) | DW | Elite | 30 | 5/10/15/30 | DW Mark of the Xenos, p. 114 |
+| [Khorne Berzerker](khorne-berzerker.md) | DW | Elite | 30 | 5/10/15/30 | DW Mark of the Xenos, p. 116 |
+| [Noise Marine](noise-marine.md) | DW | Elite | 28 | 6/12/18/36 | DW Mark of the Xenos, p. 118 |
+| [Obliterator](obliterator.md) | DW | Elite | 40 | 4/8/12/24 | DW Mark of the Xenos, p. 120 |
+| [Plague Marine](plague-marine.md) | DW | Elite | 36 | 5/10/15/30 | DW Mark of the Xenos, p. 122 |
+| [Possessed Chaos Space Marine](possessed-chaos-space-marine.md) | DW | Elite | 40 | 5/10/15/30 | DW Mark of the Xenos, p. 124 |

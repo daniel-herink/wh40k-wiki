@@ -33,7 +33,8 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Regiments (OW) | 23, plus an index | build_regiment_pages.py | done; printed point totals checked against the options |
 | Regiment creation (OW) | 8 pages: 9 officers, 18 regiment types, 39 doctrines, 19 drawbacks, kit, mixed regiments, rules | build_regiment_option_pages.py | done |
 | Specialities (OW) | 12, plus 22 advanced and an index | build_speciality_pages.py | done |
-| Creatures | 55 from The Koronus Bestiary, plus an index | build_creature_pages.py | approved, other books to follow |
+| Creatures | 143 from The Koronus Bestiary, Creatures Anathema and Mark of the Xenos, plus an index; 6 span several game lines | build_creature_pages.py | layout approved, other books to follow |
+| Named characters | 8 from the same books, plus an index (entities/npcs/) | build_creature_pages.py | other books to follow |
 | Ship and Warrant Path (RT) | 30 choices, 6 stage pages, 1 rules page | build_ship_path_pages.py | done |
 | Background packages (DH1) | 64, plus an index | build_background_pages.py | done: 49 official, 15 fan |
 | Rogue Trader Origin Path | 43 choices, 5 stage pages | build_origin_pages.py | done |
@@ -55,7 +56,7 @@ For the errata phase: DW Living Errata p7 adds to Psychic Scream that its damage
 ## Next
 
 1. The Nemesis Path (Hostile Acquisitions p111 on) is a GM tool.
-2. Creatures and NPCs: surveyed (about 1,800 profiles); layout approved (decisions in docs/PLAN.md). The Koronus Bestiary is built and approved by the user. Next: Creatures Anathema (DH1) and Mark of the Xenos (DW), then the other books. scripts/survey_profiles.py is the first reader for the five older lines; DH2 boxes need their own.
+2. Creatures and NPCs: surveyed (about 1,800 profiles); layout approved (decisions in docs/PLAN.md). The Koronus Bestiary (approved by the user), Creatures Anathema and Mark of the Xenos are built. Next: the core rulebooks and the other books. Open: are Genestealer (DH1) and Purestrain Genestealer (DW) one creature; Bruul Parasite (Mark of the Xenos p. 66) has no characteristics row and no page yet; the general Tyranid psychic powers (Mark of the Xenos p. 36) are not on the creature pages. scripts/survey_profiles.py is the first reader for the five older lines; DH2 boxes need their own.
 3. Skills, weapon-quality glossary, general psychic rules, starships.
 4. Errata overlay.
 5. Clean-up and beautify pass, at the very end. Review the lore paragraphs then: remove or improve set dressing such as the notes under "Note printed on p. N" on the Only War pages (kept for now, user is ambivalent).

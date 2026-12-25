@@ -1,0 +1,60 @@
+---
+title: "Great Knarloc"
+slug: great-knarloc
+type: creature
+created: 2026-12-25
+updated: 2026-12-25
+lines: [dw]
+tags: [creature, tau-empire, line-dw]
+sources:
+  - "dw/dw-markofthexenos p27"
+  - "dw/dw-markofthexenos p28"
+---
+
+# Great Knarloc
+
+[Tau Empire](creatures.md#tau-empire). Deathwatch. Elite.
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 40 | — | 65 (18) | 50 (10) | 30 | 15 | 45 | 35 | — |
+
+**Movement:** 6/12/18/36
+
+**Wounds:** 120
+
+**Skills:** Awareness (Per)
+
+**Traits:** [Fieldcraft](../traits/fieldcraft-trait.md), [Unnatural Strength](../traits/unnatural-characteristic.md) x3, [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Size](../traits/size.md) (Enormous), [Stampede](../traits/stampede.md)
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| Beak | — | — | 1d10+18 R | 2 | — | — | — |
+| If equipped with a howdah, then a Kroot Bolt Thrower | 60m | S/–/– | 2d10+10 X | 2 | 20 | Full | Blast [3], Mounted |
+| or a twin-linked Kroot Gun (150m; S/2/–; 3d10+8 I; Pen 6; Clip 10; Rld Full; Twin-linked) will be mounted | — | — | — | — | — | — | — |
+
+### Special rules
+
+**Irascible:** Every time a Great Knarloc takes Damage it must take a Challenging (+0) Willpower Test as per the Stampede Trait rules. If the test is failed by one Degree of Failure or more it will charge the nearest target, friend or foe. Otherwise, a failed test results in the beast charging straight forward.
+
+**Handlers:** Great Knarlocs are accompanied by one to five handlers. These either run alongside the beast on foot, or if it has a weapon mounted on its back, hang on for dear life to a crude saddle. At least half of the handlers are equipped with goads (see below) and the remainder with Kroot Rifles.
+
+**Goad:** Kroot handlers use their goads to enrage the Great
+
+_Source: DW Mark of the Xenos, p. 28_
+
+## Description
+
+When Ordo Xenos savants and Adeptus Mechanicus biologists accompanying the Achilus Crusade first saw footage of the huge Great Knarloc, they took it for some kind of archaic precursor remnant of the Kroot species. They compared it to the saurian creatures that are found on many other planets across the galaxy, seeking to explain the creature’s bizarre form. Of course, with such a narrow frame of reference, the Great Knarloc made no sense, and it was only when the unique genetic traits of the Kroot species was discovered that a deeper understanding dawned. The Great Knarloc was not, the savants realised, some primitive, pre-historical ancestor that somehow survived into the present day. It was instead a close relative of the Kroot, representing a branch of the same genus or family and as such shared many of its basic characteristics. Great Knarlocs are large beasts, their powerful bodies powered by massive, muscular rear legs which while not especially fast are capable of bearing heavy weights and allow the Great Knarloc to trek huge distances without tiring. They have smaller frontal limbs, which they use to grasp food and to scavenge in undergrowth or soft earth. Their heads are visibly similar to the Kroot’s, though the proportions are different. Great Knarlocs have small eyes and poor eyesight, and massive beaks that they use to disable prey and tear flesh and bone apart. Great Knarlocs are solitary creatures, dwelling in the deep forests of Pech. They rarely actively hunt, subsisting on a range of food sources, from carrion to creatures they happen to stumble upon in their environment. They remain relatively docile most of the time, but when angered they display savage bursts of violence. These characteristics make them ideal for use as domesticated beasts amongst the Kroot, who utilise them in a variety of roles. Many Kroot Kindreds, especially the mercenary groupings that range far from their home world, utilise Great Knarlocs as baggage animals. The beasts are loaded with all the supplies the Kroot may require, acting as both mobile arsenals and pantries. Great Knarlocs utilised in this manner are attended by a small group of handlers and often muzzled in case they become enraged and attack their keepers. While it is not intended that these baggage beasts should be required to fight in battle, if a supply column should be ambushed they are quite capable of defending themselves. The handlers use their sharp goads to enrage the creature, driving it towards the enemy on which it vents its anger until little more than the crushed and broken bodies of the foe remains. Other Great Knarlocs are used as living battering rams, driven into battle by highly experienced handlers. These beasts are selected for their speed and aggression, which is moderated by pheromone excretions produced by the handlers. In battle, they are driven straight at the enemy, scattering their formations and crushing any not fast enough to get out of the way. A fully-grown and suitably goaded Greater Knarloc is capable of tearing armour panels with its huge beak and smashing an armoured vehicle apart. It is a truly terrifying opponent to face. More easily controlled Great Knarlocs are sometimes used as platforms for a variety of primitive heavy weapons. Huge crossbows and cannons are strapped to a crude saddle and crewed by two or more Kroot. These weapons are similar in nature to the Kroot rifle, in that they represent the simple technology of the Kroot upgraded by the Tau. Instead of iron bolts for example, the Kroot bolt thrower fires explosive-tipped rounds, utilising the same technology normally seen in Tau smart missile systems. Imperial forces facing Great Knarlocs have found it necessary to treat them as enemy vehicle targets and bring anti-armour weaponry to bear in order to halt their charge before it hits home. The creatures’ large mass makes them mostly invulnerable to small arms fire and they are tremendously resilient to wounds that would cripple most other beasts. Targeting the handlers is a risky tactic, for without them the beasts become even more enraged and often attack the nearest prey, friend or foe, with renewed savagery. It has been found that pinpoint sniping while the Great Knarloc is surrounded by other Kroot is the most effective tactic, for repeated shots can drive it to attack nearby troops out of sheer rage.
+
+### Adventure Seeds
+
+Great Knarlocs are most likely to be encountered in one of two situations. The first is when the Kroot are launching a large scale, all-out assault upon a strong enemy, in which case they utilise the huge beasts as living engines of war and as battering rams. In all likelihood, it is the Imperial Guard regiments that have to endure these attacks rather than the smaller Killteams, but the Battle-Brothers might find themselves present during such an attack and be forced to take a hand to stave off the collapse of an entire defence line. The other situation is when the Kill-team is engaged upon a mission against a Kroot camp or settlement. In this case, Great Knarlocs might be present and as such can provide the Kill-team with a major obstacle if the Kroot are able to goad them into action. Should a Kill-team discover that their target includes one or more Great Knarlocs, they would be well advised to deal with the beasts from afar using heavy weapons or perhaps to use a sniper rifle to enrage the beast and sow confusion amongst the Kroot as the Battle-Brothers sneak in and complete their mission.
+
+Knarlocs and cause them to stampede. A handler equipped with a goad, who is riding or within 2 metres of a Great Knarloc, may force the beast to take a Willpower Test as per the Stampede Trait rule and modified by the Irascible rule above.
+
+To Codicier Taelon, by the hand of Watch Captain Ǽthan, 406817.M41 It is both my sad duty and my great honour to report to you the death of our brother Tariaq, and to commit to the archive the manner in which he gave his life. Tariaq was serving under me on a mission to Veren, a reconnaissance intended to penetrate the furthest reaches of the coral tunnels that run northwards beneath the Umbra Sea. Remote prognost rituals had raised the possibility that the Tau were using previously unknown technology to move troops around the contested world, a disturbing possibility that had to be investigated as matter of urgency. Three days out of Cavern Sub–223, we picked up the auspex spoor of a large enemy force, and followed it for another two days before coming upon its source. The spoor was that of a Kroot supply column consisting of a dozen of the beasts known as “Great Knarlocs” and around a hundred Kroot. We observed the column entering a massive cavern three kilometres beneath the sea bed, and followed. What we saw within was astounding. The mighty, naturally formed cavern was aglow with bioluminescence cast from hundreds of rearing fungal forms growing from the cavern’s floor and walls. Furthermore, we soon saw that these flora were being used by the Kroot as the basis for a substantial settlement. Crude dwellings constructed of hide, wood and metal clung to the side of the huge fungi, connected by way of hundreds of precarious walkways. Seeing an opportunity to disrupt the enemy’s operations in this region of Veren, we set a series of demolition charges designed to bring down as much of the cavern as possible. The charges were set and Tariaq was the last of the team to return to our position, when our presence was betrayed. The Kroot exploded into action, unleashing the Greater Knarlocs and goading them towards us. Tariaq was cut off and faced with the charge of three of the beasts. To my utter amazement, he killed two of them and wounded the third before he was overrun, and in so doing afforded the remainder of the team the time we needed to withdraw and detonate the charges. The first beast he slew by hauling himself up onto its back, cleaving a deep wound in its side and planting a melta bomb within. The second he brought down by way of hamstringing its huge rear legs with his power sword, and beheading it once it was down. The third he blinded with pinpoint bolt pistol shots to its eyes, but not before it had him in its terrible grip. I did not see how Tariaq fared in the last seconds of his life, for I was forced to detonate the charges that brought a vast section of the cavern down upon him and the beast, and many more of our enemies. I commit his memory to the archives that he shall live on forever in the annals of glory.
+
+_Source: DW Mark of the Xenos, p. 27–28_

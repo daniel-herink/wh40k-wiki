@@ -1,5 +1,5 @@
 {
- "_comment": "Entries of Creatures Anathema (DH1) and Mark of the Xenos (DW), for the multi-line version of scripts/build_creature_pages.py; to be merged into data/creatures.json. Entries with the same title share a page. start = section heading, profile = heading of the profile, stop = heading that ends the entry where the next entry does not, shared = the section holds several profiles, bonus = raised numbers by measured position.",
+ "_comment": "Entries of Creatures Anathema (DH1) and Mark of the Xenos (DW), for the multi-line version of scripts/build_creature_pages.py; to be merged into data/creatures.json. Entries with the same title share a page. start = section heading, profile = heading of the profile, stop = heading that ends the entry where the next entry does not, shared = the section holds several profiles, bonus = raised numbers by measured position. maxims = one-line sayings at the foot of pages, which belong to no entry and are left out. moves = [book, page, paragraph, paragraph it continues]: sentence ends the layout put into another section.",
  "open_questions": [
   "Genestealer (DH1) and Purestrain Genestealer (DW): one creature or two?",
   "Bruul Parasite (Mark of the Xenos p66) has no characteristics row and is not in this list."
@@ -102,7 +102,17 @@
    "book": "dh1-creatures-anathema",
    "page": 30,
    "start": "Schismaticals of the Deep Infotombs",
-   "profile": "Schismatical Convert"
+   "profile": "Schismatical Convert",
+   "edit": [
+    [
+     "Mechanicus Implants. Machine Contagion: With",
+     "Mechanicus Implants. † Machine Contagion: With"
+    ],
+    [
+     "Tech-Use Test. Irrelevant Flesh: Damage",
+     "Tech-Use Test. † Irrelevant Flesh: Damage"
+    ]
+   ]
   },
   {
    "title": "Lysee the Murderess",
@@ -361,7 +371,8 @@
     "S": 12,
     "Ag": 10,
     "Per": 8
-   }
+   },
+   "stop": "Orks"
   },
   {
    "title": "Ork Boy",
@@ -557,7 +568,8 @@
    "profile": "Ruination of Imperfect Beauty",
    "bonus": {
     "T": 10
-   }
+   },
+   "stop": "Adversaries"
   },
   {
    "title": "Broadside Battlesuit",
@@ -621,7 +633,13 @@
    "bonus": {
     "S": 8,
     "Per": 8
-   }
+   },
+   "edit": [
+    [
+     "common to all Kroot. kroot leap",
+     "common to all Kroot.\n#### Kroot Leap"
+    ]
+   ]
   },
   {
    "title": "Kroot Shaper",
@@ -636,7 +654,13 @@
    "bonus": {
     "S": 8,
     "Per": 8
-   }
+   },
+   "edit": [
+    [
+     "common to all Kroot. kroot leap",
+     "common to all Kroot.\n#### Kroot Leap"
+    ]
+   ]
   },
   {
    "title": "Krootox",
@@ -983,7 +1007,8 @@
    "stop": "CHAPTER II: RADICALS AND HERETICS",
    "bonus": {
     "Ag": 8
-   }
+   },
+   "last": 75
   },
   {
    "title": "Inquisitor Thaddeus Hakk",
@@ -1003,7 +1028,13 @@
    "page": 81,
    "start": "APOSTATE CARDINAL",
    "profile": "Apostate Cardinal",
-   "tier": "Master"
+   "tier": "Master",
+   "edit": [
+    [
+     "adVenture seeds Challenging",
+     "Challenging"
+    ]
+   ]
   },
   {
    "title": "Pontifex Guard",
@@ -1075,7 +1106,7 @@
    "start": "SPIRE SLAYER",
    "profile": "Spire Slayer",
    "tier": "Master",
-   "stop": "CHAPTER III: THE FORCES OF CHAOS",
+   "stop": "greater daeMons • kyrus the Chantleader • lesser daeMons • Chaos spaCe MarInes",
    "bonus": {
     "S": 12,
     "T": 10,
@@ -1300,5 +1331,58 @@
     "T": 8
    }
   }
+ ],
+ "maxims": [
+  "To Question your Duty is to Fail your Duty.",
+  "He who serves best obeys without question.",
+  "Revulsion is a message from the God-Emperor.",
+  "Only the absence of your foe is worse than your foe.",
+  "Better an eternal martyr than a coward for one instant.",
+  "Dishonour your wargear and it will fail you.",
+  "Seek not honour for your sacrifice: the Emperor sees all.",
+  "Toil for the Emperor earns redemption; suffering for the Emperor earns piety.",
+  "By the purity of our righteous fire shall we cleanse tainted worlds.",
+  "Mourn not the Martyr; give praise instead for such sacrifice.",
+  "When in doubt, advance towards the sound of the guns.",
+  "An ocean of courage is not the equal of a drop of faith.",
+  "There is no peace among the stars.",
+  "The enemies of Man cannot stand before the Emperor’s chosen.",
+  "A wise man learns from the deaths of others.",
+  "Wise is he who does not question. Blessed is he who does not think.",
+  "Know that the warp goes where it pleases, into man, beast, and machine.",
+  "Stand not between Inquisitor and heretic.",
+  "Pray earnestly for your tech-devices, just as for your companions at arms.",
+  "By my fury they shall know the Emperor’s Name.",
+  "The Emperor often protects best those who fight for him the hardest.",
+  "Do not dream above your allotted station in the Imperial Creed.",
+  "Scorn the heretic; his path will end in eternal damnation.",
+  "Trust only the Emperor, for all others are suspect.",
+  "The Soulless sentience is the enemy of all."
+ ],
+ "moves": [
+  [
+   "dw-markofthexenos",
+   18,
+   "spend a Round fuelling",
+   "Inspiring Presence:"
+  ],
+  [
+   "dw-markofthexenos",
+   [
+    16,
+    15
+   ],
+   "equipped with a micro-bead",
+   "Command and Control Node:"
+  ],
+  [
+   "dw-markofthexenos",
+   [
+    16,
+    15
+   ],
+   "causing damage against foes",
+   "Command and Control Node:"
+  ]
  ]
 }

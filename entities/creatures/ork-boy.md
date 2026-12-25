@@ -3,20 +3,84 @@ title: "Ork Boy"
 slug: ork-boy
 type: creature
 created: 2026-12-24
-updated: 2026-12-24
-lines: [rt]
-tags: [creature, orks, line-rt]
+updated: 2026-12-25
+lines: [dh1, rt, dw]
+tags: [creature, orks, line-dh1, line-rt, line-dw]
 sources:
+  - "dh1/dh1-creatures-anathema p99"
   - "rt/rt-thekoronusbestiary p79"
   - "rt/rt-thekoronusbestiary p80"
   - "rt/rt-thekoronusbestiary p81"
+  - "dw/dw-markofthexenos p63"
 ---
 
 # Ork Boy
 
-[Orks](creatures.md#orks). Rogue Trader.
+[Orks](creatures.md#orks). Dark Heresy (1st ed.), Rogue Trader, Deathwatch.
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 37 | 19 | 46 | 44 (8) | 30 | 24 | 32 | 26 | 21 | 12 | 3/6/12/18 | Flak armour (Body 2) |
+| RT | 37 | 19 | 46 | 44 (8) | 30 | 24 | 32 | 26 | 21 | 12 | 3/6/12/18 | Flak armour (Body 2) |
+| DW (Troop) | 40 | 20 | 46 | 45 (8) | 30 | 20 | 25 | 25 | 20 | 15 | 3/6/9/18 | Flak armour (Body 2) |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.)
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 37 | 19 | 46 | 44 (8) | 30 | 24 | 32 | 26 | 21 |
+
+**Movement:** 3/6/12/18
+
+**Wounds:** 12
+
+**Skills:** Intimidate (S)
+
+**Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Primitive, SP), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
+
+**Traits:** [Brutal Charge](../traits/brutal-charge.md), Mob Rule, [Sturdy](../traits/sturdy.md), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+**Armour:** Flak armour (Body 2)
+
+**Gear:** Shiny bitz, really small squig
+
+**Threat Rating:** Xenos Minoris.
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
+| or [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
+| [choppa](../weapons/choppa.md) | — | — | 1d10+5 R | 2 | — | — | Tearing, Unbalanced |
+
+_Includes Strength Bonus._
+
+#### Special rules
+
+**Mob Rule:** All Orks are latently psychic, an ability that increases in strength the more of them there are in one place, bolstering their confidence and courage to near fearless levels when they gather en masse. For every additional Ork within 10m, the Ork’s Willpower is increased by +10 to resist the effects of Fear and Pinning.
+
+_Source: DH1 Creatures Anathema, p. 99_
+
+### Description
+
+The majority of Orks encountered throughout the galaxy are Ork Boyz, the common, foot–slogging warriors that make up the bulk of the greenskin horde. They are neither rulers nor leaders, for that role belongs to the Nobz, but nor are they servants or slaves, for the Gretchin fulfil that role. They exist for one purpose, and one purpose alone—to wage war. Orks care not where war is waged or against whom, and in the absence of a worthy foe, they happily fight amongst themselves. Ork Boyz are tough, hulking brutes with thick, gnarly green hides. Fully erect they stand somewhere between six and seven feet tall, but most stand hunched over. Their bestial, almost porcine faces have beady little red eyes and a jutting jaw brimming with long tusks. Their skulls are thick, their arms long and ape–like, and their torsos extremely well–muscled. They typically wear battered and worn clothing and armour, cobbled together from whatever scraps they can find, take, or steal, and wield crude weaponry ranging from loud slug–firing pistols to even louder rifles.
+
+#### From the journals of Inquisitor Felroth Gelt:
+
+All of my encounters with Orks have been violent and dangerous. They are beasts, and should be treated as such. That said, they do have some primitive grasp of technology. I had a particularly troublesome run–in with them in 717.M41. We were wrapping up investigations into some native practices on the frontier world of Kulth when we abruptly lost contact with our vessel in orbit. We set about evacuating to the colony’s spaceport, but by the time we arrived, the settlement was already engulfed in fighting. Filthy, smoke–belching landing craft and rocket ships brought wave after wave of greenskins to the surface. If we were to escape, we would have to move quickly.
+
+It was hard to move through the streets without encountering an Ork, and each fight was brutal and close. I lost three brave acolytes en route to the spaceport. We reached the landing platform, finding only an Ork rocket ship, fuelled and ready for launch. The rest is a tale for another day...
+
+_Source: DH1 Creatures Anathema, p. 99_
+
+## Rogue Trader
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -47,19 +111,19 @@ sources:
 
 _Source: RT The Koronus Bestiary, p. 80_
 
-## Description
+### Description
 
 The untold masses of greenskins found throughout the Expanse are simply known as Ork Boyz; these are the warriors of the Kaptins that populate the many voidships, warbands, and tribes ready to unleash their destruction upon their enemies, which for Orks simply means everyone else. Boyz (or Da Boyz, as they commonly refer to themselves) are always ready for a fight and usually spend their time looking for one. It is not uncommon for the bowels of a Kroozer to be filled with fighting pits and other areas where Da Boyz duke it out to find the biggest and best fighter in the warband. These dust-ups are brutal and bloody, but seldom lethal thanks to the amazing constitution of an Ork; the xenos just batter each other until the winner is clear (and the loser can’t stand up any longer). In battle, a Nob leads the mobs of Boyz, keeping them in line and following orders on the battlefield. A Nobz’ crew reflects his own personal style and past glory. Individual mobs sport various heraldry and totems based on past achievements and conquests; it is not uncommon for Orks to have all manner of grisly trophies on their armour, such as enemy helmets, skulls, banners, and other items. Another way these bands set themselves apart is based on any Clan affiliation that they have. For example, members of the Evil Sunz have red paint jobs and the grinning sun icon on their armour and weapons while Bad Moons have garish yellow armour and black flames as accents.
 
-### Kaptin Vogrud's Squig Cannon
+#### Kaptin Vogrud's Squig Cannon
 
 The Freebooter ship Gork’s Klaw is known throughout the Expanse for its ability to plunder vessels quickly as well as its more arcane weaponry devised by Kaptin Vogrud’s insane Mek Boyz. Amidst the vast arrays of Lifta Droppas, Pulsa Rokkits, and other weapons that coat the hulls of his ship, there is one that sends more shivers down the spines of enemy captains than the others—the rumoured Squig Cannon. Where most weapons simply destroy a ship and slaughter its crew, the Squig Cannon is said to be a weapon of pure terror as it unleashes terrible, agonising change upon its victims. If a ship’s void shields are breached and an area of hull is exposed, Vogrud’s favourite tactic is to order an immediate surrender or he “Turnz uze all into stinkin’ squigs.” According to the tales, inevitably when the enemy captain refuses, Vogrud fires the cannon and unleashes its horror. How the cannon works is not said, but its rays evidently permeate the hull of the target vessel and anyone caught in the blast begins to transform as their DNA begins to mutate into something akin to that of a Squig. There is no actual proof of this weapon or its effects, but after losing several merchant barons and their valuable holds to the Kaptin, several Great Houses have jointly placed a bounty on Gork’s Klaw that could keep many Rogue Traders living comfortably for many decades.
 
-### The Lost Boyz
+#### The Lost Boyz
 
 Ork infestations can be notoriously hard to eradicate from a planet. At times decades, and even centuries, after an Ork invasion, bands of these xenos warriors who have been living in remote areas of the world or even underground may appear, often long after the initial attacks have been forgotten. These Lost Boyz can cause a number of problems for local defence forces tasked with dealing with the problem. In the aftermath of the infamous Siege of Port Wander, slain Orks were everywhere in the damaged structure. A massive effort was undertaken to clean out the xenos corpses, and hundreds of press gangs were assembled to search through the station’s untold number of decks. It took crews many weeks to even begin to clear the bodies from the station’s labyrinthine decks and corridors. During this time, a number of crewmen disappeared in some of the lowest and most remote areas and many of the superstitious workmen began blaming these disappearances on the unsettled spirits of the masses who died in the battle for the void station. Nothing was ever found after extensive internal sensor sweeps of the port, however, and additional provost-lead searches found nothing more amiss than normal for the port. Most of the naval personnel reported that the missing crew had simply deserted their posts for imagined better lives in the underdecks, a not uncommon occurrence for those under the harsh conditions of pressment. Several years later, though, a new rash of disappearances began across the station. Rumours and sightings of large, hulking creatures in the darkness began to make the rounds, as large as the common Ogryn dockworkers. Auspex readings of the station did not turn up any xenos life signs, but many areas are heavily shielded or blocked from internal sensors for a variety of reasons, rendering many of the scans inconclusive. Finally, after a Tech-Priest and a valuable team of repair servitors vanished in one of the deepest sectors of the station, a detachment of Naval proctors were sent to conduct a levelby-level sweep of the entire complex. What they discovered in a forgotten storage bay shocked the detachment sergeant. Nearly forty Ork Boyz hid here, remnants of the invasion force or perhaps new Orks grown from the spores left behind in the attack. The fighting was intense and most of the proctors lost their lives purging the taint of the xenos from the station. In the end, nearly a decade after Gulgorg’s massive Waaagh! brought it to the brink of destruction, the final Ork drew its last breath in the battle for Port Wander. To this day though, there are still tales passed across the tavern tables of unexplained murders and huge forms operating in the lower decks.
 
-### Note printed on p. 79
+#### Note printed on p. 79
 
 > Transmission Aleph-Pattern, Occipital Vector
 >
@@ -76,3 +140,43 @@ Ork infestations can be notoriously hard to eradicate from a planet. At times de
 > Burnas The pyromaniac Orks known as Burnas are classified as Terror Troops by the Imperial Guard (see subsection 7, ref: 53-vh905) and are to be considered threat level Xenos Majoris. Burnas delight in setting everything in their path ablaze with their scorchas as they make their way across the battlefield. In addition, Burnas have recently been found by various Imperial Captains within the Koronus Expanse to be lethal boarding troops. According to a recent interview I conducted with Rogue Trader Vin Speng, these troops were responsible for the loss of the escort vessel Indomitable Will. It appears that these xenos are able to alter their flamethrowers to function as a highpowered cutting torch as well, and used them to bypass a number of decks on the ship after a successful boarding action during battle. The Burnas had made their way into the engine room and during a prolonged shootout, they managed to set fire to the fuel reserves and cause a catastrophic explosion that tore the ship apart.
 
 _Source: RT The Koronus Bestiary, p. 80–81_
+
+## Deathwatch
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 40 | 20 | 46 | 45 (8) | 30 | 20 | 25 | 25 | 20 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 15
+
+**Skills:** Awareness (Per), Dodge (Ag), Intimidate (S)
+
+**Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Primitive, SP), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
+
+**Traits:** [Brutal Charge](../traits/brutal-charge.md), [Make it Work](../traits/make-it-work.md), [Mob Rule](../traits/mob-rule.md), [Sturdy](../traits/sturdy.md), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+**Armour:** Flak armour (Body 2)
+
+**Gear:** Shiny bitz, really small Squig
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+9 I | 2 | 18 | Full | Inaccurate, Unreliable |
+| or [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+8 I | 2 | — | Full | Inaccurate, Unreliable |
+| [choppa](../weapons/choppa.md) | — | — | 1d10+7 R | 2 | — | — | Tearing, Unbalanced |
+
+#### Special rules
+
+**Horde:** Ork Boyz can form a Horde, in which case they gain the Overwhelming Trait.
+
+_Source: DW Mark of the Xenos, p. 63_
+
+### Description
+
+The majority of Orks encountered throughout the galaxy are Ork Boyz, the common, foot-slogging warriors that make up the bulk of the greenskin horde. They are neither rulers nor leaders, for that role belongs to the Nobz, but nor are they servants or slaves, for the Gretchin fulfil that role. They exist for one purpose, and one purpose alone—to wage war. Orks care not where war is waged or against whom, and in the absence of a worthy foe, they happily fight amongst themselves. Ork Boyz are tough, hulking brutes with thick, gnarly green hides. Fully erect they stand somewhere between six and seven feet tall, but most stand hunched over. Their bestial, almost porcine faces have beady little red eyes and a jutting jaw brimming with long tusks. Their skulls are thick, their arms long and ape-like, and their torsos extremely wellmuscled. They typically wear battered and worn clothing and armour, cobbled together from whatever scraps they can find, take, or steal, and wield crude weaponry ranging from loud slug-firing pistols to even louder rifles.
+
+_Source: DW Mark of the Xenos, p. 63_

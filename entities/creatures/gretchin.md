@@ -3,18 +3,77 @@ title: "Gretchin"
 slug: gretchin
 type: creature
 created: 2026-12-24
-updated: 2026-12-24
-lines: [rt]
-tags: [creature, orks, line-rt]
+updated: 2026-12-25
+lines: [dh1, rt]
+tags: [creature, orks, line-dh1, line-rt]
 sources:
+  - "dh1/dh1-creatures-anathema p101"
   - "rt/rt-thekoronusbestiary p82"
 ---
 
 # Gretchin
 
-[Orks](creatures.md#orks). Rogue Trader.
+[Orks](creatures.md#orks). Dark Heresy (1st ed.), Rogue Trader.
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 18 | 34 | 18 | 19 (2) | 36 | 33 | 37 | 22 | 24 | 7 | 4/8/12/24 | None |
+| RT | 18 | 34 | 18 | 19 (2) | 44 | 33 | 37 | 22 | 24 | 7 | 3/6/12/18 | None |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.)
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 18 | 34 | 18 | 19 (2) | 36 | 33 | 37 | 22 | 24 |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 7
+
+**Skills:** Concealment (Ag), Dodge (Ag), Search (Int), Shadowing (Ag), Silent Move (Ag)
+
+**Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive, SP), [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Primitive)
+
+**Traits:** Mob Rule, [Size](../traits/size.md) (Scrawny), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+**Armour:** None
+
+**Threat Rating:** Xenos Minima.
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
+| sneaky boot knife | — | — | 1d5+1 R | — | — | — | Primitive |
+
+_Includes Strength Bonus._
+
+#### Special rules
+
+**Mob Rule:** All Gretchin are latently psychic, an ability that increases in strength the more of them there are in one place, bolstering their confidence and courage to near fearless levels when they gather en masse and are supported by their larger cousins. For every Ork within 10m, the Gretchin’s Willpower is increased by +10 to resist the effects of Fear and Pinning.
+
+_Source: DH1 Creatures Anathema, p. 101_
+
+### Description
+
+Amongst the most numerous of all the greenskins are the sub–race called Gretchin or Grots. Weak–willed, weak– limbed, wretched little creatures, Gretchin serve little purpose amongst other Orks than to be bullied, cajoled, and exploited. They serve their Ork masters with as good grace as they can muster, scuttling about and doing what they are told out of fear and awe. Gretchin are much smaller than their orkish cousins, standing a little under half their height. In many ways, they are similar to Orks in physiology, if not physique. Their heads are bald and bulging, adorned with wide ears and jaws filled with sharp, pointy teeth rather than huge tusks. Gretchin have a keen sense of self–preservation. This can take many forms, from hiding and running, to running and hiding. They have a low cunning and are sneaky to the extreme, often reasoning that if they are going to have to stab an enemy, it might as well be in the back. Any encounter with Orks is likely to include Gretchin too, as these put–upon slaves and servants accompany their masters to war. Gretchin do the carrying, fetching, and guarding whilst their masters get on with the real business of war.
+
+#### Adventure Seeds
+
+Grots in the Ducts! After a previous encounter with greenskins, the Acolytes return to their ship and head off to their next assignment. Unbeknownst to them, they have been accompanied by a group of Gretchin intent on mischief, and, at the most inconvenient time possible during their journey, key parts of the ship’s systems begin to fail. The Acolytes must hunt down the Gretchin before they do irreparable damage, both to the ship and to the reputation of the Acolytes—after all, nobody wants to be bested by a Gretchin.
+
+Ork raiders have attacked Kulth in force, and are currently slugging it out with the orbital defensive stations above the world. This has given some Gretchin the perfect chance to have their revenge against their bigger, green-skinned masters. They have stolen a fighta-bomba and crash-landed it into a torpedo silo on the planet’s surface. They’re now enthusiastically ‘improving’ the torpedo before launching it. This wouldn’t be a problem, except that the Gretchins’ tinkering is likely to set off the torpedo’s massive warhead—and the silo is on the outskirts of a major city. Now the Acolytes have to storm the silo and stop the Gretchin before they have their revenge.
+
+_Source: DH1 Creatures Anathema, p. 101_
+
+## Rogue Trader
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -44,7 +103,7 @@ sources:
 
 _Source: RT The Koronus Bestiary, p. 82_
 
-## Description
+### Description
 
 Gretchin, or Grots as they are often known, are the most numerous of all the greenskins. These short, conniving, scheming, wretched creatures live only to be bullied and tortured by their larger masters. The Orks love nothing more than to kick, punch, punt, and generally abuse Gretchin at any chance they get. For all the pain and punishment they endure, Gretchin still seem to carry out what they are told to do with a mixture of fear and awe of the Orks, or at least until they can successfully scamper away to safety. These small greenskins are similar in physiology to an Ork but stand less than half their height. Gretchin are bald with large pointed ears and sharp teeth (instead of tusks), with long gangly limbs and a hardy constitution for their small size. They also have a well-developed sense of self-preservation. Gretchin are commonly found alongside Orks in any fighting, and are often used as a first wave of attack in combat so that the Orks can roughly gauge the strength and firepower of their enemy. Orks have no reservations about sending wave after wave of Grots to their death while they come up with “Da Kunnin Plan” based on the casualties, or more often simply for their own amusement. Orks also utilise Gretchin to be their weapon carriers, ammo porters, footstools, mine detectors, emergency victuals, and for other less appealing jobs not related to actually fighting the enemy. Some Orks even use specially-trained Gretchin as assistants in repairing vehicles or conducting medical operations. Ork Runtherds specialise in corralling and training Grots, primarily to drive them forward into enemy fire. Needless to say, many Gretchin would rather avoid this, so the Runtherd applies encouragement involving weapons fire and application of their Grot Prods or grabba-sticks. Some Runtherds, realising that the Grots are more willing should they actually have a chance of surviving, outfit their herdz with ramshackle, blunderbuss-style weapons. In reality, this rarely helps them, but for a Grot in combat it is better than nothing. Despite what would appear as an odious chore at best, Runtherds are proud of their occupation and know they contribute greatly to the wellbeing of their tribe or ship. Maintaining a well-trained population of Gretchin is a respectable position for an Ork, and Runtherds do their best to keep the little Grots properly in line. There are some Gretchin that can only take their downtrodden lifestyle for so long and eventually rise up and rebel against their cruel masters; the Ork Kroozer Kill ‘Em All is a tale of one of these uprisings. According to legends and tales whispered amongst Grots to keep their spirits up, the Gretchin crew of the ship plotted for many months to take control of the vessel. When the Orks were about to undertake an attack on a seemingly crippled Eldar ship, the Grots managed to arrange for most of the Boyz to be loaded onto the Ramships while they remained behind. Once the attack began, the Grots stormed the bridge and killed the few remaining Orks there, while firing the thrusters and catapulting the ship far from the battle. Without the fire support of their Kroozer, the Eldar made quick work of the Ork raiders and the Gretchin had secured a ship. This voidship was the first (and only) ship of the Rebel Grot Armada in the Expanse.
 

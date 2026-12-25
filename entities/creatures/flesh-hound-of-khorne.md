@@ -3,18 +3,76 @@ title: "Flesh Hound of Khorne"
 slug: flesh-hound-of-khorne
 type: creature
 created: 2026-12-24
-updated: 2026-12-24
-lines: [rt]
-tags: [creature, daemons-of-khorne, line-rt]
+updated: 2026-12-25
+lines: [dh1, rt]
+tags: [creature, daemons-of-khorne, line-dh1, line-rt]
 sources:
+  - "dh1/dh1-creatures-anathema p120"
   - "rt/rt-thekoronusbestiary p120"
 ---
 
 # Flesh Hound of Khorne
 
-[Daemons of Khorne](creatures.md#daemons-of-khorne). Rogue Trader.
+[Daemons of Khorne](creatures.md#daemons-of-khorne). Dark Heresy (1st ed.), Rogue Trader.
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 45 | — | 45 (8) | 40 (8) | 30 | 15 | 60 | 40 | 09 | 15 | 7/14/28/56 | None (All 4) |
+| RT | 49 | — | 45 (8) | 40 (8) | 30 (6) | 15 | 60 | 40 | 10 | 15 | 8/16/24/48 | None (all 4) |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.)
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 45 | — | 45 (8) | 40 (8) | 30 | 15 | 60 | 40 | 09 |
+
+**Movement:** 7/14/28/56
+
+**Wounds:** 15
+
+**Skills:** Awareness (Per) +20
+
+**Talents:** [Frenzy](../talents/frenzy.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Bestial](../traits/bestial.md), Blood for the Blood God, Collar of Khorne, [Daemonic](../traits/daemonic.md) (TB 8), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 2, [From Beyond](../traits/from-beyond.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Armour](../traits/natural-armour.md) 4, [Natural Weapons](../traits/natural-weapons.md) (claws and teeth), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (Hulking), [Unnatural Senses](../traits/unnatural-senses.md) (30 Metres), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Warp Instability](../traits/warp-instability.md)
+
+**Armour:** None (All 4)
+
+**Threat Rating:** Malleus Minoris.
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Teeth and claws | 1d10+10 R | — | Tearing |
+
+_Includes Strength Bonus._
+
+#### Special rules
+
+**Blood for the Blood God:** Creatures of Khorne suffer no penalties from gore and blood—all critical hit effects involving gore and blood (such as requiring an Agility test not to fall over) do not apply to creatures of Khorne.
+
+**Collar of Khorne:** The Flesh Hound does not suffer extra damage from the Psy Rating of a wielder of a force weapon. In addition, any Psychic Powers used against the Flesh Hound have their Threshold increased by 10. The Flesh Hound’s Daemonic trait is not ignored by force weapons unless the wielder succeeds at a Difficult (-10) Willpower Test.
+
+_Source: DH1 Creatures Anathema, p. 120_
+
+### Description
+
+Few are foolish enough to deliberately offend the Lord of the Skull Throne. On countless worlds across the Calixis Sector, terrified men and women tell stories around glowing campfires or in the dark alleys of dingy habs about the Blood Lord’s ire. To invoke his unquenchable wrath, they whisper, is to invite retribution in the form of his chosen hunters, the dreaded Flesh Hounds. Flesh Hounds, it is said, are fierce and bestial daemons, with a sinuous, wolf-like form, thick, scaled hides, and a blunt maw full of sharp, shredding teeth. They roam the Immaterium in packs, never resting, always hunting. At times, Khorne summons them to the Skull Throne, as a packmaster might call his dogs. He gives his hounds the scent of the blood of some doomed soul, and unleashes them upon the world. When on the hunt, Flesh Hounds are untiring and implacable. They hunt in both this world and the Warp, tracking the scent of their quarry through time and space. As the Flesh Hounds draw close, their prey sleeps fitfully, disturbed by the sound of faint and distant howling. Soon, the unfortunate can hear his trackers while awake, always at the edge of his hearing. He catches glimpses of red, sinuous forms out of the corner of his eyes. He may flee in terror, but the Flesh Hounds stalk him patiently, enjoying the hunt. Eventually, they strike, leaping and tearing with their fangs, and crushing limbs between powerful jaws. The lucky ones die then, torn to shreds and devoured. Those less fortunate are dragged, maimed and bleeding, before the Skull Throne. There they answer to the Flesh Hound’s master personally. Khorne is pleased with his pets, and his favour manifests itself in the form of thick, brass and iron collars that seem to grow out of a Flesh Hound’s neck. No mere decoration, these studded bands are forged in the heat of the Blood God’s wrath, and ward against the psychic witchery Khorne despises. Many psykers have thought themselves powerful enough to fight the Blood God’s hunters, only to learn their errors as fangs rend the flesh from their bones.
+
+#### Adventure Seed
+
+An Adept of the Imperium has called on the Inquisition for aid. He is pursued, he claims, by enormous Hounds that appear wherever he is and terrorise him. For weeks, they have dogged his trail, attacking and killing, but never attacking him personally. Always, they allow him to escape, though it is obvious they could have taken him at any time. What purpose have the Flesh Hounds for taunting a lowly Adept? It could be some elaborate trap for the Acolytes...
+
+_Source: DH1 Creatures Anathema, p. 120_
+
+## Rogue Trader
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -38,7 +96,7 @@ sources:
 |---|---|---|---|
 | Teeth and claws | 1d10+10 R | 2 | Razor Sharp, Tearing |
 
-### Special rules
+#### Special rules
 
 **†Blood for the Blood God:** Creatures of Khorne suffer no penalties from physical damage. Combat effects such as Blood Loss, falling down due to damage, or penalties to Weapon Skill Tests do not apply to creatures of Khorne.
 
@@ -48,7 +106,7 @@ sources:
 
 _Source: RT The Koronus Bestiary, p. 120_
 
-## Description
+### Description
 
 Found by the hundreds and thousands on the bonelittered plains surrounding Khorne’s realm, Flesh Hounds are great wolf-like beasts that hunt down and destroy the enemies of the Blood God. They are often unleashed into real space to pursue those who have earned Khorne’s wrath. Flesh Hounds are implacable when on the hunt and pursue their target across vast—even interstellar— distances. Constantly closing in, their howling often drives their target to madness before the Hound’s own razor sharp teeth sink into flesh. What remains of their victims, especially their skulls, are brought back to their master, to add to the uncountable others that make up his massive throne. Navigators have even reported hearing the cry of Hounds on the hunt while guiding ships through the warp, such as the possibly apocryphal tale of The Ready Brace and Rogue Trader Meical Rede. Rede was unlucky enough to have a Hound manifest on board his ship, apparently seeking one of his passengers. The Hound raged through the vessel and slaughtered hundreds before finally being brought down by the ship’s Arch-Militant and masses of gun servitors. Though vaguely canine in form, Flesh Hounds are more a horrific cross between dog and reptile. Covered with thick scales, Hounds mount large horns and usually feature a series of spikes down the spine. Frills grow from various locations, such as the back of the skull, on the throat, or the rear of the jaws. Coloration ranges from dark red to greyish-black, and all Hounds wear the spiked brass Collar of Khorne, granting them protection from the psychic energies so despised by their master. While patient enough as trackers, Hounds tend to give in to their inherent bloodlust when prey is finally sighted. With bone-chilling howls, they rush forward, crossing open ground with astonishing speed. Leaping at the last moment, the Hounds attempt to physically overpower their targets, savaging them with teeth and claws. Large or particularly well-armed foes (such as armoured vehicles) are encircled, with individual Hounds darting in from different directions, worrying at their target until it finally falls from exhaustion (or, in the case of a vehicle, is disabled and unable to move.) Once the foe is down, the Hounds rush in en masse for the final kill. Hounds normally hunt in packs, and only the most well-armed and disciplined of groups can hope to face such an assault and survive.
 
