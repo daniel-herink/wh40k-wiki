@@ -10,15 +10,15 @@ start of a rule and then dropped: a rule is found again by its name.
 """
 import re
 
-SAME = {"Move": "Movement", "Speed": "Movement", "Weapon": "Weapons", "Amour": "Armour"}
+SAME = {"Move": "Movement", "Speed": "Movement", "Weapon": "Weapons", "Amour": "Armour", "Armour (Machine)": "Armour", "Equipment": "Gear", "Pyschic Techniques": "Psychic Techniques", "Important Skills": "Skills"}
 LABELS = ["Psychic Powers", "Psy Rating", "Corruption Points", "Insanity Points", "Movement", "Move", "Speed", "Wounds", "Armour", "Amour", "Total TB", "Skills", "Talents", "Traits", "Mutations", "Malignancies",
-          "Disorders", "Weapons", "Weapon", "Gear", "Threat Rating", "Retinue"]
-BARE = ["Daemonic Presence", "Horde", "Biomorphs", "Mob Rule"]           # rules printed without a dagger
+          "Disorders", "Weapons", "Weapon", "Gear", "Threat Rating", "Retinue", "Magnitude", "Implants", "Disciplines", "Psychic Techniques", "Pyschic Techniques", "Equipment", "Important Skills"]
+BARE = ["Networked Machine Intelligence", "Stealth Field Generator", "Daemonic Presence", "Horde", "Biomorphs", "Mob Rule"]           # rules printed without a dagger
 MARK = r"(?:†+ ?)"
-FIELD = re.compile(rf"(?:^|(?<=\s)){MARK}*(?P<label>{'|'.join(LABELS)})(?: \((?P<extra>Psy Rating \d+)\))? ?: ?"
+FIELD = re.compile(rf"(?:^|(?<=\s)){MARK}*(?P<label>{'|'.join(LABELS)})(?: \((?:(?P<extra>Psy Rating \d+)|Machine)\))? ?: ?"
                    rf"|(?:^|(?<=\s)){MARK}+(?P<rule>(?!(?:{'|'.join(LABELS)}) ?:)[A-Z][^:†.;()]{{2,45}}): "
                    rf"|(?:^|(?<=[.)] )){MARK}*(?P<bare>{'|'.join(BARE)}): ")
-NOTE = re.compile(r"†+ ?(Includes? Strength Bonus|See page [^.]*)\.?")
+NOTE = re.compile(r"†+ ?(Includes? Strength (?:and Augmetic )?Bonus|See page [^.]*)\.?")
 
 
 def clean(x):
@@ -44,7 +44,7 @@ def parse(text):
     hits = [m for m in FIELD.finditer(text) if not (m["label"] in ("Insanity Points", "Corruption Points") and t and m.start() > t.start())]
     fields, rules = {}, []
     for m, z in zip(hits, hits[1:] + [None]):
-        v = clean(text[m.end():z.start() if z else len(text)])
+        v = clean(text[m.end():z.start() if z else len(text)]).rstrip(";")
         if m["label"]:
             h = SAME.get(m["label"], m["label"])
             if h in fields and v.rstrip(".") != "None":

@@ -8,7 +8,9 @@ lines: [dh1, dw, rt]
 tags: [creature, index, line-dh1, line-dw, line-rt]
 sources:
   - "dh1/dh1-creatures-anathema"
+  - "dw/dw-corerulebook"
   - "dw/dw-markofthexenos"
+  - "rt/rt-corerulebook"
   - "rt/rt-thekoronusbestiary"
 ---
 
@@ -69,6 +71,7 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 | [Avatar of Khaine](avatar-of-khaine.md) | RT | — | 145 | 8/16/24/48 | RT The Koronus Bestiary, p. 63 |
 | [Dire Avenger](dire-avenger.md) | DH1 | Xenos Minoris | 15 | 5/10/15/30 | DH1 Creatures Anathema, p. 79 |
 | [Eldar Ranger](eldar-ranger.md) | DH1 | Xenos Minoris | 11 | 5/10/15/30 | DH1 Creatures Anathema, p. 81 |
+| [Eldar Corsair](eldar-corsair.md) | RT | — | 12 | 5/10/15/30 | RT Core Rulebook, p. 377 |
 
 ## Orks
 
@@ -94,6 +97,7 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 | [Snotling Mob](snotling-mob.md) | RT | — | 50 | 4/8/12/24 | RT The Koronus Bestiary, p. 84 |
 | [Ork Meganob](ork-meganob.md) | DW | Elite | 35 | 3/6/9/18 | DW Mark of the Xenos, p. 63 |
 | [Ork Warboss](ork-warboss.md) | DW | Master | 55 | 4/8/12/24 | DW Mark of the Xenos, p. 64 |
+| [Ork Freebooter](ork-freebooter.md) | RT | — | 16 | 3/6/9/18 | RT Core Rulebook, p. 377 |
 
 ## Rak’Gol
 
@@ -156,6 +160,8 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 | [Daemonic Ammunition](daemonic-ammunition.md) | DH1 | Malleus Minoris | 20 | 5/10/15/30 | DH1 Creatures Anathema, p. 116 |
 | [Lady of the Voids](lady-of-the-voids.md) | DH1 | Malleus Majoris | 20 | 3/6/9/18 | DH1 Creatures Anathema, p. 123 |
 | [Praedatoris of the Starry Order](praedatoris-of-the-starry-order.md) | DH1 | Malleus Majoris | 20 | 4/8/12/24 | DH1 Creatures Anathema, p. 127 |
+| [Ebon Geist](ebon-geist.md) | RT | — | 18 | 8/16/24/48 | RT Core Rulebook, p. 379 |
+| [Daemon Prince](daemon-prince.md) | DW | Master | 80 | 7/14/21/42 | DW Core Rulebook, p. 363 |
 
 ## Daemons of Tzeentch
 
@@ -172,6 +178,7 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 |---|---|---|---|---|---|
 | [Hullghast](hullghast.md) | DH1 | Hereticus Minoris | 18 | 3/6/9/18 | DH1 Creatures Anathema, p. 10 |
 | [Transfigured](transfigured.md) | DH1 | Hereticus Extremis | 14 | 2/4/6/12 | DH1 Creatures Anathema, p. 12 |
+| [Mutant Outcast](mutant-outcast.md) | RT | — | 12 | 2/4/6/12 | RT Core Rulebook, p. 372 |
 
 ## Tech-heresy and constructs
 
@@ -198,6 +205,7 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 | [Simulacrum](simulacrum.md) | DH1 | Xenos Minoris | 15 | 4/8/12/24 | DH1 Creatures Anathema, p. 105 |
 | [Lacrymole](lacrymole.md) | DW | Elite | 30 | 5/10/15/30 | DW Mark of the Xenos, p. 72 |
 | [Loxatl Mercenary](loxatl-mercenary.md) | DW | Troop | 28 | 8/16/24/48 | DW Mark of the Xenos, p. 74 |
+| [Bruul Parasite](bruul-parasite.md) | DW | — | — | — | DW Mark of the Xenos, p. 66 |
 
 ## Tyranids
 
@@ -217,6 +225,10 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 | [Tyrant Guard](tyrant-guard.md) | DW | Elite | 45 | 6/12/18/36 | DW Mark of the Xenos, p. 55 |
 | [Venomthrope](venomthrope.md) | DW | Elite | 40 | 6/12/18/36 | DW Mark of the Xenos, p. 57 |
 | [Zoanthrope](zoanthrope.md) | DW | Elite | 32 | 3/6/9/24 | DW Mark of the Xenos, p. 59 |
+| [Hive Tyrant](hive-tyrant.md) | DW | Master | 120 | 7/14/21/42 | DW Core Rulebook, p. 370 |
+| [Tyranid Warrior](tyranid-warrior.md) | DW | Elite | 48 | 6/12/18/36 | DW Core Rulebook, p. 371 |
+| [Hormagaunt](hormagaunt.md) | DW | Troop | 9 | 10/20/30/60 | DW Core Rulebook, p. 372 |
+| [Termagant](termagant.md) | DW | Troop | 9 | 4/8/12/24 | DW Core Rulebook, p. 372 |
 
 ## Heretics and cultists
 
@@ -225,6 +237,9 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 | [Assessor of the Black Tontine](assessor-of-the-black-tontine.md) | DH1 | Malleus Minoris | 15 | 3/6/9/18 | DH1 Creatures Anathema, p. 110 |
 | [Apostate Cardinal](apostate-cardinal.md) | DW | Master | 23 | 3/6/9/18 | DW Mark of the Xenos, p. 81 |
 | [Pontifex Guard](pontifex-guard.md) | DW | Elite | 25 | 4/8/12/24 | DW Mark of the Xenos, p. 84 |
+| [Warp Witch](warp-witch.md) | RT | — | 13 | 3/6/9/18 | RT Core Rulebook, p. 375 |
+| [Renegade Militia](renegade-militia.md) | DW | Troop | 10 | 3/6/9/18 | DW Core Rulebook, p. 365 |
+| [Chaos Heretic](chaos-heretic.md) | DW | Troop | 10 | 3/6/9/18 | DW Core Rulebook, p. 365 |
 
 ## Daemons of Slaanesh
 
@@ -249,6 +264,11 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 | [Kroot Hound](kroot-hound.md) | DW | Troop | 18 | 8/16/24/48 | DW Mark of the Xenos, p. 29 |
 | [Tau Pathfinder](tau-pathfinder.md) | DW | Troop | 12 | 3/6/9/18 | DW Mark of the Xenos, p. 30 |
 | [Vespid Stingwing](vespid-stingwing.md) | DW | Troop | 15 | 4/8/12/28 | DW Mark of the Xenos, p. 32 |
+| [Kroot Mercenary](kroot-mercenary.md) | RT | — | 12 | 4/8/16/32 | RT Core Rulebook, p. 378 |
+| [Tau Commander](tau-commander.md) | DW | Master | 90 | 12/24/36/72 | DW Core Rulebook, p. 366 |
+| [Tau Stealth Suit](tau-stealth-suit.md) | DW | Elite | 30 | 4/8/12/28 | DW Core Rulebook, p. 367 |
+| [Tau Gun Drone](tau-gun-drone.md) | DW | Troop | 15 | — | DW Core Rulebook, p. 368 |
+| [Tau Fire Warrior](tau-fire-warrior.md) | DW | Troop | 12 | 3/6/9/18 | DW Core Rulebook, p. 369 |
 
 ## Chaos Space Marines
 
@@ -260,3 +280,39 @@ Creatures and kinds of opponents, sorted by group. Named individuals are under [
 | [Obliterator](obliterator.md) | DW | Elite | 40 | 4/8/12/24 | DW Mark of the Xenos, p. 120 |
 | [Plague Marine](plague-marine.md) | DW | Elite | 36 | 5/10/15/30 | DW Mark of the Xenos, p. 122 |
 | [Possessed Chaos Space Marine](possessed-chaos-space-marine.md) | DW | Elite | 40 | 5/10/15/30 | DW Mark of the Xenos, p. 124 |
+| [Chaos Space Marine](chaos-space-marine.md) | DW | Elite | 29 | 5/10/15/30 | DW Core Rulebook, p. 364 |
+
+## People of the Imperium
+
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Colonist](colonist.md) | RT | — | 9 | 3/6/9/18 | RT Core Rulebook, p. 371 |
+| [Free Trader Captain](free-trader-captain.md) | RT | — | 12 | 3/6/9/18 | RT Core Rulebook, p. 372 |
+| [Navy Officer](navy-officer.md) | RT | — | 12 | 3/6/9/18 | RT Core Rulebook, p. 373 |
+| [Oathsworn Bodyguard](oathsworn-bodyguard.md) | RT | — | 18 | 3/6/9/18 | RT Core Rulebook, p. 373 |
+| [Chapter Serf](chapter-serf.md) | DW | — | 10 | 3/6/9/18 | DW Core Rulebook, p. 375 |
+| [Civilian](civilian.md) | DW | — | 8 | 3/6/9/18 | DW Core Rulebook, p. 375 |
+| [Imperial Agent](imperial-agent.md) | DW | — | 12 | 3/6/9/18 | DW Core Rulebook, p. 375 |
+| [Imperial Guard Senior Officer](imperial-guard-senior-officer.md) | DW | — | 18 | 3/6/9/18 | DW Core Rulebook, p. 376 |
+| [Imperial Guard Field Officer](imperial-guard-field-officer.md) | DW | — | 15 | 4/8/12/24 | DW Core Rulebook, p. 376 |
+| [Imperial Guardsman](imperial-guardsman.md) | DW | — | 10 | 3/6/9/18 | DW Core Rulebook, p. 376 |
+
+## Outlaws and renegades
+
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Renegade (Opponent)](renegade-opponent.md) | RT | — | 12 | 3/6/9/18 | RT Core Rulebook, p. 374 |
+| [Void Pirate Captain](void-pirate-captain.md) | RT | — | 15 | 3/6/9/18 | RT Core Rulebook, p. 374 |
+
+## Servitors and servo-skulls
+
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Battle Servitor](battle-servitor.md) | RT | — | 15 | 2/4/8/12 | RT Core Rulebook, p. 375 |
+| [Battle Servitor](battle-servitor.md) | DW | — | 20 | 4/8/12/24 | DW Core Rulebook, p. 377 |
+| [Grapplehawk](grapplehawk.md) | RT | — | 8 | 2/4/6/12 | RT Core Rulebook, p. 376 |
+| [Servitor Drone](servitor-drone.md) | RT | — | 10 | 1/2/3/6 | RT Core Rulebook, p. 376 |
+| [Servo-skull](servo-skull.md) | RT | — | 4 | — (see below) | RT Core Rulebook, p. 376 |
+| [Servo-skull](servo-skull.md) | DW | — | 4 | — | DW Core Rulebook, p. 377 |
+| [Monotask Servitor](monotask-servitor.md) | DW | — | 15 | 4/8/12/24 | DW Core Rulebook, p. 377 |
+| [Industrial/Mining Servitor](industrial-mining-servitor.md) | DW | — | 20 | 1/2/3/6 | DW Core Rulebook, p. 393 |

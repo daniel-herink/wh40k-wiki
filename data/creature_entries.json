@@ -1,8 +1,6 @@
 {
- "_comment": "Entries of Creatures Anathema (DH1) and Mark of the Xenos (DW), for the multi-line version of scripts/build_creature_pages.py; to be merged into data/creatures.json. Entries with the same title share a page. start = section heading, profile = heading of the profile, stop = heading that ends the entry where the next entry does not, shared = the section holds several profiles, bonus = raised numbers by measured position. maxims = one-line sayings at the foot of pages, which belong to no entry and are left out. moves = [book, page, paragraph, paragraph it continues]: sentence ends the layout put into another section.",
- "open_questions": [
-  "Bruul Parasite (Mark of the Xenos p66) has no characteristics row and is not in this list."
- ],
+ "_comment": "Entries of all books but The Koronus Bestiary (data/creatures.json), read by scripts/build_creature_pages.py. Entries with the same title share a page. start = section heading, profile = heading of the profile, stop = heading that ends the entry where the next entry does not, shared = the section holds several profiles, bonus = raised numbers by measured position. maxims = one-line sayings at the foot of pages, which belong to no entry and are left out. moves = [book, page, paragraph, paragraph it continues]: sentence ends the layout put into another section. profile null = the creature has no characteristics of its own. also = [page, heading]: a section about it printed elsewhere in the book.",
+ "open_questions": [],
  "creatures": [
   {
    "title": "Archimedes Noxt",
@@ -1329,6 +1327,537 @@
     "S": 12,
     "T": 8
    }
+  },
+  {
+   "title": "Bruul Parasite",
+   "group": "Other xenos",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 66,
+   "start": "bRUUL PARASITE",
+   "profile": null,
+   "stop": "Xenos Parasites",
+   "edit": [
+    [
+     "–10 Fellowship In all other",
+     "–10 Fellowship\nIn all other"
+    ]
+   ]
+  },
+  {
+   "title": "Colonist",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "rt-corerulebook",
+   "page": 371,
+   "start": "coloNIst",
+   "profile": "coloNIst"
+  },
+  {
+   "title": "Free Trader Captain",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "rt-corerulebook",
+   "page": 372,
+   "start": "fRee tRadeR caPtaIN",
+   "profile": "fRee tRadeR caPtaIN"
+  },
+  {
+   "title": "Mutant Outcast",
+   "group": "Mutants",
+   "kind": "creature",
+   "book": "rt-corerulebook",
+   "page": 372,
+   "start": "mutaNt outcast",
+   "profile": "mutaNt outcast"
+  },
+  {
+   "title": "Navy Officer",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "rt-corerulebook",
+   "page": 373,
+   "start": "NaVY offIceR",
+   "profile": "NaVY offIceR"
+  },
+  {
+   "title": "Oathsworn Bodyguard",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "rt-corerulebook",
+   "page": 373,
+   "start": "oathsWoRN BodYguaRd",
+   "profile": "oathsWoRN BodYguaRd"
+  },
+  {
+   "title": "Renegade (Opponent)",
+   "group": "Outlaws and renegades",
+   "kind": "creature",
+   "book": "rt-corerulebook",
+   "page": 374,
+   "start": "ReNegade",
+   "profile": "ReNegade"
+  },
+  {
+   "title": "Void Pirate Captain",
+   "group": "Outlaws and renegades",
+   "kind": "creature",
+   "book": "rt-corerulebook",
+   "page": 374,
+   "start": "VoId PIRate caPtaIN",
+   "profile": "VoId PIRate caPtaIN"
+  },
+  {
+   "title": "Warp Witch",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "rt-corerulebook",
+   "page": 375,
+   "start": "WaRP WItch",
+   "profile": "WaRP WItch",
+   "stop": "Servitors"
+  },
+  {
+   "title": "Battle Servitor",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "book": "rt-corerulebook",
+   "page": 375,
+   "start": "Servitors",
+   "profile": "battle Servitor",
+   "bonus": {
+    "S": 8,
+    "T": 8
+   }
+  },
+  {
+   "title": "Grapplehawk",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "book": "rt-corerulebook",
+   "page": 376,
+   "start": "gRaPPlehaWk (falaX-PatteRN)",
+   "profile": "Grapplehawk"
+  },
+  {
+   "title": "Servitor Drone",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "book": "rt-corerulebook",
+   "page": 376,
+   "start": "seRVItoR dRoNe",
+   "profile": "seRVItoR dRoNe"
+  },
+  {
+   "title": "Servo-skull",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "book": "rt-corerulebook",
+   "page": 376,
+   "start": "seRVo skull",
+   "profile": "seRVo skull",
+   "stop": "The Xenos"
+  },
+  {
+   "title": "Eldar Corsair",
+   "group": "Eldar",
+   "kind": "creature",
+   "book": "rt-corerulebook",
+   "page": 377,
+   "start": "eldaR coRsaIR",
+   "profile": "eldaR coRsaIR",
+   "bonus": {
+    "Ag": 10
+   }
+  },
+  {
+   "title": "Ork Freebooter",
+   "group": "Orks",
+   "kind": "creature",
+   "book": "rt-corerulebook",
+   "page": 377,
+   "start": "oRk fReeBooteR",
+   "profile": "oRk fReeBooteR",
+   "bonus": {
+    "T": 8
+   }
+  },
+  {
+   "title": "Kroot Mercenary",
+   "group": "Tau Empire",
+   "kind": "creature",
+   "book": "rt-corerulebook",
+   "page": 378,
+   "start": "kRoot meRceNaRY",
+   "profile": "kRoot meRceNaRY",
+   "stop": "From Beyond",
+   "bonus": {
+    "S": 6,
+    "Per": 8
+   },
+   "edit": [
+    [
+     " † A Kroot’s beak follows all rules for natural weapons, except it inflicts 1d5 damage instead of 1d10. Armour:",
+     " Armour:"
+    ],
+    [
+     ", bolas. † May be used in melee (1d10+6 R; Balanced). Gear:",
+     ", bolas. Gear:"
+    ],
+    [
+     "Reload 2Full), beak",
+     "Reload 2Full, [Melee] 1d10+6 R; Balanced), beak"
+    ],
+    [
+     "for rifle, fetish pouch.",
+     "for rifle, fetish pouch. † Beak: A Kroot’s beak follows all rules for natural weapons, except it inflicts 1d5 damage instead of 1d10."
+    ]
+   ]
+  },
+  {
+   "title": "Ebon Geist",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "book": "rt-corerulebook",
+   "page": 379,
+   "start": "WaRP PRedatoR (eBoN geIst)",
+   "profile": "Ebon Geist",
+   "last": 379,
+   "bonus": {
+    "T": 8
+   }
+  },
+  {
+   "title": "Hadarak Fel",
+   "group": "Outlaws and renegades",
+   "kind": "npc",
+   "book": "rt-corerulebook",
+   "page": 393,
+   "start": "hadaRak fel",
+   "profile": "hadaRak fel"
+  },
+  {
+   "title": "Lady Ash",
+   "group": "Outlaws and renegades",
+   "kind": "npc",
+   "book": "rt-corerulebook",
+   "page": 393,
+   "start": "ladY ash",
+   "profile": "ladY ash"
+  },
+  {
+   "title": "Pyrexia",
+   "group": "Outlaws and renegades",
+   "kind": "npc",
+   "book": "rt-corerulebook",
+   "page": 393,
+   "start": "PYReXIa",
+   "profile": "PYRexIa",
+   "last": 393
+  },
+  {
+   "title": "Daemon Prince",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 363,
+   "start": "DAEMON PRINCE (MASTER)",
+   "profile": "Daemon Prince",
+   "tier": "Master",
+   "edit": [
+    [
+     " MARK OF KHORNE",
+     "\n#### Mark of Khorne"
+    ],
+    [
+     " MARK OF TZEENTCH",
+     "\n#### Mark of Tzeentch"
+    ],
+    [
+     " MARK OF NURGLE",
+     "\n#### Mark of Nurgle"
+    ],
+    [
+     " MARK OF SLAANESH",
+     "\n#### Mark of Slaanesh"
+    ]
+   ],
+   "bonus": {
+    "S": 18,
+    "T": 12
+   }
+  },
+  {
+   "title": "Chaos Space Marine",
+   "group": "Chaos Space Marines",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 364,
+   "start": "CHAOS SPACE MARINE (ELITE)",
+   "profile": "Chaos Space Marine",
+   "tier": "Elite",
+   "bonus": {
+    "S": 14,
+    "T": 8
+   }
+  },
+  {
+   "title": "Renegade Militia",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 365,
+   "start": "RENEGADE MILITIA (TROOPS)",
+   "profile": "Renegade Militia",
+   "tier": "Troops"
+  },
+  {
+   "title": "Chaos Heretic",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 365,
+   "start": "CHAOS HERETIC (TROOPS)",
+   "profile": "Chaos Heretic",
+   "tier": "Troops",
+   "stop": "The Tau"
+  },
+  {
+   "title": "Tau Commander",
+   "group": "Tau Empire",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 366,
+   "start": "TAU COMMANDER (MASTER)",
+   "profile": "Tau Commander",
+   "tier": "Master",
+   "stop": "TAU BATTLESUIT WEAPON SYSTEMS",
+   "bonus": {
+    "S": 10,
+    "T": 10
+   }
+  },
+  {
+   "title": "Tau Stealth Suit",
+   "group": "Tau Empire",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 367,
+   "start": "TAU STEALTH SUIT (ELITE)",
+   "profile": "Stealth Suit",
+   "tier": "Elite",
+   "bonus": {
+    "S": 8
+   }
+  },
+  {
+   "title": "Tau Gun Drone",
+   "group": "Tau Empire",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 368,
+   "start": "GUN DRONES (TROOPS)",
+   "profile": "Gun Drone",
+   "tier": "Troops"
+  },
+  {
+   "title": "Tau Fire Warrior",
+   "group": "Tau Empire",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 369,
+   "start": "TAU FIRE WARRIORS (TROOPS)",
+   "profile": "Fire Warrior",
+   "tier": "Troops",
+   "stop": "Tyranids"
+  },
+  {
+   "title": "Hive Tyrant",
+   "group": "Tyranids",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 370,
+   "start": "HIVE TYRANT (MASTER)",
+   "profile": "Hive Tyrant",
+   "tier": "Master",
+   "bonus": {
+    "S": 18,
+    "T": 15,
+    "WP": 14
+   }
+  },
+  {
+   "title": "Tyranid Warrior",
+   "group": "Tyranids",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 371,
+   "start": "TYRANID WARRIOR (ELITE)",
+   "profile": "Tyranid Warrior",
+   "tier": "Elite",
+   "also": [
+    [
+     393,
+     "TYRANID SHRIKES"
+    ]
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 10
+   }
+  },
+  {
+   "title": "Hormagaunt",
+   "group": "Tyranids",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 372,
+   "start": "HORMAGAUNT (TROOPS)",
+   "profile": "Hormagaunt",
+   "tier": "Troops"
+  },
+  {
+   "title": "Termagant",
+   "group": "Tyranids",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 372,
+   "start": "TERMAGANT (TROOPS)",
+   "profile": "Termagant",
+   "tier": "Troops",
+   "stop": "TYRANID WEAPONS"
+  },
+  {
+   "title": "Chapter Serf",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 375,
+   "start": "CHAPTER SERF",
+   "profile": "Chapter Serf"
+  },
+  {
+   "title": "Civilian",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 375,
+   "start": "CIVILIAN",
+   "profile": "Civilian"
+  },
+  {
+   "title": "Imperial Agent",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 375,
+   "start": "IMPERIAL AGENT",
+   "profile": "Imperial Agent"
+  },
+  {
+   "title": "Imperial Guard Senior Officer",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 376,
+   "start": "IMPERIAL GUARD SENIOR OFFICER",
+   "profile": "Imperial Guard Senior Officer"
+  },
+  {
+   "title": "Imperial Guard Field Officer",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 376,
+   "start": "IMPERIAL GUARD FIELD OFFICER",
+   "profile": "Imperial Guard Field Officer"
+  },
+  {
+   "title": "Imperial Guardsman",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 376,
+   "start": "IMPERIAL GUARDSMAN",
+   "profile": "Imperial Guardsman"
+  },
+  {
+   "title": "Battle Servitor",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 377,
+   "start": "BATTLE SERVITOR (ERIOCH-PATTERN)",
+   "profile": "Battle Servitor",
+   "bonus": {
+    "S": 10,
+    "T": 8
+   }
+  },
+  {
+   "title": "Monotask Servitor",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 377,
+   "start": "MONOTASK SERVITOR (ERIOCH-PATTERN)",
+   "profile": "Monotask Servitor",
+   "bonus": {
+    "S": 8
+   }
+  },
+  {
+   "title": "Servo-skull",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 377,
+   "start": "SERVO-SKULL",
+   "profile": "SERVO-SKULL",
+   "last": 377
+  },
+  {
+   "title": "Magos Vyakai",
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "book": "dw-corerulebook",
+   "page": 392,
+   "start": "MAGOS VYAKAI",
+   "profile": "MAGOS VYAKAI",
+   "edit": [
+    [
+     "* Vyakai’s",
+     "† Characteristics marked *: Vyakai’s"
+    ]
+   ]
+  },
+  {
+   "title": "Adept-Minoris Roge Halis",
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "book": "dw-corerulebook",
+   "page": 392,
+   "start": "ADEPT-MINORIS ROGE HALIS",
+   "profile": "ADEPT-MINORIS ROGE HALIS"
+  },
+  {
+   "title": "Commissar Falco Sander",
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "book": "dw-corerulebook",
+   "page": 393,
+   "start": "COMMISSAR FALCO SANDER",
+   "profile": "COMMISSAR FALCO SANDER"
+  },
+  {
+   "title": "Industrial/Mining Servitor",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "book": "dw-corerulebook",
+   "page": 393,
+   "start": "INDUSTRIAL/MINING SERVITOR",
+   "profile": "INDUSTRIAL/MINING SERVITOR",
+   "stop": "TYRANID SHRIKES"
   }
  ],
  "maxims": [

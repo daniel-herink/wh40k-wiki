@@ -4,11 +4,13 @@ slug: npcs
 type: index
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, dw]
-tags: [npc, index, line-dh1, line-dw]
+lines: [dh1, dw, rt]
+tags: [npc, index, line-dh1, line-dw, line-rt]
 sources:
   - "dh1/dh1-creatures-anathema"
+  - "dw/dw-corerulebook"
   - "dw/dw-markofthexenos"
+  - "rt/rt-corerulebook"
 ---
 
 # Named characters
@@ -57,3 +59,19 @@ Named individuals with a profile of their own, sorted by group. Kinds of creatur
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Kyrus the Chantleader](kyrus-the-chantleader.md) | DW | Master | 41 | 5/10/15/30 | DW Mark of the Xenos, p. 109 |
+
+## Outlaws and renegades
+
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Hadarak Fel](hadarak-fel.md) | RT | — | 22 | 3/6/9/18 | RT Core Rulebook, p. 393 |
+| [Lady Ash](lady-ash.md) | RT | — | 19 | 3/6/9/18 | RT Core Rulebook, p. 393 |
+| [Pyrexia](pyrexia.md) | RT | — | 8 | 2/4/6/12 | RT Core Rulebook, p. 393 |
+
+## People of the Imperium
+
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Magos Vyakai](magos-vyakai.md) | DW | — | 11* | 3/6/9/18 | DW Core Rulebook, p. 392 |
+| [Adept-Minoris Roge Halis](adept-minoris-roge-halis.md) | DW | — | 8 | 3/6/9/18 | DW Core Rulebook, p. 392 |
+| [Commissar Falco Sander](commissar-falco-sander.md) | DW | — | 9 (when encountered) | 4/8/12/24 | DW Core Rulebook, p. 393 |

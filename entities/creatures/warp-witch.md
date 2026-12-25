@@ -1,0 +1,56 @@
+---
+title: "Warp Witch"
+slug: warp-witch
+type: creature
+created: 2026-12-25
+updated: 2026-12-25
+lines: [rt]
+tags: [creature, heretics-and-cultists, line-rt]
+sources:
+  - "rt/rt-corerulebook p375"
+---
+
+# Warp Witch
+
+**Group:** [Heretics and cultists](creatures.md#heretics-and-cultists)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 28 | 28 | 30 | 40 | 36 | 28 | 37 | 45 | 23 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 13
+
+**Skills:** Awareness (Per), Ciphers (Occult) (Int), Common Lore (Imperium, Koronus Expanse) (Int), Command (Fel), Deceive (Fel) +10, Forbidden Lore (Cults, Daemonology, Warp) (Int) +10, Intimidate (S) +10, Invocation (WP) +10, Psyniscience (Per), Secret Tongue (Cult) (Int), Speak Language (Low Gothic) (Int), Trade (Seer) (Int)
+
+**Talents:** [Dark Soul](../talents/dark-soul.md), [Fearless](../talents/fearless.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Peer](../talents/peer.md) (Renegade), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (SP), [Psy Rating](../talents/psy-rating.md) 6, [Resistance](../talents/resistance.md) (Psychic Techniques)
+
+**Traits:** Dark Pact, one Mutation from Table 14–3
+
+**Disciplines:** Telepathy, Telekinesis.
+
+**Psychic Techniques:** Short Range Telepathy, Mind Probe, Terrify, Delude, Beastmaster, Compel.
+
+**Armour:** Reinforced void suit (Arms 2, Body 3, Legs 2)
+
+**Gear:** Tattered clothes, trinkets and fetishes, ragged reinforced void suit, respirator
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| Sacrificial blade | — | — | 1d5+4 R | — | — | — | Primitive |
+| [stub automatic](../weapons/stub-automatic.md) | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — |
+
+### Special rules
+
+**Dark Pact:** In addition to her psyker abilities, a Warp Witch can summon daemons and unclean spirits in order to try to navigate the warp and to do their bidding; these rituals are complex and dangerous and cannot be performed during combat encounters.
+
+_Source: RT Core Rulebook, p. 375_
+
+## Description
+
+Among the Void Born, there are those psykers who flee the Imperial authorities upon the awakening of their powers or have been born beyond their reach. Those that manage to survive this dark transfiguration are rare, and often insane, but no less sought after in certain quarters because of this. This is because these Warp Witches possess among their psyker’s gifts some, albeit crude, ability to navigate the warp and whisper upon its unseen winds, although never with anything approaching the certainty and proficiency of a true Navigator or Astropath. For those renegades and corsairs who strike a devil’s bargain with a Warp Witch, they may find the price levied by these fickle and spiteful psykers even steeper than they can guess at. Often, the powers they have to track the warp are conveyed not by their own gifts, but by the daemons sitting invisibly on their shoulders.
+
+_Source: RT Core Rulebook, p. 375_

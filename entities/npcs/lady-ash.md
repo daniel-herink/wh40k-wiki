@@ -1,0 +1,43 @@
+---
+title: "Lady Ash"
+slug: lady-ash
+type: npc
+created: 2026-12-25
+updated: 2026-12-25
+lines: [rt]
+tags: [npc, outlaws-and-renegades, line-rt]
+sources:
+  - "rt/rt-corerulebook p393"
+---
+
+# Lady Ash
+
+**Group:** [Outlaws and renegades](npcs.md#outlaws-and-renegades)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 28 | 28 | 30 | 40 | 36 | 32 | 38 | 55 | 23 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 19
+
+**Skills:** Awareness (Per) +20, Ciphers (Occult) (Int), Common Lore (Imperium, Koronus Expanse) (Int), Command (Fel), Deceive (Fel) +10, Dodge (Ag) +10, Forbidden Lore (Daemonology, Warp) (Int) +10, Intimidate (S) +10, Invocation (WP) +20, Psyniscience (Per) +20, Speak Language (Low Gothic) (Int)
+
+**Talents:** [Dark Soul](../talents/dark-soul.md), [Fearless](../talents/fearless.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Psy Rating](../talents/psy-rating.md) 6, [Resistance](../talents/resistance.md) (Psychic Techniques)
+
+**Disciplines:** Telepathy, Telekinesis.
+
+**Psychic Techniques:** Short Range Telepathy, Mind Probe, Terrify, Delude, Beastmaster, Compel.
+
+**Armour:** [Xeno-mesh](../armour/xeno-mesh.md) suit (Arms 4, Body 4, Legs 4)
+
+**Gear:** Good-Craftsmanship clothes, photo-visor, Selenitepattern void suit, respirator
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Bolt pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 I | 4 | 8 | Full | Tearing |
+
+_Source: RT Core Rulebook, p. 393_
