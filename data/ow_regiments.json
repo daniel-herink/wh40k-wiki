@@ -1,5 +1,5 @@
 {
- "_comment": "What scripts/build_regiment_pages.py reads. traits = names of the special rules in the rules box; more = paragraphs of the box after the first; edit = headings the layout ran into the text; start = heading when it is not the name; credit = paragraphs of the quote's attribution.",
+ "_comment": "What scripts/build_regiment_pages.py reads. traits = names of the special rules in the rules box; more = paragraphs of the box after the first; edit = headings the layout ran into the text; start = heading when it is not the name; credit = paragraphs of the quote's attribution. total_differs = what the choices really cost, where the printed total is wrong.",
  "regiments": [
   {
    "name": "Cadian Shock Troops",
@@ -152,7 +152,8 @@
    "traits": [
     "Accustomed to Crowds",
     "Hive-bound"
-   ]
+   ],
+   "total_differs": 12
   },
   {
    "name": "Death Riders of Krieg",

@@ -46,9 +46,9 @@ Cadia stands on the edge of the Eye of Terror, within the only stable passage ou
 | Choice | Selected |
 |---|---|
 | Home World | [Fortress World](../home-worlds/fortress-world.md) |
-| Commanding Officer | Fixed |
-| Regiment Type | Mechanised Infantry |
-| Doctrines | Close Order Drill, Iron Discipline |
+| Commanding Officer | [Fixed](../regiment-creation/commanding-officers.md#fixed) |
+| Regiment Type | [Mechanised Infantry](../regiment-creation/regiment-types.md#mechanised-infantry) |
+| Doctrines | [Close Order Drill](../regiment-creation/training-doctrines.md#close-order-drill), [Iron Discipline](../regiment-creation/training-doctrines.md#iron-discipline) |
 | Total Cost | 12 points |
 
 _Source: OW Core Rulebook, p. 43–44_

@@ -61,10 +61,10 @@ Members of this regiment must pass a Difficult (–10) Willpower Test to refuse 
 | Choice | Selected |
 |---|---|
 | Home World | [Feudal World](../home-worlds/feudal-world.md), but with the addition of the unique Sanguinary Bond Trait listed in the Regiment Rules above. |
-| Commanding Officer | Sanguine |
-| Regiment Type | Rough Rider |
-| Doctrines | Hardened Fighters, Skirmishers |
-| Drawback | Honour Bound |
+| Commanding Officer | [Sanguine](../regiment-creation/commanding-officers.md#sanguine) |
+| Regiment Type | [Rough Rider](../regiment-creation/regiment-types.md#rough-rider-regiment) |
+| Doctrines | [Hardened Fighters](../regiment-creation/training-doctrines.md#hardened-fighters), [Skirmishers](../regiment-creation/training-doctrines.md#skirmishers) |
+| Drawback | [Honour Bound](../regiment-creation/drawbacks.md#honour-bound) |
 | Total Cost | 12 |
 
 _Source: OW Hammer of The Emperor, p. 13–16_

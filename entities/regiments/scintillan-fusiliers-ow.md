@@ -50,9 +50,9 @@ While most Imperial Guard regiments must make do with what the Departmento Munit
 | Choice | Selected |
 |---|---|
 | Home World | [Highborn](../home-worlds/highborn.md), but with the Abundant Resources Trait included in Extremely Abundant Resources Trait described in the Regiment Rules. |
-| Commanding Officer | Fixed |
-| Regiment Type | Armoured Regiment |
-| Doctrines | Well-Provisioned (included in the Extremely Abundant Resources Trait in the Regiment Rules) |
+| Commanding Officer | [Fixed](../regiment-creation/commanding-officers.md#fixed) |
+| Regiment Type | [Armoured Regiment](../regiment-creation/regiment-types.md#armoured-regiment) |
+| Doctrines | [Well-Provisioned](../regiment-creation/special-equipment-doctrines.md#well-provisioned) (included in the Extremely Abundant Resources Trait in the Regiment Rules) |
 | Total Cost | 11 |
 
 _Source: OW Hammer of The Emperor, p. 25–28_

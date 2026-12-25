@@ -54,10 +54,10 @@ When a Squad from this regiment requests reinforcements (to replace fallen Comra
 | Choice | Selected |
 |---|---|
 | Home World | [Penitent](../home-worlds/penitent.md), but with the Untempered Zeal Trait replaced with the unique Faceless, Nameless, and Selfless Trait described in the Regiment Rules. |
-| Commanding Officer | Phlegmatic |
-| Regiment Type | Rough Riders |
-| Doctrines | Iron Discipline, Heavy Lancers |
-| Drawback | The Few |
+| Commanding Officer | [Phlegmatic](../regiment-creation/commanding-officers.md#phlegmatic) |
+| Regiment Type | [Rough Riders](../regiment-creation/regiment-types.md#rough-rider-regiment) |
+| Doctrines | [Iron Discipline](../regiment-creation/training-doctrines.md#iron-discipline), [Heavy Lancers](../regiment-creation/training-doctrines.md#heavy-lancers) |
+| Drawback | [The Few](../regiment-creation/drawbacks.md#the-few) |
 | Total Cost | 12 |
 
 _Source: OW Hammer of The Emperor, p. 19–20_

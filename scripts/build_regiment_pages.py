@@ -60,6 +60,38 @@ def main() -> int:
         traits[f"Unnatural {c}"] = traits["Unnatural Characteristic"]
     talent, trait, world = linker(talents), linker(traits), linker({**names(args.out / "home-worlds"), "Ogryn world": "../home-worlds/ogryn-world.md"})
 
+    def options(*files):
+        """Links to the options on the regiment creation pages, which have to be built before."""
+        t = {}
+        for f in files:
+            for h in re.findall(r"(?m)^### (.*)$", (args.out / "regiment-creation" / f"{f}.md").read_text()):
+                t[h] = f"../regiment-creation/{f}.md#" + re.sub(r"[^a-z0-9 -]", "", h.lower()).replace(" ", "-")
+        for n, real in (("Drop Infantry", "Drop Troops"), ("Rough Riders", "Rough Rider Regiment"), ("Rough Rider", "Rough Rider Regiment"), ("Iconoclast", "Iconoclasts"), ("Close-Quarters Battle", "Close Quarters Battle")):
+            if real in t:                                    # as the regiments' own pages write them
+                t[n] = t[real]
+        return linker(t)
+    chosen = {"Home World": world, "Commanding Officer": options("commanding-officers"), "Regiment Type": options("regiment-types"),
+              "Doctrines": options("training-doctrines", "special-equipment-doctrines"), "Drawback": options("drawbacks")}
+
+    points = {}                                              # (page, anchor) -> cost, from the tables of the creation pages
+    for f in ("commanding-officers", "regiment-types", "training-doctrines", "special-equipment-doctrines", "drawbacks"):
+        for a, c in re.findall(r"(?m)^\| \[[^\]]+\]\(#([^)]+)\) \| (\d+)", (args.out / "regiment-creation" / f"{f}.md").read_text()):
+            points[f, a] = -int(c) if f == "drawbacks" else int(c)
+
+    def total(ch):
+        """What the choices cost by the creation rules."""
+        n = int(re.match(r"\d+", ch.get("Standard Regimental Kit", "0"))[0])
+        for h, v in ch.items():
+            if h == "Home World":
+                w = re.search(r"\]\(\.\./home-worlds/([^)]+)\)", world(v))
+                n += int(re.search(r"(?s)\n## Only War\n.*?\*\*Cost:\*\* (\d+)", (args.out / "home-worlds" / w[1]).read_text())[1])
+            elif h in chosen:
+                links = re.findall(r"regiment-creation/([\w-]+)\.md#([^)]+)\)", chosen[h](v))
+                if len(links) != (v.count(", ") + 1 if h == "Doctrines" else 1):
+                    raise SystemExit(f"choice without a page: {h}: {v}")
+                n += sum(points[x] for x in links)
+        return n
+
     for e in every:
         name, b = e["name"], e["book"]
         mine = [n for n in notes if n["book"] == b and e["first"] <= n["page"] <= e["last"]]
@@ -126,6 +158,9 @@ def main() -> int:
         if {"Home World", "Commanding Officer", "Regiment Type", "Total Cost"} - set(ch):
             raise SystemExit(f"{name}: choices not read: {list(ch)}")
         e.update(f=f, ch=ch)
+        sum_, printed = total(ch), int(re.match(r"\d+", ch["Total Cost"])[0])
+        if sum_ != printed and e.get("total_differs") != sum_:
+            raise SystemExit(f"{name}: choices cost {sum_}, book says {printed}")
         title = f"{name} (OW)"
         out = front(title, slug(name), "ow-regiment", ["regiment"], ["ow"], [f"ow/{b} p{p}" for p in range(e["first"], e["last"] + 1)] + ([f"ow/{ERRATA}"] if e.get("errata") else []), today)
         out += [f"# {title}", "", f"Only War [regiment]({FOLDER}.md)" + (f". The rules are those of the {e['unit']}." if e["unit"] != name else "."), "", "## Rules", ""]
@@ -135,7 +170,10 @@ def main() -> int:
                 out += [f"**{h}:** {v}", ""]
         if own:
             out += ["## Special rules", ""] + [y for h, v in own for y in (f"### {h}", "", v, "")]
-        out += ["## How it was created", "", "| Choice | Selected |", "|---|---|"] + [f"| {h} | {world(v) if h == 'Home World' else v} |" for h, v in ch.items()] + ["", cite(b, e["first"], e["last"]), ""]
+        out += ["## How it was created", "", "| Choice | Selected |", "|---|---|"] + [f"| {h} | {chosen[h](v) if h in chosen else v} |" for h, v in ch.items()] + [""]
+        if sum_ != printed:
+            out += [f"_Note: the book prints a total of {printed}, but these choices cost {sum_} by the creation rules._", ""]
+        out += [cite(b, e["first"], e["last"]), ""]
         if e.get("errata"):
             hits = []
             for a in e["errata"]:
@@ -155,7 +193,7 @@ def main() -> int:
         pages[folder / f"{slug(name)}.md"] = out + [cite(b, e["first"], e["last"]), ""]
 
     out = front("Regiments (OW)", FOLDER, "index", ["regiment", "index"], ["ow"], [f"ow/{b} p{p}" for b, p in sorted({(e["book"], e["first"]) for e in every})], today)
-    out += ["# Regiments (OW)", "", "Ready-made regiments. All characters of a group belong to the same one.", "", "| Regiment | Characteristics | Type | Home world | Favoured weapons | Source |", "|---|---|---|---|---|---|"]
+    out += ["# Regiments (OW)", "", "Ready-made regiments. All characters of a group belong to the same one. To make your own, see [Regiment Creation](../regiment-creation/regiment-creation.md).", "", "| Regiment | Characteristics | Type | Home world | Favoured weapons | Source |", "|---|---|---|---|---|---|"]
     for e in every:
         short = lambda h: re.split(r", but |, all", e["ch"][h])[0]                                                  # noqa: E731
         out.append(f"| [{e['name']}]({slug(e['name'])}.md) | {e['f']['Characteristic Modifiers'].rstrip('.')} | {short('Regiment Type')} | {world(short('Home World'))} | {e['f']['Favoured Weapons'].rstrip('.')} | {lab(e['book'])}, p. {e['first']} |")

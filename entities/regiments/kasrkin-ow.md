@@ -50,10 +50,10 @@ When a Squad from this regiment requests reinforcements (to replace fallen Comra
 | Choice | Selected |
 |---|---|
 | Home World | [Fortress World](../home-worlds/fortress-world.md) |
-| Commanding Officer | Fixed |
-| Regiment Type | Grenadiers |
-| Doctrines | Iron Discipline, Vanguard |
-| Drawback | The Few |
+| Commanding Officer | [Fixed](../regiment-creation/commanding-officers.md#fixed) |
+| Regiment Type | [Grenadiers](../regiment-creation/regiment-types.md#grenadiers) |
+| Doctrines | [Iron Discipline](../regiment-creation/training-doctrines.md#iron-discipline), [Vanguard](../regiment-creation/special-equipment-doctrines.md#vanguard) |
+| Drawback | [The Few](../regiment-creation/drawbacks.md#the-few) |
 | Total Cost | 12 |
 
 _Source: OW Hammer of The Emperor, p. 21–22_

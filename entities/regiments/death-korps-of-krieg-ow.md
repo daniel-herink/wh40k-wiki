@@ -46,9 +46,9 @@ Krieg Korpsmen are taught to regard themselves without identity, hidden behind g
 | Choice | Selected |
 |---|---|
 | Home World | [Penitent](../home-worlds/penitent.md), but the Untempered Zeal Trait has been replaced with the unique Faceless, Nameless, and Selfless Trait listed in the Regiment Rules. |
-| Commanding Officer | Phlegmatic |
-| Regiment Type | Siege Infantry |
-| Doctrines | Die-Hards, Iron Discipline |
+| Commanding Officer | [Phlegmatic](../regiment-creation/commanding-officers.md#phlegmatic) |
+| Regiment Type | [Siege Infantry](../regiment-creation/regiment-types.md#siege-infantry) |
+| Doctrines | [Die-Hards](../regiment-creation/training-doctrines.md#die-hards), [Iron Discipline](../regiment-creation/training-doctrines.md#iron-discipline) |
 | Total Cost | 12 points |
 
 _Source: OW Core Rulebook, p. 47–48_

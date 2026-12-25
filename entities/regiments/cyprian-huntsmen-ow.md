@@ -46,9 +46,9 @@ Due to the restriction on Support Specialists, Cyprian characters have fewer opt
 | Choice | Selected |
 |---|---|
 | Home World | [Ratling World](../home-worlds/ratling-world.md) |
-| Commanding Officer | Circumspect |
-| Regiment Type | Light Infantry |
-| Doctrines | Chameleoline, Snipers |
+| Commanding Officer | [Circumspect](../regiment-creation/commanding-officers.md#circumspect) |
+| Regiment Type | [Light Infantry](../regiment-creation/regiment-types.md#light-infantry) |
+| Doctrines | [Chameleoline](../regiment-creation/special-equipment-doctrines.md#chameleoline), [Snipers](../regiment-creation/training-doctrines.md#snipers) |
 | Total Cost | 12 points |
 
 _Source: OW Shield of Humanity, p. 17–20_

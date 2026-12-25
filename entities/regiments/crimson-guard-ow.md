@@ -56,10 +56,10 @@ Though both serve the Imperium, and the Adeptus Mechanicus are commonly believed
 | Choice | Selected |
 |---|---|
 | Home World | The [Lathe Worlds](../home-worlds/lathe-worlds.md) |
-| Commanding Officer | Bilious |
-| Regiment Type | Hunter-Killer |
-| Doctrines | Cyber-Enhanced, Defenders of the Omnissiah |
-| Drawback | Iconoclast |
+| Commanding Officer | [Bilious](../regiment-creation/commanding-officers.md#bilious) |
+| Regiment Type | [Hunter-Killer](../regiment-creation/regiment-types.md#hunter-killer) |
+| Doctrines | [Cyber-Enhanced](../regiment-creation/special-equipment-doctrines.md#cyber-enhanced), [Defenders of the Omnissiah](../regiment-creation/training-doctrines.md#defenders-of-the-omnissiah) |
+| Drawback | [Iconoclast](../regiment-creation/drawbacks.md#iconoclasts) |
 | Total Cost | 12 points |
 
 _Source: OW Shield of Humanity, p. 25–28_

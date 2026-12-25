@@ -50,9 +50,9 @@ Tallarns tend to be slow to put their faith in anyone other than themselves and 
 | Choice | Selected |
 |---|---|
 | Home World | [Death World](../home-worlds/death-world.md), but with the Hardened Trait replaced with the unique Guerrilla Warfare Trait described in the Regiment Rules. |
-| Commanding Officer | Circumspect |
-| Regiment Type | Light Infantry |
-| Doctrines | Sharpshooters |
+| Commanding Officer | [Circumspect](../regiment-creation/commanding-officers.md#circumspect) |
+| Regiment Type | [Light Infantry](../regiment-creation/regiment-types.md#light-infantry) |
+| Doctrines | [Sharpshooters](../regiment-creation/training-doctrines.md#sharpshooters) |
 | Total Cost | 11 points |
 
 _Source: OW Core Rulebook, p. 55–56_

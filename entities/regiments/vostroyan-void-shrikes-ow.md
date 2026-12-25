@@ -48,9 +48,9 @@ Void Shrikes do not treat zero-gravity environments as Difficult Terrain for det
 | Choice | Selected |
 |---|---|
 | Home World | [Imperial World](../home-worlds/imperial-world.md), but with the Kill the Mutant Trait replaced with the Void Specialist Trait as described in the Regiment Rules. |
-| Commanding Officer | Phlegmatic |
-| Regiment Type | Siege Infantry |
-| Doctrines | Iron Discipline |
+| Commanding Officer | [Phlegmatic](../regiment-creation/commanding-officers.md#phlegmatic) |
+| Regiment Type | [Siege Infantry](../regiment-creation/regiment-types.md#siege-infantry) |
+| Doctrines | [Iron Discipline](../regiment-creation/training-doctrines.md#iron-discipline) |
 | Standard Regimental Kit | 5 points |
 | Total Cost | 12 points |
 

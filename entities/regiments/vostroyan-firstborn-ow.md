@@ -42,9 +42,9 @@ Vostroyans know that the proper ways of living are those tried and tested by the
 | Choice | Selected |
 |---|---|
 | Home World | [Imperial World](../home-worlds/imperial-world.md) |
-| Commanding Officer | Choleric |
-| Regiment Type | Line Infantry |
-| Doctrines | Hardened Fighters, Sharpshooters |
+| Commanding Officer | [Choleric](../regiment-creation/commanding-officers.md#choleric) |
+| Regiment Type | [Line Infantry](../regiment-creation/regiment-types.md#line-infantry) |
+| Doctrines | [Hardened Fighters](../regiment-creation/training-doctrines.md#hardened-fighters), [Sharpshooters](../regiment-creation/training-doctrines.md#sharpshooters) |
 | Total Cost | 11 points |
 
 _Source: OW Core Rulebook, p. 57–58_

@@ -56,10 +56,10 @@ Over the years, the Tanith First-and-Only have lost many members of the original
 | Choice | Selected |
 |---|---|
 | Home World | [Frontier World](../home-worlds/frontier-world.md), but with the Independent Operation Trait replaced with the unique Ghosts in Name and Action Trait described in the Regiment Rules. |
-| Commanding Officer | Maverick |
-| Regiment Type | Guerrilla Regiment |
-| Doctrines | Chameleoline, Survivalists (Forest) |
-| Drawback | Lost Home World |
+| Commanding Officer | [Maverick](../regiment-creation/commanding-officers.md#maverick) |
+| Regiment Type | [Guerrilla Regiment](../regiment-creation/regiment-types.md#guerrilla-regiment) |
+| Doctrines | [Chameleoline](../regiment-creation/special-equipment-doctrines.md#chameleoline), [Survivalists](../regiment-creation/training-doctrines.md#survivalists) (Forest) |
+| Drawback | [Lost Home World](../regiment-creation/drawbacks.md#lost-home-world) |
 | Total Cost | 12 |
 
 _Source: OW Hammer of The Emperor, p. 29–32_

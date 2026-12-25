@@ -48,10 +48,10 @@ When two or more characters within 10 metres of each other from this regiment ar
 | Choice | Selected |
 |---|---|
 | Home World | [Penal Colony](../home-worlds/penal-colony.md), but with the Larcenous and Scum and Villainy Traits replaced with the unique The Emperor’s Scum Trait described in the Regiment Rules. |
-| Commanding Officer | Choleric |
-| Regiment Type | Guerrilla Regiment |
-| Doctrines | Close-Quarters Battle, Infiltrators |
-| Drawback | Condemned |
+| Commanding Officer | [Choleric](../regiment-creation/commanding-officers.md#choleric) |
+| Regiment Type | [Guerrilla Regiment](../regiment-creation/regiment-types.md#guerrilla-regiment) |
+| Doctrines | [Close-Quarters Battle](../regiment-creation/training-doctrines.md#close-quarters-battle), [Infiltrators](../regiment-creation/training-doctrines.md#infiltrators) |
+| Drawback | [Condemned](../regiment-creation/drawbacks.md#condemned) |
 | Total Cost | 11 |
 
 _Source: OW Hammer of The Emperor, p. 23–24_

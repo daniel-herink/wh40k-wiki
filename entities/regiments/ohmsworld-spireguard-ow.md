@@ -46,9 +46,9 @@ Hive worlders seldom endure the horrors of the open sky or suffer the indignitie
 | Choice | Selected |
 |---|---|
 | Home World | [Hive World](../home-worlds/hive-world.md) |
-| Regiment Type | Line Infantry |
-| Doctrines | Hardened Fighters, Iron Discipline |
-| Commanding Officer | Circumspect |
+| Regiment Type | [Line Infantry](../regiment-creation/regiment-types.md#line-infantry) |
+| Doctrines | [Hardened Fighters](../regiment-creation/training-doctrines.md#hardened-fighters), [Iron Discipline](../regiment-creation/training-doctrines.md#iron-discipline) |
+| Commanding Officer | [Circumspect](../regiment-creation/commanding-officers.md#circumspect) |
 | Total Cost | 12 points |
 
 _Source: OW Enemies of the Imperium, p. 27–28_

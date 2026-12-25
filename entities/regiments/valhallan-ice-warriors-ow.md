@@ -49,10 +49,10 @@ Characters from this regiment may re-roll any failed Charm Test to inspire relig
 | Choice | Selected |
 |---|---|
 | Home World | [Penitent](../home-worlds/penitent.md), but with the Only One Life to Give Trait replaced with the unique Intractable Trait described in the Regiment Rules. |
-| Commanding Officer | Melancholic |
-| Regiment Type | Line Infantry |
-| Doctrines | Favoured Foe (Orks), Survivalists (Tundra) |
-| Drawback | Poorly Provisioned |
+| Commanding Officer | [Melancholic](../regiment-creation/commanding-officers.md#melancholic) |
+| Regiment Type | [Line Infantry](../regiment-creation/regiment-types.md#line-infantry) |
+| Doctrines | [Favoured Foe](../regiment-creation/training-doctrines.md#favoured-foe) (Orks), [Survivalists](../regiment-creation/training-doctrines.md#survivalists) (Tundra) |
+| Drawback | [Poorly Provisioned](../regiment-creation/drawbacks.md#poorly-provisioned) |
 | Total Cost | 10 |
 
 _Source: OW Hammer of The Emperor, p. 33–36_

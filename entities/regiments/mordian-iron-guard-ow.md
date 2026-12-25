@@ -44,9 +44,9 @@ Mordians seldom endure the horrors of the open sky or suffer the indignities of 
 | Choice | Selected |
 |---|---|
 | Home World | [Hive World](../home-worlds/hive-world.md) |
-| Commanding Officer | Phlegmatic |
-| Regiment Type | Armoured Regiment |
-| Doctrines | Close Order Drill, Combat Drugs |
+| Commanding Officer | [Phlegmatic](../regiment-creation/commanding-officers.md#phlegmatic) |
+| Regiment Type | [Armoured Regiment](../regiment-creation/regiment-types.md#armoured-regiment) |
+| Doctrines | [Close Order Drill](../regiment-creation/training-doctrines.md#close-order-drill), [Combat Drugs](../regiment-creation/special-equipment-doctrines.md#combat-drugs) |
 | Total Cost | 12 points |
 
 _Source: OW Core Rulebook, p. 53–54_

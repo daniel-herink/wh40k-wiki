@@ -46,9 +46,9 @@ Elysians gain a +10 bonus on all Logistics Tests made to obtain grenades, missil
 | Choice | Selected |
 |---|---|
 | Home World | [Imperial World](../home-worlds/imperial-world.md) |
-| Commanding Officer | Sanguine |
-| Regiment Type | Drop Infantry |
-| Doctrines | Iron Discipline, Demolitions |
+| Commanding Officer | [Sanguine](../regiment-creation/commanding-officers.md#sanguine) |
+| Regiment Type | [Drop Infantry](../regiment-creation/regiment-types.md#drop-troops) |
+| Doctrines | [Iron Discipline](../regiment-creation/training-doctrines.md#iron-discipline), [Demolitions](../regiment-creation/special-equipment-doctrines.md#demolitions) |
 | Total Cost | 12 points |
 
 _Source: OW Core Rulebook, p. 49–50_

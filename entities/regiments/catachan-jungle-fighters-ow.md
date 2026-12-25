@@ -50,9 +50,9 @@ Catachans tend to be slow to put their faith in anyone other than themselves and
 | Choice | Selected |
 |---|---|
 | Home World | [Death World](../home-worlds/death-world.md) |
-| Commanding Officer | Maverick |
-| Regiment Type | Light Infantry |
-| Doctrines | Survivalists (Jungle) |
+| Commanding Officer | [Maverick](../regiment-creation/commanding-officers.md#maverick) |
+| Regiment Type | [Light Infantry](../regiment-creation/regiment-types.md#light-infantry) |
+| Doctrines | [Survivalists](../regiment-creation/training-doctrines.md#survivalists) (Jungle) |
 | Total Cost | 11 points |
 
 _Source: OW Core Rulebook, p. 45–46_

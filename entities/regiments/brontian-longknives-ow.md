@@ -44,10 +44,12 @@ Brontians seldom endure the horrors of the open sky or suffer the indignities of
 | Choice | Selected |
 |---|---|
 | Home World | [Hive World](../home-worlds/hive-world.md) |
-| Regiment Type | Line Infantry |
-| Doctrines | Hardened Fighters, Well-Provisioned |
-| Commanding Officer | Sanguine |
+| Regiment Type | [Line Infantry](../regiment-creation/regiment-types.md#line-infantry) |
+| Doctrines | [Hardened Fighters](../regiment-creation/training-doctrines.md#hardened-fighters), [Well-Provisioned](../regiment-creation/special-equipment-doctrines.md#well-provisioned) |
+| Commanding Officer | [Sanguine](../regiment-creation/commanding-officers.md#sanguine) |
 | Total Cost | 10 points |
+
+_Note: the book prints a total of 10, but these choices cost 12 by the creation rules._
 
 _Source: OW Hammer of The Emperor, p. 17–18_
 

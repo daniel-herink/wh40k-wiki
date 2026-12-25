@@ -34,9 +34,9 @@ Only War [regiment](regiments.md). The rules are those of the Luggnum 3rd Light 
 | Choice | Selected |
 |---|---|
 | Home World | [Hive World](../home-worlds/hive-world.md) |
-| Regiment Type | Light Infantry, but with the flak helmet replaced by a flak kilt |
-| Doctrines | Hardened Fighters, Scavengers |
-| Commanding Officer | Bilious |
+| Regiment Type | [Light Infantry](../regiment-creation/regiment-types.md#light-infantry), but with the flak helmet replaced by a flak kilt |
+| Doctrines | [Hardened Fighters](../regiment-creation/training-doctrines.md#hardened-fighters), [Scavengers](../regiment-creation/special-equipment-doctrines.md#scavengers) |
+| Commanding Officer | [Bilious](../regiment-creation/commanding-officers.md#bilious) |
 | Total Cost | 12 points |
 
 _Source: OW Final Testament, p. 123–124_

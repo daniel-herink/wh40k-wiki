@@ -47,9 +47,9 @@ The people of Armageddon spend their lives in the shadows of massive spires and 
 | Choice | Selected |
 |---|---|
 | Home World | [Hive World](../home-worlds/hive-world.md), but with the Accustomed to Crowds and Hivebound Traits replaced with the unique Surefooted and Unused to the Open Traits described in the Regiment Rules. |
-| Commanding Officer | Maverick |
-| Regiment Type | Mechanised Infantry |
-| Doctrines | Favoured Foe (Orks) |
+| Commanding Officer | [Maverick](../regiment-creation/commanding-officers.md#maverick) |
+| Regiment Type | [Mechanised Infantry](../regiment-creation/regiment-types.md#mechanised-infantry) |
+| Doctrines | [Favoured Foe](../regiment-creation/training-doctrines.md#favoured-foe) (Orks) |
 | Total Cost | 11 points |
 
 _Source: OW Hammer of The Emperor, p. 9–12_

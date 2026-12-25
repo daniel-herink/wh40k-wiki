@@ -52,9 +52,9 @@ Due to the restriction on Support Specialists, Orcusian characters have fewer op
 | Choice | Selected |
 |---|---|
 | Home World | [Ogryn world](../home-worlds/ogryn-world.md) |
-| Commanding Officer | Sanguine |
-| Regiment Type | Close Assault Regiment |
-| Doctrines | Ogryn Weapons |
+| Commanding Officer | [Sanguine](../regiment-creation/commanding-officers.md#sanguine) |
+| Regiment Type | [Close Assault Regiment](../regiment-creation/regiment-types.md#close-assault-regiment) |
+| Doctrines | [Ogryn Weapons](../regiment-creation/special-equipment-doctrines.md#ogryn-weapons) |
 | Total Cost | 11 points |
 
 _Source: OW Shield of Humanity, p. 21–24_

@@ -44,9 +44,9 @@ The pious spirit of the Janissaries is almost unmatched in its ferocity, and whi
 | Choice | Selected |
 |---|---|
 | Home World | [Penitent](../home-worlds/penitent.md) |
-| Commanding Officer | Bilious |
-| Regiment Type | Line Infantry |
-| Doctrines | Close Order Drill, Hardened Fighters |
+| Commanding Officer | [Bilious](../regiment-creation/commanding-officers.md#bilious) |
+| Regiment Type | [Line Infantry](../regiment-creation/regiment-types.md#line-infantry) |
+| Doctrines | [Close Order Drill](../regiment-creation/training-doctrines.md#close-order-drill), [Hardened Fighters](../regiment-creation/training-doctrines.md#hardened-fighters) |
 | Total Cost | 11 points |
 
 _Source: OW Core Rulebook, p. 51–52_

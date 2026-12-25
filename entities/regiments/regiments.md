@@ -34,7 +34,7 @@ sources:
 
 # Regiments (OW)
 
-Ready-made regiments. All characters of a group belong to the same one.
+Ready-made regiments. All characters of a group belong to the same one. To make your own, see [Regiment Creation](../regiment-creation/regiment-creation.md).
 
 | Regiment | Characteristics | Type | Home world | Favoured weapons | Source |
 |---|---|---|---|---|---|
