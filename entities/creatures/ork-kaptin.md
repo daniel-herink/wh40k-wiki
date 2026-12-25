@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 50
 
-**Armour:** ‘Eavy Armour (Body 5, Head 3, Arms 3, Legs 3)
+**Armour:** [‘Eavy Armour](../armour/eavy-armor.md) (Body 5, Head 3, Arms 3, Legs 3)
 
 **Total TB:** 10
 

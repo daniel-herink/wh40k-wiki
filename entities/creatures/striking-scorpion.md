@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 18
 
-**Armour:** Aspect Armour (All 6)
+**Armour:** [Aspect Armour](../armour/eldar-aspect-armour.md) (All 6)
 
 **Total TB:** 3
 
@@ -39,7 +39,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Scorpion Chainsword](../weapons/scorpion-chainsword.md) | — | — | 1d10+6 | 3 | — | — | Tearing, Balanced |
-| Mandiblasters† | 3m | S/–/– | 1d10+3 E | 2 | 30 | Full | Reliable |
+| [Mandiblasters](../weapons/mandiblasters.md)† | 3m | S/–/– | 1d10+3 E | 2 | 30 | Full | Reliable |
 | [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | — |
 | 2 Plasma Grenades | — | — | — | — | — | — | — |
 | 2 demolition charges | — | — | — | — | — | — | — |

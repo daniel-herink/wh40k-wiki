@@ -38,10 +38,10 @@ sources:
 
 **Threat Rating:** Master
 
-| Weapon | Damage | Pen | Special |
-|---|---|---|---|
-| Plasma Pistol (30m; S/2/–; 1d10+9 E; Pen 6; Clip 10; Rld 4Full; Overheats) with Red-Dot Laser Sight | — | — | — |
-| [Chainsword](../weapons/chainsword.md) | 1d10+5 R | — | Balanced, Tearing |
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Plasma Pistol](../weapons/plasma-pistol.md) with Red-Dot Laser Sight | 30m | S/2/– | 1d10+9 E | 6 | 10 | 4Full | Overheats |
+| [Chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | — | — | — | Balanced, Tearing |
 
 _Source: DW Mark of the Xenos, p. 79_
 

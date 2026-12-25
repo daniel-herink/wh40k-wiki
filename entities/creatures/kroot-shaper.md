@@ -29,9 +29,9 @@ sources:
 
 **Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Barter (Fel), Climb (S) +10, Command (Fel) +10, Concealment (Ag) +20, Dodge (Ag) +10, Silent Move (Ag) +20, Scrutiny (Per), Speak Language (Low Gothic, Kroot, Tau) (Int), Tracking (Int) +10, Survival (Int) +20
 
-**Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP, Primitive), [Combat Sense](../talents/combat-sense.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Kroot Rifle, Tau Pulse Weapons) Furious Assault, [Hyperactive Nymune Organ](../talents/hyperactive-nymune-organ.md), [Kroot Leap](../talents/kroot-leap.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Resistance](../talents/resistance.md) (Fear), [Swift Attack](../talents/swift-attack.md), [Touched by the Fates](../talents/touched-by-the-fates.md) (2 Fate Points)
+**Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP, Primitive), [Combat Sense](../talents/combat-sense.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Kroot Rifle, Tau Pulse Weapons), [Furious Assault](../talents/furious-assault.md), [Hyperactive Nymune Organ](../talents/hyperactive-nymune-organ.md), [Kroot Leap](../talents/kroot-leap.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Resistance](../talents/resistance.md) (Fear), [Swift Attack](../talents/swift-attack.md), [Touched by the Fates](../talents/touched-by-the-fates.md) (2 Fate Points)
 
-**Traits:** [Eater of the Dead](../traits/eaters-of-the-dead.md), [Fieldcraft](../traits/fieldcraft-trait.md), [Kroot Physiology](../traits/kroot-physiology.md), [Natural Weapon](../traits/natural-weapons.md) (Beak), Shamanic Power (choose one) Unnatural Perception (x2), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2)
+**Traits:** [Eater of the Dead](../traits/eaters-of-the-dead.md), [Fieldcraft](../traits/fieldcraft-trait.md), [Kroot Physiology](../traits/kroot-physiology.md), [Natural Weapon](../traits/natural-weapons.md) (Beak), Shamanic Power (choose one), [Unnatural Perception](../traits/unnatural-characteristic.md) (x2), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2)
 
 **Armour:** Hide Armour (Body 2; Primitive)
 
@@ -42,7 +42,7 @@ sources:
 | Weapon | Range | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|
 | Kroot Beak | — | 1d5+8 R | 0 | — | — | Primitive |
-| Tau Pulse Rifle | 150m | 1d10+12 E | 4 | 36 | Half | Gryo-Stabiised |
+| [Tau Pulse Rifle](../weapons/pulse-rifle.md) | 150m | 1d10+12 E | 4 | 36 | Half | Gryo-Stabiised |
 | xenos-crafted hunting knife | — | 1d10+8 R | 2 | — | — | Balanced |
 
 _Source: DW Mark of the Xenos, p. 21_

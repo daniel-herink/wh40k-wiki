@@ -31,7 +31,7 @@ sources:
 
 **Traits:** Beyond Sanity, Lesser Contagion, [Unnatural Intelligence](../traits/unnatural-characteristic.md) (x2), [Unnatural Willpower](../traits/unnatural-characteristic.md) (x2)
 
-**Armour:** Flak jacket ( Arms 3, Body 3 Legs 3)
+**Armour:** [Flak jacket](../armour/flak-armour.md#flak-jacket) ( Arms 3, Body 3 Legs 3)
 
 **Gear:** Tech-adept robes, strange trinkets of twisted metal, chemical vials, lesser tech-devices, scrawled parchment of maddening ciphers
 

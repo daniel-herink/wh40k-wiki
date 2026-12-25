@@ -42,7 +42,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Traits:** [Brutal Charge](../traits/brutal-charge.md), [Fear](../traits/fear.md) 1, [Size](../traits/size.md) (Hulking), Mob Rule, [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
-**Armour:** Flak armour (Body 2)
+**Armour:** [Flak armour](../armour/flak-armour.md) (Body 2)
 
 **Gear:** 2d10 Ork teeth (“Teef ”), shiny bitz; some lucky Nobz have a pet Attack Squig
 
@@ -53,7 +53,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 | [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
 | or [shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
 | [choppa](../weapons/choppa.md) | — | — | 1d10+9 R | 2 | — | — | Tearing, Unbalanced |
-| Particularly flash Nobz might have snazzguns instead | — | — | — | — | — | — | — |
+| Particularly flash Nobz might have [snazzguns](../weapons/snazzgun.md) instead | — | — | — | — | — | — | — |
 
 _Includes Strength Bonus._
 
@@ -83,7 +83,7 @@ _Source: DH1 Creatures Anathema, p. 100_
 
 **Wounds:** 21
 
-**Armour:** Flak armour (Body 2)
+**Armour:** [Flak armour](../armour/flak-armour.md) (Body 2)
 
 **Total TB:** 8
 

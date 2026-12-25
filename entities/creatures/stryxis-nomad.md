@@ -30,7 +30,7 @@ sources:
 
 **Skills:** Awareness (Per), Barter (Fel), Deceive (Fel) +10, Gamble (Int), Scholastic Lore (any one) (Int), Forbidden Lore (any one) (Int), Inquiry (Fel), Navigation (Int), Pilot (Ag), Search (Per), Speak Language (Low Gothic, High Gothic, Xenos), Survival (Int), Tech Use (Int), Tracking (Per)
 
-**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Basic Weapons Training](../talents/basic-weapon-training.md) (Las) Heightened Senses (Sight), [Hard Target](../talents/hard-target.md), [Hatred](../talents/hatred.md) (Eldar or Rak’gol), [Jaded](../talents/jaded.md), [Pistol Training](../talents/pistol-training.md) (Las), [Paranoia](../talents/paranoia.md), [Polyglot](../talents/polyglot.md)
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Basic Weapons Training](../talents/basic-weapon-training.md) (Las), [Heightened Senses](../talents/heightened-senses.md) (Sight), [Hard Target](../talents/hard-target.md), [Hatred](../talents/hatred.md) (Eldar or Rak’gol), [Jaded](../talents/jaded.md), [Pistol Training](../talents/pistol-training.md) (Las), [Paranoia](../talents/paranoia.md), [Polyglot](../talents/polyglot.md)
 
 **Traits:** [Dark Sight](../traits/dark-sight.md), [Unnatural Perception](../traits/unnatural-characteristic.md) (x2)
 

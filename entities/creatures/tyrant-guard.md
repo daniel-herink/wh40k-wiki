@@ -41,8 +41,8 @@ sources:
 |---|---|---|---|
 | [Scything Talons](../weapons/scything-talons.md) | 1d10+14 R | 3 | — |
 | and [Rending Claws](../weapons/rending-claws.md) | 1d10+12 R | 5 | Razor Sharp |
-| or may replace their Scything Talons with either a Lash Whip | 1d10+15 R | 3 | Flexible, Snare |
-| or a Bonesword | 1d10+12 | 6 | Drain Life |
+| or may replace their Scything Talons with either a [Lash Whip](../weapons/lash-whip.md) | 1d10+15 R | 3 | Flexible, Snare |
+| or a [Bonesword](../weapons/bonesword.md) | 1d10+12 | 6 | Drain Life |
 
 ### Special rules
 

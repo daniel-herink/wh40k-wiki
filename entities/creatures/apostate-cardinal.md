@@ -30,7 +30,7 @@ sources:
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Battle Rage](../talents/battle-rage.md), [Chem Geld](../talents/chem-geld.md), [Die Hard](../talents/die-hard.md), [Disturbing Voice](../talents/disturbing-voice.md), [Enemy](../talents/enemy.md) (Adepta Sororitas, Ecclesiarchy, Inquisition), [Frenzy](../talents/frenzy.md), [Hatred](../talents/hatred.md) (Adepta Sororitas, Ecclesiarchy), [Into The Jaws of Hell](../talents/into-the-jaws-of-hell.md), [Inspire Wrath](../talents/inspire-wrath.md), [Iron Discipline](../talents/iron-discipline.md), [Master Orator](../talents/master-orator.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Shock), [Pistol Weapon Training](../talents/pistol-weapon-training.md), [Rival](../talents/rival.md) (other heretical creeds in the Jericho Reach), [True Grit](../talents/true-grit.md)
 
-**Armour:** Concealed xeno-mesh (Body, Legs 3)
+**Armour:** Concealed [xeno-mesh](../armour/xeno-mesh.md) (Body, Legs 3)
 
 **Gear:** Ornate robes of office, various blasphemous and highly damning texts
 

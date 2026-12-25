@@ -34,8 +34,8 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Beak | — | — | 1d10+18 R | 2 | — | — | — |
-| If equipped with a howdah, then a Kroot Bolt Thrower | 60m | S/–/– | 2d10+10 X | 2 | 20 | Full | Blast [3], Mounted |
-| or a twin-linked Kroot Gun (150m; S/2/–; 3d10+8 I; Pen 6; Clip 10; Rld Full; Twin-linked) will be mounted | — | — | — | — | — | — | — |
+| If equipped with a howdah, then a [Kroot Bolt Thrower](../weapons/kroot-bolt-thrower.md) | 60m | S/–/– | 2d10+10 X | 2 | 20 | Full | Blast [3], Mounted |
+| or a twin-linked [Kroot Gun](../weapons/kroot-gun.md) will be mounted | 150m | S/2/– | 3d10+8 I | 6 | 10 | Full | Twin-linked |
 
 ### Special rules
 

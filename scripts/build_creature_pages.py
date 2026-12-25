@@ -54,6 +54,34 @@ def headings_apart(x):
     return [x[:m.start()].strip(), "#### " + m[1]] if m and not x.startswith("#") and re.search(r"[a-z][A-Z]", m[1]) else [x]
 
 
+# Names in the profiles that differ from the title of the page they belong to. Checked by hand: the Ethereal's Honour Blade,
+# the Eldar Missile Launcher and the Loxatl Flechette blaster are other weapons than the pages with similar names.
+WEAPON_PAGES = {
+    "Tau Pulse Rifle": "pulse-rifle", "Astartes Bolter": "astartes-bolter-godwyn", "neutron blaster": "vespid-neutron-blaster", "power claw": "power-klaw", "powersword": "eldar-power-sword",
+    "Plasma Rifle": "plasma-rifle-tau-battlesuit", "missile pod": "missile-pod-tau-battlesuit", "Smart Missile System": "smart-missile-system-tau-battlesuit", "Broadside Railgun": "broadside-railgun",
+    "Ion Cannon": "ion-cannon", "Noise Marine Blastmaster": "blastmaster-hail-of-noise", "Noise Marine Doom Siren": "doom-siren", "Noise Marine Sonic Blaster": "sonic-blaster", "Astartes Chain Axe": "chain-axe",
+    "Conversion Beamer": "astartes-conversion-beamer", "Digi-Laser": "digital-weapons", "Eviscerator Chainblade": "eviscerator", "Plasma Cannon": "plasma-cannon", "Howler Rifle": "howler-rifle",
+    "Devourer": "devourer", "Kroot Gun": "kroot-gun", "Kroot Bolt Thrower": "kroot-bolt-thrower", "Plasma Gun": "plasma-gun", "Meltagun": "meltagun", "Flamer": "flamer", "Shoota": "shoota", "snazzguns": "snazzgun",
+    "laspistol": "laspistol", "Lasgun": "lasgun", "Hand cannon": "hand-cannon", "shuriken pistol": "shuriken-pistol", "Chainsword": "chainsword", "Lash Whip": "lash-whip", "Bonesword": "bonesword", "Plasma Pistol": "plasma-pistol"}
+ARMOUR_PAGES = {
+    "XV-8 Crisis Suit": "xv8-crisis-battlesuit", "Crisis Battlesuit": "xv8-crisis-battlesuit", "XV-88 Broadside Suit": "xv88-broadside-battlesuit", "Broadside Battlesuit": "xv88-broadside-battlesuit",
+    "Astartes Power Armour": "astartes-power-armour", "Corrupted power armour": "astartes-power-armour", "Aspect Armour": "eldar-aspect-armour", "Flak armour": "flak-armour", "Flak cloak": "flak-armour.md#flak-cloak",
+    "Flak jacket": "flak-armour.md#flak-jacket", "mesh vest": "mesh-vest", "‘Eavy Armour": "eavy-armor", "Xeno Mesh": "xeno-mesh", "Xeno-mesh": "xeno-mesh", "Xeno–mesh armour": "xeno-mesh", "Gang Leathers": "gang-leathers"}
+
+
+def link_names(text, table, folder):
+    """Link the first mention of each name of the table inside the text."""
+    seen = set()
+
+    def one(m):
+        to = next(v for k, v in table.items() if k.lower() == m[0].lower())
+        if to in seen:
+            return m[0]
+        seen.add(to)
+        return f"[{m[0]}](../{folder}/{to if '.md' in to else to + '.md'})"
+    return re.sub(r"(?<![\w-])(?:" + "|".join(re.escape(k) for k in sorted(table, key=len, reverse=True)) + r")(?!\w)", one, text, flags=re.I)
+
+
 def split_top(text, seps=","):
     """Split at separators outside brackets."""
     out, depth, cur = [], 0, ""
@@ -125,6 +153,8 @@ def weapon_block(text, link):
         if s:
             rest, head = head[s.end():] + ((", " + rest) if rest else ""), head[:s.start()]
         for one in re.split(r"(?<=\)) (?=(?:or|and) |[A-Z][a-z]+ \(\d+d\d)", head.rstrip(". ")):
+            if tail := re.fullmatch(r"(.*?) ?(\(.*\d*d\d.*\)) (with .*|will be mounted)", one):        # "Plasma Pistol (30m; ...) with Red-Dot Laser Sight"
+                one = f"{tail[1]} {tail[3]} {tail[2]}"
             m = re.fullmatch(r"(.*?) ?\((.*)\)", one)
             if re.match(r"Many |He |The ", one) and not (m and re.search(r"\d", m[2])):
                 flush()
@@ -196,7 +226,7 @@ def main() -> int:
         if key(m[2]) in NATURAL:
             return name                                      # the creature's own claws, not the weapon of that name
         to = weapons.get(key(m[2])) or weapons.get(key(m[2]).removesuffix("s"))
-        return f"{m[1]}[{m[2]}]({to}){m[3]}" if to and not m[3] else name
+        return f"{m[1]}[{m[2]}]({to}){m[3]}" if to else link_names(name, WEAPON_PAGES, "weapons")
 
     def profile(e, nums, text, where):
         raised, vals = re.match(r"((?:\(\d+\) )*)(.*)$", nums).groups()
@@ -238,12 +268,16 @@ def main() -> int:
         for h, v in f.items():
             if h == "Weapons":
                 continue
+            if h in ("Talents", "Traits"):                   # "(Tau Pulse Weapons) Furious Assault": the comma is missing in the book
+                v = re.sub(r"(\([^()]*\)) (?=[A-Z])", r"\1, ", v)
             if h == "Talents":
                 v = listed(v, talents, traits, noted, where)
             elif h == "Traits":
                 v = listed(v, traits, talents, noted, where)
             elif h in ("Armour", "Gear", "Threat Rating"):
                 v = v.rstrip(". ")
+                if h != "Threat Rating":
+                    v = link_names(v, ARMOUR_PAGES, "armour")
             out += [f"**{h}:** {v.rstrip('. ') if h == 'Skills' else v}", ""]
         if f.get("Weapons", "").rstrip(". ") == "None":
             out += ["**Weapons:** None", ""]

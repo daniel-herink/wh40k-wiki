@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Integrated Plasma Cannon | 80m | S/–/– | 3d10+5 E | 12 | — | — | Devastating(5), Reactive |
+| Integrated [Plasma Cannon](../weapons/plasma-cannon.md) | 80m | S/–/– | 3d10+5 E | 12 | — | — | Devastating(5), Reactive |
 | Plasma Scythe | — | — | 1d10+15 E | 7 | — | — | Defensive, Felling, Power Field |
 
 ### Special rules

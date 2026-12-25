@@ -30,7 +30,7 @@ sources:
 
 **Traits:** [Brutal Charge](../traits/brutal-charge.md), [Fear](../traits/fear.md) (2), [Make It Work](../traits/make-it-work.md), [Might Makes Right](../traits/might-makes-right.md), [Mob Rule](../traits/mob-rule.md), [Size](../traits/size.md) (Hulking), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
-**Armour:** ‘Eavy armour (Body 6, Arms and Legs 4, Head 6)
+**Armour:** [‘Eavy armour](../armour/eavy-armor.md) (Body 6, Arms and Legs 4, Head 6)
 
 **Gear:** Speshul Force Field (see sidebar below), set of brutishly effective tools, 30 Ork Teeth (“teef ”), lots of shiny bitz, six oil cans
 

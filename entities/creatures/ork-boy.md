@@ -46,7 +46,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Traits:** [Brutal Charge](../traits/brutal-charge.md), Mob Rule, [Sturdy](../traits/sturdy.md), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
-**Armour:** Flak armour (Body 2)
+**Armour:** [Flak armour](../armour/flak-armour.md) (Body 2)
 
 **Gear:** Shiny bitz, really small squig
 
@@ -90,7 +90,7 @@ _Source: DH1 Creatures Anathema, p. 99_
 
 **Wounds:** 12
 
-**Armour:** Flak armour (Body 2)
+**Armour:** [Flak armour](../armour/flak-armour.md) (Body 2)
 
 **Total TB:** 8
 
@@ -159,7 +159,7 @@ _Source: RT The Koronus Bestiary, p. 80–81_
 
 **Traits:** [Brutal Charge](../traits/brutal-charge.md), [Make it Work](../traits/make-it-work.md), [Mob Rule](../traits/mob-rule.md), [Sturdy](../traits/sturdy.md), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
-**Armour:** Flak armour (Body 2)
+**Armour:** [Flak armour](../armour/flak-armour.md) (Body 2)
 
 **Gear:** Shiny bitz, really small Squig
 

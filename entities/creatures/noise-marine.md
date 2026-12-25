@@ -27,11 +27,11 @@ sources:
 
 **Skills:** Awareness (Per), Command (Fel) +10, Dodge (Ag) +10, Forbidden Lore (Daemons, Warp) (Int), Intimidate (S) +20, Lip Reading (Per), Literacy (Int), Performer (Fel) +10, Psyniscience (Per), Scrutiny (Per), Speak Language (Low Gothic) (Int), Survival (Int), Swim (S)
 
-**Talents:** [Astartes Weapon Training](../talents/astartes-weapon-training.md), [Diehard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Feedback Screech](../talents/feedback-screech.md), [Hatred](../talents/hatred.md) (Loyalist Space Marines) Heightened Senses (All), [Jaded](../talents/jaded.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Litany of Hate](../talents/litany-of-hate.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md)
+**Talents:** [Astartes Weapon Training](../talents/astartes-weapon-training.md), [Diehard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Feedback Screech](../talents/feedback-screech.md), [Hatred](../talents/hatred.md) (Loyalist Space Marines), [Heightened Senses](../talents/heightened-senses.md) (All), [Jaded](../talents/jaded.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Litany of Hate](../talents/litany-of-hate.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md)
 
 **Traits:** [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 2 (Frightening), [Size](../traits/size.md) (Hulking), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Unnatural Perception](../traits/unnatural-characteristic.md) (x2), [Unnatural Fellowship](../traits/unnatural-characteristic.md) (x2)
 
-**Armour:** Astartes power armour (Head 8, Arms 8, Body 10, Legs 8)
+**Armour:** [Astartes power armour](../armour/astartes-power-armour.md) (Head 8, Arms 8, Body 10, Legs 8)
 
 **Gear:** 2 bolt pistol magazines, hallucinogen grenades
 
@@ -40,11 +40,11 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Astartes Chainsword](../weapons/astartes-chainsword.md) | — | — | 1d10+14 R | 4 | — | — | Balanced, Tearing |
-| or Astartes Chain Axe | — | — | 1d10+18 R | 4 | — | — | — |
+| or [Astartes Chain Axe](../weapons/chain-axe.md) | — | — | 1d10+18 R | 4 | — | — | — |
 | [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | — | Full | Clip12, Tearing |
-| Noise Marine Blastmaster | 150m | S/2/– | 1d10+12 E | 6 | — | — | Devastating [1], Storm |
-| or Noise Marine Doom Siren | 30m | S/–/– | 1d10+12 E | 9 | — | — | Flame |
-| or Noise Marine Sonic Blaster | 100m | S/2/4 | 1d10+9 E | 4 | — | — | Storm, Tearing |
+| [Noise Marine Blastmaster](../weapons/blastmaster-hail-of-noise.md) | 150m | S/2/– | 1d10+12 E | 6 | — | — | Devastating [1], Storm |
+| or [Noise Marine Doom Siren](../weapons/doom-siren.md) | 30m | S/–/– | 1d10+12 E | 9 | — | — | Flame |
+| or [Noise Marine Sonic Blaster](../weapons/sonic-blaster.md) | 100m | S/2/4 | 1d10+9 E | 4 | — | — | Storm, Tearing |
 
 ### Special rules
 

@@ -31,7 +31,7 @@ sources:
 
 **Traits:** [Brutal Charge](../traits/brutal-charge.md), [Daemonic](../traits/daemonic.md), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 2 (Frightening), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Weapons](../traits/natural-weapons.md) (Warp claws), [Size](../traits/size.md) (Hulking), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
-**Armour:** Astartes Power Armour (Head 8, Arms 8, Body 10, Legs 8), Protection of Chaos
+**Armour:** [Astartes Power Armour](../armour/astartes-power-armour.md) (Head 8, Arms 8, Body 10, Legs 8), Protection of Chaos
 
 **Threat Rating:** Elite
 

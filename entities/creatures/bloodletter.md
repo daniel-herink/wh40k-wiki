@@ -28,7 +28,7 @@ sources:
 
 **Talents:** [Battle Rage](../talents/battle-rage.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Swift Attack](../talents/swift-attack.md)
 
-**Traits:** [Brutal Charge](../traits/brutal-charge.md), [Daemonic](../traits/daemonic.md) (TB 8), Daemonic Presence, [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Weapons](../traits/natural-weapons.md) (Claws) Strange Physiology, [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Warp Instability](../traits/warp-instability.md)
+**Traits:** [Brutal Charge](../traits/brutal-charge.md), [Daemonic](../traits/daemonic.md) (TB 8), Daemonic Presence, [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Weapons](../traits/natural-weapons.md) (Claws), [Strange Physiology](../traits/strange-physiology.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Warp Instability](../traits/warp-instability.md)
 
 **Threat Rating:** Elite
 

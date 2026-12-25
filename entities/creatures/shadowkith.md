@@ -40,7 +40,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Primitive Weapons](../weapons/primitive-weapons.md) | — | — | — | 1d10+3 I | 0 | — | — | — |
-| Salvaged Lasgun | Basic | 40m | S/2/– | 1d10+3 E | 0 | 10 | Full | Unreliable |
+| Salvaged [Lasgun](../weapons/lasgun.md) | Basic | 40m | S/2/– | 1d10+3 E | 0 | 10 | Full | Unreliable |
 | Teeth | — | — | — | 1d5 R | 0 | — | — | — |
 
 ### Special rules

@@ -27,11 +27,11 @@ sources:
 
 **Skills:** Awareness (Per), Command (Fel) +10, Dodge (Ag) +10, Forbidden Lore (Daemons, Warp) (Int), Intimidate (S) +20, Literacy (Int), Scrutiny (Per), Speak Language (Low Gothic) (Int), Survival (Int), Swim (S)
 
-**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Astartes Weapon Training](../talents/astartes-weapon-training.md), [Berserk Charge](../talents/berserk-charge.md), [Diehard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Hatred](../talents/hatred.md) (Loyalist Space Marines) Heightened Senses (Sight, Sound, Smell), [Jaded](../talents/jaded.md), [Lightning Attack](../talents/lightning-attack.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Resistance](../talents/resistance.md) (psychic powers), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md), [Twoweapon wielder](../talents/two-weapon-wielder.md) (Melee), [Whirlwind of Death](../talents/whirlwind-of-death.md)
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Astartes Weapon Training](../talents/astartes-weapon-training.md), [Berserk Charge](../talents/berserk-charge.md), [Diehard](../talents/die-hard.md), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Hatred](../talents/hatred.md) (Loyalist Space Marines), [Heightened Senses](../talents/heightened-senses.md) (Sight, Sound, Smell), [Jaded](../talents/jaded.md), [Lightning Attack](../talents/lightning-attack.md), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Resistance](../talents/resistance.md) (psychic powers), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md), [Twoweapon wielder](../talents/two-weapon-wielder.md) (Melee), [Whirlwind of Death](../talents/whirlwind-of-death.md)
 
 **Traits:** [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 2 (Frightening), [Size](../traits/size.md) (Hulking), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
-**Armour:** Astartes power armour (Head 8, Arms 8, Body 10, Legs 8)
+**Armour:** [Astartes power armour](../armour/astartes-power-armour.md) (Head 8, Arms 8, Body 10, Legs 8)
 
 **Gear:** 2 bolt pistol magazines, frag grenades
 

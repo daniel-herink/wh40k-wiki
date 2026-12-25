@@ -41,7 +41,7 @@ sources:
 
 **Disorders:** Flashbacks.
 
-**Armour:** Flak jacket (Arms 3, Body 3, Legs 3), mesh vest (Body 4), wide-brimmed leather hat with concealed mesh (Head 2)
+**Armour:** [Flak jacket](../armour/flak-armour.md#flak-jacket) (Arms 3, Body 3, Legs 3), [mesh vest](../armour/mesh-vest.md) (Body 4), wide-brimmed leather hat with concealed mesh (Head 2)
 
 **Gear:** 4 Hand cannon ammunition clips (mix of man-stopper and dumdum), functional but well-made loose clothing, large tinted eyeglasses, 12 lho-sticks, makeup kit, 4 different ident slates, lascutter, manacles, multikey, micro-bead, 3d10 Throne Gelt, 100xd10 Throne Gelt in hidden belt pouch, concealed pouch with precious gems or metals (worth 50xd10 Gelt)
 
@@ -49,7 +49,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Hand cannon with red-dot laser sight | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
+| [Hand cannon](../weapons/hand-cannon.md) with red-dot laser sight | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — |
 | unarmed | — | — | 1d5+3 I | — | — | — | Primitive |
 | [chainsword](../weapons/chainsword.md) | — | — | 1d10+8 R | 2 | — | — | Balanced, Tearing |
 | weighted leather gloves | — | — | 1d5+5 I | — | — | — | treat as brass knuckles, Primitive |

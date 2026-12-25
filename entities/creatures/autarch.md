@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 38
 
-**Armour:** Aspect Armour (All 9)
+**Armour:** [Aspect Armour](../armour/eldar-aspect-armour.md) (All 9)
 
 **Total TB:** 3
 

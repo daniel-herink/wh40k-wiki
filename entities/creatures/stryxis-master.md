@@ -40,7 +40,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Light Pistol | — | 30m | — | 1d10+2 E | 0 | 30 | Full | Accurate |
-| Digi-Laser | — | 3m | S/–/– | 1d10+3 E | 7 | 1 | Full | Reliable |
+| [Digi-Laser](../weapons/digital-weapons.md) | — | 3m | S/–/– | 1d10+3 E | 7 | 1 | Full | Reliable |
 | Æther Blade | Exotic Melee | — | — | 1d5+2 E | Æ | — | — | Special |
 
 ### Special rules

@@ -42,7 +42,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | [Scything Talons](../weapons/scything-talons.md) | — | — | 1d10+22 R | 3 | — | — | — |
 | two [Boneswords](../weapons/bonesword.md) | — | — | 1d10+20 R | 6 | — | — | Drain Life |
-| Twin-linked Devourer | 30m | –/–/6 | 1d10+6 R | 0 | — | — | Living Ammunition, Storm, Tearing, Twin-linked |
+| Twin-linked [Devourer](../weapons/devourer.md) | 30m | –/–/6 | 1d10+6 R | 0 | — | — | Living Ammunition, Storm, Tearing, Twin-linked |
 
 ### Special rules
 

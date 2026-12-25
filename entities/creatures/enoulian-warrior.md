@@ -31,7 +31,7 @@ sources:
 
 **Traits:** [Natural Weapon](../traits/natural-weapons.md) (Acid Saliva), Oily Skin, [Toxic](../traits/toxic.md), Scrawny
 
-**Armour:** Heavy smock & hood (counts as Gang Leathers) (Arms, Body, Legs 1; Primitive)
+**Armour:** Heavy smock & hood (counts as [Gang Leathers](../armour/gang-leathers.md)) (Arms, Body, Legs 1; Primitive)
 
 **Gear:** Bandolier, boots, 6 ammunition crystals, food rations and canteen of liquid (both mildly poisonous to humans), medikit (xeno), unknown xeno device (multi-use tool)
 

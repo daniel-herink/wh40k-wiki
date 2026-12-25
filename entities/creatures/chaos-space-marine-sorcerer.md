@@ -35,7 +35,7 @@ sources:
 
 **Psychic Powers:** Choose two of the Chaos Psychic Powers found on page 127.
 
-**Armour:** Astartes Power Armour (Head 8, Arms 8, Body 10, Legs 8)
+**Armour:** [Astartes Power Armour](../armour/astartes-power-armour.md) (Head 8, Arms 8, Body 10, Legs 8)
 
 **Gear:** 4 bolt pistol magazines, Sorcerer Robes, Pendant or Emblem with mark of sworn Chaos God
 

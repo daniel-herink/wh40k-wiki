@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Armour:** Flak armour (Body 2)
+**Armour:** [Flak armour](../armour/flak-armour.md) (Body 2)
 
 **Total TB:** 8
 

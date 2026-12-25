@@ -32,17 +32,17 @@ sources:
 
 **Traits:** [Auto-stabilised](../traits/auto-stabilised.md), [Dark-sight](../traits/dark-sight.md), [Flier](../traits/flyer.md) (12), [Size](../traits/size.md) (Enormous), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
-**Armour:** XV-8 Crisis Suit (All 9)
+**Armour:** [XV-8 Crisis Suit](../armour/xv8-crisis-battlesuit.md) (All 9)
 
-**Gear:** Crisis Battlesuit incorporating Command and Control Node, Experimental Battlesuit Shield Generator, Ejection System (see page 366 of the Deathwatch Rulebook), mirco-bead, xenos-crafted auspex
+**Gear:** [Crisis Battlesuit](../armour/xv8-crisis-battlesuit.md) incorporating Command and Control Node, Experimental Battlesuit Shield Generator, Ejection System (see page 366 of the Deathwatch Rulebook), mirco-bead, xenos-crafted auspex
 
 **Threat Rating:** Master
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
 | Airbursting Fragmentation Launcher | 60m | S/–/– | 1d10+5 X | 4 | Arm Weapon Mounting, Blast [5], Devastating [2] |
-| missile pod | 90m | S/2/– | 2d10+6 X | 5 | Mounted |
-| plasma rifle | 90m | S/2/– | 2d10+9 E | 8 | Arm Weapon Mounting, Tearing |
+| [missile pod](../weapons/missile-pod-tau-battlesuit.md) | 90m | S/2/– | 2d10+6 X | 5 | Mounted |
+| [plasma rifle](../weapons/plasma-rifle-tau-battlesuit.md) | 90m | S/2/– | 2d10+9 E | 8 | Arm Weapon Mounting, Tearing |
 
 ### Special rules
 

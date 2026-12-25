@@ -36,7 +36,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Wraithcannon† | 50m | S/–/– | Special | Special | Special | Special | Reliable |
+| [Wraithcannon](../weapons/wraithcannon.md)† | 50m | S/–/– | Special | Special | Special | Special | Reliable |
 | Fist | — | — | 1d10+10 I | 3 | — | — | — |
 
 ### Special rules

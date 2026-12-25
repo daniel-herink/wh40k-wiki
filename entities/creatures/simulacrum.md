@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Any appropriate for its current shape, typically a compact laspistol | 15m | S/–/– | 1d10+1 E | 0 | 15 | Full | Reliable |
+| Any appropriate for its current shape, typically a compact [laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | 0 | 15 | Full | Reliable |
 
 ### Special rules
 

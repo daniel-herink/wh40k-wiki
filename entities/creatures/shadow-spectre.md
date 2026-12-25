@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 18
 
-**Armour:** Aspect Armour (All 5)
+**Armour:** [Aspect Armour](../armour/eldar-aspect-armour.md) (All 5)
 
 **Total TB:** 3
 
@@ -38,7 +38,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| Prism Rifle† | 30m | S/–/– | 2d10+4 E | 12 | 60 | Full | Reliable |
+| [Prism Rifle](../weapons/prism-rifle.md)† | 30m | S/–/– | 2d10+4 E | 12 | 60 | Full | Reliable |
 | [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | — |
 | xenos fighting knife | — | — | 1d5+4 R | 2 | — | — | — |
 

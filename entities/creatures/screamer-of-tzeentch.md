@@ -34,7 +34,7 @@ sources:
 
 **Psychic Powers (Psy Rating 3):** Force Bolt.
 
-**Traits:** Creature of the Warp†, [Daemonic](../traits/daemonic.md) (TB 8), Daemonic Presence††, [Fear](../traits/fear.md) (3), [Flyer](../traits/flyer.md) 8, [From Beyond](../traits/from-beyond.md), [Improved Natural Weapon](../traits/improved-natural-weapons.md) (Warp Jaws), [Size](../traits/size.md) (Hulking), [Strange Physiology](../traits/strange-physiology.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2) Warp Instability
+**Traits:** Creature of the Warp†, [Daemonic](../traits/daemonic.md) (TB 8), Daemonic Presence††, [Fear](../traits/fear.md) (3), [Flyer](../traits/flyer.md) 8, [From Beyond](../traits/from-beyond.md), [Improved Natural Weapon](../traits/improved-natural-weapons.md) (Warp Jaws), [Size](../traits/size.md) (Hulking), [Strange Physiology](../traits/strange-physiology.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2), [Warp Instability](../traits/warp-instability.md)
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

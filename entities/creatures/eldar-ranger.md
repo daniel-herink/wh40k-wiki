@@ -31,7 +31,7 @@ sources:
 
 **Traits:** [Unnatural Agility](../traits/unnatural-characteristic.md) (x2)
 
-**Armour:** Xeno–mesh armour (Body 4, arms 4, legs 4)
+**Armour:** [Xeno–mesh armour](../armour/xeno-mesh.md) (Body 4, arms 4, legs 4)
 
 **Gear:** Cameleoline cloak, 2 clips of Ranger Long Rifle ammunition, 2 clips of Shuriken Pistol ammunition, xeno– craft magnoculars, waystone gem, token of a xenos deity
 

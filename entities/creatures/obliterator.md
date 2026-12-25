@@ -40,13 +40,13 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Power Fist](../weapons/power-fist.md) | — | — | 2d10+22 E | 9 | — | — | Power Field, Unwieldy |
-| Eviscerator Chainblade | — | — | 1d10+22 R | 5 | — | — | Tearing, Unbalanced |
+| [Eviscerator Chainblade](../weapons/eviscerator.md) | — | — | 1d10+22 R | 5 | — | — | Tearing, Unbalanced |
 | [Lascannon](../weapons/lascannon.md) | 300m | S/–/– | 6d10+12 E | 10 | X | X | — |
 | [Multi-Melta](../weapons/multi-melta.md) | 60m | S/–/– | 4d10+8 E | 13 | X | X | Blast (1) |
 | [Plasma Cannon](../weapons/plasma-cannon.md) | 150m | S/–/– | 2d10+13 E | 10 | X | X | Volatile, Blast (1) |
-| Twin-Linked Plasma Gun | 100m | S/2/– | 1d10+11 E | 8 | X | X | Volatile, Twin-Linked |
-| Twin-Linked Meltagun | 20m | S/–/– | 2d10+10 E | 13 | X | X | Twin-Linked |
-| Twin-Linked Flamer | 20m | S/–/– | 2d10+4 E | 3 | X | X | Flame, Twin-Linked |
+| Twin-Linked [Plasma Gun](../weapons/plasma-gun.md) | 100m | S/2/– | 1d10+11 E | 8 | X | X | Volatile, Twin-Linked |
+| Twin-Linked [Meltagun](../weapons/meltagun.md) | 20m | S/–/– | 2d10+10 E | 13 | X | X | Twin-Linked |
+| Twin-Linked [Flamer](../weapons/flamer.md) | 20m | S/–/– | 2d10+4 E | 3 | X | X | Flame, Twin-Linked |
 
 ### Special rules
 

@@ -31,7 +31,7 @@ sources:
 
 **Traits:** [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 2 (Frightening), [Size](../traits/size.md) (Hulking), [Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Toxic](../traits/toxic.md) (1d10), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x3)
 
-**Armour:** Astartes power armour (Head 8, Arms 8, Body 10, Legs 8)
+**Armour:** [Astartes power armour](../armour/astartes-power-armour.md) (Head 8, Arms 8, Body 10, Legs 8)
 
 **Gear:** 2 bolt pistol magazines, 4 bolter magazines, 3 Blight grenades
 
@@ -41,7 +41,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | [Astartes Chainsword](../weapons/astartes-chainsword.md) | — | — | 1d10+14 R | 4 | — | — | Balanced, Tearing |
 | [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | — | Full | Clip12, Tearing |
-| Astartes Bolter | 100m | S/3/– | 2d10+5 X | 5 | 28 | Full | Tearing |
+| [Astartes Bolter](../weapons/astartes-bolter-godwyn.md) | 100m | S/3/– | 2d10+5 X | 5 | 28 | Full | Tearing |
 | [Plague Knife](../weapons/plague-knife.md) | — | — | 1d10+10 R | 2 | — | — | Toxic |
 
 ### Special rules

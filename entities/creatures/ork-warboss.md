@@ -30,7 +30,7 @@ sources:
 
 **Traits:** [Brutal Charge](../traits/brutal-charge.md), [Fear](../traits/fear.md) (2), [Make It Work](../traits/make-it-work.md), [Might Makes Right](../traits/might-makes-right.md), [Mob Rule](../traits/mob-rule.md), [Size](../traits/size.md) (Hulking), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Waaagh!](../traits/waaagh-trait.md)
 
-**Armour:** ‘Eavy armour (Body 6, Arms and Legs 4, Head 6)
+**Armour:** [‘Eavy armour](../armour/eavy-armor.md) (Body 6, Arms and Legs 4, Head 6)
 
 **Gear:** 1d5 Space Marine Helmet trophies, 1d5 other trophies, crude banner, 1d5x10 Ork Teeth (“teef ”), lots of shiny bitz. Some warbosses also own pet attack squigs
 
@@ -39,7 +39,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Reload | Special |
 |---|---|---|---|---|---|---|
 | [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+8 I | 2 | Full | Inaccurate, Unreliable |
-| power claw | — | — | 1d10+20 R | 8 | — | Unbalanced |
+| [power claw](../weapons/power-klaw.md) | — | — | 1d10+20 R | 8 | — | Unbalanced |
 
 _Source: DW Mark of the Xenos, p. 64_
 

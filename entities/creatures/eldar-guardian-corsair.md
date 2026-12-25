@@ -25,7 +25,7 @@ sources:
 
 **Wounds:** 12
 
-**Armour:** Xeno Mesh (Head 3, Body 4, Arms 4, Legs 4)
+**Armour:** [Xeno Mesh](../armour/xeno-mesh.md) (Head 3, Body 4, Arms 4, Legs 4)
 
 **Total TB:** 3
 
@@ -41,7 +41,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | [Shuriken Catapult](../weapons/shuriken-catapult.md) | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | Reliable |
 | or [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable |
-| and Xeno–crafted Chainsword | — | — | 1d10+5 R | 2 | — | — | Tearing |
+| and Xeno–crafted [Chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | Tearing |
 | or (Corsair only) [Lasblaster](../weapons/lasblaster.md) | 100m | S/2/4 | 1d10+3 E | 4 | 60 | Full | Reliable |
 | 2 Plasma Grenades | — | — | — | — | — | — | — |
 | 2 Blind Grenades | — | — | — | — | — | — | — |

@@ -40,7 +40,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | [Rak’Gol Intimidator](../weapons/rakgol-intimidator.md) | — | — | 1d10+14 E | 2 | — | — | Shocking |
 | or [Rak’Gol Rad Axe](../weapons/rakgol-rad-axe.md) | — | — | 1d10+18 E | 7 | — | — | Power Field, Toxic, Unbalanced |
-| Rak’Gol Howler Rifle | 30m | –/–/12 | 1d10+3 I | 4 | 600 | 2 Full | Storm |
+| Rak’Gol [Howler Rifle](../weapons/howler-rifle.md) | 30m | –/–/12 | 1d10+3 I | 4 | 600 | 2 Full | Storm |
 | or [Rak’Gol Razor Gun](../weapons/rakgol-razor-gun.md) | 40m | S/–/– | 1d10+5 R | 0 | 10 | Full | — |
 | 3 frag grenades | — | — | — | — | — | — | — |
 | 1 krak grenade | — | — | — | — | — | — | — |

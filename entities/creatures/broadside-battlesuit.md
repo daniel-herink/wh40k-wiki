@@ -29,18 +29,18 @@ sources:
 
 **Traits:** [Auto-Stabilised](../traits/auto-stabilised.md), [Dark-sight](../traits/dark-sight.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Size](../traits/size.md) (Enormous), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Sturdy](../traits/sturdy.md)
 
-**Armour:** XV-88 Broadside Suit (All 12)
+**Armour:** [XV-88 Broadside Suit](../armour/xv88-broadside-battlesuit.md) (All 12)
 
-**Gear:** Broadside Battlesuit, micro-bead and xenos-crafted auspex. May be accompanied by one or two Shield Drones
+**Gear:** [Broadside Battlesuit](../armour/xv88-broadside-battlesuit.md), micro-bead and xenos-crafted auspex. May be accompanied by one or two Shield Drones
 
 **Threat Rating:** Elite
 
 | Weapon | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|
-| Twin-linked Broadside Railgun | 500m | S/–/– | 3d10+30 I | 15 | Mounted, Twin-linked |
-| or Twin-linked Ion Cannon | 200m | S/–/3 | 3d10+10 E | 9 | Mounted, Twin-linked |
-| Smart Missile System | 90m | –/–/4 | 1d10+12 X | 4 | Arm Weapon Mounting |
-| or Twin-linked Plasma Rifle | 90m | S/2/– | 2d10+9 E | 10 | Arm Weapon Mounting, Tearing, Twin-linked |
+| Twin-linked [Broadside Railgun](../weapons/broadside-railgun.md) | 500m | S/–/– | 3d10+30 I | 15 | Mounted, Twin-linked |
+| or Twin-linked [Ion Cannon](../weapons/ion-cannon.md) | 200m | S/–/3 | 3d10+10 E | 9 | Mounted, Twin-linked |
+| [Smart Missile System](../weapons/smart-missile-system-tau-battlesuit.md) | 90m | –/–/4 | 1d10+12 X | 4 | Arm Weapon Mounting |
+| or Twin-linked [Plasma Rifle](../weapons/plasma-rifle-tau-battlesuit.md) | 90m | S/2/– | 2d10+9 E | 10 | Arm Weapon Mounting, Tearing, Twin-linked |
 
 _Source: DW Mark of the Xenos, p. 12_
 

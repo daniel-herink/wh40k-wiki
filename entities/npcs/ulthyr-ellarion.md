@@ -32,7 +32,7 @@ sources:
 
 **Traits:** [Unnatural Agility](../traits/unnatural-characteristic.md) (x2)
 
-**Armour:** Xeno–mesh armour (Body 6, arms 5, legs 5)
+**Armour:** [Xeno–mesh armour](../armour/xeno-mesh.md) (Body 6, arms 5, legs 5)
 
 **Gear:** 2 clips of Shuriken Pistol ammunition, 2d10 coins from an unknown culture, 1d5 rare and beautiful jewels, waystone gem, xenos–craft medkit
 
@@ -40,8 +40,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload |
 |---|---|---|---|---|---|---|
-| Ornate best-quality shuriken pistol | 20m | S/3/5 | 1d10+2 | 4 | 40 | 2Full |
-| xeno–craft best quality powersword | — | — | 1d10+9 R | 6 | — | — |
+| Ornate best-quality [shuriken pistol](../weapons/shuriken-pistol.md) | 20m | S/3/5 | 1d10+2 | 4 | 40 | 2Full |
+| xeno–craft best quality [powersword](../weapons/eldar-power-sword.md) | — | — | 1d10+9 R | 6 | — | — |
 
 _Includes Strength Bonus._
 

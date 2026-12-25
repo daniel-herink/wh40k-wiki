@@ -24,7 +24,7 @@ sources:
 
 **Wounds:** 15
 
-**Armour:** Aspect Armour (All 5)
+**Armour:** [Aspect Armour](../armour/eldar-aspect-armour.md) (All 5)
 
 **Total TB:** 3
 
@@ -39,7 +39,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Lasblaster](../weapons/lasblaster.md) | 100m | S/2/4 | 1d10+3 E | 4 | 60 | Full | Reliable |
-| Swooping Hawk Grenade Pack† | special | S/–/– | 1d10+5 X | 4 | 10 | 2 Full | Blast (3), Reliable |
+| [Swooping Hawk Grenade Pack](../weapons/swooping-hawk-grenade-pack.md)† | special | S/–/– | 1d10+5 X | 4 | 10 | 2 Full | Blast (3), Reliable |
 | [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | — |
 | xenos fighting knife | — | — | 1d5+4 R | 2 | — | — | — |
 

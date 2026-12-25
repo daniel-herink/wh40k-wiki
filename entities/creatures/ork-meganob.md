@@ -38,8 +38,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Reload | Special |
 |---|---|---|---|---|---|---|
-| Twin-linked Shoota | 60m | S/3/10 | 1d10+8 I | 2 | Full | Inaccurate, Twin-Linked, Unreliable |
-| power claw | — | — | 1d10+20 R | 8 | — | Unbalanced |
+| Twin-linked [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+8 I | 2 | Full | Inaccurate, Twin-Linked, Unreliable |
+| [power claw](../weapons/power-klaw.md) | — | — | 1d10+20 R | 8 | — | Unbalanced |
 
 _Source: DW Mark of the Xenos, p. 63_
 
