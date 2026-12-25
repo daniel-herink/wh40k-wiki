@@ -1,0 +1,55 @@
+---
+title: "Ork Kommando"
+slug: ork-kommando
+type: creature
+created: 2026-12-24
+updated: 2026-12-24
+lines: [rt]
+tags: [creature, orks, line-rt]
+sources:
+  - "rt/rt-thekoronusbestiary p75"
+---
+
+# Ork Kommando
+
+[Orks](creatures.md#orks). Rogue Trader.
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 37 | 19 | 46 | 44 (8) | 35 | 24 | 38 | 26 | 21 |
+
+**Movement:** 3/6/12/18
+
+**Wounds:** 15
+
+**Armour:** Flak armour (Body 2)
+
+**Total TB:** 8
+
+**Skills:** Concealment (Ag) +10, Intimidate (S), Shadowing (Ag) +10, Silent Move (Ag), Survival (Int)
+
+**Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [True Grit](../talents/true-grit.md)
+
+**Traits:** [Brutal Charge](../traits/brutal-charge.md), [Make it Work](../traits/make-it-work.md), [Mob Rule](../traits/mob-rule.md), [Size](../traits/size.md) (Hulking), [Sturdy](../traits/sturdy.md), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+**Gear:** 2 Ammo clips, Shiny bitz, 1d10 Ork teeth (“teef ”), gas mask
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
+| or [Shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
+| [Choppa](../weapons/choppa.md) | — | — | 1d10+7 R | 2 | — | — | Unbalanced |
+
+_Source: RT thekoronusbestiary, p. 75_
+
+## Description
+
+As a race, Orks are not known for their stealth, as they tend to barrel headfirst into battle with a loud Waaagh! Kommandos break this mould and excel at infiltration, ambushes, and other decidedly “un-Orky” ways. Why these Orks have chosen to go against form in such a drastic way is another of the many mysteries of Ork culture that is heavily debated by Magos Biologis throughout the Imperium. Ork Kommandos are often sent ahead of an invading force to scout out defences and sow discord and terror amongst the enemy troops. The nightly raids and lightning attacks from the cover of darkness keep the defenders on edge and wear down their stamina in advance of the main attack force. Under the guidance of Kommando Nobz, the greenskins work tirelessly to destroy emplacements and other structures to make it easier for the rest of the warband to overrun the defences. When Kommandos engage in open warfare, they often enter battle astride massive Warkoptas that have been assembled from a variety of looted vehicles. These twin-bladed vehicles drop their passengers directly into battle behind enemy lines through the use of repelling lines (though many Kommandos ignore the lines and just dive straight into battle from above). They also make use of individual Deff Koptas as support vehicles and fast attack flyers. The speed at which they can disrupt enemy lines is staggering and the unmistakable whirl of a Kopta’s blades can send shivers down even a hardened veteran’s spine.
+
+### The Battle of Feldarra Prime
+
+The planet of Feldarra, deep in the Ragged Worlds, came under attack by an unknown enemy nearly a century ago. It began with a series of grisly murders in the capital that targeted local PDF forces. These brave men and women were found dead in back alleys, outside their residences, and even at their duty posts. After nearly a month of nightly killings, the overall morale of the PDF was shattered. The terrified soldiers invented all manner of tales for what was striking at them; tales of horrid Tyranid monsters or daemonic beasts ran rampant. Finally, on the 43rd day since the attacks began, a massive explosion rocked the city, destroying a number of Leman Russ Battle Tanks and other fortifications. Silhouetted in the flames were hulking shapes that quickly vanished back into the smoke as the residents tried to battle the blaze. Within hours of the explosion, the skies were filled with Ork Kroozers and death rained down upon the world. The battered and exhausted defenders were no match for the savagery of the onslaught that was unleashed upon them. When the Imperial Navy arrived in system to answer the Feldarran distress calls, they found a blasted and burnt-out world crawling with xenos invaders.
+
+_Source: RT thekoronusbestiary, p. 75_

@@ -1,0 +1,670 @@
+{
+ "_comment": "What scripts/build_creature_pages.py reads. page/start/stop = where the entry begins and the heading that ends it (start = the name unless given); profile = heading of the profile; without = other profiles inside the range; common = [from, to) headings of text shared with the neighbours; tables = printed as pictures or lost by the extraction, read off the page image; notes = pages from data/ow_notes.json; ship = printed with a starship profile. bonus = the raised numbers and the characteristic each is printed above, measured on the page.",
+ "creatures": [
+  {
+   "name": "Clawed Fiend",
+   "group": "Beasts and monsters",
+   "book": "rt-thekoronusbestiary",
+   "page": 9,
+   "stop": "Creeping Stalker",
+   "bonus": {
+    "S": 10,
+    "T": 10,
+    "Per": 10
+   }
+  },
+  {
+   "name": "Creeping Stalker",
+   "group": "Beasts and monsters",
+   "book": "rt-thekoronusbestiary",
+   "page": 11,
+   "stop": "Khymera"
+  },
+  {
+   "name": "Khymera",
+   "group": "Beasts and monsters",
+   "book": "rt-thekoronusbestiary",
+   "page": 13,
+   "stop": "Killian’s Bane",
+   "bonus": {
+    "T": 6,
+    "Ag": 10
+   }
+  },
+  {
+   "name": "Killian’s Bane",
+   "group": "Beasts and monsters",
+   "book": "rt-thekoronusbestiary",
+   "page": 15,
+   "stop": "Medusae",
+   "bonus": {
+    "S": 8,
+    "T": 10
+   }
+  },
+  {
+   "name": "Medusae",
+   "group": "Beasts and monsters",
+   "book": "rt-thekoronusbestiary",
+   "page": 17,
+   "stop": "Mukaali"
+  },
+  {
+   "name": "Mukaali",
+   "group": "Beasts and monsters",
+   "book": "rt-thekoronusbestiary",
+   "page": 19,
+   "stop": "Razorwing",
+   "bonus": {
+    "S": 10
+   }
+  },
+  {
+   "name": "Razorwing",
+   "group": "Beasts and monsters",
+   "book": "rt-thekoronusbestiary",
+   "page": 21,
+   "stop": "Sand Tiger"
+  },
+  {
+   "name": "Sand Tiger",
+   "group": "Beasts and monsters",
+   "book": "rt-thekoronusbestiary",
+   "page": 23,
+   "stop": "Shadowkith"
+  },
+  {
+   "name": "Shadowkith",
+   "group": "Beasts and monsters",
+   "book": "rt-thekoronusbestiary",
+   "page": 25,
+   "stop": "Species x-10198.rk"
+  },
+  {
+   "name": "Species x-10198.rk",
+   "group": "Beasts and monsters",
+   "book": "rt-thekoronusbestiary",
+   "page": 27,
+   "stop": "Terrorax"
+  },
+  {
+   "name": "Terrorax",
+   "group": "Beasts and monsters",
+   "book": "rt-thekoronusbestiary",
+   "page": 29,
+   "stop": "Thornmaw",
+   "bonus": {
+    "S": 8,
+    "T": 6
+   }
+  },
+  {
+   "name": "Thornmaw",
+   "group": "Beasts and monsters",
+   "book": "rt-thekoronusbestiary",
+   "page": 31,
+   "stop": "Unquenched",
+   "bonus": {
+    "T": 10
+   }
+  },
+  {
+   "name": "Unquenched",
+   "group": "Beasts and monsters",
+   "book": "rt-thekoronusbestiary",
+   "page": 33,
+   "stop": "Ur-Ghul",
+   "bonus": {
+    "T": 6
+   }
+  },
+  {
+   "name": "Ur-Ghul",
+   "group": "Beasts and monsters",
+   "book": "rt-thekoronusbestiary",
+   "page": 35,
+   "stop": "Void Kraken"
+  },
+  {
+   "name": "Void Kraken",
+   "group": "Beasts and monsters",
+   "book": "rt-thekoronusbestiary",
+   "page": 37,
+   "stop": "Using Xenos Creatures in Adventures",
+   "ship": true
+  },
+  {
+   "name": "Dark Reaper",
+   "group": "Eldar",
+   "book": "rt-thekoronusbestiary",
+   "page": 50,
+   "stop": "Fire Dragon",
+   "bonus": {
+    "Ag": 10
+   }
+  },
+  {
+   "name": "Fire Dragon",
+   "group": "Eldar",
+   "book": "rt-thekoronusbestiary",
+   "page": 51,
+   "stop": "Howling Banshee",
+   "bonus": {
+    "Ag": 10
+   }
+  },
+  {
+   "name": "Howling Banshee",
+   "group": "Eldar",
+   "book": "rt-thekoronusbestiary",
+   "page": 52,
+   "stop": "Shadow Spectre",
+   "bonus": {
+    "Ag": 10
+   }
+  },
+  {
+   "name": "Shadow Spectre",
+   "group": "Eldar",
+   "book": "rt-thekoronusbestiary",
+   "page": 53,
+   "stop": "Striking Scorpion",
+   "bonus": {
+    "Ag": 10
+   }
+  },
+  {
+   "name": "Striking Scorpion",
+   "group": "Eldar",
+   "book": "rt-thekoronusbestiary",
+   "page": 54,
+   "stop": "Swooping Hawk",
+   "bonus": {
+    "Ag": 10
+   }
+  },
+  {
+   "name": "Swooping Hawk",
+   "group": "Eldar",
+   "book": "rt-thekoronusbestiary",
+   "page": 55,
+   "stop": "Warp Spider",
+   "bonus": {
+    "Ag": 10
+   }
+  },
+  {
+   "name": "Warp Spider",
+   "group": "Eldar",
+   "book": "rt-thekoronusbestiary",
+   "page": 56,
+   "stop": "Wraithguard",
+   "bonus": {
+    "Ag": 10
+   }
+  },
+  {
+   "name": "Wraithguard",
+   "group": "Eldar",
+   "book": "rt-thekoronusbestiary",
+   "page": 57,
+   "stop": "Wraithlord",
+   "bonus": {
+    "S": 10,
+    "T": 12
+   }
+  },
+  {
+   "name": "Wraithlord",
+   "group": "Eldar",
+   "book": "rt-thekoronusbestiary",
+   "page": 58,
+   "stop": "Autarch",
+   "bonus": {
+    "S": 16,
+    "T": 18
+   }
+  },
+  {
+   "name": "Autarch",
+   "group": "Eldar",
+   "book": "rt-thekoronusbestiary",
+   "page": 59,
+   "stop": "ELDAR WARRIORS",
+   "bonus": {
+    "Ag": 12
+   }
+  },
+  {
+   "name": "Eldar Guardian/Corsair",
+   "group": "Eldar",
+   "book": "rt-thekoronusbestiary",
+   "page": 61,
+   "start": "ELDAR WARRIORS",
+   "stop": "Avatar of Khaine",
+   "bonus": {
+    "Ag": 8
+   }
+  },
+  {
+   "name": "Avatar of Khaine",
+   "group": "Eldar",
+   "book": "rt-thekoronusbestiary",
+   "page": 63,
+   "stop": "ELDAR ADVENTURE SEEDS",
+   "bonus": {
+    "S": 18,
+    "T": 12
+   }
+  },
+  {
+   "name": "Ork Nob",
+   "group": "Orks",
+   "book": "rt-thekoronusbestiary",
+   "page": 72,
+   "profile": "Nob",
+   "stop": "Kaptin",
+   "bonus": {
+    "S": 8,
+    "T": 8
+   }
+  },
+  {
+   "name": "Kaptin",
+   "group": "Orks",
+   "book": "rt-thekoronusbestiary",
+   "page": 73,
+   "title": "Ork Kaptin",
+   "stop": "KOMMANDOS",
+   "bonus": {
+    "S": 12,
+    "T": 10
+   }
+  },
+  {
+   "name": "Kommando",
+   "group": "Orks",
+   "book": "rt-thekoronusbestiary",
+   "page": 75,
+   "start": "KOMMANDOS",
+   "title": "Ork Kommando",
+   "stop": "Mad Dok",
+   "bonus": {
+    "T": 8
+   }
+  },
+  {
+   "name": "Mad Dok",
+   "group": "Orks",
+   "book": "rt-thekoronusbestiary",
+   "page": 76,
+   "tables": [
+    [
+     "Mad Dok Enhancements (Table 3–3)",
+     [
+      "D10 roll",
+      "Enhancement"
+     ],
+     [
+      [
+       "1–3",
+       "+d10 Wounds (may only be take once)"
+      ],
+      [
+       "4",
+       "Swift Attack Talent"
+      ],
+      [
+       "5",
+       "Frenzy Talent"
+      ],
+      [
+       "6",
+       "Lightning Reflexes Talent"
+      ],
+      [
+       "7",
+       "Fearless Talent"
+      ],
+      [
+       "8",
+       "Regeneration (2) Trait"
+      ],
+      [
+       "9",
+       "Bionic Upgrade (gains Bionic arm, leg, etc.)"
+      ],
+      [
+       "10",
+       "Cyborg Body (gains +5 Wounds, +5 Strength, +10 Toughness)"
+      ]
+     ]
+    ]
+   ],
+   "stop": "Mekboy",
+   "bonus": {
+    "S": 8,
+    "T": 10
+   }
+  },
+  {
+   "name": "Mekboy",
+   "group": "Orks",
+   "book": "rt-thekoronusbestiary",
+   "page": 77,
+   "tables": [
+    [
+     "Make it Betta! (Table 3–4)",
+     [
+      "D10 roll",
+      "Weapon upgrade"
+     ],
+     [
+      [
+       "1–3",
+       "+3 to Weapon’s Damage"
+      ],
+      [
+       "4",
+       "+2 to Weapon’s Pen Value"
+      ],
+      [
+       "5",
+       "Weapon gains Tearing quality (re-roll if already possesses this quality)."
+      ],
+      [
+       "6",
+       "Weapon’s Range is increased by 20m."
+      ],
+      [
+       "7",
+       "Weapon’s Reload time is halved (to a minimum Half Action)."
+      ],
+      [
+       "8",
+       "Weapon’s Clip value is increased by 10."
+      ],
+      [
+       "9",
+       "Weapon gains Blast (2) quality (add +1 to Blast radius if weapon already has this quality)."
+      ],
+      [
+       "10",
+       "Job’s a Bad ‘Un! The weapon has the same Damage and Penetration as a Grot Blasta."
+      ]
+     ]
+    ]
+   ],
+   "stop": "Speed Freak",
+   "bonus": {
+    "S": 8,
+    "T": 8
+   }
+  },
+  {
+   "name": "Speed Freak",
+   "group": "Orks",
+   "book": "rt-thekoronusbestiary",
+   "page": 78,
+   "title": "Ork Speed Freak",
+   "last": 78,
+   "stop": "Ork Boy",
+   "bonus": {
+    "T": 8
+   }
+  },
+  {
+   "name": "Ork Boy",
+   "group": "Orks",
+   "book": "rt-thekoronusbestiary",
+   "page": 80,
+   "notes": [
+    79
+   ],
+   "stop": "GRETCHIN AND RUNTHERD",
+   "bonus": {
+    "T": 8
+   }
+  },
+  {
+   "name": "Gretchin",
+   "group": "Orks",
+   "book": "rt-thekoronusbestiary",
+   "page": 82,
+   "start": "GRETCHIN AND RUNTHERD",
+   "without": [
+    "Runtherd"
+   ],
+   "stop": "SQUIGS",
+   "bonus": {
+    "T": 2
+   }
+  },
+  {
+   "name": "Runtherd",
+   "group": "Orks",
+   "book": "rt-thekoronusbestiary",
+   "page": 82,
+   "start": "GRETCHIN AND RUNTHERD",
+   "stop": "SQUIGS",
+   "without": [
+    "Gretchin"
+   ],
+   "bonus": {
+    "T": 8
+   }
+  },
+  {
+   "name": "Attack Squig",
+   "group": "Orks",
+   "book": "rt-thekoronusbestiary",
+   "page": 83,
+   "stop": "BOMB SQUIG",
+   "common": [
+    "SQUIGS",
+    "ATTACK SQUIG"
+   ],
+   "bonus": {
+    "T": 4
+   }
+  },
+  {
+   "name": "Bomb Squig",
+   "group": "Orks",
+   "book": "rt-thekoronusbestiary",
+   "page": 83,
+   "stop": "GUARD SQUIG",
+   "common": [
+    "SQUIGS",
+    "ATTACK SQUIG"
+   ],
+   "bonus": {
+    "T": 4
+   }
+  },
+  {
+   "name": "Guard Squig",
+   "group": "Orks",
+   "book": "rt-thekoronusbestiary",
+   "page": 83,
+   "stop": "SNOTLINGS",
+   "common": [
+    "SQUIGS",
+    "ATTACK SQUIG"
+   ],
+   "bonus": {
+    "T": 4
+   }
+  },
+  {
+   "name": "Snotling Mob",
+   "group": "Orks",
+   "book": "rt-thekoronusbestiary",
+   "page": 84,
+   "start": "SNOTLINGS",
+   "stop": "ORK ADVENTURE SEEDS",
+   "bonus": {
+    "T": 2
+   }
+  },
+  {
+   "name": "Abomination",
+   "group": "Rak’Gol",
+   "book": "rt-thekoronusbestiary",
+   "page": 90,
+   "title": "Rak’Gol Abomination",
+   "stop": "Render",
+   "bonus": {
+    "S": 10,
+    "T": 8,
+    "Ag": 4
+   }
+  },
+  {
+   "name": "Render",
+   "group": "Rak’Gol",
+   "book": "rt-thekoronusbestiary",
+   "page": 91,
+   "title": "Rak’Gol Render",
+   "stop": "RAK’GOL ADVENTURE SEEDS",
+   "bonus": {
+    "S": 15,
+    "T": 10,
+    "Ag": 4
+   }
+  },
+  {
+   "name": "Sslyth Mercenary",
+   "group": "Sslyth",
+   "book": "rt-thekoronusbestiary",
+   "page": 93,
+   "start": "The Sslyth",
+   "stop": "The Stryxis"
+  },
+  {
+   "name": "Stryxis Nomad",
+   "group": "Stryxis",
+   "book": "rt-thekoronusbestiary",
+   "page": 98,
+   "stop": "STRYXIS MASTERS",
+   "bonus": {
+    "Per": 6
+   }
+  },
+  {
+   "name": "Stryxis Master",
+   "group": "Stryxis",
+   "book": "rt-thekoronusbestiary",
+   "page": 99,
+   "start": "STRYXIS MASTERS",
+   "stop": "Vat-Labourer",
+   "bonus": {
+    "Per": 6
+   }
+  },
+  {
+   "name": "Vat-Labourer",
+   "group": "Stryxis",
+   "book": "rt-thekoronusbestiary",
+   "page": 101,
+   "title": "Stryxis Vat-Labourer",
+   "stop": "STRYXIS SLAVES"
+  },
+  {
+   "name": "Bone Conqueror",
+   "group": "Yu’Vath",
+   "book": "rt-thekoronusbestiary",
+   "page": 107,
+   "stop": "Crystalwisp",
+   "bonus": {
+    "S": 10
+   }
+  },
+  {
+   "name": "Crystalwisp",
+   "group": "Yu’Vath",
+   "book": "rt-thekoronusbestiary",
+   "page": 109,
+   "stop": "Fossil Horror",
+   "bonus": {
+    "T": 6
+   }
+  },
+  {
+   "name": "Fossil Horror",
+   "group": "Yu’Vath",
+   "book": "rt-thekoronusbestiary",
+   "page": 111,
+   "stop": "Sandslime",
+   "bonus": {
+    "S": 12,
+    "T": 12
+   }
+  },
+  {
+   "name": "Sandslime",
+   "group": "Yu’Vath",
+   "book": "rt-thekoronusbestiary",
+   "page": 113,
+   "stop": "YU’VATH ADVENTURE SEEDS",
+   "bonus": {
+    "S": 10,
+    "T": 15
+   }
+  },
+  {
+   "name": "Beast of Nurgle",
+   "group": "Daemons of Nurgle",
+   "book": "rt-thekoronusbestiary",
+   "page": 119,
+   "stop": "Flesh Hound of Khorne",
+   "bonus": {
+    "T": 12
+   }
+  },
+  {
+   "name": "Flesh Hound of Khorne",
+   "group": "Daemons of Khorne",
+   "book": "rt-thekoronusbestiary",
+   "page": 120,
+   "stop": "Fury of Chaos",
+   "bonus": {
+    "S": 8,
+    "T": 8,
+    "Ag": 6
+   }
+  },
+  {
+   "name": "Fury of Chaos",
+   "group": "Daemons, no single god",
+   "book": "rt-thekoronusbestiary",
+   "page": 121,
+   "stop": "Screamer of Tzeentch",
+   "bonus": {
+    "T": 8
+   }
+  },
+  {
+   "name": "Screamer of Tzeentch",
+   "group": "Daemons of Tzeentch",
+   "book": "rt-thekoronusbestiary",
+   "page": 122,
+   "stop": "Veiled Deceit",
+   "bonus": {
+    "T": 8,
+    "Ag": 10
+   }
+  },
+  {
+   "name": "Veiled Deceit",
+   "group": "Daemons, no single god",
+   "book": "rt-thekoronusbestiary",
+   "page": 123,
+   "stop": "USING CREATURES OF CHAOS IN GAMES",
+   "bonus": {
+    "T": 6,
+    "Int": 10
+   }
+  }
+ ]
+}

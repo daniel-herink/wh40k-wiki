@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""read_tilted_notes.py -- data/ow_notes.json: hand-written and typed notes that Only War prints at a slight angle.
+"""read_tilted_notes.py -- data/ow_notes.json: hand-written and typed notes that Only War (and one page of The Koronus Bestiary) prints at a slight angle.
 
 The normal extraction reads the page in horizontal bands and mixes the lines of such a note. Here the letters are put in
 order along the angle of the note itself.
@@ -21,10 +21,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_origin_pages import load  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-H, S = "ow-hammer-of-the-emperor", "ow-shield-of-humanity"
+H, S, K = "ow-hammer-of-the-emperor", "ow-shield-of-humanity", "rt-thekoronusbestiary"
 TM, MC, CO = "TreasureMap", "MonotypeCorsiva", "Courier"
 NOTES = [(H, 8, TM), (H, 16, TM), (H, 28, TM), (H, 51, TM), (H, 54, TM), (H, 56, CO), (H, 68, "SnellRoundhand"), (H, 72, CO), (H, 80, TM), (H, 84, TM), (H, 84, "Apple-Chancery"), (H, 91, TM),
-         (S, 8, TM), (S, 9, MC), (S, 13, MC), (S, 45, CO), (S, 48, MC), (S, 52, MC), (S, 57, CO), (S, 61, MC), (S, 77, MC), (S, 82, CO), (S, 86, MC), (S, 89, MC), (S, 93, MC), (S, 98, "DominicanItalic"), (S, 99, MC)]
+         (S, 8, TM), (S, 9, MC), (S, 13, MC), (S, 45, CO), (S, 48, MC), (S, 52, MC), (S, 57, CO), (S, 61, MC), (S, 77, MC), (S, 82, CO), (S, 86, MC), (S, 89, MC), (S, 93, MC), (S, 98, "DominicanItalic"), (S, 99, MC),
+         (K, 79, CO)]
 BODY = re.compile(r"Columbus|Celestia|REQUIEM")
 # read off the page images
 FIX = {(H, 80): [("Lord-Colonel Xanatov IVFusilier Kharno Lobb - 17th Platoon, E Company Fusilier", "93rd Landunder Gunners Form A.47.B4.9001. By Order Of: Lord-Colonel Xanatov IV. Trooper for Processing: Fusilier Kharno Lobb - 17th Platoon, E Company. Purpose: Commendation.\n\nFusilier")],
@@ -83,8 +84,8 @@ def main() -> int:
     meta = {r["slug"]: r for r in json.loads(args.manifest.read_text())}
     out, unused = [], {(k, a) for k, v in FIX.items() for a, _ in v}
     letters = lambda x: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKC", x).lower())                          # noqa: E731
-    docs = {b: fitz.open(args.collection_dir / meta[b]["path"]) for b in (H, S)}
-    raw = {b: load(args.raw_dir, meta[b]) for b in (H, S)}
+    docs = {b: fitz.open(args.collection_dir / meta[b]["path"]) for b in (H, S, K)}
+    raw = {b: load(args.raw_dir, meta[b]) for b in (H, S, K)}
     for book, page, font in NOTES:
         pg = docs[book][page - 1]
         lines = read(pg, font)

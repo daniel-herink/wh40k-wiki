@@ -22,7 +22,7 @@ step link_descriptions.py $IN --workers 4 --report logs/descriptions_report.txt
 step extract_talents.py $IN
 step extract_traits.py $IN
 step build_item_pages.py $IN --out entities --clean
-for s in battlesuit talent trait career rank mode rank power origin background ship_path dh2 archetype regiment_option regiment speciality; do
+for s in battlesuit talent trait career rank mode rank power origin background ship_path dh2 archetype regiment_option regiment speciality creature; do
   step build_${s}_pages.py $IN --out entities
 done
 step lint_item_pages.py --entities entities --bleed-report logs/description_bleed_review.txt
