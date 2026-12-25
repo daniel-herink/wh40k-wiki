@@ -1,0 +1,1304 @@
+{
+ "_comment": "Entries of Creatures Anathema (DH1) and Mark of the Xenos (DW), for the multi-line version of scripts/build_creature_pages.py; to be merged into data/creatures.json. Entries with the same title share a page. start = section heading, profile = heading of the profile, stop = heading that ends the entry where the next entry does not, shared = the section holds several profiles, bonus = raised numbers by measured position.",
+ "open_questions": [
+  "Genestealer (DH1) and Purestrain Genestealer (DW): one creature or two?",
+  "Bruul Parasite (Mark of the Xenos p66) has no characteristics row and is not in this list."
+ ],
+ "creatures": [
+  {
+   "title": "Archimedes Noxt",
+   "group": "Mutants",
+   "kind": "npc",
+   "book": "dh1-creatures-anathema",
+   "page": 8,
+   "start": "Archimedes Noxt",
+   "profile": "Archimedes Noxt",
+   "bonus": {
+    "S": 6
+   }
+  },
+  {
+   "title": "Hullghast",
+   "group": "Mutants",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 10,
+   "start": "Hullghast",
+   "profile": "Hullghast"
+  },
+  {
+   "title": "Transfigured",
+   "group": "Mutants",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 12,
+   "start": "The Sinners’ Plagues of the Drusus Marches",
+   "profile": "The Transfigured",
+   "stop": "Forbidden",
+   "bonus": {
+    "Int": 8,
+    "WP": 8
+   }
+  },
+  {
+   "title": "Bronze Malifect",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 17,
+   "start": "Bronze Malifects",
+   "profile": "Bronze Malifect",
+   "bonus": {
+    "S": 8
+   }
+  },
+  {
+   "title": "Dreaming Dead",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 20,
+   "start": "Dreaming Dead of Hive Gloriana",
+   "profile": "Dreaming Dead",
+   "bonus": {
+    "S": 8
+   }
+  },
+  {
+   "title": "False-Man of Nomen Ryne",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 22,
+   "start": "False-Men of Nomen Ryne",
+   "profile": "False-men"
+  },
+  {
+   "title": "Logos Daemonis",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 24,
+   "start": "Logi Daemonis",
+   "profile": "Logos Daemonis",
+   "bonus": {
+    "S": 10,
+    "T": 8
+   }
+  },
+  {
+   "title": "Obliviate",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 27,
+   "start": "Obliviates",
+   "profile": "Obliviate"
+  },
+  {
+   "title": "Schismatical Convert",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 30,
+   "start": "Schismaticals of the Deep Infotombs",
+   "profile": "Schismatical Convert"
+  },
+  {
+   "title": "Lysee the Murderess",
+   "group": "Tech-heresy and constructs",
+   "kind": "npc",
+   "book": "dh1-creatures-anathema",
+   "page": 33,
+   "start": "Tech-Witches of Ammicus Tole",
+   "profile": "Lysee the Murderess",
+   "shared": true
+  },
+  {
+   "title": "Warp-tainted Servitor",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 33,
+   "start": "Tech-Witches of Ammicus Tole",
+   "profile": "Warp-tainted Servitor",
+   "shared": true,
+   "bonus": {
+    "S": 10
+   }
+  },
+  {
+   "title": "Vore-Weapon",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 36,
+   "start": "Vore-Weapons",
+   "profile": "Vore-Weapon",
+   "stop": "Death Worlds"
+  },
+  {
+   "title": "Ripper Whip",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 40,
+   "start": "KENOV III",
+   "profile": "Ripper Whip",
+   "bonus": {
+    "Ag": 6
+   }
+  },
+  {
+   "title": "Phyrr Cat",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 43,
+   "start": "Phyrr",
+   "profile": "Phyrr Cat"
+  },
+  {
+   "title": "Osedex",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 45,
+   "start": "ZEL SECUNDUS",
+   "profile": "Osedex",
+   "stop": "Vermin & Predators",
+   "bonus": {
+    "S": 12
+   }
+  },
+  {
+   "title": "Ambull",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 52,
+   "start": "Ambull",
+   "profile": "Ambull",
+   "bonus": {
+    "S": 10
+   }
+  },
+  {
+   "title": "Cruorian War Beast",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 54,
+   "start": "Cruorian War Beast",
+   "profile": "Cruorian War Beast",
+   "bonus": {
+    "S": 8,
+    "T": 8
+   }
+  },
+  {
+   "title": "Fenksworld Pit Thing",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 56,
+   "start": "The Fenksworld Pit Thing",
+   "profile": "Pit Thing",
+   "bonus": {
+    "S": 10,
+    "T": 10
+   }
+  },
+  {
+   "title": "Gloomhaunt",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 59,
+   "start": "Gloomhaunt",
+   "profile": "Gloomhaunt"
+  },
+  {
+   "title": "Maw-fluke",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 61,
+   "start": "Maw–fluke",
+   "profile": "Maw-fluke"
+  },
+  {
+   "title": "Sinophian Bore Worm",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 63,
+   "start": "Sinophian Boreworm",
+   "profile": "Sinophian Bore Worm"
+  },
+  {
+   "title": "Skin Taker (Mantid Beast)",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 65,
+   "start": "The Skin Taker of Fedrid",
+   "profile": "Mantid Beast",
+   "shared": true
+  },
+  {
+   "title": "Skin Taker (Warp Daemon)",
+   "group": "Daemons, no single god",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 65,
+   "start": "The Skin Taker of Fedrid",
+   "profile": "Warp Daemon",
+   "shared": true,
+   "bonus": {
+    "T": 8
+   }
+  },
+  {
+   "title": "Stenchbeast",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 67,
+   "start": "Stenchbeasts of Strank",
+   "profile": "Stenchbeast",
+   "stop": "The Verminspeaker",
+   "bonus": {
+    "S": 8
+   }
+  },
+  {
+   "title": "Xothic Blood Locust Swarm",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 73,
+   "start": "Xothic Blood Locust",
+   "profile": "Xothic Blood Locust Swarm",
+   "stop": "Xenos"
+  },
+  {
+   "title": "Dire Avenger",
+   "group": "Eldar",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 79,
+   "start": "Eldar Dire Avengers",
+   "profile": "Dire Avenger",
+   "bonus": {
+    "Ag": 10
+   }
+  },
+  {
+   "title": "Eldar Ranger",
+   "group": "Eldar",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 81,
+   "start": "Eldar Rangers",
+   "profile": "Eldar Ranger",
+   "bonus": {
+    "Ag": 10
+   }
+  },
+  {
+   "title": "Ulthyr Ellarion",
+   "group": "Eldar",
+   "kind": "npc",
+   "book": "dh1-creatures-anathema",
+   "page": 83,
+   "start": "Ulthyr Ellarion",
+   "profile": "Ulthyr Ellarion",
+   "stop": "Eldar Equipment",
+   "bonus": {
+    "Ag": 10
+   }
+  },
+  {
+   "title": "Enoulian Warrior",
+   "group": "Other xenos",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 87,
+   "start": "Enoulians",
+   "profile": "Enoulian Warrior"
+  },
+  {
+   "title": "Enslaver",
+   "group": "Other xenos",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 89,
+   "start": "Enslavers",
+   "profile": "Enslaver"
+  },
+  {
+   "title": "Genestealer",
+   "group": "Tyranids",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 91,
+   "start": "Genestealer",
+   "profile": "Genestealer",
+   "bonus": {
+    "Ag": 12
+   }
+  },
+  {
+   "title": "Lictor",
+   "group": "Tyranids",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 94,
+   "start": "Lictor",
+   "profile": "Lictor",
+   "bonus": {
+    "S": 12,
+    "Ag": 10,
+    "Per": 8
+   }
+  },
+  {
+   "title": "Ork Boy",
+   "group": "Orks",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 99,
+   "start": "Ork Boyz",
+   "profile": "Ork Boy",
+   "bonus": {
+    "T": 8
+   }
+  },
+  {
+   "title": "Ork Nob",
+   "group": "Orks",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 100,
+   "start": "Ork Nobz",
+   "profile": "Ork Nob",
+   "bonus": {
+    "S": 8,
+    "T": 8
+   }
+  },
+  {
+   "title": "Gretchin",
+   "group": "Orks",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 101,
+   "start": "Gretchin",
+   "profile": "Gretchin",
+   "bonus": {
+    "T": 2
+   }
+  },
+  {
+   "title": "Attack Squig",
+   "group": "Orks",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 102,
+   "start": "Attack Squigs",
+   "profile": "Attack Squig",
+   "stop": "Ork Equipment",
+   "bonus": {
+    "T": 4
+   }
+  },
+  {
+   "title": "Simulacrum",
+   "group": "Other xenos",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 105,
+   "start": "Simulacra",
+   "profile": "Simulacrum",
+   "stop": "Forces of"
+  },
+  {
+   "title": "Assessor of the Black Tontine",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 110,
+   "start": "Assessors of the Black Tontine",
+   "profile": "Assessor",
+   "bonus": {
+    "T": 8
+   }
+  },
+  {
+   "title": "Alley Reaper",
+   "group": "Daemons, no single god",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 112,
+   "start": "Astral Spectre",
+   "profile": "The Alley Reaper",
+   "bonus": {
+    "T": 8
+   }
+  },
+  {
+   "title": "Burning One",
+   "group": "Daemons, no single god",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 114,
+   "start": "The Burning One",
+   "profile": "The Burning One",
+   "bonus": {
+    "S": 10,
+    "T": 10,
+    "Int": 8
+   }
+  },
+  {
+   "title": "Daemonic Ammunition",
+   "group": "Daemons, no single god",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 116,
+   "start": "The Eye of the Abyss",
+   "profile": "Daemonic Ammunition",
+   "bonus": {
+    "T": 10
+   }
+  },
+  {
+   "title": "Flamer of Tzeentch",
+   "group": "Daemons of Tzeentch",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 118,
+   "start": "Flamer of Tzeentch",
+   "profile": "Flamer of Tzeentch",
+   "bonus": {
+    "T": 8
+   }
+  },
+  {
+   "title": "Flesh Hound of Khorne",
+   "group": "Daemons of Khorne",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 120,
+   "start": "Flesh Hounds of Khorne",
+   "profile": "Flesh Hound",
+   "bonus": {
+    "S": 8,
+    "T": 8
+   }
+  },
+  {
+   "title": "Juggernaut of Khorne",
+   "group": "Daemons of Khorne",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 121,
+   "start": "Juggernaut of Khorne",
+   "profile": "Juggernaut",
+   "bonus": {
+    "S": 10,
+    "T": 10
+   }
+  },
+  {
+   "title": "Lady of the Voids",
+   "group": "Daemons, no single god",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 123,
+   "start": "The Lady of the Voids",
+   "profile": "Lady of the Voids",
+   "bonus": {
+    "T": 8
+   }
+  },
+  {
+   "title": "Nurgling",
+   "group": "Daemons of Nurgle",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 125,
+   "start": "Nurglings",
+   "profile": "Nurgling",
+   "bonus": {
+    "T": 4
+   }
+  },
+  {
+   "title": "Praedatoris of the Starry Order",
+   "group": "Daemons, no single god",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 127,
+   "start": "Praedatoris of the Starry Order",
+   "profile": "Praedatoris",
+   "bonus": {
+    "T": 8
+   }
+  },
+  {
+   "title": "Ruination of Imperfect Beauty",
+   "group": "Daemons of Slaanesh",
+   "kind": "creature",
+   "book": "dh1-creatures-anathema",
+   "page": 129,
+   "start": "The Ruination of Imperfect Beauty",
+   "profile": "Ruination of Imperfect Beauty",
+   "bonus": {
+    "T": 10
+   }
+  },
+  {
+   "title": "Broadside Battlesuit",
+   "group": "Tau Empire",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 12,
+   "start": "bROADSIDE bATTLESUIT",
+   "profile": "broadside battlesuit",
+   "tier": "Elite",
+   "bonus": {
+    "S": 10,
+    "T": 10
+   }
+  },
+  {
+   "title": "Commander Flamewing",
+   "group": "Tau Empire",
+   "kind": "npc",
+   "book": "dw-markofthexenos",
+   "page": 14,
+   "start": "COMMANDER FLAMEWING",
+   "profile": "Commander Flamewing",
+   "tier": "Master",
+   "bonus": {
+    "S": 10,
+    "T": 10
+   }
+  },
+  {
+   "title": "Tau Ethereal",
+   "group": "Tau Empire",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 17,
+   "start": "ETHEREAL",
+   "profile": "Ethereal",
+   "tier": "Master",
+   "shared": true
+  },
+  {
+   "title": "Tau Shield Drone",
+   "group": "Tau Empire",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 17,
+   "start": "ETHEREAL",
+   "profile": "Drone",
+   "shared": true
+  },
+  {
+   "title": "Kroot Carnivore",
+   "group": "Tau Empire",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 20,
+   "start": "THE KROOT",
+   "profile": "Kroot Carnivore",
+   "tier": "Troops",
+   "shared": true,
+   "bonus": {
+    "S": 8,
+    "Per": 8
+   }
+  },
+  {
+   "title": "Kroot Shaper",
+   "group": "Tau Empire",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 20,
+   "start": "THE KROOT",
+   "profile": "Kroot Shaper",
+   "tier": "Master",
+   "shared": true,
+   "bonus": {
+    "S": 8,
+    "Per": 8
+   }
+  },
+  {
+   "title": "Krootox",
+   "group": "Tau Empire",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 24,
+   "start": "KROOTOX",
+   "profile": "Krootox",
+   "tier": "Elite",
+   "bonus": {
+    "S": 18,
+    "T": 10
+   }
+  },
+  {
+   "title": "Knarloc",
+   "group": "Tau Empire",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 26,
+   "start": "KNARLOC",
+   "profile": "Knarloc",
+   "tier": "Elite",
+   "bonus": {
+    "S": 10
+   }
+  },
+  {
+   "title": "Great Knarloc",
+   "group": "Tau Empire",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 27,
+   "start": "GREAT KNARLOC",
+   "profile": "Great Knarloc",
+   "tier": "Elite",
+   "bonus": {
+    "S": 18,
+    "T": 10
+   }
+  },
+  {
+   "title": "Kroot Hound",
+   "group": "Tau Empire",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 29,
+   "start": "KROOT HOUND",
+   "profile": "Kroot Hound",
+   "tier": "Troops",
+   "bonus": {
+    "S": 8
+   }
+  },
+  {
+   "title": "Tau Pathfinder",
+   "group": "Tau Empire",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 30,
+   "start": "TAU PATHFINDER",
+   "profile": "Pathfinder",
+   "tier": "Troops"
+  },
+  {
+   "title": "Vespid Stingwing",
+   "group": "Tau Empire",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 32,
+   "start": "VESPID STINGWING",
+   "profile": "Vespid Stingwing",
+   "tier": "Troops",
+   "stop": "Tyranids",
+   "bonus": {
+    "T": 8
+   }
+  },
+  {
+   "title": "Carnifex",
+   "group": "Tyranids",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 36,
+   "start": "CARNIFEX",
+   "profile": "Carnifex",
+   "tier": "Elite",
+   "bonus": {
+    "S": 21,
+    "T": 18
+   }
+  },
+  {
+   "title": "Dagon Overlord",
+   "group": "Tyranids",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 39,
+   "start": "DAGON OVERLORD",
+   "profile": "Dagon Overlord",
+   "tier": "Master",
+   "bonus": {
+    "S": 18,
+    "T": 18,
+    "WP": 14
+   }
+  },
+  {
+   "title": "Gargoyle",
+   "group": "Tyranids",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 42,
+   "start": "GARGOYLE",
+   "profile": "Gargoyle",
+   "tier": "Troops"
+  },
+  {
+   "title": "Lictor",
+   "group": "Tyranids",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 43,
+   "start": "LICTOR",
+   "profile": "Lictor",
+   "tier": "Elite",
+   "bonus": {
+    "S": 12,
+    "T": 8,
+    "Ag": 8,
+    "Per": 8
+   }
+  },
+  {
+   "title": "Purestrain Genestealer",
+   "group": "Tyranids",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 45,
+   "start": "PURESTRAIN GENESTEALER",
+   "profile": "Purestrain Genestealer",
+   "tier": "Elite",
+   "bonus": {
+    "S": 8,
+    "T": 8,
+    "Ag": 8
+   }
+  },
+  {
+   "title": "Ravener",
+   "group": "Tyranids",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 47,
+   "start": "RAVENER",
+   "profile": "Ravener",
+   "tier": "Elite",
+   "bonus": {
+    "S": 8,
+    "T": 8
+   }
+  },
+  {
+   "title": "Ripper Swarm",
+   "group": "Tyranids",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 49,
+   "start": "RIPPER SWARM",
+   "profile": "Ripper Swarm",
+   "tier": "Troops"
+  },
+  {
+   "title": "Trygon",
+   "group": "Tyranids",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 51,
+   "start": "TRYGON",
+   "profile": "Trygon",
+   "tier": "Master",
+   "bonus": {
+    "S": 18,
+    "T": 12
+   }
+  },
+  {
+   "title": "Tyranid Warrior Prime",
+   "group": "Tyranids",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 53,
+   "start": "TYRANID WARRIOR PRIME",
+   "profile": "Tyranid Warrior Prime",
+   "tier": "Master",
+   "bonus": {
+    "S": 10,
+    "T": 10
+   }
+  },
+  {
+   "title": "Tyrant Guard",
+   "group": "Tyranids",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 55,
+   "start": "TYRANT GUARD",
+   "profile": "Tyrant Guard",
+   "tier": "Elite",
+   "bonus": {
+    "S": 10,
+    "T": 18
+   }
+  },
+  {
+   "title": "Venomthrope",
+   "group": "Tyranids",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 57,
+   "start": "VENOMTHROPE",
+   "profile": "Venomthrope",
+   "tier": "Elite",
+   "bonus": {
+    "S": 10,
+    "T": 10
+   }
+  },
+  {
+   "title": "Zoanthrope",
+   "group": "Tyranids",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 59,
+   "start": "ZOANTHROPE",
+   "profile": "Zoanthrope",
+   "tier": "Elite",
+   "stop": "Orks",
+   "bonus": {
+    "S": 8,
+    "T": 8
+   }
+  },
+  {
+   "title": "Ork Boy",
+   "group": "Orks",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 63,
+   "start": "ORK bOY",
+   "profile": "Ork boy",
+   "tier": "Troops",
+   "bonus": {
+    "T": 8
+   }
+  },
+  {
+   "title": "Ork Meganob",
+   "group": "Orks",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 63,
+   "start": "ORK MEGANOb",
+   "profile": "Ork Meganob",
+   "tier": "Elite",
+   "bonus": {
+    "S": 11,
+    "T": 8
+   }
+  },
+  {
+   "title": "Ork Warboss",
+   "group": "Orks",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 64,
+   "start": "ORK WARbOSS",
+   "profile": "Ork Warboss",
+   "tier": "Master",
+   "bonus": {
+    "S": 10,
+    "T": 10
+   }
+  },
+  {
+   "title": "Big Mek Wurrzog",
+   "group": "Orks",
+   "kind": "npc",
+   "book": "dw-markofthexenos",
+   "page": 65,
+   "start": "bIG MEK WURRZOG",
+   "profile": "big Mek Wurrzog",
+   "tier": "Master",
+   "stop": "Other Xenos",
+   "bonus": {
+    "S": 8,
+    "T": 8
+   }
+  },
+  {
+   "title": "Crotalid",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 68,
+   "start": "CROTALID",
+   "profile": "Crotalid",
+   "tier": "Troops"
+  },
+  {
+   "title": "Diablodon",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 70,
+   "start": "DIAbLODON",
+   "profile": "Diablodon",
+   "tier": "Elite",
+   "bonus": {
+    "S": 15,
+    "T": 10
+   }
+  },
+  {
+   "title": "Lacrymole",
+   "group": "Other xenos",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 72,
+   "start": "LACRYMOLE",
+   "profile": "Lacrymole",
+   "tier": "Elite"
+  },
+  {
+   "title": "Loxatl Mercenary",
+   "group": "Other xenos",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 74,
+   "start": "LOXATL MERCENARIES",
+   "profile": "Loxatl Mercenaries",
+   "tier": "Troops",
+   "stop": "CHAPTER II: RADICALS AND HERETICS",
+   "bonus": {
+    "Ag": 8
+   }
+  },
+  {
+   "title": "Inquisitor Thaddeus Hakk",
+   "group": "Inquisition",
+   "kind": "npc",
+   "book": "dw-markofthexenos",
+   "page": 78,
+   "start": "INQUISITOR THADDEUS HAKK",
+   "profile": "Inquisitor Hakk",
+   "tier": "Master"
+  },
+  {
+   "title": "Apostate Cardinal",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 81,
+   "start": "APOSTATE CARDINAL",
+   "profile": "Apostate Cardinal",
+   "tier": "Master"
+  },
+  {
+   "title": "Pontifex Guard",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 84,
+   "start": "PONTIFEX GUARD",
+   "profile": "Pontifex Guard",
+   "tier": "Elite"
+  },
+  {
+   "title": "Magos Phayzarus",
+   "group": "Tech-heresy and constructs",
+   "kind": "npc",
+   "book": "dw-markofthexenos",
+   "page": 86,
+   "start": "MAGOS PHAYZARUS",
+   "profile": "Magos Phayzarus",
+   "tier": "Master",
+   "bonus": {
+    "S": 10,
+    "T": 14
+   }
+  },
+  {
+   "title": "Irradial Cogitator",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 89,
+   "start": "IrradIal CogItator",
+   "profile": "Irradial Cogitator",
+   "tier": "Master",
+   "bonus": {
+    "Int": 16
+   }
+  },
+  {
+   "title": "Samech Redemption Servitor",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 91,
+   "start": "SAMECH REDEMPTION SERVITORS",
+   "profile": "Redemption Servitor",
+   "tier": "Elite",
+   "bonus": {
+    "S": 8,
+    "T": 8
+   }
+  },
+  {
+   "title": "Slinnar War Machine",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 93,
+   "start": "SLINNAR WAR MACHINE",
+   "profile": "Slinnar War Machine",
+   "tier": "Elite"
+  },
+  {
+   "title": "Spire Slayer",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 95,
+   "start": "SPIRE SLAYER",
+   "profile": "Spire Slayer",
+   "tier": "Master",
+   "stop": "CHAPTER III: THE FORCES OF CHAOS",
+   "bonus": {
+    "S": 12,
+    "T": 10,
+    "Ag": 12
+   }
+  },
+  {
+   "title": "Bloodthirster",
+   "group": "Daemons of Khorne",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 101,
+   "start": "bLOODTHIRSTER",
+   "profile": "bloodthirster",
+   "tier": "Master",
+   "bonus": {
+    "S": 21,
+    "T": 18
+   }
+  },
+  {
+   "title": "Great Unclean One",
+   "group": "Daemons of Nurgle",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 103,
+   "start": "GREAT UNCLEAN ONE",
+   "profile": "Great Unclean One",
+   "tier": "Master",
+   "bonus": {
+    "S": 18,
+    "T": 21,
+    "WP": 12
+   }
+  },
+  {
+   "title": "Keeper of Secrets",
+   "group": "Daemons of Slaanesh",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 105,
+   "start": "KEEPER OF SECRETS",
+   "profile": "Keeper of Secrets",
+   "tier": "Master",
+   "bonus": {
+    "S": 18,
+    "T": 14,
+    "Ag": 12,
+    "Fel": 14
+   }
+  },
+  {
+   "title": "Lord of Change",
+   "group": "Daemons of Tzeentch",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 107,
+   "start": "LORD OF CHANGE",
+   "profile": "Lord of Change",
+   "tier": "Master",
+   "bonus": {
+    "S": 18,
+    "T": 12,
+    "Int": 21,
+    "Per": 12,
+    "WP": 16
+   }
+  },
+  {
+   "title": "Kyrus the Chantleader",
+   "group": "Chaos Space Marines",
+   "kind": "npc",
+   "book": "dw-markofthexenos",
+   "page": 109,
+   "start": "KYRUS THE CHANTLEADER",
+   "profile": "Kyrus the Chantleader",
+   "tier": "Master",
+   "bonus": {
+    "S": 12,
+    "T": 10
+   }
+  },
+  {
+   "title": "Bloodletter",
+   "group": "Daemons of Khorne",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 110,
+   "start": "bLOODLETTER",
+   "profile": "bloodletter",
+   "tier": "Elite",
+   "bonus": {
+    "S": 8,
+    "T": 8
+   }
+  },
+  {
+   "title": "Daemonette",
+   "group": "Daemons of Slaanesh",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 111,
+   "start": "DAEMONETTE",
+   "profile": "Daemonette",
+   "tier": "Elite",
+   "bonus": {
+    "T": 6,
+    "Ag": 10
+   }
+  },
+  {
+   "title": "Pink Horror",
+   "group": "Daemons of Tzeentch",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 112,
+   "start": "PINK HORROR",
+   "profile": "Pink Horror",
+   "tier": "Elite",
+   "bonus": {
+    "T": 6
+   }
+  },
+  {
+   "title": "Plaguebearer",
+   "group": "Daemons of Nurgle",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 113,
+   "start": "PLAGUEbEARER",
+   "profile": "Plaguebearer",
+   "tier": "Elite",
+   "bonus": {
+    "S": 8,
+    "T": 15
+   }
+  },
+  {
+   "title": "Chaos Space Marine Sorcerer",
+   "group": "Chaos Space Marines",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 114,
+   "start": "CHAOS SPACE MARINE SORCERERS",
+   "profile": "Chaos Space Marine Sorcerer",
+   "tier": "Elite",
+   "bonus": {
+    "S": 10,
+    "T": 8
+   }
+  },
+  {
+   "title": "Khorne Berzerker",
+   "group": "Chaos Space Marines",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 116,
+   "start": "KHORNE bERZERKERS",
+   "profile": "Khorne berzerker",
+   "tier": "Elite",
+   "bonus": {
+    "S": 10,
+    "T": 8
+   }
+  },
+  {
+   "title": "Noise Marine",
+   "group": "Chaos Space Marines",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 118,
+   "start": "NOISE MARINES",
+   "profile": "Noise Marine",
+   "tier": "Elite",
+   "bonus": {
+    "S": 10,
+    "T": 8,
+    "Per": 8,
+    "Fel": 6
+   }
+  },
+  {
+   "title": "Obliterator",
+   "group": "Chaos Space Marines",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 120,
+   "start": "ObLITERATORS",
+   "profile": "Obliterator",
+   "tier": "Elite",
+   "bonus": {
+    "S": 10,
+    "T": 10
+   }
+  },
+  {
+   "title": "Plague Marine",
+   "group": "Chaos Space Marines",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 122,
+   "start": "PLAGUE MARINES",
+   "profile": "Plague Marine",
+   "tier": "Elite",
+   "bonus": {
+    "S": 10,
+    "T": 15
+   }
+  },
+  {
+   "title": "Possessed Chaos Space Marine",
+   "group": "Chaos Space Marines",
+   "kind": "creature",
+   "book": "dw-markofthexenos",
+   "page": 124,
+   "start": "POSSESSED CHAOS SPACE MARINES",
+   "profile": "Possessed Chaos Marine",
+   "tier": "Elite",
+   "stop": "Weapons of Chaos",
+   "bonus": {
+    "S": 12,
+    "T": 8
+   }
+  }
+ ]
+}
