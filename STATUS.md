@@ -57,6 +57,7 @@ For the errata phase: DW Living Errata p7 adds to Psychic Scream that its damage
 3. Creatures and NPCs.
 4. Skills, weapon-quality glossary, general psychic rules, starships.
 5. Errata overlay.
+6. Clean-up and beautify pass, at the very end. Review the lore paragraphs then: remove or improve set dressing such as the notes under "Note printed on p. N" on the Only War pages (kept for now, user is ambivalent).
 
 ## Known gaps
 
@@ -68,5 +69,6 @@ For the errata phase: DW Living Errata p7 adds to Psychic Scream that its damage
 
 ## Environment
 
+- Interactive work: `scripts/dev_helpers.py` has the helpers (paras, outline, edit, build, show, missing, odd, check, commit). After a reset of the Python session, import it again as its docstring says; add new general helpers there, not in the session.
 - Python: /proj/staq6cana0/design_azp_01/devel/c78636/pyve-3.12.13/bin/python (has PyMuPDF, surya, marker).
 - LSF: `. /pkg/lsf/azp/conf/profile.lsf` before bsub. If the normal queue is full, `bswitch short JOBID`.
