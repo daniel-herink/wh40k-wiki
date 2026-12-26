@@ -1,0 +1,1749 @@
+{
+ "_comment": "One entry per profile: book, page, nth profile on that page; title, group and hull of the page; creature = the profile goes on a creature page. repairs: old -> new text in one paragraph of the book (a line break makes two paragraphs).",
+ "entries": [
+  {
+   "book": "bc-tome-of-blood",
+   "page": 50,
+   "nth": 1,
+   "title": "Legion Combat Bike",
+   "group": "Chaos"
+  },
+  {
+   "book": "bc-tome-of-blood",
+   "page": 50,
+   "nth": 2,
+   "title": "Pounder Beast",
+   "group": "Civilian and utility vehicles",
+   "creature": true
+  },
+  {
+   "book": "bc-tome-of-blood",
+   "page": 50,
+   "nth": 3,
+   "title": "Furian Sea-Skimmer",
+   "group": "Chaos"
+  },
+  {
+   "book": "bc-tome-of-blood",
+   "page": 50,
+   "nth": 4,
+   "title": "Goredriver",
+   "group": "Chaos"
+  },
+  {
+   "book": "bc-tome-of-blood",
+   "page": 50,
+   "nth": 5,
+   "title": "Messian Outrider",
+   "group": "Chaos"
+  },
+  {
+   "book": "bc-tome-of-excess",
+   "page": 84,
+   "nth": 1,
+   "title": "Seeker Chariot of Slaanesh",
+   "group": "Chaos"
+  },
+  {
+   "book": "bc-tome-of-excess",
+   "page": 84,
+   "nth": 2,
+   "title": "Hellflayer",
+   "group": "Chaos"
+  },
+  {
+   "book": "dw-risingtempest",
+   "page": 133,
+   "nth": 1,
+   "title": "Ironclad Dreadnought",
+   "group": "Space Marines",
+   "hull": "Dreadnought"
+  },
+  {
+   "book": "dw-risingtempest",
+   "page": 136,
+   "nth": 1,
+   "title": "Keeper of the Maze",
+   "group": "Space Marines",
+   "creature": true
+  },
+  {
+   "book": "dw-risingtempest",
+   "page": 136,
+   "nth": 2,
+   "title": "Chaos Space Marine Dreadnought",
+   "group": "Chaos",
+   "hull": "Dreadnought"
+  },
+  {
+   "book": "dw-outerreach",
+   "page": 139,
+   "nth": 1,
+   "title": "Annihilation Barge",
+   "group": "Necrons"
+  },
+  {
+   "book": "dw-outerreach",
+   "page": 139,
+   "nth": 2,
+   "title": "Catacomb Command Barge",
+   "group": "Necrons"
+  },
+  {
+   "book": "dw-outerreach",
+   "page": 141,
+   "nth": 1,
+   "title": "Doomsday Ark",
+   "group": "Necrons"
+  },
+  {
+   "book": "dw-outerreach",
+   "page": 142,
+   "nth": 1,
+   "title": "Ghost Ark",
+   "group": "Necrons"
+  },
+  {
+   "book": "dw-firstfounding",
+   "page": 42,
+   "nth": 1,
+   "title": "Furioso Dreadnought",
+   "group": "Space Marines",
+   "hull": "Dreadnought"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 172,
+   "nth": 1,
+   "title": "Drop Pod",
+   "group": "Space Marines",
+   "also_text": [
+    [
+     171,
+     "While the Imperial Guard is rightfully"
+    ]
+   ],
+   "also_rules": [
+    [
+     173,
+     "Drop Pod Assault"
+    ]
+   ]
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 173,
+   "nth": 1,
+   "title": "Land Raider",
+   "group": "Space Marines",
+   "hull": "Land Raider"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 175,
+   "nth": 1,
+   "title": "Land Speeder",
+   "group": "Space Marines",
+   "hull": "Land Speeder"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 176,
+   "nth": 1,
+   "title": "Land Speeder Tempest",
+   "group": "Space Marines",
+   "hull": "Land Speeder"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 176,
+   "nth": 2,
+   "title": "Land Speeder Storm",
+   "group": "Space Marines",
+   "hull": "Land Speeder"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 177,
+   "nth": 1,
+   "title": "Space Marine Bike",
+   "group": "Space Marines"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 178,
+   "nth": 1,
+   "title": "Predator Tank",
+   "group": "Space Marines"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 179,
+   "nth": 1,
+   "title": "Rhino",
+   "group": "Space Marines",
+   "hull": "Rhino"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 180,
+   "nth": 1,
+   "title": "Damocles Command Rhino",
+   "group": "Space Marines",
+   "hull": "Rhino"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 182,
+   "nth": 1,
+   "title": "Dreadnought",
+   "group": "Space Marines",
+   "hull": "Dreadnought"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 183,
+   "nth": 1,
+   "title": "Ironclad Dreadnought",
+   "group": "Space Marines",
+   "hull": "Dreadnought"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 184,
+   "nth": 1,
+   "title": "Thunderhawk Gunship",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 184,
+   "nth": 2,
+   "title": "Stormraven Gunship",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 185,
+   "nth": 1,
+   "title": "Vindicator",
+   "group": "Space Marines"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 186,
+   "nth": 1,
+   "title": "Whirlwind",
+   "group": "Space Marines"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 187,
+   "nth": 1,
+   "title": "Warhound Titan Lupus Tempestus",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 190,
+   "nth": 1,
+   "title": "Chaos Harbinger Heavy Bomber",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 191,
+   "nth": 1,
+   "title": "Chaos Hell Blade Fighter",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 191,
+   "nth": 2,
+   "title": "Chaos Hell Talon Fighter-Bomber",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 191,
+   "nth": 3,
+   "title": "Chaos Space Marine Dreadnought",
+   "group": "Chaos",
+   "hull": "Dreadnought"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 192,
+   "nth": 1,
+   "title": "Defiler",
+   "group": "Space Marines",
+   "creature": true
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 193,
+   "nth": 1,
+   "title": "Barracuda Fighter",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 194,
+   "nth": 1,
+   "title": "Devilfish Troop Carrier",
+   "group": "Tau Empire"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 195,
+   "nth": 1,
+   "title": "Hammerhead Gunship",
+   "group": "Tau Empire"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 196,
+   "nth": 1,
+   "title": "Orca Dropship",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 196,
+   "nth": 2,
+   "title": "Piranha Scout Skimmer",
+   "group": "Tau Empire"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 196,
+   "nth": 3,
+   "title": "Remora Stealth Drone Fighter",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 197,
+   "nth": 1,
+   "title": "Sky Ray Missile Defence Gunship",
+   "group": "Tau Empire"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 197,
+   "nth": 2,
+   "title": "Tetra Scout Speeder",
+   "group": "Tau Empire"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 198,
+   "nth": 1,
+   "title": "Tiger Shark Fighter-Bomber",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "ow-final-testament",
+   "page": 140,
+   "nth": 1,
+   "title": "Scutum-Pattern Bunker",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "ow-final-testament",
+   "page": 140,
+   "nth": 2,
+   "title": "Synford-Pattern “Firebomb” Promethium Transport",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "ow-final-testament",
+   "page": 140,
+   "nth": 3,
+   "title": "Customised Tauros Assault Vehicle",
+   "group": "Imperial Guard",
+   "hull": "Tauros"
+  },
+  {
+   "book": "ow-final-testament",
+   "page": 145,
+   "nth": 1,
+   "title": "Ork Bommer",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "ow-no-surrender",
+   "page": 135,
+   "nth": 1,
+   "title": "Devil Dog",
+   "group": "Imperial Guard",
+   "hull": "Hellhound"
+  },
+  {
+   "book": "ow-no-surrender",
+   "page": 135,
+   "nth": 2,
+   "title": "Sentinel Powerlifter",
+   "group": "Imperial Guard",
+   "hull": "Sentinel"
+  },
+  {
+   "book": "ow-no-surrender",
+   "page": 136,
+   "nth": 1,
+   "title": "Stormlord",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "ow-no-surrender",
+   "page": 141,
+   "nth": 1,
+   "title": "Heldrake (Vehicle)",
+   "group": "Imperial Guard",
+   "creature": true
+  },
+  {
+   "book": "ow-no-surrender",
+   "page": 141,
+   "nth": 2,
+   "title": "Newly-Created Heldrake (Vehicle)",
+   "group": "Imperial Guard",
+   "creature": true
+  },
+  {
+   "book": "ow-no-surrender",
+   "page": 142,
+   "nth": 1,
+   "title": "Defiler (Vehicle)",
+   "group": "Imperial Guard",
+   "creature": true
+  },
+  {
+   "book": "ow-no-surrender",
+   "page": 142,
+   "nth": 2,
+   "title": "Newly-Created Defiler (Vehicle)",
+   "group": "Imperial Guard",
+   "creature": true
+  },
+  {
+   "book": "ow-no-surrender",
+   "page": 143,
+   "nth": 1,
+   "title": "Forgefiend (Vehicle)",
+   "group": "Imperial Guard",
+   "creature": true
+  },
+  {
+   "book": "ow-no-surrender",
+   "page": 144,
+   "nth": 1,
+   "title": "Newly-Created Forgefiend (Vehicle)",
+   "group": "Imperial Guard",
+   "creature": true
+  },
+  {
+   "book": "ow-no-surrender",
+   "page": 144,
+   "nth": 2,
+   "title": "Maulerfiend (Vehicle)",
+   "group": "Imperial Guard",
+   "creature": true
+  },
+  {
+   "book": "ow-no-surrender",
+   "page": 145,
+   "nth": 1,
+   "title": "Newly-Created Maulerfiend (Vehicle)",
+   "group": "Imperial Guard",
+   "creature": true
+  },
+  {
+   "book": "ow-no-surrender",
+   "page": 145,
+   "nth": 2,
+   "title": "Soul Grinder (Vehicle)",
+   "group": "Imperial Guard",
+   "creature": true
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 216,
+   "nth": 1,
+   "title": "Leman Russ Battle Tank",
+   "group": "Imperial Guard",
+   "hull": "Leman Russ"
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 217,
+   "nth": 1,
+   "title": "Leman Russ Demolisher",
+   "group": "Imperial Guard",
+   "hull": "Leman Russ"
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 218,
+   "nth": 1,
+   "title": "Leman Russ Vanquisher",
+   "group": "Imperial Guard",
+   "hull": "Leman Russ"
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 218,
+   "nth": 2,
+   "title": "Chimera",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 219,
+   "nth": 1,
+   "title": "Basilisk",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 219,
+   "nth": 2,
+   "title": "Hellhound Flame Tank",
+   "group": "Imperial Guard",
+   "hull": "Hellhound"
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 220,
+   "nth": 1,
+   "title": "Sentinel",
+   "group": "Imperial Guard",
+   "hull": "Sentinel"
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 221,
+   "nth": 1,
+   "title": "Baneblade",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 355,
+   "nth": 1,
+   "title": "Blood Slaughterer (Vehicle)",
+   "group": "Imperial Guard",
+   "creature": true
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 356,
+   "nth": 1,
+   "title": "Defiler (Vehicle)",
+   "group": "Imperial Guard",
+   "creature": true
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 356,
+   "nth": 2,
+   "title": "Soul Grinder (Vehicle)",
+   "group": "Imperial Guard",
+   "creature": true
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 362,
+   "nth": 1,
+   "title": "Hellion Skyboard",
+   "group": "Dark Eldar"
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 363,
+   "nth": 1,
+   "title": "Reaver Jetbike",
+   "group": "Dark Eldar"
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 363,
+   "nth": 2,
+   "title": "Venom",
+   "group": "Dark Eldar"
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 363,
+   "nth": 3,
+   "title": "Raider",
+   "group": "Dark Eldar"
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 371,
+   "nth": 1,
+   "title": "Ork Warbike",
+   "group": "Orks"
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 371,
+   "nth": 2,
+   "title": "Ork Warbuggy",
+   "group": "Orks"
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 372,
+   "nth": 1,
+   "title": "Ork Trukk",
+   "group": "Orks"
+  },
+  {
+   "book": "ow-core-rulebook",
+   "page": 372,
+   "nth": 2,
+   "title": "Ork Battle Wagon",
+   "group": "Orks"
+  },
+  {
+   "book": "ow-enemies-of-the-imperium",
+   "page": 56,
+   "nth": 1,
+   "title": "Killa Kan",
+   "group": "Orks"
+  },
+  {
+   "book": "ow-enemies-of-the-imperium",
+   "page": 58,
+   "nth": 1,
+   "title": "Deff Dread",
+   "group": "Orks"
+  },
+  {
+   "book": "ow-enemies-of-the-imperium",
+   "page": 94,
+   "nth": 1,
+   "title": "Ravager",
+   "group": "Dark Eldar"
+  },
+  {
+   "book": "ow-enemies-of-the-imperium",
+   "page": 94,
+   "nth": 2,
+   "title": "Tantalus",
+   "group": "Dark Eldar",
+   "stop": "The Infantryman’s Guide"
+  },
+  {
+   "book": "ow-enemies-of-the-imperium",
+   "page": 118,
+   "nth": 1,
+   "title": "Hellbrute",
+   "group": "Imperial Guard",
+   "creature": true
+  },
+  {
+   "book": "ow-game-master-s-kit",
+   "page": 24,
+   "nth": 1,
+   "title": "Virbian Combat Bike",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "ow-game-master-s-kit",
+   "page": 25,
+   "nth": 1,
+   "title": "Dominate Supply Truck",
+   "group": "Imperial Guard",
+   "stop": "9 50 50 34"
+  },
+  {
+   "book": "ow-shield-of-humanity",
+   "page": 135,
+   "nth": 1,
+   "title": "Leman Russ Exterminator",
+   "group": "Imperial Guard",
+   "hull": "Leman Russ"
+  },
+  {
+   "book": "ow-shield-of-humanity",
+   "page": 136,
+   "nth": 1,
+   "title": "Leman Russ Executioner",
+   "group": "Imperial Guard",
+   "hull": "Leman Russ"
+  },
+  {
+   "book": "ow-shield-of-humanity",
+   "page": 137,
+   "nth": 1,
+   "title": "Hydra Flak Tank",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "ow-shield-of-humanity",
+   "page": 138,
+   "nth": 1,
+   "title": "Manticore Rocket Battery",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "ow-shield-of-humanity",
+   "page": 138,
+   "nth": 2,
+   "title": "Griffon Heavy Mortar",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "ow-shield-of-humanity",
+   "page": 139,
+   "nth": 1,
+   "title": "Hades Breaching Drill",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "ow-shield-of-humanity",
+   "page": 140,
+   "nth": 1,
+   "title": "Bane Wolf Chem Tank",
+   "group": "Imperial Guard",
+   "hull": "Hellhound"
+  },
+  {
+   "book": "ow-shield-of-humanity",
+   "page": 140,
+   "nth": 2,
+   "title": "Salamander Reconnaissance Vehicle",
+   "group": "Imperial Guard",
+   "hull": "Salamander"
+  },
+  {
+   "book": "ow-shield-of-humanity",
+   "page": 141,
+   "nth": 1,
+   "title": "Salamander Command Vehicle",
+   "group": "Imperial Guard",
+   "hull": "Salamander"
+  },
+  {
+   "book": "ow-shield-of-humanity",
+   "page": 141,
+   "nth": 2,
+   "title": "Tauros Assault Vehicle",
+   "group": "Imperial Guard",
+   "hull": "Tauros"
+  },
+  {
+   "book": "ow-shield-of-humanity",
+   "page": 142,
+   "nth": 1,
+   "title": "Tauros Venator",
+   "group": "Imperial Guard",
+   "hull": "Tauros"
+  },
+  {
+   "book": "ow-shield-of-humanity",
+   "page": 142,
+   "nth": 2,
+   "title": "Atlas Recovery Vehicle",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "ow-shield-of-humanity",
+   "page": 143,
+   "nth": 1,
+   "title": "Centaur Carrier",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "ow-shield-of-humanity",
+   "page": 144,
+   "nth": 1,
+   "title": "Cyclops Demolition Vehicle",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "ow-shield-of-humanity",
+   "page": 144,
+   "nth": 2,
+   "title": "Sabre Gun Platform",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "ow-shield-of-humanity",
+   "page": 144,
+   "nth": 3,
+   "title": "Tarantula Sentry Gun",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "ow-shield-of-humanity",
+   "page": 145,
+   "nth": 1,
+   "title": "Shadowsword",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "rt-the-soul-reaver",
+   "page": 139,
+   "nth": 1,
+   "title": "Raider",
+   "group": "Dark Eldar"
+  },
+  {
+   "book": "rt-the-soul-reaver",
+   "page": 140,
+   "nth": 1,
+   "title": "Venom",
+   "group": "Dark Eldar"
+  },
+  {
+   "book": "rt-the-soul-reaver",
+   "page": 140,
+   "nth": 2,
+   "title": "Reaver Jetbike",
+   "group": "Dark Eldar"
+  },
+  {
+   "book": "rt-the-soul-reaver",
+   "page": 141,
+   "nth": 1,
+   "title": "Razorwing Jetfighter",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-warpstorm-1-the-frozen-reaches",
+   "page": 67,
+   "nth": 1,
+   "title": "Munitorum Ore Hauler",
+   "group": "Civilian and utility vehicles"
+  },
+  {
+   "book": "rt-warpstorm-1-the-frozen-reaches",
+   "page": 67,
+   "nth": 2,
+   "title": "Ork Warbuggy",
+   "group": "Orks"
+  },
+  {
+   "book": "rt-warpstorm-2-citadel-of-skulls",
+   "page": 67,
+   "nth": 1,
+   "title": "Arvus Lighter",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-warpstorm-2-citadel-of-skulls",
+   "page": 67,
+   "nth": 2,
+   "title": "Chaos Hell Blade Fighter",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-warpstorm-2-citadel-of-skulls",
+   "page": 67,
+   "nth": 3,
+   "title": "Valkyrie Skytalon",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-fear-and-loathing-1-5-2",
+   "page": 90,
+   "nth": 1,
+   "title": "Eldar Jetbike",
+   "group": "Eldar",
+   "stop": "Name Availability"
+  },
+  {
+   "book": "rt-fear-and-loathing-1-5-2",
+   "page": 95,
+   "nth": 1,
+   "title": "Catacomb Command Barge",
+   "group": "Necrons"
+  },
+  {
+   "book": "rt-fear-and-loathing-1-5-2",
+   "page": 95,
+   "nth": 2,
+   "title": "Triarch Stalker",
+   "group": "Necrons",
+   "stop": "Name Availability"
+  },
+  {
+   "book": "rt-fear-and-loathing-1-5-2",
+   "page": 101,
+   "nth": 1,
+   "title": "Iron Eagle Gyrocopter",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-fear-and-loathing-1-5-2",
+   "page": 102,
+   "nth": 1,
+   "title": "Termite",
+   "group": "Civilian and utility vehicles"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 87,
+   "nth": 1,
+   "title": "Questoris Knight Frame",
+   "group": "Titans and Imperial Knights",
+   "hull": "Knight Frame"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 87,
+   "nth": 2,
+   "title": "Cerastus Knight Frame",
+   "group": "Titans and Imperial Knights",
+   "hull": "Knight Frame"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 87,
+   "nth": 3,
+   "title": "Acastus Knight Frame",
+   "group": "Titans and Imperial Knights",
+   "hull": "Knight Frame"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 88,
+   "nth": 1,
+   "title": "Dominus Knight Frame",
+   "group": "Titans and Imperial Knights",
+   "hull": "Knight Frame"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 88,
+   "nth": 2,
+   "title": "Armiger Knight Frame",
+   "group": "Titans and Imperial Knights",
+   "hull": "Knight Frame"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 89,
+   "nth": 1,
+   "title": "Moirax Knight Frame",
+   "group": "Titans and Imperial Knights",
+   "hull": "Knight Frame"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 143,
+   "nth": 1,
+   "title": "Scimitar Jetbike",
+   "group": "Civilian and utility vehicles"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 144,
+   "nth": 1,
+   "title": "Outrider Motorbike",
+   "group": "Civilian and utility vehicles"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 144,
+   "nth": 2,
+   "title": "Leman Russ Incinerator",
+   "group": "Imperial Guard",
+   "hull": "Leman Russ"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 145,
+   "nth": 1,
+   "title": "Dracosan Armored Transport",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 145,
+   "nth": 2,
+   "title": "Krios Battle Tank",
+   "group": "Civilian and utility vehicles"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 146,
+   "nth": 1,
+   "title": "Triaros Armoured Conveyor",
+   "group": "Civilian and utility vehicles"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 147,
+   "nth": 1,
+   "title": "Macrocarid Explorator",
+   "group": "Civilian and utility vehicles"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 151,
+   "nth": 1,
+   "title": "Skyweaver Jetbike",
+   "group": "Eldar"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 151,
+   "nth": 2,
+   "title": "Starweaver Jetbike",
+   "group": "Eldar"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 152,
+   "nth": 1,
+   "title": "Voidweaver Jetbike",
+   "group": "Eldar"
+  },
+  {
+   "book": "rt-battlefleetkoronus",
+   "page": 141,
+   "nth": 1,
+   "title": "Lathe-Pattern Shark Assault Boat",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-battlefleetkoronus",
+   "page": 141,
+   "nth": 2,
+   "title": "Calixis-Pattern Starhawk Bomber",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-battlefleetkoronus",
+   "page": 142,
+   "nth": 1,
+   "title": "Iniquity-Pattern Swiftdeath Fighter",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-battlefleetkoronus",
+   "page": 143,
+   "nth": 1,
+   "title": "Iniquity-Pattern Doomfire Bomber",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-battlefleetkoronus",
+   "page": 143,
+   "nth": 2,
+   "title": "Iniquity-Pattern Dreadclaw Drop Pod",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-battlefleetkoronus",
+   "page": 144,
+   "nth": 1,
+   "title": "Rak’gol Bloodfury Assault Craft",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-battlefleetkoronus",
+   "page": 144,
+   "nth": 2,
+   "title": "Darkstar Fighter (Kaelor-Origin)",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-battlefleetkoronus",
+   "page": 145,
+   "nth": 1,
+   "title": "Eagle Bomber (Kaelor-Origin)",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-battlefleetkoronus",
+   "page": 145,
+   "nth": 2,
+   "title": "Fighta-Bomma",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-edgeoftheabyss",
+   "page": 145,
+   "nth": 1,
+   "title": "Sentinel Power Lifter (Lathe Pattern, Mark XXV)",
+   "group": "Imperial Guard",
+   "hull": "Sentinel"
+  },
+  {
+   "book": "rt-edgeoftheabyss",
+   "page": 145,
+   "nth": 2,
+   "title": "Trojan Support Vehicle (Idumea Sub-Pattern 99X)",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "rt-intothestorm",
+   "page": 181,
+   "nth": 1,
+   "title": "Aquila Lander",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-intothestorm",
+   "page": 181,
+   "nth": 2,
+   "title": "Arvus Lighter",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-intothestorm",
+   "page": 182,
+   "nth": 1,
+   "title": "Calixis-Pattern Fury Interceptor",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-intothestorm",
+   "page": 183,
+   "nth": 1,
+   "title": "Chiropteran Scout",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-intothestorm",
+   "page": 183,
+   "nth": 2,
+   "title": "Drop Pod",
+   "group": "Space Marines"
+  },
+  {
+   "book": "rt-intothestorm",
+   "page": 184,
+   "nth": 1,
+   "title": "Gun-Cutter",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-intothestorm",
+   "page": 184,
+   "nth": 2,
+   "title": "Halo Barge",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "rt-intothestorm",
+   "page": 185,
+   "nth": 1,
+   "title": "Hephaestus Ore Seeker",
+   "group": "Civilian and utility vehicles"
+  },
+  {
+   "book": "rt-intothestorm",
+   "page": 185,
+   "nth": 2,
+   "title": "Land Speeder",
+   "group": "Space Marines",
+   "hull": "Land Speeder"
+  },
+  {
+   "book": "rt-intothestorm",
+   "page": 186,
+   "nth": 1,
+   "title": "Rhino",
+   "group": "Space Marines",
+   "hull": "Rhino"
+  },
+  {
+   "book": "rt-intothestorm",
+   "page": 186,
+   "nth": 2,
+   "title": "Scout Bike",
+   "group": "Space Marines"
+  },
+  {
+   "book": "rt-intothestorm",
+   "page": 186,
+   "nth": 3,
+   "title": "Sentinel",
+   "group": "Imperial Guard",
+   "hull": "Sentinel"
+  },
+  {
+   "book": "rt-intothestorm",
+   "page": 187,
+   "nth": 1,
+   "title": "Venator-Pattern Air Yacht",
+   "group": "Civilian and utility vehicles"
+  },
+  {
+   "book": "rt-intothestorm",
+   "page": 187,
+   "nth": 2,
+   "title": "Ork Warbike",
+   "group": "Orks",
+   "stop": "NEW "
+  }
+ ],
+ "repairs": [
+  {
+   "book": "dw-ritesofbattle",
+   "page": 184,
+   "old": "Reload 2Full)* Gunner",
+   "new": "Reload 2Full, *) Gunner"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 184,
+   "old": "Felling (2) 6 Co-pilot",
+   "new": "Felling (2)) 6 Co-pilot"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 184,
+   "old": "Blast (1) 4 Twin",
+   "new": "Blast (1)) 4 Twin"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 184,
+   "old": "Tearing)** *These",
+   "new": "Tearing, **) *These"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 182,
+   "old": "auxiliary weapon systems: (Astartes Storm Bolter; Range",
+   "new": "auxiliary weapon systems: Astartes Storm Bolter (Range"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 182,
+   "old": "(Astartes Heavy Flamer; Range",
+   "new": "Astartes Heavy Flamer (Range"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 182,
+   "old": "Flame) Twin-linked Heavy Bolters",
+   "new": "Flame) A Dreadnought may equip its left and right arms with any of the following options: Twin-linked Heavy Bolters"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 191,
+   "old": "Dreadnoughts always have a Basic Melee Attack (representing their ability to charge, batter, and smash targets): (Melee, 1d10+14 I, Pen 0, Unwieldy)",
+   "new": "Basic Melee Attack (Melee, 1d10+14 I, Pen 0, Unwieldy) Dreadnoughts always have a Basic Melee Attack, representing their ability to charge, batter, and smash targets."
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 192,
+   "old": "auxiliary weapon systems: (Astartes Storm Bolter; Range",
+   "new": "auxiliary weapon systems: Astartes Storm Bolter (Range"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 192,
+   "old": "(Astartes Heavy Flamer; Range",
+   "new": "Astartes Heavy Flamer (Range"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 178,
+   "old": "Predator Destructor: Turret-mounted Autocannon (",
+   "new": "Turret-mounted Autocannon (Predator Destructor) ("
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 178,
+   "old": "Predator Annihilator: Turret-mounted twin-linked Lascannons (",
+   "new": "Turret-mounted twin-linked Lascannons (Predator Annihilator) ("
+  },
+  {
+   "book": "ow-no-surrender",
+   "page": 135,
+   "old": "Reload Full; Storm, Tearing.",
+   "new": "Reload Full; Storm, Tearing)."
+  },
+  {
+   "book": "ow-no-surrender",
+   "page": 136,
+   "old": "Storm, Tearing. More Power!",
+   "new": "Storm, Tearing). More Power!"
+  },
+  {
+   "book": "dw-outerreach",
+   "page": 141,
+   "old": "(Moving)† (Facing",
+   "new": "Doomsday Cannon (Moving)† (Facing"
+  },
+  {
+   "book": "rt-fear-and-loathing-1-5-2",
+   "page": 96,
+   "old": "Heat Ray (Facing Front; 60m; S/2/-; 2d10+16R; Pen 12; Reliable, Melta (for Focussed) or 30m; S/-/-; 2d10+5E; Pen 6, Reliable, Spray (for Dispersed))",
+   "new": "Heat Ray (Focussed) (Facing Front; 60m; S/2/-; 2d10+16R; Pen 12; Reliable, Melta) or Pilot-operated Heat Ray (Dispersed) (Facing Front; 30m; S/-/-; 2d10+5E; Pen 6, Reliable, Spray)"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 147,
+   "old": "Lascannon ((300m",
+   "new": "Lascannon (300m"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 147,
+   "old": "Conversion Beamer (150m, S/-/-, Damage Below) -Short Range (You<75m): 1d10+6E, Pen 4, Blast 1 -Medium Range (75m <= You <=150m): 2d10+8E, Pen 8, Blast 2 -Long Range (150m<You): 3d10+10E, Pen 12, Blast 3",
+   "new": "Conversion Beamer (Short Range) (150m, S/-/-, 1d10+6E, Pen 4, Blast 1, target nearer than 75m) Conversion Beamer (Medium Range) (150m, S/-/-, 2d10+8E, Pen 8, Blast 2, target at 75m to 150m) Conversion Beamer (Long Range) (150m, S/-/-, 3d10+10E, Pen 12, Blast 3, target beyond 150m)"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 152,
+   "old": "fires at BS40 unless manned.",
+   "new": "fires at BS40 unless manned)."
+  },
+  {
+   "book": "rt-intothestorm",
+   "page": 186,
+   "old": "Availability: Very Rare SENTINEL WALKER The",
+   "new": "Availability: Very Rare\n#### SENTINEL WALKER\nThe"
+  },
+  {
+   "book": "rt-intothestorm",
+   "page": 187,
+   "old": "Availability: Rare WARBIKE",
+   "new": "Availability: Rare\n#### WARBIKE"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 172,
+   "old": "The landings are devastating",
+   "new": "#### DROP POD\nThe landings are devastating"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 87,
+   "old": "QUESTORIS FRAME",
+   "new": "#### QUESTORIS FRAME"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 88,
+   "old": "DOMINUS FRAME",
+   "new": "#### DOMINUS FRAME"
+  },
+  {
+   "book": "rt-battlefleetkoronus",
+   "page": 141,
+   "old": "Carrying Capacity: Forward rack of 10 anti-Crew: Pilot, Co-pilot, 5 Gunners, Bombardier, Tech-Priest Enginseer ship missiles, rear bays with 40 plasma bombs",
+   "new": "Crew: Pilot, Co-pilot, 5 Gunners, Bombardier, Tech-Priest Enginseer Carrying Capacity: Forward rack of 10 anti-ship missiles, rear bays with 40 plasma bombs"
+  },
+  {
+   "book": "ow-final-testament",
+   "page": 140,
+   "old": "150m –/–-6",
+   "new": "150m; –/–/6"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 152,
+   "old": "Prismatic Cannon (250m) Dispersed: (S/2/3, 2d10+3E Pen 10, Blast (4)) Lance (S/2/-, 3d10+8E Pen 5, Lance) Voidweaver",
+   "new": "Prismatic Cannon (Dispersed) (250m, S/2/3, 2d10+3E, Pen 10, Blast (4)) Prismatic Cannon (Lance) (250m, S/2/-, 3d10+8E, Pen 5, Lance) Voidweaver"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 183,
+   "old": "An Ironclad Dreadnought’s left arm is equipped with a seismic hammer (Melee",
+   "new": "Seismic Hammer (Left Arm) (Melee"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 183,
+   "old": "(Astartes Heavy Flamer; Range 30m, Heavy, S/–/–, 2d10+6 E, Pen 6, Clip 20, Flame), (Astartes Meltagun; Range",
+   "new": "Astartes Heavy Flamer (Range 30m, Heavy, S/–/–, 2d10+6 E, Pen 6, Clip 20, Flame) Astartes Meltagun (Range"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 183,
+   "old": "(Astartes Storm Bolter; Range",
+   "new": "Astartes Storm Bolter (Range"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 183,
+   "old": "(Astartes Heavy Flamer; Range 30m, Heavy, S/–/–, 2d10+6 E, Pen 6, Clip 20, Flame) ",
+   "new": "Astartes Heavy Flamer (Range 30m, Heavy, S/–/–, 2d10+6 E, Pen 6, Clip 20, Flame) "
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 183,
+   "old": "Clip 20, Flame) Hurricane Bolters (",
+   "new": "Clip 20, Flame) A Dreadnought must equip its right arm with any of the following options: Hurricane Bolters ("
+  }
+ ],
+ "variants": [
+  {
+   "book": "dw-ritesofbattle",
+   "page": 173,
+   "heading": "Land Raider Crusader",
+   "title": "Land Raider Crusader",
+   "base": "Land Raider",
+   "hull": "Land Raider",
+   "group": "Space Marines"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 174,
+   "heading": "Land Raider Helios",
+   "title": "Land Raider Helios",
+   "base": "Land Raider",
+   "hull": "Land Raider",
+   "group": "Space Marines"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 174,
+   "heading": "Land Raider Prometheus",
+   "title": "Land Raider Prometheus",
+   "base": "Land Raider",
+   "hull": "Land Raider",
+   "group": "Space Marines"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 175,
+   "heading": "Land Raider Redeemer",
+   "title": "Land Raider Redeemer",
+   "base": "Land Raider",
+   "hull": "Land Raider",
+   "group": "Space Marines"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 175,
+   "heading": "Land Raider Terminus Ultra",
+   "title": "Land Raider Terminus Ultra",
+   "base": "Land Raider",
+   "hull": "Land Raider",
+   "group": "Space Marines"
+  },
+  {
+   "book": "dw-ritesofbattle",
+   "page": 180,
+   "heading": "RAZORBACK APC",
+   "title": "Razorback",
+   "base": "Rhino",
+   "hull": "Rhino",
+   "group": "Space Marines"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 90,
+   "heading": "KNIGHT PALADIN",
+   "title": "Knight Paladin",
+   "base": "Questoris Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 90,
+   "heading": "KNIGHT ERRANT",
+   "title": "Knight Errant",
+   "base": "Questoris Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 90,
+   "heading": "KNIGHT GALLANT",
+   "title": "Knight Gallant",
+   "base": "Questoris Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 90,
+   "heading": "KNIGHT WARDEN",
+   "title": "Knight Warden",
+   "base": "Questoris Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 91,
+   "heading": "KNIGHT CRUSADER",
+   "title": "Knight Crusader",
+   "base": "Questoris Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 91,
+   "heading": "KNIGHT PRECEPTOR",
+   "title": "Knight Preceptor",
+   "base": "Questoris Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 91,
+   "heading": "KNIGHT MAGAERA",
+   "title": "Knight Magaera",
+   "base": "Questoris Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 91,
+   "heading": "KNIGHT STYRIX",
+   "title": "Knight Styrix",
+   "base": "Questoris Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 92,
+   "heading": "KNIGHT LANCER",
+   "title": "Knight Lancer",
+   "base": "Cerastus Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 92,
+   "heading": "KNIGHT CASTIGATOR",
+   "title": "Knight Castigator",
+   "base": "Cerastus Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 92,
+   "heading": "KNIGHT ACHERON",
+   "title": "Knight Acheron",
+   "base": "Cerastus Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 92,
+   "heading": "KNIGHT ATROPOS",
+   "title": "Knight Atrapos",
+   "base": "Cerastus Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 93,
+   "heading": "KNIGHT PORPHYRION",
+   "title": "Knight Porphyrion",
+   "base": "Acastus Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 93,
+   "heading": "KNIGHT ASTERIUS",
+   "title": "Knight Asterius",
+   "base": "Acastus Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 93,
+   "heading": "KNIGHT CASTELLAN",
+   "title": "Knight Castellan",
+   "base": "Dominus Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 93,
+   "heading": "KNIGHT VALIANT",
+   "title": "Knight Valiant",
+   "base": "Dominus Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 93,
+   "heading": "ARMIGER WARGLAIVE",
+   "title": "Armiger Warglaive",
+   "base": "Armiger Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 94,
+   "heading": "ARMIGER HELVERIN",
+   "title": "Armiger Helverin",
+   "base": "Armiger Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  },
+  {
+   "book": "rt-the-fringe-is-yours",
+   "page": 94,
+   "heading": "ARMIGER MOIRAX",
+   "title": "Armiger Moirax",
+   "base": "Moirax Knight Frame",
+   "hull": "Knight Frame",
+   "group": "Titans and Imperial Knights"
+  }
+ ],
+ "dh2": [
+  {
+   "book": "dh2-forgotten-gods",
+   "figure": "The Sand-Lynx",
+   "title": "Sand-Lynx",
+   "group": "Civilian and utility vehicles"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "figure": "Taurox",
+   "title": "Taurox",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "figure": "The Black Reaver",
+   "title": "The Black Reaver",
+   "group": "Civilian and utility vehicles"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "figure": "Viator Desert Crawler",
+   "title": "Viator Desert Crawler",
+   "group": "Civilian and utility vehicles"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "figure": "Glassteed",
+   "title": "Glassteed",
+   "group": "Civilian and utility vehicles",
+   "creature": true
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "figure": "Hectin",
+   "title": "Hectin Autocarriage",
+   "group": "Civilian and utility vehicles"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "figure": "Veloxic",
+   "title": "Veloxic Bike",
+   "group": "Civilian and utility vehicles"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "figure": "Chimera",
+   "title": "Chimera",
+   "group": "Imperial Guard"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "figure": "Aelurus Heavy Trike",
+   "title": "Aelurus Heavy Trike",
+   "group": "Civilian and utility vehicles"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "figure": "Aquila Lander",
+   "title": "Aquila Lander",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "figure": "Arvus Lighter",
+   "title": "Arvus Lighter",
+   "group": "Aircraft and attack craft"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "figure": "Sentinel",
+   "title": "Sentinel",
+   "group": "Imperial Guard",
+   "hull": "Sentinel"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "figure": "Skerab Walker",
+   "title": "Skerab Walker",
+   "group": "Civilian and utility vehicles"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "figure": "Wildcat Transport Buggy",
+   "title": "Wildcat Transport Buggy",
+   "group": "Civilian and utility vehicles"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "figure": "Eldar Jetbike",
+   "title": "Eldar Jetbike",
+   "group": "Eldar"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "figure": "Raider Transport",
+   "title": "Raider",
+   "group": "Dark Eldar"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "figure": "Reaver Jetbike",
+   "title": "Reaver Jetbike",
+   "group": "Dark Eldar"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "figure": "Immolator",
+   "title": "Immolator",
+   "group": "Adepta Sororitas",
+   "hull": "Rhino"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "figure": "Adepta Sororitas Rhino",
+   "title": "Adepta Sororitas Rhino",
+   "group": "Adepta Sororitas",
+   "hull": "Rhino"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "figure": "Repressor",
+   "title": "Repressor",
+   "group": "Adepta Sororitas"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "figure": "Van Cleef’s Wader",
+   "title": "Van Cleef’s Wader",
+   "group": "Civilian and utility vehicles"
+  }
+ ],
+ "hull_text": {
+  "Knight Frame": {
+   "book": "rt-the-fringe-is-yours",
+   "from": "Imperial Knights",
+   "to": "KNIGHT FRAMES"
+  }
+ }
+}

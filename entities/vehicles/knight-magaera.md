@@ -1,0 +1,45 @@
+---
+title: "Knight Magaera"
+slug: knight-magaera
+type: vehicle
+created: 2026-12-26
+updated: 2026-12-26
+lines: [rt]
+tags: [vehicle, titans-and-imperial-knights, fan-made, line-rt]
+sources:
+  - "rt/rt-the-fringe-is-yours p91"
+---
+
+# Knight Magaera
+
+**Group:** Titans and Imperial Knights
+
+**Patterns and variants:** [Knight Frame](knight-frame-patterns.md)
+
+_Fan-made material._
+
+**Base vehicle:** [Questoris Knight Frame](questoris-knight-frame.md) – everything not given here is as on that page.
+
+## Profile
+
+**Availability:** Unique
+
+### Weapons
+
+- 1 [Phased Plasma Fusil](../weapons/phased-plasma-fusil.md)
+- 1 Arm-Mounted [Lightning Cannon](../weapons/lightning-cannon.md)
+- 1 Arm-Mounted [Reaper Chainsword](../weapons/reaper-chainsword.md) or [Hekaton Siege Claw](../weapons/hekaton-siege-claw.md) with [Irad Cleanser](../weapons/irad-cleanser.md)
+
+### Special rules
+
+**Ionic Flare Shield:** The Ionic Flare shield acts as a normal Ion Shield. However, enemy ranged attacks against the shield’s aligned facing roll one less damage die for damage. Enemy ranged attacks with the Blast or Spray quality are reduced by a further damage die. For example, a Lascannon shot against an Ionic Flare Shield would be reduced from 5d10+10 Pen 10 to 4d10+10 Pen 10. This has no effect on attacks made in melee, point blank explosives such as melta bombs, Haywire attacks, or extremely powerful destroyer weapons such as the Volcano Cannon.
+
+**Blessed Autosimulacra:** At the end of the character’s turn, roll a 1d10. On a 9+, the character’s Knight recovers a number of lost structural integrity equal to the character’s unmodified Intelligence bonus.
+
+**Overtaxed Reactor:** If the Knight is destroyed, it automatically suffers an Apocalyptic Explosion at the maximum range result. Damage is rolled as normal.
+
+## Description
+
+This rare variant of the Questoris Chassis is solely dedicated to the mysteries of the Mechanicum. Believed cursed by some, its esoteric armanents include the devastating Lightning Cannon, and the selfrepair ability of Blessed Autosimulacra.
+
+_Source: RT The Fringe is Yours, p. 91_

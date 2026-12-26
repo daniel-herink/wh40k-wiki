@@ -35,7 +35,7 @@ def missing(fields):
 # ---------- weapons
 MOUNT = re.compile(r"(?i)\b(turret|hull|sponson|pintle|arm|chin|wing|tail|prow|front|co-?axial)[- ]?mount(?:ed)?\b|\b(fixed)\b(?: weapon mounting)?|\b(co-axial)\b")
 CREW = re.compile(r"(?i)\b((?:co-)?pilot|gunner|driver|commander|passenger|rider|drone|grot|gun-slave|remote gunner)[-– ]operated\b[- ]?")
-CHOICE = re.compile(r"(?i)choose|chosen from|selected at purchase|select one|following")
+CHOICE = re.compile(r"(?i)choose|chosen from|one of two|selected at purchase|select one|following")
 FACING = re.compile(r"(?i)^(?:facing:? *|fading, *)(.+)$|^(.+?)[- ]facing$|^((?:front|sides?|rear|left|right)(?: ?/ ?(?:front|sides?|rear|left|right))*)$")
 DAMAGE = re.compile(r"(?i)^(?:dam(?:age)? )?(\d*d\d+(?: ?[+–-] ?\d+)?) ?([RIEX])?\*?$")
 
@@ -92,7 +92,7 @@ def cells(inside):
 
 def weapons(text):
     """(rows, left over text). A row: Weapon, Mounting, Facing, ... and "choice": the words that offer a choice, or None."""
-    rows, rest, at, lead = [], [], 0, None
+    rows, rest, at, lead, fresh = [], [], 0, None, False     # fresh: no weapon yet since the words that offer a choice
     for a, z in stat_brackets(text):
         before = text[at:a].strip(" ,;.•")
         at = z
@@ -100,18 +100,22 @@ def weapons(text):
         name = parts[-1] if parts else ""
         for y in parts[:-1]:
             if CHOICE.search(y):
-                lead = y
+                lead, fresh = y.rstrip(": "), True
             else:
                 rest.append(y)
-                lead = None
+                lead = lead if fresh else None
+        fresh = False
         joined = re.match(r"(?i)^(or|and|with)\s+", name)
         name = re.sub(r"(?i)^(?:or|and|with)\s+(?:an?\s+)?", "", name)
         c, special = cells(text[a + 1:z - 1])
+        if re.search(r"\b(?:may|can|has|have|increases)\b", name) and (m := re.search(r"^.*\b(?:an?|two|single)\s+(.+)$", name)):      # a sentence that ends in the weapon
+            rest.append(name)
+            name = m[1]
         mounts = [next(y for y in m.groups() if y) for m in MOUNT.finditer(name)] or [next(y for y in m.groups() if y) for m in MOUNT.finditer(lead or "")]
         crew = [m[1] for m in CREW.finditer(name)] or [m[1] for m in CREW.finditer(lead or "")]
         short = re.sub(r"\s+", " ", CREW.sub("", MOUNT.sub("", name))).strip(" ,:-–")
         short = re.sub(r"(?i)^(?:\d+(?:–\d+)?|one|two|three|four|six)\s+", "", short)
-        short = re.sub(r"(?i)^(?:forward|on an?|one)\s+", "", short)
+        short = re.sub(r"(?i)^(?:forward|on an?|one)\s+| on an?$", "", short)
         rows.append({"Weapon": short[:1].upper() + short[1:], "Mounting": ", ".join([m.capitalize() for m in mounts] + [f"{x.capitalize()}-operated" for x in crew]), **c,
                      "Special": ", ".join(special), "choice": lead or ("or" if joined and joined[1].lower() == "or" else None)})
     tail = text[at:].strip(" ,;.•")

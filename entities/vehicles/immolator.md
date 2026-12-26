@@ -1,0 +1,62 @@
+---
+title: "Immolator"
+slug: immolator
+type: vehicle
+created: 2026-12-26
+updated: 2026-12-26
+lines: [dh2]
+tags: [vehicle, adepta-sororitas, line-dh2]
+sources:
+  - "dh2/dh2-enemies-within p51"
+---
+
+# Immolator
+
+**Group:** Adepta Sororitas
+
+**Patterns and variants:** [Rhino](rhino-patterns.md)
+
+## Profile
+
+**Type:** Tracked
+
+| Tactical Speed | Cruising Speed | Manoeuvrability | Structural Integrity | Size |
+|---|---|---|---|---|
+| 15 m | 70 kpH | +0 | 30 | Massive |
+
+| Facing | Front | Side | Rear |
+|---|---|---|---|
+| Armour | 28 | 26 | 18 |
+
+**Vehicle traits:** Enclosed, Reinforced Armour, Rugged, Tracked
+
+**Crew:** Driver, gunner (Turret)
+
+**Carrying Capacity:** 6
+
+**Availability:** Near Unique
+
+**Threat:** 30
+
+### Weapons
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| Twin Heavy Flamer † | Heavy | 30M | S/–/– | 1d10+5 (E) | 4 | 20 | 2 Full | Flame, Spray, Twin-Linked |
+| Twin Heavy Bolter † | Heavy | 150M | –/–/6 | 1d10+8 (X) | 5 | 120 | 2 Full | Tearing, Twin-Linked |
+| Twin Multi-Melta † | Heavy | 60M | S/–/– | 2d10+16 (E) | 12 | 24 | 2 Full | Blast (1), Melta, Twin-Linked |
+| [Storm Bolter](../weapons/storm-bolter.md) †† | Basic | 90M | S/2/4 | 1d10+5 (X) | 4 | 60 | Full | Storm, Tearing |
+
+† One turret-mounted weapon chosen from the following.
+
+†† The Immolator may take one pintle-mounted storm bolter.
+
+### Special rules
+
+**Holy Upgrades:** If the GM permits, the Immolator may have the Blessed Hull and/or Laud Hailer upgrades (see the Adepta Sororitas Rhino entry for details).
+
+## Description
+
+A vehicle unique to the Sisters of Battle, Immolators serve as both tanks and transports. The adaptable turret design allows for multiple weapon patterns, and Immolators bolster the ranks of the Adepta Sororitas, bringing mobile irepower right where the Sisters need it most.
+
+_Source: DH2 Enemies Within, p. 51_

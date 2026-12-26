@@ -1,0 +1,58 @@
+---
+title: "The Black Reaver"
+slug: the-black-reaver
+type: vehicle
+created: 2026-12-26
+updated: 2026-12-26
+lines: [dh2]
+tags: [vehicle, civilian-and-utility-vehicles, line-dh2]
+sources:
+  - "dh2/dh2-forgotten-gods p51"
+---
+
+# The Black Reaver
+
+**Group:** Civilian and utility vehicles
+
+## Profile
+
+**Type:** Wheeled
+
+| Tactical Speed | Cruising Speed | Manoeuvrability | Structural Integrity | Size |
+|---|---|---|---|---|
+| 10 m | 60 kph | +0 | 30 | Massive |
+
+| Facing | Front | Side | Rear |
+|---|---|---|---|
+| Armour | 30 | 20 | 10 |
+
+**Vehicle traits:** Open Topped, Reinforced, Rugged, Wheeled
+
+**Crew:** Commander, Driver, Gunners, Riggers (20 in all)
+
+**Carrying Capacity:** 30
+
+**Availability:** Unique
+
+**Threat:** 25
+
+### Weapons
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| Shard Cannon | Heavy | 200m | S/–/– | 1d10+10 (R) | 3 | 1 | 1 Full | Innacurate, Recharge, Tearing, Unreliable |
+| [Heavy Stubber](../weapons/heavy-stubber.md) † | Heavy | 200m | –/–/8 | 1d10+4 (I) | 3 | 80 | 2 Full | — |
+
+† Two hull-mounted heavy stubbers fired from the command deck.
+
+### Special rules
+
+**The Power of the Wind:** If the power system of the Black Reaver is damaged, the vehicle is capable of deploying a massive mast and boom array that houses solar-activated fabric sails capable of keeping the Reaver moving until repairs can be made. While moving under sail power, its Cruising Speed and Tactical Speed are halved.
+
+Four shard cannons on modified sponson mounts on either side of the vehicle. Each of the forward pair can fire into either the front or its respective side facing, while each of the rear pair can fire into the rear or its respective side facing.
+
+## Description
+
+Frohrn rules his wandering tribe from the deck of a heavilymodified cargo conveyor that serves as a mobile fortress and strongpoint. From it, he attacks less well-guarded caravans with near impunity. The vehicle bristles with weapons, its flanks studded with gun ports housing the muzzles of ancient cannons, modified to use the ubiquitous shards of primordial glass as ammunition. The prow of its armoured and enclosed cockpit thrusts forward like a belligerent jaw, while the below-deck spaces are crammed with ferocious barbarian warriors. The reputation of the barbarian king’s personal vehicle has spread across the wastes, and when the bulky outline of the Reaver appears above the horizon there are few Desoleum caravans that do not abandon their route for immediate evasive manoeuvres.
+
+_Source: DH2 Forgotten Gods, p. 51_
