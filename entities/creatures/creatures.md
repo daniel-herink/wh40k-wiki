@@ -27,10 +27,13 @@ sources:
   - "dh1/dh1-daemon-hunter"
   - "dh1/dh1-disciples-of-the-dark-gods"
   - "dh1/dh1-edge-of-darkness"
+  - "dh1/dh1-game-master-s-kit"
   - "dh1/dh1-haarlock-s-legacy-01-tattered-fates"
   - "dh1/dh1-haarlock-s-legacy-02-damned-cities"
   - "dh1/dh1-haarlock-s-legacy-03-dead-stars"
   - "dh1/dh1-purge-the-unclean"
+  - "dh1/dh1-shattered-hope-big"
+  - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh1/dh1-the-lathe-worlds"
   - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion"
   - "dh1/dh1-the-radical-s-handbook"
@@ -271,6 +274,7 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | [Sump Hound](sump-hound.md) | DH1 | — | 9 | 4/8/12/24 | DH1 Apostasy Gambit 2: Church of the Damned, p. 39 |
 | [Urvogel](urvogel.md) | DH1 | — | 13 | 4/8/12/24 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 19 |
 | [Vapour Rat](vapour-rat.md) | DH1 | — | 3 | 4/8/12/24 | DH1 Edge of Darkness, p. 42 |
+| [Kalf Sand Devil](kalf-sand-devil.md) | DH1 | Xenos Minima | 7 | 1/2/3/6 | DH1 Game Master's Kit, p. 30 |
 
 ## Eldar
 
@@ -456,6 +460,7 @@ About this group: [Daemons of Nurgle](../creature-categories/daemons-of-nurgle.m
 | [Great Unclean One](great-unclean-one.md) | DW | Master | 273 | 4/8/12/24 | DW Mark of the Xenos, p. 103 |
 | [Great Unclean One](great-unclean-one.md) | BC | Master | 232 | 6/12/18/32 | BC Core Rulebook, p. 358 |
 | [Plaguebearer](plaguebearer.md) | DH1 | Malleus Minoris | 20 | 3/6/9/18 | DH1 Core Rulebook, p. 355 |
+| [Plaguebearer](plaguebearer.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Shattered Hope, p. 27 |
 | [Plaguebearer](plaguebearer.md) | RT | — | 30 | 3/6/9/18 | RT The Navis Primer, p. 142 |
 | [Plaguebearer](plaguebearer.md) | DW | Elite | 30 | 3/6/9/18 | DW Mark of the Xenos, p. 113 |
 | [Plaguebearer](plaguebearer.md) | DW | — | 30 | 4/8/12/24 | DW Rising Tempest, p. 135 |
@@ -607,6 +612,7 @@ About this group: [Mutants](../creature-categories/mutants.md)
 | [Mutant](mutant.md) | DH1 | Hereticus Minima | 12 | 2/4/6/12 | DH1 Core Rulebook, p. 343 |
 | [Mutant](mutant.md) | DW | Troop | 10 | 3/6/9/18 | DW Ark of Lost Souls, p. 118 |
 | [Mutant Abomination](mutant-abomination.md) | DH1 | Hereticus Minoris | 17 | 2/4/6/12 | DH1 Core Rulebook, p. 343 |
+| [Mutant Abomination](mutant-abomination.md) | DH1 | — | 17 | 4/8/12/24 | DH1 Shattered Hope, p. 25 |
 | [Mutant Devotee](mutant-devotee.md) | BC | Troop | 12 | 2/4/6/12 | BC Core Rulebook, p. 361 |
 | [Feral Mutated Cherub](feral-mutated-cherub.md) | BC | Troop | 5 (Magnitude 40) | 6/12/18/36 | BC Core Rulebook, p. 392 |
 | [Chaos Mutant](chaos-mutant.md) | OW | Troop | 12 | 2/4/6/12 | OW Core Rulebook, p. 354 |
@@ -633,6 +639,9 @@ About this group: [Mutants](../creature-categories/mutants.md)
 | [Feral Underhiver](feral-underhiver.md) | DH1 | — | 7 | 3/6/9/18 | DH1 Apostasy Gambit 2: Church of the Damned, p. 40 |
 | [Mutant Terrorist](mutant-terrorist.md) | DH1 | — | 12 | 2/4/6/12 | DH1 Purge the Unclean, p. 131 |
 | [Broken Chains Mutant Thug](broken-chains-mutant-thug.md) | DH1 | — | 12 | 2/4/6/12 | DH1 Purge the Unclean, p. 131 |
+| [Ghiliam](ghiliam.md) | DH1 | Hereticus Minima | 8 | 3/6/9/18 | DH1 The Inquisitor's Handbook, p. 168 |
+| [Mutant Guardsman](mutant-guardsman.md) | DH1 | — | 17 | 2/4/6/12 | DH1 Shattered Hope, p. 22 |
+| [Mutant Miner](mutant-miner.md) | DH1 | — | 10 | 2/4/6/12 | DH1 Shattered Hope, p. 24 |
 
 ## Tech-heresy and constructs
 
@@ -1032,6 +1041,7 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Skrynne Autochthon](skrynne-autochthon.md) | OW | Troop | 10 | 3/6/9/18 | OW Core Rulebook, p. 394 |
 | [Senior Arbitrator](senior-arbitrator.md) | BC | Elite | 11 | 4/8/12/24 | BC Hand of Corruption, p. 129 |
 | [Senior Commander Arbitrator](senior-commander-arbitrator.md) | BC | Master | 25 | 4/8/12/16 | BC Hand of Corruption, p. 130 |
+| [Cyber-Mastiff](cyber-mastiff.md) | DH1 | — | 8 | 4/8/12/24 | DH1 The Inquisitor's Handbook, p. 144 |
 | [Cyber-Mastiff](cyber-mastiff.md) | BC | Troop | 6 | 7/14/21/42 | BC Hand of Corruption, p. 130 |
 | [Manufactoria Skitarii](manufactoria-skitarii.md) | BC | Troop | 15 | 3/6/9/18 | BC Hand of Corruption, p. 131 |
 | [Sister of the Order of Serenity](sister-of-the-order-of-serenity.md) | BC | Troop | 12 | 4/8/12/24 | BC Hand of Corruption, p. 133 |
@@ -1135,6 +1145,7 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Mercenary (Opponent)](mercenary-opponent.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Purge the Unclean, p. 50 |
 | [Coscarla Habworker](coscarla-habworker.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Edge of Darkness, p. 40 |
 | [Scav and Rag Picker](scav-and-rag-picker.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Edge of Darkness, p. 41 |
+| [Baroness Falatrish’s Musketman](baroness-falatrishs-musketman.md) | DH1 | — | 10 | 2/4/6/12 | DH1 Game Master's Kit, p. 13 |
 
 ## Outlaws and renegades
 
@@ -1263,6 +1274,12 @@ About this group: [Servitors and servo-skulls](../creature-categories/servitors-
 | [Drajkon Gun Servitor](drajkon-gun-servitor.md) | DH1 | — | 15 | 1/2/3/6 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 39 |
 | [Drajkon Medicae Servitor](drajkon-medicae-servitor.md) | DH1 | — | 10 | 4/8/12/24 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 45 |
 | [Scalpel Familiar](scalpel-familiar.md) | DH1 | — | 8 | 6/12/18/36 | DH1 Edge of Darkness, p. 44 |
+| [Janus Simulacra](janus-simulacra.md) | DH1 | — | 12 | 3/6/9/18 | DH1 The Inquisitor's Handbook, p. 142 |
+| [Praetorian Battle-Servitor](praetorian-battle-servitor.md) | DH1 | — | 20 | 4/8/12/24 | DH1 The Inquisitor's Handbook, p. 142 |
+| [Psyber-Eagle](psyber-eagle.md) | DH1 | — | 6 | 2/4/6/12 | DH1 The Inquisitor's Handbook, p. 144 |
+| [Guardian-Skull](guardian-skull.md) | DH1 | — | 5 | — | DH1 The Inquisitor's Handbook, p. 145 |
+| [Monotask-Skull](monotask-skull.md) | DH1 | — | 4 | — | DH1 The Inquisitor's Handbook, p. 146 |
+| [Cherubim](cherubim.md) | DH1 | — | 3 | 2/4/6/12 | DH1 The Inquisitor's Handbook, p. 193 |
 
 ## Necrons
 
@@ -1329,3 +1346,4 @@ About this group: [Slaugth](../creature-categories/slaugth.md)
 | [Slaugth Harvest Construct](slaugth-harvest-construct.md) | DH1 | — | 35 | 2/4/6/12 | DH1 Haarlock's Legacy 3: Dead Stars, p. 67 |
 | [Slaugth Intendant Recusant](slaugth-intendant-recusant.md) | DH1 | — | 43 | 5/10/15/30 | DH1 Ascension, p. 208 |
 | [Slaugth Warrior Vassal Construct](slaugth-warrior-vassal-construct.md) | DH1 | — | 25 | 3/6/9/18 | DH1 Ascension, p. 210 |
+| [Slaugth Infiltrator](slaugth-infiltrator.md) | DH1 | — | 27 | 5/10/15/30 | DH1 Game Master's Kit, p. 22 |

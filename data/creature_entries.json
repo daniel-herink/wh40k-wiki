@@ -32117,6 +32117,426 @@
    "stop": "Appendix III: Player Handout COSCARLA DIVISION BRIEFING",
    "group": "Tech-heresy and constructs",
    "kind": "creature"
+  },
+  {
+   "title": "Krass and his Cronies",
+   "book": "dh1-game-master-s-kit",
+   "page": 12,
+   "start": "krASS And hiS cronieS (Krass + 1 Crony per PC)",
+   "profile": "Krass and his Cronies",
+   "chars": [
+    "28",
+    "28",
+    "35",
+    "30",
+    "30",
+    "30",
+    "27",
+    "25",
+    "30"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc",
+   "stop": "So how much then?",
+   "also": [
+    [
+     11,
+     "Krass and his Cronies"
+    ]
+   ]
+  },
+  {
+   "title": "Baroness Falatrish’s Musketman",
+   "book": "dh1-game-master-s-kit",
+   "page": 13,
+   "start": "BAroneSS FAlAtriSh’S muSketmen",
+   "profile": "Baroness Falatrish’s Musketmen",
+   "chars": [
+    "25",
+    "27",
+    "31",
+    "30",
+    "27",
+    "25",
+    "27",
+    "25",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "stop": "The Wharf THE WHARF"
+  },
+  {
+   "title": "Smeed and Smoot",
+   "book": "dh1-game-master-s-kit",
+   "page": 16,
+   "start": "Smeed and Smoot",
+   "profile": "Smeed and Smoot",
+   "chars": [
+    "20",
+    "32",
+    "22",
+    "27",
+    "30",
+    "44",
+    "37",
+    "35",
+    "47"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc",
+   "stop": "The Old Sky-Mill THE OLD SKY-MILL"
+  },
+  {
+   "title": "Slaugth Infiltrator",
+   "book": "dh1-game-master-s-kit",
+   "page": 22,
+   "start": "SlAugth inFiltrAtor",
+   "profile": "Slaugth Infiltrator",
+   "chars": [
+    "38",
+    "32",
+    "48",
+    "58",
+    "53",
+    "50",
+    "40",
+    "62",
+    "21"
+   ],
+   "group": "Slaugth",
+   "kind": "creature",
+   "stop": "Creating Your"
+  },
+  {
+   "title": "Kalf Sand Devil",
+   "book": "dh1-game-master-s-kit",
+   "page": 30,
+   "start": "The Kale Sand Devil",
+   "profile": "Kale Sand Devil",
+   "chars": [
+    "22",
+    "–",
+    "21",
+    "35",
+    "38",
+    "17",
+    "28",
+    "23",
+    "11"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "stop": "Rules for Poisons &"
+  },
+  {
+   "title": "Janus Simulacra",
+   "book": "dh1-the-inquisitor-s-handbook",
+   "page": 142,
+   "start": "The Janus Simulacra",
+   "profile": "Janus Simulacra",
+   "chars": [
+    "30",
+    "30",
+    "40",
+    "50",
+    "30",
+    "20",
+    "30",
+    "35",
+    "20"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "stop": "Praetorian Battle-Servitor"
+  },
+  {
+   "title": "Praetorian Battle-Servitor",
+   "book": "dh1-the-inquisitor-s-handbook",
+   "page": 142,
+   "start": "Praetorian Battle-Servitor",
+   "profile": "Praetorian Battle Servitor",
+   "chars": [
+    "40",
+    "40",
+    "50",
+    "50",
+    "30",
+    "20",
+    "30",
+    "40",
+    "05"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "stop": "Familiars",
+   "edit": [
+    [
+     "(1d5+10; Primitive) and any two of the following—Breacher, Chain Axe, Electro-Flail, Flamer, Heavy Bolter, Heavy Stubber, Melta Gun, Missile Launcher (Frag and Krak), Plasma Gun, or Webber.",
+     "(1d5+10; Primitive). † Armament: Any two of the following—Breacher, Chain Axe, Electro-Flail, Flamer, Heavy Bolter, Heavy Stubber, Melta Gun, Missile Launcher (Frag and Krak), Plasma Gun, or Webber."
+    ]
+   ]
+  },
+  {
+   "title": "Cyber-Mastiff",
+   "book": "dh1-the-inquisitor-s-handbook",
+   "page": 144,
+   "start": "Example Cyber-Familiar: Adeptus Arbites Cyber-Mastiff",
+   "profile": "Cyber Mastiff",
+   "chars": [
+    "35",
+    "–",
+    "40",
+    "35",
+    "20",
+    "17",
+    "35",
+    "30",
+    "–"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "stop": "Psy-Bonded Familiar"
+  },
+  {
+   "title": "Psyber-Eagle",
+   "book": "dh1-the-inquisitor-s-handbook",
+   "page": 144,
+   "start": "Example Psyber-Familiar: Psyber-Eagle",
+   "profile": "Psyber Eagle",
+   "chars": [
+    "35",
+    "–",
+    "18",
+    "26",
+    "45",
+    "15",
+    "40",
+    "25",
+    "–"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "stop": "Servo–Skulls"
+  },
+  {
+   "title": "Guardian-Skull",
+   "book": "dh1-the-inquisitor-s-handbook",
+   "page": 145,
+   "start": "Guardian-Skull",
+   "profile": "Guardian-Skull",
+   "chars": [
+    "35",
+    "35",
+    "10",
+    "20",
+    "40",
+    "15",
+    "35",
+    "20",
+    "–"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "stop": "Life In the Shadow of the Omnissiah",
+   "edit": [
+    [
+     "Primitive), see following. Armour",
+     "Primitive). Armour"
+    ],
+    [
+     "Guard: Follow",
+     "• Guard: Follow"
+    ],
+    [
+     "Search and Destroy: Methodically",
+     "• Search and Destroy: Methodically"
+    ],
+    [
+     "Sentry: Guard",
+     "• Sentry: Guard"
+    ]
+   ]
+  },
+  {
+   "title": "Monotask-Skull",
+   "book": "dh1-the-inquisitor-s-handbook",
+   "page": 146,
+   "start": "Monotask-Skull",
+   "profile": "Monotask-Skull",
+   "chars": [
+    "15",
+    "–",
+    "10",
+    "20",
+    "30",
+    "15",
+    "35",
+    "20",
+    "–"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "until": "Table 5–5",
+   "edit": [
+    [
+     "listed here: Auger: The",
+     "listed here. † Auger: The"
+    ]
+   ]
+  },
+  {
+   "title": "Ghiliam",
+   "book": "dh1-the-inquisitor-s-handbook",
+   "page": 168,
+   "start": "Ghiliam",
+   "profile": "Ghiliam",
+   "chars": [
+    "24",
+    "18",
+    "28",
+    "30",
+    "30",
+    "18",
+    "24",
+    "20",
+    "10"
+   ],
+   "group": "Mutants",
+   "kind": "creature",
+   "stop": "Gear of the Bilge Scum"
+  },
+  {
+   "title": "Cherubim",
+   "book": "dh1-the-inquisitor-s-handbook",
+   "page": 193,
+   "start": "Cherubim",
+   "profile": "Cherubim",
+   "chars": [
+    "10",
+    "10",
+    "16",
+    "20",
+    "28",
+    "16",
+    "27",
+    "22",
+    "10"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "stop": "Drusine Incense"
+  },
+  {
+   "title": "Mutant Guardsman",
+   "book": "dh1-shattered-hope-big",
+   "page": 22,
+   "start": "Mutant Guardsman",
+   "profile": "Mutant Guardsman",
+   "chars": [
+    "27",
+    "22",
+    "51",
+    "46",
+    "22",
+    "22",
+    "30",
+    "25",
+    "15"
+   ],
+   "group": "Mutants",
+   "kind": "creature",
+   "stop": "Development",
+   "edit": [
+    [
+     "1d10+5; Primitive weapon",
+     "1d10+5; Primitive"
+    ]
+   ]
+  },
+  {
+   "title": "Mutant Miner",
+   "book": "dh1-shattered-hope-big",
+   "page": 24,
+   "start": "Mutants",
+   "profile": "Mutants",
+   "chars": [
+    "22",
+    "22",
+    "36",
+    "36",
+    "22",
+    "22",
+    "30",
+    "25",
+    "20"
+   ],
+   "group": "Mutants",
+   "kind": "creature",
+   "stop": "Development",
+   "edit": [
+    [
+     "Crowbars (Primitive Weapon; 1d10+3)",
+     "Crowbars (1d10+3; Primitive)"
+    ],
+    [
+     "(Pistol [SP]; Range-30m; Rate of Fire-Single shot per round; Damage-1d10+3; Penalty-0; Shots per Clip-6 shots; Reload-2 Full actions)",
+     "(Pistol; 30m; S/–/–; 1d10+3; Pen 0; Clip 6; Rld 2 Full)"
+    ]
+   ]
+  },
+  {
+   "title": "Mutant Abomination",
+   "book": "dh1-shattered-hope-big",
+   "page": 25,
+   "start": "Mutant Abomination",
+   "profile": "Mutant Abomination",
+   "chars": [
+    "27",
+    "22",
+    "41",
+    "36",
+    "42",
+    "22",
+    "30",
+    "25",
+    "15"
+   ],
+   "group": "Mutants",
+   "kind": "creature",
+   "stop": "11. The Antithesis Stone",
+   "edit": [
+    [
+     "Natural weapons (Primitive; Claws and Fangs; Damage-1d10+4)",
+     "Claws and Fangs (1d10+4; Primitive)"
+    ]
+   ]
+  },
+  {
+   "title": "Plaguebearer",
+   "book": "dh1-shattered-hope-big",
+   "page": 27,
+   "start": "Plaguebearer",
+   "profile": "Plaguebearer",
+   "chars": [
+    "35",
+    "25",
+    "35",
+    "30",
+    "30",
+    "30",
+    "45",
+    "40",
+    "10"
+   ],
+   "group": "Daemons of Nurgle",
+   "kind": "creature",
+   "stop": "Conclusion and Final Notes",
+   "split": true
   }
  ],
  "maxims": [

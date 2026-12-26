@@ -68,6 +68,7 @@ sources:
 - [Harrowhound](../creatures/harrowhound.md) (BC)
 - [Hollow Land Revenant](../creatures/hollow-land-revenant.md) (DW)
 - [Horse](../creatures/horse.md) (OW)
+- [Kalf Sand Devil](../creatures/kalf-sand-devil.md) (DH1)
 - [Killian’s Bane](../creatures/killians-bane.md) (RT)
 - [Krieg Death Rider Horse](../creatures/krieg-death-rider-horse.md) (OW)
 - [Kursian Warp Hound](../creatures/kursian-warp-hound.md) (BC)

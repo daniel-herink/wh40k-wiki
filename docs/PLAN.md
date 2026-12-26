@@ -75,3 +75,5 @@ Goal: extract everything usable: weapons and armour (priority 1), then talents/t
 - Named Dreadnoughts (user, 2026-12-26) stay named characters and link to the Dreadnought's vehicle page.
 - Left as printed: Arco-flagellant (Blood of Martyrs p. 123), Active Mode: raised (8) over Strength and Toughness, but the Traits list Unnatural Strength and Unnatural Agility.
 - Left as printed: Hosteller Maxus Drayelock (Edge of Darkness p. 41), hatchet "1d102" (probably 1d10+2; checked in the PDF). Read as a zero: Downhive Dreg (p. 42), "1d1o".
+- Kalf Sand Devil (Game Master's Kit p. 30): the profile heading prints "Kale", the title and the text "Kalf" (the world); the page uses Kalf.
+- Shattered Hope: the four ready-made player characters (Mir, Ishmael, Xanthia, Cimbria) have no pages; the same for the two characters of the SH Extra Characters sheet.

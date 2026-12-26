@@ -132,7 +132,7 @@ DW_LOOSE = ["dw-achilusassault", "dw-arkoflostsouls", "dw-emperorprotects", "dw-
 RT_LOOSE = ["rt-dark-frontier", "rt-edgeoftheabyss", "rt-faithandcoin", "rt-forsaken-bounty", "rt-hostileacquisitions", "rt-intothestorm", "rt-lure-of-the-expanse", "rt-lure-of-the-expanse-traitor-s-nexus", "rt-shedding-light", "rt-stars-of-inequity", "rt-taucharacterguide", "rt-the-navis-primer", "rt-the-soul-reaver", "rt-thegamemasterskit-sourcebook", "rt-twilight-crusade", "rt-warpstorm-1-the-frozen-reaches", "rt-warpstorm-2-citadel-of-skulls", "rt-warpstorm-3-fallen-suns"]      # these print special rules without a dagger
 
 
-DH1_LOOSE = ["dh1-apostasy-gambit-1-the-black-sepulchre", "dh1-apostasy-gambit-2-church-of-the-damned", "dh1-apostasy-gambit-3-the-chaos-commandment", "dh1-ascension", "dh1-blood-of-martyrs", "dh1-book-of-judgement", "dh1-daemon-hunter", "dh1-disciples-of-the-dark-gods", "dh1-edge-of-darkness", "dh1-haarlock-s-legacy-01-tattered-fates", "dh1-haarlock-s-legacy-02-damned-cities", "dh1-haarlock-s-legacy-03-dead-stars", "dh1-purge-the-unclean", "dh1-the-lathe-worlds", "dh1-the-lost-dataslate-the-lathe-worlds-companion", "dh1-the-radical-s-handbook"]
+DH1_LOOSE = ["dh1-apostasy-gambit-1-the-black-sepulchre", "dh1-apostasy-gambit-2-church-of-the-damned", "dh1-apostasy-gambit-3-the-chaos-commandment", "dh1-ascension", "dh1-blood-of-martyrs", "dh1-book-of-judgement", "dh1-daemon-hunter", "dh1-disciples-of-the-dark-gods", "dh1-edge-of-darkness", "dh1-game-master-s-kit", "dh1-haarlock-s-legacy-01-tattered-fates", "dh1-haarlock-s-legacy-02-damned-cities", "dh1-haarlock-s-legacy-03-dead-stars", "dh1-purge-the-unclean", "dh1-shattered-hope-big", "dh1-the-inquisitor-s-handbook", "dh1-the-lathe-worlds", "dh1-the-lost-dataslate-the-lathe-worlds-companion", "dh1-the-radical-s-handbook"]
 
 
 def dh1_repairs(b, rows):
@@ -144,6 +144,28 @@ def dh1_repairs(b, rows):
     for n, (p, x) in enumerate(rows):                        # "20 20 30 30 30 20 30 30 3 0", "... 25 – –"
         if re.fullmatch(r"[\d()_*–—\- ]{15,}", x):
             rows[n] = (p, re.sub(r"(\d) (\d)$", r"\1\2", re.sub(r"[–—] [–—]$", "––", x)))
+    head = "#### WS BS S T Ag Int Per WP Fel"
+    if b == "dh1-the-inquisitor-s-handbook":                 # two profiles side by side on p. 142
+        i, j = at(142, "#### Janus Simulacra Profile"), at(142, "Movement: 4/8/12/24 Wounds: 20")
+        t = rows[i:j + 1]
+        text = next(r for r in t if r[1].startswith("While the more commonly"))
+        first = next(r for r in t if r[1].startswith("Movement: 3/6/9/18 Wounds: 12"))
+        rows[i:j + 1] = [t[0], (142, head), (142, "30 30 40 50 30 20 30 35 20"), first, (142, "#### Praetorian Battle-Servitor"), text,
+                         (142, "#### Praetorian Battle Servitor Profile"), (142, head), (142, "(10) (10) 40 40 50 50 30 20 30 40 05"), (142, re.sub(r" 141$", "", t[-1][1]))]
+    if b == "dh1-game-master-s-kit":                         # the end of the profile of Smeed and Smoot stands in front of it
+        i, j = at(16, "Talents: Basic Weapon Training (SP). Armour: Flak vest"), at(16, "Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Barter")
+        t = rows[i:j + 1]
+        rows[i:j + 1] = [(16, "#### Smeed and Smoot"), t[1], (16, "#### Smeed and Smoot Profile"), (16, head), (16, "20 32 22 27 30 44 37 35 47"),
+                         (16, t[-1][1] + " " + t[0][1].removesuffix(" Smeed and Smoot Profile"))]
+    if b == "dh1-shattered-hope-big":
+        i = at(27, "Bloated and malformed")                  # the description stands inside the profile
+        text = rows.pop(i)
+        rows.insert(at(27, "#### Plaguebearer") + 1, text)
+        for n in range(1, len(rows)):                        # "Main Profile" under the name of the creature
+            if rows[n][1] == "Main Profile":
+                name = next(x for _, x in reversed(rows[:n]) if x.startswith("#"))
+                rows[n] = (rows[n][0], "#### " + name.lstrip("# ") + " Profile")
+        rows = [(p, x.replace("4/6/12; Wounds", "4/6/12 Wounds")) for p, x in rows]
     if b == "dh1-purge-the-unclean":                         # two profiles side by side: both tables first, then both texts
         i, j = at(89, "#### Lithorg & Marbrosa Profile"), at(89, "Movement: 4/8/12/24 Wounds: 12 Skills: Concealment")
         t = rows[i:j + 1]

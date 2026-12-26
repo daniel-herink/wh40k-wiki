@@ -8,6 +8,7 @@ lines: [dh1, rt, dw, bc]
 tags: [creature, daemons-of-nurgle, line-dh1, line-rt, line-dw, line-bc]
 sources:
   - "dh1/dh1-core-rulebook p355"
+  - "dh1/dh1-shattered-hope-big p27"
   - "rt/rt-the-navis-primer p142"
   - "dw/dw-markofthexenos p113"
   - "dw/dw-risingtempest p135"
@@ -23,7 +24,8 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 | 35 | 25 | 35 | 50 | 30 | 30 | 45 | 40 | 10 | 20 | 3/6/9/18 | — | Malleus Minoris |
+| DH1 Core Rulebook | 35 | 25 | 35 | 50 | 30 | 30 | 45 | 40 | 10 | 20 | 3/6/9/18 | — | Malleus Minoris |
+| DH1 Shattered Hope | 35 | 25 | 35 | 30 | 30 | 30 | 45 | 40 | 10 | 10 | 3/6/9/18 | — | — |
 | RT | 45 | 30 | 43 (8) | 55 (15) | 30 | 30 | 30 | 30 | 10 | 30 | 3/6/9/18 | None | — |
 | DW Mark of the Xenos | 45 | 30 | 43 (8) | 55 (15) | 30 | 30 | 30 | 30 | 10 | 30 | 3/6/9/18 | — | Elite |
 | DW Rising Tempest | 45 | 40 | 40 (8) | 50 | 40 | 30 | 45 | 40 | 10 | 30 | 4/8/12/24 | Plated Hide Butcher’s Apron (4 Body, 4 Legs) | — |
@@ -31,7 +33,7 @@ sources:
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
-## Dark Heresy (1st ed.)
+## Dark Heresy (1st ed.) – Core Rulebook
 
 ### Profile
 
@@ -73,6 +75,52 @@ _Source: DH1 Core Rulebook, p. 355_
 Bloated and malformed, clutching rusted butcher blades and glaring out with a single milky-white eye, these foulest of Daemons are walking incubators of the most terrible diseases and excrescence, serving Nurgle, Chaos power of decay and contagion.
 
 _Source: DH1 Core Rulebook, p. 355_
+
+## Dark Heresy (1st ed.) – Shattered Hope
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 35 | 25 | 35 | 30 | 30 | 30 | 45 | 40 | 10 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 10
+
+**Skills:** Awareness (Per), Psyniscience (WP), Speak Language (any one) (Int)
+
+**Traits:** [Daemonic](../traits/daemonic.md) (TB 6), [Dark-Sight](../traits/dark-sight.md), Daemonic Presence, [Fear](../traits/fear.md), [From Beyond](../traits/from-beyond.md), Infected Wounds, [Natural Weapons](../traits/natural-weapons.md) (Teeth or Claws), [Warp Instability](../traits/warp-instability.md)
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Claws and Teeth | 1d10+3 | — | Primitive |
+
+_Source: DH1 Shattered Hope, p. 27_
+
+### Description
+
+Bloated and malformed, clutching rusted butcher blades and glaring out with a single milkywhite eye, these foulest of daemons are walking incubators of the most terrible diseases and excrescence, serving as they do Nurgle, Chaos power of decay and contagion.
+
+**Daemonic Presence:** All creatures within 20 metres see phantasmal flies with human faces swarm about them, landing on and biting their flesh. As a result, they take a –10 penalty to Will Power Tests.
+
+**Infected Wounds:** Any injuries inflicted by a plaguebearer automatically become infected.
+
+#### Plaguebearer Traits
+
+The plaguebearer has the following traits.
+
+**Daemonic:** The plaguebearer’s Toughness Bonus is double against all attacks except for holy, psychic, and force weapons.
+
+**Dark-Sight:** The plaguebearer can see perfectly in darkness.
+
+**Fear:** All creatures that behold this daemon must take a Will Power test or flee in fear.
+
+**From Beyond:** Daemons are immune to fear, pinning, insanity points, and psychic powers used to cloud, control, or delude their minds.
+
+**Warp Instability:** If the plaguebearer takes damage and does not deal damage to another creatures by the end of its next turn, it must make a Will Power Test. The creature takes 1 damage for failure, plus 1 damage for every 10 points by which it failed. If this would deal damage equal to or in excess of its Wounds, it is cast back into the Warp.
+
+_Source: DH1 Shattered Hope, p. 27_
 
 ## Rogue Trader
 

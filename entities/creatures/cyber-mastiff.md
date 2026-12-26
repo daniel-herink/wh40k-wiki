@@ -3,10 +3,11 @@ title: "Cyber-Mastiff"
 slug: cyber-mastiff
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [bc]
-tags: [creature, people-of-the-imperium, line-bc]
+updated: 2026-12-26
+lines: [dh1, bc]
+tags: [creature, people-of-the-imperium, line-dh1, line-bc]
 sources:
+  - "dh1/dh1-the-inquisitor-s-handbook p144"
   - "bc/bc-hand-of-corruption p130"
 ---
 
@@ -14,7 +15,52 @@ sources:
 
 **Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 35 | — | 40 | 35 | 20 | 17 | 35 | 30 | — | 8 | 4/8/12/24 | Head 6, Forelegs 6, Body 6, Hindlegs 6 | — |
+| BC | 45 | — | 40 | 30 | 40 | 15 | 50 | 25 | — | 6 | 7/14/21/42 | 6 (All) | Troop |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.)
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 35 | — | 40 | 35 | 20 | 17 | 35 | 30 | — |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 8
+
+**Skills:** Awareness (Per +10), Concealment (Ag +10), Silent Move (Ag +10), Swim (S), Tracking (Int +20)
+
+**Talents:** [Double Team](../talents/double-team.md), [Fearless](../talents/fearless.md)
+
+**Traits:** Armour Plated, [Brutal Charge](../traits/brutal-charge.md), Enhanced Senses (Smell), [Machine](../traits/machine.md) (4), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (Scrawny)
+
+**Armour:** Head 6, Forelegs 6, Body 6, Hindlegs 6
+
+**Gear:** (Implanted) IR vision implant, filter plugs
+
+| Weapon | Damage | Pen |
+|---|---|---|
+| Bite | 1d10+3 R | — |
+
+_Source: DH1 The Inquisitor's Handbook, p. 144_
+
+### Description
+
+Cyber-mastiffs are usually deployed under the control of Adeptus Arbites or enforcer units to bring down recidivists and heretics. Shaped in the form of a hound made of metal and guided by the brain and nervous system of a hunting creature, they are a fearsome extension of the Emperor’s law, and a truly terrible sight to see unleashed.
+
+_Source: DH1 The Inquisitor's Handbook, p. 144_
+
+## Black Crusade
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -44,7 +90,7 @@ sources:
 
 _Source: BC Hand of Corruption, p. 130_
 
-## Description
+### Description
 
 Used extensively by the Arbites, these loyal constructs combine the finest points of living predatory companion animals and the high machine arts of the Priesthood of Mars. These individuals feature in Chapters II and III.
 

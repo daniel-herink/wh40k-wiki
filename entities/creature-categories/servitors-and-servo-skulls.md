@@ -21,6 +21,7 @@ sources:
   - "dh1/dh1-disciples-of-the-dark-gods"
   - "dh1/dh1-edge-of-darkness"
   - "dh1/dh1-haarlock-s-legacy-01-tattered-fates"
+  - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh1/dh1-the-lathe-worlds"
   - "dh1/dh1-the-radical-s-handbook"
   - "dw/dw-achilusassault"
@@ -45,6 +46,7 @@ sources:
 - [C.A.T. Unit](../creatures/c-a-t-unit.md) (DH1)
 - [Calligraphus Servitor](../creatures/calligraphus-servitor.md) (DH1)
 - [Cargo Servitor](../creatures/cargo-servitor.md) (DH1)
+- [Cherubim](../creatures/cherubim.md) (DH1)
 - [Combat Servitor](../creatures/combat-servitor.md) (DH1)
 - [Communications Servitor](../creatures/communications-servitor.md) (DH1)
 - [Contego-Pattern Bomb Disposal Servitor](../creatures/contego-pattern-bomb-disposal-servitor.md) (DH1)
@@ -58,6 +60,7 @@ sources:
 - [Excruciator Servitor](../creatures/excruciator-servitor.md) (DH1)
 - [Feral Cyber Cherub](../creatures/feral-cyber-cherub.md) (DH1)
 - [Grapplehawk](../creatures/grapplehawk.md) (RT)
+- [Guardian-Skull](../creatures/guardian-skull.md) (DH1)
 - [Gun Servitor](../creatures/gun-servitor.md) (DH1)
 - [Harrier-Skull](../creatures/harrier-skull.md) (DH1)
 - [House Thrungg Gun-Servitor](../creatures/house-thrungg-gun-servitor.md) (DH1)
@@ -65,17 +68,21 @@ sources:
 - [Industrial/Mining Servitor](../creatures/industrial-mining-servitor.md) (DW)
 - [Iniquity-Pattern Combat Servitor](../creatures/iniquity-pattern-combat-servitor.md) (RT)
 - [Iniquity-Pattern Industrial Servitor](../creatures/iniquity-pattern-industrial-servitor.md) (RT)
+- [Janus Simulacra](../creatures/janus-simulacra.md) (DH1)
 - [Kill-Protocol Servitor](../creatures/kill-protocol-servitor.md) (DW)
 - [Lathe-Pattern Murder Servitor](../creatures/lathe-pattern-murder-servitor.md) (RT)
 - [Malfi-Pattern Eliminator-Mastiff](../creatures/malfi-pattern-eliminator-mastiff.md) (DH1)
 - [Medicae Servitor](../creatures/medicae-servitor.md) (BC)
 - [Ministorum Choir Drone](../creatures/ministorum-choir-drone.md) (DH1)
 - [Monotask Servitor](../creatures/monotask-servitor.md) (DW)
+- [Monotask-Skull](../creatures/monotask-skull.md) (DH1)
 - [Murder Servitor](../creatures/murder-servitor.md) (BC, OW)
 - [Murderous Cherubim](../creatures/murderous-cherubim.md) (DH1)
 - [Nikaea’s Servitor](../creatures/nikaeas-servitor.md) (DH1)
 - [Ore Corps 358 Gun-Thrall](../creatures/ore-corps-358-gun-thrall.md) (BC)
 - [Penitent Engine](../creatures/penitent-engine.md) (DH1, DH1)
+- [Praetorian Battle-Servitor](../creatures/praetorian-battle-servitor.md) (DH1)
+- [Psyber-Eagle](../creatures/psyber-eagle.md) (DH1)
 - [Remidium-Pattern Medicae Servitor](../creatures/remidium-pattern-medicae-servitor.md) (DH1)
 - [Repair Servitor](../creatures/repair-servitor.md) (DH1)
 - [Roche Combat Servitor](../creatures/roche-combat-servitor.md) (DH1)

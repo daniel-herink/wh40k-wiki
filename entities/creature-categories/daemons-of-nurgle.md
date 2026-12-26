@@ -12,6 +12,7 @@ sources:
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
   - "dh1/dh1-daemon-hunter"
+  - "dh1/dh1-shattered-hope-big"
   - "dw/dw-achilusassault"
   - "dw/dw-markofthexenos"
   - "dw/dw-risingtempest"
@@ -32,7 +33,7 @@ sources:
 - [Nurgling](../creatures/nurgling.md) (DH1, DH1, RT, DW, BC)
 - [Plague Drone](../creatures/plague-drone.md) (BC)
 - [Plague Tower](../creatures/plague-tower.md) (BC)
-- [Plaguebearer](../creatures/plaguebearer.md) (DH1, RT, DW, DW, BC)
+- [Plaguebearer](../creatures/plaguebearer.md) (DH1, DH1, RT, DW, DW, BC)
 - [Priornite](../creatures/priornite.md) (BC)
 
 ## Named characters

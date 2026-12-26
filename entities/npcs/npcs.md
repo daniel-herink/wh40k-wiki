@@ -24,6 +24,7 @@ sources:
   - "dh1/dh1-creatures-anathema"
   - "dh1/dh1-disciples-of-the-dark-gods"
   - "dh1/dh1-edge-of-darkness"
+  - "dh1/dh1-game-master-s-kit"
   - "dh1/dh1-haarlock-s-legacy-01-tattered-fates"
   - "dh1/dh1-haarlock-s-legacy-02-damned-cities"
   - "dh1/dh1-haarlock-s-legacy-03-dead-stars"
@@ -250,6 +251,8 @@ About this group: [Outlaws and renegades](../creature-categories/outlaws-and-ren
 | [Theodosia](theodosia.md) | DH1 | — | 18 | 5/10/15/30 | DH1 Purge the Unclean, p. 49 |
 | [Lady D](lady-d.md) | DH1 | — | 12 | 4/8/12/24 | DH1 Purge the Unclean, p. 88 |
 | [Gang Boss “Chord” Luntz](gang-boss-chord-luntz.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Edge of Darkness, p. 44 |
+| [Krass and his Cronies](krass-and-his-cronies.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Game Master's Kit, p. 12 |
+| [Smeed and Smoot](smeed-and-smoot.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Game Master's Kit, p. 16 |
 
 ## People of the Imperium
 

@@ -3,19 +3,31 @@ title: "Mutant Abomination"
 slug: mutant-abomination
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1]
 tags: [creature, mutants, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p343"
   - "dh1/dh1-core-rulebook p344"
+  - "dh1/dh1-shattered-hope-big p25"
 ---
 
 # Mutant Abomination
 
 **Group:** [Mutants](../creature-categories/mutants.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 27 | 22 | 41 | 36 | 22 | 18 | 30 | 25 | 15 | 17 | 2/4/6/12 | — | Hereticus Minoris |
+| DH1 Shattered Hope | 27 | 22 | 41 | 36 | 42 | 22 | 30 | 25 | 15 | 17 | 4/8/12/24 | — | — |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.) – Core Rulebook
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -46,8 +58,42 @@ sources:
 
 _Source: DH1 Core Rulebook, p. 343_
 
-## Description
+### Description
 
 Worse by far than any tragic unfortunate, born twisted from the effects of pollutants and radiation, is the mutant struck down and remade by the influence of the warp. These are the lost and damned; their bodies have become the clay of an insane and macabre sculptor, and their minds and souls tainted beyond salvation.
 
 _Source: DH1 Core Rulebook, p. 343–344_
+
+## Dark Heresy (1st ed.) – Shattered Hope
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 27 | 22 | 41 | 36 | 42 | 22 | 30 | 25 | 15 |
+
+**Corruption Points:** 8
+
+**Insanity Points:** 12
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 17
+
+**Skills:** Awareness (Per), Ciphers (Occult) (Int), Climb (S), Common Lore (Underworld) (Int), Concealment (Ag), Silent Move (Ag), Speak Language (Low Gothic) (Int), Survival (Int)
+
+**Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (SP)
+
+**Traits:** Mutation (Claws and Fangs)
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Claws and Fangs | 1d10+4 | — | Primitive |
+
+_Source: DH1 Shattered Hope, p. 25_
+
+### Description
+
+The trick with this encounter is, the promethium tanks. Should the characters miss with one of their ranged attacks, they have a 50% chance of setting off an uncontrollable explosion that will spell the end of them, but also everyone and everything else in this corrupted place. If the characters want to live however, they’re going to have to fight this thing with melee weapons.
+
+_Source: DH1 Shattered Hope, p. 25_
