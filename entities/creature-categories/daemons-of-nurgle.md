@@ -11,6 +11,7 @@ sources:
   - "bc/bc-tome-of-decay"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
+  - "dh1/dh1-daemon-hunter"
   - "dw/dw-achilusassault"
   - "dw/dw-markofthexenos"
   - "dw/dw-risingtempest"
@@ -25,10 +26,10 @@ sources:
 
 ## Creatures
 
-- [Beast of Nurgle](../creatures/beast-of-nurgle.md) (RT, BC)
+- [Beast of Nurgle](../creatures/beast-of-nurgle.md) (DH1, RT, BC)
 - [Blight Drone](../creatures/blight-drone.md) (BC)
 - [Great Unclean One](../creatures/great-unclean-one.md) (DW, BC)
-- [Nurgling](../creatures/nurgling.md) (DH1, RT, DW, BC)
+- [Nurgling](../creatures/nurgling.md) (DH1, DH1, RT, DW, BC)
 - [Plague Drone](../creatures/plague-drone.md) (BC)
 - [Plague Tower](../creatures/plague-tower.md) (BC)
 - [Plaguebearer](../creatures/plaguebearer.md) (DH1, RT, DW, DW, BC)

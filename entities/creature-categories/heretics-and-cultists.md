@@ -79,6 +79,7 @@ sources:
 - [Pox Tribe Soldier of Pyurultide](../creatures/pox-tribe-soldier-of-pyurultide.md) (BC)
 - [Psychic Rabble](../creatures/psychic-rabble.md) (DW)
 - [Reborn Cultist](../creatures/reborn-cultist.md) (DW)
+- [Red Redemption Cultist](../creatures/red-redemption-cultist.md) (DH1)
 - [Renegade Militia](../creatures/renegade-militia.md) (DW)
 - [Revelator](../creatures/revelator.md) (DH1)
 - [Saynay Sorcerer](../creatures/saynay-sorcerer.md) (RT)
@@ -103,6 +104,7 @@ sources:
 - [Thrall Wizard](../creatures/thrall-wizard.md) (BC)
 - [Vault Guardian](../creatures/vault-guardian.md) (RT)
 - [Vile Savant](../creatures/vile-savant.md) (DH1)
+- [Vitrian Covenant Cultist](../creatures/vitrian-covenant-cultist.md) (DH1)
 - [Warp Guide](../creatures/warp-guide.md) (RT)
 - [Warp Puppet](../creatures/warp-puppet.md) (RT)
 - [Warp Witch](../creatures/warp-witch.md) (RT)
@@ -137,6 +139,7 @@ sources:
 - [Lady Nepythys](../npcs/lady-nepythys.md) (BC)
 - [Lady Solace](../npcs/lady-solace.md) (DH1)
 - [Loven Valstor](../npcs/loven-valstor.md) (BC)
+- [Master Rothber Sydom](../npcs/master-rothber-sydom.md) (DH1)
 - [Master Zentos Cyran](../npcs/master-zentos-cyran.md) (DH1)
 - [Mendacious Oracle Renkard Copax](../npcs/mendacious-oracle-renkard-copax.md) (BC)
 - [Orden, Thrall of the Psycharus](../npcs/orden-thrall-of-the-psycharus.md) (RT)
@@ -152,12 +155,14 @@ sources:
 - [Slade Mortia](../npcs/slade-mortia.md) (RT)
 - [Somni](../npcs/somni.md) (BC)
 - [The Axe-Bearer](../npcs/the-axe-bearer.md) (BC)
+- [The Burning Princess](../npcs/the-burning-princess.md) (DH1)
 - [The Entomancer](../npcs/the-entomancer.md) (BC)
 - [Titus Nefandiel](../npcs/titus-nefandiel.md) (DH1)
 - [Torq and Siegmund Felthan](../npcs/torq-and-siegmund-felthan.md) (RT)
 - [Tymarch](../npcs/tymarch.md) (BC)
 - [Vaiuri M’atua](../npcs/vaiuri-matua.md) (BC)
 - [Vycraft](../npcs/vycraft.md) (BC)
+- [Zashlun, Shroud Mistress of the Pale Throng](../npcs/zashlun-shroud-mistress-of-the-pale-throng.md) (DH1)
 
 ## Deathwatch
 

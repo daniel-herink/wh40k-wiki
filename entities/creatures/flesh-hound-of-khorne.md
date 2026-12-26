@@ -3,11 +3,12 @@ title: "Flesh Hound of Khorne"
 slug: flesh-hound-of-khorne
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc]
 tags: [creature, daemons-of-khorne, line-dh1, line-rt, line-dw, line-bc]
 sources:
   - "dh1/dh1-creatures-anathema p120"
+  - "dh1/dh1-daemon-hunter p101"
   - "rt/rt-thekoronusbestiary p120"
   - "rt/rt-warpstorm-2-citadel-of-skulls p63"
   - "rt/rt-warpstorm-2-citadel-of-skulls p64"
@@ -23,7 +24,8 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 | 45 | — | 45 (8) | 40 (8) | 30 | 15 | 60 | 40 | 09 | 15 | 7/14/28/56 | None (All 4) | Malleus Minoris |
+| DH1 Creatures Anathema | 45 | — | 45 (8) | 40 (8) | 30 | 15 | 60 | 40 | 09 | 15 | 7/14/28/56 | None (All 4) | Malleus Minoris |
+| DH1 Daemon Hunter | 45 | — | 45 (8) | 40 (8) | 30 | 15 | 60 | 40 | 09 | 15 | 7/14/28/56 | None (All 4) | Malleus Minoris |
 | RT The Koronus Bestiary | 49 | — | 45 (8) | 40 (8) | 30 (6) | 15 | 60 | 40 | 10 | 15 | 8/16/24/48 | None (all 4) | — |
 | RT Warpstorm 2: Citadel of Skulls | 45 | — | 45 (8) | 40 (8) | 30 | 15 | 60 | 40 | 09 | 15 | 7/14/28/56 | Natural Armour (4 all) | — |
 | DW | 45 | — | 45 (8) | 40 (8) | 40 | 15 | 60 | 40 | 10 | 15 | 9/18/27/54 | None (all 4) | — |
@@ -31,7 +33,7 @@ sources:
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
-## Dark Heresy (1st ed.)
+## Dark Heresy (1st ed.) – Creatures Anathema
 
 ### Profile
 
@@ -76,6 +78,46 @@ Few are foolish enough to deliberately offend the Lord of the Skull Throne. On c
 An Adept of the Imperium has called on the Inquisition for aid. He is pursued, he claims, by enormous Hounds that appear wherever he is and terrorise him. For weeks, they have dogged his trail, attacking and killing, but never attacking him personally. Always, they allow him to escape, though it is obvious they could have taken him at any time. What purpose have the Flesh Hounds for taunting a lowly Adept? It could be some elaborate trap for the Acolytes...
 
 _Source: DH1 Creatures Anathema, p. 120_
+
+## Dark Heresy (1st ed.) – Daemon Hunter
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 45 | — | 45 (8) | 40 (8) | 30 | 15 | 60 | 40 | 09 |
+
+**Movement:** 7/14/28/56
+
+**Wounds:** 15
+
+**Skills:** Awareness (Per) +20
+
+**Talents:** [Frenzy](../talents/frenzy.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Bestial](../traits/bestial.md), Blood for the Blood God, Collar of Khorne, [Daemonic](../traits/daemonic.md) (TB 8), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 2, [From Beyond](../traits/from-beyond.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Armour](../traits/natural-armour.md) 4, [Natural Weapons](../traits/natural-weapons.md) (Claws and Teeth), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (Hulking), [Unnatural Senses](../traits/unnatural-senses.md) (30 Metres), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Warp Instability](../traits/warp-instability.md)
+
+**Armour:** None (All 4)
+
+**Threat Rating:** Malleus Minoris
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Teeth and Claws | 1d10+8 R | — | Tearing |
+
+#### Special rules
+
+**Blood for the Blood God:** Creatures of Khorne suffer no penalties from gore and blood—all critical hit effects involving gore and blood (such as requiring an Agility Test not to fall over) do not apply to creatures of Khorne.
+
+**Collar of Khorne:** The Flesh Hound does not suffer extra damage from the Psy Rating of a wielder of a force weapon. In addition, any Psychic Powers used against the Flesh Hound have their Threshold increased by 10. The Flesh Hound’s Daemonic trait is not ignored by force weapons unless the wielder succeeds at a Difficult (-10) Willpower Test.
+
+_Source: DH1 Daemon Hunter, p. 101_
+
+### Description
+
+Few are foolish enough to deliberately offend the Lord of the Skull Throne. On countless worlds across the Calixis Sector, terrified men and women tell stories around glowing campfires or in the dark alleys of dingy habs about the Blood Lord’s ire. To invoke his unquenchable wrath, they whisper, is to invite retribution in the form of his chosen hunters, the dreaded Flesh Hounds. Flesh Hounds, it is said, are fierce and bestial daemons, with a sinuous, wolf-like form, thick, scaled hides, and a blunt maw full of sharp, shredding teeth. They roam the Immaterium in packs, never resting, always hunting. At times, Khorne summons them to the Skull Throne, as a packmaster might call his dogs. He gives his hounds the scent of the blood of some doomed soul, and unleashes them upon the world.
+
+_Source: DH1 Daemon Hunter, p. 101_
 
 ## Rogue Trader – The Koronus Bestiary
 

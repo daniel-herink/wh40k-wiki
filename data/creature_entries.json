@@ -27680,6 +27680,1836 @@
    "stop": "Appendix III: Player Handouts",
    "group": "Heretics and cultists",
    "kind": "creature"
+  },
+  {
+   "title": "The Burning Princess",
+   "book": "dh1-ascension",
+   "page": 198,
+   "start": "The Burning Princess",
+   "profile": "The Burning Princess",
+   "chars": [
+    "25",
+    "35",
+    "28",
+    "32",
+    "35",
+    "40",
+    "37",
+    "75",
+    "26"
+   ],
+   "bonus": {
+    "WP": 14
+   },
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Eversor Assassin",
+   "book": "dh1-ascension",
+   "page": 199,
+   "start": "Eversor Assassin",
+   "profile": "Eversor Assassin",
+   "chars": [
+    "70",
+    "70",
+    "45",
+    "45",
+    "58",
+    "30",
+    "52",
+    "50",
+    "01"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "edit": [
+    [
+     "Executor Pistol (Pistol; either 30m S/2/–, d10+5 X, Pen 4, Clip 8, Rld Full, Tearing or 30m, S/–/–, 1d10 R, Pen 0, Clip 6, Rld Full, Accurate, Toxic)",
+     "Executor Pistol with Bolts (Pistol; 30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Rld Full; Tearing) or Executor Pistol with Needles (Pistol; 30m; S/–/–; 1d10 R; Pen 0; Clip 6; Rld Full; Accurate, Toxic)"
+    ],
+    [
+     "Blast (2), Fire ).",
+     "Blast (2), Fire)."
+    ],
+    [
+     "†† Anyone damaged by a melta-bomb",
+     "† Melta-bombs: Anyone damaged by a melta-bomb"
+    ],
+    [
+     "Vox-caster Combat Drugs:",
+     "Vox-caster. † Combat Drugs:"
+    ],
+    [
+     "† Temple Assassin (see page 91). The Eversor",
+     "† Temple Assassin: See page 91. The Eversor"
+    ]
+   ]
+  },
+  {
+   "title": "Governor Malaki Vess",
+   "book": "dh1-ascension",
+   "page": 200,
+   "start": "Governor Malaki Vess",
+   "profile": "Governor Malaki Vess",
+   "chars": [
+    "47",
+    "36",
+    "33",
+    "36",
+    "41",
+    "46",
+    "32",
+    "53",
+    "60"
+   ],
+   "stop": "Zweihan’s World PDF",
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "edit": [
+    [
+     "† For Glory and the Governor! Governor Vess is",
+     "† For Glory and the Governor!: Governor Vess is"
+    ]
+   ]
+  },
+  {
+   "title": "Magos Vathek",
+   "book": "dh1-ascension",
+   "page": 202,
+   "start": "Magos Vathek",
+   "profile": "Magos Vathek",
+   "chars": [
+    "35",
+    "50",
+    "40",
+    "55",
+    "21",
+    "58",
+    "32",
+    "60",
+    "17"
+   ],
+   "bonus": {
+    "T": 10,
+    "Int": 10
+   },
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Zashlun, Shroud Mistress of the Pale Throng",
+   "book": "dh1-ascension",
+   "page": 203,
+   "start": "Zashlun, Shroud Mistress of the Pale Throng",
+   "profile": "Zashlun",
+   "chars": [
+    "41",
+    "45",
+    "48",
+    "37",
+    "49",
+    "52",
+    "47",
+    "61",
+    "55"
+   ],
+   "bonus": {
+    "Ag": 8
+   },
+   "stop": "Ordo Malleus Adversaries",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Herald of Khorne",
+   "book": "dh1-ascension",
+   "page": 204,
+   "start": "Herald of Khorne",
+   "profile": "Herald of Khorne",
+   "chars": [
+    "65",
+    "11",
+    "59",
+    "45",
+    "40",
+    "37",
+    "53",
+    "50",
+    "18"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 8
+   },
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "title": "Marabas, Lord of Change",
+   "book": "dh1-ascension",
+   "page": 205,
+   "start": "Marabas, Lord of Change",
+   "profile": "Marabas, Lord of Change",
+   "chars": [
+    "54",
+    "72",
+    "63",
+    "72",
+    "54",
+    "99",
+    "45",
+    "81",
+    "45"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 21,
+    "Int": 27,
+    "WP": 16
+   },
+   "stop": "Ordo Xenos Adversaries",
+   "group": "Daemons of Tzeentch",
+   "kind": "npc"
+  },
+  {
+   "title": "Dire Avenger Exarch",
+   "book": "dh1-ascension",
+   "page": 207,
+   "start": "Dire Avenger Exarch",
+   "profile": "Dire Avenger Exarch",
+   "chars": [
+    "60",
+    "60",
+    "32",
+    "33",
+    "52",
+    "44",
+    "42",
+    "49",
+    "41"
+   ],
+   "bonus": {
+    "Ag": 10
+   },
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Slaugth Intendant Recusant",
+   "book": "dh1-ascension",
+   "page": 208,
+   "start": "Slaugth Intendant Recusant",
+   "profile": "Slaugth Intendant Recusant",
+   "chars": [
+    "40",
+    "50",
+    "50",
+    "61",
+    "51",
+    "70",
+    "45",
+    "77",
+    "40"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 12,
+    "Int": 14
+   },
+   "group": "Slaugth",
+   "kind": "creature"
+  },
+  {
+   "title": "Slaugth Warrior Vassal Construct",
+   "book": "dh1-ascension",
+   "page": 210,
+   "start": "Slaugth Warrior Vassal Construct",
+   "profile": "Slaugth Warrior Vassal Construct",
+   "chars": [
+    "44",
+    "35",
+    "48",
+    "53",
+    "30",
+    "11",
+    "46",
+    "44",
+    "02"
+   ],
+   "bonus": {
+    "S": 8
+   },
+   "stop": "The Red",
+   "group": "Slaugth",
+   "kind": "creature",
+   "edit": [
+    [
+     "Reinforced endo-plates: All 6.",
+     "Reinforced endo-plates (All 6)."
+    ],
+    [
+     "Necrotic Beam (see page 209)",
+     "Necrotic Beam (Heavy; 80m; –/2/8; 1d10+10 E; Pen 4; Diffuse Fire, Disintigrate)"
+    ]
+   ]
+  },
+  {
+   "title": "Prelate Llorens Zan",
+   "book": "dh1-ascension",
+   "page": 220,
+   "start": "Prelate Llorens Zan",
+   "profile": "Prelate Llorens Zan",
+   "chars": [
+    "23",
+    "30",
+    "25",
+    "30",
+    "29",
+    "40",
+    "40",
+    "37",
+    "39"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Deacon Ensor",
+   "book": "dh1-ascension",
+   "page": 247,
+   "start": "Deacon Ensor",
+   "profile": "Deacon Ensor",
+   "chars": [
+    "35",
+    "20",
+    "33",
+    "40",
+    "30",
+    "32",
+    "38",
+    "40",
+    "22"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "edit": [
+    [
+     "Weapons: None. If confronted in the tabernacle he will have armed himself with a chainglave (2d5 +5 R; Pen 2; Tearing, Unwieldy).",
+     "Weapons: Chainglave (2d5+5 R; Pen 2; Tearing, Unwieldy). † Chainglave: None. If confronted in the tabernacle he will have armed himself with a chainglave."
+    ]
+   ],
+   "also": [
+    [
+     221,
+     "Deacon Ensor"
+    ]
+   ]
+  },
+  {
+   "title": "Arch-Confessor Eutalus",
+   "book": "dh1-ascension",
+   "page": 247,
+   "start": "Arch-Confessor Eutalus",
+   "profile": "Arch-Confessor Eutalus",
+   "chars": [
+    "22",
+    "26",
+    "30",
+    "30",
+    "34",
+    "43",
+    "38",
+    "38",
+    "41"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     226,
+     "Arch-Confessor Eutalus"
+    ]
+   ]
+  },
+  {
+   "title": "Venerable Cal",
+   "book": "dh1-ascension",
+   "page": 248,
+   "start": "The Venerable Cal",
+   "profile": "Venerable Cal",
+   "chars": [
+    "05",
+    "22",
+    "30",
+    "12",
+    "12",
+    "49",
+    "39",
+    "40",
+    "40"
+   ],
+   "bonus": {
+    "WP": 8
+   },
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "edit": [
+    [
+     "Weapons: The support chair contains a concealed MIU-linked Malleus psycannon (120m; S/–/5; 2d10+5 X; Pen 5; Clip 40; Rld 3 Full, Tearing, Reliable, Sanctified).",
+     "Weapons: MIU-linked Malleus psycannon (120m; S/–/5; 2d10+5 X; Pen 5; Clip 40; Rld 3 Full, Tearing, Reliable, Sanctified). † Psycannon: The support chair contains a concealed MIU-linked Malleus psycannon."
+    ]
+   ],
+   "also": [
+    [
+     222,
+     "The Venerable Cal"
+    ]
+   ]
+  },
+  {
+   "title": "Legatine Sister Vespasia",
+   "book": "dh1-ascension",
+   "page": 248,
+   "start": "Legatine Sister Vespasia",
+   "profile": "Legatine Sister Vespasia",
+   "chars": [
+    "51",
+    "48",
+    "40",
+    "45",
+    "38",
+    "35",
+    "30",
+    "48",
+    "28"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     221,
+     "Legatine-Sister Vespaisia"
+    ]
+   ]
+  },
+  {
+   "title": "Adepta Sororitas Honour Guard",
+   "book": "dh1-ascension",
+   "page": 248,
+   "start": "Adepta Sororitas Honour Guard",
+   "profile": "Adepta Sororitas Honour Guard",
+   "chars": [
+    "38",
+    "45",
+    "40",
+    "45",
+    "36",
+    "30",
+    "35",
+    "40",
+    "18"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Murderous Cherubim",
+   "book": "dh1-ascension",
+   "page": 248,
+   "start": "Murderous Cherubim",
+   "profile": "Murderous Cherubim",
+   "chars": [
+    "30",
+    "10",
+    "16",
+    "20",
+    "30",
+    "18",
+    "27",
+    "30",
+    "10"
+   ],
+   "stop": "The Noble Houses",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Lord-Regent Fafnir Belasco",
+   "book": "dh1-ascension",
+   "page": 249,
+   "start": "Lord-Regent Fafnir Belasco",
+   "profile": "Lord-Regent Fafnir Belasco",
+   "chars": [
+    "37",
+    "43",
+    "33",
+    "40",
+    "38",
+    "60",
+    "51",
+    "45",
+    "37"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     224,
+     "Lord-Regent Fafnir Belasco"
+    ]
+   ]
+  },
+  {
+   "title": "House Belasco Armsmen",
+   "book": "dh1-ascension",
+   "page": 249,
+   "start": "House Belasco Armsmen",
+   "profile": "House Belasco Armsmen",
+   "chars": [
+    "38",
+    "42",
+    "45",
+    "40",
+    "35",
+    "28",
+    "35",
+    "35",
+    "26"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "The Honourable Hector Maken",
+   "book": "dh1-ascension",
+   "page": 249,
+   "start": "The Honourable Hector Maken",
+   "profile": "The Honourable Hector Maken",
+   "chars": [
+    "14",
+    "20",
+    "30",
+    "30",
+    "30",
+    "28",
+    "22",
+    "37",
+    "31"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     225,
+     "The Honourable Hector Maken"
+    ]
+   ]
+  },
+  {
+   "title": "Sira Rabbas Jenet",
+   "book": "dh1-ascension",
+   "page": 249,
+   "start": "Sira Rabbas Jenet",
+   "profile": "Sira Rabbas Jenet",
+   "chars": [
+    "45",
+    "45",
+    "35",
+    "40",
+    "41",
+    "27",
+    "22",
+    "40",
+    "25"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Whiteclaw",
+   "book": "dh1-ascension",
+   "page": 250,
+   "start": "Whiteclaws",
+   "profile": "Whiteclaws",
+   "chars": [
+    "40",
+    "10",
+    "50",
+    "50",
+    "38",
+    "20",
+    "40",
+    "30",
+    "10"
+   ],
+   "stop": "The Commercia",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Lady Cheska Duquesne",
+   "book": "dh1-ascension",
+   "page": 250,
+   "start": "Lady Cheska Duquesne (Inquisitor Heleyna Nephren)",
+   "profile": "Lady Cheska Duquesne",
+   "chars": [
+    "50",
+    "48",
+    "32",
+    "37",
+    "34",
+    "51",
+    "48",
+    "57",
+    "41"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "edit": [
+    [
+     "Has access to almost any weapon if needed.",
+     "† Other Weapons: Has access to almost any weapon if needed."
+    ]
+   ],
+   "also": [
+    [
+     227,
+     "Lady Cheska Duquesne (Inquisitor Heleyna Nephren)"
+    ]
+   ]
+  },
+  {
+   "title": "Commercia Representative",
+   "book": "dh1-ascension",
+   "page": 250,
+   "start": "Commercia Representative",
+   "profile": "Commercia Representative",
+   "chars": [
+    "25",
+    "30",
+    "35",
+    "35",
+    "30",
+    "33",
+    "40",
+    "35",
+    "40"
+   ],
+   "stop": "The Powers of Ruin",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "edit": [
+    [
+     "(suitable for Vice Chancellor Jaqele Sleer and others)",
+     "Suitable for Vice Chancellor Jaqele Sleer and others."
+    ]
+   ]
+  },
+  {
+   "title": "Master Rothber Sydom",
+   "book": "dh1-ascension",
+   "page": 251,
+   "start": "Master Rothber Sydom",
+   "profile": "Rothber Sydom",
+   "chars": [
+    "55",
+    "38",
+    "40",
+    "51",
+    "42",
+    "38",
+    "42",
+    "38",
+    "50"
+   ],
+   "bonus": {
+    "WP": 9
+   },
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "also": [
+    [
+     223,
+     "Master Rothber Sydom"
+    ]
+   ]
+  },
+  {
+   "title": "Sadu’sen Daemon",
+   "book": "dh1-ascension",
+   "page": 251,
+   "start": "Sadu’sen Daemons",
+   "profile": "Sadu’sen Daemon",
+   "chars": [
+    "40",
+    "40",
+    "35",
+    "35",
+    "30",
+    "29",
+    "29",
+    "40",
+    "20"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "stop": "Player Handout I: Map of The Temple of Aleph",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Arco-flagellant",
+   "book": "dh1-blood-of-martyrs",
+   "page": 123,
+   "start": "Arco-flAGellAnt",
+   "profile": "Arco-Flagellant Passive Mode",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "stages": [
+    [
+     "Passive Mode",
+     "Arco-Flagellant Passive Mode",
+     {}
+    ],
+    [
+     "Active Mode",
+     "Arco-Flagellant Active Mode",
+     {
+      "S": 8,
+      "T": 8
+     }
+    ]
+   ],
+   "edit": [
+    [
+     "Weapons: An arco-flagellant’s two arms both end in implanted weapons. Choose one of the following: Chain Axes (1d10+14R; Pen 2; Tearing), Cutting Claws (1d10+10R;",
+     "Weapons: Chain Axes (1d10+14 R; Pen 2; Tearing) or Cutting Claws (1d10+10 R;"
+    ],
+    [
+     "or Power Blades (1d10+13 E; Pen 6; Power Field).",
+     "or Power Blades (1d10+13 E; Pen 6; Power Field). † Implanted Weapons: An arco-flagellant’s two arms both end in implanted weapons. Choose one of Chain Axes, Cutting Claws, Electro-flails, Pneu-mattocks, or Power Blades."
+    ]
+   ]
+  },
+  {
+   "title": "Calligraphus Servitor",
+   "book": "dh1-blood-of-martyrs",
+   "page": 124,
+   "start": "cAllIGrAPhuS SerVItor",
+   "profile": "calligraphus servitor",
+   "chars": [
+    "–",
+    "–",
+    "50",
+    "40",
+    "15",
+    "10",
+    "25",
+    "30",
+    "10"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Ministorum Choir Drone",
+   "book": "dh1-blood-of-martyrs",
+   "page": 124,
+   "start": "mInIStorum choIr drone",
+   "profile": "Ministorum choir Drone",
+   "chars": [
+    "10",
+    "10",
+    "30",
+    "30",
+    "15",
+    "10",
+    "10",
+    "30",
+    "05"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Penitent Engine",
+   "book": "dh1-blood-of-martyrs",
+   "page": 125,
+   "start": "PenItent enGIne",
+   "profile": "Penitent engine",
+   "chars": [
+    "40",
+    "40",
+    "55",
+    "50",
+    "35",
+    "20",
+    "20",
+    "40",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "edit": [
+    [
+     "and the following in each arm: Chain Axe",
+     "and Chain Axe"
+    ],
+    [
+     "Rld Full; Flame). Gear:",
+     "Rld Full; Flame). † Arms: Each arm carries a Chain Axe and a Heavy Flamer. Gear:"
+    ]
+   ]
+  },
+  {
+   "title": "Self-Flagellant",
+   "book": "dh1-blood-of-martyrs",
+   "page": 125,
+   "start": "Self-flAGellAntS",
+   "profile": "self-Flagellants",
+   "chars": [
+    "10",
+    "30",
+    "15",
+    "20",
+    "30",
+    "15",
+    "30",
+    "20",
+    "10"
+   ],
+   "stop": "Retainers",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Vitrian Covenant Cultist",
+   "book": "dh1-blood-of-martyrs",
+   "page": 126,
+   "start": "coVenAnt cultISt",
+   "profile": "Vitrian covenant cultist",
+   "chars": [
+    "20",
+    "20",
+    "30",
+    "30",
+    "30",
+    "40",
+    "30",
+    "30",
+    "25"
+   ],
+   "stop": "the coVenAnt of chAnce",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Ministorum Archivist",
+   "book": "dh1-blood-of-martyrs",
+   "page": 126,
+   "start": "mInIStorum ArchIVISt",
+   "profile": "Ministorum Archivist",
+   "chars": [
+    "20",
+    "20",
+    "30",
+    "30",
+    "30",
+    "35",
+    "30",
+    "35",
+    "40"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Red Redemption Cultist",
+   "book": "dh1-blood-of-martyrs",
+   "page": 126,
+   "start": "red redemPtIon cultISt",
+   "profile": "Red Redemption cultist",
+   "chars": [
+    "25",
+    "25",
+    "35",
+    "35",
+    "30",
+    "20",
+    "30",
+    "35",
+    "30"
+   ],
+   "stop": "Services",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Subrique-Pattern Grapplehawk",
+   "book": "dh1-book-of-judgement",
+   "page": 74,
+   "start": "suBrique-pattern grapplehawks",
+   "profile": "subrique-pattern Grapplehawk",
+   "chars": [
+    "40",
+    "–",
+    "35",
+    "20",
+    "50",
+    "15",
+    "40",
+    "25",
+    "–"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Subrique “Bullpup” Cyber-Mastiff",
+   "book": "dh1-book-of-judgement",
+   "page": 74,
+   "start": "suBrique “Bullpup” CyBer-mastiFF",
+   "profile": "subrique “Bullpup” Cyber-mastiff",
+   "chars": [
+    "40",
+    "–",
+    "50",
+    "40",
+    "20",
+    "18",
+    "35",
+    "30",
+    "–"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Subrique “Bloodhound” Cyber-Mastiff",
+   "book": "dh1-book-of-judgement",
+   "page": 75,
+   "start": "suBrique “Bloodhound” CyBer-mastiFF",
+   "profile": "subrique “Bloodhound” Cyber-mastiff",
+   "chars": [
+    "30",
+    "–",
+    "40",
+    "30",
+    "30",
+    "20",
+    "45",
+    "25",
+    "–"
+   ],
+   "stop": "npC attriButes",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Malfi-Pattern Eliminator-Mastiff",
+   "book": "dh1-book-of-judgement",
+   "page": 75,
+   "start": "malFi-pattern eliminator-mastiFF",
+   "profile": "malfi -pattern eliminator mastiff",
+   "chars": [
+    "30",
+    "–",
+    "40",
+    "30",
+    "30",
+    "20",
+    "45",
+    "25",
+    "–"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "edit": [
+    [
+     "Two shoulder mounted weapons; usually overcharged las-carbines (Basic;",
+     "Two overcharged las-carbines (Basic;"
+    ],
+    [
+     "Clip — [integral power source]; Rld —;",
+     "Clip —; Rld —;"
+    ],
+    [
+     "Tearing) Linked Targeting:",
+     "Tearing). † Shoulder Mounts: Two shoulder mounted weapons; usually overcharged las-carbines, fed by an integral power source. † Linked Targeting:"
+    ]
+   ]
+  },
+  {
+   "title": "Contego-Pattern Bomb Disposal Servitor",
+   "book": "dh1-book-of-judgement",
+   "page": 76,
+   "start": "Contego-pattern BomB disposal serVitor",
+   "profile": "Contego-pattern Bomb disposal servitor",
+   "chars": [
+    "15",
+    "30",
+    "30",
+    "40",
+    "10",
+    "15",
+    "30",
+    "40",
+    "–"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "edit": [
+    [
+     "1d10+4 I; 0; 3; 2Full",
+     "1d10+4 I; Pen 0; Clip 3; Rld 2 Full"
+    ]
+   ]
+  },
+  {
+   "title": "Sibellus-Pattern Suppressor Servitor",
+   "book": "dh1-book-of-judgement",
+   "page": 76,
+   "start": "siBellus-pattern suppressor serVitor",
+   "profile": "sibellus-pattern suppressor servitor",
+   "chars": [
+    "40",
+    "20",
+    "60",
+    "60",
+    "10",
+    "05",
+    "20",
+    "10",
+    "–"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "edit": [
+    [
+     "Blast [1d10+3], Targets in blast area must make Challenging [+0] Toughness Test each turn or suffer 1 level of Fatigue), Webber",
+     "Blast [1d10+3], Special), Webber"
+    ],
+    [
+     "Unwieldy) Dual Attack Mode:",
+     "Unwieldy). † Choke Grenades: Targets in blast area must make Challenging (+0) Toughness Test each turn or suffer 1 level of Fatigue. † Dual Attack Mode:"
+    ]
+   ]
+  },
+  {
+   "title": "Servo-Hunter",
+   "book": "dh1-book-of-judgement",
+   "page": 77,
+   "start": "serVo-hunter",
+   "profile": "servo-hunter",
+   "chars": [
+    "–",
+    "–",
+    "06",
+    "26",
+    "50",
+    "10",
+    "35",
+    "15",
+    "–"
+   ],
+   "stop": "harrier-skull",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Harrier-Skull",
+   "book": "dh1-book-of-judgement",
+   "page": 77,
+   "start": "harrier-skull",
+   "profile": "servo-hunter",
+   "chars": [
+    "–",
+    "–",
+    "06",
+    "26",
+    "50",
+    "10",
+    "35",
+    "15",
+    "–"
+   ],
+   "stop": "Cybernetics",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "The Spire Stalker",
+   "book": "dh1-book-of-judgement",
+   "page": 107,
+   "start": "The Spire Stalker",
+   "profile": "the spire stalker",
+   "chars": [
+    "55",
+    "48",
+    "47",
+    "28",
+    "51",
+    "37",
+    "51",
+    "30",
+    "29"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc",
+   "edit": [
+    [
+     "Weapons: The combat suit includes built-in monoblades mounted on each wrist (1d10 R; Pen 0; Balanced).",
+     "Weapons: Monoblades (1d10 R; Pen 0; Balanced). † Monoblades: The combat suit includes built-in monoblades mounted on each wrist."
+    ]
+   ]
+  },
+  {
+   "title": "Lord Provost Arcule Yamatov",
+   "book": "dh1-book-of-judgement",
+   "page": 109,
+   "start": "Lord Provost Arcule Yamatov",
+   "profile": "lord provost arcule yamatov",
+   "chars": [
+    "42",
+    "43",
+    "34",
+    "39",
+    "35",
+    "36",
+    "46",
+    "41",
+    "53"
+   ],
+   "stop": "The Sea Thieves of Belacane",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Arbitrator Maigrit",
+   "book": "dh1-book-of-judgement",
+   "page": 137,
+   "start": "arBitrator maigrit",
+   "profile": "arbitrator maigrit",
+   "chars": [
+    "36",
+    "39",
+    "37",
+    "40",
+    "35",
+    "38",
+    "37",
+    "31",
+    "32"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Proctor",
+   "book": "dh1-book-of-judgement",
+   "page": 137,
+   "start": "typiCal proCtor",
+   "profile": "typical proctor",
+   "chars": [
+    "35",
+    "35",
+    "35",
+    "35",
+    "35",
+    "30",
+    "35",
+    "30",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Confessor Bernardus",
+   "book": "dh1-book-of-judgement",
+   "page": 137,
+   "start": "ConFessor Bernardus",
+   "profile": "Confessor Bernardus",
+   "chars": [
+    "23",
+    "31",
+    "34",
+    "36",
+    "32",
+    "38",
+    "32",
+    "33",
+    "41"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Frateris Militia",
+   "book": "dh1-book-of-judgement",
+   "page": 137,
+   "start": "Frateris militia",
+   "profile": "frateris militia",
+   "chars": [
+    "30",
+    "35",
+    "30",
+    "35",
+    "35",
+    "30",
+    "30",
+    "35",
+    "35"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Tech-Priest Austos Sann",
+   "book": "dh1-book-of-judgement",
+   "page": 138,
+   "start": "teCh-priest austos sann",
+   "profile": "tech-priest austos sann",
+   "chars": [
+    "31",
+    "34",
+    "30",
+    "36",
+    "35",
+    "41",
+    "36",
+    "32",
+    "22"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Donaris Skatarii",
+   "book": "dh1-book-of-judgement",
+   "page": 138,
+   "start": "donaris skatarii",
+   "profile": "donaris skatarii",
+   "chars": [
+    "35",
+    "35",
+    "35",
+    "35",
+    "30",
+    "30",
+    "35",
+    "35",
+    "25"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Eschius-Pattern Cyber-Mastiff",
+   "book": "dh1-book-of-judgement",
+   "page": 138,
+   "start": "esChius-pattern CyBermastiFF",
+   "profile": "eschius-pattern Cybermastiff",
+   "chars": [
+    "35",
+    "–",
+    "35",
+    "35",
+    "30",
+    "17",
+    "35",
+    "30",
+    "–"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Arbites Verispex Observation Skull",
+   "book": "dh1-book-of-judgement",
+   "page": 138,
+   "start": "arBites Verispex oBserVation skull",
+   "profile": "arbites verispex observation skull",
+   "chars": [
+    "15",
+    "–",
+    "10",
+    "10",
+    "30",
+    "15",
+    "40",
+    "20",
+    "–"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Damaged Roche Combat Servitor",
+   "book": "dh1-book-of-judgement",
+   "page": 139,
+   "start": "damaged roChe ComBat serVitor",
+   "profile": "damaged roche Combat servitor",
+   "chars": [
+    "35",
+    "05",
+    "40",
+    "40",
+    "35",
+    "10",
+    "20",
+    "30",
+    "05"
+   ],
+   "stop": "the esCaped",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "edit": [
+    [
+     "Tearing) (One of the two blades has been damaged and the limb is inoperative).",
+     "Tearing). † Chain Sword: One of the two blades has been damaged and the limb is inoperative."
+    ]
+   ]
+  },
+  {
+   "title": "Escapee",
+   "book": "dh1-book-of-judgement",
+   "page": 139,
+   "start": "average escapee",
+   "profile": "average escapee",
+   "chars": [
+    "20",
+    "20",
+    "30",
+    "30",
+    "30",
+    "20",
+    "30",
+    "30",
+    "30"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Shard-Ripper",
+   "book": "dh1-book-of-judgement",
+   "page": 139,
+   "start": "shard-ripper",
+   "profile": "sharp-ripper",
+   "chars": [
+    "35",
+    "–",
+    "20",
+    "35",
+    "40",
+    "15",
+    "45",
+    "30",
+    "–"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Defence Turret",
+   "book": "dh1-book-of-judgement",
+   "page": 139,
+   "start": "deFenCe turret",
+   "profile": "defence turret",
+   "chars": [
+    "–",
+    "30",
+    "–",
+    "30",
+    "–",
+    "20",
+    "35",
+    "40",
+    "–"
+   ],
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Cargo Servitor",
+   "book": "dh1-book-of-judgement",
+   "page": 139,
+   "start": "Cargo serVitor",
+   "profile": "Cargo servitor",
+   "chars": [
+    "20",
+    "10",
+    "50",
+    "40",
+    "20",
+    "10",
+    "20",
+    "30",
+    "05"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Roche Combat Servitor",
+   "book": "dh1-book-of-judgement",
+   "page": 139,
+   "start": "roChe ComBat serVitor",
+   "profile": "roche Combat servitor",
+   "chars": [
+    "35",
+    "05",
+    "40",
+    "40",
+    "35",
+    "10",
+    "20",
+    "30",
+    "05"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Tech-Priest Teoma Roche",
+   "book": "dh1-book-of-judgement",
+   "page": 140,
+   "start": "teCh-priest teoma roChe",
+   "profile": "tech priest teoma roche",
+   "chars": [
+    "23",
+    "29",
+    "36",
+    "38",
+    "35",
+    "43",
+    "41",
+    "34",
+    "26"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Roche Ogryn Combat Servitor",
+   "book": "dh1-book-of-judgement",
+   "page": 140,
+   "start": "roChe ogryn ComBat serVitor",
+   "profile": "roche ogryn Combat servitor",
+   "chars": [
+    "40",
+    "05",
+    "45",
+    "45",
+    "30",
+    "10",
+    "20",
+    "35",
+    "05"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Bishop Iordanus Bruno",
+   "book": "dh1-book-of-judgement",
+   "page": 140,
+   "start": "Bishop iordanus Bruno",
+   "profile": "Bishop iordanus Bruno",
+   "chars": [
+    "36",
+    "28",
+    "35",
+    "41",
+    "38",
+    "37",
+    "34",
+    "41",
+    "46"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Roche Ogryn Gun Servitor",
+   "book": "dh1-book-of-judgement",
+   "page": 140,
+   "start": "roChe ogryn gun serVitor",
+   "profile": "roche ogryn Gun servitor",
+   "chars": [
+    "20",
+    "45",
+    "45",
+    "45",
+    "30",
+    "10",
+    "20",
+    "35",
+    "05"
+   ],
+   "stop": "handout: CommuniQue",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Lesser Chaos Spawn",
+   "book": "dh1-daemon-hunter",
+   "page": 99,
+   "start": "Lesser chaos sPawN",
+   "profile": "Lesser Chaos Spawn",
+   "chars": [
+    "32",
+    "–",
+    "42",
+    "51",
+    "12",
+    "02",
+    "03",
+    "09",
+    "–"
+   ],
+   "bonus": {
+    "T": 10
+   },
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "no_skills": true
+  },
+  {
+   "title": "Fiend of Slaanesh",
+   "book": "dh1-daemon-hunter",
+   "page": 99,
+   "start": "fieNDs of sLaaNesh",
+   "profile": "Fiend of Slaanesh",
+   "chars": [
+    "30",
+    "–",
+    "40",
+    "45",
+    "60",
+    "10",
+    "35",
+    "30",
+    "–"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "Daemons of Slaanesh",
+   "kind": "creature"
+  },
+  {
+   "title": "Nurgling",
+   "book": "dh1-daemon-hunter",
+   "page": 99,
+   "start": "NurGLiNGs",
+   "profile": "Nurgling",
+   "chars": [
+    "25",
+    "–",
+    "10",
+    "21",
+    "25",
+    "15",
+    "15",
+    "40",
+    "–"
+   ],
+   "bonus": {
+    "T": 4
+   },
+   "group": "Daemons of Nurgle",
+   "kind": "creature"
+  },
+  {
+   "title": "Beast of Nurgle",
+   "book": "dh1-daemon-hunter",
+   "page": 99,
+   "start": "BeasTs of NurGLe",
+   "profile": "Beast of Nurgle",
+   "chars": [
+    "38",
+    "–",
+    "45",
+    "55",
+    "25",
+    "05",
+    "05",
+    "30",
+    "–"
+   ],
+   "bonus": {
+    "T": 10
+   },
+   "stop": "Diseases aND iNfecTioNs",
+   "group": "Daemons of Nurgle",
+   "kind": "creature",
+   "no_skills": true,
+   "edit": [
+    [
+     "Toxic); A victim who",
+     "Toxic). † Teeth: A victim who"
+    ]
+   ]
+  },
+  {
+   "title": "Juggernaut of Khorne",
+   "book": "dh1-daemon-hunter",
+   "page": 101,
+   "start": "JuGGerNauGhTs of KhorNe",
+   "profile": "Juggernaut",
+   "chars": [
+    "45",
+    "–",
+    "55",
+    "55",
+    "22",
+    "15",
+    "15",
+    "40",
+    "15"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "title": "Flesh Hound of Khorne",
+   "book": "dh1-daemon-hunter",
+   "page": 101,
+   "start": "fLesh houNDs",
+   "profile": "Flesh Hound",
+   "chars": [
+    "45",
+    "–",
+    "45",
+    "40",
+    "30",
+    "15",
+    "60",
+    "40",
+    "09"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "title": "Screamer of Tzeentch",
+   "book": "dh1-daemon-hunter",
+   "page": 102,
+   "start": "screamers of TZeeNTch",
+   "profile": "Screamers of Tzeentch",
+   "chars": [
+    "30",
+    "–",
+    "45",
+    "45",
+    "50",
+    "15",
+    "25",
+    "40",
+    "–"
+   ],
+   "bonus": {
+    "T": 4
+   },
+   "stop": "sorcery of TZeeNTch",
+   "group": "Daemons of Tzeentch",
+   "kind": "creature"
+  },
+  {
+   "title": "Feliraptor",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 142,
+   "start": "Feliraptor",
+   "profile": "Feliraptor",
+   "chars": [
+    "35",
+    "–",
+    "45",
+    "40",
+    "35",
+    "15",
+    "31",
+    "15",
+    "–"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "edit": [
+    [
+     "1d10+7*R",
+     "1d10+7 R"
+    ],
+    [
+     "1d10+5*R",
+     "1d10+5 R"
+    ],
+    [
+     "Primitive). *Includes Strength Bonus Fatigues",
+     "Primitive). † Includes Strength Bonus. † Fatigues"
+    ]
+   ]
+  },
+  {
+   "title": "Cerapede",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 142,
+   "start": "Cerapede",
+   "profile": "Cerapede",
+   "chars": [
+    "30",
+    "–",
+    "25",
+    "35",
+    "25",
+    "15",
+    "25",
+    "20",
+    "–"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "stop": "Shadow Tactics",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "edit": [
+    [
+     "1d10+2*R; Pen 2). * The Cerapede’s",
+     "1d10+2 R; Pen 2). † Underside: The Cerapede’s"
+    ]
+   ]
+  },
+  {
+   "title": "Mech Spider",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 179,
+   "start": "Mech Spider",
+   "profile": "Mech Spider",
+   "chars": [
+    "20",
+    "–",
+    "10",
+    "20",
+    "36",
+    "†",
+    "†",
+    "†",
+    "–"
+   ],
+   "stop": "The Glory of the Emperor In the Light of Dawn",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Shade of the Speculum",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 196,
+   "start": "Shade of the Speculum Profile",
+   "profile": "Shade of the Speculum",
+   "chars": [
+    "25",
+    "–",
+    "–",
+    "20",
+    "25",
+    "30",
+    "30",
+    "35",
+    "15"
+   ],
+   "bonus": {
+    "T": 4
+   },
+   "stop": "A Radical’s Miscellany",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Goleph",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 197,
+   "start": "Goleph",
+   "profile": "Goleph",
+   "chars": [
+    "55",
+    "45",
+    "40",
+    "55",
+    "50",
+    "40",
+    "45",
+    "45",
+    "15"
+   ],
+   "stop": "The Lure",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Communications Servitor",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 207,
+   "start": "Communication Servitors",
+   "profile": "Communications Servitor",
+   "chars": [
+    "15",
+    "15",
+    "50",
+    "40",
+    "15",
+    "10",
+    "20",
+    "30",
+    "15"
+   ],
+   "stop": "Truths",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Seedworld Custodian Construct",
+   "book": "dh1-the-radical-s-handbook",
+   "page": 214,
+   "start": "Seedworld Custodian Construct Profile",
+   "profile": "Seedworld Custodian Construct",
+   "chars": [
+    "45",
+    "45",
+    "50",
+    "40",
+    "40",
+    "30",
+    "40",
+    "50",
+    "15"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 8
+   },
+   "stop": "A Ragged Oracle",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
   }
  ],
  "maxims": [

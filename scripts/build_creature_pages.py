@@ -132,7 +132,7 @@ DW_LOOSE = ["dw-achilusassault", "dw-arkoflostsouls", "dw-emperorprotects", "dw-
 RT_LOOSE = ["rt-dark-frontier", "rt-edgeoftheabyss", "rt-faithandcoin", "rt-forsaken-bounty", "rt-hostileacquisitions", "rt-intothestorm", "rt-lure-of-the-expanse", "rt-lure-of-the-expanse-traitor-s-nexus", "rt-shedding-light", "rt-stars-of-inequity", "rt-taucharacterguide", "rt-the-navis-primer", "rt-the-soul-reaver", "rt-thegamemasterskit-sourcebook", "rt-twilight-crusade", "rt-warpstorm-1-the-frozen-reaches", "rt-warpstorm-2-citadel-of-skulls", "rt-warpstorm-3-fallen-suns"]      # these print special rules without a dagger
 
 
-DH1_LOOSE = ["dh1-disciples-of-the-dark-gods", "dh1-haarlock-s-legacy-01-tattered-fates", "dh1-haarlock-s-legacy-02-damned-cities", "dh1-haarlock-s-legacy-03-dead-stars", "dh1-the-lathe-worlds", "dh1-the-lost-dataslate-the-lathe-worlds-companion"]
+DH1_LOOSE = ["dh1-ascension", "dh1-blood-of-martyrs", "dh1-book-of-judgement", "dh1-daemon-hunter", "dh1-disciples-of-the-dark-gods", "dh1-haarlock-s-legacy-01-tattered-fates", "dh1-haarlock-s-legacy-02-damned-cities", "dh1-haarlock-s-legacy-03-dead-stars", "dh1-the-lathe-worlds", "dh1-the-lost-dataslate-the-lathe-worlds-companion", "dh1-the-radical-s-handbook"]
 
 
 def dh1_repairs(b, rows):
@@ -141,6 +141,15 @@ def dh1_repairs(b, rows):
 
     def at(page, start):
         return next(n for n, (p, x) in enumerate(rows) if p == page and x.startswith(start))
+    for n, (p, x) in enumerate(rows):                        # "20 20 30 30 30 20 30 30 3 0", "... 25 – –"
+        if re.fullmatch(r"[\d()_*–—\- ]{15,}", x):
+            rows[n] = (p, re.sub(r"(\d) (\d)$", r"\1\2", re.sub(r"[–—] [–—]$", "––", x)))
+    if b == "dh1-the-radical-s-handbook":                    # "Forced Marching" / "or Running in Narrative Time"
+        i = at(142, "Movement: 6/12/18/36 Wounds: 12")
+        rows[i] = (142, rows[i][1] + " " + rows.pop(i + 1)[1])
+    if b == "dh1-blood-of-martyrs":                          # the dash stands under BS in the book
+        i = at(123, "(8) (8) — 40")
+        rows[i] = (123, "(8) (8) 40 — 40 40 40 10 20 40 ––")
     if b == "dh1-disciples-of-the-dark-gods":                # "They will not start any trouble, except" / "in pursuit of their goal"
         i = at(206, "These are two middle-aged")
         j = at(208, "in pursuit of their goal")

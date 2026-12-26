@@ -9,8 +9,10 @@ tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "bc/bc-core-rulebook"
   - "bc/bc-tome-of-blood"
+  - "dh1/dh1-ascension"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
+  - "dh1/dh1-daemon-hunter"
   - "dw/dw-markofthexenos"
   - "dw/dw-risingtempest"
   - "ow/ow-core-rulebook"
@@ -35,9 +37,10 @@ sources:
 - [Charnel Daemon](../creatures/charnel-daemon.md) (DH1)
 - [Defiler](../creatures/defiler.md) (BC)
 - [Doom Blaster](../creatures/doom-blaster.md) (BC)
-- [Flesh Hound of Khorne](../creatures/flesh-hound-of-khorne.md) (DH1, RT, RT, DW, BC)
+- [Flesh Hound of Khorne](../creatures/flesh-hound-of-khorne.md) (DH1, DH1, RT, RT, DW, BC)
+- [Herald of Khorne](../creatures/herald-of-khorne.md) (DH1)
 - [Huntsman’s Flesh Hound](../creatures/huntsmans-flesh-hound.md) (RT)
-- [Juggernaut of Khorne](../creatures/juggernaut-of-khorne.md) (DH1, BC)
+- [Juggernaut of Khorne](../creatures/juggernaut-of-khorne.md) (DH1, DH1, BC)
 - [Kinslayer](../creatures/kinslayer.md) (BC)
 - [Skull Reaper](../creatures/skull-reaper.md) (BC)
 

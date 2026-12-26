@@ -15,6 +15,8 @@ sources:
   - "bc/bc-tome-of-decay"
   - "bc/bc-tome-of-excess"
   - "bc/bc-tome-of-fate"
+  - "dh1/dh1-ascension"
+  - "dh1/dh1-book-of-judgement"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
   - "dh1/dh1-disciples-of-the-dark-gods"
@@ -228,6 +230,7 @@ About this group: [Outlaws and renegades](../creature-categories/outlaws-and-ren
 | [Darkly Hand](darkly-hand.md) | DH1 | — | 15 | 5/10/15/30 | DH1 Haarlock's Legacy 3: Dead Stars, p. 61 |
 | [Captain Aedrik](captain-aedrik.md) | DH1 | — | 17 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 64 |
 | [Kort Luther](kort-luther.md) | DH1 | — | 14 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 64 |
+| [The Spire Stalker](the-spire-stalker.md) | DH1 | — | 11 | 5/10/15/30 | DH1 Book of Judgement, p. 107 |
 
 ## People of the Imperium
 
@@ -409,6 +412,23 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Novator Benhamin Nostromo](novator-benhamin-nostromo.md) | DH1 | — | 9 | 2/4/6/12 | DH1 Haarlock's Legacy 3: Dead Stars, p. 62 |
 | [Miss Book](miss-book.md) | DH1 | — | 40 | 5/10/15/30 | DH1 Haarlock's Legacy 3: Dead Stars, p. 63 |
 | [Ephraim Ryder](ephraim-ryder.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 65 |
+| [Governor Malaki Vess](governor-malaki-vess.md) | DH1 | — | 25 | 4/8/12/24 | DH1 Ascension, p. 200 |
+| [Magos Vathek](magos-vathek.md) | DH1 | — | 36 | 2/4/6/12 | DH1 Ascension, p. 202 |
+| [Prelate Llorens Zan](prelate-llorens-zan.md) | DH1 | — | 13 | 2/4/8/16 | DH1 Ascension, p. 220 |
+| [Deacon Ensor](deacon-ensor.md) | DH1 | — | 13 | 3/6/9/18 | DH1 Ascension, p. 247 |
+| [Arch-Confessor Eutalus](arch-confessor-eutalus.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Ascension, p. 247 |
+| [Venerable Cal](venerable-cal.md) | DH1 | — | 11 | 3/6/9/18 | DH1 Ascension, p. 248 |
+| [Legatine Sister Vespasia](legatine-sister-vespasia.md) | DH1 | — | 22 | 3/6/9/18 | DH1 Ascension, p. 248 |
+| [Lord-Regent Fafnir Belasco](lord-regent-fafnir-belasco.md) | DH1 | — | 17 | 3/6/9/18 | DH1 Ascension, p. 249 |
+| [The Honourable Hector Maken](the-honourable-hector-maken.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Ascension, p. 249 |
+| [Sira Rabbas Jenet](sira-rabbas-jenet.md) | DH1 | — | 15 | 4/8/12/24 | DH1 Ascension, p. 249 |
+| [Lady Cheska Duquesne](lady-cheska-duquesne.md) | DH1 | — | 17 | 3/6/9/18 | DH1 Ascension, p. 250 |
+| [Lord Provost Arcule Yamatov](lord-provost-arcule-yamatov.md) | DH1 | — | 14 | 3/6/9/18 | DH1 Book of Judgement, p. 109 |
+| [Arbitrator Maigrit](arbitrator-maigrit.md) | DH1 | — | 16 | 3/6/9/18 | DH1 Book of Judgement, p. 137 |
+| [Confessor Bernardus](confessor-bernardus.md) | DH1 | — | 17 | 3/6/9/18 | DH1 Book of Judgement, p. 137 |
+| [Tech-Priest Austos Sann](tech-priest-austos-sann.md) | DH1 | — | 14 | 3/6/9/18 | DH1 Book of Judgement, p. 138 |
+| [Tech-Priest Teoma Roche](tech-priest-teoma-roche.md) | DH1 | — | 16 | 3/6/9/18 | DH1 Book of Judgement, p. 140 |
+| [Bishop Iordanus Bruno](bishop-iordanus-bruno.md) | DH1 | — | 17 | 3/6/9/18 | DH1 Book of Judgement, p. 140 |
 
 ## Daemons, unaligned
 
@@ -480,6 +500,9 @@ About this group: [Heretics and cultists](../creature-categories/heretics-and-cu
 | [Heron Mask](heron-mask.md) | DH1 | — | 18 | 3/6/9/18 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 59 |
 | [Jackal Mask](jackal-mask.md) | DH1 | — | 16 | 3/6/9/18 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 59 |
 | [Ghast Priestkiller](ghast-priestkiller.md) | DH1 | — | 18 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 64 |
+| [The Burning Princess](the-burning-princess.md) | DH1 | — | 30 | 3/6/9/18 | DH1 Ascension, p. 198 |
+| [Zashlun, Shroud Mistress of the Pale Throng](zashlun-shroud-mistress-of-the-pale-throng.md) | DH1 | — | 35 | 4/8/12/24 | DH1 Ascension, p. 203 |
+| [Master Rothber Sydom](master-rothber-sydom.md) | DH1 | — | 37 | 4/8/12/24 | DH1 Ascension, p. 251 |
 
 ## Dark Eldar
 
@@ -545,6 +568,7 @@ About this group: [Daemons of Tzeentch](../creature-categories/daemons-of-tzeent
 | [Phokulozortis](phokulozortis.md) | BC | Master | 20 | 4/8/12/24 | BC Tome of Fate, p. 107 |
 | [Uhlevorix](uhlevorix.md) | DW | Master | 120 | 14/28/42/84 | DW Ark of Lost Souls, p. 135 |
 | [T’zar the Broker](tzar-the-broker.md) | RT | — | 18 | 4/8/12/24 | RT The Navis Primer, p. 137 |
+| [Marabas, Lord of Change](marabas-lord-of-change.md) | DH1 | — | 180 | 5/10/15/30 | DH1 Ascension, p. 205 |
 
 ## Beasts and monsters
 

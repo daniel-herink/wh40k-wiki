@@ -3,10 +3,11 @@ title: "Screamer of Tzeentch"
 slug: screamer-of-tzeentch
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
-lines: [rt, dw, bc]
-tags: [creature, daemons-of-tzeentch, line-rt, line-dw, line-bc]
+updated: 2026-12-26
+lines: [dh1, rt, dw, bc]
+tags: [creature, daemons-of-tzeentch, line-dh1, line-rt, line-dw, line-bc]
 sources:
+  - "dh1/dh1-daemon-hunter p102"
   - "rt/rt-thekoronusbestiary p122"
   - "dw/dw-arkoflostsouls p134"
   - "bc/bc-core-rulebook p357"
@@ -20,11 +21,44 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 30 | — | 45 | 45 (4) | 50 | 15 | 25 | 40 | — | 15 | 8/16/24/48 | None | Malleus Majoris |
 | RT | 35 | 35 | 40 | 40 (8) | 50 (10) | 15 | 35 | 40 | 10 | 15 | 8/16/24/48 | None | — |
 | DW | 40 | 02 | 45 | 45 (8) | 50 | 15 | 43 | 40 | 03 | 18 | – (Flying 12) | None | Elite |
 | BC | 30 | 02 | 45 | 45 (8) | 50 | 15 | 43 | 40 | 03 | 15 | 8/16/24/48 | None | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.)
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 30 | — | 45 | 45 (4) | 50 | 15 | 25 | 40 | — |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 15
+
+**Skills:** Awareness (Per) +20
+
+**Traits:** [Daemonic](../traits/daemonic.md) (TB 4), [Fear](../traits/fear.md) 2, [Flyer](../traits/flyer.md) (8), [From Beyond](../traits/from-beyond.md), [Improved Natural Weapon](../traits/improved-natural-weapons.md), [Natural Weapon](../traits/natural-weapons.md) (Warp Maw), [Warp Instability](../traits/warp-instability.md)
+
+**Armour:** None
+
+**Threat Rating:** Malleus Majoris
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Warp Maw | 1d10+5 E | 4 | Tearing, Unstable |
+
+_Source: DH1 Daemon Hunter, p. 102_
+
+### Description
+
+The Sky-Sharks in service of the Lord of Change glide effortlessly through the air. Although they usually hunt in large packs, an individual Screamer is still a deadly adversary. They emit a high-pitched sound (from which they derive their name) as they fly, leaving a trail of sparkling light in their path. Even the most heavily armoured victim has little hope of defending against their powerful Warp-filled maws.
+
+_Source: DH1 Daemon Hunter, p. 102_
 
 ## Rogue Trader
 

@@ -24,6 +24,7 @@ sources:
 - [Drahj’s Thug](../creatures/drahjs-thug.md) (DW)
 - [Dreg](../creatures/dreg.md) (DH1)
 - [Ducal Legate](../creatures/ducal-legate.md) (OW, OW)
+- [Escapee](../creatures/escapee.md) (DH1)
 - [Flesh Broker](../creatures/flesh-broker.md) (BC)
 - [Four Pillars Deserter](../creatures/four-pillars-deserter.md) (DW)
 - [Grave Robber](../creatures/grave-robber.md) (DW)
@@ -79,6 +80,7 @@ sources:
 - [Pyrexia](../npcs/pyrexia.md) (RT)
 - [Ramla Yang](../npcs/ramla-yang.md) (BC)
 - [Sanger Krin](../npcs/sanger-krin.md) (RT)
+- [The Spire Stalker](../npcs/the-spire-stalker.md) (DH1)
 - [Warchief Kos’ke](../npcs/warchief-koske.md) (DH1)
 - [Yanveb Drallat](../npcs/yanveb-drallat.md) (RT)
 

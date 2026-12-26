@@ -11,6 +11,7 @@ sources:
   - "bc/bc-tome-of-excess"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
+  - "dh1/dh1-daemon-hunter"
   - "dh1/dh1-disciples-of-the-dark-gods"
   - "dw/dw-markofthexenos"
   - "rt/rt-the-navis-primer"
@@ -26,7 +27,7 @@ sources:
 
 - [Daemonette](../creatures/daemonette.md) (DH1, RT, DW, BC)
 - [Fiend of Rapture](../creatures/fiend-of-rapture.md) (DH1)
-- [Fiend of Slaanesh](../creatures/fiend-of-slaanesh.md) (BC)
+- [Fiend of Slaanesh](../creatures/fiend-of-slaanesh.md) (DH1, BC)
 - [Keeper of Secrets](../creatures/keeper-of-secrets.md) (DW, BC)
 - [Ruination of Imperfect Beauty](../creatures/ruination-of-imperfect-beauty.md) (DH1)
 - [Sister of the Sybaritic Host](../creatures/sister-of-the-sybaritic-host.md) (RT)

@@ -73,3 +73,4 @@ Goal: extract everything usable: weapons and armour (priority 1), then talents/t
 - Sections inside a description (user, 2026-12-26): table first, then the entries, headings one level deeper for each step (Cryptek: disciplines, then their gear). Characteristics, Skills, Talents and Traits of a variant stand on lines of their own; talents and traits link. Skills link once they have pages.
 - Augmentations in Gear and Cybernetics link to entities/gear/cybernetics.md where that entry has the game line.
 - Named Dreadnoughts (user, 2026-12-26) stay named characters and link to the Dreadnought's vehicle page.
+- Left as printed: Arco-flagellant (Blood of Martyrs p. 123), Active Mode: raised (8) over Strength and Toughness, but the Traits list Unnatural Strength and Unnatural Agility.

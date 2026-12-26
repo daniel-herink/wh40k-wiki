@@ -3,10 +3,11 @@ title: "Beast of Nurgle"
 slug: beast-of-nurgle
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
-lines: [rt, bc]
-tags: [creature, daemons-of-nurgle, line-rt, line-bc]
+updated: 2026-12-26
+lines: [dh1, rt, bc]
+tags: [creature, daemons-of-nurgle, line-dh1, line-rt, line-bc]
 sources:
+  - "dh1/dh1-daemon-hunter p99"
   - "rt/rt-thekoronusbestiary p119"
   - "bc/bc-tome-of-decay p115"
 ---
@@ -19,10 +20,45 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 38 | — | 45 | 55 (10) | 25 | 05 | 05 | 30 | — | 30 | 1/2/4/8 | None | Malleus Majoris |
 | RT | 45 | 35 | 55 | 60 (12) | 20 | 15 | 30 | 40 | 10 | 25 | 2/4/6/12 | None | — |
 | BC | 43 | 34 | 52 | 43 (12) | 25 | 16 | 34 | 34 | 16 | 25 | 2/4/6/12 | None | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.)
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 38 | — | 45 | 55 (10) | 25 | 05 | 05 | 30 | — |
+
+**Movement:** 1/2/4/8
+
+**Wounds:** 30
+
+**Traits:** [Daemonic](../traits/daemonic.md) (TB 10), [Fear](../traits/fear.md) 2, [From Beyond](../traits/from-beyond.md), [Improved Natural Weapon](../traits/improved-natural-weapons.md), [Natural Weapon](../traits/natural-weapons.md) (Teeth), [Size](../traits/size.md) (Hulking), [Warp Instability](../traits/warp-instability.md)
+
+**Armour:** None
+
+**Threat Rating:** Malleus Majoris
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Teeth | 1d10+5 R | — | Toxic |
+
+#### Special rules
+
+**Teeth:** A victim who suffers damage from a Beast of Nurgle's bite must pass a Toughness Test or contract a virulent disease (see Diseases and Infections Sidebar on page 99).
+
+_Source: DH1 Daemon Hunter, p. 99_
+
+### Description
+
+These foul, slug-like beasts trail slime behind them wherever they go. They often appear in packs alongside Plaguebearers, and their needle-like teeth and massive jaws are as sharp and dangerous as Plagueswords. Excited by the decay and destruction that follows in their wake, they rush at targets gleefully, playing with them like a dog might. Their “playful“ attacks, however, are no less deadly for their casual appearance.
+
+_Source: DH1 Daemon Hunter, p. 99_
 
 ## Rogue Trader
 

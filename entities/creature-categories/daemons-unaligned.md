@@ -11,12 +11,15 @@ sources:
   - "bc/bc-tome-of-decay"
   - "bc/bc-tome-of-excess"
   - "bc/bc-tome-of-fate"
+  - "dh1/dh1-ascension"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
+  - "dh1/dh1-daemon-hunter"
   - "dh1/dh1-disciples-of-the-dark-gods"
   - "dh1/dh1-haarlock-s-legacy-01-tattered-fates"
   - "dh1/dh1-haarlock-s-legacy-02-damned-cities"
   - "dh1/dh1-haarlock-s-legacy-03-dead-stars"
+  - "dh1/dh1-the-radical-s-handbook"
   - "dw/dw-arkoflostsouls"
   - "dw/dw-corerulebook"
   - "ow/ow-enemies-of-the-imperium"
@@ -60,6 +63,7 @@ sources:
 - [Hollowkynd](../creatures/hollowkynd.md) (BC)
 - [Incarnate Lesser Daemon](../creatures/incarnate-lesser-daemon.md) (DH1)
 - [Lady of the Voids](../creatures/lady-of-the-voids.md) (DH1)
+- [Lesser Chaos Spawn](../creatures/lesser-chaos-spawn.md) (DH1)
 - [Maulerfiend](../creatures/maulerfiend.md) (RT)
 - [Nether Swarm](../creatures/nether-swarm.md) (BC)
 - [Plague Swarm](../creatures/plague-swarm.md) (DH1)
@@ -68,6 +72,8 @@ sources:
 - [Rakasya](../creatures/rakasya.md) (DH1)
 - [Risen Dead](../creatures/risen-dead.md) (DH1)
 - [Risen Dead (Sinophia)](../creatures/risen-dead-sinophia.md) (DH1)
+- [Sadu’sen Daemon](../creatures/sadusen-daemon.md) (DH1)
+- [Shade of the Speculum](../creatures/shade-of-the-speculum.md) (DH1)
 - [Shadow Host](../creatures/shadow-host.md) (BC)
 - [Shale Crows](../creatures/shale-crows.md) (DH1)
 - [Skin Taker (Warp Daemon)](../creatures/skin-taker-warp-daemon.md) (DH1)

@@ -3,10 +3,11 @@ title: "Fiend of Slaanesh"
 slug: fiend-of-slaanesh
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [bc]
-tags: [creature, daemons-of-slaanesh, line-bc]
+updated: 2026-12-26
+lines: [dh1, bc]
+tags: [creature, daemons-of-slaanesh, line-dh1, line-bc]
 sources:
+  - "dh1/dh1-daemon-hunter p99"
   - "bc/bc-tome-of-excess p81"
 ---
 
@@ -14,7 +15,48 @@ sources:
 
 **Group:** [Daemons of Slaanesh](../creature-categories/daemons-of-slaanesh.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 30 | — | 40 | 45 (8) | 60 | 10 | 35 | 30 | — | 15 | 8/16/24/48 | — | Malleus Minima |
+| BC | 48 | — | 52 | 44 (7) | 57 (7) | 12 | 56 | 34 | 06 | 22 | 16/32/48/96 | None | Elite |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.)
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 30 | — | 40 | 45 (8) | 60 | 10 | 35 | 30 | — |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 15
+
+**Skills:** Awareness (Per) +20
+
+**Traits:** [Daemonic](../traits/daemonic.md) (TB 8), [Fear](../traits/fear.md) 1, [From Beyond](../traits/from-beyond.md), [Improved Natural Weapon](../traits/improved-natural-weapons.md), [Natural Weapon](../traits/natural-weapons.md) (Teeth), [Warp Instability](../traits/warp-instability.md)
+
+**Threat Rating:** Malleus Minima
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Tongue | 1d10+5 R | — | Excruciating |
+
+_Source: DH1 Daemon Hunter, p. 99_
+
+### Description
+
+Graceful and strong, the mounts of Slaanesh are serpentine horses. They have narrow heads and long, slender tongues that dart about. Their two hind legs are muscular, allowing them to leap great distances and run indefinitely without tiring.
+
+_Source: DH1 Daemon Hunter, p. 99_
+
+## Black Crusade
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -42,7 +84,7 @@ sources:
 | tail stinger | Melee | 1d10+5 R | 0 | Toxic [4] |
 | tongue lash | Melee | 1d5+5 I | 0 | Flexible, Snare [3], Toxic [2] |
 
-### Special rules
+#### Special rules
 
 **Disruptive Song:** The constant, atonal dirge the Fiend emits causes pain and confusion in anyone fighting it. Any characters engaged in close combat with a Fiend must pass a Difficult (–10) Willpower Test (–20 if he is a Psyker) every turn or suffer a penalty of –10 to all attacks directed at the Fiend.
 
@@ -52,7 +94,7 @@ sources:
 
 _Source: BC Tome of Excess, p. 81_
 
-## Description
+### Description
 
 Nightmarish creatures dredged from the worst kind of drugaddled dream, Fiends of Slaanesh serve as the Dark Prince’s hunting hounds. They seek out his enemies and run down those that escape him, and are eminently suited to their task.
 

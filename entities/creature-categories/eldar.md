@@ -34,6 +34,7 @@ sources:
 - [Death-Masque](../creatures/death-masque.md) (BC)
 - [Dire Avenger](../creatures/dire-avenger.md) (DH1)
 - [Dire Avenger Aspect Shell](../creatures/dire-avenger-aspect-shell.md) (RT)
+- [Dire Avenger Exarch](../creatures/dire-avenger-exarch.md) (DH1)
 - [Eldar Corsair](../creatures/eldar-corsair.md) (RT, DW)
 - [Eldar Guardian/Corsair](../creatures/eldar-guardian-corsair.md) (RT)
 - [Eldar Pathfinder](../creatures/eldar-pathfinder.md) (RT)
