@@ -3,18 +3,30 @@ title: "Troupe Master"
 slug: troupe-master
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [bc]
-tags: [creature, eldar, line-bc]
+updated: 2026-12-26
+lines: [bc, dh2]
+tags: [creature, eldar, line-bc, line-dh2]
 sources:
   - "bc/bc-tome-of-excess p114"
+  - "dh2/dh2-enemies-without p125"
 ---
 
 # Troupe Master
 
 **Group:** [Eldar](../creature-categories/eldar.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC | 71 | 50 | 42 | 44 | 61 (10) | 59 | 57 | 60 | 67 | 30 | 10/20/30/60 | Xenos Mesh (3 All) | Master |
+| DH2 | 67 | 48 | 38 | 36 | 57 (8) | 42 | 54 (7) | 59 | 36 | 17 | 8/16/24/48 | 2 all | Elite, 19 |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Black Crusade
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -47,7 +59,7 @@ sources:
 | harlequin power sword | Melee | — | — | 1d10+10 E | 6 | — | — | Balanced, Power Field |
 | [Harlequin’s Kiss](../weapons/harlequins-kiss.md) | Melee | — | — | 1d10+8 R | 10 | — | — | Tearing |
 
-### Special rules
+#### Special rules
 
 **Dance of Death:** The unimaginable agility of a Troupe Master allows him great mobility on the battlefield. Whenever a Troupe Master successfully dodges an attack, he may make a Disengage Action as a Free Action. If he ends this move within 3 metres of an enemy, he gains a +20 bonus to Melee Attacks against that foe until the end of his next Turn.
 
@@ -57,7 +69,7 @@ sources:
 
 _Source: BC Tome of Excess, p. 114_
 
-## Description
+### Description
 
 Leader in the Dance, Avatar of the Laughing God: a Harlequin Troupe Master is all these things and more. At their simplest, a Troupe Master is the commander of a Harlequin Troupe, as much as they have such leaders. It is he that decides where the Troupe goes next, what dances are performed, and what messages they deliver. If the Shadowseers are the heart and soul of a Troupe, the Troupe Master is its mind and cunning.
 
@@ -66,3 +78,34 @@ When performing, a Troupe Master invariably plays the story’s hero or major pr
 In battle, these mighty warriors are a blue of motion, their holo-suits projecting a constant barrage of illusion. They weave between their foes, never stopping and striking with effortless grace. Wherever a Troupe Master steps, his enemies fall, grasping at bloody stumps where limbs used to be or gurgling through choked mouthfuls of blood as a carefully placed shot tears open their throats. No foe can match him, as he flows around clumsy counter-attacks and vaults athletically away from one enemy only to strike down the next.
 
 _Source: BC Tome of Excess, p. 114_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 67 | 48 | 38 | 36 | 57 (8) | 42 | 54 (7) | 59 | 36 | — |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 17
+
+**Threat:** 19
+
+**Armour:** 2 on all locations, total defence 5
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 60 | 1 Full | Razor Sharp, Reliable |
+| [Eldar Power Sword](../weapons/eldar-power-sword.md) | Melee | — | — | 1d10+8 (E) | 5 | — | — | Balanced, Power Field |
+
+_Source: DH2 Enemies Without, p. 125_
+
+### Description
+
+Every Harlequin troupe is led by a Troupe Master (Eldar: athair, meaning “Avatar”), who dances the role of the Laughing God during performances. In battle he directs the Players; in parley he speaks for them. If the Players are gathered into a troupe, a single Harlequin Player should be upgraded to a Troupe Master through adding three ranks in the Command skill and using the following profile and weaponry.
+
+_Source: DH2 Enemies Without, p. 125_

@@ -770,7 +770,13 @@
    "figure": "Eldar Pathfinder (Elite)",
    "title": "Eldar Pathfinder",
    "group": "Eldar",
-   "kind": "creature"
+   "kind": "creature",
+   "edit": [
+    [
+     "spirit stone Living Ghost:",
+     "spirit stone\n**Living Ghost:**"
+    ]
+   ]
   },
   {
    "book": "dh2-core-rulebook",
@@ -1461,7 +1467,7 @@
    "book": "dh2-enemies-without",
    "page": 125,
    "figure": "Harlequin Troupe Leader (Elite)",
-   "title": "Harlequin Troupe Leader",
+   "title": "Troupe Master",
    "group": "Eldar",
    "kind": "creature",
    "no_fields": true,

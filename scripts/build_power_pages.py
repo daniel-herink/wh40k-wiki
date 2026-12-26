@@ -21,6 +21,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_item_pages import LINE_NAMES, LINE_ORDER, LINE_SHORT, md_cell, not_official, slugify, source_label  # noqa: E402
 from build_talent_pages import key as plain_key, title as nice, whole_sentences  # noqa: E402
 from page_io import snapshot, write_page  # noqa: E402
+import familiar_rules  # noqa: E402
+from build_corruption_pages import between, by_starts, paragraphs as load  # noqa: E402
+from rule_links import talents_and_traits  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -913,6 +916,13 @@ def main() -> int:
             out += [f"### {kind} ({LINE_SHORT[meta[b]['line']]})", ""] + spaced(body)
         out += [f"_Source: {src}, p. {page}_", ""]
     f = dirs[2] / "psychic-attacks.md"
+    write_page(f, "\n".join(out).rstrip() + "\n", previous.get(f))
+    b = familiar_rules.BOOK
+    src = lab({"slug": b, "line": meta[b]["line"]})
+    out = ["---", 'title: "Psychic Familiars"', f"slug: {familiar_rules.PAGE}", "type: psychic-rules", f"created: {today}", f"updated: {today}", "lines: [rt]", "tags: [psychic-rules, line-rt]", "sources:"]
+    out += [f'  - "rt/{b} p{p}"' for p in range(109, 114)] + ["---", "", "# Psychic Familiars", ""]
+    out += familiar_rules.body(load(args.raw_dir, meta[b]), between, by_starts, talents_and_traits) + [f"_Source: {src}, p. 109–113_"]
+    f = dirs[2] / f"{familiar_rules.PAGE}.md"
     write_page(f, "\n".join(out).rstrip() + "\n", previous.get(f))
     print(f"{len(powers)} power pages from {sum(len(p['apps']) for p in powers.values())} entries, {len(DISCIPLINES)} discipline pages")
     return 0

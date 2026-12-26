@@ -22,6 +22,7 @@ from build_item_pages import LINE_NAMES, LINE_ORDER, not_official, slugify, sour
 from build_origin_pages import front, load, spaced  # noqa: E402
 from build_talent_pages import key, title as nice  # noqa: E402
 import creature_categories  # noqa: E402
+import familiar_rules  # noqa: E402
 import dh2_creatures  # noqa: E402
 from creature_profile import assemble, parse, split_rows  # noqa: E402
 from page_io import snapshot, write_page  # noqa: E402
@@ -1294,6 +1295,7 @@ def main() -> int:
         if b in DW_LOOSE or b == "rt-hostileacquisitions":   # small capitals come out as mixed case: "WArsmith koros"
             text = [f"### {nice(y[4:].rstrip(':').lstrip('+ ').upper())}".replace("Lxxxiii", "LXXXIII") if y.startswith("### ") and re.search(r"[a-z][A-Z]|^### [a-z+]|:$|Lxxxiii", y) else y for y in text]
         text = [z for y in text for z in (table_lines(y) if y.startswith(TABLE) else [y])]
+        rules = ["**Familiar Features:** " + familiar_rules.link(y.removeprefix("**Familiar Features:** ")) if y.startswith("**Familiar Features:** ") else y for y in rules]
         e.update(slug=slugify(e["title"]), first=e["page"], last=last, at=at, body_prof=prof, body_rules=rules, body_text=text)
         done.append(e)
 

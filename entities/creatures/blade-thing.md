@@ -33,11 +33,15 @@ sources:
 
 **Armour:** Unseen armour (All 3)
 
-**Gear:** None Thing of Smoke and Shadow: The Blade-thing lives in shadows and darkness. When in a shadow or other dark area, it gains the Phase Trait. It may only become incorporeal or substantial in a dark or shadowed area
+**Gear:** None
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | Far too many blades | 1d10+5 R | 6 | Tearing |
+
+### Special rules
+
+**Thing of Smoke and Shadow:** The Blade-thing lives in shadows and darkness. When in a shadow or other dark area, it gains the Phase Trait. It may only become incorporeal or substantial in a dark or shadowed area.
 
 _Source: RT Edge of the Abyss, p. 88_
 

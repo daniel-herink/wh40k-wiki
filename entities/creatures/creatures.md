@@ -339,6 +339,7 @@ About this group: [Eldar](../creature-categories/eldar.md)
 | [Shadowseer](shadowseer.md) | BC | Master | 28 | 9/18/27/52 | BC Core Rulebook, p. 373 |
 | [Shadowseer](shadowseer.md) | DH2 | Master, 38 | 20 | 8/16/24/48 | DH2 Enemies Without, p. 127 |
 | [Troupe Master](troupe-master.md) | BC | Master | 30 | 10/20/30/60 | BC Tome of Excess, p. 114 |
+| [Troupe Master](troupe-master.md) | DH2 | Elite, 19 | 17 | 8/16/24/48 | DH2 Enemies Without, p. 125 |
 | [Death Jester](death-jester.md) | BC | Elite | 28 | 8/16/24/48 | BC Tome of Excess, p. 115 |
 | [Death Jester](death-jester.md) | DH2 | Elite, 17 | 18 | 8/16/24/48 | DH2 Enemies Without, p. 126 |
 | [Death-Masque](death-masque.md) | BC | Elite | 60 | 4/8/12/24 | BC Tome of Fate, p. 91 |
@@ -366,7 +367,6 @@ About this group: [Eldar](../creature-categories/eldar.md)
 | [Spiritseer](spiritseer.md) | DH2 | Master, 18 | 26 | 7/14/21/42 | DH2 Enemies Without, p. 111 |
 | [Wraithguard/Wraithblade](wraithguard-wraithblade.md) | DH2 | Elite, 22 | 30 | 4/8/12/24 | DH2 Enemies Without, p. 111 |
 | [Harlequin Player](harlequin-player.md) | DH2 | Elite, 14 | 12 | 8/16/24/48 | DH2 Enemies Without, p. 125 |
-| [Harlequin Troupe Leader](harlequin-troupe-leader.md) | DH2 | Elite, 19 | 17 | 8/16/24/48 | DH2 Enemies Without, p. 125 |
 | [Solitaire](solitaire.md) | DH2 | Master, 38 | 20 | 9/18/27/54 | DH2 Enemies Without, p. 128 |
 
 ## Orks

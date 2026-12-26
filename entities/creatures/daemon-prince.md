@@ -202,7 +202,7 @@ _Source: DH2 Enemies Beyond, p. 129_
 
 ### Description
 
-Despite their diversity of origins, Daemon Princes share some common traits—mainly, monstrous, overwhelming power. To represent both the common strengths and unique traits of these powerful beings, creating an appropriate profile involves several steps. A basic profile for a Daemon Prince is presented below as a starting point. This profile is then modified by the Mark of the Daemon’s patron, as well as an Archetype of Power representing the greatest strengths and most frequent tools of the Daemon Prince in question. Finally, each Daemon Prince has Daemonic Gifts granted to it by its master that further enhance its abilities.
+Despite their diversity of origins, Daemon Princes share some common traits—mainly, monstrous, overwhelming power. To represent both the common strengths and unique traits of these powerful beings, creating an appropriate profile involves several steps. A basic profile for a Daemon Prince is presented below as a starting point. This profile is then modified by the Mark of the Daemon’s patron, as well as an [Archetype of Power](../corruption-and-mutation/daemon-princes.md#archetypes-of-power) representing the greatest strengths and most frequent tools of the Daemon Prince in question. Finally, each Daemon Prince has [Daemonic Gifts](../corruption-and-mutation/daemonic-gifts.md) granted to it by its master that further enhance its abilities.
 
 **† Heightening Threat:** Add 5 to this daemonic NPC's Threat for each Daemonic gift after the third.
 

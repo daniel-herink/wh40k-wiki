@@ -40,7 +40,7 @@ sources:
 
 ### Special rules
 
-**Familiar Features:** Aggressive, Big Teeth, Lightning Rod, Unnatural (Toughness).
+**Familiar Features:** [Aggressive](../psychic-rules/psychic-familiars.md#temperament), [Big Teeth](../psychic-rules/psychic-familiars.md#distinctive-features), [Lightning Rod](../psychic-rules/psychic-familiars.md#psychic-features), [Unnatural](../psychic-rules/psychic-familiars.md#distinctive-features) (Toughness)
 
 _Source: RT The Navis Primer, p. 113_
 

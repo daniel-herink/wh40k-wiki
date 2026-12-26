@@ -17,6 +17,7 @@ TABLES = [(r"Table 12[–-] ?3:? ?(?:Minor Mutations?)?", "mutations.md#minor-mu
           (r"Table 8[–-]8: ?Malignancies", "malignancies.md#malignancies-dh1"), (r"Table 10[–-]8: ?Malignancies", "malignancies.md#malignancies-rt"),
           (r"Table 9[–-]9: ?Malignancies", "malignancies.md#malignancies-ow"), (r"Table 8[–-]15: ?Malignancies", "malignancies.md#malignancies-dh2"),
           (r"Table 9[–-]1: ?Gifts of the Gods", "gifts-of-the-gods.md#gifts-of-the-gods-table"),
+          (r"Daemonic Gifts", "daemonic-gifts.md"), (r"Archetype of Power", "daemon-princes.md#archetypes-of-power"),
           (r"Table 8[–-]4: ?The Shock Table", "fear-tests.md#the-shock-table-dh1"), (r"Table 10[–-]4: ?The Shock Table", "fear-tests.md#the-shock-table-rt"), (r"Table 9[–-]7: ?The Shock Table", "fear-tests.md#the-shock-table-dw"),
           (r"Table 8[–-]4: ?Shock", "fear-tests.md#the-shock-table-bc"), (r"Table 9[–-]5: ?Shock", "fear-tests.md#the-shock-table-ow"), (r"Table 8[–-]11: ?Shock", "fear-tests.md#the-shock-table-dh2"),
           (r"Table 8[–-]6: ?Mental Traumas", "insanity.md#mental-traumas-dh1"), (r"Table 10[–-]6: ?Mental Traumas", "insanity.md#mental-traumas-rt"),
@@ -52,9 +53,9 @@ def names(kind):
 
 
 # other forms of a name in these rules
-OTHER = {"naturalweapon": "naturalweapons", "frightening": "fear", "disturbing": "fear", "hulkingsize": "size", "multiplelimbs": "multiplearms", "darksight": "darksight", "incorporeal": "incorporeal"}
-NAME = r"(?!(?:Gain|Gains|These|The|This|It|He|If|Mutations|Trait|Traits|Talent|Talents)\b)[A-Z][\w’-]*!?(?: (?:(?:of|the) )?(?!(?:Trait|Talent)s?\b)[A-Z][\w’-]*!?)*"
-LEAD = re.compile(rf"(?:following (?:[Tt]alents?|[Tt]raits?)(?: or (?:[Tt]alents?|[Tt]raits?))?: )([^.]*)")
+OTHER = {"assassinsstrike": "assassinstrike", "naturalweapon": "naturalweapons", "frightening": "fear", "disturbing": "fear", "hulkingsize": "size", "multiplelimbs": "multiplearms", "darksight": "darksight", "incorporeal": "incorporeal"}
+NAME = r"(?!(?:Gain|Gains|These|The|This|It|He|If|Mutations|Trait|Traits|Talent|Talents)\b)[A-Z][\w’-]*!?(?: (?:(?:of|the|by the) )?(?!(?:Trait|Talent)s?\b)[A-Z][\w’-]*!?)*"
+LEAD = re.compile(r"(?:following (?:[Tt]alents?|[Tt]raits?)(?: or (?:[Tt]alents?|[Tt]raits?))?:(?:\*\*)? |(?:[Tt]alents|[Tt]raits)\b[^.:]*from the following list: )([^.]*)")
 VAL = r"(?: ?\((?:[^()]|\([^)]*\))*\)| \d+(?= |,))"
 ITEM = rf"{NAME}{VAL}?"
 LIST = re.compile(rf"({ITEM}(?:(?:, (?:and |or )?| and | or | plus the ){ITEM})*,?)(?= (?:[Tt]raits?|[Tt]alents?)\b)")
@@ -80,20 +81,26 @@ def talents_and_traits(line, unlinked=None):
             return f"[{name}]({to}){full[len(name):]}"
         return re.sub(rf"{NAME}{VAL}?", item, m[0])
     def after(m):                                            # "one of the following Traits: Blind, Burrower, ..."
+        first, second = ("talents", "traits") if "alent" in m[0][:m.start(1) - m.start()] else ("traits", "talents")
+
         def item(n):
-            k = SQ.sub("", n[0].lower())
-            to = names("traits").get(OTHER.get(k, k)) or names("talents").get(k)
-            return f"[{n[0]}]({to})" if to else n[0]
-        return m[0][:m.start(1) - m.start()] + re.sub(NAME, item, m[1])
+            for name in (n[0], n[0].removeprefix("The ")):
+                k = SQ.sub("", name.lower())
+                k = "unnaturalcharacteristic" if k.startswith("unnatural") and k != "unnaturalsenses" else OTHER.get(k, k)
+                to = names(first).get(k) or names(second).get(k)
+                if to:
+                    return n[0][:len(n[0]) - len(name)] + f"[{name}]({to})"
+            return n[0]
+        return m[0][:m.start(1) - m.start()] + "".join(x if q % 2 else re.sub(NAME.replace("|The|", "|"), item, x) for q, x in enumerate(LINK.split(m[1])))
+    line = LEAD.sub(after, line)                             # the lists first: a link inside would cut them
     parts = LINK.split(line)
-    parts = LINK.split("".join(x if n % 2 else LIST.sub(group, x) for n, x in enumerate(parts)))
-    return "".join(x if n % 2 else LEAD.sub(after, x) for n, x in enumerate(parts))
+    return "".join(x if n % 2 else LIST.sub(group, x) for n, x in enumerate(parts))
 
 
 def add(text, folder):
     if folder == FOLDER:
         return text
-    if not re.search(r"(?i)mutation|malignanc|lists in Dark Heresy|Gifts of the Gods|Shock|Mental Trauma", text):
+    if not re.search(r"(?i)mutation|malignanc|lists in Dark Heresy|Gifts of the Gods|Daemonic Gifts|Archetype of Power|Shock|Mental Trauma", text):
         return text
     front = re.match(r"---\n.*?\n---\n", text, re.S)
     head, body = (front[0], text[front.end():]) if front else ("", text)

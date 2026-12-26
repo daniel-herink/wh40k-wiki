@@ -502,6 +502,126 @@ def main() -> int:
     i = o_.index(f"## {SHORT['ow']}")
     pages["corruption-points"] = (t_, ["dh1", "rt", "dw", "bc", "ow", "dh2"], s_[:4] + [(BC, 289), (BC, 290), (BC, 291)] + s_[4:], o_[:i] + [f"## {SHORT['bc']}", ""] + b_ + o_[i:])
 
+    # ---------- Daemon Princes and their gifts
+    TOD, EB = "bc-tome-of-decay", "dh2-enemies-beyond"
+    for b in (TOD, EB):
+        text[b] = paragraphs(args.raw_dir, meta[b])
+
+    def lists(xs):
+        """"... abilities: • Aura of Pestilence: All mortals ..." -> a list"""
+        return paras([re.sub(r"\n- (?!He )([A-Z][^:\n]{3,40}): ", r"\n- **\1:** ", re.sub(r" ?• ", "\n- ", x)).replace("\n- ", "\n\n- ", 1) for x in xs])
+
+    def tod(page, head, title=None, deep="###", last=None):
+        return [f"{deep} {title or head}", ""] + lists(between(text[TOD], page, head, last))
+    # sentences the page layout tore apart
+    T = text[TOD]
+    i = next(n for n, (p, x) in enumerate(T) if p == 66 and x.startswith("Upon his ascension"))
+    j = next(n for n, (p, x) in enumerate(T) if p == 66 and x == "page 70).")
+    T[i:j + 1] = [(66, " ".join(x for _, x in T[i:j + 1]).replace("(see Dark Endowment page 70)", "(see [Daemonic Gifts](daemonic-gifts.md#bc))"))]
+    i = next(n for n, (p, x) in enumerate(T) if p == 66 and x.startswith("retain any benefits of bionic"))
+    tail = T.pop(i)[1]
+    i = next(n for n, (p, x) in enumerate(T) if p == 66 and x.endswith("a Daemon Prince does not"))
+    T[i] = (66, T[i][1] + " " + tail)
+    i = next(n for n, (p, x) in enumerate(T) if p == 67 and x.startswith("The following is a list of appropriate Daemons"))
+    minions = T.pop(i)[1]
+    out = ["Mortals raised to daemonhood by a Chaos God. Profiles: [Daemon Prince](../creatures/daemon-prince.md). Their powers: [Daemonic Gifts](daemonic-gifts.md).", ""]
+    out += [f"## {SHORT['bc']}", ""] + paras([x for x in between(T, 64, "Apotheosis") if not x.startswith(("“", "–", "Lord of the"))])
+    out += tod(64, "BECOMING A DAEMON PRINCE", "Becoming a Daemon Prince") + tod(65, "DAEMON PRINCE CHARACTERS", "Daemon Prince Characters")
+    for h in ("Daemonic Stature", "Daemon Prince Special Rules", "Daemonic Presence", "Daemon Prince of Khorne", "Daemon Prince of Nurgle", "Daemon Prince of Slaanesh"):
+        out += tod(65, h, deep="####")
+    for h in ("Daemon Prince of Tzeentch", "Daemon Princes and Gear", "Psychic Daemon Princes", "Apotheosis and Gifts of the Gods"):
+        out += tod(66, h, deep="####")
+    out += tod(67, "Daemonic Minions", deep="####") + tod(67, "Acquiring Daemonic Minions", deep="####") + lists([minions])
+    out += tod(67, "ADVANCING AS A DAEMON PRINCE", "Advancing as a Daemon Prince") + tod(67, "Favour", deep="####")
+
+    def favour(page, first_, number, title, head, amounts):
+        xs = [x for p, x in T if p == page]
+        k = next(n for n, x in enumerate(xs) if x.startswith(first_))
+        o, act = [f"##### {title}", "", f"_Printed as Table {number}._", "", f"| {head} | Favour |", "|---|---|"], None
+        for x in xs[k:]:
+            if re.fullmatch(r"[\d–+]+ Favour", x):
+                o.append(f"| {act} | {x.removesuffix(' Favour')} |")
+            elif x.startswith("#"):
+                break
+            else:
+                act = x.removeprefix(first_).strip()
+        if len(o) - 6 != amounts:
+            raise SystemExit(f"Table {number}: {len(o) - 6} rows")
+        return o + [""]
+    out += tod(68, "Gaining Favour", deep="####") + favour(68, "Act Glorifying Chaos Gain", "3–1", "Favour Rewards", "Act glorifying Chaos", 5)
+    for g in GODS:
+        out += [f"**{g}:** " + " ".join(between(T, 68, f"Daemon Prince of {g}")), ""]
+    out += tod(69, "Favour From Compacts", deep="####") + tod(69, "Losing Favour", deep="####") + favour(69, "Failure in the Eyes of One’s Patron Loss", "3–2", "Loss of Favour", "Failure in the eyes of one’s patron", 3)
+    out += tod(69, "Using Favour", deep="####") + tod(69, "Dismissing Gifts", deep="####") + tod(69, "DAEMON PRINCES IN BLACK CRUSADE", "Daemon Princes in Black Crusade")
+    for h in ("Playing a Daemon Prince", "Daemon Princes and Other Heretics", "The Great Game", "Banishment"):
+        out += tod(70, h, deep="####")
+    out += cite(TOD, "64–70")
+    E_ = text[EB]
+    k = next(n for n, (p, x) in enumerate(E_) if p == 129 and "Marks of Chaos Each Daemon Prince" in x)
+    marks = E_[k][1].split("Marks of Chaos ", 1)[1]
+    for a, z in (("Daemon Princes of Slaanesh gain a sinuous grace", "serving the Dark Prince gain"), ("In addition, Daemon Princes of Nurgle may either", "psychic powers selected from the Biomancy")):
+        i = next(n for n, (p, x) in enumerate(E_) if p == 130 and x.startswith(a))
+        j = next(n for n, (p, x) in enumerate(E_) if p == 130 and x.startswith(z))
+        E_[i:j + 1] = [(130, " ".join(x for _, x in E_[i:j + 1]))]
+    i = next(n for n, (p, x) in enumerate(E_) if p == 129 and x.lstrip("# ") == "Creating a Daemon Prince")
+    out += [f"## {SHORT['dh2']}", "", "### Creating a Daemon Prince", ""] + paras([E_[i + 1][1]]) + ["### Marks of Chaos", ""] + paras([marks])
+    for g in ("Khorne", "Tzeentch", "Nurgle", "Slaanesh"):
+        out += [f"#### {g} (DH2)", ""] + paras(between(E_, 130, g))
+    out += ["### Archetypes of Power", ""] + paras(between(E_, 130, "Archetypes of Power"))
+    for h in ("Corruptor", "Master of Prophecy", "Warbringer", "Vainglorious"):
+        out += [f"#### {h}", ""] + paras(between(E_, 131, h))
+    out += cite(EB, "129–131")
+    pages["daemon-princes"] = ("Daemon Princes", ["bc", "dh2"], [(TOD, p) for p in range(64, 71)] + [(EB, p) for p in (129, 130, 131)], out)
+
+    out = ["Powers that only a Daemon Prince can have. How to become one, and how Favour is earned: [Daemon Princes](daemon-princes.md).", ""]
+    out += [f"## {SHORT['bc']}", ""] + paras([x for x in between(T, 71, "Dark Endowment") if not x.startswith(("“", "–"))]) + ["### Costs", "", "_Printed as Tables 3–3 and 3–4._", "", "| Gift | God | Favour |", "|---|---|---|"]
+    kinds_ = {"Unaligned": "Unaligned", "Khornate": "Khorne", "Slaaneshi": "Slaanesh", "Nurglesque": "Nurgle", "Tzeentchian": "Tzeentch"}
+    costs = {}
+    for p in (71, 73):
+        x = next(x for q, x in T if q == p and re.match(r"(?:Unaligned|Nurglesque) Daemonic Gifts Gift Cost", x))
+        for kind, body in re.findall(r"(\w+) Daemonic Gifts Gift Cost (.*?)(?= \w+ Daemonic Gifts Gift Cost|$)", x):
+            for n, v in re.findall(r"([A-Z][^\d]*?) (\d+)", body):
+                costs[n] = (kinds_[kind], v)
+                out.append(f"| [{n}](#{anchor(n)}) | {kinds_[kind]} | {v}{'†' if n == 'Immortal Power' else ''} |")
+    if len(costs) != 26:
+        raise SystemExit(f"Daemonic Gifts: {len(costs)} costs")
+    out += ["", "† Per Trait, or times the value of X: see the text.", ""]
+    i = next(n for n, (p, x) in enumerate(T) if p == 71 and x.startswith("Daemonic Flight Two massive"))
+    T[i:i + 1] = [(71, "#### Daemonic Flight"), (71, T[i][1].removeprefix("Daemonic Flight "))]
+    table_ = next(x for p, x in T if p == 74 and x.startswith("| Name | Class"))
+    note_ = next(x for p, x in T if p == 74 and x.startswith("†These weapons never"))
+    current = None
+    for n, (g, v) in costs.items():
+        if g != current:
+            head = {"Unaligned": "UNALIGNED GIFTS", "Khorne": "KHORNATE GIFTS", "Slaanesh": "SLAANESHI GIFTS", "Nurgle": "NURGLESQUE GIFTS", "Tzeentch": "TZEENTCHIAN GIFTS"}[g]
+            page = next(p for p, x in T if x == f"## {head}")
+            out += [f"### {head.capitalize()}", ""] + paras(between(T, page, head))
+            current = g
+        page = next(p for p, x in T if p in (71, 72, 73, 74) and x.lower() == f"#### {n}".lower())
+        body = [x for x in between(T, page, n) if not x.startswith(("†These weapons", "|"))]
+        body = [re.sub(r" (Khorne|Slaanesh|Nurgle|Tzeentch): (?=[A-Z])", r"\n- **\1:** ", x).replace("\n- ", "\n\n- ", 1) if n == "Armour of Chaos" else re.sub(r" (?=†+[A-Z])", "\n\n", x) for x in body]
+        out += [f"#### {n}", "", f"**Cost:** {v} Favour", ""] + paras(body)
+        if n in ("Hellfire Gaze", "Soul Shrive", "Death’s Hand", "Spectral Blade"):
+            out += [f"Profile: [{n}](../weapons/{ {'Hellfire Gaze': 'hellfire-gaze', 'Soul Shrive': 'soul-shrive', 'Death’s Hand': 'deaths-hand', 'Spectral Blade': 'spectral-blade'}[n]}.md)", ""]
+    for n, x in enumerate(out):                              # "select a single Reward of Khorne ... from the following list: ..."
+        if m := re.search(r"single Reward of (\w+) .*?from the following list: ([^.]*)\.", x):
+            names_ = []
+            for y in m[2].split(", "):
+                full = f"{y} ({m[1]})" if y in ("Daemonic Name", "Daemon Weapon") else y
+                if not any(z == f"#### {full}" for z in pages["gifts-of-the-gods"][3]):
+                    raise SystemExit(f"Daemonic Gifts: no reward {full!r}")
+                names_.append(f"[{y}](gifts-of-the-gods.md#{anchor(full)})")
+            out[n] = x.replace(m[2], ", ".join(names_))
+    out += ["### Daemonic Gift Weapon Profiles", "", "_Printed as Table 3–5._", ""] + pipes(table_) + paras([note_]) + cite(TOD, "71–74")
+    out += [f"## {SHORT['dh2']}", ""] + paras(between(E_, 131, "Daemonic Gifts")) + ["### Gifts", "", "| Gift | Only for |", "|---|---|"]
+    mine = [(m[1], m[2]) for p, x in E_ if p == 132 and (m := re.fullmatch(r"#### (.+?)(?: \((\w+)-only\))?", x))]
+    ids = {n: f"{n} (DH2)" if n in costs else n for n, _ in mine}
+    out += [f"| [{n}](#{anchor(ids[n])}) | {g or 'any god'} |" for n, g in mine] + [""]
+    for n, g in mine:
+        out += [f"#### {ids[n]}", ""] + ([f"**Only for:** {g}", ""] if g else []) + paras(between(E_, 132, n + (f" ({g}-only)" if g else "")))
+    out += cite(EB, "131–132")
+    pages["daemonic-gifts"] = ("Daemonic Gifts", ["bc", "dh2"], [(TOD, p) for p in range(71, 75)] + [(EB, 131), (EB, 132)], out)
+
     # ---------- links: talents and traits everywhere, the other pages of this folder where a table is named
     unlinked = []
     for slug, (t_, l_, s_, o_) in pages.items():
@@ -512,7 +632,9 @@ def main() -> int:
                 x = re.sub(r"Table \d+[–-]\d+: Fear Test Difficulties", lambda m: f"[{m[0]}](#fear-test-difficulties-{now})", x)
                 x = rule_links.talents_and_traits(x, unlinked)
                 for rx, to in rule_links.TABLES:
-                    f, a = to.split("#")
+                    f, _, a = to.partition("#")
+                    if f == f"{slug}.md" and (not a or "Archetype" in rx):
+                        continue
                     x = rule_links.once(x, rx, f"#{a}" if f == f"{slug}.md" else to) if not x.startswith("_Printed as") else x
             new.append(x)
         pages[slug] = (t_, l_, s_, new)

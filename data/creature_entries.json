@@ -13803,7 +13803,13 @@
     "47"
    ],
    "group": "People of the Imperium",
-   "kind": "npc"
+   "kind": "npc",
+   "edit": [
+    [
+     "Set of fine clothing Exceptional Leader:",
+     "Set of fine clothing. † Exceptional Leader:"
+    ]
+   ]
   },
   {
    "title": "Father Marius",
@@ -23421,7 +23427,13 @@
     "T": 6
    },
    "group": "Daemons, unaligned",
-   "kind": "creature"
+   "kind": "creature",
+   "edit": [
+    [
+     "Gear: None Thing of Smoke and Shadow:",
+     "Gear: None. † Thing of Smoke and Shadow:"
+    ]
+   ]
   },
   {
    "title": "Walking Nightmare",

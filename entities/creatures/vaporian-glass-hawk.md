@@ -40,7 +40,7 @@ sources:
 
 ### Special rules
 
-**Familiar Features:** Mechanical, Psy-Detector, Strong, Warded, Wanderer.
+**Familiar Features:** [Mechanical](../psychic-rules/psychic-familiars.md#distinctive-features), [Psy-Detector](../psychic-rules/psychic-familiars.md#psychic-features), [Strong](../psychic-rules/psychic-familiars.md#distinctive-features), [Warded](../psychic-rules/psychic-familiars.md#psychic-features), [Wanderer](../psychic-rules/psychic-familiars.md#temperament)
 
 _Source: RT The Navis Primer, p. 113_
 

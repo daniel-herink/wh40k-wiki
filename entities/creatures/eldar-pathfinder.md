@@ -90,13 +90,15 @@ _Source: RT Lure of the Expanse, p. 132_
 
 **Traits:** [Unnatural Agility](../traits/unnatural-characteristic.md) (3), [Unnatural Perception](../traits/unnatural-characteristic.md) (3)
 
-**Gear:** Light Eldar mesh armour, chameleoline cloak, spirit stone Living Ghost: The Pathfinder scores two extra degrees of success on successful Stealth tests
+**Gear:** Light Eldar mesh armour, chameleoline cloak, spirit stone
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Eldar Long Rifle | Basic | 250m | S/–/– | 1d10+12 (E) | 2 | 18 | 1 Full | Accurate, Felling (2), Reliable |
 
 #### Special rules
+
+**Living Ghost:** The Pathfinder scores two extra degrees of success on successful Stealth tests.
 
 **Uncanny Aim:** When the Pathfinder Aims as a Half Action, it counts instead as a Free Action. When he Aims as a Full Action, it counts instead as a Half Action.
 

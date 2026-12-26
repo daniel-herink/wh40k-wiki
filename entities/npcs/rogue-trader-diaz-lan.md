@@ -3,7 +3,7 @@ title: "Rogue Trader Diaz Lan"
 slug: rogue-trader-diaz-lan
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
@@ -30,13 +30,17 @@ sources:
 
 **Armour:** Master-crafted Carapace Armour (AP 7)
 
-**Gear:** Auspex, Cartograph, Elucidator, Set of fine clothing Exceptional Leader: As a free action once per Round, Lan may grant an ally that he can see and who can hear him +10 to any one Test
+**Gear:** Auspex, Cartograph, Elucidator, Set of fine clothing
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Inferno Pistol](../weapons/inferno-pistol.md) | 10m | S/–/– | 2d10+8 E | 13 | 3 | Full | — |
 | Ceres-Pattern [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing |
 | Master-Crafted Power Sword | — | — | 1d10+10 E | 5 | — | — | Balanced, Power Field |
+
+### Special rules
+
+**Exceptional Leader:** As a free action once per Round, Lan may grant an ally that he can see and who can hear him +10 to any one Test.
 
 _Source: DW The Emperor Protects, p. 50_
 
