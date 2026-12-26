@@ -3,15 +3,16 @@ title: "Daemonette"
 slug: daemonette
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dh1, rt, dw, bc]
-tags: [creature, daemons-of-slaanesh, line-dh1, line-rt, line-dw, line-bc]
+updated: 2026-12-26
+lines: [dh1, rt, dw, bc, dh2]
+tags: [creature, daemons-of-slaanesh, line-dh1, line-rt, line-dw, line-bc, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p352"
   - "rt/rt-warpstorm-3-fallen-suns p67"
   - "dw/dw-markofthexenos p111"
   - "bc/bc-core-rulebook p354"
   - "bc/bc-core-rulebook p355"
+  - "dh2/dh2-enemies-beyond p123"
 ---
 
 # Daemonette
@@ -26,6 +27,7 @@ sources:
 | RT | 45 | — | 43 | 35 (6) | 50 (10) | 30 | 30 | 30 | 50 | 18 | 5/10/15/30 | — | — |
 | DW | 45 | 30 | 43 | 35 (6) | 50 (10) | 30 | 30 | 30 | 50 | 20 | 5/10/15/30 | — | Elite |
 | BC | 37 | 22 | 38 | 44 (8) | 51 | 13 | 14 | 28 | 08 | 18 | 5/10/15/30 | None | Elite |
+| DH2 | 45 | 23 | 40 | 43 (8) | 51 | 42 | 42 (6) | 51 (7) | 21 | 21 | 5/10/15/30 | 2 Head, 4 Arms/Body/Legs | Elite, 17 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -188,3 +190,44 @@ _Source: BC Core Rulebook, p. 355_
 Desire is universal. Desire is the single thing which drives every soul in the Galaxy—desire for position, for favour, for power, for glory, for physical gratification, for slaughter. The Lord of Dark Delights knows this and his power is bolstered by each and every greedy soul. Slaanesh is made stronger by each gluttonous excess, by each narcissistic perfection, by every pleasure experienced at the expense of one’s soul. To this end, the Prince of Pleasure created the Daemonettes, beings of pure desire and temptation. Daemonettes are twisted mockeries of both male and female forms, combined into a hermaphroditic whole which is both alluring and revolting. Their large, opaline eyes burn with malicious lust and their cruel, fanged mouths water at the thought of another corrupted soul. Despite their obviously daemonic visage, mortals cannot help but be drawn to Daemonettes, whose unearthly features always appear irresistibly attractive to the viewer. Clouded by the heady musk which these beguiling daemons exude, mortals find themselves enthralled and driven mad by desire and passion. Such is the allure of the Daemonettes that their victims find themselves overcome with longing, even in the midst of combat. Beings of Chaos and violence as much as passion and seduction, the Daemonettes fight with otherworldly grace and murderous bloodlust. The daemonic nature of these creatures becomes unmistakable when provoked, as their faces twist into terrifying snarls and cackling grins, their arms form wicked claws and their enticing voices become shrieks of sadistic glee. Dancing from foe to foe, packs of Daemonettes scythe through the battlefield, their enemies defenceless as stalks of wheat, entranced by their seductive movements and intoxicating musk.
 
 _Source: BC Core Rulebook, p. 354–355_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 45 | 23 | 40 | 43 (8) | 51 | 42 | 42 (6) | 51 (7) | 21 | — |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 21
+
+**Threat:** 17
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | 2 | 4 | 4 | 4 | 4 | 4 |
+| Total defence | 10 | 12 | 12 | 12 | 12 | 12 |
+
+**Skills:** Acrobatics (Ag) +20, Deceive (Fel) +20, Dodge (Ag) +20, Parry (WS)
+
+**Talents:** [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Baneful Presence](../traits/baneful-presence.md) (10), [Daemonic](../traits/daemonic.md) (4), [Dark-sight](../traits/dark-sight.md), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Soporific Musk](../traits/soporific-musk.md), [Unnatural Perception](../traits/unnatural-characteristic.md) (2), [Unnatural Willpower](../traits/unnatural-characteristic.md) (2), [Warp Instability](../traits/warp-instability.md)
+
+**Gear:** Warpsilk armour
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Pincer Claws | Melee | 1d10+8 (R) | 3 | Razor Sharp, Tearing |
+
+_Source: DH2 Enemies Beyond, p. 123_
+
+### Description
+
+The most numerous of Slaanesh’s daemonic followers, Daemonettes serve the Dark Prince’s purposes in myriad ways. They fight battles in its name, conduct its rituals, carry its messages, and seduce its rivals. They are courtiers and courtesans, often found lounging on silken cushions within the Palace of Slaanesh, gossiping endlessly over plans to win their lord’s favour. Occasionally, Daemonettes are gifted to Slaanesh’s chosen champions as handmaidens, grooming its followers for potential daemonhood, or ensnaring them with empty promises and sinful caresses. Like their patron god, Daemonettes are possessed of a perverse, unnatural beauty that causes equal parts loathing and longing in all who behold them. They are lithe, dexterous killers, gifting their victims with a confection of excruciating caresses and tender killing strokes.
+
+_Source: DH2 Enemies Beyond, p. 123_

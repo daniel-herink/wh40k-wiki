@@ -3,7 +3,7 @@ title: "Tau Water Caste Envoy"
 slug: tau-water-caste-envoy
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tau-empire, line-dw]
 sources:
@@ -40,7 +40,7 @@ _This Tau device adds a +10 bonus to Interaction Skill Tests by helpfully select
 
 ### Special rules
 
-**Barter and Trade:** Tau of the Water Caste can use Trade (Trader) to determine how successfully they can arrange exchanges of goods and services. The use of this skill is identical to Barter (found in Dark Heresy) and Commerce (found in Rogue Trader). In addition, whenever successfully using Trade (Trader), Barter, or Commerce Skill Tests, Water Caste Tau gain one bonus degree of Success.
+**Barter and Trade:** Tau of the Water Caste can use Trade (Trader) to determine how successfully they can arrange exchanges of goods and services. The use of this skill is identical to Barter (found in Dark Heresy) and Commerce (found in [Rogue Trader](../creatures/rogue-trader.md)). In addition, whenever successfully using Trade (Trader), Barter, or Commerce Skill Tests, Water Caste Tau gain one bonus degree of Success.
 
 _Source: DW The Achilus Assault, p. 112_
 

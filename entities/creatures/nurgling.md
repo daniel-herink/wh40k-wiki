@@ -4,8 +4,8 @@ slug: nurgling
 type: creature
 created: 2026-12-25
 updated: 2026-12-26
-lines: [dh1, rt, dw, bc]
-tags: [creature, daemons-of-nurgle, line-dh1, line-rt, line-dw, line-bc]
+lines: [dh1, rt, dw, bc, dh2]
+tags: [creature, daemons-of-nurgle, line-dh1, line-rt, line-dw, line-bc, line-dh2]
 sources:
   - "dh1/dh1-creatures-anathema p125"
   - "dh1/dh1-creatures-anathema p126"
@@ -13,6 +13,7 @@ sources:
   - "rt/rt-warpstorm-2-citadel-of-skulls p64"
   - "dw/dw-risingtempest p135"
   - "bc/bc-tome-of-decay p116"
+  - "dh2/dh2-core-rulebook p417"
 ---
 
 # Nurgling
@@ -28,6 +29,7 @@ sources:
 | RT | 25 | — | 10 | 21 (4) | 25 | 15 | 15 | 40 | — | 6 | 2/4/6/12 | None | — |
 | DW | 35 | — | 20 | 25 (4) | 30 | 15 | 15 | 40 | — | 12 | 4/8/12/24 | None | — |
 | BC | 25 | 07 | 16 | 25 (4) | 25 | 16 | 16 | 43 | 25 | 70 | 2/4/6/12 | None | Troop |
+| DH2 | 43 | 22 | 35 | 43 (8) | 38 | 32 | 48 | 36 (4) | 06 | 12 | 1/2/3/6 | — all | Troop, 7 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -230,3 +232,41 @@ _Source: BC Tome of Decay, p. 116_
 These pernicious and capricious Daemons erupt from the boils and pustules that pock the fleshy hide of Great Unclean Ones. They caper and dance about the greater Daemons, causing mischief whenever possible, constantly giggling as they play. Their enemies are another matter entirely, and would do well to avoid their sharp claws; those that survive the rake of a Nurgling’s talons often find their wounds festering and incurable.
 
 _Source: BC Tome of Decay, p. 116_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Troop
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 43 | 22 | 35 | 43 (8) | 38 | 32 | 48 | 36 (4) | 06 | — |
+
+**Movement:** 1/2/3/6
+
+**Wounds:** 12
+
+**Threat:** 7
+
+**Armour:** none, total defence 8
+
+**Traits:** [Daemonic](../traits/daemonic.md) (2), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Fear](../traits/fear.md) (1), [From Beyond](../traits/from-beyond.md), [Nauseating](../traits/nauseating.md) (see sidebar on page 415), [Size](../traits/size.md) (2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (2), [Unnatural Willpower](../traits/unnatural-characteristic.md) (1)
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Claws and Teeth | Melee | 1d10+6 (I) | 0 | Toxic (1) |
+
+#### Special rules
+
+**Clinging:** While engaged in melee with one or more Nurglings, a character reduces his Agility bonus by 1 for the purposes of determining Movement values.
+
+_Source: DH2 Core Rulebook, p. 417_
+
+### Description
+
+Vulgar and mischievous imps of the Plague God, Nurglings are said to originate within the bowels of the greatest of Nurgle’s Daemons. When the Warp waxes strong, they gather into large groups, falling over one another in their eagerness to attack the enemies of their beloved Grandfather Nurgle. Though individually weak, in groups they can overwhelm and drag down foes many times their own size. As manifestations of disease and filth, even the slightest scratch from their jagged claws or pointed teeth results in horrific infection and necrosis. Nurglings also pose a significant moral threat, as does any exposure to the denizens of the Warp.
+
+Being so small in stature and power, Nurglings can remain in the corporeal universe longer than other Daemons. In areas heavily saturated with corruption, such as the hidden redoubts of the Callers of Sorrow, they can exist almost indefinitely, drawing strength from the surrounding filth and decay. Though the Preceptors teach that the presence of Nurglings is a blessing from the Plague God, they often find it to be a frustrating one, as the tiny Daemons delight in absconding with relics, smearing excrement on the pages of forbidden texts, gibbering constantly in unearthly pitches, and generally acting as a nuisance even to those who worship their presence.
+
+_Source: DH2 Core Rulebook, p. 417_

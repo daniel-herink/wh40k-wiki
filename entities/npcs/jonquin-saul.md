@@ -46,7 +46,7 @@ sources:
 
 ### Special rules
 
-**Mercantile Genius:** Saul is a master of trade and commerce, and few are his equal. Wherever he is, he negotiates the best possible deals for his dynasty, effectively commanding a location’s resources. If Saul is in a star system, all Rogue Traders in that system (including the Explorers) count their Profit Factor as halved for the purposes of making Acquisition Tests or Influence Tests. (This does not actually halve their Profit Factor). If they choose to deal directly with Saul, their Profit Factor suffers a –10 penalty, instead of being halved.
+**Mercantile Genius:** Saul is a master of trade and commerce, and few are his equal. Wherever he is, he negotiates the best possible deals for his dynasty, effectively commanding a location’s resources. If Saul is in a star system, all [Rogue Traders](../creatures/rogue-trader.md) in that system (including the Explorers) count their Profit Factor as halved for the purposes of making Acquisition Tests or Influence Tests. (This does not actually halve their Profit Factor). If they choose to deal directly with Saul, their Profit Factor suffers a –10 penalty, instead of being halved.
 
 _Source: RT Edge of the Abyss, p. 109_
 

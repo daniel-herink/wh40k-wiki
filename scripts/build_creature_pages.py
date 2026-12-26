@@ -22,6 +22,7 @@ from build_item_pages import LINE_NAMES, LINE_ORDER, not_official, slugify, sour
 from build_origin_pages import front, load, spaced  # noqa: E402
 from build_talent_pages import key, title as nice  # noqa: E402
 import creature_categories  # noqa: E402
+import dh2_creatures  # noqa: E402
 from creature_profile import assemble, parse, split_rows  # noqa: E402
 from page_io import snapshot, write_page  # noqa: E402
 
@@ -1296,6 +1297,21 @@ def main() -> int:
         e.update(slug=slugify(e["title"]), first=e["page"], last=last, at=at, body_prof=prof, body_rules=rules, body_text=text)
         done.append(e)
 
+    seen_text = {}
+
+    def texts(b):                                            # the text of a book as letters only, and its words
+        if b not in seen_text:
+            t = " ".join(x for _, x in load(args.raw_dir, meta[b]))
+            seen_text[b] = (re.sub(r"[^a-z]", "", t.lower()), set(re.findall(r"[A-Za-z’'-]+", t)))
+        return seen_text[b]
+    cyber = {n: to for n, (to, ls) in CYBER.items() if "dh2" in ls}
+    more_done, more_problems = dh2_creatures.entries(ROOT, texts, (listed, talents, traits, weapon_link, link_names, cyber, slugify, review))
+    problems += more_problems
+    if more_problems and not args.list_problems:
+        raise SystemExit("\n".join(more_problems))
+    for e in more_done:
+        sizes[e["name"]] = (e["row"][9], e["row"][10])
+    done += more_done
     if args.list_problems:
         print("\n".join(problems) or "no problems")
         return

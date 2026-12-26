@@ -3,13 +3,15 @@ title: "Grox"
 slug: grox
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dh1, ow]
-tags: [creature, beasts-and-monsters, line-dh1, line-ow]
+updated: 2026-12-26
+lines: [dh1, ow, dh2]
+tags: [creature, beasts-and-monsters, line-dh1, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p348"
   - "ow/ow-hammer-of-the-emperor p139"
   - "ow/ow-hammer-of-the-emperor p140"
+  - "dh2/dh2-core-rulebook p401"
+  - "dh2/dh2-core-rulebook p402"
 ---
 
 # Grox
@@ -22,6 +24,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 25 | 0 | 62 | 65 | 11 | 12 | 41 | 38 | 10 | 22 | 4/8/12/24 | None (Head 4, Body 4, Legs 2) | Xenos Minima |
 | OW | 24 | 01 | 61 (8) | 60 (8) | 19 | 11 | 26 | 33 | 08 | 18 | 6/12/18/36 | Thick hide (3) | Minion |
+| DH2 | 34 | — | 46 (5) | 49 (7) | 37 | 04 | 40 | 21 | — | 36 | 5/10/15/30 | — all | Troop, 5 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -102,3 +105,37 @@ When enraged, the creatures become nigh-impossible to control. However, they als
 The presence of Grox on a battlefront can have a positive impact on morale despite the creatures’ nature, however, as their cooked flesh is, if nothing else, better than field rations. Further, given their massive stature, only a few Grox need to fall in any each engagement to keep their meat in steady supply. Of course, eating one’s steed might seem a bit macabre to some Guardsmen, while others take to it with considerable gusto.
 
 _Source: OW Hammer of the Emperor, p. 139–140_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Troop
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 34 | — | 46 (5) | 49 (7) | 37 | 04 | 40 | 21 | — | — |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 36
+
+**Threat:** 5
+
+**Armour:** none, total defence 7
+
+**Talents:** [Thunder Charge](../talents/thunder-charge.md)
+
+**Traits:** [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (6), [Unnatural Strength](../traits/unnatural-characteristic.md) (1), [Unnatural Toughness](../traits/unnatural-characteristic.md) (3)
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Horns and Claws | Melee | 2d10+5 (I) | 0 | Tearing |
+
+_Source: DH2 Core Rulebook, p. 402_
+
+### Description
+
+Grox are found across the Imperium, raised for food and leather. In addition to being quite palatable, they are able to derive nutrients from nearly anything, and can even live for weeks on nothing save rocks and soil. Consequently, grox are raised on many agri-worlds as a major food source, and are a prized part of many Desoleum meals. They would perhaps be the perfect Imperial beast, were it not for their overly aggressive nature. To overcome this problem, many in Askellon are lobotomised, or kept subdued with chems or shock-units wired directly to their primitive brains. On the agri-world of Hannover, breeding grox are easily identifiable by the control mechanisms bolted to their skulls. Despite these precautions, and their natural mental slowness, herding is still a dangerous occupation. An enraged grox is easily able to toss a man high into the air, or quickly trample him to death. When encountered outside of their enclosures or in the wild, they are best approached with extreme caution. Thanks to their preponderance, “grox” has become a byword for both stupidity and strength across the galaxy.
+
+_Source: DH2 Core Rulebook, p. 401–402_

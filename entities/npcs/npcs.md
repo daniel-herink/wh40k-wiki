@@ -4,8 +4,8 @@ slug: npcs
 type: index
 created: 2026-12-25
 updated: 2026-12-26
-lines: [bc, dh1, dw, ow, rt]
-tags: [npc, index, line-bc, line-dh1, line-dw, line-ow, line-rt]
+lines: [bc, dh1, dh2, dw, ow, rt]
+tags: [npc, index, line-bc, line-dh1, line-dh2, line-dw, line-ow, line-rt]
 sources:
   - "bc/bc-broken-chains-high-res"
   - "bc/bc-core-rulebook"
@@ -30,6 +30,11 @@ sources:
   - "dh1/dh1-haarlock-s-legacy-03-dead-stars"
   - "dh1/dh1-purge-the-unclean"
   - "dh1/dh1-the-lathe-worlds"
+  - "dh2/dh2-core-rulebook"
+  - "dh2/dh2-enemies-beyond"
+  - "dh2/dh2-enemies-without"
+  - "dh2/dh2-forgotten-gods"
+  - "dh2/dh2-gamemaster-s-kit-book"
   - "dw/dw-achilusassault"
   - "dw/dw-arkoflostsouls"
   - "dw/dw-corerulebook"
@@ -100,6 +105,9 @@ About this group: [Tech-heresy and constructs](../creature-categories/tech-heres
 | [The Oracle Ocular](the-oracle-ocular.md) | DH1 | — | 9 | 3/6/9/18 | DH1 Purge the Unclean, p. 50 |
 | [Sybas Moran](sybas-moran.md) | DH1 | — | 13 | 3/6/9/18 | DH1 Edge of Darkness, p. 42 |
 | [The Churgeon](the-churgeon.md) | DH1 | — | 17 | 3/6/9/18 | DH1 Edge of Darkness, p. 44 |
+| [Tech-Priest Iyathson](tech-priest-iyathson.md) | DH2 | Elite, 10 | 10 | 3/6/9/18 | DH2 Forgotten Gods, p. 56 |
+| [Arch-Heretek Somnius Halbrel](arch-heretek-somnius-halbrel.md) | DH2 | Master, 35 | 22 | 3/6/9/18 | DH2 Core Rulebook, p. 438 |
+| [Kanjir Ix](kanjir-ix.md) | DH2 | Master, 35 | 60 | 3/3/9/18 | DH2 Enemies Without, p. 85 |
 
 ## Eldar
 
@@ -119,6 +127,7 @@ About this group: [Eldar](../creature-categories/eldar.md)
 | [Warlock Bhaine Dhûn](warlock-bhaine-dh-n.md) | RT | — | 15 | 5/10/15/30 | RT Warpstorm 3: Fallen Suns, p. 64 |
 | [Pirate Prince Caeluthin Baharrudor](pirate-prince-caeluthin-baharrudor.md) | RT | — | 20 | 6/12/18/36 | RT Edge of the Abyss, p. 62 |
 | [Ilistaneth Anturien](ilistaneth-anturien.md) | RT | — | 17 | 6/12/18/36 | RT Edge of the Abyss, p. 65 |
+| [Eldar Ranger Morrinoe](eldar-ranger-morrinoe.md) | DH2 | Elite, 8 | 12 | 7/14/21/42 | DH2 Forgotten Gods, p. 106 |
 
 ## Tau Empire
 
@@ -252,6 +261,18 @@ About this group: [Outlaws and renegades](../creature-categories/outlaws-and-ren
 | [Gang Boss “Chord” Luntz](gang-boss-chord-luntz.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Edge of Darkness, p. 44 |
 | [Krass and his Cronies](krass-and-his-cronies.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Game Master's Kit, p. 12 |
 | [Smeed and Smoot](smeed-and-smoot.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Game Master's Kit, p. 16 |
+| [Krumb](krumb.md) | DH2 | Elite, 14 | 12 | 4/8/12/24 | DH2 Forgotten Gods, p. 45 |
+| [Vornas Crimson](vornas-crimson.md) | DH2 | Elite, 12 | 13 | 3/6/9/18 | DH2 Forgotten Gods, p. 45 |
+| [Vornas Crimson](vornas-crimson.md) | DH2 | Elite, 11 | 13 | 3/6/9/18 | DH2 Gamemaster's Kit, p. 24 |
+| [D’Layne Travers](dlayne-travers.md) | DH2 | Elite, 10 | 13 | 4/8/12/24 | DH2 Forgotten Gods, p. 47 |
+| [Hashian Trels](hashian-trels.md) | DH2 | Elite, 8 | 10 | 3/6/9/18 | DH2 Forgotten Gods, p. 48 |
+| [Kreaytex](kreaytex.md) | DH2 | Elite, 18 | 19 | 8/16/24/48 | DH2 Forgotten Gods, p. 49 |
+| [Frohrn the Slayer](frohrn-the-slayer.md) | DH2 | Master, 26 | 21 | 4/8/12/24 | DH2 Forgotten Gods, p. 49 |
+| [Golsken Hresk](golsken-hresk.md) | DH2 | Master, 20 | 22 | 4/8/12/24 | DH2 Forgotten Gods, p. 53 |
+| [Jarrik Tyrnel](jarrik-tyrnel.md) | DH2 | Elite, 12 | 14 | 4/8/12/24 | DH2 Forgotten Gods, p. 54 |
+| [Jarrad Cincayde](jarrad-cincayde.md) | DH2 | Elite, 8 | 19 | 3/6/9/18 | DH2 Forgotten Gods, p. 107 |
+| [Zax Holthane](zax-holthane.md) | DH2 | Elite, 20 | 18 | 4/8/12/24 | DH2 Core Rulebook, p. 439 |
+| [Eldric “Skinner” Havofast](eldric-skinner-havofast.md) | DH2 | Elite, 10 | 15 | 4/8/12/24 | DH2 Core Rulebook, p. 439 |
 
 ## People of the Imperium
 
@@ -473,6 +494,15 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Hosteller Maxus Drayelock](hosteller-maxus-drayelock.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Edge of Darkness, p. 40 |
 | [Warden Locan](warden-locan.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Edge of Darkness, p. 41 |
 | [Sikes the Reclaimator](sikes-the-reclaimator.md) | DH1 | — | 11 | 3/6/9/18 | DH1 Edge of Darkness, p. 41 |
+| [Oath-Captain Kaytian Nils](oath-captain-kaytian-nils.md) | DH2 | Elite, 13 | 12 | 3/6/9/18 | DH2 Forgotten Gods, p. 44 |
+| [Oath-Captain Kaytian Nils](oath-captain-kaytian-nils.md) | DH2 | Elite, 12 | 12 | 3/6/9/18 | DH2 Gamemaster's Kit, p. 24 |
+| [Sanctionary Ghenner Kleyne](sanctionary-ghenner-kleyne.md) | DH2 | Troop, 5 | 10 | 3/6/9/18 | DH2 Forgotten Gods, p. 44 |
+| [Balthios D’Harn](balthios-dharn.md) | DH2 | Elite, 7 | 14 | 3/6/9/18 | DH2 Forgotten Gods, p. 52 |
+| [Lord-Captain Aristide Anzaforr](lord-captain-aristide-anzaforr.md) | DH2 | Master, 25 | 23 | 4/8/12/24 | DH2 Forgotten Gods, p. 104 |
+| [Commander Jyrgan Hessiial](commander-jyrgan-hessiial.md) | DH2 | Elite, 15 | 19 | 4/8/12/24 | DH2 Forgotten Gods, p. 105 |
+| [Preacher Nessiah Lazarun](preacher-nessiah-lazarun.md) | DH2 | Elite, 6 | 8 | 3/6/9/18 | DH2 Forgotten Gods, p. 107 |
+| [Greil Samak](greil-samak.md) | DH2 | Master, 14 | 12 | 3/6/9/18 | DH2 Enemies Beyond, p. 97 |
+| [Magos Kiralon Burla](magos-kiralon-burla.md) | DH2 | Master, 20 | 30 | 3/6/9/18 | DH2 Enemies Without, p. 83 |
 
 ## Daemons, unaligned
 
@@ -488,6 +518,8 @@ About this group: [Daemons, unaligned](../creature-categories/daemons-unaligned.
 | [The Dei-Phage](the-dei-phage.md) | DH1 | — | 29 | 6/12/18/36 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 60 |
 | [Daemonhost Moy](daemonhost-moy.md) | DH1 | — | 30 | 1/2/3/6 | DH1 Apostasy Gambit 2: Church of the Damned, p. 24 |
 | [The False Saint](the-false-saint.md) | DH1 | — | 49 | 6/12/18/36 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 68 |
+| [Daemon Prince Suvfaeras](daemon-prince-suvfaeras.md) | DH2 | Master, 53 | 36 | 6/12/18/36 | DH2 Forgotten Gods, p. 142 |
+| [The Daemonhost Suvfaeras](the-daemonhost-suvfaeras.md) | DH2 | Master, 40 | 33 | 2/4/6/12 | DH2 Core Rulebook, p. 438 |
 
 ## Daemons of Slaanesh
 
@@ -497,6 +529,7 @@ About this group: [Daemons of Slaanesh](../creature-categories/daemons-of-slaane
 |---|---|---|---|---|---|
 | [Ax’senaea the Thrice-Possessed](axsenaea-the-thrice-possessed.md) | BC | Master | 105 | 14/28/56/112 | BC Core Rulebook, p. 360 |
 | [The Luminary](the-luminary.md) | RT | — | 33 | 10/20/30/60 | RT The Navis Primer, p. 138 |
+| [Sss’Elgiagin, Herald of the Dark Prince](ssselgiagin-herald-of-the-dark-prince.md) | DH2 | Master, 50 | 33 | 11/22/33/66 | DH2 Enemies Beyond, p. 82 |
 
 ## Heretics and cultists
 
@@ -560,6 +593,11 @@ About this group: [Heretics and cultists](../creature-categories/heretics-and-cu
 | [Blaise Drajkon, the Oracle](blaise-drajkon-the-oracle.md) | DH1 | — | 20 | – | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 26 |
 | [Molokor Kambyses](molokor-kambyses.md) | DH1 | — | 32 | 4/8/12/24 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 46 |
 | [Assod Morirr](assod-morirr.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Purge the Unclean, p. 131 |
+| [Confessor Graves](confessor-graves.md) | DH2 | Elite, 12 | 15 | 4/8/12/24 | DH2 Forgotten Gods, p. 108 |
+| [Praesul Parathas Hayne](praesul-parathas-hayne.md) | DH2 | Elite, 16 | 20 | 4/8/12/24 | DH2 Forgotten Gods, p. 108 |
+| [Lord Jeronius Pyre](lord-jeronius-pyre.md) | DH2 | Master, 25 | 21 | 3/6/9/18 | DH2 Forgotten Gods, p. 139 |
+| [Arch-Rector Carolus Renthear](arch-rector-carolus-renthear.md) | DH2 | Master, 32 | 20 | 3/6/9/18 | DH2 Forgotten Gods, p. 141 |
+| [Ferrue Fayne, the Pestifex](ferrue-fayne-the-pestifex.md) | DH2 | Master, 30 | 23 | 3/6/9/18 | DH2 Gamemaster's Kit, p. 23 |
 
 ## Dark Eldar
 
@@ -605,6 +643,7 @@ About this group: [Daemons of Khorne](../creature-categories/daemons-of-khorne.m
 | [Goreclaw the Render](goreclaw-the-render.md) | BC | Master | 120 | 8/16/24/48 | BC Tome of Blood, p. 89 |
 | [Slaughterwing](slaughterwing.md) | BC | Master | 101 | 14/28/42/84 | BC Tome of Blood, p. 90 |
 | [The Huntsman](the-huntsman.md) | RT | — | 44 | 5/10/15/30 | RT The Navis Primer, p. 140 |
+| [The Lord of Wrath](the-lord-of-wrath.md) | DH2 | Master, 100 | 75 | 5/10/15/30 | DH2 Enemies Beyond, p. 103 |
 
 ## Daemons of Nurgle
 
@@ -618,6 +657,8 @@ About this group: [Daemons of Nurgle](../creature-categories/daemons-of-nurgle.m
 | [Ghulroth the Slaverer](ghulroth-the-slaverer.md) | DW | — | 65 | 7/14/21/42 | DW Rising Tempest, p. 135 |
 | [Mephidast the Plaguereaver](mephidast-the-plaguereaver.md) | DW | — | 149 | 5/10/15/30 | DW The Achilus Assault, p. 96 |
 | [The Carrier](the-carrier.md) | RT | — | 61 | 3/6/9/— | RT The Navis Primer, p. 139 |
+| [Putricifex, Herald of Nurgle](putricifex-herald-of-nurgle.md) | DH2 | Master, 50 | 35 | 4/8/12/24 | DH2 Core Rulebook, p. 417 |
+| [Aynthrexes, Herald of Nurgle](aynthrexes-herald-of-nurgle.md) | DH2 | Master, 43 | 37 | 4/8/12/24 | DH2 Gamemaster's Kit, p. 25 |
 
 ## Daemons of Tzeentch
 
@@ -630,6 +671,7 @@ About this group: [Daemons of Tzeentch](../creature-categories/daemons-of-tzeent
 | [T’zar the Broker](tzar-the-broker.md) | RT | — | 18 | 4/8/12/24 | RT The Navis Primer, p. 137 |
 | [Marabas, Lord of Change](marabas-lord-of-change.md) | DH1 | — | 180 | 5/10/15/30 | DH1 Ascension, p. 205 |
 | [Aranea, Herald of the Final Change](aranea-herald-of-the-final-change.md) | DH1 | — | 25 | 12/24/48/96 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 57 |
+| [Saint Akalrus/Ch’phor’tca](saint-akalrus-chphortca.md) | DH2 | Master, 66 | 40 | 3/6/9/18 | DH2 Enemies Beyond, p. 93 |
 
 ## Beasts and monsters
 

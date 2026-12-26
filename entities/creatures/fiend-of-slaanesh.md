@@ -4,11 +4,12 @@ slug: fiend-of-slaanesh
 type: creature
 created: 2026-12-25
 updated: 2026-12-26
-lines: [dh1, bc]
-tags: [creature, daemons-of-slaanesh, line-dh1, line-bc]
+lines: [dh1, bc, dh2]
+tags: [creature, daemons-of-slaanesh, line-dh1, line-bc, line-dh2]
 sources:
   - "dh1/dh1-daemon-hunter p99"
   - "bc/bc-tome-of-excess p81"
+  - "dh2/dh2-enemies-beyond p125"
 ---
 
 # Fiend of Slaanesh
@@ -21,6 +22,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 30 | — | 40 | 45 (8) | 60 | 10 | 35 | 30 | — | 15 | 8/16/24/48 | — | Malleus Minima |
 | BC | 48 | — | 52 | 44 (7) | 57 (7) | 12 | 56 | 34 | 06 | 22 | 16/32/48/96 | None | Elite |
+| DH2 | 48 | — | 52 | 44 (7) | 57 (7) | 12 | 56 (7) | 33 (4) | 06 | 18 | 16/32/48/96 | 3 all | Elite, 22 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -105,3 +107,47 @@ A Fiend possesses lethal pincer-like claws at the end of both of its shapely arm
 When Fiends go on the hunt, they call to one another in a haunting, discordant song. This call is partly psychic, causing terrible distraction for mortals unlucky enough to hear it. Terrible headaches, blurred vision, and, in more extreme cases, bleeding ears and burst eyeballs can follow. For those unable to resist this deadly siren call, a slow, lingering death at the Fiend’s claws is soon to follow.
 
 _Source: BC Tome of Excess, p. 81_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 48 | — | 52 | 44 (7) | 57 (7) | 12 | 56 (7) | 33 (4) | 06 | — |
+
+**Movement:** 16/32/48/96
+
+**Wounds:** 18
+
+**Threat:** 22
+
+**Armour:** 3 on all locations, total defence 10
+
+**Skills:** Athletics (S), Awareness(Per), Dodge (Ag) +10
+
+**Talents:** [Hard Target](../talents/hard-target.md), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Baneful Presence](../traits/baneful-presence.md), [Daemonic](../traits/daemonic.md) (3), [Dark-sight](../traits/dark-sight.md), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Fear](../traits/fear.md) (3), [From Beyond](../traits/from-beyond.md), [Natural Armour](../traits/natural-armour.md) (3), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (5), [Soporific Musk](../traits/soporific-musk.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (2), [Unnatural Perception](../traits/unnatural-characteristic.md) (2), [Unnatural Senses](../traits/unnatural-senses.md) (100), [Unnatural Willpower](../traits/unnatural-characteristic.md) (1), [Warp Instability](../traits/warp-instability.md)
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Pincer Claws | Melee | 1d10+5 (R) | 3 | Razor Sharp |
+| Tail Stinger | Melee | 1d10+5 (R) | 1 | Toxic (4) |
+| Tongue Lash | Melee | 1d10+5 (I) | 0 | Flexible, Hallucinogenic (3), Toxic (2) |
+
+#### Special rules
+
+**Disruptive Song:** The constant, atonal dirge the Fiend emits causes pain and confusion in anyone fighting it. A character engaged in close combat with this Daemon must pass a Challenging (+0) Willpower test (with a –10 penalty if he is a psyker) every turn or suffer a penalty of –10 to all attacks directed at the Fiend.
+
+_Source: DH2 Enemies Beyond, p. 125_
+
+### Description
+
+Fiends of Slaanesh are creatures of nightmare given form, chimerical blends of scorpion, reptile, and man. Such a collage of disparate forms should by rights repulse any sane mind, but Fiends exude an enticing musk that attracts and then immobilises their prey. The narcotic ecstasy gifted to their prey instils rapturous, euphoric dreams even as the Fiend’s mighty claws tenderly snip and tear the foe limb from limb.
+
+Within the Realm of Chaos, Fiends wander Slaanesh’s bountiful and magnificent domain. Their keening song echoes through the twisted, fleshy forests and crystalline shores of the Dark Prince’s realm, often the last sound to be heard by interlopers who have found themselves lost there. Once lost amidst the languid terrain and enticing scents, they are surely destined to fall victim to the Fiends’ lethal caresses for eternity.
+
+_Source: DH2 Enemies Beyond, p. 125_

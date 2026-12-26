@@ -4,8 +4,8 @@ slug: fury-of-chaos
 type: creature
 created: 2026-12-24
 updated: 2026-12-26
-lines: [dh1, rt, dw, bc]
-tags: [creature, daemons-unaligned, line-dh1, line-rt, line-dw, line-bc]
+lines: [dh1, rt, dw, bc, dh2]
+tags: [creature, daemons-unaligned, line-dh1, line-rt, line-dw, line-bc, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p353"
   - "dh1/dh1-apostasy-gambit-1-the-black-sepulchre p59"
@@ -13,6 +13,7 @@ sources:
   - "dw/dw-arkoflostsouls p134"
   - "bc/bc-tome-of-decay p109"
   - "bc/bc-tome-of-decay p110"
+  - "dh2/dh2-core-rulebook p418"
 ---
 
 # Fury of Chaos
@@ -28,6 +29,7 @@ sources:
 | RT | 45 | — | 45 | 40 (8) | 40 | 25 | 45 | 40 | 10 | 15 | 4/8/12/24 | None (All 1) | — |
 | DW | 42 | — | 39 (6) | 39 (6) | 35 | 19 | 40 | 29 | 10 | 13 | 3/6/9/18 (Flying 12) | — | Troop |
 | BC | 37 | 15 | 32 | 35 (4) | 30 | 11 | 38 | 27 | 09 | 15 | 5/10/15/30 | None | Troop |
+| DH2 | 49 | 40 | 34 (5) | 46 (1) | 43 (6) | 47 | 47 (6) | 46 | 23 | 13 | 7/14/21/42 | — all | Elite, 17 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -224,3 +226,47 @@ Inside the temple, stained by accumulated centuries of the stinking daemonic spo
 Those who admit defeat in this seemingly impossible task are instantly torn to shreds by the ever-vigilant Furies, their souls ripped from their bodies, there to join the ranks of their killers. However, those who persevere, who remain cheerful despite the seemingly impossible and fruitless nature of their task, are eventually rewarded with sight of their own name, scratched in tiny letters feebly into some obscure cranny of the cyclopean temple. At this moment, their status as a true follower of Nurgle is confirmed. Every survivor of the bleak pilgrimage describes this as a seminal moment, where they feel the eye of Nurgle himself upon them, and hear his distant avuncular chuckle. The Furies shriek impotently, enraged to see another soul escape their clutches, and flee back into the heart of the storm, which retreats and fades away to nothingness, leaving the pilgrims free to continue on their way.
 
 _Source: BC Tome of Decay, p. 109–110_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 49 | 40 | 34 (5) | 46 (1) | 43 (6) | 47 | 47 (6) | 46 | 23 | — |
+
+**Movement:** 7/14/21/42
+
+**Wounds:** 13
+
+**Threat:** 17
+
+**Armour:** none, total defence 5
+
+**Skills:** Acrobatics (Ag) +20, Dodge (Ag) +10
+
+**Talents:** [Assassin Strike](../talents/assassin-strike.md)
+
+**Traits:** [Baneful Presence](../traits/baneful-presence.md) (10), [Daemonic](../traits/daemonic.md) (1), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Fear](../traits/fear.md) (2), [Flyer](../traits/flyer.md) (7), [From Beyond](../traits/from-beyond.md), [Size](../traits/size.md) (5), [Unnatural Agility](../traits/unnatural-characteristic.md) (2), [Unnatural Perception](../traits/unnatural-characteristic.md) (2), [Unnatural Strength](../traits/unnatural-characteristic.md) (2), [Warp Instability](../traits/warp-instability.md)
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Claws and Fangs | Melee | 1d10+6 (I) | 2 | Tearing |
+
+#### Special rules
+
+**Dive Attack:** If the Fury is flying when it performs the Charge action, it gains a +20 bonus to the Weapon Skill test and its attack gains the Crippling (3) quality.
+
+**Furies of Nurgle:** The Furies summoned by the Callers of Sorrow, deliberately or not, often bear the blessings of the Plague Father. Furies of this type gain the Nauseating trait (see page 415) and their attacks gain the Toxic (1) weapon quality.
+
+_Source: DH2 Core Rulebook, p. 418_
+
+### Description
+
+Furies are bestial, ravenous Daemons who desire only to inflict destruction and death. It is written in some tomes of forbidden lore that they are formed from the souls of mortals who sought to advance themselves by giving fleeting worship to each of the Dark Gods in turn. Upon their death, these individuals are rewarded for their insincerity with an eternity of hunger as a lowly, winged Fury. Yet, certain sealed archives speak of Furies that clearly bear the sign of a particular Dark God. Those Furies marked by Nurgle soar impossibly on wings of tattered flesh and exposed bone, their mouths filled with rows of rotten teeth. Whether these Furies have redeemed themselves in the eyes of the Lord of Decay or been enslaved to his service, none can say. Of course, to attempt to discern the ways of Chaos is to invite madness and damnation, and for most Inquisitors it is enough to know that Furies are Daemons, and anathema to Mankind.
+
+Furies ever seek ingress into the material universe to vent their insatiable rage. Opportunistic, they sometimes arrive unexpectedly when a cult seeks to summon Daemons of the higher orders, for the ways of the Warp are unpredictable, and even the most accomplished of the Caller’s Warp-priests can never be certain what will appear when he draws back the veil. Like unholy buzzards in the Sea of Souls, Furies also circle the souls of psykers, and hunt ships passing through the Immaterium. When a reckless psyker opens a Warp rift, or a vessel’s Gellar Field fluctuates, Furies are often the first of the Warp’s denizens to emerge, tearing apart all around them with ravenous claws and teeth.
+
+_Source: DH2 Core Rulebook, p. 418_

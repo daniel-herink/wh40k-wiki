@@ -3,14 +3,15 @@ title: "Bloodthirster"
 slug: bloodthirster
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dw, bc]
-tags: [creature, daemons-of-khorne, line-dw, line-bc]
+updated: 2026-12-26
+lines: [dw, bc, dh2]
+tags: [creature, daemons-of-khorne, line-dw, line-bc, line-dh2]
 sources:
   - "dw/dw-markofthexenos p101"
   - "dw/dw-markofthexenos p102"
   - "bc/bc-tome-of-blood p87"
   - "bc/bc-tome-of-blood p88"
+  - "dh2/dh2-enemies-beyond p110"
 ---
 
 # Bloodthirster
@@ -23,6 +24,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW | 99 | 40 | 75 (21) | 65 (18) | 50 | 48 | 60 | 75 | 25 | 192 | 7/14/21/42 | Iron Hide (All 13) | Master |
 | BC | 99 | 40 | 75 (21) | 65 (18) | 50 | 48 | 60 | 75 | 25 | 195 | 8/16/24/48 | Iron Hide (All 13) | Master |
+| DH2 | 99 | 40 | 75 (21) | 65 (18) | 50 | 48 | 60 | 75 (10) | 25 | 195 | 8/16/24/48 | 10 Head/Arms, 13 Body/Legs | Master, 98 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -135,3 +137,57 @@ _Source: BC Tome of Blood, p. 88_
 Perhaps the most powerful physical manifestations of warfare within the galaxy—and maybe beyond—each Bloodthirster represents the very essence of brutality. These Greater Daemons of Khorne are avatars of the Lord of Blood, and fully demonstrate his lust for battle, rage, and blood. Every sinew of their massive form is solely devoted to constructing a symphony of destructive force in the name of the Lord of Rage. As each manifestation of a Bloodthirster has its own characteristics, any physical description is prone to be inaccurate in some way. Most appear massive, standing nearly twice the height of a Land Raider. While humanoid, they are characteristically hunched, so have a much longer reach than even this height might indicate. Wide bat-like wings extend from their upper back, adorned with skulls and chains; their legs end in cloven hooves, and their faces typically have a distinctly canine appearance. Their flesh is the deep red of encrusted blood and interspersed with iron-tipped barbs, and tales speak of a massive axe in one hand and a great whip in the other. Their very presence is an assault on reality; blood weeps from the ground where they stride, and each heavy, panting breath issues red-tinged smoke that burns terrible marks into the surrounding air.
 
 _Source: BC Tome of Blood, p. 87–88_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Master
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 99 | 40 | 75 (21) | 65 (18) | 50 | 48 | 60 | 75 (10) | 25 | 71 |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 195
+
+**Threat:** 98
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | 10 | 10 | 10 | 13 | 13 | 13 |
+| Total defence | 28 | 28 | 28 | 31 | 31 | 31 |
+
+**Skills:** Awareness (Per), Command (Fel) +20, Dodge (Ag), Forbidden Lore (Daemonology, The Warp) (Int), Intimidate (S) +20, Parry (WS) +20, Survival (Per)
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Devastating Assault](../talents/devastating-assault.md), [Frenzy](../talents/frenzy.md), [Halo of Command](../talents/halo-of-command.md), [Hammer Blow](../talents/hammer-blow.md), [Killing Strike](../talents/killing-strike.md), [Preternatural Speed](../talents/preternatural-speed.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Swift Attack](../talents/swift-attack.md), [Thunder Charge](../talents/thunder-charge.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), [Whirlwind of Death](../talents/whirlwind-of-death.md)
+
+**Traits:** [Baneful Presence](../traits/baneful-presence.md) (30), [Berserk Charge](../traits/berserk-charge-trait.md), [Blood for the Blood God](../traits/blood-for-the-blood-god.md), [Brutal Charge](../traits/brutal-charge.md) (4), [Daemonic](../traits/daemonic.md) (6), [Dark-sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (4), [Flyer](../traits/flyer.md) (10), [From Beyond](../traits/from-beyond.md), [Size](../traits/size.md) (7), [The Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (4), [Unnatural Strength](../traits/unnatural-characteristic.md) (14), [Unnatural Toughness](../traits/unnatural-characteristic.md) (6), [Unnatural Willpower](../traits/unnatural-characteristic.md) (3), [Warp Instability](../traits/warp-instability.md)
+
+**Gear:** Anointed Brass Armour
+
+| Weapon | Class | Range | Damage | Pen | Special |
+|---|---|---|---|---|---|
+| [Great Axe of Khorne](../weapons/great-axe-of-khorne.md) | Melee | — | 3d10+36 (R) | 12 | Power Field, Proven (4), Unbalanced |
+| Axe of Khorne | Melee | — | 2d10+26 (R) | 4 | Felling (2), Power Field, Razor Sharp, Vengeful (8) |
+| Bloodflail | Melee | 8m | 1d10+29 (I) | 4 | Blast (3), Concussive (4), Flexible, Inaccurate |
+| Lash of Khorne | Melee | 16m | 1d10+25 (R) | 4 | — |
+
+#### Special rules
+
+**Weapons for Blood:** A Bloodthirster fights with a Great Axe of Khorne wielded in both hands, or uses a single-handed Axe of Khorne with a Bloodflail or Lash of Khorne in the other hand.
+
+**Great Axe of Khorne:** This Daemon Weapon requires two hands to use. Whenever the wielder kills a living opponent using this weapon (characters with the Daemonic or Machine trait do not count) he regains 1d10 wounds. Finally, if the wielder is killed, the GM rolls 1d10; on an 8+ an unarmed Bloodthirster bursts from the weapon and immediately is Frenzied (per the Frenzy talent on page 127 of the Dark Heresy Core Rulebook).
+
+**Khorne’s Prowess:** Once per encounter, a Bloodthirster can make a Difficult (–10) Command test to grant the Inescapable Attack talent to all Bloodletters and Heralds of Khorne within 8m until the start of the Greater Daemon’s next turn.
+
+_Source: DH2 Enemies Beyond, p. 110_
+
+### Description
+
+The Bloodthirsters that lead Khorne’s armies are among the fiercest and most dangerous creatures in existence. Towering and unstoppable, they glide through the air on massive, leathery wings, surrounded by sulphurous smoke and the stench of death. Reality recoils as they stride the battlefield, each step sundering the ground. Filled with an insensate rage, they put their unfettered fury into each of their punishing blows, almost as if every attack carried with it the very wrath of Khorne.
+
+At the head of each Crimson Incursion has stood a titanic gore-soaked Bloodthirster, each one more dangerous than the last. The first two fell easily, torn apart by overwhelming firepower, but the five since then have each taken hundreds or even thousands of lives before their eventual banishment. Many Ordo Malleus Inquisitors operating in the sector fear that when the eighth Crimson Incursion occurs, its commander would be one of Khorne's Exalted Bloodthirsters, a Daemon of such power that the very forces of nature cower in revulsion and terror. Until that fateful day, the Ordo Malleus puts its efforts towards thwarting the larger blood cults foolish enough to think that summoning a Bloodthirster would aid their cause. Much to the Inquisition's relief so far, no attempts have met with success, but the Askellon Sector is massive and the vagaries of the Pandaemonium risk making even the smallest sacrifice a potential entry point for the most violent and murderous Daemon of Chaos.
+
+_Source: DH2 Enemies Beyond, p. 110_

@@ -1,0 +1,1815 @@
+{
+ "_comment": "One entry per figure of data/dh2_profiles.json: book, page and title of the figure; title, group and kind of the page. heading = the heading its text starts at, where that is not the one before the figure; drop / text_from / text_until / no_text = parts of that text; behind = text also stands behind the figure; until = the run of rules ends in front of this paragraph; edit = [text, new text] in the fields and rules.",
+ "entries": [
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 44,
+   "figure": "Oath-Captain Kaytian Nils (Elite)",
+   "title": "Oath-Captain Kaytian Nils",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 44,
+   "figure": "Sanctionary Ghenner Kleyne (Troop)",
+   "title": "Sanctionary Ghenner Kleyne",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 45,
+   "figure": "Krumb, Dreg Informant (Elite)",
+   "title": "Krumb",
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 45,
+   "figure": "Vornas Crimson, Gang Leader (Elite)",
+   "title": "Vornas Crimson",
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 46,
+   "figure": "Red Walk Lieutenant (Elite)",
+   "title": "Red Walk Lieutenant",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 46,
+   "figure": "Red Walk Ganger (Troop)",
+   "title": "Red Walk Ganger",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 46,
+   "figure": "Red Walk Heavy (Troop)",
+   "title": "Red Walk Heavy",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 47,
+   "figure": "D’Layne Travers (Elite)",
+   "title": "D’Layne Travers",
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 48,
+   "figure": "Hashian Trels (Elite)",
+   "title": "Hashian Trels",
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 49,
+   "figure": "Kreaytex (Elite)",
+   "title": "Kreaytex",
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 49,
+   "figure": "Frohrn the Slayer (Master)",
+   "title": "Frohrn the Slayer",
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 50,
+   "figure": "Champion of Gwydrae (Elite)",
+   "title": "Champion of the Gwydrae",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 50,
+   "figure": "Shaman of the Gwydrae (Elite)",
+   "title": "Shaman of the Gwydrae",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 51,
+   "figure": "Gwydrae Nomad (Troop)",
+   "title": "Gwydrae Nomad",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 52,
+   "figure": "Balthios D’Harn (Elite)",
+   "title": "Balthios D’Harn",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 53,
+   "figure": "Golsken Hresk (Master)",
+   "title": "Golsken Hresk",
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 54,
+   "figure": "Jarrik Tyrnel (Elite)",
+   "title": "Jarrik Tyrnel",
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 54,
+   "figure": "Trade Sable Smuggler (Troop)",
+   "title": "Trade Sable Smuggler",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 55,
+   "figure": "Inheritor Proselyte (Troop)",
+   "title": "Inheritor Proselyte",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 56,
+   "figure": "Tech-Priest Iyathson (Elite)",
+   "title": "Tech-Priest Iyathson",
+   "group": "Tech-heresy and constructs",
+   "kind": "npc",
+   "until": [
+    "n this second"
+   ]
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 104,
+   "figure": "Lord-Captain Aristide Anzaforr (Master)",
+   "title": "Lord-Captain Aristide Anzaforr",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 105,
+   "figure": "Commander Jyrgan Hessiial (Elite)",
+   "title": "Commander Jyrgan Hessiial",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 105,
+   "figure": "Anzaforr Armsman (Troop)",
+   "title": "Anzaforr Armsman",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 106,
+   "figure": "Eldar Ranger Morrinoe (Elite)",
+   "title": "Eldar Ranger Morrinoe",
+   "group": "Eldar",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 107,
+   "figure": "Jarrad Cincayde (Elite)",
+   "title": "Jarrad Cincayde",
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 107,
+   "figure": "Preacher Nessiah Lazarun (Elite)",
+   "title": "Preacher Nessiah Lazarun",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 108,
+   "figure": "Confessor Graves (Elite)",
+   "title": "Confessor Graves",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 108,
+   "figure": "Praesul Parathas Hayne (Elite)",
+   "title": "Praesul Parathas Hayne",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 108,
+   "figure": "Inheritor Disciple (Elite)",
+   "title": "Inheritor Disciple",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "until": [
+    "n the final"
+   ]
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 139,
+   "figure": "Lord Jeronius Pyre (Master)",
+   "title": "Lord Jeronius Pyre",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 140,
+   "figure": "Mournful Guard Warden (Elite)",
+   "title": "Mournful Guard Warden",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 140,
+   "figure": "Mournful Guard (Troop)",
+   "title": "Mournful Guard",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 141,
+   "figure": "Ossurian Custodian (Troop)",
+   "title": "Ossuarian Custodian",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 141,
+   "figure": "Arch-rector Carolus Renthear (Master)",
+   "title": "Arch-Rector Carolus Renthear",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-forgotten-gods",
+   "page": 142,
+   "figure": "Daemon Prince Suvfaeras (Master)",
+   "title": "Daemon Prince Suvfaeras",
+   "group": "Daemons, unaligned",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 191,
+   "figure": "Glassteed (Troop)",
+   "title": "Glassteed",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "heading": "Glassteed",
+   "drop": [
+    "Front:"
+   ]
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 297,
+   "figure": "Sister of Battle Canoness",
+   "title": "Sister of Battle Canoness",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 298,
+   "figure": "Deathwatch Space Marine",
+   "title": "Deathwatch Space Marine",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 299,
+   "figure": "Eversor Assassin",
+   "title": "Eversor Assassin",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "edit": [
+    [
+     "Power) Temple Assassin: An Imperial",
+     "Power)\n**Temple Assassin:** An Imperial"
+    ]
+   ]
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 300,
+   "figure": "Grey Knight Space Marine",
+   "title": "Grey Knight Space Marine",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "until": [
+    "he Imperium of Man"
+   ]
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 385,
+   "figure": "Adeptus Arbites Arbitrator (Elite)",
+   "title": "Adeptus Arbites Arbitrator",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 386,
+   "figure": "Desoleum Bounty Hunter (Elite)",
+   "title": "Desoleum Bounty Hunter",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 386,
+   "figure": "Sanctionary (Troop)",
+   "title": "Sanctionary",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 387,
+   "figure": "Crime Lord (Master)",
+   "title": "Crime Lord",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 387,
+   "figure": "Desoleum Bondless Dealer (Troop)",
+   "title": "Desoleum Bondless Dealer",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 388,
+   "figure": "Thug (Troop)",
+   "title": "Thug",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 388,
+   "figure": "Heavy (Troop)",
+   "title": "Heavy",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 389,
+   "figure": "Skulker (Elite)",
+   "title": "Skulker",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 389,
+   "figure": "Insurrati Oiler (Troop)",
+   "title": "Insurrati Oiler",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 389,
+   "figure": "Pilgrim (Troop)",
+   "title": "Pilgrim (Opponent)",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 390,
+   "figure": "Devout (Troop)",
+   "title": "Devout",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 390,
+   "figure": "Burdener of the True Oath (Troop)",
+   "title": "Burdener of the True Oath",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 391,
+   "figure": "Temple Revelationist (Elite)",
+   "title": "Temple Revelationist",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 391,
+   "figure": "Preacher (Elite)",
+   "title": "Preacher",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 392,
+   "figure": "Astropath (Elite)",
+   "title": "Astropath",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 393,
+   "figure": "Citizen (Troop)",
+   "title": "Citizen",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 393,
+   "figure": "Gilded Performancer (Troop)",
+   "title": "Gilded Performancer",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 394,
+   "figure": "Merchant (Troop)",
+   "title": "Merchant",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 394,
+   "figure": "Manufactorum Worker (Troop)",
+   "title": "Manufactorum Worker",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 395,
+   "figure": "Rating (Troop)",
+   "title": "Rating",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 395,
+   "figure": "Dreg (Troop)",
+   "title": "Dreg",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 396,
+   "figure": "Involute Cadre Trooper (Troop)",
+   "title": "Involute Cadre Trooper",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 396,
+   "figure": "Involute Cadre Officer (Elite)",
+   "title": "Involute Cadre Officer",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 397,
+   "figure": "Tech-Priest (Elite)",
+   "title": "Tech-Priest",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 397,
+   "figure": "Servitor Drone (Troop)",
+   "title": "Servitor Drone",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 397,
+   "figure": "Combat Servitor (Troop)",
+   "title": "Combat Servitor",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 398,
+   "figure": "Repair Servitor (Troop)",
+   "title": "Repair Servitor",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 398,
+   "figure": "Apex Noble (Elite)",
+   "title": "Apex Noble",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 399,
+   "figure": "Apex Prince (Master)",
+   "title": "Apex Prince",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 399,
+   "figure": "Dissolute Noble (Elite)",
+   "title": "Dissolute Noble",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 400,
+   "figure": "Consortium Merchant Magnate (Elite)",
+   "title": "Consortium Merchant Magnate",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 400,
+   "figure": "Rogue Trader (Master)",
+   "title": "Rogue Trader",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 401,
+   "figure": "Corpse Crawler (Troop)",
+   "title": "Corpse Crawler",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 402,
+   "figure": "Grox (Troop)",
+   "title": "Grox",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 402,
+   "figure": "Skargaul (Elite)",
+   "title": "Skargaul",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 403,
+   "figure": "Smelt-Rat Swarm (Troop)",
+   "title": "Smelt-Rat Swarm",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 403,
+   "figure": "Smelt-Rat King (Elite)",
+   "title": "Smelt-Rat King",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 406,
+   "figure": "Preceptor (Master)",
+   "title": "Preceptor",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 406,
+   "figure": "Pox Magister (Master)",
+   "title": "Pox Magister",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 407,
+   "figure": "Contagion Demagogue (Elite)",
+   "title": "Contagion Demagogue",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 407,
+   "figure": "Strain Initiate (Troop)",
+   "title": "Strain Initiate",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 408,
+   "figure": "Strain Infector (Troop)",
+   "title": "Strain Infector",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 408,
+   "figure": "Pestilentant (Troop)",
+   "title": "Pestilentant",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 409,
+   "figure": "Fleshbent (Troop)",
+   "title": "Fleshbent",
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 409,
+   "figure": "Malatant (Elite)",
+   "title": "Malatant",
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 409,
+   "figure": "Necrophage (Elite)",
+   "title": "Necrophage",
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 410,
+   "figure": "Toxer (Elite)",
+   "title": "Toxer",
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 410,
+   "figure": "Warp-Caller (Troop)",
+   "title": "Warp-Caller",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 410,
+   "figure": "Warp-Priest (Elite)",
+   "title": "Warp-Priest",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 411,
+   "figure": "Spawn of Chaos (Elite)",
+   "title": "Spawn of Chaos",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 413,
+   "figure": "Eldar Guardian (Troop)",
+   "title": "Eldar Guardian",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 413,
+   "figure": "Dusk Viper Corsair (Elite)",
+   "title": "Dusk Viper Corsair",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 414,
+   "figure": "Eldar Ranger (Elite)",
+   "title": "Eldar Ranger",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 414,
+   "figure": "Eldar Pathfinder (Elite)",
+   "title": "Eldar Pathfinder",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 415,
+   "figure": "Dire Avenger (Elite)",
+   "title": "Dire Avenger",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 415,
+   "figure": "Eldar Warlock (Master)",
+   "title": "Warlock (Eldar)",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 416,
+   "figure": "Plaguebearer (Elite)",
+   "title": "Plaguebearer",
+   "group": "Daemons of Nurgle",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 417,
+   "figure": "Nurgling (Troop)",
+   "title": "Nurgling",
+   "group": "Daemons of Nurgle",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 417,
+   "figure": "Putricifex, Herald of Nurgle (Master)",
+   "title": "Putricifex, Herald of Nurgle",
+   "group": "Daemons of Nurgle",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 418,
+   "figure": "Chaos Fury (Elite)",
+   "title": "Fury of Chaos",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 438,
+   "figure": "The Daemonhost Suvfaeras (Master)",
+   "title": "The Daemonhost Suvfaeras",
+   "group": "Daemons, unaligned",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 438,
+   "figure": "Sommnius Halbrel (Master)",
+   "title": "Arch-Heretek Somnius Halbrel",
+   "group": "Tech-heresy and constructs",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 439,
+   "figure": "Zax Holthane (Elite)",
+   "title": "Zax Holthane",
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 439,
+   "figure": "Eldric “Skinner” Havofast (Elite)",
+   "title": "Eldric “Skinner” Havofast",
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 440,
+   "figure": "Babyfaces Ganger (Troop)",
+   "title": "Babyfaces Ganger",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 440,
+   "figure": "Hired Lasgun (Troop)",
+   "title": "Hired Lasgun",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 440,
+   "figure": "Scribe (Troop)",
+   "title": "Scribe",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-core-rulebook",
+   "page": 440,
+   "figure": "Cult Mechanicus Adept (Troop)",
+   "title": "Cult Mechanicus Adept",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 39,
+   "figure": "Culexus Assassin",
+   "title": "Culexus Assassin",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "weapons": [
+    {
+     "name": "Arcane Eye",
+     "class": "Pistol",
+     "rng": "50m",
+     "rof": "S/–/†",
+     "dmg": "1d10+6 (E)",
+     "pen": "0",
+     "clip": "—",
+     "rld": "—",
+     "special": "Accurate, Warp Weapon"
+    }
+   ]
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 40,
+   "figure": "Thrice-Bound Daemonhost",
+   "title": "Thrice-Bound Daemonhost",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 81,
+   "figure": "Var Kavas Bonepicker (Troop)",
+   "title": "Var Kavas Bonepicker",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 82,
+   "figure": "Warpwhisp (Troop)",
+   "title": "Warpwhisp",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 82,
+   "figure": "Sss'Elgiagin, Daemon Herald (Master)",
+   "title": "Sss’Elgiagin, Herald of the Dark Prince",
+   "group": "Daemons of Slaanesh",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 87,
+   "figure": "Nexene Inmate (Troop)",
+   "title": "Nexene Inmate",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 87,
+   "figure": "Nexene Ganger (Elite)",
+   "title": "Nexene Ganger",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 88,
+   "figure": "Nexene Turnkey (Elite)",
+   "title": "Nexene Turnkey",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 93,
+   "figure": "Saint Akalrus/Ch'phor'tca (Master)",
+   "title": "Saint Akalrus/Ch’phor’tca",
+   "group": "Daemons of Tzeentch",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 94,
+   "figure": "Recollector Cultist (Troop)",
+   "title": "Recollector Cultist",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 97,
+   "figure": "Greil Samak (Master)",
+   "title": "Greil Samak",
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "text_from": "Greil Samak is something"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 103,
+   "figure": "The Lord of Wrath (Master)",
+   "title": "The Lord of Wrath",
+   "group": "Daemons of Khorne",
+   "kind": "npc",
+   "text_from": "The Lord of Wrath was once"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 107,
+   "figure": "Bloodletter (Elite)",
+   "title": "Bloodletter",
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 107,
+   "figure": "Herald of Khorne (Master)",
+   "title": "Herald of Khorne",
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 108,
+   "figure": "Flesh Hound (Troop)",
+   "title": "Flesh Hound of Khorne",
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 109,
+   "figure": "Juggernaut (Elite)",
+   "title": "Juggernaut of Khorne",
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 110,
+   "figure": "Bloodthirster (Master)",
+   "title": "Bloodthirster",
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 114,
+   "figure": "Horror of Tzeentch (Elite)",
+   "title": "Horror of Tzeentch",
+   "group": "Daemons of Tzeentch",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 114,
+   "figure": "Herald of Tzeentch (Master)",
+   "title": "Herald of Tzeentch",
+   "group": "Daemons of Tzeentch",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 115,
+   "figure": "Flamer of Tzeentch (Elite)",
+   "title": "Flamer of Tzeentch",
+   "group": "Daemons of Tzeentch",
+   "kind": "creature",
+   "behind": true
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 115,
+   "figure": "Screamer of Tzeentch (Troop)",
+   "title": "Screamer of Tzeentch",
+   "group": "Daemons of Tzeentch",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 116,
+   "figure": "Lord of Change (Master)",
+   "title": "Lord of Change",
+   "group": "Daemons of Tzeentch",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 119,
+   "figure": "Beast of Nurgle (Elite)",
+   "title": "Beast of Nurgle",
+   "group": "Daemons of Nurgle",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 119,
+   "figure": "Plague Drone (Elite)",
+   "title": "Plague Drone",
+   "group": "Daemons of Nurgle",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 120,
+   "figure": "Herald of Nurgle (Master)",
+   "title": "Herald of Nurgle",
+   "group": "Daemons of Nurgle",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 120,
+   "figure": "Great Unclean One (Master)",
+   "title": "Great Unclean One",
+   "group": "Daemons of Nurgle",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 123,
+   "figure": "Daemonette (Elite)",
+   "title": "Daemonette",
+   "group": "Daemons of Slaanesh",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 124,
+   "figure": "Herald of Slaanesh (Master)",
+   "title": "Herald of Slaanesh",
+   "group": "Daemons of Slaanesh",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 124,
+   "figure": "Seeker of Slaanesh (Elite)",
+   "title": "Seeker of Slaanesh",
+   "group": "Daemons of Slaanesh",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 125,
+   "figure": "Fiend of Slaanesh (Elite)",
+   "title": "Fiend of Slaanesh",
+   "group": "Daemons of Slaanesh",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 126,
+   "figure": "Keeper of Secrets (Master)",
+   "title": "Keeper of Secrets",
+   "group": "Daemons of Slaanesh",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-beyond",
+   "page": 129,
+   "figure": "Daemon Prince (Master)",
+   "title": "Daemon Prince",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "behind": true
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 42,
+   "figure": "Callidus Assassin",
+   "title": "Callidus Assassin",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 79,
+   "figure": "Rothal (Troop)",
+   "title": "Rothal",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 80,
+   "figure": "Forraliss Curator (Troop)",
+   "title": "Forraliss Curator",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 83,
+   "figure": "Magos Kiralon Burla (Master)",
+   "title": "Magos Kiralon Burla",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 85,
+   "figure": "Kanjir Ix, Infected Leader (Master)",
+   "title": "Kanjir Ix",
+   "group": "Tech-heresy and constructs",
+   "kind": "npc",
+   "heading": "The Threat Emerges"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 88,
+   "figure": "Ork Boy (Troop)",
+   "title": "Ork Boy",
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 89,
+   "figure": "Ork Nob (Elite)",
+   "title": "Ork Nob",
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 89,
+   "figure": "Freeboota (Elite)",
+   "title": "Freeboota",
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 90,
+   "figure": "Gregornian Warrior (Troop)",
+   "title": "Gregornian Warrior",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 91,
+   "figure": "Gula (Troop)",
+   "title": "Gula",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 95,
+   "figure": "Ivory Order Tunneleman (Troop)",
+   "title": "Ivory Order Tunnelman",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 97,
+   "figure": "Misshapen Ork Boy (Troop)",
+   "title": "Misshapen Ork Boy",
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 97,
+   "figure": "Misshapen Ork Brute (Elite)",
+   "title": "Misshapen Ork Brute",
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 98,
+   "figure": "Vouxian Stalker (Elite)",
+   "title": "Vouxian Stalker",
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 98,
+   "figure": "Vouxian Shade (Master)",
+   "title": "Vouxian Shade",
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 100,
+   "figure": "Render (Elite)",
+   "title": "Render (Opponent)",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "until": [
+    "In addition to the renders"
+   ]
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 101,
+   "figure": "Enveloper (Elite)",
+   "title": "Enveloper",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 102,
+   "figure": "Razorclaw Beetle (Troop)",
+   "title": "Razorclaw Beetle",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 104,
+   "figure": "Kroot Shaper (Elite)",
+   "title": "Kroot Shaper",
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 104,
+   "figure": "Kroot Mercenary (Troop)",
+   "title": "Kroot Mercenary",
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 109,
+   "figure": "Striking Scorpion (Elite)",
+   "title": "Striking Scorpion",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 109,
+   "figure": "Windrider (Troop)",
+   "title": "Windrider",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 111,
+   "figure": "Spiritseer (Master)",
+   "title": "Spiritseer",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 111,
+   "figure": "Wraithguard/Wraithblade (Elite)",
+   "title": "Wraithguard/Wraithblade",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 115,
+   "figure": "Archon (Master)",
+   "title": "Archon",
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 116,
+   "figure": "Succubus (Master)",
+   "title": "Succubus",
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 117,
+   "figure": "Haemonculus (Master)",
+   "title": "Haemonculus",
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 117,
+   "figure": "Wrack (Elite)",
+   "title": "Wrack",
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 118,
+   "figure": "Grotesque (Elite)",
+   "title": "Grotesque",
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 118,
+   "figure": "Incubus (Elite)",
+   "title": "Incubus",
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 119,
+   "figure": "Mandrake (Elite)",
+   "title": "Mandrake",
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 119,
+   "figure": "Kabalite Warrior (Troop)",
+   "title": "Kabalite Warrior",
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 120,
+   "figure": "Wych (Elite)",
+   "title": "Wych",
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 121,
+   "figure": "Scourge (Troop)",
+   "title": "Scourge",
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 121,
+   "figure": "Reaver (Troop)",
+   "title": "Reaver",
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 122,
+   "figure": "Sslyth (Elite)",
+   "title": "Sslyth (Dark Eldar)",
+   "group": "Sslyth",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 125,
+   "figure": "Harlequin Player (Elite)",
+   "title": "Harlequin Player",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 125,
+   "figure": "Harlequin Troupe Leader (Elite)",
+   "title": "Harlequin Troupe Leader",
+   "group": "Eldar",
+   "kind": "creature",
+   "no_fields": true,
+   "no_text": true,
+   "text_also": [
+    125,
+    "**Troupe Master:**"
+   ]
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 126,
+   "figure": "Death Jester (Elite)",
+   "title": "Death Jester",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 127,
+   "figure": "Shadowseer (Master)",
+   "title": "Shadowseer",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-without",
+   "page": 128,
+   "figure": "Solitaire (Master)",
+   "title": "Solitaire",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 41,
+   "figure": "Arco-Flagellant",
+   "title": "Arco-flagellant",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 42,
+   "figure": "Penitent Engine",
+   "title": "Penitent Engine",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 82,
+   "figure": "Furimancer (Master)",
+   "title": "Furimancer",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 83,
+   "figure": "Aurellian Janissary (Elite)",
+   "title": "Aurelian Janissary",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 83,
+   "figure": "Vornae Mount (Troop)",
+   "title": "Vornae Mount",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "text_from": "Vornae are"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 84,
+   "figure": "Tooth Taker (Elite)",
+   "title": "Tooth Taker",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 84,
+   "figure": "Skreiga Clan Cultist (Troop)",
+   "title": "Skreiga Clan Cultist",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 87,
+   "figure": "Compliancer (Troop)",
+   "title": "Compliancer",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 88,
+   "figure": "Vigilance Servitor (Elite)",
+   "title": "Vigilance Servitor",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 89,
+   "figure": "Tendrallid Thrall (Troop)",
+   "title": "Tendrallid Thrall",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 89,
+   "figure": "Bloodborne Auguras (Master)",
+   "title": "Bloodborne Auguras",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 93,
+   "figure": "Deep Guard Enforcer (Elite)",
+   "title": "Deep Guard Enforcer",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 94,
+   "figure": "Spiral Pit Mutant (Troop)",
+   "title": "Spiral Pit Mutant",
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 95,
+   "figure": "Veiled Mutant Noble (Elite)",
+   "title": "Veiled Mutant Noble",
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 96,
+   "figure": "Frater Consanguinitas (Troop)",
+   "title": "Frater Consanguinitas",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 96,
+   "figure": "Master Consanguinitas (Master)",
+   "title": "Magister Consanguinitas",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 101,
+   "figure": "Aquillan Miner (Troop)",
+   "title": "Aquillan Miner",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 102,
+   "figure": "Shuttle Smuggler (Troop)",
+   "title": "Shuttle Smuggler",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 103,
+   "figure": "Luminous Psyker (Elite)",
+   "title": "Luminous Psyker",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 105,
+   "figure": "Karkinaxi (Elite)",
+   "title": "Karkinaxi",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 106,
+   "figure": "Servant/Starsworn (Troop)",
+   "title": "Servant of the Sky Father/Starsworn Warrior",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 107,
+   "figure": "Ardentii Proselytiser (Master)",
+   "title": "Ardentii Proselytiser",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 107,
+   "figure": "Avennite Slaver (Troop)",
+   "title": "Avennite Slaver",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 112,
+   "figure": "Ebon Sentinels (Elite)",
+   "title": "Ebon Sentinel",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 112,
+   "figure": "Lexilocutor (Troop)",
+   "title": "Lexilocutor",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 113,
+   "figure": "Subdual Servitor (Troop)",
+   "title": "Subdual Servitor",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 114,
+   "figure": "Magos Biologis of the Forged (Elite)",
+   "title": "Magos Biologis of the Forged",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 118,
+   "figure": "Provosian Adjucator (Elite)",
+   "title": "Pravosian Adjudicator",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 120,
+   "figure": "Hexacation Specialist (Troop)",
+   "title": "Hexacation Specialist",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 121,
+   "figure": "Brotherhood Maledite (Troop)",
+   "title": "Brotherhood Maledite",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 121,
+   "figure": "Purveyor of Discord (Master)",
+   "title": "Purveyor of Discord",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 124,
+   "figure": "Bastion Deputy (Troop)",
+   "title": "Bastion Deputy",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-enemies-within",
+   "page": 126,
+   "figure": "Sons Cultist (Elite)",
+   "title": "Sons of Temperance Cultist",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-gamemaster-s-kit-book",
+   "page": 23,
+   "figure": "Ferrue Fayne, The Pestifex (Master)",
+   "title": "Ferrue Fayne, the Pestifex",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-gamemaster-s-kit-book",
+   "page": 23,
+   "figure": "Animated Corpses (Troop)",
+   "title": "Animated Corpse",
+   "group": "Risen Dead",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-gamemaster-s-kit-book",
+   "page": 24,
+   "figure": "Oath-Captain Kaytian Nils (Elite)",
+   "title": "Oath-Captain Kaytian Nils",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-gamemaster-s-kit-book",
+   "page": 24,
+   "figure": "Vornas Crimson, Gang Leader (Elite)",
+   "title": "Vornas Crimson",
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "book": "dh2-gamemaster-s-kit-book",
+   "page": 25,
+   "figure": "Red Walk Gangers (Troop)",
+   "title": "Red Walk Ganger",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "book": "dh2-gamemaster-s-kit-book",
+   "page": 25,
+   "figure": "Aynthrexes, Herald of Nurgle (Master)",
+   "title": "Aynthrexes, Herald of Nurgle",
+   "group": "Daemons of Nurgle",
+   "kind": "npc",
+   "until": [
+    "any of the adventures"
+   ]
+  }
+ ]
+}

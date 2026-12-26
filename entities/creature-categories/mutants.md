@@ -4,8 +4,8 @@ slug: mutants
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-26
-lines: [dh1, rt, dw, bc, ow]
-tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
+lines: [dh1, rt, dw, bc, ow, dh2]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-creatures-anathema p7"
 ---
@@ -21,10 +21,12 @@ sources:
 - [Feral Alpha](../creatures/feral-alpha.md) (DH1)
 - [Feral Mutated Cherub](../creatures/feral-mutated-cherub.md) (BC)
 - [Feral Underhiver](../creatures/feral-underhiver.md) (DH1)
+- [Fleshbent](../creatures/fleshbent.md) (DH2)
 - [Ghiliam](../creatures/ghiliam.md) (DH1)
 - [Hulking Chaos Mutant](../creatures/hulking-chaos-mutant.md) (OW)
 - [Hullghast](../creatures/hullghast.md) (DH1, DW)
 - [Korvaskan Mutant](../creatures/korvaskan-mutant.md) (BC)
+- [Malatant](../creatures/malatant.md) (DH2)
 - [Mutant](../creatures/mutant.md) (DH1, DW)
 - [Mutant Abomination](../creatures/mutant-abomination.md) (DH1, DH1)
 - [Mutant Combat Servitor](../creatures/mutant-combat-servitor.md) (DW)
@@ -34,6 +36,7 @@ sources:
 - [Mutant Outcast](../creatures/mutant-outcast.md) (RT)
 - [Mutant Scavenger](../creatures/mutant-scavenger.md) (RT)
 - [Mutant Terrorist](../creatures/mutant-terrorist.md) (DH1)
+- [Necrophage](../creatures/necrophage.md) (DH2)
 - [Nightside Mutant](../creatures/nightside-mutant.md) (BC)
 - [Ogryn Beast Keeper](../creatures/ogryn-beast-keeper.md) (DH1)
 - [Orphan of the Flesh](../creatures/orphan-of-the-flesh.md) (RT)
@@ -44,9 +47,12 @@ sources:
 - [Pyre Mutant](../creatures/pyre-mutant.md) (DW)
 - [Razorwing Mutant Cultist](../creatures/razorwing-mutant-cultist.md) (DH1)
 - [Sanatorium Mutant](../creatures/sanatorium-mutant.md) (DH1)
+- [Spiral Pit Mutant](../creatures/spiral-pit-mutant.md) (DH2)
 - [The Vexed](../creatures/the-vexed.md) (BC)
+- [Toxer](../creatures/toxer.md) (DH2)
 - [Transfigured](../creatures/transfigured.md) (DH1)
 - [Twist Hulk](../creatures/twist-hulk.md) (DH1)
+- [Veiled Mutant Noble](../creatures/veiled-mutant-noble.md) (DH2)
 
 ## Named characters
 

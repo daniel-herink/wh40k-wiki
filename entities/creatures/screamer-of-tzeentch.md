@@ -4,14 +4,15 @@ slug: screamer-of-tzeentch
 type: creature
 created: 2026-12-24
 updated: 2026-12-26
-lines: [dh1, rt, dw, bc]
-tags: [creature, daemons-of-tzeentch, line-dh1, line-rt, line-dw, line-bc]
+lines: [dh1, rt, dw, bc, dh2]
+tags: [creature, daemons-of-tzeentch, line-dh1, line-rt, line-dw, line-bc, line-dh2]
 sources:
   - "dh1/dh1-daemon-hunter p102"
   - "dh1/dh1-apostasy-gambit-3-the-chaos-commandment p67"
   - "rt/rt-thekoronusbestiary p122"
   - "dw/dw-arkoflostsouls p134"
   - "bc/bc-core-rulebook p357"
+  - "dh2/dh2-enemies-beyond p115"
 ---
 
 # Screamer of Tzeentch
@@ -27,6 +28,7 @@ sources:
 | RT | 35 | 35 | 40 | 40 (8) | 50 (10) | 15 | 35 | 40 | 10 | 15 | 8/16/24/48 | None | — |
 | DW | 40 | 02 | 45 | 45 (8) | 50 | 15 | 43 | 40 | 03 | 18 | – (Flying 12) | None | Elite |
 | BC | 30 | 02 | 45 | 45 (8) | 50 | 15 | 43 | 40 | 03 | 15 | 8/16/24/48 | None | Elite |
+| DH2 | 35 | 30 | 48 | 40 (7) | 50 | 16 | 35 | 40 (6) | 10 | 15 | 8/16/24/48 | — all | Troop, 25 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -217,3 +219,45 @@ _Source: BC Core Rulebook, p. 357_
 The winds of Chaos carry many dangers—mutation, madness, and corruption. Unfortunately for the teeming masses of mankind, their immense Imperium relies on these warp-winds for its very survival. Careful plotting of a route through the warp is necessary to avoid the more well-known warp-storms. The Gellar fields present in all warp-capable ships protect against most other daemonic dangers which the ship would likely encounter. There is always a hole in even the best defence, however, a chink in any suit of armour. The beasts known by the common voidman as sky-sharks are drawn to these holes like moths to a flame. These sky-sharks, or Screamers, sail through the warp in immense schools, seeking out warp-translated starships, on which they feed. Screamers look like nothing so much as long-bodied manta rays with viciously barbed tails, fanged maws, and comet tails of scintillating light. The jaws of these daemonic creatures are strong enough to cut through even the thickest areas of a starship’s hull, though it is their instinctual cunning that makes them truly dangerous. Occasionally, these beasts will be brought into real space by devotees of their master and creator, Tzeentch, to serve on the battlefield or to act as twisted and dangerous hunting beasts. In combat, Screamers earn their moniker by projecting powerful screeches, stunning their foes and sewing panic amongst enemy forces. They capitalise on these moments of disruption to swoop down into enemy ranks en masse, free from retaliation. Some devotees of Tzeentch bind these swift beasts to serve them as infernal mounts. Warping their graceful form, the magician stretches the creature’s warp-spawned flesh onto a frame of wicked blades and burning steel. These daemonic constructs are known as Discs of Tzeentch and provide their riders with incredible speed and manoeuvrability.
 
 _Source: BC Core Rulebook, p. 357_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Troop
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 35 | 30 | 48 | 40 (7) | 50 | 16 | 35 | 40 (6) | 10 | — |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 15
+
+**Threat:** 25
+
+**Armour:** none, total defence 7
+
+**Skills:** Acrobatics (Ag), Awareness (Per) +20, Dodge (Ag), Psyniscience (Per)
+
+**Talents:** [Warp Sense](../talents/warp-sense.md)
+
+**Traits:** [Baneful Presence](../traits/baneful-presence.md) (10), [Blessing of Tzeentch](../traits/blessing-of-tzeentch.md), [Daemonic](../traits/daemonic.md) (3), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Fear](../traits/fear.md) (2), [Flyer](../traits/flyer.md) (8), [From Beyond](../traits/from-beyond.md), [Size](../traits/size.md) (5), [Unnatural Willpower](../traits/unnatural-characteristic.md) (2), [Warp Instability](../traits/warp-instability.md)
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Warp Jaws | Melee | 1d10+10 (R) | 10 | Razor Sharp, Tearing |
+
+#### Special rules
+
+**Disc Riders:** Horrors, Heralds of Tzeentch, and even mortals who have gained the God of Change's favour may be granted a Screamer to use as a mount, which has been twisted into a disclike form. If the rider ever fails the Wrangling special use of the Survival skill test to control his daemonic steed, the beast automatically becomes Frenzied per the Frenzy talent (see page 127 of the Dark Heresy Core Rulebook). During each of its turns it must perform a Charge action towards the nearest character, friend or foe, until its rider restrains the creature through a successful Survival test.
+
+_Source: DH2 Enemies Beyond, p. 115_
+
+### Description
+
+Sailing on the æther are the Screamers of Tzeentch, also known as Warp Sharks or Sky Sharks. These hunting beasts seek out souls for food and are voracious killers. When the Warp portals open to disgorge Horrors and Flamers, schools of Screamers also fly forth, their high pitched whistling ringing out across the battlefield in an eerily haunting chorus. These screams have been known to drive men mad, and many who have heard these wails and survived are troubled by nightmares for the rest of their lives.
+
+Screamers resemble multi-coloured manta rays, like aquatic beasts covered with spikes and scales. Magical energies swirl around the creatures and help to propel them through the air.
+
+_Source: DH2 Enemies Beyond, p. 115_

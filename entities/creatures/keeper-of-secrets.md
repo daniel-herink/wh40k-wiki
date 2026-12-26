@@ -3,14 +3,15 @@ title: "Keeper of Secrets"
 slug: keeper-of-secrets
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dw, bc]
-tags: [creature, daemons-of-slaanesh, line-dw, line-bc]
+updated: 2026-12-26
+lines: [dw, bc, dh2]
+tags: [creature, daemons-of-slaanesh, line-dw, line-bc, line-dh2]
 sources:
   - "dw/dw-markofthexenos p105"
   - "dw/dw-markofthexenos p106"
   - "bc/bc-tome-of-excess p82"
   - "bc/bc-tome-of-excess p83"
+  - "dh2/dh2-enemies-beyond p126"
 ---
 
 # Keeper of Secrets
@@ -23,6 +24,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW | 81 | 42 | 65 (18) | 72 (14) | 69 (12) | 65 | 75 | 75 | 75 (14) | 180 | 8/16/24/48 | — | Master |
 | BC | 81 | 44 | 65 (14) | 66 (16) | 72 (14) | 70 | 63 | 75 | 81 | 190 | 17/34/51/102 | None | Master |
+| DH2 | 71 | 44 | 65 (10) | 66 (16) | 72 | 70 | 63 | 75 (11) | 61 | 190 | 10/20/30/60 | 3 Head, 4 Arms/Body/Legs | Master, 85 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -135,3 +137,53 @@ To a Keeper of Secrets, every emotion is beloved. Every sensation savoured, reve
 In battle, these Daemons are swirling artists of destruction, their terrible claws able to rip open a tank or reduce a power-armoured Space Marine to a beatific spray of blood and entrails. They dance amongst their foes, favouring whomever they please with a deadly caress and ever feeding on the rage and lust they inspire.
 
 _Source: BC Tome of Excess, p. 82–83_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Master
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 71 | 44 | 65 (10) | 66 (16) | 72 | 70 | 63 | 75 (11) | 61 | 66 |
+
+**Movement:** 10/20/30/60
+
+**Wounds:** 190
+
+**Threat:** 85
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | 3 | 4 | 4 | 4 | 4 | 4 |
+| Total defence | 19 | 20 | 20 | 20 | 20 | 20 |
+
+**Skills:** Awareness (Per) +20, Command (Fel) +20, Forbidden Lore (Daemonology) (Int) +30, Parry (Ag) +10, Psyniscience (Per) +20, Scrutiny (Per) +20
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Combat Master](../talents/combat-master.md), [Killing Strike](../talents/killing-strike.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
+
+**Traits:** [Baneful Presence](../traits/baneful-presence.md) (20), [Daemonic](../traits/daemonic.md) (5), [Dark-sight](../traits/dark-sight.md), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Fear](../traits/fear.md) (4), [From Beyond](../traits/from-beyond.md), [Multiple Arms](../traits/multiple-arms.md) (4), [Psyker](../traits/psyker.md) (PR 6), [Size](../traits/size.md) (7), [Soporific Musk](../traits/soporific-musk.md), [Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), [Unnatural Strength](../traits/unnatural-characteristic.md) (4), [Unnatural Toughness](../traits/unnatural-characteristic.md) (5), [Unnatural Willpower](../traits/unnatural-characteristic.md) (4), [Warp Instability](../traits/warp-instability.md)
+
+**Gear:** Refined Warpsilk armour
+
+**Psychic Powers:** A Keeper of Secrets can use any 6 powers from the Telepathy and [Biomancy](../psychic-disciplines/biomancy.md) disciplines.
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Ætherblade | Melee | 2d10+18 (R) | 4 | Flexible, Lance, Power Field |
+| Pincer Claws | Melee | 1d10+14 (R) | 6 | Crippling (6), Hallucinogenic (3), Razor Sharp, Tearing |
+
+#### Special rules
+
+**Aura of Domination:** A Keeper of Secrets inflicts an additional –10 penalty to any Willpower tests taken within 12 metres of this Greater Daemon.
+
+_Source: DH2 Enemies Beyond, p. 126_
+
+### Description
+
+A Keeper of Secrets is a huge and powerful Daemon, perfectly equipped for murder and taking a gloating, sadistic pleasure in carnage, carrying out its master’s will in the true spirit of excess. Wreathed in mind-dulling musk and sorcerous glamours, a Keeper of Secrets usually masks its true form behind supernatural allure. It is repellent and sensuous, awe-inspiring and terrifying. Its muscled form is neither masculine nor feminine; its jewels contain the souls of conquered victims; its horned visage is sometimes beautiful, sometimes bovine and terrible; its claws are lacquered with colours from beyond the mortal spectrum. These claws move faster than the eye can comprehend, taking apart the Daemon’s foes with grace and precision, each strike calculated to deliver the maximum pain to the victim, and extract the most exquisite screams.
+
+And yet, there is far more to a Keeper of Secrets than physical power. They are the most entrancing of the immortals, and to look upon one is to surrender all self-will. These Greater Daemons can hear every whispered secret, and stare into the hearts of mortals to reveal their innermost desires—thus they do indeed keep the secrets of all sentient beings, secrets that they sometimes trade for boons or services. In this way, Greater Daemons achieve a purpose greater than mere battle prowess—for there is no gift that their master values more than the corruption of a noble warrior.
+
+_Source: DH2 Enemies Beyond, p. 126_

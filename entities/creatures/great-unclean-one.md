@@ -3,13 +3,14 @@ title: "Great Unclean One"
 slug: great-unclean-one
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dw, bc]
-tags: [creature, daemons-of-nurgle, line-dw, line-bc]
+updated: 2026-12-26
+lines: [dw, bc, dh2]
+tags: [creature, daemons-of-nurgle, line-dw, line-bc, line-dh2]
 sources:
   - "dw/dw-markofthexenos p103"
   - "dw/dw-markofthexenos p104"
   - "bc/bc-core-rulebook p358"
+  - "dh2/dh2-enemies-beyond p120"
 ---
 
 # Great Unclean One
@@ -22,6 +23,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW | 64 | 42 | 65 (18) | 77 (21) | 40 | 61 | 43 | 61 (12) | 35 | 273 | 4/8/12/24 | — | Master |
 | BC | 49 | 42 | 56 (10) | 77 (22) | 21 | 56 | 43 | 70 | 28 | 232 | 6/12/18/32 | None | Master |
+| DH2 | 49 | 42 | 56 (10) | 98 (22) | 21 | 56 | 43 | 71 (11) | 47 | 230 | 5/10/15/30 | 6 Head, 10 Arms/Legs, 12 Body | Master, 79 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -123,3 +125,52 @@ _Source: BC Core Rulebook, p. 358_
 While the other three gods of Chaos create powerful daemonic subjects to serve them, fight for them, and lead their armies, Grandfather Nurgle’s daemonic followers are his children, his beloved family. Delighting in their successes and playfully cajoling in their failure, the Father of Plagues is ever watchful of his offspring, encouraging them to ever greater antics in his name. As near-facsimiles of their putrid creator, the Great Unclean Ones are bombastic abominations of infection and decay. Despite their truly vile existence, Great Unclean Ones possess a near limitless capacity for joviality and morbid joy at the horrors they inflict. Wide, leering mouths filled with cracked, stained teeth dominate their thick, squat heads crowned with broken, ichor-covered antlers. Long, lolling tongues hang from their jaws, dripping with infectious saliva. Their immense bodies, often towering over a dozen meters, are rife with weeping sores and split flesh, spilling their bowels about their bloated abdomens. As they heft their colossal bulk about the battlefield, their fiery buboes split to disgorge giggling Nurglings, who tumble down the folds of their massive bellies. Great Unclean Ones long ago became inured to pain, a result of their abundant infections, plagues, and virulent sores. Their truly massive size and their ability to withstand injury and pain make them dangerous adversaries, as they can withstand astounding amounts of damage before finally falling to the attacks of their foes. These daemon-lords possess a hellish prowess, which seems at odds with their bulk and squat stature. They barrel into their enemies, laughing boisterously, all the while laying about them with colossal rusty cleavers and seven-headed flails. The thick cloud of flies which feast at their open sores disrupt the attacks of their enemies and spread the putrid diseases of their host. All the while, the cooing Nurglings form a hideous vanguard for their Papa and in a playful gesture do all they can to help spread their Father’s beloved plagues to those nearest him. Great Unclean Ones conduct the affairs of Nurgle with tenacity and paternal guidance. They encourage their underlings to revel in Nurgle’s decay and pestilence, while jumping on every chance to spread new plagues. When leading the armies of the Father of Plagues, Great Unclean Ones fight with a good-natured joy that suggests they know that their cause will eventually win out. They may even be right, for there is only one true constant in the galaxy: decay.
 
 _Source: BC Core Rulebook, p. 358_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Master
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 49 | 42 | 56 (10) | 98 (22) | 21 | 56 | 43 | 71 (11) | 47 | 73 |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 230
+
+**Threat:** 79
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | 6 | 10 | 10 | 12 | 10 | 10 |
+| Total defence | 28 | 32 | 32 | 34 | 32 | 32 |
+
+**Skills:** Awareness (Per) +10, Command (Fel), Intimidate (S) +20, Parry (WS), Psyniscience (Per) +20, Scrutiny (Per), Survival (Per)
+
+**Talents:** [Nowhere to Hide](../talents/nowhere-to-hide.md), [Thunder Charge](../talents/thunder-charge.md)
+
+**Traits:** [Baneful Presence](../traits/baneful-presence.md) (40), [Daemonic](../traits/daemonic.md) (4), [Dark-sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (4), [From Beyond](../traits/from-beyond.md), [Nauseating](../traits/nauseating.md), [Psyker](../traits/psyker.md) (PR 7), [Regeneration](../traits/regeneration.md) (5), [Size](../traits/size.md) (7), [Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (5), [Unnatural Toughness](../traits/unnatural-characteristic.md) (9), [Unnatural Willpower](../traits/unnatural-characteristic.md) (4), [Warp Instability](../traits/warp-instability.md)
+
+**Gear:** Ironrust armour
+
+**Psyker:** A Great Unclean One can use any 4 powers from the Biomancy discipline, plus the power Nurgle’s Rot (see page 406 of the Dark Heresy Core Rulebook).
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Great Plague Sword | Melee | 2d10+17 (R) | 6 | Corrosive, Power Field, Toxic (4) |
+
+#### Special rules
+
+**Nurglings!:** A Great Unclean One is always covered with Nurglings, who grow and caper amidst the folds of rotting flesh that cover its body. Once per encounter, as a Full Action a Great Unclean One can release 1d5 Nurglings (see page 416 of the Dark Heresy Core Rulebook) to further spread the Grandfather’s blessings. These lesser Daemons fight together as a group starting in the following round.
+
+**Embodiment of Decay:** Proximity to a Great Unclean One’s unnatural corpulence can rust and degrade even the strongest materials. While within 20 metres of this Greater Daemon, all equipment, weaponry, and armour functions as though it were of Poor craftsmanship, regardless of its actual craftsmanship or even if it has the Sanctified quality.
+
+_Source: DH2 Enemies Beyond, p. 120_
+
+### Description
+
+The Greater Daemons of Nurgle are said to closely represent their patron god: massive, loathsome creatures made of rotting flesh, burrowing maggots, infesting Nurglings, and diseased buboes that invoke retching horror in all that witness their terrifying appearance. Despite their horrific visages, these Daemons are jovial and enthusiastic, just like Grandfather Nurgle itself. They eagerly lead their minions to greet new friends, spreading filth and plagues wherever they go. That few survive such encounters is of little care, for thanks to the blessings of Nurgle’s Rot these sluggards soon rise as energetic Plaguebearers to join the Plague Lord’s cause. Often, a Great Unclean One takes a particular liking to mortals who catch its pox-ridden eye, and bestows gifts on them through the years. Many in the Askellian Ordo Malleus speculate that this is the hidden source of Poxifex Spengh’s power within the Callers of Sorrow in Hive Desoleum.
+
+_Source: DH2 Enemies Beyond, p. 120_

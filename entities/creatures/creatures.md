@@ -4,8 +4,8 @@ slug: creatures
 type: index
 created: 2026-12-24
 updated: 2026-12-26
-lines: [bc, dh1, dw, ow, rt]
-tags: [creature, index, line-bc, line-dh1, line-dw, line-ow, line-rt]
+lines: [bc, dh1, dh2, dw, ow, rt]
+tags: [creature, index, line-bc, line-dh1, line-dh2, line-dw, line-ow, line-rt]
 sources:
   - "bc/bc-binding-contacts"
   - "bc/bc-broken-chains-high-res"
@@ -37,6 +37,12 @@ sources:
   - "dh1/dh1-the-lathe-worlds"
   - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion"
   - "dh1/dh1-the-radical-s-handbook"
+  - "dh2/dh2-core-rulebook"
+  - "dh2/dh2-enemies-beyond"
+  - "dh2/dh2-enemies-within"
+  - "dh2/dh2-enemies-without"
+  - "dh2/dh2-forgotten-gods"
+  - "dh2/dh2-gamemaster-s-kit-book"
   - "dw/dw-achilusassault"
   - "dw/dw-arkoflostsouls"
   - "dw/dw-corerulebook"
@@ -103,38 +109,49 @@ About this group: [Dark Eldar](../creature-categories/dark-eldar.md)
 | [Kabalite Warrior](kabalite-warrior.md) | RT | — | 10 | 5/10/15/30 | RT The Soul Reaver, p. 123 |
 | [Kabalite Warrior](kabalite-warrior.md) | BC | Troop | 12 | 8/16/24/48 | BC Core Rulebook, p. 374 |
 | [Kabalite Warrior](kabalite-warrior.md) | OW | Troop | 12 | 8/16/24/48 | OW Core Rulebook, p. 358 |
+| [Kabalite Warrior](kabalite-warrior.md) | DH2 | Troop, 8 | 14 | 8/16/24/48 | DH2 Enemies Without, p. 119 |
 | [Mandrake](mandrake.md) | BC | Elite | 18 | 8/16/24/48 | BC Core Rulebook, p. 374 |
 | [Mandrake](mandrake.md) | OW | Elite | 14 | 8/16/24/48 | OW Enemies of the Imperium, p. 93 |
+| [Mandrake](mandrake.md) | DH2 | Elite, 10 | 14 | 8/16/24/48 | DH2 Enemies Without, p. 119 |
 | [Incubus](incubus.md) | BC | Elite | 23 | 8/16/24/48 | BC Core Rulebook, p. 375 |
 | [Incubus](incubus.md) | OW | Elite | 16 | 8/16/24/48 | OW Enemies of the Imperium, p. 91 |
+| [Incubus](incubus.md) | DH2 | Elite, 11 | 16 | 8/16/24/48 | DH2 Enemies Without, p. 118 |
 | [Wych](wych.md) | RT | — | 10 | 6/12/18/36 | RT The Soul Reaver, p. 125 |
 | [Wych](wych.md) | BC | Troop | 14 | 8/16/24/48 | BC Tome of Excess, p. 97 |
 | [Wych](wych.md) | OW | Troop | 12 | 8/16/24/48 | OW Core Rulebook, p. 357 |
+| [Wych](wych.md) | DH2 | Elite, 10 | 13 | 8/16/24/48 | DH2 Enemies Without, p. 120 |
 | [Beastmaster (Dark Eldar)](beastmaster-dark-eldar.md) | RT | — | 12 | 6/12/18/36 | RT The Soul Reaver, p. 126 |
 | [Beastmaster (Dark Eldar)](beastmaster-dark-eldar.md) | OW | Handler | 12 | 8/16/24/48 | OW Core Rulebook, p. 358 |
 | [Razorwing Flock](razorwing-flock.md) | OW | Minion | 32 | 8/16/24/48 (Flyer) | OW Core Rulebook, p. 359 |
 | [Wrack](wrack.md) | RT | — | 19 | 4/8/12/24 | RT The Soul Reaver, p. 127 |
 | [Wrack](wrack.md) | OW | Elite | 16 | 4/8/12/24 | OW Core Rulebook, p. 360 |
+| [Wrack](wrack.md) | DH2 | Elite, 15 | 18 | 4/8/12/24 | DH2 Enemies Without, p. 117 |
 | [Grotesque](grotesque.md) | RT | — | 40 | 4/8/12/24 | RT The Soul Reaver, p. 128 |
 | [Grotesque](grotesque.md) | OW | Elite | 40 | 5/10/15/30 | OW Core Rulebook, p. 360 |
+| [Grotesque](grotesque.md) | DH2 | Elite, 20 | 40 | 4/8/12/24 | DH2 Enemies Without, p. 118 |
 | [Talos Pain Engine](talos-pain-engine.md) | OW | Elite | 45 | 4/8/12/24 | OW Core Rulebook, p. 361 |
 | [Chronos Parasite Engine](chronos-parasite-engine.md) | RT | — | 60 | 3/6/9/18 (Walking), 4/8/12/24 (Hovering) | RT The Soul Reaver, p. 128 |
 | [Chronos Parasite Engine](chronos-parasite-engine.md) | OW | Elite | 45 | 4/8/12/24 | OW Core Rulebook, p. 361 |
 | [Beastmaster Hunter](beastmaster-hunter.md) | BC | Troop | 12 | 7/14/21/42 | BC Tome of Excess, p. 96 |
 | [Archon](archon.md) | OW | Master | 25 | 9/18/27/54 | OW Enemies of the Imperium, p. 78 |
+| [Archon](archon.md) | DH2 | Master, 30 | 25 | 9/18/27/54 | DH2 Enemies Without, p. 115 |
 | [Kabalite Trueborn](kabalite-trueborn.md) | RT | — | 12 | 5/10/15/30 | RT The Soul Reaver, p. 124 |
 | [Kabalite Trueborn](kabalite-trueborn.md) | OW | Elite | 13 | 8/16/24/48 | OW Enemies of the Imperium, p. 79 |
 | [Lhamaean](lhamaean.md) | OW | Elite | 13 | 8/16/24/48 | OW Enemies of the Imperium, p. 83 |
 | [Succubus](succubus.md) | OW | Master | 23 | 10/20/60/60 | OW Enemies of the Imperium, p. 85 |
+| [Succubus](succubus.md) | DH2 | Master, 25 | 20 | 10/20/30/60 | DH2 Enemies Without, p. 116 |
 | [Hekatrix Bloodbride](hekatrix-bloodbride.md) | RT | — | 13 | 6/12/18/36 | RT The Soul Reaver, p. 125 |
 | [Hekatrix Bloodbride](hekatrix-bloodbride.md) | OW | Elite | 13 | 9/18/27/54 | OW Enemies of the Imperium, p. 86 |
 | [Haemonculus](haemonculus.md) | OW | Master | 27 | 7/14/21/42 | OW Enemies of the Imperium, p. 87 |
+| [Haemonculus](haemonculus.md) | DH2 | Master, 30 | 27 | 4/8/12/24 | DH2 Enemies Without, p. 117 |
 | [Scourge](scourge.md) | RT | — | 10 | 5/10/15/30 (Walking), 12/24/36/72 (Flying) | RT The Soul Reaver, p. 127 |
 | [Scourge](scourge.md) | OW | Elite | 13 | 8/16/24/48 | OW Enemies of the Imperium, p. 89 |
+| [Scourge](scourge.md) | DH2 | Troop, 14 | 12 | 8/16/24/48 | DH2 Enemies Without, p. 121 |
 | [Hellion](hellion.md) | RT | — | 11 | 6/12/18/36 | RT The Soul Reaver, p. 126 |
 | [Hellion](hellion.md) | OW | Troop | 12 | 9/18/27/54 | OW Enemies of the Imperium, p. 90 |
 | [Reaver](reaver.md) | RT | — | 9 | 6/12/18/36 | RT The Soul Reaver, p. 124 |
 | [Reaver](reaver.md) | OW | Troop | 12 | 9/18/27/54 | OW Enemies of the Imperium, p. 92 |
+| [Reaver](reaver.md) | DH2 | Troop, 15 | 12 | 9/18/27/54 | DH2 Enemies Without, p. 121 |
 | [Murderfiend Servitor](murderfiend-servitor.md) | RT | — | 12 | 6/12/18/36 | RT The Soul Reaver, p. 136 |
 | [Crimson Woe Raider](crimson-woe-raider.md) | DH1 | — | 12 | 4/8/12/24 | DH1 Purge the Unclean, p. 89 |
 
@@ -177,6 +194,7 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | [Dusk Stalker](dusk-stalker.md) | DH1 | Obscuro Majoris | 20 | 5/10/15/30 | DH1 Core Rulebook, p. 348 |
 | [Grox](grox.md) | DH1 | Xenos Minima | 22 | 4/8/12/24 | DH1 Core Rulebook, p. 348 |
 | [Grox](grox.md) | OW | Minion | 18 | 6/12/18/36 | OW Hammer of the Emperor, p. 139 |
+| [Grox](grox.md) | DH2 | Troop, 5 | 36 | 5/10/15/30 | DH2 Core Rulebook, p. 402 |
 | [Nightwing](nightwing.md) | DH1 | Xenos Minima | 5 | 3/6/9/18 | DH1 Core Rulebook, p. 349 |
 | [Sabre-Wolf](sabre-wolf.md) | DH1 | Xenos Minoris | 18 | 8/16/24/48 | DH1 Core Rulebook, p. 349 |
 | [Saurian Carnosaur](saurian-carnosaur.md) | DH1 | Xenos Majoris | 40 | 6/12/18/36 | DH1 Core Rulebook, p. 349 |
@@ -275,6 +293,18 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | [Urvogel](urvogel.md) | DH1 | — | 13 | 4/8/12/24 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 19 |
 | [Vapour Rat](vapour-rat.md) | DH1 | — | 3 | 4/8/12/24 | DH1 Edge of Darkness, p. 42 |
 | [Kalf Sand Devil](kalf-sand-devil.md) | DH1 | Xenos Minima | 7 | 1/2/3/6 | DH1 Game Master's Kit, p. 30 |
+| [Glassteed](glassteed.md) | DH2 | Troop, 3 | 12 | 8/16/24/48 | DH2 Core Rulebook, p. 191 |
+| [Corpse Crawler](corpse-crawler.md) | DH2 | Troop, 5 | 8 | 3/6/9/18 | DH2 Core Rulebook, p. 401 |
+| [Skargaul](skargaul.md) | DH2 | Elite, 8 | 8 | 4/8/12/24 | DH2 Core Rulebook, p. 402 |
+| [Smelt-Rat Swarm](smelt-rat-swarm.md) | DH2 | Troop, 5 | 13 | 3/6/9/18 | DH2 Core Rulebook, p. 403 |
+| [Smelt-Rat King](smelt-rat-king.md) | DH2 | Elite, 8 | 30 | 3/6/9/18 | DH2 Core Rulebook, p. 403 |
+| [Rothal](rothal.md) | DH2 | Troop, 7 | 30 | 8/16/32/48 | DH2 Enemies Without, p. 79 |
+| [Gula](gula.md) | DH2 | Troop, 14 | 32 | 10/20/30/60 | DH2 Enemies Without, p. 91 |
+| [Render (Opponent)](render-opponent.md) | DH2 | Elite, 25 | 30 | 16/32/48/96 | DH2 Enemies Without, p. 100 |
+| [Enveloper](enveloper.md) | DH2 | Elite, 19 | 13 | 16/32/96/96 | DH2 Enemies Without, p. 101 |
+| [Razorclaw Beetle](razorclaw-beetle.md) | DH2 | Troop, 25 | 15 | 10/20/60/60 | DH2 Enemies Without, p. 102 |
+| [Vornae Mount](vornae-mount.md) | DH2 | Troop, 7 | 15 | 14/28/42/84 | DH2 Enemies Within, p. 83 |
+| [Karkinaxi](karkinaxi.md) | DH2 | Elite, 12 | 18 | 4/8/12/24 | DH2 Enemies Within, p. 105 |
 
 ## Eldar
 
@@ -287,6 +317,7 @@ About this group: [Eldar](../creature-categories/eldar.md)
 | [Howling Banshee](howling-banshee.md) | RT | — | 15 | 5/10/15/30 | RT The Koronus Bestiary, p. 52 |
 | [Shadow Spectre](shadow-spectre.md) | RT | — | 18 | 5/10/15/30 | RT The Koronus Bestiary, p. 53 |
 | [Striking Scorpion](striking-scorpion.md) | RT | — | 18 | 5/10/15/30 | RT The Koronus Bestiary, p. 54 |
+| [Striking Scorpion](striking-scorpion.md) | DH2 | Elite, 16 | 20 | 7/14/21/42 | DH2 Enemies Without, p. 109 |
 | [Swooping Hawk](swooping-hawk.md) | RT | — | 15 | 5/10/15/30 | RT The Koronus Bestiary, p. 55 |
 | [Warp Spider](warp-spider.md) | RT | — | 16 | 5/10/15/30 | RT The Koronus Bestiary, p. 56 |
 | [Warp Spider](warp-spider.md) | DW | Elite | 16 | 5/10/15/30 | DW Ark of Lost Souls, p. 128 |
@@ -298,14 +329,18 @@ About this group: [Eldar](../creature-categories/eldar.md)
 | [Eldar Guardian/Corsair](eldar-guardian-corsair.md) | RT | — | 12 | 5/10/15/30 | RT The Koronus Bestiary, p. 61 |
 | [Avatar of Khaine](avatar-of-khaine.md) | RT | — | 145 | 8/16/24/48 | RT The Koronus Bestiary, p. 63 |
 | [Dire Avenger](dire-avenger.md) | DH1 | Xenos Minoris | 15 | 5/10/15/30 | DH1 Creatures Anathema, p. 79 |
+| [Dire Avenger](dire-avenger.md) | DH2 | Elite, 12 | 16 | 7/14/21/42 | DH2 Core Rulebook, p. 415 |
 | [Eldar Ranger](eldar-ranger.md) | DH1 | Xenos Minoris | 11 | 5/10/15/30 | DH1 Creatures Anathema, p. 81 |
+| [Eldar Ranger](eldar-ranger.md) | DH2 | Elite, 14 | 12 | 7/14/21/42 | DH2 Core Rulebook, p. 414 |
 | [Eldar Corsair](eldar-corsair.md) | RT | — | 12 | 5/10/15/30 | RT Core Rulebook, p. 377 |
 | [Eldar Corsair](eldar-corsair.md) | DW | Troop | 11 | 4/8/12/24 | DW Ark of Lost Souls, p. 126 |
 | [Harlequin](harlequin.md) | RT | — | 15 | 8/16/24/48 | RT Warpstorm 3: Fallen Suns, p. 65 |
 | [Harlequin](harlequin.md) | BC | Elite | 15 | 8/16/24/48 | BC Core Rulebook, p. 372 |
 | [Shadowseer](shadowseer.md) | BC | Master | 28 | 9/18/27/52 | BC Core Rulebook, p. 373 |
+| [Shadowseer](shadowseer.md) | DH2 | Master, 38 | 20 | 8/16/24/48 | DH2 Enemies Without, p. 127 |
 | [Troupe Master](troupe-master.md) | BC | Master | 30 | 10/20/30/60 | BC Tome of Excess, p. 114 |
 | [Death Jester](death-jester.md) | BC | Elite | 28 | 8/16/24/48 | BC Tome of Excess, p. 115 |
+| [Death Jester](death-jester.md) | DH2 | Elite, 17 | 18 | 8/16/24/48 | DH2 Enemies Without, p. 126 |
 | [Death-Masque](death-masque.md) | BC | Elite | 60 | 4/8/12/24 | BC Tome of Fate, p. 91 |
 | [Void Dreamer](void-dreamer.md) | RT | — | 15 | 4/8/12/24 | RT The Navis Primer, p. 129 |
 | [Void Dreamer](void-dreamer.md) | DW | Elite | 15 | 5/10/15/30 | DW Ark of Lost Souls, p. 127 |
@@ -314,8 +349,10 @@ About this group: [Eldar](../creature-categories/eldar.md)
 | [Farseer](farseer.md) | RT | — | 30 | 5/10/15/30 | RT The Navis Primer, p. 126 |
 | [Farseer](farseer.md) | DW | Master | 30 | 5/10/15/30 | DW Falling Star, p. 18 |
 | [Eldar Pathfinder](eldar-pathfinder.md) | RT | — | 14 | 5/10/15/30 | RT Lure of the Expanse, p. 132 |
+| [Eldar Pathfinder](eldar-pathfinder.md) | DH2 | Elite, 17 | 12 | 7/14/21/42 | DH2 Core Rulebook, p. 414 |
 | [Warlock (Eldar)](warlock-eldar.md) | RT | — | 15 | 5/10/15/30 | RT Lure of the Expanse, p. 134 |
 | [Warlock (Eldar)](warlock-eldar.md) | RT | — | 14 | 5/10/15/30 | RT The Navis Primer, p. 121 |
+| [Warlock (Eldar)](warlock-eldar.md) | DH2 | Master, 35 | 22 | 7/14/21/42 | DH2 Core Rulebook, p. 415 |
 | [Anguished Eldar](anguished-eldar.md) | RT | — | 10 | 5/10/15/30 | RT The Soul Reaver, p. 129 |
 | [Crow Spirit Istaurmen](crow-spirit-istaurmen.md) | RT | — | 15 | 5/10/15/30 | RT Warpstorm 3: Fallen Suns, p. 65 |
 | [Warp Spider Aspect Shell](warp-spider-aspect-shell.md) | RT | — | 20 | 5/10/15/30 | RT Warpstorm 3: Fallen Suns, p. 66 |
@@ -323,6 +360,14 @@ About this group: [Eldar](../creature-categories/eldar.md)
 | [Corrupt Wraithguard](corrupt-wraithguard.md) | RT | — | 20 | 4/8/12/24 | RT Warpstorm 3: Fallen Suns, p. 66 |
 | [Eldar Raider](eldar-raider.md) | RT | — | 12 | 5/10/15/30 | RT Hostile Acquisitions, p. 126 |
 | [Dire Avenger Exarch](dire-avenger-exarch.md) | DH1 | — | 20 | 5/10/15/30 | DH1 Ascension, p. 207 |
+| [Eldar Guardian](eldar-guardian.md) | DH2 | Troop, 7 | 12 | 6/12/18/36 | DH2 Core Rulebook, p. 413 |
+| [Dusk Viper Corsair](dusk-viper-corsair.md) | DH2 | Elite, 8 | 12 | 7/14/21/42 | DH2 Core Rulebook, p. 413 |
+| [Windrider](windrider.md) | DH2 | Troop, 9 | 13 | 7/14/21/42 | DH2 Enemies Without, p. 109 |
+| [Spiritseer](spiritseer.md) | DH2 | Master, 18 | 26 | 7/14/21/42 | DH2 Enemies Without, p. 111 |
+| [Wraithguard/Wraithblade](wraithguard-wraithblade.md) | DH2 | Elite, 22 | 30 | 4/8/12/24 | DH2 Enemies Without, p. 111 |
+| [Harlequin Player](harlequin-player.md) | DH2 | Elite, 14 | 12 | 8/16/24/48 | DH2 Enemies Without, p. 125 |
+| [Harlequin Troupe Leader](harlequin-troupe-leader.md) | DH2 | Elite, 19 | 17 | 8/16/24/48 | DH2 Enemies Without, p. 125 |
+| [Solitaire](solitaire.md) | DH2 | Master, 38 | 20 | 9/18/27/54 | DH2 Enemies Without, p. 128 |
 
 ## Orks
 
@@ -334,6 +379,7 @@ About this group: [Orks](../creature-categories/orks.md)
 | [Ork Nob](ork-nob.md) | RT | — | 21 | 3/6/9/18 | RT The Koronus Bestiary, p. 72 |
 | [Ork Nob](ork-nob.md) | OW | Elite | 25 | 4/8/12/24 | OW Core Rulebook, p. 364 |
 | [Ork Nob](ork-nob.md) | OW | Elite | 25 | 4/8/12/24 | OW Enemies of the Imperium, p. 53 |
+| [Ork Nob](ork-nob.md) | DH2 | Elite, 15 | 20 | 3/6/9/18 | DH2 Enemies Without, p. 89 |
 | [Ork Kaptin](ork-kaptin.md) | RT | — | 50 | 4/8/12/24 | RT The Koronus Bestiary, p. 73 |
 | [Ork Kommando](ork-kommando.md) | RT | — | 15 | 3/6/12/18 | RT The Koronus Bestiary, p. 75 |
 | [Ork Kommando](ork-kommando.md) | OW | Elite | 12 | 3/6/9/18 | OW Final Testament, p. 141 |
@@ -348,6 +394,7 @@ About this group: [Orks](../creature-categories/orks.md)
 | [Ork Boy](ork-boy.md) | RT | — | 12 | 3/6/12/18 | RT The Koronus Bestiary, p. 80 |
 | [Ork Boy](ork-boy.md) | DW | Troop | 15 | 3/6/9/18 | DW Mark of the Xenos, p. 63 |
 | [Ork Boy](ork-boy.md) | OW | Troop | 12 | 3/6/12/18 | OW Core Rulebook, p. 364 |
+| [Ork Boy](ork-boy.md) | DH2 | Troop, 10 | 13 | 2/4/8/12 | DH2 Enemies Without, p. 88 |
 | [Gretchin](gretchin.md) | DH1 | Xenos Minima | 7 | 4/8/12/24 | DH1 Creatures Anathema, p. 101 |
 | [Gretchin](gretchin.md) | RT | — | 7 | 3/6/12/18 | RT The Koronus Bestiary, p. 82 |
 | [Gretchin](gretchin.md) | RT | — | 7 | 3/6/9/18 | RT Warpstorm 1: The Frozen Reaches, p. 61 |
@@ -395,6 +442,9 @@ About this group: [Orks](../creature-categories/orks.md)
 | [Ork Minder](ork-minder.md) | RT | — | 10 | 2/4/6/12 | RT The Navis Primer, p. 58 |
 | [Tusk-Born Wyrd Squig](tusk-born-wyrd-squig.md) | RT | — | 11 | 2/4/8/12 | RT The Navis Primer, p. 113 |
 | [Ork Warphead](ork-warphead.md) | RT | — | 24 | 3/6/9/18 | RT The Navis Primer, p. 132 |
+| [Freeboota](freeboota.md) | DH2 | Elite, 14 | 17 | 3/6/9/18 | DH2 Enemies Without, p. 89 |
+| [Misshapen Ork Boy](misshapen-ork-boy.md) | DH2 | Troop, 10 | 14 | 2/4/8/12 | DH2 Enemies Without, p. 97 |
+| [Misshapen Ork Brute](misshapen-ork-brute.md) | DH2 | Elite, 22 | 13 | 4/8/12/24 | DH2 Enemies Without, p. 97 |
 
 ## Rak’Gol
 
@@ -416,6 +466,7 @@ About this group: [Sslyth](../creature-categories/sslyth.md)
 |---|---|---|---|---|---|
 | [Sslyth Mercenary](sslyth-mercenary.md) | RT | — | 25 | 4/8/12/24 | RT The Koronus Bestiary, p. 93 |
 | [Sslyth (Dark Eldar)](sslyth-dark-eldar.md) | OW | Elite | 28 | 5/10/15/30 | OW Enemies of the Imperium, p. 83 |
+| [Sslyth (Dark Eldar)](sslyth-dark-eldar.md) | DH2 | Elite, 12 | 18 | 3/6/9/18 | DH2 Enemies Without, p. 122 |
 
 ## Stryxis
 
@@ -452,23 +503,29 @@ About this group: [Daemons of Nurgle](../creature-categories/daemons-of-nurgle.m
 | [Beast of Nurgle](beast-of-nurgle.md) | DH1 | Malleus Majoris | 30 | 1/2/4/8 | DH1 Daemon Hunter, p. 99 |
 | [Beast of Nurgle](beast-of-nurgle.md) | RT | — | 25 | 2/4/6/12 | RT The Koronus Bestiary, p. 119 |
 | [Beast of Nurgle](beast-of-nurgle.md) | BC | Elite | 25 | 2/4/6/12 | BC Tome of Decay, p. 115 |
+| [Beast of Nurgle](beast-of-nurgle.md) | DH2 | Elite, 13 | 25 | 4/8/12/24 | DH2 Enemies Beyond, p. 119 |
 | [Nurgling](nurgling.md) | DH1 | Malleus Minima | 6 | 1/2/4/8 | DH1 Creatures Anathema, p. 125 |
 | [Nurgling](nurgling.md) | DH1 | Malleus Minima | 6 | 1/2/4/8 | DH1 Daemon Hunter, p. 99 |
 | [Nurgling](nurgling.md) | RT | — | 6 | 2/4/6/12 | RT Warpstorm 2: Citadel of Skulls, p. 64 |
 | [Nurgling](nurgling.md) | DW | — | 12 | 4/8/12/24 | DW Rising Tempest, p. 135 |
 | [Nurgling](nurgling.md) | BC | Troop | 70 | 2/4/6/12 | BC Tome of Decay, p. 116 |
+| [Nurgling](nurgling.md) | DH2 | Troop, 7 | 12 | 1/2/3/6 | DH2 Core Rulebook, p. 417 |
 | [Great Unclean One](great-unclean-one.md) | DW | Master | 273 | 4/8/12/24 | DW Mark of the Xenos, p. 103 |
 | [Great Unclean One](great-unclean-one.md) | BC | Master | 232 | 6/12/18/32 | BC Core Rulebook, p. 358 |
+| [Great Unclean One](great-unclean-one.md) | DH2 | Master, 79 | 230 | 5/10/15/30 | DH2 Enemies Beyond, p. 120 |
 | [Plaguebearer](plaguebearer.md) | DH1 | Malleus Minoris | 20 | 3/6/9/18 | DH1 Core Rulebook, p. 355 |
 | [Plaguebearer](plaguebearer.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Shattered Hope, p. 27 |
 | [Plaguebearer](plaguebearer.md) | RT | — | 30 | 3/6/9/18 | RT The Navis Primer, p. 142 |
 | [Plaguebearer](plaguebearer.md) | DW | Elite | 30 | 3/6/9/18 | DW Mark of the Xenos, p. 113 |
 | [Plaguebearer](plaguebearer.md) | DW | — | 30 | 4/8/12/24 | DW Rising Tempest, p. 135 |
 | [Plaguebearer](plaguebearer.md) | BC | Elite | 20 | 3/6/9/18 | BC Core Rulebook, p. 356 |
+| [Plaguebearer](plaguebearer.md) | DH2 | Elite, 17 | 20 | 3/6/9/18 | DH2 Core Rulebook, p. 416 |
 | [Blight Drone](blight-drone.md) | BC | Elite | 40 | 8/16/24/48 | BC Tome of Decay, p. 91 |
 | [Plague Tower](plague-tower.md) | BC | Master | 56 | 8/16/24/48 | BC Tome of Decay, p. 99 |
 | [Priornite](priornite.md) | BC | Elite | 14 | 2/4/6/12 | BC Tome of Decay, p. 114 |
 | [Plague Drone](plague-drone.md) | BC | Elite | 40 | 6/12/18/36 | BC Tome of Decay, p. 116 |
+| [Plague Drone](plague-drone.md) | DH2 | Elite, 18 | 20 | 6/12/18/36 | DH2 Enemies Beyond, p. 119 |
+| [Herald of Nurgle](herald-of-nurgle.md) | DH2 | Master, 31 | 33 | 4/8/12/24 | DH2 Enemies Beyond, p. 120 |
 
 ## Daemons of Khorne
 
@@ -482,15 +539,19 @@ About this group: [Daemons of Khorne](../creature-categories/daemons-of-khorne.m
 | [Flesh Hound of Khorne](flesh-hound-of-khorne.md) | RT | — | 15 | 7/14/28/56 | RT Warpstorm 2: Citadel of Skulls, p. 63 |
 | [Flesh Hound of Khorne](flesh-hound-of-khorne.md) | DW | — | 15 | 9/18/27/54 | DW Rising Tempest, p. 137 |
 | [Flesh Hound of Khorne](flesh-hound-of-khorne.md) | BC | Elite | 15 | 8/16/24/48 | BC Tome of Blood, p. 90 |
+| [Flesh Hound of Khorne](flesh-hound-of-khorne.md) | DH2 | Troop, 18 | 15 | 8/16/24/48 | DH2 Enemies Beyond, p. 108 |
 | [Juggernaut of Khorne](juggernaut-of-khorne.md) | DH1 | Malleus Majoris | 20 | 6/12/18/36 | DH1 Creatures Anathema, p. 121 |
 | [Juggernaut of Khorne](juggernaut-of-khorne.md) | DH1 | Malleus Majoris | 20 | 6/12/18/36 | DH1 Daemon Hunter, p. 101 |
 | [Juggernaut of Khorne](juggernaut-of-khorne.md) | BC | Elite | 20 | 6/12/18/36 | BC Core Rulebook, p. 356 |
+| [Juggernaut of Khorne](juggernaut-of-khorne.md) | DH2 | Elite, 20 | 20 | 6/12/18/36 | DH2 Enemies Beyond, p. 109 |
 | [Bloodthirster](bloodthirster.md) | DW | Master | 192 | 7/14/21/42 | DW Mark of the Xenos, p. 101 |
 | [Bloodthirster](bloodthirster.md) | BC | Master | 195 | 8/16/24/48 | BC Tome of Blood, p. 87 |
+| [Bloodthirster](bloodthirster.md) | DH2 | Master, 98 | 195 | 8/16/24/48 | DH2 Enemies Beyond, p. 110 |
 | [Bloodletter](bloodletter.md) | DH1 | Malleus Majoris | 15 | 3/6/9/18 | DH1 Core Rulebook, p. 352 |
 | [Bloodletter](bloodletter.md) | DW | Elite | 25 | 4/8/12/24 | DW Mark of the Xenos, p. 110 |
 | [Bloodletter](bloodletter.md) | BC | Elite | 22 | 4/8/12/24 | BC Core Rulebook, p. 352 |
 | [Bloodletter](bloodletter.md) | OW | Elite | 22 | 5/10/15/30 | OW Core Rulebook, p. 355 |
+| [Bloodletter](bloodletter.md) | DH2 | Elite, 19 | 22 | 5/10/15/30 | DH2 Enemies Beyond, p. 107 |
 | [Charnel Daemon](charnel-daemon.md) | DH1 | Malleus Majoris | 30 | 5/10/15/30 | DH1 Core Rulebook, p. 351 |
 | [Brazen Myrmidon](brazen-myrmidon.md) | BC | Elite | 30 | 3/6/9/18 | BC Core Rulebook, p. 353 |
 | [Bloodcaller](bloodcaller.md) | BC | Troop | 4 | 3/6/9/18 | BC Tome of Blood, p. 47 |
@@ -503,6 +564,7 @@ About this group: [Daemons of Khorne](../creature-categories/daemons-of-khorne.m
 | [Skull Reaper](skull-reaper.md) | BC | Master | 160 | 10/20/30/60 | BC Tome of Blood, p. 119 |
 | [Huntsman’s Flesh Hound](huntsmans-flesh-hound.md) | RT | — | 15 | 9/18/27/54 | RT The Navis Primer, p. 140 |
 | [Herald of Khorne](herald-of-khorne.md) | DH1 | — | 30 | 4/8/12/24 | DH1 Ascension, p. 204 |
+| [Herald of Khorne](herald-of-khorne.md) | DH2 | Master, 25 | 33 | 5/10/15/30 | DH2 Enemies Beyond, p. 107 |
 
 ## Daemons, unaligned
 
@@ -515,6 +577,7 @@ About this group: [Daemons, unaligned](../creature-categories/daemons-unaligned.
 | [Fury of Chaos](fury-of-chaos.md) | RT | — | 15 | 4/8/12/24 | RT The Koronus Bestiary, p. 121 |
 | [Fury of Chaos](fury-of-chaos.md) | DW | Troop | 13 | 3/6/9/18 (Flying 12) | DW Ark of Lost Souls, p. 134 |
 | [Fury of Chaos](fury-of-chaos.md) | BC | Troop | 15 | 5/10/15/30 | BC Tome of Decay, p. 109 |
+| [Fury of Chaos](fury-of-chaos.md) | DH2 | Elite, 17 | 13 | 7/14/21/42 | DH2 Core Rulebook, p. 418 |
 | [Veiled Deceit](veiled-deceit.md) | RT | — | 10 | N/A | RT The Koronus Bestiary, p. 123 |
 | [Skin Taker (Warp Daemon)](skin-taker-warp-daemon.md) | DH1 | Malleus Majoris | 15 | 4/8/12/24 | DH1 Creatures Anathema, p. 65 |
 | [Alley Reaper](alley-reaper.md) | DH1 | Malleus Minoris | 15 | 4/8/12/24 | DH1 Creatures Anathema, p. 112 |
@@ -525,6 +588,7 @@ About this group: [Daemons, unaligned](../creature-categories/daemons-unaligned.
 | [Ebon Geist](ebon-geist.md) | RT | — | 18 | 8/16/24/48 | RT Core Rulebook, p. 379 |
 | [Daemon Prince](daemon-prince.md) | DW | Master | 80 | 7/14/21/42 | DW Core Rulebook, p. 363 |
 | [Daemon Prince](daemon-prince.md) | OW | Master | 80 | 5/10/15/30 (Size 5), 6/12/18/36 (Size 6), 9/18/27/54 (Flight) | OW Enemies of the Imperium, p. 119 |
+| [Daemon Prince](daemon-prince.md) | DH2 | Master, 60† | 75 | 5/10/15/30 | DH2 Enemies Beyond, p. 129 |
 | [Astral Spectre](astral-spectre.md) | DH1 | Malleus Minoris | 10 | 4/8/12/24 | DH1 Core Rulebook, p. 351 |
 | [Incarnate Lesser Daemon](incarnate-lesser-daemon.md) | DH1 | Malleus Minoris | 15 | 3/6/9/18 | DH1 Core Rulebook, p. 352 |
 | [Unclean Spirit](unclean-spirit.md) | DH1 | Malleus Minima | 8 | 3/6/9/18 | DH1 Core Rulebook, p. 355 |
@@ -554,6 +618,7 @@ About this group: [Daemons, unaligned](../creature-categories/daemons-unaligned.
 | [Plague Swarm](plague-swarm.md) | DH1 | Malleus Minoris | 25 | 4/8/12/24 | DH1 Disciples of the Dark Gods, p. 151 |
 | [Warp Spectre](warp-spectre.md) | DH1 | Malleus Majoris | 13 | 3/6/9/– | DH1 Disciples of the Dark Gods, p. 158 |
 | [Spawn of Chaos](spawn-of-chaos.md) | DH1 | Malleus Majoris | 30 | 2/4/6/12 | DH1 Disciples of the Dark Gods, p. 159 |
+| [Spawn of Chaos](spawn-of-chaos.md) | DH2 | Elite, 11 | 35 | AB/2AB/3AB/6AB | DH2 Core Rulebook, p. 411 |
 | [Blood Wraith](blood-wraith.md) | DH1 | Malleus Majoris | 25 / 16 | 3/6/9/18 / 2/4/6/12 | DH1 Disciples of the Dark Gods, p. 163 |
 | [Dybuk Render](dybuk-render.md) | DH1 | — | 19 | 6/12/18/36 | DH1 Haarlock's Legacy 3: Dead Stars, p. 66 |
 | [Splinter Shade](splinter-shade.md) | DH1 | — | 16 | 2/4/6/12 | DH1 Haarlock's Legacy 3: Dead Stars, p. 67 |
@@ -563,6 +628,8 @@ About this group: [Daemons, unaligned](../creature-categories/daemons-unaligned.
 | [Genatorium Daemon](genatorium-daemon.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 50 |
 | [Warp Beast](warp-beast.md) | DH1 | — | 14 | 8/16/24/48 | DH1 Purge the Unclean, p. 87 |
 | [Large Warp Beast](large-warp-beast.md) | DH1 | — | 16 | 8/16/24/48 | DH1 Purge the Unclean, p. 87 |
+| [Thrice-Bound Daemonhost](thrice-bound-daemonhost.md) | DH2 | 37 | 41 | 2/4/6/12 | DH2 Enemies Beyond, p. 40 |
+| [Warpwhisp](warpwhisp.md) | DH2 | Troop, 10 | 9 | 3/6/9/18 | DH2 Enemies Beyond, p. 82 |
 
 ## Daemons of Tzeentch
 
@@ -575,21 +642,26 @@ About this group: [Daemons of Tzeentch](../creature-categories/daemons-of-tzeent
 | [Screamer of Tzeentch](screamer-of-tzeentch.md) | RT | — | 15 | 8/16/24/48 | RT The Koronus Bestiary, p. 122 |
 | [Screamer of Tzeentch](screamer-of-tzeentch.md) | DW | Elite | 18 | – (Flying 12) | DW Ark of Lost Souls, p. 134 |
 | [Screamer of Tzeentch](screamer-of-tzeentch.md) | BC | Elite | 15 | 8/16/24/48 | BC Core Rulebook, p. 357 |
+| [Screamer of Tzeentch](screamer-of-tzeentch.md) | DH2 | Troop, 25 | 15 | 8/16/24/48 | DH2 Enemies Beyond, p. 115 |
 | [Flamer of Tzeentch](flamer-of-tzeentch.md) | DH1 | Malleus Minoris | 11 | 8/16/24/48 | DH1 Creatures Anathema, p. 118 |
 | [Flamer of Tzeentch](flamer-of-tzeentch.md) | DH1 | — | 20 | 8/16/24/48 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67 |
 | [Flamer of Tzeentch](flamer-of-tzeentch.md) | DW | — | 20 | 8/16/32/64 | DW Rising Tempest, p. 138 |
 | [Flamer of Tzeentch](flamer-of-tzeentch.md) | DW | Elite | 20 | 4/8/12/24 | DW The Emperor's Chosen, p. 141 |
 | [Flamer of Tzeentch](flamer-of-tzeentch.md) | BC | Elite | 20 | 4/8/12/24 | BC Tome of Fate, p. 105 |
+| [Flamer of Tzeentch](flamer-of-tzeentch.md) | DH2 | Elite, 22 | 25 | 4/8/12/24 | DH2 Enemies Beyond, p. 115 |
 | [Lord of Change](lord-of-change.md) | DW | Master | 180 | 8/16/24/48 | DW Mark of the Xenos, p. 107 |
 | [Lord of Change](lord-of-change.md) | BC | Master | 180 | 5/10/15/30 | BC Core Rulebook, p. 358 |
+| [Lord of Change](lord-of-change.md) | DH2 | Master, 100 | 180 | 9/18/27/54 | DH2 Enemies Beyond, p. 116 |
 | [Pink Horror](pink-horror.md) | DW | Elite | 18 | 3/6/9/18 | DW Mark of the Xenos, p. 112 |
 | [Pink Horror](pink-horror.md) | BC | Elite | 18 | 3/6/9/18 | BC Core Rulebook, p. 355 |
 | [Horror of Tzeentch](horror-of-tzeentch.md) | DH1 | Malleus Minoris | 20 | 3/6/9/18 | DH1 Core Rulebook, p. 353 |
 | [Horror of Tzeentch](horror-of-tzeentch.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67 |
 | [Horror of Tzeentch](horror-of-tzeentch.md) | DW | — | 15 | 3/6/9/18 | DW Rising Tempest, p. 138 |
+| [Horror of Tzeentch](horror-of-tzeentch.md) | DH2 | Elite, 18 | 20 | 5/10/15/30 | DH2 Enemies Beyond, p. 114 |
 | [Disc of Tzeentch](disc-of-tzeentch.md) | BC | Elite | 12 | 6/12/18/36 | BC Tome of Fate, p. 105 |
 | [Mutating Tide](mutating-tide.md) | BC | — | Magnitude 30 | 2/4/6/12 | BC Tome of Fate, p. 143 |
 | [Lesser Incarnate Daemon](lesser-incarnate-daemon.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67 |
+| [Herald of Tzeentch](herald-of-tzeentch.md) | DH2 | Master, 28 | 29 | 5/10/15/30 | DH2 Enemies Beyond, p. 114 |
 
 ## Mutants
 
@@ -634,6 +706,12 @@ About this group: [Mutants](../creature-categories/mutants.md)
 | [Ghiliam](ghiliam.md) | DH1 | Hereticus Minima | 8 | 3/6/9/18 | DH1 The Inquisitor's Handbook, p. 168 |
 | [Mutant Guardsman](mutant-guardsman.md) | DH1 | — | 17 | 2/4/6/12 | DH1 Shattered Hope, p. 22 |
 | [Mutant Miner](mutant-miner.md) | DH1 | — | 10 | 2/4/6/12 | DH1 Shattered Hope, p. 24 |
+| [Fleshbent](fleshbent.md) | DH2 | Troop, 7 | 11 | 3/6/9/18 | DH2 Core Rulebook, p. 409 |
+| [Malatant](malatant.md) | DH2 | Elite, 10 | 27 | 4/8/12/24 | DH2 Core Rulebook, p. 409 |
+| [Necrophage](necrophage.md) | DH2 | Elite, 10 | 19 | 5/10/15/30 | DH2 Core Rulebook, p. 409 |
+| [Toxer](toxer.md) | DH2 | Elite, 12 | 18 | 3/6/9/18 | DH2 Core Rulebook, p. 410 |
+| [Spiral Pit Mutant](spiral-pit-mutant.md) | DH2 | Troop, 7 | 12 | 4/8/12/24 | DH2 Enemies Within, p. 94 |
+| [Veiled Mutant Noble](veiled-mutant-noble.md) | DH2 | Elite, 8 | 12 | 3/6/9/18 | DH2 Enemies Within, p. 95 |
 
 ## Tech-heresy and constructs
 
@@ -764,6 +842,8 @@ About this group: [Tyranids](../creature-categories/tyranids.md)
 | [Hierodule](hierodule.md) | DW | Master | 180 | 7/14/21/42 | DW The Jericho Reach, p. 203 |
 | [Broodlord](broodlord.md) | RT | — | 32 | 12/24/36/72 | RT Stars of Inequity, p. 80 |
 | [Sunerisle Strain Genestealer](sunerisle-strain-genestealer.md) | RT | — | 16 | 4/8/12/24 | RT Into the Storm, p. 250 |
+| [Vouxian Stalker](vouxian-stalker.md) | DH2 | Elite, 16 | 20 | 8/16/24/48 | DH2 Enemies Without, p. 98 |
+| [Vouxian Shade](vouxian-shade.md) | DH2 | Master, 55 | 24 | 12/24/72/72 | DH2 Enemies Without, p. 98 |
 
 ## Heretics and cultists
 
@@ -874,6 +954,32 @@ About this group: [Heretics and cultists](../creature-categories/heretics-and-cu
 | [Razorwing Psyker](razorwing-psyker.md) | DH1 | — | 10 | 2/4/6/12 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 26 |
 | [Redemptionist Narco-Dervish](redemptionist-narco-dervish.md) | DH1 | — | 7 | 4/8/12/24 | DH1 Apostasy Gambit 2: Church of the Damned, p. 58 |
 | [Serrated Query Operative](serrated-query-operative.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Purge the Unclean, p. 50 |
+| [Inheritor Proselyte](inheritor-proselyte.md) | DH2 | Troop, 5 | 7 | 3/6/9/18 | DH2 Forgotten Gods, p. 55 |
+| [Inheritor Disciple](inheritor-disciple.md) | DH2 | Elite, 9 | 12 | 3/6/9/18 | DH2 Forgotten Gods, p. 108 |
+| [Mournful Guard Warden](mournful-guard-warden.md) | DH2 | Elite, 14 | 16 | 4/8/12/24 | DH2 Forgotten Gods, p. 140 |
+| [Mournful Guard](mournful-guard.md) | DH2 | Troop, 8 | 12 | 3/6/9/18 | DH2 Forgotten Gods, p. 140 |
+| [Ossuarian Custodian](ossuarian-custodian.md) | DH2 | Troop, 8 | 10 | 3/6/9/18 | DH2 Forgotten Gods, p. 141 |
+| [Insurrati Oiler](insurrati-oiler.md) | DH2 | Troop, 5 | 9 | 3/6/9/18 | DH2 Core Rulebook, p. 389 |
+| [Preceptor](preceptor.md) | DH2 | Master, 29 | 33 | 2/4/6/12 | DH2 Core Rulebook, p. 406 |
+| [Pox Magister](pox-magister.md) | DH2 | Master, 30 | 21 | 3/6/9/18 | DH2 Core Rulebook, p. 406 |
+| [Contagion Demagogue](contagion-demagogue.md) | DH2 | Elite, 10 | 15 | 3/6/9/18 | DH2 Core Rulebook, p. 407 |
+| [Strain Initiate](strain-initiate.md) | DH2 | Troop, 5 | 11 | 3/6/9/18 | DH2 Core Rulebook, p. 407 |
+| [Strain Infector](strain-infector.md) | DH2 | Troop, 6 | 13 | 4/8/12/24 | DH2 Core Rulebook, p. 408 |
+| [Pestilentant](pestilentant.md) | DH2 | Troop, 8 | 15 | 3/6/9/18 | DH2 Core Rulebook, p. 408 |
+| [Warp-Caller](warp-caller.md) | DH2 | Troop, 7 | 9 | 3/6/9/18 | DH2 Core Rulebook, p. 410 |
+| [Warp-Priest](warp-priest.md) | DH2 | Elite, 12 | 16 | 4/8/12/24 | DH2 Core Rulebook, p. 410 |
+| [Recollector Cultist](recollector-cultist.md) | DH2 | Troop, 8 | 12 | 3/6/9/18 | DH2 Enemies Beyond, p. 94 |
+| [Forraliss Curator](forraliss-curator.md) | DH2 | Troop, 3 | 9 | 3/3/9/18 | DH2 Enemies Without, p. 80 |
+| [Furimancer](furimancer.md) | DH2 | Master, 30 | 19 | 4/8/12/24 | DH2 Enemies Within, p. 82 |
+| [Skreiga Clan Cultist](skreiga-clan-cultist.md) | DH2 | Troop, 6 | 9 | 3/6/9/18 | DH2 Enemies Within, p. 84 |
+| [Tendrallid Thrall](tendrallid-thrall.md) | DH2 | Troop, 5 | 13 | 3/6/9/18 | DH2 Enemies Within, p. 89 |
+| [Bloodborne Auguras](bloodborne-auguras.md) | DH2 | Master, 20 | 20 | 3/6/9/18 | DH2 Enemies Within, p. 89 |
+| [Frater Consanguinitas](frater-consanguinitas.md) | DH2 | Troop, 7 | 12 | 3/6/9/18 | DH2 Enemies Within, p. 96 |
+| [Magister Consanguinitas](magister-consanguinitas.md) | DH2 | Master, 25 | 20 | 4/8/12/24 | DH2 Enemies Within, p. 96 |
+| [Ardentii Proselytiser](ardentii-proselytiser.md) | DH2 | Master, 15 | 15 | 3/6/9/18 | DH2 Enemies Within, p. 107 |
+| [Brotherhood Maledite](brotherhood-maledite.md) | DH2 | Troop, 5 | 11 | 3/6/9/18 | DH2 Enemies Within, p. 121 |
+| [Purveyor of Discord](purveyor-of-discord.md) | DH2 | Master, 28 | 19 | 4/8/12/24 | DH2 Enemies Within, p. 121 |
+| [Sons of Temperance Cultist](sons-of-temperance-cultist.md) | DH2 | Elite, 8 | 12 | 4/8/12/24 | DH2 Enemies Within, p. 126 |
 
 ## Daemons of Slaanesh
 
@@ -884,17 +990,22 @@ About this group: [Daemons of Slaanesh](../creature-categories/daemons-of-slaane
 | [Ruination of Imperfect Beauty](ruination-of-imperfect-beauty.md) | DH1 | Malleus Minoris | 25 | 4/8/12/24 | DH1 Creatures Anathema, p. 129 |
 | [Keeper of Secrets](keeper-of-secrets.md) | DW | Master | 180 | 8/16/24/48 | DW Mark of the Xenos, p. 105 |
 | [Keeper of Secrets](keeper-of-secrets.md) | BC | Master | 190 | 17/34/51/102 | BC Tome of Excess, p. 82 |
+| [Keeper of Secrets](keeper-of-secrets.md) | DH2 | Master, 85 | 190 | 10/20/30/60 | DH2 Enemies Beyond, p. 126 |
 | [Daemonette](daemonette.md) | DH1 | Malleus Minoris | 15 | 5/10/15/30 | DH1 Core Rulebook, p. 352 |
 | [Daemonette](daemonette.md) | RT | — | 18 | 5/10/15/30 | RT Warpstorm 3: Fallen Suns, p. 67 |
 | [Daemonette](daemonette.md) | DW | Elite | 20 | 5/10/15/30 | DW Mark of the Xenos, p. 111 |
 | [Daemonette](daemonette.md) | BC | Elite | 18 | 5/10/15/30 | BC Core Rulebook, p. 354 |
+| [Daemonette](daemonette.md) | DH2 | Elite, 17 | 21 | 5/10/15/30 | DH2 Enemies Beyond, p. 123 |
 | [Fiend of Slaanesh](fiend-of-slaanesh.md) | DH1 | Malleus Minima | 15 | 8/16/24/48 | DH1 Daemon Hunter, p. 99 |
 | [Fiend of Slaanesh](fiend-of-slaanesh.md) | BC | Elite | 22 | 16/32/48/96 | BC Tome of Excess, p. 81 |
+| [Fiend of Slaanesh](fiend-of-slaanesh.md) | DH2 | Elite, 22 | 18 | 16/32/48/96 | DH2 Enemies Beyond, p. 125 |
 | [Steed of Slaanesh](steed-of-slaanesh.md) | BC | Elite | 16 | 26/52/78/156 | BC Tome of Excess, p. 82 |
 | [Subjugator](subjugator.md) | BC | Master | 108 | 11/22/33/66 | BC Tome of Excess, p. 90 |
 | [Statuary of Dionaea](statuary-of-dionaea.md) | BC | Elite | 30 | 4/8/12/24 | BC Tome of Excess, p. 121 |
 | [Sister of the Sybaritic Host](sister-of-the-sybaritic-host.md) | RT | — | 12 | 5/10/15/30 | RT Warpstorm 2: Citadel of Skulls, p. 64 |
 | [Fiend of Rapture](fiend-of-rapture.md) | DH1 | Malleus Minoris | 18 | 8/16/24/48 | DH1 Disciples of the Dark Gods, p. 137 |
+| [Herald of Slaanesh](herald-of-slaanesh.md) | DH2 | Master, 30 | 33 | 6/12/18/36 | DH2 Enemies Beyond, p. 124 |
+| [Seeker of Slaanesh](seeker-of-slaanesh.md) | DH2 | Elite, 24 | 29 | 9/27/27/54 | DH2 Enemies Beyond, p. 124 |
 
 ## Tau Empire
 
@@ -913,6 +1024,7 @@ About this group: [Tau Empire](../creature-categories/tau-empire.md)
 | [Kroot Shaper](kroot-shaper.md) | DW | — | 35 | 5/10/15/30 | DW Rising Tempest, p. 131 |
 | [Kroot Shaper](kroot-shaper.md) | BC | Elite | 18 | 8/16/24/48 | BC Tome of Blood, p. 79 |
 | [Kroot Shaper](kroot-shaper.md) | OW | Elite | 18 | 5/10/15/30 | OW Enemies of the Imperium, p. 99 |
+| [Kroot Shaper](kroot-shaper.md) | DH2 | Elite, 14 | 18 | 5/10/15/30 | DH2 Enemies Without, p. 104 |
 | [Krootox](krootox.md) | DW | Elite | 80 | 3/6/9/18 | DW Mark of the Xenos, p. 24 |
 | [Krootox](krootox.md) | BC | Elite | 56 | 8/16/24/48 | BC Tome of Blood, p. 80 |
 | [Krootox](krootox.md) | OW | Minion | 65 | 8/16/24/48 | OW Enemies of the Imperium, p. 103 |
@@ -929,6 +1041,7 @@ About this group: [Tau Empire](../creature-categories/tau-empire.md)
 | [Vespid Stingwing](vespid-stingwing.md) | DW | Troop | 15 | 4/8/12/28 | DW Mark of the Xenos, p. 32 |
 | [Kroot Mercenary](kroot-mercenary.md) | RT | — | 12 | 4/8/16/32 | RT Core Rulebook, p. 378 |
 | [Kroot Mercenary](kroot-mercenary.md) | OW | Troop | 12 | 5/10/15/30 | OW Enemies of the Imperium, p. 101 |
+| [Kroot Mercenary](kroot-mercenary.md) | DH2 | Troop, 14 | 12 | 5/10/15/30 | DH2 Enemies Without, p. 104 |
 | [Tau Commander](tau-commander.md) | DW | Master | 90 | 12/24/36/72 | DW Core Rulebook, p. 366 |
 | [Tau Stealth Suit](tau-stealth-suit.md) | DW | Elite | 30 | 4/8/12/28 | DW Core Rulebook, p. 367 |
 | [Tau Gun Drone](tau-gun-drone.md) | DW | Troop | 15 | — | DW Core Rulebook, p. 368 |
@@ -1007,17 +1120,22 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Arbitrator](arbitrator.md) | RT | — | 11 | 4/8/12/24 | RT Hostile Acquisitions, p. 84 |
 | [Arbitrator](arbitrator.md) | BC | Troop | 11 | 4/8/12/24 | BC Hand of Corruption, p. 129 |
 | [Astropath](astropath.md) | DH1 | Hereticus Minoris | 8 | 2/4/6/12 | DH1 Core Rulebook, p. 337 |
+| [Astropath](astropath.md) | DH2 | Elite, 6 | 9 | 3/6/9/18 | DH2 Core Rulebook, p. 392 |
 | [Bounty Hunter](bounty-hunter.md) | DH1 | Hereticus Minoris | 15 | 4/8/12/24 | DH1 Core Rulebook, p. 337 |
 | [Bounty Hunter](bounty-hunter.md) | BC | Elite | 18 | 4/8/12/24 | BC Core Rulebook, p. 365 |
 | [Citizen](citizen.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 339 |
+| [Citizen](citizen.md) | DH2 | Troop, 3 | 8 | 2/4/6/12 | DH2 Core Rulebook, p. 393 |
 | [Dissolute Noble](dissolute-noble.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 340 |
+| [Dissolute Noble](dissolute-noble.md) | DH2 | Elite, 8 | 16 | 4/8/12/24 | DH2 Core Rulebook, p. 399 |
 | [Entertainer](entertainer.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 340 |
 | [Furnace Worker](furnace-worker.md) | DH1 | Hereticus Minima | 10 | 2/4/6/12 | DH1 Core Rulebook, p. 341 |
 | [Kill Squad Trooper](kill-squad-trooper.md) | DH1 | Hereticus Minoris | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 342 |
 | [Merchant Magnate](merchant-magnate.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 343 |
 | [Ministorum Preacher](ministorum-preacher.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 343 |
 | [Rating](rating.md) | DH1 | Hereticus Minima | 10 | 2/4/6/12 | DH1 Core Rulebook, p. 344 |
+| [Rating](rating.md) | DH2 | Troop, 4 | 8 | 4/8/12/24 | DH2 Core Rulebook, p. 395 |
 | [Scribe](scribe.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 344 |
+| [Scribe](scribe.md) | DH2 | Troop, 2 | 8 | 2/4/6/12 | DH2 Core Rulebook, p. 440 |
 | [Slaughterman](slaughterman.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 345 |
 | [Tech Adept](tech-adept.md) | DH1 | Hereticus Minoris | 12 | 3/6/9/18 | DH1 Core Rulebook, p. 346 |
 | [Enforcer (Opponent)](enforcer-opponent.md) | DH1 | Hereticus Minoris | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 340 |
@@ -1074,6 +1192,7 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Armed Chapter Serf](armed-chapter-serf.md) | DW | — | 8 | 3/6/9/18 | DW Rising Tempest, p. 132 |
 | [Native Warrior](native-warrior.md) | DW | — | 11 | 3/6/9/18 | DW The Jericho Reach, p. 237 |
 | [Tech-Priest](tech-priest.md) | DW | — | 12 | 3/6/9/18 | DW The Jericho Reach, p. 237 |
+| [Tech-Priest](tech-priest.md) | DH2 | Elite, 10 | 14 | 3/6/9/18 | DH2 Core Rulebook, p. 397 |
 | [Dross Tribesman](dross-tribesman.md) | RT | — | 15 | 4/8/12/24 | RT Lure of the Expanse, p. 126 |
 | [Dweller in the Heights](dweller-in-the-heights.md) | RT | — | 35 | 2/4/6/12 | RT Lure of the Expanse, p. 127 |
 | [Elder-Tactician](elder-tactician.md) | RT | — | 10 | 3/6/9/18 | RT Lure of the Expanse, p. 127 |
@@ -1089,6 +1208,7 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Damaris Skitarii Tech-Guard](damaris-skitarii-tech-guard.md) | RT | — | 14 | 3/6/9/18 | RT Warpstorm 1: The Frozen Reaches, p. 63 |
 | [Torch-Wielding Mob](torch-wielding-mob.md) | RT | — | 50 | 3/6/9/18 | RT The Navis Primer, p. 116 |
 | [Culexus Assassin](culexus-assassin.md) | RT | — | 28 | 5/10/15/30 | RT The Navis Primer, p. 117 |
+| [Culexus Assassin](culexus-assassin.md) | DH2 | 31 | 20 | 5/10/15/30 | DH2 Enemies Beyond, p. 39 |
 | [Classiarii Trooper](classiarii-trooper.md) | RT | — | 15 | 3/6/9/18 | RT Hostile Acquisitions, p. 88 |
 | [Retaliator Detachment Armsman](retaliator-detachment-armsman.md) | RT | — | 12 | 3/6/9/18 | RT Hostile Acquisitions, p. 92 |
 | [Chantry Guard](chantry-guard.md) | DH1 | Hereticus Minoris | 15 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 39 |
@@ -1111,6 +1231,7 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Maccabian Janissary (Opponent)](maccabian-janissary-opponent.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 66 |
 | [Denizen of Dusk](denizen-of-dusk.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 68 |
 | [Eversor Assassin](eversor-assassin.md) | DH1 | — | 24 | 5/10/15/30 | DH1 Ascension, p. 199 |
+| [Eversor Assassin](eversor-assassin.md) | DH2 | 33 | 24 | 5/10/15/30 | DH2 Core Rulebook, p. 299 |
 | [Adepta Sororitas Honour Guard](adepta-sororitas-honour-guard.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Ascension, p. 248 |
 | [House Belasco Armsmen](house-belasco-armsmen.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Ascension, p. 249 |
 | [Commercia Representative](commercia-representative.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Ascension, p. 250 |
@@ -1136,6 +1257,44 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Coscarla Habworker](coscarla-habworker.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Edge of Darkness, p. 40 |
 | [Scav and Rag Picker](scav-and-rag-picker.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Edge of Darkness, p. 41 |
 | [Baroness Falatrish’s Musketman](baroness-falatrishs-musketman.md) | DH1 | — | 10 | 2/4/6/12 | DH1 Game Master's Kit, p. 13 |
+| [Anzaforr Armsman](anzaforr-armsman.md) | DH2 | Troop, 7 | 8 | 3/6/9/18 | DH2 Forgotten Gods, p. 105 |
+| [Sister of Battle Canoness](sister-of-battle-canoness.md) | DH2 | 28 | 22 | 4/8/12/24 | DH2 Core Rulebook, p. 297 |
+| [Deathwatch Space Marine](deathwatch-space-marine.md) | DH2 | 30 | 26 | 5/10/15/30 | DH2 Core Rulebook, p. 298 |
+| [Grey Knight Space Marine](grey-knight-space-marine.md) | DH2 | 39 | 27 | 3/6/9/18 | DH2 Core Rulebook, p. 300 |
+| [Adeptus Arbites Arbitrator](adeptus-arbites-arbitrator.md) | DH2 | Elite, 8 | 13 | 3/6/9/18 | DH2 Core Rulebook, p. 385 |
+| [Desoleum Bounty Hunter](desoleum-bounty-hunter.md) | DH2 | Elite, 8 | 12 | 4/8/12/24 | DH2 Core Rulebook, p. 386 |
+| [Sanctionary](sanctionary.md) | DH2 | Troop, 5 | 10 | 3/6/9/18 | DH2 Core Rulebook, p. 386 |
+| [Pilgrim (Opponent)](pilgrim-opponent.md) | DH2 | Troop, 3 | 9 | 3/6/9/18 | DH2 Core Rulebook, p. 389 |
+| [Devout](devout.md) | DH2 | Troop, 4 | 10 | 3/6/9/18 | DH2 Core Rulebook, p. 390 |
+| [Burdener of the True Oath](burdener-of-the-true-oath.md) | DH2 | Troop, 5 | 11 | 3/6/15/18 | DH2 Core Rulebook, p. 390 |
+| [Temple Revelationist](temple-revelationist.md) | DH2 | Elite, 7 | 14 | 3/6/9/18 | DH2 Core Rulebook, p. 391 |
+| [Preacher](preacher.md) | DH2 | Elite, 6 | 12 | 3/6/9/18 | DH2 Core Rulebook, p. 391 |
+| [Gilded Performancer](gilded-performancer.md) | DH2 | Troop, 4 | 9 | 4/8/12/24 | DH2 Core Rulebook, p. 393 |
+| [Merchant](merchant.md) | DH2 | Troop, 4 | 10 | 3/6/9/18 | DH2 Core Rulebook, p. 394 |
+| [Manufactorum Worker](manufactorum-worker.md) | DH2 | Troop, 5 | 12 | 3/6/9/18 | DH2 Core Rulebook, p. 394 |
+| [Involute Cadre Trooper](involute-cadre-trooper.md) | DH2 | Troop, 7 | 11 | 3/6/9/18 | DH2 Core Rulebook, p. 396 |
+| [Involute Cadre Officer](involute-cadre-officer.md) | DH2 | Elite, 10 | 15 | 3/6/9/18 | DH2 Core Rulebook, p. 396 |
+| [Apex Noble](apex-noble.md) | DH2 | Elite, 8 | 13 | 3/6/9/18 | DH2 Core Rulebook, p. 398 |
+| [Apex Prince](apex-prince.md) | DH2 | Master, 24 | 19 | 4/8/12/24 | DH2 Core Rulebook, p. 399 |
+| [Consortium Merchant Magnate](consortium-merchant-magnate.md) | DH2 | Elite, 8 | 13 | 3/6/9/18 | DH2 Core Rulebook, p. 400 |
+| [Rogue Trader](rogue-trader.md) | DH2 | Master, 25 | 24 | 4/8/12/24 | DH2 Core Rulebook, p. 400 |
+| [Cult Mechanicus Adept](cult-mechanicus-adept.md) | DH2 | Troop, 3 | 9 | 2/4/6/12 | DH2 Core Rulebook, p. 440 |
+| [Nexene Turnkey](nexene-turnkey.md) | DH2 | Elite, 6 | 10 | 3/6/9/18 | DH2 Enemies Beyond, p. 88 |
+| [Callidus Assassin](callidus-assassin.md) | DH2 | 31 | 22 | 6/12/18/36 | DH2 Enemies Without, p. 42 |
+| [Gregornian Warrior](gregornian-warrior.md) | DH2 | Troop, 8 | 12 | 3/6/9/18 | DH2 Enemies Without, p. 90 |
+| [Ivory Order Tunnelman](ivory-order-tunnelman.md) | DH2 | Troop, 8 | 12 | 4/8/12/24 | DH2 Enemies Without, p. 95 |
+| [Aurelian Janissary](aurelian-janissary.md) | DH2 | Elite, 6 | 15 | 4/8/12/24 | DH2 Enemies Within, p. 83 |
+| [Tooth Taker](tooth-taker.md) | DH2 | Elite, 7 | 16 | 4/8/12/24 | DH2 Enemies Within, p. 84 |
+| [Compliancer](compliancer.md) | DH2 | Troop, 6 | 11 | 3/6/9/18 | DH2 Enemies Within, p. 87 |
+| [Deep Guard Enforcer](deep-guard-enforcer.md) | DH2 | Elite, 8 | 12 | 3/6/9/18 | DH2 Enemies Within, p. 93 |
+| [Aquillan Miner](aquillan-miner.md) | DH2 | Troop, 7 | 10 | 3/6/9/18 | DH2 Enemies Within, p. 101 |
+| [Luminous Psyker](luminous-psyker.md) | DH2 | Elite, 12 | 14 | 3/6/9/18 | DH2 Enemies Within, p. 103 |
+| [Servant of the Sky Father/Starsworn Warrior](servant-of-the-sky-father-starsworn-warrior.md) | DH2 | Troop, 6 | 12 | 3/6/9/18 | DH2 Enemies Within, p. 106 |
+| [Ebon Sentinel](ebon-sentinel.md) | DH2 | Elite, 15 | 18 | 3/6/9/18 | DH2 Enemies Within, p. 112 |
+| [Lexilocutor](lexilocutor.md) | DH2 | Troop, 4 | 10 | 4/8/12/24 | DH2 Enemies Within, p. 112 |
+| [Magos Biologis of the Forged](magos-biologis-of-the-forged.md) | DH2 | Elite, 9 | 15 | 3/6/9/18 | DH2 Enemies Within, p. 114 |
+| [Pravosian Adjudicator](pravosian-adjudicator.md) | DH2 | Elite, 7 | 16 | 4/8/12/24 | DH2 Enemies Within, p. 118 |
+| [Bastion Deputy](bastion-deputy.md) | DH2 | Troop, 6 | 11 | 3/6/9/18 | DH2 Enemies Within, p. 124 |
 
 ## Outlaws and renegades
 
@@ -1146,10 +1305,13 @@ About this group: [Outlaws and renegades](../creature-categories/outlaws-and-ren
 | [Renegade (Opponent)](renegade-opponent.md) | RT | — | 12 | 3/6/9/18 | RT Core Rulebook, p. 374 |
 | [Void Pirate Captain](void-pirate-captain.md) | RT | — | 15 | 3/6/9/18 | RT Core Rulebook, p. 374 |
 | [Dreg](dreg.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 339 |
+| [Dreg](dreg.md) | DH2 | Troop, 3 | 9 | 3/6/9/18 | DH2 Core Rulebook, p. 395 |
 | [Heavy](heavy.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 342 |
+| [Heavy](heavy.md) | DH2 | Troop, 7 | 15 | 3/6/9/18 | DH2 Core Rulebook, p. 388 |
 | [Recidivist](recidivist.md) | DH1 | Hereticus Minoris | 12 | 3/6/9/18 | DH1 Core Rulebook, p. 344 |
 | [Scum](scum.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 345 |
 | [Skulker](skulker.md) | DH1 | Hereticus Minoris | 10 | 4/8/12/24 | DH1 Core Rulebook, p. 345 |
+| [Skulker](skulker.md) | DH2 | Elite, 7 | 10 | 4/8/12/24 | DH2 Core Rulebook, p. 389 |
 | [Ashleen Thug](ashleen-thug.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 390 |
 | [Ashleen Rider](ashleen-rider.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Core Rulebook, p. 391 |
 | [Prisoner](prisoner.md) | BC | Troop | 7 | 2/4/6/12 | BC Hand of Corruption, p. 132 |
@@ -1193,6 +1355,25 @@ About this group: [Outlaws and renegades](../creature-categories/outlaws-and-ren
 | [Hired Gun](hired-gun.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Purge the Unclean, p. 50 |
 | [Downhive Dreg](downhive-dreg.md) | DH1 | — | 8 | 3/6/9/18 | DH1 Edge of Darkness, p. 41 |
 | [Narco-Ganger](narco-ganger.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Edge of Darkness, p. 44 |
+| [Red Walk Lieutenant](red-walk-lieutenant.md) | DH2 | Elite, 10 | 9 | 3/6/9/18 | DH2 Forgotten Gods, p. 46 |
+| [Red Walk Ganger](red-walk-ganger.md) | DH2 | Troop, 6 | 6 | 3/6/9/18 | DH2 Forgotten Gods, p. 46 |
+| [Red Walk Ganger](red-walk-ganger.md) | DH2 | Troop, 6 | 6 | 3/6/9/18 | DH2 Gamemaster's Kit, p. 25 |
+| [Red Walk Heavy](red-walk-heavy.md) | DH2 | Troop, 8 | 6 | 3/6/9/18 | DH2 Forgotten Gods, p. 46 |
+| [Champion of the Gwydrae](champion-of-the-gwydrae.md) | DH2 | Elite, 9 | 13 | 4/8/12/24 | DH2 Forgotten Gods, p. 50 |
+| [Shaman of the Gwydrae](shaman-of-the-gwydrae.md) | DH2 | Elite, 9 | 14 | 3/6/9/18 | DH2 Forgotten Gods, p. 50 |
+| [Gwydrae Nomad](gwydrae-nomad.md) | DH2 | Troop, 5 | 8 | 3/6/9/18 | DH2 Forgotten Gods, p. 51 |
+| [Trade Sable Smuggler](trade-sable-smuggler.md) | DH2 | Troop, 8 | 7 | 3/6/9/18 | DH2 Forgotten Gods, p. 54 |
+| [Crime Lord](crime-lord.md) | DH2 | Master, 17 | 14 | 2/4/6/12 | DH2 Core Rulebook, p. 387 |
+| [Desoleum Bondless Dealer](desoleum-bondless-dealer.md) | DH2 | Troop, 5 | 9 | 3/6/9/18 | DH2 Core Rulebook, p. 387 |
+| [Thug](thug.md) | DH2 | Troop, 4 | 9 | 3/6/9/18 | DH2 Core Rulebook, p. 388 |
+| [Babyfaces Ganger](babyfaces-ganger.md) | DH2 | Troop, 5 | 10 | 3/6/9/18 | DH2 Core Rulebook, p. 440 |
+| [Hired Lasgun](hired-lasgun.md) | DH2 | Troop, 4 | 10 | 3/6/9/18 | DH2 Core Rulebook, p. 440 |
+| [Var Kavas Bonepicker](var-kavas-bonepicker.md) | DH2 | Troop, 6 | 9 | 3/6/9/18 | DH2 Enemies Beyond, p. 81 |
+| [Nexene Inmate](nexene-inmate.md) | DH2 | Troop, 3 | 8 | 3/6/9/18 | DH2 Enemies Beyond, p. 87 |
+| [Nexene Ganger](nexene-ganger.md) | DH2 | Elite, 6 | 12 | 3/6/9/18 | DH2 Enemies Beyond, p. 87 |
+| [Shuttle Smuggler](shuttle-smuggler.md) | DH2 | Troop, 5 | 11 | 4/8/12/24 | DH2 Enemies Within, p. 102 |
+| [Avennite Slaver](avennite-slaver.md) | DH2 | Troop, 6 | 11 | 3/6/9/18 | DH2 Enemies Within, p. 107 |
+| [Hexacation Specialist](hexacation-specialist.md) | DH2 | Troop, 7 | 12 | 4/8/12/24 | DH2 Enemies Within, p. 120 |
 
 ## Servitors and servo-skulls
 
@@ -1204,13 +1385,16 @@ About this group: [Servitors and servo-skulls](../creature-categories/servitors-
 | [Battle Servitor](battle-servitor.md) | DW | — | 20 | 4/8/12/24 | DW Core Rulebook, p. 377 |
 | [Servitor Drone](servitor-drone.md) | DH1 | Hereticus Minima | 10 | 1/2/3/6 | DH1 Core Rulebook, p. 345 |
 | [Servitor Drone](servitor-drone.md) | RT | — | 10 | 1/2/3/6 | RT Core Rulebook, p. 376 |
+| [Servitor Drone](servitor-drone.md) | DH2 | Troop, 3 | 10 | 2/4/8/12 | DH2 Core Rulebook, p. 397 |
 | [Servo-skull](servo-skull.md) | RT | — | 4 | — (see below) | RT Core Rulebook, p. 376 |
 | [Servo-skull](servo-skull.md) | DW | — | 4 | — | DW Core Rulebook, p. 377 |
 | [Monotask Servitor](monotask-servitor.md) | DW | — | 15 | 4/8/12/24 | DW Core Rulebook, p. 377 |
 | [Industrial/Mining Servitor](industrial-mining-servitor.md) | DW | — | 20 | 1/2/3/6 | DW Core Rulebook, p. 393 |
 | [Combat Servitor](combat-servitor.md) | DH1 | Hereticus Minoris | 10 | 1/2/3/6 | DH1 Core Rulebook, p. 339 |
+| [Combat Servitor](combat-servitor.md) | DH2 | Troop, 8 | 16 | 2/4/6/12 | DH2 Core Rulebook, p. 397 |
 | [Gun Servitor](gun-servitor.md) | DH1 | Hereticus Minoris | 10 | 1/2/3/6 | DH1 Core Rulebook, p. 341 |
 | [Repair Servitor](repair-servitor.md) | DH1 | Hereticus Minima | 10 | 1/2/3/6 | DH1 Core Rulebook, p. 342 |
+| [Repair Servitor](repair-servitor.md) | DH2 | Troop, 3 | 10 | 2/4/6/12 | DH2 Core Rulebook, p. 398 |
 | [Servitor](servitor.md) | OW | Troop | 10 | 2/4/6/12 | OW Core Rulebook, p. 373 |
 | [Tainted Servitor](tainted-servitor.md) | BC | — | 13 | 2/4/6/12 | BC Core Rulebook, p. 139 |
 | [Murder Servitor](murder-servitor.md) | BC | — | 10 | 3/6/9/18 | BC Broken Chains, p. 31 |
@@ -1226,6 +1410,7 @@ About this group: [Servitors and servo-skulls](../creature-categories/servitors-
 | [Lathe-Pattern Murder Servitor](lathe-pattern-murder-servitor.md) | RT | — | 14 | 8/16/24/48 | RT Hostile Acquisitions, p. 88 |
 | [Arco-flagellant](arco-flagellant.md) | DH1 | Hereticus Minoris | 12 / 25 | 3/6/9/18 / 6/12/18/36 | DH1 Disciples of the Dark Gods, p. 40 |
 | [Arco-flagellant](arco-flagellant.md) | DH1 | — | 12 / 25 | 1/2/3/6 / 8/16/24/48 | DH1 Blood of Martyrs, p. 123 |
+| [Arco-flagellant](arco-flagellant.md) | DH2 | 18 | 30 | 7/14/21/42 | DH2 Enemies Within, p. 41 |
 | [Spatha-Pattern Combat Servitor](spatha-pattern-combat-servitor.md) | DH1 | — | 15 | 3/6/9/18 | DH1 The Lathe Worlds, p. 68 |
 | [Remidium-Pattern Medicae Servitor](remidium-pattern-medicae-servitor.md) | DH1 | — | 10 | 4/8/12/24 | DH1 The Lathe Worlds, p. 68 |
 | [Velox-Pattern Security Servitor](velox-pattern-security-servitor.md) | DH1 | — | 12 | 6/12/18/36 | DH1 The Lathe Worlds, p. 69 |
@@ -1241,6 +1426,7 @@ About this group: [Servitors and servo-skulls](../creature-categories/servitors-
 | [Ministorum Choir Drone](ministorum-choir-drone.md) | DH1 | — | 10 | 1/2/3/6 | DH1 Blood of Martyrs, p. 124 |
 | [Penitent Engine](penitent-engine.md) | DH1 | — | 30 | 8/16/24/48 | DH1 Blood of Martyrs, p. 125 |
 | [Penitent Engine](penitent-engine.md) | DH1 | — | 30 | 8/16/24/48 | DH1 Apostasy Gambit 2: Church of the Damned, p. 60 |
+| [Penitent Engine](penitent-engine.md) | DH2 | 23 | 29 | 6/12/18/36 | DH2 Enemies Within, p. 42 |
 | [Contego-Pattern Bomb Disposal Servitor](contego-pattern-bomb-disposal-servitor.md) | DH1 | — | 10 | 1/2/3/6 | DH1 Book of Judgement, p. 76 |
 | [Sibellus-Pattern Suppressor Servitor](sibellus-pattern-suppressor-servitor.md) | DH1 | — | 10 | 1/2/3/6 | DH1 Book of Judgement, p. 76 |
 | [Servo-Hunter](servo-hunter.md) | DH1 | — | 2 | - | DH1 Book of Judgement, p. 77 |
@@ -1263,6 +1449,8 @@ About this group: [Servitors and servo-skulls](../creature-categories/servitors-
 | [Guardian-Skull](guardian-skull.md) | DH1 | — | 5 | — | DH1 The Inquisitor's Handbook, p. 145 |
 | [Monotask-Skull](monotask-skull.md) | DH1 | — | 4 | — | DH1 The Inquisitor's Handbook, p. 146 |
 | [Cherubim](cherubim.md) | DH1 | — | 3 | 2/4/6/12 | DH1 The Inquisitor's Handbook, p. 193 |
+| [Vigilance Servitor](vigilance-servitor.md) | DH2 | Elite, 8 | 16 | 4/8/12/24 | DH2 Enemies Within, p. 88 |
+| [Subdual Servitor](subdual-servitor.md) | DH2 | Troop, 8 | 14 | 3/6/9/18 | DH2 Enemies Within, p. 113 |
 
 ## Cyber- and psyber-animals
 
@@ -1349,6 +1537,7 @@ About this group: [Risen Dead](../creature-categories/risen-dead.md)
 | [Unburied Dead](unburied-dead.md) | DH1 | — | 1 | 1/2/4/8 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 28 |
 | [Reanimated Victim](reanimated-victim.md) | DH1 | — | 10 | 1/2/4/8 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 32 |
 | [Warp Zombie](warp-zombie.md) | DH1 | — | 18 | 1/2/3/6 | DH1 Purge the Unclean, p. 132 |
+| [Animated Corpse](animated-corpse.md) | DH2 | Troop, 3 | 7 | 2/4/6/12 | DH2 Gamemaster's Kit, p. 23 |
 
 ## Slaugth
 

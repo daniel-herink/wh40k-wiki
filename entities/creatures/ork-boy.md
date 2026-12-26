@@ -3,9 +3,9 @@ title: "Ork Boy"
 slug: ork-boy
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
-lines: [dh1, rt, dw, ow]
-tags: [creature, orks, line-dh1, line-rt, line-dw, line-ow]
+updated: 2026-12-26
+lines: [dh1, rt, dw, ow, dh2]
+tags: [creature, orks, line-dh1, line-rt, line-dw, line-ow, line-dh2]
 sources:
   - "dh1/dh1-creatures-anathema p99"
   - "rt/rt-thekoronusbestiary p79"
@@ -14,6 +14,7 @@ sources:
   - "dw/dw-markofthexenos p63"
   - "ow/ow-core-rulebook p364"
   - "ow/ow-core-rulebook p365"
+  - "dh2/dh2-enemies-without p88"
 ---
 
 # Ork Boy
@@ -28,6 +29,7 @@ sources:
 | RT | 37 | 19 | 46 | 44 (8) | 30 | 24 | 32 | 26 | 21 | 12 | 3/6/12/18 | Flak armour (Body 2) | — |
 | DW | 40 | 20 | 46 | 45 (8) | 30 | 20 | 25 | 25 | 20 | 15 | 3/6/9/18 | Flak armour (Body 2) | Troop |
 | OW | 37 | 24 | 46 | 44 (6) | 30 | 24 | 32 | 26 | 21 | 12 | 3/6/12/18 | Flak armour (Body 2) | Troop |
+| DH2 | 38 | 24 | 45 (5) | 44 (5) | 29 | 25 | 29 | 30 | 25 | 13 | 2/4/8/12 | — Head/Arms, 3 Body, 1 Legs | Troop, 10 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -282,3 +284,44 @@ All Orks and Gretchin are latently psychic—an ability which increases in stren
 Waaagh! Grimtoof has swept through the Spinward Front, leaving whole systems as no more than desolate, smouldering battlefields in its wake. As the hordes of Orks that make up Grimtoof’s forces rage their bloody war across the front, they inadvertently release their spores into the air, “seeding” planets with the Ork-taint as they carve their warpath across the stars. After the Waaagh! moves on, these seeded planets begin to spawn new populations of Orks. Not part of the thrumming energy of the Waaagh!, these tribes of “Feral” Orks develop only rudimentary technology and fight for control over small sections of these ravaged worlds. To represent Feral Orks, use the profiles presented for Ork Boys, Nobs, and Runtherds, but only equip them with the most basic of weaponry such as Choppas and the occasional Slugga.
 
 _Source: OW Core Rulebook, p. 364–365_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Troop
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 38 | 24 | 45 (5) | 44 (5) | 29 | 25 | 29 | 30 | 25 | — |
+
+**Movement:** 2/4/8/12
+
+**Wounds:** 13
+
+**Threat:** 10
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | — | — | — | 3 | 1 | 1 |
+| Total defence | 5 | 5 | 5 | 8 | 6 | 6 |
+
+**Skills:** Athletics (S), Dodge (Ag), Intimidate (S)
+
+**Talents:** [Crushing Blow](../talents/crushing-blow.md)
+
+**Traits:** [Unnatural Strength](../traits/unnatural-characteristic.md) (1), [Unnatural Toughness](../traits/unnatural-characteristic.md) (1)
+
+**Gear:** Flakk armour, improbable item of human military headgear, small pouch full of Ork teef
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Shoota](../weapons/shoota.md) | Basic | 60m | S/3/– | 1d10+4 (I) | 0 | 30 | 1 Full | Inaccurate, Unreliable |
+
+_Source: DH2 Enemies Without, p. 88_
+
+### Description
+
+The Orks of Gregorn are broadly representative of their species: huge, cheerfully violent, and thirsty for conflict. Even hunched over (the habitual Orkish posture) each stands the height of a man, and weighs far more. Possessing long, heavily muscled ape-like arms and a massive torso, an Ork’s tiny red eyes glitter with empty, happy malice. The average greenskin is almost the perfect warrior: adaptable, fearless, heedless of injury and inured to the fear of death. The Blood Axe Orks of Gregorn often sport camouflaged livery and bedeck themselves with any accoutrements that they feel enhance this military theme, such as mirrored sunshades, bandoliers of ammunition, and interesting berets or helmets.
+
+_Source: DH2 Enemies Without, p. 88_

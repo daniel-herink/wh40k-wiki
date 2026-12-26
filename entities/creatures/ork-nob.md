@@ -3,15 +3,16 @@ title: "Ork Nob"
 slug: ork-nob
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
-lines: [dh1, rt, ow]
-tags: [creature, orks, line-dh1, line-rt, line-ow]
+updated: 2026-12-26
+lines: [dh1, rt, ow, dh2]
+tags: [creature, orks, line-dh1, line-rt, line-ow, line-dh2]
 sources:
   - "dh1/dh1-creatures-anathema p100"
   - "rt/rt-thekoronusbestiary p72"
   - "ow/ow-core-rulebook p364"
   - "ow/ow-core-rulebook p365"
   - "ow/ow-enemies-of-the-imperium p53"
+  - "dh2/dh2-enemies-without p89"
 ---
 
 # Ork Nob
@@ -26,6 +27,7 @@ sources:
 | RT | 46 | 19 | 49 (8) | 47 (8) | 39 | 29 | 34 | 32 | 34 | 21 | 3/6/9/18 | Flak armour (Body 2) | — |
 | OW Core Rulebook | 46 | 19 | 49 (8) | 47 (9) | 39 | 29 | 34 | 32 | 34 | 25 | 4/8/12/24 | Flak armour (Body 2) | Elite |
 | OW Enemies of the Imperium | 45 | 20 | 50 (9) | 47 (9) | 39 | 30 | 30 | 35 | 35 | 25 | 4/8/12/24 | ‘Ard armour (All 5) | Elite |
+| DH2 | 43 | 26 | 50 (6) | 50 (6) | 35 | 29 | 32 | 33 | 31 | 20 | 3/6/9/18 | — Head/Arms, 3 Body, 1 Legs | Elite, 15 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -240,3 +242,50 @@ No other Ork in a warband (save the Warboss) is allowed to have better gear than
 Dangerous in the extreme and thoughtlessly cruel, Nobz embody the Orkish mindset better than any other Greenskin, save perhaps the Warboss. Their avarice and savagery is nearly unmatched, and wherever they go, murder and strife is sure to follow. A single Nob can easily endanger whole squads of Imperial Guardsmen, and in the Spinward Front, there are even many regimental medals for bringing down a Nob in battle. Defeating a Nob might mark a squad for greatness in the eyes of the Imperial Guard, but it can also bring them to the attention of a Warboss. After all, if a squad is capable of vanquishing one of his Nobz, then they can likely put up a worthy and enjoyable fight if he faces them on his own.
 
 _Source: OW Enemies of the Imperium, p. 53_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 43 | 26 | 50 (6) | 50 (6) | 35 | 29 | 32 | 33 | 31 | — |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 20
+
+**Threat:** 15
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | — | — | — | 3 | 1 | 1 |
+| Total defence | 6 | 6 | 6 | 9 | 7 | 7 |
+
+**Skills:** Athletics (S), Command (Fel) +10, Dodge (Ag), Intimidate (S) +20
+
+**Talents:** [Crushing Blow](../talents/crushing-blow.md)
+
+**Traits:** [Unnatural Strength](../traits/unnatural-characteristic.md) (1), [Unnatural Toughness](../traits/unnatural-characteristic.md) (1)
+
+**Gear:** Flakk armour, improbable item of impressive human military headgear, large pouch full of Ork teef
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Slugga](../weapons/slugga.md) | Pistol | 20m | S/3/– | 1d10+4 (I) | 0 | 18 | 1 Full | Inaccurate, Unreliable |
+| [Choppa](../weapons/choppa.md) | Melee | — | — | 1d10+7 (R) | 2 | — | — | Unbalanced |
+| [Stikkbomb](../weapons/stikkbomb.md) | Thrown | 18m | S/–/– | 2d10+5 (X) | 2 | 1 | — | Blast (2) |
+
+#### Special rules
+
+**Waaaaargh!:** Once per encounter, as a Half Action, a Nob may scream the traditional Orkish yell of defiance and aggression. The bigger the Nob, the bigger the result. He makes a Challenging (+0) Command test; if he succeeds, a number of other Orks equal to his Strength bonus within earshot are inspired to new heights of fury. Each of these Orks becomes immune to the effects of Fear until the end of his next turn and may immediately make a Charge or Standard Attack action as a Free Action.
+
+_Source: DH2 Enemies Without, p. 89_
+
+### Description
+
+Filling a position in Orkish society roughly analogous to that of officers in human militaries, the average Nob has not risen to his station by virtue of any particularly impressive feat of intellect or politicking. He has, instead, battered his way to the top, striding over the corpses of less brutal and aggressive rivals. Larger, stronger, and (most importantly) louder than normal Orks, Nobs on Gregorn are typically found commanding small groups of Boyz in battle, mobbing together with their peers into elite units or simply squabbling among themselves for pre-eminence.
+
+_Source: DH2 Enemies Without, p. 89_

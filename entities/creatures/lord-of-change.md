@@ -3,14 +3,15 @@ title: "Lord of Change"
 slug: lord-of-change
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dw, bc]
-tags: [creature, daemons-of-tzeentch, line-dw, line-bc]
+updated: 2026-12-26
+lines: [dw, bc, dh2]
+tags: [creature, daemons-of-tzeentch, line-dw, line-bc, line-dh2]
 sources:
   - "dw/dw-markofthexenos p107"
   - "dw/dw-markofthexenos p108"
   - "bc/bc-core-rulebook p358"
   - "bc/bc-core-rulebook p359"
+  - "dh2/dh2-enemies-beyond p116"
 ---
 
 # Lord of Change
@@ -23,6 +24,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW | 54 | 53 | 65 (18) | 65 (12) | 54 | 78 (21) | 65 (12) | 81 (16) | 54 | 180 | 8/16/24/48 | — | Master |
 | BC | 54 | 63 | 45 (16) | 63 (16) | 54 | 99 | 72 | 81 | 45 | 180 | 5/10/15/30 | None | Master |
+| DH2 | 50 | 60 | 75 (12) | 60 (11) | 75 | 100 | 90 | 80 (12) | 57 | 180 | 9/18/27/54 | 5 Head, 8 Arms/Body/Legs | Master, 100 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -57,7 +59,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Master of Plotters:** All Daemons of Tzeentch are master schemers, their very essence a primal form of deceit and treachery, and the Lords of Change are the greatest masterminds of all. No matter the circumstances, a Lord of Change is always ready to turn the tables on its adversaries. Once per combat, the Lord of Change may add his Intelligence Bonus to any one Test.
 
-**Supreme Sorcerer:** Lords of Change know all Psychic Powers from the Deathwatch Rulebook (and may know more; if you have access to Rogue Trader or Dark Heresy, the Lord of Change knows all Lesser, Greater, and Ascended Psychic Powers as well, plus the Lesser and Greater Arcana of Sorcery), and may use them as if it had a Psy Rating of 9. A Lord of Change does not trigger any psychic phenomena. In addition to these powers, Lords of Change may also use the Psychic Power Bolt of Change (see page 127) and any other psychic powers from page 127 that the GM deems appropriate.
+**Supreme Sorcerer:** Lords of Change know all Psychic Powers from the Deathwatch Rulebook (and may know more; if you have access to [Rogue Trader](../creatures/rogue-trader.md) or Dark Heresy, the Lord of Change knows all Lesser, Greater, and Ascended Psychic Powers as well, plus the Lesser and Greater Arcana of Sorcery), and may use them as if it had a Psy Rating of 9. A Lord of Change does not trigger any psychic phenomena. In addition to these powers, Lords of Change may also use the Psychic Power Bolt of Change (see page 127) and any other psychic powers from page 127 that the GM deems appropriate.
 
 **Spawn of Fate:** Lords of Change are the architects of destiny itself, capable of weaving together or severing the very strands of fate. Though a Lord of Change does not have access to Fate Points, whenever anyone in combat with one spends a Fate Point, the Lord of Change regains 1d10 lost Wounds. However, when an individual is forced to permanently burn a Fate Point in the presence of a Lord of Change, the Greater Daemon immediately suffers 2d10 wounds ignoring Toughness.
 
@@ -132,3 +134,58 @@ _Source: BC Core Rulebook, p. 359_
 Constant change, mutation, and evolution are the physical hallmarks of the servants of Tzeentch. These beings, beholden to the God of ambition, magic and knowledge, rarely rest in any single form for long. They exist in an eternal struggle for perfection through change. For most, it is a material perfection they seek. For those truly devoted to the ways of Tzeentch, physical perfection comes as a distant second to mental and metaphysical perfection. Among all his servants, the Lords of Change have most closely attained this wholly unattainable notion of perfection. Beings of overwhelming mental acumen, commanding awe-inspiring magical powers and possessed of peerless skills of manipulation and deceit, the Lords of Change are rightly feared throughout the galaxy. Their reputation for twisting the ambitions of men and alien into contorted monuments of perversion is enough to drive even the most humble agent to paranoia and suspicion. In realspace, these creatures appear as towering beings with gangling limbs, vast feathered wings, and a hook-beaked head resting on a long, crooked neck. Their hunched shoulders are often draped with what looks like the robes of a high priest or a court wizard from ages long-past. Their bent, bird-like legs are scaly and end in vicious talons; their lank arms terminate in broad, clawed hands. Their enormous wings sprout from their shoulders and are of an indeterminate colour, seeming to change their hue and tone with each passing second. Most Lords of Change carry long ceremonial staves, which they use to channel their considerable psychic power. These powerful daemonic servants of Tzeentch carry themselves with a regal grace, though when driven to action their savagery is remarkable. Few beings in the galaxy can claim to possess greater stores of knowledge than a Lord of Change, and this holds true on the battlefield as well. The greater daemons of Tzeentch craft strategies and tactics as though battles were game-boards and their forces were merely pieces. They utilise their great magic to steer the flow of battle and bolster their own forces as well as to annihilate their enemies. The battle plans of these beings of supernatural genius seem to script the engagements as much as anticipate possible events. Should a Lord of Change be confronted with a being with psychic powers comparable to its own, it is not unheard of for the greater daemons of Tzeentch to wade into close-quarters combat. Their incredible reach and sharp talons are the match of most mortals should these powerful psykers ever resort to such a confrontation.
 
 _Source: BC Core Rulebook, p. 358–359_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Master
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 50 | 60 | 75 (12) | 60 (11) | 75 | 100 | 90 | 80 (12) | 57 | 80 |
+
+**Movement:** 9/18/27/54
+
+**Wounds:** 180
+
+**Threat:** 100
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | 5 | 8 | 8 | 8 | 8 | 8 |
+| Total defence | 16 | 19 | 19 | 19 | 19 | 19 |
+
+**Skills:** Athletics (S) +10, Awareness (Per) +20, Command (Fel) +20, Dodge (Ag), Forbidden Lore (All) +30, Intimidate (S), Parry (WS) +20
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Warp Sense](../talents/warp-sense.md)
+
+**Traits:** [Baneful Presence](../traits/baneful-presence.md) (30), [Blessing of Tzeentch](../traits/blessing-of-tzeentch.md), [Daemonic](../traits/daemonic.md) (5), [Dark-sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (4), [Flyer](../traits/flyer.md) (8), [From Beyond](../traits/from-beyond.md), [Psyker](../traits/psyker.md) (PR 10), [Size](../traits/size.md) (7), [Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (5), [Unnatural Willpower](../traits/unnatural-characteristic.md) (4)
+
+**Gear:** Exalted Warpscale Armour
+
+**Psychic Powers:** A Lord of Change can use psychic powers from any discipline.
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Staff of Change](../weapons/staff-of-change.md) | Melee | 2d10+12 (E) | — | Felling (4), Power Field, Warp Weapon |
+
+#### Special rules
+
+**Staff of Change:** The staff counts as a psi-focus, and any character who suffers damage from it must make a Difficult (–10) Willpower test or gain 1d10 Corruption points.
+
+**Flood of Unreality:** No mortal being can hope to manipulate the raw stuff of the Warp with the skill of a creature who has bathed in its orphic light for millennia. A Changer of Ways gains an extra Half Action each turn, which it can use in that turn either to maintain its Flying altitude or manifest a psychic power.
+
+_Source: DH2 Enemies Beyond, p. 116_
+
+### Description
+
+The legions of Tzeentch are commanded by the Lords of Change, the Greater Daemons of the Changer of Ways. These massive creatures resemble humanoid avians, feathered with rainbow hues and incandescent robes. They tower over mortals, although their size can vary (as with all things relating to Tzeentch). Lords of Change can appear frail and emaciated, leaning heavily upon their staves to appear as ancient, wizened creatures that are physically weak. This is just another deception, however, as these monsters possesses lightning fast reflexes, iron skin, and massive strength.
+
+To any who stand before these beings, they appear as omniscient, all-powerful creatures that can shape the future with a wave of their hand. In fact, the Lords of Change love to warp reality, breaking down the barriers of time and space to suit their every whim. Their minds operate on a level unknowable to humans and aliens alike, seeing all dimensions and probabilities in every situation.
+
+While immensely powerful, the Feathered Lords prefer to operate in the shadows instead of through direct confrontation and warfare. This is not due to cowardice, however—it is simply in their nature to let others do their bidding and assume the risk. Scores of lesser Daemons, Chaos Cultists, and even Chaos Space Marines are all available to serve these dark masters.
+
+When mortals view a Lord of Change, their sanity is never the same again. More than any other feature, the eyes of these terrifying creatures have the ability to break one’s soul. Behind the eyes of the Daemon lie all the wonders and terrifying knowledge of Tzeentch, and peering into those portals is enough to reduce even the sturdiest and heartiest to a quivering pool of ruin.
+
+_Source: DH2 Enemies Beyond, p. 116_

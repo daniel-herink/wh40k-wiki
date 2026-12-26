@@ -4,8 +4,8 @@ slug: flesh-hound-of-khorne
 type: creature
 created: 2026-12-24
 updated: 2026-12-26
-lines: [dh1, rt, dw, bc]
-tags: [creature, daemons-of-khorne, line-dh1, line-rt, line-dw, line-bc]
+lines: [dh1, rt, dw, bc, dh2]
+tags: [creature, daemons-of-khorne, line-dh1, line-rt, line-dw, line-bc, line-dh2]
 sources:
   - "dh1/dh1-creatures-anathema p120"
   - "dh1/dh1-daemon-hunter p101"
@@ -14,6 +14,7 @@ sources:
   - "rt/rt-warpstorm-2-citadel-of-skulls p64"
   - "dw/dw-risingtempest p137"
   - "bc/bc-tome-of-blood p90"
+  - "dh2/dh2-enemies-beyond p108"
 ---
 
 # Flesh Hound of Khorne
@@ -30,6 +31,7 @@ sources:
 | RT Warpstorm 2: Citadel of Skulls | 45 | — | 45 (8) | 40 (8) | 30 | 15 | 60 | 40 | 09 | 15 | 7/14/28/56 | Natural Armour (4 all) | — |
 | DW | 45 | — | 45 (8) | 40 (8) | 40 | 15 | 60 | 40 | 10 | 15 | 9/18/27/54 | None (all 4) | — |
 | BC | 49 | — | 45 (8) | 40 (8) | 30 | 15 | 60 | 40 | 10 | 15 | 8/16/24/48 | Scaled Hide (all 4) | Elite |
+| DH2 | 49 | — | 45 (8) | 40 (8) | 30 | 15 | 60 | 40 (5) | 10 | 15 | 8/16/24/48 | 4 all | Troop, 18 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -286,3 +288,51 @@ _Source: BC Tome of Blood, p. 90_
 Flesh Hounds are great wolf-like Daemons that hunt down and destroy the enemies of the Blood God. They are often unleashed into realspace to pursue those who have earned Khorne’s wrath; each is implacable on the hunt and can pursue its target across vast distances. Constantly closing in, their howling often drives their target to madness before the hound’s own razor sharp teeth sink into flesh. Flesh Hounds physically overpower their targets with brutal attacks, savaging them with teeth and claws. Large or particularly well-armed foes (such as armoured vehicles) are encircled instead, with individual Hounds darting in from different directions, worrying at their target until it finally falls from exhaustion or is disabled and unable to move. Once the foe is down, the Hounds rush in en masse for the final kill. Hounds normally hunt in packs, and only the most well-armed and disciplined of groups can hope to face such an assault and survive.
 
 _Source: BC Tome of Blood, p. 90_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Troop
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 49 | — | 45 (8) | 40 (8) | 30 | 15 | 60 | 40 (5) | 10 | — |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 15
+
+**Threat:** 18
+
+**Armour:** 4 on all locations, total defence 12
+
+**Skills:** Awareness (Per) +20, Dodge (Ag) +10, Survival (Per)
+
+**Talents:** [Crushing Blow](../talents/crushing-blow.md), [Devastating Assault](../talents/devastating-assault.md), [Double Team](../talents/double-team.md), [Frenzy](../talents/frenzy.md), [Hard Target](../talents/hard-target.md)
+
+**Traits:** [Baneful Presence](../traits/baneful-presence.md) (10), [Berserk Charge](../traits/berserk-charge-trait.md), [Bestial](../traits/bestial.md), [Blood for the Blood God](../traits/blood-for-the-blood-god.md), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Daemonic](../traits/daemonic.md) (4), [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Natural Armour](../traits/natural-armour.md) (4), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (5), [Unnatural Senses](../traits/unnatural-senses.md) (30), [Unnatural Strength](../traits/unnatural-characteristic.md) (4), [Unnatural Willpower](../traits/unnatural-characteristic.md) (1), [Warp Instability](../traits/warp-instability.md)
+
+**Gear:** Collar of Khorne (see page 131)
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Teeth and Claws | Melee | 1d10+10 (R) | 2 | Razor Sharp, Tearing |
+
+#### Special rules
+
+**Blood-scent:** Once the Blood God puts a Flesh Hound on the trail of a target, that Flesh Hound gains a +30 bonus to Perceptionbased tests to detect that character, as well as the Unnatural Senses (80) trait.
+
+_Source: DH2 Enemies Beyond, p. 108_
+
+### Description
+
+Unleashed from Khorne’s fiery domain to drag the souls of cowards and traitors to the foot of the Blood God’s throne, Flesh Hounds stalk their prey across time and space with dogged determination. Ruthless and uncaring, Khorne’s hounds never tire and never slow in their pursuit, and most victims descend into madness from the chase long before they are caught.
+
+Flesh Hounds are mountainous beasts of claws, teeth, spikes, and red scaly skin, but it is the gleaming brass Collar of Khorne around each muscled neck that is by far their most defining trait. Acting as a psychic vortex, the collars drain Warp energy to such a degree that the wearers are all but immune to attacks from psykers. The beasts seem to relish this fact, and spend more time terrorising psychic prey than any other, almost as if they feed upon the fear of their victims.
+
+In combat, they are swift creatures capable of covering large stretches of ground very quickly. With butcher’s knives for claws and monstrous jaws filled with rows of jagged teeth, Flesh Hounds are threats to even light vehicles, yet still nimble enough to avoid incoming fire and the frantic blows of their terrified quarry.
+
+Despite their best efforts, the Askellian Ordo Malleus have been unable to track any major instances of Flesh Hound attacks or incursions. Generally elusive creatures that stalk their prey for months at a time, evidence of a Flesh Hound’s presence is usually only found after their victim’s death. The way the Daemons hunt through the Warp makes tracking or predicting their movements next to impossible, and the Inquisitors suspect the involvement of such creatures in many grisly murders, but they lack the proof to say so definitively. More disturbing are the reports from a number of prominent Inquisitors that claim a Xanthite cabal in the sector has actively summoned Flesh Hounds to hunt down their rivals. If true, this would mean these Radicals have moved beyond their attempts to harness the power of the Warp and have turned to outright daemonic heresy.
+
+_Source: DH2 Enemies Beyond, p. 108_

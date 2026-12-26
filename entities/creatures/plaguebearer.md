@@ -4,8 +4,8 @@ slug: plaguebearer
 type: creature
 created: 2026-12-25
 updated: 2026-12-26
-lines: [dh1, rt, dw, bc]
-tags: [creature, daemons-of-nurgle, line-dh1, line-rt, line-dw, line-bc]
+lines: [dh1, rt, dw, bc, dh2]
+tags: [creature, daemons-of-nurgle, line-dh1, line-rt, line-dw, line-bc, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p355"
   - "dh1/dh1-shattered-hope-big p27"
@@ -14,6 +14,7 @@ sources:
   - "dw/dw-risingtempest p135"
   - "bc/bc-core-rulebook p356"
   - "bc/bc-core-rulebook p357"
+  - "dh2/dh2-core-rulebook p416"
 ---
 
 # Plaguebearer
@@ -30,6 +31,7 @@ sources:
 | DW Mark of the Xenos | 45 | 30 | 43 (8) | 55 (15) | 30 | 30 | 30 | 30 | 10 | 30 | 3/6/9/18 | — | Elite |
 | DW Rising Tempest | 45 | 40 | 40 (8) | 50 | 40 | 30 | 45 | 40 | 10 | 30 | 4/8/12/24 | Plated Hide Butcher’s Apron (4 Body, 4 Legs) | — |
 | BC | 35 | 21 | 43 (5) | 56 (10) | 30 | 28 | 31 | 35 | 11 | 20 | 3/6/9/18 | None | Elite |
+| DH2 | 52 | 32 | 48 (6) | 51 (10) | 36 | 37 | 47 | 49 (6) | 01 | 20 | 3/6/9/18 | 3 Head, 4 Arms/Body/Legs | Elite, 17 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -291,3 +293,49 @@ _Source: BC Core Rulebook, p. 357_
 For some, the greatest terror is the failure of the mortal shell. Decay, pestilence, and rot are constants in a galaxy populated with an uncountable number of living souls. Life begets filth and plague, and in a twisted mockery of this fact, it is human life which begets the lesser daemons of the Lord of Flies. When Nurgle’s ubiquitous Rot consumes the body of a human victim, the soul is likewise consumed. This process brings into being the wretched Plaguebearers. These one-eyed daemons appear as frail, wasted human bodies with bloated stomachs, long gangling arms, and broad mouths full of broken fangs and dripping with infectious spittle. Their foreheads are peaked with a single ivory horn, crusted with dried blood, mucus and pus. In their gnarled hands, they carry thick, rusty cleavers and broad slashing blades which they use on the battlefield to spread their virulent infections. Surrounded by a thick cloud of enormous black flies, they are a horrific foe, even from across the field of battle, as their host buzzes with the wings of the flies and rumbling with a dolorous dirge. The body of a Plaguebearer appears weak and fragile, but their constant exposure to the vilest concoctions of Nurgle’s cauldron has made them unnaturally resilient. Inured to pain, ignorant of the idea of injury, they fight on, even laughing at the sight of their own dismemberment. The attitude of a Plaguebearer is often more frightening to mortals than their appearance. They solemnly drudge along, steady in the suffering and despair they cause. This is not some sadistic pleasure, like that of Slaanesh, but rather a determined appreciation of Nurgle’s genius, a devotion of his art and an acknowledgment of eventual disintegration of all things. Their wish to spread disease is driven by their wish to share their Father’s gifts with the galaxy. As they march, they chant out the list of poxes, plagues, and pestilence their Father has created, ever certain in their growing number and increasing virulence.
 
 _Source: BC Core Rulebook, p. 356–357_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 52 | 32 | 48 (6) | 51 (10) | 36 | 37 | 47 | 49 (6) | 01 | — |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 20
+
+**Threat:** 17
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | 3 | 4 | 4 | 4 | 4 | 4 |
+| Total defence | 13 | 14 | 14 | 14 | 14 | 14 |
+
+**Skills:** Athletics (S) +30
+
+**Talents:** [Iron Jaw](../talents/iron-jaw.md), [True Grit](../talents/true-grit.md)
+
+**Traits:** [Baneful Presence](../traits/baneful-presence.md) (10), [Daemonic](../traits/daemonic.md) (2), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Nauseating](../traits/nauseating.md) (see sidebar), [Unnatural Strength](../traits/unnatural-characteristic.md) (2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (3), [Unnatural Willpower](../traits/unnatural-characteristic.md) (2), [Warp Instability](../traits/warp-instability.md)
+
+**Gear:** Rot armour
+
+| Weapon | Class | Range | RoF | Damage | Pen | Special |
+|---|---|---|---|---|---|---|
+| Vomit Attack | Pistol | 5m | S/–/– | 1d10+2 (E) | 2 | Corrosive, Spray, Toxic (2) |
+| [Plague Sword](../weapons/plague-sword.md) | Melee | — | — | 1d10+13 (R) | 0 | Toxic (2) |
+
+_Source: DH2 Core Rulebook, p. 416_
+
+### Description
+
+The Nurgle’s foul foot-soldiers are the Plaguebearers, Warp-spawned embodiments of disease and decay. These rotten paladins solemnly serve the Heralds and other higher-order Daemons of Nurgle both in the Realm of Chaos and when the Plague God’s forces erupt forth into reality. On those momentous occasions when their plans burst forth like maggots from rotten meat, the Callers of Sorrow summon Plaguebearers to accompany their assaults on Hive Desoleum as shock troops, or to act as guardians when the hive’s defenders seek retribution.
+
+The mere sight of a Plaguebearer is more than enough to induce overwhelming madness and physical illness, for they represent the greatest fears and most visceral disgusts of humanity. Most feature stained horns and a single, rheumy eye, while their decay afflicts each in a unique manner. Their putrefying flesh and spilling innards are impossibly revolting, further amplified by the unnatural aura surrounding all creatures of the Warp. As they advance, the Plaguebearers sonorously chant, counting the innumerable diseases that Nurgle has gifted to the galaxy, forming a maddening drone like the buzzing of countless flies.
+
+It is written that Plaguebearers are formed from the souls of mortals who succumbed to Nurgle’s Rot; as the victim’s living body decays in the physical world, so does the soul rot in the Warp, slowly birthing a Daemon to serve the Plague God. Thus does a mortal who receives Nurgle’s greatest gift spend the rest of eternity repaying the debt.
+
+_Source: DH2 Core Rulebook, p. 416_

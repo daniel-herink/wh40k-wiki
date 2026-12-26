@@ -3,12 +3,13 @@ title: "Wrack"
 slug: wrack
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [rt, ow]
-tags: [creature, dark-eldar, line-rt, line-ow]
+updated: 2026-12-26
+lines: [rt, ow, dh2]
+tags: [creature, dark-eldar, line-rt, line-ow, line-dh2]
 sources:
   - "rt/rt-the-soul-reaver p127"
   - "ow/ow-core-rulebook p360"
+  - "dh2/dh2-enemies-without p117"
 ---
 
 # Wrack
@@ -21,6 +22,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT | 47 | 43 | 46 | 41 (8) | 41 (8) | 42 | 48 | 36 | 12 | 19 | 4/8/12/24 | Gnarlskin (All 2) | — |
 | OW | 43 | 40 | 36 | 44 | 41 | 33 | 36 | 40 | 24 | 16 | 4/8/12/24 | Gnarlskin (3 All) | Elite |
+| DH2 | 43 | 40 | 36 | 44 (5) | 41 | 33 | 36 | 40 | 25 | 18 | 4/8/12/24 | 2 all | Elite, 15 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -110,3 +112,46 @@ _Source: OW Core Rulebook, p. 360_
 There are no other beings in the galaxy who understand the arts of fleshcraft and torture as well the Haemonculi of the Dark Eldar. Their talent is bred from both a sadistic drive to inflict pain and a narcissistic urge to one day use their accumulated knowledge to create the ultimate weapon. Nowhere are the twisted talents of the Haemonculi more apparent than in the Wracks that often accompany them onto the battlefield. Wracks, as abominable as it may seem, are the aftermath of terrible experiments performed on completely willing subjects. Wracks are the servants, orderlies, and assistants of the Haemonculi; fawning sycophants who have flocked to the side of their masters so that they might know the sharp kiss of his knife, or taste the sweet sickness of his potions. To better serve their master, Wracks are mutilated and dismembered, then rebuilt; stronger, inured to pain, and half mad from the process. Wracks are each uniquely hideous, transformed bodily into incarnations of pain and dark science. Beyond their chemical and surgical enhancements, many Haemonculi equip their servants with fell weapons built directly into their flesh— wicked electro-corrosive Agonisers, acid-spewing Liquefier Guns, and will-sapping Mindphase Gauntlets. On the battlefield, Wracks often form the retinue of their Haemonculus master, slavishly defending him from harm and using their armaments to eviscerate any who pose a threat.
 
 _Source: OW Core Rulebook, p. 360_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 43 | 40 | 36 | 44 (5) | 41 | 33 | 36 | 40 | 25 | — |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 18
+
+**Threat:** 15
+
+**Armour:** 2 on all locations, total defence 7
+
+**Skills:** Athletics (S), Awareness (Per), Dodge (Ag) +10, Interrogation (WP) +10, Medicae (Int) +20, Parry (WS)
+
+**Talents:** [Blind Fighting](../talents/blind-fighting.md), [Killing Strike](../talents/killing-strike.md), [Frenzy](../talents/frenzy.md), [Hardy](../talents/hardy.md)
+
+**Traits:** [Dark-sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (1), [Natural Armour](../traits/natural-armour.md) (2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (1)
+
+**Gear:** Tattered robes, hooks, scars
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Liquifier Gun](../weapons/liquifier-gun.md) | Basic | 20m | S/–/– | 1d10+2 (E) | 2d5 | 6 | 2 Full | Spray, Corrosive |
+| Poisoned Blade | Melee | — | — | 1d10+6 (R) | 2 | — | — | Toxic (2) |
+
+#### Special rules
+
+**Horrific Experiments:** Wracks are each manifestations of the sick and twisted mind of their Haemonculus master. To reflect this insanity, GMs should include additional traits and even mutations as desired to customise these creatures for an adventure.
+
+_Source: DH2 Enemies Without, p. 117_
+
+### Description
+
+Serving as assistants and bodyguards to their Haemonculi masters, Wracks are Dark Eldar who have been dissected and altered before being put back together into their new form. Some do this in hopes of escaping their wretched existence, while others have reached a level where no other punishment and pain can satisfy their dark desires, and so they turn to the Haemonculi to provide them with new experiences. Wracks are armed with a dizzying array of blades, claws, poisoned needles, and even more exotic, alien weaponry.
+
+_Source: DH2 Enemies Without, p. 117_

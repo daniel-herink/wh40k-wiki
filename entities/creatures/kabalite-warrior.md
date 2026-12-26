@@ -3,13 +3,14 @@ title: "Kabalite Warrior"
 slug: kabalite-warrior
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [rt, bc, ow]
-tags: [creature, dark-eldar, line-rt, line-bc, line-ow]
+updated: 2026-12-26
+lines: [rt, bc, ow, dh2]
+tags: [creature, dark-eldar, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "rt/rt-the-soul-reaver p123"
   - "bc/bc-core-rulebook p374"
   - "ow/ow-core-rulebook p358"
+  - "dh2/dh2-enemies-without p119"
 ---
 
 # Kabalite Warrior
@@ -23,6 +24,7 @@ sources:
 | RT | 41 | 41 | 39 | 34 | 52 (10) | 33 | 45 | 31 | 28 | 10 | 5/10/15/30 | Kabalite armour (All 4) | — |
 | BC | 46 | 41 | 34 | 39 | 57 (8) | 33 | 45 | 31 | 44 | 12 | 8/16/24/48 | Kabalite Armour (4 All) | Troop |
 | OW | 41 | 46 | 34 | 39 | 57 (8) | 33 | 45 | 31 | 44 | 12 | 8/16/24/48 | Kabalite Armour (4 All) | Troop |
+| DH2 | 48 | 45 | 37 | 41 | 58 (8) | 41 | 40 | 39 | 36 | 14 | 8/16/24/48 | 3 all | Troop, 8 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -149,3 +151,49 @@ _Source: OW Core Rulebook, p. 358_
 The nature of Dark Eldar existence is one of pain, suffering, and debased pleasures. That the denizens of the Dark City of Commorragh actually require the torment of others to survive has had drastic effects on their culture. Prior to the Fall they had long been a cruel and violent people, but their base desires were little more than play and certainly not necessary. Now that the Dark Eldar cannot survive without the sustaining energy of mortal souls in the throes of agony, their use for mortal victims has become much more than merely a decadent whim. Now the Dark Eldar send raids from the depths of the Webway into real space, so that they might return with hundreds of captives; grist for their spiritual mill. The chief soldiers of these raids are the Warriors of the Kabals. Few beings can boast the sheer breadth of experience a Dark Eldar Warrior can; few can match the martial prowess accumulated over millennia of murder, enslavement, and torture. The Kabalite Warriors supplement their prowess with some of the most nefarious weapons of war known in the galaxy. The splinter rifle is the weapon of choice for most Warriors, firing shards of envenomed crystal, potent enough to kill a grox in seconds. They gird themselves in lightweight, flexible armour made from barbed, bladed plates, held in place with sharp hooks which tear into the flesh of the wearer himself. Oftentimes, Kabals will equip their Warriors with extra weapons necessary for upcoming raids. Heavy splinter cannons are quite common, while dark-light weapons are used when necessary, to cut through heavily armoured tanks or bunkers or to consume enemy warriors whole in stygian blasts of un-light.
 
 _Source: OW Core Rulebook, p. 358_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Troop
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 48 | 45 | 37 | 41 | 58 (8) | 41 | 40 | 39 | 36 | — |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 14
+
+**Threat:** 8
+
+**Armour:** 3 on all locations, total defence 7
+
+**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Command (Fel), Deceive (Fel), Dodge (Ag) +10, Intimidate (S) +20, Parry (WS), Sleight of Hand (Ag), Stealth (Ag)
+
+**Talents:** [Combat Master](../talents/combat-master.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md)
+
+**Traits:** [Dark-sight](../traits/dark-sight.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (3)
+
+**Gear:** Trophies and totems, 4 clips for splinter rifle, xenos armour
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Splinter Rifle](../weapons/splinter-rifle.md) | Basic | 80m | S/3/5 | 1d10+2 (R) | 3 | 180 | 2 Full | Toxic (2) |
+
+#### Special rules
+
+**Power through Pain:** At the end of any turn in which a Kabalite Warrior has inflicted damage on an opponent that is not mitigated by Toughness or protective devices, as a Free Action he can immediately move a number of metres equal to his Agility bonus.
+
+_Source: DH2 Enemies Without, p. 119_
+
+### Description
+
+The mainstays of the Kabalite armies, these Dark Eldar live their lives in a state of perpetual warfare. When not on the battlefield, they constantly face threats from other Kabals and at times from within their own ranks. These constant threats enable Kabalite Warriors to be masters of the craft of death, ready to spread pain and destruction on any who stand against them and their masters.
+
+Kabalite Warriors are garbed in tight-fitting bodysuits layered with interlocking armour plates. The suits of armour have hooks and cables that attach to the nerve fibres of the wearer, enhancing sensory receptions—especially those for pain—extraordinary levels. Every sensation warriors experience is conveyed to the wearers, amplified tenfold.
+
+These are often the most common Dark Eldar encountered by an Inquisitor and his Acolytes. Some Warriors might even strike out on their own as mercenary raiders. These rogues often sell information to the highest bidder, including secrets that many of the Kabals would rather stay buried deep within the webway.
+
+_Source: DH2 Enemies Without, p. 119_

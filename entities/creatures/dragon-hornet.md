@@ -3,7 +3,7 @@ title: "Dragon Hornet"
 slug: dragon-hornet
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, beasts-and-monsters, line-rt]
 sources:
@@ -39,7 +39,7 @@ sources:
 
 ### Special rules
 
-**Tail Lash:** The Dragon Hornet has a long, barbed tail that it often uses to snare its prey (be it a lumbering Silt Runner or an Aquila Shuttle). If it hits its prey with its tail lash then it can immediately make a grapple attack against it (see page 240 of Rogue Trader).
+**Tail Lash:** The Dragon Hornet has a long, barbed tail that it often uses to snare its prey (be it a lumbering Silt Runner or an Aquila Shuttle). If it hits its prey with its tail lash then it can immediately make a grapple attack against it (see page 240 of [Rogue Trader](../creatures/rogue-trader.md)).
 
 _Source: RT Lure of the Expanse, p. 131_
 

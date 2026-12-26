@@ -3,7 +3,7 @@ title: "Wraithguard"
 slug: wraithguard
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, eldar, line-rt]
 sources:
@@ -94,7 +94,7 @@ _Source: RT The Koronus Bestiary, p. 57_
 
 #### Special rules
 
-**Wraithsight:** Wraithguard are animated by the souls of ancient, deceased Eldar warriors, some of whom lived millennia ago and have little connection to the living, breathing world. If there is a friendly Eldar psyker within line of sight of the Wraithguard then it may act normally. If, however, there is no Eldar psyker to direct the Wraithguard then it must make a Challenging (+0) Perception Test. On a success, it may act normally. Otherwise, it will wander off in a random direction (see page 248 of Rogue Trader) at its normal move (i.e., not running), and takes no other actions until the next Round, when it may attempt another Perception Test.
+**Wraithsight:** Wraithguard are animated by the souls of ancient, deceased Eldar warriors, some of whom lived millennia ago and have little connection to the living, breathing world. If there is a friendly Eldar psyker within line of sight of the Wraithguard then it may act normally. If, however, there is no Eldar psyker to direct the Wraithguard then it must make a Challenging (+0) Perception Test. On a success, it may act normally. Otherwise, it will wander off in a random direction (see page 248 of [Rogue Trader](../creatures/rogue-trader.md)) at its normal move (i.e., not running), and takes no other actions until the next Round, when it may attempt another Perception Test.
 
 _Source: RT Lure of the Expanse, p. 135_
 

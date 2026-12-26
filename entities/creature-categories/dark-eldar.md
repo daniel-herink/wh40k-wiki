@@ -4,8 +4,8 @@ slug: dark-eldar
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-26
-lines: [dh1, rt, dw, bc, ow]
-tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
+lines: [dh1, rt, dw, bc, ow, dh2]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "bc/bc-core-rulebook p374"
   - "ow/ow-core-rulebook p357"
@@ -19,32 +19,32 @@ sources:
 
 ## Creatures
 
-- [Archon](../creatures/archon.md) (OW)
+- [Archon](../creatures/archon.md) (OW, DH2)
 - [Beastmaster (Dark Eldar)](../creatures/beastmaster-dark-eldar.md) (RT, OW)
 - [Beastmaster Hunter](../creatures/beastmaster-hunter.md) (BC)
 - [Chronos Parasite Engine](../creatures/chronos-parasite-engine.md) (RT, OW)
 - [Clawed Fiend](../creatures/clawed-fiend.md) (RT, RT, OW)
 - [Crimson Woe Raider](../creatures/crimson-woe-raider.md) (DH1)
-- [Grotesque](../creatures/grotesque.md) (RT, OW)
-- [Haemonculus](../creatures/haemonculus.md) (OW)
+- [Grotesque](../creatures/grotesque.md) (RT, OW, DH2)
+- [Haemonculus](../creatures/haemonculus.md) (OW, DH2)
 - [Hekatrix Bloodbride](../creatures/hekatrix-bloodbride.md) (RT, OW)
 - [Hellion](../creatures/hellion.md) (RT, OW)
-- [Incubus](../creatures/incubus.md) (BC, OW)
+- [Incubus](../creatures/incubus.md) (BC, OW, DH2)
 - [Kabalite Trueborn](../creatures/kabalite-trueborn.md) (RT, OW)
-- [Kabalite Warrior](../creatures/kabalite-warrior.md) (RT, BC, OW)
+- [Kabalite Warrior](../creatures/kabalite-warrior.md) (RT, BC, OW, DH2)
 - [Khymera](../creatures/khymera.md) (RT, RT, OW)
 - [Lhamaean](../creatures/lhamaean.md) (OW)
-- [Mandrake](../creatures/mandrake.md) (BC, OW)
+- [Mandrake](../creatures/mandrake.md) (BC, OW, DH2)
 - [Medusae](../creatures/medusae.md) (RT, OW)
 - [Murderfiend Servitor](../creatures/murderfiend-servitor.md) (RT)
 - [Razorwing Flock](../creatures/razorwing-flock.md) (OW)
-- [Reaver](../creatures/reaver.md) (RT, OW)
-- [Scourge](../creatures/scourge.md) (RT, OW)
-- [Succubus](../creatures/succubus.md) (OW)
+- [Reaver](../creatures/reaver.md) (RT, OW, DH2)
+- [Scourge](../creatures/scourge.md) (RT, OW, DH2)
+- [Succubus](../creatures/succubus.md) (OW, DH2)
 - [Talos Pain Engine](../creatures/talos-pain-engine.md) (OW)
 - [Ur-Ghul](../creatures/ur-ghul.md) (RT, OW)
-- [Wrack](../creatures/wrack.md) (RT, OW)
-- [Wych](../creatures/wych.md) (RT, BC, OW)
+- [Wrack](../creatures/wrack.md) (RT, OW, DH2)
+- [Wych](../creatures/wych.md) (RT, BC, OW, DH2)
 
 ## Named characters
 

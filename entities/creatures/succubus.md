@@ -3,18 +3,30 @@ title: "Succubus"
 slug: succubus
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [ow]
-tags: [creature, dark-eldar, line-ow]
+updated: 2026-12-26
+lines: [ow, dh2]
+tags: [creature, dark-eldar, line-ow, line-dh2]
 sources:
   - "ow/ow-enemies-of-the-imperium p85"
+  - "dh2/dh2-enemies-without p116"
 ---
 
 # Succubus
 
 **Group:** [Dark Eldar](../creature-categories/dark-eldar.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW | 75 | 55 | 44 | 43 | 72 (10) | 44 | 56 | 54 | 51 | 23 | 10/20/60/60 | Wych suit (3 All) | Master |
+| DH2 | 76 | 55 | 40 | 42 | 76 (10) | 40 | 50 | 65 | 54 | 20 | 10/20/30/60 | 2 Head, 3 Arms/Body/Legs | Master, 25 |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Only War
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -51,7 +63,7 @@ sources:
 | [hydra gauntlets](../weapons/hydra-gauntlets.md) | — | — | — | 1d10+5 R | 0 | — | — | Threshing |
 | Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | S/–/– | 1d10+6 E | 4 | 1 | — | Blast [4], Shocking |
 
-### Special rules
+#### Special rules
 
 **Threshing:** A weapon with the Threshing Quality doubles the amount of hits inflicted on the target.
 
@@ -59,7 +71,7 @@ sources:
 
 _Source: OW Enemies of the Imperium, p. 85_
 
-## Description
+### Description
 
 “Hold steady, troopers. Keep firing. Nothing can move fast enough to close a gap like that before we ki-”
 
@@ -69,26 +81,75 @@ Although the members of the Wych Cults care less for titles or political influen
 
 The greatest champions of the arena and the most successful leaders of realspace raids eventually find themselves being referred to as Succubi. The title is not formally bestowed, and carries no guarantee of political power—for every Wych Cult where the Succubus rules as a warrior queen, there is another where Kabalite backers hoard every last scrap of influence in such matters. Despite this, the title is highly respected, and those who bear it are among the most lethal combatants in a species famed for its mastery of death.
 
-### GM Advice: Using a Succubus
+#### GM Advice: Using a Succubus
 
 Succubi are among the most honed killers in the galaxy, faster and more lethal than virtually all challengers. They fight in realspace raids in much the same way they compete in the arenas of Commorragh, dragging out the suffering of their foes as long as possible.
 
-### Engagement
+#### Engagement
 
 Succubi sometimes spearhead their forces, leading with an elite cadre that strikes from an unexpected angle and pierces into the heart of enemy formations. If caught offguard, Succubi are likely to use their mobility to either close the distance to their foes or break off and strike again in a more advantageous setting. Succubi often use their considerable experience with shifting terrain in the pits of the Dark City to their advantage during realspace raids, using cover to close with their foes or evade oncoming fire.
 
-### Strategies
+#### Strategies
 
 No two commanders lead in the exact same manner, but certain Succubi participating in realspace raids use faster forces to harass their prey before moving in to deliver the killing blow themselves. Others eschew the set-up strike, simply driving their force into their enemy’s vulnerable points using the vast experience of their warriors.
 
-### Combat Tactics
+#### Combat Tactics
 
 Succubi are masters of melee combat, and though they sometimes carry certain ranged weapons, most prefer to do their killing up close. Succubi often lead cadres of Hekatrix Bloodbrides into battle, working with their subordinates in deadly displays of grace and cruelty. Depending on the quality of her foes, a Succubus might even single out a particularly deadly enemy to fight on her own.
 
-### The Cult of the Twisted Knife
+#### The Cult of the Twisted Knife
 
 The Spinward Front has suffered from the attentions of a variety of Dark Eldar factions, but there have been next to no raids involving any Wych Cult other than the Twisted Knife. Their warriors have been seen fighting at the side of no less than three different Kabals, as well as the grotesqueries fielded by the Eyeless Watchers. Such assaults are typically spearheaded by the monstrous beasts and mutant slaves favoured by the cult.
 
 The reason for the cult’s ubiquity in the Spinward Front is simple; the Twisted Knife has spent centuries studying strains of mutation throughout the Periphery and the worlds now claimed by Duke Severus, and regularly draws some of their most favoured chattel from these worlds. This intimate familiarity with the local worlds makes them sought-after partners for any raids in the region, and they eagerly accept twisted and degenerate specimens in payment that their patrons would not be able to sell elsewhere.
 
 _Source: OW Enemies of the Imperium, p. 85_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Master
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 76 | 55 | 40 | 42 | 76 (10) | 40 | 50 | 65 | 54 | 31 |
+
+**Movement:** 10/20/30/60
+
+**Wounds:** 20
+
+**Threat:** 25
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | 2 | 3 | 3 | 3 | 3 | 3 |
+| Total defence | 6 | 7 | 7 | 7 | 7 | 7 |
+
+**Skills:** Acrobatics (Ag) +30, Athletics (S) +20, Awareness (Per) +20, Charm (Fel), Command (Fel) +10, Deceive (Fel), Dodge (Ag) +20, Intimidate (S) +10, Parry (WS) +20, Scrutiny (Per) +10, Sleight of Hand (Ag) +10, Stealth (Ag) +30
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Battle Rage](../talents/battle-rage.md), [Blademaster](../talents/blademaster.md), [Blind Fighting](../talents/blind-fighting.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Deathdealer](../talents/deathdealer.md), [Devastating Assault](../talents/devastating-assault.md), [Disarm](../talents/disarm.md), [Frenzy](../talents/frenzy.md), [Killing Strike](../talents/killing-strike.md), [Leap Up](../talents/leap-up.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), [Unarmed Specialist](../talents/unarmed-specialist.md), [Whirlwind of Death](../talents/whirlwind-of-death.md)
+
+**Traits:** [Dark-sight](../traits/dark-sight.md), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (2), [Unnatural Agility](../traits/unnatural-characteristic.md) (3)
+
+**Gear:** Tokens and trophies taken from defeated enemies, bodysuit, 4 doses of combat drugs (of any combination)
+
+| Weapon | Class | Range | Damage | Pen | Clip | Special |
+|---|---|---|---|---|---|---|
+| [Shardnet](../weapons/shardnet.md) | Melee | — | 1d10+9 (R) | 0 | — | Snare (2) |
+| [Impaler](../weapons/impaler.md) | Melee | — | 1d10+9 (R) | 2 | — | Toxic (2) |
+| Eldar Plasma Grenade | Thrown | 12m | 1d10+8 (E) | 8 | 1 | Blast (4), Shocking |
+
+#### Special rules
+
+**Mistress of Death:** Whenever a Succubus kills a Master level NPC or a Player Character, she regains one Fate point spent earlier in that combat encounter.
+
+_Source: DH2 Enemies Without, p. 116_
+
+### Description
+
+To become a Succubus, a Wych Cult member must prove herself time and again in both the arenas of the Dark Eldar and against foes in a realspace raid. Only by defeating everyone and everything that comes before her can one be elevated to the this dread title.
+
+Within the Wych Cults, a Succubus stands as a warrior lord second to none. She determines who her minions fight for and what Kabals they lend their talents to. At times, certain Cults form particularly strong bonds with a particular Kabal, waging war with them exclusively. When this relationship proves exceedingly profitable for a Kabal, rivals go to great lengths in an attempt to win over a Wych Cult to their own side, a process that begins and ends with the Succubus. Those Kabals that are unsuccessful in swaying these fanatical killers to their way often do not last long, as the Succubus deems them unworthy of continued existence.
+
+_Source: DH2 Enemies Without, p. 116_

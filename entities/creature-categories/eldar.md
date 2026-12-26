@@ -4,8 +4,8 @@ slug: eldar
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-26
-lines: [dh1, rt, dw, bc]
-tags: [creature-category, line-dh1, line-rt, line-dw, line-bc]
+lines: [dh1, rt, dw, bc, dh2]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-dh2]
 sources:
   - "dh1/dh1-creatures-anathema p78"
   - "rt/rt-thekoronusbestiary p44"
@@ -30,31 +30,39 @@ sources:
 - [Corrupt Wraithguard](../creatures/corrupt-wraithguard.md) (RT)
 - [Crow Spirit Istaurmen](../creatures/crow-spirit-istaurmen.md) (RT)
 - [Dark Reaper](../creatures/dark-reaper.md) (RT)
-- [Death Jester](../creatures/death-jester.md) (BC)
+- [Death Jester](../creatures/death-jester.md) (BC, DH2)
 - [Death-Masque](../creatures/death-masque.md) (BC)
-- [Dire Avenger](../creatures/dire-avenger.md) (DH1)
+- [Dire Avenger](../creatures/dire-avenger.md) (DH1, DH2)
 - [Dire Avenger Aspect Shell](../creatures/dire-avenger-aspect-shell.md) (RT)
 - [Dire Avenger Exarch](../creatures/dire-avenger-exarch.md) (DH1)
+- [Dusk Viper Corsair](../creatures/dusk-viper-corsair.md) (DH2)
 - [Eldar Corsair](../creatures/eldar-corsair.md) (RT, DW)
+- [Eldar Guardian](../creatures/eldar-guardian.md) (DH2)
 - [Eldar Guardian/Corsair](../creatures/eldar-guardian-corsair.md) (RT)
-- [Eldar Pathfinder](../creatures/eldar-pathfinder.md) (RT)
+- [Eldar Pathfinder](../creatures/eldar-pathfinder.md) (RT, DH2)
 - [Eldar Raider](../creatures/eldar-raider.md) (RT)
-- [Eldar Ranger](../creatures/eldar-ranger.md) (DH1)
+- [Eldar Ranger](../creatures/eldar-ranger.md) (DH1, DH2)
 - [Farseer](../creatures/farseer.md) (RT, DW)
 - [Fire Dragon](../creatures/fire-dragon.md) (RT)
 - [Harlequin](../creatures/harlequin.md) (RT, BC)
+- [Harlequin Player](../creatures/harlequin-player.md) (DH2)
+- [Harlequin Troupe Leader](../creatures/harlequin-troupe-leader.md) (DH2)
 - [Howling Banshee](../creatures/howling-banshee.md) (RT)
 - [Shadow Spectre](../creatures/shadow-spectre.md) (RT)
-- [Shadowseer](../creatures/shadowseer.md) (BC)
-- [Striking Scorpion](../creatures/striking-scorpion.md) (RT)
+- [Shadowseer](../creatures/shadowseer.md) (BC, DH2)
+- [Solitaire](../creatures/solitaire.md) (DH2)
+- [Spiritseer](../creatures/spiritseer.md) (DH2)
+- [Striking Scorpion](../creatures/striking-scorpion.md) (RT, DH2)
 - [Swooping Hawk](../creatures/swooping-hawk.md) (RT)
 - [Troupe Master](../creatures/troupe-master.md) (BC)
 - [Void Dreamer](../creatures/void-dreamer.md) (RT, DW)
-- [Warlock (Eldar)](../creatures/warlock-eldar.md) (RT, RT)
+- [Warlock (Eldar)](../creatures/warlock-eldar.md) (RT, RT, DH2)
 - [Warp Spider](../creatures/warp-spider.md) (RT, DW, DW)
 - [Warp Spider Aspect Shell](../creatures/warp-spider-aspect-shell.md) (RT)
 - [Warp Spider Exarch](../creatures/warp-spider-exarch.md) (DW, DW)
+- [Windrider](../creatures/windrider.md) (DH2)
 - [Wraithguard](../creatures/wraithguard.md) (RT, RT)
+- [Wraithguard/Wraithblade](../creatures/wraithguard-wraithblade.md) (DH2)
 - [Wraithlord](../creatures/wraithlord.md) (RT)
 
 ## Named characters
@@ -62,6 +70,7 @@ sources:
 - [Ailill Nuada](../npcs/ailill-nuada.md) (DW)
 - [Alasiel Belanir](../npcs/alasiel-belanir.md) (RT)
 - [Badb Ra](../npcs/badb-ra.md) (RT, RT)
+- [Eldar Ranger Morrinoe](../npcs/eldar-ranger-morrinoe.md) (DH2)
 - [Erandel Voidsinger](../npcs/erandel-voidsinger.md) (DW)
 - [Farseer Caille](../npcs/farseer-caille.md) (RT)
 - [Farseer Serrenon](../npcs/farseer-serrenon.md) (RT)

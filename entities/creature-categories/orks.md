@@ -4,8 +4,8 @@ slug: orks
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-26
-lines: [dh1, rt, dw, bc, ow]
-tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
+lines: [dh1, rt, dw, bc, ow, dh2]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-creatures-anathema p97"
   - "dh1/dh1-creatures-anathema p98"
@@ -35,6 +35,7 @@ sources:
 - [Bomb Squig](../creatures/bomb-squig.md) (RT)
 - [Bonespite Ork Boy](../creatures/bonespite-ork-boy.md) (OW)
 - [Bonespite Ork Kommando](../creatures/bonespite-ork-kommando.md) (OW)
+- [Freeboota](../creatures/freeboota.md) (DH2)
 - [Gargantuan Squiggoth](../creatures/gargantuan-squiggoth.md) (OW)
 - [Gretchin](../creatures/gretchin.md) (DH1, RT, RT, RT, RT, OW)
 - [Gretchin Headhunter](../creatures/gretchin-headhunter.md) (RT)
@@ -43,8 +44,10 @@ sources:
 - [Huntin’ Squig](../creatures/huntin-squig.md) (RT)
 - [Mad Dok](../creatures/mad-dok.md) (RT, OW)
 - [Mekboy](../creatures/mekboy.md) (RT, BC, OW)
+- [Misshapen Ork Boy](../creatures/misshapen-ork-boy.md) (DH2)
+- [Misshapen Ork Brute](../creatures/misshapen-ork-brute.md) (DH2)
 - [Ork Big Mek](../creatures/ork-big-mek.md) (DW)
-- [Ork Boy](../creatures/ork-boy.md) (DH1, RT, DW, OW)
+- [Ork Boy](../creatures/ork-boy.md) (DH1, RT, DW, OW, DH2)
 - [Ork Flash Git](../creatures/ork-flash-git.md) (DW)
 - [Ork Freebooter](../creatures/ork-freebooter.md) (RT)
 - [Ork Freebooter Boss](../creatures/ork-freebooter-boss.md) (RT)
@@ -53,7 +56,7 @@ sources:
 - [Ork Loota](../creatures/ork-loota.md) (DW, OW)
 - [Ork Meganob](../creatures/ork-meganob.md) (DW, OW, OW)
 - [Ork Minder](../creatures/ork-minder.md) (RT)
-- [Ork Nob](../creatures/ork-nob.md) (DH1, RT, OW, OW)
+- [Ork Nob](../creatures/ork-nob.md) (DH1, RT, OW, OW, DH2)
 - [Ork Speed Freak](../creatures/ork-speed-freak.md) (RT, OW)
 - [Ork Warboss](../creatures/ork-warboss.md) (RT, DW, OW)
 - [Ork Warphead](../creatures/ork-warphead.md) (RT)

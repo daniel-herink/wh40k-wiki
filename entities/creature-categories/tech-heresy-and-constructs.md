@@ -4,8 +4,8 @@ slug: tech-heresy-and-constructs
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-26
-lines: [dh1, rt, dw, bc]
-tags: [creature-category, line-dh1, line-rt, line-dw, line-bc]
+lines: [dh1, rt, dw, bc, dh2]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-dh2]
 sources:
   - "dh1/dh1-creatures-anathema p16"
   - "dh1/dh1-creatures-anathema p15"
@@ -64,9 +64,11 @@ sources:
 
 ## Named characters
 
+- [Arch-Heretek Somnius Halbrel](../npcs/arch-heretek-somnius-halbrel.md) (DH2)
 - [Blasphemy Zero](../npcs/blasphemy-zero.md) (DH1)
 - [Cyluk](../npcs/cyluk.md) (DW)
 - [Explorator-Magos O’nico Benezek](../npcs/explorator-magos-onico-benezek.md) (DW)
+- [Kanjir Ix](../npcs/kanjir-ix.md) (DH2)
 - [Lysee the Murderess](../npcs/lysee-the-murderess.md) (DH1)
 - [Magos Forcyz](../npcs/magos-forcyz.md) (RT)
 - [Magos Phayzarus](../npcs/magos-phayzarus.md) (DW)
@@ -77,6 +79,7 @@ sources:
 - [Sybas Moran](../npcs/sybas-moran.md) (DH1)
 - [Tattered Magos](../npcs/tattered-magos.md) (DH1)
 - [Tech-Adept Oddyle](../npcs/tech-adept-oddyle.md) (RT)
+- [Tech-Priest Iyathson](../npcs/tech-priest-iyathson.md) (DH2)
 - [The Black Engine](../npcs/the-black-engine.md) (DW)
 - [The Churgeon](../npcs/the-churgeon.md) (DH1)
 - [The Oracle Ocular](../npcs/the-oracle-ocular.md) (DH1)

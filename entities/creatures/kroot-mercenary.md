@@ -3,14 +3,15 @@ title: "Kroot Mercenary"
 slug: kroot-mercenary
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [rt, ow]
-tags: [creature, tau-empire, line-rt, line-ow]
+updated: 2026-12-26
+lines: [rt, ow, dh2]
+tags: [creature, tau-empire, line-rt, line-ow, line-dh2]
 sources:
   - "rt/rt-corerulebook p378"
   - "rt/rt-corerulebook p379"
   - "ow/ow-enemies-of-the-imperium p101"
   - "ow/ow-enemies-of-the-imperium p102"
+  - "dh2/dh2-enemies-without p104"
 ---
 
 # Kroot Mercenary
@@ -23,6 +24,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT | 42 | 33 | 35 (6) | 40 | 44 | 25 | 44 (8) | 30 | 18 | 12 | 4/8/16/32 | Hide armour (Body 2, Primitive) | — |
 | OW | 42 | 33 | 40 (6) | 41 | 52 | 26 | 44 (6) | 30 | 19 | 12 | 5/10/15/30 | Hide armour (Body 2) | Troop |
+| DH2 | 42 | 33 | 40 (6) | 41 | 52 | 26 | 44 (6) | 30 | 19 | 12 | 5/10/15/30 | — all | Troop, 14 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -135,3 +137,42 @@ Kroot Mercenaries usually track their foe for some time before launching their a
 Kroot Mercenaries typically either fire from cover, using their stealth skills to keep their prey confused and disoriented, or launch ambush assaults, attempting to overwhelm their foes quickly before other nearby enemies can respond. Kroot are more powerful than your average Guardsman in terms of raw might, and so they sometimes leverage this advantage by sneaking into close-quarters and eliminating patrol groups one at a time before striking at the main force when fighting the Imperial Guard.
 
 _Source: OW Enemies of the Imperium, p. 101–102_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Troop
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 42 | 33 | 40 (6) | 41 | 52 | 26 | 44 (6) | 30 | 19 | — |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 12
+
+**Threat:** 14
+
+**Armour:** none, total defence 4
+
+**Skills:** Acrobatics (Ag), Athletics (S) +10, Awareness (Per), Dodge (Ag) +10, Stealth (Ag) +20, Survival (Int) +30
+
+**Talents:** [Furious Assault](../talents/furious-assault.md), [Leap Up](../talents/leap-up.md), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Eater of the Dead](../traits/eaters-of-the-dead.md), [Hyperactive Nymune Organ](../traits/hyperactive-nymune-organ-trait.md), [Kroot Leap](../traits/kroot-leap-trait.md), [Natural Weapons](../traits/natural-weapons.md) (Beak), [Unnatural Perception](../traits/unnatural-characteristic.md) (2), [Unnatural Strength](../traits/unnatural-characteristic.md) (2)
+
+**Gear:** Bandolier of 30 pulse rounds and 4 sniper rounds, chunks of meat, totem pouch
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Kroot Rifle](../weapons/kroot-rifle.md) | Basic | 110m | S/2/– | 1d10+5 (E) | 1 | 6 | 2 Full | — |
+| Beak | Melee | — | — | 1d5+6 (R) | 0 | — | — | Primitive (7) |
+
+_Source: DH2 Enemies Without, p. 104_
+
+### Description
+
+Those seeking out reliable combat support can find Kroot for hire across Askellian space. Though these aliens can often bring unwanted attention, they can often be found in the employ of crime lords, Imperial militaries, and even Planetary Governors.
+
+_Source: DH2 Enemies Without, p. 104_

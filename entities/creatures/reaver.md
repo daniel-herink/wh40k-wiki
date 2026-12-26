@@ -3,12 +3,13 @@ title: "Reaver"
 slug: reaver
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [rt, ow]
-tags: [creature, dark-eldar, line-rt, line-ow]
+updated: 2026-12-26
+lines: [rt, ow, dh2]
+tags: [creature, dark-eldar, line-rt, line-ow, line-dh2]
 sources:
   - "rt/rt-the-soul-reaver p124"
   - "ow/ow-enemies-of-the-imperium p92"
+  - "dh2/dh2-enemies-without p121"
 ---
 
 # Reaver
@@ -21,6 +22,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT | 51 | 43 | 35 | 33 | 62 (12) | 33 | 48 | 36 | 30 | 9 | 6/12/18/36 | Wychsuit (All 2) | — |
 | OW | 47 | 49 | 35 | 37 | 66 (9) | 33 | 34 | 33 | 39 | 12 | 9/18/27/54 | Wych suit (3 All) | Troop |
+| DH2 | 48 | 49 | 35 | 37 | 66 (9) | 33 | 34 | 33 | 35 | 12 | 9/18/27/54 | 4 all | Troop, 15 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -130,3 +132,48 @@ Reaver jetbikes are blisteringly fast, even compared to swift Hellions on their 
 Reavers typically strike their prey with repeated hit and run attacks, tearing by at breakneck speed on their jetbikes to deliver deadly bursts of fire from the jetbikes’ inbuilt splinter rifles or slashes with their blade- =vanes before speeding out of range of any retaliatory shots and turning for another pass. Some groups of Reavers are willing to attack superior forces, using their jetbikes to avoid retaliation, but most withdraw if they find themselves at a serious disadvantage. As part of larger battlefield operations, Reavers are sometimes deployed to harass infantry formations with hit and run strikes, but are also frequently sent to annihilate vehicles if they are equipped with mounted blasters.
 
 _Source: OW Enemies of the Imperium, p. 92_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Troop
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 48 | 49 | 35 | 37 | 66 (9) | 33 | 34 | 33 | 35 | — |
+
+**Movement:** 9/18/27/54
+
+**Wounds:** 12
+
+**Threat:** 15
+
+**Armour:** 4 on all locations, total defence 7
+
+**Skills:** Acrobatics (Ag) +10, Awareness (Per), Dodge (Ag), Parry (WS), Operate (Surface) +20, Tech-Use (Int) +10
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md)
+
+**Traits:** [Dark-sight](../traits/dark-sight.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (3)
+
+**Gear:** Reaver Jetbike, xenos armour, assorted totems and trophies
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Splinter Pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/– | 1d10+2 (R) | 3 | 120 | 2 Full | Toxic (1) |
+| Poisoned Blade | Melee | — | — | 1d5+6 (R) | 2 | — | — | Toxic (2) |
+
+#### Special rules
+
+**Screaming Death:** A Reaver can choose to suffer 1 to 5 wounds (ignoring Toughness bonus and armour) to automatically succeed on an Operate test when using his jetbike, with a number of degrees of success on the test equal to the number of wounds he chose to suffer.
+
+_Source: DH2 Enemies Without, p. 121_
+
+### Description
+
+Dark Eldar are able to process sights and sounds on a level unknown to humans. These abilities allow them to pilot vehicles such as jetbikes with amazing skill and precision. Reavers begin their careers racing their bikes through the spires of the Dark City, engaging in death-defying races for thrills. From there, these races escalate into more deadly competitions where pilots battle one another, spilling each other’s blood in grim spectacle for the patrons in the Wych Cult Arenas below. Reavers try to slaughter their foes with precision strikes, always looking to perfect their kills for greater glory and recognition.
+
+When they join the Kabals on their raids, Reavers are able to confound their opponents with their dizzying speeds and insane manoeuvres. These Dark Eldar often employ chains and other instruments to capture enemy combatants on the battlefield. Snatching their prey and scooping up their flailing bodies, Reavers drag them screaming into the air as they are spirited away for future tortures.
+
+_Source: DH2 Enemies Without, p. 121_

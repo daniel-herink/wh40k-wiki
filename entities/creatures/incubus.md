@@ -3,13 +3,14 @@ title: "Incubus"
 slug: incubus
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [bc, ow]
-tags: [creature, dark-eldar, line-bc, line-ow]
+updated: 2026-12-26
+lines: [bc, ow, dh2]
+tags: [creature, dark-eldar, line-bc, line-ow, line-dh2]
 sources:
   - "bc/bc-core-rulebook p375"
   - "ow/ow-enemies-of-the-imperium p91"
   - "ow/ow-enemies-of-the-imperium p92"
+  - "dh2/dh2-enemies-without p118"
 ---
 
 # Incubus
@@ -22,6 +23,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | BC | 53 | 32 | 40 | 42 | 58 (8) | 31 | 32 | 36 | 28 | 23 | 8/16/24/48 | Incubus Warsuit (8 All) | Elite |
 | OW | 59 | 44 | 45 | 45 | 57 (8) | 35 | 37 | 39 | 30 | 16 | 8/16/24/48 | Incubus warsuit (8 All) | Elite |
+| DH2 | 59 | 44 | 45 | 45 | 57 (8) | 35 | 37 | 39 | 30 | 16 | 8/16/24/48 | 4 all | Elite, 11 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -128,3 +130,47 @@ The most skilled champions amongst the Incubi hold the vaunted title of Klaivex.
 Given this vast quantity of experience that even the least amongst the Incubi brings to bear, only the most masterful melee combatants in the Imperial Guard can hope to survive a oneon-one duel against an Incubus, let alone come out victorious. Still, a number of soldiers in the Spinward Front have had the skill, tenacity, and good fortune to best an Incubus. Most of these troopers carry the Warden’s Commendation for their heroism.
 
 _Source: OW Enemies of the Imperium, p. 91–92_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 59 | 44 | 45 | 45 | 57 (8) | 35 | 37 | 39 | 30 | — |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 16
+
+**Threat:** 11
+
+**Armour:** 4 on all locations, total defence 8
+
+**Skills:** Athletics (S), Awareness (Per) +10, Command (Fel), Dodge (Ag), Intimidate (S) +20, Parry (WS) +20, Scrutiny (Per) +10, Stealth (Ag)
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Disarm](../talents/disarm.md), [Keen Intuition](../talents/keen-intuition.md), [Killing Strike](../talents/killing-strike.md), [Step Aside](../talents/step-aside.md)
+
+**Traits:** [Dark-sight](../traits/dark-sight.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (3)
+
+**Gear:** Incubus armour
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Klaive](../weapons/klaive.md) | Melee | 1d10+16 (E) | 8 | Power Field |
+
+#### Special rules
+
+**Master of the Klaive:** Once per round, when an Incubus inflicts Critical damage on an Elite or Master opponent (or a PC), he may make a melee Standard Attack action against another foe in range as a Free Action.
+
+_Source: DH2 Enemies Without, p. 118_
+
+### Description
+
+The most skilled warriors of the Dark Eldar become Incubi, the bodyguards and elite soldiers of the Kabals. Warriors without equal, Incubi venerate Khaine, the Eldar god of murder and bloodshed, and are some of the only Dark Eldar to venerate any of the old gods. Under the watchful eyes of the temple’s masters, Incubi don their horned, ornate war suits and clash with one another to hone their skills to perfection and rise through the ranks. Utilising double-bladed weapons known as klaives, aspirants battle to reach a level where they can duel a full-fledged Incubus. If they are successful, they claim his wargear for their own. After reaching this level, the newly-crowned Incubus then seeks out an Eldar Aspect Warrior in single combat to defeat and claim its Spirit Stone. This stone is then defiled in a dark rite, creating an arcane item known aptly as a tormentor.
+
+Incubi are pure mercenaries and willing to fight for any Archon who pays their fee. While not possessing a sense of honour in the same way humans would define the term, the Incubi are considered trustworthy once they have entered into a contract. Their savage brutality has won the day for many Archons, and all the Lords of Commorragh are anxious to employ Incubi in their ranks.
+
+_Source: DH2 Enemies Without, p. 118_

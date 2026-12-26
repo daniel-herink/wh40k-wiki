@@ -3,14 +3,15 @@ title: "Daemon Prince"
 slug: daemon-prince
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dw, ow]
-tags: [creature, daemons-unaligned, line-dw, line-ow]
+updated: 2026-12-26
+lines: [dw, ow, dh2]
+tags: [creature, daemons-unaligned, line-dw, line-ow, line-dh2]
 sources:
   - "dw/dw-corerulebook p363"
   - "dw/dw-corerulebook p364"
   - "ow/ow-enemies-of-the-imperium p119"
   - "ow/ow-enemies-of-the-imperium p120"
+  - "dh2/dh2-enemies-beyond p129"
 ---
 
 # Daemon Prince
@@ -23,6 +24,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW | 75 | 60 | 66 (18) | 45 (12) | 48 | 48 | 48 | 75 | 30 | 80 | 7/14/21/42 | Armour of Chaos (All 12) | Master |
 | OW | 75 | 60 | 67 (12) | 65 (12) | 48 | 54 | 43 | 75 | 31 | 80 | 5/10/15/30 (Size 5), 6/12/18/36 (Size 6), 9/18/27/54 (Flight) | Sigil-wrought hide (All 4) | Master |
+| DH2 | 60 | 50 | 65 (11) | 60 (13) | 35 | 50 | 55 | 65 (9) | 50 | 75 | 5/10/15/30 | 5 Head, 8 Arms/Legs, 10 Body | Master, 60† |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -161,3 +163,47 @@ Different Daemon Princes use different tactics to join the battle. Most are too 
 Some Daemon Princes prefer to fight at range, unleashing deadly psychic powers upon their enemies, many others tend to use their brute strength to crush their foes in close combat, wielding cursed weapons, rune-scribed claws, and instruments more horrible still. Different Daemon Princes use different tactics as dictated by their core identity and patron deities, but all are terrible foes to face.
 
 _Source: OW Enemies of the Imperium, p. 119–120_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Master
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 60 | 50 | 65 (11) | 60 (13) | 35 | 50 | 55 | 65 (9) | 50 | 65 |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 75
+
+**Threat:** 60†
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | 5 | 8 | 8 | 10 | 8 | 8 |
+| Total defence | 18 | 21 | 21 | 23 | 21 | 21 |
+
+**Skills:** Athletics (S) +30, Command (Fel) +20, Parry (WS) +20, Psyniscience (Per) +20
+
+**Talents:** [Combat Master](../talents/combat-master.md), [Lightning Attack](../talents/lightning-attack.md), [Thunder Charge](../talents/thunder-charge.md), [True Grit](../talents/true-grit.md), [Warp Sense](../talents/warp-sense.md)
+
+**Traits:** [Baneful Presence](../traits/baneful-presence.md) (20), [Daemonic](../traits/daemonic.md) (5), [Fear](../traits/fear.md) (4), [From Beyond](../traits/from-beyond.md), [Size](../traits/size.md) (6), [Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (3), [Unnatural Strength](../traits/unnatural-characteristic.md) (5), [Unnatural Toughness](../traits/unnatural-characteristic.md) (2), [Unnatural Willpower](../traits/unnatural-characteristic.md) (3)
+
+**Gear:** Daemonic armour, twisted remnants of whatever items the Daemon Prince held dear as a mortal
+
+| Weapon | Class | Range | RoF | Damage | Pen | Special |
+|---|---|---|---|---|---|---|
+| Hurled Warpfire | Thrown | 33m | S/–/– | 1d10+12 (E) | 3 | Blast (3), Flame |
+| Hellforged Blade | Melee | — | — | 1d10+19 (R) | 5 | Power Field |
+
+_Source: DH2 Enemies Beyond, p. 129_
+
+### Description
+
+Despite their diversity of origins, Daemon Princes share some common traits—mainly, monstrous, overwhelming power. To represent both the common strengths and unique traits of these powerful beings, creating an appropriate profile involves several steps. A basic profile for a Daemon Prince is presented below as a starting point. This profile is then modified by the Mark of the Daemon’s patron, as well as an Archetype of Power representing the greatest strengths and most frequent tools of the Daemon Prince in question. Finally, each Daemon Prince has Daemonic Gifts granted to it by its master that further enhance its abilities.
+
+**† Heightening Threat:** Add 5 to this daemonic NPC's Threat for each Daemonic gift after the third.
+
+_Source: DH2 Enemies Beyond, p. 129_

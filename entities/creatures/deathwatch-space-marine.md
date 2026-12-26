@@ -1,0 +1,68 @@
+---
+title: "Deathwatch Space Marine"
+slug: deathwatch-space-marine
+type: creature
+created: 2026-12-26
+updated: 2026-12-26
+lines: [dh2]
+tags: [creature, people-of-the-imperium, line-dh2]
+sources:
+  - "dh2/dh2-core-rulebook p298"
+---
+
+# Deathwatch Space Marine
+
+**Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 55 | 50 | 65 (10) | 45 (8) | 40 | 40 | 42 | 44 | 40 | 45 |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 26
+
+**Threat:** 30
+
+**Armour:** 8 on all locations, total defence 16
+
+**Skills:** Athletics (S) +10, Awareness (Per) +10, Common Lore (War) (Int), Dodge (Ag) +10, Forbidden Lore (Adeptus Astartes, Xenos) (Int) +10, Intimidate (S) +10, Linguistics (Chapter Runes, High Gothic) (Int), Navigate (Surface) (Int), Operate (Surface) (Ag), Parry (WS) +10
+
+**Talents:** [Adamantium Faith](../talents/adamantium-faith.md), [Ambidextrous](../talents/ambidextrous.md), [Bulging Biceps](../talents/bulging-biceps.md), Deathwatch Training, [Hatred](../talents/hatred.md) (Xenos), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Peer](../talents/peer.md) (Adeptus Astartes, Inquisition), [Quick Draw](../talents/quick-draw.md), [Resistance](../talents/resistance.md) (Cold, Heat, Poisons), [True Grit](../talents/true-grit.md), [Unarmed Specialist](../talents/unarmed-specialist.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged), [Weapon Training](../talents/weapon-training.md) (Bolter, Chain)
+
+**Traits:** [Amphibious](../traits/amphibious.md), [Size](../traits/size.md) (5), [Unnatural Strength](../traits/unnatural-characteristic.md) (4), [Unnatural Toughness](../traits/unnatural-characteristic.md) (4)
+
+**Gear:** 2 Bolt pistol clips, 2 clips Tempest bolt shells, 2 clips Amputator shells, red-dot laser sight and fire selector on bolt pistol (weight included with pistol), Astartes power armour
+
+**Fate Points:** 3
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | Pistol | 30m | S/2/– | 1d10+9 (X) | 4 | 8 | 1 Full | Reliable |
+| [Astartes Chainsword](../weapons/astartes-chainsword.md) | Melee | — | — | 1d10+13 (R) | 3 | — | — | Balanced, Tearing |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | — | — | 2d10 (X) | 0 | — | — | Blast (3) |
+| [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | Thrown | — | — | 2d10+4 (X) | 6 | — | — | Concussive (0) |
+
+### Special rules
+
+**Deathwatch Training:** All members of the Deathwatch receive special training against the many xenos threats facing Mankind. Their weapons gain the Vengeful (9) quality when used against such alien enemies.
+
+**Note:** Due to the Black Carapace linked to his armour, enemies do not gain any bonus to hit due to his Size trait.
+
+**Note:** All characteristic modifiers from power armour included in profile.
+
+_Source: DH2 Core Rulebook, p. 298_
+
+## Description
+
+**Influence Minimum:** 55
+
+**Influence Cost:** 7
+
+Peer (Adeptus Astartes) talent lowers Influence Cost by 2.
+
+The Deathwatch is a unique organisation formed from Space Marines from Chapters across the Imperium, each one a mighty warrior hand-selected for this honour. Foremost amongst the myriad threats that imperil the Imperium of Man, it is the vile xenos that draws the attention of the Deathwatch. Each Deathwatch Space Marine is a veteran warrior, a hero with a legend and story of his own. His great accomplishments and strong personality have distinguished him from the Battle-Brothers of his home Chapter, and he has earned the honour of joining the Deathwatch. These Space Marines often work at the side of Inquisitors of the Ordo Xenos to eradicate alien threats across the Imperium and beyond.
+
+_Source: DH2 Core Rulebook, p. 298_

@@ -4,8 +4,8 @@ slug: flamer-of-tzeentch
 type: creature
 created: 2026-12-25
 updated: 2026-12-26
-lines: [dh1, dw, bc]
-tags: [creature, daemons-of-tzeentch, line-dh1, line-dw, line-bc]
+lines: [dh1, dw, bc, dh2]
+tags: [creature, daemons-of-tzeentch, line-dh1, line-dw, line-bc, line-dh2]
 sources:
   - "dh1/dh1-creatures-anathema p118"
   - "dh1/dh1-creatures-anathema p119"
@@ -13,6 +13,7 @@ sources:
   - "dw/dw-risingtempest p138"
   - "dw/dw-emperorschosen p141"
   - "bc/bc-tome-of-fate p105"
+  - "dh2/dh2-enemies-beyond p115"
 ---
 
 # Flamer of Tzeentch
@@ -28,6 +29,7 @@ sources:
 | DW Rising Tempest | 31 | 45 | 41 | 46 (8) | 44 | 20 | 20 | 40 | 10 | 20 | 8/16/32/64 | None | — |
 | DW The Emperor's Chosen | 22 | 38 | 34 | 35 (9) | 34 | 32 | 30 | 34 | 15 | 20 | 4/8/12/24 | None | Elite |
 | BC | 22 | 38 | 34 | 35 (9) | 34 | 32 | 30 | 34 | 15 | 20 | 4/8/12/24 | None | Elite |
+| DH2 | 31 | 45 | 41 | 46 (8) | 44 | 20 | 20 | 40 (6) | 10 | 25 | 4/8/12/24 | 1 Head, 2 Arms/Legs, 4 Body | Elite, 22 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -260,3 +262,51 @@ Unsurprisingly, the Flamers of Tzeentch are particularly at home among the fiery
 Flamers of Tzeentch do not bother to tread the blackened soil of the Flaming Tomb. Rather, they float gracefully upon a broad disc of undulating flesh, much like a massive jellyfish fused to the trunk of the daemon’s body. In this way, Flamers glide along on a cushion of ætheric winds, the frills and folds of their lower bodies always in motion, subject to the currents of the Sea of Souls, no matter where they might wander. There is conjecture that the Flamers of Tzeentch are the only beings truly able to communicate with the Burning Men and to understand their confounding purposes. If anyone has ever managed to force or tempt a Flamer to divulge this secret, however, none can say.
 
 _Source: BC Tome of Fate, p. 105_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 31 | 45 | 41 | 46 (8) | 44 | 20 | 20 | 40 (6) | 10 | — |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 25
+
+**Threat:** 22
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | 1 | 2 | 2 | 4 | 2 | 2 |
+| Total defence | 9 | 10 | 10 | 12 | 10 | 10 |
+
+**Skills:** Awareness (Per), Psyniscience (Per)
+
+**Talents:** None
+
+**Traits:** [Baneful Presence](../traits/baneful-presence.md) (10), [Blessing of Tzeentch](../traits/blessing-of-tzeentch.md), [Daemonic](../traits/daemonic.md) (4), [Dark-sight](../traits/dark-sight.md), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Hoverer](../traits/hoverer.md) (4), [Unnatural Willpower](../traits/unnatural-characteristic.md) (2), [Warp Instability](../traits/warp-instability.md)
+
+**Gear:** Warpscale Armour
+
+| Weapon | Class | Range | RoF | Damage | Pen | Special |
+|---|---|---|---|---|---|---|
+| Warpflame | Basic | 20m | –/–/6 | 1d10+3 (E) | 4 | Flame, Spray, Warp Weapon |
+| Fiery Claws | Melee | — | — | 1d10+4 (R) | 1 | — |
+
+#### Special rules
+
+**Flames from the Warp:** Any character who suffers damage from a Warpflame attack from this Daemon must make an Ordinary (+10) Willpower test or gain 1d5 Corruption points.
+
+_Source: DH2 Enemies Beyond, p. 115_
+
+### Description
+
+In a pantheon of the bizarre, the Flamers of Tzeentch are perhaps the strangest of them all. Their ever-twisting bodies erupting with eyes, mouths, and tendrils, Flamers leap and bound across the battlefield spewing daemonfire against all who defy Tzeentch’s will.
+
+The magical assaults that Flamers unleash are unlike anything most foes have encountered. In addition to fire that burns flesh from bones, other Flamers have been known to have more esoteric forms of attack. Forces battling Flamers have encountered flames that freeze, magical energies that transform people into pure crystal, eruptions of burning feathers, and other nightmarish attacks. The one thing that is certain when battling the forces of Tzeentch is that nothing is taken for granted, as no two battles are ever the same.
+
+_Source: DH2 Enemies Beyond, p. 115_

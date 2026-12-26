@@ -4,12 +4,13 @@ slug: horror-of-tzeentch
 type: creature
 created: 2026-12-25
 updated: 2026-12-26
-lines: [dh1, dw]
-tags: [creature, daemons-of-tzeentch, line-dh1, line-dw]
+lines: [dh1, dw, dh2]
+tags: [creature, daemons-of-tzeentch, line-dh1, line-dw, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p353"
   - "dh1/dh1-apostasy-gambit-3-the-chaos-commandment p67"
   - "dw/dw-risingtempest p138"
+  - "dh2/dh2-enemies-beyond p114"
 ---
 
 # Horror of Tzeentch
@@ -23,6 +24,7 @@ sources:
 | DH1 Core Rulebook | 35 | 25 | 35 | 40 | 30 | 30 | 45 | 50 | 10 | 20 | 3/6/9/18 | — | Malleus Minoris |
 | DH1 Apostasy Gambit 3: The Chaos Commandment | 35 | 25 | 35 | 40 (8) | 30 | 30 | 45 | 50 | 10 | 15 | 3/6/9/18 | None | — |
 | DW | 35 | 25 | 35 | 40 (8) | 30 | 30 | 45 | 50 | 10 | 15 | 3/6/9/18 | None | — |
+| DH2 | 25 | 35 | 40 | 44 (8) | 55 | 35 | 40 | 36 (6) | 15 | 20 | 5/10/15/30 | 4 all | Elite, 18 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -156,3 +158,47 @@ Though rare, it is possible for the players to encounter a Horde that is made up
 - If a psychic Horde triggers Perils of the Warp, determine the results as normal. However any results which would cause damage to the psyker instead reduce the Horde’s magnitude by 1d5+1. Results which have an area of effect are centred in the middle of the Horde.
 
 _Source: DW Rising Tempest, p. 138_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 25 | 35 | 40 | 44 (8) | 55 | 35 | 40 | 36 (6) | 15 | — |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 20
+
+**Threat:** 18
+
+**Armour:** 4 on all locations, total defence 12
+
+**Skills:** Athletics (S) +30, Awareness (Per), Dodge (Ag), Psyniscience (Per) +10
+
+**Talents:** [Warp Sense](../talents/warp-sense.md)
+
+**Traits:** [Baneful Presence](../traits/baneful-presence.md) (10), [Blessing of Tzeentch](../traits/blessing-of-tzeentch.md), [Daemonic](../traits/daemonic.md) (4), [Dark-sight](../traits/dark-sight.md), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Multiple Arms](../traits/multiple-arms.md) (1d5), [Psyker](../traits/psyker.md) (PR 4), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), [Unnatural Willpower](../traits/unnatural-characteristic.md) (3), [Warp Instability](../traits/warp-instability.md)
+
+**Gear:** Warpscale armour
+
+**Psychic Powers:** A Horror can use any 4 powers from the [Pyromancy](../psychic-disciplines/pyromancy.md) discipline.
+
+| Weapon | Class | Damage | Pen |
+|---|---|---|---|
+| Claws | Melee | 1d10+6 (R) | 2 |
+
+#### Special rules
+
+**Splitting Horrors:** Whenever a Horror is slain, it divides into two lesser Horrors. These Daemons share the regular Horror profile, but are Troop level NPCs without armour. Lesser Horrors have 10 wounds, are banished to the Warp when they suffer any Critical damage, and do not have the Splitting Horrors rule.
+
+_Source: DH2 Enemies Beyond, p. 114_
+
+### Description
+
+The writhing, constantly-mutating creatures known as Horrors are the most numerous of all Tzeentch’s servants. Fashioned from pure Warpstuff, they spew from the Empyrean to fight on behalf of Tzeentch’s Daemon Princes and Lords of Change. Horrors delight in blasting foes with bolts of eldritch power before moving in to tear them apart. Due to their shifting and warping nature, these creatures are notoriously hard to destroy, and some claim that smiting a Horror causes it to split into two, smaller Daemons. Most have never lived long enough to confirm this story, however.
+
+_Source: DH2 Enemies Beyond, p. 114_

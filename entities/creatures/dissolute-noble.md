@@ -3,18 +3,30 @@ title: "Dissolute Noble"
 slug: dissolute-noble
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dh1]
-tags: [creature, people-of-the-imperium, line-dh1]
+updated: 2026-12-26
+lines: [dh1, dh2]
+tags: [creature, people-of-the-imperium, line-dh1, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p340"
+  - "dh2/dh2-core-rulebook p399"
 ---
 
 # Dissolute Noble
 
 **Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 25 | 25 | 30 | 30 | 30 | 35 | 30 | 35 | 35 | 10 | 3/6/9/18 | Mesh combat cloak (Arms 4, Body 4) | Hereticus Minima |
+| DH2 | 53 | 48 | 38 | 32 | 45 | 35 | 31 | 28 | 33 | 16 | 4/8/12/24 | — Head, 1 Arms/Body/Legs | Elite, 8 |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.)
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -43,8 +55,52 @@ sources:
 
 _Source: DH1 Core Rulebook, p. 340_
 
-## Description
+### Description
 
 When the most privileged go bad, they go very bad indeed. With money and influence, a noble can fall into all manner of depravities that are to them no more than mere pastimes to alleviate the boredom of excess.
 
 _Source: DH1 Core Rulebook, p. 340_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 53 | 48 | 38 | 32 | 45 | 35 | 31 | 28 | 33 | — |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 16
+
+**Threat:** 8
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | — | 1 | 1 | 1 | 1 | 1 |
+| Total defence | 3 | 4 | 4 | 4 | 4 | 4 |
+
+**Skills:** Acrobatics (Ag), Deceive (Fel) +20, Parry (WS), Sleight of Hand (Ag) +10
+
+**Talents:** [Face in a Crowd](../talents/face-in-a-crowd.md), [Keen Intuition](../talents/keen-intuition.md)
+
+**Gear:** Expensive but worn clothing, assorted rings and other jewellery, somewhat tarnished oath-cog, 3 doses of obscura
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Hand Cannon](../weapons/hand-cannon.md) | Pistol | 35m | S/–/– | 1d10+4 (I) | 2 | 5 | 2 Full | — |
+| [Sword](../weapons/sword.md) | Melee | — | — | 1d10+3 (R) | 0 | — | — | Balanced |
+
+#### Special rules
+
+**Do You Know Who I Was?:** The dissolute noble can, as a Full Action, make an Ordinary (+10) Deceive test. If he succeeds on the test, a number of characters in line of sight and earshot (up to his Fellowship bonus in metres) suffers one level of temporary Fatigue from his sordid presence. This effect lasts for a number of rounds equal to his Fellowship bonus and does not stack with multiple uses. When used in narrative time, this action can be taken as part of conversation.
+
+_Source: DH2 Core Rulebook, p. 399_
+
+### Description
+
+Many nobles, especially the youngest offspring, have nigh-limitless resources, yet no responsibility. These dissolute nobles indulge in every vice Desoleum offers. If their fortunes turn sour, the worst find it simple to cross the line from the merely illegal to the forbidden and damning.
+
+_Source: DH2 Core Rulebook, p. 399_

@@ -3,13 +3,14 @@ title: "Mandrake"
 slug: mandrake
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [bc, ow]
-tags: [creature, dark-eldar, line-bc, line-ow]
+updated: 2026-12-26
+lines: [bc, ow, dh2]
+tags: [creature, dark-eldar, line-bc, line-ow, line-dh2]
 sources:
   - "bc/bc-core-rulebook p374"
   - "bc/bc-core-rulebook p375"
   - "ow/ow-enemies-of-the-imperium p93"
+  - "dh2/dh2-enemies-without p119"
 ---
 
 # Mandrake
@@ -22,6 +23,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | BC | 52 | 32 | 45 (6) | 32 | 58 (8) | 31 | 32 | 36 | 28 | 18 | 8/16/24/48 | None | Elite |
 | OW | 48 | 46 | 51 (7) | 41 (6) | 58 (8) | 33 | 33 | 40 | 35 | 14 | 8/16/24/48 | None | Elite |
+| DH2 | 48 | 44 | 52 (7) | 45 | 58 (8) | 33 | 33 | 40 | 35 | 14 | 8/16/24/48 | — Head/Arms, 2 Body/Legs | Elite, 10 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -132,3 +134,54 @@ Mandrakes almost invariably choose their battles, slipping in to strike from beh
 Mandrakes often seek to split their prey up so that they can kill the weakest members. In an ambush, they emerge from the shadows to strike at the weakest members of the group, attempting to wound or even slay one and drink deep of his life essence before vanishing into the darkness and preparing to strike again.
 
 _Source: OW Enemies of the Imperium, p. 93_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 48 | 44 | 52 (7) | 45 | 58 (8) | 33 | 33 | 40 | 35 | — |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 14
+
+**Threat:** 10
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | — | — | — | 2 | 2 | 2 |
+| Total defence | 4 | 4 | 4 | 6 | 6 | 6 |
+
+**Skills:** Athletics (S), Awareness (Per) +10, Dodge (Ag), Intimidate (S) +20, Parry (WS) +10, Stealth (Ag) +30, Survival (Per) +10
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Disarm](../talents/disarm.md), [Keen Intuition](../talents/keen-intuition.md), [Killing Strike](../talents/killing-strike.md), [Step Aside](../talents/step-aside.md)
+
+**Traits:** [Dark-sight](../traits/dark-sight.md), [Daemonic](../traits/daemonic.md) (2), [Phase](../traits/phase.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (3), [Unnatural Strength](../traits/unnatural-characteristic.md) (2)
+
+**Gear:** Robes, runic tattoos
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Mandrake Blade | Melee | 1d10+14 (R) | 3 | Crippling (3), Tearing |
+
+#### Special rules
+
+**Frozen Flame:** A Mandrake that has slain a living being within the past 24 hours can use the Baleblast attack.
+
+**Nightstrider:** As a Full Action, a Mandrake can slink into one shadow only to emerge from another within 16 metres, filling the air within 10 metres around it with an icy chill. After moving, it makes a Challenging (+0) Opposed Stealth test against any characters within that range; those characters who fail cannot detect the Mandrake until it attacks in melee combat.
+
+**Shadow-dweller:** Whenever a Mandrake successfully Dodges an attack, it can immediately gain the Incorporeal Trait until the beginning of its next turn.
+
+_Source: DH2 Enemies Without, p. 119_
+
+### Description
+
+Mandrakes feed on the essence of life, existing in both a shadow dimension and realspace and emerging from the shadows to claim their victims. Their bodies are covered with glowing runes and veins burning with cold fire, which grow brighter as they feed.
+
+Archons seek out Mandrakes to use in both their political games and to accompany them on raids. Mandrakes often command high prices for their services, asking for slaves most often. Other times these strange creatures might ask for something impossible—such as an unknown sound or long forgotten phrase or even the memory of a single scent.
+
+_Source: DH2 Enemies Without, p. 119_

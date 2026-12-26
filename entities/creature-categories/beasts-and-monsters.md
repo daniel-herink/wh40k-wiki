@@ -4,8 +4,8 @@ slug: beasts-and-monsters
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-26
-lines: [dh1, rt, dw, bc, ow]
-tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
+lines: [dh1, rt, dw, bc, ow, dh2]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p347"
   - "dh1/dh1-core-rulebook p350"
@@ -38,6 +38,7 @@ sources:
 - [Carrion Feeder Swarm](../creatures/carrion-feeder-swarm.md) (DW)
 - [Carrion Hunter](../creatures/carrion-hunter.md) (BC)
 - [Cerapede](../creatures/cerapede.md) (DH1)
+- [Corpse Crawler](../creatures/corpse-crawler.md) (DH2)
 - [Creeping Stalker](../creatures/creeping-stalker.md) (RT)
 - [Crimson Stingers](../creatures/crimson-stingers.md) (RT)
 - [Crotalid](../creatures/crotalid.md) (DW)
@@ -48,6 +49,7 @@ sources:
 - [Dragon Hornet](../creatures/dragon-hornet.md) (RT)
 - [Dusk Stalker](../creatures/dusk-stalker.md) (DH1)
 - [Dustdog](../creatures/dustdog.md) (DH1)
+- [Enveloper](../creatures/enveloper.md) (DH2)
 - [Faetopiary](../creatures/faetopiary.md) (BC)
 - [Feliraptor](../creatures/feliraptor.md) (DH1)
 - [Fenksworld Pit Thing](../creatures/fenksworld-pit-thing.md) (DH1)
@@ -60,15 +62,18 @@ sources:
 - [Frostwyrm](../creatures/frostwyrm.md) (BC)
 - [Ghilliam](../creatures/ghilliam.md) (DW)
 - [Giant Bottle-Fly Swarm](../creatures/giant-bottle-fly-swarm.md) (BC)
+- [Glassteed](../creatures/glassteed.md) (DH2)
 - [Glimmerclaw](../creatures/glimmerclaw.md) (BC)
 - [Glimmerwing](../creatures/glimmerwing.md) (BC)
 - [Gloomhaunt](../creatures/gloomhaunt.md) (DH1)
-- [Grox](../creatures/grox.md) (DH1, OW)
+- [Grox](../creatures/grox.md) (DH1, OW, DH2)
+- [Gula](../creatures/gula.md) (DH2)
 - [Haemodryad](../creatures/haemodryad.md) (BC)
 - [Harrowhound](../creatures/harrowhound.md) (BC)
 - [Hollow Land Revenant](../creatures/hollow-land-revenant.md) (DW)
 - [Horse](../creatures/horse.md) (OW)
 - [Kalf Sand Devil](../creatures/kalf-sand-devil.md) (DH1)
+- [Karkinaxi](../creatures/karkinaxi.md) (DH2)
 - [Killian’s Bane](../creatures/killians-bane.md) (RT)
 - [Krieg Death Rider Horse](../creatures/krieg-death-rider-horse.md) (OW)
 - [Kursian Warp Hound](../creatures/kursian-warp-hound.md) (BC)
@@ -94,9 +99,12 @@ sources:
 - [Psychneuein Queen](../creatures/psychneuein-queen.md) (DW)
 - [Ptera-Beast](../creatures/ptera-beast.md) (RT)
 - [Ravenous Maw](../creatures/ravenous-maw.md) (BC)
+- [Razorclaw Beetle](../creatures/razorclaw-beetle.md) (DH2)
 - [Razorwing](../creatures/razorwing.md) (RT, RT)
+- [Render (Opponent)](../creatures/render-opponent.md) (DH2)
 - [Ripper Whip](../creatures/ripper-whip.md) (DH1)
 - [Ripsaw Scuttler](../creatures/ripsaw-scuttler.md) (DH1)
+- [Rothal](../creatures/rothal.md) (DH2)
 - [Rust Decapod Swarm](../creatures/rust-decapod-swarm.md) (DW)
 - [Sabre-Wolf](../creatures/sabre-wolf.md) (DH1)
 - [Sand Tiger](../creatures/sand-tiger.md) (RT)
@@ -110,10 +118,13 @@ sources:
 - [Simuloptera Hive](../creatures/simuloptera-hive.md) (DW)
 - [Sinophian Bore Worm](../creatures/sinophian-bore-worm.md) (DH1)
 - [Sisk Cur](../creatures/sisk-cur.md) (OW)
+- [Skargaul](../creatures/skargaul.md) (DH2)
 - [Skin Taker (Mantid Beast)](../creatures/skin-taker-mantid-beast.md) (DH1)
 - [Sky Reaver](../creatures/sky-reaver.md) (DW)
 - [Slithering Creature](../creatures/slithering-creature.md) (DH1, RT)
 - [Small Saurian](../creatures/small-saurian.md) (BC)
+- [Smelt-Rat King](../creatures/smelt-rat-king.md) (DH2)
+- [Smelt-Rat Swarm](../creatures/smelt-rat-swarm.md) (DH2)
 - [Sorcerer-King’s Writhing Swarm](../creatures/sorcerer-kings-writhing-swarm.md) (BC)
 - [Species x-10198.rk](../creatures/species-x-10198-rk.md) (RT)
 - [Spindle-Maw](../creatures/spindle-maw.md) (DH1)
@@ -140,6 +151,7 @@ sources:
 - [Void Kraken](../creatures/void-kraken.md) (RT)
 - [Void-Fluke](../creatures/void-fluke.md) (DH1)
 - [Vore-Weapon](../creatures/vore-weapon.md) (DH1)
+- [Vornae Mount](../creatures/vornae-mount.md) (DH2)
 - [Walking Creature](../creatures/walking-creature.md) (DH1, RT)
 - [Whipper](../creatures/whipper.md) (RT)
 - [Whiteclaw](../creatures/whiteclaw.md) (DH1)

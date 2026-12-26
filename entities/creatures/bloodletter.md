@@ -3,15 +3,17 @@ title: "Bloodletter"
 slug: bloodletter
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dh1, dw, bc, ow]
-tags: [creature, daemons-of-khorne, line-dh1, line-dw, line-bc, line-ow]
+updated: 2026-12-26
+lines: [dh1, dw, bc, ow, dh2]
+tags: [creature, daemons-of-khorne, line-dh1, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p352"
   - "dw/dw-markofthexenos p110"
   - "bc/bc-core-rulebook p352"
   - "bc/bc-core-rulebook p353"
   - "ow/ow-core-rulebook p355"
+  - "dh2/dh2-enemies-beyond p106"
+  - "dh2/dh2-enemies-beyond p107"
 ---
 
 # Bloodletter
@@ -26,6 +28,7 @@ sources:
 | DW | 55 | 30 | 45 (8) | 45 (8) | 40 | 30 | 30 | 30 | 10 | 25 | 4/8/12/24 | — | Elite |
 | BC | 50 | 12 | 42 (7) | 42 (8) | 40 | 30 | 30 | 34 | 14 | 22 | 4/8/12/24 | None | Elite |
 | OW | 50 | 12 | 42 (7) | 42 (8) | 40 | 30 | 30 | 34 | 14 | 22 | 5/10/15/30 | None | Elite |
+| DH2 | 50 | 12 | 42 (7) | 42 (8) | 40 | 30 | 30 | 34 (5) | 14 | 22 | 5/10/15/30 | 3 Head/Arms, 6 Body, 4 Legs | Elite, 19 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -198,3 +201,54 @@ _Source: OW Core Rulebook, p. 355_
 Bloodletters are the servants of the Blood God, forming the core of his vast Daemonic Legions. Peerless and deadly fighters, they are amongst the most skilled warriors in the galaxy. Armed with dreaded Hellblades, great two-handed weapons said to be as sharp as Khorne’s own hatred, they can hew apart the stroutest adversary in a shower of steaming gore. Bloodletters are stained a deep gore-red and their humanoid bodies are topped with bestial snarling faces, burning pupil-less eyes, and horned elongated craniums that seem reminiscent of great war-helms. Their long, sinewy limbs possess an infamous strength, as renowned as the ferocity of their charges and the grim battle lust with which they tear apart anyone who opposes them. Everywhere they go, the stench of blood surrounds them. Unlike other daemons, Bloodletters march to war in regimented formations, for their creator is the Lord of Battle. Lines of the daemons manoeuvre in ranks with supernatural precision, advancing in disciplined maniples. However, these echelons quickly break up after contact with the enemy, as each Bloodletter competes to slay as many of the foe as possible.
 
 _Source: OW Core Rulebook, p. 355_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 50 | 12 | 42 (7) | 42 (8) | 40 | 30 | 30 | 34 (5) | 14 | — |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 22
+
+**Threat:** 19
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | 3 | 3 | 3 | 6 | 4 | 4 |
+| Total defence | 11 | 11 | 11 | 14 | 12 | 12 |
+
+**Skills:** Athletics (S), Awareness (Per), Dodge (Ag), Forbidden Lore (Daemonology) (Int), Intimidate (S) +10, Parry (WS) +20, Survival (Per)
+
+**Talents:** [Battle Rage](../talents/battle-rage.md), [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Devastating Assault](../talents/devastating-assault.md), [Frenzy](../talents/frenzy.md), Survival, [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Baneful Presence](../traits/baneful-presence.md) (10), [Berserk Charge](../traits/berserk-charge-trait.md), [Blood for the Blood God](../traits/blood-for-the-blood-god.md), [Daemonic](../traits/daemonic.md) (4), [Dark-sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Size](../traits/size.md) (5), [Unnatural Strength](../traits/unnatural-characteristic.md) (3), [Unnatural Willpower](../traits/unnatural-characteristic.md) (2), [Warp Instability](../traits/warp-instability.md)
+
+**Gear:** Light Brass Armour
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Hellblade](../weapons/hellblade.md) | Melee | 1d10+16 (R) | 10 | Balanced, Power Field |
+
+#### Special rules
+
+**Growing Rage:** Each time a Daemon of Khorne kills an opponent with its Hellblade, the weapons gains +2 to the damage it inflicts in subsequent rounds. This bonus is cumulative with multiple kills, and lasts until the end of the encounter.
+
+_Source: DH2 Enemies Beyond, p. 107_
+
+### Description
+
+Muscular and possessed of an unmatched rage, Bloodletters make up the bulk of Khorne’s forces. Unlike other daemonic rabble, Bloodletters march to war in distinct ranks under banners dripping with gore and loud horns whose piercing cries can chill a man’s blood in seconds. They are the Warp’s preeminent foot soldiers, and fall upon mortal armies like an unrelenting tide of blood.
+
+Once a Bloodletter enters combat, it transforms into a whirlwind of death, spinning and turning its weapons faster than the eye can follow. Only the best-trained troops could ever hope to match a Bloodletter in close quarters, and the skulls that pile around Khorne’s throne are a testament to all who have failed in the attempt.
+
+Each Bloodletter collects skulls for its master through the use of their mighty Hellblades. These terrible swords glow with runes of slaughter and screech like cooling steel when drenched with the blood of the fallen. These blades each harness a small portion of the Blood God’s ceaseless rage, and with each life a Bloodletter takes, the blades grow in power.
+
+As with all of Khorne’s influence, there are very few instances of Bloodletters appearing upon the worlds of Askellon beyond the seven Crimson Incursions. The Askellian Ordo Malleus notes several cults that have had some success summoning singular or small groups of Bloodletters—always to the detriment of the summoners—but for the most part the people of the sector know nothing of their existence. The only story that persists is the “Red Men of Saint Daphon,” apparently a tale of a long-dead preacher who once won a great victory when she called eight red-clad warriors to her side. Some tell the story as if the powerful warriors were members of the Adeptus Astartes, whereas many more believe that Daphon called upon darker powers to ensure her victory. Elements of both the Ordo Malleus and the Adeptus Ministorum have tried to suppress the story, but it persists among many of the Low Worlds, often as a tale to frighten children lest the terrible Red Men reappear again.
+
+_Source: DH2 Enemies Beyond, p. 106–107_

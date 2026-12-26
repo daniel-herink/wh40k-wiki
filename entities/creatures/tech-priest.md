@@ -3,18 +3,30 @@ title: "Tech-Priest"
 slug: tech-priest
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dw]
-tags: [creature, people-of-the-imperium, line-dw]
+updated: 2026-12-26
+lines: [dw, dh2]
+tags: [creature, people-of-the-imperium, line-dw, line-dh2]
 sources:
   - "dw/dw-jerichoreach p237"
+  - "dh2/dh2-core-rulebook p397"
 ---
 
 # Tech-Priest
 
 **Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW | 32 | 31 | 32 | 37 | 30 | 41 | 33 | 35 | 21 | 12 | 3/6/9/18 | Flak cloak (Arms 3, Body 3, Legs 3) | — |
+| DH2 | 44 | 35 | 39 | 52 | 31 | 57 | 33 | 36 | 25 | 14 | 3/6/9/18 | — Head, 1 Arms/Body/Legs | Elite, 10 |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Deathwatch
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -39,8 +51,56 @@ sources:
 
 _Source: DW The Jericho Reach, p. 237_
 
-## Description
+### Description
 
 This profile can be used for any of the Adeptus Mechanicus staff serving under Magos Xenologis Klute, with additional skills added should any specialisations be deemed appropriate.
 
 _Source: DW The Jericho Reach, p. 237_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 44 | 35 | 39 | 52 | 31 | 57 | 33 | 36 | 25 | — |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 14
+
+**Threat:** 10
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | — | 1 | 1 | 1 | 1 | 1 |
+| Total defence | 8 | 9 | 9 | 9 | 9 | 9 |
+
+**Skills:** Awareness (Per), Common Lore (Adeptus Mechanicus) (Int) +10, Logic (Int) +10, Tech-Use (Int) +20
+
+**Talents:** [Luminen Shock](../talents/luminen-shock.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (Utility), [Prosanguine](../talents/prosanguine.md), [Weapon-Tech](../talents/weapon-tech.md)
+
+**Traits:** [Machine](../traits/machine.md) (3), [Mechanicus Implants](../traits/mechanicus-implants.md)
+
+**Gear:** Heavy robes, combi-tool, 2 doses of sacred unguents, portable vox
+
+**Cybernetics:** [Luminen capacitors](../gear/cybernetics.md#luminen-capacitor) implant, one or more [bionic senses](../gear/cybernetics.md#bionic-senses) and limbs, utility [mechadendrite](../gear/cybernetics.md#mechadendrite)
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Inferno Pistol](../weapons/inferno-pistol.md) | Pistol | 10m | S/–/– | 2d10+10 (E) | 12 | 12 | 1 Full | Reliable |
+| [Omnissian Axe](../weapons/omnissian-axe.md) | Melee | — | — | 1d10+7 (E) | 2 | — | — | Power Field, Unbalanced |
+
+#### Special rules
+
+**Binaric Screech:** The character releases a deafening screech in the mysterious language of the Mechanicum that causes technology to shut down or malfunction. The Tech-Priest chooses a point in line of sight within 30 metres, and as a Half Action makes an Ordinary (+10) Tech-Use test. If he succeeds on this test, a Haywire Field is created, centred at that point with a radius equal to the character’s Intelligence bonus in metres, as if the location had been struck by a weapon with the Haywire quality (see page 147).
+
+_Source: DH2 Core Rulebook, p. 397_
+
+### Description
+
+For hive worlds such as Desoleum, the ministrations of the Tech-Priests are vital for survival. It is an enclosed city of metal, and for it to sustain life, the ancient air-scrubbers, aquafiltration systems, and heating and cooling systems must be maintained. Without these life-sustaining systems, it would swiftly become a tomb of billions. Tech-Priests and their servitor retinues roam the hive, overseeing these and other, more arcane technologies, serving the Omnissiah and keeping Hive Desoleum alive.
+
+_Source: DH2 Core Rulebook, p. 397_

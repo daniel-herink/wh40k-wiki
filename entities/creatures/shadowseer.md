@@ -3,18 +3,30 @@ title: "Shadowseer"
 slug: shadowseer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [bc]
-tags: [creature, eldar, line-bc]
+updated: 2026-12-26
+lines: [bc, dh2]
+tags: [creature, eldar, line-bc, line-dh2]
 sources:
   - "bc/bc-core-rulebook p373"
+  - "dh2/dh2-enemies-without p127"
 ---
 
 # Shadowseer
 
 **Group:** [Eldar](../creature-categories/eldar.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC | 62 | 47 | 42 | 41 | 59 (9) | 55 | 59 | 62 | 61 | 28 | 9/18/27/52 | Xenos Mesh (3 All) | Master |
+| DH2 | 61 | 45 | 38 | 38 | 57 (8) | 59 | 60 (8) | 67 (8) | 44 | 20 | 8/16/24/48 | 2 all | Master, 38 |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Black Crusade
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -49,7 +61,7 @@ sources:
 
 _The Fear Trait only affects those in melee with the Shadowseer, and does not take affect if for some reason the target cannot see._
 
-### Special rules
+#### Special rules
 
 **Witchblade:** The Witchblade gains Pen equal to Shadowseer’s base Psy Rating.
 
@@ -61,8 +73,65 @@ _The Fear Trait only affects those in melee with the Shadowseer, and does not ta
 
 _Source: BC Core Rulebook, p. 373_
 
-## Description
+### Description
 
 Shadowseers are the dreaded psykers of the Harlequins, specialists in manipulation, disorientation, and fear. During performances, Shadowseers act as the storytellers of the troupe. They take on the role of fate, subtly influencing the emotions of the audience with their psychic abilities in order to engage them in the experience fully. Their part in the Dance of Death is little different, though the purpose is far more sinister. They make use of their psychic powers to terrify and disable their foes and protect their own against attack. It is said that the smooth, mirrored surfaces of the featureless masks worn by Shadowseers reflect back the worst nightmares of those who look into them. Psychic amplifiers intensify this effect, preying on a victim’s own fears to incapacitate them. Shadowseers wield powerful hallucination grenades, called creidann, which produce hellish visions in the minds of those caught in their blasts. The Shadowseers enhance these phantasms to reduce their adversaries to trembling heaps, consumed by their own terror. Beyond these simple pieces of equipment, Shadowseers possess incredible psychic talents. They use these powers in concert with their masks and creidann to dishearten their foes completely, that they might be dispatched all the more easily by the troupe. In addition, Shadowseers employ their psychic might to augment the distracting and disorienting nature of their troupe. The troupe’s holo-suits are made all the more potent by the Shadowseer’s ability to confound their opponents, projecting thousands more scintillating forms about the band as they leap and dance across the battlefield.
 
 _Source: BC Core Rulebook, p. 373_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Master
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 61 | 45 | 38 | 38 | 57 (8) | 59 | 60 (8) | 67 (8) | 44 | 56 |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 20
+
+**Threat:** 38
+
+**Armour:** 2 on all locations, total defence 5
+
+**Skills:** Acrobatics (Ag) +20, Awareness (Per) +20, Charm (Fel) +10, Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Daemonology, Psykers, The Warp) (Int) +20, Psynisciennce (Per) +30, Scrutiny (Per), Sleight of Hand (Ag) +10
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Bastion of Iron Will](../talents/bastion-of-iron-will.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Preternatural Speed](../talents/preternatural-speed.md), [Step Aside](../talents/step-aside.md), [Strong Minded](../talents/strong-minded.md), [Warp Lock](../talents/warp-lock.md), [Warp Sense](../talents/warp-sense.md)
+
+**Traits:** [Psyker](../traits/psyker.md) (PR 6), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (2), [Unnatural Agility](../traits/unnatural-characteristic.md) (3), [Unnatural Perception](../traits/unnatural-characteristic.md) (2), [Unnatural Willpower](../traits/unnatural-characteristic.md) (2)
+
+**Gear:** Flip belt, Harlequin mask, holo-suit, colourful light Eldar mesh armour
+
+**Psychic Powers:** [Mental Fortitude](../psychic-powers/mental-fortitude-power.md), [Terrify](../psychic-powers/terrify.md), [Veil of Tears](../psychic-powers/veil-of-tears.md) (see below), [Winding Fate](../psychic-powers/winding-fate.md)
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/– | 1d10+4 (R) | 3 | 60 | 1 Full | Razor Sharp, Reliable |
+| Grenade Harness | Basic | 15m | S/3/– | — | 0 | 6 | 2 Full | Blast (6), Hallucinogenic |
+| [Force Staff](../weapons/force-staff.md) | Melee | — | — | 1d10+9 (I) | 8 | — | — | Force, Two-Handed |
+
+#### Special rules
+
+**Veil of Tears:** The Shadowseer obfuscates his troupe from the minds of the enemy, so that their presence is all but forgotten and their path masked from sight.
+
+- **Action:** Half Action
+- **Focus Power:** Ordinary (+10) Willpower test
+- **Range:** 10 metres x psy rating
+- **Sustained:** Free Action
+- **Subtype:** Concentration
+- **Effect:** All characters, including the user, within range of the power count as being obscured by smoke: an enemy suffers a –20 penalty on his Ballistic skill test to fire at them, and they gain +10 on Stealth tests.
+
+**Face of Fear:** Shadowseers use their mental powers to channel the images of a foe’s greatest nightmares onto their masks, causing their enemies to collapse in terror. While in melee combat with an opponent who can see him, a Shadowseer counts as having the Fear (2) trait against that character.
+
+_Source: DH2 Enemies Without, p. 127_
+
+### Description
+
+Shadowseers, or esdainn, are specialist psykers whose abilities are centred around confusion and fear. They add to the potency of their performances by releasing programmed hallucinogens from their creidann grenade launcher harnesses. During the masques, Shadowseers act as storytellers, projecting scintillating phantoms that dance and duel in the air above the spectators’ heads. In battle, these gifts imprint visions of unholy terror on the enemies’ minds, or mask the presence of the Harlequins from mortal senses entirely.
+
+As narrators in the Dance Without End, the Shadowseers’ role is one of obfuscation, and they often take the form of the faceless storyteller or wizard. Their Harlequin masks are often blank, revealing no glimmer of the personality beneath. They are renowned for reading the paths of fate, using their troupe’s performances to send hidden messages to individuals in the audience, pushing them towards some deed that may one day shape the fate of an entire craftworld, system, or sector. Shadowseers understand that a whisper in the right ear can have great repercussions, just as a tiny stone thrown into a pool can send ripples far and wide.
+
+_Source: DH2 Enemies Without, p. 127_

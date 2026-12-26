@@ -4,18 +4,30 @@ slug: eversor-assassin
 type: creature
 created: 2026-12-26
 updated: 2026-12-26
-lines: [dh1]
-tags: [creature, people-of-the-imperium, line-dh1]
+lines: [dh1, dh2]
+tags: [creature, people-of-the-imperium, line-dh1, line-dh2]
 sources:
   - "dh1/dh1-ascension p199"
   - "dh1/dh1-ascension p200"
+  - "dh2/dh2-core-rulebook p299"
 ---
 
 # Eversor Assassin
 
 **Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 70 | 70 | 45 (8) | 45 (8) | 58 | 30 | 52 | 50 | 01 | 24 | 5/10/15/30 | Best craftsmanship synskin bodyglove (AP 3, All) with integrated infa-red goggles, micro-bead, rebreather, and respirator system | — |
+| DH2 | 70 | 75 | 45 (7) | 44 (7) | 58 | 30 | 52 | 50 | 01 | 24 | 5/10/15/30 | 3 all | 33 |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.)
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -49,7 +61,7 @@ sources:
 | Executor Pistol with Needles | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | Accurate, Toxic |
 | Melta-bombs | — | — | — | 6d10 E | 12 | — | — | Blast (2), Fire |
 
-### Special rules
+#### Special rules
 
 **Temple Assassin:** See page 91. The Eversor possesses the Temple Assassin Ascended Trait.
 
@@ -64,8 +76,67 @@ sources:
 
 _Source: DH1 Ascension, p. 199_
 
-## Description
+### Description
 
 The Officio Assassinorum maintains several Temples of assassins, each specialising in a different art of dealing death. The Vindicare Temple, for example, specialises in more traditional assassinations, such as the sudden shock of an unseen sniper’s bullet. On the other hand, the shapeshifting agents of the Callidus Temple train in infiltrating the organisations of the enemy, disrupting their tactics and guiding them to ruin, before decapitating their leadership with an unexpected strike. However, even amongst them, the Eversor Temple stands apart. There is nothing subtle or secretive about an Eversor Assassin. In fact, they often represent the antithesis of how an assassin normally operates. Each Eversor is a highly trained, mind-wiped killing machine, trained to kill as quickly and brutally as possible. The assassins themselves have been mindprogrammed to the point where there is nothing human left in them; they are simply berserker killers. They must be stowed in cryo-tubes between missions, because they are just as likely to slay allies as enemies. Eversors are used in shock attacks, dispatched to rip the heart out of cults or heretical organisations and leave nothing but terror in their wake. Though they have the ability of great stealth, they do not eliminate their targets with any subtlety. With power-sword, neuro-gauntlet, Executor pistol, combat drugs, and melta-bombs, they dispatch their targets in the most horrific and destructive way possible. Even if they are slain, their bodies explode in a wash of bio-toxins and acids, eliminating everyone nearby. Though Eversor Assassins are normally used against the Imperium’s enemies, certain members of the Inquisition have dispatched them against their fellows whom they suspect have gone rogue. The Eversor is perfect for such dark deeds; it is as unquestioning in its orders as it is frighteningly competent.
 
 _Source: DH1 Ascension, p. 199–200_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 70 | 75 | 45 (7) | 44 (7) | 58 | 30 | 52 | 50 | 01 | 12 |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 24
+
+**Threat:** 33
+
+**Armour:** 3 on all locations, total defence 10
+
+**Skills:** Athletics (S) +30, Awareness (Per) +20, Dodge (Ag) +20, Operate (Ag) +20, Security (Int) +20, Stealth (Ag) +20, Tech-Use (Int) +20
+
+**Talents:** [Deathdealer](../talents/deathdealer.md) (Melee), [Constant Vigilance](../talents/constant-vigilance.md), Temple Assassin, [Unarmed Specialist](../talents/unarmed-specialist.md), [Two-Weapon Master](../talents/two-weapon-master.md) (Melee, Ranged), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged), [Weapon Training](../talents/weapon-training.md) (Exotic [Executor Pistol], Power)
+
+**Traits:** [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (3)
+
+**Gear:** Eversor helmet (preysense goggles, micro-bead, rebreather, and respirator), 4 reloads for Executor Pistol (two of each ammo type), Eversor combat drugs, sentinel array, magnoculars, personal medi-kit, pict-recorder, vox-caster, synskin bodyglove
+
+**Fate Points:** 2
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Executor Pistol (Bolt)](../weapons/executor-pistol-bolt.md) | Pistol | 30m | S/2/– | 1d10+5 (X) | 4 | 8 | 1 Full | Tearing |
+| [Executor Pistol (Needle)](../weapons/executor-pistol-needle.md) | Pistol | 30m | S/–/– | 1d10 (R) | 0 | 6 | 1 Full | Accurate, Felling (1), Toxic (5) |
+| [Neuro-Gauntlet](../weapons/neuro-gauntlet.md) | Melee | — | — | 1d10+10 (R) | 8 | — | — | Tearing, Toxic (3) |
+| [Power Sword](../weapons/power-sword.md) | Melee | — | — | 1d10+8 (E) | 6 | — | — | Balanced, Power Field |
+| Melta Bombs | Explosive | — | — | 6d10 (E) | 12 | — | — | Blast (2), Flame, Melta |
+
+#### Special rules
+
+**Temple Assassin:** An Imperial Assassin has supreme physical and martial training, allowing him to re-roll on any Acrobatics or Athletics tests. Additionally, he has a number of additional Reactions each round equal to his Agility bonus (5) that can only be used to make Evasion tests. He can still only attempt to Evade a given attack once. At the GM’s discretion, this talent also allows him to attempt Evasion tests when they might not otherwise be possible, letting him Dodge massive explosions, a descending Warlord Titan’s foot, or an invisible psychic attack.
+
+**Eversor Combat Drugs:** The Eversor has autorig injectors filled with potent combat drugs designed to boost his performance. These injectors use minute amounts of extremely potent drugs (meaning he does not run out of drugs unless cut off from supplies for months). If he is ever killed, his body explodes from the biotoxins erupting from his metabolism, inflicting 2d10+5 Energy damage with the Blast (5) and Toxic qualities. At the beginning of each of his turns, he may choose one of the following effects:
+
+- **Hyper-metabolics:** The Eversor can perform one additional Full Action (or two additional Half Actions) this turn. He can still only perform one action with the Attack subtype this turn.
+- **Berserker-Slaught:** The Eversor gains the Brutal Charge (3) trait until the end of his turn. Until the end of his turn, whenever he uses the Charge action, he inflicts 1 additional hit on a target in range per degree of success after the first on the Weapon Skill test.
+- **Auto-coagulants:** He makes a Challenging (+0) Toughness test. If he succeeds, he immediately removes 4 damage.
+- **Shock-stims:** The Eversor ignores all penalties from Fatigue, Critical Effects, or being Heavily Damaged until the end of the turn. ††Sentinel Array: This highly advanced sensor pack is tied directly into the Eversor’s brain, and combines motion trackers, heat sensors, and other target acquisition systems. While active, the user gains +30 to Awareness tests and the Unnatural Senses (50m) trait, can “see” in all directions, and can detect targets through walls, undergrowth, trees, or other obstructions. Solid walls at least one metre thick (and without openings) block the array. The user may also use the array to “lock on” to a specific target as a Half Action (or he may load a specific bio-metric readout into the array beforehand, in which case the array locks on automatically). The array can track that target up to 100m away, and always distinguishes between it and other targets. Due to the mental strain caused by this invasive device, when activated, the user must immediately make an Ordinary (+10) Willpower test. Should he fail, he suffers 1 level of Fatigue.
+
+_Source: DH2 Core Rulebook, p. 299_
+
+### Description
+
+**Influence Minimum:** 60
+
+**Influence Cost:** 11
+
+Peer (Officio Assassinorum) talent lowers Influence Cost by 2.
+
+The Officio Assassinorum maintains several Temples of assassins, each dedicated to a different art of dealing death. While other temples specialise in infiltration or long-ranged death, the Eversor Temple utilises unparalleled violence to leave a message for all those who would threaten the Imperium. Eversors are used in shock attacks, dispatched to rip the heart out of cults or heretical factions and leave nothing but terror in their wake. They are highly-trained, mind-wiped death machines, crafted to kill as quickly and brutally as possible. They have been neuro-programmed to such an extent that there is little humanity left in them save the darkest vestiges of a berserk killing machine. As likely to eviscerate their allies as their enemies, each Eversor must be imprisoned in cryo-tubes between missions, their bodies kept in a state of imposed stasis while their minds burn with dreams of slaughter and mayhem.
+
+_Source: DH2 Core Rulebook, p. 299_

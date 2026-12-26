@@ -4,12 +4,13 @@ slug: juggernaut-of-khorne
 type: creature
 created: 2026-12-25
 updated: 2026-12-26
-lines: [dh1, bc]
-tags: [creature, daemons-of-khorne, line-dh1, line-bc]
+lines: [dh1, bc, dh2]
+tags: [creature, daemons-of-khorne, line-dh1, line-bc, line-dh2]
 sources:
   - "dh1/dh1-creatures-anathema p121"
   - "dh1/dh1-daemon-hunter p101"
   - "bc/bc-core-rulebook p356"
+  - "dh2/dh2-enemies-beyond p109"
 ---
 
 # Juggernaut of Khorne
@@ -23,6 +24,7 @@ sources:
 | DH1 Creatures Anathema | 45 | — | 55 (10) | 55 (10) | 22 | 15 | 15 | 40 | 15 | 20 | 6/12/18/36 | None (All 6) | Malleus Majoris |
 | DH1 Daemon Hunter | 45 | — | 55 (10) | 55 (10) | 22 | 15 | 15 | 40 | 15 | 20 | 6/12/18/36 | None (All 6) | Malleus Majoris |
 | BC | 45 | 01 | 55 (10) | 55 (10) | 22 | 15 | 18 | 40 | 15 | 20 | 6/12/18/36 | Natural Armour (6 All) | Elite |
+| DH2 | 45 | — | 55 (10) | 55 (10) | 22 | 15 | 18 | 40 (5) | 15 | 20 | 6/12/18/36 | 6 all | Elite, 20 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -159,3 +161,49 @@ The warforges of Khorne are hellish places of toil and flame, blood and death. T
 To master a Juggernaut is no small task, as the rider must possess undeniable martial prowess. Some have chosen to subdue the beast in single combat so that they might reforge the armoured backs of the Juggernaut to form the saddle. The devotee of the Blood God must constantly overcome the insatiable lust for violence possessed by the behemoth. It is the greatest of Khorne’s soldiers who know when and where to unleash this beast’s violent hate. Matched together, rider and steed, their capacity for destruction is staggering.
 
 _Source: BC Core Rulebook, p. 356_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 45 | — | 55 (10) | 55 (10) | 22 | 15 | 18 | 40 (5) | 15 | — |
+
+**Movement:** 6/12/18/36
+
+**Wounds:** 20
+
+**Threat:** 20
+
+**Armour:** 6 on all locations, total defence 16
+
+**Skills:** Awareness (Per) +20
+
+**Talents:** [Devastating Assault](../talents/devastating-assault.md), [Frenzy](../talents/frenzy.md), [Hammer Blow](../talents/hammer-blow.md), [Iron Jaw](../talents/iron-jaw.md), [Thunder Charge](../talents/thunder-charge.md)
+
+**Traits:** [Baneful Presence](../traits/baneful-presence.md) (10), [Berserk Charge](../traits/berserk-charge-trait.md), [Bestial](../traits/bestial.md), [Blood for the Blood God](../traits/blood-for-the-blood-god.md), [Brutal Charge](../traits/brutal-charge.md) (4), [Daemonic](../traits/daemonic.md) (5), [Dark-sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (3), [From Beyond](../traits/from-beyond.md), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Natural Armour](../traits/natural-armour.md) (6), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (5), [Stampede](../traits/stampede.md), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (5), [Unnatural Willpower](../traits/unnatural-characteristic.md) (1), [Warp Instability](../traits/warp-instability.md)
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Horns and Hooves | Melee | 1d10+10 (I) | 2 | Concussive (2), Felling (4) |
+
+#### Special rules
+
+**Bloodcrushers:** Bloodletters, Heralds of Khorne, and even some mortals who have gained the Blood God's favour may be granted a Juggernaut to use as a mount. If the rider ever fails the special Wrangling use of the Survival skill test to control its Juggernaut steed, the beast automatically becomes Frenzied per the Frenzy talent (see page 127 of the Dark Heresy Core Rulebook). During each of its turns, it must perform a Charge action towards the nearest character, friend or foe, until its rider restrains it through a successful Survival test.
+
+_Source: DH2 Enemies Beyond, p. 109_
+
+### Description
+
+Possibly the most ferocious and devastating of all Khorne’s creations, Juggernauts are rumbling masses of flesh, bone, and brass that hit with such immense impact that they push battle tanks aside and split fortified positions in two. An amalgamation of daemonic flesh and mechanical devices, Juggernauts are nearly unstoppable in their assault and virtually impervious to the pitiful strikes of anyone foolish enough to stand in their way.
+
+Juggernauts smoke and steam with an unquenchable rage that always drives them to attack whatever comes near them, even other Daemons. Not martially skilful like Bloodletters or nimble like Flesh Hounds, each Juggernaut fights by overwhelming its opponent with its inordinate bulk and crushing charge. Only properly-warded defences or the specially-trained warriors of the Grey Knights can ever hope to stand up to a full stampede from a herd of these daemonic battering rams.
+
+Some Juggernauts enter battle with a Bloodletter upon their back. Referred to as Bloodcrushers, they are the ultimate form of shock cavalry, combining the unrestrained fury of a Juggernaut with the expert martial prowess and weaponry of Khorne’s favoured foot soldiers. Sometimes Khorne gifts a Juggernaut to a great Herald or even a mortal champion, granting them the chance at entering the fray before their followers so that they might reap more skulls in the Blood God’s name. Although mass mind scrubbing efforts and even mass executions have stymied the terrible truth of the seven Crimson Incursions, the Askellian Ordo Malleus remains unable to completely block these events from recorded history. One of the more persistent images from these dark events is the memory of massed Bloodcrusher assaults. In fact, some of the most highly valued—and proscribed—artwork in the sector depicts some of these horrific attacks, sometimes in such detail that many claim to hear the screams of the dying amid the thundering hooves of their murderers.
+
+As with the recorded instances of summoned Flesh Hounds, there are very few examples of Askellian cults successfully summoning Juggernauts. In the minds of many Inquisitors this is for the best, as Juggernauts are even more uncontrollable than Bloodletters and would undoubtedly kill thousands in a wild rampage before returning to the Warp.
+
+_Source: DH2 Enemies Beyond, p. 109_

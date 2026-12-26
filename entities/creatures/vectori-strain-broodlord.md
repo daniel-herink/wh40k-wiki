@@ -3,7 +3,7 @@ title: "Vectori-Strain Broodlord"
 slug: vectori-strain-broodlord
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [creature, tyranids, line-dw]
 sources:
@@ -47,7 +47,7 @@ sources:
 
 **Alpha Genestealer:** Vectori-strain Genestealers have a constant telepathic link with each other which can function clearly and without restriction (such as from intervening objects or other forms of shielding) up to one kilometre. This allows them to communicate with one another and pass information to nearby Genestealers quickly and quietly. A Broodlord at the heart of this telepathic link can track its foes with the senses of many and employs its greater intellect to coordinate and command the lesser Genestealers. As long as the Broodlord is conscious and within range, the entire brood gains a +20 bonus on all Awareness and Tracking Tests, and allows the GM to roll twice and pick the highest when randomly determining the number of Genestealers present in an Encounter.
 
-**Genestealer’s Kiss:** A Genestealer possesses an ovipositor within its maw that implants the alien’s genetic code into its victims. This seeds the host’s body with a parasite that will grow into a monstrous hybrid creature, mixing the genes of the Genestealer and the host. Over a number of generations, these hybrids will give birth to more hybrids until eventually a new Genestealer is born. A host can resist such an implantation, but only if they pass a Challenging (+0) Toughness Test as soon as it occurs. Once infected, the host becomes beholden to the Genestealer which infected it (and through their Brood Telepathy, that Genestealer’s entire brood), and it protects and nurtures the progeny it carries as if it were its own child. Special treatments known to the Deathwatch and the robust physiology of the Adeptus Astartes ensure that Deathwatch [Space Marines](../creatures/space-marine.md) are immune to this effect and will automatically pass any Toughness Tests to resist being so infected.
+**Genestealer’s Kiss:** A Genestealer possesses an ovipositor within its maw that implants the alien’s genetic code into its victims. This seeds the host’s body with a parasite that will grow into a monstrous hybrid creature, mixing the genes of the Genestealer and the host. Over a number of generations, these hybrids will give birth to more hybrids until eventually a new Genestealer is born. A host can resist such an implantation, but only if they pass a Challenging (+0) Toughness Test as soon as it occurs. Once infected, the host becomes beholden to the Genestealer which infected it (and through their Brood Telepathy, that Genestealer’s entire brood), and it protects and nurtures the progeny it carries as if it were its own child. Special treatments known to the Deathwatch and the robust physiology of the Adeptus Astartes ensure that [Deathwatch Space Marines](../creatures/deathwatch-space-marine.md) are immune to this effect and will automatically pass any Toughness Tests to resist being so infected.
 
 _Source: DW Ark of Lost Souls, p. 133_
 

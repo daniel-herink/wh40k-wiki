@@ -4,8 +4,8 @@ slug: daemons-unaligned
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-26
-lines: [dh1, rt, dw, bc, ow]
-tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
+lines: [dh1, rt, dw, bc, ow, dh2]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "bc/bc-core-rulebook"
   - "bc/bc-tome-of-decay"
@@ -24,6 +24,9 @@ sources:
   - "dh1/dh1-haarlock-s-legacy-03-dead-stars"
   - "dh1/dh1-purge-the-unclean"
   - "dh1/dh1-the-radical-s-handbook"
+  - "dh2/dh2-core-rulebook"
+  - "dh2/dh2-enemies-beyond"
+  - "dh2/dh2-forgotten-gods"
   - "dw/dw-arkoflostsouls"
   - "dw/dw-corerulebook"
   - "ow/ow-enemies-of-the-imperium"
@@ -49,7 +52,7 @@ sources:
 - [Burning One](../creatures/burning-one.md) (DH1)
 - [Cackling Abomination](../creatures/cackling-abomination.md) (BC)
 - [Corrupted Hexalid](../creatures/corrupted-hexalid.md) (DH1)
-- [Daemon Prince](../creatures/daemon-prince.md) (DW, OW)
+- [Daemon Prince](../creatures/daemon-prince.md) (DW, OW, DH2)
 - [Daemonhost](../creatures/daemonhost.md) (DH1)
 - [Daemonic Ammunition](../creatures/daemonic-ammunition.md) (DH1)
 - [Decimator](../creatures/decimator.md) (BC)
@@ -58,7 +61,7 @@ sources:
 - [Ebon Geist](../creatures/ebon-geist.md) (RT)
 - [Forgefiend](../creatures/forgefiend.md) (RT)
 - [Forgefiend/Maulerfiend](../creatures/forgefiend-maulerfiend.md) (BC)
-- [Fury of Chaos](../creatures/fury-of-chaos.md) (DH1, DH1, RT, DW, BC)
+- [Fury of Chaos](../creatures/fury-of-chaos.md) (DH1, DH1, RT, DW, BC, DH2)
 - [Genatorium Daemon](../creatures/genatorium-daemon.md) (DH1)
 - [Gibbering Mass](../creatures/gibbering-mass.md) (BC)
 - [Heldrake](../creatures/heldrake.md) (RT, BC)
@@ -79,21 +82,25 @@ sources:
 - [Shale Crows](../creatures/shale-crows.md) (DH1)
 - [Skin Taker (Warp Daemon)](../creatures/skin-taker-warp-daemon.md) (DH1)
 - [Soul Grinder](../creatures/soul-grinder.md) (BC)
-- [Spawn of Chaos](../creatures/spawn-of-chaos.md) (DH1)
+- [Spawn of Chaos](../creatures/spawn-of-chaos.md) (DH1, DH2)
 - [Splinter Shade](../creatures/splinter-shade.md) (DH1)
 - [Statue of the Dark Lament](../creatures/statue-of-the-dark-lament.md) (RT)
+- [Thrice-Bound Daemonhost](../creatures/thrice-bound-daemonhost.md) (DH2)
 - [Unclean Spirit](../creatures/unclean-spirit.md) (DH1)
 - [Veiled Deceit](../creatures/veiled-deceit.md) (RT)
 - [Walking Nightmare](../creatures/walking-nightmare.md) (RT)
 - [Warp Beast](../creatures/warp-beast.md) (DH1)
 - [Warp Spectre](../creatures/warp-spectre.md) (DH1)
+- [Warpwhisp](../creatures/warpwhisp.md) (DH2)
 
 ## Named characters
 
+- [Daemon Prince Suvfaeras](../npcs/daemon-prince-suvfaeras.md) (DH2)
 - [Daemonhost Moy](../npcs/daemonhost-moy.md) (DH1)
 - [Hedrodal](../npcs/hedrodal.md) (DH1)
 - [Malessence](../npcs/malessence.md) (DH1)
 - [Mirror Daemon](../npcs/mirror-daemon.md) (DH1)
+- [The Daemonhost Suvfaeras](../npcs/the-daemonhost-suvfaeras.md) (DH2)
 - [The Dei-Phage](../npcs/the-dei-phage.md) (DH1)
 - [The False Saint](../npcs/the-false-saint.md) (DH1)
 - [The Skae-Thing](../npcs/the-skae-thing.md) (DH1)

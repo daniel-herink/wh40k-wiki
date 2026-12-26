@@ -1,0 +1,59 @@
+---
+title: "Pravosian Adjudicator"
+slug: pravosian-adjudicator
+type: creature
+created: 2026-12-26
+updated: 2026-12-26
+lines: [dh2]
+tags: [creature, people-of-the-imperium, line-dh2]
+sources:
+  - "dh2/dh2-enemies-within p118"
+---
+
+# Pravosian Adjudicator
+
+**Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
+
+## Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 43 | 46 | 35 | 33 | 40 | 45 | 43 | 31 | 47 | — |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 16
+
+**Threat:** 7
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | — | 2 | 2 | 2 | 2 | 2 |
+| Total defence | 3 | 5 | 5 | 5 | 5 | 5 |
+
+**Skills:** Acrobatics (Ag), Awareness (Per) +10, Charm (Fel) +10, Deceive (Fel) +10, Dodge (Ag), Linguistics (High Gothic) (Int), Medicae (Int), Parry (WS), Scrutiny (Per) +10, Security (Int), Sleight of Hand (Ag), Stealth (Ag)
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Constant Vigilance](../talents/constant-vigilance.md), [Counter Attack](../talents/counter-attack.md), [Quick Draw](../talents/quick-draw.md), [Precision Killer](../talents/precision-killer.md)
+
+**Gear:** Absolution capsule (single dose), armoured bodyglove beneath stylish and expensive clothing and jewellery, disguise kit, ornate chrono, vial of gerna ish venom, 2 ammo clips
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| Silenced [Laspistol](../weapons/laspistol.md) | Pistol | 15m | S/2/– | 1d10+1 (E) | 0 | 15 | Half | Compact, Reliable, Silencer |
+| Poisoned Mono-Stiletto | Melee | 5m | — | 1d5+4 (R) | 0 | — | — | Toxic (3), Thrown |
+
+### Special rules
+
+**Deceitful Aspect:** An Adjudicator scores 2 additional degrees of success on successful tests to avoid notice, hide, or avoid suspicion when he is part of a group.
+
+_Source: DH2 Enemies Within, p. 118_
+
+## Description
+
+A Pravosian Adjudicator is an agent of the Court who specialises in various acts of covert assassination, espionage, and counterintelligence. He is also master of the social and political niceties that characterise the Saturnal Court, a trait that allows him to glide undetected amidst the profligate nobility. The powerful houses of Snope’s World employ such an individual to advance their incessant schemes of intrigue and misdirection, as well as safeguard themselves from the many hazards of genteel life within the gleaming Platinal Palace.
+
+As per his profession, a Pravosian Adjudicator is absolutely dedicated to the secrecy of his employer, and few ever have reason to contact one directly. Instead, the agent receives his fees and instructions via a formalised system of compensation and collaboration, using pre-established covert networks and clandestine organisations. In addition to protecting his benefactor’s persona, this system has the added benefit of making the agent a more effective tool of subterfuge, as none can say for certain whether an agent’s orders are compromised before their delivery.
+
+_Source: DH2 Enemies Within, p. 118_

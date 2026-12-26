@@ -4,11 +4,12 @@ slug: arco-flagellant
 type: creature
 created: 2026-12-26
 updated: 2026-12-26
-lines: [dh1]
-tags: [creature, servitors-and-servo-skulls, line-dh1]
+lines: [dh1, dh2]
+tags: [creature, servitors-and-servo-skulls, line-dh1, line-dh2]
 sources:
   - "dh1/dh1-disciples-of-the-dark-gods p40"
   - "dh1/dh1-blood-of-martyrs p123"
+  - "dh2/dh2-enemies-within p41"
 ---
 
 # Arco-flagellant
@@ -21,6 +22,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Disciples of the Dark Gods | 40 | — | 40 (8) | 40 | 30 (6) | 10 | 20 | 40 | — | 25 | 6/12/18/36 | Machine plating (Head 2, Arms 2, Body 3, Legs 2) | Hereticus Minoris |
 | DH1 Blood of Martyrs | 40 | — | 40 (8) | 40 (8) | 40 | 10 | 20 | 40 | — | 25 | 8/16/24/48 | Head 3, Arms 3, Body 3, Legs 3 | — |
+| DH2 | 53 | 04 | 40 (7) | 38 (6) | 45 (7) | 10 | 41 | 20 | 02 | 30 | 7/14/21/42 | 2 Head/Arms/Legs, 3 Body | 18 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -175,3 +177,61 @@ _Source: DH1 Blood of Martyrs, p. 123_
 For those heretics found guilty of heresies of insufficient severity to warrant immediate execution, there is another fate in store: arco-flagellation. An arco-flagellant undergoes an extended program of surgical modification, including muscle grafts, combat drug injections, and cyberneticallyimplanted weaponry. At the same time, the subject’s mind is reconditioned to turn him into a berserk killing machine who seeks only to destroy enemies of the Emperor. Normally, an arco-flagellant is kept calm through the use of a sealed pacifier helmet. The helmet floods the arcoflagellant’s senses with sacred images and songs, which renders the arco-flagellant virtually unresponsive to outside stimuli. However, once the proper activation word is given, the sensory input stops and a cocktail of combat drugs and stimulants are pumped in the arco-flagellant’s body, turning the once-passive cyborg into a frightening and fearless combatant that exists only to destroy everything it sees. The use of a deactivation word will cause the arco-flagellant to shut down and resume its passive state. The arco-flagellant profile presents both the passive and active modes. Wounds suffered in one mode are carried over to the other. Thus, it’s possible for an arco-flagellant in active mode to suffer sufficient wounds to cause it to collapse once it reverts to passive mode.
 
 _Source: DH1 Blood of Martyrs, p. 123_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 53 | 04 | 40 (7) | 38 (6) | 45 (7) | 10 | 41 | 20 | 02 | — |
+
+**Movement:** 7/14/21/42
+
+**Wounds:** 30
+
+**Threat:** 18
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | 2 | 2 | 2 | 3 | 2 | 2 |
+| Total defence | 8 | 8 | 8 | 9 | 8 | 8 |
+
+**Skills:** Awareness (Per) +10
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Combat Master](../talents/combat-master.md), [Devastating Assault](../talents/devastating-assault.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Attack](../talents/lightning-attack.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Shock), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Master](../talents/two-weapon-master.md) (Melee), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee), [Unnatural Strength](../traits/unnatural-characteristic.md) (3), [Unnatural Agility](../traits/unnatural-characteristic.md) (3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (3)
+
+**Traits:** [Dark-sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (1), [Machine](../traits/machine.md) (2), [Mindlock](../traits/mind-lock.md)
+
+**Gear:** Internal micro-bead (to receive/relay instructions only), machine augmentation and plating, numerous chem injectors
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Implanted Chainaxes | Melee | 1d10+11 (R) | 2 | Tearing |
+| Implanted Electro-Flails | Melee | 1d10+9 (R) | 0 | — |
+
+#### Special rules
+
+**Triggered Rage:** While the arco-lagellant is under the control of his pacifier helm, he cannot attack or use any combat abilities— essentially, he is totally passive. Once his primary trigger word has been registered, he immediately is transformed into a killing machine and uses his full array of abilities against his foes. He is returned to his passive state by the second trigger word. Trigger words should be pre-determined before play, though might be tied to only one Acolyte’s vocal inflections if desired, and can be delivered by speech, electronic vox signal, or psychic message.
+
+**Programmed to Kill:** While in his active state, an arco-lagellant must always attack the nearest enemy in melee combat if possible. If he is not engaged with the nearest enemy, he must move towards that enemy and engage it if possible.
+
+**Cannot be Stopped:** While active, an arco-lagellant is immune to Fear, Pinning, Stunning, the effects of Fatigue, and the effects of Critical damage (except those that result in the destruction of limbs or death). When an arco-lagellant returns to passive mode, if he is suffering any Critical damage, he suffers 1d10 additional Energy damage (ignoring Armour and Toughness bonus) as his chemravaged form reacts to his accumulated wounds.
+
+**Chem Overload:** At the end of every round of combat in which the arco-lagellant was in his active state, he must roll 1d10. On a roll of 9, he suffers 2d10 Energy damage (ignoring Armour and Toughness bonus).
+
+_Source: DH2 Enemies Within, p. 41_
+
+### Description
+
+**Influence Minimum:** 35
+
+**Influence Cost:** 6
+
+Peer (Adeptus Ministorum) talent lowers Influence Cost by 1d5 Woe unto the poor unfortunate sentenced to arco-lagellation, one of the more gruesome of the many punishments the Ecclesiarchy inflicts on those deemed heretical or merely intrusive. His body is subjected to excruciating surgeries and augmentations, while his mind is broken and reconstructed into a more pliable state. Vicious whips or other deadly weapons are permanently melded with his arms, and chem-injectors now line his grotesquely muscled shape. Only the pacifier helm welded into his skull keeps him— just barely—under control and able to follow simple commands, through a combination of hymns and harmonies laced with hypno-coded tranquillisms.
+
+Each arco-lagellant has two unique trigger words. The irst deactivates his pacifier helm and causes his injectors to unleash massive doses of stimm, painblockers, muscle enhancers, and other combat drugs, transforming him into a lethal blur of lashing metal and brutal ferocity. While active, few can withstand his fearsome rage and utter disregard for his own survival. The second trigger re-activates his helm, overpowering his mind with soothing sonics as his injectors lood his body with neutralising chems. Docile once more, he can only mindlessly await his next opportunity to repent and kill.
+
+**Weapons:** The arco-lagellant is armed with either a pair of implanted chainaxes or implanted electro-lails.
+
+_Source: DH2 Enemies Within, p. 41_

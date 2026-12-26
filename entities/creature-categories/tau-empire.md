@@ -4,8 +4,8 @@ slug: tau-empire
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-26
-lines: [rt, dw, bc, ow]
-tags: [creature-category, line-rt, line-dw, line-bc, line-ow]
+lines: [rt, dw, bc, ow, dh2]
+tags: [creature-category, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dw/dw-corerulebook p366"
   - "dw/dw-markofthexenos p9"
@@ -32,8 +32,8 @@ sources:
 - [Knarloc](../creatures/knarloc.md) (DW, OW)
 - [Kroot Carnivore](../creatures/kroot-carnivore.md) (DW, DW)
 - [Kroot Hound](../creatures/kroot-hound.md) (DW, DW, BC, OW)
-- [Kroot Mercenary](../creatures/kroot-mercenary.md) (RT, OW)
-- [Kroot Shaper](../creatures/kroot-shaper.md) (DW, DW, BC, OW)
+- [Kroot Mercenary](../creatures/kroot-mercenary.md) (RT, OW, DH2)
+- [Kroot Shaper](../creatures/kroot-shaper.md) (DW, DW, BC, OW, DH2)
 - [Kroot of the Syal Kindred](../creatures/kroot-of-the-syal-kindred.md) (DW)
 - [Krootor](../creatures/krootor.md) (BC)
 - [Krootox](../creatures/krootox.md) (DW, BC, OW)

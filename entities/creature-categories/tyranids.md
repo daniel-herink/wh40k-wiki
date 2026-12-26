@@ -4,8 +4,8 @@ slug: tyranids
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-26
-lines: [dh1, rt, dw, bc, ow]
-tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
+lines: [dh1, rt, dw, bc, ow, dh2]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dw/dw-corerulebook p370"
   - "dw/dw-markofthexenos p34"
@@ -54,6 +54,8 @@ sources:
 - [Vectori-Strain Broodlord](../creatures/vectori-strain-broodlord.md) (DW)
 - [Vectori-Strain Genestealer](../creatures/vectori-strain-genestealer.md) (DW)
 - [Venomthrope](../creatures/venomthrope.md) (DW)
+- [Vouxian Shade](../creatures/vouxian-shade.md) (DH2)
+- [Vouxian Stalker](../creatures/vouxian-stalker.md) (DH2)
 - [Zoanthrope](../creatures/zoanthrope.md) (DW)
 
 ## Named characters

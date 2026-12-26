@@ -3,13 +3,14 @@ title: "Wych"
 slug: wych
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [rt, bc, ow]
-tags: [creature, dark-eldar, line-rt, line-bc, line-ow]
+updated: 2026-12-26
+lines: [rt, bc, ow, dh2]
+tags: [creature, dark-eldar, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "rt/rt-the-soul-reaver p125"
   - "bc/bc-tome-of-excess p97"
   - "ow/ow-core-rulebook p357"
+  - "dh2/dh2-enemies-without p120"
 ---
 
 # Wych
@@ -23,6 +24,7 @@ sources:
 | RT | 48 | 41 | 44 | 36 | 61 (12) | 33 | 45 | 31 | 28 | 10 | 6/12/18/36 | Wychsuit (All 2) | — |
 | BC | 48 | 42 | 38 | 32 | 51 (8) | 34 | 48 | 30 | 46 | 14 | 8/16/24/48 | Wychsuit (All 4) | Troop |
 | OW | 46 | 41 | 33 | 38 | 59 (8) | 34 | 46 | 32 | 45 | 12 | 8/16/24/48 | Wych Suit (3 All) | Troop |
+| DH2 | 48 | 44 | 52 | 45 | 58 (8) | 33 | 33 | 40 | 35 | 13 | 8/16/24/48 | 1 Head, 2 Arms/Body/Legs | Elite, 10 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -167,3 +169,53 @@ _Source: OW Core Rulebook, p. 357_
 For a people as depraved and long-lived as the Dark Eldar, nearly all avenues of entertainment have long-since been explored and exhausted. As such the Dark Eldar are ever scheming, dreaming up new ways to inflict pain, to feel pleasure, or to simply experience something entirely new. One thrill seems never to grow old for the denizens of the Commorragh: combat and murder. The Kabals of the Dark Eldar sponsor cults of Hekatarii, or Wyches, fierce gladiators and masters of the close- quarters kill. Few can match the sheer lust for the kill or the murderous grace of the Wyches. The Hekatarii are almost exclusively female, though the males amongst their number are as vicious and deadly as their female counterparts. While it is exceedingly rare for male Wyches to rise to prominence, they are valued nonetheless for their ability to provide the cult with strong offspring. Lightly armoured and lithe, the Wyches specialise in a wide variety of combat styles, the better to display their martial prowess to the bloodthirsty crowds of Commorragh. That is to say nothing of the sheer practicality of ensuring that each warrior always knows one more way to kill than their victims know to defend against. As such, the Hekatarii are masters of numerous weapons, from wickedly barbed combat knives to long-bladed punch daggers, from elegant chain-flails to slender splinter pistols. Three styles in particular, known for their iconic weapon selections, have become particular favourites among the cults of the Dark City. The Lacerai use cruel swords which separate and extend into long bladed flails capable of lashing past any defences. The Hydrae wear crystal gauntlets of unknown origin, which sprout long vicious spines at the mental commands of their wielder. The Yraqnai employ splitbladed impaler spears and shardnets which electrify those they ensnare. Regardless of their speciality, Wyches imbibe potent combat drugs to increase their strength and agility and to sharpen their senses on the battlefield. Given their prowess and their dedication to the art of slaughter, Wyches are often found fighting alongside their Kabalite counterparts, darting into the thick of combat to cut down their foes and bounding from one foe to the next with ease.
 
 _Source: OW Core Rulebook, p. 357_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 48 | 44 | 52 | 45 | 58 (8) | 33 | 33 | 40 | 35 | — |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 13
+
+**Threat:** 10
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | 1 | 2 | 2 | 2 | 2 | 2 |
+| Total defence | 5 | 6 | 6 | 6 | 6 | 6 |
+
+**Skills:** Acrobatics (Ag) +10, Athletics (S) +10, Awareness (Per) +10, Dodge (Ag) +10, Intimidate (S), Parry (WS) +10, Sleight of Hand (Ag), Stealth (Ag) +10
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Leap Up](../talents/leap-up.md), [Sprint](../talents/sprint.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
+
+**Traits:** [Unnatural Agility](../traits/unnatural-characteristic.md) (3)
+
+**Gear:** 4 doses of combat drugs, bodysuit
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Razorflail](../weapons/razorflail.md) | Melee | 1d10+11 (R) | 2 | Flexible |
+| Hydra Gauntlet | Melee | 1d10+9 (R) | 0 | Tearing |
+
+#### Special rules
+
+**Stylish Death:** A Wych gains a +10 bonus to Weapon Skill tests against any enemy she has not attacked since the beginning of her last turn.
+
+_Source: DH2 Enemies Without, p. 120_
+
+### Description
+
+The Hekatarii, as the Wyches of Commorragh refer to themselves, are skilled killers without peer in Dark Eldar society. Predominantly female, the Wych Cults make killing an art form, bringing an inhuman grace to their slaughter. The cults maintain bloody gladiatorial arenas throughout the cities of the Dark Eldar, where they hone their craft while putting on elaborate shows for the masses. The Kabals watch these spectacles with great interest, always looking for the best to join their ranks on their raids against the outside world.
+
+All Wyches take great pride in their beauty, and consider battle a chance to show off their art and appearance. Their skin-tight bodysuits have very little armour and often have large areas of exposed flesh. The Wyches consider their skill to be more than adequate to keep them alive, and that armour would simply slow them down. Wyches use many varieties of potent combat drugs and other stimulants to enhance their mind and bodies in battle. These drugs allow them to reach new heights of skill, spinning and flipping their way through battle lines even when massively outnumbered. The dance of death performed by a Wych is a terrifyingly beautiful sight, with few if any survivors.
+
+When Wyches enter battle, each is equipped with either a pair of razorflails, or a pair of hydra gauntlets.
+
+_Source: DH2 Enemies Without, p. 120_

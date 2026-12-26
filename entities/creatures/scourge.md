@@ -3,13 +3,14 @@ title: "Scourge"
 slug: scourge
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [rt, ow]
-tags: [creature, dark-eldar, line-rt, line-ow]
+updated: 2026-12-26
+lines: [rt, ow, dh2]
+tags: [creature, dark-eldar, line-rt, line-ow, line-dh2]
 sources:
   - "rt/rt-the-soul-reaver p127"
   - "ow/ow-enemies-of-the-imperium p89"
   - "ow/ow-enemies-of-the-imperium p90"
+  - "dh2/dh2-enemies-without p121"
 ---
 
 # Scourge
@@ -22,6 +23,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT | 42 | 48 | 46 | 30 | 55 (10) | 33 | 48 | 36 | 32 | 10 | 5/10/15/30 (Walking), 12/24/36/72 (Flying) | Ghostplate (All 6, PR 20) | — |
 | OW | 46 | 51 | 45 | 42 | 58 (8) | 36 | 52 | 37 | 41 | 13 | 8/16/24/48 | Ghostplate armour (6 All) | Elite |
+| DH2 | 44 | 44 | 50 | 45 | 55 (8) | 36 | 42 | 40 | 29 | 12 | 8/16/24/48 | 4 all | Troop, 14 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -136,3 +138,46 @@ Like almost all Dark Eldar, Scourges see little value in giving prey-beasts a ch
 Scourges rarely stay in one place for long, using their superior mobility to fly from one piece of elevated cover to another while peppering their enemies with fire. When possible, Scourges prefer to shoot at targets who cannot shoot back and withdraw while firing if the enemy attempts to close the gap. Like most Dark Eldar, Scourges to not always attempt to kill their foes outright, instead seeking to debilitate them by shooting off limbs other less necessary body-parts—although the heavier weapons they carry often annihilate their targets too thoroughly to allow for such extended torment.
 
 _Source: OW Enemies of the Imperium, p. 89–90_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Troop
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 44 | 44 | 50 | 45 | 55 (8) | 36 | 42 | 40 | 29 | — |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 12
+
+**Threat:** 14
+
+**Armour:** 4 on all locations, total defence 8
+
+**Skills:** Acrobatic (Ag) +10, Awareness (Per) +10, Deceive, Dodge (Ag), Inquiry (Fel) +10, Scrutiny (Per), Stealth (Ag)
+
+**Talents:** Acrobatics, [Assassin Strike](../talents/assassin-strike.md), [Bulging Biceps](../talents/bulging-biceps.md), [Catfall](../talents/catfall.md), [Hip Shooting](../talents/hip-shooting.md), [Leap Up](../talents/leap-up.md), [Preternatural Speed](../talents/preternatural-speed.md), [Quick Draw](../talents/quick-draw.md)
+
+**Traits:** [Dark-sight](../traits/dark-sight.md), [Flyer](../traits/flyer.md) (8), [Unnatural Agility](../traits/unnatural-characteristic.md) (3)
+
+**Gear:** Armoured bodysuit, various grisly trophies
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Shardcarbine](../weapons/shardcarbine.md) | Basic | 60m | S/3/5 | 1d10+2 (R) | 3 | 150 | 2 Full | Storm, Toxic (1) |
+| Poisoned Blade | Melee | — | — | 1d5+8 (R) | 2 | — | — | Toxic (2) |
+
+#### Special rules
+
+**Deadly Dive:** A Scourge adds half his Agility bonus (rounded up) to damage he inflicts against Surprised opponents.
+
+_Source: DH2 Enemies Without, p. 121_
+
+### Description
+
+Sailing into battle on flesh-crafted wings grafted to them by the Haemonculi, Scourges are assassins and messengers of the Kabals able to gain access to areas others cannot. In Dark Eldar society, Scourges occupy a vital role, carrying missives between factions; it is said that killing a Scourge is a serious crime in Commorragh. On the battlefield, Scourges are deadly sights to behold. Dropping in from on high, they bring a remarkably powerful array of infantry weapons against a foe, and can quickly disrupt an enemy’s line. Scourges are found with many raiding parties, and are often encountered by Acolytes as advance scouts of a Dark Eldar force.
+
+_Source: DH2 Enemies Without, p. 121_

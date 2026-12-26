@@ -4,8 +4,8 @@ slug: servitors-and-servo-skulls
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-26
-lines: [dh1, rt, dw, bc, ow]
-tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
+lines: [dh1, rt, dw, bc, ow, dh2]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "bc/bc-broken-chains-high-res"
   - "bc/bc-core-rulebook"
@@ -24,6 +24,8 @@ sources:
   - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh1/dh1-the-lathe-worlds"
   - "dh1/dh1-the-radical-s-handbook"
+  - "dh2/dh2-core-rulebook"
+  - "dh2/dh2-enemies-within"
   - "dw/dw-achilusassault"
   - "dw/dw-corerulebook"
   - "dw/dw-emperorprotects"
@@ -41,13 +43,13 @@ sources:
 
 - [Arachnae Servitor](../creatures/arachnae-servitor.md) (DH1)
 - [Arbites Verispex Observation Skull](../creatures/arbites-verispex-observation-skull.md) (DH1)
-- [Arco-flagellant](../creatures/arco-flagellant.md) (DH1, DH1)
+- [Arco-flagellant](../creatures/arco-flagellant.md) (DH1, DH1, DH2)
 - [Battle Servitor](../creatures/battle-servitor.md) (RT, DW)
 - [C.A.T. Unit](../creatures/c-a-t-unit.md) (DH1)
 - [Calligraphus Servitor](../creatures/calligraphus-servitor.md) (DH1)
 - [Cargo Servitor](../creatures/cargo-servitor.md) (DH1)
 - [Cherubim](../creatures/cherubim.md) (DH1)
-- [Combat Servitor](../creatures/combat-servitor.md) (DH1)
+- [Combat Servitor](../creatures/combat-servitor.md) (DH1, DH2)
 - [Communications Servitor](../creatures/communications-servitor.md) (DH1)
 - [Contego-Pattern Bomb Disposal Servitor](../creatures/contego-pattern-bomb-disposal-servitor.md) (DH1)
 - [Corrupted Servitor](../creatures/corrupted-servitor.md) (DW)
@@ -77,22 +79,24 @@ sources:
 - [Murderous Cherubim](../creatures/murderous-cherubim.md) (DH1)
 - [Nikaea’s Servitor](../creatures/nikaeas-servitor.md) (DH1)
 - [Ore Corps 358 Gun-Thrall](../creatures/ore-corps-358-gun-thrall.md) (BC)
-- [Penitent Engine](../creatures/penitent-engine.md) (DH1, DH1)
+- [Penitent Engine](../creatures/penitent-engine.md) (DH1, DH1, DH2)
 - [Praetorian Battle-Servitor](../creatures/praetorian-battle-servitor.md) (DH1)
 - [Remidium-Pattern Medicae Servitor](../creatures/remidium-pattern-medicae-servitor.md) (DH1)
-- [Repair Servitor](../creatures/repair-servitor.md) (DH1)
+- [Repair Servitor](../creatures/repair-servitor.md) (DH1, DH2)
 - [Roche Combat Servitor](../creatures/roche-combat-servitor.md) (DH1)
 - [Roche Ogryn Combat Servitor](../creatures/roche-ogryn-combat-servitor.md) (DH1)
 - [Roche Ogryn Gun Servitor](../creatures/roche-ogryn-gun-servitor.md) (DH1)
 - [Scalpel Familiar](../creatures/scalpel-familiar.md) (DH1)
 - [Serfitor](../creatures/serfitor.md) (DH1)
 - [Servitor](../creatures/servitor.md) (OW)
-- [Servitor Drone](../creatures/servitor-drone.md) (DH1, RT)
+- [Servitor Drone](../creatures/servitor-drone.md) (DH1, RT, DH2)
 - [Servo-Hunter](../creatures/servo-hunter.md) (DH1)
 - [Servo-skull](../creatures/servo-skull.md) (RT, DW)
 - [Sheol-Pattern Murder Servitor](../creatures/sheol-pattern-murder-servitor.md) (DH1)
 - [Sibellus-Pattern Suppressor Servitor](../creatures/sibellus-pattern-suppressor-servitor.md) (DH1)
 - [Spatha-Pattern Combat Servitor](../creatures/spatha-pattern-combat-servitor.md) (DH1)
+- [Subdual Servitor](../creatures/subdual-servitor.md) (DH2)
 - [Tainted Servitor](../creatures/tainted-servitor.md) (BC)
 - [Velox-Pattern Security Servitor](../creatures/velox-pattern-security-servitor.md) (DH1)
+- [Vigilance Servitor](../creatures/vigilance-servitor.md) (DH2)
 - [Vigilies Servitor](../creatures/vigilies-servitor.md) (DH1)

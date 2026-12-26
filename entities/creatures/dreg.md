@@ -3,18 +3,30 @@ title: "Dreg"
 slug: dreg
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dh1]
-tags: [creature, outlaws-and-renegades, line-dh1]
+updated: 2026-12-26
+lines: [dh1, dh2]
+tags: [creature, outlaws-and-renegades, line-dh1, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p339"
+  - "dh2/dh2-core-rulebook p395"
 ---
 
 # Dreg
 
 **Group:** [Outlaws and renegades](../creature-categories/outlaws-and-renegades.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 18 | 18 | 25 | 30 | 30 | 16 | 25 | 20 | 10 | 10 | 3/6/9/18 | — | Hereticus Minima |
+| DH2 | 30 | 25 | 26 | 24 | 32 | 26 | 37 | 28 | 30 | 9 | 3/6/9/18 | — all | Troop, 3 |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.)
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -40,8 +52,46 @@ sources:
 
 _Source: DH1 Core Rulebook, p. 339_
 
-## Description
+### Description
 
 The lowest of the low, dregs, sometimes known as scavvies or wasters, are addicts, degenerates, outcasts, madmen and worse. Utterly desperate, and often ruined in body and mind, some of them can be far more dangerous than any sane man, and willing to do anything for very little payment at all…
 
 _Source: DH1 Core Rulebook, p. 339_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Troop
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 30 | 25 | 26 | 24 | 32 | 26 | 37 | 28 | 30 | — |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 9
+
+**Threat:** 3
+
+**Armour:** none, total defence 2
+
+**Skills:** Survival (Per) +10
+
+**Gear:** Rags, 1d5 human teeth, lice, one pack of cheap lho sticks
+
+| Weapon | Class | Damage | Pen |
+|---|---|---|---|
+| [Knife](../weapons/knife.md) | Melee | 1d5+2 (I) | 0 |
+
+#### Special rules
+
+**Desperate and a Bit Mad:** Whenever a character attempts a skill test to socially interact with the dreg, if the ones digit is 1–5 then the test gains a +20 bonus; on a 6–10, the test suffers a –20 penalty.
+
+_Source: DH2 Core Rulebook, p. 395_
+
+### Description
+
+Dregs are the refuse of hive society, often mad and hooked on chems. They are oathless, either having forsaken their crushing oath-debts or fallen through cracks in the immense hive bureaucracy. In doing so, they have lost any oath-provided shelter or food, and must survive on their own. As they fall lower in deed and spirit, they sink lower in the hive itself, drifting down like sump-water to the dark and terrible hive depths. Many turn to crime in their desperation for obscura or featherdust. Dregs have little to lose, and are often desperate enough to undertake any action, no matter how vile, for the promise of payment or reward.
+
+_Source: DH2 Core Rulebook, p. 395_

@@ -3,18 +3,30 @@ title: "Death Jester"
 slug: death-jester
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [bc]
-tags: [creature, eldar, line-bc]
+updated: 2026-12-26
+lines: [bc, dh2]
+tags: [creature, eldar, line-bc, line-dh2]
 sources:
   - "bc/bc-tome-of-excess p115"
+  - "dh2/dh2-enemies-without p126"
 ---
 
 # Death Jester
 
 **Group:** [Eldar](../creature-categories/eldar.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC | 57 | 61 | 45 | 40 | 58 (8) | 42 | 58 | 59 | 30 | 28 | 8/16/24/48 | Xenos Mesh (3 All) | Elite |
+| DH2 | 67 | 56 | 42 | 36 | 55 (8) | 45 | 55 (7) | 62 | 30 | 18 | 8/16/24/48 | 2 all | Elite, 17 |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Black Crusade
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -44,7 +56,7 @@ sources:
 | [shuriken pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Razor Sharp, Reliable |
 | harlequin blade | Melee | — | — | 1d10+5 R | 0 | — | — | — |
 
-### Special rules
+#### Special rules
 
 **Flip Belt:** The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can re-roll failed Dodge Tests.
 
@@ -52,7 +64,7 @@ sources:
 
 _Source: BC Tome of Excess, p. 115_
 
-## Description
+### Description
 
 These sinister Harlequins dress in sombre blacks and purples decorated with skulls, bones, and the trappings of the grave. As such, Death Jesters are a macabre and fearful sight.
 
@@ -61,3 +73,48 @@ Death Jesters act as the heavy support for a Harlequin Troupe, carrying the leth
 Out of battle, the Death Jesters often keep to themselves, and their pitiless sense of humour and mocking laughter is deeply unsettling. In a performance, Death Jesters often play their namesake, striking down the unwary or the foolish and reminding all that none shall be spared the reaper’s uncaring attention.
 
 _Source: BC Tome of Excess, p. 115_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 67 | 56 | 42 | 36 | 55 (8) | 45 | 55 (7) | 62 | 30 | — |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 18
+
+**Threat:** 17
+
+**Armour:** 2 on all locations, total defence 5
+
+**Skills:** Acrobatics (Ag) +20, Awareness (Per) +20, Charm (Fel) +10, Command (Fel), Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Daemonology) (Int), Scrutiny (Per), Sleight of Hand (Ag) +10, Stealth (Ag) +20
+
+**Talents:** [Combat Master](../talents/combat-master.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Marksman](../talents/marksman.md), [Nowhere to Hide](../talents/nowhere-to-hide.md), [Preternatural Speed](../talents/preternatural-speed.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Autostabilised](../traits/auto-stabilised.md), [Fear](../traits/fear.md) (1), [Unnatural Agility](../traits/unnatural-characteristic.md) (3), [Unnatural Perception](../traits/unnatural-characteristic.md) (2)
+
+**Gear:** Flip belt, Harlequin mask, holo-suit, spectral light Eldar mesh armour
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Shrieker Cannon](../weapons/shrieker-cannon.md) | Heavy | 150m | S/–/8 | 1d10+5 (R) | 4 | 160 | 1 Full | Reliable, Toxic (3) |
+| [Harlequin’s Kiss](../weapons/harlequins-kiss.md) | Melee | — | — | 1d10+8 (R) | 10 | — | — | Felling (4), Tearing |
+
+#### Special rules
+
+**Inescapable Doom:** A Death Jester ignores the normal –20 penalty to his Ballistic Skill imposed for firing at a target who had performed a Run action the current or previous turn.
+
+_Source: DH2 Enemies Without, p. 126_
+
+### Description
+
+Though most Harlequins prefer the graceful mastery of close combat, the margorach, or “Death Jesters,” carry lethal shuriken shrieker cannons into battle. Death Jesters stand somewhat aloof from other Harlequins, and even from each other. They are renowned for their morbid sense of humour—something not often considered an Eldar trait, but one that is appreciated in the dark halls of Commorragh. Their costumes are adorned with skulls, while the death’s head mask is worn as a grim reminder of their role in the dance—the role of death.
+
+During a performance, the Death Jester performs daring feats of escapology and death-defying stunts, while “slaying” the Players who dance around him. In battle he delivers his grim punchlines with relentless volleys from his cannon, felling real enemies with the same ease as those in the Dance Without End.
+
+_Source: DH2 Enemies Without, p. 126_

@@ -3,9 +3,9 @@ title: "Kroot Shaper"
 slug: kroot-shaper
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dw, bc, ow]
-tags: [creature, tau-empire, line-dw, line-bc, line-ow]
+updated: 2026-12-26
+lines: [dw, bc, ow, dh2]
+tags: [creature, tau-empire, line-dw, line-bc, line-ow, line-dh2]
 sources:
   - "dw/dw-markofthexenos p20"
   - "dw/dw-markofthexenos p21"
@@ -15,6 +15,7 @@ sources:
   - "bc/bc-tome-of-blood p79"
   - "ow/ow-enemies-of-the-imperium p99"
   - "ow/ow-enemies-of-the-imperium p100"
+  - "dh2/dh2-enemies-without p104"
 ---
 
 # Kroot Shaper
@@ -29,6 +30,7 @@ sources:
 | DW Rising Tempest | 45 | 35 | 45 (8) | 45 | 50 | 30 | 45 (8) | 40 | 25 | 35 | 5/10/15/30 | Hide Armour (Body 2; Primitive) | — |
 | BC | 45 | 30 | 48 (6) | 40 | 55 (8) | 35 | 46 (6) | 40 | 35 | 18 | 8/16/24/48 | Beast Furs (Body 2) | Elite |
 | OW | 50 | 36 | 45 (6) | 44 | 52 | 35 | 54 (7) | 40 | 28 | 18 | 5/10/15/30 | Hide armour (Body 2) | Elite |
+| DH2 | 50 | 36 | 45 (6) | 44 | 53 | 33 | 54 (7) | 40 | 28 | 18 | 5/10/15/30 | — Head/Arms/Legs, 2 Body | Elite, 14 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -286,3 +288,49 @@ The genesis of the Kroot Shapers stemmed the wild rampage of their species’ un
 Though physically similar to other Kroot, Shapers tend to be slightly larger and stronger than their underlings, and often adorn themselves by dying their quills brilliant colours and wearing trophies, talismans, and magical amulets that display their status among the Kindred. Such is the respect and awe afforded most Shapers that other Kroot would willingly give their lives to protect them, and any who slay a Shaper can expect violent retribution from the fallen Kroot’s kin.
 
 _Source: OW Enemies of the Imperium, p. 99–100_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Elite
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 50 | 36 | 45 (6) | 44 | 53 | 33 | 54 (7) | 40 | 28 | — |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 18
+
+**Threat:** 14
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | — | — | — | 2 | — | — |
+| Total defence | 4 | 4 | 4 | 6 | 4 | 4 |
+
+**Skills:** Acrobatics (Ag), Athletics (S) +10, Awareness (Per) +10, Command (Fel) +10, Dodge (Ag) +10, Stealth (Ag) +20, Survival (Int) +30
+
+**Talents:** [Furious Assault](../talents/furious-assault.md), [Leap Up](../talents/leap-up.md), [Sprint](../talents/sprint.md), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Eater of the Dead](../traits/eaters-of-the-dead.md), [Hyperactive Nymune Organ](../traits/hyperactive-nymune-organ-trait.md), [Kroot Leap](../traits/kroot-leap-trait.md), [Natural Weapons](../traits/natural-weapons.md) (Beak), [Unnatural Perception](../traits/unnatural-characteristic.md) (2), [Unnatural Strength](../traits/unnatural-characteristic.md) (2)
+
+**Gear:** Bandolier of 30 pulse rounds, hide armour, assorted fetishes and talismans
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload |
+|---|---|---|---|---|---|---|---|
+| [Kroot Rifle](../weapons/kroot-rifle.md) | Basic | 110m | S/2/– | 1d10+5 (E) | 1 | 6 | 2 Full |
+| Beak | Melee | — | — | 1d5+6 (R) | 0 | — | — |
+
+#### Special rules
+
+**Elite Mercenary:** A Kroot Shaper can alternatively be equipped with any combination of the weapons from the Kroot Hunting Gear list on page 49, such as a pulse rifle or photon grenades.
+
+_Source: DH2 Enemies Without, p. 104_
+
+### Description
+
+Kroot Shapers lead their tribes both in battle as well as guiding their evolutionary pathways. By selecting the species the Kroot consumes, Shapers can determine what genetic traits are gained.
+
+_Source: DH2 Enemies Without, p. 104_

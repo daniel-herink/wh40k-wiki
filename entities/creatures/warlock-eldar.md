@@ -4,12 +4,13 @@ slug: warlock-eldar
 type: creature
 created: 2026-12-25
 updated: 2026-12-26
-lines: [rt]
-tags: [creature, eldar, line-rt]
+lines: [rt, dh2]
+tags: [creature, eldar, line-rt, line-dh2]
 sources:
   - "rt/rt-lure-of-the-expanse p134"
   - "rt/rt-lure-of-the-expanse p135"
   - "rt/rt-the-navis-primer p121"
+  - "dh2/dh2-core-rulebook p415"
 ---
 
 # Warlock (Eldar)
@@ -22,6 +23,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT Lure of the Expanse | 44 | 48 | 31 | 34 | 54 (10) | 44 | 43 | 52 | 32 | 15 | 5/10/15/30 | Rune Armour (all 6; Special: See below) | — |
 | RT The Navis Primer | 51 | 42 | 34 | 36 | 54 (10) | 44 | 46 | 50 | 39 | 14 | 5/10/15/30 | Eldar Rune Armour (All 6) | — |
+| DH2 | 53 | 46 | 41 | 38 | 42 (7) | 43 | 42 (6) | 47 (7) | 48 | 22 | 7/14/21/42 | 4 Head, 5 Arms/Body/Legs | Master, 35 |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -127,3 +129,61 @@ The Eldar of the Craftworlds live their lives in rigid cycles of intense devotio
 Those who travelled the Path of the Warrior prior to embarking upon the Path of the Seer often become Warlocks. These individuals learn to focus their psychic abilities into weapons that they may wield alongside more traditional armaments. Their combined training enables them to become powerful defenders and leaders for their Craftworld.
 
 _Source: RT The Navis Primer, p. 121_
+
+## Dark Heresy (2nd ed.)
+
+### Profile
+
+**Type:** Master
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel | Ifl |
+|---|---|---|---|---|---|---|---|---|---|
+| 53 | 46 | 41 | 38 | 42 (7) | 43 | 42 (6) | 47 (7) | 48 | 54 |
+
+**Movement:** 7/14/21/42
+
+**Wounds:** 22
+
+**Threat:** 35
+
+| Hit location | Head | Right Arm | Left Arm | Body | Right Leg | Left Leg |
+|---|---|---|---|---|---|---|
+| Armour | 4 | 5 | 5 | 5 | 5 | 5 |
+| Total defence | 7 | 8 | 8 | 8 | 8 | 8 |
+
+**Skills:** Awareness (Per) +10, Dodge (Ag) +20, Forbidden Lore (Psykers, The Warp) (Int) +20, Parry (Ag), Psyniscience (Per) +30
+
+**Talents:** [Bastion of Iron Will](../talents/bastion-of-iron-will.md), [Blademaster](../talents/blademaster.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Strong Minded](../talents/strong-minded.md), [Warp Lock](../talents/warp-lock.md), [Warp Sense](../talents/warp-sense.md)
+
+**Traits:** [Psyker](../traits/psyker.md) (PR 5), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (2), [Unnatural Agility](../traits/unnatural-characteristic.md) (3), [Unnatural Perception](../traits/unnatural-characteristic.md) (2), [Unnatural Willpower](../traits/unnatural-characteristic.md) (3)
+
+**Gear:** Rune armour, runic charms, spirit stone
+
+**Psychic Powers:** [Destructor](../psychic-powers/destructor-power.md) (see below), [Forewarning](../psychic-powers/forewarning.md), [Invisibility](../psychic-powers/invisibility.md), [Mental Fortitude](../psychic-powers/mental-fortitude-power.md), [Misfortune](../psychic-powers/misfortune.md), [Psychic Shriek](../psychic-powers/psychic-shriek.md)
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Shuriken Pistol](../weapons/shuriken-pistol.md) | Basic | 30m | S/3/– | 1d10+4 (R) | 3 | 50 | 1 Full | Razor Sharp, Reliable |
+| [Witchblade](../weapons/witchblade.md) | Melee | — | — | 1d10+10 (R) | 8 | — | — | Balanced, Force |
+
+#### Special rules
+
+**Destructor:** The Warlock draws forth his anger and inner desire for destruction, focusing it as a roiling wave of devastating energy.
+
+- **Action:** Half Action
+- **Focus Power:** Ordinary (+10) Willpower attack test
+- **Range:** 10 metres x psy rating
+- **Sustained:** No
+- **Subtype:** Attack
+
+**Unnatural Speed:** At the start of combat, the Warlock rolls Initiative twice. He then gets two separate turns, one at each Initiative rolled. He receives a new allotment of actions during each of his turns, and he can perform one Action with the Attack subtype in each. Each new turn provides him a Reaction, which is lost if unused before his next turn begins (and so he never has more than one Reaction). All effects that would trigger or cause an effect on the character’s turn only activate on his first turn each round.
+
+_Source: DH2 Core Rulebook, p. 415_
+
+### Description
+
+While Farseers are responsible for guiding a craftworld, its Warlocks concern themselves exclusively with the art of war, and how they might bend their powers toward it. Before pursuing the Path of the Seer, they trod the Path of the Warrior. In battle, these battle-mystics combine martial skill and potent psychic ability. They are deadly swordsmen, wielding a powerful weapon known as a Witchblade. Each also exhibits many strange and terrible psychic powers, capable of annihilating his foes with blasts of Warp energy, or quickening the already-superhuman reflexes of his comrades.
+
+Taking the Path of the Seer also helps Warlocks to better understand the terrible weight of destiny that the Farseers bear, and aid their efforts. Farseers are too vital to a craftworld’s future to risk in any but the direst circumstances, so Warlocks often carry out their plans beyond the craftworld’s bounds. Mandr’thiel frequently tasks Warlocks with leading strike forces, the battle-psykers helping to better ensure the Farseer’s visions come to pass through their own adjustments to the twisting skeins of fate.
+
+_Source: DH2 Core Rulebook, p. 415_

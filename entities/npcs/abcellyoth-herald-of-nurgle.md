@@ -3,7 +3,7 @@ title: "Abcellyoth, Herald of Nurgle"
 slug: abcellyoth-herald-of-nurgle
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, daemons-of-nurgle, line-bc]
 sources:
@@ -49,7 +49,7 @@ sources:
 
 **Cloud of Flies:** Abcellyoth is composed, of and constantly surrounded by, thick clouds of insects. These noxious vermin provide the Daemon with 7 Armour Points of Cover (which fully regenerate at the beginning of each of its Turns). Abcellyoth can see clearly through this barrier and suffers no penalties from the Cloud of Flies.
 
-**Nurgle’s Rot:** A Herald of Nurgle may call upon the Great Corruptor as a Half Action, manifesting this power as though he was a psyker. As a Daemon, a Herald of Nurgle never rolls on the Perils of the Warp but lacking mortal psyker abilities, it always manifests this ability as a Psy Rating 3 effect that requires a roll on the Table 6–2: Psychic Phenomena (see page 210 of the Black Crusade Core Rulebook). The Herald of Nurgle itself, however, is never subject to any negative effects from such rolls. When activated, this power nullifies the Cloud of Flies ability for one Turn as the vermin all swarm Abcellyoth’s target to dispense the Plague Lord’s horrid “blessings.”
+**Nurgle’s Rot:** A [Herald of Nurgle](../creatures/herald-of-nurgle.md) may call upon the Great Corruptor as a Half Action, manifesting this power as though he was a psyker. As a Daemon, a Herald of Nurgle never rolls on the Perils of the Warp but lacking mortal psyker abilities, it always manifests this ability as a Psy Rating 3 effect that requires a roll on the Table 6–2: Psychic Phenomena (see page 210 of the Black Crusade Core Rulebook). The Herald of Nurgle itself, however, is never subject to any negative effects from such rolls. When activated, this power nullifies the Cloud of Flies ability for one Turn as the vermin all swarm Abcellyoth’s target to dispense the Plague Lord’s horrid “blessings.”
 
 **Sickly Influence:** Any creature that is struck by Abcellyoth’s Vomit, Nurgle’s Rot, or melee attacks must make a Difficult (–10) Toughness Test or suffer a –20 penalty to all Tests to attack Abcellyoth until the end of its next Turn.
 
