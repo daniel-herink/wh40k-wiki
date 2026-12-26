@@ -44,7 +44,7 @@
   },
   {
    "name": "Medusae",
-   "group": "Beasts and monsters",
+   "group": "Dark Eldar",
    "book": "rt-thekoronusbestiary",
    "page": 17,
    "stop": "Mukaali"
@@ -121,7 +121,7 @@
   },
   {
    "name": "Ur-Ghul",
-   "group": "Beasts and monsters",
+   "group": "Dark Eldar",
    "book": "rt-thekoronusbestiary",
    "page": 35,
    "stop": "Void Kraken"

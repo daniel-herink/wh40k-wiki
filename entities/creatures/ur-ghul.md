@@ -5,7 +5,7 @@ type: creature
 created: 2026-12-24
 updated: 2026-12-25
 lines: [rt, ow]
-tags: [creature, beasts-and-monsters, line-rt, line-ow]
+tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
   - "rt/rt-thekoronusbestiary p35"
   - "rt/rt-thekoronusbestiary p36"
@@ -14,7 +14,7 @@ sources:
 
 # Ur-Ghul
 
-**Group:** [Beasts and monsters](../creature-categories/beasts-and-monsters.md)
+**Group:** [Dark Eldar](../creature-categories/dark-eldar.md)
 
 ## At a glance
 

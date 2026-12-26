@@ -44,7 +44,7 @@ sources:
 
 **Biomorphs:** At the GM’s discretion, a Trygon may be given the following changes to represent a Trygon Prime.
 
-**Trygon Prime:** +10 Int, +15 Per, +5 WP. Replace the Trait Instinctive Behaviour (Feed) with Synapse Creature and Shadow in the Warp. Upgrade Bio-Electric pulse to (Basic; 60m; –/–/12; 2d10+6 E; Pen 4; Clip —; Rld —; Storm, Living Ammunition).
+- **Trygon Prime:** +10 Int, +15 Per, +5 WP. Replace the Trait Instinctive Behaviour (Feed) with Synapse Creature and Shadow in the Warp. Upgrade Bio-Electric pulse to (Basic; 60m; –/–/12; 2d10+6 E; Pen 4; Clip —; Rld —; Storm, Living Ammunition).
 
 **Ground Sense:** A Trygon can detect enemies while burrowed, through the vibrations they make. It can easily detect anything in contact with the ground within 15 metres and receives a +10 bonus to tracking prey in constant motion. Large vehicles and similar give greater bonuses.
 

@@ -874,12 +874,13 @@ def main() -> int:
             for a, v in rules:
                 hits = [m for m in re.finditer(RULE.pattern.replace("(?=[A-Z])", r"(?=[A-Z]|\+\d)"), v) if m.start() and m[1] not in LABELS.split("|")]
                 apart.append([a, v[:hits[0].start()].strip() if hits else v])
-                apart += [[m[1], v[m.end():z.start() if z else len(v)].strip()] for m, z in zip(hits, hits[1:] + [None])]
+                item = "- " if hits and re.search(r"following changes\b[^.:]*[.:]$", apart[-1][1]) else ""      # variants: a list under the rule that introduces them
+                apart += [[item + m[1], v[m.end():z.start() if z else len(v)].strip()] for m, z in zip(hits, hits[1:] + [None])]
             rules = apart
         empty = [h for h, ps in parts if h and not ps]
         if empty:
             review.append(f"{where}: headings without text left out: {empty}")
-        return prof, [y for a, v in rules for y in ([f"**{a}**", ""] + weapon_choice(v.rstrip(". "), weapon_link) if a in ("Slugga Boy", "Shoota Boy", "Loota Boy", "Burna Boy", "Forgefiend Options") else [f"**{a}:** {v}", ""])], [x for x in parts if x[1]], at, last
+        return prof, [y for a, v in rules for y in ([f"**{a}**", ""] + weapon_choice(v.rstrip(". "), weapon_link) if a in ("Slugga Boy", "Shoota Boy", "Loota Boy", "Burna Boy", "Forgefiend Options") else [f"- **{a[2:]}:** {v}", ""] if a.startswith("- ") else [f"**{a}:** {v}", ""])], [x for x in parts if x[1]], at, last
 
     def first_row(e):
         hit = [n for n, (p, x) in enumerate(books[e["book"]]) if p == e["page"] and x.startswith("#") and x.lstrip("# ") == e["start"]]

@@ -66,3 +66,6 @@ Goal: extract everything usable: weapons and armour (priority 1), then talents/t
 - Clawed Fiend and Khymera belong to the Dark Eldar group (user, 2026-12-26).
 - Special rules (user, 2026-12-26): each rule is its own entry, as in the Only War section of the Weirdboy; creatures named in them (such as minions) link to their pages; footnotes of weapon tables stay on the weapon pages.
 - Psychic powers printed with a creature are laid out like the power pages (table, text, link to the power page), not as run-on text (user, 2026-12-26).
+- Walkers (user, 2026-12-26): vehicles (Killa Kan, Deff Dread and the like). Daemon engines are both creature and vehicle; they stay in creatures, also where a book gives them a vehicle profile. The Only War vehicle profiles of the Defiler, Heldrake, Soul Grinder, Hellbrute, Forgefiend and Maulerfiend go on their creature pages once the vehicle profile layout exists.
+- Medusae and Ur-Ghul belong to the Dark Eldar group (user, 2026-12-26).
+- A special rule that introduces a list of variants or options has the list indented under it, as on the Carnifex (user, 2026-12-26).

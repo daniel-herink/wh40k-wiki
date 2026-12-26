@@ -46,6 +46,10 @@ About this group: [Dark Eldar](../creature-categories/dark-eldar.md)
 | [Clawed Fiend](clawed-fiend.md) | OW | Minion | 38 | 5/10/15/30 | OW Core Rulebook, p. 359 |
 | [Khymera](khymera.md) | RT | — | 21 | 12/24/36/72 | RT The Koronus Bestiary, p. 13 |
 | [Khymera](khymera.md) | OW | Minion | 12 | 15/30/45/90 | OW Core Rulebook, p. 359 |
+| [Medusae](medusae.md) | RT | — | 6 | 4/8/12/24 | RT The Koronus Bestiary, p. 17 |
+| [Medusae](medusae.md) | OW | Elite | 14 | 8/16/24/48 | OW Enemies of the Imperium, p. 81 |
+| [Ur-Ghul](ur-ghul.md) | RT | — | 16 | 4/8/12/24 | RT The Koronus Bestiary, p. 35 |
+| [Ur-Ghul](ur-ghul.md) | OW | Elite | 15 | 7/14/42/42 | OW Enemies of the Imperium, p. 82 |
 | [Kabalite Warrior](kabalite-warrior.md) | BC | Troop | 12 | 8/16/24/48 | BC Core Rulebook, p. 374 |
 | [Kabalite Warrior](kabalite-warrior.md) | OW | Troop | 12 | 8/16/24/48 | OW Core Rulebook, p. 358 |
 | [Mandrake](mandrake.md) | BC | Elite | 18 | 8/16/24/48 | BC Core Rulebook, p. 374 |
@@ -79,8 +83,6 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 |---|---|---|---|---|---|
 | [Creeping Stalker](creeping-stalker.md) | RT | — | 12 | 1/1/1/1 | RT The Koronus Bestiary, p. 11 |
 | [Killian’s Bane](killians-bane.md) | RT | — | 41 | 6/12/18/32 | RT The Koronus Bestiary, p. 15 |
-| [Medusae](medusae.md) | RT | — | 6 | 4/8/12/24 | RT The Koronus Bestiary, p. 17 |
-| [Medusae](medusae.md) | OW | Elite | 14 | 8/16/24/48 | OW Enemies of the Imperium, p. 81 |
 | [Mukaali](mukaali.md) | RT | — | 21 | 8/16/24/48 | RT The Koronus Bestiary, p. 19 |
 | [Mukaali](mukaali.md) | OW | Minion | 20 | 8/16/24/48 | OW Final Testament, p. 133 |
 | [Mukaali](mukaali.md) | OW | Minion | 20 | 8/16/24/48 | OW Hammer of the Emperor, p. 141 |
@@ -91,8 +93,6 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | [Terrorax](terrorax.md) | RT | — | 28 | 8/16/24/48 | RT The Koronus Bestiary, p. 29 |
 | [Thornmaw](thornmaw.md) | RT | — | 12 | 1/2/3/6 | RT The Koronus Bestiary, p. 31 |
 | [Unquenched](unquenched.md) | RT | — | 20 | 4/8/12/24 | RT The Koronus Bestiary, p. 33 |
-| [Ur-Ghul](ur-ghul.md) | RT | — | 16 | 4/8/12/24 | RT The Koronus Bestiary, p. 35 |
-| [Ur-Ghul](ur-ghul.md) | OW | Elite | 15 | 7/14/42/42 | OW Enemies of the Imperium, p. 82 |
 | [Void Kraken](void-kraken.md) | RT | — | 50 hull integrity | ship rules | RT The Koronus Bestiary, p. 37 |
 | [Vore-Weapon](vore-weapon.md) | DH1 | Xenos Minoris | 5 | 5/10/15/30 | DH1 Creatures Anathema, p. 36 |
 | [Ripper Whip](ripper-whip.md) | DH1 | Xenos Minoris | 40 | 1/1/1/1 | DH1 Creatures Anathema, p. 40 |

@@ -34,11 +34,13 @@ sources:
 - [Khymera](../creatures/khymera.md) (RT, OW)
 - [Lhamaean](../creatures/lhamaean.md) (OW)
 - [Mandrake](../creatures/mandrake.md) (BC, OW)
+- [Medusae](../creatures/medusae.md) (RT, OW)
 - [Razorwing Flock](../creatures/razorwing-flock.md) (OW)
 - [Reaver](../creatures/reaver.md) (OW)
 - [Scourge](../creatures/scourge.md) (OW)
 - [Succubus](../creatures/succubus.md) (OW)
 - [Talos Pain Engine](../creatures/talos-pain-engine.md) (OW)
+- [Ur-Ghul](../creatures/ur-ghul.md) (RT, OW)
 - [Wrack](../creatures/wrack.md) (OW)
 - [Wych](../creatures/wych.md) (BC, OW)
 
