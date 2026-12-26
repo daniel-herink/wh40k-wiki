@@ -36,13 +36,15 @@ sources:
 
 **Gear:** 4 clips of shuriken pistol ammunition, xenos-crafted medikit, waystone gem, scanner, and helm (incorporating re-breather, photo-visor, and micro-bead)
 
+**Weapons:** Scorpion Chainsword, Mandiblasters†, Shuriken Pistol, 2 Plasma Grenades, 2 demolition charges
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Scorpion Chainsword](../weapons/scorpion-chainsword.md) | — | — | 1d10+6 | 3 | — | — | Tearing, Balanced |
 | [Mandiblasters](../weapons/mandiblasters.md)† | 3m | S/–/– | 1d10+3 E | 2 | 30 | Full | Reliable |
 | [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | — |
-| 2 Plasma Grenades | — | — | — | — | — | — | — |
-| 2 demolition charges | — | — | — | — | — | — | — |
+| [Plasma Grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | — | — | — | — | — | — | — |
+| [demolition charges](../gear/tools.md#demolition-charge) | — | — | — | — | — | — | — |
 
 ### Special rules
 

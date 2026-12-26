@@ -45,8 +45,8 @@ sources:
 | [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable |
 | Xeno–crafted [Chainsword](../weapons/chainsword.md) | — | — | 1d10+5 R | 2 | — | — | Tearing |
 | (Corsair only) [Lasblaster](../weapons/lasblaster.md) | 100m | S/2/4 | 1d10+3 E | 4 | 60 | Full | Reliable |
-| 2 Plasma Grenades | — | — | — | — | — | — | — |
-| 2 Blind Grenades | — | — | — | — | — | — | — |
+| [Plasma Grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | — | — | — | — | — | — | — |
+| [Blind Grenades](../gear/grenades-and-missiles.md#blind-grenade) | — | — | — | — | — | — | — |
 | xenos fighting knife | — | — | 1d5+4 R | 2 | — | — | — |
 
 ### Special rules

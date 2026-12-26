@@ -58,7 +58,11 @@ From the time Solomon Haarlock ventured into what would become the Calixis Secto
 
 Shard Weapons
 
-These weapons are often carried by Enoulians and may be relics of their own lost civilisation. Shard weapons use small crystals as ammunition. When triggered, the weapons force a powerful electrical current through the crystal, causing it to tear off small shards from sheering torsion pressure. Ejected at great velocities, the shards can rip open armour and tear into flesh with ease. The crystals can be used in either weapon, making reloading in combat much easier. Whisper Line Another sign of the Enoulians’ advanced civilisation is their use of nearly monomolecular cords as lariats and garrottes. These lines are deadly in combat, but only the Enoulians seem able to use them without heavily reinforced gloves. The Whisper Line has a maximum range of 1 metre.
+These weapons are often carried by Enoulians and may be relics of their own lost civilisation. Shard weapons use small crystals as ammunition. When triggered, the weapons force a powerful electrical current through the crystal, causing it to tear off small shards from sheering torsion pressure. Ejected at great velocities, the shards can rip open armour and tear into flesh with ease. The crystals can be used in either weapon, making reloading in combat much easier.
+
+### Whisper Line
+
+Another sign of the Enoulians’ advanced civilisation is their use of nearly monomolecular cords as lariats and garrottes. These lines are deadly in combat, but only the Enoulians seem able to use them without heavily reinforced gloves. The Whisper Line has a maximum range of 1 metre.
 
 Exotic
 

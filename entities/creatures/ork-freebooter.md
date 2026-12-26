@@ -35,10 +35,12 @@ sources:
 
 **Gear:** 2d10 ork teeth (“Teef ”), shiny bitz, scavenged machine components and trophies, 3 spare clips for the shoota, respirator, crude hand vox
 
+**Weapons:** Chain axe, 1d5 frag grenades, shoota
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Chain axe](../weapons/chain-axe.md) | — | — | 1d10+9 R | 2 | — | — | Tearing |
-| 1d5 frag grenades | — | — | — | — | — | — | — |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | — | — | — | — | — |
 | [shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
 
 ### Special rules

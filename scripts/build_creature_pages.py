@@ -58,6 +58,8 @@ def headings_apart(x):
 # Names in the profiles that differ from the title of the page they belong to. Checked by hand: the Ethereal's Honour Blade,
 # the Eldar Missile Launcher and the Loxatl Flechette blaster are other weapons than the pages with similar names.
 WEAPON_PAGES = {
+    # plasma grenades: so far only Eldar carry them
+    "Plasma Grenades": "gear/grenades-and-missiles.md#eldar-plasma-grenade", "Blind Grenades": "gear/grenades-and-missiles.md#blind-grenade", "frag grenades": "gear/grenades-and-missiles.md#frag-grenade", "krak grenade": "gear/grenades-and-missiles.md#krak-grenade", "demolition charges": "gear/tools.md#demolition-charge",
     "Tau Pulse Rifle": "pulse-rifle", "Infernus Pistol": "inferno-pistol", "Astartes Bolter": "astartes-bolter-godwyn", "neutron blaster": "vespid-neutron-blaster", "power claw": "power-klaw", "powersword": "eldar-power-sword",
     "Plasma Rifle": "plasma-rifle-tau-battlesuit", "missile pod": "missile-pod-tau-battlesuit", "Smart Missile System": "smart-missile-system-tau-battlesuit", "Broadside Railgun": "broadside-railgun",
     "Ion Cannon": "ion-cannon", "Noise Marine Blastmaster": "blastmaster-hail-of-noise", "Noise Marine Doom Siren": "doom-siren", "Noise Marine Sonic Blaster": "sonic-blaster", "Astartes Chain Axe": "chain-axe",
@@ -79,7 +81,7 @@ def link_names(text, table, folder):
         if to in seen:
             return m[0]
         seen.add(to)
-        return f"[{m[0]}](../{folder}/{to if '.md' in to else to + '.md'})"
+        return f"[{m[0]}](../{'' if '/' in to else folder + '/'}{to if '.md' in to else to + '.md'})"
     return re.sub(r"(?<![\w-])(?:" + "|".join(re.escape(k) for k in sorted(table, key=len, reverse=True)) + r")(?!\w)", one, text, flags=re.I)
 
 
@@ -129,6 +131,8 @@ def weapon_cells(name, inside):
 CHOICE = re.compile(r"\b(?:either|or|one of)\b")
 STATS = re.compile(r" ?\((?=[^()]*(?:\d[dD]\d|Pen\b|\d+m\b|Special\b))(?:[^()]|\([^()]*\))*\)")
 EXTRA = re.compile(r"^If equipped with a howdah, then (?=a )|^Particularly flash Nobz might have (?=.* instead)| will be mounted$|(?<=\)) instead$")
+COUNT = re.compile(r"^\| (?:\d+d\d+|\d+|one|two|three|four|brace of) (?:linked )?(?=[\[A-Za-z])", re.I)
+DRONE = "counts as one Tau Pulse Carbine with the twin-linked Quality"
 LEAD = re.compile(r"^(?:(?:and|or|plus|either|an?|one|two|may replace their .*? with)\b ?)+(?=[\[A-Za-z(])")
 
 
@@ -136,9 +140,12 @@ def weapon_choice(text, link):
     """Where the book lets one choose: its own list first, without the numbers, then the numbers of every weapon by name."""
     plain = re.sub(r"\s+([,.;])", r"\1", STATS.sub("", text)).strip()
     if not CHOICE.search(re.sub(r"\([^()]*\)", "", plain)):
-        return weapon_block(text, link)
+        old = weapon_block(text, link)
+        new = [COUNT.sub("| ", x).replace(DRONE, "Twin-linked") for x in old]
+        return new if new == old else [f"**Weapons:** {plain.rstrip('. ')}", ""] + new           # the number carried stands in the list only
     rows = []
     for x in weapon_block(text, link, one_table=True):
+        x = COUNT.sub("| ", x)
         cell = x.split(" | ")[0].removeprefix("| ")
         if x.startswith("| ") and not cell.startswith("or, "):
             x = "| " + LEAD.sub("", EXTRA.sub("", cell)) + x[len(cell) + 2:]
@@ -179,6 +186,7 @@ def weapon_block(text, link, one_table=False):
         for one in re.split(r"(?<=\)) (?=(?:or|and) |[A-Z][a-z]+(?: (?:and|[A-Z][a-z]+))* \(\d+d\d)", head.rstrip(". ")):
             if tail := re.fullmatch(r"(.*?) ?(\(.*\d*d\d.*\)) (with .*|will be mounted)", one):        # "Plasma Pistol (30m; ...) with Red-Dot Laser Sight"
                 one = f"{tail[1]} {tail[3]} {tail[2]}"
+            one = re.sub(r"(\([^()]*\dd\d[^()]*\)) \(with [^()]*\)$", r"\1", one)         # "(... Gyro-Stabilised) (with integral Markerlight ...)": stands in the list
             m = re.fullmatch(r"(.*?) ?\((.*)\)", one)
             if re.match(r"Many |He |The |A victim ", one) and not (m and re.search(r"\d+m|\dd\d", m[2])):
                 flush()

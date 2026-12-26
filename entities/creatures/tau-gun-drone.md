@@ -34,9 +34,11 @@ sources:
 
 **Threat Rating:** Troop
 
+**Weapons:** Two linked Pulse Carbines (counts as one Tau Pulse Carbine with the twin-linked Quality)
+
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Two linked [Pulse Carbines](../weapons/pulse-carbine.md) | — | — | counts as one Tau Pulse Carbine with the twin-linked Quality |
+| [Pulse Carbines](../weapons/pulse-carbine.md) | — | — | Twin-linked |
 
 ### Special rules
 

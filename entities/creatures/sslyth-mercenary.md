@@ -37,10 +37,12 @@ sources:
 
 **Gear:** 2 ammo clips, decadent xenos charms
 
+**Weapons:** Shard Carbine, brace of Splinter Pistols, xenos blade, punch claw, Fangs
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Shard Carbine](../weapons/shardcarbine.md) | 60m | S/3/10 | 1d10+2 R | 3 | 80 | 2 Full | Toxic |
-| brace of [Splinter Pistols](../weapons/splinter-pistol.md) | 25m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic |
+| [Splinter Pistols](../weapons/splinter-pistol.md) | 25m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic |
 | xenos blade | — | — | 1d10 R | 2 | — | — | Tearing, Toxic |
 | punch claw | — | — | 1d10 R | 1 | — | — | — |
 | Fangs | — | — | 1d10+3 | 0 | — | — | — |

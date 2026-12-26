@@ -34,13 +34,15 @@ sources:
 
 **Gear:** 3 spare clips of shuriken catapult ammunition, waystone gem, xenos–crafted medkit, xenos-crafted void-sealed armour that grants full life support, long range encrypted vox, auspex, and Dark Sight. Inbuilt void impellor units in the armour grant Flyer 12 in null gravity
 
+**Weapons:** Shuriken catapult, xeno-crafted laspistol, xeno–crafted mono-sword, 2 plasma grenades, 4 blind grenades
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Shuriken catapult](../weapons/shuriken-catapult.md) | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2Full | Reliable |
 | xeno-crafted [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
 | xeno–crafted mono-sword | — | — | 1d10+3 R | 2 | — | — | Balanced |
-| 2 plasma grenades | — | — | — | — | — | — | — |
-| 4 blind grenades | — | — | — | — | — | — | — |
+| [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | — | — | — | — | — | — | — |
+| [blind grenades](../gear/grenades-and-missiles.md#blind-grenade) | — | — | — | — | — | — | — |
 
 _Source: RT Core Rulebook, p. 377_
 

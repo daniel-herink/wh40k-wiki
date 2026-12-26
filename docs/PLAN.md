@@ -61,3 +61,4 @@ Goal: extract everything usable: weapons and armour (priority 1), then talents/t
 - Creature pages (user, 2026-12-25): only the group stands under the title. Deathwatch's Troop/Elite/Master is shown as the Threat Rating field of the profile, like DH1's ratings; the game line and book are in the source lines. Genestealer (DH1) and Purestrain Genestealer (DW) stay separate pages.
 - Creature categories (user, 2026-12-25): general text about a race or group goes on a category page; the "Group:" line links there.
 - Weapon choices (user, 2026-12-25): where a profile lets one choose weapons, the list is given as the book words it, then a table with the numbers of every weapon.
+- Weapon tables of creatures (user, 2026-12-25): no number of weapons carried in the table; it stands in the "Weapons:" list above. Rules of a weapon belong on its own page; the Special column only says "Special". Grenades link to their entry in the gear pages.

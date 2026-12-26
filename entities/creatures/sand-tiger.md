@@ -35,9 +35,11 @@ sources:
 
 **Traits:** [Bestial](../traits/bestial.md), [Burrower](../traits/burrower.md) (4), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (Hulking), [Unnatural Senses](../traits/unnatural-senses.md) (100 metres)
 
+**Weapons:** Two Burrowing Claws, Toothfilled maw
+
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Two Burrowing Claws | 1d10+5 I | 0 | — |
+| Burrowing Claws | 1d10+5 I | 0 | — |
 | Toothfilled maw | 2d5+5 R | 3 | Tearing |
 
 ### Special rules

@@ -333,7 +333,13 @@
    "book": "dh1-creatures-anathema",
    "page": 87,
    "start": "Enoulians",
-   "profile": "Enoulian Warrior"
+   "profile": "Enoulian Warrior",
+   "edit": [
+    [
+     "much easier. Whisper Line",
+     "much easier.\n#### Whisper Line"
+    ]
+   ]
   },
   {
    "title": "Enslaver",

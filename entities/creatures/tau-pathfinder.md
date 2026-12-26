@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Pulse Carbine](../weapons/pulse-carbine.md) | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised) (with integral Markerlight and underslung photon grenade launcher |
+| [Pulse Carbine](../weapons/pulse-carbine.md) | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised |
 | [Rail Rifle](../weapons/rail-rifle.md) | 150m | S/–/– | 2d10+10 I | 9 | 16 | Full | Devastating [1], Overheats |
 
 _Source: DW Mark of the Xenos, p. 31_

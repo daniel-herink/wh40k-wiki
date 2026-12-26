@@ -233,7 +233,13 @@
    "stop": "ELDAR WARRIORS",
    "bonus": {
     "Ag": 12
-   }
+   },
+   "edit": [
+    [
+     "target must pass a Challenging (+0) Willpower Test or suffer additional 2d10 wounds ignoring Toughness or Armour, ignores the effects of enemy power fields)",
+     "Special)"
+    ]
+   ]
   },
   {
    "name": "Eldar Guardian/Corsair",

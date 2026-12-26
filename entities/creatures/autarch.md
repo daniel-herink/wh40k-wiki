@@ -43,9 +43,9 @@ sources:
 |---|---|---|---|---|---|---|---|
 | [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | — |
 | xenos fighting knife | — | — | 1d5+4 R | 2 | — | — | — |
-| 2 Plasma Grenades | — | — | — | — | — | — | — |
+| [Plasma Grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | — | — | — | — | — | — | — |
 | [Banshee Power Sword](../weapons/banshee-power-sword.md) | — | — | 1d10+9 E | 6 | — | — | Power Field, Balanced |
-| [Diresword](../weapons/diresword.md) | — | — | 1d10+3 E | 6 | — | — | Best Quality, Balanced, target must pass a Challenging (+0) Willpower Test or suffer additional 2d10 wounds ignoring Toughness or Armour, ignores the effects of enemy power fields |
+| [Diresword](../weapons/diresword.md) | — | — | 1d10+3 E | 6 | — | — | Best Quality, Balanced, Special |
 | [Scorpion Chainsword](../weapons/scorpion-chainsword.md) | — | — | 1d10+6 R | 2 | — | — | Tearing, Balanced |
 | [Avenger Shuriken Catapult](../weapons/avenger-shuriken-catapult.md) | 80m | S/3/10 | 1d10+4 R | 4 | 30 | Full | Reliable, Tearing |
 | Death Spinner | 30m | S/3/– | 1d10+6 R | 0 | 20 | Full | Reliable |
