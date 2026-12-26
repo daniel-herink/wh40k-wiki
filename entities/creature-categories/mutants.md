@@ -3,7 +3,7 @@ title: "Mutants"
 slug: mutants
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -28,6 +28,7 @@ sources:
 - [Mutant Outcast](../creatures/mutant-outcast.md) (RT)
 - [Mutant Scavenger](../creatures/mutant-scavenger.md) (RT)
 - [Nightside Mutant](../creatures/nightside-mutant.md) (BC)
+- [Orphan of the Flesh](../creatures/orphan-of-the-flesh.md) (RT)
 - [Pit Brute](../creatures/pit-brute.md) (BC)
 - [Plague Ogryn of Pyurultide](../creatures/plague-ogryn-of-pyurultide.md) (BC)
 - [Proteyan Strain Mutant](../creatures/proteyan-strain-mutant.md) (BC)

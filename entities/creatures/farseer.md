@@ -3,10 +3,11 @@ title: "Farseer"
 slug: farseer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dw]
-tags: [creature, eldar, line-dw]
+updated: 2026-12-26
+lines: [rt, dw]
+tags: [creature, eldar, line-rt, line-dw]
 sources:
+  - "rt/rt-the-navis-primer p126"
   - "dw/dw-fallingstar p18"
 ---
 
@@ -14,7 +15,68 @@ sources:
 
 **Group:** [Eldar](../creature-categories/eldar.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT | 60 | 45 | 32 | 30 | 57 (10) | 64 | 59 | 59 (10) | 41 | 30 | 5/10/15/30 | Rune Armour, Ghosthelm (All 6) | — |
+| DW | 50 | 45 | 35 | 40 | 57 (10) | 64 | 76 | 61 (11) | 48 | 30 | 5/10/15/30 | Eldar Rune Armour (All 6) | Master |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 60 | 45 | 32 | 30 | 57 (10) | 64 | 59 | 59 (10) | 41 |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 30
+
+**Armour:** Rune Armour, Ghosthelm (All 6)
+
+**Total TB:** 3
+
+**Fate Points:** 5
+
+**Skills:** Acrobatics (Ag), Awareness (Per) +20, Climb (S), Concealment (Ag) +10, Common Lore (Koronus Expanse) (Int), Deceive (Fel), Dodge (Ag) +10, Forbidden Lore (The Black Library, Xenos, The Warp, The Webway, Psykers) (Int) +20, Inquiry (Fel) +10, Invocation (WP), Psyniscience (Per) +20, Scrutiny (Per), Search (Per), Silent Move (Ag), Speak Language (Eldar, Low Gothic)
+
+**Talents:** [Assassin Strike](../talents/assassin-strike.md), [Bastion of Iron Will](../talents/bastion-of-iron-will.md), [Blademaster](../talents/blademaster.md), [Catfall](../talents/catfall.md), [Combat Formation](../talents/combat-formation.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Shuriken Pistol, Singing Spear, Witchblade), [Favoured by the Warp](../talents/favoured-by-the-warp.md), [Foresight](../talents/foresight.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Sight), [Improved Warp Sense](../talents/improved-warp-sense.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Meditation](../talents/meditation.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Precise Blow](../talents/precise-blow.md), [Psy Rating](../talents/psy-rating.md) 8, [Resistance](../talents/resistance.md) (Psychic Techniques), [Secrets of the Seers](../talents/secrets-of-the-seers.md), [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Strong Minded](../talents/strong-minded.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md), [Total Recall](../talents/total-recall.md), [Touched by the Fates](../talents/touched-by-the-fates.md), [Warp Conduit](../talents/warp-conduit.md), [Warp Sense](../talents/warp-sense.md)
+
+**Traits:** [Eldritch Mastery](../traits/eldritch-mastery.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2), [Unnatural Willpower](../traits/unnatural-characteristic.md) (x2)
+
+**Disciplines:** Telepathy, Divination, Farseer Techniques.
+
+**Psychic Powers:** All Psychic Techniques from the Telepathy, Divination, and [Eldar Farseer](../psychic-disciplines/eldar-farseer.md) Disciplines.
+
+**Gear:** Runes of warding, runes of witnessing, spirit stones, empty spirit stone
+
+**Weapons:** Shuriken pistol, witchblade or singing spear
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Shuriken pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable |
+| [witchblade](../weapons/witchblade.md) | Melee | — | — | 1d10+14 | 6 | — | — | Balanced, Power Field, Witch-Edge |
+| [singing spear](../weapons/singing-spear.md) | Melee | — | — | 1d10+14 | 11 | — | — | Power Field, Witch-Edge |
+
+_Source: RT The Navis Primer, p. 126_
+
+### Description
+
+“Without mercy or moral feeling, the Farseer’s consciousness stands upon the edge of spiritual destruction.”
+
+–Inquisitor Czevak
+
+Most Eldar travel many of the countless paths for a relatively short portion of their long lives. However, some may become so focused upon a particular path that their souls and psyches become lost within it. Those who lose their way upon the Path of the Seer are known as Farseers. These incredibly potent psykers often assume critical leadership roles among each Craftworld, but also are compelled to act upon the visions that they discover as they study the countless strands of fate. Powerful and prescient, Farseers are Eldar who became trapped on the Path of the Seer. Responsible for leading the slowly dwindling Eldar diaspora in its twilight, Farseers typically guide their people as leaders of the massive Craftworlds that roam the trackless void. They use their not insubstantial psychic powers to peer into the future where they pluck apart the strands of time and possibility through the casting of Runestones. By reading the throw of these Wraithbone icons, the Farseers determine the best of all possible courses for their people. While the results of their divination are quite accurate in the short-term, even the most powerful Farseers have difficulty seeing into the distant future. While not as martially powerful as those Eldar who follow the Path of the Warrior, Farseers are as competent leading in wartime as they are during eras of peace. Their foresight and powers of precognition allow them to foretell an enemy’s actions and relay this information to their allies and subordinates. This, along with their prodigious psychic powers, makes them incredibly dangerous on the battlefield or the bridge of an Eldar cruiser.
+
+_Source: RT The Navis Primer, p. 126_
+
+## Deathwatch
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -45,7 +107,7 @@ sources:
 | [Shuriken Pistol](../weapons/shuriken-pistol.md) | 30m | S/3/5 | 1d10+2 R | 4 | 40 | 2 Full | Reliable |
 | [Witchblade](../weapons/witchblade.md) | — | — | 1d10+14 | 6 | — | — | Power Field, Balanced |
 
-### Special rules
+#### Special rules
 
 **Eldar Rune Armour:** Whenever the Farseer suffers a hit, she may make a Very Hard (–30) Focus Power Test as a Free Action. If she succeeds, reduce the Damage that she would suffer by an amount equal to her PR plus the Degrees of Success she scored. If the numeric result of the Focus Power Test is lower than her PR, she simply negates the hit entirely instead.
 
@@ -59,13 +121,13 @@ sources:
 
 _Source: DW Falling Star, p. 18_
 
-## Description
+### Description
 
-### Eldar Psychic Powers
+#### Eldar Psychic Powers
 
 The Farseer has access to the following Psychic Powers in addition to the powers she possesses from the Deathwatch Core Rulebook.
 
-#### Mind War
+##### Mind War
 
 | Action | Opposed | Range | Sustained |
 |---|---|---|---|
@@ -75,7 +137,7 @@ The Farseer must target a single creature within Range and line of sight. Both t
 
 Power page: [Mind War](../psychic-powers/mind-war.md)
 
-#### Veil
+##### Veil
 
 | Action | Opposed | Range | Sustained |
 |---|---|---|---|

@@ -3,9 +3,9 @@ title: "Tyranids"
 slug: tyranids
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dh1, dw, bc, ow]
-tags: [creature-category, line-dh1, line-dw, line-bc, line-ow]
+updated: 2026-12-26
+lines: [dh1, rt, dw, bc, ow]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "dw/dw-corerulebook p370"
   - "dw/dw-markofthexenos p34"
@@ -20,11 +20,12 @@ sources:
 - [Auran Broodlord](../creatures/auran-broodlord.md) (DW)
 - [Auran Genestealer](../creatures/auran-genestealer.md) (DW)
 - [Biovore](../creatures/biovore.md) (DW)
+- [Broodlord](../creatures/broodlord.md) (RT)
 - [Captive Venomthrope](../creatures/captive-venomthrope.md) (DW)
 - [Carnifex](../creatures/carnifex.md) (DW)
 - [Dagon Overlord](../creatures/dagon-overlord.md) (DW)
 - [Gargoyle](../creatures/gargoyle.md) (DW, DW, DW)
-- [Genestealer](../creatures/genestealer.md) (DH1, DW, OW)
+- [Genestealer](../creatures/genestealer.md) (DH1, RT, DW, OW)
 - [Harpy](../creatures/harpy.md) (DW)
 - [Harridan](../creatures/harridan.md) (DW)
 - [Hierodule](../creatures/hierodule.md) (DW)
@@ -42,6 +43,7 @@ sources:
 - [Pyrovore](../creatures/pyrovore.md) (DW)
 - [Ravener](../creatures/ravener.md) (DW, DW)
 - [Ripper Swarm](../creatures/ripper-swarm.md) (DW, DW, DW)
+- [Sunerisle Strain Genestealer](../creatures/sunerisle-strain-genestealer.md) (RT)
 - [Termagant](../creatures/termagant.md) (DW, DW, BC, OW)
 - [Tervigon](../creatures/tervigon.md) (DW)
 - [Trygon](../creatures/trygon.md) (DW)

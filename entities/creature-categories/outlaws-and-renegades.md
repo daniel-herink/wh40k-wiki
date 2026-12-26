@@ -3,7 +3,7 @@ title: "Outlaws and renegades"
 slug: outlaws-and-renegades
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -17,6 +17,7 @@ sources:
 - [Ashleen Rider](../creatures/ashleen-rider.md) (DH1)
 - [Ashleen Thug](../creatures/ashleen-thug.md) (DH1)
 - [Crazed Mob](../creatures/crazed-mob.md) (DW)
+- [Death Cult Assassin](../creatures/death-cult-assassin.md) (RT)
 - [Drahj’s Thug](../creatures/drahjs-thug.md) (DW)
 - [Dreg](../creatures/dreg.md) (DH1)
 - [Ducal Legate](../creatures/ducal-legate.md) (OW, OW)
@@ -24,13 +25,16 @@ sources:
 - [Four Pillars Deserter](../creatures/four-pillars-deserter.md) (DW)
 - [Grave Robber](../creatures/grave-robber.md) (DW)
 - [Heavy](../creatures/heavy.md) (DH1)
+- [Hired Gunslinger](../creatures/hired-gunslinger.md) (RT)
 - [Liberated Pirate Scum](../creatures/liberated-pirate-scum.md) (BC)
 - [Maccabian Deserter](../creatures/maccabian-deserter.md) (DW)
+- [Mercenary Guard](../creatures/mercenary-guard.md) (RT)
 - [Mutinous Soldier](../creatures/mutinous-soldier.md) (RT)
 - [Pirate Prince Seneschal](../creatures/pirate-prince-seneschal.md) (BC)
 - [Prisoner](../creatures/prisoner.md) (BC)
 - [Recidivist](../creatures/recidivist.md) (DH1)
 - [Renegade (Opponent)](../creatures/renegade-opponent.md) (RT)
+- [Renegade Enforcer](../creatures/renegade-enforcer.md) (RT)
 - [Scum](../creatures/scum.md) (DH1)
 - [Severan Dominate Commander](../creatures/severan-dominate-commander.md) (OW)
 - [Severan Dominate Lieutenant](../creatures/severan-dominate-lieutenant.md) (OW, OW)
@@ -45,6 +49,7 @@ sources:
 ## Named characters
 
 - [Alexei Drahj](../npcs/alexei-drahj.md) (DW)
+- [Corsair-Captain Jalthas Mettiere](../npcs/corsair-captain-jalthas-mettiere.md) (RT)
 - [Dannard Klee](../npcs/dannard-klee.md) (BC)
 - [Drem](../npcs/drem.md) (DW)
 - [General Frederique Constantine](../npcs/general-frederique-constantine.md) (OW)
@@ -59,7 +64,9 @@ sources:
 - [Martch Wirth](../npcs/martch-wirth.md) (DW)
 - [Pyrexia](../npcs/pyrexia.md) (RT)
 - [Ramla Yang](../npcs/ramla-yang.md) (BC)
+- [Sanger Krin](../npcs/sanger-krin.md) (RT)
 - [Warchief Kos’ke](../npcs/warchief-koske.md) (DH1)
+- [Yanveb Drallat](../npcs/yanveb-drallat.md) (RT)
 
 ## Only War
 

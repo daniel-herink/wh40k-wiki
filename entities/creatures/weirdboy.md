@@ -3,10 +3,11 @@ title: "Weirdboy"
 slug: weirdboy
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [bc, ow]
-tags: [creature, orks, line-bc, line-ow]
+updated: 2026-12-26
+lines: [rt, bc, ow]
+tags: [creature, orks, line-rt, line-bc, line-ow]
 sources:
+  - "rt/rt-the-navis-primer p131"
   - "bc/bc-tome-of-blood p83"
   - "bc/bc-tome-of-blood p84"
   - "ow/ow-core-rulebook p369"
@@ -21,10 +22,55 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT | 39 | 20 | 45 | 40 (8) | 35 | 29 | 35 | 40 | 19 | 19 | 3/6/9/18 | Adorned leathers (All 2) | — |
 | BC | 40 | 15 | 35 (5) | 45 (7) | 20 | 25 | 30 | 45 | 20 | 14 | 2/4/6/12 | None | Elite |
 | OW | 42 | 23 | 45 (7) | 48 (8) | 36 | 29 | 34 | 39 | 33 | 34 | 4/8/12/24 | None | Master |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 39 | 20 | 45 | 40 (8) | 35 | 29 | 35 | 40 | 19 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 19
+
+**Armour:** Adorned leathers (All 2)
+
+**Total TB:** 8
+
+**Skills:** Awareness (Per), Intimidate (S), Survival (Int), Psyniscience (Per)
+
+**Talents:** [Bulging Biceps](../talents/bulging-biceps.md), Common Lore (Ork), [Crushing Blow](../talents/crushing-blow.md), [Da Power of Waaagh!](../talents/da-power-of-waaagh.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Lotsa Power!](../talents/lotsa-power.md), [Make It Stop!](../talents/make-it-stop.md), [Minderz](../talents/minderz.md) (x2), [Peer](../talents/peer.md) (Own Clan), [Psy Rating](../talents/psy-rating.md) 2, Speak Language (Ork, Low Gothic), [Throo Da Kosmos](../talents/throo-da-kosmos.md), [True Grit](../talents/true-grit.md), [Runtz](../talents/runtz.md), Xenos Weapon Training (Ork)
+
+**Traits:** [Brutal Charge](../traits/brutal-charge.md), [Mob Rule](../traits/mob-rule.md), [Resistance](../talents/resistance.md) (Cold, Heat, Radiation), [Sturdy](../traits/sturdy.md), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+**Gear:** 2d10 Ork teeth (“Teef ”), crude respirator, pouch with odd bitz (dried bat-squig guano, the bones of a “lucky” grot, etc.)
+
+**Disciplines:** Waaagh!
+
+**Psychic Techniques:** An Ork Weirdboy has the Powa’ Burst Basic Technique (see page 104), and more powerful specimens might have mastered one or more Techniques. When selecting powers, the GM may choose whether to apply the prerequisites for Weirdboy Explorers. Some sample varieties include:
+
+- Storm-Blasta: [Frazzle](../psychic-powers/frazzle.md), [Zzap](../psychic-powers/zzap.md)
+- Killboy: Up An’ At Em!, [Smash Da Gitz](../psychic-powers/smash-da-gitz.md)
+- Deff-Charga: Dis Iz Takin’ Too Long, [Warpath](../psychic-powers/warpath.md)
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Channelling rod | Melee | 1d10+8 | 0 | Primitive |
+
+_Source: RT The Navis Primer, p. 131_
+
+### Description
+
+Weirdboyz are the psykers of the Ork species, absorbing the energy of Da Waaagh! and expelling it in violent surges of luminescent green power. Weirdboyz have little control over their abilities, and as the potency of this energy increases with the number and enthusiasm of the Ork Boyz around them, so does the power that a Weirdboy must endeavour to control. Even when they manage to contain this violent and erratic force, bizarre phenomena commonly accompany Weirdboyz, ranging from flashing lights and strange noises to psychokinetic tremors and random fires. Should they fail to disperse, direct, or expel this energy in some controlled manner, they may cause even more dramatic phenomena, such as the explosion of nearby Ork heads. For this reason, and the fact that Weirdboyz dislike the company of other Orks, these psykers remain apart from the rest of their kind, dwelling in tall towers at the edge of encampments. Indeed, those who have gone truly mad are often garbed in luridly-coloured clothing and large, belled hats that signal their presence and nature to others. They commonly carry tall copper rods to ground the power they naturally gather—this can hardly disperse the energy produced by an Ork warband in the midst of battle, but it is usually sufficient to keep them safe day-to-day. A Weirdboy encountered while adventuring in the Koronus Expanse is likely to have been cut off from other Orks. Perhaps his army was destroyed. Maybe his ship was destroyed and his escape vessel spun wildly off course, separating him from the rest of “da Boyz.” Whatever the reason, it is this isolation that allows him to move about without constantly erupting with Waaagh! energy. Still, all Orks are capable of generating some Waaagh! on their own. Even the small amount a Weirdboy creates on his own or with just his Minderz can lead to surprising, explosive results. His erratic nature makes an Ork Weirdboy a particularly difficult foe to handle. Strategies that apply to dealing with psykers of other races do not necessarily work when confronting an Ork. The inherently unpredictable nature of their powers, combined with the physical capabilities of a Greenskin, means that a party will need to react to events as they unfold, countering assaults that work on psychic and physical levels at the same time.
+
+_Source: RT The Navis Primer, p. 131_
 
 ## Black Crusade
 

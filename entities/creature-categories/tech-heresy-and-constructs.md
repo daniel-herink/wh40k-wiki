@@ -3,7 +3,7 @@ title: "Tech-heresy and constructs"
 slug: tech-heresy-and-constructs
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc]
 sources:
@@ -25,6 +25,7 @@ sources:
 - [Dreaming Dead](../creatures/dreaming-dead.md) (DH1)
 - [False-Man of Nomen Ryne](../creatures/false-man-of-nomen-ryne.md) (DH1)
 - [Fleshless Magos](../creatures/fleshless-magos.md) (DW)
+- [Guardian of the Inner Sanctum](../creatures/guardian-of-the-inner-sanctum.md) (RT)
 - [Guardian of the Tomb](../creatures/guardian-of-the-tomb.md) (DW)
 - [Heretek Disciple](../creatures/heretek-disciple.md) (RT)
 - [Irradial Cogitator](../creatures/irradial-cogitator.md) (DW)
@@ -35,6 +36,7 @@ sources:
 - [Samech Praetorian](../creatures/samech-praetorian.md) (DW)
 - [Samech Redemption Servitor](../creatures/samech-redemption-servitor.md) (DW)
 - [Schismatical Convert](../creatures/schismatical-convert.md) (DH1)
+- [Secretive Magos](../creatures/secretive-magos.md) (RT)
 - [Servitor-Controlled Autocannon Turret](../creatures/servitor-controlled-autocannon-turret.md) (RT)
 - [Slinnar War Machine](../creatures/slinnar-war-machine.md) (DW)
 - [Spire Slayer](../creatures/spire-slayer.md) (DW)
@@ -53,6 +55,7 @@ sources:
 - [Magos Vayze](../npcs/magos-vayze.md) (DW)
 - [Myrlaine](../npcs/myrlaine.md) (DW)
 - [Sethahar](../npcs/sethahar.md) (DW)
+- [Tech-Adept Oddyle](../npcs/tech-adept-oddyle.md) (RT)
 - [The Black Engine](../npcs/the-black-engine.md) (DW)
 - [The Paragelle](../npcs/the-paragelle.md) (DW)
 - [Vir Modren](../npcs/vir-modren.md) (RT)

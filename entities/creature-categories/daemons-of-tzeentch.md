@@ -3,7 +3,7 @@ title: "Daemons of Tzeentch"
 slug: daemons-of-tzeentch
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc]
 sources:
@@ -15,6 +15,7 @@ sources:
   - "dw/dw-emperorschosen"
   - "dw/dw-markofthexenos"
   - "dw/dw-risingtempest"
+  - "rt/rt-the-navis-primer"
   - "rt/rt-thekoronusbestiary"
 ---
 
@@ -35,4 +36,5 @@ sources:
 ## Named characters
 
 - [Phokulozortis](../npcs/phokulozortis.md) (BC)
+- [T’zar the Broker](../npcs/tzar-the-broker.md) (RT)
 - [Uhlevorix](../npcs/uhlevorix.md) (DW)

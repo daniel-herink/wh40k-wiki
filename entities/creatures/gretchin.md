@@ -3,13 +3,15 @@ title: "Gretchin"
 slug: gretchin
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, rt, ow]
 tags: [creature, orks, line-dh1, line-rt, line-ow]
 sources:
   - "dh1/dh1-creatures-anathema p101"
   - "rt/rt-thekoronusbestiary p82"
   - "rt/rt-warpstorm-1-the-frozen-reaches p61"
+  - "rt/rt-the-navis-primer p58"
+  - "rt/rt-intothestorm p65"
   - "ow/ow-core-rulebook p367"
 ---
 
@@ -24,6 +26,8 @@ sources:
 | DH1 | 18 | 34 | 18 | 19 (2) | 36 | 33 | 37 | 22 | 24 | 7 | 4/8/12/24 | None | Xenos Minima |
 | RT The Koronus Bestiary | 18 | 34 | 18 | 19 (2) | 44 | 33 | 37 | 22 | 24 | 7 | 3/6/12/18 | None | — |
 | RT Warpstorm 1: The Frozen Reaches | 20 | 40 | 15 | 19 (2) | 44 | 37 | 40 | 14 | 24 | 7 | 3/6/9/18 | None | — |
+| RT The Navis Primer | 20 | 35 | 15 | 18 (2) | 44 | 33 | 35 | 16 | 24 | 5 | 3/6/9/18 | None | — |
+| RT Into the Storm | 20 | 35 | 15 | 18 (2) | 44 | 33 | 35 | 16 | 24 | 5 | 3/6/9/18 | None | — |
 | OW | 18 | 34 | 18 | 19 (2) | 36 | 33 | 37 | 22 | 24 | 7 | 2/4/6/12 | None | Minion |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
@@ -149,6 +153,76 @@ _Source: RT Warpstorm 1: The Frozen Reaches, p. 61_
 Gretchen, also known as Grots, are smaller, more devious greenskins than their Ork relatives, with a cunning mind and strong sense of self preservation. Their deviousness makes them dangerous, although their natural cowardice means they are typically only dangerous when they outnumber opponents. They typically handle the menial tasks Orks can’t be bothered with to avoid becoming an Ork’s next meal. Those on Damaris tend to be fairly good shots with their “grot blastas,” probably because their survival depends on it.
 
 _Source: RT Warpstorm 1: The Frozen Reaches, p. 61_
+
+## Rogue Trader – The Navis Primer
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 20 | 35 | 15 | 18 (2) | 44 | 33 | 35 | 16 | 24 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 5
+
+**Armour:** None
+
+**Total TB:** 2
+
+**Skills:** Awareness (Per), Concealment (Ag), Dodge (Ag), Search (Int), Shadowing (Ag), Silent Move (Ag)
+
+**Talents:** [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Primitive, SP)
+
+**Traits:** [Mob Rule](../traits/mob-rule.md), [Size](../traits/size.md) (Scrawny), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+#### Special rules
+
+**Default Weapons:** Sneaky boot knife (Melee; 1d5+1 R; Pen 0). Gretchin may also be armed with any SP Pistol, but these must be provided by their master.
+
+_Source: RT The Navis Primer, p. 58_
+
+### Description
+
+Gretchin are small, devious, and generally only dangerous in numbers. They serve Orks to avoid being killed and/or eaten by the larger Greenskins, though this is by no means a guarantee of their safety.
+
+_Source: RT The Navis Primer, p. 58_
+
+## Rogue Trader – Into the Storm
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 20 | 35 | 15 | 18 (2) | 44 | 33 | 35 | 16 | 24 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 5
+
+**Skills:** Awareness (Per), Concealment (Ag), Dodge (Ag), Search (Int), Shadowing (Ag), Silent Move (Ag)
+
+**Talents:** [Heightened Senses](../talents/heightened-senses.md) (Hearing), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Primitive, SP)
+
+**Traits:** [Mob Rule](../traits/mob-rule.md), [Size](../traits/size.md) (Scrawny), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+**Armour:** None
+
+| Weapon | Damage | Pen |
+|---|---|---|
+| Sneaky boot knife | 1d5+1 R | — |
+
+#### Special rules
+
+**Pistols:** Gretchin may be armed with any one-handed SP Pistol procured by the controlling character, although Sluggas are likely the most common. They inevitably have a sneaky boot knife as well.
+
+_Source: RT Into the Storm, p. 65_
+
+### Description
+
+Since Orks often have “help” in the form of lesser greenskins, the stats for Gretchin and Squigs are provided here. The stats for Snotlings are not provided, as these tiny little annoyances are barely sentient, unable to communicate with more than squeaks, yips, and obscene gestures, and too small to hurt anyone, or really do much of anything. If need be, they should be counted as a Tiny creature that dies when hit with any weapon, and can carry roughly 1 kilogram of weight. GRETCHIN Gretchin are small, devious, and generally only dangerous in large numbers. They serve Orks to avoid being killed and/or eaten by the larger Greenskins, although this is by no means a guarantee. They are able to shoot better than their larger cousins, and are slightly more intelligent, not that it helps them in the greenskin’s social hierarchy.
+
+_Source: RT Into the Storm, p. 65_
 
 ## Only War
 

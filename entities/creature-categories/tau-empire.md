@@ -3,7 +3,7 @@ title: "Tau Empire"
 slug: tau-empire
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, dw, bc, ow]
 tags: [creature-category, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -25,6 +25,7 @@ sources:
 - [Asphodel Kroot Warrior](../creatures/asphodel-kroot-warrior.md) (BC)
 - [Broadside Battlesuit](../creatures/broadside-battlesuit.md) (DW, DW)
 - [Brutalised Tau Fire Warrior](../creatures/brutalised-tau-fire-warrior.md) (RT)
+- [Dispossessed Kroot](../creatures/dispossessed-kroot.md) (RT)
 - [Exploratory Drone](../creatures/exploratory-drone.md) (DW)
 - [Great Knarloc](../creatures/great-knarloc.md) (DW, DW, OW)
 - [Great Knarloc Handler](../creatures/great-knarloc-handler.md) (DW)
@@ -58,12 +59,15 @@ sources:
 - [Commander Skyroar (Shas’o Ja’Vra)](../npcs/commander-skyroar-shaso-javra.md) (RT)
 - [Ethereal Aun’Roh](../npcs/ethereal-aunroh.md) (RT)
 - [Ghanathaar](../npcs/ghanathaar.md) (DW)
+- [Master Shaper Ashak Kor](../npcs/master-shaper-ashak-kor.md) (RT)
+- [Master Shaper Te’Logk](../npcs/master-shaper-telogk.md) (RT)
 - [Nashrik Hakh](../npcs/nashrik-hakh.md) (RT)
 - [Prey Stalker Khart](../npcs/prey-stalker-khart.md) (DW)
 - [Shaper T’naak](../npcs/shaper-tnaak.md) (RT)
 - [Shas’O Vior’La Aisulu Mai](../npcs/shaso-viorla-aisulu-mai.md) (DW)
 - [Shas’Vre Tsu’Malor Ren’A](../npcs/shasvre-tsumalor-rena.md) (DW)
 - [Shas’Vre Vior’la Ahu Maau](../npcs/shasvre-viorla-ahu-maau.md) (DW)
+- [Stalker Hrrithck](../npcs/stalker-hrrithck.md) (RT)
 
 ## Deathwatch
 

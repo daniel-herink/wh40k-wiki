@@ -3,19 +3,31 @@ title: "Walking Creature"
 slug: walking-creature
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dh1]
-tags: [creature, beasts-and-monsters, line-dh1]
+updated: 2026-12-26
+lines: [dh1, rt]
+tags: [creature, beasts-and-monsters, line-dh1, line-rt]
 sources:
   - "dh1/dh1-core-rulebook p350"
   - "dh1/dh1-core-rulebook p351"
+  - "rt/rt-the-navis-primer p110"
 ---
 
 # Walking Creature
 
 **Group:** [Beasts and monsters](../creature-categories/beasts-and-monsters.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 25 | — | 20 | 20 | 30 | 15 | 35 | 20 | — | 6 | 4/8/12/24 | — | — |
+| RT | 28 | — | 22 | 20 | 30 | 15 | 35 | 20 | 18 | 6 | 4/8/12/24 | None | — |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.)
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -37,12 +49,46 @@ sources:
 
 _Source: DH1 Core Rulebook, p. 350_
 
-## Description
+### Description
 
 This entry describes basic walking creatures such as dogs, giant rats, feral cats and so on.
 
-### Frroomm Beeyyoonndd F B B
+#### Frroomm Beeyyoonndd F B B
 
 Being a treatise on the manifold terrors of the warp and its foul denizens. Whilst to the average citizen, the terrors of the Ruinous Powers and their minions are little more than myth, those of the innermost ranks of the Inquisition know all too well the true nature of the ultimate threats to mankind’s future.
 
 _Source: DH1 Core Rulebook, p. 350–351_
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 28 | — | 22 | 20 | 30 | 15 | 35 | 20 | 18 |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 6
+
+**Armour:** None
+
+**Total TB:** 2
+
+**Skills:** Awareness (Per) +10, Concealment (Ag) +10, Silent Move (Ag) +10, Swim (S)
+
+**Traits:** [Bestial](../traits/bestial.md), [Natural Weapons](../traits/natural-weapons.md), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (Scrawny)
+
+**Weapons:** Claws or fangs
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Claws or fangs | Melee | 1d10+2 R | — | Primitive |
+
+_Source: RT The Navis Primer, p. 110_
+
+### Description
+
+Unusually-sized rodents, loyal canids, sinister golden monkeys—these are just the more mundane types of walking creature that can be used as a base into Psychic Familiars.
+
+_Source: RT The Navis Primer, p. 110_

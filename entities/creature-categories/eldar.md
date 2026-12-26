@@ -3,7 +3,7 @@ title: "Eldar"
 slug: eldar
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc]
 sources:
@@ -37,8 +37,9 @@ sources:
 - [Eldar Corsair](../creatures/eldar-corsair.md) (RT, DW)
 - [Eldar Guardian/Corsair](../creatures/eldar-guardian-corsair.md) (RT)
 - [Eldar Pathfinder](../creatures/eldar-pathfinder.md) (RT)
+- [Eldar Raider](../creatures/eldar-raider.md) (RT)
 - [Eldar Ranger](../creatures/eldar-ranger.md) (DH1)
-- [Farseer](../creatures/farseer.md) (DW)
+- [Farseer](../creatures/farseer.md) (RT, DW)
 - [Fire Dragon](../creatures/fire-dragon.md) (RT)
 - [Harlequin](../creatures/harlequin.md) (RT, BC)
 - [Howling Banshee](../creatures/howling-banshee.md) (RT)
@@ -47,8 +48,8 @@ sources:
 - [Striking Scorpion](../creatures/striking-scorpion.md) (RT)
 - [Swooping Hawk](../creatures/swooping-hawk.md) (RT)
 - [Troupe Master](../creatures/troupe-master.md) (BC)
-- [Void Dreamer](../creatures/void-dreamer.md) (DW)
-- [Warlock (Eldar)](../creatures/warlock-eldar.md) (RT)
+- [Void Dreamer](../creatures/void-dreamer.md) (RT, DW)
+- [Warlock (Eldar)](../creatures/warlock-eldar.md) (RT, RT)
 - [Warp Spider](../creatures/warp-spider.md) (RT, DW, DW)
 - [Warp Spider Aspect Shell](../creatures/warp-spider-aspect-shell.md) (RT)
 - [Warp Spider Exarch](../creatures/warp-spider-exarch.md) (DW, DW)
@@ -59,11 +60,13 @@ sources:
 
 - [Ailill Nuada](../npcs/ailill-nuada.md) (DW)
 - [Alasiel Belanir](../npcs/alasiel-belanir.md) (RT)
-- [Badb Ra](../npcs/badb-ra.md) (RT)
+- [Badb Ra](../npcs/badb-ra.md) (RT, RT)
 - [Erandel Voidsinger](../npcs/erandel-voidsinger.md) (DW)
 - [Farseer Caille](../npcs/farseer-caille.md) (RT)
 - [Farseer Serrenon](../npcs/farseer-serrenon.md) (RT)
+- [Ilistaneth Anturien](../npcs/ilistaneth-anturien.md) (RT)
 - [Neija Tromean](../npcs/neija-tromean.md) (RT)
+- [Pirate Prince Caeluthin Baharrudor](../npcs/pirate-prince-caeluthin-baharrudor.md) (RT)
 - [Ulthyr Ellarion](../npcs/ulthyr-ellarion.md) (DH1)
 - [Warlock Bhaine Dhûn](../npcs/warlock-bhaine-dh-n.md) (RT)
 

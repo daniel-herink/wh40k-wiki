@@ -3,7 +3,7 @@ title: "Named characters"
 slug: npcs
 type: index
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc, dh1, dw, ow, rt]
 tags: [npc, index, line-bc, line-dh1, line-dw, line-ow, line-rt]
 sources:
@@ -35,9 +35,13 @@ sources:
   - "ow/ow-game-master-s-kit"
   - "ow/ow-no-surrender"
   - "rt/rt-corerulebook"
+  - "rt/rt-edgeoftheabyss"
   - "rt/rt-forsaken-bounty"
+  - "rt/rt-hostileacquisitions"
   - "rt/rt-lure-of-the-expanse"
   - "rt/rt-lure-of-the-expanse-traitor-s-nexus"
+  - "rt/rt-stars-of-inequity"
+  - "rt/rt-the-navis-primer"
   - "rt/rt-the-soul-reaver"
   - "rt/rt-twilight-crusade"
   - "rt/rt-warpstorm-1-the-frozen-reaches"
@@ -74,6 +78,7 @@ About this group: [Tech-heresy and constructs](../creature-categories/tech-heres
 | [Explorator-Magos O’nico Benezek](explorator-magos-onico-benezek.md) | DW | — | 30 | 3/6/9/18 | DW The Achilus Assault, p. 94 |
 | [Vir Modren](vir-modren.md) | RT | — | 15 | 5/10/15/30 | RT Twilight Crusade, p. 94 |
 | [Magos Forcyz](magos-forcyz.md) | RT | — | 22 | 2/4/6/12 | RT Twilight Crusade, p. 95 |
+| [Tech-Adept Oddyle](tech-adept-oddyle.md) | RT | — | 14 | 3/6/9/18 | RT Edge of the Abyss, p. 143 |
 
 ## Eldar
 
@@ -88,8 +93,11 @@ About this group: [Eldar](../creature-categories/eldar.md)
 | [Neija Tromean](neija-tromean.md) | RT | — | 13 | 3/6/9/18 | RT The Soul Reaver, p. 132 |
 | [Alasiel Belanir](alasiel-belanir.md) | RT | — | 13 | 5/10/15/30 | RT Twilight Crusade, p. 102 |
 | [Badb Ra](badb-ra.md) | RT | — | 15 | 5/10/15/30 | RT Warpstorm 3: Fallen Suns, p. 63 |
+| [Badb Ra](badb-ra.md) | RT | — | 18 | 5/10/15/30 | RT Edge of the Abyss, p. 144 |
 | [Farseer Caille](farseer-caille.md) | RT | — | 30 | 5/10/15/30 | RT Warpstorm 3: Fallen Suns, p. 63 |
 | [Warlock Bhaine Dhûn](warlock-bhaine-dh-n.md) | RT | — | 15 | 5/10/15/30 | RT Warpstorm 3: Fallen Suns, p. 64 |
+| [Pirate Prince Caeluthin Baharrudor](pirate-prince-caeluthin-baharrudor.md) | RT | — | 20 | 6/12/18/36 | RT Edge of the Abyss, p. 62 |
+| [Ilistaneth Anturien](ilistaneth-anturien.md) | RT | — | 17 | 6/12/18/36 | RT Edge of the Abyss, p. 65 |
 
 ## Tau Empire
 
@@ -107,6 +115,9 @@ About this group: [Tau Empire](../creature-categories/tau-empire.md)
 | [Commander Skyroar (Shas’o Ja’Vra)](commander-skyroar-shaso-javra.md) | RT | — | 16 | 3/6/9/18 | RT Twilight Crusade, p. 92 |
 | [Shaper T’naak](shaper-tnaak.md) | RT | — | 15 | 4/8/12/24 | RT Twilight Crusade, p. 106 |
 | [Ethereal Aun’Roh](ethereal-aunroh.md) | RT | — | 9 | 1/2/3/6 | RT Twilight Crusade, p. 109 |
+| [Master Shaper Te’Logk](master-shaper-telogk.md) | RT | — | 20 | 5/10/15/30 | RT Stars of Inequity, p. 140 |
+| [Stalker Hrrithck](stalker-hrrithck.md) | RT | — | 16 | 5/10/15/30 | RT Stars of Inequity, p. 140 |
+| [Master Shaper Ashak Kor](master-shaper-ashak-kor.md) | RT | — | 15 | 5/10/15/30 | RT Edge of the Abyss, p. 68 |
 
 ## Orks
 
@@ -124,6 +135,10 @@ About this group: [Orks](../creature-categories/orks.md)
 | [King Kommitzar](king-kommitzar.md) | RT | — | 20 | 3/6/9/18 | RT Lure of the Expanse: Traitor's Nexus, p. 9 |
 | [Gargoff ‘Eadbreaka](gargoff-eadbreaka.md) | RT | — | 19 | 3/6/9/18 | RT Twilight Crusade, p. 100 |
 | [Warboss Snokgritz](warboss-snokgritz.md) | RT | — | 35 | 3/6/9/18 | RT Warpstorm 1: The Frozen Reaches, p. 62 |
+| [Kaptin Skelkap Graffletz](kaptin-skelkap-graffletz.md) | RT | — | 50 | 4/8/12/24 | RT Stars of Inequity, p. 136 |
+| [Skabgob](skabgob.md) | RT | — | 30 | 5/10/15/30 | RT Stars of Inequity, p. 137 |
+| [Gur’Kall the Wanderer](gurkall-the-wanderer.md) | RT | — | 30 | 3/6/9/18 | RT The Navis Primer, p. 133 |
+| [Morgaash Kulgraz](morgaash-kulgraz.md) | RT | — | 56 | 5/10/15/30 | RT Edge of the Abyss, p. 56 |
 
 ## Inquisition
 
@@ -142,6 +157,8 @@ About this group: [Inquisition](../creature-categories/inquisition.md)
 | [Inquisitor Ghent](inquisitor-ghent.md) | DW | Master | 20 | 3/6/9/18 | DW The Emperor's Chosen, p. 139 |
 | [Inquisitor Silberthorne](inquisitor-silberthorne.md) | RT | — | 14 | 4/8/12/24 | RT Twilight Crusade, p. 90 |
 | [Inquisitor Jyrano Kaison](inquisitor-jyrano-kaison.md) | RT | — | 17 | 3/6/9/18 | RT Twilight Crusade, p. 108 |
+| [Inquisitor Havelock Blackheel](inquisitor-havelock-blackheel.md) | RT | — | 21 | 4/8/12/24 | RT The Navis Primer, p. 115 |
+| [Interrogator Deric Oktavian](interrogator-deric-oktavian.md) | RT | — | 16 | 4/8/12/24 | RT Hostile Acquisitions, p. 95 |
 
 ## Chaos Space Marines
 
@@ -187,6 +204,9 @@ About this group: [Outlaws and renegades](../creature-categories/outlaws-and-ren
 | [Krawkin Feckward](krawkin-feckward.md) | RT | — | 25 | 3/6/9/18 | RT Lure of the Expanse, p. 125 |
 | [Krawkin Feckward](krawkin-feckward.md) | RT | — | 25 | 3/6/9/18 | RT Warpstorm 3: Fallen Suns, p. 60 |
 | [Grynix](grynix.md) | RT | — | 5 | 4/8/12/24 | RT Lure of the Expanse, p. 128 |
+| [Sanger Krin](sanger-krin.md) | RT | — | 20 | 5/10/15/30 | RT Stars of Inequity, p. 81 |
+| [Corsair-Captain Jalthas Mettiere](corsair-captain-jalthas-mettiere.md) | RT | — | 20 | 5/10/15/30 | RT Stars of Inequity, p. 132 |
+| [Yanveb Drallat](yanveb-drallat.md) | RT | — | 18 | 4/8/12/24 | RT Stars of Inequity, p. 133 |
 
 ## People of the Imperium
 
@@ -313,6 +333,25 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Astropath Kevil Stasys](astropath-kevil-stasys.md) | RT | — | 16 | 4/8/12/24 | RT Warpstorm 1: The Frozen Reaches, p. 67 |
 | [Rogue Trader Naj Amardi](rogue-trader-naj-amardi.md) | RT | — | 20 | 5/10/15/30 | RT Warpstorm 3: Fallen Suns, p. 59 |
 | [Garvin Derleth](garvin-derleth.md) | RT | — | 13 | 3/6/9/18 | RT Warpstorm 3: Fallen Suns, p. 59 |
+| [Prefectus Primus Marlya Sindegrosse](prefectus-primus-marlya-sindegrosse.md) | RT | — | 12 | 3/6/9/18 | RT Stars of Inequity, p. 111 |
+| [High Councillor Olayo Jurchen](high-councillor-olayo-jurchen.md) | RT | — | 12 | 3/6/9/18 | RT Stars of Inequity, p. 111 |
+| [Brigadier Barnabus Scheltrum](brigadier-barnabus-scheltrum.md) | RT | — | 15 | 3/6/9/18 | RT Stars of Inequity, p. 112 |
+| [Cardinal Karolin Szarkos](cardinal-karolin-szarkos.md) | RT | — | 16 | 3/6/9/18 | RT Stars of Inequity, p. 112 |
+| [Magos-Commodore Gnothis Trannarch](magos-commodore-gnothis-trannarch.md) | RT | — | 18 | 3/6/9/18 | RT Stars of Inequity, p. 128 |
+| [Tech-Priest Ulmir Arvein](tech-priest-ulmir-arvein.md) | RT | — | 16 | 3/6/9/18 | RT Stars of Inequity, p. 129 |
+| [Calligos Winterscale](calligos-winterscale.md) | RT | — | 30 | 3/6/9/18 | RT Edge of the Abyss, p. 101 |
+| [Aspyce Chorda](aspyce-chorda.md) | RT | — | 20 | 5/10/15/30 | RT Edge of the Abyss, p. 105 |
+| [Jonquin Saul](jonquin-saul.md) | RT | — | 20 | 3/6/9/18 | RT Edge of the Abyss, p. 108 |
+| [Aoife Armengarde](aoife-armengarde.md) | RT | — | 22 | 3/6/9/18 | RT Edge of the Abyss, p. 111 |
+| [Sarvus Trask](sarvus-trask.md) | RT | — | 20 | 4/8/12/24 | RT Edge of the Abyss, p. 114 |
+| [Overseer Leerus](overseer-leerus.md) | RT | — | 18 | 3/6/9/18 | RT Edge of the Abyss, p. 143 |
+| [Artificer Boran](artificer-boran.md) | RT | — | 12 | 3/6/9/18 | RT Edge of the Abyss, p. 143 |
+| [Adept Zpha](adept-zpha.md) | RT | — | 9 | 3/6/9/18 | RT Edge of the Abyss, p. 143 |
+| [Rhiner Gelt](rhiner-gelt.md) | RT | — | 15 | 2/4/6/12 | RT Edge of the Abyss, p. 144 |
+| [Arbitrator Primus Naxander Durantis](arbitrator-primus-naxander-durantis.md) | RT | — | 20 | 3/6/9/18 | RT Hostile Acquisitions, p. 84 |
+| [Magos Juris Konstantyn Ambolic](magos-juris-konstantyn-ambolic.md) | RT | — | 18 | 2/4/6/12 | RT Hostile Acquisitions, p. 87 |
+| [Ordinate-Majore Mordechai Lorik](ordinate-majore-mordechai-lorik.md) | RT | — | 9 | 3/6/9/18 | RT Hostile Acquisitions, p. 90 |
+| [Commodore Teodor Naremmus](commodore-teodor-naremmus.md) | RT | — | 13 | 3/6/9/18 | RT Hostile Acquisitions, p. 92 |
 
 ## Daemons, unaligned
 
@@ -330,6 +369,7 @@ About this group: [Daemons of Slaanesh](../creature-categories/daemons-of-slaane
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Ax’senaea the Thrice-Possessed](axsenaea-the-thrice-possessed.md) | BC | Master | 105 | 14/28/56/112 | BC Core Rulebook, p. 360 |
+| [The Luminary](the-luminary.md) | RT | — | 33 | 10/20/30/60 | RT The Navis Primer, p. 138 |
 
 ## Heretics and cultists
 
@@ -373,6 +413,7 @@ About this group: [Heretics and cultists](../creature-categories/heretics-and-cu
 | [Torq and Siegmund Felthan](torq-and-siegmund-felthan.md) | RT | — | 20 | 3/6/9/18 | RT Warpstorm 2: Citadel of Skulls, p. 57 |
 | [Fallon Marquese](fallon-marquese.md) | RT | — | 12 | 4/8/12/24 | RT Warpstorm 2: Citadel of Skulls, p. 58 |
 | [Karrad Vall](karrad-vall.md) | RT | — | 40 | 6/12/18/36 | RT Warpstorm 3: Fallen Suns, p. 60 |
+| [Sendak Voltrasse](sendak-voltrasse.md) | RT | — | 18 | 4/8/12/24 | RT Edge of the Abyss, p. 89 |
 
 ## Dark Eldar
 
@@ -414,6 +455,7 @@ About this group: [Daemons of Khorne](../creature-categories/daemons-of-khorne.m
 |---|---|---|---|---|---|
 | [Goreclaw the Render](goreclaw-the-render.md) | BC | Master | 120 | 8/16/24/48 | BC Tome of Blood, p. 89 |
 | [Slaughterwing](slaughterwing.md) | BC | Master | 101 | 14/28/42/84 | BC Tome of Blood, p. 90 |
+| [The Huntsman](the-huntsman.md) | RT | — | 44 | 5/10/15/30 | RT The Navis Primer, p. 140 |
 
 ## Daemons of Nurgle
 
@@ -426,6 +468,7 @@ About this group: [Daemons of Nurgle](../creature-categories/daemons-of-nurgle.m
 | [Priornite Thanator](priornite-thanator.md) | BC | Master | 21 | 1/2/3/6 | BC Tome of Decay, p. 117 |
 | [Ghulroth the Slaverer](ghulroth-the-slaverer.md) | DW | — | 65 | 7/14/21/42 | DW Rising Tempest, p. 135 |
 | [Mephidast the Plaguereaver](mephidast-the-plaguereaver.md) | DW | — | 149 | 5/10/15/30 | DW The Achilus Assault, p. 96 |
+| [The Carrier](the-carrier.md) | RT | — | 61 | 3/6/9/— | RT The Navis Primer, p. 139 |
 
 ## Daemons of Tzeentch
 
@@ -435,6 +478,7 @@ About this group: [Daemons of Tzeentch](../creature-categories/daemons-of-tzeent
 |---|---|---|---|---|---|
 | [Phokulozortis](phokulozortis.md) | BC | Master | 20 | 4/8/12/24 | BC Tome of Fate, p. 107 |
 | [Uhlevorix](uhlevorix.md) | DW | Master | 120 | 14/28/42/84 | DW Ark of Lost Souls, p. 135 |
+| [T’zar the Broker](tzar-the-broker.md) | RT | — | 18 | 4/8/12/24 | RT The Navis Primer, p. 137 |
 
 ## Beasts and monsters
 
@@ -443,6 +487,9 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [The Beast of Thule](the-beast-of-thule.md) | DW | — | 120 | 12/24/36/72 | DW Ark of Lost Souls, p. 140 |
+| [Cymian](cymian.md) | RT | — | 6 | 8/16/24/48 | RT Stars of Inequity, p. 132 |
+| [Kanrak](kanrak.md) | RT | — | 30 | 3/6/9/18 | RT Stars of Inequity, p. 133 |
+| [The Monster in the Maze](the-monster-in-the-maze.md) | RT | — | 40 | 5/10/15/30 | RT Edge of the Abyss, p. 144 |
 
 ## Tyranids
 

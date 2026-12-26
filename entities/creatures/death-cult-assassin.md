@@ -1,0 +1,54 @@
+---
+title: "Death Cult Assassin"
+slug: death-cult-assassin
+type: creature
+created: 2026-12-26
+updated: 2026-12-26
+lines: [rt]
+tags: [creature, outlaws-and-renegades, line-rt]
+sources:
+  - "rt/rt-stars-of-inequity p78"
+  - "rt/rt-stars-of-inequity p79"
+---
+
+# Death Cult Assassin
+
+**Group:** [Outlaws and renegades](../creature-categories/outlaws-and-renegades.md)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 66 | 28 | 36 | 40 | 48 | 33 | 42 | 38 | 27 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 20
+
+**Armour:** Bodyglove (All 3)
+
+**Total TB:** 4
+
+**Skills:** Acrobatics (Ag), Awareness (Per), Climb (S), Dodge (Ag), Secret Tongue (Moritat), Shadowing (Ag), Silent Move (Ag) +20, Speak Language (Low Gothic) (Int), Survival (Int), Tracking (Int) +10
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Blademaster](../talents/blademaster.md), [Catfall](../talents/catfall.md), [Crippling Strike](../talents/crippling-strike.md), [Dual Strike](../talents/dual-strike.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Blood Blade), [Fearless](../talents/fearless.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Swift Attack](../talents/swift-attack.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Precise Blow](../talents/precise-blow.md), [Step Aside](../talents/step-aside.md), [Sure Strike](../talents/sure-strike.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md), [Wall of Steel](../talents/wall-of-steel.md)
+
+**Gear:** 1 hallucinogen grenade, 1 photon flash grenade, preysense goggles, grapnel, stummer, data-slate with encrypted picts and information on intended target
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Power sword](../weapons/power-sword.md) | Melee | 1d10+8 E | 5 | Balanced, Power Field |
+| blood blade | Melee | 1d10+7 R | 2 | Balanced, Tearing |
+| mono stiletto | Melee | 1d5+3 R | 2 | Balanced |
+
+### Special rules
+
+**Blood Blade:** Blood blades are single-edged mono-swords with micro-serrated edges, favoured by the assassins of several sanguinary death cults for their ability to be drawn at lightning speed and tear ragged gashes with a single swipe. Whenever the wielder of a blood blade scores three or more Degrees of Success on a successful attack roll, he automatically inflicts the Blood Loss effect upon his target (see page 260 of the ROGUE TRADER Core Rulebook for Blood Loss).
+
+_Source: RT Stars of Inequity, p. 78_
+
+## Description
+
+Outside of those individuals trained in the Imperium’s secret temples, few killers can match the skills and determination of a death cult assassin. Trained to use blades with unparalleled grace and efficiency, the blindly devoted cultists have made an art form out of murder. Within the Calixis Sector and the Expanse, the deadly assassins of the infamous Moritat are undoubtedly the most renowned, though several other dissolute death cults, such as the Red Chain, the Sons of Dispater, and the Faceless Covenant, also thrive in the region, and are willing to contract out their services.
+
+_Source: RT Stars of Inequity, p. 78–79_

@@ -3,7 +3,7 @@ title: "Rak\u2019Gol"
 slug: rakgol
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature-category, line-rt]
 sources:
@@ -21,7 +21,10 @@ sources:
 ## Creatures
 
 - [Rak’Gol Abomination](../creatures/rakgol-abomination.md) (RT)
+- [Rak’Gol Marauder](../creatures/rakgol-marauder.md) (RT)
 - [Rak’Gol Render](../creatures/rakgol-render.md) (RT)
+- [Rak’Gol Scout](../creatures/rakgol-scout.md) (RT)
+- [Rak’Gol Techno-Shaman](../creatures/rakgol-techno-shaman.md) (RT)
 
 ## Rogue Trader
 

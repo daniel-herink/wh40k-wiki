@@ -3,7 +3,7 @@ title: "Daemons, unaligned"
 slug: daemons-unaligned
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -17,6 +17,8 @@ sources:
   - "dw/dw-corerulebook"
   - "ow/ow-enemies-of-the-imperium"
   - "rt/rt-corerulebook"
+  - "rt/rt-edgeoftheabyss"
+  - "rt/rt-thegamemasterskit-sourcebook"
   - "rt/rt-thekoronusbestiary"
   - "rt/rt-twilight-crusade"
 ---
@@ -30,6 +32,7 @@ sources:
 - [Alley Reaper](../creatures/alley-reaper.md) (DH1)
 - [Astral Spectre](../creatures/astral-spectre.md) (DH1)
 - [Auruntaur](../creatures/auruntaur.md) (BC)
+- [Blade-Thing](../creatures/blade-thing.md) (RT)
 - [Burning Man](../creatures/burning-man.md) (BC)
 - [Burning One](../creatures/burning-one.md) (DH1)
 - [Cackling Abomination](../creatures/cackling-abomination.md) (BC)
@@ -56,8 +59,10 @@ sources:
 - [Shale Crows](../creatures/shale-crows.md) (DH1)
 - [Skin Taker (Warp Daemon)](../creatures/skin-taker-warp-daemon.md) (DH1)
 - [Soul Grinder](../creatures/soul-grinder.md) (BC)
+- [Statue of the Dark Lament](../creatures/statue-of-the-dark-lament.md) (RT)
 - [Unclean Spirit](../creatures/unclean-spirit.md) (DH1)
 - [Veiled Deceit](../creatures/veiled-deceit.md) (RT)
+- [Walking Nightmare](../creatures/walking-nightmare.md) (RT)
 
 ## Named characters
 

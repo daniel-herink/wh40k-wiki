@@ -3,7 +3,7 @@ title: "Stryxis"
 slug: stryxis
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature-category, line-rt]
 sources:
@@ -22,8 +22,10 @@ sources:
 ## Creatures
 
 - [Stryxis Master](../creatures/stryxis-master.md) (RT)
+- [Stryxis Merchant](../creatures/stryxis-merchant.md) (RT)
 - [Stryxis Nomad](../creatures/stryxis-nomad.md) (RT)
 - [Stryxis Rag-Trader](../creatures/stryxis-rag-trader.md) (RT)
+- [Stryxis Vat-Brute](../creatures/stryxis-vat-brute.md) (RT)
 - [Stryxis Vat-Labourer](../creatures/stryxis-vat-labourer.md) (RT)
 
 ## Rogue Trader

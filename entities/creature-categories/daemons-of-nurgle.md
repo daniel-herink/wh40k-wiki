@@ -3,7 +3,7 @@ title: "Daemons of Nurgle"
 slug: daemons-of-nurgle
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc]
 sources:
@@ -14,6 +14,7 @@ sources:
   - "dw/dw-achilusassault"
   - "dw/dw-markofthexenos"
   - "dw/dw-risingtempest"
+  - "rt/rt-the-navis-primer"
   - "rt/rt-thekoronusbestiary"
   - "rt/rt-warpstorm-2-citadel-of-skulls"
 ---
@@ -30,7 +31,7 @@ sources:
 - [Nurgling](../creatures/nurgling.md) (DH1, RT, DW, BC)
 - [Plague Drone](../creatures/plague-drone.md) (BC)
 - [Plague Tower](../creatures/plague-tower.md) (BC)
-- [Plaguebearer](../creatures/plaguebearer.md) (DH1, DW, DW, BC)
+- [Plaguebearer](../creatures/plaguebearer.md) (DH1, RT, DW, DW, BC)
 - [Priornite](../creatures/priornite.md) (BC)
 
 ## Named characters
@@ -40,3 +41,4 @@ sources:
 - [Lutomorbus](../npcs/lutomorbus.md) (BC)
 - [Mephidast the Plaguereaver](../npcs/mephidast-the-plaguereaver.md) (DW)
 - [Priornite Thanator](../npcs/priornite-thanator.md) (BC)
+- [The Carrier](../npcs/the-carrier.md) (RT)

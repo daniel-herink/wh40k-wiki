@@ -3,10 +3,11 @@ title: "Ork Warboss"
 slug: ork-warboss
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dw, ow]
-tags: [creature, orks, line-dw, line-ow]
+updated: 2026-12-26
+lines: [rt, dw, ow]
+tags: [creature, orks, line-rt, line-dw, line-ow]
 sources:
+  - "rt/rt-hostileacquisitions p126"
   - "dw/dw-markofthexenos p64"
   - "ow/ow-enemies-of-the-imperium p49"
   - "ow/ow-enemies-of-the-imperium p50"
@@ -20,10 +21,51 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT | 50 | 35 | 48 (8) | 55 (10) | 30 | 26 | 30 | 28 | 32 | 18 | 3/6/9/18 | Looted armour (Body 5, Head 4, Arms 2, Legs 2) | — |
 | DW | 55 | 20 | 55 (10) | 55 (10) | 43 | 33 | 35 | 40 | 25 | 55 | 4/8/12/24 | ‘Eavy armour (Body 6, Arms and Legs 4, Head 6) | Master |
 | OW | 60 | 30 | 60 (11) | 60 (11) | 40 | 30 | 35 | 40 | 30 | 45 | 5/10/15/30 | ‘Ard armour (All 5) | Master |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 50 | 35 | 48 (8) | 55 (10) | 30 | 26 | 30 | 28 | 32 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 18
+
+**Armour:** Looted armour (Body 5, Head 4, Arms 2, Legs 2)
+
+**Total TB:** 10
+
+**Skills:** Awareness (Per), Barter (Fel), Command (Fel), Intimidate (S), Speak Language (Ork, Low Gothic) (Int)
+
+**Talents:** [Air of Authority](../talents/air-of-authority.md), [Battle Rage](../talents/battle-rage.md), Common Lore (Ork), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [True Grit](../talents/true-grit.md)
+
+**Traits:** [Brutal Charge](../traits/brutal-charge.md), [Resistance](../talents/resistance.md) (Cold, Heat, Radiation), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+**Gear:** 2d10 Ork teeth (‘Teef ’), shiny bitz, collected gore and other trophies from his kills, 3 spare clips for the shoota, respirator, crude hand vox
+
+**Weapons:** Choppa, 1d5 Stikkbombz, shoota
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Choppa](../weapons/choppa.md) | — | — | 1d10+12 R | 2 | — | — | Tearing |
+| Stikkbombz | 24m | S/–/– | 2d10+5 X | 2 | 1 | — | Blast [1] |
+| [shoota](../weapons/shoota.md) | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
+
+_Source: RT Hostile Acquisitions, p. 126_
+
+### Description
+
+The Ork Warboss is a formidable villain using the column of the Nemesis Path that starts with Despot and ends with The Brute. His Despotic origins grant the Warboss skills such as Command and Intimidate as well as talents like Air of Authority. Motivated by Slaughter and threatening the Explorer’s Wellbeing, he has the Frenzy, Battle Rage, Crushing Blow, Furious Assault, and (several) Weapon Training talents. Many talents designed to make the Warboss seem indomitable and fearsome such as Hardy, True Grit, and Iron Jaw complete his status as a Warrior Without Peer. Though mainly developed for his superior combat skills, he has some social ability with regards to command and intimidation and fun roleplaying bits like his trophies and Ork Speak.
+
+_Source: RT Hostile Acquisitions, p. 126_
 
 ## Deathwatch
 

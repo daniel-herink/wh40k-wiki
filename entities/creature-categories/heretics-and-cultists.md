@@ -3,7 +3,7 @@ title: "Heretics and cultists"
 slug: heretics-and-cultists
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -18,6 +18,7 @@ sources:
 ## Creatures
 
 - [Acceptor of Mammon](../creatures/acceptor-of-mammon.md) (BC)
+- [Agitator of Tzeentch](../creatures/agitator-of-tzeentch.md) (RT)
 - [Alcian Saboteur](../creatures/alcian-saboteur.md) (BC)
 - [Apostate Cardinal](../creatures/apostate-cardinal.md) (DW)
 - [Aposticator](../creatures/aposticator.md) (BC)
@@ -30,6 +31,7 @@ sources:
 - [Chaos Renegade Militia](../creatures/chaos-renegade-militia.md) (OW)
 - [Chaos Renegade Psyker](../creatures/chaos-renegade-psyker.md) (OW)
 - [Chaos Sorcerer](../creatures/chaos-sorcerer.md) (RT, RT)
+- [Child of the Sacred Flesh](../creatures/child-of-the-sacred-flesh.md) (RT)
 - [Concubine-Witch](../creatures/concubine-witch.md) (BC)
 - [Council Agent](../creatures/council-agent.md) (BC)
 - [Cult Fanatic](../creatures/cult-fanatic.md) (DH1)
@@ -37,6 +39,7 @@ sources:
 - [Cult Magus](../creatures/cult-magus.md) (DH1)
 - [Cult Zealot](../creatures/cult-zealot.md) (BC)
 - [Cursed Oracle](../creatures/cursed-oracle.md) (BC)
+- [Dark Cabalist](../creatures/dark-cabalist.md) (RT)
 - [Demagogue of Mammon](../creatures/demagogue-of-mammon.md) (BC)
 - [Disciple of Crox](../creatures/disciple-of-crox.md) (BC)
 - [Drill Nomad](../creatures/drill-nomad.md) (BC)
@@ -73,6 +76,7 @@ sources:
 - [Psychic Rabble](../creatures/psychic-rabble.md) (DW)
 - [Reborn Cultist](../creatures/reborn-cultist.md) (DW)
 - [Renegade Militia](../creatures/renegade-militia.md) (DW)
+- [Saynay Sorcerer](../creatures/saynay-sorcerer.md) (RT)
 - [Shaman-Smith](../creatures/shaman-smith.md) (BC)
 - [Slave Overseer](../creatures/slave-overseer.md) (RT)
 - [Sorcerer-Technocrat Bodyguard](../creatures/sorcerer-technocrat-bodyguard.md) (BC)
@@ -91,9 +95,11 @@ sources:
 - [The Undying](../creatures/the-undying.md) (DW)
 - [Thrall Wizard](../creatures/thrall-wizard.md) (BC)
 - [Vault Guardian](../creatures/vault-guardian.md) (RT)
+- [Warp Guide](../creatures/warp-guide.md) (RT)
 - [Warp Puppet](../creatures/warp-puppet.md) (RT)
 - [Warp Witch](../creatures/warp-witch.md) (RT)
 - [Witch](../creatures/witch.md) (DH1)
+- [Wyrd Gunslinger](../creatures/wyrd-gunslinger.md) (RT)
 - [Xur Sorcerer](../creatures/xur-sorcerer.md) (BC)
 - [Xur Warrior](../creatures/xur-warrior.md) (BC)
 - [Xurunsh](../creatures/xurunsh.md) (BC)
@@ -127,6 +133,7 @@ sources:
 - [Rahim Scotia](../npcs/rahim-scotia.md) (BC)
 - [Rubis](../npcs/rubis.md) (BC)
 - [Selukus the Stylite](../npcs/selukus-the-stylite.md) (BC)
+- [Sendak Voltrasse](../npcs/sendak-voltrasse.md) (RT)
 - [Sivia](../npcs/sivia.md) (BC)
 - [Slade Mortia](../npcs/slade-mortia.md) (RT)
 - [Somni](../npcs/somni.md) (BC)

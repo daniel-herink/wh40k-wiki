@@ -3,11 +3,12 @@ title: "Plaguebearer"
 slug: plaguebearer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dh1, dw, bc]
-tags: [creature, daemons-of-nurgle, line-dh1, line-dw, line-bc]
+updated: 2026-12-26
+lines: [dh1, rt, dw, bc]
+tags: [creature, daemons-of-nurgle, line-dh1, line-rt, line-dw, line-bc]
 sources:
   - "dh1/dh1-core-rulebook p355"
+  - "rt/rt-the-navis-primer p142"
   - "dw/dw-markofthexenos p113"
   - "dw/dw-risingtempest p135"
   - "bc/bc-core-rulebook p356"
@@ -23,6 +24,7 @@ sources:
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 35 | 25 | 35 | 50 | 30 | 30 | 45 | 40 | 10 | 20 | 3/6/9/18 | — | Malleus Minoris |
+| RT | 45 | 30 | 43 (8) | 55 (15) | 30 | 30 | 30 | 30 | 10 | 30 | 3/6/9/18 | None | — |
 | DW Mark of the Xenos | 45 | 30 | 43 (8) | 55 (15) | 30 | 30 | 30 | 30 | 10 | 30 | 3/6/9/18 | — | Elite |
 | DW Rising Tempest | 45 | 40 | 40 (8) | 50 | 40 | 30 | 45 | 40 | 10 | 30 | 4/8/12/24 | Plated Hide Butcher’s Apron (4 Body, 4 Legs) | — |
 | BC | 35 | 21 | 43 (5) | 56 (10) | 30 | 28 | 31 | 35 | 11 | 20 | 3/6/9/18 | None | Elite |
@@ -71,6 +73,47 @@ _Source: DH1 Core Rulebook, p. 355_
 Bloated and malformed, clutching rusted butcher blades and glaring out with a single milky-white eye, these foulest of Daemons are walking incubators of the most terrible diseases and excrescence, serving Nurgle, Chaos power of decay and contagion.
 
 _Source: DH1 Core Rulebook, p. 355_
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 45 | 30 | 43 (8) | 55 (15) | 30 | 30 | 30 | 30 | 10 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 30
+
+**Armour:** None
+
+**Total TB:** 15
+
+**Skills:** Awareness (Per), Psyniscience (Per), Scholastic Lore (Numerology) (Int), Speak Language (any one)
+
+**Talents:** [Crippling Strike](../talents/crippling-strike.md)
+
+**Traits:** Cloud of Flies, [Daemonic](../traits/daemonic.md) (TB 10), Daemonic Presence, [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Weapons](../traits/natural-weapons.md) (Claws), [Regeneration](../traits/regeneration.md) (1), [Strange Physiology](../traits/strange-physiology.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Warp Instability](../traits/warp-instability.md)
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Plaguesword](../weapons/plague-sword.md) | Melee | 1d10+13 | 1 | Toxic |
+| Claws | Melee | 1d10+8 | 2 | Toxic |
+
+#### Special rules
+
+**Cloud of Flies:** All foes within metres of the Plaguebearer suffer a –10 penalty to Weapon Skill and Ballistic Skill Tests as choking clouds of buzzing, biting flies attack every exposed inch of flesh.
+
+**Daemonic Presence:** All enemies within 20 metres of a Plaguebearer suffer a –10 penalty to Willpower Tests.
+
+_Source: RT The Navis Primer, p. 142_
+
+### Description
+
+These servants of Nurgle are devoted to spreading his corruption throughout their travels. Their exposed intestines, cyclopean eye, and horns strike fear in those who face them, while their plagueswords infect anyone they wound.
+
+_Source: RT The Navis Primer, p. 142_
 
 ## Deathwatch – Mark of the Xenos
 

@@ -3,7 +3,7 @@ title: "Daemons of Khorne"
 slug: daemons-of-khorne
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -14,6 +14,7 @@ sources:
   - "dw/dw-markofthexenos"
   - "dw/dw-risingtempest"
   - "ow/ow-core-rulebook"
+  - "rt/rt-the-navis-primer"
   - "rt/rt-thekoronusbestiary"
   - "rt/rt-warpstorm-2-citadel-of-skulls"
 ---
@@ -35,6 +36,7 @@ sources:
 - [Defiler](../creatures/defiler.md) (BC)
 - [Doom Blaster](../creatures/doom-blaster.md) (BC)
 - [Flesh Hound of Khorne](../creatures/flesh-hound-of-khorne.md) (DH1, RT, RT, DW, BC)
+- [Huntsman’s Flesh Hound](../creatures/huntsmans-flesh-hound.md) (RT)
 - [Juggernaut of Khorne](../creatures/juggernaut-of-khorne.md) (DH1, BC)
 - [Kinslayer](../creatures/kinslayer.md) (BC)
 - [Skull Reaper](../creatures/skull-reaper.md) (BC)
@@ -43,3 +45,4 @@ sources:
 
 - [Goreclaw the Render](../npcs/goreclaw-the-render.md) (BC)
 - [Slaughterwing](../npcs/slaughterwing.md) (BC)
+- [The Huntsman](../npcs/the-huntsman.md) (RT)

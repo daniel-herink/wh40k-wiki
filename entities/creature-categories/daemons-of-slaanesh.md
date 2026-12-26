@@ -3,7 +3,7 @@ title: "Daemons of Slaanesh"
 slug: daemons-of-slaanesh
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc]
 sources:
@@ -12,6 +12,7 @@ sources:
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
   - "dw/dw-markofthexenos"
+  - "rt/rt-the-navis-primer"
   - "rt/rt-warpstorm-2-citadel-of-skulls"
   - "rt/rt-warpstorm-3-fallen-suns"
 ---
@@ -34,3 +35,4 @@ sources:
 ## Named characters
 
 - [Ax’senaea the Thrice-Possessed](../npcs/axsenaea-the-thrice-possessed.md) (BC)
+- [The Luminary](../npcs/the-luminary.md) (RT)

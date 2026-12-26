@@ -3,7 +3,7 @@ title: "Servitors and servo-skulls"
 slug: servitors-and-servo-skulls
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -19,6 +19,7 @@ sources:
   - "ow/ow-core-rulebook"
   - "ow/ow-no-surrender"
   - "rt/rt-corerulebook"
+  - "rt/rt-hostileacquisitions"
   - "rt/rt-warpstorm-2-citadel-of-skulls"
 ---
 
@@ -37,6 +38,7 @@ sources:
 - [Iniquity-Pattern Combat Servitor](../creatures/iniquity-pattern-combat-servitor.md) (RT)
 - [Iniquity-Pattern Industrial Servitor](../creatures/iniquity-pattern-industrial-servitor.md) (RT)
 - [Kill-Protocol Servitor](../creatures/kill-protocol-servitor.md) (DW)
+- [Lathe-Pattern Murder Servitor](../creatures/lathe-pattern-murder-servitor.md) (RT)
 - [Medicae Servitor](../creatures/medicae-servitor.md) (BC)
 - [Monotask Servitor](../creatures/monotask-servitor.md) (DW)
 - [Murder Servitor](../creatures/murder-servitor.md) (BC, OW)

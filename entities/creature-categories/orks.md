@@ -3,7 +3,7 @@ title: "Orks"
 slug: orks
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -36,9 +36,11 @@ sources:
 - [Bonespite Ork Boy](../creatures/bonespite-ork-boy.md) (OW)
 - [Bonespite Ork Kommando](../creatures/bonespite-ork-kommando.md) (OW)
 - [Gargantuan Squiggoth](../creatures/gargantuan-squiggoth.md) (OW)
-- [Gretchin](../creatures/gretchin.md) (DH1, RT, RT, OW)
+- [Gretchin](../creatures/gretchin.md) (DH1, RT, RT, RT, RT, OW)
+- [Gretchin Headhunter](../creatures/gretchin-headhunter.md) (RT)
 - [Gretchin Slave](../creatures/gretchin-slave.md) (DW)
 - [Guard Squig](../creatures/guard-squig.md) (RT)
+- [Huntin’ Squig](../creatures/huntin-squig.md) (RT)
 - [Mad Dok](../creatures/mad-dok.md) (RT, OW)
 - [Mekboy](../creatures/mekboy.md) (RT, BC, OW)
 - [Ork Big Mek](../creatures/ork-big-mek.md) (DW)
@@ -50,17 +52,21 @@ sources:
 - [Ork Kommando](../creatures/ork-kommando.md) (RT, OW)
 - [Ork Loota](../creatures/ork-loota.md) (DW, OW)
 - [Ork Meganob](../creatures/ork-meganob.md) (DW, OW, OW)
+- [Ork Minder](../creatures/ork-minder.md) (RT)
 - [Ork Nob](../creatures/ork-nob.md) (DH1, RT, OW, OW)
 - [Ork Speed Freak](../creatures/ork-speed-freak.md) (RT, OW)
-- [Ork Warboss](../creatures/ork-warboss.md) (DW, OW)
+- [Ork Warboss](../creatures/ork-warboss.md) (RT, DW, OW)
+- [Ork Warphead](../creatures/ork-warphead.md) (RT)
 - [Ork Wrekka](../creatures/ork-wrekka.md) (DW)
 - [Runtherd](../creatures/runtherd.md) (RT, OW)
 - [Snotling Mob](../creatures/snotling-mob.md) (RT)
 - [Snotling Swarm](../creatures/snotling-swarm.md) (OW)
-- [Squig](../creatures/squig.md) (OW)
+- [Squig](../creatures/squig.md) (RT, RT, OW)
 - [Squiggoth](../creatures/squiggoth.md) (OW)
 - [Stormboy](../creatures/stormboy.md) (OW)
-- [Weirdboy](../creatures/weirdboy.md) (BC, OW)
+- [Stranded Ork](../creatures/stranded-ork.md) (RT)
+- [Tusk-Born Wyrd Squig](../creatures/tusk-born-wyrd-squig.md) (RT)
+- [Weirdboy](../creatures/weirdboy.md) (RT, BC, OW)
 
 ## Named characters
 
@@ -69,9 +75,13 @@ sources:
 - [Big Mek Wurrzog](../npcs/big-mek-wurrzog.md) (DW)
 - [Boss Garbark](../npcs/boss-garbark.md) (OW)
 - [Gargoff ‘Eadbreaka](../npcs/gargoff-eadbreaka.md) (RT)
+- [Gur’Kall the Wanderer](../npcs/gurkall-the-wanderer.md) (RT)
+- [Kaptin Skelkap Graffletz](../npcs/kaptin-skelkap-graffletz.md) (RT)
 - [King Kommitzar](../npcs/king-kommitzar.md) (RT)
+- [Morgaash Kulgraz](../npcs/morgaash-kulgraz.md) (RT)
 - [Nezgit Slymoon](../npcs/nezgit-slymoon.md) (OW)
 - [Nob Guzzmasha](../npcs/nob-guzzmasha.md) (OW)
+- [Skabgob](../npcs/skabgob.md) (RT)
 - [Warboss Snokgritz](../npcs/warboss-snokgritz.md) (RT)
 - [Warlord Geargut ThrottleKlaw](../npcs/warlord-geargut-throttleklaw.md) (DW)
 

@@ -21992,6 +21992,2377 @@
    "stop": "THE WHISPER OF ANARIS",
    "group": "Daemons of Slaanesh",
    "kind": "creature"
+  },
+  {
+   "title": "Apex Predator",
+   "book": "rt-stars-of-inequity",
+   "page": 36,
+   "start": "Apex Predator",
+   "profile": "Apex Predator",
+   "chars": [
+    "58",
+    "–",
+    "48",
+    "45",
+    "48",
+    "19",
+    "49",
+    "41",
+    "09"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Behemoth",
+   "book": "rt-stars-of-inequity",
+   "page": 36,
+   "start": "Behemoth",
+   "profile": "Behemoth",
+   "chars": [
+    "40",
+    "–",
+    "70",
+    "65",
+    "28",
+    "14",
+    "26",
+    "37",
+    "12"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Ptera-Beast",
+   "book": "rt-stars-of-inequity",
+   "page": 37,
+   "start": "Ptera-Beast",
+   "profile": "Ptera-beast",
+   "chars": [
+    "45",
+    "–",
+    "40",
+    "35",
+    "35",
+    "16",
+    "48",
+    "35",
+    "10"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Shadowed Stalker",
+   "book": "rt-stars-of-inequity",
+   "page": 38,
+   "start": "Shadowed Stalker",
+   "profile": "Shadowed Stalker",
+   "chars": [
+    "53",
+    "–",
+    "41",
+    "37",
+    "48",
+    "17",
+    "43",
+    "36",
+    "10"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Venomous Terror",
+   "book": "rt-stars-of-inequity",
+   "page": 39,
+   "start": "Venomous Terror",
+   "profile": "Venomous Terror",
+   "chars": [
+    "38",
+    "–",
+    "32",
+    "29",
+    "38",
+    "13",
+    "28",
+    "30",
+    "09"
+   ],
+   "stop": "ENVIRONMENTAL ADAPTATIONS",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Stranded Ork",
+   "book": "rt-stars-of-inequity",
+   "page": 77,
+   "start": "STRANDED ORK",
+   "profile": "Stranded Ork",
+   "chars": [
+    "36",
+    "18",
+    "48",
+    "46",
+    "30",
+    "20",
+    "33",
+    "25",
+    "22"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Gretchin Headhunter",
+   "book": "rt-stars-of-inequity",
+   "page": 77,
+   "start": "GRETCHIN HEADHUNTER",
+   "profile": "Gretchin Headhunter",
+   "chars": [
+    "18",
+    "35",
+    "18",
+    "19",
+    "38",
+    "33",
+    "38",
+    "22",
+    "24"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Huntin’ Squig",
+   "book": "rt-stars-of-inequity",
+   "page": 78,
+   "start": "HUNTIN’ SQUIG",
+   "profile": "Huntin’ Squig",
+   "chars": [
+    "35",
+    "–",
+    "33",
+    "24",
+    "33",
+    "10",
+    "30",
+    "28",
+    "–"
+   ],
+   "bonus": {
+    "T": 4
+   },
+   "stop": "MARKED FOR DEATH",
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Death Cult Assassin",
+   "book": "rt-stars-of-inequity",
+   "page": 78,
+   "start": "DEATH CULT ASSASSIN",
+   "profile": "Death Cult Assassin",
+   "chars": [
+    "66",
+    "28",
+    "36",
+    "40",
+    "48",
+    "33",
+    "42",
+    "38",
+    "27"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Hired Gunslinger",
+   "book": "rt-stars-of-inequity",
+   "page": 79,
+   "start": "HIRED GUNSLINGER",
+   "profile": "Hired Gunslinger",
+   "chars": [
+    "27",
+    "59",
+    "30",
+    "35",
+    "45",
+    "30",
+    "50",
+    "32",
+    "29"
+   ],
+   "stop": "SCOUNDRELS!",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Genestealer",
+   "book": "rt-stars-of-inequity",
+   "page": 79,
+   "start": "GENESTEALER",
+   "profile": "Genestealer",
+   "chars": [
+    "65",
+    "–",
+    "55",
+    "60",
+    "60",
+    "27",
+    "56",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "Ag": 12
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Broodlord",
+   "book": "rt-stars-of-inequity",
+   "page": 80,
+   "start": "BROODLORD",
+   "profile": "Broodlord",
+   "chars": [
+    "70",
+    "–",
+    "60",
+    "65",
+    "60",
+    "36",
+    "56",
+    "55",
+    "–"
+   ],
+   "bonus": {
+    "Ag": 12
+   },
+   "stop": "HUNTER AND PREY",
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Sanger Krin",
+   "book": "rt-stars-of-inequity",
+   "page": 81,
+   "start": "SANGER KRIN",
+   "profile": "Sanger Krin",
+   "chars": [
+    "28",
+    "64",
+    "32",
+    "36",
+    "56",
+    "45",
+    "48",
+    "39",
+    "28"
+   ],
+   "stop": "TOMB OF THE ANCIENTS",
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "Rak’Gol Scout",
+   "book": "rt-stars-of-inequity",
+   "page": 83,
+   "start": "RAK’GOL SCOUTS",
+   "profile": "Rak’Gol Scout",
+   "stop": "Treasure Generator",
+   "chars": [
+    "50",
+    "31",
+    "43",
+    "38",
+    "40",
+    "27",
+    "31",
+    "28",
+    "06"
+   ],
+   "group": "Rak’Gol",
+   "kind": "creature",
+   "bonus": {
+    "S": 8,
+    "T": 6
+   }
+  },
+  {
+   "title": "Prefectus Primus Marlya Sindegrosse",
+   "book": "rt-stars-of-inequity",
+   "page": 111,
+   "start": "Prefectus Primus Marlya Sindegrosse (introduction)",
+   "profile": "Prefectus Primus Marlya Sindegrosse",
+   "chars": [
+    "20",
+    "20",
+    "30",
+    "30",
+    "30",
+    "40",
+    "30",
+    "40",
+    "35"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "stop": "High Councillor Olayo Jurchen (introduction)"
+  },
+  {
+   "title": "High Councillor Olayo Jurchen",
+   "book": "rt-stars-of-inequity",
+   "page": 111,
+   "start": "High Councillor Olayo Jurchen (introduction)",
+   "profile": "High Councillor Olayo Jurchen",
+   "chars": [
+    "25",
+    "20",
+    "38",
+    "38",
+    "30",
+    "30",
+    "35",
+    "35",
+    "40"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Brigadier Barnabus Scheltrum",
+   "book": "rt-stars-of-inequity",
+   "page": 112,
+   "start": "Brigadier Barnabus Scheltrum",
+   "profile": "Brigadier Barnabus Scheltrum",
+   "chars": [
+    "40",
+    "38",
+    "35",
+    "35",
+    "35",
+    "35",
+    "35",
+    "38",
+    "35"
+   ],
+   "stop": "PLAYING REPRESENTATIVES",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Cardinal Karolin Szarkos",
+   "book": "rt-stars-of-inequity",
+   "page": 112,
+   "start": "Cardinal Karolin Szarkos",
+   "profile": "Cardinal Karolin Szarkos",
+   "chars": [
+    "30",
+    "50",
+    "30",
+    "42",
+    "39",
+    "40",
+    "41",
+    "45",
+    "50"
+   ],
+   "stop": "Colony Upgrades",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Magos-Commodore Gnothis Trannarch",
+   "book": "rt-stars-of-inequity",
+   "page": 128,
+   "start": "MAGOS-COMMODORE GNOTHIS TRANNARCH",
+   "profile": "Magos-Commodore Gnothis Trannarch",
+   "chars": [
+    "42",
+    "48",
+    "47",
+    "51",
+    "30",
+    "62",
+    "37",
+    "56",
+    "35"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Tech-Priest Ulmir Arvein",
+   "book": "rt-stars-of-inequity",
+   "page": 129,
+   "start": "TECH-PRIEST ULMIR ARVEIN",
+   "profile": "Tech-Priest Ulmir Arvein",
+   "chars": [
+    "42",
+    "44",
+    "38",
+    "48",
+    "32",
+    "60",
+    "41",
+    "42",
+    "25"
+   ],
+   "stop": "Corsair-Captain Jalthas Mettiere",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Corsair-Captain Jalthas Mettiere",
+   "book": "rt-stars-of-inequity",
+   "page": 132,
+   "start": "CORSAIR-CAPTAIN JALTHAS METTIERE",
+   "profile": "Corsair-Captain Jalthas Methere",
+   "chars": [
+    "53",
+    "50",
+    "38",
+    "43",
+    "56",
+    "47",
+    "45",
+    "50",
+    "57"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "Cymian",
+   "book": "rt-stars-of-inequity",
+   "page": 132,
+   "start": "CYMIAN",
+   "profile": "Cymian",
+   "chars": [
+    "25",
+    "10",
+    "35",
+    "32",
+    "61",
+    "21",
+    "39",
+    "21",
+    "18"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "npc"
+  },
+  {
+   "title": "Yanveb Drallat",
+   "book": "rt-stars-of-inequity",
+   "page": 133,
+   "start": "YANVEB DRALLAT",
+   "profile": "Yanveb Drallat",
+   "chars": [
+    "55",
+    "38",
+    "51",
+    "47",
+    "42",
+    "32",
+    "37",
+    "37",
+    "28"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "Kanrak",
+   "book": "rt-stars-of-inequity",
+   "page": 133,
+   "start": "KANRAK",
+   "profile": "Kanrak",
+   "chars": [
+    "47",
+    "41",
+    "58",
+    "47",
+    "29",
+    "34",
+    "34",
+    "45",
+    "19"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "stop": "The Freebooter Fleet of Kaptin Graffletz",
+   "group": "Beasts and monsters",
+   "kind": "npc"
+  },
+  {
+   "title": "Kaptin Skelkap Graffletz",
+   "book": "rt-stars-of-inequity",
+   "page": 136,
+   "start": "KAPTIN GRAFFLETZ",
+   "profile": "Kaptin Skellkap Graffletz",
+   "chars": [
+    "58",
+    "25",
+    "65",
+    "67",
+    "35",
+    "38",
+    "34",
+    "45",
+    "29"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "group": "Orks",
+   "kind": "npc"
+  },
+  {
+   "title": "Skabgob",
+   "book": "rt-stars-of-inequity",
+   "page": 137,
+   "start": "SKABGOB",
+   "profile": "Skabgob",
+   "chars": [
+    "52",
+    "30",
+    "53",
+    "51",
+    "45",
+    "33",
+    "39",
+    "37",
+    "22"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "stop": "USING GRAFFLETZ AND THE FREEBOOTER FLEET",
+   "group": "Orks",
+   "kind": "npc"
+  },
+  {
+   "title": "Master Shaper Te’Logk",
+   "book": "rt-stars-of-inequity",
+   "page": 140,
+   "start": "MASTER SHAPER TE’LOGK",
+   "profile": "Master Shaper Te’Logk",
+   "chars": [
+    "50",
+    "40",
+    "47",
+    "45",
+    "52",
+    "47",
+    "46",
+    "49",
+    "32"
+   ],
+   "bonus": {
+    "S": 8,
+    "Per": 8
+   },
+   "group": "Tau Empire",
+   "kind": "npc"
+  },
+  {
+   "title": "Stalker Hrrithck",
+   "book": "rt-stars-of-inequity",
+   "page": 140,
+   "start": "STALKER HRRITHCK",
+   "profile": "Stalker Hrrithck",
+   "chars": [
+    "45",
+    "40",
+    "47",
+    "45",
+    "52",
+    "47",
+    "46",
+    "49",
+    "32"
+   ],
+   "bonus": {
+    "S": 8,
+    "Per": 8
+   },
+   "stop": "ENCOUNTERING THE MERCENARIES",
+   "group": "Tau Empire",
+   "kind": "npc"
+  },
+  {
+   "title": "Ork Minder",
+   "book": "rt-the-navis-primer",
+   "page": 58,
+   "start": "MINDERZ",
+   "profile": "Minder",
+   "chars": [
+    "32",
+    "22",
+    "39",
+    "44",
+    "22",
+    "24",
+    "36",
+    "33",
+    "19"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "stop": "RUNTZ",
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Gretchin",
+   "book": "rt-the-navis-primer",
+   "page": 58,
+   "start": "Gretchin",
+   "profile": "Gretchin",
+   "chars": [
+    "20",
+    "35",
+    "15",
+    "18",
+    "44",
+    "33",
+    "35",
+    "16",
+    "24"
+   ],
+   "bonus": {
+    "T": 2
+   },
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Squig",
+   "book": "rt-the-navis-primer",
+   "page": 58,
+   "start": "Squigs",
+   "profile": "Squig",
+   "chars": [
+    "35",
+    "–",
+    "35",
+    "22",
+    "33",
+    "08",
+    "30",
+    "25",
+    "–"
+   ],
+   "bonus": {
+    "T": 4
+   },
+   "stop": "Snotlings",
+   "group": "Orks",
+   "kind": "creature",
+   "edit": [
+    [
+     "Tearing). Squigs are also sometimes",
+     "Tearing). † Explosive Payloads: Squigs are also sometimes"
+    ]
+   ]
+  },
+  {
+   "title": "Flying Creature",
+   "book": "rt-the-navis-primer",
+   "page": 110,
+   "start": "Flying Creature",
+   "profile": "Flying Creature",
+   "chars": [
+    "35",
+    "–",
+    "10",
+    "10",
+    "40",
+    "10",
+    "35",
+    "20",
+    "15"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Slithering Creature",
+   "book": "rt-the-navis-primer",
+   "page": 110,
+   "start": "Slithering Creature",
+   "profile": "Slithering Creature",
+   "chars": [
+    "32",
+    "–",
+    "14",
+    "32",
+    "24",
+    "12",
+    "25",
+    "35",
+    "10"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Walking Creature",
+   "book": "rt-the-navis-primer",
+   "page": 110,
+   "start": "Walking Creature",
+   "profile": "Walking Creature",
+   "chars": [
+    "28",
+    "–",
+    "22",
+    "20",
+    "30",
+    "15",
+    "35",
+    "20",
+    "18"
+   ],
+   "stop": "Other Creatures",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Vaporian Glass Hawk",
+   "book": "rt-the-navis-primer",
+   "page": 113,
+   "start": "VAPORIAN GLASS HAWK",
+   "profile": "Vaporian Glasshawk",
+   "chars": [
+    "35",
+    "–",
+    "20",
+    "10",
+    "40",
+    "10",
+    "35",
+    "20",
+    "15"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Tusk-Born Wyrd Squig",
+   "book": "rt-the-navis-primer",
+   "page": 113,
+   "start": "TUSK-BORN WYRD SQUIG",
+   "profile": "Tusk-Born Wyrd Squig",
+   "chars": [
+    "35",
+    "–",
+    "35",
+    "22",
+    "33",
+    "13",
+    "30",
+    "30",
+    "–"
+   ],
+   "bonus": {
+    "T": 4
+   },
+   "stop": "WITCH HUNTERS s ROGUE PSYKERS s ELDAR s ORKS s RAK’GOL s DAEMONS",
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Inquisitor Havelock Blackheel",
+   "book": "rt-the-navis-primer",
+   "page": 115,
+   "start": "INQUISITOR HAVELOCK BLACKHEEL",
+   "profile": "Inquisitor Havelock Blackheel",
+   "chars": [
+    "55",
+    "50",
+    "45",
+    "55",
+    "45",
+    "60",
+    "60",
+    "65",
+    "50"
+   ],
+   "group": "Inquisition",
+   "kind": "npc"
+  },
+  {
+   "title": "Torch-Wielding Mob",
+   "book": "rt-the-navis-primer",
+   "page": 116,
+   "start": "TORCH-WIELDING MOB",
+   "profile": "Torch-Wielding Mob",
+   "chars": [
+    "30",
+    "25",
+    "30",
+    "35",
+    "30",
+    "25",
+    "25",
+    "35",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Culexus Assassin",
+   "book": "rt-the-navis-primer",
+   "page": 117,
+   "start": "CULEXUS ASSASSIN",
+   "profile": "Culexus Assassin",
+   "chars": [
+    "50",
+    "55",
+    "42",
+    "41",
+    "55",
+    "36",
+    "54",
+    "60",
+    "01"
+   ],
+   "stop": "CULEXUS ASSASSIN WARGEAR",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Wyrd Gunslinger",
+   "book": "rt-the-navis-primer",
+   "page": 119,
+   "start": "WYRD GUNSLINGER",
+   "profile": "Wyrd Gunslinger",
+   "chars": [
+    "35",
+    "50",
+    "35",
+    "41",
+    "51",
+    "34",
+    "39",
+    "45",
+    "40"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Warp Guide",
+   "book": "rt-the-navis-primer",
+   "page": 119,
+   "start": "WARP GUIDE",
+   "profile": "Warp Guide",
+   "chars": [
+    "35",
+    "35",
+    "32",
+    "41",
+    "31",
+    "41",
+    "44",
+    "50",
+    "23"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Warlock (Eldar)",
+   "book": "rt-the-navis-primer",
+   "page": 121,
+   "start": "Eldar",
+   "profile": "Eldar Warlock",
+   "chars": [
+    "51",
+    "42",
+    "34",
+    "36",
+    "54",
+    "44",
+    "46",
+    "50",
+    "39"
+   ],
+   "bonus": {
+    "Ag": 10
+   },
+   "stop": "ELDAR WARLOCK DISCIPLINE",
+   "group": "Eldar",
+   "kind": "creature",
+   "until": "Table 5–2: Eldar Warlock Techniques"
+  },
+  {
+   "title": "Farseer",
+   "book": "rt-the-navis-primer",
+   "page": 126,
+   "start": "ELDAR FARSEER",
+   "profile": "Eldar Farseer",
+   "chars": [
+    "60",
+    "45",
+    "32",
+    "30",
+    "57",
+    "64",
+    "59",
+    "59",
+    "41"
+   ],
+   "bonus": {
+    "Ag": 10,
+    "WP": 10
+   },
+   "stop": "ELDAR FARSEER DISCIPLINE",
+   "group": "Eldar",
+   "kind": "creature",
+   "until": "Table 5–6: Eldar Farseer Techniques"
+  },
+  {
+   "title": "Void Dreamer",
+   "book": "rt-the-navis-primer",
+   "page": 129,
+   "start": "ELDAR CORSAIR VOID DREAMER",
+   "profile": "Eldar Corsair Void Dreamer",
+   "chars": [
+    "51",
+    "55",
+    "35",
+    "30",
+    "45",
+    "52",
+    "55",
+    "53",
+    "42"
+   ],
+   "bonus": {
+    "Ag": 8,
+    "WP": 10
+   },
+   "stop": "ELDAR VOID DREAMER DISCIPLINE",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Weirdboy",
+   "book": "rt-the-navis-primer",
+   "page": 131,
+   "start": "ORK WEIRDBOY",
+   "profile": "Ork Weirdboy",
+   "chars": [
+    "39",
+    "20",
+    "45",
+    "40",
+    "35",
+    "29",
+    "35",
+    "40",
+    "19"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Ork Warphead",
+   "book": "rt-the-navis-primer",
+   "page": 132,
+   "start": "ORK WARPHEAD",
+   "profile": "Ork Warphead",
+   "chars": [
+    "46",
+    "20",
+    "50",
+    "48",
+    "35",
+    "32",
+    "35",
+    "55",
+    "22"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "stop": "ORK WEAPONS",
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Gur’Kall the Wanderer",
+   "book": "rt-the-navis-primer",
+   "page": 133,
+   "start": "GUR’KALL THE WANDERER",
+   "profile": "Gur’Kall the Wanderer",
+   "chars": [
+    "46",
+    "20",
+    "60",
+    "54",
+    "35",
+    "33",
+    "35",
+    "68",
+    "23"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 10
+   },
+   "group": "Orks",
+   "kind": "npc"
+  },
+  {
+   "title": "Rak’Gol Techno-Shaman",
+   "book": "rt-the-navis-primer",
+   "page": 134,
+   "start": "Rak’Gol",
+   "profile": "Rak’Gol Techno-Shaman",
+   "chars": [
+    "53",
+    "40",
+    "40",
+    "42",
+    "25",
+    "37",
+    "37",
+    "50",
+    "05"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "stop": "RAK’GOL POWERS",
+   "group": "Rak’Gol",
+   "kind": "creature"
+  },
+  {
+   "title": "T’zar the Broker",
+   "book": "rt-the-navis-primer",
+   "page": 137,
+   "start": "T’ZAR THE BROKER— HERALD OF TZEENTCH",
+   "profile": "The Broker",
+   "chars": [
+    "27",
+    "36",
+    "36",
+    "27",
+    "45",
+    "63",
+    "54",
+    "63",
+    "36"
+   ],
+   "bonus": {
+    "T": 4
+   },
+   "group": "Daemons of Tzeentch",
+   "kind": "npc"
+  },
+  {
+   "title": "The Luminary",
+   "book": "rt-the-navis-primer",
+   "page": 138,
+   "start": "THE LUMINARY—HERALD OF SLAANESH",
+   "profile": "The Luminary",
+   "chars": [
+    "51",
+    "42",
+    "42",
+    "33",
+    "51",
+    "51",
+    "42",
+    "51",
+    "60"
+   ],
+   "bonus": {
+    "T": 6,
+    "Ag": 10,
+    "Fel": 12
+   },
+   "group": "Daemons of Slaanesh",
+   "kind": "npc"
+  },
+  {
+   "title": "The Carrier",
+   "book": "rt-the-navis-primer",
+   "page": 139,
+   "start": "THE CARRIER—DAEMON PRINCE OF NURGLE",
+   "profile": "The Carrier",
+   "chars": [
+    "43",
+    "34",
+    "43",
+    "61",
+    "34",
+    "34",
+    "25",
+    "52",
+    "52"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 12
+   },
+   "group": "Daemons of Nurgle",
+   "kind": "npc"
+  },
+  {
+   "title": "The Huntsman",
+   "book": "rt-the-navis-primer",
+   "page": 140,
+   "start": "THE HUNTSMAN— HERALD OF KHORNE",
+   "profile": "The Huntsman",
+   "chars": [
+    "62",
+    "26",
+    "62",
+    "44",
+    "44",
+    "35",
+    "35",
+    "44",
+    "26"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 8
+   },
+   "group": "Daemons of Khorne",
+   "kind": "npc"
+  },
+  {
+   "title": "Huntsman’s Flesh Hound",
+   "book": "rt-the-navis-primer",
+   "page": 140,
+   "start": "Huntsman’s Flesh Hound",
+   "profile": "Huntsman’s Flesh Hound",
+   "chars": [
+    "45",
+    "–",
+    "45",
+    "40",
+    "40",
+    "15",
+    "60",
+    "40",
+    "10"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "stop": "Daemon Techniques",
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "title": "Plaguebearer",
+   "book": "rt-the-navis-primer",
+   "page": 142,
+   "start": "PLAGUEBEARER",
+   "profile": "Plaguebearer",
+   "chars": [
+    "45",
+    "30",
+    "43",
+    "55",
+    "30",
+    "30",
+    "30",
+    "30",
+    "10"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 15
+   },
+   "stop": "SORCERER’S TRIBUTE",
+   "group": "Daemons of Nurgle",
+   "kind": "creature",
+   "skip": [
+    "BREATH OF THE PLAGUELORD"
+   ]
+  },
+  {
+   "title": "Morgaash Kulgraz",
+   "book": "rt-edgeoftheabyss",
+   "page": 56,
+   "start": "MORGAASH KULGRAZ, KAPTIN OF DA WURLDBREAKA, WARLORD OF UNDRED-UNDRED TEEF",
+   "profile": "Morgaash",
+   "chars": [
+    "61",
+    "35",
+    "75",
+    "68",
+    "36",
+    "37",
+    "34",
+    "41",
+    "29"
+   ],
+   "bonus": {
+    "S": 14,
+    "T": 12
+   },
+   "stop": "DA WURLDBREAKA",
+   "group": "Orks",
+   "kind": "npc"
+  },
+  {
+   "title": "Pirate Prince Caeluthin Baharrudor",
+   "book": "rt-edgeoftheabyss",
+   "page": 62,
+   "start": "PIRATE PRINCE CAELUTHIN BAHARRUDOR, THE STORMCHASER",
+   "profile": "Baharrudor",
+   "chars": [
+    "51",
+    "57",
+    "38",
+    "35",
+    "68",
+    "54",
+    "50",
+    "61",
+    "45"
+   ],
+   "bonus": {
+    "Ag": 12
+   },
+   "stop": "MEMORY OF LAMENT",
+   "group": "Eldar",
+   "kind": "npc"
+  },
+  {
+   "title": "Ilistaneth Anturien",
+   "book": "rt-edgeoftheabyss",
+   "page": 65,
+   "start": "ILISTANETH ANTURIEN, BLOODY HAND",
+   "profile": "Anturien",
+   "chars": [
+    "63",
+    "58",
+    "44",
+    "32",
+    "61",
+    "44",
+    "47",
+    "64",
+    "26"
+   ],
+   "bonus": {
+    "Ag": 12
+   },
+   "stop": "USING THE ELDAR",
+   "group": "Eldar",
+   "kind": "npc"
+  },
+  {
+   "title": "Master Shaper Ashak Kor",
+   "book": "rt-edgeoftheabyss",
+   "page": 68,
+   "start": "MASTER SHAPER ASHAK KOR OF THE MISTHOUND KINDRED",
+   "profile": "Kor",
+   "chars": [
+    "52",
+    "38",
+    "40",
+    "45",
+    "54",
+    "30",
+    "49",
+    "40",
+    "28"
+   ],
+   "bonus": {
+    "Per": 8
+   },
+   "stop": "THE KROOT TUSKBREAKERS",
+   "group": "Tau Empire",
+   "kind": "npc"
+  },
+  {
+   "title": "Rak’Gol Marauder",
+   "book": "rt-edgeoftheabyss",
+   "page": 73,
+   "start": "RAK’GOL MARAUDERS",
+   "profile": "Marauder",
+   "chars": [
+    "45",
+    "35",
+    "41",
+    "45",
+    "28",
+    "28",
+    "28",
+    "30",
+    "07"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "stop": "RAK’GOL BROODMASTER",
+   "group": "Rak’Gol",
+   "kind": "creature"
+  },
+  {
+   "title": "Stryxis Merchant",
+   "book": "rt-edgeoftheabyss",
+   "page": 79,
+   "start": "STRYXIS MERCHANT",
+   "profile": "Merchant",
+   "chars": [
+    "35",
+    "35",
+    "32",
+    "39",
+    "46",
+    "60",
+    "37",
+    "40",
+    "46"
+   ],
+   "bonus": {
+    "Per": 6
+   },
+   "group": "Stryxis",
+   "kind": "creature"
+  },
+  {
+   "title": "Stryxis Vat-Brute",
+   "book": "rt-edgeoftheabyss",
+   "page": 79,
+   "start": "STRYXIS VAT-BRUTE",
+   "profile": "Vat-brute",
+   "chars": [
+    "30",
+    "30",
+    "60",
+    "60",
+    "20",
+    "10",
+    "30",
+    "40",
+    "–"
+   ],
+   "stop": "STRYXIS SHIPS",
+   "group": "Stryxis",
+   "kind": "creature"
+  },
+  {
+   "title": "Saynay Sorcerer",
+   "book": "rt-edgeoftheabyss",
+   "page": 87,
+   "start": "SAYNAY SORCERER",
+   "profile": "Sorcerer",
+   "chars": [
+    "40",
+    "30",
+    "36",
+    "48",
+    "43",
+    "56",
+    "33",
+    "51",
+    "13"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Blade-Thing",
+   "book": "rt-edgeoftheabyss",
+   "page": 87,
+   "start": "BLADE-THING",
+   "profile": "Blade-thing",
+   "chars": [
+    "60",
+    "–",
+    "36",
+    "30",
+    "60",
+    "28",
+    "60",
+    "40",
+    "10"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Walking Nightmare",
+   "book": "rt-edgeoftheabyss",
+   "page": 88,
+   "start": "GREATER DAEMON (WALKING NIGHTMARE)",
+   "profile": "Walking Nightmare",
+   "chars": [
+    "68",
+    "29",
+    "55",
+    "54",
+    "18",
+    "65",
+    "65",
+    "79",
+    "13"
+   ],
+   "bonus": {
+    "S": 15,
+    "T": 10
+   },
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Sendak Voltrasse",
+   "book": "rt-edgeoftheabyss",
+   "page": 89,
+   "start": "SENDAK VOLTRASSE",
+   "profile": "Voltrasse",
+   "chars": [
+    "52",
+    "18",
+    "51",
+    "58",
+    "44",
+    "41",
+    "61",
+    "51",
+    "38"
+   ],
+   "stop": "PROMISE OF SEDITION",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Calligos Winterscale",
+   "book": "rt-edgeoftheabyss",
+   "page": 101,
+   "start": "Calligos Winterscale",
+   "profile": "Winterscale",
+   "chars": [
+    "59",
+    "54",
+    "60",
+    "62",
+    "30",
+    "47",
+    "39",
+    "63",
+    "55"
+   ],
+   "stop": "EMPEROR’S VOW—FLAGSHIP OF THE WINTERSCALE DYNASTY",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Aspyce Chorda",
+   "book": "rt-edgeoftheabyss",
+   "page": 105,
+   "start": "Aspyce Chorda",
+   "profile": "Chorda",
+   "chars": [
+    "48",
+    "42",
+    "35",
+    "41",
+    "51",
+    "39",
+    "34",
+    "55",
+    "42"
+   ],
+   "stop": "IMPLACABLE FLAME—FLAGSHIP OF",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Jonquin Saul",
+   "book": "rt-edgeoftheabyss",
+   "page": 108,
+   "start": "Jonquin Saul",
+   "profile": "Saul",
+   "chars": [
+    "40",
+    "37",
+    "35",
+    "42",
+    "34",
+    "51",
+    "49",
+    "41",
+    "66"
+   ],
+   "stop": "NECESSARY EXPENDITURE—FLAGSHIP OF THE HOUSE OF SAUL",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Aoife Armengarde",
+   "book": "rt-edgeoftheabyss",
+   "page": 111,
+   "start": "Aoife Armengarde",
+   "profile": "Armengarde",
+   "chars": [
+    "60",
+    "33",
+    "37",
+    "50",
+    "35",
+    "41",
+    "31",
+    "51",
+    "62"
+   ],
+   "bonus": {
+    "S": 4
+   },
+   "stop": "BANSIDHE—FLAGSHIP AND HOME OF THE ARMENGARDES",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Sarvus Trask",
+   "book": "rt-edgeoftheabyss",
+   "page": 114,
+   "start": "Sarvus Trask",
+   "profile": "Trask",
+   "chars": [
+    "54",
+    "44",
+    "30",
+    "41",
+    "43",
+    "42",
+    "33",
+    "50",
+    "56"
+   ],
+   "stop": "THE CERBERUS—FLAGSHIP IN THE (EVENTUAL) GRAND FLEET OF TRASK",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Overseer Leerus",
+   "book": "rt-edgeoftheabyss",
+   "page": 143,
+   "start": "OVERSEER LEERUS",
+   "profile": "Leerus",
+   "chars": [
+    "48",
+    "34",
+    "42",
+    "52",
+    "30",
+    "40",
+    "32",
+    "38",
+    "34"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     123,
+     "OVERSEER LEERUS"
+    ]
+   ]
+  },
+  {
+   "title": "Tech-Adept Oddyle",
+   "book": "rt-edgeoftheabyss",
+   "page": 143,
+   "start": "TECH-ADEPT ODDYLE",
+   "profile": "Oddyle",
+   "chars": [
+    "34",
+    "24",
+    "33",
+    "30",
+    "29",
+    "41",
+    "34",
+    "35",
+    "20"
+   ],
+   "group": "Tech-heresy and constructs",
+   "kind": "npc"
+  },
+  {
+   "title": "Artificer Boran",
+   "book": "rt-edgeoftheabyss",
+   "page": 143,
+   "start": "ARTIFICER BORAN",
+   "profile": "Boran",
+   "chars": [
+    "25",
+    "32",
+    "30",
+    "30",
+    "32",
+    "45",
+    "32",
+    "32",
+    "15"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Adept Zpha",
+   "book": "rt-edgeoftheabyss",
+   "page": 143,
+   "start": "ADEPT ZPHA",
+   "profile": "Zpha",
+   "chars": [
+    "25",
+    "20",
+    "24",
+    "22",
+    "30",
+    "50",
+    "40",
+    "44",
+    "33"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "The Monster in the Maze",
+   "book": "rt-edgeoftheabyss",
+   "page": 144,
+   "start": "THE MONSTER IN THE MAZE",
+   "profile": "Monster",
+   "chars": [
+    "48",
+    "–",
+    "51",
+    "60",
+    "34",
+    "20",
+    "32",
+    "50",
+    "05"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 12
+   },
+   "group": "Beasts and monsters",
+   "kind": "npc"
+  },
+  {
+   "title": "Rhiner Gelt",
+   "book": "rt-edgeoftheabyss",
+   "page": 144,
+   "start": "RHINER GELT",
+   "profile": "Gelt",
+   "chars": [
+    "38",
+    "35",
+    "44",
+    "46",
+    "23",
+    "30",
+    "40",
+    "37",
+    "40"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Mercenary Guard",
+   "book": "rt-edgeoftheabyss",
+   "page": 144,
+   "start": "MERCENARY GUARDS",
+   "profile": "Mercenary",
+   "chars": [
+    "40",
+    "40",
+    "35",
+    "35",
+    "30",
+    "25",
+    "35",
+    "30",
+    "25"
+   ],
+   "stop": "CAPTAIN BREN",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Badb Ra",
+   "book": "rt-edgeoftheabyss",
+   "page": 144,
+   "start": "BADB RA, CROW SPIRIT CORSAIR",
+   "profile": "Badb Ra",
+   "chars": [
+    "52",
+    "55",
+    "33",
+    "35",
+    "55",
+    "39",
+    "58",
+    "43",
+    "20"
+   ],
+   "bonus": {
+    "Ag": 10
+   },
+   "stop": "SENTINEL POWER LIFTER (LATHE PATTERN, MARK XXV)",
+   "group": "Eldar",
+   "kind": "npc"
+  },
+  {
+   "title": "Child of the Sacred Flesh",
+   "book": "rt-faithandcoin",
+   "page": 142,
+   "start": "CHILDREN OF THE SACRED FLESH",
+   "profile": "Child of the Sacred Flesh",
+   "chars": [
+    "40",
+    "19",
+    "48",
+    "46",
+    "30",
+    "24",
+    "30",
+    "25",
+    "19"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Orphan of the Flesh",
+   "book": "rt-faithandcoin",
+   "page": 142,
+   "start": "ORPHANS OF THE FLESH",
+   "profile": "Orphan of the Flesh",
+   "chars": [
+    "56",
+    "06",
+    "58",
+    "46",
+    "16",
+    "16",
+    "23",
+    "35",
+    "12"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 8
+   },
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Mutant Rat Swarm",
+   "book": "rt-faithandcoin",
+   "page": 142,
+   "start": "MUTANT RAT SWARM",
+   "profile": "Mutant Rat Swarm",
+   "chars": [
+    "32",
+    "01",
+    "33",
+    "23",
+    "35",
+    "10",
+    "43",
+    "15",
+    "06"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Autochthonic Vermin Swarm",
+   "book": "rt-faithandcoin",
+   "page": 143,
+   "start": "AUTOCHTHONIC VERMIN",
+   "profile": "Autochthonic Vermin Swarm",
+   "chars": [
+    "46",
+    "01",
+    "42",
+    "42",
+    "23",
+    "10",
+    "22",
+    "18",
+    "02"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Overgrown Autochthonic Vermin",
+   "book": "rt-faithandcoin",
+   "page": 143,
+   "start": "Overgrown Autochthonic Vermin",
+   "profile": "Overgrown Autochthonic Vermin",
+   "chars": [
+    "45",
+    "30",
+    "48",
+    "36",
+    "33",
+    "20",
+    "33",
+    "25",
+    "02"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 6
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Guardian of the Inner Sanctum",
+   "book": "rt-faithandcoin",
+   "page": 143,
+   "start": "GUARDIAN OF THE INNER SANCTUM",
+   "profile": "Guardian of the Inner Sanctum",
+   "chars": [
+    "46",
+    "18",
+    "48",
+    "46",
+    "30",
+    "20",
+    "33",
+    "25",
+    "06"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "stop": "CARRY THE EMPEROR’S WILL TO THE FRINGES OF THE EXPANSE",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Arbitrator Primus Naxander Durantis",
+   "book": "rt-hostileacquisitions",
+   "page": 84,
+   "start": "arbitrator priMuS naxanDer DurantiS",
+   "profile": "naxander durantis",
+   "chars": [
+    "41",
+    "53",
+    "38",
+    "42",
+    "35",
+    "44",
+    "52",
+    "48",
+    "43"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Arbitrator",
+   "book": "rt-hostileacquisitions",
+   "page": 84,
+   "start": "arbitrator",
+   "profile": "arbitrator",
+   "chars": [
+    "43",
+    "43",
+    "40",
+    "40",
+    "40",
+    "35",
+    "39",
+    "33",
+    "30"
+   ],
+   "stop": "inTerVenTion",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Magos Juris Konstantyn Ambolic",
+   "book": "rt-hostileacquisitions",
+   "page": 87,
+   "start": "MagoS JuriS KonStantyn aMboLic",
+   "profile": "Magos Juris Konstantyn ambolic",
+   "chars": [
+    "44",
+    "49",
+    "64",
+    "58",
+    "21",
+    "64",
+    "41",
+    "48",
+    "11"
+   ],
+   "bonus": {
+    "Int": 12
+   },
+   "stop": "the LorDS Dragon",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Classiarii Trooper",
+   "book": "rt-hostileacquisitions",
+   "page": 88,
+   "start": "cLaSSiarii trooperS",
+   "profile": "classiarii Trooper",
+   "chars": [
+    "42",
+    "46",
+    "51",
+    "56",
+    "35",
+    "35",
+    "38",
+    "40",
+    "12"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Lathe-Pattern Murder Servitor",
+   "book": "rt-hostileacquisitions",
+   "page": 88,
+   "start": "Lathe-pattern MurDer Servitor",
+   "profile": "lathe-Pattern Murder servitor",
+   "chars": [
+    "55",
+    "22",
+    "42",
+    "50",
+    "44",
+    "20",
+    "40",
+    "40",
+    "02"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 10
+   },
+   "stop": "oMnissiah’s ViGil",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Ordinate-Majore Mordechai Lorik",
+   "book": "rt-hostileacquisitions",
+   "page": 90,
+   "start": "orDinate-MaJore MorDechai LoriK",
+   "profile": "ordinate-Majore Mordechai lorik",
+   "chars": [
+    "28",
+    "30",
+    "26",
+    "23",
+    "22",
+    "58",
+    "53",
+    "46",
+    "28"
+   ],
+   "stop": "Imperial Navy",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Commodore Teodor Naremmus",
+   "book": "rt-hostileacquisitions",
+   "page": 92,
+   "start": "coMMoDore teoDor nareMMuS",
+   "profile": "commodore Teodor naremmus",
+   "chars": [
+    "38",
+    "36",
+    "30",
+    "30",
+    "35",
+    "42",
+    "35",
+    "43",
+    "48"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Retaliator Detachment Armsman",
+   "book": "rt-hostileacquisitions",
+   "page": 92,
+   "start": "navy arMSMen",
+   "profile": "“retaliator” detachment armsman",
+   "chars": [
+    "38",
+    "38",
+    "35",
+    "35",
+    "35",
+    "28",
+    "35",
+    "35",
+    "20"
+   ],
+   "stop": "MutineerS",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Interrogator Deric Oktavian",
+   "book": "rt-hostileacquisitions",
+   "page": 95,
+   "start": "interrogator Deric oKtavian",
+   "profile": "interrogator deric oktavian",
+   "chars": [
+    "44",
+    "53",
+    "46",
+    "35",
+    "49",
+    "53",
+    "46",
+    "38",
+    "60"
+   ],
+   "stop": "uSing fLaShbacKS",
+   "group": "Inquisition",
+   "kind": "npc"
+  },
+  {
+   "title": "Dark Cabalist",
+   "book": "rt-hostileacquisitions",
+   "page": 126,
+   "start": "the rOgUe psyker",
+   "profile": "Dark Cabalist",
+   "chars": [
+    "28",
+    "28",
+    "30",
+    "40",
+    "36",
+    "28",
+    "37",
+    "45",
+    "43"
+   ],
+   "stop": "the BrUte",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Ork Warboss",
+   "book": "rt-hostileacquisitions",
+   "page": 126,
+   "start": "the BrUte",
+   "profile": "ork warboss",
+   "chars": [
+    "50",
+    "35",
+    "48",
+    "55",
+    "30",
+    "26",
+    "30",
+    "28",
+    "32"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 10
+   },
+   "stop": "the pirate prinCe",
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Eldar Raider",
+   "book": "rt-hostileacquisitions",
+   "page": 126,
+   "start": "the pirate prinCe",
+   "profile": "eldar raider",
+   "chars": [
+    "44",
+    "44",
+    "33",
+    "35",
+    "52",
+    "39",
+    "40",
+    "43",
+    "27"
+   ],
+   "bonus": {
+    "Ag": 10
+   },
+   "stop": "the heretek",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Secretive Magos",
+   "book": "rt-hostileacquisitions",
+   "page": 127,
+   "start": "the heretek",
+   "profile": "secretive magos",
+   "chars": [
+    "35",
+    "35",
+    "33",
+    "39",
+    "30",
+    "46",
+    "35",
+    "35",
+    "20"
+   ],
+   "stop": "the apOstate",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Dispossessed Kroot",
+   "book": "rt-hostileacquisitions",
+   "page": 127,
+   "start": "the apOstate",
+   "profile": "Dispossessed kroot",
+   "chars": [
+    "48",
+    "38",
+    "35",
+    "40",
+    "44",
+    "25",
+    "44",
+    "30",
+    "18"
+   ],
+   "bonus": {
+    "S": 6,
+    "Per": 8
+   },
+   "stop": "the inqUisitOr",
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Ordo Xenos Inquisitor",
+   "book": "rt-hostileacquisitions",
+   "page": 127,
+   "start": "the inqUisitOr",
+   "profile": "ordo Xenos",
+   "chars": [
+    "35",
+    "40",
+    "35",
+    "35",
+    "35",
+    "43",
+    "31",
+    "40",
+    "38"
+   ],
+   "stop": "the pOlitiCO",
+   "group": "Inquisition",
+   "kind": "creature"
+  },
+  {
+   "title": "Agitator of Tzeentch",
+   "book": "rt-hostileacquisitions",
+   "page": 128,
+   "start": "the pOlitiCO",
+   "profile": "agitator of tzeentch",
+   "chars": [
+    "31",
+    "32",
+    "33",
+    "35",
+    "38",
+    "42",
+    "41",
+    "44",
+    "42"
+   ],
+   "stop": "the Criminal masterminD",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Renegade Enforcer",
+   "book": "rt-hostileacquisitions",
+   "page": 129,
+   "start": "the Criminal masterminD",
+   "profile": "renegade enforcer",
+   "chars": [
+    "28",
+    "33",
+    "35",
+    "36",
+    "39",
+    "45",
+    "44",
+    "40",
+    "52"
+   ],
+   "stop": "Chapter V: Riches of the Expanse",
+   "group": "Outlaws and renegades",
+   "kind": "creature",
+   "until": "Everyone h as his enemies"
+  },
+  {
+   "title": "Gretchin",
+   "book": "rt-intothestorm",
+   "page": 65,
+   "start": "GRETCHIN, SNOTLINGS, AND SQUIGS",
+   "profile": "Gretchin",
+   "chars": [
+    "20",
+    "35",
+    "15",
+    "18",
+    "44",
+    "33",
+    "35",
+    "16",
+    "24"
+   ],
+   "bonus": {
+    "T": 2
+   },
+   "group": "Orks",
+   "kind": "creature",
+   "edit": [
+    [
+     "Weapons: Gretchin may be armed with any one-handed SP Pistol procured by the controlling character, although Sluggas are likely the most common. They inevitably have a sneaky boot knife as well † (1d5+1 R).",
+     "Weapons: Sneaky boot knife (1d5+1 R). † Pistols: Gretchin may be armed with any one-handed SP Pistol procured by the controlling character, although Sluggas are likely the most common. They inevitably have a sneaky boot knife as well."
+    ]
+   ]
+  },
+  {
+   "title": "Squig",
+   "book": "rt-intothestorm",
+   "page": 65,
+   "start": "SQUIGS",
+   "profile": "Squig",
+   "chars": [
+    "35",
+    "–",
+    "35",
+    "22",
+    "33",
+    "08",
+    "30",
+    "25",
+    "–"
+   ],
+   "bonus": {
+    "T": 4
+   },
+   "stop": "Ded ‘Ard",
+   "group": "Orks",
+   "kind": "creature",
+   "edit": [
+    [
+     "Tearing) †Includes Strength Bonus ††Improved Natural Weapons are not Primitive.",
+     "Tearing). † Damage: Includes Strength Bonus. † Improved Natural Weapons: Improved Natural Weapons are not Primitive."
+    ],
+    [
+     "1d10+6, R, Tearing",
+     "1d10+6 R; Tearing"
+    ]
+   ]
+  },
+  {
+   "title": "Sunerisle Strain Genestealer",
+   "book": "rt-intothestorm",
+   "page": 250,
+   "start": "Sunerisle Strain Genestealer Profile",
+   "profile": "Sunerisle Strain Genestealer",
+   "chars": [
+    "65",
+    "–",
+    "60",
+    "54",
+    "62",
+    "35",
+    "48",
+    "48",
+    "–"
+   ],
+   "bonus": {
+    "Ag": 12
+   },
+   "stop": "The Planets of",
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Statue of the Dark Lament",
+   "book": "rt-thegamemasterskit-sourcebook",
+   "page": 18,
+   "start": "STATUES OF THE DARK LAMENT",
+   "profile": "Dark Lament",
+   "chars": [
+    "43",
+    "–",
+    "44",
+    "41",
+    "11",
+    "37",
+    "32",
+    "40",
+    "–"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "stop": "SILENT HEART",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "no_skills": true
   }
  ],
  "maxims": [

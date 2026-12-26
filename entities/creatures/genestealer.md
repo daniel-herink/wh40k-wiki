@@ -3,13 +3,15 @@ title: "Genestealer"
 slug: genestealer
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dh1, dw, ow]
-tags: [creature, tyranids, line-dh1, line-dw, line-ow]
+updated: 2026-12-26
+lines: [dh1, rt, dw, ow]
+tags: [creature, tyranids, line-dh1, line-rt, line-dw, line-ow]
 sources:
   - "dh1/dh1-creatures-anathema p91"
   - "dh1/dh1-creatures-anathema p92"
   - "dh1/dh1-creatures-anathema p93"
+  - "rt/rt-stars-of-inequity p79"
+  - "rt/rt-stars-of-inequity p80"
   - "dw/dw-fallingstar p16"
   - "ow/ow-salvaging-solace p17"
 ---
@@ -23,6 +25,7 @@ sources:
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 65 | — | 55 | 60 | 60 (12) | 27 | 56 | 45 | — | 16 | 12/24/36/72 | None (All 4) | Xenos Majoris |
+| RT | 65 | — | 55 | 60 | 60 (12) | 27 | 56 | 45 | — | 16 | 12/24/36/72 | Natural Armour (4 All) | — |
 | DW | 65 | — | 45 (8) | 40 (8) | 45 (8) | 35 | 60 | 45 | — | 20 | 8/16/24/48 | Reinforced Chitin (All 4) | Elite |
 | OW | 65 | — | 45 (8) | 40 (8) | 40 (8) | 35 | 60 | 45 | — | 20 | 8/16/24/48 | Reinforced Chitin (All 4) | Elite |
 
@@ -93,6 +96,44 @@ Sendethian and his men encountered an infestation there of Xenos predators—vil
 After parting ways with Inquisitor Vogen, I bent my full efforts to the task of tracking down these Genestealers. The Beast House is a canny and wealthy opponent, but in the end my acolytes and I cleansed their fighting pits with promethium, bolter, and hellgun. We had been fortunate in that when we had arrived, the Genestealers were not yet fully unleashed—the flamers burned them to cinders in their cells, even as one of my vat–psykers boiled and thrashed at the xenos’s psychic death screams. Our victory, however, was incomplete—one cell stood empty, one Genestealer unaccounted for. If the Emperor is merciful, that xenos is long dead, a victim of the Beast House’s thirst for gladiatorial combat. In the long hours of the night, I pray it is so.
 
 _Source: DH1 Creatures Anathema, p. 91–93_
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 65 | — | 55 | 60 | 60 (12) | 27 | 56 | 45 | — |
+
+**Movement:** 12/24/36/72
+
+**Wounds:** 16
+
+**Armour:** Natural Armour (4 All)
+
+**Total TB:** 6
+
+**Skills:** Awareness (Per), Climb (S), Concealment (Ag), Dodge (Ag), Silent Move (Ag) +10, Swim (S)
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), Genestealer’s Kiss, [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Resistance](../talents/resistance.md) (Psychic Powers, Cold, Poisons), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 2, [From Beyond](../traits/from-beyond.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Claws), [Multiple Arms](../traits/multiple-arms.md), [Natural Armour](../traits/natural-armour.md) 4 (All), [Natural Weapons](../traits/natural-weapons.md) (Claws), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2), [Unnatural Speed](../traits/unnatural-speed.md)
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Claws | Melee | 1d10+7 R | 7 | Tearing |
+
+#### Special rules
+
+**Genestealer’s Kiss:** A Genestealer possesses an ovipositor within its maw that implants the alien’s DNA into its victim, seeding the target’s body with a parasite that will grow into a hybrid creature. Once a target has been bitten by a Genestealer, he must succeed at a Challenging (+0) Toughness Test or become the host for the Genestealer’s DNA. Once a victim has become a host, the victim cares for the growing hybrid as he would for his own child until the hybrid emerges in a matter of months. A Very Hard (–30) Medicae Test can remove the Genestealer’s taint, but doing so requires a week of care in an advanced medicae facility.
+
+_Source: RT Stars of Inequity, p. 80_
+
+### Description
+
+A swift and powerful, four-armed predator with lightning reflexes and razor-sharp claws able to slice through the thickest armour, Genestealers are both scouts and shock troops of the Tyranid Hive Fleets. Clever, adaptive survivors, Genestealers are ferocious hand-to-hand fighters and possess a gestalt brood telepathy that enables them to act independently of the Tyranid Hive Mind. Lurking in the shadows, Genestealers seek out new worlds to seed and infect, paving the way for the eventual arrival of their Tyranid kin and springing into deadly action to subvert their defences at the critical moment.
+
+_Source: RT Stars of Inequity, p. 79–80_
 
 ## Deathwatch
 

@@ -3,7 +3,7 @@ title: "Beasts and monsters"
 slug: beasts-and-monsters
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
@@ -26,8 +26,11 @@ sources:
 - [Aethexe](../creatures/aethexe.md) (OW)
 - [Alchimera](../creatures/alchimera.md) (BC)
 - [Ambull](../creatures/ambull.md) (DH1)
+- [Apex Predator](../creatures/apex-predator.md) (RT)
 - [Ariadne Helspider](../creatures/ariadne-helspider.md) (RT)
+- [Autochthonic Vermin Swarm](../creatures/autochthonic-vermin-swarm.md) (RT)
 - [Beast of Burden](../creatures/beast-of-burden.md) (DH1)
+- [Behemoth](../creatures/behemoth.md) (RT)
 - [Bile-Mite Swarm](../creatures/bile-mite-swarm.md) (BC)
 - [Bloated Sabre Lion](../creatures/bloated-sabre-lion.md) (BC)
 - [Brain Leaf](../creatures/brain-leaf.md) (DH1)
@@ -47,7 +50,7 @@ sources:
 - [Fenrisian Wolf](../creatures/fenrisian-wolf.md) (DW)
 - [Ferocious Creature](../creatures/ferocious-creature.md) (DH1)
 - [Fleshwrought Drake](../creatures/fleshwrought-drake.md) (RT)
-- [Flying Creature](../creatures/flying-creature.md) (DH1)
+- [Flying Creature](../creatures/flying-creature.md) (DH1, RT)
 - [Flying Saurian](../creatures/flying-saurian.md) (BC)
 - [Frostwyrm](../creatures/frostwyrm.md) (BC)
 - [Ghilliam](../creatures/ghilliam.md) (DW)
@@ -73,14 +76,17 @@ sources:
 - [Mire Zombie](../creatures/mire-zombie.md) (RT)
 - [Mirrorfiend](../creatures/mirrorfiend.md) (BC)
 - [Mukaali](../creatures/mukaali.md) (RT, OW, OW)
+- [Mutant Rat Swarm](../creatures/mutant-rat-swarm.md) (RT)
 - [Nightwing](../creatures/nightwing.md) (DH1)
 - [Osedex](../creatures/osedex.md) (DH1)
+- [Overgrown Autochthonic Vermin](../creatures/overgrown-autochthonic-vermin.md) (RT)
 - [Phyrr Cat](../creatures/phyrr-cat.md) (DH1)
 - [Pounder Beast](../creatures/pounder-beast.md) (BC)
 - [Pryfed Stalker](../creatures/pryfed-stalker.md) (BC)
 - [Psychneuein Drone](../creatures/psychneuein-drone.md) (DW)
 - [Psychneuein Grub](../creatures/psychneuein-grub.md) (DW)
 - [Psychneuein Queen](../creatures/psychneuein-queen.md) (DW)
+- [Ptera-Beast](../creatures/ptera-beast.md) (RT)
 - [Ravenous Maw](../creatures/ravenous-maw.md) (BC)
 - [Razorwing](../creatures/razorwing.md) (RT, RT)
 - [Ripper Whip](../creatures/ripper-whip.md) (DH1)
@@ -91,13 +97,14 @@ sources:
 - [Scale-Drake](../creatures/scale-drake.md) (BC)
 - [Scarlet Creeper](../creatures/scarlet-creeper.md) (BC)
 - [Shade Mauler](../creatures/shade-mauler.md) (BC)
+- [Shadowed Stalker](../creatures/shadowed-stalker.md) (RT)
 - [Shadowkith](../creatures/shadowkith.md) (RT)
 - [Simuloptera Hive](../creatures/simuloptera-hive.md) (DW)
 - [Sinophian Bore Worm](../creatures/sinophian-bore-worm.md) (DH1)
 - [Sisk Cur](../creatures/sisk-cur.md) (OW)
 - [Skin Taker (Mantid Beast)](../creatures/skin-taker-mantid-beast.md) (DH1)
 - [Sky Reaver](../creatures/sky-reaver.md) (DW)
-- [Slithering Creature](../creatures/slithering-creature.md) (DH1)
+- [Slithering Creature](../creatures/slithering-creature.md) (DH1, RT)
 - [Small Saurian](../creatures/small-saurian.md) (BC)
 - [Sorcerer-King’s Writhing Swarm](../creatures/sorcerer-kings-writhing-swarm.md) (BC)
 - [Species x-10198.rk](../creatures/species-x-10198-rk.md) (RT)
@@ -114,17 +121,22 @@ sources:
 - [Ucernox](../creatures/ucernox.md) (OW)
 - [Unquenched](../creatures/unquenched.md) (RT)
 - [Ursir](../creatures/ursir.md) (OW)
+- [Vaporian Glass Hawk](../creatures/vaporian-glass-hawk.md) (RT)
+- [Venomous Terror](../creatures/venomous-terror.md) (RT)
 - [Venumex](../creatures/venumex.md) (OW)
 - [Void Kraken](../creatures/void-kraken.md) (RT)
 - [Vore-Weapon](../creatures/vore-weapon.md) (DH1)
-- [Walking Creature](../creatures/walking-creature.md) (DH1)
+- [Walking Creature](../creatures/walking-creature.md) (DH1, RT)
 - [Whipper](../creatures/whipper.md) (RT)
 - [Xothic Blood Locust Swarm](../creatures/xothic-blood-locust-swarm.md) (DH1)
 - [Æther Ray](../creatures/aether-ray.md) (BC)
 
 ## Named characters
 
+- [Cymian](../npcs/cymian.md) (RT)
+- [Kanrak](../npcs/kanrak.md) (RT)
 - [The Beast of Thule](../npcs/the-beast-of-thule.md) (DW)
+- [The Monster in the Maze](../npcs/the-monster-in-the-maze.md) (RT)
 
 ## Dark Heresy (1st ed.)
 

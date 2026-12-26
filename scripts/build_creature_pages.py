@@ -206,6 +206,23 @@ def rt_repairs(b, rows):
                 continue
             i, j = hit[0], at(page, last_)
             rows[i:j + 1] = [(page, " ".join(x for _, x in rows[i:j + 1]))]
+    if b == "rt-stars-of-inequity":
+        i = at(83, "Movement: 8/16/24/48 Wounds: 19")        # the profile stands in front of its characteristics
+        rows[i:i + 3] = [(83, "#### Rak’Gol Scout"), rows[i + 1], rows[i + 2], rows[i]]
+        for name in ("Prefectus Primus Marlya Sindegrosse", "High Councillor Olayo Jurchen"):
+            i = at(111, name + ", ")
+            rows[i:i + 1] = [(111, f"#### {name} (introduction)"), rows[i]]
+    elif b == "rt-the-navis-primer":                         # the Plaguebearer stands between the halves of two powers
+        decay = rows.pop(at(142, "The Daemon makes a Focus Power Test to exude"))
+        rows.insert(at(142, "#### PLAGUEBEARER"), decay)
+        text = rows.pop(at(142, "These servants of Nurgle"))
+        rows.insert(at(142, "#### PLAGUEBEARER") + 1, text)
+        end = rows.pop(at(143, "feeble state prior"))
+        n = at(142, "Focus Power Time: Full Action Focus Power Test: Willpower Range: 10m")
+        rows[n] = (142, rows[n][1] + " " + end[1])
+    elif b == "rt-edgeoftheabyss":
+        i = at(144, "#### Monster Profile", 1)
+        rows[i] = (144, "#### Badb Ra Profile")
     if b == "rt-warpstorm-1-the-frozen-reaches":             # profiles that go on on the next page or in the next paragraph
         for page, start, more in ((62, "Movement: 3/6/9/18 Wounds: 10", "Krak Grenades;"), (63, "Movement: 3/6/9/18 Wounds: 14", "Bulging Biceps"), (63, "Movement: 3/6/9/18 Wounds: 12", "Armour: Naval Flak")):
             i = at(page, start)
@@ -595,6 +612,7 @@ def modes(text):
     text = re.sub(rf"{NAME} \((Ranged|Melee)\) {INSIDE},? (?:and|or) \((Ranged|Melee)\) {INSIDE}", lambda m: f"{m[1]} ({m[2]}) ({m[3]}), {bare(m[1])} ({m[4]}) ({m[5]})", text)
     text = re.sub(rf"{NAME} \(Ranged: ((?:[^()]|\([^()]*\))*)\),? and \(Melee: ((?:[^()]|\([^()]*\))*)\)", lambda m: f"{m[1]} (Ranged) ({m[2]}), {bare(m[1])} (Melee) (Melee; {m[3]})", text)
     text = re.sub(rf"{NAME} \(((?:Basic|Pistol|Heavy);[^()]*?) or Melee; ([^()]*)\)", lambda m: f"{m[1]} (Ranged) ({m[2]}), {bare(m[1])} (Melee) (Melee; {m[3]})", text)
+    text = re.sub(rf"{NAME} \(High(?: Setting)?[:—] ?([^()]*?)(?: or |/)Low(?: Setting)?[:—] ?([^()]*)\)", lambda m: f"{m[1]} (High Setting) ({m[2]}), {bare(m[1])} (Low Setting) ({m[3]})", text)
     return re.sub(rf"{NAME} \(([^()]*?), \[Melee\] ([^()]*)\)", lambda m: f"{m[1]} (Ranged) ({m[2]}), {bare(m[1])} (Melee) (Melee; {m[3]})", text)
 
 
@@ -604,7 +622,7 @@ def weapon_choice(text, link):
         return [f"**Weapons:** {text.rstrip('. ')}", ""]                                                        # a sentence, no weapon
     printed, text = text, modes(text)
     plain = re.sub(r"\s+([,.;])", r"\1", STATS.sub("", text)).strip()
-    plain = re.sub(r" \((?:Ranged|Melee)\), [^,.;()]+ \((?:Ranged|Melee)\)", "", plain)
+    plain = re.sub(r" \((?:Ranged|Melee|High Setting|Low Setting)\), [^,.;()]+ \((?:Ranged|Melee|High Setting|Low Setting)\)", "", plain)
     # words that belong to the list, not to the name of a weapon
     text = text.replace("one of the following choices: ", "")
     text = re.sub(r"^Varies\. (?=[A-Z])", "", text)
@@ -754,7 +772,7 @@ def main() -> int:
         return f"**{m[1]}:** {m[2]}{listed(m[3], first, second, set(), where)}."
 
     def weapon_link(name):
-        if m := re.fullmatch(r"(.*?)(†*) (\((?:Ranged|Melee)\))", name):
+        if m := re.fullmatch(r"(.*?)(†*) (\((?:Ranged|Melee|High Setting|Low Setting)\))", name):
             return f"{weapon_link(m[1])}{m[2]} {m[3]}"
         m = re.fullmatch(r"((?:or |and |one |two |an? |either |brace of |\d )*)(.*?)(†*)", name)
         if key(m[2]) in NATURAL:
@@ -821,7 +839,7 @@ def main() -> int:
         w = weapon_choice(f["Weapons"], weapon_link) if f.get("Weapons") else []
         have = re.sub(r"[^a-z0-9]", "", re.sub(r"\]\([^)]*\)", "]", " ".join(w)).lower())
         for t in re.findall(r"[A-Za-z0-9]+", f.get("Weapons", "")):
-            if t.lower() not in have and t not in ("Reload", "Rld", "Clip", "Shots", "Damage", "Range") and not (t in ("Ranged", "Melee", "and", "or") and modes(f["Weapons"]) != f["Weapons"]) and not (t == "or" and re.search(r"d\d[^()]* or \d+m; ", f["Weapons"])):
+            if t.lower() not in have and t not in ("Reload", "Rld", "Clip", "Shots", "Damage", "Range") and not (t in ("Ranged", "Melee", "and", "or", "High", "Low", "Setting") and modes(f["Weapons"]) != f["Weapons"]) and not (t == "or" and re.search(r"d\d[^()]* or \d+m; ", f["Weapons"])):
                 raise SystemExit(f"{where}: lost from the weapons: {t!r}")
         out += w
         f_ = {"Wounds": "—", "Movement": "—", **f}
@@ -1148,7 +1166,7 @@ def main() -> int:
         used = [p for p in range(e["page"], last + 1) if (b, p) in notes]
         for p in used:
             text += [f"### Note printed on p. {p}", ""] + [y for x in notes[b, p] for y in ("> " + x, ">")][:-1] + [""]
-        if b in DW_LOOSE:                                    # small capitals come out as mixed case: "WArsmith koros"
+        if b in DW_LOOSE or b == "rt-hostileacquisitions":   # small capitals come out as mixed case: "WArsmith koros"
             text = [f"### {nice(y[4:].rstrip(':').lstrip('+ ').upper())}".replace("Lxxxiii", "LXXXIII") if y.startswith("### ") and re.search(r"[a-z][A-Z]|^### [a-z+]|:$|Lxxxiii", y) else y for y in text]
         text = [z for y in text for z in (table_lines(y) if y.startswith(TABLE) else [y])]
         e.update(slug=slugify(e["title"]), first=e["page"], last=last, at=at, body_prof=prof, body_rules=rules, body_text=text)

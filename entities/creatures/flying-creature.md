@@ -3,18 +3,30 @@ title: "Flying Creature"
 slug: flying-creature
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
-lines: [dh1]
-tags: [creature, beasts-and-monsters, line-dh1]
+updated: 2026-12-26
+lines: [dh1, rt]
+tags: [creature, beasts-and-monsters, line-dh1, line-rt]
 sources:
   - "dh1/dh1-core-rulebook p350"
+  - "rt/rt-the-navis-primer p110"
 ---
 
 # Flying Creature
 
 **Group:** [Beasts and monsters](../creature-categories/beasts-and-monsters.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 35 | — | 10 | 10 | 40 | 10 | 35 | 20 | — | 4 | 2/4/6/12 | — | — |
+| RT | 35 | — | 10 | 10 | 40 | 10 | 35 | 20 | 15 | 4 | 2/4/6/12 | None | — |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.)
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -36,8 +48,44 @@ sources:
 
 _Source: DH1 Core Rulebook, p. 350_
 
-## Description
+### Description
 
 Flying creatures include any sizeable birds, flying insects and so on.
 
 _Source: DH1 Core Rulebook, p. 350_
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 35 | — | 10 | 10 | 40 | 10 | 35 | 20 | 15 |
+
+**Movement:** 2/4/6/12
+
+**Wounds:** 4
+
+**Armour:** None
+
+**Total TB:** 1
+
+**Skills:** Awareness (Per) +20, Concealment (Ag), Dodge (Ag)
+
+**Talents:** [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Bestial](../traits/bestial.md), [Flyer](../traits/flyer.md) (8), [Natural Weapons](../traits/natural-weapons.md), [Size](../traits/size.md) (Puny)
+
+**Weapons:** Claws or fangs
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Claws or fangs | Melee | 1d10+1 | — | Primitive |
+
+_Source: RT The Navis Primer, p. 110_
+
+### Description
+
+This template could be used to represent cherubim and psybereagles, but also as a base for more exotic things such as Ogryn servo-skulls, Vaporian glass hawks, or some flying xenos creature that may look like nothing previously imagined.
+
+_Source: RT The Navis Primer, p. 110_

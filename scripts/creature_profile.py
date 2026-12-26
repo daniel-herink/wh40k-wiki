@@ -10,8 +10,8 @@ start of a rule and then dropped: a rule is found again by its name.
 """
 import re
 
-SAME = {"Psy Powers": "Psychic Powers", "Tactical Speed": "Movement", "Traits and Gifts": "Traits", "Total Armour": "Armour", "Move": "Movement", "Speed": "Movement", "Weapon": "Weapons", "Amour": "Armour", "Armour (Machine)": "Armour", "Equipment": "Gear", "Pyschic Techniques": "Psychic Techniques", "Important Skills": "Skills"}
-LABELS = ["Profit Factor", "Psy Powers", "Mutations and Malignancies", "Gifts of the Gods", "Crew", "Passenger Capacity", "Tactical Speed", "Traits and Gifts", "Availability", "Total Armour", "Psychic Powers", "Psy Rating", "Corruption Points", "Insanity Points", "Movement", "Move", "Speed", "Wounds", "Armour", "Amour", "Total TB", "Skills", "Talents", "Traits", "Mutations", "Malignancies",
+SAME = {"Psychic Disciplines": "Disciplines", "Psy Powers": "Psychic Powers", "Tactical Speed": "Movement", "Traits and Gifts": "Traits", "Total Armour": "Armour", "Move": "Movement", "Speed": "Movement", "Weapon": "Weapons", "Amour": "Armour", "Armour (Machine)": "Armour", "Equipment": "Gear", "Pyschic Techniques": "Psychic Techniques", "Important Skills": "Skills"}
+LABELS = ["Psychic Disciplines", "Profit Factor", "Psy Powers", "Mutations and Malignancies", "Gifts of the Gods", "Crew", "Passenger Capacity", "Tactical Speed", "Traits and Gifts", "Availability", "Total Armour", "Psychic Powers", "Psy Rating", "Corruption Points", "Insanity Points", "Movement", "Move", "Speed", "Wounds", "Armour", "Amour", "Total TB", "Skills", "Talents", "Traits", "Mutations", "Malignancies",
           "Disorders", "Weapons", "Weapon", "Gear", "Threat Rating", "Retinue", "Distinctions", "Loyalty", "Fate Points", "Infamy Points", "Cybernetics", "Magnitude", "Implants", "Disciplines", "Psychic Techniques", "Pyschic Techniques", "Equipment", "Important Skills"]
 BARE = ["Networked Machine Intelligence", "Stealth Field Generator", "Daemonic Presence", "Horde", "Biomorphs", "Mob Rule"]           # rules printed without a dagger
 MARK = r"(?:†+ ?)"
