@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, mutants, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p117"
   - "dh1/dh1-purge-the-unclean p130"
   - "dh1/dh1-purge-the-unclean p131"
 ---
@@ -47,4 +48,4 @@ Olion was born a mutant and has spent the majority of his life in the Hard Vault
 
 Olion’s profile can be found on page 128.
 
-_Source: DH1 Purge the Unclean, p. 130–131_
+_Source: DH1 Purge the Unclean, p. 130–131, 117_

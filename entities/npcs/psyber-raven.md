@@ -3,9 +3,9 @@ title: "Psyber-raven"
 slug: psyber-raven
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
-tags: [npc, people-of-the-imperium, line-dw]
+tags: [npc, cyber-and-psyber-animals, line-dw]
 sources:
   - "dw/dw-ritesofbattle p147"
   - "dw/dw-ritesofbattle p148"
@@ -14,7 +14,7 @@ sources:
 
 # Psyber-raven
 
-**Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
+**Group:** [Cyber- and psyber-animals](../creature-categories/cyber-and-psyber-animals.md)
 
 ## Profile
 

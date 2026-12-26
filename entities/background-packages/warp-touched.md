@@ -3,7 +3,7 @@ title: "Warp Touched"
 slug: warp-touched
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -24,7 +24,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 **Traits:** You start the game with the [From Beyond](../traits/from-beyond.md) Trait (page 330 in the Dark Heresy core rulebook).
 
-**Corruption:** You begin play with 10+1d10 Corruption Points and the character automatically begins play with one Malignancy (roll on Table 8-8: Malignancies on page 239 of the Dark Heresy Rulebook). You also suffer a –10 penalty on any Test to resist gaining further Corruption Points.
+**Corruption:** You begin play with 10+1d10 Corruption Points and the character automatically begins play with one Malignancy (roll on [Table 8-8: Malignancies](../corruption-and-mutation/malignancies.md#malignancies-dh1) on page 239 of the Dark Heresy Rulebook). You also suffer a –10 penalty on any Test to resist gaining further Corruption Points.
 
 ## Background
 

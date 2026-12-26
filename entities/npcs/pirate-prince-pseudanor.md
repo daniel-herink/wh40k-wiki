@@ -3,10 +3,11 @@ title: "Pirate Prince Pseudanor"
 slug: pirate-prince-pseudanor
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
+  - "bc/bc-tome-of-excess p127"
   - "bc/bc-tome-of-excess p142"
 ---
 
@@ -61,4 +62,4 @@ In appearance, Pseudanor is neither wholly male nor female, instead displaying f
 
 Pseudanor presents a figure of riotous decadence combined with capricious cruelty. He wears sumptuous clothes wrought from fabrics using arcane or unnatural weaves, his body adorned with jewellery and fetishes of every imaginable sort. Despite the apparent grandeur of his raiment, Pseudanor’s clothes are invariably crumpled and stained. Only upon the commencement of some grand adventure or celebration does the Liberator appear to his followers in unsullied garb, and even then, they are invariably reduced to dirty rags by the abuse that follows.
 
-_Source: BC Tome of Excess, p. 142_
+_Source: BC Tome of Excess, p. 142, 127_

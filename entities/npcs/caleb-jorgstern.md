@@ -3,10 +3,12 @@ title: "Caleb Jorgstern"
 slug: caleb-jorgstern
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
+  - "bc/bc-tome-of-blood p129"
+  - "bc/bc-tome-of-blood p130"
   - "bc/bc-tome-of-blood p141"
 ---
 
@@ -62,4 +64,4 @@ Over all this, Caleb Jorgstern watches with grim satisfaction. At a single word 
 
 The Berserker Baron represents an interesting character for the Game Master to run, and a prickly prospect for the players to deal with. He is the master of a sizable horde of well-equipped and motivated warriors that would make a tempting prize for the Heretics. With such an army at their side, the Heretics would surely stand a good chance against the mutants and gaining the Axe of Kha-Aksha. Jorgstern bows to no man, however, and gaining power or influence over him or his horde is going to be challenging indeed. The following guidance covers some of the potential routes any interaction with the Berserker Baron might follow:
 
-_Source: BC Tome of Blood, p. 141_
+_Source: BC Tome of Blood, p. 141, 129, 130_

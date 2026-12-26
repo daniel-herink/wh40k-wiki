@@ -3,11 +3,13 @@ title: "Krawkin Feckward"
 slug: krawkin-feckward
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, outlaws-and-renegades, line-rt]
 sources:
+  - "rt/rt-lure-of-the-expanse p29"
   - "rt/rt-lure-of-the-expanse p125"
+  - "rt/rt-warpstorm-3-fallen-suns p37"
   - "rt/rt-warpstorm-3-fallen-suns p60"
 ---
 
@@ -66,7 +68,7 @@ The name Krawkin Feckward is infamous amongst the recidivist underworld, for a f
 
 Although he is perfectly capable of handling himself in the rough circles in which he frequently moves, Krawkin Feckward prefers to let others do the dirty work. A retinue of bodyguards always accompanies him, many of which he has recruited from the wildest Feral worlds. It goes without saying that Feckward has come to the Koronus Expanse in the pursuit of his trade. The Dread Pearl promises both treasures and slaves aplenty. It is unlikely that Feckward will prove willing to share this opportunity with any of his rivals, and if the Explorers somehow do convince him to enter into some form of pact, he will ultimately betray them. Feckward’s profile can be found on page 124.
 
-_Source: RT Lure of the Expanse, p. 125_
+_Source: RT Lure of the Expanse, p. 125, 29_
 
 ## Rogue Trader – Warpstorm 3: Fallen Suns
 
@@ -106,4 +108,4 @@ More information on Krawkin Feckward can be found on page 28 of LURE OF THE EXPA
 
 Many consider Feckward’s holding of a Warrant of Trade to be extremely dubious in and of itself, for his lineage is highly questionable, and many consider him nothing more than a criminal overlord. The fortunes of the Feckward line are built upon the twin and equally despicable cold and slave trades. Over the decades of his rule of the line, Krawkin Feckward has led many expeditions to locate new sources of both xenos artefacts and slaves, bringing examples of his wares into the courts of Imperial Commanders across the Calixis Sector and beyond. Feckward has broken countless laws in his dealings, and it is only his Warrant of Trade that keeps him from prosecution. He continues to remain just distant enough from heresy to avoid the ire of the Inquisition. He is only involved in the defence of Footfall because of a coincidence that he considers awkward. One of Rogue Trader Feckward’s contacts provided a cargo of 30,000 slaves, and is waiting for him to accept delivery on Footfall. When Lord-Captain Locke discovered this, the Aegis powered up its lances and demanded that Feckward use the expansive slave holds on Freedom’s Price to aid refugees in escaping the station rather than loading his cargo. As Locke would likely prevent him from selling those refugees as slaves within Imperial space, Feckward is cooperating until he has an opportunity to recover his cargo. Of course, if the refugees are killed during the combat, the Rogue Trader is likely to have little sympathy for them.
 
-_Source: RT Warpstorm 3: Fallen Suns, p. 60_
+_Source: RT Warpstorm 3: Fallen Suns, p. 60, 37_

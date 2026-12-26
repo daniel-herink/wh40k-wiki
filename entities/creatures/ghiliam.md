@@ -28,7 +28,7 @@ sources:
 
 **Talents:** [Blind-Fighting](../talents/blind-fighting.md), [Hatred](../talents/hatred.md) (Humans), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Resistance](../talents/resistance.md) (Cold, Toxins)
 
-**Traits:** 1d5-2 Minor Mutations (see page 334 of Dark Heresy)
+**Traits:** 1d5-2 [Minor Mutations](../corruption-and-mutation/mutations.md#minor-mutations-dh1) (see page 334 of Dark Heresy)
 
 **Gear:** Lumenmould lantern, half-eaten haunch of flesh, soiled trinket or memento (home world keepsake, family pict locket, etc.)
 

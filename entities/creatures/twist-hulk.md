@@ -28,7 +28,7 @@ sources:
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Fearless](../talents/fearless.md), [Swift Attack](../talents/swift-attack.md)
 
-**Traits:** 2 Minor Mutations (see page 334 of Dark Heresy), [Natural Weapons](../traits/natural-weapons.md) (sledgehammer fists etc), [Size](../traits/size.md) (Hulking), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (×2)
+**Traits:** 2 [Minor Mutations](../corruption-and-mutation/mutations.md#minor-mutations-dh1) (see page 334 of Dark Heresy), [Natural Weapons](../traits/natural-weapons.md) (sledgehammer fists etc), [Size](../traits/size.md) (Hulking), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (×2)
 
 **Armour:** Filthy leathers and crude metal plates (All 6, Primitive)
 

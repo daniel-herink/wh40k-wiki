@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, dark-eldar, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p83"
   - "dh1/dh1-purge-the-unclean p89"
 ---
 
@@ -48,4 +49,4 @@ These Dark Eldar foot troops are clad in light armour and wield splinter rifles.
 
 Profiles for all of the strike force can be found on pages 87–88.
 
-_Source: DH1 Purge the Unclean, p. 89_
+_Source: DH1 Purge the Unclean, p. 89, 83_

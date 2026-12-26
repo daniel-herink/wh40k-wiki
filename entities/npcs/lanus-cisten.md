@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
+  - "dh1/dh1-disciples-of-the-dark-gods p206"
   - "dh1/dh1-disciples-of-the-dark-gods p223"
   - "dh1/dh1-disciples-of-the-dark-gods p224"
 ---
@@ -48,4 +49,4 @@ _Source: DH1 Disciples of the Dark Gods, p. 223_
 
 Woefully out of his depth and actually every bit as innocent as he appears, Cisten is a minor scion of one of Solomon’s guilder families who has devoted himself to a life of academia and lore. Ancient history is one of his passions, and tales of Rogue Traders and their voyages have always held a fascination for him. Independently wealthy and getting on in years, Cisten sees this auction as a once in a lifetime chance to own a piece of the things he has dreamt of and studied for years—purely for research, of course. Though he will not admit it, Cisten will grow increasing frightened as matters progress and he will be happy to talk to and befriend anyone who flatters his expertise. Indeed, he can provide a great deal of helpful background knowledge if he becomes an ally of the Acolytes in what is to come. In particular, he has come across garbled and contradictory stories of the Gilded Widow and other great and perilous treasures the Haarlocks are supposed to have possessed. Cisten is accompanied and assisted by a young junior scribe called Whent, who fetches and carries for him. Whent is a somewhat feckless and stolid young man, mutely terrified of absolutely everything since leaving the hive-citadel. He will be useless in a fight and is liable to scream and generally get in the way. Lanus Cisten’s profile can be found on page 222.
 
-_Source: DH1 Disciples of the Dark Gods, p. 223–224_
+_Source: DH1 Disciples of the Dark Gods, p. 223–224, 206_

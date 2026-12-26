@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [creature, mutants, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p124"
   - "dh1/dh1-purge-the-unclean p131"
 ---
 
@@ -47,4 +48,4 @@ Scum of the worst sort, the only mutants who still work for Morirr are truly deg
 
 Profiles for all the Broken Chains can be found on page 129.
 
-_Source: DH1 Purge the Unclean, p. 131_
+_Source: DH1 Purge the Unclean, p. 131, 124_

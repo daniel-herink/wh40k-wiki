@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [rt]
 tags: [npc, eldar, line-rt]
 sources:
+  - "rt/rt-warpstorm-3-fallen-suns p21"
   - "rt/rt-warpstorm-3-fallen-suns p63"
   - "rt/rt-edgeoftheabyss p144"
   - "rt/rt-edgeoftheabyss p145"
@@ -67,7 +68,7 @@ More information on Badb Ra can be found on page 136 of EDGE OF THE ABYSS.
 
 Fiercely devoted to the cause of Farseer Caille, Badb realises that her life and the lives of her companions are nothing compared to the devastation that has been foreseen. Though Badb has little time for humanity’s primitive ways, she is willing to tolerate them if that becomes necessary. Ultimately, she knows preventing the portents of a dread future from coming to pass is more important than any personal glory.
 
-_Source: RT Warpstorm 3: Fallen Suns, p. 63_
+_Source: RT Warpstorm 3: Fallen Suns, p. 63, 21_
 
 ## Rogue Trader – Edge of the Abyss
 

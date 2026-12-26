@@ -3,10 +3,11 @@ title: "Farseer Caille"
 slug: farseer-caille
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, eldar, line-rt]
 sources:
+  - "rt/rt-warpstorm-3-fallen-suns p29"
   - "rt/rt-warpstorm-3-fallen-suns p63"
 ---
 
@@ -51,4 +52,4 @@ More information on Farseer Caille can be found on page 28.
 
 As one of the highest ranking members of the Crow Spirits faction, Farseer Caille is accustomed to cooperation from his underlings and has had few dealings with humanity. By Eldar standards, he is a comparatively weak psyker to have attained the title of Farseer. His visions of the future are rare and often clouded. Instead of heeding them, he follows in the traditions of his people, focusing on the destruction of all who could be affected by his ancestral home.
 
-_Source: RT Warpstorm 3: Fallen Suns, p. 63_
+_Source: RT Warpstorm 3: Fallen Suns, p. 63, 29_

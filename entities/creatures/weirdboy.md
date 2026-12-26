@@ -160,7 +160,7 @@ _Source: BC Tome of Blood, p. 83–84_
 
 **Waaagh!-monger:** Ork Weirdboyz have no control over the amount of Waaagh! energy which pours through them. Their powers are at the mercy of the sheer excitement of the Orks around them. When an Ork Weirdboy is not engaged in combat or within the proximity of a number of other Orks, he counts as having Psy Rating (0). When on the battlefield, the Weirdboy’s Psy Rating increases by 1 for every five individual Orks included in the combat, to a maximum of a Psy Rating (6) when encountered with thirty individual Orks. Thus a Weirdboy accompanied by 20 individual Orks would have a Psy Rating of (4). In addition, the Weirdboy receives the usual +5 bonus to Focus Power Tests for each point of Psy Rating he receives from the Waaagh!-Monger ability. Gretchin, Squigs, and Snotlings do not add to the Psy Rating of a Weirdboy, as they are too puny to produce sufficient Waaagh! energy to make a difference.
 
-**Perils of the Waaagh!:** As Orks do not manipulate the Warp the same way as other Psykers, Weirdboyz may not use their Psychic Powers at the Fettered or Push Strength. When a Weirdboy rolls a Perils of the Warp result on Table 7–2: Psychic Phenomena, he does not roll on Table 7–3: Perils of the Warp, but instead rolls on Table 11–1: Perils of the Waaagh!.
+**Perils of the Waaagh!:** As Orks do not manipulate the Warp the same way as other Psykers, Weirdboyz may not use their Psychic Powers at the Fettered or Push Strength. When a Weirdboy rolls a Perils of the Warp result on Table 7–2: Psychic Phenomena, he does not roll on Table 7–3: Perils of the Warp, but instead rolls on [Table 11–1: Perils of the Waaagh!](#perils-of-the-waaagh-table-11-1).
 
 **Lightning Rod:** The Waaagh! energy a Weirdboy naturally channels seems to want to ground itself in violence. When engaged in melee, a Weirdboy’s melee attacks have a Penetration value equal to his current Psy Rating.
 
@@ -204,7 +204,7 @@ A beam of incandescent green Waaagh! energy erupts from the eyes of the Weirdboy
 
 Power page: [Zzap](../psychic-powers/zzap.md)
 
-#### Perils of the Waaagh! (Table 11–1)
+#### Perils of the Waaagh! (Table 11-1)
 
 | Roll | Effect |
 |---|---|

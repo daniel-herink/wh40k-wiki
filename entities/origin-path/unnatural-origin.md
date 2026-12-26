@@ -3,7 +3,7 @@ title: "Unnatural Origin"
 slug: unnatural-origin
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [origin-path, birthright, line-rt]
 sources:
@@ -27,7 +27,7 @@ Pick one of these options and pay its cost from your starting experience.
 
 **Cost:** 100 xp
 
-**Effect:** Gain the [Peer](../talents/peer.md) (Mutants) and [Resistance](../talents/resistance.md) (Poisons) Talents. Also gain +3 to either Toughness or Willpower, but suffer –3 Fellowship. For an additional 100xp, the character may roll once on Table 14-3:Mutation on page 369 of the ROGUE TRADER Core Rulebook, re-rolling any results of 75 or higher.
+**Effect:** Gain the [Peer](../talents/peer.md) (Mutants) and [Resistance](../talents/resistance.md) (Poisons) Talents. Also gain +3 to either Toughness or Willpower, but suffer –3 Fellowship. For an additional 100xp, the character may roll once on [Table 14-3:Mutation](../corruption-and-mutation/mutations.md#mutations-rt) on page 369 of the ROGUE TRADER Core Rulebook, re-rolling any results of 75 or higher.
 
 The industry of man leaves entire worlds choking on acrid fumes and drowning in noxious effluvia. On innumerable worlds, and hive worlds in particular, chemicals flood from manufactoriums, research stations, starports, and all manner of other locations, leaving the world poisoned. Such places are toxic to human life, yet humans may still exist there, the dregs of society forced into the most inhospitable places imaginable. Amidst polluted water and foul vapours, these people endure horrific lives, and as generations pass the poisons that suffuse their erstwhile homes taint their very nature, scarring their genes and rendering their very humanity a flawed and deformed thing. You may bear this contamination openly, your form twisted and mutated, or you may simply appear unhealthy.
 

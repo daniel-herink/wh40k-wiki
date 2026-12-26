@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p37"
   - "dh1/dh1-purge-the-unclean p50"
 ---
 
@@ -46,4 +47,4 @@ Shoal is a smooth talker, but he largely resembles an upright weasel in appearan
 
 Caros’s profile can be found on page 49.
 
-_Source: DH1 Purge the Unclean, p. 50_
+_Source: DH1 Purge the Unclean, p. 50, 37_

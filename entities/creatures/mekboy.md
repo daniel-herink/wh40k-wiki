@@ -3,7 +3,7 @@ title: "Mekboy"
 slug: mekboy
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, bc, ow]
 tags: [creature, orks, line-rt, line-bc, line-ow]
 sources:
@@ -64,11 +64,11 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **†I Can Fix Dat:** A Mekboy’s knowledge of Ork Tek is second to none. A Mek can clear any jam in an Ork weapon as a Full Action.
 
-**††Make it Betta!:** Tinkering with the weapons in a Mek’s Retinue is very common and any of the Ork Boyz travelling with him has an upgrade to his Shoota or Slugga from Table 3-4: Make it Betta! below. Each weapon may only be upgraded once this way.
+**††Make it Betta!:** Tinkering with the weapons in a Mek’s Retinue is very common and any of the Ork Boyz travelling with him has an upgrade to his Shoota or Slugga from [Table 3-4: Make it Betta!](#make-it-betta-table-3-4) below. Each weapon may only be upgraded once this way.
 
 **†††Kustom Force Field:** Many Meks construct Kustom Force Fields to better protect them whilst they tinker away. This has a Protection Rating of 45. Each time the Mekboy or anyone within two metres of him is hit by a ranged attack, roll a d100. If the result is lower than or equal to 45, the attack has no effect on those within that two-metre-radius protective field around the Mek. If the roll is a 5 or less, the field has overloaded and ceases to function until it is recharged or repaired (requiring a successful Very Hard (–30) Tech-Use Test).
 
-#### Make it Betta! (Table 3–4)
+#### Make it Betta! (Table 3-4)
 
 | D10 roll | Weapon upgrade |
 |---|---|

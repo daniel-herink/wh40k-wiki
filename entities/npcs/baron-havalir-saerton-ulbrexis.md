@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p100"
   - "dh1/dh1-purge-the-unclean p130"
 ---
 
@@ -47,4 +48,4 @@ Ulbrexis is a poet, a scholar, a warrior and a visionary. When roleplaying Ulbre
 
 Ulbrexis’ profile can be found on page 128.
 
-_Source: DH1 Purge the Unclean, p. 130_
+_Source: DH1 Purge the Unclean, p. 130, 100_

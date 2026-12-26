@@ -3,10 +3,11 @@ title: "Sivia"
 slug: sivia
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
+  - "bc/bc-tome-of-excess p129"
   - "bc/bc-tome-of-excess p142"
   - "bc/bc-tome-of-excess p143"
 ---
@@ -55,4 +56,4 @@ Sivia is a being whose passions are so all-consuming that she is rarely seen bey
 
 Behind Sivia’s delicate features and languid eyes there rages a soul more hungry for corruption and transgression than even the most imaginatively blasphemous of those dedicated to Slaanesh could possibly imagine. Her gaze constantly sweeps her surroundings in search of beings with whom she might share her sins, and upon identifying her victims a single gesture or glance is invariably sufficient to cause them to drop to their knees in abject supplication. What heights of ecstasy such blessed victims experience before their remains are ejected from Sivia’s chambers must remain a mystery, until she meets her match and it is she who is expended to the glory of the Prince of Chaos.
 
-_Source: BC Tome of Excess, p. 142–143_
+_Source: BC Tome of Excess, p. 142–143, 129_

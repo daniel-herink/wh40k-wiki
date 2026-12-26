@@ -3,7 +3,7 @@ title: "Mad Dok"
 slug: mad-dok
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, ow]
 tags: [creature, orks, line-rt, line-ow]
 sources:
@@ -58,7 +58,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 | Dok’s Tools | — | — | 1d10+8 I | 2 | — | — | Tearing |
 | Urty Syringe | — | — | 1d10+4 R | 3 | — | — | Tearing, Toxic |
 
-#### Mad Dok Enhancements (Table 3–3)
+#### Mad Dok Enhancements (Table 3-3)
 
 | D10 roll | Enhancement |
 |---|---|
@@ -79,7 +79,7 @@ To say that Ork physiology is resilient would be something of an understatement;
 
 #### Enhanced Boyz
 
-When a Mad Dok takes the field of battle, he is almost always accompanied by a group of fanatically loyal Ork Boyz who he has performed a number of procedures on. Dok’s Boyz are standard Ork Boyz with the addition of two Enhancements from the following Table (Table 3–3, above). Roll twice on the table to see what upgrades each Boy gains. If the same result is rolled, the “Job’s a Bad ‘Un” instead! That Boy instead loses 1d5 wounds and 1d10 Toughness, and gains one Poor Quality Bionic Limb.
+When a Mad Dok takes the field of battle, he is almost always accompanied by a group of fanatically loyal Ork Boyz who he has performed a number of procedures on. Dok’s Boyz are standard Ork Boyz with the addition of two Enhancements from the following Table ([Table 3–3](#mad-dok-enhancements-table-3-3), above). Roll twice on the table to see what upgrades each Boy gains. If the same result is rolled, the “Job’s a Bad ‘Un” instead! That Boy instead loses 1d5 wounds and 1d10 Toughness, and gains one Poor Quality Bionic Limb.
 
 _Source: RT The Koronus Bestiary, p. 76_
 

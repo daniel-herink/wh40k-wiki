@@ -3,16 +3,16 @@ title: "Grapplehawk"
 slug: grapplehawk
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
-tags: [creature, servitors-and-servo-skulls, line-rt]
+tags: [creature, cyber-and-psyber-animals, line-rt]
 sources:
   - "rt/rt-corerulebook p376"
 ---
 
 # Grapplehawk
 
-**Group:** [Servitors and servo-skulls](../creature-categories/servitors-and-servo-skulls.md)
+**Group:** [Cyber- and psyber-animals](../creature-categories/cyber-and-psyber-animals.md)
 
 ## Profile
 

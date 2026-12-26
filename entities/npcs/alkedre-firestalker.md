@@ -3,10 +3,11 @@ title: "Alkedre Firestalker"
 slug: alkedre-firestalker
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, people-of-the-imperium, line-dw]
 sources:
+  - "dw/dw-emperorprotects p21"
   - "dw/dw-emperorprotects p47"
 ---
 
@@ -46,4 +47,4 @@ For complete information on Alkedre see page 20.
 
 Alkedre is Rylus’s Sinsar, his second in command. While Auran leadership does not have a formal line of succession, the role of Sinsar assures that the combat trials used to choose a new Caele can at least be postponed if the current leader dies in wartime. Alkedre comes from a distant tribe in the foothills, where Rylus recruited her. She carries a giant twohanded sword and wears bright red armour; more of the same creature’s scales hang in her blond hair. Unlike Rylus, Alkedre would welcome an alliance with the Imperium. She sees it as an opportunity to improve Auran technology while allowing her people to see other stars and learn the battle techniques of other cultures. She voices this opinion quite frequently. However, the Sinsar has great respect for Rylus and while she has no qualms arguing about his decision whenever the opportunity presents itself, she accepts his leadership without bitterness.
 
-_Source: DW The Emperor Protects, p. 47_
+_Source: DW The Emperor Protects, p. 47, 21_

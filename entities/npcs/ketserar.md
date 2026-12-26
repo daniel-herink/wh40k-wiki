@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, dark-eldar, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p69"
   - "dh1/dh1-purge-the-unclean p87"
 ---
 
@@ -48,4 +49,4 @@ Like his entire corrupt race, Ketserar lives for the moments in which he can inf
 
 Ketserar’s profile can be found on page 86.
 
-_Source: DH1 Purge the Unclean, p. 87_
+_Source: DH1 Purge the Unclean, p. 87, 69_

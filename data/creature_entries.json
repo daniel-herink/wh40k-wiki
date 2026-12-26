@@ -1518,7 +1518,7 @@
   },
   {
    "title": "Grapplehawk",
-   "group": "Servitors and servo-skulls",
+   "group": "Cyber- and psyber-animals",
    "kind": "creature",
    "book": "rt-corerulebook",
    "page": 376,
@@ -5469,7 +5469,7 @@
     "25",
     "–"
    ],
-   "group": "People of the Imperium",
+   "group": "Cyber- and psyber-animals",
    "kind": "creature"
   },
   {
@@ -18465,7 +18465,7 @@
     "–"
    ],
    "stop": "Mk7 “Aquila” Pattern Power Armour",
-   "group": "People of the Imperium",
+   "group": "Cyber- and psyber-animals",
    "kind": "npc"
   },
   {
@@ -24536,7 +24536,13 @@
     "37"
    ],
    "group": "Heretics and cultists",
-   "kind": "creature"
+   "kind": "creature",
+   "also": [
+    [
+     57,
+     "Shrouded Mutations (Table 2–5)"
+    ]
+   ]
   },
   {
    "title": "Witch-kin Infiltrator",
@@ -24623,7 +24629,7 @@
     "T": 10
    },
    "stop": "Xenos",
-   "group": "Daemons, unaligned",
+   "group": "Risen Dead",
    "kind": "creature"
   },
   {
@@ -25083,7 +25089,7 @@
    "bonus": {
     "T": 6
    },
-   "group": "Daemons, unaligned",
+   "group": "Risen Dead",
    "kind": "creature"
   },
   {
@@ -27108,7 +27114,7 @@
     "S": 10,
     "T": 8
    },
-   "group": "Daemons, unaligned",
+   "group": "Risen Dead",
    "kind": "creature"
   },
   {
@@ -27128,7 +27134,7 @@
     "30",
     "18"
    ],
-   "group": "Daemons, unaligned",
+   "group": "Risen Dead",
    "kind": "creature"
   },
   {
@@ -27583,7 +27589,7 @@
     "T": 8
    },
    "stop": "SYNDICATE MERCENARY",
-   "group": "Daemons, unaligned",
+   "group": "Risen Dead",
    "kind": "creature",
    "edit": [
     [
@@ -28571,7 +28577,7 @@
     "25",
     "–"
    ],
-   "group": "Servitors and servo-skulls",
+   "group": "Cyber- and psyber-animals",
    "kind": "creature"
   },
   {
@@ -28591,7 +28597,7 @@
     "30",
     "–"
    ],
-   "group": "Servitors and servo-skulls",
+   "group": "Cyber- and psyber-animals",
    "kind": "creature"
   },
   {
@@ -28612,7 +28618,7 @@
     "–"
    ],
    "stop": "npC attriButes",
-   "group": "Servitors and servo-skulls",
+   "group": "Cyber- and psyber-animals",
    "kind": "creature"
   },
   {
@@ -28632,7 +28638,7 @@
     "25",
     "–"
    ],
-   "group": "Servitors and servo-skulls",
+   "group": "Cyber- and psyber-animals",
    "kind": "creature",
    "edit": [
     [
@@ -28931,7 +28937,7 @@
     "30",
     "–"
    ],
-   "group": "Servitors and servo-skulls",
+   "group": "Cyber- and psyber-animals",
    "kind": "creature"
   },
   {
@@ -29653,7 +29659,7 @@
     "00"
    ],
    "stop": "Area 2: The Nave",
-   "group": "Daemons, unaligned",
+   "group": "Risen Dead",
    "kind": "creature"
   },
   {
@@ -29694,7 +29700,7 @@
     "00"
    ],
    "stop": "Area 5: Trophy Room",
-   "group": "Daemons, unaligned",
+   "group": "Risen Dead",
    "kind": "creature"
   },
   {
@@ -29802,7 +29808,7 @@
    "kind": "creature"
   },
   {
-   "title": "Fury (The Black Sepulchre)",
+   "title": "Fury of Chaos",
    "book": "dh1-apostasy-gambit-1-the-black-sepulchre",
    "page": 59,
    "start": "Furies",
@@ -31750,7 +31756,7 @@
     "T": 8
    },
    "stop": "ppendices A",
-   "group": "Daemons, unaligned",
+   "group": "Risen Dead",
    "kind": "creature",
    "also": [
     [
@@ -31838,7 +31844,13 @@
    ],
    "stop": "PREACHER FAYBAN",
    "group": "People of the Imperium",
-   "kind": "npc"
+   "kind": "npc",
+   "edit": [
+    [
+     "1d102†",
+     "1d10+2†"
+    ]
+   ]
   },
   {
    "title": "Warden Locan",
@@ -32298,7 +32310,7 @@
     "30",
     "–"
    ],
-   "group": "People of the Imperium",
+   "group": "Cyber- and psyber-animals",
    "kind": "creature",
    "stop": "Psy-Bonded Familiar"
   },
@@ -32319,7 +32331,7 @@
     "25",
     "–"
    ],
-   "group": "Servitors and servo-skulls",
+   "group": "Cyber- and psyber-animals",
    "kind": "creature",
    "stop": "Servo–Skulls"
   },

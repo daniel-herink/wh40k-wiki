@@ -3,7 +3,7 @@ title: "Bolt of Change"
 slug: bolt-of-change
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, dw, bc]
 tags: [psychic-power, tzeentch-powers, chaos-psychic-powers, line-dh1, line-dw, line-bc]
 sources:
@@ -37,7 +37,7 @@ Discipline: [Tzeentch Powers](../psychic-disciplines/tzeentch-powers.md), [Chaos
 
 The greatest Daemons of Tzeentch can strike down their enemies with a bolt of pure chaos, causing their flesh to writhe with mutation.
 
-This is a psychic shooting attack. Any target hit by a Bolt of Change must make a Very Hard (–30) Willpower Test or suffer one permanent, random mutation (see page 334 of the Dark Heresy Rulebook). If the target fails its Willpower Test by five or more degrees, it dissolves into a mewling Chaos Spawn and counts as slain.
+This is a psychic shooting attack. Any target hit by a Bolt of Change must make a Very Hard (–30) Willpower Test or suffer one permanent, [random mutation](../corruption-and-mutation/mutations.md#dh1) (see page 334 of the Dark Heresy Rulebook). If the target fails its Willpower Test by five or more degrees, it dissolves into a mewling Chaos Spawn and counts as slain.
 
 Overbleed: For every 9 points by which Marabas exceeds the threshold, he may attack one additional target with a Bolt of Change.
 

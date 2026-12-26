@@ -3,10 +3,11 @@ title: "Phaetoni"
 slug: phaetoni
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
+  - "bc/bc-tome-of-excess p129"
   - "bc/bc-tome-of-excess p143"
 ---
 
@@ -60,4 +61,4 @@ It is not uncommon for Phaetoni to be accompanied by a gaggle of his victims, sh
 
 Pseudanor the Liberator finds Phaetoni’s displays of shame and degradation most amusing, but he always ensures that his courtier does not get ideas above his station. On numerous occasions, Phaetoni has been forced to abase himself before the Liberator’s throne having debased some other mortal himself. Such reminders of the proper order of things are often necessary to maintain some semblance of order in the glorious anarchy of the Liberator’s court. Of course, this is a fine balance and one that only a truly dedicated servant of the Ruinous Powers could perceive. To anyone else, the court appears an insane, raucous, and utterly debauched place where nothing so much as the passions of the courtiers rule.
 
-_Source: BC Tome of Excess, p. 143_
+_Source: BC Tome of Excess, p. 143, 129_

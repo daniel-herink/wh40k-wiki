@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p74"
   - "dh1/dh1-purge-the-unclean p88"
 ---
 
@@ -45,4 +46,4 @@ _Source: DH1 Purge the Unclean, p. 88_
 
 An ex-Imperial Guard soldier, Forden comes from the infamously vicious feral world Dusk. When Forden was 17, a Duskan Mist Drake savaged his right arm near the shoulder. The jaws of Mist Drakes lock until either they or their prey are dead. In order to survive, Forden was forced to saw his own arm off with his own knife. His missing limb has long since been substituted by a graceless but powerful cybernetic replacement. He wears the Mist Drake’s teeth on a necklace and he is constantly surrounded by swirling lho-smoke. Forden is an imposing man with a will of adamant and his master trusts him unreservedly, which is unfortunate as he is a traitor. Forden is a double agent serving the interests of the Serrated Query. The rest of his group is unaware of the presence of the Liber Daemonica (see page 81) or that Forden has orders to retrieve it at any cost—all of the others with him (and certainly the PCs) are expendable. Forden will actually encourage an alliance with the PCs, as he’ll believe that their presence will help him hide his true mission from Trempan.
 
-_Source: DH1 Purge the Unclean, p. 88_
+_Source: DH1 Purge the Unclean, p. 88, 74_

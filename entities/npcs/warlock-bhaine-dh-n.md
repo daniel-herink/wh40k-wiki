@@ -3,10 +3,11 @@ title: "Warlock Bhaine Dh\u00fbn"
 slug: warlock-bhaine-dh-n
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, eldar, line-rt]
 sources:
+  - "rt/rt-warpstorm-3-fallen-suns p29"
   - "rt/rt-warpstorm-3-fallen-suns p64"
 ---
 
@@ -55,4 +56,4 @@ Enhance: Dhûn can use his eldritch powers to energize himself and all allies wi
 
 If the Explorers participated in THE FROZEN REACHES, they may have met Warlock Dhûn prior to their attack on the Rok in the Damaris system. If so, he identifies himself and briefly offers his congratulations regarding their success at that time. He then explains that he has had further visions regarding them. Warlock Dhûn has been privy to visions that have affected many of those from Craftworld Kaelor over the past few months. The Eldar know that the lost Craftworld, which they have known as Dresil’ach, has recently resumed its travels through the void. It must be stopped, or the stars could grow cold and fall from the void. The fates, for reasons he cannot grasp, have shown that the Explorers must aid the Eldar in their efforts to stop the damned Craftworld. Warlock Dhûn is earnest in his stating his opinions. He knows that the Explorers are reluctant to be involved in this matter. He is willing to stake Craftworld Kaelor’s gratitude and to offer the services of at least two units of Dire Avengers to assist in the matter. Sadly, the signs have shown that any greater involvement from his people would doom the mission to failure.
 
-_Source: RT Warpstorm 3: Fallen Suns, p. 64_
+_Source: RT Warpstorm 3: Fallen Suns, p. 64, 29_

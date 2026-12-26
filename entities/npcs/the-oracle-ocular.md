@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, tech-heresy-and-constructs, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p44"
   - "dh1/dh1-purge-the-unclean p50"
 ---
 

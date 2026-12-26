@@ -3,10 +3,11 @@ title: "Lord Balthazar Oglanov"
 slug: lord-balthazar-oglanov
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, outlaws-and-renegades, line-bc]
 sources:
+  - "bc/bc-hand-of-corruption p65"
   - "bc/bc-hand-of-corruption p122"
 ---
 
@@ -72,4 +73,4 @@ He toiled away in blast furnaces, in the deepest mines, and in seething chemical
 
 Amazingly, the man survived these trials with nary a scratch, a feat that he attributed to his
 
-_Source: BC Hand of Corruption, p. 122_
+_Source: BC Hand of Corruption, p. 122, 65_

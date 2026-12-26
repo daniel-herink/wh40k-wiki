@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
+  - "dh1/dh1-disciples-of-the-dark-gods p208"
   - "dh1/dh1-disciples-of-the-dark-gods p224"
 ---
 
@@ -52,4 +53,4 @@ Nile’s Adept is actually an Ashen Tear Assassin (see Page 51).
 
 Octavia is an attractive young woman dressed in formal business attire, with fine manners and a cool, easy charm. She happily and smoothly engages the other passengers to find out who they are and their business at the auction. Her primary purpose is to find who amongst them are her direct rivals for the purchase of the Greyskin Psalter (one of the items in the sale, see page 218), so she can have them done away with in the most expeditious fashion. Although she will claim to be working for an undisclosed guild cartel, she actually works for the Logician cult. Her silent, equally well turned-out bodyguards are never far away, but stay discreetly back to let her work. The hooded and robed adept that accompanies her party is actually an extra level of insurance for her mission’s success in the shape of an Ashen Tear Assassin. Octavia is a quick-thinking opportunist and not above attempting to bribe a likely looking Acolyte for further information on the group’s intentions. She might also covertly poison anybody she thinks she can get away with by tainting their drinks or have one of her bodyguards put a bullet in a rival’s back during any suitable distraction. Octavia Nile’s profile can be found on page 223.
 
-_Source: DH1 Disciples of the Dark Gods, p. 224_
+_Source: DH1 Disciples of the Dark Gods, p. 224, 208_

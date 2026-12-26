@@ -30,7 +30,7 @@ sources:
 
 **Psychic Powers:** Psychic abominations have the [Endure Flames](../psychic-powers/endure-flames.md), [Flash Bang](../psychic-powers/flash-bang.md), [Float](../psychic-powers/float.md), [Inflict Pain](../psychic-powers/inflict-pain.md), [Projection](../psychic-powers/projection.md), [Psychic Shriek](../psychic-powers/psychic-shriek.md), [Sense Presence](../psychic-powers/sense-presence.md), [Telepathy](../psychic-powers/telepathy-power.md), [Telekinesis](../psychic-powers/telekinesis-power.md), [Telekinetic Shield](../psychic-powers/telekinetic-shield.md), and [Weapon Jinx](../psychic-powers/weapon-jinx.md) powers.
 
-**Traits:** Mutation (75% of one random Minor Mutation and 25% chance of one Major Mutation)
+**Traits:** Mutation (75% of one random [Minor Mutation](../corruption-and-mutation/mutations.md#minor-mutations-dh1) and 25% chance of one [Major Mutation](../corruption-and-mutation/mutations.md#major-mutations-dh1))
 
 **Armour:** None or as looted from victims
 

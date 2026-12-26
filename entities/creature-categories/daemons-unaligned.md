@@ -41,7 +41,6 @@ sources:
 ## Creatures
 
 - [Alley Reaper](../creatures/alley-reaper.md) (DH1)
-- [Arbites Corpse Minion](../creatures/arbites-corpse-minion.md) (DH1)
 - [Astral Spectre](../creatures/astral-spectre.md) (DH1)
 - [Auruntaur](../creatures/auruntaur.md) (BC)
 - [Blade-Thing](../creatures/blade-thing.md) (RT)
@@ -49,7 +48,6 @@ sources:
 - [Burning Man](../creatures/burning-man.md) (BC)
 - [Burning One](../creatures/burning-one.md) (DH1)
 - [Cackling Abomination](../creatures/cackling-abomination.md) (BC)
-- [Cold Dead](../creatures/cold-dead.md) (DH1)
 - [Corrupted Hexalid](../creatures/corrupted-hexalid.md) (DH1)
 - [Daemon Prince](../creatures/daemon-prince.md) (DW, OW)
 - [Daemonhost](../creatures/daemonhost.md) (DH1)
@@ -60,9 +58,7 @@ sources:
 - [Ebon Geist](../creatures/ebon-geist.md) (RT)
 - [Forgefiend](../creatures/forgefiend.md) (RT)
 - [Forgefiend/Maulerfiend](../creatures/forgefiend-maulerfiend.md) (BC)
-- [Fury (The Black Sepulchre)](../creatures/fury-the-black-sepulchre.md) (DH1)
-- [Fury of Chaos](../creatures/fury-of-chaos.md) (DH1, RT, DW, BC)
-- [Fydae Strain Plague Zombie](../creatures/fydae-strain-plague-zombie.md) (DH1)
+- [Fury of Chaos](../creatures/fury-of-chaos.md) (DH1, DH1, RT, DW, BC)
 - [Genatorium Daemon](../creatures/genatorium-daemon.md) (DH1)
 - [Gibbering Mass](../creatures/gibbering-mass.md) (BC)
 - [Heldrake](../creatures/heldrake.md) (RT, BC)
@@ -77,9 +73,6 @@ sources:
 - [Praedatoris of the Starry Order](../creatures/praedatoris-of-the-starry-order.md) (DH1)
 - [Psychneuein](../creatures/psychneuein.md) (DH1)
 - [Rakasya](../creatures/rakasya.md) (DH1)
-- [Reanimated Victim](../creatures/reanimated-victim.md) (DH1)
-- [Risen Dead](../creatures/risen-dead.md) (DH1)
-- [Risen Dead (Sinophia)](../creatures/risen-dead-sinophia.md) (DH1)
 - [Sadu’sen Daemon](../creatures/sadusen-daemon.md) (DH1)
 - [Shade of the Speculum](../creatures/shade-of-the-speculum.md) (DH1)
 - [Shadow Host](../creatures/shadow-host.md) (BC)
@@ -89,13 +82,11 @@ sources:
 - [Spawn of Chaos](../creatures/spawn-of-chaos.md) (DH1)
 - [Splinter Shade](../creatures/splinter-shade.md) (DH1)
 - [Statue of the Dark Lament](../creatures/statue-of-the-dark-lament.md) (RT)
-- [Unburied Dead](../creatures/unburied-dead.md) (DH1)
 - [Unclean Spirit](../creatures/unclean-spirit.md) (DH1)
 - [Veiled Deceit](../creatures/veiled-deceit.md) (RT)
 - [Walking Nightmare](../creatures/walking-nightmare.md) (RT)
 - [Warp Beast](../creatures/warp-beast.md) (DH1)
 - [Warp Spectre](../creatures/warp-spectre.md) (DH1)
-- [Warp Zombie](../creatures/warp-zombie.md) (DH1)
 
 ## Named characters
 

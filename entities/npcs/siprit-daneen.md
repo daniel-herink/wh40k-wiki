@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p24"
   - "dh1/dh1-purge-the-unclean p49"
 ---
 
@@ -45,4 +46,4 @@ _Source: DH1 Purge the Unclean, p. 49_
 
 A rich nobleman with extensive holdings in Gunmetal City, Authwaite is a sturdy looking fellow in his 150s (though he appears to be in his 50s) wearing a gleaming tabard that resembles a nebula. Authwaite actively engages martial looking types in conversation, asking after their weaponry, as he is a true gun aficionado and always like to speak to those who, “Know their barrels from their backsides.” Apart from this, however, he has little to offer in the way of information, though he has nothing but praise for House Strophes.
 
-_Source: DH1 Purge the Unclean, p. 49_
+_Source: DH1 Purge the Unclean, p. 49, 24_

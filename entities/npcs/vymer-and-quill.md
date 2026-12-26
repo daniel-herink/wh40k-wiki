@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
+  - "dh1/dh1-disciples-of-the-dark-gods p206"
   - "dh1/dh1-disciples-of-the-dark-gods p224"
 ---
 
@@ -55,4 +56,4 @@ The two Bloodsworn have a common profile:
 
 These are two middle-aged, largely nondescript men, well armed and dressed in rugged, well worn clothes. They watch everything, reply with bland civility if questioned, and give next to nothing away. They state their names and describe themselves as “bonded agents representing a party who wishes to remain anonymous,” if asked, and astute observes will detect a hint of Malfi in their otherwise neutral accents (a Routine (+30) Scrutiny Test). They will not start any trouble, except in pursuit of their goal, but will stand for none either—they will, for example, actively defend the skyship if it is attacked, and both are highly skilled and remorseless killers. The truth of the matter is that they are Malfian Bloodsworn, deadly bounty hunters drawn to the auction not to bid but to kill one of the participants. The identity of their target is up to the GM, but it is suggested that they will need confirmation of their target’s identity from a blood-sample, rather than having definite information on the target who they are after. How they obtain this positive identification is another matter. Alternatively, they might take a more direct approach and use a literal process of elimination, killing everyone they suspect of being their true target. Vymer and Quill’s profiles can be found on page 223.
 
-_Source: DH1 Disciples of the Dark Gods, p. 224_
+_Source: DH1 Disciples of the Dark Gods, p. 224, 206_

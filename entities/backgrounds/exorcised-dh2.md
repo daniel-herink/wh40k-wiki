@@ -3,7 +3,7 @@ title: "Exorcised (DH2)"
 slug: exorcised-dh2
 type: dh2-background
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [background, line-dh2]
 sources:
@@ -23,7 +23,7 @@ Forever tainted in body and soul by their unholy experience; possessing unique k
 
 **Starting Talents:** [Hatred](../talents/hatred.md) (Daemons), [Weapon Training](../talents/weapon-training.md) (Solid Projectile, Chain)
 
-**Starting Malignancy:** An Exorcised character starts with one Malignancy chosen from Table 8–15: Malignancies (see page 290 of the Dark Heresy Core Rulebook).
+**Starting Malignancy:** An Exorcised character starts with one Malignancy chosen from [Table 8–15: Malignancies](../corruption-and-mutation/malignancies.md#malignancies-dh2) (see page 290 of the Dark Heresy Core Rulebook).
 
 **Starting Equipment:** Autopistol or stub revolver, shotgun, chainblade, Imperial robes, 3 doses of obscura or tranq, disguise kit or excruciator kit, rebreather, stablight or glow-globe
 

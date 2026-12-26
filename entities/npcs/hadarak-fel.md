@@ -3,11 +3,12 @@ title: "Hadarak Fel"
 slug: hadarak-fel
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, outlaws-and-renegades, line-rt]
 sources:
   - "rt/rt-corerulebook p393"
+  - "rt/rt-lure-of-the-expanse p26"
   - "rt/rt-lure-of-the-expanse p124"
 ---
 
@@ -92,4 +93,4 @@ Full background on Hadarak Fel is on page 25.
 
 A veteran of the Koronus Expanse, Hadarak Fel is a seasoned explorer and cunning exponent of the arts of trade and exploitation. Although he maintains a foppish exterior, this is in fact a ruse to force unwary opponents to underestimate his skills. Many enemies have fallen prey to this falsehood. Hadarak made his first appearance in the introductory adventure Into the Maw (see Rogue Trader, page 380). He is included here so that, if desired, he can either be re-used as a character that the Explorers have already encountered, or a new one introduced to them if he has not already featured in the campaign. It is entirely possible of course that Hadarak came to a sticky end at the conclusion of Into the Maw, in which case one might decide not to use him at all. However, if he did meet his end, what better way to entertain the players than to have an enemy they thought dead return to bedevil their exploits? If Hadarak did not met his maker at the end of Into the Maw, then maybe he and the Explorers have unfinished business. Hadarak’s profile can be found on page 123. This has been updated from that presented in Into the Maw, to reflect his own ongoing character development. This can be adjusted to reflect any events that took place in previous games, such as his being wounded at the Explorers’ hands.
 
-_Source: RT Lure of the Expanse, p. 124_
+_Source: RT Lure of the Expanse, p. 124, 26_

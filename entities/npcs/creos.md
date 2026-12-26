@@ -3,10 +3,11 @@ title: "Creos"
 slug: creos
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
+  - "bc/bc-tome-of-excess p129"
   - "bc/bc-tome-of-excess p142"
 ---
 
@@ -54,4 +55,4 @@ Creos relies upon the services of the hundreds of slaves that attend the Palace 
 
 Other members of the court often wonder what Creos’ limits might be and take steps to find out. It has become something of a favourite pastime to present Creos with the most unusual edibles in an effort to discover if there is any substance he rejects. So far, Creos’ limits remain undetermined and he has consumed vast quantities of foodstuffs, much of it highly poisonous to lesser beings and some of it screaming its defiance even as it vanished down his gullet. It is said that Creos once consumed one of Pseudanor’s rivals in an especially vivid form of execution that was pivotal in the Liberator’s ascent to power amongst the pirate princes of the Ragged Helix.
 
-_Source: BC Tome of Excess, p. 142_
+_Source: BC Tome of Excess, p. 142, 129_

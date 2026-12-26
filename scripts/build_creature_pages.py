@@ -144,6 +144,38 @@ def dh1_repairs(b, rows):
     for n, (p, x) in enumerate(rows):                        # "20 20 30 30 30 20 30 30 3 0", "... 25 – –"
         if re.fullmatch(r"[\d()_*–—\- ]{15,}", x):
             rows[n] = (p, re.sub(r"(\d) (\d)$", r"\1\2", re.sub(r"[–—] [–—]$", "––", x)))
+    def rolled(page, first, last_, title, ranges, names):    # rows of a table set as sentences, the ranges inside or behind them
+        i, j = at(page, first), at(page, last_)
+        text = " ".join(x for _, x in rows[i:j + 1])
+        for r in ranges:
+            text, n = re.subn(rf"(?<![\w–-]){re.escape(r)}(?![\w–-]) ?", "", text)
+            if n != 1:
+                raise SystemExit(f"{title}: {r} found {n} times")
+        cuts = [text.index(n + (":" if not n.startswith(("Cat", "The ")) else "")) for n in names] + [len(text)]
+        table = [["Roll", "Result"]] + [[r.replace("-", "–"), text[x:y].strip()] for r, x, y in zip(ranges, cuts, cuts[1:])]
+        return i, j, [(page, "#### " + title), (page, TABLE + json.dumps(table, ensure_ascii=False) + ".")]
+    if b == "dh1-disciples-of-the-dark-gods":
+        i = at(159, "Table 4-9: Revelation Made Flesh")      # its title stands in front of the Spawn of Chaos, its rows behind the profile
+        del rows[i:i + 2]
+        i, j, new = rolled(159, "Beast with a Thousand Eyes: ", "Mutating Touch: ", "Revelation Made Flesh (Table 4–9)", ["01-20", "21-32", "33-48", "49-60", "61-79", "80-93", "94-99", "00"],
+                           ["Beast with a Thousand Eyes", "Psychic Scream", "Repulsion", "Relentless Change", "Hydra", "Fire Born", "Warp Ghost", "Mutating Touch"])
+        rows[i:j + 1] = new
+        i, j, new = rolled(57, "Witch Lord: ", "81–00", "Shrouded Mutations (Table 2–5)", ["1–20", "21–40", "41–60", "61–80", "81–00"], ["Witch Lord", "Unholy Terror", "Protean", "Dark Conduit", "Mergeant"])
+        rows[i - 2:j + 1] = new
+    if b == "dh1-haarlock-s-legacy-02-damned-cities":
+        i, j, new = rolled(65, "Twisted: ", "91-00", "Risen Mutations (Table 3–1)", ["01–20", "21-40", "41-60", "61-80", "81-90", "91-00"], ["Twisted", "Hungry", "Poison Bile", "Brute", "Death Scream", "Dark Fire"])
+        rules = rows.pop(j + 1)[1].replace("*Psychic Static:", "Psychic Static:").replace("**The Risen’s Fear Trait", "Fear: The Risen’s Fear Trait")
+        rows[i - 2:j + 1] = new
+        k = at(65, "Movement: 2/4/6/8 Wounds: 25")           # the special rules go on behind the table
+        rows[k] = (65, rows[k][1].replace("Fear 1 (Disturbing)**", "Fear 1 (Disturbing)").replace("Psychic Static*", "Psychic Static") + " " + rules)
+    if b == "dh1-the-radical-s-handbook":
+        i, j = at(196, "Catastrophic discharges"), at(196, "The Speculum fails to work")
+        text, rest = rows[j][1].split(" 31+ ")
+        rows[j:j + 1] = [(196, text), (196, "31+ " + rest)]
+        table = [["Roll", "Result"]] + [[r, re.sub(rf" {r}(?= )", "", rows[i + n][1])] for n, r in enumerate(("01–10", "11–21", "21–30"))] + [["31+", rest]]
+        if any(r in t for r, t in table[1:4]):
+            raise SystemExit("Speculum Umbrae: ranges not read")
+        rows[i:j + 2] = [(196, "#### Activating the Speculum Umbrae"), (196, TABLE + json.dumps(table, ensure_ascii=False) + ".")]
     head = "#### WS BS S T Ag Int Per WP Fel"
     if b == "dh1-the-inquisitor-s-handbook":                 # two profiles side by side on p. 142
         i, j = at(142, "#### Janus Simulacra Profile"), at(142, "Movement: 4/8/12/24 Wounds: 20")
@@ -1258,6 +1290,12 @@ def main() -> int:
         print("\n".join(problems) or "no problems")
         return
 
+    def cite_all(x):
+        """The pages of the description, with those of sections printed elsewhere in the book."""
+        more = sorted({p for p, _ in x.get("also", [])} - set(range(x["first"], x["last"] + 1)))
+        line = cite(x["book"], x["first"], x["last"])
+        return re.sub(r"_$", "".join(f", {p}" for p in more) + "_", line) if more else line
+
     by_title = {}
     for e in done:
         by_title.setdefault(e["title"], []).append(e)
@@ -1275,7 +1313,7 @@ def main() -> int:
         line_of = {x["book"]: meta[x["book"]]["line"] for x in es}
         head_of = {b: LINE_NAMES[n] + (f" – {lab(b).split(' ', 1)[1]}" if n in twice else "") for b, n in line_of.items()}
         lines = list(dict.fromkeys(lines))
-        src = [f"{meta[x['book']]['line']}/{x['book']} p{p}" for x in es for p in sorted({*range(x["first"], x["last"] + 1), *x.get("notes", [])})]
+        src = [f"{meta[x['book']]['line']}/{x['book']} p{p}" for x in es for p in sorted({*range(x["first"], x["last"] + 1), *x.get("notes", []), *(p for p, _ in x.get("also", []))})]
         out = front(title, slug, e["kind"], [e["kind"], slugify(group)], lines, src, today)
         out += [f"# {title}", "", f"**Group:** [{group}](../{creature_categories.FOLDER}/{slugify(group)}.md)", ""]
         if len(es) > 1:
@@ -1286,12 +1324,19 @@ def main() -> int:
             deep = "#" if len(es) > 1 else ""
             sub = lambda ls: [re.sub(r"^(?=###+ )", deep, y) for y in ls]                                           # noqa: E731
             if not x["body_prof"] and not x["body_rules"]:   # text only, such as the Daemonhost generator
-                out += ([f"## {head_of[x['book']]}", ""] if deep else []) + sub(x["body_text"]) + [cite(x["book"], x["first"], x["last"]), ""]
+                out += ([f"## {head_of[x['book']]}", ""] if deep else []) + sub(x["body_text"]) + [cite_all(x), ""]
                 continue
             out += ([f"## {head_of[x['book']]}", ""] if deep else []) + [f"{deep}## {'Profile' if x['body_prof'] else 'Rules'}", ""] + [link_creatures(y, title, by_title) if y.startswith("**Retinue:") else link_powers(y, meta[x["book"]]["line"]) for y in x["body_prof"]]
             if x["body_rules"]:
                 out += sub(["### Special rules", ""]) + [link_powers(link_creatures(y, title, by_title), meta[x["book"]]["line"]) for y in x["body_rules"]]
-            out += sub(x.get("body_tables", [])) + [cite(x["book"], x["at"], x["at"]), ""] + ([f"{deep}## Description", ""] + sub(x["body_text"]) + [cite(x["book"], x["first"], x["last"]), ""] if x["body_text"] else [])
+            out += sub(x.get("body_tables", [])) + [cite(x["book"], x["at"], x["at"]), ""] + ([f"{deep}## Description", ""] + sub(x["body_text"]) + [cite_all(x), ""] if x["body_text"] else [])
+        for h in [y.lstrip("# ") for y in out if re.match(r"#+ .*\(Table \d+–\d+\)$", y)]:                # a table on this page that the text names
+            name, a, z = re.fullmatch(r"(.*) \(Table (\d+)–(\d+)\)", h).groups()
+            plain_h = f"{name} (Table {a}-{z})"                                                             # with a hyphen every reader makes the same anchor of it
+            anchor = re.sub(r"[^\w\- ]", "", plain_h.lower()).replace(" ", "-")
+            out = [y.replace(h, plain_h) if y.startswith("#") else y for y in out]
+            rx = re.compile(rf"(?<!\[)\bTable:? {a}[–-] ?{z}\b(?:: {re.escape(name)})?(?!\))")
+            out = [y if y.startswith(("#", "|", "_Source")) else rx.sub(lambda m: f"[{m[0]}](#{anchor})", y, count=1) for y in out]
         pages[d / f"{slug}.md"] = out
 
     for kind, index, head, intro in (("creature", FOLDER, "Creatures", "Creatures and kinds of opponents, sorted by group. Named individuals are under [Named characters](../npcs/npcs.md)."),

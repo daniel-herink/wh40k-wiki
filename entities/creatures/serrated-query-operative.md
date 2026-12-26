@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [creature, heretics-and-cultists, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p46"
   - "dh1/dh1-purge-the-unclean p50"
   - "dh1/dh1-purge-the-unclean p51"
 ---
@@ -78,4 +79,4 @@ How do you know all of this?
 
 Questions that the Oracle cannot answer are generally answered with an “Unknown.” After answering a few questions, the Oracle falls silent. He leans back into his chair, ignoring the Acolytes and closes his eyes. The session is over, apparently—but just before they leave, his eyes shoot open one last time and he gestures into the shadows, “There.” Amidst a field of electronic scraps lie plates of armour and other debris. The Oracle indicates one scarred plate and makes a “turn it around” motion with his hand. The back of the plate is inscribed with the symbol of 45 the Serrated Query, it does indeed resemble a sickle formed into a question mark. The Oracle gestures once for the Acolyte to take the plate, closes his eyes and says no more.
 
-_Source: DH1 Purge the Unclean, p. 50–51_
+_Source: DH1 Purge the Unclean, p. 50–51, 46_

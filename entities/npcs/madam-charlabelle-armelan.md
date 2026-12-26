@@ -3,10 +3,11 @@ title: "Madam Charlabelle Armelan"
 slug: madam-charlabelle-armelan
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
+  - "rt/rt-lure-of-the-expanse p26"
   - "rt/rt-lure-of-the-expanse p126"
 ---
 
@@ -55,4 +56,4 @@ The Rogue Trader Madam Charlabelle is the daughter of the infamous Lord-Captain 
 
 Lady Charlabelle will make a solid ally to any who are prepared to work alongside her, and who have the grace to avoid any remarks about the fortunes of House Armelan. As she keeps her own counsel in these matters, it will take a Hard (–20) Common Lore (Rogue Traders) Test to recall details of her clan’s downfall. Should the Explorers mock or otherwise insult her prickly sensibilities however, they will make an enemy for life. Madam Charlabelle’s profile is found on page 125.
 
-_Source: RT Lure of the Expanse, p. 126_
+_Source: RT Lure of the Expanse, p. 126, 26_

@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p104"
   - "dh1/dh1-purge-the-unclean p130"
 ---
 
@@ -50,4 +51,4 @@ Despite his distinctly Imperial outlook, Rotlan has slowly begun to notice the t
 
 The Proctor’s profile can be found on page 128.
 
-_Source: DH1 Purge the Unclean, p. 130_
+_Source: DH1 Purge the Unclean, p. 130, 104_

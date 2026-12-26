@@ -5,7 +5,7 @@ type: creature
 created: 2026-12-26
 updated: 2026-12-26
 lines: [dh1]
-tags: [creature, daemons-unaligned, line-dh1]
+tags: [creature, risen-dead, line-dh1]
 sources:
   - "dh1/dh1-disciples-of-the-dark-gods p66"
   - "dh1/dh1-disciples-of-the-dark-gods p67"
@@ -13,7 +13,7 @@ sources:
 
 # Risen Dead
 
-**Group:** [Daemons, unaligned](../creature-categories/daemons-unaligned.md)
+**Group:** [Risen Dead](../creature-categories/risen-dead.md)
 
 ## Profile
 

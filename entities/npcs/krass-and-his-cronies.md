@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, outlaws-and-renegades, line-dh1]
 sources:
+  - "dh1/dh1-game-master-s-kit p11"
   - "dh1/dh1-game-master-s-kit p12"
 ---
 
@@ -43,4 +44,4 @@ _Source: DH1 Game Master's Kit, p. 12_
 
 Krass and his companions have been stuck on the island for a long time. Having wasted most of their thrones upon arrival, and of dubious quality as mercenaries, they have neither been able to buy passage back into orbit or to the mainland. Understandably they are bored and spoiling for a fight. If you want, let the Acolytes try to talk their way out of this one, though they need to pass a Test, using any Interaction skill, by at least two degrees of success to even get Krass talking. Otherwise, the mercs waste little time in throwing the first punch.
 
-_Source: DH1 Game Master's Kit, p. 12_
+_Source: DH1 Game Master's Kit, p. 12, 11_

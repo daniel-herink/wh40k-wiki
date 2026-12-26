@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, dark-eldar, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p83"
   - "dh1/dh1-purge-the-unclean p88"
 ---
 
@@ -55,4 +56,4 @@ A minute passes before the whine starts again, only this time it is deep and sha
 
 Akirvas bears a vicious weapon known as a destructor. The destructor sprays blasts of a powerful acid capable of melting through most armour in seconds. He fights two handed with the destructor in one hand and a nasty looking blade in the other.
 
-_Source: DH1 Purge the Unclean, p. 88_
+_Source: DH1 Purge the Unclean, p. 88, 83_

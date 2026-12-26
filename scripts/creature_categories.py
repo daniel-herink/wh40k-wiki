@@ -115,7 +115,8 @@ def pages(root, out, books, load_book, meta, by_title, maxims, drops, tools):
                 text += ([f"#### {h}", ""] if h else []) + spaced([y for x in ps for y in re.split(r"(?<=[”.]) (?=[–—][A-Z])", x)])
             text += [cite(b, s["page"], last), ""]
             src += [f"{meta[b]['line']}/{b} p{p}" for p in range(s["page"], last + 1)]
-        page = front(name, slugify(name), "creature-category", ["creature-category"], lines, src or sorted({f"{meta[e['book']]['line']}/{e['book']}" for es in mine for e in es}), today)
+        taken = slugify(name) in {es[0]["slug"] for es in by_title.values()}      # the group "Risen Dead" and the creature "Risen Dead"
+        page = front(name, slugify(name) + ("-group" if taken else ""), "creature-category", ["creature-category"], lines, src or sorted({f"{meta[e['book']]['line']}/{e['book']}" for es in mine for e in es}), today)
         page += [f"# {name}", ""]
         if name in parent:
             page += [f"**Part of:** [{parent[name]}]({slugify(parent[name])}.md)", ""]

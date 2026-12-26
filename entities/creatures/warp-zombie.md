@@ -5,15 +5,16 @@ type: creature
 created: 2026-12-26
 updated: 2026-12-26
 lines: [dh1]
-tags: [creature, daemons-unaligned, line-dh1]
+tags: [creature, risen-dead, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p125"
   - "dh1/dh1-purge-the-unclean p132"
   - "dh1/dh1-purge-the-unclean p133"
 ---
 
 # Warp Zombie
 
-**Group:** [Daemons, unaligned](../creature-categories/daemons-unaligned.md)
+**Group:** [Risen Dead](../creature-categories/risen-dead.md)
 
 ## Profile
 
@@ -63,4 +64,4 @@ The profiles for Warp Zombies can be found on page 130.
 
 The Acolytes will then have to choose what they’re going to do, as they have a lot of options before them. If their relations with the Adeptus Arbites are still good, they can probably force their way through the cheering crowds to return to the op-centre. If not, they may choose to enter the commons, taking their chances with the masses of fanatical serfs. Ironically enough, if they have nowhere else to turn to, they may try to retreat to the Broken Chains’ hidden base. It’s worth noting that if their relations with Ulbrexis haven’t been good, he may decide that the time has come to “lose” the Acolytes at this point. Whatever they choose, they’ll probably have a big discussion about what they wish to do next. Let them— whatever they decide to do, they’re unlikely to get a chance to carry it out.
 
-_Source: DH1 Purge the Unclean, p. 132–133_
+_Source: DH1 Purge the Unclean, p. 132–133, 125_

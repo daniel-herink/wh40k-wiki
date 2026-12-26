@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
+  - "dh1/dh1-disciples-of-the-dark-gods p218"
   - "dh1/dh1-disciples-of-the-dark-gods p225"
 ---
 
@@ -44,4 +45,4 @@ _Source: DH1 Disciples of the Dark Gods, p. 225_
 
 Mayweather is Marr’s inside man. A Chancellery Advocate assigned to the Administratum staff, he is every inch the smallminded, unctuous, officious pedant his calling in life requires. Small in stature, he has a fidgety, breathless, nervous energy that should remind the Acolytes of vermin when dealing with him. No acolyte himself, Mayweather has fallen into Marr’s service through blackmail over certain financial irregularities he was party to some years ago, and he consequently stays loyal through mortal terror of the Inquisitor. When the Acolytes arrive, he is a troubled, frightened man. He would like nothing more than to flee the House of Dust and Ash, but is prevented from doing so by his service to Marr. Locutor Mayweather’s profile can be found on page 224.
 
-_Source: DH1 Disciples of the Dark Gods, p. 225_
+_Source: DH1 Disciples of the Dark Gods, p. 225, 218_

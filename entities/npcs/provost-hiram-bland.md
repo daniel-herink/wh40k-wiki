@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
+  - "dh1/dh1-disciples-of-the-dark-gods p218"
   - "dh1/dh1-disciples-of-the-dark-gods p225"
 ---
 
@@ -44,4 +45,4 @@ _Source: DH1 Disciples of the Dark Gods, p. 225_
 
 Bland is the Administratum provost assigned to the House of Dust and Ash to manage the auction and see the legal requirements are carried out. His command, such as it is, consists of 12 advocates, 40 scribes and clerks, a 25 strong platoon of PDF troopers, and the same number again of indentured Munitorium labourers, few of which desire anything more than to be assigned away from this grim and sinister posting when their tour of duty is complete. He is a harassed, fearful man, frightened enough to spend every hour guarded by a PDF trooper. Several of his staff have gone missing in recent days, and, as events unfold, he will try his best to carry on with the formalities, no matter how bad things become. He has no liking or trust for the Sorrowful Guild and is one of the few NPCs that would welcome the Inquisition’s involvement, should the Acolytes reveal who they are. Hiram Bland’s profile can be found on page 224.
 
-_Source: DH1 Disciples of the Dark Gods, p. 225_
+_Source: DH1 Disciples of the Dark Gods, p. 225, 218_

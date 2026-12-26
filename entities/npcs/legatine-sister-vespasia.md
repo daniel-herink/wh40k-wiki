@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
+  - "dh1/dh1-ascension p221"
   - "dh1/dh1-ascension p248"
 ---
 
@@ -48,4 +49,4 @@ Vespaisia is a senior Sister of Battle who has been assigned as the commander of
 
 She is brisk and formal in manner, has little time for political niceties or the manoeuvrings of courtly or church politics, and reveres Cal almost as a living saint. Faction (Periphery Church): Vespaisia has great respect for the Holy Ordos, but at all times defers to her personal faith and Cal’s word as her highest authority. She sees the other churchman present as her natural allies and will readily fight to defend them. However, if any are proved false or heretical in her eyes, she will not hesitate to destroy them, regardless of any political or personal consequences. The squad of battle sisters present in the Aleph obey Vespaisia without question. Motivation: Vespaisia holds herself aloof from the early intrigues at the investiture, and then serves to enact her duty and protects Cal at all costs. Allies: Vespaisia is firmly allied to Cal’s party, and is by nature well inclined to the player-characters as representatives of the Holy Ordos. Enemies: Vespaisia has no outright enemies at the start of the adventure’s events, but turns mercilessly on anyone that displays overt heresy or threat. She is, however, coldly polite to the members of the nobility and Commercia present as she has an inherent distrust of their motives.
 
-_Source: DH1 Ascension, p. 248_
+_Source: DH1 Ascension, p. 248, 221_

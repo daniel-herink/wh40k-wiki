@@ -511,6 +511,7 @@ About this group: [Daemons, unaligned](../creature-categories/daemons-unaligned.
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Fury of Chaos](fury-of-chaos.md) | DH1 | Malleus Minoris | 15 | 4/8/12/24 | DH1 Core Rulebook, p. 353 |
+| [Fury of Chaos](fury-of-chaos.md) | DH1 | — | 15 | 4/8/12/24 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 59 |
 | [Fury of Chaos](fury-of-chaos.md) | RT | — | 15 | 4/8/12/24 | RT The Koronus Bestiary, p. 121 |
 | [Fury of Chaos](fury-of-chaos.md) | DW | Troop | 13 | 3/6/9/18 (Flying 12) | DW Ark of Lost Souls, p. 134 |
 | [Fury of Chaos](fury-of-chaos.md) | BC | Troop | 15 | 5/10/15/30 | BC Tome of Decay, p. 109 |
@@ -549,28 +550,19 @@ About this group: [Daemons, unaligned](../creature-categories/daemons-unaligned.
 | [Blade-Thing](blade-thing.md) | RT | — | 15 | 6/12/18/36 | RT Edge of the Abyss, p. 87 |
 | [Walking Nightmare](walking-nightmare.md) | RT | — | 80 | 3/6/9/18 | RT Edge of the Abyss, p. 88 |
 | [Statue of the Dark Lament](statue-of-the-dark-lament.md) | RT | — | 15 | 1/2/3/6 | RT Game Master's Kit, p. 18 |
-| [Risen Dead](risen-dead.md) | DH1 | Hereticus Minoris | 20 | 2/4/6/8 | DH1 Disciples of the Dark Gods, p. 66 |
 | [Rakasya](rakasya.md) | DH1 | Malleus Majoris | 50 | 5/10/–/– | DH1 Disciples of the Dark Gods, p. 129 |
-| [Fydae Strain Plague Zombie](fydae-strain-plague-zombie.md) | DH1 | Malleus Minima | 10 | 1/2/3/— | DH1 Disciples of the Dark Gods, p. 150 |
 | [Plague Swarm](plague-swarm.md) | DH1 | Malleus Minoris | 25 | 4/8/12/24 | DH1 Disciples of the Dark Gods, p. 151 |
 | [Warp Spectre](warp-spectre.md) | DH1 | Malleus Majoris | 13 | 3/6/9/– | DH1 Disciples of the Dark Gods, p. 158 |
 | [Spawn of Chaos](spawn-of-chaos.md) | DH1 | Malleus Majoris | 30 | 2/4/6/12 | DH1 Disciples of the Dark Gods, p. 159 |
 | [Blood Wraith](blood-wraith.md) | DH1 | Malleus Majoris | 25 / 16 | 3/6/9/18 / 2/4/6/12 | DH1 Disciples of the Dark Gods, p. 163 |
-| [Risen Dead (Sinophia)](risen-dead-sinophia.md) | DH1 | — | 25 | 2/4/6/8 | DH1 Haarlock's Legacy 2: Damned Cities, p. 64 |
-| [Arbites Corpse Minion](arbites-corpse-minion.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Haarlock's Legacy 2: Damned Cities, p. 65 |
 | [Dybuk Render](dybuk-render.md) | DH1 | — | 19 | 6/12/18/36 | DH1 Haarlock's Legacy 3: Dead Stars, p. 66 |
 | [Splinter Shade](splinter-shade.md) | DH1 | — | 16 | 2/4/6/12 | DH1 Haarlock's Legacy 3: Dead Stars, p. 67 |
-| [Cold Dead](cold-dead.md) | DH1 | — | 15 | 1/2/3/6 | DH1 Haarlock's Legacy 3: Dead Stars, p. 67 |
 | [Sadu’sen Daemon](sadusen-daemon.md) | DH1 | — | 15 | 3/6/9/– | DH1 Ascension, p. 251 |
 | [Lesser Chaos Spawn](lesser-chaos-spawn.md) | DH1 | Malleus Minima | 19 | 2/4/6/12 | DH1 Daemon Hunter, p. 99 |
 | [Shade of the Speculum](shade-of-the-speculum.md) | DH1 | Malleus Minoris | 8 | 3/6/9/18 | DH1 The Radical's Handbook, p. 196 |
-| [Unburied Dead](unburied-dead.md) | DH1 | — | 1 | 1/2/4/8 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 28 |
-| [Reanimated Victim](reanimated-victim.md) | DH1 | — | 10 | 1/2/4/8 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 32 |
 | [Genatorium Daemon](genatorium-daemon.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 50 |
-| [Fury (The Black Sepulchre)](fury-the-black-sepulchre.md) | DH1 | — | 15 | 4/8/12/24 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 59 |
 | [Warp Beast](warp-beast.md) | DH1 | — | 14 | 8/16/24/48 | DH1 Purge the Unclean, p. 87 |
 | [Large Warp Beast](large-warp-beast.md) | DH1 | — | 16 | 8/16/24/48 | DH1 Purge the Unclean, p. 87 |
-| [Warp Zombie](warp-zombie.md) | DH1 | — | 18 | 1/2/3/6 | DH1 Purge the Unclean, p. 132 |
 
 ## Daemons of Tzeentch
 
@@ -1041,8 +1033,6 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Skrynne Autochthon](skrynne-autochthon.md) | OW | Troop | 10 | 3/6/9/18 | OW Core Rulebook, p. 394 |
 | [Senior Arbitrator](senior-arbitrator.md) | BC | Elite | 11 | 4/8/12/24 | BC Hand of Corruption, p. 129 |
 | [Senior Commander Arbitrator](senior-commander-arbitrator.md) | BC | Master | 25 | 4/8/12/16 | BC Hand of Corruption, p. 130 |
-| [Cyber-Mastiff](cyber-mastiff.md) | DH1 | — | 8 | 4/8/12/24 | DH1 The Inquisitor's Handbook, p. 144 |
-| [Cyber-Mastiff](cyber-mastiff.md) | BC | Troop | 6 | 7/14/21/42 | BC Hand of Corruption, p. 130 |
 | [Manufactoria Skitarii](manufactoria-skitarii.md) | BC | Troop | 15 | 3/6/9/18 | BC Hand of Corruption, p. 131 |
 | [Sister of the Order of Serenity](sister-of-the-order-of-serenity.md) | BC | Troop | 12 | 4/8/12/24 | BC Hand of Corruption, p. 133 |
 | [Tech Priest Overseer](tech-priest-overseer.md) | BC | Elite | 18 | 2/4/6/12 | BC Hand of Corruption, p. 133 |
@@ -1212,7 +1202,6 @@ About this group: [Servitors and servo-skulls](../creature-categories/servitors-
 |---|---|---|---|---|---|
 | [Battle Servitor](battle-servitor.md) | RT | — | 15 | 2/4/8/12 | RT Core Rulebook, p. 375 |
 | [Battle Servitor](battle-servitor.md) | DW | — | 20 | 4/8/12/24 | DW Core Rulebook, p. 377 |
-| [Grapplehawk](grapplehawk.md) | RT | — | 8 | 2/4/6/12 | RT Core Rulebook, p. 376 |
 | [Servitor Drone](servitor-drone.md) | DH1 | Hereticus Minima | 10 | 1/2/3/6 | DH1 Core Rulebook, p. 345 |
 | [Servitor Drone](servitor-drone.md) | RT | — | 10 | 1/2/3/6 | RT Core Rulebook, p. 376 |
 | [Servo-skull](servo-skull.md) | RT | — | 4 | — (see below) | RT Core Rulebook, p. 376 |
@@ -1252,15 +1241,10 @@ About this group: [Servitors and servo-skulls](../creature-categories/servitors-
 | [Ministorum Choir Drone](ministorum-choir-drone.md) | DH1 | — | 10 | 1/2/3/6 | DH1 Blood of Martyrs, p. 124 |
 | [Penitent Engine](penitent-engine.md) | DH1 | — | 30 | 8/16/24/48 | DH1 Blood of Martyrs, p. 125 |
 | [Penitent Engine](penitent-engine.md) | DH1 | — | 30 | 8/16/24/48 | DH1 Apostasy Gambit 2: Church of the Damned, p. 60 |
-| [Subrique-Pattern Grapplehawk](subrique-pattern-grapplehawk.md) | DH1 | — | 6 | 2/4/6/12 | DH1 Book of Judgement, p. 74 |
-| [Subrique “Bullpup” Cyber-Mastiff](subrique-bullpup-cyber-mastiff.md) | DH1 | — | 18 | 4/8/12/24 | DH1 Book of Judgement, p. 74 |
-| [Subrique “Bloodhound” Cyber-Mastiff](subrique-bloodhound-cyber-mastiff.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Book of Judgement, p. 75 |
-| [Malfi-Pattern Eliminator-Mastiff](malfi-pattern-eliminator-mastiff.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Book of Judgement, p. 75 |
 | [Contego-Pattern Bomb Disposal Servitor](contego-pattern-bomb-disposal-servitor.md) | DH1 | — | 10 | 1/2/3/6 | DH1 Book of Judgement, p. 76 |
 | [Sibellus-Pattern Suppressor Servitor](sibellus-pattern-suppressor-servitor.md) | DH1 | — | 10 | 1/2/3/6 | DH1 Book of Judgement, p. 76 |
 | [Servo-Hunter](servo-hunter.md) | DH1 | — | 2 | - | DH1 Book of Judgement, p. 77 |
 | [Harrier-Skull](harrier-skull.md) | DH1 | — | 2 | - | DH1 Book of Judgement, p. 77 |
-| [Eschius-Pattern Cyber-Mastiff](eschius-pattern-cyber-mastiff.md) | DH1 | — | 8 | 4/8/12/24 | DH1 Book of Judgement, p. 138 |
 | [Arbites Verispex Observation Skull](arbites-verispex-observation-skull.md) | DH1 | — | 4 | 6/12/18/36 | DH1 Book of Judgement, p. 138 |
 | [Damaged Roche Combat Servitor](damaged-roche-combat-servitor.md) | DH1 | — | 6 | 3/6/9/18 | DH1 Book of Judgement, p. 139 |
 | [Cargo Servitor](cargo-servitor.md) | DH1 | — | 15 | 2/4/6/12 | DH1 Book of Judgement, p. 139 |
@@ -1276,10 +1260,25 @@ About this group: [Servitors and servo-skulls](../creature-categories/servitors-
 | [Scalpel Familiar](scalpel-familiar.md) | DH1 | — | 8 | 6/12/18/36 | DH1 Edge of Darkness, p. 44 |
 | [Janus Simulacra](janus-simulacra.md) | DH1 | — | 12 | 3/6/9/18 | DH1 The Inquisitor's Handbook, p. 142 |
 | [Praetorian Battle-Servitor](praetorian-battle-servitor.md) | DH1 | — | 20 | 4/8/12/24 | DH1 The Inquisitor's Handbook, p. 142 |
-| [Psyber-Eagle](psyber-eagle.md) | DH1 | — | 6 | 2/4/6/12 | DH1 The Inquisitor's Handbook, p. 144 |
 | [Guardian-Skull](guardian-skull.md) | DH1 | — | 5 | — | DH1 The Inquisitor's Handbook, p. 145 |
 | [Monotask-Skull](monotask-skull.md) | DH1 | — | 4 | — | DH1 The Inquisitor's Handbook, p. 146 |
 | [Cherubim](cherubim.md) | DH1 | — | 3 | 2/4/6/12 | DH1 The Inquisitor's Handbook, p. 193 |
+
+## Cyber- and psyber-animals
+
+About this group: [Cyber- and psyber-animals](../creature-categories/cyber-and-psyber-animals.md)
+
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Grapplehawk](grapplehawk.md) | RT | — | 8 | 2/4/6/12 | RT Core Rulebook, p. 376 |
+| [Cyber-Mastiff](cyber-mastiff.md) | DH1 | — | 8 | 4/8/12/24 | DH1 The Inquisitor's Handbook, p. 144 |
+| [Cyber-Mastiff](cyber-mastiff.md) | BC | Troop | 6 | 7/14/21/42 | BC Hand of Corruption, p. 130 |
+| [Subrique-Pattern Grapplehawk](subrique-pattern-grapplehawk.md) | DH1 | — | 6 | 2/4/6/12 | DH1 Book of Judgement, p. 74 |
+| [Subrique “Bullpup” Cyber-Mastiff](subrique-bullpup-cyber-mastiff.md) | DH1 | — | 18 | 4/8/12/24 | DH1 Book of Judgement, p. 74 |
+| [Subrique “Bloodhound” Cyber-Mastiff](subrique-bloodhound-cyber-mastiff.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Book of Judgement, p. 75 |
+| [Malfi-Pattern Eliminator-Mastiff](malfi-pattern-eliminator-mastiff.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Book of Judgement, p. 75 |
+| [Eschius-Pattern Cyber-Mastiff](eschius-pattern-cyber-mastiff.md) | DH1 | — | 8 | 4/8/12/24 | DH1 Book of Judgement, p. 138 |
+| [Psyber-Eagle](psyber-eagle.md) | DH1 | — | 6 | 2/4/6/12 | DH1 The Inquisitor's Handbook, p. 144 |
 
 ## Necrons
 
@@ -1334,6 +1333,21 @@ About this group: [Inquisition](../creature-categories/inquisition.md)
 |---|---|---|---|---|---|
 | [Inquisitorial Alpha Acolyte](inquisitorial-alpha-acolyte.md) | BC | — | 12 | 3/6/9/18 | BC Broken Chains, p. 30 |
 | [Ordo Xenos Inquisitor](ordo-xenos-inquisitor.md) | RT | — | 15 | 3/6/9/18 | RT Hostile Acquisitions, p. 127 |
+
+## Risen Dead
+
+About this group: [Risen Dead](../creature-categories/risen-dead.md)
+
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Risen Dead](risen-dead.md) | DH1 | Hereticus Minoris | 20 | 2/4/6/8 | DH1 Disciples of the Dark Gods, p. 66 |
+| [Fydae Strain Plague Zombie](fydae-strain-plague-zombie.md) | DH1 | Malleus Minima | 10 | 1/2/3/— | DH1 Disciples of the Dark Gods, p. 150 |
+| [Risen Dead (Sinophia)](risen-dead-sinophia.md) | DH1 | — | 25 | 2/4/6/8 | DH1 Haarlock's Legacy 2: Damned Cities, p. 64 |
+| [Arbites Corpse Minion](arbites-corpse-minion.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Haarlock's Legacy 2: Damned Cities, p. 65 |
+| [Cold Dead](cold-dead.md) | DH1 | — | 15 | 1/2/3/6 | DH1 Haarlock's Legacy 3: Dead Stars, p. 67 |
+| [Unburied Dead](unburied-dead.md) | DH1 | — | 1 | 1/2/4/8 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 28 |
+| [Reanimated Victim](reanimated-victim.md) | DH1 | — | 10 | 1/2/4/8 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 32 |
+| [Warp Zombie](warp-zombie.md) | DH1 | — | 18 | 1/2/3/6 | DH1 Purge the Unclean, p. 132 |
 
 ## Slaugth
 

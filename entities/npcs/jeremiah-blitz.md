@@ -3,10 +3,11 @@ title: "Jeremiah Blitz"
 slug: jeremiah-blitz
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
+  - "rt/rt-lure-of-the-expanse p27"
   - "rt/rt-lure-of-the-expanse p125"
   - "rt/rt-warpstorm-1-the-frozen-reaches p64"
   - "rt/rt-warpstorm-1-the-frozen-reaches p65"
@@ -69,7 +70,7 @@ Jeremiah Blitz is a charming rogue and a notorious scoundrel, a man not truly gi
 
 Blitz demanded the Lord grant him the Warrant of Trade, and reluctantly, he agreed. A year and a day later, Jeremiah Blitz was granted his warrant and the cruiser Ordained Destiny, and was soon set for wilderness space and whatever adventures it could offer. In his short career to date as a Rogue Trader, Jeremiah Blitz has carved his name across a dozen regions. He has yet to settle into the serious business of establishing a dynasty, though he has no doubt sowed many illegitimate seeds throughout the courts of several ruling houses. Most of Jeremiah’s adventures have been somewhat shady, often involving dubious deals with less-than-reputable characters. Where most Rogue Traders look to nurture investments and establish interests, Jeremiah is, at this stage, more interested in short-term gain. To this end, he has continued his erstwhile dealings in the Cold Trade, bringing in vast sums for alien artefacts from beyond the rim. Jeremiah Blitz is a man of action who relies first and foremost upon his own, personal resources. His confidants are formed of an inner circle of accomplices he knows from his former life, forming a band of ragged adventurers. In addition to these trusted men and women, Jeremiah maintains a sizable force of armsmen to back him in serious situations. It was the same rumours of the Foretelling that drew the Explorers to Footfall that brought Jeremiah Blitz there as well. Jeremiah is as gripped by the desire to possess the Dread Pearl as the Explorers are, yet will not be averse to forming a temporary alliance should the Explorers propose it. He is unlikely to propose such a course himself, however, being entirely too self-absorbed to formulate such a plan. See page 124 for Jeremiah’s profile.
 
-_Source: RT Lure of the Expanse, p. 125_
+_Source: RT Lure of the Expanse, p. 125, 27_
 
 ## Rogue Trader – Warpstorm 1: The Frozen Reaches
 

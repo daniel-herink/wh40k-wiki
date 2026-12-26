@@ -3,10 +3,11 @@ title: "Abel Gerrit"
 slug: abel-gerrit
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
+  - "rt/rt-lure-of-the-expanse p25"
   - "rt/rt-lure-of-the-expanse p124"
 ---
 
@@ -57,4 +58,4 @@ Abel Gerrit is a scion of the House Arcadius, an ancient clan of Rogue Traders w
 
 Abel Gerrit prefers a stylized duelling outfit to more formal clothing. He carries a pair of matched duelling blades at all times, finely balanced and master-crafted power weapons passed down through many generations. Due to Abel’s duelling, his handsome features are marred with scars. One especially vicious bout cost him an eye, but his gaze is steady and true none-the-less. Abel is an obvious potential ally for the Explorers. Should they meet him, they will soon see that he is a man of honour who puts great store in the value of his word. However, should they cross him, the Explorers will find he is just as resolute an enemy as he is an ally. He is also a proud individual, and will not stand for insults or being treated as an inferior. Abel’s profile can be found on page 123.
 
-_Source: RT Lure of the Expanse, p. 124_
+_Source: RT Lure of the Expanse, p. 124, 25_

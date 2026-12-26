@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, outlaws-and-renegades, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p74"
   - "dh1/dh1-purge-the-unclean p88"
 ---
 
@@ -50,4 +51,4 @@ Profiles for all of Soldevan’s team can be found on page 87.
 
 Soldevan’s team is sharp and suspicious of the characters, but experienced enough in the ways of the Inquisition that they are not unwilling to believe that a second team could have been sent without their being informed. Imperial citizens, even pirates, are very cautious about asserting that they work for the Inquisition unless they can back up the claim. The punishment for falsely claiming to work for the Inquisition is far worse than a death sentence. Besides, Molochan and Trempan have both already been injured by Warp Beasts and are in a mood to avoid a fight if they can.
 
-_Source: DH1 Purge the Unclean, p. 88_
+_Source: DH1 Purge the Unclean, p. 88, 74_

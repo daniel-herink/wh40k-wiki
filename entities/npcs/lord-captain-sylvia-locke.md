@@ -3,11 +3,12 @@ title: "Lord-Captain Sylvia Locke"
 slug: lord-captain-sylvia-locke
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
   - "rt/rt-warpstorm-1-the-frozen-reaches p65"
+  - "rt/rt-warpstorm-3-fallen-suns p36"
   - "rt/rt-warpstorm-3-fallen-suns p60"
 ---
 
@@ -104,4 +105,4 @@ Tall and forbidding with a will like iron and a glance sharp enough to cut the l
 
 Recently, she served valiantly during the invasion of Damaris by a massive Ork horde. It was her coordination efforts that provided the hastily assembled fleet the means to work together against the numerically superior opposition forces. While those efforts were technically in violation of her orders, the successes she achieved did not go unnoticed. The Aegis was reassigned to a seemingly quiet duty patrolling the Furibundus region while the Admiralty decided how to deal with her.
 
-_Source: RT Warpstorm 3: Fallen Suns, p. 60_
+_Source: RT Warpstorm 3: Fallen Suns, p. 60, 36_

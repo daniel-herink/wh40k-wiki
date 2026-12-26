@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p36"
   - "dh1/dh1-purge-the-unclean p50"
 ---
 
@@ -52,4 +53,4 @@ A charismatic young protégé of the rich noble House Krin, Elsergi is used to h
 
 Elsergi’s profile can be found on page 49.
 
-_Source: DH1 Purge the Unclean, p. 50_
+_Source: DH1 Purge the Unclean, p. 50, 36_

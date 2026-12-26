@@ -3,10 +3,11 @@ title: "Rogue Trader Naj Amardi"
 slug: rogue-trader-naj-amardi
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [npc, people-of-the-imperium, line-rt]
 sources:
+  - "rt/rt-warpstorm-3-fallen-suns p37"
   - "rt/rt-warpstorm-3-fallen-suns p59"
 ---
 
@@ -56,4 +57,4 @@ More information on Naj Amardi can be found on page 36.
 
 Naj is the twelfth person to hold the Warrant of Trade for House Amardi, which was issued less than a century ago. The House has holdings in the Scintilla Sector and has made inroads on several worlds of the Koronus Expanse. However, their Rogue Traders have had an astronomical mortality rate, and almost all have died under improbable circumstances. After holding his Warrant for six years, Naj Amardi became the most experienced Rogue Trader in his House for twenty-five years. In that time, he is the seventh person to inherit the Warrant. A committed expansionist of the Imperium, in his brief time as the Warrant Holder, Naj has focused his House’s efforts on establishing human colonies within the Expanse. All three of the colonies he has sponsored were on worlds occupied by xenos. In each case, he has deliberately conducted genocide to cleanse the planets of xenos taint prior to bringing in colonists. Rogue Trader Amardi is enthusiastic about any opportunities to kill heretics and xenos. His primary concern during negotiations regards the xenos technology that the Explorers are using. He fears that such equipment could taint the purity of their mission. Such a taint might cause the God-Emperor to look upon their works with disdain, dooming them to failure.
 
-_Source: RT Warpstorm 3: Fallen Suns, p. 59_
+_Source: RT Warpstorm 3: Fallen Suns, p. 59, 37_

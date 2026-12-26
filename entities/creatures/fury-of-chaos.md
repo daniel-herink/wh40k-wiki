@@ -3,11 +3,12 @@ title: "Fury of Chaos"
 slug: fury-of-chaos
 type: creature
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc]
 tags: [creature, daemons-unaligned, line-dh1, line-rt, line-dw, line-bc]
 sources:
   - "dh1/dh1-core-rulebook p353"
+  - "dh1/dh1-apostasy-gambit-1-the-black-sepulchre p59"
   - "rt/rt-thekoronusbestiary p121"
   - "dw/dw-arkoflostsouls p134"
   - "bc/bc-tome-of-decay p109"
@@ -22,14 +23,15 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 | 45 | 25 | 45 | 40 | 40 | 20 | 45 | 40 | 10 | 15 | 4/8/12/24 | — | Malleus Minoris |
+| DH1 Core Rulebook | 45 | 25 | 45 | 40 | 40 | 20 | 45 | 40 | 10 | 15 | 4/8/12/24 | — | Malleus Minoris |
+| DH1 Apostasy Gambit 1: The Black Sepulchre | 45 | 25 | 45 | 40 | 40 | 20 | 45 | 40 | 10 | 15 | 4/8/12/24 | — | — |
 | RT | 45 | — | 45 | 40 (8) | 40 | 25 | 45 | 40 | 10 | 15 | 4/8/12/24 | None (All 1) | — |
 | DW | 42 | — | 39 (6) | 39 (6) | 35 | 19 | 40 | 29 | 10 | 13 | 3/6/9/18 (Flying 12) | — | Troop |
 | BC | 37 | 15 | 32 | 35 (4) | 30 | 11 | 38 | 27 | 09 | 15 | 5/10/15/30 | None | Troop |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
-## Dark Heresy (1st ed.)
+## Dark Heresy (1st ed.) – Core Rulebook
 
 ### Profile
 
@@ -64,6 +66,40 @@ _Source: DH1 Core Rulebook, p. 353_
 Bestial predators in the service of no single power, these twisted and disfigured hunting Daemons are grim and winged in the manner of nightmarish gargoyles.
 
 _Source: DH1 Core Rulebook, p. 353_
+
+## Dark Heresy (1st ed.) – Apostasy Gambit 1: The Black Sepulchre
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 45 | 25 | 45 | 40 | 40 | 20 | 45 | 40 | 10 |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 15
+
+**Skills:** Awareness (Per), Psyniscience (Per), Speak Language (any one) (Int)
+
+**Talents:** [Furious Assault](../talents/furious-assault.md)
+
+**Traits:** [Daemonic](../traits/daemonic.md) (TB 8), [Dark Sight](../traits/dark-sight.md), Daemonic Presence, [Fear](../traits/fear.md) 3, [Flyer](../traits/flyer.md) 8, [From Beyond](../traits/from-beyond.md), [Natural Weapon](../traits/natural-weapons.md) (Teeth or Claws), [Warp Instability](../traits/warp-instability.md)
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Claws and teeth | 1d10+4 R | — | Primitive, Tearing |
+
+#### Special rules
+
+**Daemonic Presence:** All creatures within 20 metres take a -10 penalty to Willpower Tests.
+
+_Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 59_
+
+### Description
+
+Furies are found on page 352 of Dark Heresy and are reprinted here for easy of use. Bestial predators in the service of no single power, these twisted and disfigured hunting Daemons are grim and winged in the manner of nightmarish gargoyles.
+
+_Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 59_
 
 ## Rogue Trader
 

@@ -3,7 +3,7 @@ title: "Hullghast"
 slug: hullghast
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, dw]
 tags: [creature, mutants, line-dh1, line-dw]
 sources:
@@ -41,7 +41,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Talents:** [Berserk Charge](../talents/berserk-charge.md), [Hardy](../talents/hardy.md), [Hatred](../talents/hatred.md) (Humans), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Resistance](../talents/resistance.md) (Cold)
 
-**Traits:** [Bestial](../traits/bestial.md), [Brutal Charge](../traits/brutal-charge.md), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 1 (Disturbing), [Improved Natural Weapons](../traits/improved-natural-weapons.md), Mutations (1d5 Minor Mutations, see page 334 of Dark Heresy), [Natural Weapons](../traits/natural-weapons.md) (Bite and Claws), [Toxic](../traits/toxic.md), Survival of the Fittest
+**Traits:** [Bestial](../traits/bestial.md), [Brutal Charge](../traits/brutal-charge.md), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 1 (Disturbing), [Improved Natural Weapons](../traits/improved-natural-weapons.md), Mutations (1d5 [Minor Mutations](../corruption-and-mutation/mutations.md#minor-mutations-dh1), see page 334 of Dark Heresy), [Natural Weapons](../traits/natural-weapons.md) (Bite and Claws), [Toxic](../traits/toxic.md), Survival of the Fittest
 
 **Armour:** None
 

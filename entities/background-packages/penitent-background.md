@@ -3,7 +3,7 @@ title: "Penitent"
 slug: penitent-background
 type: background-package
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [background-package, line-dh1]
 sources:
@@ -25,7 +25,7 @@ Dark Heresy [background package](background-packages.md), chosen at character cr
 
 **Talents:** You start the game with [Dark Soul](../talents/dark-soul.md), [Insanely Faithful](../talents/insanely-faithful.md), and [Flagellant](../talents/flagellant.md).
 
-**Corruption:** Your experiences have left you with 10+1d10 Corruption Points and the character automatically begins play with one Malignancy (roll on Table 8-8: Malignancies on page 239 of the Dark Heresy Rulebook).
+**Corruption:** Your experiences have left you with 10+1d10 Corruption Points and the character automatically begins play with one Malignancy (roll on [Table 8-8: Malignancies](../corruption-and-mutation/malignancies.md#malignancies-dh1) on page 239 of the Dark Heresy Rulebook).
 
 ## Background
 

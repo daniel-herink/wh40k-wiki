@@ -3,10 +3,11 @@ title: "Arcus Dyre"
 slug: arcus-dyre
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dw]
 tags: [npc, heretics-and-cultists, line-dw]
 sources:
+  - "dw/dw-emperorprotects p117"
   - "dw/dw-emperorprotects p134"
 ---
 
@@ -61,4 +62,4 @@ This power allows the Psyker to knit his flesh back together at a phenomenal rat
 
 Most of the ambition in Samech’s menials dies early on the altars of proving. There are exceptions; Arcus Dyre is one of them. Born as a powerful psyker, he rejected the planet’s creed of mechanical superiority in favour of his own abilities. Had these powers not manifested at a prodigiously early age, he surely would have met a grisly fate in the augmetic hands of the Vinculum Proselytes. Instead, he shook off the reins of servitude and began a one-man campaign against the mutants and magi that held him down. For over a decade Dyre has wrought his own form of bitter revenge on Samech’s masters. However, Dahzak tired of the psyker’s interference, and used his knowledge of the warp to counter Dyre’s only real advantage. The proud rebel is finally in null-chains and awaiting death beneath the gears of the Alembic. He has no special regard for the Adeptus Astartes, although he is keenly interested in the knowledge held by any Librarian he encounters. Gratitude for his rescue tempers his characteristic arrogance, and he is pragmatic and respectful with anyone who reciprocates with courtesy. Like most of Samech’s population, Dyre has little exposure to the Imperial Creed. He is aware of the Emperor only as the enemy of his enemy. However, he is neither a sorcerer nor a devotee of the ruinous powers. If he lives through the assault on the forge, he presents an unusual variant of the rogue psyker conundrum that the Battle-Brothers (particularly any Black Templars) may want to address.
 
-_Source: DW The Emperor Protects, p. 134_
+_Source: DW The Emperor Protects, p. 134, 117_

@@ -5,14 +5,14 @@ type: creature
 created: 2026-12-26
 updated: 2026-12-26
 lines: [dh1]
-tags: [creature, daemons-unaligned, line-dh1]
+tags: [creature, risen-dead, line-dh1]
 sources:
   - "dh1/dh1-apostasy-gambit-1-the-black-sepulchre p32"
 ---
 
 # Reanimated Victim
 
-**Group:** [Daemons, unaligned](../creature-categories/daemons-unaligned.md)
+**Group:** [Risen Dead](../creature-categories/risen-dead.md)
 
 ## Profile
 

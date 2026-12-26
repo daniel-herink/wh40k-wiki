@@ -5,7 +5,7 @@ type: creature
 created: 2026-12-25
 updated: 2026-12-26
 lines: [dh1, bc]
-tags: [creature, people-of-the-imperium, line-dh1, line-bc]
+tags: [creature, cyber-and-psyber-animals, line-dh1, line-bc]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p144"
   - "bc/bc-hand-of-corruption p130"
@@ -13,7 +13,7 @@ sources:
 
 # Cyber-Mastiff
 
-**Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
+**Group:** [Cyber- and psyber-animals](../creature-categories/cyber-and-psyber-animals.md)
 
 ## At a glance
 

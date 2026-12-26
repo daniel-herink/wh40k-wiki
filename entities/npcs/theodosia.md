@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, outlaws-and-renegades, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p28"
   - "dh1/dh1-purge-the-unclean p49"
   - "dh1/dh1-purge-the-unclean p50"
 ---
@@ -62,4 +63,4 @@ Theodosia is a cold and ruthless opponent. His augmentations allow him to fight 
 
 Proflies for Theodosia and his hired guns can be found on pages 48–49.
 
-_Source: DH1 Purge the Unclean, p. 49–50_
+_Source: DH1 Purge the Unclean, p. 49–50, 28_

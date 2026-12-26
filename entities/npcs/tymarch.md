@@ -3,10 +3,11 @@ title: "Tymarch"
 slug: tymarch
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
+  - "bc/bc-tome-of-excess p129"
   - "bc/bc-tome-of-excess p143"
 ---
 
@@ -54,4 +55,4 @@ Tymarch appears as a robed and hooded counsellor, his head bowed in eternal genu
 
 As great as his ability to overly flatter and sycophantically counsel might be, Tymarch’s skill at belittling the object of his attentions is greater still. Having goaded his target to deeds of utter degradation, self-aggrandisement, or folly, Tymarch takes supreme fulfilment in exposing and mocking his target in such a way that death must surely be the only possible release. All this he does for the amusement of his master and he appears to enjoy carte blanche licence to use his prodigious abilities on any and all members of the court. Indeed, the only being Tymarch dare not attempt to build up and knock down in this manner is Pseudanor himself, for such an attempt would lead only to Tymarch’s prolonged, messy, and extremely painful death.
 
-_Source: BC Tome of Excess, p. 143_
+_Source: BC Tome of Excess, p. 143, 129_

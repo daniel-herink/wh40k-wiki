@@ -3,10 +3,11 @@ title: "Somni"
 slug: somni
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
+  - "bc/bc-tome-of-excess p130"
   - "bc/bc-tome-of-excess p143"
 ---
 
@@ -56,4 +57,4 @@ The courtier known as Somni presents something of an enigma, to her peers and to
 
 It is said that Somni is the most voracious of all the predatory creatures who dwell within the Palace of the Liberated, and that she has something of the daemonic about her. Certainly, none can recall when first she appeared within the court and none who have witnessed the extremes that appear to have drained her so have lived to recount them.
 
-_Source: BC Tome of Excess, p. 143_
+_Source: BC Tome of Excess, p. 143, 130_

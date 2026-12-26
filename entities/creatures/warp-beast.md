@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [creature, daemons-unaligned, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p65"
   - "dh1/dh1-purge-the-unclean p87"
 ---
 
@@ -68,4 +69,4 @@ Brother-Sergeant Agamorr grimly states, “We are not alone.” He waits for a m
 
 If the Acolytes all fail to notice the beast’s collar, the Brother-Sergeant refers to the beasts as, “predators from the warp,” and notes that such creatures can often be found on space hulks. The party thus move on from this encounter, as yet, none the wiser.
 
-_Source: DH1 Purge the Unclean, p. 87_
+_Source: DH1 Purge the Unclean, p. 87, 65_

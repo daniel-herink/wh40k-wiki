@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p14"
   - "dh1/dh1-purge-the-unclean p49"
 ---
 
@@ -51,4 +52,4 @@ Nobleman Strophes is a broad man, resembling a large stump with legs. His left a
 
 Both the Strophes’s profiles can be found on page 48.
 
-_Source: DH1 Purge the Unclean, p. 49_
+_Source: DH1 Purge the Unclean, p. 49, 14_

@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p107"
   - "dh1/dh1-purge-the-unclean p130"
 ---
 
@@ -47,4 +48,4 @@ Movern seldom shaves and bathes only when it occurs to him to do so, which is in
 
 Movern’s profile can be found on page 128.
 
-_Source: DH1 Purge the Unclean, p. 130_
+_Source: DH1 Purge the Unclean, p. 130, 107_

@@ -3,7 +3,7 @@ title: "Cryptek"
 slug: cryptek
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt, dw]
 tags: [creature, necrons, line-rt, line-dw]
 sources:
@@ -94,7 +94,7 @@ Crypteks are the undisputed masters of Necron technology, technology that is com
 
 The Crypteks have developed countless disciplines of technosorcery, down through the aeons. Further, each individual Cryptek makes its own unique advancements in its chosen expertise. As such, it is unlikely for two Crypteks to ever wield quite the same abilities and weapons. Five such disciplines are detailed below. To represent a Harbinger of a specific discipline, apply the Characteristic adjustments, Skills, Talents, and arcane gear listed (replacing the staff of light in most cases). GMs are encouraged to create additional abilities, gear, and fields of techno-arcana with which to confront their players.
 
-##### Disciplines (Table 3–1)
+##### Disciplines (Table 3-1)
 
 | d100 roll | Discipline |
 |---|---|
@@ -136,7 +136,7 @@ With a simple wave of its skeletal hand, the Cryptek can summon a billowing shee
 
 ###### Eldritch Lance
 
-This long stave is laced with arcane circuitry, its flared tip studded with focusing crystals. An Eldritch Lance emits a beam of annihilating energy, compared to which the Staff of Light seems but a toy. For those rare cases when the Cryptek’s enemies survive long enough to engage him in close combat, the Eldritch Lance can be wielded in a manner akin to a spear. An Eldritch Lance functions as both a melee and a ranged weapon with the profiles listed in Table 3-2: Cryptek Weapons on page124.
+This long stave is laced with arcane circuitry, its flared tip studded with focusing crystals. An Eldritch Lance emits a beam of annihilating energy, compared to which the Staff of Light seems but a toy. For those rare cases when the Cryptek’s enemies survive long enough to engage him in close combat, the Eldritch Lance can be wielded in a manner akin to a spear. An Eldritch Lance functions as both a melee and a ranged weapon with the profiles listed in [Table 3-2: Cryptek Weapons](#cryptek-weapons-table-3-2) on page124.
 
 ###### Gaze of Flame
 
@@ -184,7 +184,7 @@ A Cryptek equipped with a Lightning Field is surrounded by crackling, incandesce
 
 ###### Voltaic Staff
 
-Energy continuously crackles along the length of this heavy staff, arcing between exposed storage crystals. An ideal weapon for the Cryptek who wishes to demonstrate the superiority of Necron technology, the impossibly high voltages emitted by the staff are enough to fry even the most sophisticated Imperial technology. A Voltaic Staff can be used in melee or at range with the profiles listed in Table 3-2: Cryptek Weapons. Note that Necrons are not affected by the weapon’s Haywire Quality.
+Energy continuously crackles along the length of this heavy staff, arcing between exposed storage crystals. An ideal weapon for the Cryptek who wishes to demonstrate the superiority of Necron technology, the impossibly high voltages emitted by the staff are enough to fry even the most sophisticated Imperial technology. A Voltaic Staff can be used in melee or at range with the profiles listed in [Table 3-2: Cryptek Weapons](#cryptek-weapons-table-3-2). Note that Necrons are not affected by the weapon’s Haywire Quality.
 
 ##### Harbinger of Transmogrification
 
@@ -206,7 +206,7 @@ A skilled geomancer with a Seismic Crucible may command the very earth beneath h
 
 A large staff enclosing numerous gyro-engines, grav-flux generators, and other sophisticated devices, a Tremorstave is as deadly a weapon as it is unconventional. When a Cryptek drives the tip of his Tremorstave into the ground, a wave of energy is released, travelling in a straight line directly towards his intended target, splitting the very ground open and sending shards of stone and sprays of dirt blasting out with deadly velocity. The fissure created by the Tremorstave is approximately one metre wide; all characters standing within two metres of the fissure who fail to Dodge are hit by the invisible energy wave for 2d10 Impact Damage with the Concussive Quality, ignoring Armour. When the wave reaches its target point within 50 metres of the Cryptek, it explodes with fantastic force, inflicting 4d10 Impact Damage with the Concussive Quality to all characters with 5 metres and leaving an impressive crater. The effects of a Tremorstave may vary based on the terrain, at the GM’s discretion.
 
-##### Cryptek Weapons (Table 3–2)
+##### Cryptek Weapons (Table 3-2)
 
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|

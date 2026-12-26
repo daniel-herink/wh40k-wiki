@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, mutants, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p124"
   - "dh1/dh1-purge-the-unclean p131"
 ---
 
@@ -47,4 +48,4 @@ _Source: DH1 Purge the Unclean, p. 131_
 
 Raze knew from an early age that she was special, certainly more special than the other children around her. The daughter of a minor noble functionary, Raze grew up surrounded by some of the best indulgences that Sepheris Secundus had to offer, but it was never enough. Her search for new and interesting experiences lead her to trying the drug spook which permanently awoke something within her. Her burgeoning psychic abilities caused her to regard the world about her with new eyes, though her family attempting to kill her may also have had an influence. Regardless, she fled to the only place she could think of to hide from the Imperium, amidst the mutants, where Morirr, who quickly inducted her to the service of the Serrated Query, discovered her. Her loyalty, though, was always with Morirr and she blindly believes that he truly wishes to accomplish the various things he claims he does. Raze is an accomplished pyrokinetic and a skilled handto-hand combatant. She wears little armour in order to remain mobile and cuts her golden hair short so as not to set it on fire.
 
-_Source: DH1 Purge the Unclean, p. 131_
+_Source: DH1 Purge the Unclean, p. 131, 124_

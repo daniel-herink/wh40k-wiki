@@ -7,7 +7,11 @@ page actually changed.
 """
 import json
 import re
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import rule_links  # noqa: E402
 
 DATE_RE = re.compile(r"^(created|updated): (\S+)$", re.M)
 
@@ -56,7 +60,7 @@ def tidy_lists(text: str, slug: str) -> str:
 def write_page(path: Path, text: str, old: str | None = None) -> bool:
     """Write text to path, preserving dates from `old` (the page's previous content; read from path if None).
     Returns True if the content (ignoring dates) changed."""
-    text = tidy_lists(text, path.stem)
+    text = rule_links.add(tidy_lists(text, path.stem), path.parent.name)
     if old is None and path.exists():
         old = path.read_text()
     if old:

@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
+  - "dh1/dh1-ascension p221"
   - "dh1/dh1-ascension p247"
 ---
 
@@ -50,4 +51,4 @@ Ensor is an elderly and dusty cleric who has served several masters as deacon of
 
 Allies: Ensor is part of the conspiracy to assassinate Zan, although to call Sydom an ally is overstating the case, as Sydom sees Ensor as nothing more than a sacrificial pawn. Ensor does, however, have several utterly loyal underlings and is in possession of the master-control cantus for the Aleph’s servitor systems and machine-spirit controlled defences. Enemies: Ensor has no overt personal enemies at the gathering. Husk’s party mistrusts him as part of Zan’s faction and Eutalus’s faction considers him an empty vessel operated by Zan almost by remote control. The other factions and power groups present consider him no more than part of the fixtures and fittings of the place. Should his role in the conspiracy come to light, all turn their hands against him.
 
-_Source: DH1 Ascension, p. 247_
+_Source: DH1 Ascension, p. 247, 221_

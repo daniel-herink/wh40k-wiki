@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
+  - "dh1/dh1-disciples-of-the-dark-gods p206"
   - "dh1/dh1-disciples-of-the-dark-gods p223"
 ---
 
@@ -48,4 +49,4 @@ _Source: DH1 Disciples of the Dark Gods, p. 223_
 
 Nominally given the job of the ship’s steward and cargo master, Grist is a bald, paunchy man who habitually wears a strapped down hand cannon at his side. His manner gives the impression of crudity and ignorance, but he is never the less quick-witted and a hard bargainer. He is also a proficient cardsharp and regicide player who will happily entertain a game with any passenger who offers, and be well disposed to gracious winners and valiant losers alike. Grist has the task of looking after the passengers on the trip and will readily talk to the Acolytes, but will not do or say anything that he thinks might endanger the ship or the contract. The passage is paid for, however the meal and drinks are not, and he will make sure that the passengers behave themselves and pay their way. Nahun Grist’s profile can be found on page @@.
 
-_Source: DH1 Disciples of the Dark Gods, p. 223_
+_Source: DH1 Disciples of the Dark Gods, p. 223, 206_

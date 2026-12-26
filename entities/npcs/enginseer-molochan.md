@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p73"
   - "dh1/dh1-purge-the-unclean p88"
 ---
 
@@ -45,4 +46,4 @@ _Source: DH1 Purge the Unclean, p. 88_
 
 A once promising young Tech-priest, Molochan strayed into areas of research deemed heretical by the Adeptus Mechanicus and was found guilty of blasphemous studies; in his case, this was primarily due to the investigation of practical applications for various xenos technologies. Saved from “deletion” by the Inquisition, Molochan’s pardon is only in effect as long as he works for his new masters—a fact he is bitterly aware of. Still, the enginseer doesn’t entirely regret his lot; his new patron regularly lets him study xenos artefacts without comment. Molochan has been trying, unsuccessfully, to convince his companions that the various effects they’re encountering on the Twilight are “normal” for a space hulk. Though somewhat scrawny of appearance, the enginseer hails from the Lathes and is far stronger than he looks. Molochan desperately wishes to study the Luminous Reproach, but his priority is personal survival and he’ll encourage his team to make any deal with the rival party that will help achieve that end.
 
-_Source: DH1 Purge the Unclean, p. 88_
+_Source: DH1 Purge the Unclean, p. 88, 73_

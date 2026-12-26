@@ -44,7 +44,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Beyond Flesh:** By passing a Challenging (+0) Willpower Test, a Master of the Menagerie may use either the Mask of Flesh Arcana or duplicate (at will) the effects of any single physical mutation from the Minor or Major Mutations listed in Dark Heresy. This ability takes a Full Action to employ and entails no Power Roll or risk of failure. This effect will last until the Master chooses to dismiss it or take another form.
+**Beyond Flesh:** By passing a Challenging (+0) Willpower Test, a Master of the Menagerie may use either the Mask of Flesh Arcana or duplicate (at will) the effects of any single physical mutation from the [Minor or Major Mutations](../corruption-and-mutation/mutations.md#dh1) listed in Dark Heresy. This ability takes a Full Action to employ and entails no Power Roll or risk of failure. This effect will last until the Master chooses to dismiss it or take another form.
 
 **Warping Touch:** The Master’s touch is imbued with the twisting power of the warp, able to sculpt flesh as if it were wet clay and rip through the strongest metal like brushing away a cobweb. The crudest use of this power can make him a terrifyingly effective combatant, his bare hands digging though his enemies’ bodies like wet sand.
 

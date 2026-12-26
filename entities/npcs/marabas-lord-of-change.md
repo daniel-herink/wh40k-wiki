@@ -69,6 +69,6 @@ At its heart, Marabas is the quintessential criminal mastermind, an evil overlor
 
 ### Bolt of Change
 
-The greatest Daemons of Tzeentch can strike down their enemies with a bolt of pure chaos, causing their flesh to writhe with mutation. Threshold: 27 Sustained: No Range: 45 metres This is a psychic shooting attack. Any target hit by a Bolt of Change must make a Very Hard (–30) Willpower Test or suffer one permanent, random mutation (see page 334 of the Dark Heresy Rulebook). If the target fails its Willpower Test by five or more degrees, it dissolves into a mewling Chaos Spawn and counts as slain. Overbleed: For every 9 points by which Marabas exceeds the threshold, he may attack one additional target with a Bolt of Change.
+The greatest Daemons of Tzeentch can strike down their enemies with a bolt of pure chaos, causing their flesh to writhe with mutation. Threshold: 27 Sustained: No Range: 45 metres This is a psychic shooting attack. Any target hit by a Bolt of Change must make a Very Hard (–30) Willpower Test or suffer one permanent, [random mutation](../corruption-and-mutation/mutations.md#dh1) (see page 334 of the Dark Heresy Rulebook). If the target fails its Willpower Test by five or more degrees, it dissolves into a mewling Chaos Spawn and counts as slain. Overbleed: For every 9 points by which Marabas exceeds the threshold, he may attack one additional target with a Bolt of Change.
 
 _Source: DH1 Ascension, p. 205–207_

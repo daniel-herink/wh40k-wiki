@@ -3,7 +3,7 @@ title: "Tainted"
 slug: tainted
 type: origin-path
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [origin-path, lure-of-the-void, line-rt]
 sources:
@@ -18,7 +18,7 @@ Origin Path stage: [Lure of the Void](lure-of-the-void.md)
 
 Choose one of the following results and apply it to your character.
 
-- **Mutant:** You must roll once on Table 14-3: Mutations (see page 369). If you choose, you may spend 200 xp to select one result from the table (must be a result of lower than 76–00) instead of rolling randomly.
+- **Mutant:** You must roll once on [Table 14-3: Mutations](../corruption-and-mutation/mutations.md#mutations-rt) (see page 369). If you choose, you may spend 200 xp to select one result from the table (must be a result of lower than 76–00) instead of rolling randomly.
 - **Insane:** You suffer your choice of either –3 Fellowship or –1 Fate point. You gain +3 Toughness, the [Peer](../talents/peer.md) (The Insane) Talent, and suffer 2d10 Insanity Points.
 - **Deviant Philosophy:** You gain +3 Willpower and the [Enemy](../talents/enemy.md) (Ecclesiarchy) Talent.
 

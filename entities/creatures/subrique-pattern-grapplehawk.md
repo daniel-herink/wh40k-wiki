@@ -5,14 +5,14 @@ type: creature
 created: 2026-12-26
 updated: 2026-12-26
 lines: [dh1]
-tags: [creature, servitors-and-servo-skulls, line-dh1]
+tags: [creature, cyber-and-psyber-animals, line-dh1]
 sources:
   - "dh1/dh1-book-of-judgement p74"
 ---
 
 # Subrique-Pattern Grapplehawk
 
-**Group:** [Servitors and servo-skulls](../creature-categories/servitors-and-servo-skulls.md)
+**Group:** [Cyber- and psyber-animals](../creature-categories/cyber-and-psyber-animals.md)
 
 ## Profile
 

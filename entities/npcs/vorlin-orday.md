@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, people-of-the-imperium, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p22"
   - "dh1/dh1-purge-the-unclean p49"
 ---
 
@@ -50,4 +51,4 @@ Orday tells the Acolytes right from the beginning of their conversation that wha
 
 Orday’s profile can be found on page 48.
 
-_Source: DH1 Purge the Unclean, p. 49_
+_Source: DH1 Purge the Unclean, p. 49, 22_

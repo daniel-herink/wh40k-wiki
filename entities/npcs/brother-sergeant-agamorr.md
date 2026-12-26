@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, chaos-space-marines, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p59"
   - "dh1/dh1-purge-the-unclean p87"
 ---
 
@@ -55,4 +56,4 @@ Brother-Sergeant Agamorr has his part to play and in suitably dramatic action he
 
 Agamorr’s profile can be found on page 86.
 
-_Source: DH1 Purge the Unclean, p. 87_
+_Source: DH1 Purge the Unclean, p. 87, 59_

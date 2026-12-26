@@ -3,10 +3,11 @@ title: "Ch\u00e6mus Vassid"
 slug: chaemus-vassid
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
+  - "bc/bc-tome-of-blood p131"
   - "bc/bc-tome-of-blood p142"
 ---
 
@@ -58,4 +59,4 @@ This recently formed drill-clan is ruled over by the self-styled “Machine Lord
 
 Chæmus Vassid is at once an ambitious and ruthless overlord. He is obsessed with heavy, brutal engineering and scornful of fragile or diminutive rigs others might use. He values only the most over-scaled of machines, such that his rigs are often twice the size of those of any other drill-clan, driven upon track units larger than most battle tanks. His drill apparatus consists of screw-head excavation borers so large they would not look out of place mounted upon the weapon arm of a Battle Titan. Everything about the drill-baron’s operations is at once obsessively over-scaled and colossally inefficient, thick black smoke belching from mighty stacks, great runnels of dirty lubricant streaming from broken seals and great bursts of searing hot steam venting from burst conduits. Vassid cares little for the aesthetics of such minor details, his only concern that the machines function as a mighty whole. In temperament, drill-baron Vassid is obsessive and irrational, infatuated with the notion of mastering machines of ever-greater size and utility. Though it is clear to many of his servants that the drill-baron has allowed his worship of the machine to distract him from making due obeisance to the Ruinous Powers, Vassid himself has become far too blinkered to perceive this. With each over-sized rig he creates, the promethium deposits on which his drill-clan relies grow ever more elusive. Vassid’s answer is to build ever larger machines, and so the inevitable spiral of obsession and paranoia grows ever-more drastic. Despite his obvious instability, the self-proclaimed “Machine Lord” is still master of a sizeable force, and one that the Heretics could make great use of in facing the mutant horde and retrieving the Axe of Kha-Aksha. Vassid’s drillrigs are so huge they could smash a swath through an ocean of mutants, and the numerous fusion borers, drillheads, scourers and filtration blasters would make a fearsome arsenal. As with the Berserker Baron, the Heretics are confronted with several options when it comes to interacting with Ore Corps 358 and its obsessive Machine Lord. The Heretics are unlikely to find it difficult to gain an audience with Vassid, so long as they refrain from overt signs of hostility as they approach his drill-site. The entire area is surrounded by a perimeter of
 
-_Source: BC Tome of Blood, p. 142_
+_Source: BC Tome of Blood, p. 142, 131_

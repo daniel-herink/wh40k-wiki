@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, mutants, line-dh1]
 sources:
+  - "dh1/dh1-purge-the-unclean p123"
   - "dh1/dh1-purge-the-unclean p131"
 ---
 
@@ -48,4 +49,4 @@ Assod Morirr, Mutant Cultist Much has been said of Morirr elsewhere. Suffice to 
 
 Morirr is short, though stockily built. He once grew his hair long; the better to conceal his eyes, but now shaves his head bald, as he no longer cares what others may think. His eyes close vertically instead of horizontally and he can see perfectly well in pitch dark.
 
-_Source: DH1 Purge the Unclean, p. 131_
+_Source: DH1 Purge the Unclean, p. 131, 123_

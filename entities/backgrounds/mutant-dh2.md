@@ -3,7 +3,7 @@ title: "Mutant (DH2)"
 slug: mutant-dh2
 type: dh2-background
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [background, line-dh2]
 sources:
@@ -25,11 +25,11 @@ Hatred, violence, and pain—these are the daily bread for those cursed with the
 
 **Starting Traits:** One of the following: [Amphibious](../traits/amphibious.md), [Dark-sight](../traits/dark-sight.md), [Natural Weapons](../traits/natural-weapons.md), [Sonar Sense](../traits/sonar-sense.md), [Sturdy](../traits/sturdy.md), [Toxic](../traits/toxic.md) (1), [Unnatural Agility](../traits/unnatural-characteristic.md) (1), [Unnatural Strength](../traits/unnatural-characteristic.md) (1), or [Unnatural Toughness](../traits/unnatural-characteristic.md) (1)
 
-**Starting Corruption and Mutation:** A Mutant character begins play with 10 Corruption points. Instead of rolling as normal for malignancy or mutation, roll 5d10 on Table 8–16: Mutations (see page 292 of the DARK HERESY Core Rulebook) to determine a starting mutation for the character.
+**Starting Corruption and Mutation:** A Mutant character begins play with 10 Corruption points. Instead of rolling as normal for malignancy or mutation, roll 5d10 on [Table 8–16: Mutations](../corruption-and-mutation/mutations.md#mutations-dh2) (see page 292 of the DARK HERESY Core Rulebook) to determine a starting mutation for the character.
 
 **Starting Equipment:** Shotgun (or stub revolver and great weapon), grapnel and line, heavy leathers, combat vest, 2 doses of stimm
 
-**Background Bonus:** _Twisted Flesh:_ A Mutant character can always choose to fail any test associated with resisting malignancy or mutation. Whenever he would gain a malignancy, he may roll on Table 8–16: Mutations to gain a mutation instead.
+**Background Bonus:** _Twisted Flesh:_ A Mutant character can always choose to fail any test associated with resisting malignancy or mutation. Whenever he would gain a malignancy, he may roll on [Table 8–16: Mutations](../corruption-and-mutation/mutations.md#mutations-dh2) to gain a mutation instead.
 
 **Background Aptitude:** Fieldcraft or Offence
 

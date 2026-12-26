@@ -3,7 +3,7 @@ title: "Hive World"
 slug: hive-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, ow, dh2]
 tags: [home-world, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -323,9 +323,9 @@ The Acolyte’s body has been mutated and his genes twisted by the polluted wate
 
 **Effects:** During character creation the player may select one of the following two options:
 
-- Choose two different Minor Mutations (see Table 12–3: Minor Mutations on page 334 of the Dark Heresy Rulebook). The player may not choose result 100 (which allows a roll on the Major Mutation Table).
+- Choose two different Minor Mutations (see [Table 12–3: Minor Mutations](../corruption-and-mutation/mutations.md#minor-mutations-dh1) on page 334 of the Dark Heresy Rulebook). The player may not choose result 100 (which allows a roll on the Major Mutation Table).
 
-- The Acolyte has one Minor Mutation determined by rolling on the Minor Mutations Table Mutations (see Table 12– 3: Minor Mutations on page 334 of the Dark Heresy Rulebook) and one Major Mutation determined by rolling on the Major Mutations Table (see Table 12–4: Major Mutations on page 335 of the Dark Heresy Rulebook).
+- The Acolyte has one Minor Mutation determined by rolling on the Minor Mutations Table Mutations (see [Table 12– 3: Minor Mutations](../corruption-and-mutation/mutations.md#minor-mutations-dh1) on page 334 of the Dark Heresy Rulebook) and one Major Mutation determined by rolling on the Major Mutations Table (see [Table 12–4: Major Mutations](../corruption-and-mutation/mutations.md#major-mutations-dh1) on page 335 of the Dark Heresy Rulebook).
 
 The Acolyte reduces his initial Fate Points by 1.
 

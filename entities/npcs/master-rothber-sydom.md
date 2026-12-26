@@ -7,6 +7,7 @@ updated: 2026-12-26
 lines: [dh1]
 tags: [npc, heretics-and-cultists, line-dh1]
 sources:
+  - "dh1/dh1-ascension p223"
   - "dh1/dh1-ascension p251"
 ---
 
@@ -44,7 +45,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Special Traits Beyond Flesh:** By passing a Challenging (+0) Willpower Test, Sydom may use either the Mask of Flesh Arcana or duplicate (at will) the effects of any single physical mutation from the Minor or Major Mutations listed in Dark Heresy. This ability is a Full Action to employ and entails no Power Roll or risk of failure. This effect will last until he chooses to dismiss it or take another form.
+**Special Traits Beyond Flesh:** By passing a Challenging (+0) Willpower Test, Sydom may use either the Mask of Flesh Arcana or duplicate (at will) the effects of any single physical mutation from the [Minor or Major Mutations](../corruption-and-mutation/mutations.md#dh1) listed in Dark Heresy. This ability is a Full Action to employ and entails no Power Roll or risk of failure. This effect will last until he chooses to dismiss it or take another form.
 
 **Warping Touch:** Sydom’s touch is imbued with the twisting power of the warp. He can sculpt flesh as if it was wet clay and rip through the strongest metal like brushing away a cobweb. The crudest use of this power can make him a terrifyingly effective combatant, his bare hands literally digging though his enemies’ bodies like wet sand.
 
@@ -66,4 +67,4 @@ A living poison within the gathering, a monster hiding in plain sight, Rothber S
 
 Motivation: Sydom is here to ensure his pawn, the fallen priest Deacon Ensor, kills the Archimandrite, and if discovered, some other juicy target is blamed for the deed—the better to spread discord and damage. Beyond this, Sydom is one of the Menagerie first and foremost; a being of tangled lies, false shapes and shifting horror, a twisted sculptor of flesh and mind, devoted to the screaming dissolution of humanity into the seething embrace of Chaos. Allies: None, although Ensor is his puppet in the murder conspiracy. Given his powers, he can consume and twist others to his will. Enemies: If discovered, all present are Sydom’s implacable enemies. Even his pawn Ensor would rather kill himself that knowingly serve Chaos. Unfortunately his master’s true allegiance remains unknown to him.
 
-_Source: DH1 Ascension, p. 251_
+_Source: DH1 Ascension, p. 251, 223_

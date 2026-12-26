@@ -348,7 +348,6 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Prognosticator Rennin Tri’el](prognosticator-rennin-triel.md) | DW | — | 26 | 5/10/15/30 | DW The Outer Reach, p. 23 |
 | [Knight-Warden Alric](knight-warden-alric.md) | DW | — | 30 | 5/10/15/30 | DW The Outer Reach, p. 25 |
 | [Major Dzhorski](major-dzhorski.md) | DW | Elite | 17 | 3/6/9/18 | DW The Emperor's Chosen, p. 140 |
-| [Psyber-raven](psyber-raven.md) | DW | — | 5 | 2/4/6/12 | DW Rites of Battle, p. 147 |
 | [Abel Gerrit](abel-gerrit.md) | RT | — | 20 | 4/8/12/24 | RT Lure of the Expanse, p. 124 |
 | [Baron Djanko Scourge](baron-djanko-scourge.md) | RT | — | 30 | 2/4/6/12 | RT Lure of the Expanse, p. 124 |
 | [Jeremiah Blitz](jeremiah-blitz.md) | RT | — | 25 | 4/8/12/24 | RT Lure of the Expanse, p. 125 |
@@ -653,3 +652,11 @@ About this group: [Tyranids](../creature-categories/tyranids.md)
 |---|---|---|---|---|---|
 | [The Mist Reaper](the-mist-reaper.md) | DW | Master | 85 | 6/12/18/36 | DW The Achilus Assault, p. 56 |
 | [What Lies Beneath](what-lies-beneath.md) | DW | Master | 160 | 4/8/16/32 | DW The Jericho Reach, p. 205 |
+
+## Cyber- and psyber-animals
+
+About this group: [Cyber- and psyber-animals](../creature-categories/cyber-and-psyber-animals.md)
+
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Psyber-raven](psyber-raven.md) | DW | — | 5 | 2/4/6/12 | DW Rites of Battle, p. 147 |

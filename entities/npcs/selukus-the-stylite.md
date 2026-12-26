@@ -3,10 +3,11 @@ title: "Selukus the Stylite"
 slug: selukus-the-stylite
 type: npc
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [npc, heretics-and-cultists, line-bc]
 sources:
+  - "bc/bc-tome-of-fate p130"
   - "bc/bc-tome-of-fate p142"
 ---
 
@@ -56,4 +57,4 @@ The first of the warring sorcerers of Surgub is a fiercely eccentric individual 
 
 The irony is that as Selukus has gained more and more insight and power, multitudes of followers have been drawn to the base of his pillar in an attempt to share something of his unholy wisdom. Every utterance they hear is recorded in painstaking accuracy, before its every syllable is deconstructed and debated for days, even years on end. That many of the Stylite’s communications are no more than curt demands for silence from below seems to escape his disciples. In appearance, Selukus the Stylite is a gangly and gaunt man, his limbs elongated and angular like those of a Horror of Tzeentch, and his head sunken into his shoulders in a similar manner. Unlike many of his peers, he eschews displays of finery, limiting his dress to a simple loincloth of silk. His skin changes hue with his mood, shifting from deep purple when he is meditating in relative calm, to livid pink when he is angered by the deeds of his rivals or his clamourous followers at the base of his pillar. Most of the time, Selukus is to be found in deep meditation, his mind cast far into the depths of the Screaming Vortex as he seeks the wisdom of Tzeentch upon the endless wailing of the damned. At other times, he can be seen and heard standing erect upon his throne yelling obscenities into the aether. It is said that when the tides of the warp are correctly aligned and the towers of Surgub seethe with the vortex’s power, Selukus can perceive the thoughts of his rival sorcerers. Hearing their wayward dogmas and heretical beliefs, he spends long days shouting his condemnation of such foolish and errant modes of thought.
 
-_Source: BC Tome of Fate, p. 142_
+_Source: BC Tome of Fate, p. 142, 130_

@@ -28,7 +28,7 @@ sources:
 
 **Talents:** [Iron Jaw](../talents/iron-jaw.md), [Fearless](../talents/fearless.md)
 
-**Traits:** [Fear](../traits/fear.md) 1 (Disturbing), [From Beyond](../traits/from-beyond.md), Mutation (Roll for 1d5–2 Major Mutations from page 335 of Dark Heresy to represent the bizarre experiments in flesh grafting and alien implants that it has been subjected to. Alternatively, roll for Traits from the Alien Generator found in the Game Master’s Kit), [Natural Weapons](../traits/natural-weapons.md) (Implanted blades and distorted limbs), [Unnatural Strength](../traits/unnatural-characteristic.md) (×2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (×2)
+**Traits:** [Fear](../traits/fear.md) 1 (Disturbing), [From Beyond](../traits/from-beyond.md), Mutation (Roll for 1d5–2 [Major Mutations](../corruption-and-mutation/mutations.md#major-mutations-dh1) from page 335 of Dark Heresy to represent the bizarre experiments in flesh grafting and alien implants that it has been subjected to. Alternatively, roll for Traits from the Alien Generator found in the Game Master’s Kit), [Natural Weapons](../traits/natural-weapons.md) (Implanted blades and distorted limbs), [Unnatural Strength](../traits/unnatural-characteristic.md) (×2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (×2)
 
 **Armour:** None
 
