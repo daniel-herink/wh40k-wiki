@@ -1,0 +1,4559 @@
+{
+ "dh2-forgotten-gods": {
+  "46": [
+   [
+    "weapon",
+    {
+     "name": "Customised Sword",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10+3 (R)",
+     "pen": "1",
+     "clip": "—",
+     "rld": "—",
+     "wt": "3 Kg",
+     "avl": "RA",
+     "special": "Balanced"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Acrobatics (Ag) +10, Command (Fel), Intimidate (S) +10"
+   ],
+   [
+    "p",
+    "**Talents:** Combat Master, Jaded, Swift Attack"
+   ],
+   [
+    "p",
+    "**Gear:** Once-flashy clothing and hive leathers, assorted other small\nknives and blades"
+   ],
+   [
+    "p",
+    "**Perform for the Boss:** A Red Walk Lieutenant gains a +20 bonus\nto any Strength, Toughness, or Agility test if the current Gang\nLeader is observing."
+   ],
+   [
+    "h",
+    16.1,
+    "Red Walk Ganger"
+   ],
+   [
+    "p",
+    "The Red Walk, like most gangs in the underhive, recruits its\nmembers from the lowest, most hopeless denizens of their\nenvironment: the juves that have reacted to the misfortune of their\nbirth with the most violent, anti-social means at their disposal.\nThese are the men and women who lack almost all moral guidance\nand yet lack the strength, the courage of their convictions, or the\nopportunity to rise any higher in the gang’s social structure."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Sword",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10+3 (R)",
+     "pen": "0",
+     "clip": "—",
+     "rld": "—",
+     "wt": "3 Kg",
+     "avl": "CM",
+     "special": "Balanced"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Acrobatics (Ag) +10, Intimidate (S) +10"
+   ],
+   [
+    "p",
+    "**Talents:** Combat Master"
+   ],
+   [
+    "p",
+    "**Gear:** Hive leathers, extra knives and blades"
+   ],
+   [
+    "p",
+    "**Courage in Numbers:** A Red Walk ganger gains a +5 bonus to\nWeapon Skill tests for each ally beyond the first within 5 meters.\nHe suffers a –10 penalty to Willpower tests, however, if he has no\nallies within 5 metres."
+   ],
+   [
+    "h",
+    16.1,
+    "Red Walk Heavy"
+   ],
+   [
+    "p",
+    "The largest, scariest, and most violent\nmembers of the Red Walk are\nalmost immediately trained as the\nelite enforcers of the gang and the\nbodyguards of its leaders. Mental agility\nand initiative are not highly prized among\nthese servants. Their sheer bulk, bloody-\nmindedness, and willingness to visit a\nviolent death upon any whom their leaders\ndeem worthy cause these monsters to rise to\nthe top of their chosen specialities."
+   ],
+   [
+    "p",
+    "The ceremonial Khopesh blade that most of the Red Walk\nHeavies wield is a massive slab of composite metal taken from the\nscaffolding high above Gantry and ground down into a powerful,\nforward-curving blade. The weight and shape of the weapon make\nit impractical for parrying, but when a well-placed blow falls, the\nresults are often spectacularly violent and fatal."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Heavy Khopesh Blade",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "2d10+6 (R)",
+     "pen": "2",
+     "clip": "—",
+     "rld": "—",
+     "wt": "8 Kg",
+     "avl": "RA",
+     "special": "Unwieldy"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Athletics (S) +10, Intimidate (S) +10.\nTalents: Bulging Biceps, Crushing Blow (included in profile)"
+   ],
+   [
+    "p",
+    "**Gear:** Castoff finery, old flak armour, various knives and blades"
+   ],
+   [
+    "p",
+    "**Artists of the Arena:** As long as there is a lieutenant, a leader,\nor an expectant audience watching, a Red Walk Heavy inflicts an\nadditional 2 damage in his attacks."
+   ]
+  ],
+  "47": [
+   [
+    "h",
+    16.1,
+    "D’Layne Travers"
+   ],
+   [
+    "p",
+    "D’Layne Travers is a wanderer in the Desoleum Wastes. A strange,\nidiosyncratic fellow, he is widely believed a madman by the\ndenizens of the Wastes. Nevertheless, they are strangely reluctant\nto cross him, and most of the local nomads avoid him whenever\npossible. The only raider in the wastes who does not believe he is\nmad is, of course, Frohrn the Slayer."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Customised Laspistol",
+     "class": "Pistol",
+     "rng": "30m",
+     "rof": "S/2/–",
+     "dmg": "1d10+3 (E)",
+     "pen": "1",
+     "clip": "30",
+     "rld": "Half",
+     "wt": "2 Kg",
+     "avl": "VR",
+     "special": ""
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Athletics (S) +10, Deceive (Fel) +10, Operate (Surface) (Ag)\n+30, Stealth (Ag) +10, Tech Use (Int) +10\nTalents: Independent Targeting, Quick Draw, Rapid Reload"
+   ],
+   [
+    "p",
+    "**Gear:** An unidentifiable flak uniform that is old and worn but\noriginally of high quality, a signet ring with illegible markings and\nan unidentifiable stone"
+   ],
+   [
+    "p",
+    "**Favoured of the Gods:** Most likely due to his strange behaviour\nin all circumstances, most nomads of the Desoleum Wastes view\nTravers as a holy madman. Because of this, any social interaction\ntests taken by the Acolytes in dealing with Nomads gains a +20\nbonus when in the presence of the captain. This bonus does not\napply to any interactions with Frohrn the Slayer."
+   ],
+   [
+    "h",
+    16.1,
+    "Captain Travers’ Sand-Lynx"
+   ],
+   [
+    "p",
+    "The Sand-Lynx is a modified Hectin Autocarriage that Travers has\nbeen using to shuttle paying passengers over the Desoleum Wastes\nfor over a decade now. The vehicle is barely recognisable as a\nHectin any longer as Travers has added an array of alterations,\nfrom the practical addition of extensor fuel cells to the purely\ncosmetic application of vestigial snub wings that he is convinced\nmake the vehicle look faster to prospective clients. The Sand-Lynx\nand its distinctive black and yellow paint scheme is a familiar sight\nthroughout the Wastes, making irregular stops along the various\ncommunities, garrison forts, and research stations scattered across\nthe barren deserts."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "The Sand-Lynx",
+     "type": "Wheeled",
+     "armour": {
+      "front": "18",
+      "side": "12",
+      "rear": "10"
+     },
+     "Cruising Speed": "80 Kph",
+     "Tactical Speed": "20 m",
+     "Avl": "UN",
+     "Manoeuvrability": "+15",
+     "Size": "Enormous",
+     "Threat": "7",
+     "Carrying Capacity": "8",
+     "Integrity": "22",
+     "crew": "Driver/Commander",
+     "traits": "Enclosed, Rugged, Wheeled"
+    }
+   ],
+   [
+    "p",
+    "**Touched by the Gods:** The Sand-Lynx is well-known across the\nWastes, and most Nomads give the vehicle a wide berth. The\nAcolytes gain a +20 modifier to all Charm, Deceive, and Intimidate\ntests involving Nomads when in the presence of the pilot or\npassengers of the Sand-Lynx.\nA single pintle-mounted boltgun on the roof."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Boltgun",
+     "class": "Basic",
+     "rng": "100m",
+     "rof": "S/3/–",
+     "dmg": "1d10+5 (X)",
+     "pen": "4",
+     "clip": "24",
+     "rld": "1 full",
+     "wt": "7 Kg",
+     "avl": "VR",
+     "special": "Tearing"
+    }
+   ],
+   [
+    "h",
+    16.1,
+    "Taurox"
+   ],
+   [
+    "p",
+    "This armoured personnel carrier is a mainstay transport in the Astra\nMilitarum, and is seen in combat across the galaxy. Though lighter\nin weaponry and armour than the Chimera, a Taurox still can lay\ndown enough heavy firepower through its twin-linked autocannons\nto keep enemy forces on the defensive. The specialised “Castellan”\nquad-track drive also allows it to negotiate even the most difficult\nof terrain, driving through treacherous ground or urban ruins to\ndeploy Guardsmen directly into battle from side and rear hatches.\nSeveral companies of the Involute Cadres employ squadrons of\nTaurox APCs as light reconnaissance vehicles, scouting ahead of\nmain formations to probe and exploit weaknesses in enemy lines."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Taurox",
+     "type": "Tracked",
+     "armour": {
+      "front": "25",
+      "side": "20",
+      "rear": "14"
+     },
+     "Cruising Speed": "70 Kph",
+     "Tactical Speed": "15 m",
+     "Avl": "ER",
+     "Manoeuvrability": "+0",
+     "Size": "Massive",
+     "Carrying Capacity": "10",
+     "Integrity": "30",
+     "Threat": "25",
+     "crew": "Commander (Turret), Driver, Gunner",
+     "traits": "Enclosed, Rugged, Tracked"
+    }
+   ],
+   [
+    "p",
+    "**All-Terrain:** The vehicle ignores negative modifiers up to –15 for\noperation across difficult terrain."
+   ]
+  ],
+  "48": [
+   [
+    "h",
+    12.9,
+    "Weapons"
+   ],
+   [
+    "p",
+    "The Taurox can carry a twin-linked autocannon, either fixed to the\nhull or mounted on the turret:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Autocannon",
+     "class": "Heavy",
+     "rng": "300m",
+     "rof": "S/3/–",
+     "dmg": "3d10+8 (I)",
+     "pen": "6",
+     "clip": "40",
+     "rld": "2 full",
+     "wt": "40 Kg",
+     "avl": "VR",
+     "special": "Reliable, Twin Linked"
+    }
+   ],
+   [
+    "p",
+    "It can also take one Pintle-mounted weapon atop the turret (choose\none of the following):"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Storm Bolter",
+     "class": "Basic",
+     "rng": "90m",
+     "rof": "S/2/4",
+     "dmg": "1d10+5 (X)",
+     "pen": "4",
+     "clip": "60",
+     "rld": "Full",
+     "wt": "9 Kg",
+     "avl": "ER",
+     "special": "Storm, Tearing"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Heavy Stubber",
+     "class": "Heavy",
+     "rng": "100m",
+     "rof": "–/–/8",
+     "dmg": "1d10+4 (I)",
+     "pen": "3",
+     "clip": "80",
+     "rld": "2 full",
+     "wt": "30 Kg",
+     "avl": "ER",
+     "special": ""
+    }
+   ],
+   [
+    "h",
+    16.1,
+    "Hashian Trels, Waste Trader"
+   ],
+   [
+    "p",
+    "Eccentric and somewhat mysterious, Hashian Trels has passed\nback and forth over the grinding powdered glass of Desoleum for\ndecades, calling upon nearly all of the settlements dotted across\nthe wastelands more times than anyone could count. His caravans\nare famed for producing exactly what any hapless traveller might\nneed, and more than once has his timely appearance been lauded\nas the difference between life and death. He has also learned that\ninformation can often be more valuable than even the most sought-\nafter bauble, and he has taken to brokering intelligence from his\ngaudy wagons as much as he does any other goods or services."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Hand Flamer",
+     "class": "Pistol",
+     "rng": "10m",
+     "rof": "S/–/–",
+     "dmg": "1d10+4 (E)",
+     "pen": "2",
+     "clip": "2",
+     "rld": "2 Full",
+     "wt": "3.5 Kg",
+     "avl": "RA",
+     "special": "Flame, Spray"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Electro-Flail",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10+5 (I)",
+     "pen": "0",
+     "clip": "—",
+     "rld": "—",
+     "wt": "5 Kg",
+     "avl": "RA",
+     "special": "Flexible, Shocking"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Charm (Fel) +10, Commerce (Int) +30, Deceive (Fel)\n+20, Survival (Per) +10\nTalents: Disarm, Peer (Desoleum Waste Dwellers)"
+   ],
+   [
+    "p",
+    "**Gear:** Armoured robes, assorted trading goods"
+   ],
+   [
+    "p",
+    "**Everything for Everyone:** Should an Acolyte\nsucceed in a Commerce test with\nTrels in order to obtain an item (see\n“The Emperor Provides” on page\n143 of the Dark Heresy Core\nRulebook), he gains a +20 bonus\non his Requisition test rather\nthan the standard +10 bonus.\nThe GM should make the final\ndetermination as to what items\nTrels has on hand, however,\nand their Availability."
+   ]
+  ],
+  "50": [
+   [
+    "p",
+    "**Skills:** Acrobatics (Ag) +10, Athletics (S) +10, Charm (Fel),\nCommand (Fel) +20, Dodge (Ag) +20, Intimidate (S) +20,\nSurvival (Per) +20\nTalents: Combat Master, Iron Jaw, Swift Attack, Take Down"
+   ],
+   [
+    "p",
+    "**Traits:** Touched by the Fates (1)"
+   ],
+   [
+    "p",
+    "**Gear:** Splendid barbarian finery, modified leather and flak armour,\nfetishes of feather, bone, and hair, and a necklace incorporating the\nrings of several itinerant priests of the Ecclesiarchy"
+   ],
+   [
+    "p",
+    "**Lead by Example:** Such is the inspirational nature of Frohrn’s\nshowmanship in battle that his tribe rallies around each and every\nsuccess he achieves in battle. Whenever Frohrn succeeds on an\nattack test, each of his allies within 10 metres gains a +10 bonus\nto Weapon Skill and Ballistic Skill tests until the beginning of\nFrohrn’s next turn."
+   ],
+   [
+    "h",
+    16.1,
+    "Champions of the Gwydrae"
+   ],
+   [
+    "p",
+    "Among the most talented and deadly of the nomad tribesmen, the\nchampions of the Gwydrae are fanatically loyal to their chieftain,\nFrohrn. They are often trusted with independent commands during\nfar-ranging raider missions or rare trading operations with other\nroving tribes, and are hard, practical warriors who have proven\nthemselves in countless battles. Should an Acolyte find himself\nconfronted by one or more these champions, he finds himself\nsorely tested by these renowned adversaries. These foes might even\ncall for a ritual combat to first blood, in which a member of\nthe warband must face a champion (armed only with the clan’s\ncustomary xenos knives, which is provided for the Acolyte). Once\na group has proven itself worthy of the attention of the tribe\nthe members of that group are be treated as equals: harshly and\nwithout pity, but fairly and honestly."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Hand Cannon",
+     "class": "Pistol",
+     "rng": "35m",
+     "rof": "S/–/–",
+     "dmg": "1d10+4 (I)",
+     "pen": "2",
+     "clip": "5",
+     "rld": "2 Full",
+     "wt": "3 Kg",
+     "avl": "SC",
+     "special": "Tearing"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Xenos Knife",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10+3 (R)",
+     "pen": "0",
+     "clip": "—",
+     "rld": "—",
+     "wt": "1 Kg",
+     "avl": "SC",
+     "special": "Felling (1)"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Acrobatics (Ag), Athletics (S), Parry (WS) +10, Survival\n(Per) +10\nTalents: Counter Attack, Iron Jaw"
+   ],
+   [
+    "p",
+    "**Gear:** Barbaric clothing of leathers, skins, and scaled hides; fetishes\ncrudely made from teeth, bone, fur, and crystals"
+   ],
+   [
+    "p",
+    "**Failure is Death:** Once per turn when fighting within sight of his\nchieftain, a Champion of the Gwydrae may suffer 1 level of Fatigue\nto re-roll a failed Weapon Skill test."
+   ],
+   [
+    "h",
+    16.1,
+    "Ancestral Shaman of the Gwydrae"
+   ],
+   [
+    "p",
+    "The Ancestral Shamans of the Gwydrae contend that they are able\nto channel the very essence of the great warriors who have gone\nbefore. They do so for both guidance in the day-to-day running of\nthe tribe and for aid in the heat of combat. In battle, the Shamans\npray that the experience of those heroes of bygone eras might\nhelp their descendants invoke their ancient power and triumph\nonce again."
+   ],
+   [
+    "p",
+    "The Ancestral Shamans regularly perform long, elaborate\nrituals of meditation and minor self-mutilation to commune with\ntheir greatest forerunners. Whether these elders are, in fact, tapping\ninto some vast, unknown racial consciousness, the true spirits\nof their forebears, or some darker influence within the Warp is\nunknown. What cannot be disputed, however, is the efficacy of\nthe advice and wisdom the shamans are able to produce after their\npainful rituals."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Xenos Longknife",
+     "class": "Basic",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10+4 (R)",
+     "pen": "1",
+     "clip": "—",
+     "rld": "—",
+     "wt": "3 Kg",
+     "avl": "RA",
+     "special": "Balanced, Felling (1)"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Acrobatics (Ag), Charm (Fel) +10, Deceive (Fel) +10, Logic\n(Int) +0, Parry (WS) +10, Survival (Per) +10\nTalents: Counter Attack, Disarm, Resistance (Psychic Powers)"
+   ],
+   [
+    "p",
+    "**Gear:** Robes of bestial hides, crystal phials containing the mixed\nashes of the most powerful ancestors of the tribe"
+   ],
+   [
+    "p",
+    "**Communing with the Ancients:** Once per encounter a Shaman\nof the Gwydrae may spend a Full Action to use the rules for the\nPyromancy psychic power Inferno, as if successfully cast with an\neffective psy rating of 5."
+   ]
+  ],
+  "51": [
+   [
+    "h",
+    16.1,
+    "Gwydrae Nomad"
+   ],
+   [
+    "p",
+    "The common nomad warriors of the Desoleum wastes are among\nthe hardiest men and women on the entire planet. Tough as\ncured leosaur hide, strong as calcified glass, and enduring as the\ndesert itself, these warriors are easily a match for the most vaunted\ngangers of the underhive."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Autogun",
+     "class": "Basic",
+     "rng": "100m",
+     "rof": "S/3/10",
+     "dmg": "1d10+3 (I)",
+     "pen": "0",
+     "clip": "30",
+     "rld": "1 Full",
+     "wt": "5 Kg",
+     "avl": "AV",
+     "special": ""
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Xenos Knife",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10+3 (R)",
+     "pen": "0",
+     "clip": "—",
+     "rld": "—",
+     "wt": "1 Kg",
+     "avl": "SC",
+     "special": "Felling (1)"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Athletics (Ag) +0, Parry (WS) +10, Survival (Per) +10\nTalents: Combat Master, Take Down"
+   ],
+   [
+    "p",
+    "**Gear:** Animal hide leather armour, survival gear, tribal fetishes"
+   ],
+   [
+    "p",
+    "**Resilience of the Desert:** Once per encounter, as a Full Action\na Nomad may make a Challenging (+0) Toughness test. If he\nsucceeds, the Nomad removes 1 point of damage."
+   ],
+   [
+    "h",
+    16.1,
+    "The Black Reaver of Frohrn the Slayer"
+   ],
+   [
+    "p",
+    "Frohrn rules his wandering tribe from the deck of a heavily-\nmodified cargo conveyor that serves as a mobile fortress and\nstrongpoint. From it, he attacks less well-guarded caravans with\nnear impunity. The vehicle bristles with weapons, its flanks studded\nwith gun ports housing the muzzles of ancient cannons, modified\nto use the ubiquitous shards of primordial glass as ammunition.\nThe prow of its armoured and enclosed cockpit thrusts forward\nlike a belligerent jaw, while the below-deck spaces are crammed\nwith ferocious barbarian warriors. The reputation of the barbarian\nking’s personal vehicle has spread across the wastes, and when the\nbulky outline of the Reaver appears above the horizon there are few\nDesoleum caravans that do not abandon their route for immediate\nevasive manoeuvres."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "The Black Reaver",
+     "type": "Wheeled",
+     "armour": {
+      "front": "30",
+      "side": "20",
+      "rear": "10"
+     },
+     "Cruising Speed": "60 Kph",
+     "Tactical Speed": "10 m",
+     "Avl": "UN",
+     "Manoeuvrability": "+0",
+     "Size": "Massive",
+     "Carrying Capacity": "30",
+     "Integrity": "30",
+     "Threat": "25",
+     "crew": "Commander, Driver, Gunners, Riggers (20 in all)",
+     "traits": "Open Topped, Reinforced, Rugged, Wheeled"
+    }
+   ],
+   [
+    "p",
+    "**The Power of the Wind:** If the power system of the Black Reaver\nis damaged, the vehicle is capable of deploying a massive mast\nand boom array that houses solar-activated fabric sails capable\nof keeping the Reaver moving until repairs can be made. While\nmoving under sail power, its Cruising Speed and Tactical Speed\nare halved."
+   ],
+   [
+    "h",
+    12.9,
+    "Weapons"
+   ],
+   [
+    "p",
+    "Four shard cannons on modified sponson mounts on either side of\nthe vehicle. Each of the forward pair can fire into either the front\nor its respective side facing, while each of the rear pair can fire into\nthe rear or its respective side facing."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Shard Cannon",
+     "class": "Heavy",
+     "rng": "200m",
+     "rof": "S/–/–",
+     "dmg": "1d10+10 (R)",
+     "pen": "3",
+     "clip": "1",
+     "rld": "1 full",
+     "wt": "60 Kg",
+     "avl": "ER",
+     "special": "Innacurate, Recharge, Tearing, Unreliable"
+    }
+   ],
+   [
+    "p",
+    "Two hull-mounted heavy stubbers fired from the command deck:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Heavy Stubber",
+     "class": "Heavy",
+     "rng": "200m",
+     "rof": "–/–/8",
+     "dmg": "1d10+4 (I)",
+     "pen": "3",
+     "clip": "80",
+     "rld": "2 full",
+     "wt": "30 Kg",
+     "avl": "RA",
+     "special": ""
+    }
+   ]
+  ],
+  "52": [
+   [
+    "h",
+    16.1,
+    "Balthios D’Harn, Temple Revelationist"
+   ],
+   [
+    "p",
+    "Balthios D’Harn spent most of his early life ministering to the\ndownhivers of Desoleum, until a mission into the Wastes revealed\nto him the many societies there that existed without the Emperor’s\nWord. Shocked and appalled, Balthios felt a divine calling to the\nbarren wastes, to bring the light to those who wandered\nin darkness. Ever since his epiphany,\nhe has crisscrossed the barren sand\nand rock in an attempt to bring the\nTruth to the scattered peoples of\nthis desolate realm."
+   ],
+   [
+    "p",
+    "His life has been in dire\njeopardy more often than he\ncares to remember, but each\ntime the Emperor has protected\nHis faithful servant, and he has in\nfact brought several of the smaller\ntribes into the Imperial fold.\nWith each minor triumph,\nhowever, he is seen as more\nof a threat by the larger\nnomad clans. Frohrn the\nSlayer, in particular, views\nBalthios as a dangerous\nthreat to the nomadic way of life."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Ceremonial Crozius",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10+4 (I)",
+     "pen": "—",
+     "clip": "—",
+     "rld": "—",
+     "wt": "6 Kg",
+     "avl": "RA",
+     "special": "Balanced, Concussive (2)"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Charm (Fel) +10, Dodge (Ag), Linguistics (High\nGothic) (Int) +20, Scholastic Lore (Imperial Creed)\n+10, Survival (Per) +20\nTalents: Hardy, Hatred (Heretics)"
+   ],
+   [
+    "p",
+    "**Gear:** Ceremonial robes over scavenged flak\narmour, respirator, holy books, censer, sacred\nincense, religious icons"
+   ],
+   [
+    "p",
+    "**Fiery Oratory:** Once per encounter,\nBalthios may make an Ordinary\n(+10) Charm test as a Full Action.\nIf he succeeds, each ally within\n10 metres gains the Hatred\n(Heretics) talent until the end\nof the encounter."
+   ]
+  ],
+  "54": [
+   [
+    "h",
+    16.1,
+    "Jarrik Tyrnel, Trade Sable Smuggler"
+   ],
+   [
+    "p",
+    "Jarrik Tyrnel has been the primary assistant to Golsken Hresk for\nseveral years. Because of his constant, close proximity to the master\nsmuggler, Tyrnel is probably the only person who truly knows\nhow deeply disturbed his superior has become. Tyrnel himself is\nin a hurry to get out of Hive Desoleum with the spoils he took\nfrom the Callers of Sorrow, and his own mental state is further\nagitated by the presence of the xenos artefacts. As the day wears\non and he begins to experience the terrifying visions granted by\nthe xenos artefacts, he becomes more and more manic in his rush\nto be done with the job."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Bolt Pistol",
+     "class": "Pistol",
+     "rng": "30m",
+     "rof": "S/2/–",
+     "dmg": "1d10+6 (E)",
+     "pen": "6",
+     "clip": "10",
+     "rld": "3 Full",
+     "wt": "4 Kg",
+     "avl": "VR",
+     "special": "Tearing"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Hallucinogen Grenade",
+     "class": "Thrown",
+     "dmg": "—",
+     "pen": "0",
+     "wt": "0.5 Kg",
+     "avl": "SC",
+     "special": "Blast (6), Hallucinogenic (2)"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Athletics (S) +10, Awareness (Per) +10, Charm (Fel),\nCommand (Fel), Commerce (Int) +10, Inquiry (Fel) +10, Navigate\n(Surface) (Int) +10\nTalents: Hard Target, Hip Shooting"
+   ],
+   [
+    "p",
+    "**Gear:** Dark clothing with a modest amount of fur trim over light\nflak armour, a diamond ear stud and platinum rings"
+   ],
+   [
+    "p",
+    "**The Power Behind the Throne:** Jarrik Tyrnel’s Disposition\nincreases by 10 and his Personality changes to Confident should\nGolsken Hresk die."
+   ],
+   [
+    "h",
+    16.1,
+    "Adherent Trade Sable Smuggler"
+   ],
+   [
+    "p",
+    "These are the mid-level smugglers, generally unwilling or unable\nto strike out on their own, but sucked into the truly damning trade\nby Hresk. They form the rank and file of the secretive organisation.\nAlthough lacking in experience or initiative, they are more than\ncapable of riding herd over a collection of artefacts from their\npoint of origin to their final destination."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Laspistol",
+     "class": "Pistol",
+     "rng": "30m",
+     "rof": "S/2/–",
+     "dmg": "1d10+2 (E)",
+     "pen": "0",
+     "clip": "30",
+     "rld": "Half",
+     "wt": "1.5 Kg",
+     "avl": "CM",
+     "special": "Reliable"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Shock Maul",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10+6 (I)",
+     "pen": "0",
+     "clip": "—",
+     "rld": "—",
+     "wt": "2.5 Kg",
+     "avl": "SC",
+     "special": "Shocking"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Athletics (S), Awareness (Per), Navigate (Surface) (Int) +10\nTalents: Quick Draw, Double Team"
+   ],
+   [
+    "p",
+    "**Gear:** Impressive, dark clothing over light flak armour, smattering\nof expensive jewellery or an abundance of cheaper gems"
+   ],
+   [
+    "p",
+    "**Courage in Numbers:** So long as there is an trusted ally within 5\nmetres, the Adherent gains the Jaded and Iron Jaw talents."
+   ]
+  ],
+  "55": [
+   [
+    "h",
+    16.1,
+    "Viator Desert Crawler"
+   ],
+   [
+    "p",
+    "One of the most dependable forms of transportation used\nthroughout the Wastes of Desoleum is the boxy, six-wheeled cargo\ntransport knows as the Viator. Often used by the mobile reserve\nof the Involute Cadres in place of the more armoured and durable\nTaurox, the Viator is a common site across the planet. It is the\nvehicle of choice for most smugglers as well when their business\nforces them to travel beyond the relative safety of Desoleum’s hives.\nThese craft are often painted in unassuming shades of dark grey\nthat just happen to blend perfectly into the silicate deserts and the\nstretching shadows of the night."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Viator Desert Crawler",
+     "type": "Wheeled",
+     "armour": {
+      "front": "25",
+      "side": "18",
+      "rear": "14"
+     },
+     "Cruising Speed": "70 Kph",
+     "Tactical Speed": "15 m",
+     "Manoeuvrability": "+0",
+     "Size": "Massive",
+     "Avl": "RA",
+     "Threat": "8",
+     "Carrying Capacity": "10",
+     "Integrity": "25",
+     "crew": "Driver, Commander",
+     "traits": "Enclosed, Rugged, Wheeled"
+    }
+   ],
+   [
+    "h",
+    12.9,
+    "Weapons"
+   ],
+   [
+    "p",
+    "One of the following can be chosen as a Pintle-mounted weapon:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Autocannon",
+     "class": "Heavy",
+     "rng": "300m",
+     "rof": "S/3/–",
+     "dmg": "3d10+8 (I)",
+     "pen": "6",
+     "clip": "40",
+     "rld": "2 full",
+     "wt": "40 Kg",
+     "avl": "VR",
+     "special": "Reliable"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Bolter",
+     "class": "Heavy",
+     "rng": "100m",
+     "rof": "–/3/–",
+     "dmg": "1d10+5 (X)",
+     "pen": "4",
+     "clip": "24",
+     "rld": "1 full",
+     "wt": "7 Kg",
+     "avl": "VR",
+     "special": "Tearing"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Heavy Stubber",
+     "class": "Heavy",
+     "rng": "100m",
+     "rof": "–/–/8",
+     "dmg": "1d10+4 (I)",
+     "pen": "3",
+     "clip": "80",
+     "rld": "2 full",
+     "wt": "30 Kg",
+     "avl": "RA",
+     "special": ""
+    }
+   ],
+   [
+    "p",
+    "**Cargo Mods:** Viators used by the smugglers of the Trade Sable\nhave often been adapted to carry more cargo and fewer passengers.\nThese vehicles often lack comfortable seating for more than four\npassengers and sport racks and cargo strap arrays that can be used\nto affix modular crate systems to the hulls. In these instances,\nhowever, a mounted weapon has its arc of fire reduced to only the\nforward firing arc."
+   ],
+   [
+    "h",
+    16.1,
+    "Child of the Inheritance Proselyte"
+   ],
+   [
+    "p",
+    "The Proselytes are the minions of the higher orders within the cult.\nThe most likely to bear arms in open actions against unbelievers,\nthey are the solid core of the sect, maintaining its equipment\nand supporting the efforts and beliefs of the group through their\nunquestioning zeal and obedience."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Autopistol",
+     "class": "Pistol",
+     "rng": "30m",
+     "rof": "S/–/6",
+     "dmg": "1d10+2 (I)",
+     "pen": "0",
+     "clip": "18",
+     "rld": "1 Full",
+     "wt": "1.5 Kg",
+     "avl": "AV",
+     "special": ""
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Ritual Knife",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10+4 (I)",
+     "pen": "0",
+     "clip": "30",
+     "rld": "1 Ful",
+     "wt": "1 Kg",
+     "avl": "AV",
+     "special": "Toxic (0)"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Linguistics (High Gothic) (Int), Stealth (Ag)\nTalents: Double Team, Hard Target"
+   ],
+   [
+    "p",
+    "**Gear:** Robes, sacred texts written in unbreakable code, jewellery\nmade from bits and pieces of clearly xenos items, small neck-bags\ncontaining 1d5 round bone chips of various sizes"
+   ],
+   [
+    "p",
+    "**Martyrs to the Cause:** When a Child of the Inheritance is reduced\nto zero wounds, he immediately makes a single Standard Attack\nat the closest enemy target but with a –20 penalty on the relevant\nattack test. After this is resolved, he then collapses dead."
+   ]
+  ],
+  "56": [
+   [
+    "h",
+    16.1,
+    "Tech-Priest Iyathson"
+   ],
+   [
+    "p",
+    "Tech-Priest Iyathson is a practitioner of a splinter philosophy\nwithin the Askellian Cult Mechanicus known as the Quaerostori,\nwhose followers seek out stolen or misplaced technology and\nreturn it to the protection of the Omnissiah. Many focus their\nefforts not only on ancient technological miracles vanished from\nmemory many millennia ago, but also on recovering machines or\nschematics lost in recent centuries. Often, such objects are stolen,\nand retrieval requires combat as much as investigation. Some who\nfollow this rare doctrine do so because of data-visions they believe\nthe Omnissiah has granted them; others simply believe it to be the\nmost rational path of worship."
+   ],
+   [
+    "p",
+    "Upon departing Core Theta, where the sect has particular\nsway, particularly devout Quaerostors pledge to recover a specific\nartefact, swearing not to return until they bring this device back\ninto the Omnissiah’s waiting arms. This is how Iyathson came to\nbe prisoner of the Trade Sable. He had followed a string of binaric\nomens that set him to Desoleum on the trail of a particularly\ndangerous item, and he reached the Trade Sable camp only to fall\ninto a cunning ambush laid by Jarrik Tyrnel."
+   ],
+   [
+    "p",
+    "Iyathson is very willing to assist the Acolytes\nshould he be convinced of their loyalty to the\nImperium and especially to the Machine God.\nHowever, his primary goal is to resume his\nsearch for a device known as the oculus ignis.\nHe refuses to share any details about the\nancient item with the Acolytes, save\nthat the extant pattern for the\ndevice on Core Theta became\nirreparably corrupted a mere two\ncenturies ago, and he hopes to\nfind a surviving example of\nthe sacred device somewhere\nin the Wastes. Should the\nGame Master desire, a\nquest to recover and learn\nmore of this mysterious\ndevice can become part\nof a new adventure at\na later time."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Inferno Pistol",
+     "class": "Pistol",
+     "rng": "10m",
+     "rof": "S/–/–",
+     "dmg": "2d10+10 (E)",
+     "pen": "12",
+     "clip": "3",
+     "rld": "1 Full",
+     "wt": "3 Kg",
+     "avl": "NU",
+     "special": ""
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Shock Stave",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10+7 (I)",
+     "pen": "0",
+     "clip": "—",
+     "rld": "—",
+     "wt": "1 Kg",
+     "avl": "RA",
+     "special": "Concussive (2)"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Awareness (Per) +10, Logic (Int) +20, Forbidden Lore\n(Int) (Adeptus Mechanicus), Tech-Use (Int) +20\nTalents: Keen Intuition, Luminen Shock, Mechadendrite Use\n(Utility), Weapon-Tech"
+   ],
+   [
+    "p",
+    "**Traits:** Machine (2), Mechanicus Implants"
+   ],
+   [
+    "p",
+    "**Cybernetics:** Bionic eye (left), bionic leg (right,\n+2 Toughness bonus included in right leg Hit\nLocation), interface port, luminen capacitors\nimplant, utility mechadendrite"
+   ],
+   [
+    "p",
+    "**Gear:** Combi-tool, portable vox (disabled),\none dose of sacred unguents, heavy robes—\nnote that his belongings, including his\nweapons, are locked in Hresk’s office"
+   ],
+   [
+    "p",
+    "**Expert Aid:** Tech-Priest Iyathson excells at\ninstructing others, and grants a +30 bonus\nwhen Assisting on Tech-Use tests."
+   ]
+  ]
+ },
+ "dh2-core-rulebook": {
+  "186": [
+   [
+    "h",
+    16.1,
+    "Respiratory Filter Implant"
+   ],
+   [
+    "p",
+    "These are implanted inside the lungs or involve masses of tubes,\nwires, vox-grills, or other augmetic parts replacing the neck and\nupper chest. The implant sifts out most toxic gases; inhaled\nparticulate matter is also filtered, making breathing easier in heavily\npolluted atmospheres. This implant grants the user a +20 bonus to\nresist inhaled poisons, gas weapons, or atmospheric toxins."
+   ],
+   [
+    "h",
+    16.1,
+    "Scribe-tines"
+   ],
+   [
+    "p",
+    "The hand and lower forearm are replaced with specialised and\nsensitive tools ideal for manipulating parchment, autoscribing,\ndataslate tuning, and other efforts to record and preserve\ninformation. While somewhat disquieting in appearance, they are\nviewed with favour by hive-world scholars and lexmechanics. This\nimplant gives the user a +10 bonus to all Lore skill tests."
+   ],
+   [
+    "h",
+    16.1,
+    "Subskin Armour"
+   ],
+   [
+    "p",
+    "Thin carapace plating is inserted under the skin in various locations,\ngiving the user added protection against damage. While not as\nimpressive as most augmentations and sometimes uncomfortable,\nsubskin armour is very reliable. This implant adds +2 Armour\npoints to the Arms, Body, and Legs locations, which stacks with\nany other Armour points for these locations."
+   ],
+   [
+    "h",
+    16.1,
+    "Synthmuscle"
+   ],
+   [
+    "p",
+    "Ropey strands of vat-grown muscle tissue, thick with slurried\nnutrients and laced with flakweave, are woven into existing muscle\ngroups, granting increased strength of varying levels. This implant\ngrants the Unnatural Strength (1) trait; Best craftsmanship grafts\ninstead grant the Unnatural Strength (4) trait but also impose a –10\npenalty on Agility tests due to the newly misshapen and unnatural\nbody form."
+   ],
+   [
+    "h",
+    16.1,
+    "Vocal Implant"
+   ],
+   [
+    "p",
+    "This implant is usually found with those who use their voice\nto project commands or proclamations, such as Ecclesiarchy\nPreachers or Adeptus Arbites Crowd Dispersal Officers. This\nimplant works to amplify the vocal cords to an inhuman range in\norder to shout commands over the noise of a raging battle, and\ncounts as using a laud hailer."
+   ],
+   [
+    "h",
+    16.1,
+    "Volitor Implant"
+   ],
+   [
+    "p",
+    "The subject has cranial surgery to implant neural receptors and\nartificial nerve routing, and can be compelled not to reveal a\ncertain item of information, remain within a set area, or perform a\nspecific task. If the subject attempts—or is forced—to counter this\ncompulsion, his brain shuts down into unconsciousness, or even\ndeath for some severe volitor patterns."
+   ],
+   [
+    "h",
+    23.6,
+    "Vehicles and Mounts"
+   ],
+   [
+    "p",
+    "“Plating looks thick enough. It comes with the pintle-mounted heavy\nstubber, correct?”\n–Overheard in a Desoleum bazaar\nhe investigation and elimination of heresy often requires\nextensive travel, not only through huge manufactorums\nor hab districts but often across wide vistas or continents\nto other hives or remote locations. Vehicles and other modes of\nplanetary transportation, including living steeds, become necessary\nin such times, but they can also offer Acolytes greater speed and\nfirepower in their quests. The following section describes how\nthese are used in DARK HERESY, including some common versions\nfound across the Askellon sector. Like weapons and armour, these\nrepresent only a fraction to be found, as each world and locale is\nsure to have unique mechanical and living modes of transport."
+   ],
+   [
+    "h",
+    19.3,
+    "Types"
+   ],
+   [
+    "p",
+    "Within DARK HERESY, there are six types of vehicle and mounts:"
+   ],
+   [
+    "p",
+    "•Tracked: While wheeled tyres are easy to manufacture and\nreplace, many Imperial war machines make use of massive,\ngrinding treads instead. Tracks allow a vehicle to barrel\nforward through difficult terrain without losing traction,\nand are much more resilient to small arms rounds. Unless\notherwise noted, vehicles with this trait must remain on the\nground at all times while moving."
+   ],
+   [
+    "p",
+    "•Wheeled: The wheel is one of humanity’s most versatile\ninventions, and many vehicles still benefit from the means\nof transport it provides. Wheeled vehicles are also easier to\nrepair than their more resilient tracked counterparts; replacing\na damaged wheel takes far less time and expertise in the ways\nof the machine spirits than resetting a fouled set of treads.\nUnless otherwise noted, vehicles with this trait must remain\non the ground at all times while moving."
+   ],
+   [
+    "p",
+    "•Skimmers: These vehicles hover over the ground, floating\nfrom place to place as their whirring engines stir up the dust\nbelow. Thanks to their ability to defy gravity, Skimmers can be\nextremely fast and nimble, though they also tend to be more\nfragile than ground-based vehicles."
+   ],
+   [
+    "p",
+    "•Walkers: This vehicle’s motive systems are not wheels or treads,\nbut legs. Whether these be of steel, grafted synthmuscle, or\neven natural flesh and blood, this vehicle moves more like a\ncreature than a standard vehicle. Walkers are typically not as\nfast as Wheeled or Tracked vehicles, but are often more agile\nand more capable of negotiating difficult terrain."
+   ],
+   [
+    "p",
+    "•Aircraft: These use the aerodynamic principles of lift and\npowerful engines to remain aloft. They can range from exotic\nflying mounts to air superiority fighters like the Imperial\nNavy Thunderbolt."
+   ],
+   [
+    "p",
+    "•Spacecraft: These vehicles are capable of travelling through\nthe cold vacuum of space. Although this vehicle trait does\nnot include the massive, kilometres-long Imperial starships, it\ndoes include various kinds of smaller craft that these mighty\nvessels employ, including Aquila landers, Arvus lighters, and\nFury interceptors."
+   ]
+  ],
+  "187": [
+   [
+    "h",
+    19.3,
+    "Vehicle Speeds"
+   ],
+   [
+    "p",
+    "In DARK HERESY, vehicles have two different modes of movement:"
+   ],
+   [
+    "p",
+    "•Cruising Speed: A vehicle’s Cruising Speed represents how\nfast a vehicle moves when it is travelling long distances and is\ntherefore mostly relevant to narrative time. This speed is also\nused for high-speed situations, such as chases."
+   ],
+   [
+    "p",
+    "•Tactical Speed: A vehicle’s Tactical Speed represents how fast\na vehicle moves in situations that require skilful handling, or\nwhen the vehicle is operating in a limited or specific area such\nas a narrow canyon or small field. This is not the vehicle’s\nfull speed, but an abstraction of the distance it can move\ntaking into account turns, acceleration, driver distractions, and\nterrain. Vehicles use Tactical Speed during structured time."
+   ],
+   [
+    "h",
+    16.1,
+    "Manoeuvrability"
+   ],
+   [
+    "p",
+    "Much of a vehicle’s manoeuvring depends on the skill of the\ndriver, but some vehicles are innately more manoeuvrable than\nothers. An Eldar Falcon grav-tank is extremely fast and nimble,\nable to duck and weave to avoid enemy fire, whereas a Leman\nRuss Demolisher is a ponderous leviathan of armour and is more\nlikely to plough straight through a hab block than go around\nit. A vehicle’s Manoeuvrability is a representation of how well a\nvehicle responds to the commands of its driver or crew. This is\nrepresented by the vehicle’s Manoeuvrability value, which provides\na modifier (either positive or negative) to the driver’s Operate skill\nwhile operating said vehicle. The vehicle’s type can also play a part\nin how manoeuvrable a vehicle is, as can some vehicle traits. These\nare noted where applicable."
+   ],
+   [
+    "h",
+    16.1,
+    "Crew and Carrying Capacity"
+   ],
+   [
+    "p",
+    "Many vehicles are designed primarily to carry passengers, either as\ncivilian worker transports or military armoured personnel carriers\nused to ferry soldiers into combat. Even non-transport vehicles\ncan have large crew complements; the Leman Russ battle tank can\nhave up to six crew at any given time. Other vehicles, such as the\nnimble Sentinel scout walker, only have room for one."
+   ],
+   [
+    "p",
+    "All vehicles have a crew rating that lists both how many crew\na vehicle may have at its maximum, as well as what positions\nthose crew must fill (e.g. driver, gunner, sponson gunner, etc.).\nSome vehicles also have a Carrying Capacity to represent their\nability to transport additional personnel outside of their regular\ncrew complement. Carrying Capacity is always looked at in terms\nof standard-sized humans, and the GM should be sure to keep the\nvehicle’s total Carrying Capacity in mind should larger beings (like\nOgryn) or smaller constructs (like servo-skulls) find themselves\nneeding transport. The Chimera armoured transport, for example,\nhas a Carrying Capacity of 12, indicating that twelve standard-\nhuman-sized people can be transported within the vehicle along\nwith the crew."
+   ],
+   [
+    "h",
+    16.1,
+    "Facings and Integrity"
+   ],
+   [
+    "p",
+    "All vehicles have facings, used to determine how many Armour\npoints (see page 255) an attacker must overcome. They also\ndetermine the Firing Arcs of some weapons, especially Fixed and\nHull-Mounted weaponry. There are four facings:"
+   ],
+   [
+    "p",
+    "•Front: Represented by a 90° arc to the front of the vehicle,\nany attacks made within this arc strike a vehicle’s Front facing\nand is applied to the Armour points (AP) there."
+   ],
+   [
+    "p",
+    "•Rear: Represented by a 90° arc to the Rear of the vehicle, any\nattacks made within this arc strike a vehicle’s Rear facing and\nis applied to the AP there."
+   ],
+   [
+    "p",
+    "•Left Side/Right Side: Both of these locations are represented\nby 90° arcs, and while most vehicles have the same number of\nArmour points on their left and right side, it is important to\ndistinguish between the two. A vehicle that has a weapon on\nits Right Side facing but not its Left Side facing cannot suffer\ndamage to that weapon if attacked from the opposite facing.\nVehicles also have an integrity value, representing how much\ndamage a vehicle can sustain before exploding into ruin. See page\n255 for more information on vehicle integrity."
+   ],
+   [
+    "h",
+    19.3,
+    "Weapons, Weapon Mounting,"
+   ],
+   [
+    "h",
+    19.3,
+    "and Firing Arcs"
+   ],
+   [
+    "p",
+    "Most vehicles in the Imperium are armed, ranging from the heavy\nstubbers on many civilian autocarriages to the massive volcano\ncannons mounted on Shadowsword super-heavy tanks. All vehicle\nweapon entries include the statistics for the weapon, which crew\nmember controls the weapon, and also what Weapon Mounting\nthe weapon has. A weapon’s mounting determines its fire arc. Each\ntype of weapon mounting may also have additional rules."
+   ],
+   [
+    "p",
+    "There are five main types of weapon mountings:"
+   ],
+   [
+    "p",
+    "•Fixed: These weapons are embedded within the hull of a\nvehicle and cannot turn. They might have a limited vertical\ntraversal ability, but otherwise only fire directly ahead; to turn\nthe gun from left to right, the vehicle itself must move."
+   ],
+   [
+    "p",
+    "•Hull: These are similar to Fixed weapons in that they have a\nlimited range of movement, but can move from left to right as\nwell as up and down. A Hull weapon has a 45° fire arc from\nthe facing the weapon is mounted."
+   ],
+   [
+    "p",
+    "•Turret: Turret-mounted weapons are often placed high on\na vehicle on top of its hull to give them the greatest line of\nsight in as many directions as possible. A Turret weapon\nhas a 360° fire arc, and only the vehicle itself can block this\narc (e.g., a vehicle with multiple turrets would find that the\nfire arc of one turret blocks the other turret, or the vehicle\nitself depending on its shape). Turrets cannot turn to face\ndirections instantaneously, and thus it takes a Half Action\nfor every full 180° that a turret needs to turn. The GM and\nthe players should always be aware of which direction their\nturrets are facing, as this can be important for Critical damage.\nAdditionally, due to their heavier armour, turrets treat all hits\nto them as hits to the Front facing, regardless of the direction\nthe attack came from in relation to the turret’s current facing\n(see Table 7–28 Vehicle Hit Locations on page 254)."
+   ]
+  ],
+  "188": [
+   [
+    "p",
+    "•Sponson: Sponson-mounted weapons are often used\ndefensively on the flanks—and sometimes even the rear—of a\nvehicle, whilst the vehicle’s main weapon continues its assault\nupon the enemy. A Sponson weapon has a 180° fire arc from\nthe facing the weapon is mounted (e.g. a Sponson-mounted\nWeapon on a vehicle’s Left Side facing has a 180° Fire Arc\nto the left of the vehicle). Walkers, unless specified otherwise,\ntreat all their weapons as Sponson-mounted, specifically a\nSponson mounting that gives them a 180° Fire Arc to the\nWalker’s Front facing. This is to represent the fact that most\nWalkers have the ability to twist their torsos or even move\ntheir arms independently of its main body in much the same\nway as a normal human does."
+   ],
+   [
+    "p",
+    "•Pintle: These are usually optional or additional weapons\nbolted onto turret rings or placed in areas where spare crew or\neven passengers can use them. They are usually comparatively\nlight weapons, such as heavy stubbers, and are used to defend\nthe vehicle in much the same way as Sponson weaponry.\nUnlike the other mounted weaponry, Pintle weapons do not\nautomatically have a crew member assigned to them. Instead,\nthey can be fired by anyone who can realistically reach one\nduring his turn, or who reached one in a previous turn.\nPintle weapons usually have a 360° fire arc, as they are often\nmounted on the highest point of a vehicle, but there are\nexceptions to this and the GM should be aware of what might\nblock a Pintle weapon’s fire arc."
+   ],
+   [
+    "h",
+    19.3,
+    "Vehicle Traits"
+   ],
+   [
+    "p",
+    "Much like characters, vehicles possess traits that modify their base\nrules, granting them new abilities or setting new limitations on\nthe feats they can be used to perform. These traits include various\nmeans of locomotion, and also include other characteristics."
+   ],
+   [
+    "h",
+    16.1,
+    "Amphibious"
+   ],
+   [
+    "p",
+    "The vehicle has additional waterproofing, sealed fuel lines, or is\njust simply resistant to water. Amphibious vehicles treat bodies of\nwater as open ground."
+   ],
+   [
+    "h",
+    16.1,
+    "Bike"
+   ],
+   [
+    "p",
+    "The smallest sub-type of vehicles, bikes take many different\nforms, from the iron steeds ridden by the Adeptus Astartes, to the\nnimble darts of the Eldar, right through to the smoke-belching\ncontraptions favoured by the Orks. Bikes follow all the standard\nrules for vehicles and are treated as having the Open-Topped trait.\nHowever, due to their size and lower profiles, in melee characters\nattacking a vehicle with the Bike trait can choose between the rider\nand the vehicle without needing to make a Called Shot. Bikes are\nusually Wheeled vehicles, but can also be Skimmers or Tracked.\nThey cannot make Ram! actions due to their light construction."
+   ],
+   [
+    "h",
+    16.1,
+    "Bred for War"
+   ],
+   [
+    "p",
+    "The mount is used to the rigours of combat and the din of battle,\nand thus automatically passes all Willpower tests to avoid fleeing\ndue to the Bestial trait. Vehicles without the Living trait cannot\npossess this trait."
+   ],
+   [
+    "h",
+    16.1,
+    "Daemonic Possession"
+   ],
+   [
+    "p",
+    "Thanks to the bound daemonic essence that drives it, a vehicle with\nthe Daemonic Possession trait does not require a pilot or gunners\nto function. Instead, the vehicle uses its own characteristics profile\non all necessary tests. Essentially, a vehicle with this trait is its\nown pilot and gunner. This trait allows a vehicle to fire all of its\nweapons as a part of a single attack action as though each weapon\nhad its own gunner. A vehicle with this trait can make melee\nattacks if it is armed with a melee weapon and adjacent to a viable\ntarget. In addition, a Possessed vehicle that suffers any Critical\ndamage that results in damage to the crew ignores these effects.\nThe vehicle itself can still suffer Critical Effects from these results,\nbut any damage that would be inflicted upon the crew is ignored."
+   ]
+  ],
+  "190": [
+   [
+    "h",
+    16.1,
+    "Ramshackle"
+   ],
+   [
+    "p",
+    "The vehicle’s construction methods are so haphazard that it is both\nmore fragile than regular vehicles, yet at the same time has many\nmore redundant and jury rigged systems, making the vehicle easier\nto repair. When rolling Righteous Fury (see page 227) against\na vehicle with the Ramshackle vehicle trait, roll 1d10 rather than\n1d5. The vehicle takes twice the usual damage against itself when\nattempting a Ram! action against another vehicle, building, or\nsomething equally solid. Repairing a vehicle with the Ramshackle\nvehicle trait takes half the listed time, and tests to implement these\nrepairs gain a +20 bonus. Damaged vehicles with the Ramshackle\nvehicle trait are always treated as Lightly Damaged, unless they are\nsuffering from Critical damage."
+   ],
+   [
+    "h",
+    16.1,
+    "Reinforced Armour"
+   ],
+   [
+    "p",
+    "The vehicle’s armour and vital locations have been internally\nreinforced with additional layers of ceramite and adamantine.\nVehicles with the Reinforced Armour vehicle trait that receive\nCritical damage halve the total (rounding up) and then apply the\nresult. This ability does not affect rolls on the Vehicle Critical\nEffects tables caused by Righteous Fury."
+   ],
+   [
+    "h",
+    16.1,
+    "Rugged"
+   ],
+   [
+    "p",
+    "Robust power systems, modular armour plates, and redundant fuel\nsystems can make a vehicle far easier to repair, saving time and\nresources and allowing the vehicle to be put back into the field far\nmore quickly than other designs. All Repair tests made to repair a\nvehicle with the Rugged trait gain a +20 bonus."
+   ],
+   [
+    "h",
+    16.1,
+    "Skimmer"
+   ],
+   [
+    "p",
+    "The following rules apply to a vehicle with the Skimmer trait:"
+   ],
+   [
+    "p",
+    "•It moves roughly 2 metres above the ground at all times, in\nmuch the same way as people and creatures with the Hoverer\ntrait, but can adjust that height slightly when moving over\nground-based obstacles. Skimmers can also move to Low\nAltitude, as described in the rules for Flying on page 249."
+   ],
+   [
+    "p",
+    "•It ignores all forms of difficult terrain (except those deemed\nappropriate by the GM)."
+   ],
+   [
+    "p",
+    "•It gains a +10 bonus on all tests involving Manoeuvrability."
+   ],
+   [
+    "p",
+    "•A Skimmer is not a true aircraft and therefore cannot fly at\nany significant altitude. Nevertheless, a sudden loss in motive\npower can be catastrophic as it ploughs into the ground, often\nat great speed. Skimmers follow special rules for Crashing,\nwhich are described on page 256."
+   ],
+   [
+    "p",
+    "•It can make use of the Ram! action (see page 252), but if the\nOperate test is failed, it is treated as having instead Crashed\ninto its target (see page 255 for the full rules for Crashing)."
+   ],
+   [
+    "p",
+    "•A Skimmer is often far more difficult to hit in melee combat\nthan its ground-based counterparts, and thus all Weapon Skill\ntests made to attack it in melee suffer a –10 penalty."
+   ],
+   [
+    "p",
+    "•It can turn as many times as desired when moving, regardless\nof how far it moves."
+   ],
+   [
+    "h",
+    16.1,
+    "Tracked Vehicle"
+   ],
+   [
+    "p",
+    "The following rules apply to a Tracked vehicle:"
+   ],
+   [
+    "p",
+    "•It suffers a –10 penalty to all tests involving Manoeuvrability."
+   ],
+   [
+    "p",
+    "•Vehicles with the Tracked vehicle trait gain a +10 bonus to all\ntests involving difficult terrain."
+   ],
+   [
+    "p",
+    "•To represent its more robust nature, whenever a vehicle with\nthe Tracked vehicle trait suffers Critical damage to its Motive\nSystems that results in the vehicle being slowed, the result\nof the roll to determine how much Tactical Speed is lost is\nhalved (rounded down)."
+   ],
+   [
+    "p",
+    "•The motive systems of vehicles with this trait are often more\ncomplex than simple wheeled mechanisms, and therefore\nrepairing Critical damage to the vehicle’s Motive Systems, as\nwell as any lasting Motive System damage (such as Motive\nSystems Damaged, Motive Systems Crippled, etc.) takes twice\nas long as normal (see Repairing Vehicles on page 257)."
+   ],
+   [
+    "h",
+    16.1,
+    "Walker"
+   ],
+   [
+    "p",
+    "The following rules apply to a vehicle with the Walker trait:"
+   ],
+   [
+    "p",
+    "•It is able to ignore many types of difficult terrain due to\nits sure-footed and agile limbs. It treats conditions such as\nrockslides, tank traps, fallen trees, and basic rubble and ruins\nas open ground. It is up to the GM to determine what other\ntypes of terrain a walker can ignore."
+   ],
+   [
+    "p",
+    "•It cannot make use of the Ram! action, but if it has a melee\nweapon, it can make a Charge action (using the operator’s\nWeapon Skill) instead."
+   ],
+   [
+    "p",
+    "•Far more combat capable than most other vehicle types, a\nwalker (or rather its pilot) is better able to turn to face its\nopponents in the midst of a melee. It can turn to face its\nmelee opponents at the end of its turn as a Free Action (this\ndoes not count as a form of movement). It should always\nbe clear to the GM and the players which direction it is\nfacing for the purposes of working out which armour value\nits opponents must attempt to penetrate, as well as which\ndirection the walker may make its attacks."
+   ],
+   [
+    "p",
+    "•It may turn as many times as it likes when moving, regardless\nof how far it moved."
+   ],
+   [
+    "h",
+    16.1,
+    "Wheeled Vehicle"
+   ],
+   [
+    "p",
+    "The following rules apply to a Wheeled vehicle:"
+   ],
+   [
+    "p",
+    "•It suffers a –20 penalty to all tests involving difficult terrain."
+   ],
+   [
+    "p",
+    "•It gains a +10 bonus to all tests involving Manoeuvrability."
+   ],
+   [
+    "p",
+    "•Wheeled Vehicles are extremely difficult to control once\nthey suffer serious damage to their motive systems; the loss\nof even one wheel can make even the most experienced of\ndrivers struggle to keep the vehicle moving in a straight line,\nespecially in the heat of combat. Vehicles with the Wheeled\nVehicle trait suffer Motive Systems Critical damage as normal,\nbut once any such damage has been taken, all forms of\nmovement require Operate tests, and all tests related to the\nvehicle’s Manoeuvrability, are made at a –10 penalty."
+   ],
+   [
+    "p",
+    "•Wheeled mechanisms are generally far less complex than\nthose belonging to tracked vehicles. Repairing Critical\ndamage to the vehicle’s Motive Systems, as well as any lasting\nMotive System damage (such as Motive Systems Damaged,\nMotive Systems Crippled, etc.) takes half as long as normal\n(see page 259)."
+   ]
+  ],
+  "191": [
+   [
+    "h",
+    19.3,
+    "Sample Vehicles"
+   ],
+   [
+    "p",
+    "There are endless types of vehicles in highly-mechanised areas\nwithin Hive Desoleum, and even more unconsecrated patterns\nfound in its remote or unlawful regions as well. The wastelands\nsurrounding the hive also host numerous riding beasts as well,\nin reaches where technology is scarce or unreliable. Below is a\nsampling of common forms found on Desoleum, though Acolytes\nare sure to find more in their adventures. Threat values (see page\n382) are also included for use in NPC balancing; see page 380\nfor information on NPC profile presentation."
+   ],
+   [
+    "h",
+    16.1,
+    "Glassteed"
+   ],
+   [
+    "p",
+    "Found in the wastelands outside the Desoleum hives, glassteeds\nare tall, elegant quadrupeds that appear more crystalline than\norganic. Many scholars assume them to be mutated remainders\nof the ancient wars on the planet. They are well-adapted to the\nirradiated plains, and can survive for long periods with little or no\nfood or water through unknown means. Though not as durable as\nother mounts, they are sure-footed and fast, and many archaeotech\nexplorers favour them ahead of mechanical vehicles. Some can\neven be found in the hive itself, where they are ridden as part\nof elaborate bond-renewal rituals or serve as display creatures in\nexotic collections."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Glassteed",
+     "type": "Walker",
+     "armour": {
+      "front": "8",
+      "side": "8",
+      "rear": "8"
+     },
+     "Cruising Speed": "30 Kph",
+     "Tactical Speed": "5 m",
+     "Manoeuvrability": "+25",
+     "Size": "Enormous",
+     "Avl": "rA",
+     "Carrying Capacity": "0",
+     "Integrity": "20",
+     "Threat": "3",
+     "crew": "Driver",
+     "traits": "Living, open-Topped, Walker"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Dagger Teeth",
+     "class": "mElEE",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10 + 4 (r)",
+     "pen": "1",
+     "clip": "—",
+     "rld": "—",
+     "wt": "—",
+     "avl": "—",
+     "special": "—"
+    }
+   ],
+   [
+    "p",
+    "**Traits:** Natural Weapons (Dagger Teeth), Quadruped, Resistance\n(Poisons, Radiation)"
+   ],
+   [
+    "h",
+    16.1,
+    "Hectin Autocarriage"
+   ],
+   [
+    "p",
+    "A somewhat common Desoleum civilian vehicle, the Hectin is\noften used to carry personages not suited to the normal transport\nmethods, moving them across the lanes and habways of the hive\nlevels in relative safety. Most have enclosed passenger areas, but\nsome lesser-quality or converted models feature open areas in the\nrear. They are also seen outside the hives, racing to drop points or\nroaring away from pursuing Sanctionaries."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Hectin",
+     "type": "Wheeled",
+     "armour": {
+      "front": "15",
+      "side": "10",
+      "rear": "8"
+     },
+     "Cruising Speed": "70 Kph",
+     "Tactical Speed": "15 m",
+     "Manoeuvrability": "+10",
+     "Size": "Enormous",
+     "Avl": "rA",
+     "Threat": "5",
+     "Carrying Capacity": "5",
+     "Integrity": "20",
+     "crew": "Driver",
+     "traits": "Enclosed, rugged, Wheeled"
+    }
+   ],
+   [
+    "p",
+    "**Gang Wheels:** Any Hectin can replace its Enclosed trait with\nOpen-Topped, increasing the Carrying Capacity to 8."
+   ],
+   [
+    "p",
+    "**Hectins from the Dawn:** Ancient and rare Hectin models use anti-\ngrav technology. This variant replaces the Wheeled trait with the\nSkimmer trait, and alters the Availability to Unique (–60)."
+   ],
+   [
+    "p",
+    "**Weapons:** None. If Open-Topped, the Hectin can be upgraded to\ncarry any separately acquired Basic weapon to be Pintle-mounted\non the chassis."
+   ],
+   [
+    "h",
+    16.1,
+    "Veloxic Bike"
+   ],
+   [
+    "p",
+    "A common sight in the mid-levels of Hive Desoleum, the Veloxic\nfeatures an oversized, roaring engine that heralds its arrival. It has\nexcellent handling, a must in the hive’s crowded areas. Many have\nmade their way to lower levels, where gangs use them for sport or\ncombat, often both."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Veloxic",
+     "type": "Wheeled",
+     "armour": {
+      "front": "8",
+      "side": "8",
+      "rear": "8"
+     },
+     "Cruising Speed": "90 Kph",
+     "Tactical Speed": "35 m",
+     "Manoeuvrability": "+20",
+     "Size": "hulKing",
+     "Avl": "AV",
+     "Carrying Capacity": "0",
+     "Integrity": "10",
+     "Threat": "4",
+     "crew": "Driver",
+     "traits": "Bike, Wheeled"
+    }
+   ],
+   [
+    "p",
+    "**Passenger:** A Veloxic can also carry 1 passenger, but while doing\nso the Manoeuvrability is decreased to +10.\nArmed Bikers: Converted Veloxic bikes found in lower levels can\nmount a single autogun that can fire in the forward arc. This alters\nthe Availability to Scarce."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Autogun",
+     "class": "BAsic",
+     "rng": "100m",
+     "rof": "s/3/–",
+     "dmg": "1d10 + 3 (i)",
+     "pen": "0",
+     "clip": "30",
+     "rld": "1 full",
+     "wt": "5 Kg",
+     "avl": "AV",
+     "special": "—"
+    }
+   ]
+  ],
+  "192": [
+   [
+    "h",
+    16.1,
+    "Chimera Armoured Transport"
+   ],
+   [
+    "p",
+    "A commonly-used military vehicle, the Chimera is found on\nbattlefields across the galaxy, where it acts as the mainstay Imperial\nGuard personnel carrier. Each features a hull-mounted gun along\nwith a turret-mounted weapon, both designed to soften up foes\nbefore the passengers attack. Its ancient design is versatile enough\nto act as the basic chassis for a number of other tanks, and many\nother Imperial agencies such as the Adeptus Arbites use it as well.\nThe Desoleum Involute Cadres use them in combat training in the\nsurrounding wastelands. In especially violent uprisings, Chimeras\ncan also be found inside the hive, eradicating all those who would\ndisturb the bonded order."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Chimera",
+     "type": "Tracked",
+     "armour": {
+      "front": "30",
+      "side": "22",
+      "rear": "16"
+     },
+     "Cruising Speed": "70 Kph",
+     "Tactical Speed": "15 m",
+     "Manoeuvrability": "+0",
+     "Size": "mAssiVE",
+     "Avl": "Er",
+     "Carrying Capacity": "12",
+     "Integrity": "35",
+     "Threat": "30",
+     "crew": "Commander (Turret), Driver, gunner (Hull Weapon)",
+     "traits": "Amphibious, enclosed, rugged, tracked"
+    }
+   ],
+   [
+    "h",
+    12.9,
+    "Weapons"
+   ],
+   [
+    "p",
+    "One turret-mounted weapon (choose one of the following):"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Multilaser",
+     "class": "VEhiclE",
+     "rng": "150m",
+     "rof": "–/–/5",
+     "dmg": "2d10 + 10 (E)",
+     "pen": "2",
+     "clip": "100",
+     "rld": "2 full",
+     "wt": "35 Kg",
+     "avl": "Vr",
+     "special": "Reliable"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Heavy Bolter",
+     "class": "hEAVy",
+     "rng": "150m",
+     "rof": "–/–/6",
+     "dmg": "1d10 + 8 (X)",
+     "pen": "5",
+     "clip": "60",
+     "rld": "2 full",
+     "wt": "40 Kg",
+     "avl": "Vr",
+     "special": "Tearing"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Autocannon",
+     "class": "hEAVy",
+     "rng": "300m",
+     "rof": "s/3/–",
+     "dmg": "3d10 + 8 (i)",
+     "pen": "6",
+     "clip": "40",
+     "rld": "2 full",
+     "wt": "40 Kg",
+     "avl": "Vr",
+     "special": "Reliable"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Heavy Flamer",
+     "class": "hEAVy",
+     "rng": "90m",
+     "rof": "s/2/4",
+     "dmg": "1d10 + 5 (E)",
+     "pen": "4",
+     "clip": "20",
+     "rld": "2 full",
+     "wt": "45 Kg",
+     "avl": "rA",
+     "special": "Flame, spray"
+    }
+   ],
+   [
+    "p",
+    "One hull-mounted weapon (choose one of the following):"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Heavy Bolter",
+     "class": "hEAVy",
+     "rng": "150m",
+     "rof": "–/–/6",
+     "dmg": "1d10 + 8 (X)",
+     "pen": "5",
+     "clip": "60",
+     "rld": "2 full",
+     "wt": "40 Kg",
+     "avl": "Vr",
+     "special": "Tearing"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Heavy Flamer",
+     "class": "hEAVy",
+     "rng": "90m",
+     "rof": "s/2/4",
+     "dmg": "1d10 + 5 (E)",
+     "pen": "4",
+     "clip": "20",
+     "rld": "2 full",
+     "wt": "45 Kg",
+     "avl": "rA",
+     "special": "Flame, spray"
+    }
+   ],
+   [
+    "p",
+    "The Chimera may take one Pintle-mounted weapon mounted atop\nthe turret (choose one of the following):"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Storm Bolter",
+     "class": "BAsic",
+     "rng": "90m",
+     "rof": "s/2/4",
+     "dmg": "1d10 + 5 (X)",
+     "pen": "4",
+     "clip": "60",
+     "rld": "full",
+     "wt": "9 Kg",
+     "avl": "Er",
+     "special": "Storm, tearing"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Heavy Stubber",
+     "class": "hEAVy",
+     "rng": "100m",
+     "rof": "–/–/8",
+     "dmg": "1d10 + 4 (i)",
+     "pen": "3",
+     "clip": "80",
+     "rld": "2 full",
+     "wt": "30 Kg",
+     "avl": "Er",
+     "special": "—"
+    }
+   ],
+   [
+    "p",
+    "Passenger Weaponry: A Chimera has several firing ports running\nalong its flanks (3 per side) through which passengers can fire\npersonal weapons (Basic or Pistol only). These may be replaced\nwith mounted lasguns, also for passenger use. Passengers can also\nuse the large hatch on top of the hull as a method of entry and\nexit as well as a firing point (if the Chimera is stationary, Heavy\nweapons can also be used)."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Lasgun",
+     "class": "BAsic",
+     "rng": "100m",
+     "rof": "s/3/–",
+     "dmg": "1d10 + 3 (E)",
+     "pen": "0",
+     "clip": "60",
+     "rld": "1 full",
+     "wt": "4 Kg",
+     "avl": "cm",
+     "special": "Reliable"
+    }
+   ]
+  ],
+  "193": [
+   [
+    "p",
+    "ertain humans are born with the innate ability to access the\npower of the Warp, drawing on it to achieve an array of\nimpossible feats. These individuals, gifted or cursed, might\nbe called witches, shamans, necromancers, wyrds, or any number\nof terms according to local custom, but are most commonly\nknown as psykers."
+   ],
+   [
+    "p",
+    "Most psykers first exhibit their unnatural powers at a young\nage, but psychic ability can also reveal itself later in life. In many\ncases, they first manifest powers when under great duress or threat;\nthis is particularly true for those who discover their abilities at a\nmore advanced age."
+   ],
+   [
+    "p",
+    "Psykers evince a bewildering array of abilities, for the source of\ntheir power is bound to no law or rule. Indeed, the Warp-spawned\npowers of psykers can break the very laws of physics: defying\ngravity, creating flame from nothing, and halting bolter rounds\nin mid-air. This power does not come without a price, however.\nThe Warp is unpredictable, and home to malign intelligences and\nbeings drawn to the soul-light of a psyker, like ravenous moths to\na luminous morsel."
+   ],
+   [
+    "h",
+    23.6,
+    "Psykers in the Imperium"
+   ],
+   [
+    "p",
+    "“Watch him carefully, and keep your pistol ready in case he goes wrong.”\n–Overheard near Keppler Jaq, Primaris Psyker\nsykers are both vital to the Imperium’s survival and\namongst its greatest threats. The Warp entities that are\ndrawn to psykers are, without exception, hostile toward\nmankind and almost always extraordinarily dangerous as well.\nMany of these beings, including Daemons and the dreaded\nEnslavers, seek to use psykers to gain entrance to the material\nuniverse, from possessing the psyker to literally reshaping his body\ninto a grotesque gateway to the hellish otherworld of the Warp.\nEven aside from these threats, psykers possess great powers that\npose a terrible danger; a psyker who is not under the Imperium’s\ncontrol might turn his powers against it. Such rogue psykers can\nbe extremely difficult for ordinary Enforcers—and even military\nforces—to contain. Even those of a seemingly benign nature can\nbe overcome with their power and destroy all around them with\nuncontrolled Warp-energies."
+   ]
+  ]
+ },
+ "dh2-enemies-without": {
+  "55": [
+   [
+    "h",
+    19.3,
+    "New Vehicles"
+   ],
+   [
+    "p",
+    "In their efforts to enact their master’s wishes, Acolytes must move\nacross the worlds of Askellon in all manner of craft. So too do\ntheir enemies, such as Faceless Traders who hide in the shadows,\nmoving proscribed xenos artefacts across the sector by any method\nthey can afford."
+   ],
+   [
+    "h",
+    16.1,
+    "Aircraft in Dark Heresy"
+   ],
+   [
+    "p",
+    "Piloting an aircraft is significantly more complex than driving a\nground vehicle. Many pilots can spend years in perfecting the art\nof aerial manoeuvres and learning how to push their machines to\nthe limits. The following rules provide the means for using aircraft\nin Dark Heresy."
+   ],
+   [
+    "p",
+    "Flying uses the same rules for driving ground vehicles (see\npage 250 of the Dark Heresy Core Rulebook). Flying vehicles\nuse Altitudes as described on page 249 of the Dark Heresy Core\nRulebook (Low, High), with an Altitude of Ground below that\nof Low for takeoff and landing. If a flyer also has the Skimmer\nvehicle trait, then it can also fly at the Hovering Altitude. If noted\nin its rules, a flyer can also venture above High Altitude into the\nnew Altitude of Orbital and enter the airless space surrounding a\nplanetary body."
+   ],
+   [
+    "h",
+    12.9,
+    "New Vehicle Trait: Flyer"
+   ],
+   [
+    "p",
+    "The following rules apply to a vehicle with the Flyer vehicle trait:"
+   ],
+   [
+    "p",
+    "•\tFlyers must move at least their Tactical Speed every turn; a\nflyer moving less than this descends by one level of Altitude\nat the start of the pilot’s turn."
+   ],
+   [
+    "p",
+    "•\tAs a general rule, a flyer can only turn 45° (instead of 90°)\neach time it moves its own length in distance. It can turn\nmore than once during a given Movement action, provided it\nmoves a sufficient distance each time."
+   ],
+   [
+    "p",
+    "•\tFlyers can have their Altitude changed via the Tactical\nManoeuvring action, altering their Altitude by one level\nhigher or lower. Altitudes can be increased only when using\na Full Action in this way."
+   ],
+   [
+    "p",
+    "•\tFlyers ignore ground terrain while airborne (except in the case\nof mountains, hive cities, or other exceedingly tall features)."
+   ],
+   [
+    "p",
+    "•\tFlyers that go Out of Control while airborne immediately\ndescend by one Altitude level and turn in a three-dimensional\nrandom direction using the Scatter Diagram on page 230\nof the Dark HeresyCore Rulebook. This can result in a\nground crash (see below)."
+   ],
+   [
+    "p",
+    "•\tUnless it is already at ground level, a flyer that is destroyed\nautomatically crashes (see below)."
+   ],
+   [
+    "p",
+    "•\tFiring on an airborne flyer incurs a –20 penalty to Ballistic\nSkill tests on top of any other penalties. Flyers at High or\nOrbital Altitudes cannot be targeted by ground forces unless\na weapon or user has a special ability allowing for this."
+   ],
+   [
+    "p",
+    "•\tA flyer that crashes for any reason is treated as a skimmer\ncrashing from a height of 10 metres or higher, as described\non page 256 of the Dark HeresyCore Rulebook."
+   ],
+   [
+    "h",
+    16.1,
+    "Flying an Aircraft"
+   ],
+   [
+    "p",
+    "A pilot must have Operate (Aeronautica) skill before using an\naircraft, but standard flying does not require any Operate tests\nonce airborne (in the same manner as driving a ground vehicle\nin normal operation). A pilot can use applicable vehicle combat\nactions as listed on page 251 of the Dark Heresy Core Rulebook,\nalong with the two new aerial manoeuvres below:"
+   ],
+   [
+    "h",
+    12.9,
+    "Aerial Manoeuvre: Lock On"
+   ],
+   [
+    "p",
+    "**Type:** Half Action"
+   ],
+   [
+    "p",
+    "**Subtype:** Movement\nThe pilot attempts to get behind his adversary As part of this\naction, the pilot makes an Opposed Challenging (+0) Operate test\nagainst a single enemy craft. If he succeeds, and is able to end his\nmovement so that his craft is able to target that craft, then he and\neach other character aboard his craft gains a +20 bonus to Ballistic\nSkill tests against that opponent. If he scores 3 or more degrees\nof success higher than the opponent, he can also immediately fire\nany pilot-controlled weapons at that enemy as a Free Action. Other\nenemies, however, gain a +10 bonus to Ballistic Skill tests against\nthe pilot’s craft until the start of the pilot’s next turn."
+   ],
+   [
+    "h",
+    12.9,
+    "Aerial Manoeuvre: Tight Turn"
+   ],
+   [
+    "p",
+    "**Type:** Full Action"
+   ],
+   [
+    "p",
+    "**Subtype:** Concentration, Movement\nAs part of this action, the pilot makes a Challenging (+0) Operate\ntest. The vehicle moves its Tactical Speed, following the standard\ncombat movement restrictions. If he succeeds on the test, he may\nturn the vehicle make a 90° each time it moves its own length in\ndistance (instead of only 45°) and may increase or decrease the\nflyer’s Altitude by one level."
+   ]
+  ],
+  "56": [
+   [
+    "h",
+    16.1,
+    "Aelurus Heavy Trike"
+   ],
+   [
+    "p",
+    "Used on numerous Askellian worlds, the Aelurus is a sturdy vehicle\nwith reinforced wheels to pull it through a wide variety of off-road\nterrain. Lightly armed and armoured with modular construction,\nmodels with cargo, passenger, and even smuggling variants exist\nacross the sector."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Aelurus Heavy Trike",
+     "type": "Wheeled",
+     "armour": {
+      "front": "12",
+      "side": "12",
+      "rear": "10"
+     },
+     "Cruising Speed": "80 Kph",
+     "Tactical Speed": "18 M",
+     "Manoeuvrability": "+0",
+     "Size": "Enormous",
+     "Avl": "AV",
+     "Threat": "12",
+     "Carrying Capacity": "2",
+     "Integrity": "12",
+     "crew": "Driver",
+     "traits": "Bike, Rugged, Wheeled"
+    }
+   ],
+   [
+    "p",
+    "**Modular Design:** Although normally designed to carry both the\ndriver and two passengers, the Aelurus’ design allows for alternate\nconfigurations, enhancing the vehicle’s flexibility. Some trikes\nremove the two passenger seats to carry an extra 200kg of cargo\n(three times the norm), others replace the cargo area completely\nwith a third passenger seat, and those operating in dangerous areas\neven add light weapons such as pintle-mounted linked autoguns."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Twin-Autoguns",
+     "class": "Basic",
+     "rng": "100m",
+     "rof": "S/3/10",
+     "dmg": "1d10 + 3 (I)",
+     "pen": "0",
+     "clip": "150",
+     "rld": "2 Full",
+     "wt": "10 Kg",
+     "avl": "SC",
+     "special": "Twin-Linked"
+    }
+   ],
+   [
+    "h",
+    16.1,
+    "Aquila Lander"
+   ],
+   [
+    "p",
+    "The Aquila Lander mostly finds itself transporting dignitaries\nto and from the surface of planets, but it is not uncommon for\nwarbands to secure one for personal transport. Not a fighter by\nany means, the Lander still enjoys the significant armour that keeps\nits often-important passengers safe."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Aquila Lander",
+     "type": "Aircraft",
+     "armour": {
+      "front": "24",
+      "side": "24",
+      "rear": "20"
+     },
+     "Cruising Speed": "2200 Kph",
+     "Tactical Speed": "1200 M",
+     "Manoeuvrability": "+10",
+     "Size": "Immense",
+     "Avl": "VR",
+     "Carrying Capacity": "10",
+     "Integrity": "25",
+     "Threat": "25",
+     "crew": "Pilot",
+     "traits": "Enclosed, Environmentally Sealed, Flyer, Skimmer"
+    }
+   ]
+  ],
+  "57": [
+   [
+    "h",
+    12.9,
+    "Weapons"
+   ],
+   [
+    "p",
+    "An Aquila Lander has one of the following hull-mounted weapons:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Autocannon",
+     "class": "Heavy",
+     "rng": "300m",
+     "rof": "S/3/–",
+     "dmg": "3d10 + 8 (I)",
+     "pen": "6",
+     "clip": "48",
+     "rld": "2 full",
+     "wt": "40 Kg",
+     "avl": "VR",
+     "special": "Reliable"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Heavy Bolter",
+     "class": "Heavy",
+     "rng": "150m",
+     "rof": "–/–/6",
+     "dmg": "1d10 + 8 (X)",
+     "pen": "5",
+     "clip": "120",
+     "rld": "2 full",
+     "wt": "40 Kg",
+     "avl": "VR",
+     "special": "Tearing"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Multi-Laser",
+     "class": "Heavy",
+     "rng": "150m",
+     "rof": "–/–/5",
+     "dmg": "2d10 + 10 (E)",
+     "pen": "2",
+     "clip": "100",
+     "rld": "2 full",
+     "wt": "35 Kg",
+     "avl": "VR",
+     "special": "Reliable"
+    }
+   ],
+   [
+    "p",
+    "**Aerospace Vehicle:** An Aquila Lander can reach Orbital Altitude."
+   ],
+   [
+    "p",
+    "**Ceramite Hull:** Designed to leave and re-enter the atmosphere\nvery quickly, the Aquila’s ceramite plating makes it more resistant\nto heat-based weaponry. Attacks made against it with weapons\nwith the Melta quality do not benefit from that quality."
+   ],
+   [
+    "h",
+    16.1,
+    "Arvus Lighter"
+   ],
+   [
+    "p",
+    "One of the ubiquitous landing craft in the Imperium, the Arvus\nLighter is a workhorse design that makes up for its lack of\narmaments with its versatility. Able to shift heavy loads of cargo,\ncarry passengers to and from space, and in rare situations act as an\nassault boat, the Arvus Lighter is a reliable and rugged design that\nany pilot is happy to see."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Arvus Lighter",
+     "type": "Aircraft",
+     "armour": {
+      "front": "22",
+      "side": "20",
+      "rear": "20"
+     },
+     "Cruising Speed": "1600 Kph",
+     "Tactical Speed": "1000 M",
+     "Manoeuvrability": "–15",
+     "Size": "Massive",
+     "Avl": "RA",
+     "Threat": "25",
+     "Carrying Capacity": "10",
+     "Integrity": "25",
+     "crew": "Pilot",
+     "traits": "Enclosed, Environmentally Sealed, Flyer, Rugged"
+    }
+   ],
+   [
+    "p",
+    "**Aerospace Vehicle:** An Arvus Lighter can reach Orbital Altitude."
+   ],
+   [
+    "p",
+    "**Cargo Hauler:** Designed primarily for carrying cargo to and from\norbit, an Arvus Lighter can carry several tonnes of additional\nequipment, small gun emplacements, and even light vehicles. If\nnot lifting cargo, it doubles its carrying capacity for cramped-but-\nmanageable transportation."
+   ],
+   [
+    "p",
+    "**Ceramite Hull:** Designed to leave and re-enter the atmosphere\nvery quickly, the Arvus Lighter’s ceramite plating makes it more\nresistant to heat-based weaponry. Attacks made against it with\nweapons with the Melta quality do not benefit from that quality."
+   ]
+  ],
+  "58": [
+   [
+    "h",
+    16.1,
+    "Sentinel"
+   ],
+   [
+    "p",
+    "Common around spaceports, military depots, and anywhere else\ncargo must be moved, loaded, or stored, the Sentinel provides\na durable and flexible moving platform. Equipped with a large\nhydraulic lifter, it can move bulky items quickly and efficiently,\nand defend itself in dire situations. More than just a workhorse,\nthe Sentinel’s modularity allows for quick conversion to scout or\ncombat roles, allowing its operator to keep watch over vital or\nsensitive material."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Sentinel",
+     "type": "Walker",
+     "armour": {
+      "front": "15",
+      "side": "15",
+      "rear": "15"
+     },
+     "Cruising Speed": "45 Kph",
+     "Tactical Speed": "10 M",
+     "Manoeuvrability": "+10",
+     "Size": "Enormous",
+     "Avl": "AV",
+     "Threat": "18",
+     "Carrying Capacity": "0",
+     "Integrity": "20",
+     "crew": "Driver",
+     "traits": "Enhanced Motive Systems, Open-Topped, Walker"
+    }
+   ],
+   [
+    "h",
+    12.9,
+    "Weapons"
+   ],
+   [
+    "p",
+    "A Sentinel can be equipped with one of the following hull-\nmounted weapons:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Powerlifter",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "2d10 + 8 (I)",
+     "pen": "4",
+     "clip": "—",
+     "rld": "—",
+     "wt": "45 Kg",
+     "avl": "SC",
+     "special": "Concussive (2), Primitive (8), Unwieldy"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Autocannon",
+     "class": "Heavy",
+     "rng": "300m",
+     "rof": "S/3/–",
+     "dmg": "3d10 + 8 (I)",
+     "pen": "6",
+     "clip": "30",
+     "rld": "2 full",
+     "wt": "40 Kg",
+     "avl": "VR",
+     "special": "Reliable"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Heavy Flamer",
+     "class": "Heavy",
+     "rng": "30m",
+     "rof": "S/–/–",
+     "dmg": "1d10 + 5 (E)",
+     "pen": "4",
+     "clip": "10",
+     "rld": "2 full",
+     "wt": "45 Kg",
+     "avl": "RA",
+     "special": "Flame, Spray"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Lascannon",
+     "class": "Heavy",
+     "rng": "300m",
+     "rof": "S/–/–",
+     "dmg": "5d10 + 10 (E)",
+     "pen": "10",
+     "clip": "30",
+     "rld": "2 full",
+     "wt": "55 Kg",
+     "avl": "VR",
+     "special": "Proven (3)"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Multilaser",
+     "class": "Heavy",
+     "rng": "150m",
+     "rof": "–/–/5",
+     "dmg": "2d10 + 10 (E)",
+     "pen": "2",
+     "clip": "100",
+     "rld": "2 full",
+     "wt": "35 Kg",
+     "avl": "VR",
+     "special": "Reliable"
+    }
+   ],
+   [
+    "p",
+    "**Armoured Sentinel:** Some Sentinels sacrifice speed in favour of an\nenclosed cockpit and heavier armaments. An Armoured Sentinel\nincreases its Front armour to 25, loses the Enhanced Motive\nSystems vehicle trait, but gains the Enclosed vehicle trait."
+   ],
+   [
+    "p",
+    "**Powerlifter:** A Sentinel equipped with a powerlifter is capable of\ncarrying a considerable amount of equipment in a single\nload, up to 3,000kg at a time, and lift/tilt up to\n6,000kg. Picking up or setting down objects\nrequires a Full Action."
+   ]
+  ],
+  "59": [
+   [
+    "h",
+    16.1,
+    "Skerab Walker"
+   ],
+   [
+    "p",
+    "Built from a template that pre-dates Compliance, the mighty\nSkerab thunders across dozens of Askellian planets. Known as\nHarvesters on Kalto and Earthmovers on Vouxis Prime, each\nmulti-story walker plods along on six powerful legs, striding over\nfields and quarries alike. The Skerab is so large that its crews are\nmore akin to families, and generations live out their entire lives on\nand around their Skerab, teaching their children how to operate it\njust as their fathers did before them."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Skerab Walker",
+     "type": "Walker",
+     "armour": {
+      "front": "35",
+      "side": "35",
+      "rear": "35"
+     },
+     "Cruising Speed": "10 Kph",
+     "Tactical Speed": "5 M",
+     "Manoeuvrability": "–30",
+     "Size": "Titanic",
+     "Avl": "CM",
+     "Threat": "2",
+     "Carrying Capacity": "50",
+     "Integrity": "45",
+     "crew": "Drivers (3), Combine Operators (10+), Enginseer, Tech- Adepts (3), attendant and implanted servitors (10+)",
+     "traits": "Damage Control, Walker"
+    }
+   ],
+   [
+    "h",
+    12.9,
+    "Weapons"
+   ],
+   [
+    "p",
+    "Harvesters mount a single ventral combine harvester array:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Combine Harvester Array",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "8d10 + 8 (R)",
+     "pen": "6",
+     "clip": "—",
+     "rld": "—",
+     "wt": "2 Mg",
+     "avl": "CM",
+     "special": "Felling (8), Inaccurate, Razor Sharp, Unwieldy"
+    }
+   ],
+   [
+    "p",
+    "Earthmovers come with two digging shears:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Digging Shear",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "6d10 + 4 (R)",
+     "pen": "12",
+     "clip": "—",
+     "rld": "—",
+     "wt": "1 Mg",
+     "avl": "CM",
+     "special": "Concussive (6), Inaccurate, Unwieldy"
+    }
+   ],
+   [
+    "p",
+    "**Titanic Behemoth:** Skerab Harvesters dwarf almost everything on\na planet’s surface, each one more akin to a small village than a\nsimple vehicle. Over 500 metres across and several stories high,\nGMs might treat a Skerab Harvester less as a vehicle and more as\na mobile hab block."
+   ],
+   [
+    "p",
+    "**Unavoidable Attack:** Anything with the ill fortune to end up\nunderneath an active Skerab Walker suffers a single automatic\nhit from its combine harvester array or digging shear. Due to\nthe massive scale of the Skerab, a character cannot us an Evasion\nreaction to avoid this hit. If the target is Massive (Size 7) or larger,\nthe array shuts down after inflicting the hit to avoid damaging the\nblades. It takes the crew an hour of repairs and cleansing rituals to\nrestart the blades."
+   ],
+   [
+    "h",
+    16.1,
+    "Wildcat Transport Buggy"
+   ],
+   [
+    "p",
+    "Notorious for its association with the Faceless Trade, the Wildcat\nis designed to outrun pursuers rather than fight them head on. It\nfeatures four wheel-housings that each turn independently of one\nanother, allowing for greater manoeuvrability for any driver skilled\nenough to handle the tighter corners. Each Wildcat has a turret\nring capable of mounting several types of weapons, and many\noutlaws modify their Wildcats to carry extra cargo containers for\nsmuggling and contraband."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Wildcat Transport Buggy",
+     "type": "Wheeled",
+     "armour": {
+      "front": "18",
+      "side": "15",
+      "rear": "15"
+     },
+     "Cruising Speed": "120 Kph",
+     "Tactical Speed": "15 M",
+     "Manoeuvrability": "+15",
+     "Size": "Enormous",
+     "Avl": "RA",
+     "Threat": "18",
+     "Carrying Capacity": "0",
+     "Integrity": "15",
+     "crew": "Driver, Gunner",
+     "traits": "Enhanced Motive Systems, Open-Topped, Wheeled"
+    }
+   ],
+   [
+    "h",
+    12.9,
+    "Weapons"
+   ],
+   [
+    "p",
+    "One hull-mounted autogun with a forward facing arc:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Autogun",
+     "class": "Basic",
+     "rng": "100m",
+     "rof": "S/3/10",
+     "dmg": "1d10 + 3 (I)",
+     "pen": "0",
+     "clip": "60",
+     "rld": "Full",
+     "wt": "5 Kg",
+     "avl": "AV",
+     "special": "—"
+    }
+   ],
+   [
+    "p",
+    "One pintle-mount with one of the following:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Heavy Stubber",
+     "class": "Heavy",
+     "rng": "100m",
+     "rof": "–/–/8",
+     "dmg": "1d10 + 4 (I)",
+     "pen": "3",
+     "clip": "80",
+     "rld": "2 Full",
+     "wt": "30 Kg",
+     "avl": "RA",
+     "special": "—"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Flechette Cannon",
+     "class": "Heavy",
+     "rng": "60m",
+     "rof": "S/2/–",
+     "dmg": "1d10 + 2 (R)",
+     "pen": "2",
+     "clip": "30",
+     "rld": "3 full",
+     "wt": "35 Kg",
+     "avl": "RA",
+     "special": "Crippling (2), Tearing"
+    }
+   ],
+   [
+    "p",
+    "**Shielded Cargo:** Wildcat buggies in service to Faceless Traders\noften feature special hidden storage areas coated or glazed with\na substance that confuses prying scanners. Anyone attempting\nto scan for shielded cargo suffers a –30 penalty to that test. A\nWildcat with such a shielded cargo has an Availability of Very Rare\n(instead of Rare)."
+   ],
+   [
+    "p",
+    "**Speed Booster:** In addition to its already formidable speed,\nall Wildcats come equipped with a capacitor coil capable of\novercharging the vehicle’s engine for a short period of time. As a\nHalf Action, the driver may activate the booster. For the next six\nrounds (30 seconds), the Wildcat’s Cruising Speed and Tactical\nSpeed increase to 120 kph and 15m, respectively, and the Wildcat’s\nManoeuvrability becomes –20. After use, the capacitor takes 1 hour\nto recharge, during which time it cannot be used again."
+   ]
+  ],
+  "60": [
+   [
+    "h",
+    19.3,
+    "Xenos Relics"
+   ],
+   [
+    "p",
+    "The influences of ancient xenos civilisations touch almost every\nAskellian planet in some way. From the highest worlds of the\nGrand Processional to the most distant Low Worlds, the scattered\nremnants of once-vast empires reach out from the dust, hinting\nat glories and tragedies long past. Often finding little more than\nthe shells of ancient buildings or sometimes the timeworn bones\nof extinct species, occasionally a naïve explorer or fortune seeker\nmight come across something equal parts wondrous and terrible,\nan object that might enthral the masses, or sentence entire planets\nto their doom."
+   ],
+   [
+    "p",
+    "This section describes only a few of the many Xenos Relics that\nlitter Askellon. Each is unique or extremely singular in form, and\nAcolytes do not acquire them via the usual methods of Availability\nand Requisition. Instead, they must locate, contain, or wrest them\nfrom the hands of forgotten vaults, cultists, and Faceless Traders,\noften as the major plot for a campaign or Inquest (as described\nin the Dark Heresysupplement Enemies Within). Their rules\ninclude additional narrative effects and suggestions for other ways\nthey can be used, but Game Masters are encouraged to alter them\nas desired. GMs are also encouraged to create their own Xenos\nRelics; there are innumerable other items of ancient design—such\nas the Crystal Simulacra, the Massless Rings, or the Eyes of the\nAndar—ready to become the basis for new investigations."
+   ],
+   [
+    "h",
+    16.1,
+    "The theric Cube"
+   ],
+   [
+    "p",
+    "The device known as the Ætheric Cube appears several times\nthroughout Askellian history, and almost always connected to\npleasure dens and the disappearance of important political figures.\nDescribed as roughly the size of a man’s head, the cube apparently\nexpands outwards to form a sort of scaffold large enough for\nsomeone to enter. Said to suspend its user within a field of glowing\nenergy, reports state that the cube creates an artificial reality within\nthe user’s mind. It is seemingly benign—those that claim to have\nused the device report its power to enact any desired fantasy—\nbut some texts indicate that former users lay trapped within this\ndreamlike world, and that, without warning, the cube itself has\nclosed with people still inside."
+   ],
+   [
+    "h",
+    10.7,
+    "Hunting for the Relic"
+   ],
+   [
+    "p",
+    "Numerous groups seek out the Ætheric Cube, for a variety of\nreasons. Many nobles yearn for the device because of its reported\nability to create a perfect fantasy world, but just as many seek the\ncube in the hope of finding others thought lost within the device.\nThe Sameen Cabal, a collection of Ordo Xenos Inquisitors with\nextreme Isstvanian leanings, also search for the device as they claim\nit took the life of their leader. More disturbing are the tales of\nHarlequin troupes, and the toll they reap on Faceless Traders for\nany information on the box’s whereabouts."
+   ],
+   [
+    "h",
+    10.7,
+    "Using the Relic"
+   ],
+   [
+    "p",
+    "Activating the Ætheric Cube transforms the device into a larger\nempty scaffold with open sides roughly three metres tall and wide.\nStepping inside activates the device, instantly suspending the user a\nfew feet off the ground in a golden energy field. The cube creates\nwhatever soothing reality the user desires, and an Acolyte can use\nthis to both remove Fatigue and heal from injury.\nEach hour of use counts as 24 hours of complete rest.\nHowever, when the character attempts to leave the illusory field he\nmust make a Willpower test, with a –10 penalty for each hour he\nspent inside (–10 for 1 hour, –20 for 2 hours, etc.). If the character\nfails, he gains 1d5 Insanity Points for every degree of failure. If he\nfails by 4 or more degrees of failure, the Ætheric Cube collapses\nwith him still inside. Someone else can attempt to reactivate the\ncube in the hopes of finding the lost character, but must make\na Willpower test in the same way to escape once he finds his\ncomrade. The GM could also use the device as part of an Acolyte’s\ninterrogation, or to allow characters to rapidly study some esoteric\nsubject matter without disturbance."
+   ],
+   [
+    "h",
+    16.1,
+    "Alreen’s Diamonds"
+   ],
+   [
+    "p",
+    "Despite numerous data purges, many know Imperial Compliance\nwas not as peaceful as official histories record. One name scrubbed\nfrom history is that of General Alreen, who led a coalition of\nworlds with unsurpassed adeptness, though if these forces were\nfighting for or against the nascent Imperium is still debated. After\nAlreen’s defeat, the burgeoning Cult of the Machine in Askellon\ndiscovered that her forces coordinated their attacks across the\nvastness of space through the use of crystalline xenos devices that\nallowed instantaneous communication to every other crystal."
+   ],
+   [
+    "p",
+    "Testing also found that each time one of these small, roughly\nspherical items was used, every other crystal broadcast its location\nas a small burst of indecipherable static. To their horror, the Tech-\nPriests discovered that there were many more crystals than first\nthought, and that some were broadcasting as far away as the\ndreaded Halo Stars. Worse, repeated activations showed the signals\ngetting closer and closer."
+   ],
+   [
+    "h",
+    10.7,
+    "Hunting for the Relic"
+   ],
+   [
+    "p",
+    "A small coalition of Askellian Tech-Priests and Ordo Xenos\nInquisitors now sift through any rumours that may lead to\nundiscovered crystals, but they dare not use the diamond-like\nitems in their possession to locate any others for fear of who (or\nwhat) might control the crystals located outside the sector. In the\nmillennia since Askellian Tech-Priests first identified the crystals,\nany they failed to collect have scattered across the sector. Faceless\nTraders place a high value on the crystals, as their actions are far\neasier without the need for astropathic choirs."
+   ],
+   [
+    "h",
+    10.7,
+    "Using the Relic"
+   ],
+   [
+    "p",
+    "Using one of Alreen’s Diamonds is no more complicated than\nusing a vox-caster and a message sent from one crystal to another\narrives almost instantly, regardless of distance. The difficulty lies\nin the fact that every other crystal acts as a receiver, so anyone\nwho has his own can listen to any message sent through the\nnetwork. Ultimately, a single stone is not much of a threat, but the\npotential doom the crystals represent for the entire sector is what\nmakes them so dangerous, and why any warband would want to\nlocate and isolate as many as possible. Alternatively, Acolytes might\nwish to gather crystals specifically to learn of the unknowable alien\nhorrors that exist outside of Askellon, and GMs might want to play\nup these risks and the dangers that might result from using one."
+   ]
+  ],
+  "109": [
+   [
+    "weapon",
+    {
+     "name": "Shuriken Pistol",
+     "class": "Pistol",
+     "rng": "30m",
+     "rof": "S/3/–",
+     "dmg": "1d10+4 (R)",
+     "pen": "3",
+     "clip": "60",
+     "rld": "1 Full",
+     "wt": "1.2 Kg",
+     "avl": "VR",
+     "special": "Razor Sharp, Reliable"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Mandiblasters",
+     "class": "Pistol",
+     "rng": "3m",
+     "rof": "S/4/–",
+     "dmg": "1d10+2 (E)",
+     "pen": "3",
+     "clip": "40",
+     "rld": "—",
+     "wt": "—",
+     "avl": "ER",
+     "special": "Reliable, Shocking, Twin-Linked"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Scorpion Chainsword",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10+8 (R)",
+     "pen": "3",
+     "clip": "—",
+     "rld": "—",
+     "wt": "4 Kg",
+     "avl": "ER",
+     "special": "Balanced, Tearing"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Athletics (Ag) +30, Awareness (Per) +10, Dodge (Ag) +10,\nParry (WS) +10, Stealth (Ag) +30"
+   ],
+   [
+    "p",
+    "**Talents:** Ambidextrous, Two-Weapon Wielder (Melee, Ranged),\nSwift Attack"
+   ],
+   [
+    "p",
+    "**Traits:** Unnatural Agility (3), Unnatural Perception (1)"
+   ],
+   [
+    "p",
+    "**Gear:** Heavy Aspect armour, spirit stone"
+   ],
+   [
+    "p",
+    "**Scorpion Sting:** As part of a Charge action, a Striking Scorpion\nmay make an additional Standard Attack or Semi-Auto Burst\naction with his mandiblasters as a Free Action. This occurs once\nhe reaches the target, but before he makes his melee attack. He\nsuffers a –10 penalty on his Ballistic Skill test but also benefits from\nrelevant modifiers for range as normal."
+   ],
+   [
+    "p",
+    "**Scorpion Stealth:** Due to his elite training, a Striking Scorpion\ndoes not suffer penalties to his Stealth checks from his heavy\nAspect armour."
+   ],
+   [
+    "h",
+    12.9,
+    "Windrider"
+   ],
+   [
+    "p",
+    "Mounted on their sleek jetbikes, Windriders attack with appalling\nswiftness, often able to surprise and obliterate an enemy before\nit even realises it is under attack. This suits them perfectly for\nmissions the Eldar must complete quickly and covertly, but in\nwhich bloodshed is necessary."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Shuriken Pistol",
+     "class": "Pistol",
+     "rng": "30m",
+     "rof": "S/3/–",
+     "dmg": "1d10+4 (R)",
+     "pen": "3",
+     "clip": "60",
+     "rld": "1 Full",
+     "wt": "1.2 Kg",
+     "avl": "VR",
+     "special": "Razor Sharp, Reliable"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Eldar Sword",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10+4 (R)",
+     "pen": "1",
+     "clip": "—",
+     "rld": "—",
+     "wt": "3 Kg",
+     "avl": "VR",
+     "special": "Balanced"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Athletics (Ag) +30, Awareness (Per) +10, Dodge (Ag),\nOperate (Surface) (Ag) +20, Stealth (Ag) +20"
+   ],
+   [
+    "p",
+    "**Talents:** Independent Targeting, Skilled Rider, Sprint"
+   ],
+   [
+    "p",
+    "**Traits:** Unnatural Agility (3), Unnatural Perception (1)"
+   ],
+   [
+    "p",
+    "**Gear:** Eldar jetbike, Eldar mesh armour, spirit stone"
+   ],
+   [
+    "p",
+    "**Battle Focus:** Once per round on his turn, a Windrider may move\nhis Eldar Jetbike up to its Tactical Speed as a Free Action."
+   ]
+  ],
+  "110": [
+   [
+    "h",
+    12.9,
+    "Eldar Jetbike"
+   ],
+   [
+    "p",
+    "Like all Eldar craft, these vehicles are grown from wraithbone,\nmaking them both lightweight and exceedingly resilient. They are\nastonishingly fast, able to cross battlefields in the blink of an eye,\nscything down foes in hails of deadly shuriken fire."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Eldar Jetbike",
+     "type": "Skimmer",
+     "armour": {
+      "front": "18",
+      "side": "18",
+      "rear": "12"
+     },
+     "Cruising Speed": "250 Kph",
+     "Tactical Speed": "45 M",
+     "Manoeuvrability": "+20",
+     "Size": "Hulking",
+     "Avl": "ER",
+     "Carrying Capacity": "0",
+     "Integrity": "16",
+     "Threat": "14",
+     "crew": "Driver",
+     "traits": "Bike, Enhanced Motive Systems, Skimmer"
+    }
+   ],
+   [
+    "h",
+    12.9,
+    "Weapons"
+   ],
+   [
+    "p",
+    "One Hull-mounted, forward facing twin-linked shuriken catapult:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Twin-Shuriken Catapult",
+     "class": "Basic",
+     "rng": "80m",
+     "rof": "S/3/10",
+     "dmg": "1d10 + 3 (I)",
+     "pen": "3",
+     "clip": "180",
+     "rld": "2 Full",
+     "wt": "4 Kg",
+     "avl": "ER",
+     "special": "Razor Sharp, Reliable, Twin-Linked"
+    }
+   ],
+   [
+    "p",
+    "**Eldar Aerial Superiority:** When the operator of an Eldar jetbike\nsuccessfully uses the Jink action, he may immediately move the\nvehicle up to 10 metres in any direction."
+   ],
+   [
+    "h",
+    16.1,
+    "The Awakening Dead"
+   ],
+   [
+    "p",
+    "Like the Askellon Sector itself, Craftworld Miandrothe has fallen\nfrom its greatest days. Even before Miandrothe first arrived in\nAskellon, other Eldar whispered that the craftworld was accursed.\nIndeed, even then, the mighty corridors and halls of Miandrothe\nwere largely silent and empty. The millennia it has endured in\nAskellon’s bounds have taken a further toll, despite the best\nprognostications of Mandr’thiel and the other Seers. As ancient\nenemies stir from their resting and hiding places across the sector,\never-bloodier battles face the craftworld, calling for ever-more-\ndesperate measures. With each generation, more of the craftworld’s\nyouth—already so few in number—take the Path of the Outcast,\nmany never to return."
+   ],
+   [
+    "p",
+    "Whether the Eldar of Miandrothe remain in Askellon by\nchoice, or even because the raging Pandaemonium has cut off any\navenue of escape, they continue to work toward their mysterious\nobjectives across the sector. With the Eldar numbers dwindling\neven as their foes gather and grow in strength, Mandr’thiel must\nincreasingly turn to the Spiritseers to rouse the craftworld’s\ndead from their place in the Infinity Circuit, calling them once\nmore into battle in the form of Wraithguards and Wraithblades.\nThese ominously silent, towering wraithbone golems bear little\nresemblance to the lithe Eldar they were in life, but their loyalty to\nthe craftworld remains as strong as ever. For missions where heavy\nresistance and fighting is expected, the durability and tenacity of\nthese ghost warriors is critical to success."
+   ]
+  ],
+  "111": [
+   [
+    "h",
+    12.9,
+    "Spiritseer"
+   ],
+   [
+    "p",
+    "Spiritseers are amongst the most feared of all Eldar to walk the\nPath of the Witch. Although all Seers have the capability to remove\nan Eldar’s soul from the craftworld’s Infinity Circuit and place it\nin a spirit stone to motivate a wraithbone construct, Spiritseers\npossess a particular affinity for this macabre task. When the Seer\nCouncil deems it necessary, a Spiritseer can lead the ghost warriors\ninto battle, forging a psychic link that allows these grim spectres to\nsee with unmatched clarity."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Shuriken Pistol",
+     "class": "Pistol",
+     "rng": "30m",
+     "rof": "S/3/–",
+     "dmg": "1d10+4 (R)",
+     "pen": "3",
+     "clip": "60",
+     "rld": "1 Full",
+     "wt": "1.2 Kg",
+     "avl": "VR",
+     "special": "Razor Sharp, Reliable"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Witch Staff",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10+11 (R)",
+     "pen": "8",
+     "clip": "—",
+     "rld": "—",
+     "wt": "5 Kg",
+     "avl": "UN",
+     "special": "Balanced, Flame, Force, Two-Handed"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Awareness (Per) +10, Dodge (Ag) +20, Forbidden Lore\n(Psykers, The Warp) (Int) +20, Parry (WS) +10, Psyniscience (Per)\n+30, Stealth (Ag) +10"
+   ],
+   [
+    "p",
+    "**Talents:** Bastion of Iron Will, Resistance (Psychic Powers), Step\nAside, Strong Minded, Warp Lock, Warp Sense"
+   ],
+   [
+    "p",
+    "**Traits:** Psyker (PR 6), Touched by the Fates (2), Unnatural Agility\n(3), Unnatural Perception (2), Unnatural Willpower (3)"
+   ],
+   [
+    "p",
+    "**Psychic Powers:** Conceal (see below), Dominate, Erasure,\nForewarning, Mental Fortitude, Prescience, Telepathic Link, Terrify"
+   ],
+   [
+    "p",
+    "**Conceal:** Just as he resides in the netherworld between life and\ndeath, the Spiritseer bends the very light and shadow to his will,\nconcealing Miandrothe’s children from the eyes of lesser races."
+   ],
+   [
+    "p",
+    "**Action:** Half Action"
+   ],
+   [
+    "p",
+    "**Focus Power:** Difficult (–10) Willpower test"
+   ],
+   [
+    "p",
+    "**Range:** 10 metres x psy rating"
+   ],
+   [
+    "p",
+    "**Sustained:** Free Action"
+   ],
+   [
+    "p",
+    "**Subtype:** Concentration"
+   ],
+   [
+    "p",
+    "**Effect:** This power affects the Spiritseer and a number of allies\nequal to PR. For the duration of the power, ranged attacks and\nPerception tests targeting affected characters suffer a penalty\nof –5 x PR. In addition, in a turn in which the character does\nnot take an action with the Movement subtype, others cannot\nperceive him from more than five metres away unless they\npass an Awareness or Psyniscience test with a penalty equal to\n10 x the pysker’s DoS when manifesting the power."
+   ],
+   [
+    "p",
+    "**Gear:** Rune armour, rune pouch, spirit stone"
+   ],
+   [
+    "p",
+    "**Spirit Mark:** As a Full Action, the Spiritseer can make a Hard\n(–20) Psyniscience test. All allied Wraithguards, Wraithblades, and\nother wraithbone constructs within his WPB in metres receive a\n+5 bonus for each degree of success to Ballistic Skill, Weapon Skill,\nand Perception tests until the start of the Spiritseer’s next turn."
+   ],
+   [
+    "h",
+    12.9,
+    "Wraithguard and Wraithblade"
+   ],
+   [
+    "p",
+    "Wraithguards are shells of durable wraithbone animated by the\nspirit of a deceased Eldar. Though they lack the grace and dexterity\nof a living Eldar, they more than make up for it in raw strength\nand resilience. These indefatigable constructs wield devastating\npsychically-charged weapons known as wraithcannons that rend\nthe very veil of reality, tearing the target apart with raw Warp\nenergy or dragging it into that nightmarish otherworld. The most\nferocious of Wraithguards are commonly known as Wraithblades.\nThese vengeful spectres wield twin ghostswords, massive blades\neach imbued with a soulstone of its own, the Eldar spirit within\nguiding each swing with uncanny accuracy."
+   ],
+   [
+    "p",
+    "Wraithguards do not see with eyes of flesh and blood, but\nperceive a shadowy world of spirits and echoes, and are thus\nslow to react and to perceive their foes. However, with a Seer to\nguide them, Wraithguards see the souls of their foes as shining\nbeacons—and more than adequate targets."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Wraithcannon",
+     "class": "Heavy",
+     "rng": "45m",
+     "rof": "S/–/–",
+     "dmg": "5d10 (E)",
+     "pen": "6",
+     "clip": "—",
+     "rld": "—",
+     "wt": "18 Kg",
+     "avl": "UN",
+     "special": "Blast (1), Felling (6), Inaccurate, Recharge, Warp Weapon"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Ghostsword (2)",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10+10 (R)",
+     "pen": "5",
+     "clip": "—",
+     "rld": "—",
+     "wt": "7 Kg",
+     "avl": "UN",
+     "special": "Accurate, Balanced, Vengeful (8)"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Athletics (Ag) +20, Parry (WS)"
+   ],
+   [
+    "p",
+    "**Talents:** Ambidextrous, True Grit, Two-Weapon Wielder (Melee)"
+   ],
+   [
+    "p",
+    "**Traits:** Auto-Stabilised, Fear (1), Machine (4), Size (5), Undying,\nUnnatural Senses (30), Unnatural Strength (3), Unnatural\nToughness (5)"
+   ],
+   [
+    "p",
+    "**Gear:** Spirit stone"
+   ],
+   [
+    "p",
+    "**Wraithblind:** A Wraithguard or Wraithblade rolls two dice for\nInitiative and discards the highest result."
+   ],
+   [
+    "p",
+    "**Wraithsight:** While is within 100 metres of an Eldar psyker, a\nWraithguard or Wraithblade increases the value of its Unnatural Senses\ntrait to 75 and does not apply the effects of the Wraithblind ability."
+   ]
+  ],
+  "119": [
+   [
+    "p",
+    "**Skills:** Athletics (S), Awareness (Per) +10, Command (Fel), Dodge\n(Ag), Intimidate (S) +20, Parry (WS) +20, Scrutiny (Per) +10,\nStealth (Ag)"
+   ],
+   [
+    "p",
+    "**Talents:** Ambidextrous, Catfall, Combat Master, Crushing Blow,\nDisarm, Keen Intuition, Killing Strike, Step Aside"
+   ],
+   [
+    "p",
+    "**Traits:** Dark-sight, Unnatural Agility (3)"
+   ],
+   [
+    "p",
+    "**Gear:** Incubus armour"
+   ],
+   [
+    "p",
+    "**Master of the Klaive:** Once per round, when an Incubus inflicts\nCritical damage on an Elite or Master opponent (or a PC), he may\nmake a melee Standard Attack action against another foe in range\nas a Free Action."
+   ],
+   [
+    "h",
+    12.9,
+    "Mandrake"
+   ],
+   [
+    "p",
+    "Mandrakes feed on the essence of life, existing in both a shadow\ndimension and realspace and emerging from the shadows to claim\ntheir victims. Their bodies are covered with glowing runes and\nveins burning with cold fire, which grow brighter as they feed."
+   ],
+   [
+    "p",
+    "Archons seek out Mandrakes to use in both their political\ngames and to accompany them on raids. Mandrakes often\ncommand high prices for their services, asking for slaves most\noften. Other times these strange creatures might ask for something\nimpossible—such as an unknown sound or long forgotten phrase\nor even the memory of a single scent."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Mandrake Blade",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10+14 (R)",
+     "pen": "3",
+     "clip": "—",
+     "rld": "—",
+     "wt": "4 Kg",
+     "avl": "ER",
+     "special": "Crippling (3), Tearing"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Athletics (S), Awareness (Per) +10, Dodge (Ag), Intimidate\n(S) +20, Parry (WS) +10, Stealth (Ag) +30, Survival (Per) +10"
+   ],
+   [
+    "p",
+    "**Talents:** Ambidextrous, Catfall, Combat Master, Crushing Blow,\nDisarm, Keen Intuition, Killing Strike, Step Aside"
+   ],
+   [
+    "p",
+    "**Traits:** Dark-sight, Daemonic (2), Phase, Unnatural Agility (3),\nUnnatural Strength (2)"
+   ],
+   [
+    "p",
+    "**Gear:** Robes, runic tattoos"
+   ],
+   [
+    "p",
+    "**Frozen Flame:** A Mandrake that has slain a living being within the\npast 24 hours can use the Baleblast attack."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Baleblast",
+     "class": "Basic",
+     "rng": "50m",
+     "rof": "S/3/–",
+     "dmg": "1d10+6 (E)",
+     "pen": "4",
+     "clip": "—",
+     "rld": "—",
+     "wt": "—",
+     "avl": "—",
+     "special": "Crippling (3), Corrosive"
+    }
+   ],
+   [
+    "p",
+    "**Nightstrider:** As a Full Action, a Mandrake can slink into one\nshadow only to emerge from another within 16 metres, filling\nthe air within 10 metres around it with an icy chill. After moving,\nit makes a Challenging (+0) Opposed Stealth test against any\ncharacters within that range; those characters who fail cannot\ndetect the Mandrake until it attacks in melee combat."
+   ],
+   [
+    "p",
+    "**Shadow-dweller:** Whenever a Mandrake successfully Dodges an\nattack, it can immediately gain the Incorporeal Trait until the\nbeginning of its next turn."
+   ],
+   [
+    "h",
+    12.9,
+    "Kabalite Warriors"
+   ],
+   [
+    "p",
+    "The mainstays of the Kabalite armies, these Dark Eldar live their\nlives in a state of perpetual warfare. When not on the battlefield,\nthey constantly face threats from other Kabals and at times from\nwithin their own ranks. These constant threats enable Kabalite\nWarriors to be masters of the craft of death, ready to spread pain\nand destruction on any who stand against them and their masters."
+   ],
+   [
+    "p",
+    "Kabalite Warriors are garbed in tight-fitting bodysuits layered\nwith interlocking armour plates. The suits of armour have hooks\nand cables that attach to the nerve fibres of the wearer, enhancing\nsensory receptions—especially those for pain—extraordinary levels.\nEvery sensation warriors experience is conveyed to the wearers,\namplified tenfold."
+   ],
+   [
+    "p",
+    "These are often the most common Dark Eldar encountered\nby an Inquisitor and his Acolytes. Some Warriors might even strike\nout on their own as mercenary raiders. These rogues often sell\ninformation to the highest bidder, including secrets that many of\nthe Kabals would rather stay buried deep within the webway."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Splinter Rifle",
+     "class": "Basic",
+     "rng": "80m",
+     "rof": "S/3/5",
+     "dmg": "1d10+2 (R)",
+     "pen": "3",
+     "clip": "180",
+     "rld": "2 Full",
+     "wt": "2 Kg",
+     "avl": "ER",
+     "special": "Toxic (2)"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Command (Fel),\nDeceive (Fel), Dodge (Ag) +10, Intimidate (S) +20, Parry (WS),\nSleight of Hand (Ag), Stealth (Ag)"
+   ],
+   [
+    "p",
+    "**Talents:** Combat Master, Hard Target, Leap Up"
+   ],
+   [
+    "p",
+    "**Traits:** Dark-sight, Unnatural Agility (3)"
+   ],
+   [
+    "p",
+    "**Gear:** Trophies and totems, 4 clips for splinter rifle, xenos armour"
+   ],
+   [
+    "p",
+    "**Power through Pain:** At the end of any turn in which a Kabalite\nWarrior has inflicted damage on an opponent that is not mitigated\nby Toughness or protective devices, as a Free Action he can\nimmediately move a number of metres equal to his Agility bonus."
+   ]
+  ],
+  "120": [
+   [
+    "h",
+    12.9,
+    "Raider Transport"
+   ],
+   [
+    "p",
+    "Dark Eldar use these fast, manoeuvrable vehicles to carry their\nforces into battle. Though lightly armoured and gunned, Raiders\nallow Dark Eldar to easily leap into combat, the better to gather\nslaves and inflict pain."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Raider Transport",
+     "type": "Skimmer",
+     "armour": {
+      "front": "24",
+      "side": "24",
+      "rear": "20"
+     },
+     "Cruising Speed": "130 Kph",
+     "Tactical Speed": "21 M",
+     "Manoeuvrability": "+10",
+     "Size": "Hulking",
+     "Avl": "ER",
+     "Carrying Capacity": "10",
+     "Integrity": "35",
+     "Threat": "15",
+     "crew": "Pilot, Gunner",
+     "traits": "Enhanced Motive Systems, Open-Topped, Skimmer"
+    }
+   ],
+   [
+    "h",
+    12.9,
+    "Weapons"
+   ],
+   [
+    "p",
+    "One turret-mounted dark lance:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Dark Lance",
+     "class": "Basic",
+     "rng": "200m",
+     "rof": "S/–/–",
+     "dmg": "2d10 + 14 (E)",
+     "pen": "5",
+     "clip": "100",
+     "rld": "3 Full",
+     "wt": "10 Kg",
+     "avl": "ER",
+     "special": "Lance"
+    }
+   ],
+   [
+    "p",
+    "**Flickerfield:** A Reaver is equipped with advanced shielding that\ncause it to appear as if it is flickering in and out of existence.\nWhen firing at this vehicle, the attacker suffers a –20 penalty on\nhis Ballistic Skill tests."
+   ],
+   [
+    "h",
+    12.9,
+    "Wych Cults"
+   ],
+   [
+    "p",
+    "The Hekatarii, as the Wyches of\nCommorragh refer to themselves, are\nskilled killers without peer in Dark Eldar\nsociety. Predominantly female, the Wych\nCults make killing an art form, bringing\nan inhuman grace to their slaughter. The\ncults maintain bloody gladiatorial arenas\nthroughout the cities of the Dark Eldar,\nwhere they hone their craft while putting\non elaborate shows for the masses. The\nKabals watch these spectacles with great\ninterest, always looking for the best to\njoin their ranks on their raids against\nthe outside world."
+   ],
+   [
+    "p",
+    "All Wyches take great pride\nin their beauty, and consider battle\na chance to show off their art\nand appearance. Their skin-tight\nbodysuits have very little armour\nand often have large areas of\nexposed flesh. The Wyches consider\ntheir skill to be more than adequate to\nkeep them alive, and that armour would\nsimply slow them down.\nWyches use many varieties of potent combat\ndrugs and other stimulants to enhance their mind and bodies\nin battle. These drugs allow them to reach new heights of skill,\nspinning and flipping their way through battle lines even when\nmassively outnumbered. The dance of death performed by a Wych\nis a terrifyingly beautiful sight, with few if any survivors."
+   ],
+   [
+    "p",
+    "When Wyches enter battle, each is equipped with either a pair\nof razorflails, or a pair of hydra gauntlets."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Razorflail (Pair)",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10+11 (R)",
+     "pen": "2",
+     "clip": "—",
+     "rld": "—",
+     "wt": "2 Kg",
+     "avl": "VR",
+     "special": "Flexible"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Hydra Gauntlet (Pair)",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10+9 (R)",
+     "pen": "0",
+     "clip": "—",
+     "rld": "—",
+     "wt": "2 Kg",
+     "avl": "VR",
+     "special": "Tearing"
+    }
+   ]
+  ],
+  "121": [
+   [
+    "p",
+    "**Skills:** Acrobatics (Ag) +10, Athletics (S) +10, Awareness (Per) +10,\nDodge (Ag) +10, Intimidate (S), Parry (WS) +10, Sleight of Hand\n(Ag), Stealth (Ag) +10"
+   ],
+   [
+    "p",
+    "**Talents:** Ambidextrous, Assassin Strike, Leap Up, Sprint, Two-\nWeapon Wielder (Melee)"
+   ],
+   [
+    "p",
+    "**Traits:** Unnatural Agility (3)"
+   ],
+   [
+    "p",
+    "**Gear:** 4 doses of combat drugs, bodysuit"
+   ],
+   [
+    "p",
+    "**Stylish Death:** A Wych gains a +10 bonus to Weapon Skill tests\nagainst any enemy she has not attacked since the beginning of her\nlast turn."
+   ],
+   [
+    "h",
+    12.9,
+    "Scourges"
+   ],
+   [
+    "p",
+    "Sailing into battle on flesh-crafted wings grafted to them by the\nHaemonculi, Scourges are assassins and messengers of the Kabals\nable to gain access to areas others cannot. In Dark Eldar society,\nScourges occupy a vital role, carrying missives between factions;\nit is said that killing a Scourge is a serious crime in Commorragh.\nOn the battlefield, Scourges are deadly sights to behold. Dropping\nin from on high, they bring a remarkably powerful array of\ninfantry weapons against a foe, and can quickly disrupt an enemy’s\nline. Scourges are found with many raiding parties, and are often\nencountered by Acolytes as advance scouts of a Dark Eldar force."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Shardcarbine",
+     "class": "Basic",
+     "rng": "60m",
+     "rof": "S/3/5",
+     "dmg": "1d10+2 (R)",
+     "pen": "3",
+     "clip": "150",
+     "rld": "2 Full",
+     "wt": "3 Kg",
+     "avl": "ER",
+     "special": "Storm, Toxic (1)"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Poisoned Blade",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d5+8 (R)",
+     "pen": "2",
+     "clip": "—",
+     "rld": "—",
+     "wt": "1 Kg",
+     "avl": "RA",
+     "special": "Toxic (2)"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Acrobatic (Ag) +10, Awareness (Per) +10, Deceive, Dodge\n(Ag), Inquiry (Fel) +10, Scrutiny (Per), Stealth (Ag)"
+   ],
+   [
+    "p",
+    "**Talents:** Acrobatics, Assassin Strike, Bulging Biceps, Catfall, Hip\nShooting, Leap Up, Preternatural Speed, Quick Draw"
+   ],
+   [
+    "p",
+    "**Traits:** Dark-sight, Flyer (8), Unnatural Agility (3)"
+   ],
+   [
+    "p",
+    "**Gear:** Armoured bodysuit, various grisly trophies"
+   ],
+   [
+    "p",
+    "**Deadly Dive:** A Scourge adds half his Agility bonus (rounded up)\nto damage he inflicts against Surprised opponents."
+   ],
+   [
+    "h",
+    12.9,
+    "Reavers"
+   ],
+   [
+    "p",
+    "Dark Eldar are able to process sights and sounds on a level\nunknown to humans. These abilities allow them to pilot vehicles\nsuch as jetbikes with amazing skill and precision. Reavers begin\ntheir careers racing their bikes through the spires of the Dark\nCity, engaging in death-defying races for thrills. From there, these\nraces escalate into more deadly competitions where pilots battle\none another, spilling each other’s blood in grim spectacle for the\npatrons in the Wych Cult Arenas below. Reavers try to slaughter\ntheir foes with precision strikes, always looking to perfect their kills\nfor greater glory and recognition."
+   ],
+   [
+    "p",
+    "When they join the Kabals on their raids, Reavers are able\nto confound their opponents with their dizzying speeds and\ninsane manoeuvres. These Dark Eldar often employ chains and\nother instruments to capture enemy combatants on the battlefield.\nSnatching their prey and scooping up their flailing bodies, Reavers\ndrag them screaming into the air as they are spirited away for\nfuture tortures."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Splinter Pistol",
+     "class": "Pistol",
+     "rng": "30m",
+     "rof": "S/3/–",
+     "dmg": "1d10+2 (R)",
+     "pen": "3",
+     "clip": "120",
+     "rld": "2 Full",
+     "wt": "2 Kg",
+     "avl": "VR",
+     "special": "Toxic (1)"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Poisoned Blade",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d5+6 (R)",
+     "pen": "2",
+     "clip": "—",
+     "rld": "—",
+     "wt": "1 Kg",
+     "avl": "RA",
+     "special": "Toxic (2)"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Acrobatics (Ag) +10, Awareness (Per), Dodge (Ag), Parry\n(WS), Operate (Surface) +20, Tech-Use (Int) +10"
+   ],
+   [
+    "p",
+    "**Talents:** Ambidextrous, Catfall"
+   ],
+   [
+    "p",
+    "**Traits:** Dark-sight, Unnatural Agility (3)"
+   ],
+   [
+    "p",
+    "**Gear:** Reaver Jetbike, xenos armour, assorted totems and trophies"
+   ],
+   [
+    "p",
+    "**Screaming Death:** A Reaver can choose to suffer 1 to 5 wounds\n(ignoring Toughness bonus and armour) to automatically succeed\non an Operate test when using his jetbike, with a number of\ndegrees of success on the test equal to the number of wounds he\nchose to suffer."
+   ]
+  ],
+  "122": [
+   [
+    "h",
+    12.9,
+    "Reaver Jetbike"
+   ],
+   [
+    "p",
+    "Reavers fly into combat aboard finely crafted jetbikes, each vehicle\nas quickly lethal as its rider. These bikes include not only vicious\nsplinter rifles but also deadly blades to slice apart enemies with\neach roaring pass."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Reaver Jetbike",
+     "type": "Skimmer",
+     "armour": {
+      "front": "16",
+      "side": "16",
+      "rear": "12"
+     },
+     "Cruising Speed": "230 Kph",
+     "Tactical Speed": "40 M",
+     "Manoeuvrability": "+20",
+     "Size": "Enormous",
+     "Avl": "ER",
+     "Carrying Capacity": "0",
+     "Integrity": "15",
+     "Threat": "14",
+     "crew": "Pilot",
+     "traits": "Bike, Enhanced Motive Systems, Skimmer"
+    }
+   ],
+   [
+    "h",
+    10.7,
+    "Weapons"
+   ],
+   [
+    "p",
+    "One Hull-mounted splinter rifle with a forward facing arc:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Splinter Rifle",
+     "class": "Basic",
+     "rng": "80m",
+     "rof": "S/3/5",
+     "dmg": "1d10 + 2 (R)",
+     "pen": "3",
+     "clip": "210",
+     "rld": "3 Full",
+     "wt": "2 Kg",
+     "avl": "ER",
+     "special": "Toxic (2)"
+    }
+   ],
+   [
+    "p",
+    "**Blade-Vanes:** Reaver Jetbikes are armed with deadly curved vanes\nthat function as a Melee weapon when making Hit & Run Attacks.\nDue to the nature of this weapon, the rider does not add his\nStrength Bonus to the damage when making these attacks."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Blade-Vanes",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10 + 7 (R)",
+     "pen": "4",
+     "clip": "—",
+     "rld": "—",
+     "wt": "—",
+     "avl": "ER",
+     "special": "Unwieldy, Hit & Run attacks only"
+    }
+   ],
+   [
+    "h",
+    12.9,
+    "Sslyth"
+   ],
+   [
+    "p",
+    "The four-armed warriors known as Sslyth are employed by\nArchons in need of exceptional and reliable warriors. No one\nknows where these snakelike aliens originated, but at this point\nthey seem to be wholly subservient to the Dark Eldar. No trace of\nthe creatures’ individual culture or history has ever been discovered,\nand many members of the Adeptus Mechanicus believe that the\naliens were conquered long ago and that all traces of their society\nwere destroyed."
+   ],
+   [
+    "p",
+    "In combat, Sslyth are potent with melee and ranged weapons,\nand are usually employed as the direct bodyguards of the Archon.\nSome, though, can be found operating as mercenaries across\nAskellon, even within the warbands of Radical Inquisitors."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Shardcarbine",
+     "class": "Basic",
+     "rng": "60m",
+     "rof": "S/3/5",
+     "dmg": "1d10+2 (R)",
+     "pen": "3",
+     "clip": "150",
+     "rld": "2 Full",
+     "wt": "3 Kg",
+     "avl": "ER",
+     "special": "Storm, Toxic (1)"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Splinter Pistol",
+     "class": "Pistol",
+     "rng": "30m",
+     "rof": "S/3/–",
+     "dmg": "1d10+2 (R)",
+     "pen": "3",
+     "clip": "120",
+     "rld": "2 Full",
+     "wt": "2 Kg",
+     "avl": "VR",
+     "special": "Toxic (1)"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Xenos Blade",
+     "class": "Melee",
+     "rof": "—",
+     "rng": "—",
+     "dmg": "1d10+14 (R)",
+     "pen": "2",
+     "clip": "—",
+     "rld": "—",
+     "wt": "3 Kg",
+     "avl": "VR",
+     "special": "Balanced, Razor Sharp"
+    }
+   ],
+   [
+    "p",
+    "**Skills:** Awareness (Per) +10, Deceive (Fel) +20,\nDodge (Ag) +10, Intimidate (S), Parry (WS)\n+10, Stealth (Ag) +10, Survival (Per)"
+   ],
+   [
+    "p",
+    "**Talents:** Ambidextrous, Combat Master, Die\nHard, Jaded, Sprint, Two-Weapon Wielder\n(Melee, Ranged)"
+   ],
+   [
+    "p",
+    "**Traits:** Crawler, Multiple Arms (4), Natural\nArmour (2 All), Size (5)"
+   ],
+   [
+    "p",
+    "**Gear:** 2 ammo clips for each weapon, assorted totems\nand charms, xenos armour pieces"
+   ],
+   [
+    "p",
+    "**Scent of Blood:** Sslyth are excellent trackers, and after fighting\nan opponent in melee combat gain a +20 bonus to Perception-\nbased tests to detect that opponent, as well as the Unnatural Senses\n(60) trait for the purposes of finding character."
+   ]
+  ],
+  "123": [
+   [
+    "h",
+    16.1,
+    "Investigation Template: Night’s Dark Masters"
+   ],
+   [
+    "p",
+    "**Overview:** The Acolytes are sent\nto investigate the disappearance of\na colony’s population. While there,\nthe PCs discover remnants of a cruel\nDark Eldar attack on the world\nand must follow these clues in\nhopes of locating the missing\ncolonists. This template can be\nintroduced between adventures in\na campaign, and offer the players\nopportunities for investigation as\nwell as combat with the deadly\nxenos who lurk in the darkness."
+   ],
+   [
+    "h",
+    12.9,
+    "Act I: The Remnants of Hell"
+   ],
+   [
+    "p",
+    "The Acolytes are tasked to\ninvestigate Goral, a frontier\nplanet along the Spinward\nedge of the Stygies Cluster that\na passing Rogue Trader reported devoid of\ninhabitants. The Trader refrained from landing,\npreferring to ensure his own safety, but alerted\nothers to the situation. Word reached the PCs’ Inquisitor,\nand as this was the third such incident in the region he\nhas tasked his Acolytes with investigation. Alternatively, the\nAcolytes might learn of this matter from scuttlebutt while\naboard a transport ship, or in conversation with a Rogue Trader\nor merchant prince bemoaning the recent losses to his colonies."
+   ],
+   [
+    "p",
+    "When the Acolytes arrive, they find a scene of utter chaos.\nBloodstained buildings and horrid scenes of torture and slaughter\nlitter the colony. Once the PCs delve deeper into the horrors, they\nfind traces of the Dark Eldar involvement—spilled toxins, splinter\nshards in walls, a broken Wrack blade, and other telling signs. The\nAcolytes also make a startling discovery—the colony’s Astropath,\nPalla Kalinth, survived the raid, hidden in a secret room deep in\na basement. The Astropath reveals that she could sense the Dark\nEldar, and the amplified screams of the dying and tortured were\nburned into her mind. She can still sense the surviving members\nof the colony, and is convinced she can lead the Acolytes to them."
+   ],
+   [
+    "h",
+    12.9,
+    "Act II: Into the Den of Darkness"
+   ],
+   [
+    "p",
+    "Setting off from Goral, the Acolytes pursue the Dark Eldar to a\ndesolate moon at the edge of the system, one that the raiders are\nusing as a base. A Haemonculus allied with the Crimson Serpent\nKabal, Ammon Crylle, has set up laboratories here to create new,\nhideous beasts and conduct experiments on his captured slaves—\nthe colonists. The complex features a series of existing tunnels and\ncaves carved into the moon, possibly constructed by some other\nalien race. Guards can consist of Wracks, Grotesques, Warriors,\nand even Sslyth are scattered throughout the complex to protect\nCrylle and his twisted work.\nThe surviving colonists are being held in an\ninner chamber, and it should take the\nPCs some effort to find them, using\nnavigation skills, technological aids,\nand even psychic powers where\npossible. The Acolytes might be forced\ninto a minor skirmish in their efforts to\nfree the colonists, but even once they\nunshackled the prisoners, are still not free\nof the Haemonculus. Crylle had already\nimplanted alien glands and chem-dispensers\ninto their flesh as part of his experimentations,\ncarefully hidden under melded, numbed skin.\nThe GM can have any of the colonists collapse\nin agony during the rest of the adventure, then\nrise as horrid monstrosities filled with bloodlust\nand rage. These transformed humans can be\nrepresented using any of the mutant profiles\nfrom the Dark HeresyCore Rulebook, or even\nas Chaos Spawn if desired."
+   ],
+   [
+    "h",
+    12.9,
+    "Act III: Cat and Mouse"
+   ],
+   [
+    "p",
+    "The Acolytes and any survivors might try\nto escape the moon, but the Dark Eldar\nare eager to capture new slaves. The GM can\nhave the xenos use collapsed tunnels, surprise\nattacks, and other means to harass and lead the PCs\naway from the surface. The tunnels are a maze of passages\nthat twist and turn, providing numerous locations for the\nHaemonculus’s creatures to ambush the PCs. Alternatively, if\nthe PCs managed to dispatch many of the Dark Eldar whilst\nfreeing the colonists and are feeling confident, the Astropath can\nstress a growing Warp-rift deeper within the moon, and lead the\nAcolytes towards the moon’s core."
+   ],
+   [
+    "p",
+    "In either path, the Acolytes find their way into Crylle’s main\nlaboratory, a place steeped in dripping blood and torn flesh. Here\nthere should be an epic, pitched battle; this could even be three-\nsided, as transformed colonists begin attacking anyone be they\nhuman or alien. Crylle is quite willing to sacrifice his guards to\nensure his work survives, but slips away should the combat begin\nto turn against him. He leaves behind many hints of other facilities\nacross the sub-sector and beyond, plans for other, even more\nhideous experiments, and the knowledge that the Acolytes should\nexpect to encounter him again in a Nemesis role."
+   ],
+   [
+    "h",
+    12.9,
+    "Possible Complications:"
+   ],
+   [
+    "p",
+    "•\tAstropath Kalinth is overcome by her visions, weakening her\ndefences against the predations of the Warp. The Acolytes\nmust now deal with a daemonic incursion before they can\ndeal with the Dark Eldar."
+   ],
+   [
+    "p",
+    "•\tDeep within the moon is an ancient webway portal, only\nrevealed during the battle in Crylle’s laboratory as a section of\nrock is blasted away. Others Eldar are sure to try and claim\nit for themselves—and also ensure no human remains who\nmight know of its existence."
+   ],
+   [
+    "p",
+    "•\tCrylle set this entire raid as an elaborate trap. Perhaps one of\nthe PCs has a hidden destiny that the Haemonculus is aware\nof and wants to twist to his own ends, or he seeks to use the\nAcolytes as bait to lure their Inquisitor into his alien clutches."
+   ]
+  ]
+ },
+ "dh2-enemies-within": {
+  "50": [
+   [
+    "h",
+    12.9,
+    "Praetor Armour"
+   ],
+   [
+    "p",
+    "One of Selvanus Binary’s seminal creations, Praetor Armour\nprotects its Ebon Sentinels from harm as they guard the vitally\nimportant forge world. Capable of luid and articulated movement,\nthe armour is resilient enough to withstand most small arms ire\nand close-ranged combat. Occasionally, suits appear on the open\nmarket, where they fetch extravagant prices before the Adeptus\nMechanicus moves quickly to reclaim them."
+   ],
+   [
+    "p",
+    "Praetor Armour contains an integral respirator, comm-\nlink, photo-visor, targeter, and recoil suppression sleeves, as well\nas a magnetic harness on the back capable of holding a single\nbasic weapon. Any Acolyte without the Adeptus Mechanicus\nbackground gains the Enemy (Adeptus Mechanicus) talent while\nopenly wearing or displaying Praetor Armour."
+   ],
+   [
+    "h",
+    12.9,
+    "Rosarius"
+   ],
+   [
+    "p",
+    "Equal parts force ield, devotional icon, and badge of oice, the\nrosarius is a conversion ield commonly used by the Ecclesiarchy\nand its allies."
+   ],
+   [
+    "p",
+    "Allies who can draw a line of sight to a character with a\nrosarius gain a +10 bonus to Fear and Pinning tests; this is lost if\nthe wearer dies or sufers any Critical damage. It is only available\nto Acolytes with the Adeptus Ministorum or Adepta Sororitas\nbackgrounds, or who have taken the Inquisitor elite advance.\nAcolytes without these backgrounds must provide a rationale to\ntheir GM when attempting to Acquire this item."
+   ],
+   [
+    "h",
+    19.3,
+    "Armour Upgrades"
+   ],
+   [
+    "p",
+    "Inquisitors of the Ordo Hereticus often adorn their armour with\nall manner of protections, including sanctiied symbols designed\nto inspire the worthy and frighten the wicked. These upgrades\noperate in the same way as Weapon Modiications (see page 162 of\nthe DARK HERESYCore Rulebook), including a maximum of four\nupgrades per armour."
+   ],
+   [
+    "h",
+    12.9,
+    "Adamantine Chainguard"
+   ],
+   [
+    "p",
+    "Some devoted Imperial servants wrap their armour in heavy links,\nthe added weight acting as a reminder of the burdens Mankind\nmust shoulder on the path to righteousness. The chains also act as\na secondary defensive measure, breaking weapons that strike them."
+   ],
+   [
+    "p",
+    "**Effect:** When an enemy uses a melee weapon to strike a character\nwearing this armour, if the 1s digit of his attack roll is a 1, the\nweapon is destroyed unless it has the Power Field or Warp Weapon\nquality, or is otherwise immune to being destroyed (such as being\ngranted by the Natural Weapons trait). This upgrade imposes a –5\npenalty on the upgraded armour’s Maximum Agility rating due\nto its bulk."
+   ],
+   [
+    "p",
+    "**Used With:** Any armour."
+   ],
+   [
+    "h",
+    12.9,
+    "Auto-Senses"
+   ],
+   [
+    "p",
+    "Consisting of a complicated array of sensors and scanners\nnetworked into the user’s helmet, Auto-Senses both aid in tracking\ntargets and detecting ambushing foes."
+   ],
+   [
+    "p",
+    "**Effect:** As long as the user wears the upgraded helmet, the wearer\ngains a +5 bonus to his Ballistic Skill and a +10 bonus to all\nAwareness tests based on Sight and Hearing."
+   ],
+   [
+    "p",
+    "**Used With:** Power armour."
+   ],
+   [
+    "h",
+    12.9,
+    "Brazier of Saint Roberto"
+   ],
+   [
+    "p",
+    "A common item among Ecclesiarchy priests, Sisters of Battle,\nand devoted Inquisitors of the Ordo Hereticus, braziers serve\nlittle practical purpose, but act as beacons of inspiration for the\nfaithful. Most Askellian braziers include the iconography of Saint\nRoberto—a martyred priest said to have faced down an army of\nmutants with nothing but a knife and his faith—and feature either\nhis holy seal or a representation of his blade."
+   ],
+   [
+    "p",
+    "**Effect:** A brazier must be aixed to a backpack, helmet, or similarly\nworn item. Setting it alame requires a Half Action and it can burn\nfor 2 hours. Whilst alight, it acts as a glow-globe and grants a +30\nbonus to all Charm and Command tests, a +10 bonus to Intimidate\ntests, and a –40 penalty to all Stealth tests. If the wearer is ever\nknocked Prone while it is lit, he must pass an Ordinary (+10)\nAgility test to avoid setting himself on ire."
+   ],
+   [
+    "p",
+    "**Used With:** Any armour, helmet, or backpack."
+   ],
+   [
+    "h",
+    12.9,
+    "Ceramite Plating"
+   ],
+   [
+    "p",
+    "Ceramite protects against heat-based attacks, granting the wearer\ngreater levels of protection against those who would turn ire\nagainst him."
+   ],
+   [
+    "p",
+    "**Effect:** Armour upgraded with ceramite plating provides an\nadditional 3 Armour points of protection against attacks with the\nFlame or Melta qualities and other heat-based attacks."
+   ],
+   [
+    "p",
+    "**Used With:** Carapace and power armour."
+   ],
+   [
+    "h",
+    12.9,
+    "Devotional Iconography"
+   ],
+   [
+    "p",
+    "Devotional iconography takes many forms, including sanctiied\nscrolls, purity seals, large metal halos, and even entire suits of\narmour covered in barely visible micro-etching."
+   ],
+   [
+    "p",
+    "**Effect:** The wearer gains a +10 bonus to Command tests when\ndealing with those faithful to the Imperium, but sufers a –10\npenalty to Fellowship tests when dealing with those not loyal to\nthe Emperor."
+   ],
+   [
+    "p",
+    "**Used With:** Any armour."
+   ],
+   [
+    "h",
+    12.9,
+    "Hexagrammatic Wards"
+   ],
+   [
+    "p",
+    "This upgrade uses powerful wards and a latticework of null-\ncircuitry to protect not just the wearer’s body, but also his soul."
+   ],
+   [
+    "p",
+    "**Effect:** The wearer gains a +20 bonus to tests made to resist any\npsychic attack or manipulation directed at him. The upgraded\narmour’s Armour points are doubled against hits inlicted by\npsychic attacks. The Warp Weapon quality does not ignore the AP\nprovided by this armour."
+   ],
+   [
+    "p",
+    "**Used With:** Carapace and power armour."
+   ]
+  ],
+  "51": [
+   [
+    "h",
+    19.3,
+    "New Vehicles"
+   ],
+   [
+    "p",
+    "Across the Askellon Sector, numerous vehicles help Mankind\nthrive in every hostile environment, and each one is yet another\ntool that all Inquisitorial Acolytes must use if they are to fulil their\nmasters’ byzantine wishes."
+   ],
+   [
+    "h",
+    16.1,
+    "Adepta Sororitas Immolator"
+   ],
+   [
+    "p",
+    "A vehicle unique to the Sisters of Battle, Immolators serve as\nboth tanks and transports. The adaptable turret design allows for\nmultiple weapon patterns, and Immolators bolster the ranks of\nthe Adepta Sororitas, bringing mobile irepower right where the\nSisters need it most."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Immolator",
+     "type": "Tracked",
+     "armour": {
+      "front": "28",
+      "side": "26",
+      "rear": "18"
+     },
+     "Cruising Speed": "70 kpH",
+     "Tactical Speed": "15 M",
+     "Avl": "Nu",
+     "Manoeuvrability": "+0",
+     "Size": "MASSive",
+     "Threat": "30",
+     "Carrying Capacity": "6",
+     "Integrity": "30",
+     "crew": "Driver, gunner (Turret)",
+     "traits": "Enclosed, reinforced Armour, rugged, Tracked"
+    }
+   ],
+   [
+    "h",
+    12.9,
+    "Weapons"
+   ],
+   [
+    "p",
+    "One turret-mounted weapon chosen from the following:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Twin Heavy Flamer",
+     "class": "HeAvy",
+     "rng": "30M",
+     "rof": "S/–/–",
+     "dmg": "1d10 + 5 (e)",
+     "pen": "4",
+     "clip": "20",
+     "rld": "2 Full",
+     "wt": "90 kg",
+     "avl": "RA",
+     "special": "Flame, Spray, Twin-Linked"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Twin Heavy Bolter",
+     "class": "HeAvy",
+     "rng": "150M",
+     "rof": "–/–/6",
+     "dmg": "1d10 + 8 (X)",
+     "pen": "5",
+     "clip": "120",
+     "rld": "2 Full",
+     "wt": "80 kg",
+     "avl": "vR",
+     "special": "Tearing, Twin-Linked"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Twin Multi-Melta",
+     "class": "HeAvy",
+     "rng": "60M",
+     "rof": "S/–/–",
+     "dmg": "2d10 + 16 (e)",
+     "pen": "12",
+     "clip": "24",
+     "rld": "2 Full",
+     "wt": "80 kg",
+     "avl": "eR",
+     "special": "Blast (1), melta, Twin-Linked"
+    }
+   ],
+   [
+    "p",
+    "The Immolator may take one pintle-mounted storm bolter:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Storm Bolter",
+     "class": "BASiC",
+     "rng": "90M",
+     "rof": "S/2/4",
+     "dmg": "1d10 + 5 (X)",
+     "pen": "4",
+     "clip": "60",
+     "rld": "Full",
+     "wt": "9 kg",
+     "avl": "eR",
+     "special": "Storm, Tearing"
+    }
+   ],
+   [
+    "p",
+    "**Holy Upgrades:** If the GM permits, the Immolator may have\nthe Blessed Hull and/or Laud Hailer upgrades (see the Adepta\nSororitas Rhino entry for details)."
+   ],
+   [
+    "h",
+    16.1,
+    "Adepta Sororitas Rhino"
+   ],
+   [
+    "p",
+    "The most common transport available to the Adepta Sororitas, the\nfamously-robust Rhino allows for rapid redeployment as well as\nquick strikes into enemy lines. Sisters of Battle adorn the Rhino\nwith holy symbols, and often display the Sigil Sororitas proudly\nupon its lanks."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Adepta Sororitas Rhino",
+     "type": "Tracked",
+     "armour": {
+      "front": "25",
+      "side": "22",
+      "rear": "16"
+     },
+     "Cruising Speed": "70 kpH",
+     "Tactical Speed": "15 M",
+     "Manoeuvrability": "+0",
+     "Size": "MASSive",
+     "Avl": "eR",
+     "Carrying Capacity": "10",
+     "Integrity": "30",
+     "Threat": "20",
+     "crew": "Driver",
+     "traits": "Enclosed, reinforced Armour, rugged, Tracked"
+    }
+   ],
+   [
+    "h",
+    12.9,
+    "Weapons"
+   ],
+   [
+    "p",
+    "One pintle-mounted storm bolter:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Storm Bolter",
+     "class": "BASiC",
+     "rng": "90M",
+     "rof": "S/2/4",
+     "dmg": "1d10 + 5 (X)",
+     "pen": "4",
+     "clip": "60",
+     "rld": "Full",
+     "wt": "9 kg",
+     "avl": "eR",
+     "special": "Storm, Tearing"
+    }
+   ],
+   [
+    "p",
+    "**Holy Upgrades:** If the GM permits (and if the vehicle belongs to\nthe Sisters of Battle), the Rhino may have the Blessed Hull and/or\nLaud Hailer upgrades. Each has an Availability of Rare."
+   ],
+   [
+    "p",
+    "**Blessed Hull:** Washed with consecrated oils and illed with sacred\nincense during construction, the vehicle’s hull stands as a bulwark\nagainst the powers of the Warp. The vehicle counts its armour as\n5 Armour points greater against hits inlicted by psychic attacks.\nAttacks with the Warp Weapon quality only ignore half of its\nArmour points (instead of all of them as normal)."
+   ],
+   [
+    "p",
+    "**Laud Hailer:** Emitting a stream of devotional payers sung in\npowerful tones, the vehicle bolsters the spirits of the faithful. Each\nfriendly character within 30 metres of the vehicle can re-roll failed\nWillpower-based tests."
+   ]
+  ],
+  "52": [
+   [
+    "h",
+    16.1,
+    "Repressor Armoured Transport"
+   ],
+   [
+    "p",
+    "A rare vehicle seen mostly in the hands of Arbitrators and Battle\nSisters, the Repressor acts mainly as a troop transport. Based upon\nthe venerable Rhino chassis, it has a raised hull aligned with ire\nports that allow occupants to ight from within the vehicle’s hull.\nFor police actions, riot control, and city ighting, there are few\nbetter options than the Repressor."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Repressor",
+     "type": "Tracked",
+     "armour": {
+      "front": "28",
+      "side": "26",
+      "rear": "18"
+     },
+     "Cruising Speed": "55 kpH",
+     "Tactical Speed": "12 M",
+     "Avl": "vR",
+     "Manoeuvrability": "–10",
+     "Size": "MASSive",
+     "Carrying Capacity": "10",
+     "Integrity": "32",
+     "Threat": "25",
+     "crew": "Driver, gunner (Turret)",
+     "traits": "Enclosed, reinforced Armour, rugged, Tracked"
+    }
+   ],
+   [
+    "h",
+    12.9,
+    "Weapons"
+   ],
+   [
+    "p",
+    "One turret-mounted storm bolter. If the Repressor belongs to\nthe Adeptus Arbites, it may instead take a water cannon with\nintegrated riot launcher for that mounting. The riot launcher has a\nire selector, and comes loaded with 1 clip each of choke, smoke,\nand stun grenades."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Storm Bolter",
+     "class": "BASiC",
+     "rng": "90M",
+     "rof": "S/2/4",
+     "dmg": "1d10 + 5 (X)",
+     "pen": "4",
+     "clip": "60",
+     "rld": "Full",
+     "wt": "9 kg",
+     "avl": "eR",
+     "special": "Storm, Tearing"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Water Cannon",
+     "class": "HeAvy",
+     "rng": "50M",
+     "rof": "S/–/–",
+     "dmg": "2d10 (i)",
+     "pen": "0",
+     "clip": "20",
+     "rld": "2 Full",
+     "wt": "60 kg",
+     "avl": "SC",
+     "special": "Concussive (3), primitive (5), reliable, Spray"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Riot Grenade Launcher",
+     "class": "HeAvy",
+     "rng": "100M",
+     "rof": "S/3/–",
+     "dmg": "†",
+     "pen": "†",
+     "clip": "30",
+     "rld": "2 Full",
+     "wt": "36 kg",
+     "avl": "SC",
+     "special": "† Varies with grenade type selected"
+    }
+   ],
+   [
+    "p",
+    "The Repressor may take a pintle-mounted storm bolter. If the\nRepressor belongs to the Adepta Sororitas, it may alternatively take\na heavy lamer in that mounting."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Storm Bolter",
+     "class": "BASiC",
+     "rng": "90M",
+     "rof": "S/2/4",
+     "dmg": "1d10 + 5 (X)",
+     "pen": "4",
+     "clip": "60",
+     "rld": "Full",
+     "wt": "9 kg",
+     "avl": "eR",
+     "special": "Storm, Tearing"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Heavy Flamer",
+     "class": "HeAvy",
+     "rng": "30M",
+     "rof": "S/–/–",
+     "dmg": "1d10 + 5 (e)",
+     "pen": "4",
+     "clip": "10",
+     "rld": "2 Full",
+     "wt": "45 kg",
+     "avl": "RA",
+     "special": "Flame, Spray"
+    }
+   ],
+   [
+    "p",
+    "**Cupola Turret:** The Repressor’s unusual turret sits within the\nsuperstructure of the vehicle’s hull, limiting its ield of ire. The\nturret may only ire 90° to the front and left of the vehicle, and is\nunable to ire to the right or to the rear."
+   ],
+   [
+    "p",
+    "**Dozer Blade:** The Repressor treats heavy rubble and other detritus\nas open ground as long as it moves no faster than its Tactical\nSpeed each turn. Additionally, a Dozer Blade allows the vehicle to\npush objects equal to its own Size (and smaller) out of the way,\nbut this slows the vehicle to a maximum of its own Tactical Speed."
+   ],
+   [
+    "p",
+    "**Fighting Platform:** The Repressor has three ire points on each\nside of the vehicle, each allowing one passenger to ire his own\npersonal weaponry through the slot. The vehicle’s top hatch allows\none passenger to ire from the vehicle."
+   ],
+   [
+    "p",
+    "**Holy Upgrades:** If the GM permits (and if the vehicle belongs\nto the Sisters of Battle), the Repressor may have the Blessed Hull\nand/or Laud Hailer upgrades (see the Sororitas Rhino entry on\npage 50 for details)."
+   ],
+   [
+    "h",
+    16.1,
+    "Van Cleef’s Wader"
+   ],
+   [
+    "p",
+    "Already in wide use when Temperance’s second-wave colonists\narrived, Van Cleef’s Wader started as a simple grox-drawn cart\nbefore becoming fully mechanised. Adapted for the frontier\nworld’s unpredictable weather, the Wader converts to a watercraft\nin minutes, keeping its occupants safe from lash looding."
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Van Cleef’s Wader",
+     "type": "Wheeled",
+     "armour": {
+      "front": "8",
+      "side": "8",
+      "rear": "8"
+     },
+     "Cruising Speed": "30 kpH",
+     "Tactical Speed": "6 M",
+     "Manoeuvrability": "–10",
+     "Size": "MASSive",
+     "Avl": "Av",
+     "Carrying Capacity": "6",
+     "Integrity": "15",
+     "Threat": "4",
+     "crew": "Driver",
+     "traits": "Amphibious, enclosed, rugged, wheeled"
+    }
+   ],
+   [
+    "h",
+    12.9,
+    "Weapons"
+   ],
+   [
+    "p",
+    "Two pintle-mounted spore lamers (one on either side):"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Spore Flamer",
+     "class": "HeAvy",
+     "rng": "30M",
+     "rof": "S/–/–",
+     "dmg": "1d10 + 4 (e)",
+     "pen": "2",
+     "clip": "18",
+     "rld": "2 Full",
+     "wt": "8 kg",
+     "avl": "SC",
+     "special": "Flame, Spray"
+    }
+   ],
+   [
+    "p",
+    "**Temperance Burner:** The Wader is designed to operate in the\nmidst of ire, often driving directly into burning mind-mould\ninfestations to ensure the foul spores are fully destroyed. As such,\nit is highly lame-resistant, and Agility tests to extinguish it if it\ncatches ire (see page 263 of the DARK HERESY Core Rulebook)\ngain a +30 bonus.."
+   ]
+  ],
+  "53": [
+   [
+    "h",
+    19.3,
+    "Profane Objects"
+   ],
+   [
+    "p",
+    "Chaos is as insidious as it is deadly, capable of enthralling even the\ngreatest of minds and the strongest of wills. Many cultists—and\nalso Witch Hunters of the Ordo Hereticus—begin their paths to\ndamnation thanks to a corrupted icon or unholy relic. Even when\nthese items hold no actual power, legends and stories can fester\nover the years, lending the objects an aura of terrible mystery\nthat few can resist. In some cases, obsessive beliefs and obscene\nrituals can even imbue items with actual, terrible powers that can\nconsume souls or devastate planets."
+   ],
+   [
+    "p",
+    "This section describes only a few of the many Profane\nObjects that litter Askellon. Each is unique, and Acolytes do not\nacquire them via the usual methods of Availability and Requisition.\nInstead, they must locate, contain, or wrest them from the hands\nof heretics, cultists, and demagogues, often as the major plot\nfor a campaign or Inquest (see page 62). Their rules include\nadditional narrative efects and suggestions for other ways they\ncan be used, and Game Masters are encouraged to alter them as\ndesired. Profane Objects are more legend than fact, and the rules\nthat follow represent only one possible facet of their unnatural\nnatures. GMs are also encouraged to create their own Profane\nObjects; there are innumerable other items of unholy power—such\nas the Speculum Apocalyptica, Marquan’s Crystal Gloves, or the\nMasque of Many Colours—ready to become the basis\nfor new investigations."
+   ],
+   [
+    "h",
+    16.1,
+    "Animus Skull"
+   ],
+   [
+    "p",
+    "Servo-skulls are a common sight across\nthe Imperium, unnoticed and unremarked,\nexcept when a citizen ofers a brief respectful\nmoment to the honoured servant whose\nmortal remains host the installed mechanisms.\nWithin the Askellon Sector, though, there are\ntales of a servo-skull that became possessed\nduring a turbulent Warp translation, one\nthat now hosts a daemonic entity. Though\nthe Askellian Mechanicum insists there is\nno possibility of its existence, hereteks and techno-cults across\nthe sector have never stopped striving to locate and harness its\nbaleful spirit. That the entity within might only be toying with its\nsupposed masters is rarely suspected."
+   ],
+   [
+    "h",
+    12.9,
+    "Questing for the Profane"
+   ],
+   [
+    "p",
+    "Few realise the faithful servo-skull loating nearby might be this\nterrible mechanism. Those seeking it out might capture every\ndevice they ind, examining each with psychic powers or other\neldritch probes, but never entirely certain whether it is truly\nmundane or cleverly hiding its true nature. Some Inquisitors of the\nOrdo Hereticus routinely destroy any servo-skulls they encounter,\njust in case. No Tech-Priest would countenance such activities,\nbut still some forges quietly restrict servo-skull access into their\nprohibited datavaults."
+   ],
+   [
+    "h",
+    12.9,
+    "Using the Object"
+   ],
+   [
+    "p",
+    "Any servo-skull might actually be the Animus Skull, as it is possible\nit can possess other skulls when its current shell is destroyed. Its\n“owner” gains a +30 bonus on Tech-Use tests, which is added at\nthe GM’s discretion, especially when success might have terrible\nor perverse consequences. The Animus Skull counts as having\na Willpower of 60, and can be ordered to grant this bonus on\ncommand via an Opposed Hard (–20) Willpower test. If the\nowner fails this test, he gains 1 Corruption point and sufers 1\npoint of Intelligence damage per degree of failure on the test. The\nskull delights in other actions that cause death and destruction,\nsuch as corrupting other machine spirits to its bidding, or abruptly\ndeactivating life-support or engines in vehicles."
+   ],
+   [
+    "h",
+    16.1,
+    "Bones of Cardinal Cassille"
+   ],
+   [
+    "p",
+    "Many within the Ecclesiarchy fear these are the desecrated remains\nof a holy relic from the shrine world of Ossuar. After his death\nwhile banishing a foul Daemon in the 36th Millennia, Cardinal\nCassille’s crypt became a major pilgrimage destination, but his\ntomb collapsed several centuries ago and was found empty. Many\ncults have made terrible claims of the unholy rituals they have\nperformed using the bones, enough to launch several Adepta\nSororitas purgation missions—but none have met with success."
+   ],
+   [
+    "h",
+    12.9,
+    "Questing for the Profane"
+   ],
+   [
+    "p",
+    "Both thralls of the Dark Gods and servants of the Emperor alike\nhave made possession of these items an obsessive goal lasting\nlifetimes and beyond. The charred bones seem to call to each other,\nand many have claimed that even the smallest shard pulls softly\ntowards its fellow remains. Some are so tarnished and bloodstained\nas to be unrecognisable, except to adepts of dark tomes or psychic\nsenses. The Askellian Ecclesiarchy still desperately seeks them\nout with the hope that through prayer and sacriice they can be\ncleansed for reburial."
+   ],
+   [
+    "h",
+    12.9,
+    "Using the Object"
+   ],
+   [
+    "p",
+    "Having been used in numerous rituals over many decades, the\nonce-holy bones are now infused with the blasphemous energies\nof a thousand thousand cultists. If a bone suitable for combat is\nused to attack, it counts as a power axe; the user does not need a\nWeapon Training talent to wield it without penalty and adds twice\nhis Corruption bonus to the damage inlicted. The owner gains\nthe Enemy (Adeptus Ministorum) (5) talent, and members of that\norganisation (or others at the GM’s discretion) gain the Hatred\nand Frenzy talents when ighting him. Smaller bones could also\nbe used to aid in dark rites, daemonic summonings or bindings,\nor even act as protection against holy weapons and psychic attacks."
+   ],
+   [
+    "h",
+    16.1,
+    "Candles of Ending"
+   ],
+   [
+    "p",
+    "Most accounts relate that these eight ivory-coloured candles can\nonly be lit after the wicks are dipped in the fresh blood of the\nowner. They are never diminished with use, though; no wax\nmelts, and wicks remain untouched. The lames on each dance\nas if in harsh winds, but burn so strongly that the air screams\nas if in agony. While lit, they are believed to weaken the barriers\nto the Immaterium and allow Warp energies to drip into real\nspace. Some claim the candles are the rendered remains of saintly\norders lost when the Pandaemonium claimed their planet, and the\nscreams are their souls being slowly devoured. Others preach that\nthe candles are actually bound Daemons, and represent an unholy\npact made when Askellon was irst settled. Most insist, though, that\nshould the candles inally burn away, the sector would fall to the\nPandaemonium forever."
+   ]
+  ]
+ },
+ "dh2-dark-heresy-2nd-ed-faq-v12": {
+  "5": [
+   [
+    "p",
+    "**Dire Avenger (page 414):** Replace the Avenger shuriken catapult\nweapon profile with the following:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Avenger Shuriken Catapult",
+     "class": "Basic",
+     "rng": "120m",
+     "rof": "S/3/10",
+     "dmg": "1d10 + 4 (R)",
+     "pen": "3",
+     "clip": "120",
+     "rld": "1 Full",
+     "wt": "3 Kg",
+     "avl": "NU",
+     "special": "Razor Sharp, Reliable"
+    }
+   ],
+   [
+    "p",
+    "**Eldar Warlock (page 414):** Replace the shuriken pistol profile with\nthe following:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Shuriken Pistol",
+     "class": "Pistol",
+     "rng": "30m",
+     "rof": "S/3/–",
+     "dmg": "1d10 + 4 (R)",
+     "pen": "3",
+     "clip": "60",
+     "rld": "1 Full",
+     "wt": "2.5 Kg",
+     "avl": "VR",
+     "special": "Razor Sharp, Reliable"
+    }
+   ],
+   [
+    "h",
+    16.1,
+    "Chapter XIII: Dark Pursuits"
+   ],
+   [
+    "p",
+    "**NPC The Daemonhost Suvfaerus (page 437):** Replace the talents\nentry with “Devastating Assault, Thunder Charge, Warp Sense”"
+   ],
+   [
+    "p",
+    "Replace the Traits entry with “Baneful Presence (20), Daemonic\n(3), Dark-sight, Fear (2), From Beyond, Hover (1)†, Size (5), Psyker (PR\n4), Unnatural Strength (3)”"
+   ],
+   [
+    "p",
+    "Replace the Claws weapon profile with the following:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Claws",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10 + 10 (R)",
+     "pen": "2",
+     "clip": "—",
+     "rld": "—",
+     "wt": "—",
+     "avl": "—",
+     "special": "Crippling (3)"
+    }
+   ],
+   [
+    "p",
+    "**NPC Zax Holthane (page 438):** Replace the weapon profiles with\nthe following:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Bolt Pistol",
+     "class": "Pistol",
+     "rng": "30m",
+     "rof": "S/2/–",
+     "dmg": "1d10 + 5 (X)",
+     "pen": "4",
+     "clip": "8",
+     "rld": "1 Full",
+     "wt": "3.5 Kg",
+     "avl": "VR",
+     "special": "Tearing"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Autopistol",
+     "class": "Pistol",
+     "rng": "30m",
+     "rof": "S/–/6",
+     "dmg": "1d10 + 3 (I)",
+     "pen": "1",
+     "clip": "18",
+     "rld": "1 Full",
+     "wt": "1.5 Kg",
+     "avl": "AV",
+     "special": "—"
+    }
+   ],
+   [
+    "h",
+    19.3,
+    "Dark Heresy Game Master’s Kit"
+   ],
+   [
+    "p",
+    "**NPC Ferrue Fayne (page 23):** Replace the Talents entry with\n“Bastion of Iron Will, Deceptive, Resistance (Disease, Psychic Powers),\nStrong Minded”"
+   ],
+   [
+    "p",
+    "**Fatigue (GM Screen):** Replace this entry with the following “While\na Characteristic bonus is less than Fatigue level, it counts as half value\nand tasks using it take twice as long. When his Fatigue level is higher\nthan TB+WPB, he falls unconscious for 10–TB minutes and revives with\nFatigue lessened by his TB. He dies if Fatigue reaches twice his TB+WPB.\nEach hour of complete rest removes 1 level of Fatigue; after 6 hours all\nFatigue is removed.”"
+   ],
+   [
+    "h",
+    19.3,
+    "Forgotten Gods"
+   ],
+   [
+    "p",
+    "**Casualties of the Shadow War sidebar (page 18):** Replace the last\nsentence of the sidebar with the following “See page 44 for the Red\nWalk Lieutenant profile.”"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Shard Hand Cannon",
+     "class": "Pistol",
+     "rng": "20m",
+     "rof": "S/–/–",
+     "dmg": "1d10 + 8 (R)",
+     "pen": "1",
+     "clip": "4",
+     "rld": "2 Full",
+     "wt": "3 Kg",
+     "avl": "VR",
+     "special": "Tearing"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Shard Cannon",
+     "class": "Heavy",
+     "rng": "60m",
+     "rof": "S/–/–",
+     "dmg": "1d10 + 10 (R)",
+     "pen": "1",
+     "clip": "10",
+     "rld": "1 Full",
+     "wt": "60 Kg",
+     "avl": "ER",
+     "special": "Inaccurate, Recharge, Tearing, Unreliable"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Ritual Knife",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10 + 4 (R)",
+     "pen": "0",
+     "clip": "—",
+     "rld": "—",
+     "wt": "1 Kg",
+     "avl": "SC",
+     "special": "Toxic (0)"
+    }
+   ],
+   [
+    "p",
+    "**NPC Morrinoe, Eldar Ranger (page 105):** Replace the shuriken\npistol profile with the following:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Shuriken Pistol",
+     "class": "Pistol",
+     "rng": "30m",
+     "rof": "S/3/–",
+     "dmg": "1d10 + 4 (R)",
+     "pen": "3",
+     "clip": "60",
+     "rld": "1 Full",
+     "wt": "2.5 Kg",
+     "avl": "VR",
+     "special": "Razor Sharp, Reliable"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Ceremonial Crozius",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10 + 4 (I)",
+     "pen": "0",
+     "clip": "—",
+     "rld": "—",
+     "wt": "6 Kg",
+     "avl": "RA",
+     "special": "Balanced, Concussive (2)"
+    }
+   ]
+  ],
+  "6": [
+   [
+    "h",
+    19.3,
+    "Enemies Within"
+   ],
+   [
+    "p",
+    "**Development and Writing Credits (page 2):** Replace this entry\nwith the following: Max Brooke, Kendall Butner, Tim Cox, Robert\nDempsey, Matt Eustace, Jordan Goldfarb, Lee Gunby, Andy Hoare,\nMark Latham, and Joe Sleboda\nfor the Condemnor combi-weapon with Extremely Rare."
+   ],
+   [
+    "weapon",
+    {
+     "name": "Cerebus Heavy Flamer",
+     "class": "Heavy",
+     "rng": "40m",
+     "rof": "S/–/–",
+     "dmg": "1d10 + 5 (E)",
+     "pen": "3",
+     "clip": "6",
+     "rld": "2 Full",
+     "wt": "50 Kg",
+     "avl": "VR",
+     "special": "Flame, Reliable, Spray, Vengeful (9)"
+    }
+   ],
+   [
+    "p",
+    "**Flail of Chastisement (page 45):** Replace the second paragraph\nwith the following: “The flail breaks off long strands of barbed metal\nwith each successful attack, tangling the target with painful hooks. A\ntarget who escapes from this weapon’s Snare quality is no longer affected\nby its Crippling quality.”"
+   ],
+   [
+    "p",
+    "**Table 2–3:** Melee Weapons (page 46): Replace the entry for the\nFlail of Chastisement with the following:"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Flail of Chastisement",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d10 + 3 (R)",
+     "pen": "2",
+     "clip": "—",
+     "rld": "—",
+     "wt": "3 Kg",
+     "avl": "VR",
+     "special": "Crippling (2), Flexible, Primitive (8), Snare (0)"
+    }
+   ],
+   [
+    "p",
+    "**Adamantium Chainguard (page 49):** Replace the third sentence\nwith the following: “When an enemy successfully inflicts one or more\nhits with a melee weapon against a character wearing this armour, if the\n1s digit of the attack roll is a 1, the weapon is destroyed unless it has the\nPower Field or Warp Weapon quality, or is otherwise immune to being\ndestroyed (such as being granted by the Natural Weapons trait).”"
+   ],
+   [
+    "p",
+    "**Adepta Sororitas Immolator (Page 50):** Replace the vehicle’s\ncharacteristics block with the following:"
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Immolator",
+     "type": "Tracked",
+     "armour": {
+      "front": null,
+      "side": null,
+      "rear": null
+     },
+     "Cruising Speed": "70 Kph",
+     "Tactical Speed": "15 M",
+     "Manoeuvrability": "+0",
+     "Size": "Massive",
+     "Avl": "NU",
+     "Carrying Capacity": "6",
+     "Integrity": "30",
+     "Threat": "30",
+     "crew": "Driver, Gunner (Turret)",
+     "traits": "Enclosed, Reinforced Armour, Rugged, Tracked"
+    }
+   ],
+   [
+    "p",
+    "**Adepta Sororitas Rhino (page 50):** Replace the vehicle’s\ncharacteristics block with the following:"
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Adepta Sororitas Rhino",
+     "type": "Tracked",
+     "armour": {
+      "front": null,
+      "side": null,
+      "rear": null
+     },
+     "Cruising Speed": "70 Kph",
+     "Tactical Speed": "15 M",
+     "Manoeuvrability": "+0",
+     "Size": "Massive",
+     "Avl": "ER",
+     "Carrying Capacity": "10",
+     "Integrity": "30",
+     "Threat": "20",
+     "crew": "Driver",
+     "traits": "Enclosed, Reinforced Armour, Rugged, Tracked"
+    }
+   ],
+   [
+    "p",
+    "**Repressor Armoured Transport (page 51):** Replace the vehicle’s\ncharacteristics block with the following:"
+   ],
+   [
+    "vehicle",
+    {
+     "title": "Repressor",
+     "type": "Tracked",
+     "armour": {
+      "front": null,
+      "side": null,
+      "rear": null
+     },
+     "Cruising Speed": "55 Kph",
+     "Tactical Speed": "12 M",
+     "Manoeuvrability": "–10",
+     "Size": "Massive",
+     "Avl": "VR",
+     "Carrying Capacity": "10",
+     "Integrity": "32",
+     "Threat": "25",
+     "crew": "Driver, Gunner (Turret)",
+     "traits": "Enclosed, Reinforced Armour, Rugged, Tracked"
+    }
+   ],
+   [
+    "p",
+    "**Foundation Stone of House Dane (page 54):** Under “Using the\nObject,” replace the third sentence with the following: “By the same\ntoken, cultists that believe they are either fighting for, or in defence of,\nthe stone gain the Adamantium Faith talent and the Hatred talent for\nanyone—including rival cultists—attempting to take the stone (or what\nthey think is the stone) away from them.”"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Heavy Hunting Dagger",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d5 + 5 (R)",
+     "pen": "1",
+     "clip": "—",
+     "rld": "—",
+     "wt": "2 Kg",
+     "avl": "AV",
+     "special": "Balanced, Thrown"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Imbedded Boneweed Whip",
+     "class": "Melee",
+     "rng": "3m",
+     "rof": "—",
+     "dmg": "1d10 + 4 (R)",
+     "pen": "1",
+     "clip": "—",
+     "rld": "—",
+     "wt": "2 Kg",
+     "avl": "SC",
+     "special": "Flexible, Razor Sharp"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Jellyfish Tendril-Whip",
+     "class": "Melee",
+     "rng": "3m",
+     "rof": "—",
+     "dmg": "1d10 + 4 (I)",
+     "pen": "0",
+     "clip": "—",
+     "rld": "—",
+     "wt": "2 Kg",
+     "avl": "SC",
+     "special": "Crippling (1), Flexible, Primitive (6)"
+    }
+   ]
+  ],
+  "7": [
+   [
+    "weapon",
+    {
+     "name": "Poisoned Mono-Stiletto",
+     "class": "Melee",
+     "rng": "5m",
+     "rof": "—",
+     "dmg": "1d5 + 4 (R)",
+     "pen": "2",
+     "clip": "—",
+     "rld": "—",
+     "wt": "1 Kg",
+     "avl": "RA",
+     "special": "Toxic (2), Thrown"
+    }
+   ],
+   [
+    "p",
+    "**Supernatural Clues (Page 140):** Replace the term “Supernatural\nClues” with “Unnatural Clues” in the title and other instances on\nthe page."
+   ],
+   [
+    "h",
+    19.3,
+    "Enemies Without"
+   ],
+   [
+    "h",
+    19.3,
+    "Enemies Beyond"
+   ],
+   [
+    "weapon",
+    {
+     "name": "Shiv",
+     "class": "Melee",
+     "rng": "—",
+     "rof": "—",
+     "dmg": "1d5 + 3 (R)",
+     "pen": "1",
+     "clip": "—",
+     "rld": "—",
+     "wt": ".5 Kg",
+     "avl": "CM",
+     "special": "Primitive (6)"
+    }
+   ],
+   [
+    "weapon",
+    {
+     "name": "Hand Cannon Revolver",
+     "class": "Pistol",
+     "rng": "30m",
+     "rof": "S/–/–",
+     "dmg": "1d5 + 4 (I)",
+     "pen": "2",
+     "clip": "6",
+     "rld": "1 Full",
+     "wt": "3.5 Kg",
+     "avl": "SC",
+     "special": "Reliable"
+    }
+   ],
+   [
+    "h",
+    23.6,
+    "Frequently"
+   ],
+   [
+    "h",
+    23.6,
+    "Asked Questions"
+   ],
+   [
+    "p",
+    "The following are questions and answers to aid in clarifying areas\nof the rules in Dark Heresy, sorted by the book name and then\nby chapter if applicable."
+   ],
+   [
+    "h",
+    19.3,
+    "Dark Heresy Core Rulebook"
+   ],
+   [
+    "h",
+    16.1,
+    "Chapter I: Playing the Game"
+   ],
+   [
+    "p",
+    "**Question:** Can an ability that allows a result to be re-rolled ever\nbe itself re-rolled (page 22)? What if this is the result of using two\ndifferent abilities, such as a background special rule and a Fate\npoint (page 293)?"
+   ],
+   [
+    "p",
+    "**Answer:** No. A re-roll cannot be re-rolled, and the second result\nmust always be accepted. Note that a player cannot spend multiple\nFate points to re-roll the same test multiple times. He can though\ncan spend a Fate point before rolling to gain a bonus on a test, and\nif needed spend another to re-roll that test (and even spend a third\nto gain an extra degree of success on that test, if desired)."
+   ],
+   [
+    "p",
+    "**Question:** How are degrees of success calculated in an Opposed\ntest (page 24) when both sides succeed on their test?"
+   ],
+   [
+    "p",
+    "**Answer:** The winner of the test uses the degrees of success from\nhis test result as the DoS for the test. However, in special situations\nas determined by the GM, the DoS could instead be the difference\nbetween the two succeeding tests. For example, if one character had 3\nDoS and the other 5, then the latter would win the test with 2 DoS."
+   ],
+   [
+    "h",
+    16.1,
+    "Chapter II: Character Creation"
+   ],
+   [
+    "p",
+    "**Question:** Would unarmed attacks, natural weapons that could\nresult from mutations, or unpowered high-tech weapons (like a\nswitched off chainsword) benefit from the Feral World The Old\nWays bonus (page 32)? What about ranged weapons?"
+   ],
+   [
+    "p",
+    "**Answer:** A ranged weapon that is Low-Tech would benefit from it,\nas would an unpowered weapon, but otherwise no."
+   ]
+  ]
+ }
+}
