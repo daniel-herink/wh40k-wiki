@@ -8,7 +8,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 
 - 302 files in the collection, 122 included (104 official, 6 errata, 12 fan).
 - 5276 pages in entities/. Lint: 5276 pages checked, 0 problems.
-- Nothing is waiting for the user's review.
+- Waiting for the user: docs/VEHICLES_REVIEW.md (vehicle layout, variants, vehicle rules, scope). scripts/vehicle_profile.py reads the profile fields of all lines but DH2; no pages yet.
 
 ## Pages
 
