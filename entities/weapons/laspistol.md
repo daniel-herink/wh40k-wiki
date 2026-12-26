@@ -3,7 +3,7 @@ title: "Laspistol"
 slug: laspistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -16,9 +16,8 @@ sources:
   - "ow/ow-core-rulebook p175"
   - "ow/ow-hammer-of-the-emperor p112"
   - "dh2/dh2-core-rulebook p153"
-  - "dh1/dh1-40k-wepons-compilation p1"
   - "dh1/dh1-las-weapons3 p3"
-aliases: ["Accatran-pattern MkII Heavy Laspistol", "Fury", "Las Pistol", "Mark IV", "Mark IV “Dervish”", "Mark IV “Dervish” Laspistol", "Mars-pattern Mark IV Command Laspistol", "Triplex-pattern Fury Assault Laspistol"]
+aliases: ["Accatran-pattern MkII Heavy Laspistol", "Fury", "Mark IV", "Mark IV “Dervish”", "Mark IV “Dervish” Laspistol", "Mars-pattern Mark IV Command Laspistol", "Triplex-pattern Fury Assault Laspistol"]
 ---
 
 # Laspistol
@@ -51,7 +50,6 @@ aliases: ["Accatran-pattern MkII Heavy Laspistol", "Fury", "Las Pistol", "Mark I
 | BC Core Rulebook | 155 | official | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | Reliable | 1.5 kg | — | Common | — | — |
 | OW Core Rulebook | 175 | official | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | Reliable | 1.5 kg | — | Common | — | — |
 | DH2 Core Rulebook | 153 | official | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Half | Reliable | 1.5 kg | — | Common | — | — |
-| DH1 40K Weapons Compilation (as “Las Pistol”) | 1 | fan | Pistol | 30m | S/-/- | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5 kg | 50 | Common | — | — |
 | DH1 Las Weapons | 3 | fan | Pistol | 30m | S/-/- | by magazine | by magazine | Pistol Laspack or Pistol Sabot-rack | Full | Reliable, Setting selector | 1.5 kg | 50 | Common | — | — |
 
 ### Description

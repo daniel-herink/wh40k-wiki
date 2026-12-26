@@ -3,7 +3,7 @@ title: "Flamer"
 slug: flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -14,7 +14,6 @@ sources:
   - "ow/ow-core-rulebook p176"
   - "ow/ow-hammer-of-the-emperor p113"
   - "dh2/dh2-core-rulebook p153"
-  - "dh1/dh1-40k-wepons-compilation p2"
   - "rt/rt-the-fringe-is-yours p124"
 aliases: ["Flamer (Mezoa)", "Hades Assault Flamer", "Voss Pattern", "Voss-pattern Nightfire Flamer"]
 ---
@@ -43,7 +42,6 @@ aliases: ["Flamer (Mezoa)", "Hades Assault Flamer", "Voss Pattern", "Voss-patter
 | BC Core Rulebook | 156 | official | — | Basic | 20m | S/–/– | 1d10+4E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Common |
 | OW Core Rulebook | 176 | official | — | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Scarce |
 | DH2 Core Rulebook | 153 | official | — | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Scarce |
-| DH1 40K Weapons Compilation | 2 | fan | — | Basic | 20m | S/-/- | 1d10+4 E | 3 | 3 | 2 Full | Flame | 6 kg | 300 | Scarce |
 | RT The Fringe is Yours | 124 | fan | – | Basic | 20m | S/-/- | 1d10+4E | 2 | 6 | 2 Full | Flame, Spray | — | — | Scarce |
 
 ### Description

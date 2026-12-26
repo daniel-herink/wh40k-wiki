@@ -6,15 +6,15 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 
 ## At a glance
 
-- 302 files in the collection, 125 included (104 official, 6 errata, 15 fan).
-- 5120 pages in entities/. Lint: 5120 pages checked, 0 problems.
+- 302 files in the collection, 122 included (104 official, 6 errata, 12 fan).
+- 5109 pages in entities/. Lint: 5109 pages checked, 0 problems.
 - Waiting for the user: docs/CREATURES_REVIEW.md (DH2 layout, three grouping questions).
 
 ## Pages
 
 | Category | Pages | Script | State |
 |---|---|---|---|
-| Weapons | 1153 | build_item_pages.py | done, official and fan books |
+| Weapons | 1142 | build_item_pages.py | done, official and fan books |
 | Armour | 178 | build_item_pages.py, build_battlesuit_pages.py | done, official and fan books |
 | Force fields | 32 | build_item_pages.py | done |
 | Gear | 9 category pages | build_item_pages.py | done, official and fan books |

@@ -1,11 +1,11 @@
 Collection: /proj/staq7cana0/design_azp_01/devel/c78636/code/Warhammer_40k
-Files: 302   included: 125   skipped: 177
+Files: 302   included: 122   skipped: 180
 
-Skipped by type: gm-screen=3, handout=10, lore=2, map=2, sheet=149, tool=11
-Included text layers: TEXT=125
-Included pages: 11973
+Skipped by type: fan=3, gm-screen=3, handout=10, lore=2, map=2, sheet=149, tool=11
+Included text layers: TEXT=122
+Included pages: 11960
 
-== dh1 (38 books, 3107 pages)
+== dh1 (35 books, 3094 pages)
   P1 core        399p  3160c/p  dh1-core-rulebook                             Dark Heresy - Core Rulebook.pdf.pdf
   P2 supplement    8p  3185c/p  dh1-disciples-web-enhancement                 Disciples Web Enhancement.pdf
   P2 supplement  257p  4279c/p  dh1-ascension                                 Dark Heresy - Ascension.pdf
@@ -33,9 +33,6 @@ Included pages: 11973
   P4 adventure    71p  4225c/p  dh1-haarlock-s-legacy-01-tattered-fates       Dark Heresy - Haarlock's Legacy 01 - Tattered Fates.pdf
   P4 adventure    72p  5043c/p  dh1-haarlock-s-legacy-02-damned-cities        Dark Heresy - Haarlock's Legacy 02 - Damned Cities.pdf
   P4 adventure    74p  5301c/p  dh1-haarlock-s-legacy-03-dead-stars           Dark Heresy - Haarlock's Legacy 03 - Dead Stars.pdf
-  P9 fan           4p  2639c/p  dh1-40k-wepons-compilation                    40K Wepons Compilation.pdf
-  P9 fan           2p  1025c/p  dh1-40k-ammunitions-and-upgrades              40k Ammunitions and Upgrades.pdf
-  P9 fan           7p  4287c/p  dh1-40k-weapons-and-ammo-descriptions         40k Weapons and Ammo Descriptions.pdf
   P9 fan          17p  1556c/p  dh1-bolters-v2-2                              Bolters v2.2.pdf
   P9 fan          20p  3404c/p  dh1-dark-heresy-apocrypha-vehicles            Dark_Heresy_Apocrypha_Vehicles.pdf
   P9 fan           6p  1888c/p  dh1-exorcism-discipline                       Exorcism Discipline.pdf
@@ -143,6 +140,9 @@ Included pages: 11973
   P4 adventure    32p  4044c/p  ow-salvaging-solace                           Only War - Salvaging Solace.pdf
 
 == Skipped
+  fan        Dark Heresy - First Edition/Fan-made/40K Wepons Compilation.pdf
+  fan        Dark Heresy - First Edition/Fan-made/40k Ammunitions and Upgrades.pdf
+  fan        Dark Heresy - First Edition/Fan-made/40k Weapons and Ammo Descriptions.pdf
   sheet      Black Crusade/Sheets and Supplements/CharacterSheetHighRes.pdf
   handout    Black Crusade/Sheets and Supplements/ritual-handout.pdf
   tool       Dark Heresy - First Edition/Char Gen Tool/Dark Heresy Character Creation.exe

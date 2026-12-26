@@ -3,7 +3,7 @@ title: "Grenade Launcher"
 slug: grenade-launcher
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -13,7 +13,6 @@ sources:
   - "ow/ow-core-rulebook p176"
   - "ow/ow-hammer-of-the-emperor p115"
   - "dh2/dh2-core-rulebook p153"
-  - "dh1/dh1-40k-wepons-compilation p3"
 aliases: ["Grenade Launcher (Mezoa)", "Grenade Launcher (Voss)", "Voss Automatic Grenade Launcher"]
 ---
 
@@ -41,7 +40,6 @@ aliases: ["Grenade Launcher (Mezoa)", "Grenade Launcher (Voss)", "Voss Automatic
 | BC Core Rulebook | 156 | official | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
 | OW Core Rulebook | 176 | official | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
 | DH2 Core Rulebook | 153 | official | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
-| DH1 40K Weapons Compilation | 3 | fan | Basic | 60m | S/-/- | * | * | 6 | Full | * | 9 kg | 500 | Scarce |
 
 ### Description
 

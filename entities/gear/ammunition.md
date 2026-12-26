@@ -3,15 +3,13 @@ title: "Ammunition"
 slug: gear/ammunition
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, ammunition] 
 sources:
   - "bc/bc-tome-of-decay"
   - "bc/bc-tome-of-excess"
   - "bc/bc-tome-of-fate"
-  - "dh1/dh1-40k-ammunitions-and-upgrades"
-  - "dh1/dh1-40k-weapons-and-ammo-descriptions"
   - "dh1/dh1-ascension"
   - "dh1/dh1-bolters-v2-2"
   - "dh1/dh1-core-rulebook"
@@ -37,7 +35,6 @@ sources:
 | [Abyssal Bolts](#abyssal-bolts) | DH2 |
 | [Acid Shells](#acid-shells) | RT |
 | [Airtorch Canister](#airtorch-canister) | RT |
-| [Arrows](#arrows) | DH1 |
 | [Arrows/Quarrels](#arrows-quarrels) | DH1, RT, OW |
 | [Artillery](#artillery) | OW |
 | [Astartes Backpack Ammo Supply](#astartes-backpack-ammo-supply) | DW |
@@ -49,9 +46,6 @@ sources:
 | [Bolt Shells](#bolt-shells) | DH1, RT, DW, OW |
 | [Breaching Rounds](#breaching-rounds) | DW |
 | [Bullets](#bullets) | DH1, RT, DW, OW |
-| [Cannister (Basic)](#cannister-basic) | DH1 |
-| [Cannister (Heavy)](#cannister-heavy) | DH1 |
-| [Cannister (Pistol)](#cannister-pistol) | DH1 |
 | [Capacitor Rounds](#capacitor-rounds) | RT |
 | [Cartridge](#cartridge) | OW |
 | [Charge Cell](#charge-cell) | OW |
@@ -59,13 +53,11 @@ sources:
 | [Charge Pack (basic)](#charge-pack-basic) | DH1, RT, OW |
 | [Charge Pack (heavy)](#charge-pack-heavy) | DH1, RT, OW |
 | [Charge Pack (pistol)](#charge-pack-pistol) | DH1, RT, OW |
-| [Consecrated Promethium](#consecrated-promethium) | DH1 |
 | [Dense Core Bolt (0.75)](#dense-core-bolt-0-75) | DH1 |
 | [Dense Core Bolt (1.00)](#dense-core-bolt-1-00) | DH1 |
 | [Dragonfire Bolts](#dragonfire-bolts) | RT |
 | [Dragonfire Shells](#dragonfire-shells) | DW |
 | [Drum Bolter Magazine](#drum-bolter-magazine) | DH1 |
-| [Dumdums](#dumdums) | DH1 |
 | [Envenomed Ammunition](#envenomed-ammunition) | OW |
 | [Executioner Shotgun Shells](#executioner-shotgun-shells) | DH1 |
 | [Exitus Hellfire Rounds](#exitus-hellfire-rounds) | DH1 |
@@ -97,9 +89,8 @@ sources:
 | [Hellfire Bolts](#hellfire-bolts) | RT |
 | [Hellfire Round (0.75)](#hellfire-round-0-75) | DH1 |
 | [Hellfire Round (1.00)](#hellfire-round-1-00) | DH1 |
-| [Hellfire Rounds](#hellfire-rounds) | DH1, DW |
+| [Hellfire Rounds](#hellfire-rounds) | DW |
 | [High Explosive Rounds](#high-explosive-rounds) | RT |
-| [Holy Stakes](#holy-stakes) | DH1 |
 | [Hot-Shot Charge](#hot-shot-charge) | DH1 |
 | [Ignis Rounds](#ignis-rounds) | DW |
 | [Implosion Shells](#implosion-shells) | DW |
@@ -107,7 +98,6 @@ sources:
 | [Inferno Round (0.75)](#inferno-round-0-75) | DH1 |
 | [Inferno Round (1.00)](#inferno-round-1-00) | DH1 |
 | [Infernus Mortar Shell](#infernus-mortar-shell) | OW |
-| [Kraken Pattern Penetrator Rounds](#kraken-pattern-penetrator-rounds) | DH1 |
 | [Kraken Penetrator (0.75)](#kraken-penetrator-0-75) | DH1 |
 | [Kraken Penetrator (1.00)](#kraken-penetrator-1-00) | DH1 |
 | [Kraken Rounds](#kraken-rounds) | RT, DW |
@@ -118,7 +108,6 @@ sources:
 | [Melta Canister (basic)](#melta-canister-basic) | DH1, RT, OW |
 | [Melta Canister (heavy)](#melta-canister-heavy) | RT, OW |
 | [Melta Canister (pistol)](#melta-canister-pistol) | DH1, RT, OW |
-| [Metal Storm Frag Shells](#metal-storm-frag-shells) | DH1 |
 | [Metal Storm Round (0.75)](#metal-storm-round-0-75) | DH1 |
 | [Metal Storm Round (1.00)](#metal-storm-round-1-00) | DH1 |
 | [Micro-blast Needles](#micro-blast-needles) | RT |
@@ -168,7 +157,6 @@ sources:
 | [Stalker Round (0.75)](#stalker-round-0-75) | DH1 |
 | [Stalker Round (1.00)](#stalker-round-1-00) | DH1 |
 | [Stalker Rounds](#stalker-rounds) | DW |
-| [Stalker Silenced Shells](#stalker-silenced-shells) | DH1 |
 | [Storm Eagle Rocket](#storm-eagle-rocket) | OW |
 | [Straight Bolt Pistol Magazine](#straight-bolt-pistol-magazine) | DH1 |
 | [Straight Bolter Magazine](#straight-bolter-magazine) | DH1 |
@@ -223,18 +211,6 @@ _Source: RT Into the Storm, p. 129_
 Whilst regular melta weapons are known for the tight focus of the superheated blasts they generate, Airtorch ammunition allows them to burn even hotter in a barely-controlled reaction that can almost set the air itself on fire. Indeed, the heat is so intense that it generally overwhelms the barrel allowing the blast to escape in a wide swath. Effects: Airtorch canisters fire in a wide swath and gain the Scatter quality, but cause the weapon to suffer from the Overheating quality, as the heat is more than most melta weapons can withstand safely. The more rapid dispersal halves the weapon’s Range as well. Used With: Inferno pistols and meltaguns.
 
 _Source: RT Into the Storm, p. 129_
-
-## Arrows
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades.
-
-| Source | Page | Authority | Cost | Availability |
-|---|---|---|---|---|
-| DH1 40k Ammunitions and Upgrades | 1 | fan | 1/20 | Common |
-
-### Description
-
-_No description in source._
 
 ## Arrows/Quarrels
 
@@ -363,7 +339,6 @@ _No description in source._
 | RT Hostile Acquisitions | 61 | official | — | Rare | — | — |
 | DW Core Rulebook | 159 | official | — | — | N/A | – |
 | OW Core Rulebook | 193 | official | — | Rare | — | — |
-| DH1 40k Ammunitions and Upgrades | 1 | fan | 16/1 | Rare | — | — |
 
 ### Description
 
@@ -405,7 +380,6 @@ _Source: DW Rites of Battle, p. 141_
 | RT Core Rulebook | 136 | official | — | Plentiful | — | — |
 | DW Core Rulebook | 159 | official | — | — | N/A | – |
 | OW Core Rulebook | 193 | official | — | Plentiful | — | — |
-| DH1 40k Ammunitions and Upgrades | 1 | fan | 1/20 | Plentiful | — | — |
 
 ### Description
 
@@ -426,42 +400,6 @@ _Source: DW Core Rulebook, p. 159_
 Hard rounds are common for many weapons within the Imperium and vary greatly in calibre and design. Bullets from one kind of firearm cannot be used in another unless they are very similar in make. So, for example, you could use bullets bought for a stub revolver in a stub automatic, but not in an autogun. Used With: Autopistols, stub revolvers, stub automatics, hand cannons, autoguns, sniper rifles, and heavy stubbers.
 
 _Source: OW Core Rulebook, p. 193_
-
-## Cannister (Basic)
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades.
-
-| Source | Page | Authority | Cost | Availability |
-|---|---|---|---|---|
-| DH1 40k Ammunitions and Upgrades | 1 | fan | 50/1 | Rare |
-
-### Description
-
-_No description in source._
-
-## Cannister (Heavy)
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades.
-
-| Source | Page | Authority | Cost | Availability |
-|---|---|---|---|---|
-| DH1 40k Ammunitions and Upgrades | 1 | fan | 100/1 | Rare |
-
-### Description
-
-_No description in source._
-
-## Cannister (Pistol)
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades.
-
-| Source | Page | Authority | Cost | Availability |
-|---|---|---|---|---|
-| DH1 40k Ammunitions and Upgrades | 1 | fan | 25/1 | Rare |
-
-### Description
-
-_No description in source._
 
 ## Capacitor Rounds
 
@@ -518,7 +456,6 @@ _Source: DW Core Rulebook, p. 159_
 | DH1 Core Rulebook | 143 | official | 15/full clip | Common |
 | RT Core Rulebook | 136 | official | — | Common |
 | OW Core Rulebook | 193 | official | — | Common |
-| DH1 40k Ammunitions and Upgrades (as “Chargepack - Basic”) | 1 | fan | 15/Clip | Common |
 
 ### Description
 
@@ -545,7 +482,6 @@ _Source: OW Core Rulebook, p. 193_
 | DH1 Core Rulebook | 143 | official | 30/full clip | Rare |
 | RT Core Rulebook | 136 | official | — | Rare |
 | OW Core Rulebook | 193 | official | — | Rare |
-| DH1 40k Ammunitions and Upgrades (as “Chargepack - Heavy”) | 1 | fan | 30/Clip | Rare |
 
 ### Description
 
@@ -572,7 +508,6 @@ _Source: OW Core Rulebook, p. 193_
 | DH1 Core Rulebook | 143 | official | 10/full clip | Common |
 | RT Core Rulebook | 136 | official | — | Common |
 | OW Core Rulebook | 193 | official | — | Common |
-| DH1 40k Ammunitions and Upgrades (as “Chargepack - Pistol”) | 1 | fan | 10/Clip | Common |
 
 ### Description
 
@@ -591,20 +526,6 @@ _Source: RT Core Rulebook, p. 136_
 Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: All las weapons.
 
 _Source: OW Core Rulebook, p. 193_
-
-## Consecrated Promethium
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Weapons and Ammo Descriptions.
-
-| Source | Page | Authority |
-|---|---|---|
-| DH1 40k Weapons and Ammo Descriptions | 6 | fan |
-
-### Description
-
-A weapon firing Consecrated Promethium gains 1 to armor penetration and ignores any sort of special reduction due to a force field or similar effect. Against Daemons, Consecrated Promethium ignore armor and toughness as well when determining damage.
-
-_Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
 
 ## Dense Core Bolt (0.75)
 
@@ -661,18 +582,6 @@ _Source: DW Core Rulebook, p. 160_
 | Source | Page | Authority | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
 | DH1 Bolters v2.2 | 10 | fan | Capacity 0.75 x50. Makes weapon Unreliable and Hefty | 3.5 kg (full) | 65 | Very Rare |
-
-### Description
-
-_No description in source._
-
-## Dumdums
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades.
-
-| Source | Page | Authority | Cost | Availability |
-|---|---|---|---|---|
-| DH1 40k Ammunitions and Upgrades | 1 | fan | 5/6 | Scarce |
 
 ### Description
 
@@ -766,7 +675,6 @@ _No description in source._
 | RT Core Rulebook | 136 | official | — | Very Rare | — | — |
 | DW Core Rulebook | 159 | official | — | — | N/A | Varies |
 | OW Core Rulebook | 193 | official | — | Very Rare | — | — |
-| DH1 40k Ammunitions and Upgrades | 1 | fan | 20/1 | Very Rare | — | — |
 
 ### Description
 
@@ -907,7 +815,6 @@ _Source: DW Core Rulebook, p. 159_
 | DH1 Core Rulebook | 143 | official | 10/full clip | Scarce |
 | RT Core Rulebook | 136 | official | — | Scarce |
 | OW Core Rulebook | 193 | official | — | Scarce |
-| DH1 40k Ammunitions and Upgrades (as “Fuel - Basic”) | 1 | fan | 10/Clip | Scarce |
 
 ### Description
 
@@ -939,7 +846,6 @@ Same text in: OW Core Rulebook p. 194.
 | DH1 Core Rulebook | 143 | official | 8/full clip | Scarce |
 | RT Core Rulebook | 136 | official | — | Scarce |
 | OW Core Rulebook | 193 | official | — | Scarce |
-| DH1 40k Ammunitions and Upgrades (as “Fuel - Pistol”) | 1 | fan | 8/Clip | Scarce |
 
 ### Description
 
@@ -1131,23 +1037,15 @@ _No description in source._
 
 ## Hellfire Rounds
 
-| Source | Page | Authority | Cost | Availability | Req | Renown |
-|---|---|---|---|---|---|---|
-| DW Core Rulebook | 160 | official | — | — | 25 | – |
-| DH1 40k Ammunitions and Upgrades | 1 | fan | 100/1 | Very Rare | — | — |
-| DH1 40k Weapons and Ammo Descriptions | 6 | fan | — | — | — | — |
+| Source | Page | Authority | Req | Renown |
+|---|---|---|---|---|
+| DW Core Rulebook | 160 | official | 25 | – |
 
 ### Description
 
 Originally designed to combat the Tyranid threat, hellfire rounds have a devastating effect on organic matter. Their cores are replaced with vials of mutagenic acid that eats through any living material with horrific speed. Effects: The weapon ignores Natural Armour and may inflict Righteous Fury on any damage die results of a 9 or 10. In addition, the weapon gains the Tearing Quality (if it did not already possess it). When used in a Heavy Bolter, it changes the weapon’s ROF to S/–/– and adds the Blast (3) Quality. When used against a Horde, Hellfire Rounds add one additional point of damage to the Horde’s Magnitude per hit. Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 160_
-
-#### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
-
-Hellfire rounds have devastating results on organic matter, as the rounds are developed to combat Tyranids. The core and tip are replaced with a vial of mutagenic acid with thousands of needles that fire into target upon the shattering of the vial, pumping the acid into the target. They are loaded singularly into a weapon, making it S/-/-. The weapon also gains the Toxic and Blast (3) qualities. Used With: All bolt weapons
-
-_Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
 
 ## High Explosive Rounds
 
@@ -1161,27 +1059,11 @@ Replacing normal solid shot ammunition in autocannons, these shells are filled w
 
 _Source: RT Faith and Coin, p. 93_
 
-## Holy Stakes
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
-
-| Source | Page | Authority | Cost | Availability |
-|---|---|---|---|---|
-| DH1 40k Ammunitions and Upgrades | 1 | fan | 100/1 | Very Rare |
-| DH1 40k Weapons and Ammo Descriptions | 6 | fan | — | — |
-
-### Description
-
-Holy Stakes are blessed silver bolts used by witch hunters to destroy dangerous psykers and witches. They deal 1d10+1R and have an AP of 3. However, if they strike a target with a Psi rating they deal an additional 1d10E damage per Psi rating the target possesses. They also cause the weapon to lose the Primitive trait. Used With: Crossbow
-
-_Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
-
 ## Hot-Shot Charge
 
 | Source | Page | Authority | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 143 | official | 15/1 | Scarce |
-| DH1 40k Ammunitions and Upgrades | 1 | fan | 15/1 | Scarce |
 
 ### Description
 
@@ -1260,21 +1142,6 @@ _No description in source._
 Much like the heavy frag shell, the infernus mortar shell lacks the punch of standard sized infernus shells, but the roaring inferno that follows is no less dangerous to lightly armoured infantry.
 
 _Source: OW Shield of Humanity, p. 130_
-
-## Kraken Pattern Penetrator Rounds
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
-
-| Source | Page | Authority | Cost | Availability |
-|---|---|---|---|---|
-| DH1 40k Ammunitions and Upgrades | 1 | fan | 32/1 | Very Rare |
-| DH1 40k Weapons and Ammo Descriptions | 6 | fan | — | — |
-
-### Description
-
-Kraken Pattern Penetrator Rounds are powerful armour-piercing rounds. The deuterium core is replaced by a solid adamantine core and uses a heavier main charge. Upon impact, the outer casing peels away and the high velocity adamantium needle accelerates into the victim, where the larger detonator propels shards of super hardened metal further into the wound. A weapon firing these rounds adds 2 to armor penetration and increases range by a third. Used With: All bolt weapons
-
-_Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
 
 ## Kraken Penetrator (0.75)
 
@@ -1376,7 +1243,6 @@ _Source: DW Core Rulebook, p. 159_
 | DH1 Core Rulebook | 143 | official | 15/full clip | Rare |
 | RT Core Rulebook | 136 | official | — | Very Rare |
 | OW Core Rulebook | 193 | official | — | Very Rare |
-| DH1 40k Ammunitions and Upgrades (as “Melta Cannister - Basic”) | 1 | fan | 15/Clip | Rare |
 
 ### Description
 
@@ -1408,7 +1274,6 @@ Same text in: OW Core Rulebook p. 194.
 | DH1 Core Rulebook | 143 | official | 20/full clip | Very Rare |
 | RT Core Rulebook | 136 | official | — | Very Rare |
 | OW Core Rulebook | 193 | official | — | Very Rare |
-| DH1 40k Ammunitions and Upgrades (as “Melta Cannister - Pistol”) | 1 | fan | 20/Clip | Very Rare |
 
 ### Description
 
@@ -1417,21 +1282,6 @@ Meltaguns use specially refined chemicals injected into highly pressurised canis
 _Source: DH1 Core Rulebook, p. 144 (described under “Melta Canister”)_
 
 Same text in: RT Core Rulebook p. 137; OW Core Rulebook p. 194.
-
-## Metal Storm Frag Shells
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
-
-| Source | Page | Authority | Cost | Availability |
-|---|---|---|---|---|
-| DH1 40k Ammunitions and Upgrades | 1 | fan | 32/1 | Very Rare |
-| DH1 40k Weapons and Ammo Descriptions | 6 | fan | — | — |
-
-### Description
-
-Metal Storm Frag Shells are best against multiple lightly-armoured targets. They detonate before impact and spray shrapnel, shredding their victims. A proximity detonator replaces the mass-reactive cap, and the diamantine tip and deuterium core are replaced with an increased charge and fragmentation casing. They are similar to flak rounds and are used against clusters of enemies. Weapons firing this round gain the Tearing quality and deal an additional 2 damage, but their AP is reduced to 0 and range is reduced by a third. Used With: All bolt weapons
-
-_Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
 
 ## Metal Storm Round (0.75)
 
@@ -1666,7 +1516,6 @@ _Source: DW Core Rulebook, p. 159_
 | DH1 Core Rulebook | 143 | official | 18/full clip | Rare |
 | RT Core Rulebook | 136 | official | — | Rare |
 | OW Core Rulebook | 193 | official | — | Rare |
-| DH1 40k Ammunitions and Upgrades (as “Plasma Flask - Basic”) | 1 | fan | 18/Clip | Rare |
 
 ### Description
 
@@ -1708,7 +1557,6 @@ Same text in: OW Core Rulebook p. 194.
 | DH1 Core Rulebook | 143 | official | 24/full clip | Rare |
 | RT Core Rulebook | 136 | official | — | Rare |
 | OW Core Rulebook | 193 | official | — | Rare |
-| DH1 40k Ammunitions and Upgrades (as “Plasma Flask - Pistol”) | 1 | fan | 24/Clip | Rare |
 
 ### Description
 
@@ -1893,7 +1741,6 @@ _Source: DH2 Core Rulebook, p. 167_
 | DH1 Core Rulebook | 143 | official | 1/20 | Common | — | — |
 | RT Core Rulebook | 136 | official | — | Common | — | — |
 | DW Core Rulebook | 159 | official | — | — | N/A | – |
-| DH1 40k Ammunitions and Upgrades | 1 | fan | 1/20 | Common | — | — |
 
 ### Description
 
@@ -1916,7 +1763,6 @@ _Source: RT Core Rulebook, p. 136_
 | DH1 Core Rulebook | 143 | official | 1/20 | Common |
 | RT Core Rulebook | 136 | official | — | Common |
 | OW Core Rulebook | 193 | official | — | Common |
-| DH1 40k Ammunitions and Upgrades | 1 | fan | 1/20 | Common |
 
 ### Description
 
@@ -2092,20 +1938,6 @@ _No description in source._
 Stalker rounds were designed for sniping use in Stalker-pattern boltguns, and that is still where they achieve maximum efficacy. However, they may be used in other bolt weapons to reduce their report. A stalker round’s core is replaced with gas propellant and the mass-reactive explosive replaced with solid mercury. Effects: Awareness Tests to hear shots made with stalker rounds suffer an additional –30 penalty and can only be attempted at half the normal distance. Reduce the weapon’s Damage by 2. When used in a Stalker-pattern Boltgun, this damage penalty does not apply. Additionally in such a weapon, no Tests to detect the shot are possible (however, depending on the situation, the appropriate Opposed Skill Test may be required for the firer himself to remain hidden). Used With: All bolt weapons.
 
 _Source: DW Core Rulebook, p. 161_
-
-## Stalker Silenced Shells
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Weapons and Ammo Descriptions.
-
-| Source | Page | Authority |
-|---|---|---|
-| DH1 40k Weapons and Ammo Descriptions | 7 | fan |
-
-### Description
-
-Stalker Silenced Shells are rounds with low sound signatures, meant for covert fighting and often used in conjunction with an M40 targeting system and an extended barrel and stock on a bolter to produce a sniping weapon system. A solidified mercury slug replaces the mass-reactive warhead for lethality at sub-sonic projectile speed. A gas cartridge also replaces both the propellant base and main charge for silent firing. A weapon firing Stalker Silenced Shells is treated as having a Silencer. Used With: All bolt weapons
-
-_Source: DH1 40k Weapons and Ammo Descriptions, p. 7 (fan)_
 
 ## Storm Eagle Rocket
 

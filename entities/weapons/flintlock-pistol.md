@@ -3,7 +3,7 @@ title: "Flintlock Pistol"
 slug: flintlock-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -12,7 +12,6 @@ sources:
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p176"
   - "dh2/dh2-enemies-within p44"
-  - "dh1/dh1-40k-wepons-compilation p2"
 class: ["Pistol"]
 ---
 
@@ -27,7 +26,6 @@ class: ["Pistol"]
 | BC Core Rulebook | 155 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive (8), Innacurate, Unreliable | 3 kg | — | Common |
 | OW Core Rulebook | 176 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive (8), Inaccurate, Unreliable | 3 kg | — | Common |
 | DH2 Enemies Within | 44 | official | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | Inaccurate, Primitive (8), Unreliable | 3 kg | — | Common |
-| DH1 40K Weapons Compilation | 2 | fan | Pistol | 15m | S/-/- | 1d10+2 I | 0 | 1 | 3 Full | Primitive, Unreliable, Inaccurate | 4 kg | 10 | Common |
 
 ## Description
 

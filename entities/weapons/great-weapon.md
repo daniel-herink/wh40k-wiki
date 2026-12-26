@@ -3,7 +3,7 @@ title: "Great Weapon"
 slug: great-weapon
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -12,8 +12,6 @@ sources:
   - "bc/bc-core-rulebook p166"
   - "ow/ow-core-rulebook p186"
   - "dh2/dh2-core-rulebook p160"
-  - "dh1/dh1-40k-wepons-compilation p3"
-aliases: ["Great Weapon (Two Hands)"]
 class: ["Melee"]
 ---
 
@@ -28,7 +26,6 @@ class: ["Melee"]
 | BC Core Rulebook | 166 | official | Melee | — | 2d10 | 0 | Unbalanced | 7 kg | — | Scarce |
 | OW Core Rulebook | 186 | official | Melee | — | 2d10 R | 0 | Ogryn-Proof, Unbalanced | 7 kg | — | Scarce |
 | DH2 Core Rulebook | 160 | official | Melee | — | 2d10 R | 0 | Unbalanced | 7 kg | — | Scarce |
-| DH1 40K Weapons Compilation (as “Great Weapon (Two Hands)”) | 3 | fan | Melee | – | 2d10 R | 2 | Primitive, Unwieldly | 7 kg | 70 | Scarce |
 
 ## Description
 

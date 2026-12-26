@@ -3,7 +3,7 @@ title: "Hand Flamer"
 slug: hand-flamer
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -13,7 +13,6 @@ sources:
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p176"
   - "dh2/dh2-core-rulebook p153"
-  - "dh1/dh1-40k-wepons-compilation p2"
 aliases: ["Footfall Hand Flamer", "Hand Flamer (Mezoa)"]
 ---
 
@@ -41,7 +40,6 @@ aliases: ["Footfall Hand Flamer", "Hand Flamer (Mezoa)"]
 | BC Core Rulebook | 156 | official | Pistol | 10m | S/–/– | 1d10+4E | 2 | 2 | Full | Flame, Spray | 3.5 kg | — | Scarce |
 | OW Core Rulebook | 176 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame, Spray | 3.5 kg | — | Rare |
 | DH2 Core Rulebook | 153 | official | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame, Spray | 3.5 kg | — | Rare |
-| DH1 40K Weapons Compilation | 2 | fan | Pistol | 10m | S/-/- | 1d10+4 E | 2 | 2 | 2 Full | Flame | 3.5 kg | 200 | Rare |
 
 ### Description
 

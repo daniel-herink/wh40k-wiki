@@ -3,14 +3,13 @@ title: "Grenades, Missiles and Explosives"
 slug: gear/grenades-and-missiles
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, grenades-and-missiles] 
 sources:
   - "bc/bc-core-rulebook"
   - "bc/bc-tome-of-blood"
   - "bc/bc-tome-of-decay"
-  - "dh1/dh1-40k-ammunitions-and-upgrades"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-daemon-hunter"
   - "dh1/dh1-the-inquisitor-s-handbook"
@@ -489,7 +488,6 @@ _Source: BC Core Rulebook, p. 160_
 | RT Core Rulebook (as “Blind”) | 128 | official | Thrown | SBx3 | — | 0 | Smoke | 0.5 kg | — | Rare |
 | OW Core Rulebook | 184 | official | Thrown | SBx3 | 2d10 E | 0 | Smoke (3) | 0.5 kg | — | Scarce |
 | DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Smoke (2) | 0.5 kg | — | Scarce |
-| DH1 40k Ammunitions and Upgrades (as “Blind”) | 2 | fan | Thrown | SBx3 | – | 0 | Smoke | .5 kg | 25 | Scarce |
 
 ### Description
 
@@ -798,7 +796,6 @@ _Source: RT Eldar Character Guide, p. 47 (fan)_
 | DH1 Core Rulebook | 132 | official | Thrown | SB×3 | 1d10+3 E | 6 | Blast (3) | 0.5 kg | 5 | Plentiful |
 | OW Core Rulebook (as “Fire Bomb Grenade”) | 184 | official | Thrown | SBx3 | 1d10+3 E | 6 | Blast (3), Flame | 0.5 kg | — | Plentiful |
 | DH2 Core Rulebook | 158 | official | Thrown | SBx3 | 1d10+2 E | 0 | Blast (2), Flame | 0.5 kg | — | Plentiful |
-| DH1 40k Ammunitions and Upgrades | 2 | fan | Thrown | SBx3 | 1d10+3 E | 6 | Blast (3) | .5 kg | 5 | Plentiful |
 
 ### Description
 
@@ -849,7 +846,6 @@ _Source: BC Tome of Decay, p. 45_
 | BC Core Rulebook | 160 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (3) | .5 kg | — | Common |
 | OW Core Rulebook | 184 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (3), Ogryn-Proof | 0.5 kg | — | Common |
 | DH2 Core Rulebook | 158 | official | Thrown | SBx3 | 2d10 X | 0 | Blast (3) | 0.5 kg | — | Common |
-| DH1 40k Ammunitions and Upgrades (as “Frag”) | 2 | fan | Thrown | SBx3 | 2d10 X | 0 | Blast (4) | .5 kg | 10 | Common |
 
 ### Description
 
@@ -994,7 +990,6 @@ _Source: DH1 The Inquisitor's Handbook, p. 177 (described under “Gunmetal Soli
 | BC Core Rulebook | 160 | official | Thrown | SBx3 | — | 0 | Hallucinogenic (2), Blast (6) | .5 kg | — | Scarce |
 | OW Core Rulebook | 184 | official | Thrown | SBx3 | — | 0 | Hallucinogenic (2), Blast (6) | 0.5 kg | — | Scarce |
 | DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Blast (6), Hallucinogenic (2) | 0.5 kg | — | Scarce |
-| DH1 40k Ammunitions and Upgrades (as “Hallucinogen”) | 2 | fan | Thrown | SBx3 | Special | 0 | – | .5 kg | 40 | Scarce |
 
 ### Description
 
@@ -1180,7 +1175,6 @@ _Source: RT Into the Storm, p. 117 (described under “Kinetic Grenade”)_
 | BC Core Rulebook | 160 | official | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | .5 kg | — | Rare |
 | OW Core Rulebook | 184 | official | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | 0.5 kg | — | Rare |
 | DH2 Core Rulebook | 158 | official | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | 0.5 kg | — | Rare |
-| DH1 40k Ammunitions and Upgrades (as “Krak”) | 2 | fan | Thrown | SBx3 | 2d10+4 X | 6 | – | .5 kg | 50 | Rare |
 
 ### Description
 
@@ -1443,7 +1437,6 @@ _Source: RT The Fringe is Yours, p. 150 (fan)_
 | BC Core Rulebook (as “Photon Flash”) | 160 | official | Thrown | SBx3 | — | 0 | Blast (10) | .5 kg | — | Rare | — | — |
 | OW Core Rulebook | 184 | official | Thrown | SBx3 | — | 0 | Blast (10) | 0.5 kg | — | Rare | — | — |
 | DH2 Core Rulebook | 158 | official | Thrown | SBx3 | — | 0 | Blast (6) | 0.5 kg | — | Rare | — | — |
-| DH1 40k Ammunitions and Upgrades (as “Photon Flash”) | 2 | fan | Thrown | SBx3 | Special | 0 | – | .5 kg | 60 | Scarce | — | — |
 
 ### Description
 

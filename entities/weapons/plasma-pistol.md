@@ -3,7 +3,7 @@ title: "Plasma Pistol"
 slug: plasma-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -14,7 +14,6 @@ sources:
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
-  - "dh1/dh1-40k-wepons-compilation p2"
 aliases: ["Plasma Pistol (Ryza)", "Ryza-pattern Plasma Pistol", "Wrath Plasma Pistol"]
 ---
 
@@ -48,7 +47,6 @@ _Source: DH1 Ascension, p. 141_
 | BC Core Rulebook | 156 | official | Pistol | 40m | S/2/– | 1d10+7E | 8 | 10 | 3 Full | Maximal, Overheats | 4 kg | — | Very Rare |
 | OW Core Rulebook | 175 | official | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Maximal, Overheat | 4 kg | — | Very Rare |
 | DH2 Core Rulebook | 154 | official | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Maximal, Overheats | 4 kg | — | Very Rare |
-| DH1 40K Weapons Compilation | 2 | fan | Pistol | 30m | S/-/- | 1d10+6 E | 6 | 10 | 4 Full | Recharge, Overheats | 2.5 kg | 7500 | Very Rare |
 
 ### Description
 

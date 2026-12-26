@@ -3,7 +3,7 @@ title: "Power Sword"
 slug: power-sword
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -11,7 +11,6 @@ sources:
   - "rt/rt-corerulebook p132"
   - "ow/ow-core-rulebook p186"
   - "dh2/dh2-core-rulebook p160"
-  - "dh1/dh1-40k-wepons-compilation p3"
 aliases: ["Power Sword (Mordian)"]
 ---
 
@@ -34,7 +33,6 @@ aliases: ["Power Sword (Mordian)"]
 | DH1 Core Rulebook | 140 | official | Melee | — | 1d10+5 E | 6 | Balanced, Power Field | 3.5 kg | 2,500 | Very Rare |
 | OW Core Rulebook | 186 | official | Melee | — | 1d10+5 E | 5 | Power Field, Balanced | 3 kg | — | Very Rare |
 | DH2 Core Rulebook | 160 | official | Melee | — | 1d10+5 E | 5 | Balanced, Power Field | 3 kg | — | Very Rare |
-| DH1 40K Weapons Compilation | 3 | fan | Melee | – | 1d10+5 E | 6 | Balanced, Power Field | 3.5 kg | 2500 | Very Rare |
 
 ### Description
 

@@ -3,7 +3,7 @@ title: "Other Gear"
 slug: gear/other-gear
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, other-gear] 
 sources:
@@ -13,7 +13,6 @@ sources:
   - "bc/bc-tome-of-decay"
   - "bc/bc-tome-of-excess"
   - "bc/bc-tome-of-fate"
-  - "dh1/dh1-40k-ammunitions-and-upgrades"
   - "dh1/dh1-ascension"
   - "dh1/dh1-blood-of-martyrs"
   - "dh1/dh1-bolters-v2-2"
@@ -3208,7 +3207,6 @@ _Source: DH1 The Inquisitor's Handbook, p. 183_
 | BC Core Rulebook (as “Inferno Shells”) | 173 | official | Any Solid Projectile Pistol or Basic weapon | — | Scarce |
 | OW Core Rulebook | 194 | official | — | — | Rare |
 | DH2 Core Rulebook (as “Inferno Shells”) | 167 | official | — | — | Rare |
-| DH1 40k Ammunitions and Upgrades (as “Inferno Shells”) | 1 | fan | — | 18/1 | Rare |
 
 ### Description
 
@@ -3717,7 +3715,6 @@ _Source: DH1 Book of Judgement, p. 75_
 | BC Core Rulebook | 173 | official | Any Solid Projectile Pistol or Basic weapon | — | Scarce |
 | OW Core Rulebook | 194 | official | — | — | Scarce |
 | DH2 Core Rulebook | 167 | official | — | — | Scarce |
-| DH1 40k Ammunitions and Upgrades | 1 | fan | — | 5/6 | Scarce |
 
 ### Description
 

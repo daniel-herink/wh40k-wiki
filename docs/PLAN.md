@@ -38,6 +38,7 @@ Goal: extract everything usable: weapons and armour (priority 1), then talents/t
 - Anything the user has to review goes in a comparison doc in docs/; delete it once answered (2026-12-23). Open: CREATURES_REVIEW.md.
 - Repo location: /proj/staq7cana0/design_azp_01/devel/c78636/code/wh40k-wiki (git), next to Warhammer_40k/.
 - Fan-made material is included, tagged `authority: fan` plus a `fan-made` tag, and processed last. Expect messier extraction from it. Every page names the authority of each source (official/fan) in its table and marks fan citations "(fan)"; a page with only fan sources opens with a "Fan-made" note (user decision). Done for talents, traits and item pages.
+- Not a source (user, 2026-12-26): the DH1 fan files "40k Ammunitions and Upgrades", "40k Weapons and Ammo Descriptions" and "40K Wepons Compilation". They reprint published stat lines with unknown correctness. Excluded in scripts/build_manifest.py (OVERRIDES) and the manifest.
 - Duplicates get one page per item, talent, creature etc. Differences between game lines go in tables or addendums within that one page:
   - Shared description prose comes from the earliest official source, with the source cited.
   - A "Stats by game line" table has one row per line/book, with page citations.

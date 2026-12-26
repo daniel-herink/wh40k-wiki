@@ -3,7 +3,7 @@ title: "Inferno Pistol"
 slug: inferno-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -13,7 +13,6 @@ sources:
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p153"
-  - "dh1/dh1-40k-wepons-compilation p2"
 aliases: ["Astartes Infernus Pistol", "Inferno Pistol (Mars)"]
 ---
 
@@ -38,7 +37,6 @@ aliases: ["Astartes Infernus Pistol", "Inferno Pistol (Mars)"]
 | BC Core Rulebook | 155 | official | Pistol | 10m | S/–/– | 2d10+10E | 12 | 3 | Full | Melta | 3 kg | — | Extremely Rare | — | — |
 | OW Core Rulebook | 175 | official | Pistol | 10m | S/–/– | 2d10+10 E | 12 | 3 | Full | Melta | 3 kg | — | Near Unique | — | — |
 | DH2 Core Rulebook | 153 | official | Pistol | 10m | S/–/– | 2d10+10 E | 12 | 3 | Full | Melta | 3 kg | — | Near Unique | — | — |
-| DH1 40K Weapons Compilation | 2 | fan | Pistol | 10m | S/-/- | 2d10+4 E | 12 | 3 | Full | – | 2.5 kg | 7500 | Very Rare | — | — |
 
 ### Description
 

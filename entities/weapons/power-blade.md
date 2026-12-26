@@ -3,13 +3,12 @@ title: "Power Blade"
 slug: power-blade
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, bc]
 tags: [weapon, line-dh1, line-bc]
 sources:
   - "dh1/dh1-core-rulebook p140"
   - "bc/bc-core-rulebook p165"
-  - "dh1/dh1-40k-wepons-compilation p3"
 class: ["Melee"]
 ---
 
@@ -21,7 +20,6 @@ class: ["Melee"]
 |---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | official | Melee | — | 1d10+3 E | 6 | Power Field | 1.5 kg | 1,750 | Very Rare |
 | BC Core Rulebook | 165 | official | Melee | — | 1d10+3 E | 5 | Power Field | 3 kg | — | Very Rare |
-| DH1 40K Weapons Compilation | 3 | fan | Melee | – | 1d10+3 E | 6 | Power Field | 1.5 kg | 1750 | Very Rare |
 
 ## Description
 

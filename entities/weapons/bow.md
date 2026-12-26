@@ -3,7 +3,7 @@ title: "Bow"
 slug: bow
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -12,7 +12,6 @@ sources:
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p176"
   - "dh2/dh2-core-rulebook p153"
-  - "dh1/dh1-40k-wepons-compilation p2"
 class: ["Basic"]
 ---
 
@@ -27,7 +26,6 @@ class: ["Basic"]
 | BC Core Rulebook | 155 | official | Basic | 40m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive (6), Reliable | 2 kg | — | Plentiful |
 | OW Core Rulebook | 176 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive (6), Reliable | 2 kg | — | Common |
 | DH2 Core Rulebook | 153 | official | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive (6), Reliable | 2 kg | — | Common |
-| DH1 40K Weapons Compilation | 2 | fan | Basic | 30m | S/-/- | 1d10 R | 0 | 1 | Half | Primitive, Reliable | 2 kg | 10 | Common |
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Chain Axe"
 slug: chain-axe
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -11,7 +11,6 @@ sources:
   - "rt/rt-corerulebook p132"
   - "ow/ow-hammer-of-the-emperor p117"
   - "dh2/dh2-core-rulebook p160"
-  - "dh1/dh1-40k-wepons-compilation p3"
 aliases: ["Chainaxe"]
 class: ["Melee"]
 ---
@@ -26,7 +25,6 @@ class: ["Melee"]
 | RT Core Rulebook | 132 | official | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | — | Average |
 | OW Hammer of the Emperor (as “Chainaxe”) | 117 | official | Melee | — | 1d10+3 R | 2 | Tearing, Unbalanced | 11 kg | — | Rare |
 | DH2 Core Rulebook (as “Chainaxe”) | 160 | official | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | — | Scarce |
-| DH1 40K Weapons Compilation | 3 | fan | Melee | – | 1d10+4 R | 2 | Tearing, Unwieldy, Heavy | 13 kg | 450 | Very Rare |
 
 ## Description
 

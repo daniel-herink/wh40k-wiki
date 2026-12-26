@@ -3,7 +3,7 @@ title: "Bolt Pistol"
 slug: bolt-pistol
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -16,7 +16,6 @@ sources:
   - "ow/ow-hammer-of-the-emperor p113"
   - "dh2/dh2-core-rulebook p153"
   - "dh2/dh2-enemies-within p44"
-  - "dh1/dh1-40k-wepons-compilation p1"
 aliases: ["Bolt Pistol (Ceres)", "Bolt Pistol (Footfall)", "Garm Pattern", "Garm-pattern Service Bolt Pistol", "Godwyn-De'az Bolt Pistol", "Hesh-pattern M38 MkII Bolt Pistol"]
 ---
 
@@ -48,7 +47,6 @@ aliases: ["Bolt Pistol (Ceres)", "Bolt Pistol (Footfall)", "Garm Pattern", "Garm
 | BC Core Rulebook | 155 | official | Pistol | 30m | S/2/– | 1d10+5X | 4 | 8 | Full | Tearing | 3.5 kg | — | Very Rare |
 | OW Core Rulebook | 175 | official | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing | 3.5 kg | — | Very Rare |
 | DH2 Core Rulebook | 153 | official | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing | 3.5 kg | — | Very Rare |
-| DH1 40K Weapons Compilation | 1 | fan | Pistol | 30m | S/2/- | 1d10+5 X | 4 | 8 | Full | – | 3.5 kg | 250 | Rare |
 
 ### Description
 

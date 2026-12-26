@@ -2108,12 +2108,12 @@
   "size_mb": 0.1,
   "line": "dh1",
   "book_type": "fan",
-  "include": true,
+  "include": false,
   "authority": "fan",
   "tags": [
    "fan-made"
   ],
-  "priority": 9,
+  "priority": null,
   "slug": "dh1-40k-wepons-compilation",
   "pages": 4,
   "avg_chars": 2639,
@@ -2133,12 +2133,12 @@
   "size_mb": 0.0,
   "line": "dh1",
   "book_type": "fan",
-  "include": true,
+  "include": false,
   "authority": "fan",
   "tags": [
    "fan-made"
   ],
-  "priority": 9,
+  "priority": null,
   "slug": "dh1-40k-ammunitions-and-upgrades",
   "pages": 2,
   "avg_chars": 1025,
@@ -2156,12 +2156,12 @@
   "size_mb": 0.1,
   "line": "dh1",
   "book_type": "fan",
-  "include": true,
+  "include": false,
   "authority": "fan",
   "tags": [
    "fan-made"
   ],
-  "priority": 9,
+  "priority": null,
   "slug": "dh1-40k-weapons-and-ammo-descriptions",
   "pages": 7,
   "avg_chars": 4287,

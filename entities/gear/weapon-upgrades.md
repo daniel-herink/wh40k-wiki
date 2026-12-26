@@ -3,14 +3,12 @@ title: "Weapon Upgrades"
 slug: gear/weapon-upgrades
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, weapon-upgrades] 
 sources:
   - "bc/bc-core-rulebook"
   - "bc/bc-tome-of-excess"
-  - "dh1/dh1-40k-ammunitions-and-upgrades"
-  - "dh1/dh1-40k-weapons-and-ammo-descriptions"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-humanity-s-shield-5-6-17"
   - "dh1/dh1-the-inquisitor-s-handbook"
@@ -43,13 +41,11 @@ sources:
 | [Auxiliary Shotgun](#auxiliary-shotgun) | OW |
 | [Backpack Ammo Supply](#backpack-ammo-supply) | DH2 |
 | [Belt Feed](#belt-feed) | BC |
-| [Blasta](#blasta) | DH1 |
 | [Blessed Edge](#blessed-edge) | RT |
 | [Calamity Vent](#calamity-vent) | RT |
 | [Carbine](#carbine) | DH1 |
 | [Censer Attachment](#censer-attachment) | BC |
 | [Chain Attachment](#chain-attachment) | OW |
-| [Combi-Weapon](#combi-weapon) | DH1 |
 | [Compact](#compact) | DH1, DH2, RT, OW |
 | [Consecrated Filter Canister](#consecrated-filter-canister) | RT |
 | [Counterfeit Xenos Weapon](#counterfeit-xenos-weapon) | RT |
@@ -83,7 +79,6 @@ sources:
 | [Loyalty Spirit (Dermprint)](#loyalty-spirit-dermprint) | RT |
 | [Loyalty Spirit (Genelock)](#loyalty-spirit-genelock) | RT |
 | [Loyalty Spirit (Vox)](#loyalty-spirit-vox) | RT |
-| [M40 Targeting System](#m40-targeting-system) | DH1 |
 | [Mag-lock Holster/Scabbard](#mag-lock-holster-scabbard) | BC |
 | [Maglev Impeller](#maglev-impeller) | RT |
 | [Manual Operation](#manual-operation) | DH1 |
@@ -92,7 +87,6 @@ sources:
 | [Modified Stock](#modified-stock) | DH1, DH2 |
 | [Mono](#mono) | DH1, DH2, RT, BC, OW |
 | [Mono-sight](#mono-sight) | RT |
-| [More Dakka](#more-dakka) | DH1 |
 | [Motion Predictor](#motion-predictor) | DH2, RT, DW, OW |
 | [Noxious Discharge](#noxious-discharge) | BC |
 | [Omni-Scope](#omni-scope) | DH2, RT, OW |
@@ -102,7 +96,6 @@ sources:
 | [Photo Sight](#photo-sight) | DH2, BC, OW |
 | [Photo-scope](#photo-scope) | RT |
 | [Pistol Grip](#pistol-grip) | DH2, RT, BC |
-| [Power Bayonet](#power-bayonet) | DH1 |
 | [Preysense Sight](#preysense-sight) | DH2, DW, OW |
 | [Preysense-scope](#preysense-scope) | RT |
 | [Pyre-lance Nozzle](#pyre-lance-nozzle) | RT |
@@ -116,7 +109,6 @@ sources:
 | [Sacred Inscriptions](#sacred-inscriptions) | DH1, DH2 |
 | [Sawn-Off](#sawn-off) | DH1 |
 | [Scavenged](#scavenged) | BC |
-| [Shootier](#shootier) | DH1 |
 | [Silencer](#silencer) | DH1, DH2, RT, DW, BC, OW |
 | [Single Shot](#single-shot) | BC |
 | [Slow Recharge](#slow-recharge) | BC |
@@ -126,7 +118,6 @@ sources:
 | [Starflare Vents](#starflare-vents) | RT |
 | [Storm Field](#storm-field) | BC |
 | [Suspensor](#suspensor) | DH2, RT, BC, OW |
-| [Suspensor Unit](#suspensor-unit) | DH1 |
 | [Symbol of Sanctity](#symbol-of-sanctity) | OW |
 | [Targeter](#targeter) | DH1, DH2, OW |
 | [Telescopic Sight](#telescopic-sight) | DH1, DH2, RT, DW, BC, OW |
@@ -136,7 +127,6 @@ sources:
 | [Tripod/Bipod](#tripod-bipod) | DH2 |
 | [Truesilver Gilding](#truesilver-gilding) | DH2 |
 | [Truesilver Weaving](#truesilver-weaving) | DH2 |
-| [Underslung Grenade Launcher](#underslung-grenade-launcher) | DH1 |
 | [Venom Drip](#venom-drip) | BC |
 | [Vox-Operated](#vox-operated) | DH2, RT, DW, OW |
 | [Warpleech Canister](#warpleech-canister) | DH2 |
@@ -287,21 +277,6 @@ The weapons conventional magazine has been removed and replaced with a belt feed
 
 _Source: BC Core Rulebook, p. 170_
 
-## Blasta
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
-
-| Source | Page | Authority | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 40k Ammunitions and Upgrades | 2 | fan | 2 kg | 50 Teef | Very Rare |
-| DH1 40k Weapons and Ammo Descriptions | 5 | fan | — | — | — |
-
-### Description
-
-An Orky upgrade that increases a weapons AP by 2 and gives it the Overheats special rule.
-
-_Source: DH1 40k Weapons and Ammo Descriptions, p. 5 (fan)_
-
 ## Blessed Edge
 
 | Source | Page | Authority | Wt | Availability |
@@ -364,21 +339,6 @@ Many Imperial Guard regiments are trained to affix their standard issue combat k
 
 _Source: OW Hammer of the Emperor, p. 122_
 
-## Combi-Weapon
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
-
-| Source | Page | Authority | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 40k Ammunitions and Upgrades | 2 | fan | Special | 200 | Scarce |
-| DH1 40k Weapons and Ammo Descriptions (as “Combi Weapons”) | 5 | fan | — | — | — |
-
-### Description
-
-Made by bolting a modified version of a weapon to another, a combi-weapon is a one-shot unit designed to increase the variety of firepower at the users disposal. Choose any basic ranged weapon and halve the price, as well as the weight. Increase the cost of the primary weapon by this number plus 200, and add the halved weight to the primary weapons overall weight. The combi-weapon is treated as a single-shot version of the original, with ammo costing half that of normal (if based on thrones per clip) or remains the same (if based on thrones per shot). Used With: Autogun, Lasgun, Lascarbine, Hellgun, Bolter
-
-_Source: DH1 40k Weapons and Ammo Descriptions, p. 5 (fan)_
-
 ## Compact
 
 | Source | Page | Authority | Wt | Cost | Availability |
@@ -387,7 +347,6 @@ _Source: DH1 40k Weapons and Ammo Descriptions, p. 5 (fan)_
 | RT Core Rulebook | 134 | official | x1/2 | — | Average |
 | OW Core Rulebook | 189 | official | x1/2 | — | Average |
 | DH2 Core Rulebook | 165 | official | x1/2 | — | Average |
-| DH1 40k Ammunitions and Upgrades | 2 | fan | x1/2 | 50 | Average |
 
 ### Description
 
@@ -618,7 +577,6 @@ _Source: DH2 Core Rulebook, p. 164_
 | DH1 Core Rulebook | 142 | official | +1 kg | 35 | Common |
 | OW Core Rulebook | 189 | official | +1kg | — | Common |
 | DH2 Core Rulebook | 165 | official | +1kg | — | Common |
-| DH1 40k Ammunitions and Upgrades | 2 | fan | +1kg | 35 | Common |
 
 ### Description
 
@@ -652,7 +610,6 @@ _Source: RT Into the Storm, p. 128_
 |---|---|---|---|---|---|
 | DH1 Core Rulebook | 142 | official | ×1/3 | 25 | Plentiful |
 | OW Core Rulebook | 189 | official | x1/3 | — | Common |
-| DH1 40k Ammunitions and Upgrades | 2 | fan | x1/3 | 25 | Plentiful |
 
 ### Description
 
@@ -695,7 +652,6 @@ _Source: BC Core Rulebook, p. 172_
 | DW Core Rulebook | 158 | official | — | +1 | — | — | 2 | – |
 | BC Core Rulebook | 170 | official | Any Weapon with a clip size of 2+ and the ability to take multiple ammo types | — | — | — | — | — |
 | DH2 Core Rulebook | 165 | official | — | +1kg | — | Rare | — | — |
-| DH1 40k Ammunitions and Upgrades | 2 | fan | — | +.5kg | 25 | Scarce | — | — |
 
 ### Description
 
@@ -902,21 +858,6 @@ The gun’s spirit rebels against those who attempt to wield it, save for its on
 
 _Source: RT Hostile Acquisitions, p. 58 (described under “Loyalty Spirit”)_
 
-## M40 Targeting System
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
-
-| Source | Page | Authority | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 40k Ammunitions and Upgrades | 2 | fan | 1 kg | 1,000 | Very Rare |
-| DH1 40k Weapons and Ammo Descriptions | 5 | fan | — | — | — |
-
-### Description
-
-The M40 Targeting System with autosense link is a bolter-use system often employed by the Deathwatch Kill-teams of the Ordo Xenos. When equipped, a Bolter gains the Accurate trait and ignores penalties for long and extreme range as long as the shooter takes a full round action to aim. Used With: Boltgun
-
-_Source: DH1 40k Weapons and Ammo Descriptions, p. 5 (fan)_
-
 ## Mag-lock Holster/Scabbard
 
 | Source | Page | Authority | Can Upgrade |
@@ -964,7 +905,6 @@ _Source: DH1 Humanity's Shield (5-6-17), p. 61 (fan)_
 | BC Core Rulebook | 170 | official | Any Basic weapon | — | — | — |
 | OW Core Rulebook | 189 | official | — | +2kg | — | Plentiful |
 | DH2 Core Rulebook | 165 | official | — | +2kg | — | Plentiful |
-| DH1 40k Ammunitions and Upgrades | 2 | fan | — | +2kg | 25 | Plentiful |
 
 ### Description
 
@@ -1026,7 +966,6 @@ _Source: DH1 Humanity's Shield (5-6-17), p. 61 (fan)_
 | BC Core Rulebook | 170 | official | Any Melee weapon | — | — | — |
 | OW Core Rulebook | 189 | official | — | +0kg | — | Scarce |
 | DH2 Core Rulebook | 165 | official | — | +0kg | — | Scarce |
-| DH1 40k Ammunitions and Upgrades | 2 | fan | — | 0 kg | 40 | Scarce |
 
 ### Description
 
@@ -1069,21 +1008,6 @@ _Source: DH2 Core Rulebook, p. 164_
 A mono-sight consists of an augmetic monocle connected by a thick cable to a pict-thief attached in place of a weapon’s sight. This device allows a warrior to fire his weapon without exposing himself to enemy fire, using the pict-thief to aim from the weapon’s perspective. A character using a mono-sight may aim and fire at a target that he cannot directly see with his own eyes by using the pict-thief. It requires at least a half action Aim in order to benefit from this sight. Upgrades: Any Basic-class Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A monosight counts as a sight and a gun can only have one sight.
 
 _Source: RT Hostile Acquisitions, p. 59_
-
-## More Dakka
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
-
-| Source | Page | Authority | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 40k Ammunitions and Upgrades | 2 | fan | + x1/2 weapon wgt | 50 Teef | Rare |
-| DH1 40k Weapons and Ammo Descriptions | 5 | fan | — | — | — |
-
-### Description
-
-An Orky upgrade that adds +1 to the number of Semi-Auto shots a weapon can fire, even if it could not fire Semi-Auto before. It adds +2 to the number of Full-Auto shots a weapon can fire, but only if the weapon had full auto before.
-
-_Source: DH1 40k Weapons and Ammo Descriptions, p. 5 (fan)_
 
 ## Motion Predictor
 
@@ -1153,7 +1077,6 @@ Same text in: OW Core Rulebook p. 190; DH2 Core Rulebook p. 164.
 | DH1 Core Rulebook | 142 | official | +0.5 kg | 15 | Common |
 | RT Core Rulebook | 134 | official | +0.5 kg | — | Common |
 | OW Core Rulebook | 189 | official | +0.5kg | — | Common |
-| DH1 40k Ammunitions and Upgrades | 2 | fan | +5kg | 15 | Common |
 
 ### Description
 
@@ -1250,21 +1173,6 @@ _Source: BC Core Rulebook, p. 171_
 This modified handle is designed for smoother usage, and allows the weapon to be wielded in one hand without the usual –20 penalty. However, it becomes more difficult to aim accurately and thus its range is halved. Upgrades: Any Basic ranged weapon.
 
 _Source: DH2 Core Rulebook, p. 165_
-
-## Power Bayonet
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
-
-| Source | Page | Authority | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 40k Ammunitions and Upgrades | 2 | fan | 3 kg | 2,000 | Very Rare |
-| DH1 40k Weapons and Ammo Descriptions | 5 | fan | — | — | — |
-
-### Description
-
-A lucky few Ogryn who prove themselves on the battlefield may receive a special power bayonet for their massive ripper gun, greatly increasing it's effectiveness in melee combat. A Ripper Gun with this addition deals 1d10+4 energy damage and has an armor penetration of 6 in melee combat. Used With: Ripper Gun
-
-_Source: DH1 40k Weapons and Ammo Descriptions, p. 5 (fan)_
 
 ## Preysense Sight
 
@@ -1390,7 +1298,6 @@ _Source: BC Core Rulebook, p. 171_
 | BC Core Rulebook | 170 | official | Any Pistol or Basic weapon | — | — | — | — | — |
 | OW Core Rulebook | 189 | official | — | +0.5kg | — | Scarce | — | — |
 | DH2 Core Rulebook | 165 | official | — | +0.5kg | — | Scarce | — | — |
-| DH1 40k Ammunitions and Upgrades | 2 | fan | — | +.5kg | 50 | Scarce | — | — |
 
 ### Description
 
@@ -1496,21 +1403,6 @@ In the Vortex, bone-pickers constantly scavenge the endless fields of war for we
 
 _Source: BC Core Rulebook, p. 172_
 
-## Shootier
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
-
-| Source | Page | Authority | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 40k Ammunitions and Upgrades | 2 | fan | 1 kg | 50 Teef | Rare |
-| DH1 40k Weapons and Ammo Descriptions | 5 | fan | — | — | — |
-
-### Description
-
-An orky upgrade that adds +1 to the damage roll of a weapon
-
-_Source: DH1 40k Weapons and Ammo Descriptions, p. 5 (fan)_
-
 ## Silencer
 
 | Source | Page | Authority | Can Upgrade | Wt | Cost | Availability | Req | Renown |
@@ -1521,7 +1413,6 @@ _Source: DH1 40k Weapons and Ammo Descriptions, p. 5 (fan)_
 | BC Core Rulebook | 170 | official | Any Pistol or Basic weapon | — | — | — | — | — |
 | OW Core Rulebook | 189 | official | — | +0.5kg | — | Plentiful | — | — |
 | DH2 Core Rulebook | 165 | official | — | +0.5kg | — | Plentiful | — | — |
-| DH1 40k Ammunitions and Upgrades | 2 | fan | — | +.5kg | 10 | Plentiful | — | — |
 
 ### Description
 
@@ -1668,21 +1559,6 @@ Suspensors are similar to the grav plating on voidships, but instead act to ligh
 
 _Source: DH2 Core Rulebook, p. 165_
 
-## Suspensor Unit
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
-
-| Source | Page | Authority | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 40k Ammunitions and Upgrades | 2 | fan | 5 kg | 1,000 | Very Rare |
-| DH1 40k Weapons and Ammo Descriptions | 6 | fan | — | — | — |
-
-### Description
-
-Used by Deathwatch Kill-teams to provide advancing firepower, a Suspensor Unit is a large harness which allows certain heavy weapons to be fired more effectively on the move. The weapons weight is halved for encumbrance and may be fired without bracing, but the weapons range is also halved. Additionally, the weapon gains the inaccurate trait. Ammo is also quadrupled, due to backpack feed. Used With: Heavy Bolter, Plasma Cannon
-
-_Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
-
 ## Symbol of Sanctity
 
 | Source | Page | Authority | Wt | Availability |
@@ -1702,8 +1578,6 @@ _Source: OW Hammer of the Emperor, p. 123_
 | DH1 The Inquisitor's Handbook | 180 | official | +1.5kg | 2,250 | Rare |
 | OW Core Rulebook | 189 | official | +1.5kg | — | Rare |
 | DH2 Core Rulebook | 165 | official | +1.5kg | — | Rare |
-| DH1 40k Ammunitions and Upgrades | 2 | fan | 2.5 kg | 250 | Scarce |
-| DH1 40k Weapons and Ammo Descriptions | 6 | fan | — | — | — |
 
 ### Description
 
@@ -1723,12 +1597,6 @@ Heavy and precious, targeters are highly valuable devices that use a combination
 
 _Source: DH2 Core Rulebook, p. 166_
 
-#### Dark Heresy (1st ed.) – 40k Weapons and Ammo Descriptions (fan)
-
-Designed for use with the recoil-less series of las weapons, the Targeter assists in acquiring and locking onto enemies, making them easier to hit as a result. The system links with the weapon as well as a head-mounted piece, granting any weapon equipped with one the accurate trait. Used With: Lasgun, Lascarbine, Laspistol, Lascannon, Hellgun, Hellpistol
-
-_Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
-
 ## Telescopic Sight
 
 | Source | Page | Authority | Can Upgrade | Wt | Cost | Availability | Req | Renown |
@@ -1739,7 +1607,6 @@ _Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
 | BC Core Rulebook | 170 | official | Any ranged weapon | — | — | — | — | — |
 | OW Core Rulebook | 189 | official | — | +1kg | — | Average | — | — |
 | DH2 Core Rulebook | 165 | official | — | +1kg | — | Average | — | — |
-| DH1 40k Ammunitions and Upgrades | 2 | fan | — | +1kg | 35 | Average | — | — |
 
 ### Description
 
@@ -1857,21 +1724,6 @@ _Source: DH2 Enemies Beyond, p. 46_
 More costly and time-consuming than the more traditional uses for Truesilver, some artisans thread tiny strands of Truesilver across the surface of bullets, quarrels, and even some explosives. The amount used is insignificant, but the effects on the daemonic can be quite dramatic. Effect: Truesilver weaving does not upgrade the weapon, but the ammunition the weapon uses. The modification requires a skilled artisan and upgrades one clip at a time. Whenever a target with the Daemonic trait attempts to Dodge an attack made with a weapon using ammunition upgraded with Truesilver weaving, the target suffers a penalty to the Dodge test equal to 5 times the attacker’s Willpower bonus. Used With: Any Launcher, Low-Tech, or Solid Projectile ranged weapon.
 
 _Source: DH2 Enemies Beyond, p. 46_
-
-## Underslung Grenade Launcher
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in DH1 40k Ammunitions and Upgrades and DH1 40k Weapons and Ammo Descriptions.
-
-| Source | Page | Authority | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 40k Ammunitions and Upgrades | 2 | fan | 1 kg | 200 | Scarce |
-| DH1 40k Weapons and Ammo Descriptions | 6 | fan | — | — | — |
-
-### Description
-
-Made for use with various rifles and carbines, the Grenade Launcher is a single-shot weapon which fires the same grenades as a standard grenade launcher. Treat the underslung grenade launcher as a grenade launcher with a clip size of 1. Used With: Autogun, Lasgun, Lascarbine, Hellgun, Pulse Carbine, Bolter
-
-_Source: DH1 40k Weapons and Ammo Descriptions, p. 6 (fan)_
 
 ## Venom Drip
 

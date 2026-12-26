@@ -3,12 +3,11 @@ title: "Brass Knuckles"
 slug: brass-knuckles
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p140"
-  - "dh1/dh1-40k-wepons-compilation p3"
 class: ["Melee"]
 ---
 
@@ -19,7 +18,6 @@ class: ["Melee"]
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | official | Melee | — | 1d5–1 I | 0 | Primitive | 0.5 kg | 5 | Plentiful |
-| DH1 40K Weapons Compilation | 3 | fan | Melee | – | 1d5-1 I | 0 | Primitive | .5 kg | 5 | Plentiful |
 
 ## Description
 

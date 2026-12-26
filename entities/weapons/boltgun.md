@@ -3,7 +3,7 @@ title: "Boltgun"
 slug: boltgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
@@ -16,7 +16,6 @@ sources:
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p153"
   - "dh2/dh2-enemies-within p44"
-  - "dh1/dh1-40k-wepons-compilation p1"
 aliases: ["Boltgun (Archeotech)", "Boltgun (Footfall)", "Boltgun (Locke)", "Godwyn-De'az Bolter", "Godwyn-De'az Pattern Bolter", "Scourge Boltgun"]
 ---
 
@@ -47,7 +46,6 @@ aliases: ["Boltgun (Archeotech)", "Boltgun (Footfall)", "Boltgun (Locke)", "Godw
 | DH1 Core Rulebook | 131 | official | Basic | 90m | S/2/– | 1d10+5 X | 4 | 24 | Full | — | 7 kg | 500 | Very Rare |
 | OW Core Rulebook | 175 | official | Basic | 100m | S/3/– | 1d10+5 X | 4 | 24 | Full | Tearing | 7 kg | — | Very Rare |
 | DH2 Core Rulebook | 153 | official | Basic | 100m | S/3/– | 1d10+5 X | 4 | 24 | Full | Tearing | 7 kg | — | Very Rare |
-| DH1 40K Weapons Compilation | 1 | fan | Basic | 90m | S/2/- | 1d10+5 X | 4 | 24 | Full | – | 7 kg | 500 | Very Rare |
 
 ### Description
 

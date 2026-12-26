@@ -56,6 +56,10 @@ RULES = [
 
 # Per-file overrides: relative path -> dict of fields to force.
 OVERRIDES = {
+    # reprints of published stat lines, correctness unknown: no source for anything (user, 2026-12-26)
+    "Dark Heresy - First Edition/Fan-made/40K Wepons Compilation.pdf": {"include": False},
+    "Dark Heresy - First Edition/Fan-made/40k Ammunitions and Upgrades.pdf": {"include": False},
+    "Dark Heresy - First Edition/Fan-made/40k Weapons and Ammo Descriptions.pdf": {"include": False},
     # Fan-made lore primer (no rules content) — user: skip
     "Warhammer-40k-Bible.pdf": {"line": "misc", "book_type": "lore", "authority": "fan", "include": False},
     # In-universe lore/background only, no game material (user checked the book) — skip

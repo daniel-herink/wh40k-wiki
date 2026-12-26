@@ -3,7 +3,7 @@ title: "Lasgun"
 slug: lasgun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -15,10 +15,9 @@ sources:
   - "ow/ow-core-rulebook p175"
   - "ow/ow-hammer-of-the-emperor p112"
   - "dh2/dh2-core-rulebook p153"
-  - "dh1/dh1-40k-wepons-compilation p1"
   - "dh1/dh1-las-weapons3 p4"
   - "dh1/dh1-humanity-s-shield-5-6-17 p59"
-aliases: ["Accatran-pattern MkIV Lasgun", "Las Gun", "Lucius-pattern Lasgun", "M36 Lasgun", "Mark III", "Mars-pattern Mark III Short Lasgun", "Roth Pattern", "Roth-pattern Lightning Lasgun", "Triplex Pattern Lasgun"]
+aliases: ["Accatran-pattern MkIV Lasgun", "Lucius-pattern Lasgun", "M36 Lasgun", "Mark III", "Mars-pattern Mark III Short Lasgun", "Roth Pattern", "Roth-pattern Lightning Lasgun", "Triplex Pattern Lasgun"]
 ---
 
 # Lasgun
@@ -48,7 +47,6 @@ aliases: ["Accatran-pattern MkIV Lasgun", "Las Gun", "Lucius-pattern Lasgun", "M
 | DW Core Rulebook | 146 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | — | N/A | – |
 | BC Core Rulebook | 155 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | Common | — | — |
 | DH2 Core Rulebook | 153 | official | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | — | Common | — | — |
-| DH1 40K Weapons Compilation (as “Las Gun”) | 1 | fan | Basic | 100m | S/3/- | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | 75 | Common | — | — |
 | DH1 Las Weapons | 4 | fan | Basic | 100m | S/3/- | by magazine | by magazine | Laspack or Sabot-rack | Full | Reliable, Setting selector | 4 kg | 85 | Common | — | — |
 
 ### Description

@@ -3,7 +3,7 @@ title: "Plasma Gun"
 slug: plasma-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -15,7 +15,6 @@ sources:
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
-  - "dh1/dh1-40k-wepons-compilation p2"
   - "rt/rt-the-fringe-is-yours p124"
 aliases: ["Asandre Plasma Gun", "Mark III Sunfury", "Mars-pattern Mark III Sunfury Assault Plasma Gun", "Plasma Gun (Mezoa)", "Ryza-pattern Plasma Gun"]
 ---
@@ -50,7 +49,6 @@ _Source: DH1 Ascension, p. 141_
 | BC Core Rulebook | 156 | official | — | Basic | 90m | S/2/– | 1d10+8E | 10 | 20 | 5 Full | Maximal, Overheats | 18 kg | — | Very Rare |
 | OW Core Rulebook | 175 | official | — | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheat | 18 kg | — | Very Rare |
 | DH2 Core Rulebook | 154 | official | — | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheats | 18 kg | — | Very Rare |
-| DH1 40K Weapons Compilation | 2 | fan | — | Basic | 90m | S/2/- | 1d10+6 E | 6 | 20 | 8 Full | Recharge, Overheats | 11 kg | 3000 | Very Rare |
 | RT The Fringe is Yours | 124 | fan | – | Basic | 90m | S/2/- | 1d10+8E | 10 | 20 | 5 Full | Overheats, Maximal | — | — | Very Rare |
 
 ### Description
