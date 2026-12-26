@@ -3,9 +3,9 @@ title: "Chaos Space Marines"
 slug: chaos-space-marines
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
-lines: [rt, dw, bc, ow]
-tags: [creature-category, line-rt, line-dw, line-bc, line-ow]
+updated: 2026-12-26
+lines: [dh1, rt, dw, bc, ow]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "bc/bc-broken-chains-high-res"
   - "bc/bc-core-rulebook"
@@ -14,6 +14,7 @@ sources:
   - "bc/bc-tome-of-decay"
   - "bc/bc-tome-of-excess"
   - "bc/bc-tome-of-fate"
+  - "dh1/dh1-purge-the-unclean"
   - "dw/dw-achilusassault"
   - "dw/dw-arkoflostsouls"
   - "dw/dw-corerulebook"
@@ -60,6 +61,7 @@ sources:
 - [Argrax](../npcs/argrax.md) (DW)
 - [Atum Sum](../npcs/atum-sum.md) (DW)
 - [Blight-Master Ussax](../npcs/blight-master-ussax.md) (DW)
+- [Brother-Sergeant Agamorr](../npcs/brother-sergeant-agamorr.md) (DH1)
 - [Corbin Worldsbane](../npcs/corbin-worldsbane.md) (BC)
 - [Karnak Zul](../npcs/karnak-zul.md) (BC)
 - [Kyrus the Chantleader](../npcs/kyrus-the-chantleader.md) (DW)

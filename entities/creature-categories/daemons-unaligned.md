@@ -11,6 +11,9 @@ sources:
   - "bc/bc-tome-of-decay"
   - "bc/bc-tome-of-excess"
   - "bc/bc-tome-of-fate"
+  - "dh1/dh1-apostasy-gambit-1-the-black-sepulchre"
+  - "dh1/dh1-apostasy-gambit-2-church-of-the-damned"
+  - "dh1/dh1-apostasy-gambit-3-the-chaos-commandment"
   - "dh1/dh1-ascension"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
@@ -19,6 +22,7 @@ sources:
   - "dh1/dh1-haarlock-s-legacy-01-tattered-fates"
   - "dh1/dh1-haarlock-s-legacy-02-damned-cities"
   - "dh1/dh1-haarlock-s-legacy-03-dead-stars"
+  - "dh1/dh1-purge-the-unclean"
   - "dh1/dh1-the-radical-s-handbook"
   - "dw/dw-arkoflostsouls"
   - "dw/dw-corerulebook"
@@ -56,13 +60,16 @@ sources:
 - [Ebon Geist](../creatures/ebon-geist.md) (RT)
 - [Forgefiend](../creatures/forgefiend.md) (RT)
 - [Forgefiend/Maulerfiend](../creatures/forgefiend-maulerfiend.md) (BC)
+- [Fury (The Black Sepulchre)](../creatures/fury-the-black-sepulchre.md) (DH1)
 - [Fury of Chaos](../creatures/fury-of-chaos.md) (DH1, RT, DW, BC)
 - [Fydae Strain Plague Zombie](../creatures/fydae-strain-plague-zombie.md) (DH1)
+- [Genatorium Daemon](../creatures/genatorium-daemon.md) (DH1)
 - [Gibbering Mass](../creatures/gibbering-mass.md) (BC)
 - [Heldrake](../creatures/heldrake.md) (RT, BC)
 - [Hollowkynd](../creatures/hollowkynd.md) (BC)
 - [Incarnate Lesser Daemon](../creatures/incarnate-lesser-daemon.md) (DH1)
 - [Lady of the Voids](../creatures/lady-of-the-voids.md) (DH1)
+- [Large Warp Beast](../creatures/large-warp-beast.md) (DH1)
 - [Lesser Chaos Spawn](../creatures/lesser-chaos-spawn.md) (DH1)
 - [Maulerfiend](../creatures/maulerfiend.md) (RT)
 - [Nether Swarm](../creatures/nether-swarm.md) (BC)
@@ -70,6 +77,7 @@ sources:
 - [Praedatoris of the Starry Order](../creatures/praedatoris-of-the-starry-order.md) (DH1)
 - [Psychneuein](../creatures/psychneuein.md) (DH1)
 - [Rakasya](../creatures/rakasya.md) (DH1)
+- [Reanimated Victim](../creatures/reanimated-victim.md) (DH1)
 - [Risen Dead](../creatures/risen-dead.md) (DH1)
 - [Risen Dead (Sinophia)](../creatures/risen-dead-sinophia.md) (DH1)
 - [Sadu’sen Daemon](../creatures/sadusen-daemon.md) (DH1)
@@ -81,15 +89,21 @@ sources:
 - [Spawn of Chaos](../creatures/spawn-of-chaos.md) (DH1)
 - [Splinter Shade](../creatures/splinter-shade.md) (DH1)
 - [Statue of the Dark Lament](../creatures/statue-of-the-dark-lament.md) (RT)
+- [Unburied Dead](../creatures/unburied-dead.md) (DH1)
 - [Unclean Spirit](../creatures/unclean-spirit.md) (DH1)
 - [Veiled Deceit](../creatures/veiled-deceit.md) (RT)
 - [Walking Nightmare](../creatures/walking-nightmare.md) (RT)
+- [Warp Beast](../creatures/warp-beast.md) (DH1)
 - [Warp Spectre](../creatures/warp-spectre.md) (DH1)
+- [Warp Zombie](../creatures/warp-zombie.md) (DH1)
 
 ## Named characters
 
+- [Daemonhost Moy](../npcs/daemonhost-moy.md) (DH1)
 - [Hedrodal](../npcs/hedrodal.md) (DH1)
 - [Malessence](../npcs/malessence.md) (DH1)
 - [Mirror Daemon](../npcs/mirror-daemon.md) (DH1)
+- [The Dei-Phage](../npcs/the-dei-phage.md) (DH1)
+- [The False Saint](../npcs/the-false-saint.md) (DH1)
 - [The Skae-Thing](../npcs/the-skae-thing.md) (DH1)
 - [The Widower](../npcs/the-widower.md) (DH1)

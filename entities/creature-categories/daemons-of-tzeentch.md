@@ -9,6 +9,7 @@ tags: [creature-category, line-dh1, line-rt, line-dw, line-bc]
 sources:
   - "bc/bc-core-rulebook"
   - "bc/bc-tome-of-fate"
+  - "dh1/dh1-apostasy-gambit-3-the-chaos-commandment"
   - "dh1/dh1-ascension"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
@@ -28,15 +29,17 @@ sources:
 ## Creatures
 
 - [Disc of Tzeentch](../creatures/disc-of-tzeentch.md) (BC)
-- [Flamer of Tzeentch](../creatures/flamer-of-tzeentch.md) (DH1, DW, DW, BC)
-- [Horror of Tzeentch](../creatures/horror-of-tzeentch.md) (DH1, DW)
+- [Flamer of Tzeentch](../creatures/flamer-of-tzeentch.md) (DH1, DH1, DW, DW, BC)
+- [Horror of Tzeentch](../creatures/horror-of-tzeentch.md) (DH1, DH1, DW)
+- [Lesser Incarnate Daemon](../creatures/lesser-incarnate-daemon.md) (DH1)
 - [Lord of Change](../creatures/lord-of-change.md) (DW, BC)
 - [Mutating Tide](../creatures/mutating-tide.md) (BC)
 - [Pink Horror](../creatures/pink-horror.md) (DW, BC)
-- [Screamer of Tzeentch](../creatures/screamer-of-tzeentch.md) (DH1, RT, DW, BC)
+- [Screamer of Tzeentch](../creatures/screamer-of-tzeentch.md) (DH1, DH1, RT, DW, BC)
 
 ## Named characters
 
+- [Aranea, Herald of the Final Change](../npcs/aranea-herald-of-the-final-change.md) (DH1)
 - [Marabas, Lord of Change](../npcs/marabas-lord-of-change.md) (DH1)
 - [Phokulozortis](../npcs/phokulozortis.md) (BC)
 - [T’zar the Broker](../npcs/tzar-the-broker.md) (RT)

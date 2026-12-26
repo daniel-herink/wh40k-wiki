@@ -15,14 +15,19 @@ sources:
   - "bc/bc-tome-of-decay"
   - "bc/bc-tome-of-excess"
   - "bc/bc-tome-of-fate"
+  - "dh1/dh1-apostasy-gambit-1-the-black-sepulchre"
+  - "dh1/dh1-apostasy-gambit-2-church-of-the-damned"
+  - "dh1/dh1-apostasy-gambit-3-the-chaos-commandment"
   - "dh1/dh1-ascension"
   - "dh1/dh1-book-of-judgement"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
   - "dh1/dh1-disciples-of-the-dark-gods"
+  - "dh1/dh1-edge-of-darkness"
   - "dh1/dh1-haarlock-s-legacy-01-tattered-fates"
   - "dh1/dh1-haarlock-s-legacy-02-damned-cities"
   - "dh1/dh1-haarlock-s-legacy-03-dead-stars"
+  - "dh1/dh1-purge-the-unclean"
   - "dh1/dh1-the-lathe-worlds"
   - "dw/dw-achilusassault"
   - "dw/dw-arkoflostsouls"
@@ -67,6 +72,9 @@ About this group: [Mutants](../creature-categories/mutants.md)
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Archimedes Noxt](archimedes-noxt.md) | DH1 | Hereticus Minoris | 24 | 3/6/9/18 | DH1 Creatures Anathema, p. 8 |
+| [Olion, Mutant Negotiator](olion-mutant-negotiator.md) | DH1 | — | 13 | 3/6/9/18 | DH1 Purge the Unclean, p. 130 |
+| [Throgel](throgel.md) | DH1 | — | 18 | 2/4/6/12 | DH1 Purge the Unclean, p. 131 |
+| [Raze](raze.md) | DH1 | — | 13 | 3/6/9/18 | DH1 Purge the Unclean, p. 131 |
 
 ## Tech-heresy and constructs
 
@@ -88,6 +96,10 @@ About this group: [Tech-heresy and constructs](../creature-categories/tech-heres
 | [Tech-Adept Oddyle](tech-adept-oddyle.md) | RT | — | 14 | 3/6/9/18 | RT Edge of the Abyss, p. 143 |
 | [Tattered Magos](tattered-magos.md) | DH1 | — | 14 | 3/6/9/18 | DH1 The Lathe Worlds, p. 100 |
 | [Magus Acturan Dineth](magus-acturan-dineth.md) | DH1 | — | 14 | 3/6/9/18 | DH1 The Lathe Worlds, p. 142 |
+| [Blasphemy Zero](blasphemy-zero.md) | DH1 | — | 36 | Immobile | DH1 Apostasy Gambit 2: Church of the Damned, p. 46 |
+| [The Oracle Ocular](the-oracle-ocular.md) | DH1 | — | 9 | 3/6/9/18 | DH1 Purge the Unclean, p. 50 |
+| [Sybas Moran](sybas-moran.md) | DH1 | — | 13 | 3/6/9/18 | DH1 Edge of Darkness, p. 42 |
+| [The Churgeon](the-churgeon.md) | DH1 | — | 17 | 3/6/9/18 | DH1 Edge of Darkness, p. 44 |
 
 ## Eldar
 
@@ -195,6 +207,7 @@ About this group: [Chaos Space Marines](../creature-categories/chaos-space-marin
 | [Blight-Master Ussax](blight-master-ussax.md) | DW | — | 48 | 5/10/15/30 | DW First Founding, p. 86 |
 | [Atum Sum](atum-sum.md) | DW | — | 36 | 5/10/15/30 | DW First Founding, p. 89 |
 | [Warsmith Koros](warsmith-koros.md) | DW | — | 43 | 5/10/15/30 | DW First Founding, p. 95 |
+| [Brother-Sergeant Agamorr](brother-sergeant-agamorr.md) | DH1 | — | 25 | 5/10/15/30 | DH1 Purge the Unclean, p. 87 |
 
 ## Outlaws and renegades
 
@@ -231,6 +244,12 @@ About this group: [Outlaws and renegades](../creature-categories/outlaws-and-ren
 | [Captain Aedrik](captain-aedrik.md) | DH1 | — | 17 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 64 |
 | [Kort Luther](kort-luther.md) | DH1 | — | 14 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 64 |
 | [The Spire Stalker](the-spire-stalker.md) | DH1 | — | 11 | 5/10/15/30 | DH1 Book of Judgement, p. 107 |
+| [Spiker](spiker.md) | DH1 | — | 14 | 4/8/12/24 | DH1 Apostasy Gambit 2: Church of the Damned, p. 22 |
+| [Gore](gore.md) | DH1 | — | 15 | 4/8/12/24 | DH1 Apostasy Gambit 2: Church of the Damned, p. 48 |
+| [Lord Sunderbone](lord-sunderbone.md) | DH1 | — | 20 | 3/6/9/18 | DH1 Apostasy Gambit 2: Church of the Damned, p. 48 |
+| [Theodosia](theodosia.md) | DH1 | — | 18 | 5/10/15/30 | DH1 Purge the Unclean, p. 49 |
+| [Lady D](lady-d.md) | DH1 | — | 12 | 4/8/12/24 | DH1 Purge the Unclean, p. 88 |
+| [Gang Boss “Chord” Luntz](gang-boss-chord-luntz.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Edge of Darkness, p. 44 |
 
 ## People of the Imperium
 
@@ -429,6 +448,30 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Tech-Priest Austos Sann](tech-priest-austos-sann.md) | DH1 | — | 14 | 3/6/9/18 | DH1 Book of Judgement, p. 138 |
 | [Tech-Priest Teoma Roche](tech-priest-teoma-roche.md) | DH1 | — | 16 | 3/6/9/18 | DH1 Book of Judgement, p. 140 |
 | [Bishop Iordanus Bruno](bishop-iordanus-bruno.md) | DH1 | — | 17 | 3/6/9/18 | DH1 Book of Judgement, p. 140 |
+| [Palatine Oksana](palatine-oksana.md) | DH1 | — | 17 | 3/6/9/18 | DH1 Apostasy Gambit 2: Church of the Damned, p. 19 |
+| [Breshk](breshk.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Apostasy Gambit 2: Church of the Damned, p. 32 |
+| [Lieutenant Piotr Zokolov](lieutenant-piotr-zokolov.md) | DH1 | — | 16 | 4/8/12/24 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 12 |
+| [Explicator Hieronymous Voss](explicator-hieronymous-voss.md) | DH1 | — | 16 | 3/6/9/18 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 53 |
+| [Enginseer Canos](enginseer-canos.md) | DH1 | — | 9 | 3/6/9/18 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 55 |
+| [Captain Fidelicus Scipio](captain-fidelicus-scipio.md) | DH1 | — | 17 | 4/8/12/24 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 59 |
+| [Julia Strophes](julia-strophes.md) | DH1 | — | 11 | 3/6/9/18 | DH1 Purge the Unclean, p. 49 |
+| [Laurent Strophes](laurent-strophes.md) | DH1 | — | 14 | 3/6/9/18 | DH1 Purge the Unclean, p. 49 |
+| [Vorlin Orday](vorlin-orday.md) | DH1 | — | 15 | 4/8/12/24 | DH1 Purge the Unclean, p. 49 |
+| [Siprit Daneen](siprit-daneen.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Purge the Unclean, p. 49 |
+| [Elsergi Krin](elsergi-krin.md) | DH1 | — | 11 | 3/6/9/18 | DH1 Purge the Unclean, p. 50 |
+| [Caros Shoal](caros-shoal.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Purge the Unclean, p. 50 |
+| [Enginseer Molochan](enginseer-molochan.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Purge the Unclean, p. 88 |
+| [Calculus-Logi Trempan](calculus-logi-trempan.md) | DH1 | — | 11 | 3/6/9/18 | DH1 Purge the Unclean, p. 88 |
+| [Sergeant Forden](sergeant-forden.md) | DH1 | — | 14 | 3/6/9/18 | DH1 Purge the Unclean, p. 88 |
+| [Baron Havalir Saerton Ulbrexis](baron-havalir-saerton-ulbrexis.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Purge the Unclean, p. 130 |
+| [Captain Kobal Aizdar](captain-kobal-aizdar.md) | DH1 | — | 14 | 3/6/9/18 | DH1 Purge the Unclean, p. 130 |
+| [Proctor Noles Rotlan](proctor-noles-rotlan.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Purge the Unclean, p. 130 |
+| [Captain Movern](captain-movern.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Purge the Unclean, p. 130 |
+| [Lili Arbest](lili-arbest.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Edge of Darkness, p. 40 |
+| [Evard Zed](evard-zed.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Edge of Darkness, p. 40 |
+| [Hosteller Maxus Drayelock](hosteller-maxus-drayelock.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Edge of Darkness, p. 40 |
+| [Warden Locan](warden-locan.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Edge of Darkness, p. 41 |
+| [Sikes the Reclaimator](sikes-the-reclaimator.md) | DH1 | — | 11 | 3/6/9/18 | DH1 Edge of Darkness, p. 41 |
 
 ## Daemons, unaligned
 
@@ -441,6 +484,9 @@ About this group: [Daemons, unaligned](../creature-categories/daemons-unaligned.
 | [Malessence](malessence.md) | DH1 | Malleus Majoris | 25 | 4/8/12/24 | DH1 Disciples of the Dark Gods, p. 145 |
 | [The Widower](the-widower.md) | DH1 | — | Special (see Protean Form special rules) | 3/6/9/18 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 62 |
 | [Mirror Daemon](mirror-daemon.md) | DH1 | — | 8 | 3/6/9/18 | DH1 Haarlock's Legacy 2: Damned Cities, p. 59 |
+| [The Dei-Phage](the-dei-phage.md) | DH1 | — | 29 | 6/12/18/36 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 60 |
+| [Daemonhost Moy](daemonhost-moy.md) | DH1 | — | 30 | 1/2/3/6 | DH1 Apostasy Gambit 2: Church of the Damned, p. 24 |
+| [The False Saint](the-false-saint.md) | DH1 | — | 49 | 6/12/18/36 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 68 |
 
 ## Daemons of Slaanesh
 
@@ -503,6 +549,16 @@ About this group: [Heretics and cultists](../creature-categories/heretics-and-cu
 | [The Burning Princess](the-burning-princess.md) | DH1 | — | 30 | 3/6/9/18 | DH1 Ascension, p. 198 |
 | [Zashlun, Shroud Mistress of the Pale Throng](zashlun-shroud-mistress-of-the-pale-throng.md) | DH1 | — | 35 | 4/8/12/24 | DH1 Ascension, p. 203 |
 | [Master Rothber Sydom](master-rothber-sydom.md) | DH1 | — | 37 | 4/8/12/24 | DH1 Ascension, p. 251 |
+| [Bulagor Thrungg](bulagor-thrungg.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 16 |
+| [Gustavus Hekate](gustavus-hekate.md) | DH1 | — | 22 | 3/6/9/18 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 32 |
+| [Nikaea Hekate](nikaea-hekate.md) | DH1 | — | 15 | 2/4/6/12 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 38 |
+| [Koronath Hekate](koronath-hekate.md) | DH1 | — | 20 | 6/12/18/36 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 44 |
+| [Exorcist Amortus](exorcist-amortus.md) | DH1 | — | 10 | 2/4/6/8 | DH1 Apostasy Gambit 2: Church of the Damned, p. 24 |
+| [Caecilius Vraine, the False Ignato](caecilius-vraine-the-false-ignato.md) | DH1 | — | 19 | 3/6/9/18 | DH1 Apostasy Gambit 2: Church of the Damned, p. 55 |
+| [Arch-Cardinal Ignato](arch-cardinal-ignato.md) | DH1 | — | 26 | 3/6/9/18 | DH1 Apostasy Gambit 2: Church of the Damned, p. 65 |
+| [Blaise Drajkon, the Oracle](blaise-drajkon-the-oracle.md) | DH1 | — | 20 | – | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 26 |
+| [Molokor Kambyses](molokor-kambyses.md) | DH1 | — | 32 | 4/8/12/24 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 46 |
+| [Assod Morirr](assod-morirr.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Purge the Unclean, p. 131 |
 
 ## Dark Eldar
 
@@ -520,6 +576,9 @@ About this group: [Dark Eldar](../creature-categories/dark-eldar.md)
 | [Drecarus](drecarus.md) | RT | — | 24 | 4/8/12/24 | RT The Soul Reaver, p. 121 |
 | [Succubus Anyalra](succubus-anyalra.md) | RT | — | 18 | 7/14/21/42 | RT The Soul Reaver, p. 122 |
 | [Archon Zaergarn Kul](archon-zaergarn-kul.md) | RT | — | 22 | 6/12/18/36 | RT The Soul Reaver, p. 123 |
+| [Ketserar](ketserar.md) | DH1 | — | 12 | 4/8/12/24 | DH1 Purge the Unclean, p. 87 |
+| [Akirvas](akirvas.md) | DH1 | — | 16 | 5/10/15/30 | DH1 Purge the Unclean, p. 88 |
+| [Lithorg and Marbrosa](lithorg-and-marbrosa.md) | DH1 | — | 18 | 2/4/6/12 | DH1 Purge the Unclean, p. 89 |
 
 ## Necrons
 
@@ -569,6 +628,7 @@ About this group: [Daemons of Tzeentch](../creature-categories/daemons-of-tzeent
 | [Uhlevorix](uhlevorix.md) | DW | Master | 120 | 14/28/42/84 | DW Ark of Lost Souls, p. 135 |
 | [T’zar the Broker](tzar-the-broker.md) | RT | — | 18 | 4/8/12/24 | RT The Navis Primer, p. 137 |
 | [Marabas, Lord of Change](marabas-lord-of-change.md) | DH1 | — | 180 | 5/10/15/30 | DH1 Ascension, p. 205 |
+| [Aranea, Herald of the Final Change](aranea-herald-of-the-final-change.md) | DH1 | — | 25 | 12/24/48/96 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 57 |
 
 ## Beasts and monsters
 

@@ -30,7 +30,7 @@ sources:
 
 **Traits:** [Blind](../traits/blind.md), [Burrower](../traits/burrower.md), [Crawler](../traits/crawler.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Armour](../traits/natural-armour.md) 6 (Exo-Skeleton), [Natural Weapons](../traits/natural-weapons.md) (Mandibles), [Unnatural Senses](../traits/unnatural-senses.md) (30m)
 
-**Armour:** All 6 (Primitive)*
+**Armour:** All 6 (Primitive)
 
 | Weapon | Damage | Pen |
 |---|---|---|

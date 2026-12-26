@@ -22,7 +22,7 @@ from build_item_pages import LINE_NAMES, LINE_ORDER, not_official, slugify, sour
 from build_origin_pages import front, load, spaced  # noqa: E402
 from build_talent_pages import key, title as nice  # noqa: E402
 import creature_categories  # noqa: E402
-from creature_profile import assemble, parse  # noqa: E402
+from creature_profile import assemble, parse, split_rows  # noqa: E402
 from page_io import snapshot, write_page  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -132,18 +132,23 @@ DW_LOOSE = ["dw-achilusassault", "dw-arkoflostsouls", "dw-emperorprotects", "dw-
 RT_LOOSE = ["rt-dark-frontier", "rt-edgeoftheabyss", "rt-faithandcoin", "rt-forsaken-bounty", "rt-hostileacquisitions", "rt-intothestorm", "rt-lure-of-the-expanse", "rt-lure-of-the-expanse-traitor-s-nexus", "rt-shedding-light", "rt-stars-of-inequity", "rt-taucharacterguide", "rt-the-navis-primer", "rt-the-soul-reaver", "rt-thegamemasterskit-sourcebook", "rt-twilight-crusade", "rt-warpstorm-1-the-frozen-reaches", "rt-warpstorm-2-citadel-of-skulls", "rt-warpstorm-3-fallen-suns"]      # these print special rules without a dagger
 
 
-DH1_LOOSE = ["dh1-ascension", "dh1-blood-of-martyrs", "dh1-book-of-judgement", "dh1-daemon-hunter", "dh1-disciples-of-the-dark-gods", "dh1-haarlock-s-legacy-01-tattered-fates", "dh1-haarlock-s-legacy-02-damned-cities", "dh1-haarlock-s-legacy-03-dead-stars", "dh1-the-lathe-worlds", "dh1-the-lost-dataslate-the-lathe-worlds-companion", "dh1-the-radical-s-handbook"]
+DH1_LOOSE = ["dh1-apostasy-gambit-1-the-black-sepulchre", "dh1-apostasy-gambit-2-church-of-the-damned", "dh1-apostasy-gambit-3-the-chaos-commandment", "dh1-ascension", "dh1-blood-of-martyrs", "dh1-book-of-judgement", "dh1-daemon-hunter", "dh1-disciples-of-the-dark-gods", "dh1-edge-of-darkness", "dh1-haarlock-s-legacy-01-tattered-fates", "dh1-haarlock-s-legacy-02-damned-cities", "dh1-haarlock-s-legacy-03-dead-stars", "dh1-purge-the-unclean", "dh1-the-lathe-worlds", "dh1-the-lost-dataslate-the-lathe-worlds-companion", "dh1-the-radical-s-handbook"]
 
 
 def dh1_repairs(b, rows):
     """Dark Heresy supplements: numbered footnotes, sights printed behind the brackets of a weapon, boxes in the middle of a text."""
-    rows = list(rows)
+    rows = split_rows(rows)
 
     def at(page, start):
         return next(n for n, (p, x) in enumerate(rows) if p == page and x.startswith(start))
     for n, (p, x) in enumerate(rows):                        # "20 20 30 30 30 20 30 30 3 0", "... 25 – –"
         if re.fullmatch(r"[\d()_*–—\- ]{15,}", x):
             rows[n] = (p, re.sub(r"(\d) (\d)$", r"\1\2", re.sub(r"[–—] [–—]$", "––", x)))
+    if b == "dh1-purge-the-unclean":                         # two profiles side by side: both tables first, then both texts
+        i, j = at(89, "#### Lithorg & Marbrosa Profile"), at(89, "Movement: 4/8/12/24 Wounds: 12 Skills: Concealment")
+        t = rows[i:j + 1]
+        head = "#### WS BS S T Ag Int Per WP Fel"
+        rows[i:j + 1] = [t[0], (89, head), (89, "(8) 28 18 48 45 25 15 24 23 10"), t[-2], t[1], t[2], (89, head), (89, "(8) 42 46 31 32 45 33 37 31 27"), t[-1]]
     if b == "dh1-the-radical-s-handbook":                    # "Forced Marching" / "or Running in Narrative Time"
         i = at(142, "Movement: 6/12/18/36 Wounds: 12")
         rows[i] = (142, rows[i][1] + " " + rows.pop(i + 1)[1])
@@ -166,6 +171,10 @@ def dh1_repairs(b, rows):
         rows[k:k] = box
     out = []
     for p, x in rows:
+        x = re.sub(r"†+ ?includes (?=Strength)", "† Includes ", x)
+        if "Weapons: " in x:
+            x = re.sub(r"\*+Includes Strength Bonus", "† Includes Strength Bonus", x).replace(")*", ")")
+            x = re.sub(r"(\(1d\d+[+\d]*†?) Primitive\)", r"\1; Primitive)", x)
         if re.search(r"(?:Traits|Weapons|Talents): ", x):
             x = re.sub(r"(?<=[.)]) (?:[1-4] )+(?=(?:Traits|Talents|Weapons|Gear|Armour): )", " ", x)
             x = re.sub(r"(?<=[.)]) [1-4] (?=[A-Z][^.:;]{2,50}: )", " † ", x)
@@ -747,7 +756,7 @@ def weapon_block(text, link, one_table=False):
             elif m and (two := re.fullmatch(r"(.*), \[Melee\] (.*)", m[2])):              # a rifle with blades
                 rows.append(weapon_cells(link(m[1]), two[1]))
                 rows.append(weapon_cells("or, in melee", two[2]))
-            elif m and re.search(r"\d[dD]\d|Special|d|^Thrown;|^\d+m;", m[2]):
+            elif m and re.search(r"\d[dD]\d|Special|d|^Thrown;|^\d+m;|^SBx3;", m[2]):
                 rows.append(weapon_cells(link(m[1]), m[2]))
             else:
                 rows.append([link(one)] + [""] * 8)
@@ -1089,6 +1098,8 @@ def main() -> int:
                 if r[1].startswith("#") or r[0] > p + 1 or r[1] == "A":
                     break
                 text_rows.append(r)
+                if re.search(r"profiles? can be found on page \S+$", r[1]):      # the end of an introduction; the adventure goes on behind it
+                    break
         if e.get("shared"):                                  # sub-sections about one of the other creatures
             others, keep, skip = {plain(rows[m - 1][1]) for m in stats if m != mine}, [], False
             for r in text_rows:

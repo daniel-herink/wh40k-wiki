@@ -3,12 +3,13 @@ title: "Flamer of Tzeentch"
 slug: flamer-of-tzeentch
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, dw, bc]
 tags: [creature, daemons-of-tzeentch, line-dh1, line-dw, line-bc]
 sources:
   - "dh1/dh1-creatures-anathema p118"
   - "dh1/dh1-creatures-anathema p119"
+  - "dh1/dh1-apostasy-gambit-3-the-chaos-commandment p67"
   - "dw/dw-risingtempest p138"
   - "dw/dw-emperorschosen p141"
   - "bc/bc-tome-of-fate p105"
@@ -22,14 +23,15 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 | 31 | 45 | 41 | 46 (8) | 44 | 20 | 20 | 40 | 10 | 11 | 8/16/24/48 | None | Malleus Minoris |
+| DH1 Creatures Anathema | 31 | 45 | 41 | 46 (8) | 44 | 20 | 20 | 40 | 10 | 11 | 8/16/24/48 | None | Malleus Minoris |
+| DH1 Apostasy Gambit 3: The Chaos Commandment | 31 | 45 | 41 | 46 (8) | 44 | 20 | 20 | 40 | 10 | 20 | 8/16/24/48 | None | — |
 | DW Rising Tempest | 31 | 45 | 41 | 46 (8) | 44 | 20 | 20 | 40 | 10 | 20 | 8/16/32/64 | None | — |
 | DW The Emperor's Chosen | 22 | 38 | 34 | 35 (9) | 34 | 32 | 30 | 34 | 15 | 20 | 4/8/12/24 | None | Elite |
 | BC | 22 | 38 | 34 | 35 (9) | 34 | 32 | 30 | 34 | 15 | 20 | 4/8/12/24 | None | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
-## Dark Heresy (1st ed.)
+## Dark Heresy (1st ed.) – Creatures Anathema
 
 ### Profile
 
@@ -84,6 +86,50 @@ The Ecclesiarchy has called in some favors with the Inquisition. It seems there�
 > The bitumen continued to burn and so did the creature, but as the pitch began to be consumed, the creature became more and more insubstantial with the loss of the physical fuel for its manifestation. I began to search around for more combustible material when suddenly, contrary to Hurian’s words, the creature slipped the confines of its binding entirely, leaping from the waning fire to nearby papers, setting the room ablaze! It was all I could do to incant the Rite of Banishment before the whole place went up, and then the room was still, if smouldering, a moment later. Next time, I shall redouble the bindings.
 
 _Source: DH1 Creatures Anathema, p. 118–119_
+
+## Dark Heresy (1st ed.) – Apostasy Gambit 3: The Chaos Commandment
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 31 | 45 | 41 | 46 (8) | 44 | 20 | 20 | 40 | 10 |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 20
+
+**Skills:** Awareness (Per), Psyniscience (Per)
+
+**Talents:** [Psy Rating](../talents/psy-rating.md) (3)
+
+**Traits:** Creature of the Warp, [Daemonic](../traits/daemonic.md), [Dark Sight](../traits/dark-sight.md), Daemonic Presence Flames of Change, [Fear](../traits/fear.md) (3), [From Beyond](../traits/from-beyond.md), [Hoverer](../traits/hoverer.md), [Natural Weapons](../traits/natural-weapons.md) (Teeth), [Strange Physiology](../traits/strange-physiology.md), [Unnatural Speed](../traits/unnatural-speed.md), [Warp Instability](../traits/warp-instability.md)
+
+**Psychic Powers:** [Burning Fist](../psychic-powers/burning-fist.md), [Fire Bolt](../psychic-powers/fire-bolt.md), [Fire Storm](../psychic-powers/fire-storm.md).
+
+**Armour:** None
+
+| Weapon | Damage | Pen |
+|---|---|---|
+| Teeth | 1d10+4 R | — |
+
+_Includes Strength Bonus._
+
+#### Special rules
+
+**Daemonic Presence:** All creatures within 20 metres of the Horror suffer –10 to all Willpower Tests.
+
+**Creature of the Warp:** Flamers of Tzeentch never invoke psychic phenomena.
+
+**Flames of Change:** Any creature wounded by a Flamer’s psychic attacks must make an Ordinary (+0) Willpower Test or gain 1d5 Corruption Points.
+
+_Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67_
+
+### Description
+
+Flamers, dangerous and strange daemons of Tzeentch, are mindless, easily-led monsters that spew unnatural flames and foul gasses. Moving about by hopping or floating in the air, their very presence corrupts everything around them, and their multi-hued flames twist and change everything they touch.
+
+_Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67_
 
 ## Deathwatch – Rising Tempest
 

@@ -8,6 +8,7 @@ lines: [dh1, rt, dw, bc]
 tags: [creature, daemons-of-tzeentch, line-dh1, line-rt, line-dw, line-bc]
 sources:
   - "dh1/dh1-daemon-hunter p102"
+  - "dh1/dh1-apostasy-gambit-3-the-chaos-commandment p67"
   - "rt/rt-thekoronusbestiary p122"
   - "dw/dw-arkoflostsouls p134"
   - "bc/bc-core-rulebook p357"
@@ -21,14 +22,15 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 | 30 | — | 45 | 45 (4) | 50 | 15 | 25 | 40 | — | 15 | 8/16/24/48 | None | Malleus Majoris |
+| DH1 Daemon Hunter | 30 | — | 45 | 45 (4) | 50 | 15 | 25 | 40 | — | 15 | 8/16/24/48 | None | Malleus Majoris |
+| DH1 Apostasy Gambit 3: The Chaos Commandment | 35 | 35 | 40 | 40 (8) | 50 | 15 | 35 | 40 | 10 | 15 | 8/16/24/48 | None | — |
 | RT | 35 | 35 | 40 | 40 (8) | 50 (10) | 15 | 35 | 40 | 10 | 15 | 8/16/24/48 | None | — |
 | DW | 40 | 02 | 45 | 45 (8) | 50 | 15 | 43 | 40 | 03 | 18 | – (Flying 12) | None | Elite |
 | BC | 30 | 02 | 45 | 45 (8) | 50 | 15 | 43 | 40 | 03 | 15 | 8/16/24/48 | None | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
-## Dark Heresy (1st ed.)
+## Dark Heresy (1st ed.) – Daemon Hunter
 
 ### Profile
 
@@ -59,6 +61,48 @@ _Source: DH1 Daemon Hunter, p. 102_
 The Sky-Sharks in service of the Lord of Change glide effortlessly through the air. Although they usually hunt in large packs, an individual Screamer is still a deadly adversary. They emit a high-pitched sound (from which they derive their name) as they fly, leaving a trail of sparkling light in their path. Even the most heavily armoured victim has little hope of defending against their powerful Warp-filled maws.
 
 _Source: DH1 Daemon Hunter, p. 102_
+
+## Dark Heresy (1st ed.) – Apostasy Gambit 3: The Chaos Commandment
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 35 | 35 | 40 | 40 (8) | 50 | 15 | 35 | 40 | 10 |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 15
+
+**Skills:** Awareness (Per)
+
+**Talents:** [Psy Rating](../talents/psy-rating.md) (3)
+
+**Traits:** Creature of the Warp, [Daemonic](../traits/daemonic.md), [Dark Sight](../traits/dark-sight.md), Daemonic Presence, [Fear](../traits/fear.md) (2), [Flyer](../traits/flyer.md) (8), [From Beyond](../traits/from-beyond.md), [Natural Weapon](../traits/natural-weapons.md) (Warp Jaws), [Size](../traits/size.md) (Hulking), [Strange Physiology](../traits/strange-physiology.md), [Warp Instability](../traits/warp-instability.md)
+
+**Psychic Powers:** [Bio-Lightning](../psychic-powers/bio-lightning.md).
+
+**Armour:** None
+
+| Weapon | Damage | Pen |
+|---|---|---|
+| Warp Jaws | 1d10+5 E | 12 |
+
+_Includes Strength Bonus._
+
+#### Special rules
+
+**Daemonic Presence:** All creatures within 20 metres of the Horror suffer –10 to all Willpower Tests.
+
+**Creature of the Warp:** Screamers of Tzeentch never invoke psychic phenomena.
+
+_Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67_
+
+### Description
+
+These daemonic sky-sharks sail through the warp and real space with equal ease. Their graceful, manta-like forms trail scintillating lights as they hunt prey, ready to rend foes with their tusks, barbed tails, and powerful jaws.
+
+_Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67_
 
 ## Rogue Trader
 

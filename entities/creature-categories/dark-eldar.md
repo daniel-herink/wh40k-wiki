@@ -3,9 +3,9 @@ title: "Dark Eldar"
 slug: dark-eldar
 type: creature-category
 created: 2026-12-25
-updated: 2026-12-25
-lines: [rt, dw, bc, ow]
-tags: [creature-category, line-rt, line-dw, line-bc, line-ow]
+updated: 2026-12-26
+lines: [dh1, rt, dw, bc, ow]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "bc/bc-core-rulebook p374"
   - "ow/ow-core-rulebook p357"
@@ -24,6 +24,7 @@ sources:
 - [Beastmaster Hunter](../creatures/beastmaster-hunter.md) (BC)
 - [Chronos Parasite Engine](../creatures/chronos-parasite-engine.md) (RT, OW)
 - [Clawed Fiend](../creatures/clawed-fiend.md) (RT, RT, OW)
+- [Crimson Woe Raider](../creatures/crimson-woe-raider.md) (DH1)
 - [Grotesque](../creatures/grotesque.md) (RT, OW)
 - [Haemonculus](../creatures/haemonculus.md) (OW)
 - [Hekatrix Bloodbride](../creatures/hekatrix-bloodbride.md) (RT, OW)
@@ -47,13 +48,16 @@ sources:
 
 ## Named characters
 
+- [Akirvas](../npcs/akirvas.md) (DH1)
 - [Archon Salaine Morn](../npcs/archon-salaine-morn.md) (RT)
 - [Archon Zaergarn Kul](../npcs/archon-zaergarn-kul.md) (RT)
 - [Beylix Ireshor](../npcs/beylix-ireshor.md) (BC)
 - [Drecarus](../npcs/drecarus.md) (RT)
 - [Ebahn Lauma](../npcs/ebahn-lauma.md) (DW)
 - [El’Leth](../npcs/elleth.md) (BC)
+- [Ketserar](../npcs/ketserar.md) (DH1)
 - [Khoren’shai](../npcs/khorenshai.md) (DW)
+- [Lithorg and Marbrosa](../npcs/lithorg-and-marbrosa.md) (DH1)
 - [Lord Kalkus Veth](../npcs/lord-kalkus-veth.md) (OW)
 - [Succubus Anyalra](../npcs/succubus-anyalra.md) (RT)
 - [Vakillar U’riss](../npcs/vakillar-uriss.md) (DW)

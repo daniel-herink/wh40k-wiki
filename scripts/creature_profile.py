@@ -81,6 +81,30 @@ GOES_ON = re.compile(rf"[a-z(†]|(?:{'|'.join(LABELS)}) ?: ")
 RULE_ROW = re.compile(r"†* ?(?!Table )([A-Z‘][^.:;()†]{2,45}): (?=[A-Z])")
 
 
+HEAD_ROW = re.compile(r"(?i)^(#+ )?(WS BS S T Ag Int Per WP Fel) (?=[\d(–—-])(.*)$")
+NUMBERS = re.compile(r"[\do()_*–—\- ]{15,}")
+
+
+def split_rows(rows):
+    """Characteristics printed in the line of their headings, raised numbers in a line of their own, digits set apart ("3 o")."""
+    out = []
+    for p, x in rows:
+        if m := HEAD_ROW.match(x):
+            out += [(p, (m[1] or "#### ") + m[2]), (p, m[3])]
+        elif re.fullmatch(r"(?:\(\d+\) ?)+", x) and out and NUMBERS.fullmatch(out[-1][1]):
+            out[-1] = (p, x.strip() + " " + out[-1][1])
+        else:
+            out.append((p, x))
+    for n, (p, x) in enumerate(out):
+        if NUMBERS.fullmatch(x):
+            x = re.sub(r"(?<=\b\d) ?o\b", "0", x)
+            x = re.sub(r"[–—] [–—]$", "––", x)
+            if len(re.sub(r"\(\d+\)", "", x).split()) > 9:
+                x = re.sub(r"(?<![\d(])(\d) (\d)(?![\d)])", r"\1\2", x)
+            out[n] = (p, x)
+    return out
+
+
 def assemble(rows, line):
     """rows: [(page, paragraph)] after the row of characteristics, up to the end of the entry.
     -> (text of the profile, the other rows). A box or page break can put the rest of a profile behind other paragraphs."""

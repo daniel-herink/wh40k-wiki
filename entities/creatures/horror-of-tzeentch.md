@@ -3,11 +3,12 @@ title: "Horror of Tzeentch"
 slug: horror-of-tzeentch
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [dh1, dw]
 tags: [creature, daemons-of-tzeentch, line-dh1, line-dw]
 sources:
   - "dh1/dh1-core-rulebook p353"
+  - "dh1/dh1-apostasy-gambit-3-the-chaos-commandment p67"
   - "dw/dw-risingtempest p138"
 ---
 
@@ -19,12 +20,13 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 | 35 | 25 | 35 | 40 | 30 | 30 | 45 | 50 | 10 | 20 | 3/6/9/18 | — | Malleus Minoris |
+| DH1 Core Rulebook | 35 | 25 | 35 | 40 | 30 | 30 | 45 | 50 | 10 | 20 | 3/6/9/18 | — | Malleus Minoris |
+| DH1 Apostasy Gambit 3: The Chaos Commandment | 35 | 25 | 35 | 40 (8) | 30 | 30 | 45 | 50 | 10 | 15 | 3/6/9/18 | None | — |
 | DW | 35 | 25 | 35 | 40 (8) | 30 | 30 | 45 | 50 | 10 | 15 | 3/6/9/18 | None | — |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
-## Dark Heresy (1st ed.)
+## Dark Heresy (1st ed.) – Core Rulebook
 
 ### Profile
 
@@ -63,6 +65,48 @@ _Source: DH1 Core Rulebook, p. 353_
 Rolling, twisting, twitching masses of iridescent flesh and fire. Horrors serve their master Tzeentch, Chaos power of change, intrigue and sorcery. Their many mouths scream and gibber, and their shifting, clawed hands twitch with incantations.
 
 _Source: DH1 Core Rulebook, p. 353_
+
+## Dark Heresy (1st ed.) – Apostasy Gambit 3: The Chaos Commandment
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 35 | 25 | 35 | 40 (8) | 30 | 30 | 45 | 50 | 10 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 15
+
+**Skills:** Awareness (Per), Psyniscience (Per)
+
+**Talents:** [Psy Rating](../talents/psy-rating.md) (3)
+
+**Traits:** [Daemonic](../traits/daemonic.md), [Dark Sight](../traits/dark-sight.md), Daemonic Presence, [Fear](../traits/fear.md) (3), Fire of Tzeentch, [From Beyond](../traits/from-beyond.md), [Natural Weapon](../traits/natural-weapons.md) (Teeth and Claws), [Regeneration](../traits/regeneration.md), [Warp Instability](../traits/warp-instability.md)
+
+**Psychic Powers:** [Fire Bolt](../psychic-powers/fire-bolt.md), [Float](../psychic-powers/float.md), [Psychic Shriek](../psychic-powers/psychic-shriek.md).
+
+**Armour:** None
+
+| Weapon | Damage | Pen |
+|---|---|---|
+| Teeth and Claws | 1d10+3 E | — |
+
+_Includes Strength Bonus._
+
+#### Special rules
+
+**Daemonic Presence:** All creatures within 20 metres of the Horror suffer –10 to all Willpower Tests.
+
+**Fire of Tzeentch:** Horrors are immune to Perils of the Warp.
+
+_Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67_
+
+### Description
+
+Rolling, twitching, gibbering masses of iridescent flesh, talons, and flame, Horrors are one of the more ubiquitous daemons among Tzeentch’s menagerie. These creatures travel in screaming, striving packs, and fight as a slavering, slashing swarm.
+
+_Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67_
 
 ## Deathwatch
 

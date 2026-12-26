@@ -29,7 +29,7 @@ sources:
 
 **Talents:** [Resistance](../talents/resistance.md) (Psychic Powers), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive)
 
-**Traits:** [From Beyond](../traits/from-beyond.md), [Fear](../traits/fear.md) 1 (Disturbing)**, [Dark Sight](../traits/dark-sight.md), [Natural Weapons](../traits/natural-weapons.md) (Dead Hands), Psychic Static*, Unhallowed, [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (×2) and Walking Dead
+**Traits:** [From Beyond](../traits/from-beyond.md), [Fear](../traits/fear.md) 1 (Disturbing)*, [Dark Sight](../traits/dark-sight.md), [Natural Weapons](../traits/natural-weapons.md) (Dead Hands), Psychic Static*, Unhallowed, [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (×2) and Walking Dead
 
 **Armour:** Sigil-stitched flesh (2 Body, Arms, Legs, Head), plus any worn
 

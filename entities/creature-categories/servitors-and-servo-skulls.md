@@ -11,11 +11,15 @@ sources:
   - "bc/bc-core-rulebook"
   - "bc/bc-hand-of-corruption"
   - "bc/bc-tome-of-blood"
+  - "dh1/dh1-apostasy-gambit-1-the-black-sepulchre"
+  - "dh1/dh1-apostasy-gambit-2-church-of-the-damned"
+  - "dh1/dh1-apostasy-gambit-3-the-chaos-commandment"
   - "dh1/dh1-ascension"
   - "dh1/dh1-blood-of-martyrs"
   - "dh1/dh1-book-of-judgement"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-disciples-of-the-dark-gods"
+  - "dh1/dh1-edge-of-darkness"
   - "dh1/dh1-haarlock-s-legacy-01-tattered-fates"
   - "dh1/dh1-the-lathe-worlds"
   - "dh1/dh1-the-radical-s-handbook"
@@ -46,6 +50,9 @@ sources:
 - [Contego-Pattern Bomb Disposal Servitor](../creatures/contego-pattern-bomb-disposal-servitor.md) (DH1)
 - [Corrupted Servitor](../creatures/corrupted-servitor.md) (DW)
 - [Damaged Roche Combat Servitor](../creatures/damaged-roche-combat-servitor.md) (DH1)
+- [Dilapidated Arco-flagellant](../creatures/dilapidated-arco-flagellant.md) (DH1)
+- [Drajkon Gun Servitor](../creatures/drajkon-gun-servitor.md) (DH1)
+- [Drajkon Medicae Servitor](../creatures/drajkon-medicae-servitor.md) (DH1)
 - [Erioch-Pattern Fire Wasp](../creatures/erioch-pattern-fire-wasp.md) (DW)
 - [Eschius-Pattern Cyber-Mastiff](../creatures/eschius-pattern-cyber-mastiff.md) (DH1)
 - [Excruciator Servitor](../creatures/excruciator-servitor.md) (DH1)
@@ -53,6 +60,7 @@ sources:
 - [Grapplehawk](../creatures/grapplehawk.md) (RT)
 - [Gun Servitor](../creatures/gun-servitor.md) (DH1)
 - [Harrier-Skull](../creatures/harrier-skull.md) (DH1)
+- [House Thrungg Gun-Servitor](../creatures/house-thrungg-gun-servitor.md) (DH1)
 - [Imbru-Pattern Battle Servitor](../creatures/imbru-pattern-battle-servitor.md) (DW)
 - [Industrial/Mining Servitor](../creatures/industrial-mining-servitor.md) (DW)
 - [Iniquity-Pattern Combat Servitor](../creatures/iniquity-pattern-combat-servitor.md) (RT)
@@ -65,13 +73,15 @@ sources:
 - [Monotask Servitor](../creatures/monotask-servitor.md) (DW)
 - [Murder Servitor](../creatures/murder-servitor.md) (BC, OW)
 - [Murderous Cherubim](../creatures/murderous-cherubim.md) (DH1)
+- [Nikaea’s Servitor](../creatures/nikaeas-servitor.md) (DH1)
 - [Ore Corps 358 Gun-Thrall](../creatures/ore-corps-358-gun-thrall.md) (BC)
-- [Penitent Engine](../creatures/penitent-engine.md) (DH1)
+- [Penitent Engine](../creatures/penitent-engine.md) (DH1, DH1)
 - [Remidium-Pattern Medicae Servitor](../creatures/remidium-pattern-medicae-servitor.md) (DH1)
 - [Repair Servitor](../creatures/repair-servitor.md) (DH1)
 - [Roche Combat Servitor](../creatures/roche-combat-servitor.md) (DH1)
 - [Roche Ogryn Combat Servitor](../creatures/roche-ogryn-combat-servitor.md) (DH1)
 - [Roche Ogryn Gun Servitor](../creatures/roche-ogryn-gun-servitor.md) (DH1)
+- [Scalpel Familiar](../creatures/scalpel-familiar.md) (DH1)
 - [Serfitor](../creatures/serfitor.md) (DH1)
 - [Servitor](../creatures/servitor.md) (OW)
 - [Servitor Drone](../creatures/servitor-drone.md) (DH1, RT)

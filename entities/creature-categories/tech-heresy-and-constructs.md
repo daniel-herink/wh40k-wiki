@@ -20,7 +20,8 @@ sources:
 - [Archivid](../creatures/archivid.md) (DH1)
 - [Ashen Tear Assassin](../creatures/ashen-tear-assassin.md) (DH1)
 - [Beast House Murder Gholam](../creatures/beast-house-murder-gholam.md) (DH1)
-- [Bronze Malifect](../creatures/bronze-malifect.md) (DH1)
+- [Body Snatcher](../creatures/body-snatcher.md) (DH1)
+- [Bronze Malifect](../creatures/bronze-malifect.md) (DH1, DH1)
 - [Caste Necrosis Tech-Priest](../creatures/caste-necrosis-tech-priest.md) (DH1)
 - [Chaos Heretek](../creatures/chaos-heretek.md) (RT)
 - [Chrono-gladiator](../creatures/chrono-gladiator.md) (RT)
@@ -36,7 +37,9 @@ sources:
 - [Guardian of the Inner Sanctum](../creatures/guardian-of-the-inner-sanctum.md) (RT)
 - [Guardian of the Tomb](../creatures/guardian-of-the-tomb.md) (DW)
 - [Heretek Disciple](../creatures/heretek-disciple.md) (RT)
+- [Homonculite](../creatures/homonculite.md) (DH1)
 - [Irradial Cogitator](../creatures/irradial-cogitator.md) (DW)
+- [Logician Agent](../creatures/logician-agent.md) (DH1)
 - [Logician Crucible Agent](../creatures/logician-crucible-agent.md) (DH1)
 - [Logos Daemonis](../creatures/logos-daemonis.md) (DH1)
 - [Mech Spider](../creatures/mech-spider.md) (DH1)
@@ -61,6 +64,7 @@ sources:
 
 ## Named characters
 
+- [Blasphemy Zero](../npcs/blasphemy-zero.md) (DH1)
 - [Cyluk](../npcs/cyluk.md) (DW)
 - [Explorator-Magos O’nico Benezek](../npcs/explorator-magos-onico-benezek.md) (DW)
 - [Lysee the Murderess](../npcs/lysee-the-murderess.md) (DH1)
@@ -70,9 +74,12 @@ sources:
 - [Magus Acturan Dineth](../npcs/magus-acturan-dineth.md) (DH1)
 - [Myrlaine](../npcs/myrlaine.md) (DW)
 - [Sethahar](../npcs/sethahar.md) (DW)
+- [Sybas Moran](../npcs/sybas-moran.md) (DH1)
 - [Tattered Magos](../npcs/tattered-magos.md) (DH1)
 - [Tech-Adept Oddyle](../npcs/tech-adept-oddyle.md) (RT)
 - [The Black Engine](../npcs/the-black-engine.md) (DW)
+- [The Churgeon](../npcs/the-churgeon.md) (DH1)
+- [The Oracle Ocular](../npcs/the-oracle-ocular.md) (DH1)
 - [The Paragelle](../npcs/the-paragelle.md) (DW)
 - [Vir Modren](../npcs/vir-modren.md) (RT)
 

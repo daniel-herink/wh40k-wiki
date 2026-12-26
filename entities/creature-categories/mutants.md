@@ -14,10 +14,13 @@ sources:
 
 ## Creatures
 
+- [Broken Chains Mutant Thug](../creatures/broken-chains-mutant-thug.md) (DH1)
 - [Chaos Mutant](../creatures/chaos-mutant.md) (OW)
 - [Chaos Spawn](../creatures/chaos-spawn.md) (BC, OW)
 - [Dayside Mutant](../creatures/dayside-mutant.md) (BC)
+- [Feral Alpha](../creatures/feral-alpha.md) (DH1)
 - [Feral Mutated Cherub](../creatures/feral-mutated-cherub.md) (BC)
+- [Feral Underhiver](../creatures/feral-underhiver.md) (DH1)
 - [Hulking Chaos Mutant](../creatures/hulking-chaos-mutant.md) (OW)
 - [Hullghast](../creatures/hullghast.md) (DH1, DW)
 - [Korvaskan Mutant](../creatures/korvaskan-mutant.md) (BC)
@@ -27,6 +30,7 @@ sources:
 - [Mutant Devotee](../creatures/mutant-devotee.md) (BC)
 - [Mutant Outcast](../creatures/mutant-outcast.md) (RT)
 - [Mutant Scavenger](../creatures/mutant-scavenger.md) (RT)
+- [Mutant Terrorist](../creatures/mutant-terrorist.md) (DH1)
 - [Nightside Mutant](../creatures/nightside-mutant.md) (BC)
 - [Ogryn Beast Keeper](../creatures/ogryn-beast-keeper.md) (DH1)
 - [Orphan of the Flesh](../creatures/orphan-of-the-flesh.md) (RT)
@@ -35,6 +39,8 @@ sources:
 - [Proteyan Strain Mutant](../creatures/proteyan-strain-mutant.md) (BC)
 - [Psychic Abomination](../creatures/psychic-abomination.md) (DH1)
 - [Pyre Mutant](../creatures/pyre-mutant.md) (DW)
+- [Razorwing Mutant Cultist](../creatures/razorwing-mutant-cultist.md) (DH1)
+- [Sanatorium Mutant](../creatures/sanatorium-mutant.md) (DH1)
 - [The Vexed](../creatures/the-vexed.md) (BC)
 - [Transfigured](../creatures/transfigured.md) (DH1)
 - [Twist Hulk](../creatures/twist-hulk.md) (DH1)
@@ -42,6 +48,9 @@ sources:
 ## Named characters
 
 - [Archimedes Noxt](../npcs/archimedes-noxt.md) (DH1)
+- [Olion, Mutant Negotiator](../npcs/olion-mutant-negotiator.md) (DH1)
+- [Raze](../npcs/raze.md) (DH1)
+- [Throgel](../npcs/throgel.md) (DH1)
 
 ## Dark Heresy (1st ed.)
 

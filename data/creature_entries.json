@@ -29364,7 +29364,7 @@
      "1d10+5 R"
     ],
     [
-     "Primitive). *Includes Strength Bonus Fatigues",
+     "Primitive). † Includes Strength Bonus Fatigues",
      "Primitive). † Includes Strength Bonus. † Fatigues"
     ]
    ]
@@ -29508,6 +29508,2613 @@
     "T": 8
    },
    "stop": "A Ragged Oracle",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "House Thrungg Troop",
+   "book": "dh1-apostasy-gambit-1-the-black-sepulchre",
+   "page": 12,
+   "start": "House Thrungg Troops",
+   "profile": "House Thrungg Troop",
+   "chars": [
+    "20",
+    "20",
+    "25",
+    "25",
+    "25",
+    "20",
+    "25",
+    "20",
+    "20"
+   ],
+   "stop": "Scaling the Encounter",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "House Thrungg Gun-Servitor",
+   "book": "dh1-apostasy-gambit-1-the-black-sepulchre",
+   "page": 12,
+   "start": "House Thrungg Gun-Servitor",
+   "profile": "House Thrungg Gun-Servitor",
+   "chars": [
+    "13",
+    "29",
+    "47",
+    "42",
+    "14",
+    "09",
+    "22",
+    "31",
+    "04"
+   ],
+   "stop": "Area 2: The Hall of Ancestors",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Bulagor Thrungg",
+   "book": "dh1-apostasy-gambit-1-the-black-sepulchre",
+   "page": 16,
+   "start": "Bulagor Thrungg",
+   "profile": "Bulagor Thrungg",
+   "chars": [
+    "31",
+    "25",
+    "28",
+    "32",
+    "30",
+    "40",
+    "30",
+    "28",
+    "39"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Bulagor’s Pet",
+   "book": "dh1-apostasy-gambit-1-the-black-sepulchre",
+   "page": 16,
+   "start": "Bulagor’s Pets",
+   "profile": "Bulagor’s Pet",
+   "chars": [
+    "35",
+    "0",
+    "52",
+    "55",
+    "25",
+    "11",
+    "40",
+    "38",
+    "08"
+   ],
+   "stop": "Area 4: The Courtyard",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Razorwing Psyker",
+   "book": "dh1-apostasy-gambit-1-the-black-sepulchre",
+   "page": 26,
+   "start": "Razorwing Psyker",
+   "profile": "Razorwing Psyker",
+   "chars": [
+    "25",
+    "30",
+    "25",
+    "35",
+    "20",
+    "35",
+    "30",
+    "35",
+    "35"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Razorwing Mutant Cultist",
+   "book": "dh1-apostasy-gambit-1-the-black-sepulchre",
+   "page": 26,
+   "start": "Razorwing Mutant Cultists",
+   "profile": "Razorwing Mutant Cultists",
+   "chars": [
+    "30",
+    "10",
+    "30",
+    "25",
+    "25",
+    "15",
+    "30",
+    "20",
+    "20"
+   ],
+   "stop": "Scaling the Encounter",
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Unburied Dead",
+   "book": "dh1-apostasy-gambit-1-the-black-sepulchre",
+   "page": 28,
+   "start": "Gustavus' Victims",
+   "profile": "Gustavus' Victims",
+   "chars": [
+    "25",
+    "0",
+    "25",
+    "30",
+    "15",
+    "00",
+    "25",
+    "25",
+    "00"
+   ],
+   "stop": "Area 2: The Nave",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Gustavus Hekate",
+   "book": "dh1-apostasy-gambit-1-the-black-sepulchre",
+   "page": 32,
+   "start": "Gustavus Hekate",
+   "profile": "Gustavus Hekate",
+   "chars": [
+    "35",
+    "25",
+    "50",
+    "40",
+    "30",
+    "40",
+    "40",
+    "25",
+    "40"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Reanimated Victim",
+   "book": "dh1-apostasy-gambit-1-the-black-sepulchre",
+   "page": 32,
+   "start": "Reanimated Victims",
+   "profile": "Gustavus's Victims",
+   "chars": [
+    "28",
+    "10",
+    "35",
+    "50",
+    "15",
+    "10",
+    "35",
+    "25",
+    "00"
+   ],
+   "stop": "Area 5: Trophy Room",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Nikaea Hekate",
+   "book": "dh1-apostasy-gambit-1-the-black-sepulchre",
+   "page": 38,
+   "start": "Nikaea Hekate",
+   "profile": "Nikaea Hekate",
+   "chars": [
+    "25",
+    "29",
+    "30",
+    "37",
+    "28",
+    "42",
+    "38",
+    "45",
+    "38"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Nikaea’s Servitor",
+   "book": "dh1-apostasy-gambit-1-the-black-sepulchre",
+   "page": 38,
+   "start": "Nikaea's Servitors",
+   "profile": "Nikaea's Servitors",
+   "chars": [
+    "19",
+    "–",
+    "22",
+    "44",
+    "20",
+    "07",
+    "13",
+    "17",
+    "05"
+   ],
+   "stop": "Area 12: The Librarium",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Sanatorium Mutant",
+   "book": "dh1-apostasy-gambit-1-the-black-sepulchre",
+   "page": 42,
+   "start": "The Sanatorium Mutants",
+   "profile": "The Sanatorium Mutants",
+   "chars": [
+    "33",
+    "07",
+    "22",
+    "28",
+    "44",
+    "11",
+    "35",
+    "19",
+    "09"
+   ],
+   "stop": "Area 15: Medicae Theatre",
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Koronath Hekate",
+   "book": "dh1-apostasy-gambit-1-the-black-sepulchre",
+   "page": 44,
+   "start": "Koronath Hekate",
+   "profile": "Koronath Hekate",
+   "chars": [
+    "28",
+    "40",
+    "25",
+    "28",
+    "34",
+    "55",
+    "43",
+    "30",
+    "29"
+   ],
+   "stop": "The Belly of the Beast",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Genatorium Daemon",
+   "book": "dh1-apostasy-gambit-1-the-black-sepulchre",
+   "page": 50,
+   "start": "Genatorium Daemons",
+   "profile": "Generatorium Daemons",
+   "chars": [
+    "35",
+    "25",
+    "25",
+    "30",
+    "30",
+    "20",
+    "35",
+    "40",
+    "10"
+   ],
+   "stop": "Area 4: Princeps Tactorum",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Fury (The Black Sepulchre)",
+   "book": "dh1-apostasy-gambit-1-the-black-sepulchre",
+   "page": 59,
+   "start": "Furies",
+   "profile": "Furies",
+   "chars": [
+    "45",
+    "25",
+    "45",
+    "40",
+    "40",
+    "20",
+    "45",
+    "40",
+    "10"
+   ],
+   "stop": "Area 3: Upon Wings of Madness",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "The Dei-Phage",
+   "book": "dh1-apostasy-gambit-1-the-black-sepulchre",
+   "page": 60,
+   "start": "The Dei-Phage",
+   "profile": "The Wounded Dei-Phage",
+   "chars": [
+    "39",
+    "49",
+    "49",
+    "59",
+    "49",
+    "29",
+    "49",
+    "69",
+    "39"
+   ],
+   "stop": "Aftermath",
+   "group": "Daemons, unaligned",
+   "kind": "npc"
+  },
+  {
+   "title": "Palatine Oksana",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 19,
+   "start": "paLaTine oKSana",
+   "profile": "palatine oksana",
+   "chars": [
+    "45",
+    "50",
+    "50",
+    "40",
+    "35",
+    "40",
+    "45",
+    "50",
+    "40"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Celestine",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 19,
+   "start": "celestines",
+   "profile": "celestines",
+   "chars": [
+    "35",
+    "45",
+    "45",
+    "30",
+    "30",
+    "25",
+    "45",
+    "45",
+    "35"
+   ],
+   "stop": "AreA 7: sYnod hAll",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Spiker",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 22,
+   "start": "spiker",
+   "profile": "spiker",
+   "chars": [
+    "40",
+    "32",
+    "50",
+    "40",
+    "41",
+    "38",
+    "36",
+    "30",
+    "31"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "Spiker’s Thug",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 22,
+   "start": "thugs",
+   "profile": "thugs",
+   "chars": [
+    "40",
+    "32",
+    "50",
+    "40",
+    "33",
+    "38",
+    "36",
+    "30",
+    "31"
+   ],
+   "stop": "Area 10: Catachumens’ Cloister",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Daemonhost Moy",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 24,
+   "start": "daemonhost moy",
+   "profile": "daemonhost moy",
+   "chars": [
+    "36",
+    "34",
+    "53",
+    "47",
+    "14",
+    "79",
+    "53",
+    "69",
+    "29"
+   ],
+   "group": "Daemons, unaligned",
+   "kind": "npc"
+  },
+  {
+   "title": "Exorcist Amortus",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 24,
+   "start": "exorcist Amortus",
+   "profile": "exorcist Amortus",
+   "chars": [
+    "38",
+    "22",
+    "41",
+    "42",
+    "27",
+    "31",
+    "29",
+    "45",
+    "33"
+   ],
+   "stop": "AreA 11: the forGinG WinG",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Dilapidated Arco-flagellant",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 25,
+   "start": "dilapidated Arco-flagellant",
+   "profile": "dilapidated Arco-flagellant",
+   "chars": [
+    "40",
+    "–",
+    "40",
+    "40",
+    "40",
+    "10",
+    "20",
+    "40",
+    "–"
+   ],
+   "bonus": {
+    "S": 8,
+    "Ag": 8
+   },
+   "stop": "MindSLave chaMBer",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "edit": [
+    [
+     "Weapons: An arco-flagellant’s arms both end in implanted Cutting Claws (1d10+10R, Pen 0, Primitive).",
+     "Weapons: Implanted Cutting Claws (1d10+10 R, Pen 0, Primitive). † Implanted Weapons: An arco-flagellant’s arms both end in implanted Cutting Claws."
+    ]
+   ]
+  },
+  {
+   "title": "Breshk",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 32,
+   "start": "Breshk",
+   "profile": "Breshk",
+   "chars": [
+    "26",
+    "34",
+    "31",
+    "28",
+    "37",
+    "29",
+    "32",
+    "22",
+    "33"
+   ],
+   "stop": "Welcome to Blinding Gulch",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Sump Hound",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 39,
+   "start": "sump hounds",
+   "profile": "sump hounds",
+   "chars": [
+    "31",
+    "0",
+    "41",
+    "27",
+    "29",
+    "06",
+    "21",
+    "22",
+    "06"
+   ],
+   "stop": "area 7: the hive Falls",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "edit": [
+    [
+     "Cranium Hound has Toxic Maw (1d10+6 R, Pen 4, Toxic) The four",
+     "Toxic Maw (1d10+6 R, Pen 4, Toxic). † Toxic Maw: Cranium Hound has Toxic Maw. † Frenzied with Hunger: The four"
+    ]
+   ]
+  },
+  {
+   "title": "Feral Alpha",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 40,
+   "start": "Feral alpha",
+   "profile": "Feral alpha",
+   "chars": [
+    "45",
+    "13",
+    "42",
+    "44",
+    "32",
+    "21",
+    "22",
+    "12",
+    "19"
+   ],
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Feral Underhiver",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 40,
+   "start": "Feral underhivers",
+   "profile": "Feral underhivers",
+   "chars": [
+    "32",
+    "12",
+    "36",
+    "38",
+    "34",
+    "17",
+    "28",
+    "19",
+    "16"
+   ],
+   "stop": "the turBIne room",
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Blasphemy Zero",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 46,
+   "start": "Blasphemy Zero",
+   "profile": "Blasphemy Zero",
+   "chars": [
+    "26",
+    "48",
+    "36",
+    "84",
+    "08",
+    "67",
+    "52",
+    "74",
+    "02"
+   ],
+   "stop": "The Battle of Blinding Gulch",
+   "group": "Tech-heresy and constructs",
+   "kind": "npc"
+  },
+  {
+   "title": "Gore",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 48,
+   "start": "kIllIng gore",
+   "profile": "Gore",
+   "chars": [
+    "30",
+    "47",
+    "29",
+    "35",
+    "42",
+    "38",
+    "44",
+    "33",
+    "36"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "Gore’s Shock-Trooper",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 48,
+   "start": "Gore's shock-troopers",
+   "profile": "Gore's shock-troopers",
+   "chars": [
+    "36",
+    "05",
+    "35",
+    "42",
+    "32",
+    "11",
+    "18",
+    "22",
+    "09"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Lord Sunderbone",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 48,
+   "start": "kIllIng lord sunderBone",
+   "profile": "lord sunderbone",
+   "chars": [
+    "48",
+    "22",
+    "52",
+    "51",
+    "30",
+    "37",
+    "29",
+    "31",
+    "31"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "Skarrit’s Dragon",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 48,
+   "start": "skarrit's dragons",
+   "profile": "skarrit's dragons",
+   "chars": [
+    "32",
+    "34",
+    "31",
+    "32",
+    "35",
+    "26",
+    "28",
+    "26",
+    "22"
+   ],
+   "stop": "The Outcome",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Caecilius Vraine, the False Ignato",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 55,
+   "start": "caecilius vraine, The false ignato",
+   "profile": "caecilius vraine, The false ignato",
+   "chars": [
+    "38",
+    "42",
+    "28",
+    "39",
+    "32",
+    "61",
+    "39",
+    "50",
+    "41"
+   ],
+   "stop": "Ignato's Freedom",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Redemptionist Narco-Dervish",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 58,
+   "start": "redemptionist narco-dervishes",
+   "profile": "redemptionist narco-dervishes",
+   "chars": [
+    "39",
+    "17",
+    "38",
+    "27",
+    "39",
+    "21",
+    "32",
+    "27",
+    "24"
+   ],
+   "stop": "The Battle of the Faith",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Penitent Engine",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 60,
+   "start": "penitent engine",
+   "profile": "penitent engine",
+   "chars": [
+    "40",
+    "40",
+    "55",
+    "50",
+    "35",
+    "20",
+    "20",
+    "40",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "stop": "Last Will and Testament",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "edit": [
+    [
+     "and the following in each arm: Chain Axe",
+     "and Chain Axe"
+    ],
+    [
+     "Rld Full; Flame). Gear:",
+     "Rld Full; Flame). † Arms: Each arm carries a Chain Axe and a Heavy Flamer. Gear:"
+    ]
+   ]
+  },
+  {
+   "title": "Arch-Cardinal Ignato",
+   "book": "dh1-apostasy-gambit-2-church-of-the-damned",
+   "page": 65,
+   "start": "Arch-Cardinal Ignato",
+   "profile": "The True ignato",
+   "chars": [
+    "52",
+    "44",
+    "36",
+    "42",
+    "36",
+    "54",
+    "42",
+    "63",
+    "48"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "stop": "The SarcophaguS of SainT druSuS",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "edit": [
+    [
+     "Desecration*, Sweeping Strikes**,",
+     "Desecration, Sweeping Strikes,"
+    ],
+    [
+     "Damned***. *Flames",
+     "Damned. † Flames"
+    ],
+    [
+     "Power Field). **Sweeping",
+     "Power Field). † Sweeping"
+    ],
+    [
+     "in melee. ***Voice",
+     "in melee. † Voice"
+    ]
+   ]
+  },
+  {
+   "title": "Lieutenant Piotr Zokolov",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 12,
+   "start": "Lieutenant Piotr ZokoLov",
+   "profile": "Lieutenant Zokolov",
+   "chars": [
+    "40",
+    "45",
+    "45",
+    "40",
+    "40",
+    "35",
+    "50",
+    "45",
+    "50"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "9th Canopus Sergeant",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 13,
+   "start": "the 4th PLatoon, 9th ComPany, CanoPuS heavy Foot regiment",
+   "profile": "9th Canopus Sergeant",
+   "chars": [
+    "35",
+    "45",
+    "40",
+    "40",
+    "39",
+    "35",
+    "40",
+    "40",
+    "35"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "9th Canopus Guardsman",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 13,
+   "start": "9th Canopus guardsman",
+   "profile": "9th Canopus guardsman",
+   "chars": [
+    "35",
+    "45",
+    "40",
+    "40",
+    "35",
+    "35",
+    "35",
+    "40",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "9th Canopus Heavy Gunner",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 13,
+   "start": "9th Canopus heavy gunner",
+   "profile": "9th Canopus heavy gunner",
+   "chars": [
+    "35",
+    "45",
+    "45",
+    "40",
+    "35",
+    "30",
+    "35",
+    "35",
+    "30"
+   ],
+   "stop": "The Bunker Complex A",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Drusus Militiaman",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 17,
+   "start": "drusus’ owN MiLitiA",
+   "profile": "drusus militiaman",
+   "chars": [
+    "25",
+    "30",
+    "30",
+    "35",
+    "30",
+    "30",
+    "35",
+    "30",
+    "35"
+   ],
+   "stop": "AN ALterNAte route",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Urvogel",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 19,
+   "start": "the urvogeL",
+   "profile": "urvogel",
+   "chars": [
+    "35",
+    "–",
+    "20",
+    "35",
+    "45",
+    "05",
+    "50",
+    "20",
+    "–"
+   ],
+   "stop": "area 2: inner ComPound",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Blaise Drajkon, the Oracle",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 26,
+   "start": "BLaiSe drajkon (the oraCLe)",
+   "profile": "the oracle",
+   "chars": [
+    "–",
+    "–",
+    "10",
+    "35",
+    "20",
+    "55",
+    "45",
+    "55",
+    "20"
+   ],
+   "stop": "trouBLeShooting",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Drajkon Guardsman",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 39,
+   "start": "house drajkon forces",
+   "profile": "Drajkon Guardsman",
+   "chars": [
+    "40",
+    "40",
+    "40",
+    "45",
+    "35",
+    "35",
+    "40",
+    "35",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Drajkon Gun Servitor",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 39,
+   "start": "Drajkon Gun servitor",
+   "profile": "Drajkon Gun servitor",
+   "chars": [
+    "35",
+    "45",
+    "50",
+    "40",
+    "15",
+    "10",
+    "20",
+    "30",
+    "05"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Drajkon Sergeant",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 39,
+   "start": "Drajkon sergeant",
+   "profile": "Drajkon sergeant",
+   "chars": [
+    "45",
+    "45",
+    "45",
+    "50",
+    "35",
+    "35",
+    "40",
+    "35",
+    "40"
+   ],
+   "stop": "MecHanicus cHaPel",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Drajkon Augmeticist",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 42,
+   "start": "house drajkon augmeticist",
+   "profile": "augmeticist",
+   "chars": [
+    "35",
+    "30",
+    "35",
+    "30",
+    "30",
+    "50",
+    "45",
+    "40",
+    "30"
+   ],
+   "stop": "observation mezzanine",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "edit": [
+    [
+     "Kronos Mk. III Plasma",
+     "Kronos Mk III Plasma"
+    ]
+   ]
+  },
+  {
+   "title": "Drajkon Medicae Servitor",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 45,
+   "start": "house drajkon medicae servitor",
+   "profile": "Medicae servitor",
+   "chars": [
+    "30",
+    "15",
+    "45",
+    "40",
+    "45",
+    "30",
+    "35",
+    "15",
+    "10"
+   ],
+   "stop": "operating theatre",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Molokor Kambyses",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 46,
+   "start": "Molokor kaMByses",
+   "profile": "Molokor kambses",
+   "chars": [
+    "40",
+    "25",
+    "55",
+    "40",
+    "45",
+    "40",
+    "45",
+    "55",
+    "40"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "stop": "level THree",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Bronze Malifect",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 48,
+   "start": "THe Bronze MaliFecT",
+   "profile": "Bronze Malifect",
+   "chars": [
+    "35",
+    "20",
+    "40",
+    "60",
+    "35",
+    "10",
+    "35",
+    "40",
+    "–"
+   ],
+   "bonus": {
+    "S": 8
+   },
+   "stop": "needful things",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Explicator Hieronymous Voss",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 53,
+   "start": "explicaTor Hieronymous Voss",
+   "profile": "explicator Voss",
+   "chars": [
+    "45",
+    "40",
+    "40",
+    "45",
+    "35",
+    "45",
+    "45",
+    "50",
+    "40"
+   ],
+   "stop": "saboTage!",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Battle Sister (The Chaos Commandment)",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 55,
+   "start": "battle sister",
+   "profile": "battle sister",
+   "chars": [
+    "30",
+    "40",
+    "40",
+    "30",
+    "30",
+    "22",
+    "40",
+    "40",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Interrogator",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 55,
+   "start": "interrogators",
+   "profile": "interrogators",
+   "chars": [
+    "36",
+    "35",
+    "33",
+    "34",
+    "30",
+    "37",
+    "35",
+    "36",
+    "31"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Bridge Officer",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 55,
+   "start": "bridge officers",
+   "profile": "bridge officers",
+   "chars": [
+    "33",
+    "31",
+    "30",
+    "30",
+    "32",
+    "36",
+    "32",
+    "32",
+    "34"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Enginseer Canos",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 55,
+   "start": "enginseer canos",
+   "profile": "enginseer canos",
+   "chars": [
+    "32",
+    "31",
+    "32",
+    "37",
+    "30",
+    "41",
+    "33",
+    "35",
+    "21"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Aranea, Herald of the Final Change",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 57,
+   "start": "aranea – Herald oF THe Final cHange",
+   "profile": "aranea",
+   "chars": [
+    "50",
+    "20",
+    "45",
+    "40",
+    "60",
+    "35",
+    "45",
+    "40",
+    "15"
+   ],
+   "bonus": {
+    "S": 8,
+    "Ag": 12
+   },
+   "stop": "THe Final Words oF molokor kambyses",
+   "group": "Daemons of Tzeentch",
+   "kind": "npc"
+  },
+  {
+   "title": "Captain Fidelicus Scipio",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 59,
+   "start": "caPtain fidelicus sciPio",
+   "profile": "Captain Scipio",
+   "chars": [
+    "40",
+    "55",
+    "40",
+    "45",
+    "45",
+    "40",
+    "40",
+    "45",
+    "50"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "edit": [
+    [
+     "Rld 3 Full; Targeter (Difficulty of all BS Tests to fire weapon are reduced one step)), Aux",
+     "Rld 3 Full; Targeter), Aux"
+    ],
+    [
+     "Weapons: Two Hellguns",
+     "† Targeter: Difficulty of all BS Tests to fire weapon are reduced one step. Weapons: Two Hellguns"
+    ]
+   ]
+  },
+  {
+   "title": "Scraper-Falcon",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 60,
+   "start": "the scraPer-falcons",
+   "profile": "Scraper-Falcon",
+   "chars": [
+    "40",
+    "45",
+    "40",
+    "40",
+    "40",
+    "40",
+    "35",
+    "40",
+    "35"
+   ],
+   "stop": "Grangold",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Lesser Incarnate Daemon",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 67,
+   "start": "lesser Incarnate daemon",
+   "profile": "lesser Incarnate daemon",
+   "chars": [
+    "35",
+    "25",
+    "35",
+    "40",
+    "30",
+    "30",
+    "45",
+    "40",
+    "10"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "Daemons of Tzeentch",
+   "kind": "creature"
+  },
+  {
+   "title": "Horror of Tzeentch",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 67,
+   "start": "horror",
+   "profile": "horror",
+   "chars": [
+    "35",
+    "25",
+    "35",
+    "40",
+    "30",
+    "30",
+    "45",
+    "50",
+    "10"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "Daemons of Tzeentch",
+   "kind": "creature"
+  },
+  {
+   "title": "Flamer of Tzeentch",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 67,
+   "start": "Flamer of Tzeentch",
+   "profile": "Flamer of Tzeentch",
+   "chars": [
+    "31",
+    "45",
+    "41",
+    "46",
+    "44",
+    "20",
+    "20",
+    "40",
+    "10"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "Daemons of Tzeentch",
+   "kind": "creature"
+  },
+  {
+   "title": "Screamer of Tzeentch",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 67,
+   "start": "Screamer of Tzeentch",
+   "profile": "Screamer of Tzeentch",
+   "chars": [
+    "35",
+    "35",
+    "40",
+    "40",
+    "50",
+    "15",
+    "35",
+    "40",
+    "10"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "stop": "The ShIFTIng PATh",
+   "group": "Daemons of Tzeentch",
+   "kind": "creature"
+  },
+  {
+   "title": "The False Saint",
+   "book": "dh1-apostasy-gambit-3-the-chaos-commandment",
+   "page": 68,
+   "start": "the false saint",
+   "profile": "The False Saint",
+   "chars": [
+    "59",
+    "49",
+    "49",
+    "59",
+    "49",
+    "39",
+    "49",
+    "62",
+    "39"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 10
+   },
+   "stop": "to Battle a saint",
+   "group": "Daemons, unaligned",
+   "kind": "npc"
+  },
+  {
+   "title": "Julia Strophes",
+   "book": "dh1-purge-the-unclean",
+   "page": 49,
+   "start": "Julia Strophes",
+   "profile": "Julia Strophes",
+   "chars": [
+    "25",
+    "32",
+    "27",
+    "31",
+    "34",
+    "31",
+    "32",
+    "27",
+    "43"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     14,
+     "Julia Strophes"
+    ]
+   ]
+  },
+  {
+   "title": "Laurent Strophes",
+   "book": "dh1-purge-the-unclean",
+   "page": 49,
+   "start": "Laurent Strophes",
+   "profile": "Laurent Strophes",
+   "chars": [
+    "36",
+    "42",
+    "32",
+    "41",
+    "31",
+    "34",
+    "35",
+    "36",
+    "48"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     14,
+     "Laurent Strophes"
+    ]
+   ]
+  },
+  {
+   "title": "Vorlin Orday",
+   "book": "dh1-purge-the-unclean",
+   "page": 49,
+   "start": "Vorlin Orday",
+   "profile": "Vorlin Orday",
+   "chars": [
+    "43",
+    "43",
+    "35",
+    "35",
+    "45",
+    "30",
+    "33",
+    "35",
+    "25"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     22,
+     "Vorlin Orday"
+    ]
+   ]
+  },
+  {
+   "title": "Siprit Daneen",
+   "book": "dh1-purge-the-unclean",
+   "page": 49,
+   "start": "Siprit Daneen",
+   "profile": "Siprit Daneen",
+   "chars": [
+    "25",
+    "25",
+    "30",
+    "30",
+    "30",
+    "35",
+    "30",
+    "35",
+    "35"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     24,
+     "Siprit Daneen"
+    ]
+   ]
+  },
+  {
+   "title": "Theodosia",
+   "book": "dh1-purge-the-unclean",
+   "page": 49,
+   "start": "Theodosia",
+   "profile": "Theodosia",
+   "chars": [
+    "55",
+    "41",
+    "45",
+    "42",
+    "52",
+    "32",
+    "37",
+    "44",
+    "33"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc",
+   "also": [
+    [
+     28,
+     "Theodosia"
+    ]
+   ]
+  },
+  {
+   "title": "Hired Gun",
+   "book": "dh1-purge-the-unclean",
+   "page": 50,
+   "start": "Hired Guns",
+   "profile": "Hired Guns",
+   "chars": [
+    "28",
+    "35",
+    "35",
+    "30",
+    "30",
+    "30",
+    "27",
+    "25",
+    "30"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Elsergi Krin",
+   "book": "dh1-purge-the-unclean",
+   "page": 50,
+   "start": "Elsergi Krin",
+   "profile": "Elsergi Krin",
+   "chars": [
+    "35",
+    "25",
+    "30",
+    "30",
+    "30",
+    "35",
+    "30",
+    "35",
+    "35"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     36,
+     "Elsergi Krin"
+    ]
+   ]
+  },
+  {
+   "title": "Caros Shoal",
+   "book": "dh1-purge-the-unclean",
+   "page": 50,
+   "start": "Caros Shoal",
+   "profile": "Caros Shoal",
+   "chars": [
+    "20",
+    "20",
+    "30",
+    "30",
+    "30",
+    "20",
+    "30",
+    "30",
+    "40"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     37,
+     "Caros Shoal"
+    ]
+   ]
+  },
+  {
+   "title": "Mercenary (Opponent)",
+   "book": "dh1-purge-the-unclean",
+   "page": 50,
+   "start": "Mercenaries",
+   "profile": "Mercenaries",
+   "chars": [
+    "35",
+    "35",
+    "35",
+    "35",
+    "30",
+    "30",
+    "35",
+    "30",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "The Oracle Ocular",
+   "book": "dh1-purge-the-unclean",
+   "page": 50,
+   "start": "The Oracle Ocular",
+   "profile": "The Oracle Ocular",
+   "chars": [
+    "25",
+    "25",
+    "30",
+    "30",
+    "30",
+    "44",
+    "35",
+    "35",
+    "20"
+   ],
+   "group": "Tech-heresy and constructs",
+   "kind": "npc",
+   "also": [
+    [
+     44,
+     "The Oracle Ocular"
+    ]
+   ]
+  },
+  {
+   "title": "Serrated Query Operative",
+   "book": "dh1-purge-the-unclean",
+   "page": 50,
+   "start": "Serrated Query Operatives",
+   "profile": "Serrated Query Operative",
+   "chars": [
+    "32",
+    "37",
+    "30",
+    "35",
+    "30",
+    "30",
+    "35",
+    "30",
+    "30"
+   ],
+   "stop": "hades S on wilight T",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "also": [
+    [
+     46,
+     "Serrated Query Operatives"
+    ]
+   ]
+  },
+  {
+   "title": "Brother-Sergeant Agamorr",
+   "book": "dh1-purge-the-unclean",
+   "page": 87,
+   "start": "Brother-Sergeant Agamorr",
+   "profile": "Brother-Sergeant Agamorr",
+   "chars": [
+    "57",
+    "54",
+    "68",
+    "45",
+    "45",
+    "37",
+    "44",
+    "53",
+    "33"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 8
+   },
+   "group": "Chaos Space Marines",
+   "kind": "npc",
+   "also": [
+    [
+     59,
+     "Brother-Sergeant Agamorr"
+    ]
+   ]
+  },
+  {
+   "title": "Warp Beast",
+   "book": "dh1-purge-the-unclean",
+   "page": 87,
+   "start": "Warp Beasts",
+   "profile": "Warp Beasts",
+   "chars": [
+    "42",
+    "10",
+    "41",
+    "43",
+    "45",
+    "15",
+    "34",
+    "33",
+    "10"
+   ],
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "also": [
+    [
+     65,
+     "Warp Beasts"
+    ]
+   ]
+  },
+  {
+   "title": "Large Warp Beast",
+   "book": "dh1-purge-the-unclean",
+   "page": 87,
+   "start": "Large Warp Beasts",
+   "profile": "Large Warp Beasts",
+   "chars": [
+    "45",
+    "10",
+    "51",
+    "43",
+    "45",
+    "15",
+    "34",
+    "33",
+    "10"
+   ],
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Ketserar",
+   "book": "dh1-purge-the-unclean",
+   "page": 87,
+   "start": "Ketserar",
+   "profile": "Ketserar",
+   "chars": [
+    "38",
+    "38",
+    "32",
+    "31",
+    "45",
+    "35",
+    "44",
+    "33",
+    "21"
+   ],
+   "group": "Dark Eldar",
+   "kind": "npc",
+   "also": [
+    [
+     69,
+     "Ketserar"
+    ]
+   ],
+   "bonus": {
+    "Ag": 8
+   }
+  },
+  {
+   "title": "Enginseer Molochan",
+   "book": "dh1-purge-the-unclean",
+   "page": 88,
+   "start": "Enginseer Molochan",
+   "profile": "Enginseer Molochan",
+   "chars": [
+    "32",
+    "31",
+    "32",
+    "37",
+    "30",
+    "41",
+    "33",
+    "35",
+    "21"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     73,
+     "Enginseer Molochan"
+    ]
+   ]
+  },
+  {
+   "title": "Lady D",
+   "book": "dh1-purge-the-unclean",
+   "page": 88,
+   "start": "Lady D",
+   "profile": "Lady D",
+   "chars": [
+    "33",
+    "37",
+    "32",
+    "27",
+    "45",
+    "32",
+    "33",
+    "35",
+    "45"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc",
+   "also": [
+    [
+     74,
+     "Lady D"
+    ]
+   ]
+  },
+  {
+   "title": "Calculus-Logi Trempan",
+   "book": "dh1-purge-the-unclean",
+   "page": 88,
+   "start": "Calculus-Logi Trempan",
+   "profile": "Calculus-Logi",
+   "chars": [
+    "33",
+    "40",
+    "32",
+    "35",
+    "31",
+    "55",
+    "44",
+    "43",
+    "33"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     73,
+     "Calculus-Logi Trempan"
+    ]
+   ]
+  },
+  {
+   "title": "Sergeant Forden",
+   "book": "dh1-purge-the-unclean",
+   "page": 88,
+   "start": "Sergeant Forden",
+   "profile": "Sergeant Forden",
+   "chars": [
+    "35",
+    "37",
+    "36",
+    "35",
+    "36",
+    "31",
+    "35",
+    "30",
+    "31"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     74,
+     "Sergeant Forden"
+    ]
+   ]
+  },
+  {
+   "title": "Akirvas",
+   "book": "dh1-purge-the-unclean",
+   "page": 88,
+   "start": "Akirvas",
+   "profile": "Akirvas",
+   "chars": [
+    "58",
+    "49",
+    "38",
+    "47",
+    "55",
+    "45",
+    "34",
+    "43",
+    "31"
+   ],
+   "bonus": {
+    "Ag": 10
+   },
+   "stop": "Lithorg & Marbrosa",
+   "group": "Dark Eldar",
+   "kind": "npc",
+   "also": [
+    [
+     83,
+     "Akirvas"
+    ]
+   ]
+  },
+  {
+   "title": "Lithorg and Marbrosa",
+   "book": "dh1-purge-the-unclean",
+   "page": 89,
+   "start": "Lithorg & Marbrosa",
+   "profile": "Lithorg & Marbrosa",
+   "chars": [
+    "28",
+    "18",
+    "48",
+    "45",
+    "25",
+    "15",
+    "24",
+    "23",
+    "10"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "Dark Eldar",
+   "kind": "npc",
+   "also": [
+    [
+     83,
+     "Crimson Woe Raiders"
+    ]
+   ],
+   "stop": "Crimson Woe Raiders"
+  },
+  {
+   "title": "Crimson Woe Raider",
+   "book": "dh1-purge-the-unclean",
+   "page": 89,
+   "start": "Crimson Woe Raiders",
+   "profile": "Crimson Woe Raiders",
+   "stop": "Corsair Weapons",
+   "chars": [
+    "42",
+    "46",
+    "31",
+    "32",
+    "45",
+    "33",
+    "37",
+    "31",
+    "27"
+   ],
+   "group": "Dark Eldar",
+   "kind": "creature",
+   "bonus": {
+    "Ag": 8
+   }
+  },
+  {
+   "title": "Baron Havalir Saerton Ulbrexis",
+   "book": "dh1-purge-the-unclean",
+   "page": 130,
+   "start": "Baron Havalir Saerton Ulbrexis",
+   "profile": "Baron Havalir Saerton Ulbrexis",
+   "chars": [
+    "36",
+    "41",
+    "32",
+    "34",
+    "31",
+    "52",
+    "41",
+    "41",
+    "47"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     100,
+     "Baron Havalir Saerton Ulbrexis"
+    ]
+   ]
+  },
+  {
+   "title": "Captain Kobal Aizdar",
+   "book": "dh1-purge-the-unclean",
+   "page": 130,
+   "start": "Captain Kobal Aizdar",
+   "profile": "Captain Kobal Aizdar",
+   "chars": [
+    "35",
+    "37",
+    "42",
+    "39",
+    "37",
+    "42",
+    "36",
+    "41",
+    "43"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     101,
+     "Captain Kobal Aizdar"
+    ]
+   ]
+  },
+  {
+   "title": "Proctor Noles Rotlan",
+   "book": "dh1-purge-the-unclean",
+   "page": 130,
+   "start": "Proctor Noles Rotlan",
+   "profile": "Proctor Noles Rotlan",
+   "chars": [
+    "38",
+    "38",
+    "38",
+    "38",
+    "35",
+    "35",
+    "34",
+    "33",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     104,
+     "Proctor Noles Rotlan"
+    ]
+   ]
+  },
+  {
+   "title": "Captain Movern",
+   "book": "dh1-purge-the-unclean",
+   "page": 130,
+   "start": "Captain Movern",
+   "profile": "Captain Movern",
+   "chars": [
+    "32",
+    "37",
+    "35",
+    "37",
+    "30",
+    "30",
+    "32",
+    "31",
+    "27"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     107,
+     "Captain Movern"
+    ]
+   ]
+  },
+  {
+   "title": "Olion, Mutant Negotiator",
+   "book": "dh1-purge-the-unclean",
+   "page": 130,
+   "start": "Olion, Mutant Negotiator",
+   "profile": "Olion,Mutant Negotiator",
+   "chars": [
+    "22",
+    "25",
+    "35",
+    "38",
+    "32",
+    "31",
+    "39",
+    "25",
+    "20"
+   ],
+   "stop": "The Broken",
+   "group": "Mutants",
+   "kind": "npc",
+   "also": [
+    [
+     117,
+     "Olion, Mutant Negotiator"
+    ]
+   ]
+  },
+  {
+   "title": "Assod Morirr",
+   "book": "dh1-purge-the-unclean",
+   "page": 131,
+   "start": "Assod Morirr, Mutant Cultist, Leader of the Broken Chains",
+   "profile": "Assod Morirr",
+   "chars": [
+    "32",
+    "27",
+    "33",
+    "34",
+    "34",
+    "38",
+    "41",
+    "47",
+    "32"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Throgel",
+   "book": "dh1-purge-the-unclean",
+   "page": 131,
+   "start": "Throgel",
+   "profile": "Throgel",
+   "chars": [
+    "43",
+    "21",
+    "47",
+    "43",
+    "25",
+    "23",
+    "31",
+    "24",
+    "19"
+   ],
+   "bonus": {
+    "S": 8
+   },
+   "group": "Mutants",
+   "kind": "npc",
+   "also": [
+    [
+     123,
+     "Throgel"
+    ]
+   ]
+  },
+  {
+   "title": "Raze",
+   "book": "dh1-purge-the-unclean",
+   "page": 131,
+   "start": "Raze",
+   "profile": "Raze",
+   "chars": [
+    "29",
+    "31",
+    "28",
+    "29",
+    "34",
+    "43",
+    "32",
+    "47",
+    "39"
+   ],
+   "group": "Mutants",
+   "kind": "npc",
+   "also": [
+    [
+     124,
+     "Raze"
+    ]
+   ]
+  },
+  {
+   "title": "Mutant Terrorist",
+   "book": "dh1-purge-the-unclean",
+   "page": 131,
+   "start": "Mutant Terrorists",
+   "profile": "Mutant Terrorists",
+   "chars": [
+    "32",
+    "27",
+    "36",
+    "36",
+    "22",
+    "22",
+    "30",
+    "25",
+    "20"
+   ],
+   "group": "Mutants",
+   "kind": "creature",
+   "also": [
+    [
+     124,
+     "Mutant Terrorists"
+    ]
+   ]
+  },
+  {
+   "title": "Broken Chains Mutant Thug",
+   "book": "dh1-purge-the-unclean",
+   "page": 131,
+   "start": "Broken Chains Mutant Thugs",
+   "profile": "Broken Chains Mutant Thugs",
+   "chars": [
+    "22",
+    "22",
+    "36",
+    "36",
+    "22",
+    "22",
+    "30",
+    "25",
+    "20"
+   ],
+   "group": "Mutants",
+   "kind": "creature",
+   "edit": [
+    [
+     "(Mutations) in addition",
+     "Mutations. † Mutations: In addition"
+    ]
+   ]
+  },
+  {
+   "title": "Warp Zombie",
+   "book": "dh1-purge-the-unclean",
+   "page": 132,
+   "start": "Warp Zombies",
+   "profile": "Warp Zombies",
+   "chars": [
+    "22",
+    "12",
+    "40",
+    "40",
+    "12",
+    "18",
+    "12",
+    "10",
+    "–"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "stop": "ppendices A",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "also": [
+    [
+     125,
+     "Warp Zombies"
+    ]
+   ]
+  },
+  {
+   "title": "Coscarla Habworker",
+   "book": "dh1-edge-of-darkness",
+   "page": 40,
+   "start": "COSCARLA HABWORKER",
+   "profile": "Coscarla HabWorker",
+   "chars": [
+    "20",
+    "20",
+    "30",
+    "30",
+    "30",
+    "20",
+    "30",
+    "25",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Lili Arbest",
+   "book": "dh1-edge-of-darkness",
+   "page": 40,
+   "start": "LILI ARBEST",
+   "profile": "Lili Arbest",
+   "chars": [
+    "20",
+    "20",
+    "30",
+    "30",
+    "30",
+    "33",
+    "32",
+    "36",
+    "34"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Evard Zed",
+   "book": "dh1-edge-of-darkness",
+   "page": 40,
+   "start": "EVARD ZED",
+   "profile": "Evard Zed",
+   "chars": [
+    "20",
+    "20",
+    "36",
+    "30",
+    "30",
+    "21",
+    "30",
+    "26",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Hosteller Maxus Drayelock",
+   "book": "dh1-edge-of-darkness",
+   "page": 40,
+   "start": "HOSTELLER MAXUS DRAYELOCK",
+   "profile": "Hosteller Maxus Drayelock",
+   "chars": [
+    "20",
+    "20",
+    "18",
+    "30",
+    "30",
+    "28",
+    "33",
+    "25",
+    "26"
+   ],
+   "stop": "PREACHER FAYBAN",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Warden Locan",
+   "book": "dh1-edge-of-darkness",
+   "page": 41,
+   "start": "WARDEN LOCAN",
+   "profile": "Warden Locan",
+   "chars": [
+    "23",
+    "21",
+    "30",
+    "31",
+    "26",
+    "22",
+    "30",
+    "20",
+    "26"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Scav and Rag Picker",
+   "book": "dh1-edge-of-darkness",
+   "page": 41,
+   "start": "SCAVS AND RAG PICKERS",
+   "profile": "Scavs and Rag Pickers",
+   "chars": [
+    "20",
+    "20",
+    "30",
+    "30",
+    "30",
+    "20",
+    "30",
+    "25",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "edit": [
+    [
+     "Primitive) about 50% also carry a black powder pistol",
+     "Primitive), black powder pistol"
+    ],
+    [
+     "Rld 3Full).",
+     "Rld 3Full). † Black Powder Pistol: About 50% also carry a black powder pistol."
+    ]
+   ]
+  },
+  {
+   "title": "Sikes the Reclaimator",
+   "book": "dh1-edge-of-darkness",
+   "page": 41,
+   "start": "SIKES THE RECLAIMATOR",
+   "profile": "Sikes the Reclaimator",
+   "chars": [
+    "28",
+    "37",
+    "33",
+    "40",
+    "34",
+    "40",
+    "40",
+    "37",
+    "33"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Downhive Dreg",
+   "book": "dh1-edge-of-darkness",
+   "page": 41,
+   "start": "DOWNHIVE DREG",
+   "profile": "Downhive Dreg",
+   "chars": [
+    "18",
+    "18",
+    "25",
+    "25",
+    "26",
+    "16",
+    "25",
+    "20",
+    "10"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature",
+   "edit": [
+    [
+     "(treat as 1d1o†, Primitive)",
+     "(1d10†, Primitive). † Improvised Weapons: Treat as 1d10, Primitive."
+    ]
+   ]
+  },
+  {
+   "title": "Vapour Rat",
+   "book": "dh1-edge-of-darkness",
+   "page": 42,
+   "start": "VAPOUR RAT",
+   "profile": "Vapour Rat",
+   "chars": [
+    "22",
+    "–",
+    "13",
+    "10",
+    "30",
+    "11",
+    "35",
+    "13",
+    "–"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Logician Agent",
+   "book": "dh1-edge-of-darkness",
+   "page": 42,
+   "start": "LOGICIAN AGENT",
+   "profile": "Logician Agent",
+   "chars": [
+    "35",
+    "35",
+    "35",
+    "35",
+    "35",
+    "30",
+    "35",
+    "35",
+    "30"
+   ],
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Sybas Moran",
+   "book": "dh1-edge-of-darkness",
+   "page": 42,
+   "start": "SYBAS MORAN",
+   "profile": "Sybas Moran",
+   "chars": [
+    "35",
+    "42",
+    "35",
+    "35",
+    "35",
+    "35",
+    "35",
+    "40",
+    "30"
+   ],
+   "group": "Tech-heresy and constructs",
+   "kind": "npc"
+  },
+  {
+   "title": "Narco-Ganger",
+   "book": "dh1-edge-of-darkness",
+   "page": 44,
+   "start": "NARCO-GANGER",
+   "profile": "Narco-Ganger",
+   "chars": [
+    "32",
+    "28",
+    "35",
+    "30",
+    "33",
+    "20",
+    "30",
+    "25",
+    "20"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Gang Boss “Chord” Luntz",
+   "book": "dh1-edge-of-darkness",
+   "page": 44,
+   "start": "GANG BOSS “CHORD” LUNTZ",
+   "profile": "Gang Boss “Chord” Luntz",
+   "chars": [
+    "36",
+    "37",
+    "35",
+    "38",
+    "33",
+    "35",
+    "35",
+    "38",
+    "34"
+   ],
+   "stop": "THE HIDDEN HORRORS",
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "The Churgeon",
+   "book": "dh1-edge-of-darkness",
+   "page": 44,
+   "start": "THE CHURGEON",
+   "profile": "The Churgeon",
+   "chars": [
+    "25",
+    "25",
+    "40",
+    "45",
+    "38",
+    "48",
+    "35",
+    "55",
+    "20"
+   ],
+   "group": "Tech-heresy and constructs",
+   "kind": "npc"
+  },
+  {
+   "title": "Scalpel Familiar",
+   "book": "dh1-edge-of-darkness",
+   "page": 44,
+   "start": "THE SCALPEL FAMILIAR",
+   "profile": "Scalpel Familiar",
+   "chars": [
+    "40",
+    "–",
+    "30",
+    "30",
+    "36",
+    "20",
+    "38",
+    "40",
+    "–"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Homonculite",
+   "book": "dh1-edge-of-darkness",
+   "page": 45,
+   "start": "THE HOMONCULITES",
+   "profile": "Homonculite",
+   "chars": [
+    "28",
+    "20",
+    "30",
+    "40",
+    "30",
+    "20",
+    "30",
+    "20",
+    "10"
+   ],
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Body Snatcher",
+   "book": "dh1-edge-of-darkness",
+   "page": 45,
+   "start": "THE BODY SNATCHERS",
+   "profile": "Body Snatcher",
+   "chars": [
+    "25",
+    "15",
+    "50",
+    "40",
+    "20",
+    "17",
+    "25",
+    "30",
+    "08"
+   ],
+   "stop": "Appendix III: Player Handout COSCARLA DIVISION BRIEFING",
    "group": "Tech-heresy and constructs",
    "kind": "creature"
   }

@@ -16,6 +16,9 @@ sources:
   - "bc/bc-tome-of-decay"
   - "bc/bc-tome-of-excess"
   - "bc/bc-tome-of-fate"
+  - "dh1/dh1-apostasy-gambit-1-the-black-sepulchre"
+  - "dh1/dh1-apostasy-gambit-2-church-of-the-damned"
+  - "dh1/dh1-apostasy-gambit-3-the-chaos-commandment"
   - "dh1/dh1-ascension"
   - "dh1/dh1-blood-of-martyrs"
   - "dh1/dh1-book-of-judgement"
@@ -23,9 +26,11 @@ sources:
   - "dh1/dh1-creatures-anathema"
   - "dh1/dh1-daemon-hunter"
   - "dh1/dh1-disciples-of-the-dark-gods"
+  - "dh1/dh1-edge-of-darkness"
   - "dh1/dh1-haarlock-s-legacy-01-tattered-fates"
   - "dh1/dh1-haarlock-s-legacy-02-damned-cities"
   - "dh1/dh1-haarlock-s-legacy-03-dead-stars"
+  - "dh1/dh1-purge-the-unclean"
   - "dh1/dh1-the-lathe-worlds"
   - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion"
   - "dh1/dh1-the-radical-s-handbook"
@@ -128,6 +133,7 @@ About this group: [Dark Eldar](../creature-categories/dark-eldar.md)
 | [Reaver](reaver.md) | RT | — | 9 | 6/12/18/36 | RT The Soul Reaver, p. 124 |
 | [Reaver](reaver.md) | OW | Troop | 12 | 9/18/27/54 | OW Enemies of the Imperium, p. 92 |
 | [Murderfiend Servitor](murderfiend-servitor.md) | RT | — | 12 | 6/12/18/36 | RT The Soul Reaver, p. 136 |
+| [Crimson Woe Raider](crimson-woe-raider.md) | DH1 | — | 12 | 4/8/12/24 | DH1 Purge the Unclean, p. 89 |
 
 ## Beasts and monsters
 
@@ -261,6 +267,10 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | [Shard-Ripper](shard-ripper.md) | DH1 | — | 6 | 6/12/18/36 | DH1 Book of Judgement, p. 139 |
 | [Feliraptor](feliraptor.md) | DH1 | — | 12 | 6/12/18/36 | DH1 The Radical's Handbook, p. 142 |
 | [Cerapede](cerapede.md) | DH1 | — | 20 | 4/8/12/24 | DH1 The Radical's Handbook, p. 142 |
+| [Bulagor’s Pet](bulagors-pet.md) | DH1 | — | 20 | 6/12/18/36 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 16 |
+| [Sump Hound](sump-hound.md) | DH1 | — | 9 | 4/8/12/24 | DH1 Apostasy Gambit 2: Church of the Damned, p. 39 |
+| [Urvogel](urvogel.md) | DH1 | — | 13 | 4/8/12/24 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 19 |
+| [Vapour Rat](vapour-rat.md) | DH1 | — | 3 | 4/8/12/24 | DH1 Edge of Darkness, p. 42 |
 
 ## Eldar
 
@@ -549,6 +559,13 @@ About this group: [Daemons, unaligned](../creature-categories/daemons-unaligned.
 | [Sadu’sen Daemon](sadusen-daemon.md) | DH1 | — | 15 | 3/6/9/– | DH1 Ascension, p. 251 |
 | [Lesser Chaos Spawn](lesser-chaos-spawn.md) | DH1 | Malleus Minima | 19 | 2/4/6/12 | DH1 Daemon Hunter, p. 99 |
 | [Shade of the Speculum](shade-of-the-speculum.md) | DH1 | Malleus Minoris | 8 | 3/6/9/18 | DH1 The Radical's Handbook, p. 196 |
+| [Unburied Dead](unburied-dead.md) | DH1 | — | 1 | 1/2/4/8 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 28 |
+| [Reanimated Victim](reanimated-victim.md) | DH1 | — | 10 | 1/2/4/8 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 32 |
+| [Genatorium Daemon](genatorium-daemon.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 50 |
+| [Fury (The Black Sepulchre)](fury-the-black-sepulchre.md) | DH1 | — | 15 | 4/8/12/24 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 59 |
+| [Warp Beast](warp-beast.md) | DH1 | — | 14 | 8/16/24/48 | DH1 Purge the Unclean, p. 87 |
+| [Large Warp Beast](large-warp-beast.md) | DH1 | — | 16 | 8/16/24/48 | DH1 Purge the Unclean, p. 87 |
+| [Warp Zombie](warp-zombie.md) | DH1 | — | 18 | 1/2/3/6 | DH1 Purge the Unclean, p. 132 |
 
 ## Daemons of Tzeentch
 
@@ -557,10 +574,12 @@ About this group: [Daemons of Tzeentch](../creature-categories/daemons-of-tzeent
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Screamer of Tzeentch](screamer-of-tzeentch.md) | DH1 | Malleus Majoris | 15 | 8/16/24/48 | DH1 Daemon Hunter, p. 102 |
+| [Screamer of Tzeentch](screamer-of-tzeentch.md) | DH1 | — | 15 | 8/16/24/48 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67 |
 | [Screamer of Tzeentch](screamer-of-tzeentch.md) | RT | — | 15 | 8/16/24/48 | RT The Koronus Bestiary, p. 122 |
 | [Screamer of Tzeentch](screamer-of-tzeentch.md) | DW | Elite | 18 | – (Flying 12) | DW Ark of Lost Souls, p. 134 |
 | [Screamer of Tzeentch](screamer-of-tzeentch.md) | BC | Elite | 15 | 8/16/24/48 | BC Core Rulebook, p. 357 |
 | [Flamer of Tzeentch](flamer-of-tzeentch.md) | DH1 | Malleus Minoris | 11 | 8/16/24/48 | DH1 Creatures Anathema, p. 118 |
+| [Flamer of Tzeentch](flamer-of-tzeentch.md) | DH1 | — | 20 | 8/16/24/48 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67 |
 | [Flamer of Tzeentch](flamer-of-tzeentch.md) | DW | — | 20 | 8/16/32/64 | DW Rising Tempest, p. 138 |
 | [Flamer of Tzeentch](flamer-of-tzeentch.md) | DW | Elite | 20 | 4/8/12/24 | DW The Emperor's Chosen, p. 141 |
 | [Flamer of Tzeentch](flamer-of-tzeentch.md) | BC | Elite | 20 | 4/8/12/24 | BC Tome of Fate, p. 105 |
@@ -569,9 +588,11 @@ About this group: [Daemons of Tzeentch](../creature-categories/daemons-of-tzeent
 | [Pink Horror](pink-horror.md) | DW | Elite | 18 | 3/6/9/18 | DW Mark of the Xenos, p. 112 |
 | [Pink Horror](pink-horror.md) | BC | Elite | 18 | 3/6/9/18 | BC Core Rulebook, p. 355 |
 | [Horror of Tzeentch](horror-of-tzeentch.md) | DH1 | Malleus Minoris | 20 | 3/6/9/18 | DH1 Core Rulebook, p. 353 |
+| [Horror of Tzeentch](horror-of-tzeentch.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67 |
 | [Horror of Tzeentch](horror-of-tzeentch.md) | DW | — | 15 | 3/6/9/18 | DW Rising Tempest, p. 138 |
 | [Disc of Tzeentch](disc-of-tzeentch.md) | BC | Elite | 12 | 6/12/18/36 | BC Tome of Fate, p. 105 |
 | [Mutating Tide](mutating-tide.md) | BC | — | Magnitude 30 | 2/4/6/12 | BC Tome of Fate, p. 143 |
+| [Lesser Incarnate Daemon](lesser-incarnate-daemon.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67 |
 
 ## Mutants
 
@@ -606,6 +627,12 @@ About this group: [Mutants](../creature-categories/mutants.md)
 | [Twist Hulk](twist-hulk.md) | DH1 | Hereticus Minoris | 22 | 2/4/6/12 | DH1 Disciples of the Dark Gods, p. 61 |
 | [Psychic Abomination](psychic-abomination.md) | DH1 | Hereticus Extremis | 17 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 61 |
 | [Ogryn Beast Keeper](ogryn-beast-keeper.md) | DH1 | Hereticus Minoris | 30 | 2/4/6/12 | DH1 Disciples of the Dark Gods, p. 90 |
+| [Razorwing Mutant Cultist](razorwing-mutant-cultist.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 26 |
+| [Sanatorium Mutant](sanatorium-mutant.md) | DH1 | — | 8 | 4/8/12/24 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 42 |
+| [Feral Alpha](feral-alpha.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Apostasy Gambit 2: Church of the Damned, p. 40 |
+| [Feral Underhiver](feral-underhiver.md) | DH1 | — | 7 | 3/6/9/18 | DH1 Apostasy Gambit 2: Church of the Damned, p. 40 |
+| [Mutant Terrorist](mutant-terrorist.md) | DH1 | — | 12 | 2/4/6/12 | DH1 Purge the Unclean, p. 131 |
+| [Broken Chains Mutant Thug](broken-chains-mutant-thug.md) | DH1 | — | 12 | 2/4/6/12 | DH1 Purge the Unclean, p. 131 |
 
 ## Tech-heresy and constructs
 
@@ -614,6 +641,7 @@ About this group: [Tech-heresy and constructs](../creature-categories/tech-heres
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Bronze Malifect](bronze-malifect.md) | DH1 | Malleus Minoris | 20 | 3/6/9/18 | DH1 Creatures Anathema, p. 17 |
+| [Bronze Malifect](bronze-malifect.md) | DH1 | — | 20 | 3/6/9/18 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 48 |
 | [Dreaming Dead](dreaming-dead.md) | DH1 | Malleus Minoris | 20 | 3/6/9/18 | DH1 Creatures Anathema, p. 20 |
 | [False-Man of Nomen Ryne](false-man-of-nomen-ryne.md) | DH1 | Hereticus Minoris | 12 | 3/6/9/18 | DH1 Creatures Anathema, p. 22 |
 | [Logos Daemonis](logos-daemonis.md) | DH1 | Malleus Majoris | 30 | 6/12/18/36 | DH1 Creatures Anathema, p. 24 |
@@ -656,6 +684,9 @@ About this group: [Tech-heresy and constructs](../creature-categories/tech-heres
 | [Mech Spider](mech-spider.md) | DH1 | — | 5 | 4/8/12/24 | DH1 The Radical's Handbook, p. 179 |
 | [Goleph](goleph.md) | DH1 | Obscuro Minoris | 20 | 5/10/15/30 | DH1 The Radical's Handbook, p. 197 |
 | [Seedworld Custodian Construct](seedworld-custodian-construct.md) | DH1 | Xenos Minoris | 25 | 5/10/15/30 | DH1 The Radical's Handbook, p. 214 |
+| [Logician Agent](logician-agent.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Edge of Darkness, p. 42 |
+| [Homonculite](homonculite.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Edge of Darkness, p. 45 |
+| [Body Snatcher](body-snatcher.md) | DH1 | — | 14 | 2/2/6/– | DH1 Edge of Darkness, p. 45 |
 
 ## Other xenos
 
@@ -839,6 +870,9 @@ About this group: [Heretics and cultists](../creature-categories/heretics-and-cu
 | [Curse Maker](curse-maker.md) | DH1 | — | 11 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 68 |
 | [Vitrian Covenant Cultist](vitrian-covenant-cultist.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Blood of Martyrs, p. 126 |
 | [Red Redemption Cultist](red-redemption-cultist.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Blood of Martyrs, p. 126 |
+| [Razorwing Psyker](razorwing-psyker.md) | DH1 | — | 10 | 2/4/6/12 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 26 |
+| [Redemptionist Narco-Dervish](redemptionist-narco-dervish.md) | DH1 | — | 7 | 4/8/12/24 | DH1 Apostasy Gambit 2: Church of the Damned, p. 58 |
+| [Serrated Query Operative](serrated-query-operative.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Purge the Unclean, p. 50 |
 
 ## Daemons of Slaanesh
 
@@ -1085,6 +1119,22 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Proctor](proctor.md) | DH1 | — | 13 | 3/6/9/18 | DH1 Book of Judgement, p. 137 |
 | [Frateris Militia](frateris-militia.md) | DH1 | — | 14 | 3/6/9/18 | DH1 Book of Judgement, p. 137 |
 | [Donaris Skatarii](donaris-skatarii.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Book of Judgement, p. 138 |
+| [House Thrungg Troop](house-thrungg-troop.md) | DH1 | — | 8 | 3/6/9/18 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 12 |
+| [Celestine](celestine.md) | DH1 | — | 11 | 3/6/9/18 | DH1 Apostasy Gambit 2: Church of the Damned, p. 19 |
+| [9th Canopus Sergeant](9th-canopus-sergeant.md) | DH1 | — | 13 | 3/6/9/18 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 13 |
+| [9th Canopus Guardsman](9th-canopus-guardsman.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 13 |
+| [9th Canopus Heavy Gunner](9th-canopus-heavy-gunner.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 13 |
+| [Drusus Militiaman](drusus-militiaman.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 17 |
+| [Drajkon Guardsman](drajkon-guardsman.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 39 |
+| [Drajkon Sergeant](drajkon-sergeant.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 39 |
+| [Drajkon Augmeticist](drajkon-augmeticist.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 42 |
+| [Battle Sister (The Chaos Commandment)](battle-sister-the-chaos-commandment.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 55 |
+| [Interrogator](interrogator.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 55 |
+| [Bridge Officer](bridge-officer.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 55 |
+| [Scraper-Falcon](scraper-falcon.md) | DH1 | — | 13 | 4/8/12/24 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 60 |
+| [Mercenary (Opponent)](mercenary-opponent.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Purge the Unclean, p. 50 |
+| [Coscarla Habworker](coscarla-habworker.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Edge of Darkness, p. 40 |
+| [Scav and Rag Picker](scav-and-rag-picker.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Edge of Darkness, p. 41 |
 
 ## Outlaws and renegades
 
@@ -1136,6 +1186,12 @@ About this group: [Outlaws and renegades](../creature-categories/outlaws-and-ren
 | [Killer (Tattered Fates)](killer-tattered-fates.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 64 |
 | [Sinophian Killer](sinophian-killer.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Haarlock's Legacy 2: Damned Cities, p. 66 |
 | [Escapee](escapee.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Book of Judgement, p. 139 |
+| [Spiker’s Thug](spikers-thug.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Apostasy Gambit 2: Church of the Damned, p. 22 |
+| [Gore’s Shock-Trooper](gores-shock-trooper.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Apostasy Gambit 2: Church of the Damned, p. 48 |
+| [Skarrit’s Dragon](skarrits-dragon.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Apostasy Gambit 2: Church of the Damned, p. 48 |
+| [Hired Gun](hired-gun.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Purge the Unclean, p. 50 |
+| [Downhive Dreg](downhive-dreg.md) | DH1 | — | 8 | 3/6/9/18 | DH1 Edge of Darkness, p. 41 |
+| [Narco-Ganger](narco-ganger.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Edge of Darkness, p. 44 |
 
 ## Servitors and servo-skulls
 
@@ -1184,6 +1240,7 @@ About this group: [Servitors and servo-skulls](../creature-categories/servitors-
 | [Calligraphus Servitor](calligraphus-servitor.md) | DH1 | — | 12 | 1/2/3/6 | DH1 Blood of Martyrs, p. 124 |
 | [Ministorum Choir Drone](ministorum-choir-drone.md) | DH1 | — | 10 | 1/2/3/6 | DH1 Blood of Martyrs, p. 124 |
 | [Penitent Engine](penitent-engine.md) | DH1 | — | 30 | 8/16/24/48 | DH1 Blood of Martyrs, p. 125 |
+| [Penitent Engine](penitent-engine.md) | DH1 | — | 30 | 8/16/24/48 | DH1 Apostasy Gambit 2: Church of the Damned, p. 60 |
 | [Subrique-Pattern Grapplehawk](subrique-pattern-grapplehawk.md) | DH1 | — | 6 | 2/4/6/12 | DH1 Book of Judgement, p. 74 |
 | [Subrique “Bullpup” Cyber-Mastiff](subrique-bullpup-cyber-mastiff.md) | DH1 | — | 18 | 4/8/12/24 | DH1 Book of Judgement, p. 74 |
 | [Subrique “Bloodhound” Cyber-Mastiff](subrique-bloodhound-cyber-mastiff.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Book of Judgement, p. 75 |
@@ -1200,6 +1257,12 @@ About this group: [Servitors and servo-skulls](../creature-categories/servitors-
 | [Roche Ogryn Combat Servitor](roche-ogryn-combat-servitor.md) | DH1 | — | 30 | 3/6/9/18 | DH1 Book of Judgement, p. 140 |
 | [Roche Ogryn Gun Servitor](roche-ogryn-gun-servitor.md) | DH1 | — | 30 | 3/6/9/18 | DH1 Book of Judgement, p. 140 |
 | [Communications Servitor](communications-servitor.md) | DH1 | Hereticus Minoris | 12 | 1/2/3/6 | DH1 The Radical's Handbook, p. 207 |
+| [House Thrungg Gun-Servitor](house-thrungg-gun-servitor.md) | DH1 | — | 10 | 1/2/3/6 | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 12 |
+| [Nikaea’s Servitor](nikaeas-servitor.md) | DH1 | — | 15 | 2/4/–/– | DH1 Apostasy Gambit 1: The Black Sepulchre, p. 38 |
+| [Dilapidated Arco-flagellant](dilapidated-arco-flagellant.md) | DH1 | — | 20 | 8/16/24/48 | DH1 Apostasy Gambit 2: Church of the Damned, p. 25 |
+| [Drajkon Gun Servitor](drajkon-gun-servitor.md) | DH1 | — | 15 | 1/2/3/6 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 39 |
+| [Drajkon Medicae Servitor](drajkon-medicae-servitor.md) | DH1 | — | 10 | 4/8/12/24 | DH1 Apostasy Gambit 3: The Chaos Commandment, p. 45 |
+| [Scalpel Familiar](scalpel-familiar.md) | DH1 | — | 8 | 6/12/18/36 | DH1 Edge of Darkness, p. 44 |
 
 ## Necrons
 
