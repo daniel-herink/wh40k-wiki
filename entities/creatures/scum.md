@@ -1,0 +1,46 @@
+---
+title: "Scum"
+slug: scum
+type: creature
+created: 2026-12-25
+updated: 2026-12-25
+lines: [dh1]
+tags: [creature, outlaws-and-renegades, line-dh1]
+sources:
+  - "dh1/dh1-core-rulebook p345"
+---
+
+# Scum
+
+**Group:** [Outlaws and renegades](../creature-categories/outlaws-and-renegades.md)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 28 | 28 | 35 | 30 | 30 | 20 | 27 | 25 | 30 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 10
+
+**Skills:** Awareness (Per), Carouse (T), Common Lore (Imperium) (Int), Deceive (Fel), Intimidate (S), Speak Language (Low Gothic) (Int)
+
+**Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, SP)
+
+**Gear:** Threadbare clothing, 2 stub automatic clips, 1d5 Throne Gelt
+
+**Threat Rating:** Hereticus Minima
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Knife](../weapons/knife.md) | 3m | — | 1d5+3 R | — | — | — | Primitive |
+| [stub automatic](../weapons/stub-automatic.md) | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — |
+
+_Source: DH1 Core Rulebook, p. 345_
+
+## Description
+
+Life in the Imperium is harsh and unforgiving, and breeds a variety of scum that prefer to prey on the weak and make a living by victimising those even worse off than themselves. This entry is appropriate for any number of low-rent thugs, robbers, racketeers, bagmen and malcontents.
+
+_Source: DH1 Core Rulebook, p. 345_

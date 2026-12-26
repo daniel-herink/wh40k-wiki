@@ -1,0 +1,41 @@
+---
+title: "Brother Severus"
+slug: brother-severus
+type: npc
+created: 2026-12-25
+updated: 2026-12-25
+lines: [dh1]
+tags: [npc, people-of-the-imperium, line-dh1]
+sources:
+  - "dh1/dh1-core-rulebook p391"
+---
+
+# Brother Severus
+
+**Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 35 | 57 | 30 | 35 | 37 | 30 | 31 | 33 | 22 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 12
+
+**Skills:** Awareness (Per), Common Lore (Imperial Creed, Imperium) (Int), Climb (Ag) +10, Dodge (Ag) +10, Drive (Ground Vehicle) (Ag), Silent Move (Ag) +10, Speak Language (Montressan Dialect, Low Gothic) (Int), Survival (Int) +10
+
+**Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (SP, Las), [Heightened Senses](../talents/heightened-senses.md) (Sight), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive, Chain), [Pistol Training](../talents/pistol-training.md) (Las), [Rapid Reload](../talents/rapid-reload.md), [Sound Constitution](../talents/sound-constitution.md) (×2)
+
+**Armour:** Flak vest (Body 3)
+
+**Gear:** Lasgun charge pack, laspistol charge pack, ecclesiastical robes
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| Mono axe | — | — | 1d10+5 R | 2 | — | — | Unbalanced |
+| [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Half | Reliable |
+| [knife](../weapons/knife.md) | 3m | — | 1d5+3 R | 0 | — | — | Primitive |
+
+_Source: DH1 Core Rulebook, p. 391_

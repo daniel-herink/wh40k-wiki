@@ -4,9 +4,10 @@ slug: daemonette
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dw]
-tags: [creature, daemons-of-slaanesh, line-dw]
+lines: [dh1, dw]
+tags: [creature, daemons-of-slaanesh, line-dh1, line-dw]
 sources:
+  - "dh1/dh1-core-rulebook p352"
   - "dw/dw-markofthexenos p111"
 ---
 
@@ -14,7 +15,56 @@ sources:
 
 **Group:** [Daemons of Slaanesh](../creature-categories/daemons-of-slaanesh.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 35 | 25 | 35 | 40 | 50 | 30 | 45 | 40 | 30 | 15 | 5/10/15/30 | — | Malleus Minoris |
+| DW | 45 | 30 | 43 | 35 (6) | 50 (10) | 30 | 30 | 30 | 50 | 20 | 5/10/15/30 | — | Elite |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.)
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 35 | 25 | 35 | 40 | 50 | 30 | 45 | 40 | 30 |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 15
+
+**Skills:** Acrobatics (Ag), Athletics (S), Awareness (Per), Dodge (Ag), Psyniscience (Per), Speak Language (any one) (Int)
+
+**Talents:** [Heightened Senses](../talents/heightened-senses.md) (all), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Daemonic](../traits/daemonic.md) (TB 8), [Dark Sight](../traits/dark-sight.md), Daemonic Presence, Deadly Allure, [Fear](../traits/fear.md) 3, [From Beyond](../traits/from-beyond.md), [Natural Weapon](../traits/natural-weapons.md) (Pincer Claw), [Warp Instability](../traits/warp-instability.md)
+
+**Threat Rating:** Malleus Minoris
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Pincer Claw | 1d10+5 R | 3 | Tearing |
+
+#### Special rules
+
+**Daemonic Presence:** All creatures within 20 metres take a –10 penalty to Willpower Tests.
+
+**Deadly Allure:** Living creatures that look upon or are engaged in combat with a Daemonette must succeed on a Willpower Test each Round or can only take a Half Action that Round.
+
+_Source: DH1 Core Rulebook, p. 352_
+
+### Description
+
+Lascivious and obscene, these She-Daemons serve the depraved Chaos power Slaanesh. Lean, lithe and hypnotic in their blasphemous allure, they tear their prey apart with their razor-sharp, crab-like claws.
+
+_Source: DH1 Core Rulebook, p. 352_
+
+## Deathwatch
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -36,13 +86,13 @@ sources:
 |---|---|---|---|
 | Claws | 1d10+6 R | 6 | Razor Sharp |
 
-### Special rules
+#### Special rules
 
 **Daemonic Presence:** All enemies within 10 metres of a Daemonette suffer a –10 penalty to Willpower Tests in the area.
 
 _Source: DW Mark of the Xenos, p. 111_
 
-## Description
+### Description
 
 Slaanesh has many servants, but the most numerous of them are the Daemonettes. Created to fulfil the Prince of Pleasure’s every whim, Daemonettes are his courtiers and courtesans, his warriors and messengers. Slaanesh is fickle and capricious, oft likely to send out legions of Daemonettes to destroy any source of frustration. In appearance, a Daemonette is both alluring and repulsive, with slender, lithe bodies and an androgynous glamour that is heightened by the captivating musk that pervades the air around them. A Daemonette’s skin is luminously pale and smooth, and the daemon’s hands are replaced by long, dextrous claws covered in iron-hard chitin. These claws can bestow a gentle caress or a fatal slash with equal skill. Daemonettes move swiftly upon languid, long legs and bird-like feet, able to dart across the battlefield with uncanny grace. A Daemonette’s bewitching opal eyes can capture the attention of any mortal who gazes upon them, and the Daemonette’s face is a genderless mask of cruel beauty. Regardless of their appearance, Daemonettes possess a powerful gift from their master, an aura that always makes them appear as an object of ultimate beauty and desire in the eyes of their enemies, no matter what race, gender, or morality such a foe may possess. Daemonettes are often found seducing a chosen victim with promises of glory and self-fulfilment. They are instrumental to Slaanesh’s more delicate machinations, and Daemonettes are often sent to undermine the will of Slaanesh’s enemies or tempt them from their chosen path in order to remove such opposition. Daemonettes whisper into the dreams and nightmares of a victim, taunting and teasing him with visions of ambition and the darkest desires. Many such victims become lured into self-obsession, paranoia, and insanity, irrevocably placed upon an indulgent road towards their own destruction.
 

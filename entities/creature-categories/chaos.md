@@ -7,6 +7,7 @@ updated: 2026-12-25
 lines: [dh1, rt, dw]
 tags: [creature-category, line-dh1, line-rt, line-dw]
 sources:
+  - "dh1/dh1-core-rulebook p351"
   - "dh1/dh1-creatures-anathema p109"
   - "rt/rt-corerulebook p379"
   - "rt/rt-thekoronusbestiary p117"
@@ -31,6 +32,12 @@ sources:
 - [Heretics and cultists](heretics-and-cultists.md)
 
 ## Dark Heresy (1st ed.)
+
+### From Beyond
+
+Being a treatise on the manifold terrors of the warp and its foul denizens. Whilst to the average citizen, the terrors of the Ruinous Powers and their minions are little more than myth, those of the innermost ranks of the Inquisition know all too well the true nature of the ultimate threats to mankind’s future.
+
+_Source: DH1 Core Rulebook, p. 351_
 
 ### Forces of Chaos
 

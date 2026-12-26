@@ -1,0 +1,39 @@
+---
+title: "Kerred Smyk"
+slug: kerred-smyk
+type: npc
+created: 2026-12-25
+updated: 2026-12-25
+lines: [dh1]
+tags: [npc, people-of-the-imperium, line-dh1]
+sources:
+  - "dh1/dh1-core-rulebook p390"
+---
+
+# Kerred Smyk
+
+**Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 20 | 25 | 22 | 30 | 30 | 31 | 30 | 26 | 35 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 10
+
+**Skills:** Awareness (Per), Barter (Fel) +10, Command (Fel), Common Lore (Imperium, Administratum) (Int), Deceive (Fel), Evaluate (Int) +10, Literacy (Int), Logic (Int), Speak Language (High Gothic, Low Gothic) (Int), Trade (Tax Collector) (Int)
+
+**Talents:** [Pistol Training](../talents/pistol-training.md) (Las)
+
+**Armour:** Concealed [mesh vest](../armour/mesh-vest.md) (Body 4)
+
+**Gear:** Under-consul’s robes, personal vox, Admistratum signet ring coder, data-slate
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| Compact [laspistol](../weapons/laspistol.md) | 15m | S/–/– | 1d10+1 E | — | 15 | Full | Reliable |
+
+_Source: DH1 Core Rulebook, p. 390_

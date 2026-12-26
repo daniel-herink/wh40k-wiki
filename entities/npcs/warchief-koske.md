@@ -1,0 +1,43 @@
+---
+title: "Warchief Kos\u2019ke"
+slug: warchief-koske
+type: npc
+created: 2026-12-25
+updated: 2026-12-25
+lines: [dh1]
+tags: [npc, outlaws-and-renegades, line-dh1]
+sources:
+  - "dh1/dh1-core-rulebook p391"
+---
+
+# Warchief Kos’ke
+
+**Group:** [Outlaws and renegades](../creature-categories/outlaws-and-renegades.md)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 46 | 36 | 48 | 43 | 43 | 36 | 41 | 34 | 31 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 16
+
+**Skills:** Awareness (Per), Barter (Fel), Carouse (T), Climb (S), Command (Fel), Common Lore (Warlord Clans) (Int), Concealment (Ag), Deceive (Fel), Dodge (Ag) +10, Intimidate (S), Navigation (Surface) (Int), Speak Language (Low Gothic, Clan Dialect) (Int), Survival (Int) +10, Wrangling (Fel) +10
+
+**Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, Primitive, SP), [Blind Fighting](../talents/blind-fighting.md), [Iron Jaw](../talents/iron-jaw.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (Las, Primitive, SP), [Quick Draw](../talents/quick-draw.md), [Sound Constitution](../talents/sound-constitution.md) (×4), [Swift Attack](../talents/swift-attack.md), [Thrown Weapon Training](../talents/thrown-weapon-training.md) (Primitive), [True Grit](../talents/true-grit.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
+
+**Armour:** (Primitive) Miss-Matched armour, (Body 3, Arms 2, Legs 2)
+
+**Gear:** 2 laspistol charge packs, 12 stub rounds, 24 shotgun Shells, Dustdog mount, 30 Thrones (Soules)
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Sabre](../weapons/sabre.md) | — | — | 1d10+4 R | 0 | — | — | Balance, Primitive |
+| [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
+| pump shotgun | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter, Reliable |
+| [knife](../weapons/knife.md) | 3m | — | 1d5+4 R | — | — | — | Primitive |
+| 2x stub revolvers | 30m | S/3/– | 1d10+3 I | — | 6 | Full | Reliable |
+
+_Source: DH1 Core Rulebook, p. 391_

@@ -1,5 +1,5 @@
 {
- "_comment": "Entries of all books but The Koronus Bestiary (data/creatures.json), read by scripts/build_creature_pages.py. Entries with the same title share a page. start = section heading, profile = heading of the profile, stop = heading that ends the entry where the next entry does not, shared = the section holds several profiles, bonus = raised numbers by measured position. maxims = one-line sayings at the foot of pages, which belong to no entry and are left out. moves = [book, page, paragraph, paragraph it continues]: sentence ends the layout put into another section. profile null = the creature has no characteristics of its own. also = [page, heading]: a section about it printed elsewhere in the book.",
+ "_comment": "Entries of all books but The Koronus Bestiary (data/creatures.json), read by scripts/build_creature_pages.py. Entries with the same title share a page. start = section heading, profile = heading of the profile, stop = heading that ends the entry where the next entry does not, shared = the section holds several profiles, bonus = raised numbers by measured position. maxims = one-line sayings at the foot of pages, which belong to no entry and are left out. moves = [book, page, paragraph, paragraph it continues]: sentence ends the layout put into another section. profile null = the creature has no characteristics of its own. also = [page, heading]: a section about it printed elsewhere in the book. stages = [[name, heading of the profile], ...]: several profiles of one creature; common = heading for what is printed once for all of them. rating = Threat Rating of an entry without a profile.",
  "open_questions": [],
  "creatures": [
   {
@@ -1864,6 +1864,734 @@
    "start": "INDUSTRIAL/MINING SERVITOR",
    "profile": "INDUSTRIAL/MINING SERVITOR",
    "stop": "TYRANID SHRIKES"
+  },
+  {
+   "title": "Arbitrator",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 337,
+   "start": "Arbitrator",
+   "profile": "Arbitrator"
+  },
+  {
+   "title": "Astropath",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 337,
+   "start": "Astropath",
+   "profile": "Astropath"
+  },
+  {
+   "title": "Bounty Hunter",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 337,
+   "start": "Bounty Hunter",
+   "profile": "Bounty Hunter"
+  },
+  {
+   "title": "Citizen",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 339,
+   "start": "Citizen",
+   "profile": "Citizen"
+  },
+  {
+   "title": "Dissolute Noble",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 340,
+   "start": "Dissolute Noble",
+   "profile": "Dissolute Noble"
+  },
+  {
+   "title": "Entertainer",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 340,
+   "start": "Entertainer",
+   "profile": "Entertainer"
+  },
+  {
+   "title": "Furnace Worker",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 341,
+   "start": "Furnace Worker",
+   "profile": "Furnace Worker"
+  },
+  {
+   "title": "Kill Squad Trooper",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 342,
+   "start": "Kill Squad Trooper",
+   "profile": "Kill Squad Trooper"
+  },
+  {
+   "title": "Merchant Magnate",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 343,
+   "start": "Merchant Magnate",
+   "profile": "Merchant Magnate"
+  },
+  {
+   "title": "Ministorum Preacher",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 343,
+   "start": "Ministorum Preacher",
+   "profile": "Ministorum Preacher"
+  },
+  {
+   "title": "Rating",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 344,
+   "start": "Rating",
+   "profile": "Rating"
+  },
+  {
+   "title": "Scribe",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 344,
+   "start": "Scribe",
+   "profile": "Scribe"
+  },
+  {
+   "title": "Slaughterman",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 345,
+   "start": "Slaughterman",
+   "profile": "Slaughterman"
+  },
+  {
+   "title": "Tech Adept",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 346,
+   "start": "Tech Adept",
+   "profile": "Tech Adept"
+  },
+  {
+   "title": "Dreg",
+   "group": "Outlaws and renegades",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 339,
+   "start": "Dreg",
+   "profile": "Dreg"
+  },
+  {
+   "title": "Heavy",
+   "group": "Outlaws and renegades",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 342,
+   "start": "Heavy",
+   "profile": "Heavy"
+  },
+  {
+   "title": "Recidivist",
+   "group": "Outlaws and renegades",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 344,
+   "start": "Recidivist",
+   "profile": "Recidivist"
+  },
+  {
+   "title": "Scum",
+   "group": "Outlaws and renegades",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 345,
+   "start": "Scum",
+   "profile": "Scum"
+  },
+  {
+   "title": "Skulker",
+   "group": "Outlaws and renegades",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 345,
+   "start": "Skulker",
+   "profile": "Skulker"
+  },
+  {
+   "title": "Cult Fanatic",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 338,
+   "start": "Cult Fanatic",
+   "profile": "Cult Fanatic"
+  },
+  {
+   "title": "Cult Initiate",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 338,
+   "start": "Cult Initiate",
+   "profile": "Cult Initiate"
+  },
+  {
+   "title": "Cult Magus",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 338,
+   "start": "Cult Magus",
+   "profile": "Cult Magus"
+  },
+  {
+   "title": "Heretek",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 341,
+   "start": "Heretek",
+   "profile": "Heretek"
+  },
+  {
+   "title": "Witch",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 346,
+   "start": "Witch",
+   "profile": "Witch",
+   "stop": "The Bestial"
+  },
+  {
+   "title": "Combat Servitor",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 339,
+   "start": "Combat Servitor",
+   "profile": "Combat Servitor"
+  },
+  {
+   "title": "Gun Servitor",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 341,
+   "start": "Gun Servitor",
+   "profile": "Gun Servitor"
+  },
+  {
+   "title": "Servitor Drone",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 345,
+   "start": "Servitor Drone",
+   "profile": "Servitor Drone"
+  },
+  {
+   "title": "Mutant",
+   "group": "Mutants",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 343,
+   "start": "Mutant",
+   "profile": "Mutant"
+  },
+  {
+   "title": "Mutant Abomination",
+   "group": "Mutants",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 343,
+   "start": "Mutant Abomination",
+   "profile": "Mutant Abomination"
+  },
+  {
+   "title": "Dusk Stalker",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 348,
+   "start": "Dusk Stalker",
+   "profile": "Dusk Stalker"
+  },
+  {
+   "title": "Grox",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 348,
+   "start": "Grox",
+   "profile": "Grox"
+  },
+  {
+   "title": "Nightwing",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 349,
+   "start": "Nightwing",
+   "profile": "Nightwing"
+  },
+  {
+   "title": "Sabre-Wolf",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 349,
+   "start": "Sabre-Wolf",
+   "profile": "Sabre-Wolf"
+  },
+  {
+   "title": "Saurian Carnosaur",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 349,
+   "start": "Saurian Carnosaur",
+   "profile": "Saurian Carnosaur",
+   "stop": "Animals & Vermin"
+  },
+  {
+   "title": "Beast of Burden",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 350,
+   "start": "Beast of Burden",
+   "profile": "Beast of Burden"
+  },
+  {
+   "title": "Ferocious Creature",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 350,
+   "start": "Ferocious Creature",
+   "profile": "Ferocious Creature"
+  },
+  {
+   "title": "Flying Creature",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 350,
+   "start": "Flying Creature",
+   "profile": "Flying Creature"
+  },
+  {
+   "title": "Slithering Creature",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 350,
+   "start": "Slithering Creature",
+   "profile": "Slithering Creature"
+  },
+  {
+   "title": "Walking Creature",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 350,
+   "start": "Walking Creature",
+   "profile": "Walking Creature"
+  },
+  {
+   "title": "Astral Spectre",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 351,
+   "start": "Astral Spectre",
+   "profile": "Astral Spectre"
+  },
+  {
+   "title": "Incarnate Lesser Daemon",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 352,
+   "start": "Incarnate Lesser Daemon",
+   "profile": "Incarnate Lesser Daemon"
+  },
+  {
+   "title": "Unclean Spirit",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 355,
+   "start": "Unclean Spirit",
+   "profile": "Unclean Spirit",
+   "stop": "Daemonhosts"
+  },
+  {
+   "title": "Charnel Daemon",
+   "group": "Daemons of Khorne",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 351,
+   "start": "Charnel Daemon",
+   "profile": "Charnel Daemon"
+  },
+  {
+   "title": "Enforcer (Opponent)",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 340,
+   "start": "Enforcer",
+   "profile": "Enforcer"
+  },
+  {
+   "title": "Repair Servitor",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 342,
+   "start": "Industrial or Heavy Repair Servitor",
+   "profile": "Repair Servitor"
+  },
+  {
+   "title": "Bloodletter",
+   "group": "Daemons of Khorne",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 352,
+   "start": "Bloodletters",
+   "profile": "Bloodletters"
+  },
+  {
+   "title": "Daemonette",
+   "group": "Daemons of Slaanesh",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 352,
+   "start": "Daemonettes",
+   "profile": "Daemonettes"
+  },
+  {
+   "title": "Dispayre",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 353,
+   "start": "Dispayres",
+   "profile": "Dispayres"
+  },
+  {
+   "title": "Fury of Chaos",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 353,
+   "start": "Furies",
+   "profile": "Furies"
+  },
+  {
+   "title": "Horror of Tzeentch",
+   "group": "Daemons of Tzeentch",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 353,
+   "start": "Horrors",
+   "profile": "Horrors",
+   "stop": "PsYchNeueIN—the mara straIN"
+  },
+  {
+   "title": "Plaguebearer",
+   "group": "Daemons of Nurgle",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 355,
+   "start": "Plaguebearers",
+   "profile": "Plaguebearers"
+  },
+  {
+   "title": "Ashleen Thug",
+   "group": "Outlaws and renegades",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 390,
+   "start": "Ashleen Thugs",
+   "profile": "Ashleen Thugs"
+  },
+  {
+   "title": "Stern Hope Pilgrim",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 391,
+   "start": "Typical Stern Hope Pilgrim",
+   "profile": "Stern Hope Pilgrim"
+  },
+  {
+   "title": "Corrupted Hexalid",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 391,
+   "start": "Corrupted Hexalid",
+   "profile": "Corrupted Hexalid",
+   "stop": "Part Four: Faith Betrayed"
+  },
+  {
+   "title": "Ashleen Rider",
+   "group": "Outlaws and renegades",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 391,
+   "start": "Kos’ke’s Ashleen Riders",
+   "profile": "Kos’ke’s Ashleen Riders"
+  },
+  {
+   "title": "Dustdog",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 392,
+   "start": "Dustdog Mounts",
+   "profile": "Dustdog Mounts"
+  },
+  {
+   "title": "Fanatic Voicer",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 392,
+   "start": "Fanatic Voicer",
+   "profile": "Fanatic Voicer",
+   "stop": "Part Five: The Dancer",
+   "edit": [
+    [
+     "lasgun (35m; 100m;",
+     "lasgun (100m;"
+    ],
+    [
+     "–/–/;",
+     "–/–/—;"
+    ]
+   ]
+  },
+  {
+   "title": "Shale Crows",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 392,
+   "start": "The Shale Crows",
+   "profile": "Shale Crows",
+   "edit": [
+    [
+     "Swarm (Flock) Creature From Beyond.",
+     "Swarm (Flock), From Beyond."
+    ],
+    [
+     "† Swarm (Flock) Creature: Any",
+     "† Swarm: Any"
+    ]
+   ]
+  },
+  {
+   "title": "Hedrodal",
+   "group": "Daemons, unaligned",
+   "kind": "npc",
+   "book": "dh1-core-rulebook",
+   "page": 359,
+   "start": "HEDRODAL",
+   "profile": "Hedrodal",
+   "stop": "Introduction &"
+  },
+  {
+   "title": "Sebek the Purser",
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "book": "dh1-core-rulebook",
+   "page": 390,
+   "start": "Sebek the Purser",
+   "profile": "Sebek the Purser",
+   "stop": "Part Two: Planet Fall"
+  },
+  {
+   "title": "Kerred Smyk",
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "book": "dh1-core-rulebook",
+   "page": 390,
+   "start": "Kerred Smyk",
+   "profile": "Kerred Smyk"
+  },
+  {
+   "title": "Aristarchus the Seer",
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "book": "dh1-core-rulebook",
+   "page": 390,
+   "start": "Aristarchus the Seer",
+   "profile": "Aristarchus the Seer",
+   "stop": "Part Three The Black Cathedral"
+  },
+  {
+   "title": "Missionary-Abbot Orland Skae",
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "book": "dh1-core-rulebook",
+   "page": 390,
+   "start": "Missionary-Abbot Orland Skae",
+   "profile": "Missionary-Abbot Orland Skae"
+  },
+  {
+   "title": "Brother Lamark",
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "book": "dh1-core-rulebook",
+   "page": 391,
+   "start": "Brother Lamark",
+   "profile": "Brother Lamark",
+   "edit": [
+    [
+     "Pen 2) lasgun",
+     "Pen 2), lasgun"
+    ]
+   ]
+  },
+  {
+   "title": "Brother Severus",
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "book": "dh1-core-rulebook",
+   "page": 391,
+   "start": "Brother Severus",
+   "profile": "Brother Severus"
+  },
+  {
+   "title": "Warchief Kos’ke",
+   "group": "Outlaws and renegades",
+   "kind": "npc",
+   "book": "dh1-core-rulebook",
+   "page": 391,
+   "start": "Warchief Kos’ke",
+   "profile": "Warchief Kos’ke"
+  },
+  {
+   "title": "The Skae-Thing",
+   "group": "Daemons, unaligned",
+   "kind": "npc",
+   "book": "dh1-core-rulebook",
+   "page": 392,
+   "start": "The Skae-Thing",
+   "profile": "The Skae-Thing",
+   "last": 392,
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "edit": [
+    [
+     "‡ Seeing the Skae-thing causes",
+     "‡ Fear: Seeing the Skae-thing causes"
+    ]
+   ]
+  },
+  {
+   "title": "Esha Raine",
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "book": "dh1-core-rulebook",
+   "page": 392,
+   "start": "Esha Raine, the Death Singer",
+   "profile": "Esha Raine’s"
+  },
+  {
+   "title": "Brain Leaf",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 347,
+   "start": "Brain Leaf",
+   "profile": "Brain Leaf Plant Profile – Immature",
+   "stop": "Dusk Stalker",
+   "common": "All stages of growth",
+   "stages": [
+    [
+     "Immature",
+     "Brain Leaf Plant Profile – Immature"
+    ],
+    [
+     "Mature",
+     "Brain Leaf Plant Profile – Mature"
+    ],
+    [
+     "Ancient",
+     "Brain Leaf Plant Profile – Ancient"
+    ]
+   ],
+   "edit": [
+    [
+     "Recovering from Thralldom Should the leaf",
+     "#### Recovering from Thralldom\nShould the leaf"
+    ],
+    [
+     "Insanity Points. Threat Rating: Xenos Minoris.",
+     "Insanity Points."
+    ],
+    [
+     "victim becomes a Brain Leaf Thrall.",
+     "victim becomes a Brain Leaf Thrall. Threat Rating: Xenos Minoris."
+    ]
+   ]
+  },
+  {
+   "title": "Psychneuein",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 354,
+   "start": "PsYchNeueIN—the mara straIN",
+   "profile": "Larval Profile",
+   "stop": "Plaguebearers",
+   "stages": [
+    [
+     "Larval form",
+     "Larval Profile"
+    ],
+    [
+     "Adult (warp predator)",
+     "Adult Psychneuein Profile"
+    ]
+   ]
+  },
+  {
+   "title": "Daemonhost",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "book": "dh1-core-rulebook",
+   "page": 356,
+   "start": "Daemonhosts",
+   "profile": null,
+   "stop": ": Example Daemonhost",
+   "rating": "Malleus Extremis or Terminus"
   }
  ],
  "maxims": [

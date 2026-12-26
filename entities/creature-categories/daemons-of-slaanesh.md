@@ -7,6 +7,7 @@ updated: 2026-12-25
 lines: [dh1, dw]
 tags: [creature-category, line-dh1, line-dw]
 sources:
+  - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
   - "dw/dw-markofthexenos"
 ---
@@ -17,6 +18,6 @@ sources:
 
 ## Creatures
 
-- [Daemonette](../creatures/daemonette.md) (DW)
+- [Daemonette](../creatures/daemonette.md) (DH1, DW)
 - [Keeper of Secrets](../creatures/keeper-of-secrets.md) (DW)
 - [Ruination of Imperfect Beauty](../creatures/ruination-of-imperfect-beauty.md) (DH1)

@@ -4,9 +4,10 @@ slug: people-of-the-imperium
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [rt, dw]
-tags: [creature-category, line-rt, line-dw]
+lines: [dh1, rt, dw]
+tags: [creature-category, line-dh1, line-rt, line-dw]
 sources:
+  - "dh1/dh1-core-rulebook p337"
   - "rt/rt-corerulebook p371"
   - "dw/dw-corerulebook p375"
 ---
@@ -15,22 +16,55 @@ sources:
 
 ## Creatures
 
+- [Arbitrator](../creatures/arbitrator.md) (DH1)
+- [Astropath](../creatures/astropath.md) (DH1)
+- [Bounty Hunter](../creatures/bounty-hunter.md) (DH1)
 - [Chapter Serf](../creatures/chapter-serf.md) (DW)
+- [Citizen](../creatures/citizen.md) (DH1)
 - [Civilian](../creatures/civilian.md) (DW)
 - [Colonist](../creatures/colonist.md) (RT)
+- [Dissolute Noble](../creatures/dissolute-noble.md) (DH1)
+- [Enforcer (Opponent)](../creatures/enforcer-opponent.md) (DH1)
+- [Entertainer](../creatures/entertainer.md) (DH1)
 - [Free Trader Captain](../creatures/free-trader-captain.md) (RT)
+- [Furnace Worker](../creatures/furnace-worker.md) (DH1)
 - [Imperial Agent](../creatures/imperial-agent.md) (DW)
 - [Imperial Guard Field Officer](../creatures/imperial-guard-field-officer.md) (DW)
 - [Imperial Guard Senior Officer](../creatures/imperial-guard-senior-officer.md) (DW)
 - [Imperial Guardsman](../creatures/imperial-guardsman.md) (DW)
+- [Kill Squad Trooper](../creatures/kill-squad-trooper.md) (DH1)
+- [Merchant Magnate](../creatures/merchant-magnate.md) (DH1)
+- [Ministorum Preacher](../creatures/ministorum-preacher.md) (DH1)
 - [Navy Officer](../creatures/navy-officer.md) (RT)
 - [Oathsworn Bodyguard](../creatures/oathsworn-bodyguard.md) (RT)
+- [Rating](../creatures/rating.md) (DH1)
+- [Scribe](../creatures/scribe.md) (DH1)
+- [Slaughterman](../creatures/slaughterman.md) (DH1)
+- [Stern Hope Pilgrim](../creatures/stern-hope-pilgrim.md) (DH1)
+- [Tech Adept](../creatures/tech-adept.md) (DH1)
 
 ## Named characters
 
 - [Adept-Minoris Roge Halis](../npcs/adept-minoris-roge-halis.md) (DW)
+- [Aristarchus the Seer](../npcs/aristarchus-the-seer.md) (DH1)
+- [Brother Lamark](../npcs/brother-lamark.md) (DH1)
+- [Brother Severus](../npcs/brother-severus.md) (DH1)
 - [Commissar Falco Sander](../npcs/commissar-falco-sander.md) (DW)
+- [Esha Raine](../npcs/esha-raine.md) (DH1)
+- [Kerred Smyk](../npcs/kerred-smyk.md) (DH1)
 - [Magos Vyakai](../npcs/magos-vyakai.md) (DW)
+- [Missionary-Abbot Orland Skae](../npcs/missionary-abbot-orland-skae.md) (DH1)
+- [Sebek the Purser](../npcs/sebek-the-purser.md) (DH1)
+
+## Dark Heresy (1st ed.)
+
+### Dramatis Personae
+
+Most adversaries that Acolytes face are of the mundane sorts, being hardened thugs, twisted mutants, soldiers and political rivals. The following entries describe some common foes that the Player Characters are likely to encounter as they tear back the grim facade and stare deep into the abyss of corruption. Do note that weapons, armour and gear are typical for these characters, but are not necessarily consistent for all such characters. Modify an entry’s gear to suit your needs. Also note that in the instance of melee weapon Damage, SB has already been factored in.
+
+“What foes are we to meet in battle that we have not vanquished in the shadows of the human soul? What Daemons scram that have not cried to us from the dark places of the mind? What fear have we of death who know there is immortality in the great and noble deeds of men”
+
+_Source: DH1 Core Rulebook, p. 337_
 
 ## Rogue Trader
 

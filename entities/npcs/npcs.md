@@ -7,6 +7,7 @@ updated: 2026-12-25
 lines: [dh1, dw, rt]
 tags: [npc, index, line-dh1, line-dw, line-rt]
 sources:
+  - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
   - "dw/dw-corerulebook"
   - "dw/dw-markofthexenos"
@@ -83,6 +84,7 @@ About this group: [Outlaws and renegades](../creature-categories/outlaws-and-ren
 | [Hadarak Fel](hadarak-fel.md) | RT | — | 22 | 3/6/9/18 | RT Core Rulebook, p. 393 |
 | [Lady Ash](lady-ash.md) | RT | — | 19 | 3/6/9/18 | RT Core Rulebook, p. 393 |
 | [Pyrexia](pyrexia.md) | RT | — | 8 | 2/4/6/12 | RT Core Rulebook, p. 393 |
+| [Warchief Kos’ke](warchief-koske.md) | DH1 | — | 16 | 3/6/9/18 | DH1 Core Rulebook, p. 391 |
 
 ## People of the Imperium
 
@@ -93,3 +95,19 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Magos Vyakai](magos-vyakai.md) | DW | — | 11* | 3/6/9/18 | DW Core Rulebook, p. 392 |
 | [Adept-Minoris Roge Halis](adept-minoris-roge-halis.md) | DW | — | 8 | 3/6/9/18 | DW Core Rulebook, p. 392 |
 | [Commissar Falco Sander](commissar-falco-sander.md) | DW | — | 9 (when encountered) | 4/8/12/24 | DW Core Rulebook, p. 393 |
+| [Sebek the Purser](sebek-the-purser.md) | DH1 | — | 9 | 2/4/6/12 | DH1 Core Rulebook, p. 390 |
+| [Kerred Smyk](kerred-smyk.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 390 |
+| [Aristarchus the Seer](aristarchus-the-seer.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Core Rulebook, p. 390 |
+| [Missionary-Abbot Orland Skae](missionary-abbot-orland-skae.md) | DH1 | — | 12 | 2/4/8/16 | DH1 Core Rulebook, p. 390 |
+| [Brother Lamark](brother-lamark.md) | DH1 | — | 16 | 2/4/8/16 | DH1 Core Rulebook, p. 391 |
+| [Brother Severus](brother-severus.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Core Rulebook, p. 391 |
+| [Esha Raine](esha-raine.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Core Rulebook, p. 392 |
+
+## Daemons, unaligned
+
+About this group: [Daemons, unaligned](../creature-categories/daemons-unaligned.md)
+
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Hedrodal](hedrodal.md) | DH1 | Malleus Extremis | 30 | 1/2/3/6 | DH1 Core Rulebook, p. 359 |
+| [The Skae-Thing](the-skae-thing.md) | DH1 | — | 37 | 5/10/15/30 | DH1 Core Rulebook, p. 392 |

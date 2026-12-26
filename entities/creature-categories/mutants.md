@@ -15,6 +15,8 @@ sources:
 ## Creatures
 
 - [Hullghast](../creatures/hullghast.md) (DH1)
+- [Mutant](../creatures/mutant.md) (DH1)
+- [Mutant Abomination](../creatures/mutant-abomination.md) (DH1)
 - [Mutant Outcast](../creatures/mutant-outcast.md) (RT)
 - [Transfigured](../creatures/transfigured.md) (DH1)
 

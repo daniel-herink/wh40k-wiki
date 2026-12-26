@@ -15,7 +15,7 @@ LABELS = ["Psychic Powers", "Psy Rating", "Corruption Points", "Insanity Points"
           "Disorders", "Weapons", "Weapon", "Gear", "Threat Rating", "Retinue", "Magnitude", "Implants", "Disciplines", "Psychic Techniques", "Pyschic Techniques", "Equipment", "Important Skills"]
 BARE = ["Networked Machine Intelligence", "Stealth Field Generator", "Daemonic Presence", "Horde", "Biomorphs", "Mob Rule"]           # rules printed without a dagger
 MARK = r"(?:†+ ?)"
-FIELD = re.compile(rf"(?:^|(?<=\s)){MARK}*(?P<label>{'|'.join(LABELS)})(?: \((?:(?P<extra>Psy Rating \d+)|Machine)\))? ?: ?"
+FIELD = re.compile(rf"(?:^|(?<=\s)){MARK}*(?P<label>{'|'.join(LABELS)})(?: \((?:(?P<extra>Psy Rating \d+(?:; \w+)?|Telepathy|Primitive)|Machine)\))? ?: ?"
                    rf"|(?:^|(?<=\s)){MARK}+(?P<rule>(?!(?:{'|'.join(LABELS)}) ?:)[A-Z][^:†.;()]{{2,45}}): "
                    rf"|(?:^|(?<=[.)] )){MARK}*(?P<bare>{'|'.join(BARE)}): ")
 NOTE = re.compile(r"†+ ?(Includes? Strength (?:and Augmetic )?Bonus|See page [^.]*)\.?")
@@ -32,6 +32,7 @@ def parse(text):
     def note(m):
         notes.append(m[1] + ".")
         return " "
+    text = re.sub(r"[‡¥]", "†", text)                       # second and third footnote signs
     text = NOTE.sub(note, text)
     text = re.sub(r"Armour, Weapons (?:&|and) Gear: None\.?", "Armour: None. Weapons: None. Gear: None.", text)
     t = re.search(r"(?:^|\s)Traits ?: ?", text)

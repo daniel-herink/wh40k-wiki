@@ -19,9 +19,15 @@ sources:
 - [Apostate Cardinal](../creatures/apostate-cardinal.md) (DW)
 - [Assessor of the Black Tontine](../creatures/assessor-of-the-black-tontine.md) (DH1)
 - [Chaos Heretic](../creatures/chaos-heretic.md) (DW)
+- [Cult Fanatic](../creatures/cult-fanatic.md) (DH1)
+- [Cult Initiate](../creatures/cult-initiate.md) (DH1)
+- [Cult Magus](../creatures/cult-magus.md) (DH1)
+- [Fanatic Voicer](../creatures/fanatic-voicer.md) (DH1)
+- [Heretek](../creatures/heretek.md) (DH1)
 - [Pontifex Guard](../creatures/pontifex-guard.md) (DW)
 - [Renegade Militia](../creatures/renegade-militia.md) (DW)
 - [Warp Witch](../creatures/warp-witch.md) (RT)
+- [Witch](../creatures/witch.md) (DH1)
 
 ## Deathwatch
 

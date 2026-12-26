@@ -7,6 +7,7 @@ updated: 2026-12-25
 lines: [dh1, rt, dw]
 tags: [creature-category, line-dh1, line-rt, line-dw]
 sources:
+  - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
   - "dw/dw-corerulebook"
   - "rt/rt-corerulebook"
@@ -20,12 +21,25 @@ sources:
 ## Creatures
 
 - [Alley Reaper](../creatures/alley-reaper.md) (DH1)
+- [Astral Spectre](../creatures/astral-spectre.md) (DH1)
 - [Burning One](../creatures/burning-one.md) (DH1)
+- [Corrupted Hexalid](../creatures/corrupted-hexalid.md) (DH1)
 - [Daemon Prince](../creatures/daemon-prince.md) (DW)
+- [Daemonhost](../creatures/daemonhost.md) (DH1)
 - [Daemonic Ammunition](../creatures/daemonic-ammunition.md) (DH1)
+- [Dispayre](../creatures/dispayre.md) (DH1)
 - [Ebon Geist](../creatures/ebon-geist.md) (RT)
-- [Fury of Chaos](../creatures/fury-of-chaos.md) (RT)
+- [Fury of Chaos](../creatures/fury-of-chaos.md) (DH1, RT)
+- [Incarnate Lesser Daemon](../creatures/incarnate-lesser-daemon.md) (DH1)
 - [Lady of the Voids](../creatures/lady-of-the-voids.md) (DH1)
 - [Praedatoris of the Starry Order](../creatures/praedatoris-of-the-starry-order.md) (DH1)
+- [Psychneuein](../creatures/psychneuein.md) (DH1)
+- [Shale Crows](../creatures/shale-crows.md) (DH1)
 - [Skin Taker (Warp Daemon)](../creatures/skin-taker-warp-daemon.md) (DH1)
+- [Unclean Spirit](../creatures/unclean-spirit.md) (DH1)
 - [Veiled Deceit](../creatures/veiled-deceit.md) (RT)
+
+## Named characters
+
+- [Hedrodal](../npcs/hedrodal.md) (DH1)
+- [The Skae-Thing](../npcs/the-skae-thing.md) (DH1)

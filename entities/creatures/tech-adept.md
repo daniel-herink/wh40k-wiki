@@ -1,0 +1,50 @@
+---
+title: "Tech Adept"
+slug: tech-adept
+type: creature
+created: 2026-12-25
+updated: 2026-12-25
+lines: [dh1]
+tags: [creature, people-of-the-imperium, line-dh1]
+sources:
+  - "dh1/dh1-core-rulebook p346"
+---
+
+# Tech Adept
+
+**Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 25 | 25 | 30 | 30 | 30 | 40 | 35 | 35 | 20 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 12
+
+**Skills:** Awareness (Per), Chem-Use (Int), Common Lore (Tech) (Int), Drive (any one) (Ag), Logic (Int) +10, Pilot (any one) (Ag), Scholastic Lore (any one) (Int), Speak Language (Low Gothic) (Int), Secret Tongue (Techno-Cant) (Int) +10, Tech-Use (Int) +10
+
+**Talents:** [Binary Chatter](../talents/binary-chatter.md), [Chem Geld](../talents/chem-geld.md), [Electrical Succour](../talents/electrical-succour.md), [Energy Cache](../talents/energy-cache.md), [Gun Blessing](../talents/gun-blessing.md), [Luminen Charge](../talents/luminen-charge.md), [Meditation](../talents/meditation.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Power, Primitive), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, Plasma, SP)
+
+**Armour:** [Flak cloak](../armour/flak-armour.md#flak-cloak) (Head 3, Arms 3, Body 3, Legs 3)
+
+**Gear:** Mechanicus Implants (see page 27), Basic MIU interface and 1d5 other implants (see page 153), tools, respirator, dataslate, personal cogitator, 2 laspistol clips
+
+**Threat Rating:** Hereticus Minoris
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Chain axe](../weapons/chain-axe.md) | — | — | 1d10+7 R | 2 | — | — | Tearing |
+| [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
+
+_Source: DH1 Core Rulebook, p. 346_
+
+## Description
+
+The ancient priesthood of Mars, the Adeptus Mechanicus are the only sanctioned repositories of scientific thought and technological lore in the Imperium. Steeped in arcane ritual and labyrinthine dogma, to them their arts are a divine mystery of their incarnation of the Emperor—the Omnissiah, and to them all things technological are sacred.
+
+These are fully initiated acolytes of the Cult Mechanicus and form the bulk of its ordained priesthood.
+
+_Source: DH1 Core Rulebook, p. 346_

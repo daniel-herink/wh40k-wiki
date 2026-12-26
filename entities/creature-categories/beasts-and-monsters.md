@@ -7,6 +7,8 @@ updated: 2026-12-25
 lines: [dh1, rt, dw]
 tags: [creature-category, line-dh1, line-rt, line-dw]
 sources:
+  - "dh1/dh1-core-rulebook p347"
+  - "dh1/dh1-core-rulebook p350"
   - "dh1/dh1-creatures-anathema p39"
   - "dh1/dh1-creatures-anathema p51"
   - "rt/rt-thekoronusbestiary p7"
@@ -21,26 +23,37 @@ sources:
 ## Creatures
 
 - [Ambull](../creatures/ambull.md) (DH1)
+- [Beast of Burden](../creatures/beast-of-burden.md) (DH1)
+- [Brain Leaf](../creatures/brain-leaf.md) (DH1)
 - [Clawed Fiend](../creatures/clawed-fiend.md) (RT)
 - [Creeping Stalker](../creatures/creeping-stalker.md) (RT)
 - [Crotalid](../creatures/crotalid.md) (DW)
 - [Cruorian War Beast](../creatures/cruorian-war-beast.md) (DH1)
 - [Diablodon](../creatures/diablodon.md) (DW)
+- [Dusk Stalker](../creatures/dusk-stalker.md) (DH1)
+- [Dustdog](../creatures/dustdog.md) (DH1)
 - [Fenksworld Pit Thing](../creatures/fenksworld-pit-thing.md) (DH1)
+- [Ferocious Creature](../creatures/ferocious-creature.md) (DH1)
+- [Flying Creature](../creatures/flying-creature.md) (DH1)
 - [Gloomhaunt](../creatures/gloomhaunt.md) (DH1)
+- [Grox](../creatures/grox.md) (DH1)
 - [Khymera](../creatures/khymera.md) (RT)
 - [Killian’s Bane](../creatures/killians-bane.md) (RT)
 - [Maw-fluke](../creatures/maw-fluke.md) (DH1)
 - [Medusae](../creatures/medusae.md) (RT)
 - [Mukaali](../creatures/mukaali.md) (RT)
+- [Nightwing](../creatures/nightwing.md) (DH1)
 - [Osedex](../creatures/osedex.md) (DH1)
 - [Phyrr Cat](../creatures/phyrr-cat.md) (DH1)
 - [Razorwing](../creatures/razorwing.md) (RT)
 - [Ripper Whip](../creatures/ripper-whip.md) (DH1)
+- [Sabre-Wolf](../creatures/sabre-wolf.md) (DH1)
 - [Sand Tiger](../creatures/sand-tiger.md) (RT)
+- [Saurian Carnosaur](../creatures/saurian-carnosaur.md) (DH1)
 - [Shadowkith](../creatures/shadowkith.md) (RT)
 - [Sinophian Bore Worm](../creatures/sinophian-bore-worm.md) (DH1)
 - [Skin Taker (Mantid Beast)](../creatures/skin-taker-mantid-beast.md) (DH1)
+- [Slithering Creature](../creatures/slithering-creature.md) (DH1)
 - [Species x-10198.rk](../creatures/species-x-10198-rk.md) (RT)
 - [Stenchbeast](../creatures/stenchbeast.md) (DH1)
 - [Terrorax](../creatures/terrorax.md) (RT)
@@ -49,9 +62,24 @@ sources:
 - [Ur-Ghul](../creatures/ur-ghul.md) (RT)
 - [Void Kraken](../creatures/void-kraken.md) (RT)
 - [Vore-Weapon](../creatures/vore-weapon.md) (DH1)
+- [Walking Creature](../creatures/walking-creature.md) (DH1)
 - [Xothic Blood Locust Swarm](../creatures/xothic-blood-locust-swarm.md) (DH1)
 
 ## Dark Heresy (1st ed.)
+
+### The Bestial & the Alien
+
+Being an account of xenos, crude beasts and other inhuman horrors that trouble the sector.
+
+_Source: DH1 Core Rulebook, p. 347_
+
+### Animals & Vermin
+
+The following entries can be used for various ordinary creatures the Acolytes might encounter.
+
+“Contact with alien races always renews ones faith in humanity. It is my belief that foreign travel narrows the mind wonderfully”
+
+_Source: DH1 Core Rulebook, p. 350_
 
 ### Death Worlds
 

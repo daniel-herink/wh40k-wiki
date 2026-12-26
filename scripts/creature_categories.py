@@ -109,7 +109,7 @@ def pages(root, out, books, load_book, meta, by_title, maxims, drops, tools):
                 shown = meta[b]["line"]
                 text += [f"## {lines_names[shown]}", ""]
             own = name_case(s["start"].upper()) if re.search(r"[a-z][A-Z]", s["start"]) or s["start"].isupper() else s["start"]
-            own = re.sub(r"(?i)^chapter [ivx]+: ", "", own)
+            own = s.get("title") or re.sub(r"(?i)^chapter [ivx]+: ", "", own)
             text += [f"### {own[0].upper() + own[1:]}", ""]
             for h, ps in parts:
                 text += ([f"#### {h}", ""] if h else []) + spaced([y for x in ps for y in re.split(r"(?<=[”.]) (?=[–—][A-Z])", x)])

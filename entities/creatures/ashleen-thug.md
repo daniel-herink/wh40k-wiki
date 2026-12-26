@@ -1,0 +1,39 @@
+---
+title: "Ashleen Thug"
+slug: ashleen-thug
+type: creature
+created: 2026-12-25
+updated: 2026-12-25
+lines: [dh1]
+tags: [creature, outlaws-and-renegades, line-dh1]
+sources:
+  - "dh1/dh1-core-rulebook p390"
+---
+
+# Ashleen Thug
+
+**Group:** [Outlaws and renegades](../creature-categories/outlaws-and-renegades.md)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 28 | 28 | 35 | 35 | 30 | 18 | 27 | 25 | 30 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 10
+
+**Skills:** Awareness (Per), Carouse (T), Dodge (Ag), Deceive (Fel), Intimidate (S), Speak Language (Low Gothic) (Int), Survival (Int)
+
+**Talents:** [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pistol Training](../talents/pistol-training.md) (SP)
+
+**Gear:** Scavenged clothing, face dye, 1d10 spare stub rounds
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Club](../weapons/club.md) | — | — | 1d10+3 I | — | — | — | Primitive |
+| [knife](../weapons/knife.md) | 1m | — | 1d5+3 R | — | — | — | Primitive |
+| [stub revolver](../weapons/stub-revolver.md) | 30m | S/3/– | 1d10+3 I | — | 6 | Full | Reliable |
+
+_Source: DH1 Core Rulebook, p. 390_

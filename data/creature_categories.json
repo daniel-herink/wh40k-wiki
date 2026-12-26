@@ -1,5 +1,5 @@
 {
- "_comment": "General text about whole groups of creatures, for scripts/creature_categories.py. Every group of the creature entries gets a page, also without text. covers = groups that belong under this page. sections: heading on that page of the book, up to stop (a heading) or the end of page last. moves = [book, page, paragraph, heading it belongs under]: text the layout put behind a box. edits = [book, page, text, new text], a line break sets a paragraph apart. order = [book, page, paragraph, paragraph it follows]. apart = [book, page, paragraph] that starts anew although the one before has no full stop.",
+ "_comment": "General text about whole groups of creatures, for scripts/creature_categories.py. Every group of the creature entries gets a page, also without text. covers = groups that belong under this page. sections: heading on that page of the book, up to stop (a heading) or the end of page last. moves = [book, page, paragraph, heading it belongs under]: text the layout put behind a box. edits = [book, page, text, new text], a line break sets a paragraph apart. order = [book, page, paragraph, paragraph it follows]. apart = [book, page, paragraph] that starts anew although the one before has no full stop. title = name of the section where the heading is damaged.",
  "categories": {
   "Xenos": {
    "covers": [
@@ -51,6 +51,13 @@
     "Heretics and cultists"
    ],
    "sections": [
+    {
+     "book": "dh1-core-rulebook",
+     "page": 351,
+     "start": "FrRoOmM BEeYyOoNnDd F B B",
+     "title": "From Beyond",
+     "stop": "Astral Spectre"
+    },
     {
      "book": "dh1-creatures-anathema",
      "page": 109,
@@ -117,6 +124,19 @@
   },
   "Beasts and monsters": {
    "sections": [
+    {
+     "book": "dh1-core-rulebook",
+     "page": 347,
+     "start": "& The Alien",
+     "title": "The Bestial & the Alien",
+     "stop": "Brain Leaf"
+    },
+    {
+     "book": "dh1-core-rulebook",
+     "page": 350,
+     "start": "Animals & Vermin",
+     "stop": "Beast of Burden"
+    },
     {
      "book": "dh1-creatures-anathema",
      "page": 39,
@@ -302,6 +322,13 @@
   },
   "People of the Imperium": {
    "sections": [
+    {
+     "book": "dh1-core-rulebook",
+     "page": 337,
+     "start": "Persona",
+     "title": "Dramatis Personae",
+     "stop": "Arbitrator"
+    },
     {
      "book": "rt-corerulebook",
      "page": 371,

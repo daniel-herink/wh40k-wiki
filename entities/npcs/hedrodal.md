@@ -1,0 +1,49 @@
+---
+title: "Hedrodal"
+slug: hedrodal
+type: npc
+created: 2026-12-25
+updated: 2026-12-25
+lines: [dh1]
+tags: [npc, daemons-unaligned, line-dh1]
+sources:
+  - "dh1/dh1-core-rulebook p359"
+---
+
+# Hedrodal
+
+**Group:** [Daemons, unaligned](../creature-categories/daemons-unaligned.md)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 28 | 28 | 45 | 44 | 12 | 85 | 65 | 79 | 13 |
+
+**Movement:** 1/2/3/6
+
+**Wounds:** 30
+
+**Skills:** Awareness (Per) +10, Deceive (Fel) +20, Forbidden Lore (Daemonology, Heresy, Warp, plus any others you like) (Int) +20, Psyniscience (Per) +20, Secret Tongue (Daemonic) (Int) +20, Speak Language (all) (Int) +20
+
+**Talents:** None
+
+**Traits:** [Daemonic](../traits/daemonic.md) (TB 8), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 4, [Flyer](../traits/flyer.md) 1, [From Beyond](../traits/from-beyond.md), [Natural Weapon](../traits/natural-weapons.md) (Claws or Fangs), [Unnatural Strength](../traits/unnatural-characteristic.md) (×2)
+
+**Psychic Powers:** (Psy Rating 5) All Minor Psychic Powers, plus Blinding Flash, Call Flame, Holocaust, Regenerate, Telekinesis.
+
+**Threat Rating:** Malleus Extremis
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Claws and Fangs | 1d10+8 R | — | Primitive |
+
+_Source: DH1 Core Rulebook, p. 359_
+
+## Description
+
+### Twice-bound Daemonhost
+
+Created by the false prophets of the Pilgrims of Hayte using the unwilling body of the fallen Interrogator Cripon, Hedrodal is a foul thing. A long purple snaketongue flicks from between its grinning teeth, glowing eyes burn with an icy light and its chain-crossed flesh is covered in rolling eyes and glistening boils. Everywhere Hedrodal passes there is the sound of nameless things scuttling, and lurking shadows of horrible visage can be seen inhabiting the darkness around it.
+
+_Source: DH1 Core Rulebook, p. 359_

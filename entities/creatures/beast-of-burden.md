@@ -1,0 +1,45 @@
+---
+title: "Beast of Burden"
+slug: beast-of-burden
+type: creature
+created: 2026-12-25
+updated: 2026-12-25
+lines: [dh1]
+tags: [creature, beasts-and-monsters, line-dh1]
+sources:
+  - "dh1/dh1-core-rulebook p350"
+---
+
+# Beast of Burden
+
+**Group:** [Beasts and monsters](../creature-categories/beasts-and-monsters.md)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 25 | — | 50 | 40 | 30 | 10 | 33 | 10 | — |
+
+**Movement:** 6/12/18/36
+
+**Wounds:** 15
+
+**Skills:** Awareness (Per)
+
+**Talents:** None
+
+**Traits:** [Bestial](../traits/bestial.md), [Natural Weapon](../traits/natural-weapons.md), [Quadruped](../traits/quadruped.md), [Sturdy](../traits/sturdy.md)
+
+**Weapons:** Bite or hoof
+
+| Weapon | Damage | Pen |
+|---|---|---|
+| Bite or hoof | 1d10+6 R or I | — |
+
+_Source: DH1 Core Rulebook, p. 350_
+
+## Description
+
+Beasts of burden are mostly harmless herbivores and represent any kind of riding beast, horse or horse-like creature.
+
+_Source: DH1 Core Rulebook, p. 350_

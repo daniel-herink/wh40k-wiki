@@ -4,9 +4,10 @@ slug: bloodletter
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dw]
-tags: [creature, daemons-of-khorne, line-dw]
+lines: [dh1, dw]
+tags: [creature, daemons-of-khorne, line-dh1, line-dw]
 sources:
+  - "dh1/dh1-core-rulebook p352"
   - "dw/dw-markofthexenos p110"
 ---
 
@@ -14,7 +15,57 @@ sources:
 
 **Group:** [Daemons of Khorne](../creature-categories/daemons-of-khorne.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 55 | 25 | 55 | 40 | 30 | 30 | 45 | 40 | 10 | 15 | 3/6/9/18 | Bronze plate (Head 6, Arms 6, Body 6, Legs 6) | Malleus Majoris |
+| DW | 55 | 30 | 45 (8) | 45 (8) | 40 | 30 | 30 | 30 | 10 | 25 | 4/8/12/24 | — | Elite |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.)
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 55 | 25 | 55 | 40 | 30 | 30 | 45 | 40 | 10 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 15
+
+**Skills:** Awareness (Per), Psyniscience (Per), Speak Language (any one) (Int)
+
+**Talents:** [Frenzy](../talents/frenzy.md), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Daemonic](../traits/daemonic.md) (TB 8), [Dark Sight](../traits/dark-sight.md), Daemonic Presence, [Fear](../traits/fear.md) 3, [From Beyond](../traits/from-beyond.md), [Natural Armour](../traits/natural-armour.md) 6, [Natural Weapon](../traits/natural-weapons.md) (Teeth or Claws), [Warp Instability](../traits/warp-instability.md)
+
+**Armour:** Bronze plate (Head 6, Arms 6, Body 6, Legs 6)
+
+**Threat Rating:** Malleus Majoris
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Great axe | 2d10+5 R | 4 | Unwieldy |
+| Claws and teeth | 1d10+5 R | — | Primitive, Tearing, Warp |
+
+#### Special rules
+
+**Daemonic Presence:** All creatures within 20 metres take a –10 penalty to Willpower Tests.
+
+_Source: DH1 Core Rulebook, p. 352_
+
+### Description
+
+Horned and bloody, these Daemon-warriors serve Khorne, the Chaos power of murder and slaughter. They exist only to kill and often materialise clad in bronze armour and wielding vicious hell-forged blades.
+
+_Source: DH1 Core Rulebook, p. 352_
+
+## Deathwatch
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -37,7 +88,7 @@ sources:
 | [Hellblades](../weapons/hellblade.md) | 1d10+12 R | — | Balanced, Warp Weapon |
 | Claws | 1d10+10 R | 2 | — |
 
-### Special rules
+#### Special rules
 
 **Daemonic Presence:** All enemies within 10 metres of a Bloodletter suffer a –10 penalty to Willpower Tests in the area.
 
@@ -45,7 +96,7 @@ sources:
 
 _Source: DW Mark of the Xenos, p. 110_
 
-## Description
+### Description
 
 The Lesser Daemons of Khorne are known as Bloodletters, and it is they who form the core of Khorne’s vast battle forces. Bloodletters are amongst the deadliest warriors in the galaxy, possessing immense strength in their sinewy limbs and savage in the ferocity of their brutal charge into battle. Their skin is the colour of blood, and the coppery scent of gore surrounds them like a shroud. Bloodletters are uncommonly disciplined daemons, able to form complex formations on the battlefield and manoeuvre for the best advantage. Such formations do not last once the Bloodletters engage the foe, however, as the daemons are too focused on competing for Khorne’s glory in the brutal frenzy of combat.
 

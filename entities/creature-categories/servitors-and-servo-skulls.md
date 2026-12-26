@@ -4,9 +4,10 @@ slug: servitors-and-servo-skulls
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [rt, dw]
-tags: [creature-category, line-rt, line-dw]
+lines: [dh1, rt, dw]
+tags: [creature-category, line-dh1, line-rt, line-dw]
 sources:
+  - "dh1/dh1-core-rulebook"
   - "dw/dw-corerulebook"
   - "rt/rt-corerulebook"
 ---
@@ -16,8 +17,11 @@ sources:
 ## Creatures
 
 - [Battle Servitor](../creatures/battle-servitor.md) (RT, DW)
+- [Combat Servitor](../creatures/combat-servitor.md) (DH1)
 - [Grapplehawk](../creatures/grapplehawk.md) (RT)
+- [Gun Servitor](../creatures/gun-servitor.md) (DH1)
 - [Industrial/Mining Servitor](../creatures/industrial-mining-servitor.md) (DW)
 - [Monotask Servitor](../creatures/monotask-servitor.md) (DW)
-- [Servitor Drone](../creatures/servitor-drone.md) (RT)
+- [Repair Servitor](../creatures/repair-servitor.md) (DH1)
+- [Servitor Drone](../creatures/servitor-drone.md) (DH1, RT)
 - [Servo-skull](../creatures/servo-skull.md) (RT, DW)

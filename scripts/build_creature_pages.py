@@ -49,6 +49,82 @@ def book_names(x):
     return x
 
 
+TABLE = "Table data "                                        # a table kept as one paragraph until the page is written
+
+
+def table_lines(x):
+    head, *body = json.loads(x[len(TABLE):-1])
+    return ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)] + ["| " + " | ".join(r) + " |" for r in body]
+
+
+def dh1_core_rows(rows):
+    """Dark Heresy core rulebook: numbers on the line of the characteristics, picture captions between the paragraphs."""
+    out = []
+    plain = lambda x: re.sub(r"^the|s$", "", key(re.sub(r"(?i) profile$", "", x)))                                 # noqa: E731
+    at_ = lambda a, page, inside="": next(n for n, (p, x) in enumerate(rows) if p == page and x.startswith(a) and inside in x)      # noqa: E731
+    # p. 343: the Preacher's characteristics stand inside the Merchant Magnate, the end of his description too
+    at = lambda a: next(n for n, (p, x) in enumerate(rows) if p == 343 and x.startswith(a))                        # noqa: E731
+    head, stat, end = at("#### Ministorum Preacher Profile"), at("#### WS BS S T Ag Int Per WP Fel 20 20"), at("make up the body")
+    moved = [rows[end], rows[head], (343, rows[stat][1].removesuffix(" Merchant Magnate Profile"))]
+    rows = [(343, "#### Merchant Magnate Profile") if n == stat else r for n, r in enumerate(rows) if n not in (head, end)]
+    k = at("To countless billions") + 1
+    rows[k:k] = moved
+    # p. 347: changes to a victim's characteristics, not a profile
+    k = next(n for n, (p, x) in enumerate(rows) if p == 347 and x.startswith("### WS BS") and "-10" in x)
+    names_, nums = "WS BS S T Ag Int Per WP Fel".split(), rows[k][1].split()[-9:]
+    rows[k] = (347, ", ".join(f"{a} {b.replace('-', '–') if b != '–' else '—'}" for a, b in zip(names_, nums)) + ".")
+    # p. 341: the Heretek's profile is set line by line
+    a = at_("Movement", 341, "Chem-Use (Int),")
+    z = next(n for n in range(a, len(rows)) if "Threat Rating" in rows[n][1])
+    rows[a:z + 1] = [(341, " ".join(x for _, x in rows[a:z + 1]))]
+    # p. 339 and 350: sayings set in the middle of a page; they go to the introductions
+    for page, first, end_, before in ((339, "“What foes are we", "the great and noble", (337, "#### Arbitrator")), (350, "“Contact with alien", "mind wonderfully", (350, "#### Beast of Burden"))):
+        a, z = at_(first, page), at_(end_, page)
+        quote = " ".join(x for _, x in rows[a:z + 1])
+        del rows[a:z + 1]
+        rows.insert(next(n for n, r in enumerate(rows) if r == before), (before[0], quote))
+    # p. 356-358: the Daemonhost generator
+    new = []
+    for p, x in rows:
+        if 356 <= p <= 358:
+            if m := re.match(r"(?:#+ )?Table (12-[5-8]): (.*)$", x):
+                x = f"#### {m[2]} (Table {m[1]})"
+            elif re.match(r"Roll (?:Effect|Result) ", x):
+                cells = re.split(r" ?(\d\d–\d\d) ", x)
+                x = TABLE + json.dumps([["Roll", cells[0].removeprefix("Roll ")]] + [list(c) for c in zip(cells[1::2], cells[2::2])], ensure_ascii=False) + "."
+            elif x.startswith("Characteristics Unbound"):
+                x = x.removeprefix("Characteristics Unbound Once-Bound Twice-Bound Thrice-Bound ")
+                found = re.findall(r"([A-Z][A-Za-z ]+?(?: \([A-Za-z]+\))?) ((?:\d\S* ?){4})", x)
+                x = TABLE + json.dumps([["Characteristics", "Unbound", "Once-Bound", "Twice-Bound", "Thrice-Bound"]] + [[n, *v.split()] for n, v in found], ensure_ascii=False) + "."
+            elif x.startswith("The Method Creating"):
+                new.append((p, "#### The Method"))
+                x = x.removeprefix("The Method ")
+            elif x.startswith("Stage One: Roll"):
+                new += [(p, "- " + y.replace(":Gen", ": Gen")) for y in re.split(r" (?=Stage \w+:)", x)]
+                continue
+            elif x.startswith("Stage Six:"):
+                new.append((p, "#### Stage Six: Skills, Talents and Traits"))
+                x = x.removeprefix("Stage Six: Skills, Talents and Traits ")
+        new.append((p, x))
+    # chapter headings are in the text twice: "Animals & Vermin", "ANIMALS & VERMIN"
+    rows = [r for n, r in enumerate(new) if not (n and r[1].startswith("## ") and new[n - 1][1].startswith("## ") and key(r[1]) == key(new[n - 1][1]))]
+    # p. 392: the numbers of the Skae-Thing are out of order in the text; these are read from the page
+    rows = [(p, x.replace("48 20 50 58 53 50 60 55 53", "48 20 55 53 50 58 53 50 60")) if p == 392 else (p, x) for p, x in rows]
+    heads = {(p, plain(x)) for p, x in rows if x.startswith("#") and not re.search(r"(?i) profile$", x)}
+    for n, (p, x) in enumerate(rows):
+        if m := re.match(r"(#+ WS BS S T Ag Int Per WP Fel) (.+)$", x):
+            out += [(p, m[1]), (p, m[2])]
+        elif re.fullmatch(r"(\(\d+\) ?)+", x) and out:
+            out[-1] = (p, x.strip() + " " + out[-1][1])
+        elif not x.startswith("#") and len(x) < 40 and any((q, plain(x)) in heads for q in (p - 1, p, p + 1)):
+            continue
+        elif not x.startswith("#") and len(x) < 40 and n + 1 < len(rows) and re.search(r"(?i) profile$", rows[n + 1][1]) and plain(x) == plain(rows[n + 1][1]):
+            out.append((p, "#### " + x))
+        else:
+            out.append((p, x))
+    return out
+
+
 def headings_apart(x):
     """Mark of the Xenos: small-capital headings ("shaManIC powers (traIt)") stuck to the end of the paragraph before."""
     m = RUN_ON.search(x)
@@ -145,6 +221,8 @@ def weapon_choice(text, link):
         return new if new == old else [f"**Weapons:** {plain.rstrip('. ')}", ""] + new           # the number carried stands in the list only
     rows = []
     for x in weapon_block(text, link, one_table=True):
+        if x.startswith("| Varies |"):
+            continue
         x = COUNT.sub("| ", x)
         cell = x.split(" | ")[0].removeprefix("| ")
         if x.startswith("| ") and not cell.startswith("or, "):
@@ -165,8 +243,8 @@ def weapon_block(text, link, one_table=False):
             rows.clear()
     text = re.sub(r"(?<=\w), \((?=\d+m)", " (", text.strip())                             # "Lasgun, (100m; ..."
     while text:
-        m = re.match(r"([A-Z][^.()]*(?:\([^()]*\)[^.()]*)*?(?: weapons?| options)?): (?=[A-Z])", text)
-        if m and re.search(r"\b(?:may|can)\b", m[1]):              # "He may also take one of the following ranged weapons:"
+        m = re.match(r"([A-Z][^.()]*(?:\([^()]*\)[^.()]*)*?(?: weapons?| options)?): (?=[A-Za-z])", text)
+        if m and re.search(r"\b(?:may|can|following weapons)\b", m[1]):              # "He may also take one of the following ranged weapons:"
             if not one_table:
                 flush()
                 out.extend([m[1] + ":", ""])
@@ -225,6 +303,10 @@ def main() -> int:
     more = json.loads((ROOT / "data/creature_entries.json").read_text())
     maxims = {key(x) for x in more["maxims"]}
     raw_notes = json.loads((ROOT / "data/ow_notes.json").read_text())
+    def load_rows(b):
+        rows = load(args.raw_dir, meta[b])
+        return dh1_core_rows(rows) if b == "dh1-core-rulebook" else rows
+
     notes = {(n["book"], n["page"]): n["text"] for n in raw_notes}
     drops = {(n["book"], n["page"], d) for n in raw_notes for d in n["drop"]}
     today, folder, books, pages, review = dt.date.today().isoformat(), args.out / FOLDER, {}, {}, []
@@ -331,7 +413,7 @@ def main() -> int:
     for e in every:
         b = e["book"]
         if b not in books:
-            books[b] = load(args.raw_dir, meta[b])
+            books[b] = load_rows(b)
         P, name = books[b], e["name"]
         head = lambda text, a: next((n for n, (p, x) in enumerate(P) if n >= a and x.startswith("#") and key(x) == key(text)), None)      # noqa: E731
         i = head(e.get("start", name), next(n for n, (p, _) in enumerate(P) if p == e["page"]))
@@ -449,15 +531,22 @@ def main() -> int:
         stats = [n for n, (_, x) in enumerate(rows) if STAT.match(x)]
         plain = lambda x: key(re.sub(r"(?i)\s*(\([^)]*\))?\s*profile$|\s*\([^)]*\)$", "", x))                       # noqa: E731
         mine = next(n for n in stats if plain(rows[n - 1][1]) == plain(e["profile"])) if e["profile"] else None
+        seen_sizes = []
         text_rows, rules, prof, at = [], [], [], rows[mine][0] if e["profile"] else e["page"]
         if not e["profile"]:                                 # a creature that uses the profile of another, such as the Bruul Parasite
-            sizes[e["name"]], e["row"], e["threat"] = ("—", "—"), ["—"] * 12, e.get("tier", "—").removesuffix("s")
+            sizes[e["name"]], e["row"], e["threat"] = ("—", "—"), ["—"] * 12, e.get("rating") or e.get("tier", "—").removesuffix("s")
         cut_ = [n - 1 for n in stats] + [len(rows)]
         text_rows += rows[:cut_[0]]
         for k, n in enumerate(stats):
             block = rows[n + 2:cut_[k + 1]]
+            stage = next((x for x in e.get("stages", []) if key(x[1]) == key(rows[n - 1][1])), None)
+            if stage:                                        # several profiles of one creature: a stage ends at the next heading
+                z = next((m for m, r in enumerate(block) if r[1].startswith("#")), len(block))
+                block, after = block[:z], block[z:]
             t, rest = assemble(block, line)
-            if n != mine:                                    # another creature of the same section: only its general text stays
+            if stage:
+                rest += after
+            if n != mine and not stage:                                    # another creature of the same section: only its general text stays
                 own_part = False
                 for r in rest:
                     if r[1].startswith("#"):
@@ -466,7 +555,7 @@ def main() -> int:
                         text_rows.append(r)
                 continue
             f, own, foot, pre = parse(t)
-            if pre or {"Movement", "Wounds", "Skills"} - set(f):
+            if pre or {"Movement", "Wounds", *([] if stage else ["Skills"])} - set(f):
                 raise SystemExit(f"{where}: fields not read: {list(f)} {pre[:60]!r}")
             for h in ("Talents", "Traits"):                  # "(x2) Unnatural Toughness": the comma is missing in the book
                 if h in f:
@@ -475,9 +564,17 @@ def main() -> int:
             raised, vals = [int(x) for x in re.findall(r"\d+", raised)], vals.split()
             if len(vals) != 9:
                 raise SystemExit(f"{where}: characteristics not read: {vals}")
-            prof, _ = render(e, raised, vals, f, [("", a, v) for a, v in own], where)
-            prof += [y for x in foot for y in (f"_{x}_", "")]
-            rules = [[a, v] for a, v in own]
+            one, _ = render(e, raised, vals, f, [("", a, v) for a, v in own], where)
+            one += [y for x in foot for y in (f"_{x}_", "")]
+            if stage:
+                seen_sizes.append(sizes[e["name"]])
+                sizes[e["name"]] = tuple(" / ".join(dict.fromkeys(x.rstrip(".") for x in xs)) for xs in zip(*seen_sizes))
+                common = next((m for m, y in enumerate(one) if y.startswith("**") and not re.match(r"\*\*(Movement|Wounds)", y)), None)
+                if e.get("common") and common:
+                    one[common:common] = [f"### {e['common']}", ""]
+                one = [f"### {stage[0]}", ""] + one
+            prof += one
+            rules += [[a, v] for a, v in own]
             text_rows += rest
         for p, head in e.get("also", []):                    # a section about this creature printed elsewhere in the book
             k = next(n for n, (q, x) in enumerate(P) if q == p and x.startswith("#") and key(x) == key(head))
@@ -546,7 +643,7 @@ def main() -> int:
         r["kind"] = "creature"
     for e in more["creatures"]:
         if e["book"] not in books:
-            books[e["book"]] = load(args.raw_dir, meta[e["book"]])
+            books[e["book"]] = load_rows(e["book"])
     for b, p, a, after in more["moves"]:                     # the end of a sentence that the layout put into another section
         P = books[b]
         here, there = p if isinstance(p, list) else (p, p)
@@ -571,6 +668,7 @@ def main() -> int:
         used = [p for p in range(e["page"], last + 1) if (b, p) in notes]
         for p in used:
             text += [f"### Note printed on p. {p}", ""] + [y for x in notes[b, p] for y in ("> " + x, ">")][:-1] + [""]
+        text = [z for y in text for z in (table_lines(y) if y.startswith(TABLE) else [y])]
         e.update(slug=slugify(e["title"]), first=e["page"], last=last, at=at, body_prof=prof, body_rules=rules, body_text=text)
         done.append(e)
 
@@ -600,6 +698,9 @@ def main() -> int:
         for x in es:
             deep = "#" if len(es) > 1 else ""
             sub = lambda ls: [re.sub(r"^(?=###+ )", deep, y) for y in ls]                                           # noqa: E731
+            if not x["body_prof"] and not x["body_rules"]:   # text only, such as the Daemonhost generator
+                out += ([f"## {LINE_NAMES[meta[x['book']]['line']]}", ""] if deep else []) + sub(x["body_text"]) + [cite(x["book"], x["first"], x["last"]), ""]
+                continue
             out += ([f"## {LINE_NAMES[meta[x['book']]['line']]}", ""] if deep else []) + [f"{deep}## {'Profile' if x['body_prof'] else 'Rules'}", ""] + x["body_prof"]
             if x["body_rules"]:
                 out += sub(["### Special rules", ""]) + x["body_rules"]
@@ -622,7 +723,7 @@ def main() -> int:
 
     def load_book(b):
         if b not in books:
-            books[b] = load(args.raw_dir, meta[b])
+            books[b] = load_rows(b)
         return [(p, y) for p, x in books[b] for y in (headings_apart(book_names(x)) if b == "dw-markofthexenos" else [x])]
 
     ours = (folder, args.out / "npcs", args.out / creature_categories.FOLDER)

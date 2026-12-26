@@ -7,6 +7,7 @@ updated: 2026-12-25
 lines: [dh1, dw, rt]
 tags: [creature, index, line-dh1, line-dw, line-rt]
 sources:
+  - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
   - "dw/dw-corerulebook"
   - "dw/dw-markofthexenos"
@@ -54,6 +55,18 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | [Xothic Blood Locust Swarm](xothic-blood-locust-swarm.md) | DH1 | Xenos Majoris | 60 | 4/8/12/24 | DH1 Creatures Anathema, p. 73 |
 | [Crotalid](crotalid.md) | DW | Troop | 20 | 4/8/12/24 | DW Mark of the Xenos, p. 68 |
 | [Diablodon](diablodon.md) | DW | Elite | 75 | 6/12/18/36 | DW Mark of the Xenos, p. 70 |
+| [Dusk Stalker](dusk-stalker.md) | DH1 | Obscuro Majoris | 20 | 5/10/15/30 | DH1 Core Rulebook, p. 348 |
+| [Grox](grox.md) | DH1 | Xenos Minima | 22 | 4/8/12/24 | DH1 Core Rulebook, p. 348 |
+| [Nightwing](nightwing.md) | DH1 | Xenos Minima | 5 | 3/6/9/18 | DH1 Core Rulebook, p. 349 |
+| [Sabre-Wolf](sabre-wolf.md) | DH1 | Xenos Minoris | 18 | 8/16/24/48 | DH1 Core Rulebook, p. 349 |
+| [Saurian Carnosaur](saurian-carnosaur.md) | DH1 | Xenos Majoris | 40 | 6/12/18/36 | DH1 Core Rulebook, p. 349 |
+| [Beast of Burden](beast-of-burden.md) | DH1 | — | 15 | 6/12/18/36 | DH1 Core Rulebook, p. 350 |
+| [Ferocious Creature](ferocious-creature.md) | DH1 | — | 12 | 6/12/18/36 | DH1 Core Rulebook, p. 350 |
+| [Flying Creature](flying-creature.md) | DH1 | — | 4 | 2/4/6/12 | DH1 Core Rulebook, p. 350 |
+| [Slithering Creature](slithering-creature.md) | DH1 | — | 8 | 2/4/6/12 | DH1 Core Rulebook, p. 350 |
+| [Walking Creature](walking-creature.md) | DH1 | — | 6 | 4/8/12/24 | DH1 Core Rulebook, p. 350 |
+| [Dustdog](dustdog.md) | DH1 | — | 18 | 5/10/15/30 | DH1 Core Rulebook, p. 392 |
+| [Brain Leaf](brain-leaf.md) | DH1 | Xenos Minoris | 6 / 20 / 40 | — | DH1 Core Rulebook, p. 347 |
 
 ## Eldar
 
@@ -152,6 +165,7 @@ About this group: [Daemons of Nurgle](../creature-categories/daemons-of-nurgle.m
 | [Beast of Nurgle](beast-of-nurgle.md) | RT | — | 25 | 2/4/6/12 | RT The Koronus Bestiary, p. 119 |
 | [Nurgling](nurgling.md) | DH1 | Malleus Minima | 6 | 1/2/4/8 | DH1 Creatures Anathema, p. 125 |
 | [Great Unclean One](great-unclean-one.md) | DW | Master | 273 | 4/8/12/24 | DW Mark of the Xenos, p. 103 |
+| [Plaguebearer](plaguebearer.md) | DH1 | Malleus Minoris | 20 | 3/6/9/18 | DH1 Core Rulebook, p. 355 |
 | [Plaguebearer](plaguebearer.md) | DW | Elite | 30 | 3/6/9/18 | DW Mark of the Xenos, p. 113 |
 
 ## Daemons of Khorne
@@ -164,7 +178,9 @@ About this group: [Daemons of Khorne](../creature-categories/daemons-of-khorne.m
 | [Flesh Hound of Khorne](flesh-hound-of-khorne.md) | RT | — | 15 | 8/16/24/48 | RT The Koronus Bestiary, p. 120 |
 | [Juggernaut of Khorne](juggernaut-of-khorne.md) | DH1 | Malleus Majoris | 20 | 6/12/18/36 | DH1 Creatures Anathema, p. 121 |
 | [Bloodthirster](bloodthirster.md) | DW | Master | 192 | 7/14/21/42 | DW Mark of the Xenos, p. 101 |
+| [Bloodletter](bloodletter.md) | DH1 | Malleus Majoris | 15 | 3/6/9/18 | DH1 Core Rulebook, p. 352 |
 | [Bloodletter](bloodletter.md) | DW | Elite | 25 | 4/8/12/24 | DW Mark of the Xenos, p. 110 |
+| [Charnel Daemon](charnel-daemon.md) | DH1 | Malleus Majoris | 30 | 5/10/15/30 | DH1 Core Rulebook, p. 351 |
 
 ## Daemons, unaligned
 
@@ -172,6 +188,7 @@ About this group: [Daemons, unaligned](../creature-categories/daemons-unaligned.
 
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
+| [Fury of Chaos](fury-of-chaos.md) | DH1 | Malleus Minoris | 15 | 4/8/12/24 | DH1 Core Rulebook, p. 353 |
 | [Fury of Chaos](fury-of-chaos.md) | RT | — | 15 | 4/8/12/24 | RT The Koronus Bestiary, p. 121 |
 | [Veiled Deceit](veiled-deceit.md) | RT | — | 10 | N/A | RT The Koronus Bestiary, p. 123 |
 | [Skin Taker (Warp Daemon)](skin-taker-warp-daemon.md) | DH1 | Malleus Majoris | 15 | 4/8/12/24 | DH1 Creatures Anathema, p. 65 |
@@ -182,6 +199,14 @@ About this group: [Daemons, unaligned](../creature-categories/daemons-unaligned.
 | [Praedatoris of the Starry Order](praedatoris-of-the-starry-order.md) | DH1 | Malleus Majoris | 20 | 4/8/12/24 | DH1 Creatures Anathema, p. 127 |
 | [Ebon Geist](ebon-geist.md) | RT | — | 18 | 8/16/24/48 | RT Core Rulebook, p. 379 |
 | [Daemon Prince](daemon-prince.md) | DW | Master | 80 | 7/14/21/42 | DW Core Rulebook, p. 363 |
+| [Astral Spectre](astral-spectre.md) | DH1 | Malleus Minoris | 10 | 4/8/12/24 | DH1 Core Rulebook, p. 351 |
+| [Incarnate Lesser Daemon](incarnate-lesser-daemon.md) | DH1 | Malleus Minoris | 15 | 3/6/9/18 | DH1 Core Rulebook, p. 352 |
+| [Unclean Spirit](unclean-spirit.md) | DH1 | Malleus Minima | 8 | 3/6/9/18 | DH1 Core Rulebook, p. 355 |
+| [Dispayre](dispayre.md) | DH1 | Malleus Minoris | 15 | 4/8/12/24 | DH1 Core Rulebook, p. 353 |
+| [Corrupted Hexalid](corrupted-hexalid.md) | DH1 | — | 20 | 6/12/18/36 | DH1 Core Rulebook, p. 391 |
+| [Shale Crows](shale-crows.md) | DH1 | — | 15 per flock | 2/4/6/12 | DH1 Core Rulebook, p. 392 |
+| [Psychneuein](psychneuein.md) | DH1 | Malleus Extremis | 6 / 20 | 1 / 5/10/15/30 | DH1 Core Rulebook, p. 354 |
+| [Daemonhost](daemonhost.md) | DH1 | Malleus Extremis or Terminus | — | — | DH1 Core Rulebook, p. 356 |
 
 ## Daemons of Tzeentch
 
@@ -193,6 +218,7 @@ About this group: [Daemons of Tzeentch](../creature-categories/daemons-of-tzeent
 | [Flamer of Tzeentch](flamer-of-tzeentch.md) | DH1 | Malleus Minoris | 11 | 8/16/24/48 | DH1 Creatures Anathema, p. 118 |
 | [Lord of Change](lord-of-change.md) | DW | Master | 180 | 8/16/24/48 | DW Mark of the Xenos, p. 107 |
 | [Pink Horror](pink-horror.md) | DW | Elite | 18 | 3/6/9/18 | DW Mark of the Xenos, p. 112 |
+| [Horror of Tzeentch](horror-of-tzeentch.md) | DH1 | Malleus Minoris | 20 | 3/6/9/18 | DH1 Core Rulebook, p. 353 |
 
 ## Mutants
 
@@ -203,6 +229,8 @@ About this group: [Mutants](../creature-categories/mutants.md)
 | [Hullghast](hullghast.md) | DH1 | Hereticus Minoris | 18 | 3/6/9/18 | DH1 Creatures Anathema, p. 10 |
 | [Transfigured](transfigured.md) | DH1 | Hereticus Extremis | 14 | 2/4/6/12 | DH1 Creatures Anathema, p. 12 |
 | [Mutant Outcast](mutant-outcast.md) | RT | — | 12 | 2/4/6/12 | RT Core Rulebook, p. 372 |
+| [Mutant](mutant.md) | DH1 | Hereticus Minima | 12 | 2/4/6/12 | DH1 Core Rulebook, p. 343 |
+| [Mutant Abomination](mutant-abomination.md) | DH1 | Hereticus Minoris | 17 | 2/4/6/12 | DH1 Core Rulebook, p. 343 |
 
 ## Tech-heresy and constructs
 
@@ -272,6 +300,12 @@ About this group: [Heretics and cultists](../creature-categories/heretics-and-cu
 | [Warp Witch](warp-witch.md) | RT | — | 13 | 3/6/9/18 | RT Core Rulebook, p. 375 |
 | [Renegade Militia](renegade-militia.md) | DW | Troop | 10 | 3/6/9/18 | DW Core Rulebook, p. 365 |
 | [Chaos Heretic](chaos-heretic.md) | DW | Troop | 10 | 3/6/9/18 | DW Core Rulebook, p. 365 |
+| [Cult Fanatic](cult-fanatic.md) | DH1 | Hereticus Minoris | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 338 |
+| [Cult Initiate](cult-initiate.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 338 |
+| [Cult Magus](cult-magus.md) | DH1 | Hereticus Majoris | 15 | 3/6/9/18 | DH1 Core Rulebook, p. 338 |
+| [Heretek](heretek.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 341 |
+| [Witch](witch.md) | DH1 | Hereticus Majoris | 15 | 3/6/9/18 | DH1 Core Rulebook, p. 346 |
+| [Fanatic Voicer](fanatic-voicer.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 392 |
 
 ## Daemons of Slaanesh
 
@@ -281,6 +315,7 @@ About this group: [Daemons of Slaanesh](../creature-categories/daemons-of-slaane
 |---|---|---|---|---|---|
 | [Ruination of Imperfect Beauty](ruination-of-imperfect-beauty.md) | DH1 | Malleus Minoris | 25 | 4/8/12/24 | DH1 Creatures Anathema, p. 129 |
 | [Keeper of Secrets](keeper-of-secrets.md) | DW | Master | 180 | 8/16/24/48 | DW Mark of the Xenos, p. 105 |
+| [Daemonette](daemonette.md) | DH1 | Malleus Minoris | 15 | 5/10/15/30 | DH1 Core Rulebook, p. 352 |
 | [Daemonette](daemonette.md) | DW | Elite | 20 | 5/10/15/30 | DW Mark of the Xenos, p. 111 |
 
 ## Tau Empire
@@ -336,6 +371,22 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Imperial Guard Senior Officer](imperial-guard-senior-officer.md) | DW | — | 18 | 3/6/9/18 | DW Core Rulebook, p. 376 |
 | [Imperial Guard Field Officer](imperial-guard-field-officer.md) | DW | — | 15 | 4/8/12/24 | DW Core Rulebook, p. 376 |
 | [Imperial Guardsman](imperial-guardsman.md) | DW | — | 10 | 3/6/9/18 | DW Core Rulebook, p. 376 |
+| [Arbitrator](arbitrator.md) | DH1 | Hereticus Minoris | 15 | 3/6/9/18 | DH1 Core Rulebook, p. 337 |
+| [Astropath](astropath.md) | DH1 | Hereticus Minoris | 8 | 2/4/6/12 | DH1 Core Rulebook, p. 337 |
+| [Bounty Hunter](bounty-hunter.md) | DH1 | Hereticus Minoris | 15 | 4/8/12/24 | DH1 Core Rulebook, p. 337 |
+| [Citizen](citizen.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 339 |
+| [Dissolute Noble](dissolute-noble.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 340 |
+| [Entertainer](entertainer.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 340 |
+| [Furnace Worker](furnace-worker.md) | DH1 | Hereticus Minima | 10 | 2/4/6/12 | DH1 Core Rulebook, p. 341 |
+| [Kill Squad Trooper](kill-squad-trooper.md) | DH1 | Hereticus Minoris | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 342 |
+| [Merchant Magnate](merchant-magnate.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 343 |
+| [Ministorum Preacher](ministorum-preacher.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 343 |
+| [Rating](rating.md) | DH1 | Hereticus Minima | 10 | 2/4/6/12 | DH1 Core Rulebook, p. 344 |
+| [Scribe](scribe.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 344 |
+| [Slaughterman](slaughterman.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 345 |
+| [Tech Adept](tech-adept.md) | DH1 | Hereticus Minoris | 12 | 3/6/9/18 | DH1 Core Rulebook, p. 346 |
+| [Enforcer (Opponent)](enforcer-opponent.md) | DH1 | Hereticus Minoris | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 340 |
+| [Stern Hope Pilgrim](stern-hope-pilgrim.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 391 |
 
 ## Outlaws and renegades
 
@@ -345,6 +396,13 @@ About this group: [Outlaws and renegades](../creature-categories/outlaws-and-ren
 |---|---|---|---|---|---|
 | [Renegade (Opponent)](renegade-opponent.md) | RT | — | 12 | 3/6/9/18 | RT Core Rulebook, p. 374 |
 | [Void Pirate Captain](void-pirate-captain.md) | RT | — | 15 | 3/6/9/18 | RT Core Rulebook, p. 374 |
+| [Dreg](dreg.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 339 |
+| [Heavy](heavy.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 342 |
+| [Recidivist](recidivist.md) | DH1 | Hereticus Minoris | 12 | 3/6/9/18 | DH1 Core Rulebook, p. 344 |
+| [Scum](scum.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 345 |
+| [Skulker](skulker.md) | DH1 | Hereticus Minoris | 10 | 4/8/12/24 | DH1 Core Rulebook, p. 345 |
+| [Ashleen Thug](ashleen-thug.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 390 |
+| [Ashleen Rider](ashleen-rider.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Core Rulebook, p. 391 |
 
 ## Servitors and servo-skulls
 
@@ -355,8 +413,12 @@ About this group: [Servitors and servo-skulls](../creature-categories/servitors-
 | [Battle Servitor](battle-servitor.md) | RT | — | 15 | 2/4/8/12 | RT Core Rulebook, p. 375 |
 | [Battle Servitor](battle-servitor.md) | DW | — | 20 | 4/8/12/24 | DW Core Rulebook, p. 377 |
 | [Grapplehawk](grapplehawk.md) | RT | — | 8 | 2/4/6/12 | RT Core Rulebook, p. 376 |
+| [Servitor Drone](servitor-drone.md) | DH1 | Hereticus Minima | 10 | 1/2/3/6 | DH1 Core Rulebook, p. 345 |
 | [Servitor Drone](servitor-drone.md) | RT | — | 10 | 1/2/3/6 | RT Core Rulebook, p. 376 |
 | [Servo-skull](servo-skull.md) | RT | — | 4 | — (see below) | RT Core Rulebook, p. 376 |
 | [Servo-skull](servo-skull.md) | DW | — | 4 | — | DW Core Rulebook, p. 377 |
 | [Monotask Servitor](monotask-servitor.md) | DW | — | 15 | 4/8/12/24 | DW Core Rulebook, p. 377 |
 | [Industrial/Mining Servitor](industrial-mining-servitor.md) | DW | — | 20 | 1/2/3/6 | DW Core Rulebook, p. 393 |
+| [Combat Servitor](combat-servitor.md) | DH1 | Hereticus Minoris | 10 | 1/2/3/6 | DH1 Core Rulebook, p. 339 |
+| [Gun Servitor](gun-servitor.md) | DH1 | Hereticus Minoris | 10 | 1/2/3/6 | DH1 Core Rulebook, p. 341 |
+| [Repair Servitor](repair-servitor.md) | DH1 | Hereticus Minima | 10 | 1/2/3/6 | DH1 Core Rulebook, p. 342 |
