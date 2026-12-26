@@ -4,9 +4,11 @@ slug: necron-warrior
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dw, bc]
-tags: [creature, necrons, line-dw, line-bc]
+lines: [rt, dw, bc]
+tags: [creature, necrons, line-rt, line-dw, line-bc]
 sources:
+  - "rt/rt-shedding-light p19"
+  - "rt/rt-shedding-light p20"
   - "dw/dw-outerreach p129"
   - "bc/bc-core-rulebook p370"
   - "bc/bc-core-rulebook p371"
@@ -22,11 +24,55 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT | 30 | 45 | 35 (6) | 35 (6) | 25 | 25 | 30 | 40 | 15 | 20 | 3/6/9/18 | Machine Trait (All 6) | — |
 | DW | 35 | 40 | 45 (8) | 45 (8) | 22 | 20 | 20 | 35 | 15 | 20 | 2/4/6/12 | All 6, Horde 6 | Troop |
 | BC Core Rulebook | 30 | 45 | 45 (8) | 45 (8) | 25 | 25 | 30 | 40 | 15 | 20 | 3/6/9/18 | Machine Trait (6 All) | Elite |
 | BC Hand of Corruption | 30 | 45 | 45 (8) | 45 (8) | 25 | 25 | 30 | 40 | 15 | 20 | 3/6/9/18 | 6 (All) | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 30 | 45 | 35 (6) | 35 (6) | 25 | 25 | 30 | 40 | 15 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 20
+
+**Armour:** Machine Trait (All 6)
+
+**Total TB:** 6
+
+**Skills:** Intimidate (S) +10, Logic (Int) +20, Tech-Use (Int) +20
+
+**Talents:** [Crack Shot](../talents/crack-shot.md)
+
+**Traits:** [Machine](../traits/machine.md) (6), [Regeneration](../traits/regeneration.md), [Size](../traits/size.md) (Hulking), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Gauss Flayer](../weapons/gauss-flayer.md) | Basic | 100m | S/2/– | 1d10+6 E | 3 | — | — | Gauss |
+| Weapon Blade | Melee | — | — | 1d10+6 R | 2 | — | — | Unwieldy |
+
+_Source: RT Shedding Light, p. 19_
+
+### Description
+
+Necron Warriors are implacable and utterly deadly. They march forward toward their target without fear or malice, ignoring blows that would obliterate lesser warriors and slaying with piercing blasts of eldritch energy from their Gauss Flayers.
+
+#### New Traits and Weapon Qualities
+
+The following Traits and Weapon Qualities are used in the NPC and weapon profiles in this adventure. Swarm (New Trait)
+
+While some creatures are too small to do much on their own, Swarms of them can overwhelm their opponents via sheer weight of numbers. A Swarm is often a mass of Miniscule or Puny creatures. Any attack from a weapon that does not have the Blast, Flame, Spray, or Scatter Quality only inflicts half Damage to a creature with this Trait, and these creatures cannot be Grappled, Knocked Down, or Pinned. A Swarm creature can pour through suitable small openings, such as ducts, vents, and the like, but cannot Jump. A Swarm creature is destroyed once all its Wounds are lost. Gauss (New Weapon Quality)
+
+Gauss weapons are terrifying examples of advanced technology. When character attacking with a Gauss weapon scores a 10 on a Damage die, he automatically inflicts Righteous Fury (without making a second attack roll as normal).
+
+_Source: RT Shedding Light, p. 19–20_
 
 ## Deathwatch
 

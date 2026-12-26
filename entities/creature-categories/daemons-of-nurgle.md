@@ -15,6 +15,7 @@ sources:
   - "dw/dw-markofthexenos"
   - "dw/dw-risingtempest"
   - "rt/rt-thekoronusbestiary"
+  - "rt/rt-warpstorm-2-citadel-of-skulls"
 ---
 
 # Daemons of Nurgle
@@ -26,7 +27,7 @@ sources:
 - [Beast of Nurgle](../creatures/beast-of-nurgle.md) (RT, BC)
 - [Blight Drone](../creatures/blight-drone.md) (BC)
 - [Great Unclean One](../creatures/great-unclean-one.md) (DW, BC)
-- [Nurgling](../creatures/nurgling.md) (DH1, DW, BC)
+- [Nurgling](../creatures/nurgling.md) (DH1, RT, DW, BC)
 - [Plague Drone](../creatures/plague-drone.md) (BC)
 - [Plague Tower](../creatures/plague-tower.md) (BC)
 - [Plaguebearer](../creatures/plaguebearer.md) (DH1, DW, DW, BC)

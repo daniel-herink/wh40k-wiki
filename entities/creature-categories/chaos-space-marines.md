@@ -4,8 +4,8 @@ slug: chaos-space-marines
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dw, bc, ow]
-tags: [creature-category, line-dw, line-bc, line-ow]
+lines: [rt, dw, bc, ow]
+tags: [creature-category, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "bc/bc-broken-chains-high-res"
   - "bc/bc-core-rulebook"
@@ -24,6 +24,7 @@ sources:
   - "dw/dw-risingtempest"
   - "ow/ow-enemies-of-the-imperium"
   - "ow/ow-no-surrender"
+  - "rt/rt-warpstorm-3-fallen-suns"
 ---
 
 # Chaos Space Marines
@@ -34,7 +35,7 @@ sources:
 
 - [Alpha Legion Chaos Space Marine](../creatures/alpha-legion-chaos-space-marine.md) (DW)
 - [Apostate Paragon](../creatures/apostate-paragon.md) (BC)
-- [Chaos Space Marine](../creatures/chaos-space-marine.md) (DW, OW)
+- [Chaos Space Marine](../creatures/chaos-space-marine.md) (RT, DW, OW)
 - [Chaos Space Marine Sorcerer](../creatures/chaos-space-marine-sorcerer.md) (DW)
 - [Chaos Terminator](../creatures/chaos-terminator.md) (DW)
 - [Dark Apostle](../creatures/dark-apostle.md) (DW, OW)

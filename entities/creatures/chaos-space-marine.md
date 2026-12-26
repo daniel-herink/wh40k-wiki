@@ -4,9 +4,10 @@ slug: chaos-space-marine
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dw, ow]
-tags: [creature, chaos-space-marines, line-dw, line-ow]
+lines: [rt, dw, ow]
+tags: [creature, chaos-space-marines, line-rt, line-dw, line-ow]
 sources:
+  - "rt/rt-warpstorm-3-fallen-suns p62"
   - "dw/dw-corerulebook p364"
   - "ow/ow-enemies-of-the-imperium p115"
   - "ow/ow-enemies-of-the-imperium p116"
@@ -20,10 +21,56 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT | 50 | 50 | 55 (12) | 45 (8) | 40 | 35 | 40 | 45 | 20 | 35 | 5/10/15/30 | Legion Power Armour (Arms 8, Body 10, Head 8, Legs 8) | — |
 | DW | 50 | 50 | 65 (14) | 45 (8) | 40 | 35 | 40 | 43 | 17 | 29 | 5/10/15/30 | Astartes Power Armour (Head 8, Arms 8, Body 10, Legs 8) | Elite |
 | OW | 56 | 55 | 51 (9) | 48 (8) | 45 | 42 | 45 | 50 | 29 | 29 | 5/10/15/30 | Power armour (Arms 8, Body 10, Head 8, Legs 8) | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 50 | 50 | 55 (12) | 45 (8) | 40 | 35 | 40 | 45 | 20 |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 35
+
+**Skills:** Awareness (Per), Climb (S), Command (Fel) +10, Dodge (Ag) +10, Forbidden Lore (Daemons, Warp) (Int), Intimidate (S) +20, Literacy (Int), Scrutiny (Per), Speak Language (High Gothic, Low Gothic) (Int), Survival (Int), Swim (S)
+
+**Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Crushing Blow](../talents/crushing-blow.md), [Crack Shot](../talents/crack-shot.md), [Crippling Strike](../talents/crippling-strike.md), [Combat Master](../talents/combat-master.md), [Deadeye Shot](../talents/deadeye-shot.md), [Die Hard](../talents/die-hard.md), [Double Team](../talents/double-team.md), [Fearless](../talents/fearless.md), [Hatred](../talents/hatred.md) (Imperium, Loyalist Space Marines), [Heavy Weapon Training](../talents/heavy-weapon-training.md) (Universal), [Heightened Senses](../talents/heightened-senses.md) (Sight, Smell, Sound), [Jaded](../talents/jaded.md), [Mighty Shot](../talents/mighty-shot.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Quick Draw](../talents/quick-draw.md), [Rapid Reload](../talents/rapid-reload.md), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md)
+
+**Traits:** [Dark Sight](../traits/dark-sight.md), [Size](../traits/size.md) (Hulking), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+**Armour:** Legion Power Armour (Arms 8, Body 10, Head 8, Legs 8)
+
+**Weapons:** Legion Bolt Pistol, Legion Bolter, Legion Chain Sword, 3 Legion Frag Grenades, or Legion Heavy Bolter or Legion Plasma Cannon or Legion Multi-Melta or Legion Heavy Flamer
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| Legion [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/2/– | 1d10+11 X | 4 | 8 | Full | Reliable, Tearing |
+| Legion Bolter | 100m | S/3/– | 1d10+11 X | 4 | 24 | Full | Reliable, Tearing |
+| Legion Chain Sword | — | — | 1d10+17 R | 2 | — | — | Balanced, Tearing |
+| Legion [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | S/–/– | 2d10 X | 0 | — | — | SBx3, Blast [5] |
+| Legion Heavy Bolter | 150m | –/–/6 | 1d10+14 X | 5 | 60 | Full | Tearing |
+| Legion [Plasma Cannon](../weapons/plasma-cannon.md) | 150m | S/–/– | 2d10+14 E | 10 | 16 | 5 Full | Blast (3), Overheat |
+| Legion Multi-Melta | 60m | S/–/– | 2d10+18 E | 12 | 10 | 2 Full | Blast [1] |
+| Legion Heavy [Flamer](../weapons/flamer.md) | 30 | S/–/– | 1d10+14 E | 6 | 15 | 2 Full | Flame |
+
+#### Special rules
+
+**Choice of weapons:** At the GM’s discretion, a few of Vall’s Traitor Legion colleagues can be outfitted as heavy gunners. Legion heavy gunners will be armed with Legion Bolt Pistols, Legion Combat Blades, and one of the following Heavy weapons: Legion Heavy Bolter, Legion Plasma Cannon, Legion Multi-Melta, Legion Heavy Flamer.
+
+_Source: RT Warpstorm 3: Fallen Suns, p. 62_
+
+### Description
+
+More information on Chaos Space Marines can be found on page 356 of the ROGUE TRADER Rulebook.
+
+_Source: RT Warpstorm 3: Fallen Suns, p. 62_
 
 ## Deathwatch
 

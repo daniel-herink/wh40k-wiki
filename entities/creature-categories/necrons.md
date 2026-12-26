@@ -4,8 +4,8 @@ slug: necrons
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dw, bc]
-tags: [creature-category, line-dw, line-bc]
+lines: [rt, dw, bc]
+tags: [creature-category, line-rt, line-dw, line-bc]
 sources:
   - "bc/bc-core-rulebook p369"
 ---
@@ -18,8 +18,8 @@ sources:
 
 - [Canoptek Locust](../creatures/canoptek-locust.md) (BC)
 - [Canoptek Spyder](../creatures/canoptek-spyder.md) (DW, BC)
-- [Canoptek Wraith](../creatures/canoptek-wraith.md) (DW, BC)
-- [Cryptek](../creatures/cryptek.md) (DW)
+- [Canoptek Wraith](../creatures/canoptek-wraith.md) (RT, DW, BC)
+- [Cryptek](../creatures/cryptek.md) (RT, DW)
 - [C’tan Shard of Kalugura](../creatures/ctan-shard-of-kalugura.md) (BC)
 - [Deathmark](../creatures/deathmark.md) (DW, BC)
 - [Destroyer (Necron)](../creatures/destroyer-necron.md) (DW, BC)
@@ -29,10 +29,10 @@ sources:
 - [Lychguard](../creatures/lychguard.md) (DW, BC, BC)
 - [Necron Lord](../creatures/necron-lord.md) (DW, BC)
 - [Necron Overlord](../creatures/necron-overlord.md) (DW)
-- [Necron Warrior](../creatures/necron-warrior.md) (DW, BC, BC)
-- [Scarab](../creatures/scarab.md) (DW, BC, BC)
+- [Necron Warrior](../creatures/necron-warrior.md) (RT, DW, BC, BC)
+- [Scarab](../creatures/scarab.md) (RT, DW, BC, BC)
 - [Tomb Blade](../creatures/tomb-blade.md) (BC)
-- [Tomb Stalker](../creatures/tomb-stalker.md) (BC, BC)
+- [Tomb Stalker](../creatures/tomb-stalker.md) (RT, BC, BC)
 - [Triarch Praetorian](../creatures/triarch-praetorian.md) (BC)
 
 ## Named characters

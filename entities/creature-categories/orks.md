@@ -30,13 +30,13 @@ sources:
 
 ## Creatures
 
-- [Attack Squig](../creatures/attack-squig.md) (DH1, RT)
+- [Attack Squig](../creatures/attack-squig.md) (DH1, RT, RT)
 - [Berin Ork Boy](../creatures/berin-ork-boy.md) (BC)
 - [Bomb Squig](../creatures/bomb-squig.md) (RT)
 - [Bonespite Ork Boy](../creatures/bonespite-ork-boy.md) (OW)
 - [Bonespite Ork Kommando](../creatures/bonespite-ork-kommando.md) (OW)
 - [Gargantuan Squiggoth](../creatures/gargantuan-squiggoth.md) (OW)
-- [Gretchin](../creatures/gretchin.md) (DH1, RT, OW)
+- [Gretchin](../creatures/gretchin.md) (DH1, RT, RT, OW)
 - [Gretchin Slave](../creatures/gretchin-slave.md) (DW)
 - [Guard Squig](../creatures/guard-squig.md) (RT)
 - [Mad Dok](../creatures/mad-dok.md) (RT, OW)
@@ -45,6 +45,7 @@ sources:
 - [Ork Boy](../creatures/ork-boy.md) (DH1, RT, DW, OW)
 - [Ork Flash Git](../creatures/ork-flash-git.md) (DW)
 - [Ork Freebooter](../creatures/ork-freebooter.md) (RT)
+- [Ork Freebooter Boss](../creatures/ork-freebooter-boss.md) (RT)
 - [Ork Kaptin](../creatures/ork-kaptin.md) (RT)
 - [Ork Kommando](../creatures/ork-kommando.md) (RT, OW)
 - [Ork Loota](../creatures/ork-loota.md) (DW, OW)
@@ -67,8 +68,11 @@ sources:
 - [Big Mek Noshdakka](../npcs/big-mek-noshdakka.md) (OW)
 - [Big Mek Wurrzog](../npcs/big-mek-wurrzog.md) (DW)
 - [Boss Garbark](../npcs/boss-garbark.md) (OW)
+- [Gargoff ‘Eadbreaka](../npcs/gargoff-eadbreaka.md) (RT)
+- [King Kommitzar](../npcs/king-kommitzar.md) (RT)
 - [Nezgit Slymoon](../npcs/nezgit-slymoon.md) (OW)
 - [Nob Guzzmasha](../npcs/nob-guzzmasha.md) (OW)
+- [Warboss Snokgritz](../npcs/warboss-snokgritz.md) (RT)
 - [Warlord Geargut ThrottleKlaw](../npcs/warlord-geargut-throttleklaw.md) (DW)
 
 ## Dark Heresy (1st ed.)

@@ -4,9 +4,10 @@ slug: heldrake
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [bc]
-tags: [creature, daemons-unaligned, line-bc]
+lines: [rt, bc]
+tags: [creature, daemons-unaligned, line-rt, line-bc]
 sources:
+  - "rt/rt-twilight-crusade p111"
   - "bc/bc-tome-of-excess p88"
 ---
 
@@ -14,7 +15,57 @@ sources:
 
 **Group:** [Daemons, unaligned](../creature-categories/daemons-unaligned.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT | 48 | 33 | 55 | 62 (12) | 38 | 31 | 47 | 42 | 02 | 48 | 12/24/36/72 (6/12/18/36) | Machine (12 All) | — |
+| BC | 48 | 33 | 55 | 62 (12) | 38 | 31 | 47 | 42 | — | 48 | 18/36/54/108 (6/12/18/36) | Machine (12 All) | Master |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 48 | 33 | 55 | 62 (12) | 38 | 31 | 47 | 42 | 02 |
+
+**Movement:** 12/24/36/72 (6/12/18/36)
+
+**Wounds:** 48
+
+**Armour:** Machine (12 All)
+
+**Total TB:** 12
+
+**Skills:** None
+
+**Talents:** None
+
+**Traits:** [Auto-Stabilised](../traits/auto-stabilised.md), [Daemonforge](../traits/daemonforge.md), [Daemon Engine](../traits/daemon-engine.md) (6), [Flyer](../traits/flyer.md) (12), [Hoverer](../traits/hoverer.md) (6), [Machine](../traits/machine.md) (12), [Size](../traits/size.md) (Enormous)
+
+**Weapons:** Hades autocannon or baleflamer, talons, wings
+
+| Weapon | Class | Range | RoF | Damage | Pen | Special |
+|---|---|---|---|---|---|---|
+| Hades autocannon | Heavy | 300m | 3/6/12 | 3d10+8 I | 6 | Storm |
+| baleflamer | Heavy | 45m | S/–/– | 2d10+3 E | 6 | Flame |
+| talons | Melee | — | — | 2d10+10 R | 6 | Tearing |
+| wings | Melee | — | — | 3d10+5 R | 6 | — |
+
+_Source: RT Twilight Crusade, p. 111_
+
+### Description
+
+Heldrakes are massive and incredibly destructive Daemon Engines with a draconic visage, and are capable of shattering their foes with bursts of autocannon fire, searing them with infernal flames, and eviscerating them with their razor-sharp talons.
+
+_Source: RT Twilight Crusade, p. 111_
+
+## Black Crusade
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -45,7 +96,7 @@ sources:
 | talons | Melee | — | — | 2d10+10 R | 4 | Razor Sharp, Tearing |
 | wings | Melee | — | — | 3d10+5 R | 6 | Devastating [7], Meteoric Descent |
 
-### Special rules
+#### Special rules
 
 **Bathed in Fire:** Dodge Tests taken to avoid attacks from a Baleflamer suffer a –20 penalty.
 
@@ -53,7 +104,7 @@ sources:
 
 _Source: BC Tome of Excess, p. 88_
 
-## Description
+### Description
 
 Quite possibly the most offensive melding of Space Marine and Daemon, the Heldrake is a perfect flying engine of destruction. Hanging like bats on the underside of Legion vessels, these huge predators detach upon reaching orbit, swooping down to rend any potential threats in the air before turning on other targets. Though a raptorian Daemon largely controls it, inside the Heldrake are the last foetal remnants of the former pilot, who can do nothing more than scream in horror at what he has become, voicing the unearthly howls that come from the beast’s mouth.
 

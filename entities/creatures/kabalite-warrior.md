@@ -4,9 +4,10 @@ slug: kabalite-warrior
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [bc, ow]
-tags: [creature, dark-eldar, line-bc, line-ow]
+lines: [rt, bc, ow]
+tags: [creature, dark-eldar, line-rt, line-bc, line-ow]
 sources:
+  - "rt/rt-the-soul-reaver p123"
   - "bc/bc-core-rulebook p374"
   - "ow/ow-core-rulebook p358"
 ---
@@ -19,10 +20,55 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT | 41 | 41 | 39 | 34 | 52 (10) | 33 | 45 | 31 | 28 | 10 | 5/10/15/30 | Kabalite armour (All 4) | — |
 | BC | 46 | 41 | 34 | 39 | 57 (8) | 33 | 45 | 31 | 44 | 12 | 8/16/24/48 | Kabalite Armour (4 All) | Troop |
 | OW | 41 | 46 | 34 | 39 | 57 (8) | 33 | 45 | 31 | 44 | 12 | 8/16/24/48 | Kabalite Armour (4 All) | Troop |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 41 | 41 | 39 | 34 | 52 (10) | 33 | 45 | 31 | 28 |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 10
+
+**Armour:** Kabalite armour (All 4)
+
+**Total TB:** 3
+
+**Skills:** Acrobatics (Ag), Awareness (Per), Chem-Use (Int), Common Lore (Dark Eldar) (Int), Deceive (Fel), Dodge (Ag), Intimidate (S) +10, Silent Move (Ag), Sleight of Hand (Ag)
+
+**Talents:** [Catfall](../talents/catfall.md), [Dark Soul](../talents/dark-soul.md), [Deadeye Shot](../talents/deadeye-shot.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Kabalite Weapon Training](../talents/kabalite-weapon-training.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Pity the Weak](../talents/pity-the-weak.md), [Sprint](../talents/sprint.md)
+
+**Traits:** [Dark Sight](../traits/dark-sight.md), [Power Through Pain](../traits/power-through-pain.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2)
+
+**Gear:** Assorted grisly trophies, 2 clips of splinter rifle rounds
+
+**Weapons:** Splinter rifle or, mono-blade
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Splinter rifle](../weapons/splinter-rifle.md) | Basic | 80m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic |
+| or | Melee | — | — | 1d10+3 R | 2 | — | — | — |
+| mono-blade | Melee | — | — | 1d5+3 R | 2 | — | — | — |
+
+_Source: RT The Soul Reaver, p. 123_
+
+### Description
+
+Each and every Kabalite Warrior is a deadly, sadistic killer, skilled with blade and rifle alike, and driven by both cruelty and savage ambition. Having won out over countless others of their kind to partake in realspace raids for their Kabal, these warriors have sampled greater agonies than the meagre and vicarious torments that lesser Dark Eldar are forced to subsist upon. This profile represents a common, half-born Dark Eldar Warrior from the Kabal of the Shadowed Thorns, Splintered Talon or any number of other Kabals. Within a given group of Kabalite Warriors, one or two may have earned the wealth and power to use and maintain a more potent or unusual weapon.
+
+#### Arming the Dark Eldar
+
+The vast myriad of ways the Dark Eldar have of inflicting pain and death upon the galaxy’s other inhabitants is bewildering, and the weapons listed in each entry within this section represent only a small selection of that deadly array. Should the GM wish to add an additional edge to a group of Kabalite Warriors, or spice up a battle against a team of Wyches, there are additional rules for a variety of Dark Eldar weapons and equipment in Dark Eldar Armoury on page 108.
+
+_Source: RT The Soul Reaver, p. 123_
 
 ## Black Crusade
 

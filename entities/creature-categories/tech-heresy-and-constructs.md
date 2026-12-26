@@ -4,8 +4,8 @@ slug: tech-heresy-and-constructs
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, dw, bc]
-tags: [creature-category, line-dh1, line-dw, line-bc]
+lines: [dh1, rt, dw, bc]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc]
 sources:
   - "dh1/dh1-creatures-anathema p16"
   - "dh1/dh1-creatures-anathema p15"
@@ -17,19 +17,25 @@ sources:
 
 - [Apostate Mechanicus](../creatures/apostate-mechanicus.md) (DW)
 - [Bronze Malifect](../creatures/bronze-malifect.md) (DH1)
+- [Chaos Heretek](../creatures/chaos-heretek.md) (RT)
+- [Chrono-gladiator](../creatures/chrono-gladiator.md) (RT)
 - [Corrupt Skitarii](../creatures/corrupt-skitarii.md) (DW)
 - [Corrupted Skitarii Tribune](../creatures/corrupted-skitarii-tribune.md) (DW)
+- [Dark Cherub](../creatures/dark-cherub.md) (RT)
 - [Dreaming Dead](../creatures/dreaming-dead.md) (DH1)
 - [False-Man of Nomen Ryne](../creatures/false-man-of-nomen-ryne.md) (DH1)
 - [Fleshless Magos](../creatures/fleshless-magos.md) (DW)
 - [Guardian of the Tomb](../creatures/guardian-of-the-tomb.md) (DW)
+- [Heretek Disciple](../creatures/heretek-disciple.md) (RT)
 - [Irradial Cogitator](../creatures/irradial-cogitator.md) (DW)
 - [Logos Daemonis](../creatures/logos-daemonis.md) (DH1)
+- [Modren’s Guard](../creatures/modrens-guard.md) (RT)
 - [Obliviate](../creatures/obliviate.md) (DH1)
 - [Samech Corrupted Skitarii](../creatures/samech-corrupted-skitarii.md) (DW)
 - [Samech Praetorian](../creatures/samech-praetorian.md) (DW)
 - [Samech Redemption Servitor](../creatures/samech-redemption-servitor.md) (DW)
 - [Schismatical Convert](../creatures/schismatical-convert.md) (DH1)
+- [Servitor-Controlled Autocannon Turret](../creatures/servitor-controlled-autocannon-turret.md) (RT)
 - [Slinnar War Machine](../creatures/slinnar-war-machine.md) (DW)
 - [Spire Slayer](../creatures/spire-slayer.md) (DW)
 - [Tech-Assassin](../creatures/tech-assassin.md) (BC)
@@ -42,12 +48,14 @@ sources:
 - [Cyluk](../npcs/cyluk.md) (DW)
 - [Explorator-Magos O’nico Benezek](../npcs/explorator-magos-onico-benezek.md) (DW)
 - [Lysee the Murderess](../npcs/lysee-the-murderess.md) (DH1)
+- [Magos Forcyz](../npcs/magos-forcyz.md) (RT)
 - [Magos Phayzarus](../npcs/magos-phayzarus.md) (DW)
 - [Magos Vayze](../npcs/magos-vayze.md) (DW)
 - [Myrlaine](../npcs/myrlaine.md) (DW)
 - [Sethahar](../npcs/sethahar.md) (DW)
 - [The Black Engine](../npcs/the-black-engine.md) (DW)
 - [The Paragelle](../npcs/the-paragelle.md) (DW)
+- [Vir Modren](../npcs/vir-modren.md) (RT)
 
 ## Dark Heresy (1st ed.)
 

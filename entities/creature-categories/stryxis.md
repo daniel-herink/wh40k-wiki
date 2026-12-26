@@ -23,6 +23,7 @@ sources:
 
 - [Stryxis Master](../creatures/stryxis-master.md) (RT)
 - [Stryxis Nomad](../creatures/stryxis-nomad.md) (RT)
+- [Stryxis Rag-Trader](../creatures/stryxis-rag-trader.md) (RT)
 - [Stryxis Vat-Labourer](../creatures/stryxis-vat-labourer.md) (RT)
 
 ## Rogue Trader

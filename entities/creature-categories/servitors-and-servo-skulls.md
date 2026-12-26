@@ -19,6 +19,7 @@ sources:
   - "ow/ow-core-rulebook"
   - "ow/ow-no-surrender"
   - "rt/rt-corerulebook"
+  - "rt/rt-warpstorm-2-citadel-of-skulls"
 ---
 
 # Servitors and servo-skulls
@@ -33,6 +34,8 @@ sources:
 - [Gun Servitor](../creatures/gun-servitor.md) (DH1)
 - [Imbru-Pattern Battle Servitor](../creatures/imbru-pattern-battle-servitor.md) (DW)
 - [Industrial/Mining Servitor](../creatures/industrial-mining-servitor.md) (DW)
+- [Iniquity-Pattern Combat Servitor](../creatures/iniquity-pattern-combat-servitor.md) (RT)
+- [Iniquity-Pattern Industrial Servitor](../creatures/iniquity-pattern-industrial-servitor.md) (RT)
 - [Kill-Protocol Servitor](../creatures/kill-protocol-servitor.md) (DW)
 - [Medicae Servitor](../creatures/medicae-servitor.md) (BC)
 - [Monotask Servitor](../creatures/monotask-servitor.md) (DW)

@@ -4,9 +4,10 @@ slug: canoptek-wraith
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dw, bc]
-tags: [creature, necrons, line-dw, line-bc]
+lines: [rt, dw, bc]
+tags: [creature, necrons, line-rt, line-dw, line-bc]
 sources:
+  - "rt/rt-shedding-light p15"
   - "dw/dw-outerreach p134"
   - "bc/bc-tome-of-fate p113"
 ---
@@ -19,10 +20,48 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT | 45 | 35 | 45 (8) | 45 (8) | 45 (8) | 20 | 45 | 45 | 01 | 20 | 8/16/24/48 (Hoverer) | Machine Trait (All 6) | — |
 | DW | 45 | 35 | 65 (12) | 55 (10) | 45 (8) | 20 | 45 | 45 | — | 40 | 8/16/24/48 (Hoverer) | All 7 | Elite |
 | BC | 45 | 35 | 55 (12) | 55 (10) | 40 (5) | 20 | 45 | 45 | — | 30 | 6/12/18/36 (Hoverer) | Machine Trait (7 All) | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 45 | 35 | 45 (8) | 45 (8) | 45 (8) | 20 | 45 | 45 | 01 |
+
+**Movement:** 8/16/24/48 (Hoverer)
+
+**Wounds:** 20
+
+**Armour:** Machine Trait (All 6)
+
+**Total TB:** 8
+
+**Skills:** Concealment (Ag) +10, Dodge (Ag), Silent Move (Ag) +10, Tech-Use (Int) +20
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
+
+**Traits:** [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Hoverer](../traits/hoverer.md) (8), [Phase](../traits/phase.md), Phase Shifter, [Machine](../traits/machine.md) (6), [Size](../traits/size.md) (Hulking), [Regeneration](../traits/regeneration.md) (5), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Unnatural Perception](../traits/unnatural-characteristic.md) (x2), Wraithflight
+
+**Weapons:** Claws and Whip Coils
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Claws | 1d10+8 R | 2 | — |
+| Whip Coils | 1d10+4 I | 0 | Flexible, Snare |
+
+#### Special rules
+
+**Phase Shifter:** Whenever a Canoptek Wraith is struck by an attack, roll 1d100. On a result of 30 or lower, the attack is negated as it passes through the Wraith completely. Whenever a Canoptek Wraith scores three or more Degrees of Success on a Weapon Skill Test for a Melee Attack, the attack cannot be Parried, and Damage it inflicts ignores Armour.
+
+**Wraithflight:** During a Move Action, a Canoptek Wraiths may activate or deactivate its Phase Trait any number of times as a Free Action (allowing it to pass through solid barriers without slowing its speed).
+
+_Source: RT Shedding Light, p. 15_
 
 ## Deathwatch
 

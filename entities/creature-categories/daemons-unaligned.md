@@ -18,6 +18,7 @@ sources:
   - "ow/ow-enemies-of-the-imperium"
   - "rt/rt-corerulebook"
   - "rt/rt-thekoronusbestiary"
+  - "rt/rt-twilight-crusade"
 ---
 
 # Daemons, unaligned
@@ -39,13 +40,15 @@ sources:
 - [Decimator](../creatures/decimator.md) (BC)
 - [Dispayre](../creatures/dispayre.md) (DH1)
 - [Ebon Geist](../creatures/ebon-geist.md) (RT)
+- [Forgefiend](../creatures/forgefiend.md) (RT)
 - [Forgefiend/Maulerfiend](../creatures/forgefiend-maulerfiend.md) (BC)
 - [Fury of Chaos](../creatures/fury-of-chaos.md) (DH1, RT, DW, BC)
 - [Gibbering Mass](../creatures/gibbering-mass.md) (BC)
-- [Heldrake](../creatures/heldrake.md) (BC)
+- [Heldrake](../creatures/heldrake.md) (RT, BC)
 - [Hollowkynd](../creatures/hollowkynd.md) (BC)
 - [Incarnate Lesser Daemon](../creatures/incarnate-lesser-daemon.md) (DH1)
 - [Lady of the Voids](../creatures/lady-of-the-voids.md) (DH1)
+- [Maulerfiend](../creatures/maulerfiend.md) (RT)
 - [Nether Swarm](../creatures/nether-swarm.md) (BC)
 - [Praedatoris of the Starry Order](../creatures/praedatoris-of-the-starry-order.md) (DH1)
 - [Psychneuein](../creatures/psychneuein.md) (DH1)

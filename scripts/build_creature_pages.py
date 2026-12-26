@@ -129,6 +129,92 @@ def dh1_core_rows(rows):
 DW_LOOSE = ["dw-achilusassault", "dw-arkoflostsouls", "dw-emperorprotects", "dw-emperorschosen", "dw-fallingstar", "dw-finalsanction", "dw-firstfounding", "dw-jerichoreach", "dw-oblivionsedge", "dw-outerreach", "dw-risingtempest", "dw-ritesofbattle"]           # these print special rules without a dagger
 
 
+RT_LOOSE = ["rt-dark-frontier", "rt-edgeoftheabyss", "rt-faithandcoin", "rt-forsaken-bounty", "rt-hostileacquisitions", "rt-intothestorm", "rt-lure-of-the-expanse", "rt-lure-of-the-expanse-traitor-s-nexus", "rt-shedding-light", "rt-stars-of-inequity", "rt-taucharacterguide", "rt-the-navis-primer", "rt-the-soul-reaver", "rt-thegamemasterskit-sourcebook", "rt-twilight-crusade", "rt-warpstorm-1-the-frozen-reaches", "rt-warpstorm-2-citadel-of-skulls", "rt-warpstorm-3-fallen-suns"]      # these print special rules without a dagger
+
+
+def weapon_options(x):
+    """"One trooper in ten has one of the following Basic weapons: • Flamer (...) • ..." -> "or Flamer (...) or ...", the sentence as a rule."""
+    if "Weapons: " not in x or "•" not in x:
+        return x
+    a = x.index("Weapons: ")
+    z = x.index(" Gear: ", a) if " Gear: " in x[a:] else len(x)
+    w, told = x[a:z], []
+    x_ = re.compile(r"(\w[\w -]*) \((Heavy|Basic)?;? ?(\d+m); (S/[^;]*); Fires either Frag or Krak (Grenades|Missiles); (\S+ X); Pen (\d+); (Blast \(\d+\)) or (\S+ X); Pen (\d+); Clip (\d+) of each type; Rld ([^);]*)(; [^)]*)?\)")
+
+    def ammo(m):
+        kind = f"{m[2]}; " if m[2] else ""
+        more = (m[13] or "").removeprefix("; ")
+        return (f"{m[1]} with Frag {m[5]} ({kind}{m[3]}; {m[4]}; {m[6]}; Pen {m[7]}; Clip {m[11]}; Rld {m[12]}; {m[8]}{', ' + more if more else ''}) or "
+                f"{m[1]} with Krak {m[5]} ({kind}{m[3]}; {m[4]}; {m[9]}; Pen {m[10]}; Clip {m[11]}; Rld {m[12]}{'; ' + more if more else ''})")
+    if x_.search(w):
+        told.append("Launchers fire either Frag or Krak ammunition; the clip holds that number of each type.")
+        w = x_.sub(ammo, w)
+    w = re.sub(r"(•[^:•(]*): \(", r"\1 (", w)                # "• Legion Heavy Bolter: (150m; ...)"
+
+    def lead(m):
+        told.append(m[1].strip().rstrip(":").replace("Weapons", "weapons") + ": " + ", ".join(re.sub(r" with Frag \w+$", "", y) for y in re.findall(r"• ([^(•]*?) \(", m[2])) + ".")
+        return ", or " + re.sub(r"\.? ?• ?", " or ", m[2].strip().removeprefix("•").strip()).rstrip(". ")
+    w = re.sub(r"[.,]? ((?:Alternatively, |At the GM’s discretion, |One |The Skitarii has )[^•]*?:) (•.*?)(?=\.? (?:Alternatively, |In addition, )|\.?$)", lead, w)
+    w = w.replace("Weapons:, or ", "Weapons: ").replace("Pistol 10m", "Pistol; 10m")
+    if m := re.search(r" In addition, the Skitarii(?: each)? have a personal sidearm—either a (.*?), and one melee weapon\. This is either a (.*)$", w):
+        told.append("In addition, the Skitarii have a personal sidearm and one melee weapon.")
+        w = f"{w[:m.start()]}, and either {m[1].replace('or a ', 'or ')}, and either {m[2]}"
+    w = re.sub(r"(?<=\d)Full", " Full", w)
+    return x[:a] + w.rstrip(". ") + "." + x[z:].rstrip() + (" † Choice of weapons: " + " ".join(told) if told else "")
+
+
+def rt_repairs(b, rows):
+    """Rogue Trader supplements: names printed as running text, and lines in the wrong order."""
+    rows = list(rows)
+
+    def at(page, start, nth=0):
+        return [n for n, (p, x) in enumerate(rows) if p == page and x.startswith(start)][nth]
+    if b == "rt-warpstorm-3-fallen-suns":                    # "GARVIN DERLETH More information on Garvin Derleth can be found on page 20."
+        out = []
+        for p, x in rows:
+            m = re.match(r"((?:[A-ZÛ’-]{2,} )+)(PROFILE )?(?=(?:More information on|These empty suits) )", x) if p >= 59 else None
+            if m:
+                out.append((p, "#### " + m[1].strip()))
+                x = x[m.end():]
+            out.append((p, x))
+        rows = out
+        i, j = at(66, "#### ELDAR WRAITHCANNON"), at(67, "Movement: 4/8/12/24 Wounds: 20 Talents: Exotic")
+        profile = rows.pop(j)
+        rows.insert(i, (66, profile[1]))
+        i, j = at(66, "Movement: 5/10/15/30 Wounds: 20 Skills: Acrobatics (Ag) +10, Awareness (Per), Climb (S), Demolition"), at(66, "(Int), Tracking (Int).")
+        rows[i] = (66, rows[i][1] + " " + rows[j][1])
+        del rows[j]
+    elif b == "rt-the-soul-reaver":
+        i = at(120, "SALAINE MORN, ARCHON")
+        rows[i:i + 1] = [(120, "#### SALAINE MORN, ARCHON OF THE KABAL OF THE SHADOWED THORNS"), (120, rows[i][1].split("SHADOWED THORNS ", 1)[1])]
+        for n, (p, x) in enumerate(rows):                    # two kinds of movement
+            x = x.replace("Movement (Walking: ", "Movement (Walking): ")
+            if m := re.match(r"Movement \(Walking\): (\S+) (Wounds: \d+ )?Movement \((\w+)\): (\S+) (Wounds: \d+ )?", x):
+                rows[n] = (p, f"Movement: {m[1]} (Walking), {m[4]} ({m[3]}) {m[2] or m[5]}" + x[m.end():])
+    elif b == "rt-twilight-crusade":
+        i = at(103, "#### (10) Captain Hesteron")
+        rows[i] = (103, "(10) 50 50 32 37 57 44 48 44 30")
+        i = at(103, "Despite his oaths")
+        rows.insert(i + 1, (103, "#### Captain Hesteron"))
+        i = at(90, "#### Force Fields")                      # a box in the middle of the life of Silberthorne
+        j = at(90, "The following months were")
+        del rows[i:j]
+        for page, first, last_ in ((91, "Movement: 4/8/12/24 Wounds: 14", "Melee Weapon Training (Power, Shock"), (104, "Movement: 3/6/9/18 Wounds: 16", "lucky charm"),
+                                   (90, "Fearing the raid was", "untempered."), (104, "k at the Imperial", "superiors knew existed")):
+            hit = [n for n, (p, x) in enumerate(rows) if p == page and x.startswith(first)]
+            if not hit:
+                continue
+            i, j = hit[0], at(page, last_)
+            rows[i:j + 1] = [(page, " ".join(x for _, x in rows[i:j + 1]))]
+    if b == "rt-warpstorm-1-the-frozen-reaches":             # profiles that go on on the next page or in the next paragraph
+        for page, start, more in ((62, "Movement: 3/6/9/18 Wounds: 10", "Krak Grenades;"), (63, "Movement: 3/6/9/18 Wounds: 14", "Bulging Biceps"), (63, "Movement: 3/6/9/18 Wounds: 12", "Armour: Naval Flak")):
+            i = at(page, start)
+            if rows[i + 1][1].startswith(more):
+                rows[i] = (page, rows[i][1] + " " + rows[i + 1][1])
+                del rows[i + 1]
+    return [(p, weapon_options(x)) for p, x in rows]
+
+
 def dw_repairs(b, rows):
     """Deathwatch supplements: text that the layout put in the wrong order."""
     rows = list(rows)
@@ -624,6 +710,8 @@ def main() -> int:
             return bc_ow_rows(ow_repairs(b, rows))
         if meta[b]["line"] == "dw":
             return dw_repairs(b, rows)
+        if meta[b]["line"] == "rt":
+            return rt_repairs(b, rows)
         return dh1_core_rows(rows) if b == "dh1-core-rulebook" else rows
 
     notes = {(n["book"], n["page"]): n["text"] for n in raw_notes}
@@ -897,7 +985,7 @@ def main() -> int:
                     if not own_part:
                         text_rows.append(r)
                 continue
-            f, own, foot, pre = parse(t, loose="dw" if b in DW_LOOSE else line in ("bc", "ow"))
+            f, own, foot, pre = parse(t, loose="dw" if b in DW_LOOSE else line in ("bc", "ow") or b in RT_LOOSE)
             if "Wounds" not in f and "Magnitude" in f:        # a Horde: its Magnitude stands in the place of the Wounds
                 f = {("Wounds" if h == "Magnitude" else h): (f"Magnitude {v}" if h == "Magnitude" else v) for h, v in f.items()}
             if pre or {"Movement", "Wounds", *([] if stage or e.get("no_skills") else ["Skills"])} - set(f) - set(e.get("lacks", [])):
@@ -913,6 +1001,8 @@ def main() -> int:
                 f = {"Infamy": e["infamy"], **f}
             if len(vals) != 9:
                 raise SystemExit(f"{where}: characteristics not read: {vals}")
+            if stage and len(stage) > 2:                     # its own raised numbers
+                e["bonus"] = stage[2]
             one, _ = render(e, raised, vals, f, [("", a, v) for a, v in own], where)
             one += [y for x in foot for y in (f"_{x}_", "")]
             if stage:

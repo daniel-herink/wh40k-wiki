@@ -9,6 +9,8 @@ tags: [creature, daemons-of-khorne, line-dh1, line-rt, line-dw, line-bc]
 sources:
   - "dh1/dh1-creatures-anathema p120"
   - "rt/rt-thekoronusbestiary p120"
+  - "rt/rt-warpstorm-2-citadel-of-skulls p63"
+  - "rt/rt-warpstorm-2-citadel-of-skulls p64"
   - "dw/dw-risingtempest p137"
   - "bc/bc-tome-of-blood p90"
 ---
@@ -22,7 +24,8 @@ sources:
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 45 | — | 45 (8) | 40 (8) | 30 | 15 | 60 | 40 | 09 | 15 | 7/14/28/56 | None (All 4) | Malleus Minoris |
-| RT | 49 | — | 45 (8) | 40 (8) | 30 (6) | 15 | 60 | 40 | 10 | 15 | 8/16/24/48 | None (all 4) | — |
+| RT The Koronus Bestiary | 49 | — | 45 (8) | 40 (8) | 30 (6) | 15 | 60 | 40 | 10 | 15 | 8/16/24/48 | None (all 4) | — |
+| RT Warpstorm 2: Citadel of Skulls | 45 | — | 45 (8) | 40 (8) | 30 | 15 | 60 | 40 | 09 | 15 | 7/14/28/56 | Natural Armour (4 all) | — |
 | DW | 45 | — | 45 (8) | 40 (8) | 40 | 15 | 60 | 40 | 10 | 15 | 9/18/27/54 | None (all 4) | — |
 | BC | 49 | — | 45 (8) | 40 (8) | 30 | 15 | 60 | 40 | 10 | 15 | 8/16/24/48 | Scaled Hide (all 4) | Elite |
 
@@ -74,7 +77,7 @@ An Adept of the Imperium has called on the Inquisition for aid. He is pursued, h
 
 _Source: DH1 Creatures Anathema, p. 120_
 
-## Rogue Trader
+## Rogue Trader – The Koronus Bestiary
 
 ### Profile
 
@@ -115,6 +118,40 @@ _Source: RT The Koronus Bestiary, p. 120_
 Found by the hundreds and thousands on the bonelittered plains surrounding Khorne’s realm, Flesh Hounds are great wolf-like beasts that hunt down and destroy the enemies of the Blood God. They are often unleashed into real space to pursue those who have earned Khorne’s wrath. Flesh Hounds are implacable when on the hunt and pursue their target across vast—even interstellar— distances. Constantly closing in, their howling often drives their target to madness before the Hound’s own razor sharp teeth sink into flesh. What remains of their victims, especially their skulls, are brought back to their master, to add to the uncountable others that make up his massive throne. Navigators have even reported hearing the cry of Hounds on the hunt while guiding ships through the warp, such as the possibly apocryphal tale of The Ready Brace and Rogue Trader Meical Rede. Rede was unlucky enough to have a Hound manifest on board his ship, apparently seeking one of his passengers. The Hound raged through the vessel and slaughtered hundreds before finally being brought down by the ship’s Arch-Militant and masses of gun servitors. Though vaguely canine in form, Flesh Hounds are more a horrific cross between dog and reptile. Covered with thick scales, Hounds mount large horns and usually feature a series of spikes down the spine. Frills grow from various locations, such as the back of the skull, on the throat, or the rear of the jaws. Coloration ranges from dark red to greyish-black, and all Hounds wear the spiked brass Collar of Khorne, granting them protection from the psychic energies so despised by their master. While patient enough as trackers, Hounds tend to give in to their inherent bloodlust when prey is finally sighted. With bone-chilling howls, they rush forward, crossing open ground with astonishing speed. Leaping at the last moment, the Hounds attempt to physically overpower their targets, savaging them with teeth and claws. Large or particularly well-armed foes (such as armoured vehicles) are encircled, with individual Hounds darting in from different directions, worrying at their target until it finally falls from exhaustion (or, in the case of a vehicle, is disabled and unable to move.) Once the foe is down, the Hounds rush in en masse for the final kill. Hounds normally hunt in packs, and only the most well-armed and disciplined of groups can hope to face such an assault and survive.
 
 _Source: RT The Koronus Bestiary, p. 120_
+
+## Rogue Trader – Warpstorm 2: Citadel of Skulls
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 45 | — | 45 (8) | 40 (8) | 30 | 15 | 60 | 40 | 09 |
+
+**Movement:** 7/14/28/56
+
+**Wounds:** 15
+
+**Skills:** Awareness (Per) +20, Tracking (Int) +20
+
+**Talents:** [Frenzy](../talents/frenzy.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Swift Attack](../talents/swift-attack.md), [Talented](../talents/talented.md) (Tracking)
+
+**Traits:** [Bestial](../traits/bestial.md), [Blood for the Blood God*](../traits/blood-for-the-blood-god.md), Collar of Khorne**, [Daemonic](../traits/daemonic.md) (TB 8), [Darksight](../traits/dark-sight.md), [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Armour](../traits/natural-armour.md) (4), [Natural Weapons](../traits/natural-weapons.md) (Teeth and Claws), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (Hulking), [Unnatural Senses](../traits/unnatural-senses.md) (30m), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Warp Instability](../traits/warp-instability.md)
+
+**Armour:** Natural Armour (4 all)
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Teeth and Claws | 1d10+10 R | — | Tearing |
+
+_Source: RT Warpstorm 2: Citadel of Skulls, p. 63_
+
+### Description
+
+Massive, thickly-armoured carnivores, the wolf-like Flesh Hounds prowl both Vall’s citadel and the lands surrounding it. They hunt in tireless packs both in this world and within the Warp, and once on a scent they will not rest until their quarry is brought down either in an orgy of blood or as a penitent dragged before the throne of the Blood God himself.
+
+*Blood for the Blood God: Creatures of Khorne suffer no penalties from gore or blood. All critical hit effects involving gore and blood, such as requiring an Agility Test not to fall over, do not apply to creatures of Khorne. **Collar of Khorne: Flesh Hounds do not suffer extra damage from the Psy Rating of a wielder of a force weapon. In addition, any psychic powers used against a Flesh Hound have their Threshold increased by 10. The Flesh Hound’s Daemonic trait is not ignored by force weapons unless the wielder succeeds at a Difficult (–10) Willpower Test.
+
+_Source: RT Warpstorm 2: Citadel of Skulls, p. 63–64_
 
 ## Deathwatch
 

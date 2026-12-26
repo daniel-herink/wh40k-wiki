@@ -4,9 +4,10 @@ slug: scourge
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [ow]
-tags: [creature, dark-eldar, line-ow]
+lines: [rt, ow]
+tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
+  - "rt/rt-the-soul-reaver p127"
   - "ow/ow-enemies-of-the-imperium p89"
   - "ow/ow-enemies-of-the-imperium p90"
 ---
@@ -15,7 +16,58 @@ sources:
 
 **Group:** [Dark Eldar](../creature-categories/dark-eldar.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT | 42 | 48 | 46 | 30 | 55 (10) | 33 | 48 | 36 | 32 | 10 | 5/10/15/30 (Walking), 12/24/36/72 (Flying) | Ghostplate (All 6, PR 20) | — |
+| OW | 46 | 51 | 45 | 42 | 58 (8) | 36 | 52 | 37 | 41 | 13 | 8/16/24/48 | Ghostplate armour (6 All) | Elite |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 42 | 48 | 46 | 30 | 55 (10) | 33 | 48 | 36 | 32 |
+
+**Movement:** 5/10/15/30 (Walking), 12/24/36/72 (Flying)
+
+**Wounds:** 10
+
+**Armour:** Ghostplate (All 6, PR 20)
+
+**Total TB:** 3
+
+**Skills:** Acrobatics (Ag) +10, Awareness (Per) +20, Common Lore (Dark Eldar) (Int) +10, Dodge (Ag) +10, Intimidate (S) +10, Silent Move (Ag) +10, Sleight of Hand (Ag)
+
+**Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Catfall](../talents/catfall.md), [Dark Soul](../talents/dark-soul.md), [Deadeye Shot](../talents/deadeye-shot.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Hip Shooting](../talents/hip-shooting.md), [Kabalite Weapon Training](../talents/kabalite-weapon-training.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Mighty Shot](../talents/mighty-shot.md), [Pity the Weak](../talents/pity-the-weak.md), [Sprint](../talents/sprint.md)
+
+**Traits:** [Dark Sight](../traits/dark-sight.md), [Flyer](../traits/flyer.md) (12), [Power Through Pain](../traits/power-through-pain.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2)
+
+**Gear:** Assorted grisly trophies, 2 clips of shardcarbine rounds
+
+**Weapons:** Shardcarbine, mono-blade, 3 Eldar plasma grenades
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Shardcarbine](../weapons/shardcarbine.md) | Basic | 60m | S/3/5 | 1d10+4 R | 3 | 200 | 2 Full | Storm, Toxic |
+| mono-blade | Melee | — | — | 1d5+4 R | 2 | — | — | — |
+| Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | — | 1d10+8 E | 4 | — | — | Blast [3], Shocking |
+
+_Source: RT The Soul Reaver, p. 127_
+
+### Description
+
+Flitting between the towering spires of Kabals, the arena complexes of Wyches, and the dank dungeons of Haemonculi, Scourges have seen the full extent of Dark Eldar society and soar contemptuously above it all. Each has been subjected to agonising augmentative and transformative surgeries, grafting great wings to their shoulders, augmenting their flesh with synth-muscle and adrenaline dispensers, and hollowing their bones so that each Scourge can truly fly. Even after these gruelling procedures, a Scourge’s ascension is incomplete, for the newly transformed Dark Eldar must soar to the eyries of their new kin upon blood-soaked wings still raw from their implantation, surviving the perils of Hellion gangs and the high-speed hunts of Reavers and Razorwings. Only once this vertical pilgrimage is complete can they truly be called Scourges. Scourges serve as messengers for the powerful, carrying venom-sealed missives. The recipient has the only means to cure the courier and open the message. This role gives the Scourges great freedom and power, for to slay a Scourge while he performs his duties is punishable by the most creative and painful of deaths. In battle, Scourges favour long-ranged weaponry, unwilling to risk their fragile augmented bodies to the fury of melee, and a flight of Scourges can deliver that firepower to the enemy swiftly and from unexpected angles. The patronage of powerful Archons and Succubi allows a Scourge to afford some of the deadliest and most exotic weaponry, from toxic shardcarbines, to vicious shredders, deadly blasters, and even haywire blasters and heat lances.
+
+_Source: RT The Soul Reaver, p. 127_
+
+## Only War
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -53,13 +105,13 @@ sources:
 | Haywire Blaster | Basic | 100m | S/–/– | 1d10+5 E | 5 | 8 | 2 Full | Haywire [1] |
 | [Heat Lance](../weapons/heat-lance.md) | Basic | 75m | S/–/– | 2d10+2 E | 4 | — | — | Lance, Melta |
 
-### Special rules
+#### Special rules
 
 **Ghostplate Armour:** An individual wearing Ghostplate Armour benefits from a force field with a Protection Rating of 20 that Overloads on a result of 1–5..
 
 _Source: OW Enemies of the Imperium, p. 89_
 
-## Description
+### Description
 
 “Arrogant creature, you will pay for the insult of trying to force me to the ground. The mere thought of brushing my feet against the same dirt you tread sickens me. I will take your imminent screams of dying anguish as your crude attempt at an apology.”
 
@@ -71,15 +123,15 @@ Scourges occupy an important position in Commorite society, carrying the most cl
 
 On the battlefield, Scourges are a true terror, flitting nimbly in and out of range and eviscerating their foes in a rain of lethal fire. Armed with the deadliest infantry weapons that the Dark Eldar bring to bear on their realspace raids, Scourges annihilate their foes with such armaments as blasters, splinter cannons, and dark lances.
 
-### GM Advice: Using Scourges
+#### GM Advice: Using Scourges
 
 Scourges are extremely mobile fighters, and are exceptionally fast for the potency of the heavy weapons they often equip.
 
-### Engagement
+#### Engagement
 
 Like almost all Dark Eldar, Scourges see little value in giving prey-beasts a chance to ready themselves for battle. Scourges almost always seek to ambush their prey from afar, creating a crossfire from as far outside the range of their enemy’s weapons as their own arms allow. If ambushed, Scourges take flight, scattering like carrion birds before regrouping at a safe distance to repay the insult with death.
 
-### Combat Tactics
+#### Combat Tactics
 
 Scourges rarely stay in one place for long, using their superior mobility to fly from one piece of elevated cover to another while peppering their enemies with fire. When possible, Scourges prefer to shoot at targets who cannot shoot back and withdraw while firing if the enemy attempts to close the gap. Like most Dark Eldar, Scourges to not always attempt to kill their foes outright, instead seeking to debilitate them by shooting off limbs other less necessary body-parts—although the heavier weapons they carry often annihilate their targets too thoroughly to allow for such extended torment.
 

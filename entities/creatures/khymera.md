@@ -9,6 +9,7 @@ tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
   - "rt/rt-thekoronusbestiary p13"
   - "rt/rt-thekoronusbestiary p14"
+  - "rt/rt-the-soul-reaver p135"
   - "ow/ow-core-rulebook p359"
 ---
 
@@ -20,12 +21,13 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT | 45 | — | 40 | 35 (6) | 54 (10) | 15 | 40 | 35 | — | 21 | 12/24/36/72 | None | — |
+| RT The Koronus Bestiary | 45 | — | 40 | 35 (6) | 54 (10) | 15 | 40 | 35 | — | 21 | 12/24/36/72 | None | — |
+| RT The Soul Reaver | 45 | — | 40 | 36 (6) | 54 (10) | 15 | 40 | 35 | 01 | 21 | 12/24/36/72 | None | — |
 | OW | 45 | — | 40 | 35 (6) | 50 (7) | 15 | 40 | 35 | 10 | 12 | 15/30/45/90 | None | Minion |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
-## Rogue Trader
+## Rogue Trader – The Koronus Bestiary
 
 ### Profile
 
@@ -73,6 +75,47 @@ Khymerae are terrifying creatures, literally born from a person’s nightmares. 
 It is in this way they reproduce, using these terrifying attacks to spread new nightmares and other strongly emotional reactions, from which new Khymerae can emerge. Once they have glutted themselves on their kills, the Khymerae fade away, rejoining the warp which birthed them. While often found in the vicinity of open warp gates and similar manifestations, Khymerae can also appear far from any known Chaos incursions. There are many tales throughout the Expanse of cruel Eldar using these creatures as part of hunting packs or raiding parties, somehow controlling the unstoppable ferocity the beasts normally display. Some even quietly speculate these xenos may actually capture Khymerae in the depths of the warp or other shadowy realms, conquering their will and enslaving them to their new masters. Regardless of how they came to be under Eldar control, in these situations the beasts are even more dangerous than usual as their handlers can direct their fury to best advantage. Where they might normally rampage in wild pursuit, here they can be aimed at the foe so as to cause maximum carnage and casualties. They can also be used as tracking and hunting animals, loping across huge distances and warping in and out of real space with a tremendous pace. It is nearly impossible to hide from a Khymera on the hunt, as walls, bastions, bulkheads, and even voidship hulls do not slow them in their quest. Khymerae can also be found in the Expanse wherever powerful and long-lasting psychic impressions have been formed. Battlefields, places of massacre and slaughter, torture chambers, and similar locations all may have seen sufficient fear and suffering to cause the creation of one or more Khymerae. Some Inquisitors who covertly roam the Expanse have also reported tales of powerful psykers, especially those unstable nascents still lacking full control of their abilities, accidentally summoning newly-formed Khymerae from the warp. The psyker’s nightmares that resulted in the spawning of the warp creature are trivial compared to the actuality of the Khymera, now given physical form and eager to meet its creator.
 
 _Source: RT The Koronus Bestiary, p. 13–14_
+
+## Rogue Trader – The Soul Reaver
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 45 | — | 40 | 36 (6) | 54 (10) | 15 | 40 | 35 | 01 |
+
+**Movement:** 12/24/36/72
+
+**Wounds:** 21
+
+**Armour:** None
+
+**Total TB:** 6
+
+**Skills:** Awareness (Per), Tracking (Int), Silent Movie (Ag)
+
+**Talents:** [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (all), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Bestial](../traits/bestial.md), [Daemonic](../traits/daemonic.md) (TB 6), Daemonic Presence, [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (3), [From Beyond](../traits/from-beyond.md), [Multiple Arms](../traits/multiple-arms.md), [Natural Weapons](../traits/natural-weapons.md), [Phase](../traits/phase.md), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (Hulking), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Warp Instability](../traits/warp-instability.md)
+
+| Weapon | Class | Range | Damage | Pen | Special |
+|---|---|---|---|---|---|
+| Teeth and Claws | Melee | — | 1d10+4 R | 0 | Tearing |
+| Raptorial Arms | Melee | 2m | 1d10+4 I | 1 | Flexible |
+
+#### Special rules
+
+**Daemonic Presence:** All creatures within 20 metres suffer a –10 penalty to Willpower Tests.
+
+_Source: RT The Soul Reaver, p. 135_
+
+### Description
+
+Spawned in fractured corners of the Warp where mortal dreams twist, grow, and burst forth into living creatures of nightmare, Khymerae are savage, feline hunters kept in realspace through the copious efforts of Dark Eldar Beastmasters. Despite the difficulty of keeping these creatures in the materium, to say nothing of keeping them under control once there, Khymerae resonate with the sadistic psyche of the Dark Eldar in a way that natural beasts cannot, and Beastmasters are often found trailing packs of these hulking, ethereal beasts, driving them ever onward to greater and greater heights of slaughter.
+
+In the pits of the Nexus of Shadows, there are few sights more outwardly unnatural and horrifying than a pack of Khymerae phase-shifting through a solid wall to rend the flesh of a group of slaves with their claws and lashing tendrils of knotted flesh. These wretches serve as fodder for the warp-spawned Khymerae, and the Dark Eldar drink deep of their terror. More information on Khymerae in the Koronus Expanse is available in THE KORONUS BESTIARY.
+
+_Source: RT The Soul Reaver, p. 135_
 
 ## Only War
 

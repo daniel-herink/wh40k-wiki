@@ -4,9 +4,10 @@ slug: kabalite-trueborn
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [ow]
-tags: [creature, dark-eldar, line-ow]
+lines: [rt, ow]
+tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
+  - "rt/rt-the-soul-reaver p124"
   - "ow/ow-enemies-of-the-imperium p79"
   - "ow/ow-enemies-of-the-imperium p80"
   - "ow/ow-enemies-of-the-imperium p81"
@@ -16,7 +17,58 @@ sources:
 
 **Group:** [Dark Eldar](../creature-categories/dark-eldar.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT | 46 | 46 | 44 | 34 | 57 (10) | 33 | 45 | 36 | 44 | 12 | 5/10/15/30 | Kabalite armour (All 4) | — |
+| OW | 47 | 51 | 37 | 41 | 59 (8) | 41 | 49 | 39 | 49 | 13 | 8/16/24/48 | Kabalite armour (4 All) | Elite |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 46 | 46 | 44 | 34 | 57 (10) | 33 | 45 | 36 | 44 |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 12
+
+**Armour:** Kabalite armour (All 4)
+
+**Total TB:** 3
+
+**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Chem-Use (Int), Command (Fel), Common Lore (Dark Eldar) (Int), Dodge (Ag) +10, Intimidate (S) +20, Silent Move (Ag), Sleight of Hand (Ag)
+
+**Talents:** [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Dark Soul](../talents/dark-soul.md), [Deadeye Shot](../talents/deadeye-shot.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Kabalite Weapon Training](../talents/kabalite-weapon-training.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Mighty Shot](../talents/mighty-shot.md), [Pity the Weak](../talents/pity-the-weak.md), [Sprint](../talents/sprint.md)
+
+**Traits:** [Dark Sight](../traits/dark-sight.md), [Power Through Pain](../traits/power-through-pain.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2)
+
+**Gear:** Assorted grisly trophies, 2 clips of shardcarbine rounds
+
+**Weapons:** Shardcarbine, Best Craftsmanship monosword, 3 Eldar plasma grenades
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Shardcarbine](../weapons/shardcarbine.md) | Basic | 60m | S/3/5 | 1d10+4 R | 3 | 200 | 2 Full | Storm, Toxic |
+| Best Craftsmanship monosword | Melee | — | — | 1d10+5 R | 2 | — | — | Balanced |
+| Eldar [plasma grenades](../gear/grenades-and-missiles.md#eldar-plasma-grenade) | Thrown | 12m | — | 1d10+8 E | 4 | — | — | Blast [3], Shocking |
+
+_Source: RT The Soul Reaver, p. 124_
+
+### Description
+
+Unlike the exiled Shadowed Thorns Kabal, the Kabal of the Splintered Talon has long maintained a large cadre of Kabalite Trueborn. Trueborn are raised to regard those around them with contempt and derision, viewing themselves as superior. To their credit, this is often the case, with the long and ruthless upbringing of a Trueborn child creating a killer with prowess equal to its arrogance and ambition. Amongst the Splintered Talon Kabal, rapid-firing shardcarbines and long, serrated blades of exquisite quality are some of the most fashionable weapons. Beyond the easy reach of many half-born warriors, these deadly implements form the common armament of many Trueborn within the Kabal. However, the wealth and power of even the least influential of Trueborn is sufficient for them to enter battle with deadlier and more exotic weaponry more often, and many choose to carry splinter cannons, shredders, blasters, and dark lances with which to obliterate their prey.
+
+_Source: RT The Soul Reaver, p. 124_
+
+## Only War
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -56,7 +108,7 @@ sources:
 
 _Source: OW Enemies of the Imperium, p. 80_
 
-## Description
+### Description
 
 The Kabals of the Dark Eldar do not conform to what anyone in the Imperial Guard would recognize as a proper hierarchy, acknowledging authority only as far as it can be enforced. The source of a Kabalite leader’s primacy is irrelevant compared to the power it grants him, as constant power plays enforce a lethal meritocracy. The elite status of the so-called “Trueborn” warriors seems to be in contradiction of this to outside observers, as their rank seems drawn solely from an indulgence of their forebears. The truth of the matter is more complicated than it appears, as with so much else of the Dark City’s workings.
 
@@ -64,37 +116,37 @@ The majority of a Kabal’s ranks are grown rather than birthed, and brought to 
 
 The Trueborn typically shun the company of other Kabalite Warriors, and form independent squads of those few they consider peers. Such groups are constantly jockeying for position and status, and may suffer greater casualties from internal strife than from enemy fire. However, their superior training is often backed up by the most expensive and potent weapons to be found, and even the smallest group of Trueborn warriors can turn the tide of a battle with their firepower.
 
-### GM Advice: Using Kabalite Trueborn
+#### GM Advice: Using Kabalite Trueborn
 
 Kabalite Trueborn are sadistic and entitled killers. Their training makes them excellent marksmen, arrogant and deadly in equal measure.
 
-### Engagement
+#### Engagement
 
 Kabalite Trueborn prefer to ambush their foes or strike from an advantageous position, be that from a Raider or Venom transport or from suitable cover. If they are on the receiving end of an ambush, Kabalite Trueborn make a disciplined move towards cover, casting deadly projectiles and stinging insults behind them as they regroup.
 
-### Combat Tactics
+#### Combat Tactics
 
 Kabalite Trueborn typically engage at range, where their extravagant and powerful heavy weapons can inflict the most gratuitous harm. If forced to fight in melee (or as bloodlust overtakes them), they can prove highly lethal with their bladed riffles and knives, gutting slowmoving human foes with contemptuous ease.
 
-### Chemical Enhancement
+#### Chemical Enhancement
 
 The Haemonculi of Commorragh never cease in their search for new and dreadful concoctions that push the limits of flesh and sanity alike. Many elite Dark Eldar carry combat drugs, increasing their already inhuman abilities to terrifying heights.
 
 If a Dark Eldar takes combat drugs while under the effects of a previous dose (or anyone else attempts to imbibe drugs tailored for the Dark Eldar), he must make a Hard (–20) Toughness Test. If he fails, the drug has no effect and he suffer 1d10 I Damage ignoring Armour. Player Characters who imbibe these combat drugs also gain 1d5 Corruption Points.
 
-### Nightmarish Power
+#### Nightmarish Power
 
 A Dark Eldar who imbibes this drug gains the Unnatural Strength (1d5) and Brutal Charge (5) Traits until the end of the encounter.
 
-### Swifter than Thought
+#### Swifter than Thought
 
 A Dark Eldar who imbibes this drug counts as rolling a 10 on all Initiative rolls and increases his Unnatural Agility Trait by 1d5 until the end of the encounter.
 
-### Unnatural Vitality
+#### Unnatural Vitality
 
 A Dark Eldar who imbibes this drug gains the Regeneration (4) and Undying Traits until the end of the encounter.
 
-### Slaughterer’s Contempt
+#### Slaughterer’s Contempt
 
 A Dark Eldar who imbibes this drug gains the Unnatural Weapon Skill (2) Trait. Whenever this character inflicts Critical Damage, increase the value of that Trait by 1 (to a maximum of 10). These effects last until the end of the encounter.
 

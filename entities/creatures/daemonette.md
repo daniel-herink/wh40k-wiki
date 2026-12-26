@@ -4,10 +4,11 @@ slug: daemonette
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, dw, bc]
-tags: [creature, daemons-of-slaanesh, line-dh1, line-dw, line-bc]
+lines: [dh1, rt, dw, bc]
+tags: [creature, daemons-of-slaanesh, line-dh1, line-rt, line-dw, line-bc]
 sources:
   - "dh1/dh1-core-rulebook p352"
+  - "rt/rt-warpstorm-3-fallen-suns p67"
   - "dw/dw-markofthexenos p111"
   - "bc/bc-core-rulebook p354"
   - "bc/bc-core-rulebook p355"
@@ -22,6 +23,7 @@ sources:
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 35 | 25 | 35 | 40 | 50 | 30 | 45 | 40 | 30 | 15 | 5/10/15/30 | — | Malleus Minoris |
+| RT | 45 | — | 43 | 35 (6) | 50 (10) | 30 | 30 | 30 | 50 | 18 | 5/10/15/30 | — | — |
 | DW | 45 | 30 | 43 | 35 (6) | 50 (10) | 30 | 30 | 30 | 50 | 20 | 5/10/15/30 | — | Elite |
 | BC | 37 | 22 | 38 | 44 (8) | 51 | 13 | 14 | 28 | 08 | 18 | 5/10/15/30 | None | Elite |
 
@@ -64,6 +66,44 @@ _Source: DH1 Core Rulebook, p. 352_
 Lascivious and obscene, these She-Daemons serve the depraved Chaos power Slaanesh. Lean, lithe and hypnotic in their blasphemous allure, they tear their prey apart with their razor-sharp, crab-like claws.
 
 _Source: DH1 Core Rulebook, p. 352_
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 45 | — | 43 | 35 (6) | 50 (10) | 30 | 30 | 30 | 50 |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 18
+
+**Skills:** Acrobatics (Ag), Athletics (S), Awareness (Per), Dodge (Ag), Psyniscience (Per)
+
+**Talents:** [Heightened Senses](../talents/heightened-senses.md) (All), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Daemonic](../traits/daemonic.md) (TB 8), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 2, [From Beyond](../traits/from-beyond.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Weapon](../traits/natural-weapons.md) (Pincer Claw), [Warp Instability](../traits/warp-instability.md)
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Pincer Claw | 1d10+3 R | 3 | Tearing |
+
+_The claws of a Daemonette double their Penetration if the Daemonette’s Weapon Skill Test scores two or more Degrees of Success._
+
+#### Special rules
+
+**Soporific Musk:** The tantalising allure of the Daemonette entrances and beguiles victims. Dodge Tests and Weapon Skill Tests to parry against attacks made by a Daemonette suffer a –10 penalty.
+
+**Daemonic Presence:** All enemies within 10 metres of a Daemonette suffer –10 penalty to Willpower Tests.
+
+_Source: RT Warpstorm 3: Fallen Suns, p. 67_
+
+### Description
+
+Slaanesh has many servants, but the most numerous of them are the Daemonettes. Created to fulfil the Prince of Pleasure’s every whim, Daemonettes are his courtiers and courtesans, his warriors and messengers. In appearance, a daemonette is both alluring and repulsive, with slender, lithe bodies and an androgynous glamour that is heightened by the captivating musk that pervades the air around them. A daemonette’s skin is luminously pale and smooth, and the daemon’s hands are replaced by long, dextrous claws covered in iron-hard chitin. These claws can bestow a gentle caress or a fatal slash with equal skill. Daemonettes move swiftly upon languid, long legs and bird-like feet, able to dart across the battlefield with uncanny grace. Regardless of their appearance, daemonettes possess a powerful gift from their master, an aura that always makes them appear as an object of ultimate beauty and desire in the eyes of their enemies, no matter what race, gender, or morality such a foe may possess.
+
+_Source: RT Warpstorm 3: Fallen Suns, p. 67_
 
 ## Deathwatch
 

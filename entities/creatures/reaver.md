@@ -4,9 +4,10 @@ slug: reaver
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [ow]
-tags: [creature, dark-eldar, line-ow]
+lines: [rt, ow]
+tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
+  - "rt/rt-the-soul-reaver p124"
   - "ow/ow-enemies-of-the-imperium p92"
 ---
 
@@ -14,7 +15,60 @@ sources:
 
 **Group:** [Dark Eldar](../creature-categories/dark-eldar.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT | 51 | 43 | 35 | 33 | 62 (12) | 33 | 48 | 36 | 30 | 9 | 6/12/18/36 | Wychsuit (All 2) | — |
+| OW | 47 | 49 | 35 | 37 | 66 (9) | 33 | 34 | 33 | 39 | 12 | 9/18/27/54 | Wych suit (3 All) | Troop |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 51 | 43 | 35 | 33 | 62 (12) | 33 | 48 | 36 | 30 |
+
+**Movement:** 6/12/18/36
+
+**Wounds:** 9
+
+**Armour:** Wychsuit (All 2)
+
+**Total TB:** 3
+
+**Skills:** Awareness (Per) +20, Common Lore (Dark Eldar) (Int) +10, Dodge (Ag) +10, Drive (Skimmer) (Ag) +10, Intimidate (S) +10, Pilot (Flyers) (Ag) +10
+
+**Talents:** [Catfall](../talents/catfall.md), [Crippling Strike](../talents/crippling-strike.md), [Dark Soul](../talents/dark-soul.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Splinter Pistol, Splinter Rifle), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Paranoia](../talents/paranoia.md), [Step Aside](../talents/step-aside.md)
+
+**Traits:** [Dark Sight](../traits/dark-sight.md), [Power Through Pain](../traits/power-through-pain.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2)
+
+**Gear:** Grisly prizes wrested from their prey, combat drugs (see page 116), Reaver jetbike (see page 139)
+
+**Weapons:** Splinter pistol or, mono-knife
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic |
+| or | Melee | — | — | 1d5+3 R | 2 | — | — | — |
+| mono-knife | Melee | — | — | 1d5+3 R | 2 | — | — | — |
+
+_Source: RT The Soul Reaver, p. 124_
+
+### Description
+
+Riding sleek, swift jetbikes, Reaver are obsessed with killing at speed, and they crave nothing so much as the thrill of taking a life while travelling at breakneck velocities. Whether slaughtering whimpering lesser races during a realspace raid or eviscerating their rivals in a death-race high above the streets, Reavers find joy only by turning their skill as pilots to murderous ends. Several small Reaver sects gather to the arena of the Withered Blade. Their deadly sport takes place high above the stands amidst razor-sharp obstacles, often simultaneously with the gladiatorial bouts far below. More than a few clashes on the gore-caked sands of the arena floor have been enlivened by a splatter of blood and a shower of body parts and jetbike pieces plummeting from above.
+
+Sometimes the Reavers who fly above the Shadowspine Pits descend to slaughter combatants or even members of the audience in murderous flybys, much to the amusement of those spectators who they have not just eviscerated.
+
+_Source: RT The Soul Reaver, p. 124_
+
+## Only War
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -47,13 +101,13 @@ sources:
 | jetbike-mounted blaster | — | 75m | S/–/– | 3d10+7 E | 4 | — | — | Front-Facing, Lance |
 | [Wych Knife](../weapons/wych-knife.md) | Melee | — | — | 1d5+5 R | 0 | — | — | Balanced |
 
-### Special rules
+#### Special rules
 
 **Hit-and Run-Only:** This weapon is mounted on the Reaver jetbike itself, and can only be used as part of the Hit and Run vehicle action (see page 273 of the Only War Core Rulebook).
 
 _Source: OW Enemies of the Imperium, p. 92_
 
-## Description
+### Description
 
 Dark Eldar move and think much more swiftly than humans, and can thus pilot vehicles at greater speeds without losing control. Reavers are Dark Eldar who seem determined to test the limits of this ability, piloting screaming jetbikes through the air at incredible velocity, killing their foes without slowing. In Commorragh and other Dark Eldar outposts, they shriek their way around the arenas of the Wych Cults, whirling around the spires in life-and-death races as each seeks to slash apart his competitors with the bladed edges of his own jetbike.
 
@@ -63,15 +117,15 @@ On the battlefield during realspace raids, Reavers can be expected to behave muc
 
 Imperial Guardsmen in particular are vulnerable to Reavers, as their jetbikes are very difficult for infantry to engage directly. On the battlefields of the Spinward Front, many Guardsmen have died beneath the blade-vanes of skilled Reavers.
 
-### GM Advice: Using Reavers
+#### GM Advice: Using Reavers
 
 Reavers use their speeding jetbikes to slam into their prey without warning, dismembering them before they are even aware of the attack.
 
-### Engagement
+#### Engagement
 
 Reaver jetbikes are blisteringly fast, even compared to swift Hellions on their skyboards, and so Reavers sometimes forgo stealth in favour of raw acceleration when ambushing their victims. If suddenly thrown into battle, Reavers frequently speed away before whipping back to strike from an unexpected angle.
 
-### Combat Tactics
+#### Combat Tactics
 
 Reavers typically strike their prey with repeated hit and run attacks, tearing by at breakneck speed on their jetbikes to deliver deadly bursts of fire from the jetbikes’ inbuilt splinter rifles or slashes with their blade- =vanes before speeding out of range of any retaliatory shots and turning for another pass. Some groups of Reavers are willing to attack superior forces, using their jetbikes to avoid retaliation, but most withdraw if they find themselves at a serious disadvantage. As part of larger battlefield operations, Reavers are sometimes deployed to harass infantry formations with hit and run strikes, but are also frequently sent to annihilate vehicles if they are equipped with mounted blasters.
 

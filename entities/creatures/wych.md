@@ -4,9 +4,10 @@ slug: wych
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [bc, ow]
-tags: [creature, dark-eldar, line-bc, line-ow]
+lines: [rt, bc, ow]
+tags: [creature, dark-eldar, line-rt, line-bc, line-ow]
 sources:
+  - "rt/rt-the-soul-reaver p125"
   - "bc/bc-tome-of-excess p97"
   - "ow/ow-core-rulebook p357"
 ---
@@ -19,10 +20,52 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT | 48 | 41 | 44 | 36 | 61 (12) | 33 | 45 | 31 | 28 | 10 | 6/12/18/36 | Wychsuit (All 2) | — |
 | BC | 48 | 42 | 38 | 32 | 51 (8) | 34 | 48 | 30 | 46 | 14 | 8/16/24/48 | Wychsuit (All 4) | Troop |
 | OW | 46 | 41 | 33 | 38 | 59 (8) | 34 | 46 | 32 | 45 | 12 | 8/16/24/48 | Wych Suit (3 All) | Troop |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 48 | 41 | 44 | 36 | 61 (12) | 33 | 45 | 31 | 28 |
+
+**Movement:** 6/12/18/36
+
+**Wounds:** 10
+
+**Armour:** Wychsuit (All 2)
+
+**Total TB:** 3
+
+**Skills:** Acrobatics (Ag) +10, Awareness (Per), Chem-Use (Int), Common Lore (Dark Eldar) (Int), Deceive (Fel), Dodge (Ag) +20, Intimidate (S) +10, Silent Move (Ag), Sleight of Hand (Ag)
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Dark Soul](../talents/dark-soul.md), [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Splinter Pistol, Wych Knife), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Lightning Reflexes](../talents/lightning-reflexes.md), [Pity the Weak](../talents/pity-the-weak.md), [Precise Blow](../talents/precise-blow.md), [Sprint](../talents/sprint.md), [Sure Strike](../talents/sure-strike.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic, Melee), [Unarmed Warrior](../talents/unarmed-warrior.md)
+
+**Traits:** [Dark Sight](../traits/dark-sight.md), [Power Through Pain](../traits/power-through-pain.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2)
+
+**Gear:** 1 dose of combat drugs (see page 116)
+
+**Weapons:** Splinter pistol or, wych knife, unarmed attacks
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic |
+| or | Melee | — | — | 1d5+4 R | 2 | — | — | — |
+| [wych knife](../weapons/wych-knife.md) | Melee | — | — | 1d10+4 R | 3 | — | — | Razor-Sharp |
+| unarmed attacks | Melee | — | — | 1d10+1 R | — | — | — | Primitive |
+
+_Source: RT The Soul Reaver, p. 125_
+
+### Description
+
+The Hekatarii gladiators of the Cult of the Withered Blade are best known for the precision of their strikes and the lingering wounds those cuts inflict, and every member of the cult, from the youngest initiate to the Succubus herself, is renowned for the swiftness and precision of her bladework. The greatest of them can slay a foe and leave only the slightest visible mark, hidden to all but the most exhaustive investigation.
+
+_Source: RT The Soul Reaver, p. 125_
 
 ## Black Crusade
 

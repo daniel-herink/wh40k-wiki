@@ -4,9 +4,10 @@ slug: scarab
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dw, bc]
-tags: [creature, necrons, line-dw, line-bc]
+lines: [rt, dw, bc]
+tags: [creature, necrons, line-rt, line-dw, line-bc]
 sources:
+  - "rt/rt-shedding-light p19"
   - "dw/dw-outerreach p135"
   - "bc/bc-core-rulebook p369"
   - "bc/bc-hand-of-corruption p136"
@@ -21,11 +22,50 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT | 35 | 05 | 10 | 20 | 35 | 05 | 20 | 20 | 05 | 40 | 4/8/16/32 | Machine Trait (All 4) | — |
 | DW | 25 | 05 | 25 | 35 | 35 | 10 | 25 | 35 | — | 8 | 6/12/18/36 (Flyer) | All 4, Horde 4 | Troop |
 | BC Core Rulebook | 35 | 05 | 10 | 20 | 35 | 05 | 20 | 20 | 05 | 40 | 4/8/16/32 | Machine Trait (4 All) | Troop |
 | BC Hand of Corruption | 35 | 05 | 10 | 20 | 35 | 05 | 20 | 20 | 05 | 40 | 4/8/16/32 | 4 (All) | Troop |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 35 | 05 | 10 | 20 | 35 | 05 | 20 | 20 | 05 |
+
+**Movement:** 4/8/16/32
+
+**Wounds:** 40
+
+**Armour:** Machine Trait (All 4)
+
+**Total TB:** 2
+
+**Skills:** Stealth (Ag) +20
+
+**Talents:** Repair, [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Hoverer](../traits/hoverer.md) (4), [Size](../traits/size.md) (Puny), [Machine](../traits/machine.md) (4), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md) (Disruptor Field), [Swarm](../traits/swarm.md)
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Disruptor Field | Melee | 2d10+1 R | 3 | Gauss |
+
+#### Special rules
+
+**Repair:** Scarabs can swarm over Necrons, assisting their reconstruction efforts. A Scarab Swarm may aid all Necrons within 8 metres in this way as a Full Action, increasing the number of Wounds each recovers from its Regeneration Trait by +5.
+
+_Source: RT Shedding Light, p. 19_
+
+### Description
+
+Small, metallic alien constructs that resemble insects, Scarabs are extremely dangerous despite their size. A clattering horde of the creatures can strip flesh from bone with their disruptor fields.
+
+_Source: RT Shedding Light, p. 19_
 
 ## Deathwatch
 

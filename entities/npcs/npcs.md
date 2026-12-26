@@ -35,6 +35,14 @@ sources:
   - "ow/ow-game-master-s-kit"
   - "ow/ow-no-surrender"
   - "rt/rt-corerulebook"
+  - "rt/rt-forsaken-bounty"
+  - "rt/rt-lure-of-the-expanse"
+  - "rt/rt-lure-of-the-expanse-traitor-s-nexus"
+  - "rt/rt-the-soul-reaver"
+  - "rt/rt-twilight-crusade"
+  - "rt/rt-warpstorm-1-the-frozen-reaches"
+  - "rt/rt-warpstorm-2-citadel-of-skulls"
+  - "rt/rt-warpstorm-3-fallen-suns"
 ---
 
 # Named characters
@@ -64,6 +72,8 @@ About this group: [Tech-heresy and constructs](../creature-categories/tech-heres
 | [Sethahar](sethahar.md) | DW | — | 24 | 6/12/18/36 | DW The Emperor Protects, p. 138 |
 | [Magos Vayze](magos-vayze.md) | DW | — | 35 | 1/2/3/6 | DW The Emperor Protects, p. 139 |
 | [Explorator-Magos O’nico Benezek](explorator-magos-onico-benezek.md) | DW | — | 30 | 3/6/9/18 | DW The Achilus Assault, p. 94 |
+| [Vir Modren](vir-modren.md) | RT | — | 15 | 5/10/15/30 | RT Twilight Crusade, p. 94 |
+| [Magos Forcyz](magos-forcyz.md) | RT | — | 22 | 2/4/6/12 | RT Twilight Crusade, p. 95 |
 
 ## Eldar
 
@@ -74,6 +84,12 @@ About this group: [Eldar](../creature-categories/eldar.md)
 | [Ulthyr Ellarion](ulthyr-ellarion.md) | DH1 | Xenos Majoris | 21 | 5/10/15/30 | DH1 Creatures Anathema, p. 83 |
 | [Erandel Voidsinger](erandel-voidsinger.md) | DW | — | 42 | 6/12/18/36 | DW The Outer Reach, p. 60 |
 | [Ailill Nuada](ailill-nuada.md) | DW | — | 45 | 6/12/18/36 | DW The Outer Reach, p. 63 |
+| [Farseer Serrenon](farseer-serrenon.md) | RT | — | 30 | 5/10/15/30 | RT Lure of the Expanse, p. 132 |
+| [Neija Tromean](neija-tromean.md) | RT | — | 13 | 3/6/9/18 | RT The Soul Reaver, p. 132 |
+| [Alasiel Belanir](alasiel-belanir.md) | RT | — | 13 | 5/10/15/30 | RT Twilight Crusade, p. 102 |
+| [Badb Ra](badb-ra.md) | RT | — | 15 | 5/10/15/30 | RT Warpstorm 3: Fallen Suns, p. 63 |
+| [Farseer Caille](farseer-caille.md) | RT | — | 30 | 5/10/15/30 | RT Warpstorm 3: Fallen Suns, p. 63 |
+| [Warlock Bhaine Dhûn](warlock-bhaine-dh-n.md) | RT | — | 15 | 5/10/15/30 | RT Warpstorm 3: Fallen Suns, p. 64 |
 
 ## Tau Empire
 
@@ -87,6 +103,10 @@ About this group: [Tau Empire](../creature-categories/tau-empire.md)
 | [Ghanathaar](ghanathaar.md) | DW | — | 30 | 4/8/16/32 | DW Rising Tempest, p. 129 |
 | [Shas’Vre Vior’la Ahu Maau](shasvre-viorla-ahu-maau.md) | DW | — | 35 | 4/8/12/24 | DW Rising Tempest, p. 132 |
 | [Shas’O Vior’La Aisulu Mai](shaso-viorla-aisulu-mai.md) | DW | — | 50 | 12/24/36/72 | DW Rising Tempest, p. 140 |
+| [Nashrik Hakh](nashrik-hakh.md) | RT | — | 16 | 5/10/15/30 | RT The Soul Reaver, p. 132 |
+| [Commander Skyroar (Shas’o Ja’Vra)](commander-skyroar-shaso-javra.md) | RT | — | 16 | 3/6/9/18 | RT Twilight Crusade, p. 92 |
+| [Shaper T’naak](shaper-tnaak.md) | RT | — | 15 | 4/8/12/24 | RT Twilight Crusade, p. 106 |
+| [Ethereal Aun’Roh](ethereal-aunroh.md) | RT | — | 9 | 1/2/3/6 | RT Twilight Crusade, p. 109 |
 
 ## Orks
 
@@ -101,6 +121,9 @@ About this group: [Orks](../creature-categories/orks.md)
 | [Boss Garbark](boss-garbark.md) | OW | Master | 17 | 5/10/15/30 | OW Final Testament, p. 143 |
 | [Big Mek Noshdakka](big-mek-noshdakka.md) | OW | Master | 34 | 4/8/12/24 | OW Final Testament, p. 144 |
 | [Warlord Geargut ThrottleKlaw](warlord-geargut-throttleklaw.md) | DW | — | 60 | 5/10/15/30 | DW Ark of Lost Souls, p. 144 |
+| [King Kommitzar](king-kommitzar.md) | RT | — | 20 | 3/6/9/18 | RT Lure of the Expanse: Traitor's Nexus, p. 9 |
+| [Gargoff ‘Eadbreaka](gargoff-eadbreaka.md) | RT | — | 19 | 3/6/9/18 | RT Twilight Crusade, p. 100 |
+| [Warboss Snokgritz](warboss-snokgritz.md) | RT | — | 35 | 3/6/9/18 | RT Warpstorm 1: The Frozen Reaches, p. 62 |
 
 ## Inquisition
 
@@ -117,6 +140,8 @@ About this group: [Inquisition](../creature-categories/inquisition.md)
 | [Inquisitor Solace Deschaine](inquisitor-solace-deschaine.md) | DW | — | 23 | 4/8/12/24 | DW Rising Tempest, p. 127 |
 | [Inquisitor Vils Andarion](inquisitor-vils-andarion.md) | DW | — | 15 | 4/8/12/24 | DW Rising Tempest, p. 130 |
 | [Inquisitor Ghent](inquisitor-ghent.md) | DW | Master | 20 | 3/6/9/18 | DW The Emperor's Chosen, p. 139 |
+| [Inquisitor Silberthorne](inquisitor-silberthorne.md) | RT | — | 14 | 4/8/12/24 | RT Twilight Crusade, p. 90 |
+| [Inquisitor Jyrano Kaison](inquisitor-jyrano-kaison.md) | RT | — | 17 | 3/6/9/18 | RT Twilight Crusade, p. 108 |
 
 ## Chaos Space Marines
 
@@ -145,6 +170,7 @@ About this group: [Outlaws and renegades](../creature-categories/outlaws-and-ren
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Hadarak Fel](hadarak-fel.md) | RT | — | 22 | 3/6/9/18 | RT Core Rulebook, p. 393 |
+| [Hadarak Fel](hadarak-fel.md) | RT | — | 22 | 3/6/9/18 | RT Lure of the Expanse, p. 124 |
 | [Lady Ash](lady-ash.md) | RT | — | 19 | 3/6/9/18 | RT Core Rulebook, p. 393 |
 | [Pyrexia](pyrexia.md) | RT | — | 8 | 2/4/6/12 | RT Core Rulebook, p. 393 |
 | [Warchief Kos’ke](warchief-koske.md) | DH1 | — | 16 | 3/6/9/18 | DH1 Core Rulebook, p. 391 |
@@ -158,6 +184,9 @@ About this group: [Outlaws and renegades](../creature-categories/outlaws-and-ren
 | [Lamdus Rize](lamdus-rize.md) | DW | — | 30 | 6/12/18/36 | DW The Emperor Protects, p. 90 |
 | [Martch Wirth](martch-wirth.md) | DW | — | 10 | 2/4/6/12 | DW Rising Tempest, p. 121 |
 | [Drem](drem.md) | DW | — | 14 | 3/6/9/18 | DW Rising Tempest, p. 123 |
+| [Krawkin Feckward](krawkin-feckward.md) | RT | — | 25 | 3/6/9/18 | RT Lure of the Expanse, p. 125 |
+| [Krawkin Feckward](krawkin-feckward.md) | RT | — | 25 | 3/6/9/18 | RT Warpstorm 3: Fallen Suns, p. 60 |
+| [Grynix](grynix.md) | RT | — | 5 | 4/8/12/24 | RT Lure of the Expanse, p. 128 |
 
 ## People of the Imperium
 
@@ -254,6 +283,36 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Knight-Warden Alric](knight-warden-alric.md) | DW | — | 30 | 5/10/15/30 | DW The Outer Reach, p. 25 |
 | [Major Dzhorski](major-dzhorski.md) | DW | Elite | 17 | 3/6/9/18 | DW The Emperor's Chosen, p. 140 |
 | [Psyber-raven](psyber-raven.md) | DW | — | 5 | 2/4/6/12 | DW Rites of Battle, p. 147 |
+| [Abel Gerrit](abel-gerrit.md) | RT | — | 20 | 4/8/12/24 | RT Lure of the Expanse, p. 124 |
+| [Baron Djanko Scourge](baron-djanko-scourge.md) | RT | — | 30 | 2/4/6/12 | RT Lure of the Expanse, p. 124 |
+| [Jeremiah Blitz](jeremiah-blitz.md) | RT | — | 25 | 4/8/12/24 | RT Lure of the Expanse, p. 125 |
+| [Jeremiah Blitz](jeremiah-blitz.md) | RT | — | 26 | 5/10/15/30 | RT Warpstorm 1: The Frozen Reaches, p. 64 |
+| [Lady Sun Lee](lady-sun-lee.md) | RT | — | 20 | 5/10/15/30 | RT Lure of the Expanse, p. 125 |
+| [Lord-Admiral Bastille the Seventh](lord-admiral-bastille-the-seventh.md) | RT | — | 22 | 3/6/9/18 | RT Lure of the Expanse, p. 125 |
+| [Madam Charlabelle Armelan](madam-charlabelle-armelan.md) | RT | — | 23 | 4/8/12/24 | RT Lure of the Expanse, p. 126 |
+| [High Priestess Asira Stormborn](high-priestess-asira-stormborn.md) | RT | — | 22 | 4/8/12/24 | RT Lure of the Expanse, p. 128 |
+| [Priest-King Ansai](priest-king-ansai.md) | RT | — | 20 | 3/6/9/12 | RT Lure of the Expanse, p. 129 |
+| [Magos Domos Agnelain](magos-domos-agnelain.md) | RT | — | 12 | 2/4/6/12 | RT The Soul Reaver, p. 130 |
+| [Captain Anja Shen](captain-anja-shen.md) | RT | — | 15 | 4/8/12/24 | RT The Soul Reaver, p. 130 |
+| [Brother-Sergeant Ludvos Tarn](brother-sergeant-ludvos-tarn.md) | RT | — | 25 | 4/8/12/24 | RT The Soul Reaver, p. 131 |
+| [Relhadhar Antariel](relhadhar-antariel.md) | RT | — | 13 | 6/12/18/36 | RT The Soul Reaver, p. 133 |
+| [Fleet Master Sabina Alsunet](fleet-master-sabina-alsunet.md) | RT | — | 15 | 4/8/12/24 | RT Twilight Crusade, p. 97 |
+| [Captain Makara De’Soth](captain-makara-desoth.md) | RT | — | 19 | 4/8/12/24 | RT Twilight Crusade, p. 99 |
+| [Captain Ontkean Hesteron](captain-ontkean-hesteron.md) | RT | — | 14 | 2/4/6/12 | RT Twilight Crusade, p. 103 |
+| [Diamnas Char](diamnas-char.md) | RT | — | 16 | 3/6/9/18 | RT Twilight Crusade, p. 104 |
+| [Gulette Anhd](gulette-anhd.md) | RT | — | 11 | 3/6/9/18 | RT Twilight Crusade, p. 105 |
+| [Bishop Mikael Arint](bishop-mikael-arint.md) | RT | — | 8 | 1/2/3/6 | RT Warpstorm 1: The Frozen Reaches, p. 64 |
+| [General Remi Dante](general-remi-dante.md) | RT | — | 30 | 3/6/9/12/18 | RT Warpstorm 1: The Frozen Reaches, p. 65 |
+| [Governor Belkan Kapak](governor-belkan-kapak.md) | RT | — | 12 | 3/6/9/18 | RT Warpstorm 1: The Frozen Reaches, p. 65 |
+| [Lord-Captain Sylvia Locke](lord-captain-sylvia-locke.md) | RT | — | 20 Fate: 3 | 4/8/12/24 | RT Warpstorm 1: The Frozen Reaches, p. 65 |
+| [Lord-Captain Sylvia Locke](lord-captain-sylvia-locke.md) | RT | — | 20 | 4/8/12/24 | RT Warpstorm 3: Fallen Suns, p. 60 |
+| [Lady Elizabeth Orleans](lady-elizabeth-orleans.md) | RT | — | 24 Fate: 2 | 4/8/12/24 | RT Warpstorm 1: The Frozen Reaches, p. 65 |
+| [Commander Orran Reynolds](commander-orran-reynolds.md) | RT | — | 20 | 3/6/9/18 | RT Warpstorm 1: The Frozen Reaches, p. 66 |
+| [Tech-Priest Hadron Shard](tech-priest-hadron-shard.md) | RT | — | 28 | 2/4/6/12 | RT Warpstorm 1: The Frozen Reaches, p. 66 |
+| [Marshal Solaria Thrace](marshal-solaria-thrace.md) | RT | — | 19 | 3/6/9/18 | RT Warpstorm 1: The Frozen Reaches, p. 66 |
+| [Astropath Kevil Stasys](astropath-kevil-stasys.md) | RT | — | 16 | 4/8/12/24 | RT Warpstorm 1: The Frozen Reaches, p. 67 |
+| [Rogue Trader Naj Amardi](rogue-trader-naj-amardi.md) | RT | — | 20 | 5/10/15/30 | RT Warpstorm 3: Fallen Suns, p. 59 |
+| [Garvin Derleth](garvin-derleth.md) | RT | — | 13 | 3/6/9/18 | RT Warpstorm 3: Fallen Suns, p. 59 |
 
 ## Daemons, unaligned
 
@@ -305,6 +364,15 @@ About this group: [Heretics and cultists](../creature-categories/heretics-and-cu
 | [Feynir Surbryte](feynir-surbryte.md) | DW | — | 18 | 4/8/12/24 | DW The Emperor Protects, p. 91 |
 | [Arcus Dyre](arcus-dyre.md) | DW | — | 18 | 4/8/12/24 | DW The Emperor Protects, p. 134 |
 | [Dahzak](dahzak.md) | DW | — | 32 | 6/12/18/36 | DW The Emperor Protects, p. 141 |
+| [Orden, Thrall of the Psycharus](orden-thrall-of-the-psycharus.md) | RT | — | 21 | 4/8/12/24 | RT Forsaken Bounty, p. 20 |
+| [Orthos Korrell](orthos-korrell.md) | RT | — | 15 | 3/6/9/18 | RT Twilight Crusade, p. 107 |
+| [Auberon Sheol](auberon-sheol.md) | RT | — | 11 | 3/6/9/18 | RT Twilight Crusade, p. 108 |
+| [Drexis Skar](drexis-skar.md) | RT | — | 18 | 3/6/9/18 | RT Warpstorm 2: Citadel of Skulls, p. 55 |
+| [Euryale Ceto](euryale-ceto.md) | RT | — | 26 | 4/8/12/24 | RT Warpstorm 2: Citadel of Skulls, p. 56 |
+| [Slade Mortia](slade-mortia.md) | RT | — | 18 | 4/8/12/24 | RT Warpstorm 2: Citadel of Skulls, p. 57 |
+| [Torq and Siegmund Felthan](torq-and-siegmund-felthan.md) | RT | — | 20 | 3/6/9/18 | RT Warpstorm 2: Citadel of Skulls, p. 57 |
+| [Fallon Marquese](fallon-marquese.md) | RT | — | 12 | 4/8/12/24 | RT Warpstorm 2: Citadel of Skulls, p. 58 |
+| [Karrad Vall](karrad-vall.md) | RT | — | 40 | 6/12/18/36 | RT Warpstorm 3: Fallen Suns, p. 60 |
 
 ## Dark Eldar
 
@@ -318,6 +386,10 @@ About this group: [Dark Eldar](../creature-categories/dark-eldar.md)
 | [Vakillar U’riss](vakillar-uriss.md) | DW | — | 65 | 5/10/15/30 | DW The Outer Reach, p. 62 |
 | [Ebahn Lauma](ebahn-lauma.md) | DW | — | 47 | 5/10/15/30 | DW The Outer Reach, p. 65 |
 | [Khoren’shai](khorenshai.md) | DW | — | 31 | 12/24/36/72 | DW The Outer Reach, p. 65 |
+| [Archon Salaine Morn](archon-salaine-morn.md) | RT | — | 22 | 6/12/18/36 | RT The Soul Reaver, p. 120 |
+| [Drecarus](drecarus.md) | RT | — | 24 | 4/8/12/24 | RT The Soul Reaver, p. 121 |
+| [Succubus Anyalra](succubus-anyalra.md) | RT | — | 18 | 7/14/21/42 | RT The Soul Reaver, p. 122 |
+| [Archon Zaergarn Kul](archon-zaergarn-kul.md) | RT | — | 22 | 6/12/18/36 | RT The Soul Reaver, p. 123 |
 
 ## Necrons
 

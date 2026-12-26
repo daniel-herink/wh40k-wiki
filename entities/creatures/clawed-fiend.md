@@ -9,6 +9,7 @@ tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
   - "rt/rt-thekoronusbestiary p9"
   - "rt/rt-thekoronusbestiary p10"
+  - "rt/rt-the-soul-reaver p135"
   - "ow/ow-core-rulebook p359"
 ---
 
@@ -20,12 +21,13 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT | 43 | — | 59 (10) | 53 (10) | 47 | 16 | 54 (10) | 23 | 04 | 48 | 5/10/15/30 | Toughened Skin (All 4) | — |
+| RT The Koronus Bestiary | 43 | — | 59 (10) | 53 (10) | 47 | 16 | 54 (10) | 23 | 04 | 48 | 5/10/15/30 | Toughened Skin (All 4) | — |
+| RT The Soul Reaver | 48 | 05 | 35 (6) | 43 (8) | 47 | 20 | 32 | 23 | 05 | 38 | 5/10/15/30 | Toughened Skin (All 4) | — |
 | OW | 38 | — | 35 (6) | 43 (8) | 47 | 20 | 28 | 23 | — | 38 | 5/10/15/30 | Toughened Skin (All 4) | Minion |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
-## Rogue Trader
+## Rogue Trader – The Koronus Bestiary
 
 ### Profile
 
@@ -75,6 +77,45 @@ The body of a Clawed Fiend is an amalgamation of the most predatory aspects of n
 Another theory is that a Clawed Fiend enters a hyper-aware state when injured, releasing extreme amounts of endorphins, adrenaline, and other chemicals to course through its body and initiating such terrifying carnage. Some studies of recovered corpses suggest that the creature is actually angered by the scent of its own blood, which contains a series of pheromones that enrage the creature. More disquieting studies go so far as to wonder if this behaviour is even due to natural evolution, or perhaps the result of careful breeding or gene-engineering. Veterans of encounters with a Fiend know simply to strive to kill it with the first shot and, if that fails, be prepared for fury beyond imagining. The beast’s habitat is a matter of some dispute to those in the Expanse. While many assume that it originally came from Burnscour, given the famously deadly nature of both the beast and that world, variants of the xenos have also been found on several other planets including Gallant and Vaporius. A whitefurred Fiend was even killed on Lucin’s Breath and its pelt sold for a small fortune. There are numerous theories as to how this might have happened, such as the creatures being left on various worlds accidently during transport to Carnivoriums throughout the sector, or perhaps an unknown xenos menace has been using the creature to pacify targeted planets by killing off any native threats, be they sentient or bestial. There is even talk of them being able to warp-walk to other planets, although this theory is given no credit by any serious Biologis. Few know the truth, that the creature actually hails from the remote Donorian sector, far away from the Expanse or even the Calixis Sector. This secret is known only to a handful of xenologists, senior Rogue Traders, and others who guard the deepest mysteries of the Expanse for their own hidden reasons. What is known about the Clawed Fiend and its role in its ecology is certain. This creature, no matter where it is, rapidly rises to the position of an alpha predator. It eats anything when it is hungry, and it kills or destroys whatever gets in between it and its chosen prey.
 
 _Source: RT The Koronus Bestiary, p. 9–10_
+
+## Rogue Trader – The Soul Reaver
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 48 | 05 | 35 (6) | 43 (8) | 47 | 20 | 32 | 23 | 05 |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 38
+
+**Armour:** Toughened Skin (All 4)
+
+**Total TB:** 8
+
+**Skills:** Awareness (Per), Climb (Str) +10
+
+**Talents:** [Berserk Charge](../talents/berserk-charge.md), Bestial Fury, [Blind Fighting](../talents/blind-fighting.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Iron Jaw](../talents/iron-jaw.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Takedown](../talents/takedown.md)
+
+**Traits:** Animalistic Fury, [Bestial](../traits/bestial.md), [Brutal Charge](../traits/brutal-charge.md), [Dark-Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (2), [Natural Armour](../traits/natural-armour.md), [Natural Weapons](../traits/natural-weapons.md), [Size](../traits/size.md) (Hulking), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), Unnatural Sight (25 metres)
+
+| Weapon | Class | Range | Damage | Pen | Special |
+|---|---|---|---|---|---|
+| Claws | Melee | — | 1d10+6 R | 1 | Tearing |
+| tail claw | Melee | 3m | 1d10 R | — | Tearing, Flexible |
+
+#### Special rules
+
+**Animalistic Fury:** If the Fiend suffers one or more wounds, it automatically gains the Frenzy and Lightning Attack Talents for the remainder of the combat.
+
+_Source: RT The Soul Reaver, p. 135_
+
+### Description
+
+Of all the unpleasant creatures in the pens of the Dark Eldar, none can surpass the raw animal ferocity of the Clawed Fiend. A Clawed Fiend is a mound of corded muscle, covered by durable grey fur. Every one of its extremities is lethal, from its shredding talons, to its bonebladed tail, to its great, red head set, with slavering jaws and far too many beady eyes. Perhaps even more startling than the creature’s physique is the savagery with which it pursues prey. Terrors in their own right, Clawed Fiends hardly need to feel the indelicate touch of a Beastmaster’s lash to be hunters of the highest calibre. When harmed, however, this beast enters a slashing madness, converting its assailants into a gruesome red slurry as it tears and bellows at everything and anything around it. The Dark Eldar delight in such violence, of course, and so Clawed Fiends are prized by many Beastmasters, including those of the Cult of the Withered Blade, both as creatures to fight in the Shadowspine Pits and as extra muscle for the realspace raids that drag new fodder back to the arenas. More information on Clawed Fiends in the Koronus Expanse is available in THE KORONUS BESTIARY.
+
+_Source: RT The Soul Reaver, p. 135_
 
 ## Only War
 

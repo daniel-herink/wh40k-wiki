@@ -22,8 +22,10 @@ sources:
 
 - [Bone Conqueror](../creatures/bone-conqueror.md) (RT)
 - [Crystalwisp](../creatures/crystalwisp.md) (RT)
+- [Diminished Bone Warden](../creatures/diminished-bone-warden.md) (RT)
 - [Fossil Horror](../creatures/fossil-horror.md) (RT)
 - [Sandslime](../creatures/sandslime.md) (RT)
+- [Shardspider](../creatures/shardspider.md) (RT)
 
 ## Rogue Trader
 

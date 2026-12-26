@@ -43,7 +43,7 @@ sources:
 
 ### Special rules
 
-**Horde:** Chaos Reavers can be used as a Horde (see the Horde rules on page 359 of the DEATHWATCH Core Rulebook). A Horde of Chaos Reavers has the Blood Soaked Tide Trait.
+**Horde:** [Chaos Reavers](../creatures/chaos-reaver.md) can be used as a Horde (see the Horde rules on page 359 of the DEATHWATCH Core Rulebook). A Horde of Chaos Reavers has the Blood Soaked Tide Trait.
 
 _Source: DW Ark of Lost Souls, p. 129_
 

@@ -4,9 +4,11 @@ slug: tomb-stalker
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [bc]
-tags: [creature, necrons, line-bc]
+lines: [rt, bc]
+tags: [creature, necrons, line-rt, line-bc]
 sources:
+  - "rt/rt-shedding-light p20"
+  - "rt/rt-shedding-light p21"
   - "bc/bc-core-rulebook p371"
   - "bc/bc-core-rulebook p372"
   - "bc/bc-hand-of-corruption p138"
@@ -21,10 +23,67 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT | 55 | 30 | 60 (12) | 60 (12) | 55 | 30 | 30 | 30 | 05 | 90 | 4/8/16/32 | Machine Trait (All 8) | — |
 | BC Core Rulebook | 55 | 30 | 60 (12) | 60 (14) | 55 | 30 | 30 | 30 | 05 | 90 | 4/8/16/32 | Machine Trait (8 All) | Master |
 | BC Hand of Corruption | 55 | 30 | 60 (12) | 60 (14) | 55 | 30 | 30 | 30 | 05 | 90 | 5/10/20/40 | 8 (All) | Master |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 55 | 30 | 60 (12) | 60 (12) | 55 | 30 | 30 | 30 | 05 |
+
+**Movement:** 4/8/16/32
+
+**Wounds:** 90
+
+**Armour:** Machine Trait (All 8)
+
+**Total TB:** 12
+
+**Skills:** Logic (Int) +20, Stealth (Ag) +20, Tech-Use (Int) +20
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Gunslinger](../talents/gunslinger.md), [Independent Targeting](../talents/independent-targeting.md), [Lightning Attack](../talents/lightning-attack.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic, Melee)
+
+**Traits:** A Thousand Legs, [Crawler](../traits/crawler.md), [Dark-sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (3), [Machine](../traits/machine.md) (8), Multi-Target Protocols, Phase Tunnelling, [Size](../traits/size.md) (Enormous), [Regeneration](../traits/regeneration.md) (5), [Sturdy](../traits/sturdy.md), [Unnatural Senses](../traits/unnatural-senses.md) (15), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+**Weapons:** Brutal Blades, Crushing Legs, Two Gauss Flayers
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| Brutal Blades | Melee | — | — | 2d10+12 R | 12 | — | — | — |
+| Crushing Legs | Melee | — | — | 1d10+12 I | 6 | — | — | — |
+| Gauss Flayers | Basic | 100m | S/2/– | 1d10+8 E | 3 | — | — | Gauss |
+
+#### Special rules
+
+**A Thousand Legs:** As a Half Action, a Tomb Stalker may make a Challenging (+0) Weapon Skill Test to inflict a single hit against each foe in melee range using its Crushing Legs.
+
+**Multi-Target Protocols:** The Tomb Stalker can use both Gauss Flayers with its Two-Weapon Wielder (Ballistic) Talent as if they were Pistol weapons.
+
+**Phase Tunnelling:** Tomb Stalkers can move through solid, inert (inanimate) matter at their regular speed, burrowing and boring holes even in solid rock. It never suffers penalties for Difficult Terrain.
+
+_Source: RT Shedding Light, p. 20_
+
+### Description
+
+A massive guardian construct designed to obliterate any intruders who pass upon the domain of its masters. Any Explorer who values his life should flee in the face of such a terror!
+
+Character name: Sarvus Trask
+
+Career Path: Rogue Trader Rank: 2
+
+Player name:
+
+Home World: Void Born Motivation: Renown
+
+Description: Bold and irrepressible (some might say to a fault), Sarvus Trask is a Rogue Trader who has never let long odds, practical concerns, or trivialities such as “logic” stand in the way of his ambition. After many wild exploits in the Expanse, he has ordered his vessel to the world of Solace. There, he hopes to win his dynasty’s enduring fortune by unearthing the legendary treasures said to be hidden beneath the surface of Solace, in an ancient, subterranean tomb—and let the cowardly whispers of things lurking in the darkness be damned!
+
+_Source: RT Shedding Light, p. 20–21_
 
 ## Black Crusade – Core Rulebook
 

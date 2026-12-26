@@ -8,13 +8,25 @@ lines: [rt]
 tags: [npc, outlaws-and-renegades, line-rt]
 sources:
   - "rt/rt-corerulebook p393"
+  - "rt/rt-lure-of-the-expanse p124"
 ---
 
 # Hadarak Fel
 
 **Group:** [Outlaws and renegades](../creature-categories/outlaws-and-renegades.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 48 | 42 | 30 | 40 | 35 | 38 | 37 | 45 | 41 | 22 | 3/6/9/18 | Enforcer light carapace (Arms 5, Body 5, Legs 5) | — |
+| RT Lure of the Expanse | 48 | 42 | 30 | 40 | 35 | 38 | 37 | 45 | 41 | 22 | 3/6/9/18 | Light carapace (arms 4, body 4, legs 3) | — |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Rogue Trader – Core Rulebook
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -38,3 +50,46 @@ sources:
 | best-Craftsmanship mono-sword | — | — | 1d10+3 R | 2 | — | — | — |
 
 _Source: RT Core Rulebook, p. 393_
+
+## Rogue Trader – Lure of the Expanse
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 48 | 42 | 30 | 40 | 35 | 38 | 37 | 45 | 41 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 22
+
+**Profit Factor:** 45
+
+**Skills:** Awareness (Per), Barter (Fel), Charm (Fel) +20, Commerce (Fel) +10, Command (Fel) +20, Common Lore (Imperium, Void, Imperial Navy, War) (Int), Deceive (Fel) +20, Dodge (Ag) +10, Intimidate (S), Interrogation (Fel) +10, Inquiry (Fel), Navigation (Stellar) (Int) +10, Speak Language (High Gothic, Low Gothic) +10
+
+**Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Las, Bolt, SP), [Decadence](../talents/decadence.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Training](../talents/pistol-training.md) (Bolt, Las, SP), [Resistance](../talents/resistance.md) (Fear), [Peer](../talents/peer.md) (Rogue Traders, Criminal), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Touched by the Fates](../traits/touched-by-the-fates-trait.md) 2
+
+**Armour:** Light carapace (arms 4, body 4, legs 3)
+
+**Gear:** Captain’s finery, 4 bolt-pistol clips, personal vox, signet ring, respirator
+
+| Weapon | Range | RoF | Damage | Pen | Special |
+|---|---|---|---|---|---|
+| [Bolt pistol](../weapons/bolt-pistol.md) with red-dot laser sight | 30m | S/2/– | 1d10+5 X | — | pen 4, clip 8, reload full, tearing |
+| bestcraftsmanship mono-sword | — | — | 1d10+4 R | — | pen 2, balanced |
+
+_Source: RT Lure of the Expanse, p. 124_
+
+### Description
+
+Full background on Hadarak Fel is on page 25.
+
+#### Hadarak Fel
+
+“You again? What does it take to make you realise that out here you are nothing more than lost children? Leave now, before the Expanse makes grox-feed of you…”
+
+A veteran of the Koronus Expanse, Hadarak Fel is a seasoned explorer and cunning exponent of the arts of trade and exploitation. Although he maintains a foppish exterior, this is in fact a ruse to force unwary opponents to underestimate his skills. Many enemies have fallen prey to this falsehood. Hadarak made his first appearance in the introductory adventure Into the Maw (see Rogue Trader, page 380). He is included here so that, if desired, he can either be re-used as a character that the Explorers have already encountered, or a new one introduced to them if he has not already featured in the campaign. It is entirely possible of course that Hadarak came to a sticky end at the conclusion of Into the Maw, in which case one might decide not to use him at all. However, if he did meet his end, what better way to entertain the players than to have an enemy they thought dead return to bedevil their exploits? If Hadarak did not met his maker at the end of Into the Maw, then maybe he and the Explorers have unfinished business. Hadarak’s profile can be found on page 123. This has been updated from that presented in Into the Maw, to reflect his own ongoing character development. This can be adjusted to reflect any events that took place in previous games, such as his being wounded at the Explorers’ hands.
+
+_Source: RT Lure of the Expanse, p. 124_

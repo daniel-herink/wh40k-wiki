@@ -26,6 +26,7 @@ sources:
 - [Heavy](../creatures/heavy.md) (DH1)
 - [Liberated Pirate Scum](../creatures/liberated-pirate-scum.md) (BC)
 - [Maccabian Deserter](../creatures/maccabian-deserter.md) (DW)
+- [Mutinous Soldier](../creatures/mutinous-soldier.md) (RT)
 - [Pirate Prince Seneschal](../creatures/pirate-prince-seneschal.md) (BC)
 - [Prisoner](../creatures/prisoner.md) (BC)
 - [Recidivist](../creatures/recidivist.md) (DH1)
@@ -38,6 +39,7 @@ sources:
 - [Severan Dominate Soldier](../creatures/severan-dominate-soldier.md) (OW, OW, OW)
 - [Severan Dominate Storm Trooper](../creatures/severan-dominate-storm-trooper.md) (OW)
 - [Skulker](../creatures/skulker.md) (DH1)
+- [Slave of Iniquity](../creatures/slave-of-iniquity.md) (RT)
 - [Void Pirate Captain](../creatures/void-pirate-captain.md) (RT)
 
 ## Named characters
@@ -47,7 +49,9 @@ sources:
 - [Drem](../npcs/drem.md) (DW)
 - [General Frederique Constantine](../npcs/general-frederique-constantine.md) (OW)
 - [General Harvax Scarus](../npcs/general-harvax-scarus.md) (OW)
-- [Hadarak Fel](../npcs/hadarak-fel.md) (RT)
+- [Grynix](../npcs/grynix.md) (RT)
+- [Hadarak Fel](../npcs/hadarak-fel.md) (RT, RT)
+- [Krawkin Feckward](../npcs/krawkin-feckward.md) (RT, RT)
 - [Lady Ash](../npcs/lady-ash.md) (RT)
 - [Lamdus Rize](../npcs/lamdus-rize.md) (DW)
 - [Lieutenant Roderick Kraig](../npcs/lieutenant-roderick-kraig.md) (OW)

@@ -4,9 +4,10 @@ slug: grotesque
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [ow]
-tags: [creature, dark-eldar, line-ow]
+lines: [rt, ow]
+tags: [creature, dark-eldar, line-rt, line-ow]
 sources:
+  - "rt/rt-the-soul-reaver p128"
   - "ow/ow-core-rulebook p360"
   - "ow/ow-core-rulebook p361"
 ---
@@ -15,7 +16,58 @@ sources:
 
 **Group:** [Dark Eldar](../creature-categories/dark-eldar.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT | 49 | 16 | 47 (12) | 56 (10) | 38 | 15 | 35 | 22 | 08 | 40 | 4/8/12/24 | Gnarlskin (All 2) | — |
+| OW | 46 | 31 | 52 (8) | 54 (8) | 41 | 32 | 34 | 24 | 18 | 40 | 5/10/15/30 | Gnarlhide (3 All) | Elite |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Rogue Trader
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 49 | 16 | 47 (12) | 56 (10) | 38 | 15 | 35 | 22 | 08 |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 40
+
+**Armour:** Gnarlskin (All 2)
+
+**Total TB:** 10
+
+**Skills:** Awareness (Per), Intimidate (S) +20
+
+**Talents:** [Autosanguine](../talents/autosanguine.md), [Berserk Charge](../talents/berserk-charge.md), [Crushing Blow](../talents/crushing-blow.md), [Dark Soul](../talents/dark-soul.md), [Die Hard](../talents/die-hard.md), [Disturbing Voice](../talents/disturbing-voice.md), [Fearless](../talents/fearless.md), [Frenzy](../talents/frenzy.md), [Heightened Senses](../talents/heightened-senses.md) (Hearing, Sight), [Iron Jaw](../talents/iron-jaw.md), [Jaded](../talents/jaded.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Pity the Weak](../talents/pity-the-weak.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
+
+**Traits:** [Altered Physique](../traits/altered-physique.md), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (1), Hulking, [Power Through Pain](../traits/power-through-pain.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2), [Unnatural Strength](../traits/unnatural-characteristic.md) (x3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+**Gear:** Stimulant injectors
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Cleaver | Melee | 2d10+14 R | 2 | Unbalanced |
+
+#### Special rules
+
+**Stimulant Injectors:** Grotesques automatically enter a Frenzy as a Free Action when combat begins.
+
+_Source: RT The Soul Reaver, p. 128_
+
+### Description
+
+While Wracks are the result of their own depraved ambitions and vile imaginations, Grotesques are beings whose alterations are the result of the cruelty and sickening creativity of the Haemonculi themselves, inflicted upon those who have slighted them or simply been in the wrong place at the wrong time. Each Grotesque is a towering mass of hyper-stimulated muscle and distorted bone, grown wildly out of proportion and shaped into something monstrous. Each is lobotomised, rendering it a mindless slave-beast good only for labours of burden or outbursts of extreme physical violence. Grotesques are little more than tools to the Haemonculi, slab-muscled bodyguards and shock troops to be used and expended on a whim, and augmented to serve those whims effectively. Many are further enhanced with weapon-tipped limbs that drip with venom or spew corrosive ichor. Their mindless state leaves them docile for the most part, performing simple tasks upon command, but when their master is angered, his wrath drives them into a killing frenzy, and they become virtually unstoppable in spite of even mortal wounds.
+
+_Source: RT The Soul Reaver, p. 128_
+
+## Only War
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -44,13 +96,13 @@ sources:
 | Implanted blades | Melee | — | — | 1d10+8 | 3 | — | — | Tearing |
 | liquefier gun | Basic | 20m | S/–/– | 1d10+2 E | 2d5 | 6 | 2 Full | Spray, Corrosive |
 
-### Special rules
+#### Special rules
 
 **Horrific Experiments:** Grotesques are twisted abominations created by the dark science of their Haemonculus master. As a reflection of their twisted nightmares of their Master, each Grotesque is a unique creation and no two Grotesques share the same form. To add variety, a Game Master may select from the following list of Traits and apply them to the Grotesques he wishes to include in his adventures. Possible Traits are: Multiple Arms (4), Natural Armour (5), Toxic (2).
 
 _Source: OW Core Rulebook, p. 361_
 
-## Description
+### Description
 
 Grotesques, like Wracks, are hulking monstrosities of flesh and bone, muscle and sinew. Here, the resemblance ends, however, for while Wracks retain some semblance of their previous form as a Dark Eldar, Grotesques are wholly removed from what they once were. Likewise, Grotesques and Wracks differ in the intention of their creation. Where Wracks are the willing subjects of Haemonculus flesh-craft, Grotesques are victims of it. Should a Dark Eldar be rash or foolish enough to give insult to one of the Haemonculi, or fail to pay a debt, or simply pique the flesh-crafter’s twisted curiosity, there is little to be done to avoid a truly horrific fate. Dark Eldar are a vain people by their very nature, and while experimentation and body modification is quite common among the Commorrites, the sadistic experiments enacted upon those who become Grotesques defy comparison. First the unfortunate Dark Eldar is force-fed macrosteroids and muscle stimulants, causing their lithe willowy forms to become thick, bulky masses of twitching, strained muscle. Then, through the injection of osseovirals, bone growth is accelerated to uncontrolled hyperactivity, causing huge bone spurs and long bone spines to burst through the flesh of the victim. Once these processes are over, the subject is fitted with a faceless black helmet, to remove any trace of personal identity or dignity. To add yet further insult, the Haemonculus will often remove whole limbs from the victim and replace them with cruel and bizarre weapons of his own design. Given that this process often takes years of unspeakable tortures and scientific experimentation, the subject is usually driven completely insane by the experience. To keep control of this madness, most Grotesques are then lobotomised, however many Haemonculi leave a flicker of awareness in their unfortunate subjects, just enough so that they stay aware of the horrible fate that has befallen them. The final insult comes when the Haemonculus exerts his control over the newly created Grotesque and reminds the creature that it was not always thus. Enormous monstrosities of muscle and bone, utterly immune to any notion of self-preservation, the Grotesques of the Dark Eldar are fearsome opponents on the field of battle.
 

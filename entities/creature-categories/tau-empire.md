@@ -24,6 +24,7 @@ sources:
 
 - [Asphodel Kroot Warrior](../creatures/asphodel-kroot-warrior.md) (BC)
 - [Broadside Battlesuit](../creatures/broadside-battlesuit.md) (DW, DW)
+- [Brutalised Tau Fire Warrior](../creatures/brutalised-tau-fire-warrior.md) (RT)
 - [Exploratory Drone](../creatures/exploratory-drone.md) (DW)
 - [Great Knarloc](../creatures/great-knarloc.md) (DW, DW, OW)
 - [Great Knarloc Handler](../creatures/great-knarloc-handler.md) (DW)
@@ -38,7 +39,8 @@ sources:
 - [Tau Air Caste Pilot](../creatures/tau-air-caste-pilot.md) (DW)
 - [Tau Commander](../creatures/tau-commander.md) (DW)
 - [Tau Ethereal](../creatures/tau-ethereal.md) (DW)
-- [Tau Fire Warrior](../creatures/tau-fire-warrior.md) (DW)
+- [Tau Fire Warrior](../creatures/tau-fire-warrior.md) (RT, DW)
+- [Tau Fire Warrior Shas’ui](../creatures/tau-fire-warrior-shasui.md) (RT)
 - [Tau Gun Drone](../creatures/tau-gun-drone.md) (DW)
 - [Tau Heavy Gun Drone](../creatures/tau-heavy-gun-drone.md) (DW)
 - [Tau Marker Drone](../creatures/tau-marker-drone.md) (DW)
@@ -53,8 +55,12 @@ sources:
 ## Named characters
 
 - [Commander Flamewing](../npcs/commander-flamewing.md) (DW)
+- [Commander Skyroar (Shas’o Ja’Vra)](../npcs/commander-skyroar-shaso-javra.md) (RT)
+- [Ethereal Aun’Roh](../npcs/ethereal-aunroh.md) (RT)
 - [Ghanathaar](../npcs/ghanathaar.md) (DW)
+- [Nashrik Hakh](../npcs/nashrik-hakh.md) (RT)
 - [Prey Stalker Khart](../npcs/prey-stalker-khart.md) (DW)
+- [Shaper T’naak](../npcs/shaper-tnaak.md) (RT)
 - [Shas’O Vior’La Aisulu Mai](../npcs/shaso-viorla-aisulu-mai.md) (DW)
 - [Shas’Vre Tsu’Malor Ren’A](../npcs/shasvre-tsumalor-rena.md) (DW)
 - [Shas’Vre Vior’la Ahu Maau](../npcs/shasvre-viorla-ahu-maau.md) (DW)

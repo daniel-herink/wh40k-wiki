@@ -26,6 +26,7 @@ sources:
 - [Mutant Combat Servitor](../creatures/mutant-combat-servitor.md) (DW)
 - [Mutant Devotee](../creatures/mutant-devotee.md) (BC)
 - [Mutant Outcast](../creatures/mutant-outcast.md) (RT)
+- [Mutant Scavenger](../creatures/mutant-scavenger.md) (RT)
 - [Nightside Mutant](../creatures/nightside-mutant.md) (BC)
 - [Pit Brute](../creatures/pit-brute.md) (BC)
 - [Plague Ogryn of Pyurultide](../creatures/plague-ogryn-of-pyurultide.md) (BC)

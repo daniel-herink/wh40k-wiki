@@ -24,18 +24,23 @@ sources:
 
 ## Creatures
 
+- [Anguished Eldar](../creatures/anguished-eldar.md) (RT)
 - [Autarch](../creatures/autarch.md) (RT)
 - [Avatar of Khaine](../creatures/avatar-of-khaine.md) (RT)
+- [Corrupt Wraithguard](../creatures/corrupt-wraithguard.md) (RT)
+- [Crow Spirit Istaurmen](../creatures/crow-spirit-istaurmen.md) (RT)
 - [Dark Reaper](../creatures/dark-reaper.md) (RT)
 - [Death Jester](../creatures/death-jester.md) (BC)
 - [Death-Masque](../creatures/death-masque.md) (BC)
 - [Dire Avenger](../creatures/dire-avenger.md) (DH1)
+- [Dire Avenger Aspect Shell](../creatures/dire-avenger-aspect-shell.md) (RT)
 - [Eldar Corsair](../creatures/eldar-corsair.md) (RT, DW)
 - [Eldar Guardian/Corsair](../creatures/eldar-guardian-corsair.md) (RT)
+- [Eldar Pathfinder](../creatures/eldar-pathfinder.md) (RT)
 - [Eldar Ranger](../creatures/eldar-ranger.md) (DH1)
 - [Farseer](../creatures/farseer.md) (DW)
 - [Fire Dragon](../creatures/fire-dragon.md) (RT)
-- [Harlequin](../creatures/harlequin.md) (BC)
+- [Harlequin](../creatures/harlequin.md) (RT, BC)
 - [Howling Banshee](../creatures/howling-banshee.md) (RT)
 - [Shadow Spectre](../creatures/shadow-spectre.md) (RT)
 - [Shadowseer](../creatures/shadowseer.md) (BC)
@@ -43,16 +48,24 @@ sources:
 - [Swooping Hawk](../creatures/swooping-hawk.md) (RT)
 - [Troupe Master](../creatures/troupe-master.md) (BC)
 - [Void Dreamer](../creatures/void-dreamer.md) (DW)
+- [Warlock (Eldar)](../creatures/warlock-eldar.md) (RT)
 - [Warp Spider](../creatures/warp-spider.md) (RT, DW, DW)
+- [Warp Spider Aspect Shell](../creatures/warp-spider-aspect-shell.md) (RT)
 - [Warp Spider Exarch](../creatures/warp-spider-exarch.md) (DW, DW)
-- [Wraithguard](../creatures/wraithguard.md) (RT)
+- [Wraithguard](../creatures/wraithguard.md) (RT, RT)
 - [Wraithlord](../creatures/wraithlord.md) (RT)
 
 ## Named characters
 
 - [Ailill Nuada](../npcs/ailill-nuada.md) (DW)
+- [Alasiel Belanir](../npcs/alasiel-belanir.md) (RT)
+- [Badb Ra](../npcs/badb-ra.md) (RT)
 - [Erandel Voidsinger](../npcs/erandel-voidsinger.md) (DW)
+- [Farseer Caille](../npcs/farseer-caille.md) (RT)
+- [Farseer Serrenon](../npcs/farseer-serrenon.md) (RT)
+- [Neija Tromean](../npcs/neija-tromean.md) (RT)
 - [Ulthyr Ellarion](../npcs/ulthyr-ellarion.md) (DH1)
+- [Warlock Bhaine Dhûn](../npcs/warlock-bhaine-dh-n.md) (RT)
 
 ## Dark Heresy (1st ed.)
 

@@ -57,3 +57,42 @@ def draft(book, rows, measured):
             e["check"] = check
         out.append(e)
     return out
+
+
+def finish(book, rows, drafts, groups, npcs, titles, keep, skip=()):
+    """Drafts of one book -> entries: title, group, kind, and the heading that ends each of them.
+
+    groups = {title: group}; npcs = titles of named characters; titles = {(book, page, draft title) or draft title: title};
+    keep = pattern of headings that belong to the entry in front of them. Returns (entries, titles without a group).
+    """
+    stats, out, open_ = [n for n, (_, x) in enumerate(rows) if STAT.match(x)], [], []
+    for k, (e, n) in enumerate(zip(drafts, stats)):
+        raw = e["title"]
+        title = titles.get((book, e["page"], raw)) or titles.get(raw) or raw
+        if title in skip or raw in skip:
+            continue
+        e = {**e, "title": title}
+        e.pop("check", None)
+        e.pop("stop", None)
+        nxt = drafts[k + 1]["start"] if k + 1 < len(drafts) else None
+        for _, x in rows[n + 2:(stats[k + 1] - 1 if k + 1 < len(stats) else len(rows))]:
+            h = x.lstrip("# ")
+            if x.startswith("#"):
+                if nxt and h == nxt:
+                    break
+                if not keep.match(h):
+                    e["stop"] = h
+                    break
+        row = rows[n + 1][1].replace("--", "––").replace("_", ")").replace("*", "")
+        vals = re.sub(r"[()]", " ", row).split()
+        if len(vals) >= 9:                                   # the row in the text decides; positions only say which bonus is whose
+            e["chars"] = ["–" if re.fullmatch("[–—-]+", y) else y for y in vals[-9:]]
+            if [str(x) for x in e.get("bonus", {}).values()] != vals[:-9]:
+                open_.append(f"bonus? {title} p. {e['page']}: {row} / {e.get('bonus')}")
+        if not e.get("bonus"):
+            e.pop("bonus", None)
+        if title not in groups:
+            open_.append(f"no group: {title}")
+        e["group"], e["kind"] = groups.get(title, "People of the Imperium"), "npc" if title in npcs else "creature"
+        out.append(e)
+    return out, open_

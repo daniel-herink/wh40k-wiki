@@ -9,6 +9,7 @@ tags: [creature, orks, line-dh1, line-rt]
 sources:
   - "dh1/dh1-creatures-anathema p102"
   - "rt/rt-thekoronusbestiary p83"
+  - "rt/rt-warpstorm-1-the-frozen-reaches p61"
 ---
 
 # Attack Squig
@@ -20,7 +21,8 @@ sources:
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 35 | — | 34 | 22 (4) | 33 | 10 | 28 | 28 | — | 12 | 3/6/9/24 | — | Xenos Minima |
-| RT | 40 | — | 36 | 25 (4) | 33 | 10 | 32 | 28 | — | 12 | 3/6/9/24 | None | — |
+| RT The Koronus Bestiary | 40 | — | 36 | 25 (4) | 33 | 10 | 32 | 28 | — | 12 | 3/6/9/24 | None | — |
+| RT Warpstorm 1: The Frozen Reaches | 40 | — | 38 | 26 (4) | 33 (6) | 06 | 32 | 25 | — | 12 | 3/6/9/18 | None. Improved Natural Weapons are not Primitive | — |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -62,7 +64,7 @@ Whilst cataloguing flora and fauna native to the jungles of Quarn, renowned xeno
 
 _Source: DH1 Creatures Anathema, p. 102_
 
-## Rogue Trader
+## Rogue Trader – The Koronus Bestiary
 
 ### Profile
 
@@ -97,3 +99,35 @@ In addition to Orks and Gretchin, the lands of the greenskins are filled with sm
 In battle, the larger, most ferocious Squigs are used by the Orks in many ways. One of the most common is the Attack Squig. This creature is nothing more than a fanged mouth and a bad attitude that is unleashed on the enemies of its Ork master. There are many varieties of Attack Squig and breeding them is a favourite pastime of all manner of Orks. The most common type is known as the Ravenous Face-Biter, though others are growing in popularity amongst the Freebooterz of the Expanse including the Insatiable Armripper, the Gut-Growler, and the Large-Eyed Legsnapper.
 
 _Source: RT The Koronus Bestiary, p. 83_
+
+## Rogue Trader – Warpstorm 1: The Frozen Reaches
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 40 | — | 38 | 26 (4) | 33 (6) | 06 | 32 | 25 | — |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 12
+
+**Skills:** Awareness (Per) +10, Tracking (Int) +20
+
+**Talents:** [Furious Assault](../talents/furious-assault.md)
+
+**Traits:** [Bestial](../traits/bestial.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Bite), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+**Armour:** None. Improved Natural Weapons are not Primitive
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Toothy jaws | 1d10+6 R | 0 | Tearing |
+
+_Source: RT Warpstorm 1: The Frozen Reaches, p. 61_
+
+### Description
+
+Squigs are an integral part of the Ork ecosystem, and can almost always be found in large numbers in the same areas as Orks and Gretchin. Attack squigs—like all squigs—are mostly mouth and teeth, and move about on short, stubby, but powerful legs. The most famous breeds of attack squig are the infamous Face–Biters, Drooling Snapjaws, and Pig–eyed Gougers.
+
+_Source: RT Warpstorm 1: The Frozen Reaches, p. 61_
