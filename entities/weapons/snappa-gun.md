@@ -3,7 +3,7 @@ title: "Snappa Gun"
 slug: snappa-gun
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-25
 lines: [bc]
 tags: [weapon, line-bc]
 sources:
@@ -27,4 +27,5 @@ _Source: BC Tome of Blood, p. 82_
 
 ## Table notes
 
+- †Any Ork weapons in the hands of a non-Ork also gains the Unreliable Quality. (BC Tome of Blood, p. 84)
 - ††Living Weapons inflict one additional hit for each Degree of Success on the attack roll. (BC Tome of Blood, p. 84)

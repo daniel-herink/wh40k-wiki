@@ -3,7 +3,7 @@ title: "Rokkit Launcha"
 slug: rokkit-launcha
 type: weapon
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-25
 lines: [rt, bc, dh2]
 tags: [weapon, line-rt, line-bc, line-dh2]
 sources:
@@ -47,4 +47,5 @@ _Source: DH2 Enemies Without, p. 50_
 
 ## Table notes
 
+- †Any Ork weapons in the hands of a non-Ork also gains the Unreliable Quality. (BC Tome of Blood, p. 84)
 - † When used by an Ork, this weapon loses the Unreliable special quality. (DH2 Enemies Without, p. 49)

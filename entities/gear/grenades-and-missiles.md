@@ -3,7 +3,7 @@ title: "Grenades, Missiles and Explosives"
 slug: gear/grenades-and-missiles
 type: gear-category
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-25
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, grenades-and-missiles] 
 sources:
@@ -573,6 +573,7 @@ _Source: BC Tome of Blood, p. 82_
 
 ### Table notes
 
+- †Any Ork weapons in the hands of a non-Ork also gains the Unreliable Quality. (BC Tome of Blood, p. 84)
 - ††Living Weapons inflict one additional hit for each Degree of Success on the attack roll. (BC Tome of Blood, p. 84)
 
 ## Cataclysmus Device
