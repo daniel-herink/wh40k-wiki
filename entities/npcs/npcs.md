@@ -17,6 +17,11 @@ sources:
   - "bc/bc-tome-of-fate"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
+  - "dh1/dh1-disciples-of-the-dark-gods"
+  - "dh1/dh1-haarlock-s-legacy-01-tattered-fates"
+  - "dh1/dh1-haarlock-s-legacy-02-damned-cities"
+  - "dh1/dh1-haarlock-s-legacy-03-dead-stars"
+  - "dh1/dh1-the-lathe-worlds"
   - "dw/dw-achilusassault"
   - "dw/dw-arkoflostsouls"
   - "dw/dw-corerulebook"
@@ -79,6 +84,8 @@ About this group: [Tech-heresy and constructs](../creature-categories/tech-heres
 | [Vir Modren](vir-modren.md) | RT | — | 15 | 5/10/15/30 | RT Twilight Crusade, p. 94 |
 | [Magos Forcyz](magos-forcyz.md) | RT | — | 22 | 2/4/6/12 | RT Twilight Crusade, p. 95 |
 | [Tech-Adept Oddyle](tech-adept-oddyle.md) | RT | — | 14 | 3/6/9/18 | RT Edge of the Abyss, p. 143 |
+| [Tattered Magos](tattered-magos.md) | DH1 | — | 14 | 3/6/9/18 | DH1 The Lathe Worlds, p. 100 |
+| [Magus Acturan Dineth](magus-acturan-dineth.md) | DH1 | — | 14 | 3/6/9/18 | DH1 The Lathe Worlds, p. 142 |
 
 ## Eldar
 
@@ -159,6 +166,13 @@ About this group: [Inquisition](../creature-categories/inquisition.md)
 | [Inquisitor Jyrano Kaison](inquisitor-jyrano-kaison.md) | RT | — | 17 | 3/6/9/18 | RT Twilight Crusade, p. 108 |
 | [Inquisitor Havelock Blackheel](inquisitor-havelock-blackheel.md) | RT | — | 21 | 4/8/12/24 | RT The Navis Primer, p. 115 |
 | [Interrogator Deric Oktavian](interrogator-deric-oktavian.md) | RT | — | 16 | 4/8/12/24 | RT Hostile Acquisitions, p. 95 |
+| [Inquisitor Glavius Wroth](inquisitor-glavius-wroth.md) | DH1 | — | 16 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 184 |
+| [Inquisitor Antonia Mesmeron](inquisitor-antonia-mesmeron.md) | DH1 | — | 17 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 186 |
+| [Arkadia Flavion](arkadia-flavion.md) | DH1 | — | 12 | 4/8/12/24 | DH1 Haarlock's Legacy 2: Damned Cities, p. 63 |
+| [Lo-tan](lo-tan.md) | DH1 | — | 14 | 5/10/15/30 | DH1 Haarlock's Legacy 2: Damned Cities, p. 63 |
+| [Inquisitor Herrod](inquisitor-herrod.md) | DH1 | — | 25 | 2/4/6/12 | DH1 Haarlock's Legacy 3: Dead Stars, p. 59 |
+| [Quin Valentine](quin-valentine.md) | DH1 | — | 11 | 5/10/16/30 | DH1 Haarlock's Legacy 3: Dead Stars, p. 60 |
+| [Alianna Switch](alianna-switch.md) | DH1 | — | 13 | 4/8/12/24 | DH1 Haarlock's Legacy 3: Dead Stars, p. 60 |
 
 ## Chaos Space Marines
 
@@ -207,6 +221,13 @@ About this group: [Outlaws and renegades](../creature-categories/outlaws-and-ren
 | [Sanger Krin](sanger-krin.md) | RT | — | 20 | 5/10/15/30 | RT Stars of Inequity, p. 81 |
 | [Corsair-Captain Jalthas Mettiere](corsair-captain-jalthas-mettiere.md) | RT | — | 20 | 5/10/15/30 | RT Stars of Inequity, p. 132 |
 | [Yanveb Drallat](yanveb-drallat.md) | RT | — | 18 | 4/8/12/24 | RT Stars of Inequity, p. 133 |
+| [Papa Grist](papa-grist.md) | DH1 | — | 14 | 3/6/9/18 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 60 |
+| [Crackmarrow](crackmarrow.md) | DH1 | — | 18 | 3/6/9/18 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 60 |
+| [Jonas Dray](jonas-dray.md) | DH1 | — | 18 | 3/6/9/18 | DH1 Haarlock's Legacy 2: Damned Cities, p. 63 |
+| [Junt Yaeger](junt-yaeger.md) | DH1 | — | 16 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 61 |
+| [Darkly Hand](darkly-hand.md) | DH1 | — | 15 | 5/10/15/30 | DH1 Haarlock's Legacy 3: Dead Stars, p. 61 |
+| [Captain Aedrik](captain-aedrik.md) | DH1 | — | 17 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 64 |
+| [Kort Luther](kort-luther.md) | DH1 | — | 14 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 64 |
 
 ## People of the Imperium
 
@@ -352,6 +373,42 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Magos Juris Konstantyn Ambolic](magos-juris-konstantyn-ambolic.md) | RT | — | 18 | 2/4/6/12 | RT Hostile Acquisitions, p. 87 |
 | [Ordinate-Majore Mordechai Lorik](ordinate-majore-mordechai-lorik.md) | RT | — | 9 | 3/6/9/18 | RT Hostile Acquisitions, p. 90 |
 | [Commodore Teodor Naremmus](commodore-teodor-naremmus.md) | RT | — | 13 | 3/6/9/18 | RT Hostile Acquisitions, p. 92 |
+| [Captain Elias Shadrack](captain-elias-shadrack.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 223 |
+| [Nahun Grist](nahun-grist.md) | DH1 | — | 14 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 223 |
+| [Lanus Cisten](lanus-cisten.md) | DH1 | — | 11 | 2/4/8/16 | DH1 Disciples of the Dark Gods, p. 223 |
+| [Whent](whent.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 224 |
+| [Vymer and Quill](vymer-and-quill.md) | DH1 | — | 15 | 4/8/12/24 | DH1 Disciples of the Dark Gods, p. 224 |
+| [Octavia Nile](octavia-nile.md) | DH1 | — | 13 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 224 |
+| [Abbot Tamas of Shale](abbot-tamas-of-shale.md) | DH1 | — | 23 | 2/4/8/16 | DH1 Disciples of the Dark Gods, p. 224 |
+| [Provost Hiram Bland](provost-hiram-bland.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 225 |
+| [Advocate Locutor Mayweather](advocate-locutor-mayweather.md) | DH1 | — | 11 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 225 |
+| [Captain Rubio](captain-rubio.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 226 |
+| [Greel](greel.md) | DH1 | — | 13 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 227 |
+| [Magos Hiscere](magos-hiscere.md) | DH1 | — | 20 | 3/6/9/18 | DH1 The Lathe Worlds, p. 88 |
+| [Caretaker Ganash](caretaker-ganash.md) | DH1 | — | 15 | 3/6/9/18 | DH1 The Lathe Worlds, p. 109 |
+| [Fabricator Magos Lexel Cantus](fabricator-magos-lexel-cantus.md) | DH1 | — | 15 | 3/6/9/18 | DH1 The Lathe Worlds, p. 123 |
+| [Navigator Ballis Aleene](navigator-ballis-aleene.md) | DH1 | — | 7 | 2/4/6/12 | DH1 The Lathe Worlds, p. 144 |
+| [The Spider Bride](the-spider-bride.md) | DH1 | — | 26 | 4/8/12/24 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 60 |
+| [Bliss](bliss.md) | DH1 | — | 13 | 3/6/9/18 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 61 |
+| [Obadiah Psalter](obadiah-psalter.md) | DH1 | — | 13 | 3/6/9/18 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 61 |
+| [Lady Melua](lady-melua.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 61 |
+| [The White Scholar](the-white-scholar.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 62 |
+| [Marshal Skarmen](marshal-skarmen.md) | DH1 | — | 22 | 3/6/9/18 | DH1 Haarlock's Legacy 2: Damned Cities, p. 59 |
+| [Fihad Constantine](fihad-constantine.md) | DH1 | — | 14 | 3/6/9/18 | DH1 Haarlock's Legacy 2: Damned Cities, p. 60 |
+| [Fihad Constantine](fihad-constantine.md) | DH1 | — | 18 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 65 |
+| [Enforcer General Khan](enforcer-general-khan.md) | DH1 | — | 17 | 4/8/12/24 | DH1 Haarlock's Legacy 2: Damned Cities, p. 60 |
+| [Hesul](hesul.md) | DH1 | — | 19 | 4/8/12/24 | DH1 Haarlock's Legacy 2: Damned Cities, p. 60 |
+| [Tiber](tiber.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Haarlock's Legacy 2: Damned Cities, p. 61 |
+| [Scorn](scorn.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Haarlock's Legacy 2: Damned Cities, p. 61 |
+| [Cal Sur’Maywroth](cal-surmaywroth.md) | DH1 | — | 8 | 2/4/6/12 | DH1 Haarlock's Legacy 2: Damned Cities, p. 61 |
+| [Eupheme Tassel](eupheme-tassel.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Haarlock's Legacy 2: Damned Cities, p. 62 |
+| [Lynan Yantra](lynan-yantra.md) | DH1 | — | 7 | 2/4/6/12 | DH1 Haarlock's Legacy 2: Damned Cities, p. 62 |
+| [Hellos](hellos.md) | DH1 | — | 16 | 3/6/9/18 | DH1 Haarlock's Legacy 2: Damned Cities, p. 62 |
+| [Sergeants Childres and Makrade](sergeants-childres-and-makrade.md) | DH1 | — | 14 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 61 |
+| [Astropath Silinus](astropath-silinus.md) | DH1 | — | 10 | 2/4/6/12 | DH1 Haarlock's Legacy 3: Dead Stars, p. 62 |
+| [Novator Benhamin Nostromo](novator-benhamin-nostromo.md) | DH1 | — | 9 | 2/4/6/12 | DH1 Haarlock's Legacy 3: Dead Stars, p. 62 |
+| [Miss Book](miss-book.md) | DH1 | — | 40 | 5/10/15/30 | DH1 Haarlock's Legacy 3: Dead Stars, p. 63 |
+| [Ephraim Ryder](ephraim-ryder.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 65 |
 
 ## Daemons, unaligned
 
@@ -361,6 +418,9 @@ About this group: [Daemons, unaligned](../creature-categories/daemons-unaligned.
 |---|---|---|---|---|---|
 | [Hedrodal](hedrodal.md) | DH1 | Malleus Extremis | 30 | 1/2/3/6 | DH1 Core Rulebook, p. 359 |
 | [The Skae-Thing](the-skae-thing.md) | DH1 | — | 37 | 5/10/15/30 | DH1 Core Rulebook, p. 392 |
+| [Malessence](malessence.md) | DH1 | Malleus Majoris | 25 | 4/8/12/24 | DH1 Disciples of the Dark Gods, p. 145 |
+| [The Widower](the-widower.md) | DH1 | — | Special (see Protean Form special rules) | 3/6/9/18 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 62 |
+| [Mirror Daemon](mirror-daemon.md) | DH1 | — | 8 | 3/6/9/18 | DH1 Haarlock's Legacy 2: Damned Cities, p. 59 |
 
 ## Daemons of Slaanesh
 
@@ -414,6 +474,12 @@ About this group: [Heretics and cultists](../creature-categories/heretics-and-cu
 | [Fallon Marquese](fallon-marquese.md) | RT | — | 12 | 4/8/12/24 | RT Warpstorm 2: Citadel of Skulls, p. 58 |
 | [Karrad Vall](karrad-vall.md) | RT | — | 40 | 6/12/18/36 | RT Warpstorm 3: Fallen Suns, p. 60 |
 | [Sendak Voltrasse](sendak-voltrasse.md) | RT | — | 18 | 4/8/12/24 | RT Edge of the Abyss, p. 89 |
+| [Titus Nefandiel](titus-nefandiel.md) | DH1 | Obscuro Extremis | 20 / 30 / 40 | 6/12/18/36 / 9/18/27/54 | DH1 Disciples of the Dark Gods, p. 103 |
+| [Lady Solace](lady-solace.md) | DH1 | Malleus Extremis | 25 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 130 |
+| [Master Zentos Cyran](master-zentos-cyran.md) | DH1 | Hereticus Majoris | 18 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 144 |
+| [Heron Mask](heron-mask.md) | DH1 | — | 18 | 3/6/9/18 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 59 |
+| [Jackal Mask](jackal-mask.md) | DH1 | — | 16 | 3/6/9/18 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 59 |
+| [Ghast Priestkiller](ghast-priestkiller.md) | DH1 | — | 18 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 64 |
 
 ## Dark Eldar
 
@@ -490,6 +556,7 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | [Cymian](cymian.md) | RT | — | 6 | 8/16/24/48 | RT Stars of Inequity, p. 132 |
 | [Kanrak](kanrak.md) | RT | — | 30 | 3/6/9/18 | RT Stars of Inequity, p. 133 |
 | [The Monster in the Maze](the-monster-in-the-maze.md) | RT | — | 40 | 5/10/15/30 | RT Edge of the Abyss, p. 144 |
+| [Beast of Solomon](beast-of-solomon.md) | DH1 | Xenos Majoris | 36 | 5/10/15/30 | DH1 Disciples of the Dark Gods, p. 108 |
 
 ## Tyranids
 

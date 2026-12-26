@@ -12,6 +12,9 @@ sources:
   - "bc/bc-hand-of-corruption"
   - "bc/bc-tome-of-blood"
   - "dh1/dh1-core-rulebook"
+  - "dh1/dh1-disciples-of-the-dark-gods"
+  - "dh1/dh1-haarlock-s-legacy-01-tattered-fates"
+  - "dh1/dh1-the-lathe-worlds"
   - "dw/dw-achilusassault"
   - "dw/dw-corerulebook"
   - "dw/dw-emperorprotects"
@@ -27,10 +30,15 @@ sources:
 
 ## Creatures
 
+- [Arachnae Servitor](../creatures/arachnae-servitor.md) (DH1)
+- [Arco-flagellant](../creatures/arco-flagellant.md) (DH1)
 - [Battle Servitor](../creatures/battle-servitor.md) (RT, DW)
+- [C.A.T. Unit](../creatures/c-a-t-unit.md) (DH1)
 - [Combat Servitor](../creatures/combat-servitor.md) (DH1)
 - [Corrupted Servitor](../creatures/corrupted-servitor.md) (DW)
 - [Erioch-Pattern Fire Wasp](../creatures/erioch-pattern-fire-wasp.md) (DW)
+- [Excruciator Servitor](../creatures/excruciator-servitor.md) (DH1)
+- [Feral Cyber Cherub](../creatures/feral-cyber-cherub.md) (DH1)
 - [Grapplehawk](../creatures/grapplehawk.md) (RT)
 - [Gun Servitor](../creatures/gun-servitor.md) (DH1)
 - [Imbru-Pattern Battle Servitor](../creatures/imbru-pattern-battle-servitor.md) (DW)
@@ -43,8 +51,14 @@ sources:
 - [Monotask Servitor](../creatures/monotask-servitor.md) (DW)
 - [Murder Servitor](../creatures/murder-servitor.md) (BC, OW)
 - [Ore Corps 358 Gun-Thrall](../creatures/ore-corps-358-gun-thrall.md) (BC)
+- [Remidium-Pattern Medicae Servitor](../creatures/remidium-pattern-medicae-servitor.md) (DH1)
 - [Repair Servitor](../creatures/repair-servitor.md) (DH1)
+- [Serfitor](../creatures/serfitor.md) (DH1)
 - [Servitor](../creatures/servitor.md) (OW)
 - [Servitor Drone](../creatures/servitor-drone.md) (DH1, RT)
 - [Servo-skull](../creatures/servo-skull.md) (RT, DW)
+- [Sheol-Pattern Murder Servitor](../creatures/sheol-pattern-murder-servitor.md) (DH1)
+- [Spatha-Pattern Combat Servitor](../creatures/spatha-pattern-combat-servitor.md) (DH1)
 - [Tainted Servitor](../creatures/tainted-servitor.md) (BC)
+- [Velox-Pattern Security Servitor](../creatures/velox-pattern-security-servitor.md) (DH1)
+- [Vigilies Servitor](../creatures/vigilies-servitor.md) (DH1)

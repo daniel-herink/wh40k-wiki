@@ -28,13 +28,16 @@ sources:
 - [Mutant Outcast](../creatures/mutant-outcast.md) (RT)
 - [Mutant Scavenger](../creatures/mutant-scavenger.md) (RT)
 - [Nightside Mutant](../creatures/nightside-mutant.md) (BC)
+- [Ogryn Beast Keeper](../creatures/ogryn-beast-keeper.md) (DH1)
 - [Orphan of the Flesh](../creatures/orphan-of-the-flesh.md) (RT)
 - [Pit Brute](../creatures/pit-brute.md) (BC)
 - [Plague Ogryn of Pyurultide](../creatures/plague-ogryn-of-pyurultide.md) (BC)
 - [Proteyan Strain Mutant](../creatures/proteyan-strain-mutant.md) (BC)
+- [Psychic Abomination](../creatures/psychic-abomination.md) (DH1)
 - [Pyre Mutant](../creatures/pyre-mutant.md) (DW)
 - [The Vexed](../creatures/the-vexed.md) (BC)
 - [Transfigured](../creatures/transfigured.md) (DH1)
+- [Twist Hulk](../creatures/twist-hulk.md) (DH1)
 
 ## Named characters
 

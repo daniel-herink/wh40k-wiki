@@ -24363,6 +24363,3323 @@
    "group": "Daemons, unaligned",
    "kind": "creature",
    "no_skills": true
+  },
+  {
+   "title": "Shade Priest",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 39,
+   "start": "Shade Priest",
+   "profile": "Shade Priest",
+   "chars": [
+    "30",
+    "30",
+    "30",
+    "30",
+    "30",
+    "39",
+    "35",
+    "40",
+    "40"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Chantry Guard",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 39,
+   "start": "Chantry Guard",
+   "profile": "Chantry Guard",
+   "chars": [
+    "30",
+    "35",
+    "55",
+    "45",
+    "36",
+    "30",
+    "35",
+    "40",
+    "18"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Arco-flagellant",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 40,
+   "start": "Arco-flagellants",
+   "profile": "Arco-flagellant",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "stages": [
+    [
+     "Passive Mode",
+     "Arco-flagellant (Passive Mode) Profile",
+     {}
+    ],
+    [
+     "Active Mode",
+     "Arco-flagellant (Active Mode) Profile",
+     {
+      "S": 8,
+      "Ag": 6
+     }
+    ]
+   ],
+   "stop": "The Logicians"
+  },
+  {
+   "title": "Logician Crucible Agent",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 51,
+   "start": "Logician Crucible Agents",
+   "profile": "Logician Crucible Agent",
+   "chars": [
+    "35",
+    "38",
+    "35",
+    "38",
+    "40",
+    "38",
+    "35",
+    "42",
+    "30"
+   ],
+   "group": "Tech-heresy and constructs",
+   "kind": "creature",
+   "edit": [
+    [
+     "Weapons: As appropriate to cover identity, but will always where possible include a concealed weapon such as a compact laspistol (15m; S/–/–; 1d10+1 E; Clip 15; Rld Full; Reliable).",
+     "Weapons: Compact laspistol (15m; S/–/–; 1d10+1 E; Clip 15; Rld Full; Reliable). † Cover Identity: Weapons as appropriate to cover identity, but will always where possible include a concealed weapon such as a compact laspistol."
+    ]
+   ]
+  },
+  {
+   "title": "Ashen Tear Assassin",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 52,
+   "start": "ASHEN TEAR ASSASSIN",
+   "profile": "Ashen Tear Assassin",
+   "chars": [
+    "45",
+    "45",
+    "40",
+    "45",
+    "48",
+    "30",
+    "40",
+    "37",
+    "20"
+   ],
+   "group": "Tech-heresy and constructs",
+   "kind": "creature",
+   "edit": [
+    [
+     "Rld Full), two spare clips and one clip of man–stopper rounds, MIU",
+     "Rld Full), MIU"
+    ],
+    [
+     "† Includes Strength Bonus. Gear: Grapnel",
+     "† Includes Strength Bonus. † Ammunition: Two spare clips and one clip of man–stopper rounds for the silenced autopistol. Gear: Grapnel"
+    ],
+    [
+     "Toxic) and two clips, mono sword",
+     "Toxic), mono sword"
+    ],
+    [
+     "krak grenade, natural unarmed attacks (1d5+5 I; Primitive)",
+     "krak grenade. Natural unarmed attacks (1d5+5 I; Primitive)"
+    ],
+    [
+     "rounds for the silenced autopistol.",
+     "rounds for the silenced autopistol; two clips for the needle pistol."
+    ]
+   ]
+  },
+  {
+   "title": "Renegade Tech-priest",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 52,
+   "start": "RENEGADE TECH-PRIEST",
+   "profile": "Renegade Tech-priest",
+   "chars": [
+    "30",
+    "35",
+    "40",
+    "45",
+    "36",
+    "48",
+    "35",
+    "48",
+    "17"
+   ],
+   "stop": "The Pale Throng",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Shroud Master",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 60,
+   "start": "Shroud Master",
+   "profile": "Shroud Master",
+   "chars": [
+    "27",
+    "27",
+    "30",
+    "30",
+    "30",
+    "45",
+    "33",
+    "52",
+    "37"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Witch-kin Infiltrator",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 60,
+   "start": "Witch-kin Infiltrator",
+   "profile": "Witch-kin Infiltrator",
+   "chars": [
+    "32",
+    "22",
+    "38",
+    "28",
+    "32",
+    "28",
+    "42",
+    "25",
+    "11"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Twist Hulk",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 61,
+   "start": "Twist Hulk",
+   "profile": "Twist Hulk",
+   "chars": [
+    "38",
+    "10",
+    "41",
+    "56",
+    "20",
+    "12",
+    "22",
+    "25",
+    "05"
+   ],
+   "bonus": {
+    "S": 8
+   },
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Psychic Abomination",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 61,
+   "start": "Psychic Abomination",
+   "profile": "Psychic Abomination",
+   "chars": [
+    "25",
+    "25",
+    "30",
+    "30",
+    "30",
+    "42",
+    "33",
+    "65",
+    "39"
+   ],
+   "stop": "The Night Cult",
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Risen Dead",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 66,
+   "start": "The Risen Dead",
+   "profile": "The Risen Dead",
+   "chars": [
+    "28",
+    "28",
+    "55",
+    "50",
+    "20",
+    "20",
+    "15",
+    "35",
+    "10"
+   ],
+   "bonus": {
+    "T": 10
+   },
+   "stop": "Xenos",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Amaranthine Agent",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 80,
+   "start": "Amaranthine Agent",
+   "profile": "Amaranthine Agent",
+   "chars": [
+    "28",
+    "28",
+    "30",
+    "30",
+    "30",
+    "37",
+    "40",
+    "35",
+    "40"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Amaranthine Captain",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 81,
+   "start": "Amaranthine Captain",
+   "profile": "Amaranthine Captain",
+   "chars": [
+    "38",
+    "42",
+    "35",
+    "35",
+    "35",
+    "38",
+    "35",
+    "42",
+    "36"
+   ],
+   "stop": "The Slaugth",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Slaugth Overseer",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 81,
+   "start": "Slaugth Overseer",
+   "profile": "Slaugth Overseer",
+   "chars": [
+    "40",
+    "45",
+    "47",
+    "58",
+    "53",
+    "65",
+    "48",
+    "72",
+    "30"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 10,
+    "Int": 12
+   },
+   "group": "Slaugth",
+   "kind": "creature"
+  },
+  {
+   "title": "Slaugth Vassal Construct",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 82,
+   "start": "Slaugth Vassal Construct",
+   "profile": "Slaugth Vassal Construct",
+   "chars": [
+    "18",
+    "30",
+    "36",
+    "46",
+    "30",
+    "18",
+    "35",
+    "40",
+    "10"
+   ],
+   "stop": "The Beast House",
+   "group": "Slaugth",
+   "kind": "creature",
+   "edit": [
+    [
+     "Gear/Other Traits: As its master",
+     "Gear: As its master"
+    ],
+    [
+     "(1d5+3 R), may carry and utilise other weapons as needed. Commonly this",
+     "(1d5+3 R). † Other Weapons: May carry and utilise other weapons as needed. Commonly this"
+    ]
+   ]
+  },
+  {
+   "title": "Beast Slaver",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 90,
+   "start": "Beast Slaver",
+   "profile": "Beast Slaver",
+   "chars": [
+    "38",
+    "38",
+    "42",
+    "40",
+    "45",
+    "37",
+    "35",
+    "30",
+    "28"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Ogryn Beast Keeper",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 90,
+   "start": "Ogryn Beast Keeper",
+   "profile": "Ogryn Beast Keeper",
+   "chars": [
+    "32",
+    "22",
+    "48",
+    "52",
+    "28",
+    "15",
+    "20",
+    "33",
+    "18"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 10
+   },
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Ripsaw Scuttler",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 90,
+   "start": "Ripsaw Scuttler",
+   "profile": "Ripsaw Scuttler",
+   "chars": [
+    "55",
+    "–",
+    "35",
+    "35",
+    "58",
+    "14",
+    "46",
+    "38",
+    "–"
+   ],
+   "stop": "Secret Horrors",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Beast House Murder Gholam",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 91,
+   "start": "The Beast House Murder Gholam",
+   "profile": "Beast House Murder Gholam",
+   "chars": [
+    "58",
+    "–",
+    "38",
+    "40",
+    "26",
+    "18",
+    "30",
+    "15",
+    "10"
+   ],
+   "bonus": {
+    "S": 6,
+    "T": 8
+   },
+   "stop": "The Cryptos",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Cryptos",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 95,
+   "start": "The Cryptos Confronted",
+   "profile": "Cryptos Natural Form",
+   "chars": [
+    "15",
+    "15",
+    "–",
+    "25",
+    "30",
+    "60",
+    "35",
+    "50",
+    "10"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Cryptos Ministorum Preacher",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 96,
+   "start": "An Example of Cryptos Possession",
+   "profile": "Cryptos Ministorum Preacher",
+   "chars": [
+    "20",
+    "20",
+    "30",
+    "40",
+    "30",
+    "60",
+    "35",
+    "50",
+    "35"
+   ],
+   "stop": "The Halo Devices",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Titus Nefandiel",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 103,
+   "start": "Titus Nefandiel: A Path to Damnation",
+   "profile": "Titus Nefandiel Primary Stage",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "stages": [
+    [
+     "Primary Stage",
+     "Titus Nefandiel Primary Stage Profile",
+     {
+      "T": 6,
+      "Ag": 6
+     }
+    ],
+    [
+     "Secondary Stage",
+     "Titus Nefandiel Secondary Stage Profile",
+     {
+      "S": 6,
+      "T": 9,
+      "Ag": 9
+     }
+    ],
+    [
+     "Tertiary Stage",
+     "Titus Nefandiel Tertiary Stage Profile",
+     {
+      "S": 9,
+      "T": 9,
+      "Ag": 9
+     }
+    ]
+   ],
+   "stop": "The Curse of Solomon"
+  },
+  {
+   "title": "Beast of Solomon",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 108,
+   "start": "The Beast of Solomon",
+   "profile": "Beast of Solomon",
+   "chars": [
+    "60",
+    "–",
+    "60",
+    "50",
+    "50",
+    "17",
+    "40",
+    "50",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 10
+   },
+   "stop": "Malleus",
+   "group": "Beasts and monsters",
+   "kind": "npc"
+  },
+  {
+   "title": "Dybuk Killer",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 129,
+   "start": "Dybuk Killer",
+   "profile": "Dybuk Killer",
+   "chars": [
+    "43",
+    "25",
+    "48",
+    "50",
+    "35",
+    "23",
+    "33",
+    "51",
+    "12"
+   ],
+   "bonus": {
+    "T": 10
+   },
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Rakasya",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 129,
+   "start": "The Rakasya",
+   "profile": "Rakasya",
+   "chars": [
+    "32",
+    "–",
+    "65",
+    "62",
+    "34",
+    "12",
+    "46",
+    "48",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "edit": [
+    [
+     "(1d10+6 I)—strikes once at all targets within a 10 metre radius as a Full Action. This attack",
+     "(1d10+6 I). † Lashing Barbs: Strikes once at all targets within a 10 metre radius as a Full Action. This attack"
+    ]
+   ]
+  },
+  {
+   "title": "Lady Solace",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 130,
+   "start": "Lady Solace, A False Prophet",
+   "profile": "Lady Solace",
+   "chars": [
+    "39",
+    "33",
+    "30",
+    "42",
+    "32",
+    "48",
+    "51",
+    "60",
+    "49"
+   ],
+   "bonus": {
+    "WP": 12
+   },
+   "stop": "Unhallowed Relics of the Pilgrims",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Fiend of Rapture",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 137,
+   "start": "Fiend of Rapture",
+   "profile": "Fiend of Rapture",
+   "chars": [
+    "36",
+    "–",
+    "36",
+    "40",
+    "45",
+    "14",
+    "45",
+    "42",
+    "–"
+   ],
+   "bonus": {
+    "T": 8,
+    "Ag": 8
+   },
+   "stop": "The Brotherhood of the Horned Darkness",
+   "group": "Daemons of Slaanesh",
+   "kind": "creature"
+  },
+  {
+   "title": "Master Zentos Cyran",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 144,
+   "start": "Master Zentos Cyran, Servant of",
+   "profile": "Master Zentos Cyran",
+   "chars": [
+    "25",
+    "30",
+    "30",
+    "30",
+    "36",
+    "46",
+    "43",
+    "52",
+    "49"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Malessence",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 145,
+   "start": "Malessence, Dark Familiar",
+   "profile": "Malessence",
+   "chars": [
+    "37",
+    "37",
+    "40",
+    "40",
+    "40",
+    "37",
+    "51",
+    "68",
+    "37"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "stop": "The Vile Savants",
+   "group": "Daemons, unaligned",
+   "kind": "npc"
+  },
+  {
+   "title": "Fydae Strain Plague Zombie",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 150,
+   "start": "Fydae Strain Plague Zombies",
+   "profile": "Fydae Strain Plague Zombie",
+   "chars": [
+    "20",
+    "–",
+    "40",
+    "30",
+    "10",
+    "10",
+    "15",
+    "20",
+    "01"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Vile Savant",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 151,
+   "start": "The Vile Savants",
+   "profile": "Vile Savant",
+   "chars": [
+    "28",
+    "28",
+    "35",
+    "35",
+    "30",
+    "40",
+    "35",
+    "38",
+    "30"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Plague Swarm",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 151,
+   "start": "Plague Swarm",
+   "profile": "Plague Swarm",
+   "chars": [
+    "35",
+    "–",
+    "05",
+    "25",
+    "40",
+    "10",
+    "35",
+    "20",
+    "–"
+   ],
+   "bonus": {
+    "T": 4
+   },
+   "stop": "The Menagerie",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Revelator",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 158,
+   "start": "The Revelators, the Masters and Mistresses of the Menagerie",
+   "profile": "Revelator",
+   "chars": [
+    "32",
+    "36",
+    "36",
+    "54",
+    "48",
+    "47",
+    "53",
+    "52",
+    "43"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Warp Spectre",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 158,
+   "start": "Warp Spectre",
+   "profile": "Warp Spectre",
+   "chars": [
+    "26",
+    "40",
+    "–",
+    "35",
+    "30",
+    "13",
+    "35",
+    "60",
+    "–"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Spawn of Chaos",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 159,
+   "start": "Spawn of Chaos",
+   "profile": "Spawn of Chaos",
+   "chars": [
+    "35",
+    "–",
+    "61",
+    "63",
+    "22",
+    "13",
+    "22",
+    "25",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "stop": "The Murder Room",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Blood Wraith",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 163,
+   "start": "The Blood Wraith",
+   "profile": "Blood Wraith",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "stages": [
+    [
+     "Possessed Host",
+     "Blood Wraith Profile",
+     {
+      "T": 8,
+      "Ag": 6
+     }
+    ],
+    [
+     "True Form",
+     "Blood Wraith (True Form) Profile",
+     {
+      "T": 10
+     }
+    ]
+   ],
+   "stop": "The Enemy Within"
+  },
+  {
+   "title": "Inquisitor Glavius Wroth",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 184,
+   "start": "Inquisitor Glavius Wroth",
+   "profile": "Glavius Wroth",
+   "chars": [
+    "43",
+    "43",
+    "36",
+    "46",
+    "36",
+    "51",
+    "37",
+    "59",
+    "43"
+   ],
+   "group": "Inquisition",
+   "kind": "npc"
+  },
+  {
+   "title": "Inquisitor Antonia Mesmeron",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 186,
+   "start": "INQUISITOR ANTONIA MESMERON",
+   "profile": "Antonia Mesmeron",
+   "stop": "The",
+   "chars": [
+    "52",
+    "42",
+    "38",
+    "37",
+    "37",
+    "43",
+    "42",
+    "53",
+    "51"
+   ],
+   "group": "Inquisition",
+   "kind": "npc",
+   "edit": [
+    [
+     "For full details of Daemonic weapons see page 120 of Chapter IV: Malleus. Bolt pistol",
+     "Bolt pistol"
+    ],
+    [
+     "††† Includes Strength Bonus. Gear:",
+     "††† Includes Strength Bonus. † Daemon Sword: For full details of Daemonic weapons see page 120 of Chapter IV: Malleus. Gear:"
+    ]
+   ]
+  },
+  {
+   "title": "Captain Elias Shadrack",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 223,
+   "start": "Captain Elias Shadrack",
+   "profile": "Elias Shadrack",
+   "chars": [
+    "37",
+    "40",
+    "36",
+    "35",
+    "34",
+    "35",
+    "36",
+    "42",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     206,
+     "Captain Elias Shadrack"
+    ]
+   ],
+   "edit": [
+    [
+     "Clip 15; Full)",
+     "Clip 15; Rld Full)"
+    ]
+   ]
+  },
+  {
+   "title": "Nahun Grist",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 223,
+   "start": "Nahun Grist",
+   "profile": "Nahun Grist",
+   "chars": [
+    "37",
+    "35",
+    "35",
+    "35",
+    "30",
+    "37",
+    "37",
+    "31",
+    "36"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     206,
+     "Nahun Grist"
+    ]
+   ]
+  },
+  {
+   "title": "Skyship Crewman",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 223,
+   "start": "Skyship Crewman",
+   "profile": "Skyship Creman",
+   "chars": [
+    "28",
+    "28",
+    "35",
+    "35",
+    "30",
+    "26",
+    "27",
+    "25",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Lanus Cisten",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 223,
+   "start": "Lanus Cisten",
+   "profile": "Lanus Cisten",
+   "chars": [
+    "23",
+    "30",
+    "25",
+    "30",
+    "26",
+    "42",
+    "30",
+    "34",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     206,
+     "Lanus Cisten"
+    ]
+   ]
+  },
+  {
+   "title": "Whent",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 224,
+   "start": "Whent",
+   "profile": "Whent",
+   "chars": [
+    "20",
+    "20",
+    "33",
+    "30",
+    "30",
+    "28",
+    "30",
+    "20",
+    "33"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Vymer and Quill",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 224,
+   "start": "Vymer and Quill",
+   "profile": "Vymer and Quill",
+   "chars": [
+    "45",
+    "45",
+    "35",
+    "40",
+    "35",
+    "30",
+    "38",
+    "40",
+    "25"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     206,
+     "Vymer and Quill"
+    ]
+   ]
+  },
+  {
+   "title": "Octavia Nile",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 224,
+   "start": "Octavia Nile",
+   "profile": "Octavia Nile",
+   "chars": [
+    "28",
+    "35",
+    "30",
+    "30",
+    "35",
+    "40",
+    "35",
+    "45",
+    "40"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     208,
+     "Octavia Nile"
+    ]
+   ]
+  },
+  {
+   "title": "Abbot Tamas of Shale",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 224,
+   "start": "Abbot Tamas of Shale",
+   "profile": "Abbot Tamas of Shale",
+   "chars": [
+    "35",
+    "28",
+    "40",
+    "40",
+    "22",
+    "38",
+    "33",
+    "45",
+    "23"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     208,
+     "Abbot Tamas of Shale"
+    ]
+   ]
+  },
+  {
+   "title": "Wrecker (Opponent)",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 225,
+   "start": "The Wreckers",
+   "profile": "Wrecker",
+   "chars": [
+    "35",
+    "28",
+    "35",
+    "30",
+    "33",
+    "20",
+    "30",
+    "30",
+    "20"
+   ],
+   "stop": "The House of Dust and Ash",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Provost Hiram Bland",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 225,
+   "start": "Provost Hiram Bland",
+   "profile": "Hiram Bland",
+   "chars": [
+    "18",
+    "24",
+    "28",
+    "30",
+    "30",
+    "35",
+    "32",
+    "36",
+    "36"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     218,
+     "Hiram Bland, the Provost"
+    ]
+   ]
+  },
+  {
+   "title": "Advocate Locutor Mayweather",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 225,
+   "start": "Advocate Locutor Mayweather",
+   "profile": "Locutor Mayweather",
+   "chars": [
+    "28",
+    "28",
+    "35",
+    "35",
+    "30",
+    "26",
+    "27",
+    "25",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     218,
+     "Locutor Mayweather, the Contact"
+    ]
+   ]
+  },
+  {
+   "title": "Adept and Advocate",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 226,
+   "start": "Adepts and Advocate",
+   "profile": "Adept and Advocate",
+   "chars": [
+    "20",
+    "22",
+    "30",
+    "30",
+    "30",
+    "30",
+    "25",
+    "25",
+    "25"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "PDF Trooper",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 226,
+   "start": "PDF Troopers",
+   "profile": "PDF Trooper",
+   "chars": [
+    "25",
+    "30",
+    "35",
+    "35",
+    "30",
+    "26",
+    "30",
+    "30",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Captain Rubio",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 226,
+   "start": "Captain Rubio of the Ozmandius",
+   "profile": "Rubio",
+   "chars": [
+    "33",
+    "28",
+    "30",
+    "30",
+    "34",
+    "31",
+    "30",
+    "37",
+    "38"
+   ],
+   "stop": "Rubio’s hangers on",
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     217,
+     "Captain Rubio of the “Ozmandius”"
+    ]
+   ]
+  },
+  {
+   "title": "Flesh Parasite",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 226,
+   "start": "The Flesh Parasites",
+   "profile": "Flesh Parasite",
+   "chars": [
+    "40",
+    "40",
+    "40",
+    "35",
+    "30",
+    "30",
+    "40",
+    "30",
+    "15"
+   ],
+   "bonus": {
+    "T": 9
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Greel",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 227,
+   "start": "Greel, the Head Mourner",
+   "profile": "Greel",
+   "chars": [
+    "35",
+    "20",
+    "40",
+    "40",
+    "30",
+    "32",
+    "38",
+    "50",
+    "30"
+   ],
+   "stop": "The Sorrowful Guild",
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     218,
+     "Greel, the Head Mourner"
+    ]
+   ],
+   "edit": [
+    [
+     "Weapons: In the final part of the adventure, he carries a † power scythe",
+     "Weapons: Power scythe"
+    ],
+    [
+     "† Includes Strength Bonus. Gear:",
+     "† Includes Strength Bonus. † Power Scythe: In the final part of the adventure, he carries a power scythe. Gear:"
+    ]
+   ]
+  },
+  {
+   "title": "Children of the Kingdom",
+   "book": "dh1-disciples-of-the-dark-gods",
+   "page": 227,
+   "start": "The Children of the Kingdom",
+   "profile": "Children of the Kingdom",
+   "chars": [
+    "35",
+    "–",
+    "40",
+    "38",
+    "50",
+    "20",
+    "40",
+    "20",
+    "–"
+   ],
+   "bonus": {
+    "S": 8
+   },
+   "stop": "Player Handout I: Writ of Authority",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Spatha-Pattern Combat Servitor",
+   "book": "dh1-the-lathe-worlds",
+   "page": 68,
+   "start": "Spatha-Pattern Combat Servitor",
+   "profile": "Spatha-Pattern Combat Servitor",
+   "chars": [
+    "45",
+    "45",
+    "50",
+    "42",
+    "35",
+    "25",
+    "45",
+    "50",
+    "05"
+   ],
+   "bonus": {
+    "S": 10
+   },
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Remidium-Pattern Medicae Servitor",
+   "book": "dh1-the-lathe-worlds",
+   "page": 68,
+   "start": "Remidium-Pattern Medicae Servitor",
+   "profile": "Remidium-Pattern Medicae Servitor",
+   "chars": [
+    "20",
+    "10",
+    "45",
+    "40",
+    "45",
+    "45",
+    "35",
+    "15",
+    "05"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Velox-Pattern Security Servitor",
+   "book": "dh1-the-lathe-worlds",
+   "page": 69,
+   "start": "Velox-Pattern Security Servitor",
+   "profile": "Velox-Pattern Security Servitor",
+   "chars": [
+    "40",
+    "–",
+    "40",
+    "30",
+    "30",
+    "10",
+    "20",
+    "40",
+    "05"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 6,
+    "Ag": 6
+   },
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "C.A.T. Unit",
+   "book": "dh1-the-lathe-worlds",
+   "page": 69,
+   "start": "C.A.T. (Cyber Altered Task) Unit",
+   "profile": "C.A.T. Unit",
+   "chars": [
+    "05",
+    "–",
+    "10",
+    "25",
+    "40",
+    "40",
+    "40",
+    "10",
+    "05"
+   ],
+   "bonus": {
+    "Int": 8,
+    "Per": 8
+   },
+   "stop": "ARCHEOTECH",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Brazen Guard Praetorii",
+   "book": "dh1-the-lathe-worlds",
+   "page": 84,
+   "start": "BRAZEN GUARD PRAETORII",
+   "profile": "Brazen Guard Praetorii",
+   "chars": [
+    "40",
+    "40",
+    "38",
+    "45",
+    "40",
+    "43",
+    "44",
+    "48",
+    "19"
+   ],
+   "bonus": {
+    "S": 6,
+    "T": 8
+   },
+   "stop": "LATHE-HESH",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Officio Vigilis Agent",
+   "book": "dh1-the-lathe-worlds",
+   "page": 85,
+   "start": "AGENTS OF THE OFFICIO VIGILIS",
+   "profile": "Officio Vigilis Agent",
+   "chars": [
+    "40",
+    "40",
+    "32",
+    "41",
+    "36",
+    "43",
+    "44",
+    "41",
+    "25"
+   ],
+   "stop": "LATHE-HADD",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Magos Hiscere",
+   "book": "dh1-the-lathe-worlds",
+   "page": 88,
+   "start": "MAGOS HISCERE",
+   "profile": "Magos Hiscere",
+   "chars": [
+    "40",
+    "40",
+    "32",
+    "41",
+    "39",
+    "41",
+    "47",
+    "41",
+    "19"
+   ],
+   "stop": "The Lathes System",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Myrmidon",
+   "book": "dh1-the-lathe-worlds",
+   "page": 94,
+   "start": "THE MYRMIDONS",
+   "profile": "Myrmidon",
+   "chars": [
+    "47",
+    "48",
+    "68",
+    "45",
+    "40",
+    "43",
+    "44",
+    "48",
+    "19"
+   ],
+   "bonus": {
+    "S": 9,
+    "T": 8
+   },
+   "stop": "The Lathe Worlds",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Magos Ætheric",
+   "book": "dh1-the-lathe-worlds",
+   "page": 98,
+   "start": "MAGOS ÆTHERIC",
+   "profile": "Magos Ætheric",
+   "chars": [
+    "22",
+    "24",
+    "38",
+    "42",
+    "32",
+    "45",
+    "38",
+    "41",
+    "22"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "stop": "ENCRYPTION CODE LPXT293721.1 (LACUNA)",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Tattered Magos",
+   "book": "dh1-the-lathe-worlds",
+   "page": 100,
+   "start": "THE TATTERED MAGOS",
+   "profile": "The Tattered Magos",
+   "chars": [
+    "38",
+    "45",
+    "42",
+    "46",
+    "36",
+    "47",
+    "42",
+    "48",
+    "28"
+   ],
+   "group": "Tech-heresy and constructs",
+   "kind": "npc"
+  },
+  {
+   "title": "Vigilies Servitor",
+   "book": "dh1-the-lathe-worlds",
+   "page": 101,
+   "start": "VIGILIES SERVITOR",
+   "profile": "Vigilies Servitor",
+   "chars": [
+    "45",
+    "42",
+    "45",
+    "45",
+    "40",
+    "20",
+    "35",
+    "44",
+    "–"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "stop": "HETERODYNE STATION",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "edit": [
+    [
+     "or Krak Grenades (Basic;",
+     "or Integrated Grenade Launcher with Fire Selector for Krak Grenades (Basic;"
+    ]
+   ]
+  },
+  {
+   "title": "Fiedelus Knight",
+   "book": "dh1-the-lathe-worlds",
+   "page": 103,
+   "start": "FIEDELUS KNIGHT",
+   "profile": "Fiedelus Knight",
+   "chars": [
+    "34",
+    "28",
+    "37",
+    "35",
+    "32",
+    "32",
+    "30",
+    "36",
+    "28"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Serfitor",
+   "book": "dh1-the-lathe-worlds",
+   "page": 104,
+   "start": "SERFITOR",
+   "profile": "Serfitor",
+   "chars": [
+    "13",
+    "14",
+    "45",
+    "41",
+    "18",
+    "12",
+    "23",
+    "33",
+    "08"
+   ],
+   "stop": "THE HIPPOCRASIAN AGGLOMERATION",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Caste Necrosis Tech-Priest",
+   "book": "dh1-the-lathe-worlds",
+   "page": 107,
+   "start": "CASTE NECROSIS TECH-PRIEST",
+   "profile": "Caste Necrosis Tech-Priest",
+   "chars": [
+    "22",
+    "24",
+    "38",
+    "42",
+    "32",
+    "45",
+    "38",
+    "41",
+    "22"
+   ],
+   "stop": "MORIO",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Caretaker Ganash",
+   "book": "dh1-the-lathe-worlds",
+   "page": 109,
+   "start": "CARETAKER GANASH",
+   "profile": "Caretaker Ganash",
+   "chars": [
+    "25",
+    "27",
+    "30",
+    "32",
+    "39",
+    "48",
+    "47",
+    "52",
+    "19"
+   ],
+   "stop": "OPUS MACHARIUS",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Diviso Perditus Princips",
+   "book": "dh1-the-lathe-worlds",
+   "page": 113,
+   "start": "DIVISO PERDITUS PRINCEPS",
+   "profile": "Diviso Perditus Princips",
+   "chars": [
+    "46",
+    "40",
+    "36",
+    "38",
+    "35",
+    "40",
+    "32",
+    "50",
+    "40"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Legio Venator Redactus Moderatus",
+   "book": "dh1-the-lathe-worlds",
+   "page": 113,
+   "start": "LEGIO VENATOR REDACTUS MODERATUS",
+   "profile": "Legio Venator Redactus Moderatus",
+   "chars": [
+    "36",
+    "40",
+    "34",
+    "36",
+    "32",
+    "40",
+    "38",
+    "40",
+    "36"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Shield Warden",
+   "book": "dh1-the-lathe-worlds",
+   "page": 114,
+   "start": "SHIELD WARDEN",
+   "profile": "Shield Warden",
+   "chars": [
+    "42",
+    "45",
+    "40",
+    "55",
+    "32",
+    "36",
+    "32",
+    "40",
+    "22"
+   ],
+   "bonus": {
+    "S": 8
+   },
+   "stop": "RYBOTH",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "edit": [
+    [
+     "Scatter, Tearing) with Mono-Blade Attachment (Melee;",
+     "Scatter, Tearing) and Mono-Blade Attachment (Melee;"
+    ]
+   ]
+  },
+  {
+   "title": "Expunged",
+   "book": "dh1-the-lathe-worlds",
+   "page": 117,
+   "start": "EXPUNGED",
+   "profile": "Expunged",
+   "chars": [
+    "35",
+    "–",
+    "60",
+    "40",
+    "28",
+    "10",
+    "20",
+    "40",
+    "–"
+   ],
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Rustek",
+   "book": "dh1-the-lathe-worlds",
+   "page": 117,
+   "start": "RUSTEKS",
+   "profile": "Rustek",
+   "chars": [
+    "20",
+    "20",
+    "40",
+    "40",
+    "20",
+    "25",
+    "30",
+    "25",
+    "20"
+   ],
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Tarnished Raider",
+   "book": "dh1-the-lathe-worlds",
+   "page": 118,
+   "start": "THE TARNISHED",
+   "profile": "Tarnished Raider",
+   "chars": [
+    "22",
+    "24",
+    "38",
+    "42",
+    "32",
+    "45",
+    "38",
+    "41",
+    "22"
+   ],
+   "stop": "SHEOL 17",
+   "group": "Outlaws and renegades",
+   "kind": "creature",
+   "edit": [
+    [
+     "S/3/10 I; 1d10+3 I",
+     "S/3/10; 1d10+3 I"
+    ],
+    [
+     "S/–/– 1d10+4 E",
+     "S/–/–; 1d10+4 E"
+    ]
+   ]
+  },
+  {
+   "title": "Arch-Heretek",
+   "book": "dh1-the-lathe-worlds",
+   "page": 120,
+   "start": "ARCH-HERETEK",
+   "profile": "Arch-Heretek",
+   "chars": [
+    "42",
+    "45",
+    "48",
+    "45",
+    "30",
+    "50",
+    "35",
+    "40",
+    "32"
+   ],
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Sheol-Pattern Murder Servitor",
+   "book": "dh1-the-lathe-worlds",
+   "page": 120,
+   "start": "SHEOL-PATTERN MURDER SERVITOR",
+   "profile": "Sheol-Pattern Murder Servitor",
+   "chars": [
+    "55",
+    "36",
+    "42",
+    "50",
+    "44",
+    "20",
+    "40",
+    "40",
+    "–"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 10
+   },
+   "stop": "WEBS OF INTRIGUE",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Archivid",
+   "book": "dh1-the-lathe-worlds",
+   "page": 121,
+   "start": "ARCHIVID",
+   "profile": "Archivid",
+   "chars": [
+    "25",
+    "32",
+    "40",
+    "40",
+    "30",
+    "10",
+    "36",
+    "30",
+    "–"
+   ],
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Excruciator Servitor",
+   "book": "dh1-the-lathe-worlds",
+   "page": 121,
+   "start": "EXCRUCIATOR SERVITOR",
+   "profile": "Excruciator Servitor",
+   "chars": [
+    "25",
+    "–",
+    "40",
+    "50",
+    "20",
+    "20",
+    "20",
+    "30",
+    "–"
+   ],
+   "stop": "THE VOCA CONSENSIO",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Fabricator Magos Lexel Cantus",
+   "book": "dh1-the-lathe-worlds",
+   "page": 123,
+   "start": "Fabricator Magos Lexel Cantus",
+   "profile": "Fabricator Magos Lexel Cantus",
+   "chars": [
+    "35",
+    "30",
+    "28",
+    "45",
+    "32",
+    "48",
+    "44",
+    "52",
+    "29"
+   ],
+   "bonus": {
+    "S": 8
+   },
+   "stop": "THE LIGHT OF REASON",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Magus Acturan Dineth",
+   "book": "dh1-the-lathe-worlds",
+   "page": 142,
+   "start": "MAGUS ACTURAN DINETH",
+   "profile": "Magus Acturan Dineth",
+   "chars": [
+    "35",
+    "38",
+    "45",
+    "48",
+    "30",
+    "46",
+    "40",
+    "46",
+    "38"
+   ],
+   "stop": "ARCH-HERETEK",
+   "group": "Tech-heresy and constructs",
+   "kind": "npc",
+   "edit": [
+    [
+     "1d10+8E; 8; Clip 12",
+     "1d10+8 E; Pen 8; Clip 12"
+    ]
+   ]
+  },
+  {
+   "title": "Service Tender",
+   "book": "dh1-the-lathe-worlds",
+   "page": 143,
+   "start": "SERVICE TENDER",
+   "profile": "Service Tender",
+   "chars": [
+    "22",
+    "22",
+    "64",
+    "62",
+    "21",
+    "20",
+    "25",
+    "30",
+    "05"
+   ],
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Void-Fluke",
+   "book": "dh1-the-lathe-worlds",
+   "page": 143,
+   "start": "VOID-FLUKE",
+   "profile": "Void-Fluke",
+   "chars": [
+    "27",
+    "–",
+    "14",
+    "22",
+    "31",
+    "08",
+    "31",
+    "10",
+    "05"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Navigator Ballis Aleene",
+   "book": "dh1-the-lathe-worlds",
+   "page": 144,
+   "start": "NAVIGATOR BALLIS ALEENE",
+   "profile": "Navigator Ballis Aleene",
+   "chars": [
+    "25",
+    "25",
+    "25",
+    "25",
+    "29",
+    "42",
+    "58",
+    "50",
+    "29"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Feral Cyber Cherub",
+   "book": "dh1-the-lathe-worlds",
+   "page": 144,
+   "start": "FERAL CYBER CHERUBS",
+   "profile": "Feral Cyber Cherub",
+   "chars": [
+    "25",
+    "05",
+    "12",
+    "20",
+    "30",
+    "03",
+    "24",
+    "11",
+    "07"
+   ],
+   "stop": "A copy of the DARK HERESY Core Rulebook is needed to use this supplement.",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Lathe-pilot",
+   "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+   "page": 7,
+   "start": "Lathe-pilot (NPC)",
+   "profile": "Lathe-pilot",
+   "chars": [
+    "24",
+    "40",
+    "32",
+    "34",
+    "38",
+    "33",
+    "44",
+    "21",
+    "35"
+   ],
+   "stop": "Expanded Mechanicum",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Cryon Tech-Priest",
+   "book": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+   "page": 13,
+   "start": "Cryon Tech-Priest",
+   "profile": "Cryon Tech-Priest",
+   "chars": [
+    "24",
+    "31",
+    "36",
+    "46",
+    "31",
+    "48",
+    "42",
+    "44",
+    "25"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Heron Mask",
+   "book": "dh1-haarlock-s-legacy-01-tattered-fates",
+   "page": 59,
+   "start": "Heron Mask (the Beloved)",
+   "profile": "Heron Mask",
+   "chars": [
+    "34",
+    "39",
+    "30",
+    "37",
+    "32",
+    "47",
+    "55",
+    "46",
+    "58"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Jackal Mask",
+   "book": "dh1-haarlock-s-legacy-01-tattered-fates",
+   "page": 59,
+   "start": "Jackal Mask (Marcus Vulpa)",
+   "profile": "Jackal Mask",
+   "chars": [
+    "48",
+    "43",
+    "40",
+    "44",
+    "35",
+    "32",
+    "45",
+    "40",
+    "28"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "The Spider Bride",
+   "book": "dh1-haarlock-s-legacy-01-tattered-fates",
+   "page": 60,
+   "start": "The Spider Bride",
+   "profile": "The Spider Bride",
+   "chars": [
+    "45",
+    "40",
+    "35",
+    "35",
+    "45",
+    "37",
+    "49",
+    "65",
+    "25"
+   ],
+   "bonus": {
+    "S": 6,
+    "T": 6,
+    "Ag": 8
+   },
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Papa Grist",
+   "book": "dh1-haarlock-s-legacy-01-tattered-fates",
+   "page": 60,
+   "start": "Papa Grist",
+   "profile": "Papa Grist",
+   "chars": [
+    "38",
+    "43",
+    "35",
+    "40",
+    "30",
+    "52",
+    "48",
+    "55",
+    "38"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "Crackmarrow",
+   "book": "dh1-haarlock-s-legacy-01-tattered-fates",
+   "page": 60,
+   "start": "Crackmarrow",
+   "profile": "Crackmarrow",
+   "chars": [
+    "43",
+    "43",
+    "55",
+    "45",
+    "30",
+    "20",
+    "30",
+    "35",
+    "20"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "Bliss",
+   "book": "dh1-haarlock-s-legacy-01-tattered-fates",
+   "page": 61,
+   "start": "Bliss",
+   "profile": "Bliss",
+   "chars": [
+    "20",
+    "18",
+    "25",
+    "21",
+    "30",
+    "45",
+    "30",
+    "40",
+    "25"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Obadiah Psalter",
+   "book": "dh1-haarlock-s-legacy-01-tattered-fates",
+   "page": 61,
+   "start": "Obadiah Psalter",
+   "profile": "Obadiah Psalter",
+   "chars": [
+    "32",
+    "20",
+    "37",
+    "41",
+    "25",
+    "31",
+    "32",
+    "42",
+    "35"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Lady Melua",
+   "book": "dh1-haarlock-s-legacy-01-tattered-fates",
+   "page": 61,
+   "start": "Lady Melua",
+   "profile": "Lady Melua",
+   "chars": [
+    "25",
+    "35",
+    "30",
+    "30",
+    "35",
+    "45",
+    "40",
+    "38",
+    "48"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "The White Scholar",
+   "book": "dh1-haarlock-s-legacy-01-tattered-fates",
+   "page": 62,
+   "start": "The White Scholar (Septimus Dexter)",
+   "profile": "The White Scholar",
+   "chars": [
+    "25",
+    "35",
+    "25",
+    "30",
+    "35",
+    "50",
+    "45",
+    "55",
+    "22"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "The Widower",
+   "book": "dh1-haarlock-s-legacy-01-tattered-fates",
+   "page": 62,
+   "start": "The Widower",
+   "profile": "The Widower",
+   "chars": [
+    "40",
+    "20",
+    "61",
+    "55",
+    "35",
+    "60",
+    "45",
+    "75",
+    "30"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 10
+   },
+   "stop": "The Masses",
+   "group": "Daemons, unaligned",
+   "kind": "npc"
+  },
+  {
+   "title": "Arachnae Servitor",
+   "book": "dh1-haarlock-s-legacy-01-tattered-fates",
+   "page": 63,
+   "start": "Arachnae Servitor",
+   "profile": "Arachnae Servitor",
+   "chars": [
+    "35",
+    "–",
+    "10",
+    "15",
+    "40",
+    "15",
+    "35",
+    "20",
+    "–"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Denizen of Xicarph",
+   "book": "dh1-haarlock-s-legacy-01-tattered-fates",
+   "page": 63,
+   "start": "Denizen of Xicarph",
+   "profile": "Denizen of Xicarph",
+   "chars": [
+    "20",
+    "20",
+    "30",
+    "30",
+    "30",
+    "25",
+    "25",
+    "30",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "split": true,
+   "stages": [
+    [
+     "Root profile",
+     "Denizen of Xicarph Profile"
+    ]
+   ]
+  },
+  {
+   "title": "Killer (Tattered Fates)",
+   "book": "dh1-haarlock-s-legacy-01-tattered-fates",
+   "page": 64,
+   "start": "Killer",
+   "profile": "Killer",
+   "chars": [
+    "30",
+    "30",
+    "35",
+    "35",
+    "30",
+    "20",
+    "25",
+    "30",
+    "18"
+   ],
+   "stop": "Spindle-maw",
+   "group": "Outlaws and renegades",
+   "kind": "creature",
+   "split": true,
+   "stages": [
+    [
+     "Root profile",
+     "Killer Profile"
+    ]
+   ]
+  },
+  {
+   "title": "Spindle-Maw",
+   "book": "dh1-haarlock-s-legacy-01-tattered-fates",
+   "page": 65,
+   "start": "Spindle-maw",
+   "profile": "Spindle-Maw",
+   "chars": [
+    "35",
+    "–",
+    "30",
+    "30",
+    "30",
+    "17",
+    "30",
+    "40",
+    "–"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "edit": [
+    [
+     "Bonus. Scenting for Flesh:",
+     "Bonus. † Scenting for Flesh:"
+    ]
+   ]
+  },
+  {
+   "title": "Venomous Lady",
+   "book": "dh1-haarlock-s-legacy-01-tattered-fates",
+   "page": 66,
+   "start": "Venomous Lady",
+   "profile": "Venomous Lady",
+   "chars": [
+    "40",
+    "30",
+    "30",
+    "30",
+    "42",
+    "35",
+    "35",
+    "30",
+    "40"
+   ],
+   "stop": "Dark Patterns",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "split": true,
+   "stages": [
+    [
+     "Dormant",
+     "Venomous Lady Profile"
+    ]
+   ],
+   "edit": [
+    [
+     "following qualities: Talents:",
+     "following qualities:\nTalents:"
+    ]
+   ]
+  },
+  {
+   "title": "Marshal Skarmen",
+   "book": "dh1-haarlock-s-legacy-02-damned-cities",
+   "page": 59,
+   "start": "Arbitrator Precinct Marshal Colchis Skarmen",
+   "profile": "Marshal Skarmen",
+   "chars": [
+    "43",
+    "48",
+    "48",
+    "48",
+    "35",
+    "40",
+    "50",
+    "70",
+    "36"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Mirror Daemon",
+   "book": "dh1-haarlock-s-legacy-02-damned-cities",
+   "page": 59,
+   "start": "The Daemon in the Mirror",
+   "profile": "The Mirror Daemon",
+   "chars": [
+    "15",
+    "15",
+    "–",
+    "25",
+    "30",
+    "70",
+    "50",
+    "70",
+    "10"
+   ],
+   "group": "Daemons, unaligned",
+   "kind": "npc"
+  },
+  {
+   "title": "Fihad Constantine",
+   "book": "dh1-haarlock-s-legacy-02-damned-cities",
+   "page": 60,
+   "start": "Arbitrator Adjutant Fihad Constantine",
+   "profile": "Fihad Constantine",
+   "chars": [
+    "33",
+    "38",
+    "38",
+    "38",
+    "41",
+    "40",
+    "38",
+    "38",
+    "37"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Enforcer General Khan",
+   "book": "dh1-haarlock-s-legacy-02-damned-cities",
+   "page": 60,
+   "start": "Enforcer General Xiabius Khan",
+   "profile": "Enforcer General Khan",
+   "chars": [
+    "43",
+    "45",
+    "40",
+    "35",
+    "45",
+    "38",
+    "41",
+    "35",
+    "25"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Hesul",
+   "book": "dh1-haarlock-s-legacy-02-damned-cities",
+   "page": 60,
+   "start": "Hesul, Tiber, and Scorn: The Rag-Kings of Sinophia Magna",
+   "profile": "Hesul",
+   "chars": [
+    "23",
+    "28",
+    "30",
+    "30",
+    "40",
+    "37",
+    "47",
+    "55",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Tiber",
+   "book": "dh1-haarlock-s-legacy-02-damned-cities",
+   "page": 61,
+   "start": "Tiber",
+   "profile": "Tiber",
+   "chars": [
+    "38",
+    "22",
+    "45",
+    "40",
+    "30",
+    "23",
+    "30",
+    "25",
+    "20"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Scorn",
+   "book": "dh1-haarlock-s-legacy-02-damned-cities",
+   "page": 61,
+   "start": "Scorn",
+   "profile": "Scorn",
+   "chars": [
+    "25",
+    "25",
+    "21",
+    "23",
+    "30",
+    "47",
+    "30",
+    "35",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Cal Sur’Maywroth",
+   "book": "dh1-haarlock-s-legacy-02-damned-cities",
+   "page": 61,
+   "start": "The Honoured Margrave Cal Sur’Maywroth",
+   "profile": "Cal Sur’Maywroth",
+   "chars": [
+    "37",
+    "31",
+    "23",
+    "21",
+    "22",
+    "44",
+    "51",
+    "45",
+    "37"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Eupheme Tassel",
+   "book": "dh1-haarlock-s-legacy-02-damned-cities",
+   "page": 62,
+   "start": "The Sagacity Eupheme Tassel",
+   "profile": "Eupheme Tassel",
+   "chars": [
+    "16",
+    "18",
+    "24",
+    "37",
+    "34",
+    "51",
+    "38",
+    "37",
+    "31"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Lynan Yantra",
+   "book": "dh1-haarlock-s-legacy-02-damned-cities",
+   "page": 62,
+   "start": "Lynan Yantra",
+   "profile": "Lynan Yantra",
+   "chars": [
+    "15",
+    "18",
+    "23",
+    "18",
+    "21",
+    "27",
+    "35",
+    "21",
+    "25"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Hellos",
+   "book": "dh1-haarlock-s-legacy-02-damned-cities",
+   "page": 62,
+   "start": "Hellos",
+   "profile": "Hellos",
+   "chars": [
+    "40",
+    "44",
+    "38",
+    "43",
+    "35",
+    "40",
+    "34",
+    "43",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Jonas Dray",
+   "book": "dh1-haarlock-s-legacy-02-damned-cities",
+   "page": 63,
+   "start": "Jonas Dray",
+   "profile": "Jonas Dray",
+   "chars": [
+    "38",
+    "48",
+    "47",
+    "50",
+    "36",
+    "20",
+    "35",
+    "35",
+    "20"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "Arkadia Flavion",
+   "book": "dh1-haarlock-s-legacy-02-damned-cities",
+   "page": 63,
+   "start": "Arkadia Flavion",
+   "profile": "Arkadia Flavion",
+   "chars": [
+    "33",
+    "51",
+    "35",
+    "31",
+    "44",
+    "37",
+    "38",
+    "31",
+    "32"
+   ],
+   "group": "Inquisition",
+   "kind": "npc"
+  },
+  {
+   "title": "Lo-tan",
+   "book": "dh1-haarlock-s-legacy-02-damned-cities",
+   "page": 63,
+   "start": "Lo-tan",
+   "profile": "Lo-tan",
+   "chars": [
+    "41",
+    "23",
+    "38",
+    "34",
+    "51",
+    "30",
+    "27",
+    "48",
+    "23"
+   ],
+   "group": "Inquisition",
+   "kind": "npc",
+   "edit": [
+    [
+     "(1d10+6** R, Pen 5**, Balanced), The Masses power blade",
+     "(1d10+6† R, Pen 5†, Balanced), power blade"
+    ],
+    [
+     "stunner. ** Includes Strength bonus and bonus for psy-rating T",
+     "stunner. † Force Sword: Includes Strength bonus and bonus for psy-rating."
+    ]
+   ],
+   "until": "his section details rules"
+  },
+  {
+   "title": "Risen Dead (Sinophia)",
+   "book": "dh1-haarlock-s-legacy-02-damned-cities",
+   "page": 64,
+   "start": "The Risen Dead",
+   "profile": "Risen",
+   "chars": [
+    "40",
+    "20",
+    "55",
+    "40",
+    "20",
+    "30",
+    "15",
+    "45",
+    "10"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 8
+   },
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Arbites Corpse Minion",
+   "book": "dh1-haarlock-s-legacy-02-damned-cities",
+   "page": 65,
+   "start": "Arbites Corpse Minions",
+   "profile": "Arbites Corpse Minion",
+   "chars": [
+    "30",
+    "30",
+    "40",
+    "40",
+    "30",
+    "20",
+    "25",
+    "30",
+    "18"
+   ],
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Sinophian Killer",
+   "book": "dh1-haarlock-s-legacy-02-damned-cities",
+   "page": 66,
+   "start": "Sinophian Killer",
+   "profile": "Sinophian Killer",
+   "chars": [
+    "35",
+    "35",
+    "35",
+    "35",
+    "30",
+    "28",
+    "30",
+    "30",
+    "28"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature",
+   "split": true,
+   "stages": [
+    [
+     "Root profile",
+     "Sinophian Killer Profile"
+    ]
+   ]
+  },
+  {
+   "title": "Denizen of Sinophia Magna",
+   "book": "dh1-haarlock-s-legacy-02-damned-cities",
+   "page": 67,
+   "start": "Denizen of Sinophia Magna",
+   "profile": "Denizen of Sinophia Magna",
+   "chars": [
+    "20",
+    "20",
+    "30",
+    "30",
+    "30",
+    "35",
+    "30",
+    "30",
+    "30"
+   ],
+   "stop": "Appendix II: Player Handout",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "split": true,
+   "stages": [
+    [
+     "Root profile",
+     "Denizen of Sinophia Magna Profile"
+    ]
+   ]
+  },
+  {
+   "title": "Inquisitor Herrod",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 59,
+   "start": "INQUISITOR HERROD—LEGATE OF THE TYRANTINE CABAL",
+   "profile": "Inquisitor Herrod",
+   "chars": [
+    "58",
+    "39",
+    "48",
+    "48",
+    "26",
+    "55",
+    "37",
+    "58",
+    "21"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "stop": "Herrod’s Retinue",
+   "group": "Inquisition",
+   "kind": "npc",
+   "edit": [
+    [
+     "mono-sabres (see page 147 of THE INQUISITOR’S HANDBOOK) (1d10",
+     "mono-sabres (1d10"
+    ],
+    [
+     "Tearing), with three clips of Psycannon Bolts (see page 191 of THE INQUISITOR’S HANDBOOK).",
+     "Tearing). † Weapons and Ammunition: Two Lathe forged mono-sabres (see page 147 of THE INQUISITOR’S HANDBOOK); Bolt Pistol with three clips of Psycannon Bolts (see page 191 of THE INQUISITOR’S HANDBOOK)."
+    ]
+   ]
+  },
+  {
+   "title": "Quin Valentine",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 60,
+   "start": "QUIN VALENTINE",
+   "profile": "Quin Valentine",
+   "chars": [
+    "33",
+    "58",
+    "31",
+    "30",
+    "51",
+    "38",
+    "41",
+    "35",
+    "42"
+   ],
+   "group": "Inquisition",
+   "kind": "npc"
+  },
+  {
+   "title": "Alianna Switch",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 60,
+   "start": "ALIANNA SWITCH",
+   "profile": "Alianna Switch",
+   "chars": [
+    "38",
+    "41",
+    "37",
+    "36",
+    "43",
+    "37",
+    "41",
+    "44",
+    "32"
+   ],
+   "group": "Inquisition",
+   "kind": "npc"
+  },
+  {
+   "title": "Junt Yaeger",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 61,
+   "start": "JUNT YAEGER",
+   "profile": "Junt Yaeger",
+   "chars": [
+    "38",
+    "46",
+    "45",
+    "54",
+    "31",
+    "34",
+    "37",
+    "25",
+    "35"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc",
+   "edit": [
+    [
+     "Blast (4), 2x Blind",
+     "Blast (4)), 2x Blind"
+    ]
+   ]
+  },
+  {
+   "title": "Darkly Hand",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 61,
+   "start": "DARKLY HAND",
+   "profile": "Darkly Hand",
+   "chars": [
+    "55",
+    "38",
+    "38",
+    "41",
+    "53",
+    "41",
+    "49",
+    "59",
+    "15"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "Sergeants Childres and Makrade",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 61,
+   "start": "SERGEANTS CHILDRES AND MAKRADE",
+   "profile": "Sergeants Childres and Makrade",
+   "chars": [
+    "43",
+    "45",
+    "38",
+    "40",
+    "30",
+    "35",
+    "35",
+    "42",
+    "26"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Astropath Silinus",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 62,
+   "start": "ASTROPATH SILINUS",
+   "profile": "Astropath Silinus",
+   "chars": [
+    "10",
+    "15",
+    "20",
+    "30",
+    "27",
+    "44",
+    "38",
+    "35",
+    "20"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Novator Benhamin Nostromo",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 62,
+   "start": "NOVATOR BENHAMIN NOSTROMO",
+   "profile": "Novator Benhamin Nostromo",
+   "chars": [
+    "20",
+    "20",
+    "25",
+    "25",
+    "28",
+    "45",
+    "62",
+    "50",
+    "20"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Miss Book",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 63,
+   "start": "MISS BOOK",
+   "profile": "Miss Book",
+   "chars": [
+    "53",
+    "48",
+    "47",
+    "60",
+    "56",
+    "55",
+    "53",
+    "78",
+    "26"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 18,
+    "Int": 10
+   },
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Captain Aedrik",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 64,
+   "start": "CAPTAIN AEDRIK",
+   "profile": "Captain Aedrik",
+   "chars": [
+    "46",
+    "42",
+    "38",
+    "35",
+    "35",
+    "31",
+    "35",
+    "42",
+    "23"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "Kort Luther",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 64,
+   "start": "KORT LUTHER",
+   "profile": "Kort Luther",
+   "chars": [
+    "30",
+    "38",
+    "55",
+    "45",
+    "30",
+    "41",
+    "38",
+    "35",
+    "40"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "Ghast Priestkiller",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 64,
+   "start": "GHAST PRIESTKILLER—FALSE PROPHET",
+   "profile": "Ghast Priestkiller",
+   "chars": [
+    "38",
+    "30",
+    "41",
+    "42",
+    "30",
+    "21",
+    "33",
+    "56",
+    "11"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Fihad Constantine",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 65,
+   "start": "THE TRAITOR FIHAD CONSTANTINE",
+   "profile": "Traitor Fihad Constantine",
+   "chars": [
+    "36",
+    "41",
+    "38",
+    "38",
+    "41",
+    "43",
+    "38",
+    "48",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Ephraim Ryder",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 65,
+   "start": "EPHRAIM RYDER",
+   "profile": "Ephraim Ryder",
+   "chars": [
+    "37",
+    "33",
+    "35",
+    "41",
+    "36",
+    "34",
+    "36",
+    "46",
+    "31"
+   ],
+   "stop": "The Masses",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Maccabian Janissary (Opponent)",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 66,
+   "start": "MACCABIAN JANISSARY",
+   "profile": "Maccabian Janissary",
+   "chars": [
+    "38",
+    "40",
+    "38",
+    "40",
+    "30",
+    "30",
+    "35",
+    "39",
+    "20"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Dybuk Render",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 66,
+   "start": "DYBUK RENDER",
+   "profile": "Dybuk Render",
+   "chars": [
+    "38",
+    "–",
+    "45",
+    "54",
+    "30",
+    "17",
+    "30",
+    "40",
+    "–"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 10
+   },
+   "stop": "THE PILGRIMS OF HAYTE",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Splinter Shade",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 67,
+   "start": "SPLINTER SHADE",
+   "profile": "Splinter Shade",
+   "chars": [
+    "25",
+    "–",
+    "35",
+    "40",
+    "20",
+    "15",
+    "25",
+    "40",
+    "–"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Cold Dead",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 67,
+   "start": "THE COLD DEAD",
+   "profile": "The Cold Dead",
+   "chars": [
+    "25",
+    "–",
+    "55",
+    "45",
+    "15",
+    "15",
+    "15",
+    "35",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 8
+   },
+   "stop": "SYNDICATE MERCENARY",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "edit": [
+    [
+     "Additionally, any living target",
+     "† Dead Hands: Additionally, any living target"
+    ]
+   ]
+  },
+  {
+   "title": "Slaugth Harvest Construct",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 67,
+   "start": "SLAUGTH HARVEST CONSTRUCT",
+   "profile": "Slaugth Harvest Construct",
+   "chars": [
+    "15",
+    "–",
+    "41",
+    "33",
+    "32",
+    "10",
+    "18",
+    "38",
+    "–"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "group": "Slaugth",
+   "kind": "creature"
+  },
+  {
+   "title": "Twilight Stalker",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 68,
+   "start": "TWILIGHT STALKERS",
+   "profile": "Twilight Stalker",
+   "chars": [
+    "40",
+    "30",
+    "43",
+    "40",
+    "53",
+    "21",
+    "46",
+    "28",
+    "18"
+   ],
+   "bonus": {
+    "S": 8,
+    "Ag": 10
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Denizen of Dusk",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 68,
+   "start": "DENIZEN OF DUSK",
+   "profile": "Denizen of Dusk",
+   "chars": [
+    "32",
+    "26",
+    "35",
+    "38",
+    "30",
+    "25",
+    "31",
+    "40",
+    "25"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "split": true
+  },
+  {
+   "title": "Curse Maker",
+   "book": "dh1-haarlock-s-legacy-03-dead-stars",
+   "page": 68,
+   "start": "CURSE MAKER",
+   "profile": "Curse Maker",
+   "chars": [
+    "21",
+    "24",
+    "26",
+    "33",
+    "37",
+    "31",
+    "38",
+    "46",
+    "31"
+   ],
+   "stop": "Appendix III: Player Handouts",
+   "group": "Heretics and cultists",
+   "kind": "creature"
   }
  ],
  "maxims": [

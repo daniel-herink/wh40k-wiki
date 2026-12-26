@@ -18,7 +18,7 @@ MARK = r"(?:†+ ?)"
 FIELD = re.compile(rf"(?:^|(?<=\s))(?<!following ){MARK}*(?P<label>{'|'.join(LABELS)})(?: \((?:(?P<extra>Psy Rating \d+(?:; \w+)?|Telepathy|Primitive)|Machine)\))? ?: ?"
                    rf"|(?:^|(?<=\s)){MARK}+(?P<rule>(?!(?:{'|'.join(LABELS)}) ?:)[A-Z‘][^:†.;()]{{2,45}}): "
                    rf"|(?:^|(?<=[.)] )){MARK}*(?P<bare>{'|'.join(BARE)}): ")
-NOTE = re.compile(r"†+ ?(Includes? Strength (?:and Augmetic )?Bonus|See page [^.]*)\.?")
+NOTE = re.compile(r"†+ ?(Includes? Strength (?:and Augmetic )?Bonus(?: for active mode)?|See page [^.]*)\.?")
 
 
 def clean(x):

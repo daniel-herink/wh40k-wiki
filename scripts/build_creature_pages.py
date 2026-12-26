@@ -132,6 +132,44 @@ DW_LOOSE = ["dw-achilusassault", "dw-arkoflostsouls", "dw-emperorprotects", "dw-
 RT_LOOSE = ["rt-dark-frontier", "rt-edgeoftheabyss", "rt-faithandcoin", "rt-forsaken-bounty", "rt-hostileacquisitions", "rt-intothestorm", "rt-lure-of-the-expanse", "rt-lure-of-the-expanse-traitor-s-nexus", "rt-shedding-light", "rt-stars-of-inequity", "rt-taucharacterguide", "rt-the-navis-primer", "rt-the-soul-reaver", "rt-thegamemasterskit-sourcebook", "rt-twilight-crusade", "rt-warpstorm-1-the-frozen-reaches", "rt-warpstorm-2-citadel-of-skulls", "rt-warpstorm-3-fallen-suns"]      # these print special rules without a dagger
 
 
+DH1_LOOSE = ["dh1-disciples-of-the-dark-gods", "dh1-haarlock-s-legacy-01-tattered-fates", "dh1-haarlock-s-legacy-02-damned-cities", "dh1-haarlock-s-legacy-03-dead-stars", "dh1-the-lathe-worlds", "dh1-the-lost-dataslate-the-lathe-worlds-companion"]
+
+
+def dh1_repairs(b, rows):
+    """Dark Heresy supplements: numbered footnotes, sights printed behind the brackets of a weapon, boxes in the middle of a text."""
+    rows = list(rows)
+
+    def at(page, start):
+        return next(n for n, (p, x) in enumerate(rows) if p == page and x.startswith(start))
+    if b == "dh1-disciples-of-the-dark-gods":                # "They will not start any trouble, except" / "in pursuit of their goal"
+        i = at(206, "These are two middle-aged")
+        j = at(208, "in pursuit of their goal")
+        rows[i] = (206, rows[i][1] + " " + rows[j][1])
+        del rows[j]
+    if b == "dh1-haarlock-s-legacy-01-tattered-fates":
+        i = at(64, "Movement: 3/6/9/18 Wounds: 10")
+        rows[i] = (64, rows[i][1] + " " + rows.pop(i + 1)[1])
+        i, j = at(65, "#### New Traits"), at(65, "or faction that has supplied")
+        box, rest = rows[i:j], rows[j]
+        rows[i - 1] = (65, rows[i - 1][1] + " " + rest[1])
+        del rows[i:j + 1]
+        k = at(66, "#### Venomous Lady")                     # the traits of the Spindle-maw
+        rows[k:k] = box
+    out = []
+    for p, x in rows:
+        if re.search(r"(?:Traits|Weapons|Talents): ", x):
+            x = re.sub(r"(?<=[.)]) (?:[1-4] )+(?=(?:Traits|Talents|Weapons|Gear|Armour): )", " ", x)
+            x = re.sub(r"(?<=[.)]) [1-4] (?=[A-Z][^.:;]{2,50}: )", " † ", x)
+            # footnote numbers in the lists of traits and talents only: "1 Hand Cannon Clip" is a quantity
+            x = re.sub(r"\b(?:Traits|Talents): .*?(?=\b(?:Armour|Weapons|Gear|Skills): |$)",
+                       lambda m: re.sub(r"(?:(?<=, )|(?<=Unnatural )|(?<= or ))(?:[1-4] )+(?=[A-Z])", "", m[0]), x)
+            x = re.sub(r"((?:[A-Z]|(?<=[,:] )[a-z])[\w’ -]*?) (\([^()]*\)) ((?:fitted|loaded) with (?:an? )?[\w -]+?)(?=[,.] )", r"\1 \3 \2", x)
+        if re.search(r"(?:As|as) (?:Killer|Denizen|above)\b", x):         # a variant: the note stays with its weapons
+            x = x.replace("† Includes Strength Bonus.", "Includes Strength Bonus.")
+        out.append((p, x))
+    return out
+
+
 def weapon_options(x):
     """"One trooper in ten has one of the following Basic weapons: • Flamer (...) • ..." -> "or Flamer (...) or ...", the sentence as a rule."""
     if "Weapons: " not in x or "•" not in x:
@@ -730,6 +768,8 @@ def main() -> int:
             return dw_repairs(b, rows)
         if meta[b]["line"] == "rt":
             return rt_repairs(b, rows)
+        if b in DH1_LOOSE:
+            return dh1_repairs(b, rows)
         return dh1_core_rows(rows) if b == "dh1-core-rulebook" else rows
 
     notes = {(n["book"], n["page"]): n["text"] for n in raw_notes}
@@ -1003,7 +1043,7 @@ def main() -> int:
                     if not own_part:
                         text_rows.append(r)
                 continue
-            f, own, foot, pre = parse(t, loose="dw" if b in DW_LOOSE else line in ("bc", "ow") or b in RT_LOOSE)
+            f, own, foot, pre = parse(t, loose="dw" if b in DW_LOOSE else line in ("bc", "ow") or b in RT_LOOSE or b in DH1_LOOSE)
             if "Wounds" not in f and "Magnitude" in f:        # a Horde: its Magnitude stands in the place of the Wounds
                 f = {("Wounds" if h == "Magnitude" else h): (f"Magnitude {v}" if h == "Magnitude" else v) for h, v in f.items()}
             if pre or {"Movement", "Wounds", *([] if stage or e.get("no_skills") else ["Skills"])} - set(f) - set(e.get("lacks", [])):

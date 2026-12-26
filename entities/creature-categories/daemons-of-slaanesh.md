@@ -11,6 +11,7 @@ sources:
   - "bc/bc-tome-of-excess"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
+  - "dh1/dh1-disciples-of-the-dark-gods"
   - "dw/dw-markofthexenos"
   - "rt/rt-the-navis-primer"
   - "rt/rt-warpstorm-2-citadel-of-skulls"
@@ -24,6 +25,7 @@ sources:
 ## Creatures
 
 - [Daemonette](../creatures/daemonette.md) (DH1, RT, DW, BC)
+- [Fiend of Rapture](../creatures/fiend-of-rapture.md) (DH1)
 - [Fiend of Slaanesh](../creatures/fiend-of-slaanesh.md) (BC)
 - [Keeper of Secrets](../creatures/keeper-of-secrets.md) (DW, BC)
 - [Ruination of Imperfect Beauty](../creatures/ruination-of-imperfect-beauty.md) (DH1)

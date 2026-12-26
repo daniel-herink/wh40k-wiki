@@ -18,6 +18,12 @@ sources:
   - "bc/bc-tome-of-fate"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
+  - "dh1/dh1-disciples-of-the-dark-gods"
+  - "dh1/dh1-haarlock-s-legacy-01-tattered-fates"
+  - "dh1/dh1-haarlock-s-legacy-02-damned-cities"
+  - "dh1/dh1-haarlock-s-legacy-03-dead-stars"
+  - "dh1/dh1-the-lathe-worlds"
+  - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion"
   - "dw/dw-achilusassault"
   - "dw/dw-arkoflostsouls"
   - "dw/dw-corerulebook"
@@ -240,6 +246,12 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | [Mutant Rat Swarm](mutant-rat-swarm.md) | RT | — | 10, 30, or 50 | 3/6/9/18 | RT Faith and Coin, p. 142 |
 | [Autochthonic Vermin Swarm](autochthonic-vermin-swarm.md) | RT | — | 20, 40, or 60 | 2/4/6/12 | RT Faith and Coin, p. 143 |
 | [Overgrown Autochthonic Vermin](overgrown-autochthonic-vermin.md) | RT | — | 24 | 4/8/12/24 | RT Faith and Coin, p. 143 |
+| [Ripsaw Scuttler](ripsaw-scuttler.md) | DH1 | Xenos Minoris | 13 | 5/10/15/30 | DH1 Disciples of the Dark Gods, p. 90 |
+| [Cryptos](cryptos.md) | DH1 | Xenos Majoris | 12 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 95 |
+| [Flesh Parasite](flesh-parasite.md) | DH1 | — | 30 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 226 |
+| [Void-Fluke](void-fluke.md) | DH1 | — | 6 | 5/10/15/30 | DH1 The Lathe Worlds, p. 143 |
+| [Spindle-Maw](spindle-maw.md) | DH1 | — | 9 | 6/12/18/36 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 65 |
+| [Twilight Stalker](twilight-stalker.md) | DH1 | — | 20 | 5/10/15/30 | DH1 Haarlock's Legacy 3: Dead Stars, p. 68 |
 
 ## Eldar
 
@@ -507,6 +519,18 @@ About this group: [Daemons, unaligned](../creature-categories/daemons-unaligned.
 | [Blade-Thing](blade-thing.md) | RT | — | 15 | 6/12/18/36 | RT Edge of the Abyss, p. 87 |
 | [Walking Nightmare](walking-nightmare.md) | RT | — | 80 | 3/6/9/18 | RT Edge of the Abyss, p. 88 |
 | [Statue of the Dark Lament](statue-of-the-dark-lament.md) | RT | — | 15 | 1/2/3/6 | RT Game Master's Kit, p. 18 |
+| [Risen Dead](risen-dead.md) | DH1 | Hereticus Minoris | 20 | 2/4/6/8 | DH1 Disciples of the Dark Gods, p. 66 |
+| [Rakasya](rakasya.md) | DH1 | Malleus Majoris | 50 | 5/10/–/– | DH1 Disciples of the Dark Gods, p. 129 |
+| [Fydae Strain Plague Zombie](fydae-strain-plague-zombie.md) | DH1 | Malleus Minima | 10 | 1/2/3/— | DH1 Disciples of the Dark Gods, p. 150 |
+| [Plague Swarm](plague-swarm.md) | DH1 | Malleus Minoris | 25 | 4/8/12/24 | DH1 Disciples of the Dark Gods, p. 151 |
+| [Warp Spectre](warp-spectre.md) | DH1 | Malleus Majoris | 13 | 3/6/9/– | DH1 Disciples of the Dark Gods, p. 158 |
+| [Spawn of Chaos](spawn-of-chaos.md) | DH1 | Malleus Majoris | 30 | 2/4/6/12 | DH1 Disciples of the Dark Gods, p. 159 |
+| [Blood Wraith](blood-wraith.md) | DH1 | Malleus Majoris | 25 / 16 | 3/6/9/18 / 2/4/6/12 | DH1 Disciples of the Dark Gods, p. 163 |
+| [Risen Dead (Sinophia)](risen-dead-sinophia.md) | DH1 | — | 25 | 2/4/6/8 | DH1 Haarlock's Legacy 2: Damned Cities, p. 64 |
+| [Arbites Corpse Minion](arbites-corpse-minion.md) | DH1 | — | 15 | 3/6/9/18 | DH1 Haarlock's Legacy 2: Damned Cities, p. 65 |
+| [Dybuk Render](dybuk-render.md) | DH1 | — | 19 | 6/12/18/36 | DH1 Haarlock's Legacy 3: Dead Stars, p. 66 |
+| [Splinter Shade](splinter-shade.md) | DH1 | — | 16 | 2/4/6/12 | DH1 Haarlock's Legacy 3: Dead Stars, p. 67 |
+| [Cold Dead](cold-dead.md) | DH1 | — | 15 | 1/2/3/6 | DH1 Haarlock's Legacy 3: Dead Stars, p. 67 |
 
 ## Daemons of Tzeentch
 
@@ -560,6 +584,9 @@ About this group: [Mutants](../creature-categories/mutants.md)
 | [Pyre Mutant](pyre-mutant.md) | DW | Troop | 8 | 3/6/9/18 | DW The Emperor's Chosen, p. 141 |
 | [Mutant Scavenger](mutant-scavenger.md) | RT | — | 8 | 2/4/8/16 | RT Shedding Light, p. 12 |
 | [Orphan of the Flesh](orphan-of-the-flesh.md) | RT | — | 35 | 2/4/6/12 | RT Faith and Coin, p. 142 |
+| [Twist Hulk](twist-hulk.md) | DH1 | Hereticus Minoris | 22 | 2/4/6/12 | DH1 Disciples of the Dark Gods, p. 61 |
+| [Psychic Abomination](psychic-abomination.md) | DH1 | Hereticus Extremis | 17 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 61 |
+| [Ogryn Beast Keeper](ogryn-beast-keeper.md) | DH1 | Hereticus Minoris | 30 | 2/4/6/12 | DH1 Disciples of the Dark Gods, p. 90 |
 
 ## Tech-heresy and constructs
 
@@ -596,6 +623,16 @@ About this group: [Tech-heresy and constructs](../creature-categories/tech-heres
 | [Dark Cherub](dark-cherub.md) | RT | — | 8 | 2/4/6/12 | RT Warpstorm 2: Citadel of Skulls, p. 63 |
 | [Guardian of the Inner Sanctum](guardian-of-the-inner-sanctum.md) | RT | — | 45 | 5/10/15/30 | RT Faith and Coin, p. 143 |
 | [Secretive Magos](secretive-magos.md) | RT | — | 22 | 3/6/9/18 | RT Hostile Acquisitions, p. 127 |
+| [Logician Crucible Agent](logician-crucible-agent.md) | DH1 | Hereticus Minoris | 13 | 4/8/12/24 | DH1 Disciples of the Dark Gods, p. 51 |
+| [Ashen Tear Assassin](ashen-tear-assassin.md) | DH1 | Hereticus Minoris | 15 | 4/8/12/24 | DH1 Disciples of the Dark Gods, p. 52 |
+| [Renegade Tech-priest](renegade-tech-priest.md) | DH1 | Hereticus Majoris | 18 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 52 |
+| [Beast House Murder Gholam](beast-house-murder-gholam.md) | DH1 | Obscuro Minoris | 9 | 2/4/6/12 | DH1 Disciples of the Dark Gods, p. 91 |
+| [Caste Necrosis Tech-Priest](caste-necrosis-tech-priest.md) | DH1 | — | 13 | 3/6/9/18 | DH1 The Lathe Worlds, p. 107 |
+| [Expunged](expunged.md) | DH1 | — | 15 | 2/4/6/12 | DH1 The Lathe Worlds, p. 117 |
+| [Rustek](rustek.md) | DH1 | — | 10 | 2/4/6/12 | DH1 The Lathe Worlds, p. 117 |
+| [Arch-Heretek](arch-heretek.md) | DH1 | — | 15 | 3/6/9/18 | DH1 The Lathe Worlds, p. 120 |
+| [Archivid](archivid.md) | DH1 | — | 10 | 6/12/18/36 | DH1 The Lathe Worlds, p. 121 |
+| [Service Tender](service-tender.md) | DH1 | — | 25 | 2/4/8/16 | DH1 The Lathe Worlds, p. 143 |
 
 ## Other xenos
 
@@ -768,6 +805,15 @@ About this group: [Heretics and cultists](../creature-categories/heretics-and-cu
 | [Child of the Sacred Flesh](child-of-the-sacred-flesh.md) | RT | — | 20 | 3/6/9/18 | RT Faith and Coin, p. 142 |
 | [Dark Cabalist](dark-cabalist.md) | RT | — | 13 | 3/6/9/18 | RT Hostile Acquisitions, p. 126 |
 | [Agitator of Tzeentch](agitator-of-tzeentch.md) | RT | — | 18 | 3/6/9/18 | RT Hostile Acquisitions, p. 128 |
+| [Shade Priest](shade-priest.md) | DH1 | Hereticus Majoris | 11 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 39 |
+| [Shroud Master](shroud-master.md) | DH1 | Hereticus Extremis | 14 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 60 |
+| [Witch-kin Infiltrator](witch-kin-infiltrator.md) | DH1 | Hereticus Minoris | 12 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 60 |
+| [Cryptos Ministorum Preacher](cryptos-ministorum-preacher.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 96 |
+| [Dybuk Killer](dybuk-killer.md) | DH1 | Malleus Minoris | 15 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 129 |
+| [Vile Savant](vile-savant.md) | DH1 | Malleus Majoris | 15 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 151 |
+| [Revelator](revelator.md) | DH1 | Malleus Extremis | 19 | 4/8/12/24 | DH1 Disciples of the Dark Gods, p. 158 |
+| [Children of the Kingdom](children-of-the-kingdom.md) | DH1 | — | 12 | 2/4/6/12 | DH1 Disciples of the Dark Gods, p. 227 |
+| [Curse Maker](curse-maker.md) | DH1 | — | 11 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 68 |
 
 ## Daemons of Slaanesh
 
@@ -787,6 +833,7 @@ About this group: [Daemons of Slaanesh](../creature-categories/daemons-of-slaane
 | [Subjugator](subjugator.md) | BC | Master | 108 | 11/22/33/66 | BC Tome of Excess, p. 90 |
 | [Statuary of Dionaea](statuary-of-dionaea.md) | BC | Elite | 30 | 4/8/12/24 | BC Tome of Excess, p. 121 |
 | [Sister of the Sybaritic Host](sister-of-the-sybaritic-host.md) | RT | — | 12 | 5/10/15/30 | RT Warpstorm 2: Citadel of Skulls, p. 64 |
+| [Fiend of Rapture](fiend-of-rapture.md) | DH1 | Malleus Minoris | 18 | 8/16/24/48 | DH1 Disciples of the Dark Gods, p. 137 |
 
 ## Tau Empire
 
@@ -984,6 +1031,25 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Culexus Assassin](culexus-assassin.md) | RT | — | 28 | 5/10/15/30 | RT The Navis Primer, p. 117 |
 | [Classiarii Trooper](classiarii-trooper.md) | RT | — | 15 | 3/6/9/18 | RT Hostile Acquisitions, p. 88 |
 | [Retaliator Detachment Armsman](retaliator-detachment-armsman.md) | RT | — | 12 | 3/6/9/18 | RT Hostile Acquisitions, p. 92 |
+| [Chantry Guard](chantry-guard.md) | DH1 | Hereticus Minoris | 15 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 39 |
+| [Skyship Crewman](skyship-crewman.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 223 |
+| [Adept and Advocate](adept-and-advocate.md) | DH1 | — | 9 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 226 |
+| [PDF Trooper](pdf-trooper.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 226 |
+| [Brazen Guard Praetorii](brazen-guard-praetorii.md) | DH1 | — | 20 | 4/8/12/24 | DH1 The Lathe Worlds, p. 84 |
+| [Officio Vigilis Agent](officio-vigilis-agent.md) | DH1 | — | 20 | 3/6/9/18 | DH1 The Lathe Worlds, p. 85 |
+| [Myrmidon](myrmidon.md) | DH1 | — | 22 | 4/8/12/24 | DH1 The Lathe Worlds, p. 94 |
+| [Magos Ætheric](magos-aetheric.md) | DH1 | — | 13 | 3/6/9/18 | DH1 The Lathe Worlds, p. 98 |
+| [Fiedelus Knight](fiedelus-knight.md) | DH1 | — | 10 | 3/6/9/18 | DH1 The Lathe Worlds, p. 103 |
+| [Diviso Perditus Princips](diviso-perditus-princips.md) | DH1 | — | 14 | 3/6/9/18 | DH1 The Lathe Worlds, p. 113 |
+| [Legio Venator Redactus Moderatus](legio-venator-redactus-moderatus.md) | DH1 | — | 13 | 3/6/9/18 | DH1 The Lathe Worlds, p. 113 |
+| [Shield Warden](shield-warden.md) | DH1 | — | 18 | 3/6/9/18 | DH1 The Lathe Worlds, p. 114 |
+| [Lathe-pilot](lathe-pilot.md) | DH1 | — | 8 | 3/6/9/18 | DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 7 |
+| [Cryon Tech-Priest](cryon-tech-priest.md) | DH1 | — | 15 | 3/6/9/18 | DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 13 |
+| [Denizen of Xicarph](denizen-of-xicarph.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 63 |
+| [Venomous Lady](venomous-lady.md) | DH1 | — | 9 | 4/8/12/28 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 66 |
+| [Denizen of Sinophia Magna](denizen-of-sinophia-magna.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Haarlock's Legacy 2: Damned Cities, p. 67 |
+| [Maccabian Janissary (Opponent)](maccabian-janissary-opponent.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 66 |
+| [Denizen of Dusk](denizen-of-dusk.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Haarlock's Legacy 3: Dead Stars, p. 68 |
 
 ## Outlaws and renegades
 
@@ -1027,6 +1093,13 @@ About this group: [Outlaws and renegades](../creature-categories/outlaws-and-ren
 | [Hired Gunslinger](hired-gunslinger.md) | RT | — | 18 | 3/6/9/18 | RT Stars of Inequity, p. 79 |
 | [Mercenary Guard](mercenary-guard.md) | RT | — | 10 | 3/6/9/18 | RT Edge of the Abyss, p. 144 |
 | [Renegade Enforcer](renegade-enforcer.md) | RT | — | 18 | 3/6/9/18 | RT Hostile Acquisitions, p. 129 |
+| [Amaranthine Agent](amaranthine-agent.md) | DH1 | Hereticus Minima | 11 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 80 |
+| [Amaranthine Captain](amaranthine-captain.md) | DH1 | Hereticus Minoris | 17 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 81 |
+| [Beast Slaver](beast-slaver.md) | DH1 | Hereticus Minoris | 18 | 4/8/12/24 | DH1 Disciples of the Dark Gods, p. 90 |
+| [Wrecker (Opponent)](wrecker-opponent.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 225 |
+| [Tarnished Raider](tarnished-raider.md) | DH1 | — | 13 | 2/4/6/12 | DH1 The Lathe Worlds, p. 118 |
+| [Killer (Tattered Fates)](killer-tattered-fates.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 64 |
+| [Sinophian Killer](sinophian-killer.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Haarlock's Legacy 2: Damned Cities, p. 66 |
 
 ## Servitors and servo-skulls
 
@@ -1059,6 +1132,17 @@ About this group: [Servitors and servo-skulls](../creature-categories/servitors-
 | [Iniquity-Pattern Industrial Servitor](iniquity-pattern-industrial-servitor.md) | RT | — | 15 | 1/2/3/6 | RT Warpstorm 2: Citadel of Skulls, p. 61 |
 | [Iniquity-Pattern Combat Servitor](iniquity-pattern-combat-servitor.md) | RT | — | 15 | 1/2/3/6 | RT Warpstorm 2: Citadel of Skulls, p. 62 |
 | [Lathe-Pattern Murder Servitor](lathe-pattern-murder-servitor.md) | RT | — | 14 | 8/16/24/48 | RT Hostile Acquisitions, p. 88 |
+| [Arco-flagellant](arco-flagellant.md) | DH1 | Hereticus Minoris | 12 / 25 | 3/6/9/18 / 6/12/18/36 | DH1 Disciples of the Dark Gods, p. 40 |
+| [Spatha-Pattern Combat Servitor](spatha-pattern-combat-servitor.md) | DH1 | — | 15 | 3/6/9/18 | DH1 The Lathe Worlds, p. 68 |
+| [Remidium-Pattern Medicae Servitor](remidium-pattern-medicae-servitor.md) | DH1 | — | 10 | 4/8/12/24 | DH1 The Lathe Worlds, p. 68 |
+| [Velox-Pattern Security Servitor](velox-pattern-security-servitor.md) | DH1 | — | 12 | 6/12/18/36 | DH1 The Lathe Worlds, p. 69 |
+| [C.A.T. Unit](c-a-t-unit.md) | DH1 | — | 12 | 3/6/9/18 | DH1 The Lathe Worlds, p. 69 |
+| [Vigilies Servitor](vigilies-servitor.md) | DH1 | — | 16 | 5/10/15/30 | DH1 The Lathe Worlds, p. 101 |
+| [Serfitor](serfitor.md) | DH1 | — | 10 | 1/2/3/6 | DH1 The Lathe Worlds, p. 104 |
+| [Sheol-Pattern Murder Servitor](sheol-pattern-murder-servitor.md) | DH1 | — | 14 | 8/16/24/48 | DH1 The Lathe Worlds, p. 120 |
+| [Excruciator Servitor](excruciator-servitor.md) | DH1 | — | 10 | 2/4/6/12 | DH1 The Lathe Worlds, p. 121 |
+| [Feral Cyber Cherub](feral-cyber-cherub.md) | DH1 | — | 5 | 6/12/18/36 | DH1 The Lathe Worlds, p. 144 |
+| [Arachnae Servitor](arachnae-servitor.md) | DH1 | — | 6 | 4/8/12/28 | DH1 Haarlock's Legacy 1: Tattered Fates, p. 63 |
 
 ## Necrons
 
@@ -1113,3 +1197,13 @@ About this group: [Inquisition](../creature-categories/inquisition.md)
 |---|---|---|---|---|---|
 | [Inquisitorial Alpha Acolyte](inquisitorial-alpha-acolyte.md) | BC | — | 12 | 3/6/9/18 | BC Broken Chains, p. 30 |
 | [Ordo Xenos Inquisitor](ordo-xenos-inquisitor.md) | RT | — | 15 | 3/6/9/18 | RT Hostile Acquisitions, p. 127 |
+
+## Slaugth
+
+About this group: [Slaugth](../creature-categories/slaugth.md)
+
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Slaugth Overseer](slaugth-overseer.md) | DH1 | Xenos Extremis | 30 | 5/10/15/30 | DH1 Disciples of the Dark Gods, p. 81 |
+| [Slaugth Vassal Construct](slaugth-vassal-construct.md) | DH1 | Xenos Majoris | 20 | 3/6/9/18 | DH1 Disciples of the Dark Gods, p. 82 |
+| [Slaugth Harvest Construct](slaugth-harvest-construct.md) | DH1 | — | 35 | 2/4/6/12 | DH1 Haarlock's Legacy 3: Dead Stars, p. 67 |

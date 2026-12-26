@@ -13,6 +13,10 @@ sources:
   - "bc/bc-tome-of-fate"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
+  - "dh1/dh1-disciples-of-the-dark-gods"
+  - "dh1/dh1-haarlock-s-legacy-01-tattered-fates"
+  - "dh1/dh1-haarlock-s-legacy-02-damned-cities"
+  - "dh1/dh1-haarlock-s-legacy-03-dead-stars"
   - "dw/dw-arkoflostsouls"
   - "dw/dw-corerulebook"
   - "ow/ow-enemies-of-the-imperium"
@@ -30,22 +34,27 @@ sources:
 ## Creatures
 
 - [Alley Reaper](../creatures/alley-reaper.md) (DH1)
+- [Arbites Corpse Minion](../creatures/arbites-corpse-minion.md) (DH1)
 - [Astral Spectre](../creatures/astral-spectre.md) (DH1)
 - [Auruntaur](../creatures/auruntaur.md) (BC)
 - [Blade-Thing](../creatures/blade-thing.md) (RT)
+- [Blood Wraith](../creatures/blood-wraith.md) (DH1)
 - [Burning Man](../creatures/burning-man.md) (BC)
 - [Burning One](../creatures/burning-one.md) (DH1)
 - [Cackling Abomination](../creatures/cackling-abomination.md) (BC)
+- [Cold Dead](../creatures/cold-dead.md) (DH1)
 - [Corrupted Hexalid](../creatures/corrupted-hexalid.md) (DH1)
 - [Daemon Prince](../creatures/daemon-prince.md) (DW, OW)
 - [Daemonhost](../creatures/daemonhost.md) (DH1)
 - [Daemonic Ammunition](../creatures/daemonic-ammunition.md) (DH1)
 - [Decimator](../creatures/decimator.md) (BC)
 - [Dispayre](../creatures/dispayre.md) (DH1)
+- [Dybuk Render](../creatures/dybuk-render.md) (DH1)
 - [Ebon Geist](../creatures/ebon-geist.md) (RT)
 - [Forgefiend](../creatures/forgefiend.md) (RT)
 - [Forgefiend/Maulerfiend](../creatures/forgefiend-maulerfiend.md) (BC)
 - [Fury of Chaos](../creatures/fury-of-chaos.md) (DH1, RT, DW, BC)
+- [Fydae Strain Plague Zombie](../creatures/fydae-strain-plague-zombie.md) (DH1)
 - [Gibbering Mass](../creatures/gibbering-mass.md) (BC)
 - [Heldrake](../creatures/heldrake.md) (RT, BC)
 - [Hollowkynd](../creatures/hollowkynd.md) (BC)
@@ -53,18 +62,28 @@ sources:
 - [Lady of the Voids](../creatures/lady-of-the-voids.md) (DH1)
 - [Maulerfiend](../creatures/maulerfiend.md) (RT)
 - [Nether Swarm](../creatures/nether-swarm.md) (BC)
+- [Plague Swarm](../creatures/plague-swarm.md) (DH1)
 - [Praedatoris of the Starry Order](../creatures/praedatoris-of-the-starry-order.md) (DH1)
 - [Psychneuein](../creatures/psychneuein.md) (DH1)
+- [Rakasya](../creatures/rakasya.md) (DH1)
+- [Risen Dead](../creatures/risen-dead.md) (DH1)
+- [Risen Dead (Sinophia)](../creatures/risen-dead-sinophia.md) (DH1)
 - [Shadow Host](../creatures/shadow-host.md) (BC)
 - [Shale Crows](../creatures/shale-crows.md) (DH1)
 - [Skin Taker (Warp Daemon)](../creatures/skin-taker-warp-daemon.md) (DH1)
 - [Soul Grinder](../creatures/soul-grinder.md) (BC)
+- [Spawn of Chaos](../creatures/spawn-of-chaos.md) (DH1)
+- [Splinter Shade](../creatures/splinter-shade.md) (DH1)
 - [Statue of the Dark Lament](../creatures/statue-of-the-dark-lament.md) (RT)
 - [Unclean Spirit](../creatures/unclean-spirit.md) (DH1)
 - [Veiled Deceit](../creatures/veiled-deceit.md) (RT)
 - [Walking Nightmare](../creatures/walking-nightmare.md) (RT)
+- [Warp Spectre](../creatures/warp-spectre.md) (DH1)
 
 ## Named characters
 
 - [Hedrodal](../npcs/hedrodal.md) (DH1)
+- [Malessence](../npcs/malessence.md) (DH1)
+- [Mirror Daemon](../npcs/mirror-daemon.md) (DH1)
 - [The Skae-Thing](../npcs/the-skae-thing.md) (DH1)
+- [The Widower](../npcs/the-widower.md) (DH1)
