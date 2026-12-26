@@ -4,8 +4,8 @@ slug: dark-eldar
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [bc, ow]
-tags: [creature-category, line-bc, line-ow]
+lines: [rt, bc, ow]
+tags: [creature-category, line-rt, line-bc, line-ow]
 sources:
   - "bc/bc-core-rulebook p374"
   - "ow/ow-core-rulebook p357"
@@ -19,9 +19,11 @@ sources:
 
 - [Beastmaster (Dark Eldar)](../creatures/beastmaster-dark-eldar.md) (OW)
 - [Chronos Parasite Engine](../creatures/chronos-parasite-engine.md) (OW)
+- [Clawed Fiend](../creatures/clawed-fiend.md) (RT, OW)
 - [Grotesque](../creatures/grotesque.md) (OW)
 - [Incubus](../creatures/incubus.md) (BC)
 - [Kabalite Warrior](../creatures/kabalite-warrior.md) (BC, OW)
+- [Khymera](../creatures/khymera.md) (RT, OW)
 - [Mandrake](../creatures/mandrake.md) (BC)
 - [Razorwing Flock](../creatures/razorwing-flock.md) (OW)
 - [Talos Pain Engine](../creatures/talos-pain-engine.md) (OW)

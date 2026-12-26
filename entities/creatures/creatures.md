@@ -21,17 +21,35 @@ sources:
 
 Creatures and kinds of opponents, sorted by group. Named individuals are under [Named characters](../npcs/npcs.md).
 
+## Dark Eldar
+
+About this group: [Dark Eldar](../creature-categories/dark-eldar.md)
+
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Clawed Fiend](clawed-fiend.md) | RT | — | 48 | 5/10/15/30 | RT The Koronus Bestiary, p. 9 |
+| [Clawed Fiend](clawed-fiend.md) | OW | Minion | 38 | 5/10/15/30 | OW Core Rulebook, p. 359 |
+| [Khymera](khymera.md) | RT | — | 21 | 12/24/36/72 | RT The Koronus Bestiary, p. 13 |
+| [Khymera](khymera.md) | OW | Minion | 12 | 15/30/45/90 | OW Core Rulebook, p. 359 |
+| [Kabalite Warrior](kabalite-warrior.md) | BC | Troop | 12 | 8/16/24/48 | BC Core Rulebook, p. 374 |
+| [Kabalite Warrior](kabalite-warrior.md) | OW | Troop | 12 | 8/16/24/48 | OW Core Rulebook, p. 358 |
+| [Mandrake](mandrake.md) | BC | Elite | 18 | 8/16/24/48 | BC Core Rulebook, p. 374 |
+| [Incubus](incubus.md) | BC | Elite | 23 | 8/16/24/48 | BC Core Rulebook, p. 375 |
+| [Wych](wych.md) | OW | Troop | 12 | 8/16/24/48 | OW Core Rulebook, p. 357 |
+| [Beastmaster (Dark Eldar)](beastmaster-dark-eldar.md) | OW | Handler | 12 | 8/16/24/48 | OW Core Rulebook, p. 358 |
+| [Razorwing Flock](razorwing-flock.md) | OW | Minion | 32 | 8/16/24/48 (Flyer) | OW Core Rulebook, p. 359 |
+| [Wrack](wrack.md) | OW | Elite | 16 | 4/8/12/24 | OW Core Rulebook, p. 360 |
+| [Grotesque](grotesque.md) | OW | Elite | 40 | 5/10/15/30 | OW Core Rulebook, p. 360 |
+| [Talos Pain Engine](talos-pain-engine.md) | OW | Elite | 45 | 4/8/12/24 | OW Core Rulebook, p. 361 |
+| [Chronos Parasite Engine](chronos-parasite-engine.md) | OW | Elite | 45 | 4/8/12/24 | OW Core Rulebook, p. 361 |
+
 ## Beasts and monsters
 
 About this group: [Beasts and monsters](../creature-categories/beasts-and-monsters.md)
 
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
-| [Clawed Fiend](clawed-fiend.md) | RT | — | 48 | 5/10/15/30 | RT The Koronus Bestiary, p. 9 |
-| [Clawed Fiend](clawed-fiend.md) | OW | Minion | 38 | 5/10/15/30 | OW Core Rulebook, p. 359 |
 | [Creeping Stalker](creeping-stalker.md) | RT | — | 12 | 1/1/1/1 | RT The Koronus Bestiary, p. 11 |
-| [Khymera](khymera.md) | RT | — | 21 | 12/24/36/72 | RT The Koronus Bestiary, p. 13 |
-| [Khymera](khymera.md) | OW | Minion | 12 | 15/30/45/90 | OW Core Rulebook, p. 359 |
 | [Killian’s Bane](killians-bane.md) | RT | — | 41 | 6/12/18/32 | RT The Koronus Bestiary, p. 15 |
 | [Medusae](medusae.md) | RT | — | 6 | 4/8/12/24 | RT The Koronus Bestiary, p. 17 |
 | [Mukaali](mukaali.md) | RT | — | 21 | 8/16/24/48 | RT The Koronus Bestiary, p. 19 |
@@ -494,21 +512,3 @@ About this group: [Necrons](../creature-categories/necrons.md)
 | [Immortal](immortal.md) | BC | Elite | 30 | 5/10/15/30 | BC Core Rulebook, p. 370 |
 | [Necron Warrior](necron-warrior.md) | BC | Elite | 20 | 3/6/9/18 | BC Core Rulebook, p. 370 |
 | [Tomb Stalker](tomb-stalker.md) | BC | Master | 90 | 4/8/16/32 | BC Core Rulebook, p. 371 |
-
-## Dark Eldar
-
-About this group: [Dark Eldar](../creature-categories/dark-eldar.md)
-
-| Name | Game line | Threat Rating | Wounds | Movement | Source |
-|---|---|---|---|---|---|
-| [Kabalite Warrior](kabalite-warrior.md) | BC | Troop | 12 | 8/16/24/48 | BC Core Rulebook, p. 374 |
-| [Kabalite Warrior](kabalite-warrior.md) | OW | Troop | 12 | 8/16/24/48 | OW Core Rulebook, p. 358 |
-| [Mandrake](mandrake.md) | BC | Elite | 18 | 8/16/24/48 | BC Core Rulebook, p. 374 |
-| [Incubus](incubus.md) | BC | Elite | 23 | 8/16/24/48 | BC Core Rulebook, p. 375 |
-| [Wych](wych.md) | OW | Troop | 12 | 8/16/24/48 | OW Core Rulebook, p. 357 |
-| [Beastmaster (Dark Eldar)](beastmaster-dark-eldar.md) | OW | Handler | 12 | 8/16/24/48 | OW Core Rulebook, p. 358 |
-| [Razorwing Flock](razorwing-flock.md) | OW | Minion | 32 | 8/16/24/48 (Flyer) | OW Core Rulebook, p. 359 |
-| [Wrack](wrack.md) | OW | Elite | 16 | 4/8/12/24 | OW Core Rulebook, p. 360 |
-| [Grotesque](grotesque.md) | OW | Elite | 40 | 5/10/15/30 | OW Core Rulebook, p. 360 |
-| [Talos Pain Engine](talos-pain-engine.md) | OW | Elite | 45 | 4/8/12/24 | OW Core Rulebook, p. 361 |
-| [Chronos Parasite Engine](chronos-parasite-engine.md) | OW | Elite | 45 | 4/8/12/24 | OW Core Rulebook, p. 361 |
