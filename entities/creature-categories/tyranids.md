@@ -4,8 +4,8 @@ slug: tyranids
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, dw]
-tags: [creature-category, line-dh1, line-dw]
+lines: [dh1, dw, bc]
+tags: [creature-category, line-dh1, line-dw, line-bc]
 sources:
   - "dw/dw-corerulebook p370"
   - "dw/dw-markofthexenos p34"
@@ -27,9 +27,9 @@ sources:
 - [Purestrain Genestealer](../creatures/purestrain-genestealer.md) (DW)
 - [Ravener](../creatures/ravener.md) (DW)
 - [Ripper Swarm](../creatures/ripper-swarm.md) (DW)
-- [Termagant](../creatures/termagant.md) (DW)
+- [Termagant](../creatures/termagant.md) (DW, BC)
 - [Trygon](../creatures/trygon.md) (DW)
-- [Tyranid Warrior](../creatures/tyranid-warrior.md) (DW)
+- [Tyranid Warrior](../creatures/tyranid-warrior.md) (DW, BC)
 - [Tyranid Warrior Prime](../creatures/tyranid-warrior-prime.md) (DW)
 - [Tyrant Guard](../creatures/tyrant-guard.md) (DW)
 - [Venomthrope](../creatures/venomthrope.md) (DW)

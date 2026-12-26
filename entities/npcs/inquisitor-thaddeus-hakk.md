@@ -34,7 +34,7 @@ sources:
 
 **Gear:** Inquisitorial Rosette, Scanner, Cartograph, Combi Tool, Data-Slate, Elucidator, Lamp, Helmet-mounted Pict Recorder, Helmet-mounted Vox-Caster
 
-**Retinue:** Inquisitor Thaddeus Hakk is rarely encountered without a group of guards and experts at his side, especially in the field. The exact composition of Inquisitor Hakk’s retinue is left to the GM’s discretion, but should include at the minimum an Acolyte, a bodyguard and a Battle Servitor (use the profiles for the Imperial Agent, Imperial Guardsman and Erioch-Pattern Battle Servitor found on pages 374 to 376 of the Deathwatch Rulebook). In the field, Hakk should be accompanied by at least a squad of Imperial Guardsmen, several heavy-armed Battle Servitors, and whatever other mission-specific specialists the GM deems appropriate.
+**Retinue:** Inquisitor Thaddeus Hakk is rarely encountered without a group of guards and experts at his side, especially in the field. The exact composition of Inquisitor Hakk’s retinue is left to the GM’s discretion, but should include at the minimum an Acolyte, a bodyguard and a [Battle Servitor](../creatures/battle-servitor.md) (use the profiles for the [Imperial Agent](../creatures/imperial-agent.md), [Imperial Guardsman](../creatures/imperial-guardsman.md) and Erioch-Pattern Battle Servitor found on pages 374 to 376 of the Deathwatch Rulebook). In the field, Hakk should be accompanied by at least a squad of Imperial Guardsmen, several heavy-armed Battle Servitors, and whatever other mission-specific specialists the GM deems appropriate.
 
 **Threat Rating:** Master
 

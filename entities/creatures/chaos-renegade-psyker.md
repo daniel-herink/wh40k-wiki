@@ -35,7 +35,7 @@ sources:
 
 **Traits:** [Psyker](../traits/psyker.md)
 
-**Psychic Powers:** Enfeeble, Life Leech, Psychic Shriek, Terrify.
+**Psychic Powers:** [Enfeeble](../psychic-powers/enfeeble.md), [Life Leech](../psychic-powers/life-leech.md), [Psychic Shriek](../psychic-powers/psychic-shriek.md), [Terrify](../psychic-powers/terrify.md).
 
 **Threat Rating:** Handler
 
@@ -48,7 +48,7 @@ sources:
 
 **Unwavering Control:** The control a Renegade Psyker holds over his pawns is powerful but volatile. While the Chaos Renegade Psyker is alive and conscious, his Minion gains the benefits of the Fearless Talent.
 
-**Handler:** As a Handler, the Chaos Renegade Psyker may be accompanied by either a single Sorcerous Pawn or Subjugate Cherubim.
+**Handler:** As a Handler, the Chaos Renegade Psyker may be accompanied by either a single [Sorcerous Pawn](../creatures/sorcerous-pawn.md) or [Subjugate Cherubim](../creatures/subjugate-cherubim.md).
 
 _Source: OW Core Rulebook, p. 353_
 

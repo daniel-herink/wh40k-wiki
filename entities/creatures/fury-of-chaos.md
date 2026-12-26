@@ -4,11 +4,13 @@ slug: fury-of-chaos
 type: creature
 created: 2026-12-24
 updated: 2026-12-25
-lines: [dh1, rt]
-tags: [creature, daemons-unaligned, line-dh1, line-rt]
+lines: [dh1, rt, bc]
+tags: [creature, daemons-unaligned, line-dh1, line-rt, line-bc]
 sources:
   - "dh1/dh1-core-rulebook p353"
   - "rt/rt-thekoronusbestiary p121"
+  - "bc/bc-tome-of-decay p109"
+  - "bc/bc-tome-of-decay p110"
 ---
 
 # Fury of Chaos
@@ -21,6 +23,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 45 | 25 | 45 | 40 | 40 | 20 | 45 | 40 | 10 | 15 | 4/8/12/24 | — | Malleus Minoris |
 | RT | 45 | — | 45 | 40 (8) | 40 | 25 | 45 | 40 | 10 | 15 | 4/8/12/24 | None (All 1) | — |
+| BC | 37 | 15 | 32 | 35 (4) | 30 | 11 | 38 | 27 | 09 | 15 | 5/10/15/30 | None | Troop |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -99,3 +102,49 @@ Unlike many of the daemons studied by the Ordo Malleus, Furies do not belong to 
 Mortal servants of Chaos also attempt to summon and enslave Furies. Their great mobility, horrifying visage, and relative weakness make them a popular summoning choice for heretical worshippers seeking power. Various cults in the Koronus Expanse are known to have used Furies for a variety of purposes, the most common being simply sending the daemon out to cause death and destruction, be that on a planet or inside a vessel. Most of these sad practitioners find, to their dismay, that even the weakest of daemons is more than a match for a deluded mortal.
 
 _Source: RT The Koronus Bestiary, p. 121_
+
+## Black Crusade
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 37 | 15 | 32 | 35 (4) | 30 | 11 | 38 | 27 | 09 |
+
+**Infamy:** 05
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 15
+
+**Armour:** None
+
+**Total TB:** 4
+
+**Skills:** Awareness (Per), Dodge (Ag) +20, Psyniscience (Per)
+
+**Talents:** [Heightened Sense](../talents/heightened-senses.md) (Smell)
+
+**Traits:** [Bestial](../traits/bestial.md), [Daemonic](../traits/daemonic.md) (1), [Dark-sight](../traits/dark-sight.md), [Flyer](../traits/flyer.md) (5), [From Beyond](../traits/from-beyond.md), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md)
+
+**Threat Rating:** Troop
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Claws and Fangs | 2d10+3 R | 1d5 | Tearing |
+
+#### Special rules
+
+**Daemonic Presence:** All enemies within 5 metres of a Chaos Fury suffer a –5 penalty to Willpower Tests.
+
+_Source: BC Tome of Decay, p. 109_
+
+### Description
+
+As the black clouds of the storm move towards the centre of the vast whirlpool centred over the Temple, they spasm sickeningly, coalescing and splintering into thousands of bestial, winged figures that flock to the jagged rafters of the Broken Temple. The Bleak Pilgrims claim these Chaos Furies are Daemons formed from the very soul-stuff of those faithless Nurgle worshipers whose corpses line the Bone Deserts. They squabble like animals, raking the basalt walls of the temple with their claws, yet they do not assault the pilgrims who approach the temple.
+
+Inside the temple, stained by accumulated centuries of the stinking daemonic spoor of the Furies, the pilgrims discovered names etched into the walls of the building itself; inscribed in tiny letters, barely legible. There were billions of names, reaching up the towering internal walls of the temple, covering every nook and sconce. These are, the Bleak Pilgrims’ claim, the names of the followers of Nurgle, chiselled here by some unseen, foetid tallyman seeking fruitlessly to catalogue and define the universe, an insane and impossible effort to trap the universe in unchanging decay forever. Here the few surviving pilgrims find themselves compelled to scour the walls of the temple for their own names, proving their worth as followers of the Rotfather. Given the impossible scale of the Broken Temple, this task can take many weeks; the pilgrims are forced to degrade themselves by consuming the corpses of those who have failed to complete the task; to construct ladders from the bones of these same fallen which enable them to peruse the names marked on the higher walls.
+
+Those who admit defeat in this seemingly impossible task are instantly torn to shreds by the ever-vigilant Furies, their souls ripped from their bodies, there to join the ranks of their killers. However, those who persevere, who remain cheerful despite the seemingly impossible and fruitless nature of their task, are eventually rewarded with sight of their own name, scratched in tiny letters feebly into some obscure cranny of the cyclopean temple. At this moment, their status as a true follower of Nurgle is confirmed. Every survivor of the bleak pilgrimage describes this as a seminal moment, where they feel the eye of Nurgle himself upon them, and hear his distant avuncular chuckle. The Furies shriek impotently, enraged to see another soul escape their clutches, and flee back into the heart of the storm, which retreats and fades away to nothingness, leaving the pilgrims free to continue on their way.
+
+_Source: BC Tome of Decay, p. 109–110_

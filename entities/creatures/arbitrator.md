@@ -4,17 +4,29 @@ slug: arbitrator
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1]
-tags: [creature, people-of-the-imperium, line-dh1]
+lines: [dh1, bc]
+tags: [creature, people-of-the-imperium, line-dh1, line-bc]
 sources:
   - "dh1/dh1-core-rulebook p337"
+  - "bc/bc-hand-of-corruption p129"
 ---
 
 # Arbitrator
 
 **Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 38 | 38 | 38 | 38 | 35 | 35 | 34 | 33 | 30 | 15 | 3/6/9/18 | Storm Trooper carapace (Head 6, Arms 6, Body 6, Legs 6) | Hereticus Minoris |
+| BC | 40 | 40 | 40 | 40 | 40 | 35 | 35 | 30 | 30 | 11 | 4/8/12/24 | Carapace Armour (All 6) | Troop |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.)
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -42,8 +54,49 @@ sources:
 
 _Source: DH1 Core Rulebook, p. 337_
 
-## Description
+### Description
 
 The Adeptus Arbites are the iron fist of Imperial law. Arbitrators are the militant arm of the Imperial judiciary and the first line of defence against heresy and rebellion, empowered in extremis to take control of a world should its ruling bodies fall from grace.
 
 _Source: DH1 Core Rulebook, p. 337_
+
+## Black Crusade
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 40 | 40 | 40 | 40 | 40 | 35 | 35 | 30 | 30 |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 11
+
+**Armour:** Carapace Armour (All 6)
+
+**Total TB:** 4
+
+**Skills:** Awareness (Per) +10, Common Lore (Adeptus Arbites) (Int), Interrogation (WP) +10, Scholastic Lore (Judgement) (Int) +10, Scrutiny (Per), Speak Language (Low Gothic) (Int), Tech-Use (Int)
+
+**Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Bolt, SP), [Disarm](../talents/disarm.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Shock, Primitive), [Pistol Training](../talents/pistol-training.md) (Bolt, Launcher, SP), [Takedown](../talents/takedown.md)
+
+**Gear:** Micro-bead, photo-visor, 2 combat shotgun magazines, manacles, auspex, rebreather, suppression shield
+
+**Threat Rating:** Troop
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| Persecutor-pattern Combat Shotgun | 35m | S/3/– | 1d10+4 I | 0 | 20 | Full | Scatter |
+| [Shock Maul](../weapons/shock-maul.md) | — | — | 1d10+4 E | 0 | — | — | Shocking |
+
+#### Special rules
+
+**Suppression Shield:** Common equipment for the Adeptus Arbites, Suppression shields are massive ceramite slabs used both for defence and for striking. They count as one handed melee weapons with the following profile—including the Arbitrator’s Strength bonus (1d10+3 E; Pen 0; Defensive, Recharge, Shocking). The shield has the Recharge Quality, since the shock-plate built into the centre takes a while to recharge. On rounds during which the shield is recharging, it loses the Shocking Quality and gains the Primitive Quality. A suppression shield requires one hand to use, and provides +4 APs to that arm and the torso of the wielder. It also includes a light source and a weapon lock clip, allowing the user to fire a shotgun one-handed without penalty.
+
+_Source: BC Hand of Corruption, p. 129_
+
+### Description
+
+These men and women keep the prison colony’s streets safe and its prisoners in line. These individuals feature in Chapters II and III.
+
+_Source: BC Hand of Corruption, p. 129_

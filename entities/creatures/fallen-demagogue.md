@@ -51,7 +51,7 @@ sources:
 
 **Defend Me!:** Whenever the Fallen Demagogue is targeted by a ranged attack, he may make a Challenging (+0) Fellowship Test. On a success, one ally within 3 metres moves up to 3 metres to intercept the attack and becomes the target instead.
 
-**Minions:** The Fallen Demagogue is always accompanied by 1d10+10 Mutant Devotees or equivalent Troops, as well as a Magnitude 50 Horde of Cult Zealots. The GM may provide more competent minions as the situation warrants.
+**Minions:** The Fallen Demagogue is always accompanied by 1d10+10 [Mutant Devotees](../creatures/mutant-devotee.md) or equivalent Troops, as well as a Magnitude 50 Horde of [Cult Zealots](../creatures/cult-zealot.md). The GM may provide more competent minions as the situation warrants.
 
 _Source: BC Core Rulebook, p. 362_
 

@@ -18,6 +18,7 @@ sources:
 ## Creatures
 
 - [Beastmaster (Dark Eldar)](../creatures/beastmaster-dark-eldar.md) (OW)
+- [Beastmaster Hunter](../creatures/beastmaster-hunter.md) (BC)
 - [Chronos Parasite Engine](../creatures/chronos-parasite-engine.md) (OW)
 - [Clawed Fiend](../creatures/clawed-fiend.md) (RT, OW)
 - [Grotesque](../creatures/grotesque.md) (OW)
@@ -28,7 +29,12 @@ sources:
 - [Razorwing Flock](../creatures/razorwing-flock.md) (OW)
 - [Talos Pain Engine](../creatures/talos-pain-engine.md) (OW)
 - [Wrack](../creatures/wrack.md) (OW)
-- [Wych](../creatures/wych.md) (OW)
+- [Wych](../creatures/wych.md) (BC, OW)
+
+## Named characters
+
+- [Beylix Ireshor](../npcs/beylix-ireshor.md) (BC)
+- [El’Leth](../npcs/elleth.md) (BC)
 
 ## Black Crusade
 

@@ -557,7 +557,7 @@ def description_block(item, book_meta, level="##", grouped=False, seen_text=None
     notes, seen_txt = [], []
     for a in apps:
         for fn in a["footnotes"]:
-            if footnote_applies(fn, a["cells"]):
+            if footnote_applies(fn, a["cells"]) or "Any Ork weapons in the hands" in fn:      # its sign stands on the title of the table
                 body = re.sub(r"^[†‡*]+\s*", "", fn)
                 if any(word_sim(body, x) >= REPRINT for x in seen_txt):
                     continue

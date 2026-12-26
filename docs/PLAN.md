@@ -64,3 +64,5 @@ Goal: extract everything usable: weapons and armour (priority 1), then talents/t
 - Weapon tables of creatures (user, 2026-12-25): no number of weapons carried in the table; it stands in the "Weapons:" list above. Rules of a weapon belong on its own page; the Special column only says "Special". Grenades link to their entry in the gear pages.
 - Vehicles (user, 2026-12-26): own folder and page layout, separate from creatures; all books at once, after the creatures.
 - Clawed Fiend and Khymera belong to the Dark Eldar group (user, 2026-12-26).
+- Special rules (user, 2026-12-26): each rule is its own entry, as in the Only War section of the Weirdboy; creatures named in them (such as minions) link to their pages; footnotes of weapon tables stay on the weapon pages.
+- Psychic powers printed with a creature are laid out like the power pages (table, text, link to the power page), not as run-on text (user, 2026-12-26).

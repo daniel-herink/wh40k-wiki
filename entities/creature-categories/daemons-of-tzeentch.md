@@ -8,6 +8,7 @@ lines: [dh1, rt, dw, bc]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc]
 sources:
   - "bc/bc-core-rulebook"
+  - "bc/bc-tome-of-fate"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
   - "dw/dw-markofthexenos"
@@ -20,8 +21,14 @@ sources:
 
 ## Creatures
 
-- [Flamer of Tzeentch](../creatures/flamer-of-tzeentch.md) (DH1)
+- [Disc of Tzeentch](../creatures/disc-of-tzeentch.md) (BC)
+- [Flamer of Tzeentch](../creatures/flamer-of-tzeentch.md) (DH1, BC)
 - [Horror of Tzeentch](../creatures/horror-of-tzeentch.md) (DH1)
 - [Lord of Change](../creatures/lord-of-change.md) (DW, BC)
+- [Mutating Tide](../creatures/mutating-tide.md) (BC)
 - [Pink Horror](../creatures/pink-horror.md) (DW, BC)
 - [Screamer of Tzeentch](../creatures/screamer-of-tzeentch.md) (RT, BC)
+
+## Named characters
+
+- [Phokulozortis](../npcs/phokulozortis.md) (BC)

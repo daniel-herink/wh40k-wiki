@@ -30,7 +30,7 @@ sources:
 
 **Traits:** [Daemonic](../traits/daemonic.md) (TB 8), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 4, [Flyer](../traits/flyer.md) 1, [From Beyond](../traits/from-beyond.md), [Natural Weapon](../traits/natural-weapons.md) (Claws or Fangs), [Unnatural Strength](../traits/unnatural-characteristic.md) (×2)
 
-**Psychic Powers:** (Psy Rating 5) All Minor Psychic Powers, plus Blinding Flash, Call Flame, Holocaust, Regenerate, Telekinesis.
+**Psychic Powers:** (Psy Rating 5) All [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.md), plus [Blinding Flash](../psychic-powers/blinding-flash.md), [Call Flame](../psychic-powers/call-flame.md), [Holocaust](../psychic-powers/holocaust.md), [Regenerate](../psychic-powers/regenerate.md), [Telekinesis](../psychic-powers/telekinesis-power.md).
 
 **Threat Rating:** Malleus Extremis
 

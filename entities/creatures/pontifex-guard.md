@@ -41,7 +41,7 @@ sources:
 
 ### Special rules
 
-**Ultimate Sacrifice:** The Pontifex Guard are utterly dedicated to the protection of their master, and if necessary will sacrifice their own lives for his. Any Pontifex Guard within 4 metres of an Apostate Cardinal may use his Combat Shield to make a Parry Test as a Reaction to block an attack made against his master. If successful, the Apostate Cardinal may then disengage and make a Run Move as an immediate Free Action.
+**Ultimate Sacrifice:** The Pontifex Guard are utterly dedicated to the protection of their master, and if necessary will sacrifice their own lives for his. Any Pontifex Guard within 4 metres of an [Apostate Cardinal](../creatures/apostate-cardinal.md) may use his Combat Shield to make a Parry Test as a Reaction to block an attack made against his master. If successful, the Apostate Cardinal may then disengage and make a Run Move as an immediate Free Action.
 
 _Source: DW Mark of the Xenos, p. 85_
 

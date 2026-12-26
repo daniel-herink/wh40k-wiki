@@ -52,7 +52,7 @@ sources:
 
 **Traits:** [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 4, [Flyer](../traits/flyer.md) 10, Immune to the Perils of the Warp, [Natural Weapon](../traits/natural-weapons.md) (Feeding Tube), [Phase](../traits/phase.md), Sense Minds, [The Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (×2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (×2)
 
-**Psychic Powers:** (Psy Rating 5) Blood Boil, Compel, Regenerate.
+**Psychic Powers:** (Psy Rating 5) [Blood Boil](../psychic-powers/blood-boil.md), [Compel](../psychic-powers/compel.md), [Regenerate](../psychic-powers/regenerate.md).
 
 **Threat Rating:** Malleus Extremis
 

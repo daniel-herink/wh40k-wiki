@@ -4,18 +4,30 @@ slug: termagant
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dw]
-tags: [creature, tyranids, line-dw]
+lines: [dw, bc]
+tags: [creature, tyranids, line-dw, line-bc]
 sources:
   - "dw/dw-corerulebook p372"
   - "dw/dw-corerulebook p373"
+  - "bc/bc-binding-contacts p17"
 ---
 
 # Termagant
 
 **Group:** [Tyranids](../creature-categories/tyranids.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW | 30 | 33 | 32 | 30 | 40 | 10 | 40 | 30 | — | 9 | 4/8/12/24 | Chitinous Carapace (Arms 3, Head 3, Body 3, Legs 3, Horde 3) | Troop |
+| BC | 30 | 33 | 32 | 30 | 40 | 10 | 40 | 30 | 01 | 9 | 4/8/12/16 | Chitinous Carapace (All 3) | Troop |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Deathwatch
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -42,7 +54,7 @@ sources:
 | [Fleshborer](../weapons/fleshborer.md) | 20m | S/–/– | 1d10+5 R | 3 | N/A | — | Living Ammunition, Tearing |
 | Teeth and Claws | — | — | 1d10+3 R | 3 | — | — | — |
 
-### Special rules
+#### Special rules
 
 **Horde:** Termagants can be used as a Horde (see Hordes on page 359 of this chapter).
 
@@ -50,7 +62,7 @@ sources:
 
 _Source: DW Core Rulebook, p. 373_
 
-## Description
+### Description
 
 “As I looked into its dead black eyes, I saw the terrible sentience it had in place of a soul. And looking back from the deepest recesses of the alien’s mind, I perceived what I can describe only as an immortal hunger.”
 
@@ -59,3 +71,54 @@ _Source: DW Core Rulebook, p. 373_
 The Termagant is one of the basic warrior units of the Tyranid Swarm, and one of the most commonly encountered creatures on the battlefield. They are bred and unleashed in their thousands by the hive fleets in great waves to blunt the fire of their enemies and overwhelm them in an unstoppable tide of flesh and fang. Man-sized, but low and hunched in appearance, they are agile, fast, and extremely deadly. Termagants are usually armed with a variety of symbiotic weapon-creatures of various forms, as well as needle-teeth and ripping claws with which to rend and devour their prey.
 
 _Source: DW Core Rulebook, p. 372–373_
+
+## Black Crusade
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 30 | 33 | 32 | 30 | 40 | 10 | 40 | 30 | 01 |
+
+**Movement:** 4/8/12/16
+
+**Wounds:** 9
+
+**Armour:** Chitinous Carapace (All 3)
+
+**Total TB:** 6
+
+**Skills:** Athletics (S), Awareness (Per), Dodge (Ag), Stealth (Ag)
+
+**Talents:** [Leap Up](../talents/leap-up.md)
+
+**Traits:** [Dark-sight](../traits/dark-sight.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Teeth and Claws), [Instinctive Behaviour](../traits/instinctive-behaviour.md) (Lurk), [Natural Armour](../traits/natural-armour.md) (3), [Size](../traits/size.md) (4), [Tyranid](../traits/tyranid.md)
+
+**Threat Rating:** Troop
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Fleshborer](../weapons/fleshborer.md) | Basic | 20m | S/–/– | 1d10+5 R | 3 | — | — | Living Ammunition, Tearing |
+| Teeth and Claws | Melee | — | — | 1d10+3 R | 3 | — | — | — |
+
+_Source: BC Binding Contacts, p. 17_
+
+### Description
+
+These lesser Tyranid creatures spill forth from the ruins of the crashed vessel, attacking anything they encounter. While individually they pose little threat to a well-armed Heretic, with the overwhelming weight of numbers, they can be deadly indeed.
+
+#### New Traits and Weapon Qualities
+
+Many Tyranid creatures use the following new Traits and weapon Qualities in their profiles: Instinctive Behaviour (New Trait)
+
+A Tyranid creature with this Trait is reduced to acting according to its instincts if separated from the controlling presence of the Hive Mind. In effect, this means that for any encounter in which creatures with this Trait are not accompanied by a Tyranid creature with the Synapse Creature Trait within 20 metres, they cannot think tactically and behave according to their instincts. The creature’s instinctive behaviour is noted in parentheses and has the following effects: Lurk: The creature’s instincts are to find shelter from attack—to hide and survive. It will try to flee and find shelter in whatever way the situation allows. In a starship, for example, it might scuttle into the duct system. When confronted, the creature’s aim is to try to escape, and it only attacks if left no avenue for escape or in order to survive. Shadow in the Warp (New Trait)
+
+The Tyranid creature floods the Warp around it with the all-enveloping cloud of interference that is the signature of the Hive Mind. Each non-Tyranid psyker within a range equal to the creature’s Willpower in metres suffer a –20 penalty to his Tests to use Psychic Powers. Synapse Creature (New Trait)
+
+A Tyranid creature with this Trait is a node from which the controlling and unifying presence of the Hive Mind guides the actions of other Tyranids. The presence of a Synapse Creature in an encounter grants the Fearless Talent to all other Tyranid creatures and also suppresses the effects of the Instinctive Behaviour Trait in those creatures that possess it. This effect extends 20 metres. Tyranid (New Trait)
+
+The creature is a species of Tyranid, the all-consuming alien race ruled by the will of the Hive Mind that links and controls all Tyranids. Tyranids are immune to all of the effects of the following: Pinning, mind-affecting Psychic Powers, Warp-based powers that affect the mind, cold, heat, diseases, and poisons, including the effects of weapons with the Toxic Quality. Living Ammunition (New Weapon Quality)
+
+The ranged weapons of the Tyranids use ammunition that is grown, gestated, or excreted by the creature or weapon. As such, ranged Tyranid weapons do not have a Clip value (it is considered to be infinite) and do not need to be Reloaded. These weapons also never Jam.
+
+_Source: BC Binding Contacts, p. 17_

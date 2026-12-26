@@ -1,0 +1,57 @@
+---
+title: "Yuriy Malkovic"
+slug: yuriy-malkovic
+type: npc
+created: 2026-12-25
+updated: 2026-12-25
+lines: [bc]
+tags: [npc, people-of-the-imperium, line-bc]
+sources:
+  - "bc/bc-hand-of-corruption p127"
+  - "bc/bc-hand-of-corruption p128"
+---
+
+# Yuriy Malkovic
+
+**Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 41 | 43 | 45 | 50 | 35 | 29 | 50 | 34 | 40 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 15
+
+**Armour:** Heavy Carapace (6 All)
+
+**Total TB:** 7
+
+**Skills:** Athletics (S) +10, Awareness (Per), Charm (Fel) +10, Command (Fel) +10, Common Lore (Imperial Guard, War) (Int), Dodge (Ag) +20, Intimidate (WP), Linguistics (Low Gothic, Imperial Codes) (Int), Scholastic Lore (Chymistry, Tactica Imperialis) (Int), Scrutiny (Per), Security (Int) +20, Tech–Use (Int) +30, Trade (Armourer) (Int) +20
+
+**Talents:** [Air of Authority](../talents/air-of-authority.md), [Armour-Monger](../talents/armour-monger.md), [Fearless](../talents/fearless.md), [Foresight](../talents/foresight.md), [Iron Jaw](../talents/iron-jaw.md), [Jaded](../talents/jaded.md), [Mastery](../talents/mastery.md) (Tech-Use), [Nerves of Steel](../talents/nerves-of-steel.md), [True Grit](../talents/true-grit.md), [Unshakeable Will](../talents/unshakeable-will.md)
+
+**Gear:** Chrono, combi-tool, data-slate, demolition kit, demolition charges (4), micro-bead, siege auspex
+
+**Threat Rating:** Elite
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Las Carbine](../weapons/las-carbine.md) | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | Reliable |
+| [Power Sword](../weapons/power-sword.md) | — | — | 1d10+9 E | 5 | — | — | Balanced, Power Field |
+
+### Special rules
+
+**Bionics:** Good Craftsmanship Cybernetic Eyes with Close-Up Sight and Preysense, Good Craftsmanship Cybernetic Ears, Good Craftsmanship Bionic Legs, Good Craftsmanship Mind Impulse Unit.
+
+**Siege Auspex:** This scanner can see through walls, allowing the user to locate stress fractures, reinforcements, hidden compartments and passageways, power conduits, and other items of interest to someone laying siege to a structure. It has a range of 20 metres and adds +10 to any Demolitions or Tech-Use Tests when attempting to breach fortifications or sabotage a structure.
+
+_Source: BC Hand of Corruption, p. 127_
+
+## Description
+
+Colonel Hollum’s loyal second-in-command, Malcovic is a former Imperial Guard sapper and mercenary who found his way to incarceration on Saint Annard’s Penance through a series of strange and unfortunate events. Malkovic first appears in Chapter II, but also plays a part in Chapter III.
+
+_Source: BC Hand of Corruption, p. 127–128_

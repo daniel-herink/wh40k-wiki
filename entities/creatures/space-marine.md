@@ -49,7 +49,7 @@ _Strength includes the bonus from the Space Marine’s Power Armour._
 
 ### Special rules
 
-**Astartes Enhancements:** Space Marines have all the organs and enhancements of Chaos Space Marines found on page 49.
+**Astartes Enhancements:** Space Marines have all the organs and enhancements of [Chaos Space Marines](../creatures/chaos-space-marine.md) found on page 49.
 
 _Source: BC Core Rulebook, p. 368_
 

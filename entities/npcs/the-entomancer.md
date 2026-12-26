@@ -1,0 +1,63 @@
+---
+title: "The Entomancer"
+slug: the-entomancer
+type: npc
+created: 2026-12-25
+updated: 2026-12-25
+lines: [bc]
+tags: [npc, heretics-and-cultists, line-bc]
+sources:
+  - "bc/bc-tome-of-decay p92"
+---
+
+# The Entomancer
+
+**Group:** [Heretics and cultists](../creature-categories/heretics-and-cultists.md)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 48 | 52 | 47 | 56 (7) | 27 | 62 | 59 | 28 | 22 |
+
+**Infamy:** 25
+
+**Movement:** 2/4/6/12
+
+**Wounds:** 29
+
+**Armour:** Implants (5 All)
+
+**Total TB:** 7
+
+**Skills:** Awareness (Per), Command (Fel), Common Lore (Int) (Adeptus Mechanicus, Tech) +20, Common Lore (Screaming Vortex), Deceive (Fel), Forbidden Lore (Int) (Adeptus Mechanicus, Mutants) +20, Forbidden Lore (Int) (Daemonology, The Warp, Xenos), Inquiry (Fel) +10, Interrogation (WP) +20, Linguistics (Int), Logic (Int) +20, Medicae (Int) +20, Operate (Surface) (Ag), Parry (WS) +10, Scholastic Lore (Int) (Beasts, Legend, Pyurultide Life Forms) +20, Scholastic Lore (Int) (Chymistry, Occult), Scrutiny (Per), Security (Int) +10, Survival (Per) +10, Tech-Use (Int) +20, Trade (Explorator) +20
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Baleful Dirge](../talents/baleful-dirge.md), [Cold Hearted](../talents/cold-hearted.md), [Die Hard](../talents/die-hard.md), [Disturbing Voice](../talents/disturbing-voice.md), [Ferric Summons](../talents/ferric-summons.md), [Independent Targeting](../talents/independent-targeting.md), [Iron Jaw](../talents/iron-jaw.md), [Jaded](../talents/jaded.md), [Luminen Blast](../talents/luminen-blast.md), [Luminen Shock](../talents/luminen-shock.md), [Master Chirurgeon](../talents/master-chirurgeon.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (Utility, Weapon), [Prosanguine](../talents/prosanguine.md), [Technical Knock](../talents/technical-knock.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Ballistic), [Weapon Tech](../talents/weapon-tech.md), [Weapon Training](../talents/weapon-training.md) (Bolt, Las, Plasma, Primary, Power, Shock)
+
+**Traits:** [Mechanicus Implants](../traits/mechanicus-implants.md), Master of the Machine Hive, [Unnatural Toughness](../traits/unnatural-characteristic.md) (2)
+
+**Gear:** Ballistic Mechadendrite (Bolt), Bionic Respiratory System, Black Blood, Blade Tines, Good Quality Cybernetic Eyes, Ferric Lure Implants, Luminen Capacitor, Manipulator Mechadendrite, Medicae Mechadendrite, Optical Mechadendrite, Utility Mechandendrite
+
+**Threat Rating:** Master
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| Ballistic Mechandendrite (Bolt) | Pistol | 15m | S/2/– | 1d10+4 X | 4 | 4 | Full | Tearing |
+| [Plasma Pistol](../weapons/plasma-pistol.md) | Pistol | 40m | S/2/– | 1d10+7 E | 8 | 10 | 3 Full | Maximal, Overheats |
+| Venomous Power Axe | Melee | — | — | 1d10+11 E | 6 | — | — | Power Field, Unbalanced, Toxic [7] |
+
+### Special rules
+
+**Master of the Machine Hive:** As a Full Action, the Entomancer can fall forth swarms of seething technosites that drain the energy from machines and corrode all technology. For the next 1d5 Rounds, the Ranged weapons of each enemy within 49 metres Jam on Ballistic Skill Test result that contains a 7 (in addition to the usual values for which they would Jam). Weapons that Jam this way become corroded, and cannot be used until repaired with a Hard (–20) Tech-Use Test that requires 1d5 Rounds to complete.
+
+_Source: BC Tome of Decay, p. 92_
+
+## Description
+
+Devran Saar has ever been obsessed with life in all its forms. From microbiological organisms and bacteria to massive reptilian and mammalian herd creatures and everything between them. His fascination with life, coupled with his Adeptus Mechanicus background, swiftly led to his ascension to Magos Biologis and his appointment within the Explorator Fleets. It was this selfsame fascination that has led to his current predicament.
+
+Trapped on an alien world, cut off from the Imperium, and surrounded on all sides by disease-ridden warmongers and undying soldiers fixated with poisoning the world, his mind snapped and his fascination became obsession. Now consumed with studying the countless denizens of the Living Seas, he conducts a campaign of subjugation against the nearby Pox Tribes, forcing them into acquiring species for him to study and transforming them into unthinking automata when they fail.
+
+Long past the point of sanity or redemption, the Entomancer now resembles an upright insect himself. His once precious Mechanicus Implants have distorted into prehensile sensory organs, twitching mandibles, multifaceted lenses, and grotesque wings. His movements, once deliberate and focused, have become the nervous, blinking tics of a hunting insect. Still his mind strives to complete his work and every day leads to a new catalogue entry in his everexpanding library, even as what remains of his humanity slips away into an inevitable series of impulses and nervous tics.
+
+_Source: BC Tome of Decay, p. 92_

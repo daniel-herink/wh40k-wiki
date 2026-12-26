@@ -1,5 +1,5 @@
 {
- "_comment": "Entries of all books but The Koronus Bestiary (data/creatures.json), read by scripts/build_creature_pages.py. Entries with the same title share a page. start = section heading, profile = heading of the profile, stop = heading that ends the entry where the next entry does not, shared = the section holds several profiles, bonus = raised numbers by measured position. maxims = one-line sayings at the foot of pages, which belong to no entry and are left out. moves = [book, page, paragraph, paragraph it continues]: sentence ends the layout put into another section. profile null = the creature has no characteristics of its own. also = [page, heading]: a section about it printed elsewhere in the book. stages = [[name, heading of the profile], ...]: several profiles of one creature; common = heading for what is printed once for all of them. rating = Threat Rating of an entry without a profile. chars, infamy = characteristics measured by position or read from the page, for books whose text layer damages the row. until = paragraph that ends the entry. skip = headings of boxes about something else.",
+ "_comment": "Entries of all books but The Koronus Bestiary (data/creatures.json), read by scripts/build_creature_pages.py. Entries with the same title share a page. start = section heading, profile = heading of the profile, stop = heading that ends the entry where the next entry does not, shared = the section holds several profiles, bonus = raised numbers by measured position. maxims = one-line sayings at the foot of pages, which belong to no entry and are left out. moves = [book, page, paragraph, paragraph it continues]: sentence ends the layout put into another section. profile null = the creature has no characteristics of its own. also = [page, heading]: a section about it printed elsewhere in the book. stages = [[name, heading of the profile], ...]: several profiles of one creature; common = heading for what is printed once for all of them. rating = Threat Rating of an entry without a profile. chars, infamy = characteristics measured by position or read from the page, for books whose text layer damages the row. until = paragraph that ends the entry. skip = headings of boxes about something else. no_skills = the book gives none. from = paragraph where the entry's own text starts. split = rules and fields run together in the description get a paragraph each.",
  "open_questions": [],
  "creatures": [
   {
@@ -4538,6 +4538,5228 @@
      "(+3), Unnatural Toughness"
     ]
    ]
+  },
+  {
+   "title": "Termagant",
+   "book": "bc-binding-contacts",
+   "page": 17,
+   "start": "TERMAGANT",
+   "profile": "Termagant",
+   "tier": "Troop",
+   "chars": [
+    "30",
+    "33",
+    "32",
+    "30",
+    "40",
+    "10",
+    "40",
+    "30",
+    "01"
+   ],
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Tyranid Warrior",
+   "book": "bc-binding-contacts",
+   "page": 18,
+   "start": "TYRANID WARRIOR",
+   "profile": "Tyranid Warrior",
+   "tier": "Elite",
+   "chars": [
+    "55",
+    "30",
+    "60",
+    "50",
+    "44",
+    "20",
+    "35",
+    "50",
+    "01"
+   ],
+   "bonus": {
+    "S": 11
+   },
+   "stop": "Weapon Skill",
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Carrion Hunter",
+   "book": "bc-broken-chains-high-res",
+   "page": 29,
+   "start": "Carrion Hunters",
+   "profile": "Carrion Hunter",
+   "chars": [
+    "35",
+    "10",
+    "35",
+    "40",
+    "30",
+    "20",
+    "30",
+    "20",
+    "15"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Interrogator Crane",
+   "book": "bc-broken-chains-high-res",
+   "page": 29,
+   "start": "Interrogator Crane",
+   "profile": "Interrogator Crane",
+   "chars": [
+    "50",
+    "50",
+    "45",
+    "45",
+    "40",
+    "40",
+    "40",
+    "50",
+    "40"
+   ],
+   "infamy": "10",
+   "group": "Inquisition",
+   "kind": "npc"
+  },
+  {
+   "title": "Inquisitorial Alpha Acolyte",
+   "book": "bc-broken-chains-high-res",
+   "page": 30,
+   "start": "Inquisitorial Alpha Acolyte",
+   "profile": "Inquisitorial Alpha Acolyte",
+   "chars": [
+    "40",
+    "40",
+    "35",
+    "35",
+    "35",
+    "30",
+    "40",
+    "40",
+    "30"
+   ],
+   "group": "Inquisition",
+   "kind": "creature"
+  },
+  {
+   "title": "Karnak Zul",
+   "book": "bc-broken-chains-high-res",
+   "page": 30,
+   "start": "Karnak Zul",
+   "profile": "Karnak Zul",
+   "chars": [
+    "25",
+    "25",
+    "20",
+    "20",
+    "30",
+    "40",
+    "40",
+    "50",
+    "45"
+   ],
+   "infamy": "25",
+   "stop": "GM Guidance: Adding More NPCs",
+   "group": "Chaos Space Marines",
+   "kind": "npc"
+  },
+  {
+   "title": "Murder Servitor",
+   "book": "bc-broken-chains-high-res",
+   "page": 31,
+   "start": "Murder Servitors",
+   "profile": "Murder Servitor",
+   "chars": [
+    "45",
+    "–",
+    "50",
+    "40",
+    "30",
+    "10",
+    "30",
+    "20",
+    "–"
+   ],
+   "stop": "CLAIM YOUR DESTINY WITH THE POWER OF THE DARK GODS!",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Beylix Ireshor",
+   "book": "bc-game-master-s-kit",
+   "page": 24,
+   "start": "Beylix ireshor (elite)",
+   "profile": "Beylix ireshor",
+   "chars": [
+    "50",
+    "45",
+    "40",
+    "40",
+    "60",
+    "40",
+    "40",
+    "50",
+    "33"
+   ],
+   "bonus": {
+    "Ag": 9
+   },
+   "infamy": "20",
+   "group": "Dark Eldar",
+   "kind": "npc",
+   "tier": "Elite"
+  },
+  {
+   "title": "Vycraft",
+   "book": "bc-game-master-s-kit",
+   "page": 24,
+   "start": "vycraft (Master)",
+   "profile": "vycraft",
+   "tier": "Master",
+   "chars": [
+    "45",
+    "40",
+    "35",
+    "40",
+    "38",
+    "45",
+    "48",
+    "43",
+    "47"
+   ],
+   "bonus": {
+    "T": 5
+   },
+   "infamy": "30",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Cyrion Taal",
+   "book": "bc-game-master-s-kit",
+   "page": 24,
+   "start": "seiyr’s Agent: CyriOn tAAl",
+   "profile": "Cyrion Taal",
+   "chars": [
+    "42",
+    "35",
+    "35",
+    "32",
+    "36",
+    "34",
+    "35",
+    "50",
+    "36"
+   ],
+   "infamy": "21",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "tier": "Elite"
+  },
+  {
+   "title": "Krayth",
+   "book": "bc-game-master-s-kit",
+   "page": 25,
+   "start": "Krayth (elite)",
+   "profile": "Krayth",
+   "chars": [
+    "47",
+    "45",
+    "50",
+    "40",
+    "40",
+    "36",
+    "39",
+    "40",
+    "29"
+   ],
+   "bonus": {
+    "S": 9,
+    "T": 8
+   },
+   "infamy": "20",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "tier": "Elite",
+   "edit": [
+    [
+     "Blast [4]) Gifts of the Gods",
+     "Blast [4]). Gifts of the Gods"
+    ]
+   ]
+  },
+  {
+   "title": "Loven Valstor",
+   "book": "bc-game-master-s-kit",
+   "page": 25,
+   "start": "seiyr’s Agent: lOven vAlstOr",
+   "profile": "valstor",
+   "chars": [
+    "41",
+    "42",
+    "37",
+    "41",
+    "38",
+    "40",
+    "43",
+    "45",
+    "20"
+   ],
+   "bonus": {
+    "S": 7,
+    "T": 8
+   },
+   "infamy": "24",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "tier": "Elite"
+  },
+  {
+   "title": "Rubis",
+   "book": "bc-game-master-s-kit",
+   "page": 25,
+   "start": "seiyr’s Agent: rubis",
+   "profile": "Rubis",
+   "chars": [
+    "35",
+    "37",
+    "31",
+    "50",
+    "28",
+    "49",
+    "35",
+    "39",
+    "32"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "tier": "Elite",
+   "infamy": "29"
+  },
+  {
+   "title": "Levincender",
+   "book": "bc-game-master-s-kit",
+   "page": 26,
+   "start": "levinCender",
+   "profile": "levincender",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "35",
+    "35",
+    "42",
+    "33",
+    "24",
+    "30",
+    "40",
+    "28"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Alchimera",
+   "book": "bc-game-master-s-kit",
+   "page": 26,
+   "start": "AlChimerA",
+   "profile": "alchimera",
+   "chars": [
+    "50",
+    "11",
+    "45",
+    "56",
+    "30",
+    "08",
+    "40",
+    "40",
+    "06"
+   ],
+   "stop": "Heretical Campaigns",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "tier": "Elite"
+  },
+  {
+   "title": "Lord Balthazar Oglanov",
+   "book": "bc-hand-of-corruption",
+   "page": 122,
+   "start": "Balthazar Oglanov Profile (Master)",
+   "profile": "Balthazar Oglanov",
+   "tier": "Master",
+   "chars": [
+    "48",
+    "44",
+    "40",
+    "35",
+    "50",
+    "30",
+    "36",
+    "30",
+    "60"
+   ],
+   "infamy": "31",
+   "group": "Outlaws and renegades",
+   "kind": "npc",
+   "also": [
+    [
+     65,
+     "Lord Balthazar Oglanov"
+    ]
+   ]
+  },
+  {
+   "title": "Canoness Leona Rak",
+   "book": "bc-hand-of-corruption",
+   "page": 122,
+   "start": "Canoness Leona Rak",
+   "profile": "Canoness Leona Rak",
+   "tier": "Master",
+   "chars": [
+    "40",
+    "40",
+    "30",
+    "30",
+    "41",
+    "52",
+    "45",
+    "50",
+    "45"
+   ],
+   "stop": "Infamy, Fate Points, and Non-Heretics",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Cardinal Morgan Falconer",
+   "book": "bc-hand-of-corruption",
+   "page": 123,
+   "start": "Cardinal Morgan Falconer",
+   "profile": "Cardinal Morgan Falconer",
+   "tier": "Master",
+   "chars": [
+    "35",
+    "45",
+    "35",
+    "53",
+    "31",
+    "42",
+    "37",
+    "58",
+    "45"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Corbin Worldsbane",
+   "book": "bc-hand-of-corruption",
+   "page": 123,
+   "start": "Corbin Worldsbane",
+   "profile": "Corbin Worldsbane",
+   "tier": "Elite",
+   "chars": [
+    "42",
+    "48",
+    "40",
+    "45",
+    "33",
+    "41",
+    "45",
+    "40",
+    "47"
+   ],
+   "infamy": "15",
+   "group": "Chaos Space Marines",
+   "kind": "npc"
+  },
+  {
+   "title": "Dannard Klee",
+   "book": "bc-hand-of-corruption",
+   "page": 124,
+   "start": "Dannard Klee",
+   "profile": "Dannard Klee",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "40",
+    "38",
+    "45",
+    "40",
+    "48",
+    "50",
+    "38",
+    "45"
+   ],
+   "infamy": "10",
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "El’Leth",
+   "book": "bc-hand-of-corruption",
+   "page": 124,
+   "start": "El’Leth",
+   "profile": "El’Leth",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "08",
+    "40",
+    "45",
+    "50",
+    "35",
+    "44",
+    "50",
+    "55"
+   ],
+   "group": "Dark Eldar",
+   "kind": "npc"
+  },
+  {
+   "title": "General Helena Tarsian",
+   "book": "bc-hand-of-corruption",
+   "page": 124,
+   "start": "General Helena Tarsian",
+   "profile": "General Helena Tarsian",
+   "tier": "Master",
+   "chars": [
+    "35",
+    "42",
+    "38",
+    "37",
+    "35",
+    "50",
+    "47",
+    "40",
+    "50"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Jake Stovner",
+   "book": "bc-hand-of-corruption",
+   "page": 125,
+   "start": "Jake Stovner",
+   "profile": "Jake Stovner",
+   "tier": "Troop",
+   "chars": [
+    "40",
+    "35",
+    "36",
+    "38",
+    "41",
+    "30",
+    "45",
+    "40",
+    "33"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Jarvis Helliman",
+   "book": "bc-hand-of-corruption",
+   "page": 125,
+   "start": "Jarvis Helliman",
+   "profile": "Jarvis Helliman",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "28",
+    "53",
+    "50",
+    "41",
+    "35",
+    "35",
+    "45",
+    "48"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Kahli Corus",
+   "book": "bc-hand-of-corruption",
+   "page": 125,
+   "start": "Kahli Corus",
+   "profile": "Kahli Corus",
+   "tier": "Troop",
+   "chars": [
+    "40",
+    "35",
+    "40",
+    "41",
+    "40",
+    "32",
+    "35",
+    "40",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Mao Fredericks",
+   "book": "bc-hand-of-corruption",
+   "page": 126,
+   "start": "Mao Fredericks Profile (Troop)",
+   "profile": "Mao Fredericks",
+   "tier": "Troop",
+   "chars": [
+    "16",
+    "15",
+    "20",
+    "24",
+    "25",
+    "41",
+    "43",
+    "34",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Nadine Hollum",
+   "book": "bc-hand-of-corruption",
+   "page": 126,
+   "start": "Nadine Hollum",
+   "profile": "Nadine Hollum",
+   "tier": "Master",
+   "chars": [
+    "45",
+    "53",
+    "44",
+    "40",
+    "45",
+    "41",
+    "46",
+    "40",
+    "45"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Philani Barrett",
+   "book": "bc-hand-of-corruption",
+   "page": 126,
+   "start": "Philani Barrett",
+   "profile": "Philani Barrett",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "40",
+    "35",
+    "34",
+    "30",
+    "38",
+    "41",
+    "28",
+    "37"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Ramla Yang",
+   "book": "bc-hand-of-corruption",
+   "page": 127,
+   "start": "Ramla Yang",
+   "profile": "Ramla Yang",
+   "tier": "Elite",
+   "chars": [
+    "50",
+    "38",
+    "50",
+    "50",
+    "40",
+    "35",
+    "45",
+    "50",
+    "30"
+   ],
+   "infamy": "14",
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "Sister Bahli",
+   "book": "bc-hand-of-corruption",
+   "page": 127,
+   "start": "Sister Bahli",
+   "profile": "Sister Bahli",
+   "tier": "Troop",
+   "chars": [
+    "25",
+    "15",
+    "30",
+    "28",
+    "35",
+    "35",
+    "35",
+    "45",
+    "48"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Twanleigh Kohler",
+   "book": "bc-hand-of-corruption",
+   "page": 127,
+   "start": "Twanleigh Kohler",
+   "profile": "Twanleigh Kohler",
+   "tier": "Troop",
+   "chars": [
+    "24",
+    "29",
+    "30",
+    "35",
+    "35",
+    "41",
+    "28",
+    "29",
+    "40"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Yuriy Malkovic",
+   "book": "bc-hand-of-corruption",
+   "page": 127,
+   "start": "Yuriy Malkovic",
+   "profile": "Yuriy Malkovic",
+   "tier": "Elite",
+   "chars": [
+    "41",
+    "43",
+    "45",
+    "50",
+    "35",
+    "29",
+    "50",
+    "34",
+    "40"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Warden Phineas Morn",
+   "book": "bc-hand-of-corruption",
+   "page": 128,
+   "start": "Warden Phineas Morn",
+   "profile": "Warden Phineas Morn",
+   "tier": "Master",
+   "chars": [
+    "55",
+    "55",
+    "40",
+    "50",
+    "35",
+    "40",
+    "50",
+    "40",
+    "40"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Zenobia Pike",
+   "book": "bc-hand-of-corruption",
+   "page": 128,
+   "start": "Zenobia Pike",
+   "profile": "Zenobia Pike",
+   "tier": "Master",
+   "chars": [
+    "45",
+    "50",
+    "43",
+    "43",
+    "40",
+    "35",
+    "55",
+    "35",
+    "40"
+   ],
+   "stop": "Minor Adversaries",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Arbitrator",
+   "book": "bc-hand-of-corruption",
+   "page": 129,
+   "start": "Arbitrator",
+   "profile": "Arbitrator",
+   "tier": "Troop",
+   "chars": [
+    "40",
+    "40",
+    "40",
+    "40",
+    "40",
+    "35",
+    "35",
+    "30",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Senior Arbitrator",
+   "book": "bc-hand-of-corruption",
+   "page": 129,
+   "start": "Arbitrator, Senior",
+   "profile": "Senior Arbitrator",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "45",
+    "40",
+    "40",
+    "40",
+    "38",
+    "40",
+    "35",
+    "35"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "edit": [
+    [
+     "Shocking or Low Setting—1d10+5 E; Pen 2; Shocking",
+     "Shocking) or Power Maul on Low Setting (1d10+5 E; Pen 2; Shocking"
+    ],
+    [
+     "High Setting—1d10+9 E",
+     "1d10+9 E"
+    ]
+   ]
+  },
+  {
+   "title": "Senior Commander Arbitrator",
+   "book": "bc-hand-of-corruption",
+   "page": 130,
+   "start": "Arbitrator, Senior Commander",
+   "profile": "Senior Commander Arbitrator",
+   "tier": "Master",
+   "chars": [
+    "48",
+    "48",
+    "40",
+    "40",
+    "40",
+    "40",
+    "55",
+    "35",
+    "40"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Cyber-Mastiff",
+   "book": "bc-hand-of-corruption",
+   "page": 130,
+   "start": "Cyber-Mastiff",
+   "profile": "Cyber-Mastiff",
+   "tier": "Troop",
+   "chars": [
+    "45",
+    "–",
+    "40",
+    "30",
+    "40",
+    "15",
+    "50",
+    "25",
+    "–"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Defender of the Sybaritic Host",
+   "book": "bc-hand-of-corruption",
+   "page": 130,
+   "start": "Defender of the Sybaritic Host",
+   "profile": "Defender of the Sybaritic Host",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "40",
+    "35",
+    "31",
+    "32",
+    "27",
+    "36",
+    "28",
+    "30"
+   ],
+   "group": "Chaos Space Marines",
+   "kind": "creature"
+  },
+  {
+   "title": "Imperial Guardsman",
+   "book": "bc-hand-of-corruption",
+   "page": 131,
+   "start": "Imperial Guardsman",
+   "profile": "Imperial Guardsman",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "35",
+    "35",
+    "35",
+    "35",
+    "28",
+    "31",
+    "25",
+    "25"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Manufactoria Skitarii",
+   "book": "bc-hand-of-corruption",
+   "page": 131,
+   "start": "Manufactoria Skitarii",
+   "profile": "Manufactoria Skitarii",
+   "tier": "Troop",
+   "chars": [
+    "40",
+    "40",
+    "46",
+    "41",
+    "34",
+    "36",
+    "42",
+    "29",
+    "15"
+   ],
+   "bonus": {
+    "T": 7
+   },
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Medicae Servitor",
+   "book": "bc-hand-of-corruption",
+   "page": 132,
+   "start": "Medicae Servitor",
+   "profile": "Medicae Servitor",
+   "tier": "Elite",
+   "chars": [
+    "30",
+    "–",
+    "50",
+    "40",
+    "20",
+    "15",
+    "35",
+    "15",
+    "05"
+   ],
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Prisoner",
+   "book": "bc-hand-of-corruption",
+   "page": 132,
+   "start": "Prisoner",
+   "profile": "Prisoner",
+   "tier": "Troop",
+   "chars": [
+    "30",
+    "21",
+    "30",
+    "30",
+    "26",
+    "24",
+    "25",
+    "20",
+    "20"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Sister of the Order of Serenity",
+   "book": "bc-hand-of-corruption",
+   "page": 133,
+   "start": "Sister of the Order of Serenity",
+   "profile": "Sister of the Order of Serenity",
+   "tier": "Troop",
+   "chars": [
+    "40",
+    "40",
+    "35",
+    "35",
+    "42",
+    "40",
+    "40",
+    "40",
+    "34"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Sorcerer of the Sybaritic Host",
+   "book": "bc-hand-of-corruption",
+   "page": 133,
+   "start": "Sorcerer of the Sybaritic Host",
+   "profile": "Sorcerer of the Sybaritic Host",
+   "tier": "Elite",
+   "chars": [
+    "30",
+    "25",
+    "30",
+    "35",
+    "35",
+    "43",
+    "40",
+    "45",
+    "31"
+   ],
+   "group": "Chaos Space Marines",
+   "kind": "creature"
+  },
+  {
+   "title": "Tech Priest Overseer",
+   "book": "bc-hand-of-corruption",
+   "page": 133,
+   "start": "Tech-Priest Overseer",
+   "profile": "Tech Priest Overseer",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "40",
+    "42",
+    "51",
+    "26",
+    "45",
+    "36",
+    "44",
+    "19"
+   ],
+   "bonus": {
+    "T": 10,
+    "Int": 8
+   },
+   "stop": "Beasts and Creatures",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Flying Saurian",
+   "book": "bc-hand-of-corruption",
+   "page": 133,
+   "start": "Saurian, Flying",
+   "profile": "Flying Saurian",
+   "tier": "Troop",
+   "chars": [
+    "40",
+    "–",
+    "43",
+    "41",
+    "45",
+    "09",
+    "51",
+    "21",
+    "–"
+   ],
+   "bonus": {
+    "S": 7,
+    "T": 6
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Large Saurian",
+   "book": "bc-hand-of-corruption",
+   "page": 134,
+   "start": "Saurian, Large",
+   "profile": "Large Saurian",
+   "tier": "Elite",
+   "chars": [
+    "32",
+    "–",
+    "65",
+    "63",
+    "36",
+    "14",
+    "50",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 11,
+    "T": 10
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Small Saurian",
+   "book": "bc-hand-of-corruption",
+   "page": 134,
+   "start": "Saurian, Small",
+   "profile": "Small Saurian",
+   "tier": "Troop",
+   "chars": [
+    "40",
+    "–",
+    "45",
+    "53",
+    "40",
+    "16",
+    "50",
+    "34",
+    "–"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Scarlet Creeper",
+   "book": "bc-hand-of-corruption",
+   "page": 134,
+   "start": "Scarlet Creeper",
+   "profile": "Scarlet Creeper",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "–",
+    "11",
+    "12",
+    "35",
+    "08",
+    "40",
+    "15",
+    "–"
+   ],
+   "stop": "The Necrons",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Scarab",
+   "book": "bc-hand-of-corruption",
+   "page": 136,
+   "start": "Canoptek Scarab",
+   "profile": "Scarab",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "05",
+    "10",
+    "20",
+    "35",
+    "05",
+    "20",
+    "20",
+    "05"
+   ],
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "C’tan Shard of Kalugura",
+   "book": "bc-hand-of-corruption",
+   "page": 137,
+   "start": "C’tan Shard of Kalugura",
+   "profile": "C’Tan Shard",
+   "tier": "Master",
+   "chars": [
+    "60",
+    "50",
+    "70",
+    "70",
+    "40",
+    "40",
+    "45",
+    "55",
+    "12"
+   ],
+   "bonus": {
+    "S": 17,
+    "T": 17,
+    "Ag": 6
+   },
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Immortal",
+   "book": "bc-hand-of-corruption",
+   "page": 137,
+   "start": "Immortal",
+   "profile": "Immortal",
+   "tier": "Elite",
+   "chars": [
+    "30",
+    "45",
+    "55",
+    "55",
+    "35",
+    "40",
+    "30",
+    "40",
+    "15"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Lychguard",
+   "book": "bc-hand-of-corruption",
+   "page": 138,
+   "start": "Lychguard",
+   "profile": "Lychguard",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "45",
+    "55",
+    "55",
+    "35",
+    "30",
+    "40",
+    "40",
+    "15"
+   ],
+   "bonus": {
+    "S": 9,
+    "T": 9
+   },
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Osiskor the Cryptek",
+   "book": "bc-hand-of-corruption",
+   "page": 138,
+   "start": "Osiskor the Cryptek, Harbinger of Transmogrification",
+   "profile": "Osiskor",
+   "tier": "Master",
+   "chars": [
+    "45",
+    "45",
+    "45",
+    "45",
+    "40",
+    "55",
+    "50",
+    "50",
+    "30"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8,
+    "Int": 10
+   },
+   "group": "Necrons",
+   "kind": "npc"
+  },
+  {
+   "title": "Tomb Stalker",
+   "book": "bc-hand-of-corruption",
+   "page": 138,
+   "start": "Tomb Stalker",
+   "profile": "Tomb Stalker",
+   "tier": "Master",
+   "chars": [
+    "55",
+    "30",
+    "60",
+    "60",
+    "55",
+    "30",
+    "30",
+    "30",
+    "05"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 14
+   },
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Necron Warrior",
+   "book": "bc-hand-of-corruption",
+   "page": 139,
+   "start": "Warrior",
+   "profile": "Necron Warrior",
+   "tier": "Elite",
+   "chars": [
+    "30",
+    "45",
+    "45",
+    "45",
+    "25",
+    "25",
+    "30",
+    "40",
+    "15"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "stop": "Planetary Datafax: Limoges IV (Saint Annard’s Penance)",
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Bloodcaller",
+   "book": "bc-tome-of-blood",
+   "page": 47,
+   "start": "Bloodcaller",
+   "profile": "Bloodcaller",
+   "tier": "Troop",
+   "chars": [
+    "05",
+    "05",
+    "10",
+    "20",
+    "30",
+    "30",
+    "10",
+    "30",
+    "10"
+   ],
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "title": "Brass Harbinger",
+   "book": "bc-tome-of-blood",
+   "page": 47,
+   "start": "Brass Harbinger",
+   "profile": "Brass Harbinger",
+   "tier": "Elite",
+   "chars": [
+    "50",
+    "20",
+    "52",
+    "45",
+    "45",
+    "35",
+    "25",
+    "50",
+    "43"
+   ],
+   "bonus": {
+    "S": 6,
+    "Fel": 7
+   },
+   "stop": "Mounted Riders",
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "title": "Pounder Beast",
+   "book": "bc-tome-of-blood",
+   "page": 50,
+   "start": "Pounder Beast",
+   "profile": "Pounder Beast",
+   "tier": "Troop",
+   "chars": [
+    "25",
+    "–",
+    "52",
+    "50",
+    "21",
+    "21",
+    "33",
+    "29",
+    "06"
+   ],
+   "bonus": {
+    "T": 9
+   },
+   "stop": "Furian Sea-Skimmer",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Asphodel Kroot Warrior",
+   "book": "bc-tome-of-blood",
+   "page": 78,
+   "start": "Asphodel Kroot Warrior (Troop)",
+   "profile": "Asphodel Kroot Warrior",
+   "tier": "Troop",
+   "chars": [
+    "45",
+    "25",
+    "45",
+    "40",
+    "45",
+    "18",
+    "44",
+    "30",
+    "15"
+   ],
+   "bonus": {
+    "S": 6,
+    "Ag": 6,
+    "Per": 6
+   },
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Kroot Shaper",
+   "book": "bc-tome-of-blood",
+   "page": 79,
+   "start": "Kroot Shapers",
+   "profile": "Kroot Shaper",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "30",
+    "48",
+    "40",
+    "55",
+    "35",
+    "46",
+    "40",
+    "35"
+   ],
+   "bonus": {
+    "S": 6,
+    "Ag": 8,
+    "Per": 6
+   },
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Kroot Hound",
+   "book": "bc-tome-of-blood",
+   "page": 79,
+   "start": "Kroot Hounds",
+   "profile": "Kroot Hound",
+   "tier": "Troop",
+   "chars": [
+    "40",
+    "–",
+    "45",
+    "30",
+    "50",
+    "15",
+    "40",
+    "30",
+    "02"
+   ],
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Krootox",
+   "book": "bc-tome-of-blood",
+   "page": 80,
+   "start": "Krootox",
+   "profile": "Krootox",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "–",
+    "60",
+    "55",
+    "20",
+    "15",
+    "30",
+    "30",
+    "04"
+   ],
+   "bonus": {
+    "S": 18,
+    "T": 10
+   },
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Krootor",
+   "book": "bc-tome-of-blood",
+   "page": 80,
+   "start": "Krootor",
+   "profile": "Krootor",
+   "tier": "Elite",
+   "chars": [
+    "50",
+    "–",
+    "50",
+    "45",
+    "25",
+    "15",
+    "20",
+    "30",
+    "02"
+   ],
+   "bonus": {
+    "S": 7
+   },
+   "group": "Tau Empire",
+   "kind": "creature",
+   "stop": "Berin"
+  },
+  {
+   "title": "Berin Ork Boy",
+   "book": "bc-tome-of-blood",
+   "page": 82,
+   "start": "Berin Ork Boy (Troop)",
+   "profile": "Berin Ork Boy",
+   "tier": "Troop",
+   "chars": [
+    "40",
+    "15",
+    "45",
+    "45",
+    "20",
+    "20",
+    "30",
+    "25",
+    "20"
+   ],
+   "bonus": {
+    "S": 6,
+    "T": 6
+   },
+   "group": "Orks",
+   "kind": "creature",
+   "edit": [
+    [
+     "†Living Weapons inflict",
+     "† Living Weapon: Living Weapons inflict"
+    ]
+   ]
+  },
+  {
+   "title": "Mekboy",
+   "book": "bc-tome-of-blood",
+   "page": 83,
+   "start": "Mekboyz",
+   "profile": "Mekboy",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "25",
+    "45",
+    "45",
+    "20",
+    "35",
+    "30",
+    "30",
+    "30"
+   ],
+   "bonus": {
+    "S": 7,
+    "T": 7
+   },
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Weirdboy",
+   "book": "bc-tome-of-blood",
+   "page": 83,
+   "start": "Weirdboyz",
+   "profile": "Weirdboy",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "15",
+    "35",
+    "45",
+    "20",
+    "25",
+    "30",
+    "45",
+    "20"
+   ],
+   "bonus": {
+    "S": 5,
+    "T": 7
+   },
+   "stop": "The Conjunction",
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Bloodthirster",
+   "book": "bc-tome-of-blood",
+   "page": 87,
+   "start": "Bloodthirster",
+   "profile": "Bloodthirster",
+   "tier": "Master",
+   "chars": [
+    "99",
+    "40",
+    "75",
+    "65",
+    "50",
+    "48",
+    "60",
+    "75",
+    "25"
+   ],
+   "bonus": {
+    "S": 21,
+    "T": 18
+   },
+   "infamy": "50",
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "title": "Kinslayer",
+   "book": "bc-tome-of-blood",
+   "page": 88,
+   "start": "Kinslayer, Herald of Khorne",
+   "profile": "Kinslayer",
+   "tier": "Elite",
+   "chars": [
+    "55",
+    "12",
+    "45",
+    "45",
+    "42",
+    "35",
+    "35",
+    "39",
+    "17"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "title": "Goreclaw the Render",
+   "book": "bc-tome-of-blood",
+   "page": 89,
+   "start": "Goreclaw the Render",
+   "profile": "Goreclaw the Render",
+   "tier": "Master",
+   "chars": [
+    "78",
+    "59",
+    "54",
+    "61",
+    "65",
+    "49",
+    "82",
+    "60",
+    "41"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 14
+   },
+   "infamy": "83",
+   "group": "Daemons of Khorne",
+   "kind": "npc"
+  },
+  {
+   "title": "Flesh Hound of Khorne",
+   "book": "bc-tome-of-blood",
+   "page": 90,
+   "start": "Flesh Hound of Khorne",
+   "profile": "Flesh Hound of Khorne",
+   "tier": "Elite",
+   "chars": [
+    "49",
+    "–",
+    "45",
+    "40",
+    "30",
+    "15",
+    "60",
+    "40",
+    "10"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "title": "Slaughterwing",
+   "book": "bc-tome-of-blood",
+   "page": 90,
+   "start": "Slaughterwing, Fury of the Heavens",
+   "profile": "Slaughterwing",
+   "tier": "Master",
+   "chars": [
+    "79",
+    "55",
+    "62",
+    "60",
+    "88",
+    "54",
+    "58",
+    "60",
+    "47"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 11,
+    "Ag": 12
+   },
+   "infamy": "93",
+   "group": "Daemons of Khorne",
+   "kind": "npc",
+   "stop": "Furia"
+  },
+  {
+   "title": "Furia Castaway",
+   "book": "bc-tome-of-blood",
+   "page": 93,
+   "start": "The Castaways",
+   "profile": "Furia Castaway",
+   "tier": "Troop",
+   "chars": [
+    "38",
+    "25",
+    "32",
+    "31",
+    "33",
+    "33",
+    "38",
+    "32",
+    "31"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Leviathan",
+   "book": "bc-tome-of-blood",
+   "page": 93,
+   "start": "Leviathans",
+   "profile": "Leviathan",
+   "tier": "Master",
+   "chars": [
+    "40",
+    "–",
+    "64",
+    "72",
+    "52",
+    "51",
+    "56",
+    "38",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 13
+   },
+   "infamy": "45",
+   "stop": "Kurse",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "The Vexed",
+   "book": "bc-tome-of-blood",
+   "page": 99,
+   "start": "The Vexed",
+   "profile": "The Vexed",
+   "tier": "Troop",
+   "chars": [
+    "22",
+    "18",
+    "36",
+    "34",
+    "38",
+    "20",
+    "32",
+    "21",
+    "15"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Pit Brute",
+   "book": "bc-tome-of-blood",
+   "page": 99,
+   "start": "Pit Brutes",
+   "profile": "Pit Brute",
+   "tier": "Troop",
+   "chars": [
+    "42",
+    "22",
+    "45",
+    "49",
+    "32",
+    "22",
+    "29",
+    "18",
+    "05"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Kursian Warp Hound",
+   "book": "bc-tome-of-blood",
+   "page": 100,
+   "start": "Kursian Warp Hounds",
+   "profile": "Kursian Warp Hound",
+   "tier": "Troop",
+   "chars": [
+    "38",
+    "–",
+    "56",
+    "42",
+    "37",
+    "26",
+    "46",
+    "38",
+    "10"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 8
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Mutilator",
+   "book": "bc-tome-of-blood",
+   "page": 100,
+   "start": "Mutilators",
+   "profile": "Mutilator",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "35",
+    "50",
+    "55",
+    "38",
+    "35",
+    "38",
+    "36",
+    "05"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 12
+   },
+   "infamy": "10",
+   "stop": "Messia",
+   "group": "Chaos Space Marines",
+   "kind": "creature"
+  },
+  {
+   "title": "Dayside Mutant",
+   "book": "bc-tome-of-blood",
+   "page": 104,
+   "start": "Dayside Mutant",
+   "profile": "Dayside Mutant",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "23",
+    "31",
+    "32",
+    "28",
+    "25",
+    "30",
+    "15",
+    "15"
+   ],
+   "bonus": {
+    "S": 6,
+    "T": 6,
+    "Ag": 5
+   },
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Nightside Mutant",
+   "book": "bc-tome-of-blood",
+   "page": 105,
+   "start": "Nightside Mutant",
+   "profile": "Nightside Mutant",
+   "tier": "Troop",
+   "chars": [
+    "25",
+    "15",
+    "45",
+    "47",
+    "12",
+    "15",
+    "20",
+    "15",
+    "15"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 9
+   },
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Drill Nomad",
+   "book": "bc-tome-of-blood",
+   "page": 105,
+   "start": "Drill Nomad",
+   "profile": "Drill Nomad",
+   "tier": "Troop",
+   "chars": [
+    "23",
+    "21",
+    "28",
+    "30",
+    "30",
+    "20",
+    "32",
+    "29",
+    "30"
+   ],
+   "stop": "Xurunt",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Xur Warrior",
+   "book": "bc-tome-of-blood",
+   "page": 107,
+   "start": "Xur Warrior",
+   "profile": "Xur Warrior",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "25",
+    "40",
+    "35",
+    "35",
+    "21",
+    "30",
+    "20",
+    "25"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Xurunsh",
+   "book": "bc-tome-of-blood",
+   "page": 108,
+   "start": "Xurunsh",
+   "profile": "Xurunsh",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "12",
+    "45",
+    "45",
+    "25",
+    "15",
+    "20",
+    "15",
+    "10"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 6
+   },
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Xur Sorcerer",
+   "book": "bc-tome-of-blood",
+   "page": 109,
+   "start": "Xur Sorcerer",
+   "profile": "Xur Sorcerer",
+   "tier": "Elite",
+   "chars": [
+    "30",
+    "25",
+    "30",
+    "30",
+    "35",
+    "30",
+    "35",
+    "30",
+    "35"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Onir",
+   "book": "bc-tome-of-blood",
+   "page": 110,
+   "start": "Onir",
+   "profile": "Onir",
+   "tier": "Elite",
+   "chars": [
+    "50",
+    "–",
+    "60",
+    "60",
+    "23",
+    "15",
+    "21",
+    "15",
+    "07"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Svartling Warrior",
+   "book": "bc-tome-of-blood",
+   "page": 110,
+   "start": "Svartling Warrior",
+   "profile": "Svartling Warrior",
+   "tier": "Troop",
+   "chars": [
+    "25",
+    "35",
+    "20",
+    "25",
+    "30",
+    "25",
+    "35",
+    "35",
+    "30"
+   ],
+   "stop": "The War Moons of Talax",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Battle Clansman of Talax",
+   "book": "bc-tome-of-blood",
+   "page": 114,
+   "start": "The Battle Clans",
+   "profile": "Battle Clansman of Talax",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "28",
+    "37",
+    "38",
+    "36",
+    "29",
+    "32",
+    "31",
+    "25"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Talax Reaver",
+   "book": "bc-tome-of-blood",
+   "page": 115,
+   "start": "Talax Reaver (Elite)",
+   "profile": "Talax Reaver",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "38",
+    "37",
+    "38",
+    "36",
+    "29",
+    "32",
+    "31",
+    "21"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Shaman-Smith",
+   "book": "bc-tome-of-blood",
+   "page": 115,
+   "start": "Shaman-Smith (Elite)",
+   "profile": "Shaman-Smith",
+   "tier": "Elite",
+   "chars": [
+    "30",
+    "28",
+    "32",
+    "33",
+    "36",
+    "39",
+    "42",
+    "31",
+    "25"
+   ],
+   "stop": "Daemon Engines",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Defiler",
+   "book": "bc-tome-of-blood",
+   "page": 117,
+   "start": "Defiler",
+   "profile": "Defiler",
+   "tier": "Master",
+   "chars": [
+    "38",
+    "28",
+    "65",
+    "65",
+    "32",
+    "15",
+    "34",
+    "38",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "title": "Blood Slaughterer",
+   "book": "bc-tome-of-blood",
+   "page": 117,
+   "start": "Blood Slaughterer",
+   "profile": "Blood Slaughterer",
+   "tier": "Master",
+   "chars": [
+    "45",
+    "28",
+    "64",
+    "68",
+    "49",
+    "29",
+    "37",
+    "32",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "group": "Daemons of Khorne",
+   "kind": "creature",
+   "edit": [
+    [
+     "Snare [4]†). †At the start",
+     "Snare [4]). † Impaler: At the start"
+    ]
+   ]
+  },
+  {
+   "title": "Brass Scorpion",
+   "book": "bc-tome-of-blood",
+   "page": 118,
+   "start": "Brass Scorpion",
+   "profile": "Brass Scorpion",
+   "tier": "Master",
+   "chars": [
+    "49",
+    "32",
+    "80",
+    "80",
+    "39",
+    "37",
+    "37",
+    "38",
+    "–"
+   ],
+   "bonus": {
+    "S": 17,
+    "T": 15
+   },
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "title": "Doom Blaster",
+   "book": "bc-tome-of-blood",
+   "page": 119,
+   "start": "Doom Blaster",
+   "profile": "Doom Blaster",
+   "tier": "Master",
+   "chars": [
+    "26",
+    "38",
+    "45",
+    "64",
+    "40",
+    "32",
+    "40",
+    "48",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 14
+   },
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "title": "Skull Reaper",
+   "book": "bc-tome-of-blood",
+   "page": 119,
+   "start": "Skull Reaper",
+   "profile": "Skull Reaper",
+   "tier": "Master",
+   "chars": [
+    "52",
+    "38",
+    "94",
+    "97",
+    "52",
+    "47",
+    "38",
+    "53",
+    "–"
+   ],
+   "bonus": {
+    "S": 18,
+    "T": 18
+   },
+   "infamy": "43",
+   "stop": "Chapter IV: Red Dawn Rising",
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "title": "Caleb Jorgstern",
+   "book": "bc-tome-of-blood",
+   "page": 141,
+   "start": "Drill-Baron Caleb Jorgstern",
+   "profile": "Caleb Jorgstern",
+   "tier": "Master",
+   "chars": [
+    "55",
+    "45",
+    "55",
+    "45",
+    "48",
+    "43",
+    "42",
+    "56",
+    "40"
+   ],
+   "infamy": "40",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "stop": "Drill-Baron Chæmus Vassid",
+   "also": [
+    [
+     129,
+     "Jorgstern Clan"
+    ],
+    [
+     130,
+     "Interacting with Caleb Jorgstern"
+    ]
+   ]
+  },
+  {
+   "title": "Chæmus Vassid",
+   "book": "bc-tome-of-blood",
+   "page": 142,
+   "start": "Drill-Baron Chæmus Vassid",
+   "profile": "Chæmus Vassid",
+   "tier": "Master",
+   "chars": [
+    "50",
+    "50",
+    "42",
+    "42",
+    "30",
+    "35",
+    "43",
+    "36",
+    "35"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "infamy": "38",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "also": [
+    [
+     131,
+     "Ore Corps 358"
+    ],
+    [
+     131,
+     "Interacting with the Machine Lord"
+    ]
+   ]
+  },
+  {
+   "title": "Rahim Scotia",
+   "book": "bc-tome-of-blood",
+   "page": 142,
+   "start": "Drill-Baron Rahim Scotia",
+   "profile": "Rahim Scotia",
+   "chars": [
+    "55",
+    "55",
+    "55",
+    "41",
+    "50",
+    "40",
+    "40",
+    "52",
+    "45"
+   ],
+   "bonus": {
+    "Ag": 8
+   },
+   "infamy": "40",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "also": [
+    [
+     132,
+     "The Scornful Host"
+    ],
+    [
+     133,
+     "Interacting with Rahim Scotia"
+    ]
+   ]
+  },
+  {
+   "title": "The Axe-Bearer",
+   "book": "bc-tome-of-blood",
+   "page": 142,
+   "start": "The Axe-Bearer",
+   "profile": "The Axe-Bearer",
+   "tier": "Elite",
+   "chars": [
+    "58",
+    "21",
+    "52",
+    "47",
+    "38",
+    "21",
+    "29",
+    "38",
+    "15"
+   ],
+   "bonus": {
+    "S": 9,
+    "T": 10
+   },
+   "stop": "Dayside Mutant of Messia",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Lamprey-Rats Swarm",
+   "book": "bc-tome-of-blood",
+   "page": 143,
+   "start": "Lamprey-Rats Swarm (Troop)",
+   "profile": "Lamprey-Rats Swarm",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "–",
+    "11",
+    "12",
+    "51",
+    "08",
+    "40",
+    "15",
+    "–"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "also": [
+    [
+     143,
+     "Autochthonic Life forms"
+    ]
+   ]
+  },
+  {
+   "title": "Acid-Spitting Leach",
+   "book": "bc-tome-of-blood",
+   "page": 143,
+   "start": "Acid-Spitting Leach (Troop)",
+   "profile": "Acid-Spitting Leach",
+   "tier": "Troop",
+   "chars": [
+    "40",
+    "–",
+    "45",
+    "53",
+    "20",
+    "15",
+    "30",
+    "30",
+    "–"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "also": [
+    [
+     143,
+     "Autochthonic Life forms"
+    ]
+   ]
+  },
+  {
+   "title": "Bile-Mite Swarm",
+   "book": "bc-tome-of-blood",
+   "page": 143,
+   "start": "Bile-Mites (Troop)",
+   "profile": "Bile-Mites",
+   "tier": "Troop",
+   "chars": [
+    "30",
+    "–",
+    "05",
+    "10",
+    "35",
+    "05",
+    "45",
+    "15",
+    "–"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "also": [
+    [
+     143,
+     "Autochthonic Life forms"
+    ]
+   ]
+  },
+  {
+   "title": "Ravenous Maw",
+   "book": "bc-tome-of-blood",
+   "page": 143,
+   "start": "Ravenous Maw (Troop)",
+   "profile": "Ravenous Maw",
+   "tier": "Troop",
+   "chars": [
+    "30",
+    "–",
+    "30",
+    "45",
+    "30",
+    "10",
+    "35",
+    "15",
+    "–"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "also": [
+    [
+     143,
+     "Autochthonic Life forms"
+    ]
+   ]
+  },
+  {
+   "title": "Ore Corps 358 Gun-Thrall",
+   "book": "bc-tome-of-blood",
+   "page": 143,
+   "start": "Ore Corps 358 Gun-Thrall",
+   "profile": "Gun-Thrall",
+   "tier": "Troop",
+   "chars": [
+    "30",
+    "35",
+    "55",
+    "55",
+    "30",
+    "10",
+    "35",
+    "15",
+    "–"
+   ],
+   "stop": "BLOOD FOR THE BLOOD GOD! SKULLS FOR THE SKULL THRONE!",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Pox Tribe Soldier of Pyurultide",
+   "book": "bc-tome-of-decay",
+   "page": 90,
+   "start": "Soldiers of the Pox Tribes",
+   "profile": "Pox Tribe Soldier of Pyurultide",
+   "tier": "Troop",
+   "chars": [
+    "38",
+    "31",
+    "39",
+    "48",
+    "19",
+    "29",
+    "31",
+    "38",
+    "20"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Plague Ogryn of Pyurultide",
+   "book": "bc-tome-of-decay",
+   "page": 91,
+   "start": "Plague Ogryn of Pyurultide",
+   "profile": "Plague Ogryn of Pyurultide",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "15",
+    "65",
+    "55",
+    "30",
+    "15",
+    "20",
+    "40",
+    "05"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Blight Drone",
+   "book": "bc-tome-of-decay",
+   "page": 91,
+   "start": "Blight Drone",
+   "profile": "Blight Drone",
+   "tier": "Elite",
+   "chars": [
+    "25",
+    "34",
+    "34",
+    "61",
+    "52",
+    "16",
+    "43",
+    "52",
+    "07"
+   ],
+   "bonus": {
+    "T": 16
+   },
+   "group": "Daemons of Nurgle",
+   "kind": "creature"
+  },
+  {
+   "title": "The Entomancer",
+   "book": "bc-tome-of-decay",
+   "page": 92,
+   "start": "The Entomancer",
+   "profile": "The Entomancer",
+   "tier": "Master",
+   "chars": [
+    "48",
+    "52",
+    "47",
+    "56",
+    "27",
+    "62",
+    "59",
+    "28",
+    "22"
+   ],
+   "bonus": {
+    "T": 7
+   },
+   "infamy": "25",
+   "stop": "GUELPH",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Obliterator",
+   "book": "bc-tome-of-decay",
+   "page": 93,
+   "start": "The Brotherhood of Warpsmiths",
+   "profile": "Obliterator",
+   "tier": "Elite",
+   "chars": [
+    "38",
+    "54",
+    "50",
+    "55",
+    "23",
+    "36",
+    "39",
+    "48",
+    "10"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 12
+   },
+   "infamy": "14",
+   "stop": "The War of Ideals and the Trials at Gnosi",
+   "group": "Chaos Space Marines",
+   "kind": "creature"
+  },
+  {
+   "title": "Guelph Citizen",
+   "book": "bc-tome-of-decay",
+   "page": 96,
+   "start": "The Realm of the Pit-Lord",
+   "profile": "Guelph Citizen",
+   "tier": "Troop",
+   "chars": [
+    "37",
+    "29",
+    "39",
+    "43",
+    "29",
+    "35",
+    "32",
+    "37",
+    "35"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "stop": "DAEMON ENGINES",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Forgefiend/Maulerfiend",
+   "book": "bc-tome-of-decay",
+   "page": 98,
+   "start": "Forgefiends and Maulerfiends",
+   "profile": "Forgefiend/Maulerfiend",
+   "chars": [
+    "35",
+    "38",
+    "54",
+    "56",
+    "28",
+    "31",
+    "42",
+    "48",
+    "01"
+   ],
+   "bonus": {
+    "S": 11,
+    "T": 12
+   },
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "edit": [
+    [
+     "Weapons: Forgefiend Options (choose one): • 2 Ectoplasma",
+     "Weapons: See below. † Forgefiend Options: 2 Ectoplasma"
+    ],
+    [
+     "Overheats). • 2 Hades",
+     "Overheats) or 2 Hades"
+    ],
+    [
+     "Maulerfiend Options (choose one): •",
+     "† Maulerfiend Options: Choose one: •"
+    ]
+   ]
+  },
+  {
+   "title": "Plague Tower",
+   "book": "bc-tome-of-decay",
+   "page": 99,
+   "start": "Plague Towers",
+   "profile": "Plague Tower",
+   "tier": "Master",
+   "chars": [
+    "25",
+    "52",
+    "34",
+    "52",
+    "34",
+    "34",
+    "25",
+    "34",
+    "01"
+   ],
+   "bonus": {
+    "S": 6,
+    "T": 15
+   },
+   "group": "Daemons of Nurgle",
+   "kind": "creature",
+   "stop": "THE WRITHING WORLD"
+  },
+  {
+   "title": "Huskman of the Writhing World",
+   "book": "bc-tome-of-decay",
+   "page": 102,
+   "start": "The Citizens of the Crawling Citadels",
+   "profile": "Huskmen of the Writhing World",
+   "tier": "Troop",
+   "chars": [
+    "38",
+    "25",
+    "30",
+    "41",
+    "35",
+    "33",
+    "31",
+    "30",
+    "35"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Sorcerer-King’s Writhing Swarm",
+   "book": "bc-tome-of-decay",
+   "page": 104,
+   "start": "Sorcerer-King’s Writhing Swarm (Troop)",
+   "profile": "Sorcerer-King’s Writhing Swarm",
+   "tier": "Troop",
+   "chars": [
+    "34",
+    "01",
+    "21",
+    "25",
+    "34",
+    "07",
+    "34",
+    "16",
+    "07"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Huskman Champion",
+   "book": "bc-tome-of-decay",
+   "page": 104,
+   "start": "Huskmen Champion (Troop)",
+   "profile": "Huskmen Champion",
+   "tier": "Troop",
+   "chars": [
+    "40",
+    "28",
+    "32",
+    "49",
+    "37",
+    "36",
+    "35",
+    "32",
+    "38"
+   ],
+   "bonus": {
+    "T": 7
+   },
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Magna-Louse",
+   "book": "bc-tome-of-decay",
+   "page": 104,
+   "start": "Magna-Louse (Troop)",
+   "profile": "Magna-Louse",
+   "tier": "Troop",
+   "chars": [
+    "45",
+    "01",
+    "41",
+    "58",
+    "38",
+    "21",
+    "38",
+    "20",
+    "12"
+   ],
+   "bonus": {
+    "S": 8
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Giant Bottle-Fly Swarm",
+   "book": "bc-tome-of-decay",
+   "page": 104,
+   "start": "Giant Bottle-Fly Swarm (Troop)",
+   "profile": "Giant Bottle-Fly Swarm",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "01",
+    "05",
+    "22",
+    "35",
+    "07",
+    "45",
+    "14",
+    "01"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "stop": "HINDRANCE",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Faithless Mob",
+   "book": "bc-tome-of-decay",
+   "page": 108,
+   "start": "Faithless",
+   "profile": "Faithless Mob",
+   "tier": "Troop",
+   "chars": [
+    "25",
+    "01",
+    "25",
+    "30",
+    "21",
+    "16",
+    "32",
+    "20",
+    "11"
+   ],
+   "stop": "The Broken Temple",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Fury of Chaos",
+   "book": "bc-tome-of-decay",
+   "page": 109,
+   "start": "The Embodied Fury of the Gods",
+   "profile": "Chaos Fury",
+   "tier": "Troop",
+   "chars": [
+    "37",
+    "15",
+    "32",
+    "35",
+    "30",
+    "11",
+    "38",
+    "27",
+    "09"
+   ],
+   "bonus": {
+    "T": 4
+   },
+   "infamy": "05",
+   "stop": "The Bloated Pilgrim",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Miren Wretch",
+   "book": "bc-tome-of-decay",
+   "page": 114,
+   "start": "Wretches of Mire",
+   "profile": "Miren Wretch",
+   "tier": "Troop",
+   "chars": [
+    "33",
+    "22",
+    "32",
+    "33",
+    "29",
+    "21",
+    "32",
+    "17",
+    "15"
+   ],
+   "bonus": {
+    "T": 4
+   },
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Priornite",
+   "book": "bc-tome-of-decay",
+   "page": 114,
+   "start": "Priornite",
+   "profile": "Priornite",
+   "tier": "Elite",
+   "chars": [
+    "37",
+    "29",
+    "31",
+    "41",
+    "22",
+    "29",
+    "22",
+    "47",
+    "45"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "infamy": "16",
+   "group": "Daemons of Nurgle",
+   "kind": "creature"
+  },
+  {
+   "title": "Lutomorbus",
+   "book": "bc-tome-of-decay",
+   "page": 115,
+   "start": "Lutomorbus",
+   "profile": "Lutomorbus",
+   "tier": "Master",
+   "chars": [
+    "35",
+    "29",
+    "81",
+    "70",
+    "28",
+    "15",
+    "19",
+    "35",
+    "11"
+   ],
+   "bonus": {
+    "S": 14,
+    "T": 15
+   },
+   "group": "Daemons of Nurgle",
+   "kind": "npc"
+  },
+  {
+   "title": "Beast of Nurgle",
+   "book": "bc-tome-of-decay",
+   "page": 115,
+   "start": "Beast of Nurgle",
+   "profile": "Beast of Nurgle",
+   "tier": "Elite",
+   "chars": [
+    "43",
+    "34",
+    "52",
+    "43",
+    "25",
+    "16",
+    "34",
+    "34",
+    "16"
+   ],
+   "bonus": {
+    "T": 12
+   },
+   "infamy": "07",
+   "group": "Daemons of Nurgle",
+   "kind": "creature"
+  },
+  {
+   "title": "Nurgling",
+   "book": "bc-tome-of-decay",
+   "page": 116,
+   "start": "Nurgling",
+   "profile": "Nurgling",
+   "tier": "Troop",
+   "chars": [
+    "25",
+    "07",
+    "16",
+    "25",
+    "25",
+    "16",
+    "16",
+    "43",
+    "25"
+   ],
+   "bonus": {
+    "T": 4
+   },
+   "infamy": "01",
+   "group": "Daemons of Nurgle",
+   "kind": "creature"
+  },
+  {
+   "title": "Plague Drone",
+   "book": "bc-tome-of-decay",
+   "page": 116,
+   "start": "Plague Drone",
+   "profile": "Plague Drone",
+   "tier": "Elite",
+   "chars": [
+    "43",
+    "43",
+    "43",
+    "52",
+    "61",
+    "34",
+    "43",
+    "43",
+    "25"
+   ],
+   "bonus": {
+    "S": 7,
+    "T": 12
+   },
+   "infamy": "07",
+   "group": "Daemons of Nurgle",
+   "kind": "creature"
+  },
+  {
+   "title": "Abcellyoth, Herald of Nurgle",
+   "book": "bc-tome-of-decay",
+   "page": 117,
+   "start": "Abcellyoth, Herald of Nurgle",
+   "profile": "Abcellyoth, Herald of Nurgle",
+   "tier": "Master",
+   "chars": [
+    "62",
+    "34",
+    "54",
+    "61",
+    "52",
+    "34",
+    "43",
+    "52",
+    "34"
+   ],
+   "bonus": {
+    "S": 7,
+    "T": 14
+   },
+   "infamy": "52",
+   "group": "Daemons of Nurgle",
+   "kind": "npc"
+  },
+  {
+   "title": "Priornite Thanator",
+   "book": "bc-tome-of-decay",
+   "page": 117,
+   "start": "The Thanator",
+   "profile": "Priornite Thanator",
+   "tier": "Master",
+   "chars": [
+    "32",
+    "19",
+    "23",
+    "43",
+    "16",
+    "55",
+    "22",
+    "77",
+    "65"
+   ],
+   "bonus": {
+    "T": 7
+   },
+   "infamy": "34",
+   "stop": "THE FROZEN HEART",
+   "group": "Daemons of Nurgle",
+   "kind": "npc"
+  },
+  {
+   "title": "Chaos Spawn",
+   "book": "bc-tome-of-decay",
+   "page": 121,
+   "start": "Realm of the Warped",
+   "profile": "Chaos Spawn",
+   "tier": "Elite",
+   "chars": [
+    "35",
+    "01",
+    "66",
+    "63",
+    "22",
+    "03",
+    "16",
+    "25",
+    "01"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "stop": "Frigid Depths",
+   "group": "Mutants",
+   "kind": "creature",
+   "split": true
+  },
+  {
+   "title": "Gibbering Mass",
+   "book": "bc-tome-of-decay",
+   "page": 122,
+   "start": "Lowest of the Low",
+   "profile": "Gibbering Mass",
+   "tier": "Troop",
+   "chars": [
+    "25",
+    "01",
+    "20",
+    "25",
+    "40",
+    "05",
+    "25",
+    "25",
+    "01"
+   ],
+   "bonus": {
+    "T": 5
+   },
+   "stop": "Grim Guardians",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Shadow Host",
+   "book": "bc-tome-of-decay",
+   "page": 123,
+   "start": "Grim Guardians",
+   "profile": "Shadow Host",
+   "tier": "Elite",
+   "chars": [
+    "35",
+    "34",
+    "62",
+    "61",
+    "51",
+    "36",
+    "34",
+    "45",
+    "06"
+   ],
+   "stop": "THE ASCENDANT SPIRAL",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Flesh Broker",
+   "book": "bc-tome-of-decay",
+   "page": 124,
+   "start": "Skin Traders and Rumour Mongers",
+   "profile": "Flesh Broker",
+   "tier": "Elite",
+   "chars": [
+    "35",
+    "26",
+    "40",
+    "33",
+    "42",
+    "48",
+    "32",
+    "38",
+    "56"
+   ],
+   "bonus": {
+    "T": 3
+   },
+   "infamy": "25",
+   "stop": "Escaping the Lower Vortex",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Alcian Saboteur",
+   "book": "bc-tome-of-excess",
+   "page": 43,
+   "start": "MINIONS OF SLAANESH: THE SABOTEURS OF ALCIA",
+   "profile": "Alcian Saboteur",
+   "chars": [
+    "40",
+    "40",
+    "35",
+    "35",
+    "40",
+    "45",
+    "45",
+    "45",
+    "45"
+   ],
+   "stop": "NPC Weapon Training, Weapon Damage, and Infamy",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Scale-Drake",
+   "book": "bc-tome-of-excess",
+   "page": 47,
+   "start": "Scale-Drakes",
+   "profile": "Scale-Drake",
+   "chars": [
+    "40",
+    "–",
+    "62",
+    "65",
+    "11",
+    "18",
+    "46",
+    "43",
+    "10"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Pryfed Stalker",
+   "book": "bc-tome-of-excess",
+   "page": 47,
+   "start": "Pryfed Stalker",
+   "profile": "Pryfed Stalker",
+   "chars": [
+    "25",
+    "25",
+    "40",
+    "50",
+    "25",
+    "10",
+    "45",
+    "25",
+    "–"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Glimmerclaw",
+   "book": "bc-tome-of-excess",
+   "page": 47,
+   "start": "Glimmerclaw",
+   "profile": "Glimmerclaw",
+   "chars": [
+    "35",
+    "–",
+    "50",
+    "40",
+    "45",
+    "30",
+    "45",
+    "30",
+    "05"
+   ],
+   "bonus": {
+    "Ag": 8,
+    "Per": 8
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Spine-Hound",
+   "book": "bc-tome-of-excess",
+   "page": 47,
+   "start": "Spine-Hounds",
+   "profile": "Spine-Hound",
+   "chars": [
+    "35",
+    "–",
+    "50",
+    "37",
+    "45",
+    "12",
+    "46",
+    "15",
+    "–"
+   ],
+   "stop": "Expanded",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Fiend of Slaanesh",
+   "book": "bc-tome-of-excess",
+   "page": 81,
+   "start": "Fiends of Slaanesh",
+   "profile": "Fiend of Slaanesh",
+   "tier": "Elite",
+   "chars": [
+    "48",
+    "–",
+    "52",
+    "44",
+    "57",
+    "12",
+    "56",
+    "34",
+    "06"
+   ],
+   "bonus": {
+    "T": 7,
+    "Ag": 7
+   },
+   "group": "Daemons of Slaanesh",
+   "kind": "creature"
+  },
+  {
+   "title": "Steed of Slaanesh",
+   "book": "bc-tome-of-excess",
+   "page": 82,
+   "start": "Steeds of Slaanesh",
+   "profile": "Steed of Slaanesh",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "–",
+    "35",
+    "32",
+    "67",
+    "04",
+    "22",
+    "33",
+    "11"
+   ],
+   "bonus": {
+    "T": 6,
+    "Ag": 12
+   },
+   "group": "Daemons of Slaanesh",
+   "kind": "creature"
+  },
+  {
+   "title": "Keeper of Secrets",
+   "book": "bc-tome-of-excess",
+   "page": 82,
+   "start": "Keeper of Secrets",
+   "profile": "Keeper of Secrets",
+   "tier": "Master",
+   "chars": [
+    "81",
+    "44",
+    "65",
+    "66",
+    "72",
+    "70",
+    "63",
+    "75",
+    "81"
+   ],
+   "bonus": {
+    "S": 14,
+    "T": 16,
+    "Ag": 14
+   },
+   "infamy": "50",
+   "stop": "New Rules: Chariots",
+   "group": "Daemons of Slaanesh",
+   "kind": "creature"
+  },
+  {
+   "title": "Council Agent",
+   "book": "bc-tome-of-excess",
+   "page": 85,
+   "start": "The Libertine Council",
+   "profile": "Council Agent",
+   "tier": "Elite",
+   "chars": [
+    "34",
+    "38",
+    "34",
+    "34",
+    "42",
+    "36",
+    "42",
+    "31",
+    "41"
+   ],
+   "infamy": "10",
+   "stop": "The Isles of Gnosi",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Heldrake",
+   "book": "bc-tome-of-excess",
+   "page": 88,
+   "start": "Heldrake",
+   "profile": "Heldrake",
+   "tier": "Master",
+   "chars": [
+    "48",
+    "33",
+    "55",
+    "62",
+    "38",
+    "31",
+    "47",
+    "42",
+    "–"
+   ],
+   "bonus": {
+    "T": 12
+   },
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Decimator",
+   "book": "bc-tome-of-excess",
+   "page": 89,
+   "start": "Decimator",
+   "profile": "Decimator",
+   "tier": "Master",
+   "chars": [
+    "38",
+    "38",
+    "54",
+    "60",
+    "30",
+    "32",
+    "42",
+    "37",
+    "–"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 14
+   },
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Soul Grinder",
+   "book": "bc-tome-of-excess",
+   "page": 89,
+   "start": "Soul Grinder",
+   "profile": "Soul Grinder",
+   "tier": "Master",
+   "chars": [
+    "36",
+    "36",
+    "63",
+    "50",
+    "34",
+    "35",
+    "43",
+    "39",
+    "17"
+   ],
+   "bonus": {
+    "S": 9,
+    "T": 12
+   },
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Hemsk Av’Lyd",
+   "book": "bc-tome-of-excess",
+   "page": 90,
+   "start": "Hemsk Av’Lyd",
+   "profile": "Hemsk Av’Lyd",
+   "tier": "Master",
+   "chars": [
+    "54",
+    "36",
+    "52",
+    "48",
+    "68",
+    "49",
+    "53",
+    "68",
+    "42"
+   ],
+   "bonus": {
+    "S": 9,
+    "T": 16,
+    "Ag": 10
+   },
+   "infamy": "39",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Subjugator",
+   "book": "bc-tome-of-excess",
+   "page": 90,
+   "start": "Subjugator",
+   "profile": "Subjugator",
+   "tier": "Master",
+   "chars": [
+    "44",
+    "45",
+    "54",
+    "48",
+    "65",
+    "40",
+    "51",
+    "66",
+    "–"
+   ],
+   "bonus": {
+    "S": 11,
+    "T": 16
+   },
+   "stop": "MALIGNIA",
+   "group": "Daemons of Slaanesh",
+   "kind": "creature"
+  },
+  {
+   "title": "Concubine-Witch",
+   "book": "bc-tome-of-excess",
+   "page": 92,
+   "start": "The Paths of Sensation",
+   "profile": "Concubine-Witch",
+   "tier": "Elite",
+   "chars": [
+    "32",
+    "40",
+    "37",
+    "36",
+    "33",
+    "40",
+    "37",
+    "45",
+    "20"
+   ],
+   "infamy": "08",
+   "stop": "Creatures of Malignia",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "from": "The final line of defence for Sikari"
+  },
+  {
+   "title": "Bloated Sabre Lion",
+   "book": "bc-tome-of-excess",
+   "page": 93,
+   "start": "Bloated Sabre Lion",
+   "profile": "Bloated Sabre Lion",
+   "tier": "Troop",
+   "chars": [
+    "38",
+    "–",
+    "61",
+    "52",
+    "18",
+    "18",
+    "41",
+    "15",
+    "15"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Shade Mauler",
+   "book": "bc-tome-of-excess",
+   "page": 94,
+   "start": "Shade Mauler",
+   "profile": "Shade Mauler",
+   "tier": "Troop",
+   "chars": [
+    "50",
+    "20",
+    "48",
+    "42",
+    "43",
+    "25",
+    "35",
+    "21",
+    "15"
+   ],
+   "bonus": {
+    "S": 6,
+    "T": 8
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Haemodryad",
+   "book": "bc-tome-of-excess",
+   "page": 94,
+   "start": "Haemodryad",
+   "profile": "Haemodryad",
+   "tier": "Troop",
+   "chars": [
+    "42",
+    "15",
+    "33",
+    "30",
+    "21",
+    "47",
+    "19",
+    "61",
+    "15"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Faetopiary",
+   "book": "bc-tome-of-excess",
+   "page": 95,
+   "start": "Faetopiary",
+   "profile": "Faetopiary",
+   "tier": "Troop",
+   "chars": [
+    "33",
+    "–",
+    "36",
+    "51",
+    "38",
+    "15",
+    "42",
+    "20",
+    "15"
+   ],
+   "bonus": {
+    "S": 6,
+    "T": 8
+   },
+   "stop": "DARK ELDAR",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Beastmaster Hunter",
+   "book": "bc-tome-of-excess",
+   "page": 96,
+   "start": "Beastmaster Hunters of the Withered Blade",
+   "profile": "Beastmaster Hunter",
+   "tier": "Troop",
+   "chars": [
+    "46",
+    "40",
+    "40",
+    "38",
+    "49",
+    "36",
+    "42",
+    "35",
+    "41"
+   ],
+   "bonus": {
+    "Ag": 7
+   },
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Wych",
+   "book": "bc-tome-of-excess",
+   "page": 97,
+   "start": "Wyches of the Cult of the Withered Blade",
+   "profile": "Wych",
+   "tier": "Troop",
+   "chars": [
+    "48",
+    "42",
+    "38",
+    "32",
+    "51",
+    "34",
+    "48",
+    "30",
+    "46"
+   ],
+   "bonus": {
+    "Ag": 8
+   },
+   "stop": "Exiles of the Nexus",
+   "group": "Dark Eldar",
+   "kind": "creature",
+   "edit": [
+    [
+     "†A Wych wielding a pair of hydra guantlets",
+     "† Hydra gauntlets: A Wych wielding a pair of hydra gauntlets"
+    ]
+   ]
+  },
+  {
+   "title": "Acceptor of Mammon",
+   "book": "bc-tome-of-excess",
+   "page": 100,
+   "start": "Conversion of the Beatii",
+   "profile": "Acceptor of Mammon",
+   "tier": "Troop",
+   "chars": [
+    "38",
+    "25",
+    "32",
+    "31",
+    "35",
+    "33",
+    "38",
+    "32",
+    "31"
+   ],
+   "bonus": {
+    "T": 5
+   },
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Demagogue of Mammon",
+   "book": "bc-tome-of-excess",
+   "page": 101,
+   "start": "Demagogue of Mammon (Troop)",
+   "profile": "Demagogue of Mammon",
+   "tier": "Troop",
+   "chars": [
+    "42",
+    "35",
+    "39",
+    "38",
+    "41",
+    "36",
+    "40",
+    "35",
+    "34"
+   ],
+   "bonus": {
+    "T": 6,
+    "WP": 7
+   },
+   "stop": "MELANCHOLIA",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Evoked Member",
+   "book": "bc-tome-of-excess",
+   "page": 103,
+   "start": "The Evoked",
+   "profile": "Evoked Member",
+   "tier": "Troop",
+   "chars": [
+    "27",
+    "28",
+    "34",
+    "37",
+    "34",
+    "34",
+    "30",
+    "30",
+    "40"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Flesh Shaper Protégé",
+   "book": "bc-tome-of-excess",
+   "page": 104,
+   "start": "Flesh Shaper Protégé (Elite)",
+   "profile": "Flesh Shaper Protégé",
+   "tier": "Elite",
+   "chars": [
+    "34",
+    "35",
+    "34",
+    "38",
+    "39",
+    "35",
+    "39",
+    "45",
+    "40"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "DeKaul",
+   "book": "bc-tome-of-excess",
+   "page": 104,
+   "start": "DeKaul and the Path of Stars",
+   "profile": "DeKaul",
+   "tier": "Master",
+   "chars": [
+    "46",
+    "42",
+    "47",
+    "38",
+    "52",
+    "53",
+    "51",
+    "45",
+    "62"
+   ],
+   "infamy": "48",
+   "stop": "Removing Characters from Melancholia",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Helwyr Tribesman",
+   "book": "bc-tome-of-excess",
+   "page": 108,
+   "start": "Helwyr Tribesman",
+   "profile": "Helwyr Tribesman",
+   "tier": "Troop",
+   "chars": [
+    "40",
+    "45",
+    "35",
+    "35",
+    "40",
+    "35",
+    "45",
+    "55",
+    "25"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Frostwyrm",
+   "book": "bc-tome-of-excess",
+   "page": 108,
+   "start": "Frostwyrm",
+   "profile": "Frostwyrm",
+   "tier": "Elite",
+   "chars": [
+    "58",
+    "–",
+    "65",
+    "35",
+    "60",
+    "25",
+    "60",
+    "25",
+    "05"
+   ],
+   "bonus": {
+    "Ag": 12,
+    "Per": 10
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Helbrute",
+   "book": "bc-tome-of-excess",
+   "page": 109,
+   "start": "Helbrute",
+   "profile": "Helbrute",
+   "tier": "Master",
+   "chars": [
+    "50",
+    "40",
+    "70",
+    "60",
+    "40",
+    "30",
+    "35",
+    "50",
+    "05"
+   ],
+   "bonus": {
+    "S": 14,
+    "T": 12
+   },
+   "group": "Chaos Space Marines",
+   "kind": "creature",
+   "edit": [
+    [
+     "one of the following; Missile",
+     "one of the following: Missile"
+    ]
+   ]
+  },
+  {
+   "title": "Warp Talon",
+   "book": "bc-tome-of-excess",
+   "page": 110,
+   "start": "Warp Talons",
+   "profile": "Warp Talon",
+   "tier": "Elite",
+   "chars": [
+    "55",
+    "35",
+    "60",
+    "40",
+    "40",
+    "40",
+    "50",
+    "45",
+    "05"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10,
+    "Ag": 7
+   },
+   "stop": "The Calixian Massacres",
+   "group": "Chaos Space Marines",
+   "kind": "creature"
+  },
+  {
+   "title": "Vaiuri M’atua",
+   "book": "bc-tome-of-excess",
+   "page": 113,
+   "start": "Vaiuri M’atua",
+   "profile": "Vaiuri M’atua",
+   "tier": "Master",
+   "chars": [
+    "66",
+    "51",
+    "45",
+    "42",
+    "60",
+    "58",
+    "63",
+    "69",
+    "65"
+   ],
+   "bonus": {
+    "Ag": 10
+   },
+   "infamy": "47",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Troupe Master",
+   "book": "bc-tome-of-excess",
+   "page": 114,
+   "start": "Troupe Master",
+   "profile": "Troupe Master",
+   "tier": "Master",
+   "chars": [
+    "71",
+    "50",
+    "42",
+    "44",
+    "61",
+    "59",
+    "57",
+    "60",
+    "67"
+   ],
+   "bonus": {
+    "Ag": 10
+   },
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Death Jester",
+   "book": "bc-tome-of-excess",
+   "page": 115,
+   "start": "Death Jester",
+   "profile": "Death Jester",
+   "tier": "Elite",
+   "chars": [
+    "57",
+    "61",
+    "45",
+    "40",
+    "58",
+    "42",
+    "58",
+    "59",
+    "30"
+   ],
+   "bonus": {
+    "Ag": 8
+   },
+   "stop": "THE ISLANDS OF THE RAGGED HELIX",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Pirate Prince Seneschal",
+   "book": "bc-tome-of-excess",
+   "page": 121,
+   "start": "Pirate Prince Seneschal",
+   "profile": "Pirate Prince Seneschal",
+   "tier": "Elite",
+   "chars": [
+    "41",
+    "38",
+    "41",
+    "41",
+    "40",
+    "35",
+    "30",
+    "38",
+    "40"
+   ],
+   "infamy": "12",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Statuary of Dionaea",
+   "book": "bc-tome-of-excess",
+   "page": 121,
+   "start": "Statuary of Dionaea",
+   "profile": "Statuary of Dionaea",
+   "tier": "Elite",
+   "chars": [
+    "35",
+    "–",
+    "45",
+    "58",
+    "45",
+    "15",
+    "35",
+    "15",
+    "10"
+   ],
+   "bonus": {
+    "S": 6,
+    "T": 9
+   },
+   "stop": "Gaming in the Dionaea",
+   "group": "Daemons of Slaanesh",
+   "kind": "creature"
+  },
+  {
+   "title": "Pirate Prince Pseudanor",
+   "book": "bc-tome-of-excess",
+   "page": 142,
+   "start": "PIRATE PRINCE PSEUDANOR THE LIBERATOR",
+   "profile": "Pirate Prince Pseudanor",
+   "tier": "Master",
+   "chars": [
+    "65",
+    "62",
+    "60",
+    "45",
+    "51",
+    "50",
+    "58",
+    "53",
+    "60"
+   ],
+   "infamy": "80",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "also": [
+    [
+     127,
+     "PRINCE PSEUDANOR THE LIBERATOR"
+    ]
+   ]
+  },
+  {
+   "title": "Plukus",
+   "book": "bc-tome-of-excess",
+   "page": 142,
+   "start": "PLUKUS, THE AVARITE",
+   "profile": "Plukus",
+   "tier": "Elite",
+   "chars": [
+    "25",
+    "25",
+    "25",
+    "37",
+    "26",
+    "42",
+    "26",
+    "20",
+    "18"
+   ],
+   "infamy": "30",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "also": [
+    [
+     128,
+     "Plukus, the Avarite"
+    ]
+   ],
+   "edit": [
+    [
+     "Plukus carries a device which appears to be a simple communicator, but is in fact a doom siren (",
+     "Doom siren ("
+    ],
+    [
+     "Spray). Gear: Formal",
+     "Spray). † Doom siren: Plukus carries a device which appears to be a simple communicator, but is in fact a doom siren. Gear: Formal"
+    ]
+   ]
+  },
+  {
+   "title": "Creos",
+   "book": "bc-tome-of-excess",
+   "page": 142,
+   "start": "CREOS, THE GLUTTONITE",
+   "profile": "Creos",
+   "tier": "Elite",
+   "chars": [
+    "12",
+    "14",
+    "22",
+    "52",
+    "09",
+    "32",
+    "30",
+    "20",
+    "18"
+   ],
+   "bonus": {
+    "T": 10
+   },
+   "infamy": "32",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "no_skills": true,
+   "also": [
+    [
+     129,
+     "Creos, the Gluttonite"
+    ]
+   ]
+  },
+  {
+   "title": "Sivia",
+   "book": "bc-tome-of-excess",
+   "page": 142,
+   "start": "SIVIA, THE CARNALITE",
+   "profile": "Sivia",
+   "tier": "Elite",
+   "chars": [
+    "18",
+    "22",
+    "30",
+    "30",
+    "33",
+    "32",
+    "34",
+    "38",
+    "71"
+   ],
+   "bonus": {
+    "S": 9,
+    "T": 6,
+    "Ag": 9
+   },
+   "infamy": "35",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "also": [
+    [
+     129,
+     "Sivia, the Carnalite"
+    ]
+   ]
+  },
+  {
+   "title": "Tymarch",
+   "book": "bc-tome-of-excess",
+   "page": 143,
+   "start": "TYMARCH, THE PARAMITE",
+   "profile": "Tymarch",
+   "tier": "Elite",
+   "chars": [
+    "28",
+    "31",
+    "23",
+    "36",
+    "28",
+    "34",
+    "29",
+    "60",
+    "29"
+   ],
+   "infamy": "27",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "also": [
+    [
+     129,
+     "Tymarch, the Paramite"
+    ]
+   ]
+  },
+  {
+   "title": "Phaetoni",
+   "book": "bc-tome-of-excess",
+   "page": 143,
+   "start": "PHAETONI, THE VAINGLORIOUS",
+   "profile": "Phaetoni",
+   "tier": "Elite",
+   "chars": [
+    "42",
+    "38",
+    "30",
+    "28",
+    "28",
+    "31",
+    "28",
+    "26",
+    "19"
+   ],
+   "infamy": "26",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "also": [
+    [
+     129,
+     "Phaetoni, the Vainglorious"
+    ]
+   ],
+   "edit": [
+    [
+     "Phaetoni carries what appears to be a sword of purely ceremonial design, its basket hilt chased with gold and engraved with many fine sigils. The blade is in fact a powerful weapon created for him by a long-dead sorcerer, and is counted as a Flensing Blade (Melee; 1d10+8 R; Pen 3; Balanced, Razor Sharp).",
+     "Flensing Blade (Melee; 1d10+8 R; Pen 3; Balanced, Razor Sharp). † Flensing Blade: Phaetoni carries what appears to be a sword of purely ceremonial design, its basket hilt chased with gold and engraved with many fine sigils. The blade is in fact a powerful weapon created for him by a long-dead sorcerer, and is counted as a Flensing Blade."
+    ]
+   ]
+  },
+  {
+   "title": "Somni",
+   "book": "bc-tome-of-excess",
+   "page": 143,
+   "start": "SOMNI, THE INDOLITE",
+   "profile": "Somni",
+   "tier": "Elite",
+   "chars": [
+    "10",
+    "10",
+    "12",
+    "13",
+    "20",
+    "38",
+    "17",
+    "51",
+    "49"
+   ],
+   "infamy": "28",
+   "stop": "LIBERATED COURTIER",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "also": [
+    [
+     130,
+     "Somni, the Indolite"
+    ]
+   ]
+  },
+  {
+   "title": "Liberated Pirate Scum",
+   "book": "bc-tome-of-excess",
+   "page": 143,
+   "start": "LIBERATED PIRATE SCUM",
+   "profile": "Pirate Scum",
+   "tier": "Troop",
+   "chars": [
+    "28",
+    "24",
+    "28",
+    "31",
+    "27",
+    "22",
+    "31",
+    "24",
+    "22"
+   ],
+   "stop": "st Epic Adventure in the 41 Millennium!",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Thrall Wizard",
+   "book": "bc-tome-of-fate",
+   "page": 43,
+   "start": "Thrall Wizard",
+   "profile": "Thrall Wizard",
+   "chars": [
+    "15",
+    "10",
+    "20",
+    "20",
+    "20",
+    "30",
+    "10",
+    "25",
+    "10"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Glimmerwing",
+   "book": "bc-tome-of-fate",
+   "page": 44,
+   "start": "Glimmerwing",
+   "profile": "Glimmerwing",
+   "chars": [
+    "35",
+    "10",
+    "30",
+    "30",
+    "45",
+    "25",
+    "40",
+    "30",
+    "05"
+   ],
+   "bonus": {
+    "Ag": 8,
+    "Per": 8
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Rubric Marine",
+   "book": "bc-tome-of-fate",
+   "page": 44,
+   "start": "Rubric Marine",
+   "profile": "Rubric Marine",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "50",
+    "65",
+    "55",
+    "30",
+    "20",
+    "42",
+    "50",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "stop": "Psychic Powers",
+   "group": "Chaos Space Marines",
+   "kind": "creature"
+  },
+  {
+   "title": "Sorcerer-Technocrat of Q’Sal",
+   "book": "bc-tome-of-fate",
+   "page": 81,
+   "start": "Sorcerer-Technocrats of Q’Sal",
+   "profile": "Sorcerer-Technocrat of Q’Sal",
+   "tier": "Elite",
+   "chars": [
+    "26",
+    "26",
+    "31",
+    "35",
+    "31",
+    "45",
+    "36",
+    "51",
+    "34"
+   ],
+   "infamy": "19",
+   "stop": "Daemon Engines",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "split": true
+  },
+  {
+   "title": "Æther Ray",
+   "book": "bc-tome-of-fate",
+   "page": 82,
+   "start": "Æther Ray",
+   "profile": "Æther Ray",
+   "chars": [
+    "26",
+    "45",
+    "50",
+    "50",
+    "55",
+    "32",
+    "46",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "T": 10
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "split": true
+  },
+  {
+   "title": "Mirrorfiend",
+   "book": "bc-tome-of-fate",
+   "page": 83,
+   "start": "Mirrorfiend",
+   "profile": "Mirrorfiend",
+   "chars": [
+    "39",
+    "35",
+    "48",
+    "54",
+    "38",
+    "57",
+    "50",
+    "62",
+    "45"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 11,
+    "Ag": 8
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Auruntaur",
+   "book": "bc-tome-of-fate",
+   "page": 84,
+   "start": "The Auruntaur",
+   "profile": "Auruntaur",
+   "tier": "Master",
+   "chars": [
+    "45",
+    "55",
+    "72",
+    "64",
+    "51",
+    "32",
+    "46",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "T": 14
+   },
+   "stop": "The Hollows",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Death-Masque",
+   "book": "bc-tome-of-fate",
+   "page": 91,
+   "start": "Death-Masque",
+   "profile": "Death-Masque",
+   "tier": "Elite",
+   "chars": [
+    "65",
+    "35",
+    "60",
+    "60",
+    "30",
+    "10",
+    "25",
+    "35",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Harrowhound",
+   "book": "bc-tome-of-fate",
+   "page": 92,
+   "start": "Harrowhound",
+   "profile": "Harrowhound",
+   "tier": "Elite",
+   "chars": [
+    "55",
+    "–",
+    "40",
+    "50",
+    "50",
+    "30",
+    "55",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 10
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Hollowkynd",
+   "book": "bc-tome-of-fate",
+   "page": 92,
+   "start": "Hollowkynd",
+   "profile": "Hollowkynd",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "45",
+    "40",
+    "40",
+    "20",
+    "40",
+    "45",
+    "55",
+    "–"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Aposticator",
+   "book": "bc-tome-of-fate",
+   "page": 93,
+   "start": "Aposticator",
+   "profile": "Aposticator",
+   "tier": "Elite",
+   "chars": [
+    "50",
+    "35",
+    "50",
+    "40",
+    "40",
+    "40",
+    "35",
+    "50",
+    "20"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 8
+   },
+   "stop": "The Cat’s Cradle",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Korvaskan Mutant",
+   "book": "bc-tome-of-fate",
+   "page": 99,
+   "start": "Korvaskan Mutant",
+   "profile": "Korvaskan Mutant",
+   "tier": "Troop",
+   "chars": [
+    "38",
+    "31",
+    "45",
+    "38",
+    "48",
+    "26",
+    "37",
+    "35",
+    "13"
+   ],
+   "bonus": {
+    "Ag": 8
+   },
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Proteyan Strain Mutant",
+   "book": "bc-tome-of-fate",
+   "page": 100,
+   "start": "Proteyan Strain Mutant",
+   "profile": "Proteyan Strain Mutant",
+   "tier": "Elite",
+   "chars": [
+    "33",
+    "32",
+    "45",
+    "32",
+    "41",
+    "46",
+    "55",
+    "56",
+    "38"
+   ],
+   "bonus": {
+    "S": 6,
+    "T": 5,
+    "Ag": 6
+   },
+   "stop": "The Flaming Tomb",
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Flaming Tomb Refugee",
+   "book": "bc-tome-of-fate",
+   "page": 102,
+   "start": "Flaming Tomb Refugee",
+   "profile": "Flaming Tomb Refugee",
+   "tier": "Troop",
+   "chars": [
+    "22",
+    "18",
+    "26",
+    "34",
+    "28",
+    "20",
+    "32",
+    "21",
+    "20"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Flaming Tomb Pyromancer",
+   "book": "bc-tome-of-fate",
+   "page": 103,
+   "start": "Flaming Tomb Pyromancer",
+   "profile": "Flaming Tomb Pyromancer",
+   "tier": "Elite",
+   "chars": [
+    "32",
+    "40",
+    "37",
+    "36",
+    "33",
+    "40",
+    "37",
+    "45",
+    "20"
+   ],
+   "infamy": "08",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Burning Man",
+   "book": "bc-tome-of-fate",
+   "page": 103,
+   "start": "The Burning Men",
+   "profile": "Burning Man",
+   "tier": "Elite",
+   "chars": [
+    "48",
+    "32",
+    "40",
+    "46",
+    "48",
+    "35",
+    "37",
+    "36",
+    "10"
+   ],
+   "bonus": {
+    "S": 7,
+    "T": 9
+   },
+   "stop": "Daemons of Tzeentch",
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Flamer of Tzeentch",
+   "book": "bc-tome-of-fate",
+   "page": 105,
+   "start": "Flamers of Tzeentch",
+   "profile": "Flamer of Tzeentch",
+   "tier": "Elite",
+   "chars": [
+    "22",
+    "38",
+    "34",
+    "35",
+    "34",
+    "32",
+    "30",
+    "34",
+    "15"
+   ],
+   "bonus": {
+    "T": 9
+   },
+   "group": "Daemons of Tzeentch",
+   "kind": "creature"
+  },
+  {
+   "title": "Disc of Tzeentch",
+   "book": "bc-tome-of-fate",
+   "page": 105,
+   "start": "Disc of Tzeentch",
+   "profile": "Disc of Tzeentch",
+   "tier": "Elite",
+   "chars": [
+    "35",
+    "02",
+    "45",
+    "45",
+    "50",
+    "15",
+    "43",
+    "40",
+    "05"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "Daemons of Tzeentch",
+   "kind": "creature"
+  },
+  {
+   "title": "Phokulozortis",
+   "book": "bc-tome-of-fate",
+   "page": 107,
+   "start": "Phokulozortis, Daemon Prince of Tzeentch",
+   "profile": "Phokulozortis",
+   "tier": "Master",
+   "chars": [
+    "45",
+    "52",
+    "48",
+    "39",
+    "44",
+    "58",
+    "48",
+    "56",
+    "50"
+   ],
+   "bonus": {
+    "T": 11
+   },
+   "infamy": "23",
+   "stop": "The Necrons",
+   "group": "Daemons of Tzeentch",
+   "kind": "npc"
+  },
+  {
+   "title": "Canoptek Spyder",
+   "book": "bc-tome-of-fate",
+   "page": 112,
+   "start": "Canoptek Spyder",
+   "profile": "Canoptek Spyder",
+   "tier": "Elite",
+   "chars": [
+    "35",
+    "25",
+    "65",
+    "65",
+    "25",
+    "25",
+    "35",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Canoptek Wraith",
+   "book": "bc-tome-of-fate",
+   "page": 113,
+   "start": "Canoptek Wraith",
+   "profile": "Canoptek Wraith",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "35",
+    "55",
+    "55",
+    "40",
+    "20",
+    "45",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 10,
+    "Ag": 5
+   },
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Deathmark",
+   "book": "bc-tome-of-fate",
+   "page": 113,
+   "start": "Deathmark",
+   "profile": "Deathmark",
+   "tier": "Elite",
+   "chars": [
+    "30",
+    "50",
+    "45",
+    "45",
+    "35",
+    "40",
+    "30",
+    "40",
+    "15"
+   ],
+   "bonus": {
+    "S": 9,
+    "T": 9
+   },
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Destroyer (Necron)",
+   "book": "bc-tome-of-fate",
+   "page": 114,
+   "start": "Destroyer",
+   "profile": "Destroyer",
+   "tier": "Elite",
+   "chars": [
+    "35",
+    "45",
+    "55",
+    "55",
+    "35",
+    "40",
+    "35",
+    "40",
+    "10"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 11,
+    "Per": 5
+   },
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Necron Lord",
+   "book": "bc-tome-of-fate",
+   "page": 115,
+   "start": "Necron Lord",
+   "profile": "Necron Lord",
+   "tier": "Master",
+   "chars": [
+    "55",
+    "50",
+    "55",
+    "55",
+    "35",
+    "50",
+    "35",
+    "60",
+    "35"
+   ],
+   "bonus": {
+    "S": 11,
+    "T": 11
+   },
+   "group": "Necrons",
+   "kind": "creature",
+   "split": true
+  },
+  {
+   "title": "Lychguard",
+   "book": "bc-tome-of-fate",
+   "page": 116,
+   "start": "Lychguard",
+   "profile": "Lychguard",
+   "tier": "Elite",
+   "chars": [
+    "50",
+    "45",
+    "55",
+    "55",
+    "35",
+    "45",
+    "35",
+    "50",
+    "25"
+   ],
+   "bonus": {
+    "S": 11,
+    "T": 11
+   },
+   "stop": "GM Guidance: Killing the Undead",
+   "group": "Necrons",
+   "kind": "creature",
+   "edit": [
+    [
+     "Special†) †A Dispersion Shield generates",
+     "Special). † Dispersion Shield: A Dispersion Shield generates"
+    ]
+   ]
+  },
+  {
+   "title": "Tomb Blade",
+   "book": "bc-tome-of-fate",
+   "page": 117,
+   "start": "Tomb Blade",
+   "profile": "Tomb Blade",
+   "tier": "Elite",
+   "chars": [
+    "30",
+    "45",
+    "45",
+    "45",
+    "35",
+    "25",
+    "30",
+    "40",
+    "15"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 10
+   },
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Triarch Praetorian",
+   "book": "bc-tome-of-fate",
+   "page": 117,
+   "start": "Triarch Praetorian",
+   "profile": "Triarch Praetorian",
+   "tier": "Elite",
+   "chars": [
+    "50",
+    "50",
+    "55",
+    "55",
+    "35",
+    "45",
+    "40",
+    "50",
+    "25"
+   ],
+   "bonus": {
+    "S": 11,
+    "T": 11
+   },
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Aetehk the Watcher",
+   "book": "bc-tome-of-fate",
+   "page": 118,
+   "start": "Aetehk the Watcher",
+   "profile": "Aetehk the Watcher",
+   "tier": "Master",
+   "chars": [
+    "55",
+    "55",
+    "55",
+    "55",
+    "40",
+    "55",
+    "45",
+    "65",
+    "35"
+   ],
+   "bonus": {
+    "S": 11,
+    "T": 11
+   },
+   "infamy": "57",
+   "group": "Necrons",
+   "kind": "npc"
+  },
+  {
+   "title": "Raunek Ka, The Holder of Keys",
+   "book": "bc-tome-of-fate",
+   "page": 119,
+   "start": "Raunek Ka, The Holder of Keys",
+   "profile": "Raunek Ka, The Holder of Keys",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "45",
+    "45",
+    "55",
+    "30",
+    "65",
+    "45",
+    "55",
+    "25"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 10
+   },
+   "infamy": "27",
+   "group": "Necrons",
+   "kind": "npc"
+  },
+  {
+   "title": "Canoptek Locust",
+   "book": "bc-tome-of-fate",
+   "page": 119,
+   "start": "Raunek Ka’s Canoptek Locusts",
+   "profile": "Canoptek Locust",
+   "tier": "Troop",
+   "chars": [
+    "25",
+    "05",
+    "10",
+    "20",
+    "35",
+    "05",
+    "20",
+    "20",
+    "–"
+   ],
+   "stop": "Artefacts of the Tomb",
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Selukus the Stylite",
+   "book": "bc-tome-of-fate",
+   "page": 142,
+   "start": "Selukus the Stylite",
+   "profile": "Selukus the Stylite",
+   "tier": "Master",
+   "chars": [
+    "51",
+    "40",
+    "35",
+    "40",
+    "40",
+    "55",
+    "55",
+    "65",
+    "45"
+   ],
+   "infamy": "71",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "also": [
+    [
+     130,
+     "Selukus the Stylite"
+    ]
+   ]
+  },
+  {
+   "title": "Mutating Tide",
+   "book": "bc-tome-of-fate",
+   "page": 143,
+   "start": "Mutating Tide",
+   "profile": "Mutating Tide",
+   "chars": [
+    "36",
+    "22",
+    "42",
+    "34",
+    "21",
+    "18",
+    "23",
+    "22",
+    "13"
+   ],
+   "bonus": {
+    "T": 5
+   },
+   "group": "Daemons of Tzeentch",
+   "kind": "creature"
+  },
+  {
+   "title": "Kharulan the Artifex",
+   "book": "bc-tome-of-fate",
+   "page": 143,
+   "start": "Kharulan the Artifex",
+   "profile": "Kharulan the Artifex",
+   "tier": "Master",
+   "chars": [
+    "45",
+    "40",
+    "45",
+    "40",
+    "38",
+    "55",
+    "36",
+    "64",
+    "39"
+   ],
+   "infamy": "76",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "also": [
+    [
+     132,
+     "Kharulan the Artifex"
+    ]
+   ]
+  },
+  {
+   "title": "Lady Nepythys",
+   "book": "bc-tome-of-fate",
+   "page": 143,
+   "start": "Lady Nepythys",
+   "profile": "Lady Nepythys",
+   "tier": "Master",
+   "chars": [
+    "42",
+    "52",
+    "40",
+    "30",
+    "55",
+    "57",
+    "64",
+    "70",
+    "81"
+   ],
+   "infamy": "80",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "also": [
+    [
+     133,
+     "Lady Nepythys"
+    ]
+   ]
+  },
+  {
+   "title": "Sorcerer-Technocrat Courtier",
+   "book": "bc-tome-of-fate",
+   "page": 144,
+   "start": "Sorcerer-Technocrat Courtier",
+   "profile": "Sorcerer-Technocrat Courtier",
+   "tier": "Troop",
+   "chars": [
+    "30",
+    "32",
+    "30",
+    "32",
+    "36",
+    "38",
+    "35",
+    "45",
+    "38"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "edit": [
+    [
+     "The most favoured also carry a Q’Sal Glass Dagger (",
+     "Q’Sal Glass Dagger ("
+    ],
+    [
+     "Toxic 1) while the rest carry a conventional knife (Melee/Thrown; 1d5 R; Pen 0;)",
+     "Toxic 1) or conventional knife (Melee/Thrown; 1d5 R; Pen 0). † Daggers: The most favoured carry the Q’Sal Glass Dagger, while the rest carry a conventional knife"
+    ]
+   ]
+  },
+  {
+   "title": "Sorcerer-Technocrat Bodyguard",
+   "book": "bc-tome-of-fate",
+   "page": 144,
+   "start": "Sorcerer-Technocrat Bodyguard",
+   "profile": "Sorcerer-Technocrat Bodyguard",
+   "tier": "Troop",
+   "chars": [
+    "44",
+    "32",
+    "43",
+    "46",
+    "30",
+    "25",
+    "36",
+    "37",
+    "25"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Mortal Subject of Surgub",
+   "book": "bc-tome-of-fate",
+   "page": 144,
+   "start": "Mortal Subject of Surgub",
+   "profile": "Mortal Subjects",
+   "tier": "Troop",
+   "chars": [
+    "22",
+    "21",
+    "23",
+    "34",
+    "26",
+    "29",
+    "26",
+    "24",
+    "24"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Frenzied Mob",
+   "book": "bc-tome-of-fate",
+   "page": 144,
+   "start": "Frenzied Mob of Surgub",
+   "profile": "Frenzied Mob",
+   "chars": [
+    "22",
+    "21",
+    "23",
+    "34",
+    "26",
+    "29",
+    "26",
+    "24",
+    "24"
+   ],
+   "stop": "UNRAVEL THE SECRETS OF THE MASTER OF LIES!",
+   "group": "Heretics and cultists",
+   "kind": "creature"
   }
  ],
  "maxims": [

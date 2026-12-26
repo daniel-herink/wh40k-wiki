@@ -32,7 +32,7 @@ sources:
 
 **Disciplines:** Telepathy, Telekinesis.
 
-**Psychic Techniques:** Short Range Telepathy, Mind Probe, Terrify, Delude, Beastmaster, Compel.
+**Psychic Techniques:** [Short Range Telepathy](../psychic-powers/short-range-telepathy.md), [Mind Probe](../psychic-powers/mind-probe.md), [Terrify](../psychic-powers/terrify.md), [Delude](../psychic-powers/delude.md), [Beastmaster](../psychic-powers/beastmaster.md), [Compel](../psychic-powers/compel.md).
 
 **Armour:** Reinforced void suit (Arms 2, Body 3, Legs 2)
 

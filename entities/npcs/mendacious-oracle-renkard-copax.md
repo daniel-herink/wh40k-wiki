@@ -37,7 +37,7 @@ sources:
 
 **Talents:** [Air of Authority](../talents/air-of-authority.md), [Cold Hearted](../talents/cold-hearted.md), [Foresight](../talents/foresight.md), [Paranoia](../talents/paranoia.md), [Psy Rating](../talents/psy-rating.md) 6, [Sacrifice](../talents/sacrifice.md), [Strong Minded](../talents/strong-minded.md), [Warp Lock](../talents/warp-lock.md)
 
-**Psychic Powers:** Bolt of Change, Foul Cage, Flicker, Gholam Curse, Precognitive Dodge, any number of divinatory powers not applicable in combat.
+**Psychic Powers:** [Bolt of Change](../psychic-powers/bolt-of-change.md), [Foul Cage](../psychic-powers/foul-cage.md), [Flicker](../psychic-powers/flicker.md), [Gholam Curse](../psychic-powers/gholam-curse.md), [Precognitive Dodge](../psychic-powers/precognitive-dodge.md), any number of divinatory powers not applicable in combat.
 
 **Gear:** Ornate Robes, trinkets, charms, ensorcelled ward
 

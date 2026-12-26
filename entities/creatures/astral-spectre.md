@@ -28,7 +28,7 @@ sources:
 
 **Talents:** None
 
-**Psychic Powers:** (Psy Rating 3) Call Creatures, Inflict Pain, Spectral Hands, Touch of Madness, Warp Howl, Weaken Veil, Wither, Telekinesis.
+**Psychic Powers:** (Psy Rating 3) [Call Creatures](../psychic-powers/call-creatures.md), [Inflict Pain](../psychic-powers/inflict-pain.md), Spectral Hands, [Touch of Madness](../psychic-powers/touch-of-madness.md), [Warp Howl](../psychic-powers/warp-howl.md), [Weaken Veil](../psychic-powers/weaken-veil.md), [Wither](../psychic-powers/wither.md), [Telekinesis](../psychic-powers/telekinesis-power.md).
 
 **Traits:** [Daemonic](../traits/daemonic.md) (TB 6), Daemonic Presence, [Fear](../traits/fear.md) 3, [Flyer](../traits/flyer.md) 8, [From Beyond](../traits/from-beyond.md), [Incorporeal](../traits/incorporeal.md), [Possession](../traits/possession.md), [Warp Instability](../traits/warp-instability.md)
 

@@ -38,11 +38,11 @@ sources:
 
 **Threat Rating:** Master
 
-| Weapon | Range | RoF | Damage | Pen | Special |
-|---|---|---|---|---|---|
-| Airbursting Fragmentation Launcher | 60m | S/–/– | 1d10+5 X | 4 | Arm Weapon Mounting, Blast [5], Devastating [2] |
-| [missile pod](../weapons/missile-pod-tau-battlesuit.md) | 90m | S/2/– | 2d10+6 X | 5 | Mounted |
-| [plasma rifle](../weapons/plasma-rifle-tau-battlesuit.md) | 90m | S/2/– | 2d10+9 E | 8 | Arm Weapon Mounting, Tearing |
+| Weapon | Class | Range | RoF | Damage | Pen | Special |
+|---|---|---|---|---|---|---|
+| Airbursting Fragmentation Launcher | — | 60m | S/–/– | 1d10+5 X | 4 | Arm Weapon Mounting, Blast [5], Devastating [2] |
+| [missile pod](../weapons/missile-pod-tau-battlesuit.md) | Mounted | 90m | S/2/– | 2d10+6 X | 5 | — |
+| [plasma rifle](../weapons/plasma-rifle-tau-battlesuit.md) | — | 90m | S/2/– | 2d10+9 E | 8 | Arm Weapon Mounting, Tearing |
 
 ### Special rules
 

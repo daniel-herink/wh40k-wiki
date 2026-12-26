@@ -54,7 +54,7 @@ sources:
 
 **Biomorphs:** At the GMs discretion a Tyranid Warrior Prime may have Adrenal Glands (gaining the Furious Assault Talent), Toxin Sacs (gaining the Toxic (1d10) Trait on all melee and ranged attacks), or Regeneration (2) (gaining the Regeneration Trait).
 
-**Alpha Warrior:** When in the presence of other Tyranid Warriors, a Tyranid Warrior Prime may enhance their coordination in battle and make them even more efficient killers, granting them a +10 on all melee attack rolls and an extra Reaction each turn. This ability works automatically and affects all Tyranid Warriors within synapse range of the Tyranid Warrior Prime.
+**Alpha Warrior:** When in the presence of other [Tyranid Warriors](../creatures/tyranid-warrior.md), a Tyranid Warrior Prime may enhance their coordination in battle and make them even more efficient killers, granting them a +10 on all melee attack rolls and an extra Reaction each turn. This ability works automatically and affects all Tyranid Warriors within synapse range of the Tyranid Warrior Prime.
 
 **Tyranid Psyker:** Tyranid Warrior Primes sometimes exhibit psychic powers, if their link to the Hive Mind is strong enough. If the GM chooses, he can give a Tyranid Warrior Prime a Psy Rating of 3 and access to the Tyranid Psychic Powers on page 34 (select up to three).
 

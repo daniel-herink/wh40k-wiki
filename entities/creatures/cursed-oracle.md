@@ -35,7 +35,7 @@ sources:
 
 **Talents:** [Psy Rating](../talents/psy-rating.md) 4, [Strong Minded](../talents/strong-minded.md), [Warp Sense](../talents/warp-sense.md)
 
-**Psychic Powers:** Doombolt, Precognition, Precognitive Dodge, Glimpse.
+**Psychic Powers:** [Doombolt](../psychic-powers/doombolt.md), [Precognition](../psychic-powers/precognition.md), [Precognitive Dodge](../psychic-powers/precognitive-dodge.md), [Glimpse](../psychic-powers/glimpse.md).
 
 **Threat Rating:** Elite
 

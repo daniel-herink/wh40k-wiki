@@ -8,6 +8,7 @@ lines: [dh1, rt, dw, bc, ow]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "bc/bc-core-rulebook"
+  - "bc/bc-tome-of-blood"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
   - "dw/dw-markofthexenos"
@@ -21,9 +22,22 @@ sources:
 
 ## Creatures
 
+- [Blood Slaughterer](../creatures/blood-slaughterer.md) (BC)
+- [Bloodcaller](../creatures/bloodcaller.md) (BC)
 - [Bloodletter](../creatures/bloodletter.md) (DH1, DW, BC, OW)
-- [Bloodthirster](../creatures/bloodthirster.md) (DW)
+- [Bloodthirster](../creatures/bloodthirster.md) (DW, BC)
+- [Brass Harbinger](../creatures/brass-harbinger.md) (BC)
+- [Brass Scorpion](../creatures/brass-scorpion.md) (BC)
 - [Brazen Myrmidon](../creatures/brazen-myrmidon.md) (BC)
 - [Charnel Daemon](../creatures/charnel-daemon.md) (DH1)
-- [Flesh Hound of Khorne](../creatures/flesh-hound-of-khorne.md) (DH1, RT)
+- [Defiler](../creatures/defiler.md) (BC)
+- [Doom Blaster](../creatures/doom-blaster.md) (BC)
+- [Flesh Hound of Khorne](../creatures/flesh-hound-of-khorne.md) (DH1, RT, BC)
 - [Juggernaut of Khorne](../creatures/juggernaut-of-khorne.md) (DH1, BC)
+- [Kinslayer](../creatures/kinslayer.md) (BC)
+- [Skull Reaper](../creatures/skull-reaper.md) (BC)
+
+## Named characters
+
+- [Goreclaw the Render](../npcs/goreclaw-the-render.md) (BC)
+- [Slaughterwing](../npcs/slaughterwing.md) (BC)

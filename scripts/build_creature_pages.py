@@ -136,6 +136,15 @@ def bc_ow_rows(rows):
                 waiting = None
             waiting = m[1] or waiting
             x = "#### WS BS S T Ag Int Per WP Fel"
+        if out and not x.startswith("#") and not out[-1][1].startswith("#") and re.match(r"Weapons: |\d+d\d+", out[-1][1]) and re.search(r"[;,]$", out[-1][1]):
+            out[-1] = (out[-1][0], out[-1][1] + " " + x)     # weapons set line by line
+            continue
+        if x.startswith("Phokulozortis, Daemon Prince of Tzeentch The "):
+            out.append((p, "#### Phokulozortis, Daemon Prince of Tzeentch"))
+            x = x.removeprefix("Phokulozortis, Daemon Prince of Tzeentch ")
+        if out and x.startswith("†") and (out[-1][1].startswith("|") or out[-1] == (p, "")):
+            out.append((p, ""))                              # footnotes of a table of weapons: they belong to the weapon pages
+            continue
         head = None                                          # a heading stuck to the end of the paragraph before
         if h := re.search(r" (MAKE IT WORK \(TRAIT\)|MIGHT MAKES RIGHT \(TRAIT\)|MOB RULE \(TRAIT\)|FRAZZLE|WARPATH|ZZAP|INFAMY FOR NPCS)$", x):
             x, head = x[:h.start()], "#### " + h[1]
@@ -194,6 +203,85 @@ def link_names(text, table, folder):
     return re.sub(r"(?<![\w-])(?:" + "|".join(re.escape(k) for k in sorted(table, key=len, reverse=True)) + r")(?!\w)", one, text, flags=re.I)
 
 
+POWER_LINES = {}                                             # page of a power -> its game lines
+
+
+def power_pages():
+    """name of a psychic power (or, failing that, of a discipline) -> its page"""
+    out = {}
+    for folder in ("psychic-powers", "psychic-disciplines"):
+        for g in sorted((ROOT / "entities" / folder).glob("*.md")):
+            t = g.read_text()
+            names = [json.loads(re.search(r"(?m)^title: (.*)$", t)[1])]
+            if m := re.search(r"(?m)^aliases: (\[.*\])$", t):
+                names += json.loads(m[1])
+            for n in names:
+                out.setdefault(re.sub(r" \([^)]*\)$", "", n).replace("'", "’").lower(), f"../{folder}/{g.name}")
+            POWER_LINES[f"../{folder}/{g.name}"] = re.search(r"(?m)^lines: \[(.*)\]", t)[1].split(", ")
+    return out
+
+
+POWERS = power_pages()
+POWER_NAME = re.compile(r"(?<![\w’-])(?:" + "|".join(re.escape(k) for k in sorted(POWERS, key=len, reverse=True)) + r")(?![\w’-])(?! (?!Powers?\b|Disciplines?\b|Psychic\b)[A-Z])", re.I)
+
+
+def link_powers(text, line):
+    """Link the powers in the field "Psychic Powers". A power needs rules for this game line on its page."""
+    m = re.match(r"(\*\*(?:Psychic Powers?|Psychic Techniques|Disciplines):\*\*)(.*)$", text, re.S)
+    if not m:
+        return text
+
+    def one(k):
+        to = POWERS[k[0].lower()]
+        return f"[{k[0]}]({to})" if k[0][0].isupper() and ("disciplines" in to or line in POWER_LINES[to]) else k[0]
+    return m[1] + POWER_NAME.sub(one, m[2])
+
+
+def power_block(name, text, line):
+    """A psychic power printed with a creature, laid out like the powers on their own pages."""
+    m = re.fullmatch(r"Action: (.*?) Focus Power: (.*?) Range: (.*?) Sustained: (.*?) Description: (.*)", text, re.S)
+    if not m:
+        return None
+    body = re.sub(r"\bPsychic (Bolt|Barrage|Blast|Storm)\b", lambda k: f"[{k[0]}](../psychic-rules/psychic-attacks.md#psychic-{k[1].lower()}-{line})", m[5], count=1)
+    to = POWERS.get(name.replace("'", "’").lower())
+    return [f"### {name}", "", "| Action | Focus Power | Range | Sustained |", "|---|---|---|---|", "| " + " | ".join(m.groups()[:4]) + " |", "", body, ""] + ([f"Power page: [{name}]({to})", ""] if to else [])
+
+
+def split_rules(text):
+    """"... text. Traits: a, b. Some Rule: ..." -> one paragraph each, the names in bold"""
+    rx = re.compile(r"(?:^|(?<=[.!?”)] ))([A-Z‘][\w’'!-]+(?: (?:of|the|as|and|[A-Z‘][\w’'!-]+)){0,5}(?: \(X\))?): (?=[A-Z]|\dd\d)")
+    hits = list(rx.finditer(text))
+    if not hits:
+        return [text]
+    return [y for y in [text[:hits[0].start()].strip()] if y] + [f"**{m[1]}:** {text[m.end():z.start() if z else len(text)].strip()}" for m, z in zip(hits, hits[1:] + [None])]
+
+
+def link_creatures(text, own, by_title):
+    """Link the creatures a special rule names. One-word names (Immortal, Prisoner) are also common words: only in lists of followers."""
+    if not text.startswith("**"):
+        return text
+    followers = re.match(r"\*\*(?:Minions?|Retinue)\b", text)
+    names = {}
+    for t, es in by_title.items():
+        if t != own and (" " in t or followers):
+            for y in (t, t + "s", re.sub(r"y$", "ies", t), re.sub(r"man$", "men", t)):
+                names.setdefault(y, f"../{'npcs' if es[0]['kind'] == 'npc' else 'creatures'}/{slugify(t)}.md")
+    if to := names.get("Flesh Hound of Khorne"):
+        names.setdefault("Flesh Hound", to)
+        names.setdefault("Flesh Hounds", to)
+    for y in (own, own + "s"):                               # "Tyranid Warrior" inside "Tyranid Warrior Prime" is no other creature
+        names[y] = None
+    seen = {None}
+
+    def one(m):
+        if m[1] or names[m[2]] in seen:                      # inside a link already
+            return m[0]
+        seen.add(names[m[2]])
+        return f"[{m[2]}]({names[m[2]]})"
+    head, body = re.match(r"(\*\*.*?\*\*)(.*)$", text, re.S).groups()
+    return head + re.sub(r"(\[[^\]]*\]\([^)]*\))|(?<![\w-])(" + "|".join(re.escape(k) for k in sorted(names, key=len, reverse=True)) + r")(?![\w-])", one, body)
+
+
 def split_top(text, seps=","):
     """Split at separators outside brackets."""
     out, depth, cur = [], 0, ""
@@ -214,6 +302,9 @@ def weapon_cells(name, inside):
     inside = re.sub(r"\b(Pen|Clip):? ?(\d+),? ", r"\1 \2; ", re.sub(r"(?<=\d)D(?=\d)", "d", inside).replace("†", "")) if re.search(r"Pen: |\dD\d|Pen \d+ [A-Z][a-z]", inside) else inside
     inside = re.sub(r"(\d*d\d+(?:\+\d+)? [RIEX]) (?=[A-Z][a-z])", r"\1; ", inside)
     inside = re.sub(r"\] (?=[A-Z])", "], ", inside.removeprefix("melee) ("))       # "Primitive [8] Toxic"
+    inside = re.sub(r"\b(Pen|Clip|Reload|Rld): ?(?=[\d—–NF])", r"\1 ", inside)
+    inside = re.sub(r"\b(Clip \S+) (?=(?:Rld|Reload)\b)", r"\1; ", inside)
+    inside = re.sub(r"\b(Clip|Reload|Rld) ?[–—-](?=[,;]|$)", r"\1 —", inside)
     for x in split_top(inside.replace("−", "–"), ";,"):
         if x in ("—", "–"):
             continue
@@ -225,11 +316,11 @@ def weapon_cells(name, inside):
             k, v = "rld", m[1]
         elif re.fullmatch(r"(?:Range:? )?(?:\d+m?|special)", x):
             k, v = "range", re.sub(r"^Range:? ", "", x)
-        elif re.fullmatch(r"[S–—-] ?/ ?[\d–—-]+ ?/ ?[\d–—-]+", x):
+        elif re.fullmatch(r"[S\d–—-]+ ?/ ?[\d–—-]+ ?/ ?[\d–—-]*", x):
             k, v = "rof", re.sub(r"[—-]", "–", x.replace(" ", ""))
         elif re.fullmatch(r"(?:Dam |each )?\d*[dD]\d+ ?(?:[+–] ?\d+)? ?(?:(?:choose )?[RIEX](?: or [RIEX])*)?|Damage Special", x):
             k, v = "dam", re.sub(r"(?<=\d)(?=[RIEX]$)", " ", re.sub(r" ?\+ ?", "+", x.removeprefix("Damage ").removeprefix("Dam ").replace("D", "d") if x != "Damage Special" else "Special"))
-        elif re.fullmatch(r"Basic|Pistol|Heavy|Melee|Thrown|Exotic Melee", x):
+        elif re.fullmatch(r"Basic|Pistol|Heavy|Melee|Thrown|Exotic Melee|Melee/Thrown|Melee or Thrown|Mounted|Vehicle", x):
             k, v = "class", x
         else:
             special.append(x)
@@ -245,15 +336,18 @@ STATS = re.compile(r" ?\((?=[^()]*(?:\d[dD]\d|Pen\b|\d+m\b|Special\b))(?:[^()]|\
 EXTRA = re.compile(r"^If equipped with a howdah, then (?=a )|^Particularly flash Nobz might have (?=.* instead)| will be mounted$|(?<=\)) instead$")
 COUNT = re.compile(r"^\| (?:\d+d\d+|\d+|one|two|three|four|brace of) (?:linked )?(?=[\[A-Za-z])", re.I)
 DRONE = "counts as one Tau Pulse Carbine with the twin-linked Quality"
-LEAD = re.compile(r"^(?:(?:and|or|plus|either|an?|one|two|may replace their .*? with)\b ?)+(?=[\[A-Za-z(])")
+LEAD = re.compile(r"^(?:(?:and|or|plus|either|an?|a pair of|pair of|one|two|\d+|may replace their .*? with)\b ?)+(?=[\[A-Za-z(])")
 
 
 def weapon_choice(text, link):
     """Where the book lets one choose: its own list first, without the numbers, then the numbers of every weapon by name."""
     plain = re.sub(r"\s+([,.;])", r"\1", STATS.sub("", text)).strip()
+    if "(Ranged: " in text:                                  # "Staff of Light (Ranged: ...) and (Melee: ...)": one weapon, two rows
+        plain = re.sub(r" and(?=[,.;]|$| or\b)", "", plain)
+        text = re.sub(r"([A-Z][\w’ -]*?) \(Ranged: ((?:[^()]|\([^()]*\))*)\),? and \(Melee: ", r"\1 (\2), \1 in melee (Melee; ", text)
     if not CHOICE.search(re.sub(r"\([^()]*\)", "", plain)):
         old = weapon_block(text, link)
-        new = [COUNT.sub("| ", x).replace(DRONE, "Twin-linked") for x in old]
+        new = [COUNT.sub("| ", re.sub(r"^\| and (?=[\[A-Za-z])", "| ", x)).replace(DRONE, "Twin-linked") for x in old]
         return new if new == old else [f"**Weapons:** {plain.rstrip('. ')}", ""] + new           # the number carried stands in the list only
     rows = []
     for x in weapon_block(text, link, one_table=True):
@@ -301,8 +395,8 @@ def weapon_block(text, link, one_table=False):
             if tail := re.fullmatch(r"(.*?) ?(\(.*\d*d\d.*\)) (with .*|will be mounted)", one):        # "Plasma Pistol (30m; ...) with Red-Dot Laser Sight"
                 one = f"{tail[1]} {tail[3]} {tail[2]}"
             one = re.sub(r"(\([^()]*\dd\d[^()]*\)) \(with [^()]*\)$", r"\1", one)         # "(... Gyro-Stabilised) (with integral Markerlight ...)": stands in the list
-            m = re.fullmatch(r"(.*?) ?\((.*)\)", one)
-            if re.match(r"Many |He |The |A victim ", one) and not (m and re.search(r"\d+m|\dd\d", m[2])):
+            m = re.fullmatch(r"(.*?\([^()]*\)) \(((?:[^()]|\([^()]*\))*)\)", one) or re.fullmatch(r"(.*?) ?\((.*)\)", one)
+            if re.match(r"Many |He |The |A victim |Some |Select |When |This |These |Each |Any (?!two)", one) and not (m and re.search(r"\d+m|\dd\d", m[2])):
                 flush()
                 if one_table:
                     return out
@@ -341,7 +435,7 @@ def main() -> int:
     raw_notes = json.loads((ROOT / "data/ow_notes.json").read_text())
     def load_rows(b):
         rows = load(args.raw_dir, meta[b])
-        if b in ("bc-core-rulebook", "ow-core-rulebook"):
+        if meta[b]["line"] in ("bc", "ow"):
             return bc_ow_rows(rows)
         return dh1_core_rows(rows) if b == "dh1-core-rulebook" else rows
 
@@ -440,7 +534,7 @@ def main() -> int:
         w = weapon_choice(f["Weapons"], weapon_link) if f.get("Weapons") else []
         have = re.sub(r"[^a-z0-9]", "", re.sub(r"\]\([^)]*\)", "]", " ".join(w)).lower())
         for t in re.findall(r"[A-Za-z0-9]+", f.get("Weapons", "")):
-            if t.lower() not in have and t not in ("Reload", "Rld", "Clip", "Shots", "Damage", "Range"):
+            if t.lower() not in have and t not in ("Reload", "Rld", "Clip", "Shots", "Damage", "Range") and not (t in ("Ranged", "and") and "(Ranged: " in f["Weapons"]):
                 raise SystemExit(f"{where}: lost from the weapons: {t!r}")
         out += w
         sizes[e["name"]] = (f["Wounds"], f["Movement"])
@@ -555,7 +649,8 @@ def main() -> int:
         ends = [n for n in starts[b] if n > i]
         if "stop" in e:
             ends.append(next(n for n in range(i + 1, len(P)) if P[n][1].startswith("#") and key(P[n][1]) == key(e["stop"])))
-        rows = [r for r in P[i + 1:min(ends, default=len(P))]]
+        own_head = i + 1 < len(P) and STAT.match(P[i + 1][1])       # the entry starts at the heading of its profile
+        rows = [r for r in P[i + (0 if own_head else 1):min(ends, default=len(P))]]
         for a, new in e.get("edit", []):
             at = [n for n, (_, x) in enumerate(rows) if a in x]
             if len(at) != 1:
@@ -565,6 +660,8 @@ def main() -> int:
         if b == "dw-markofthexenos":
             rows = [(p, y) for p, x in rows for y in headings_apart(book_names(x))]
         rows = [(p, x) for p, x in rows if p <= e.get("last", 10**6) and not re.fullmatch(r"-{4,}", x) and (b, p, x[:60]) not in drops and key(x) not in maxims and not re.fullmatch(r"\d+|i", x)]
+        if "from" in e:                                      # the section starts with text about something else
+            rows = rows[next(n for n, (_, x) in enumerate(rows) if x.startswith(e["from"])):]
         if "until" in e:
             rows = rows[:next(n for n, (_, x) in enumerate(rows) if x.startswith(e["until"]))]
         for h in e.get("skip", []):                          # a box about something else
@@ -573,7 +670,7 @@ def main() -> int:
             del rows[a:z]
         last = max([p for p, _ in rows])
         stats = [n for n, (_, x) in enumerate(rows) if STAT.match(x)]
-        plain = lambda x: key(re.sub(r"(?i)\s*(\([^)]*\))?\s*profile$|\s*\([^)]*\)$", "", x))                       # noqa: E731
+        plain = lambda x: key(re.sub(r"(?i)\s*(\([^)]*\))?\s*profile(\s*\([^)]*\))?$|\s*\([^)]*\)$", "", x))                       # noqa: E731
         mine = next(n for n in stats if plain(rows[n - 1][1]) == plain(e["profile"])) if e["profile"] else None
         seen_sizes = []
         text_rows, rules, prof, at = [], [], [], rows[mine][0] if e["profile"] else e["page"]
@@ -599,7 +696,9 @@ def main() -> int:
                         text_rows.append(r)
                 continue
             f, own, foot, pre = parse(t, loose=line in ("bc", "ow"))
-            if pre or {"Movement", "Wounds", *([] if stage else ["Skills"])} - set(f):
+            if "Wounds" not in f and "Magnitude" in f:        # a Horde: its Magnitude stands in the place of the Wounds
+                f = {("Wounds" if h == "Magnitude" else h): (f"Magnitude {v}" if h == "Magnitude" else v) for h, v in f.items()}
+            if pre or {"Movement", "Wounds", *([] if stage or e.get("no_skills") else ["Skills"])} - set(f):
                 raise SystemExit(f"{where}: fields not read: {list(f)} {pre[:60]!r}")
             for h in ("Talents", "Traits"):                  # "(x2) Unnatural Toughness": the comma is missing in the book
                 if h in f:
@@ -679,7 +778,7 @@ def main() -> int:
         empty = [h for h, ps in parts if h and not ps]
         if empty:
             review.append(f"{where}: headings without text left out: {empty}")
-        return prof, [y for a, v in rules for y in ([f"**{a}**", ""] + weapon_choice(v.rstrip(". "), weapon_link) if a in ("Slugga Boy", "Shoota Boy", "Loota Boy", "Burna Boy") else [f"**{a}:** {v}", ""])], [x for x in parts if x[1]], at, last
+        return prof, [y for a, v in rules for y in ([f"**{a}**", ""] + weapon_choice(v.rstrip(". "), weapon_link) if a in ("Slugga Boy", "Shoota Boy", "Loota Boy", "Burna Boy", "Forgefiend Options") else [f"**{a}:** {v}", ""])], [x for x in parts if x[1]], at, last
 
     def first_row(e):
         hit = [n for n, (p, x) in enumerate(books[e["book"]]) if p == e["page"] and x.startswith("#") and x.lstrip("# ") == e["start"]]
@@ -712,6 +811,11 @@ def main() -> int:
             continue
         b, text = e["book"], []
         for h, ps in parts:
+            if h and len(ps) == 1 and (block := power_block(h, ps[0], meta[b]["line"])):
+                text += block
+                continue
+            if e.get("split"):                               # rules and fields run together in the description
+                ps = [y for x in ps for y in split_rules(x)]
             text += ([f"### {h}", ""] if h else []) + spaced([y for x in ps for y in re.split(r"(?<=”) (?=[–—])", x)])
         used = [p for p in range(e["page"], last + 1) if (b, p) in notes]
         for p in used:
@@ -728,30 +832,35 @@ def main() -> int:
     for e in done:
         by_title.setdefault(e["title"], []).append(e)
     for title, es in by_title.items():
-        es.sort(key=lambda e: LINE_ORDER.index(meta[e["book"]]["line"]))
+        es.sort(key=lambda e: (LINE_ORDER.index(meta[e["book"]]["line"]), "core" not in e["book"]))
         e, d = es[0], args.out / ("npcs" if es[0]["kind"] == "npc" else FOLDER)
         group = next((x["group"] for x in es if x["kind"] == "creature" and "body_tables" in x), e["group"])
         for x in es:
             x["group"] = group
         slug, lines = e["slug"], [meta[x["book"]]["line"] for x in es]
-        if slug in taken or d / f"{slug}.md" in pages or len(set(lines)) != len(lines):
-            raise SystemExit(f"{title}: file name taken by {taken.get(slug)}, or two entries of one game line")
+        if slug in taken or d / f"{slug}.md" in pages or len({x["book"] for x in es}) != len(es) or len({x["kind"] for x in es}) > 1:
+            raise SystemExit(f"{title}: file name taken by {taken.get(slug)}, two entries of one book, or both creature and named character")
+        # several books of one game line: the heading and the first table name the book too
+        twice = {x for x in lines if lines.count(x) > 1}
+        line_of = {x["book"]: meta[x["book"]]["line"] for x in es}
+        head_of = {b: LINE_NAMES[n] + (f" – {lab(b).split(' ', 1)[1]}" if n in twice else "") for b, n in line_of.items()}
+        lines = list(dict.fromkeys(lines))
         src = [f"{meta[x['book']]['line']}/{x['book']} p{p}" for x in es for p in sorted({*range(x["first"], x["last"] + 1), *x.get("notes", [])})]
         out = front(title, slug, e["kind"], [e["kind"], slugify(group)], lines, src, today)
         out += [f"# {title}", "", f"**Group:** [{group}](../{creature_categories.FOLDER}/{slugify(group)}.md)", ""]
         if len(es) > 1:
             out += ["## At a glance", "", "| Game line | " + " | ".join(CHARS) + " | Wounds | Movement | Armour | Threat Rating |", "|" + "---|" * 14]
-            out += [f"| {meta[x['book']]['line'].upper()} | " + " | ".join(x["row"] + [x["threat"]]) + " |" for x in es]
+            out += [f"| {lab(x['book']) if line_of[x['book']] in twice else line_of[x['book']].upper()} | " + " | ".join(x["row"] + [x["threat"]]) + " |" for x in es]
             out += ["", "A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.", ""]
         for x in es:
             deep = "#" if len(es) > 1 else ""
             sub = lambda ls: [re.sub(r"^(?=###+ )", deep, y) for y in ls]                                           # noqa: E731
             if not x["body_prof"] and not x["body_rules"]:   # text only, such as the Daemonhost generator
-                out += ([f"## {LINE_NAMES[meta[x['book']]['line']]}", ""] if deep else []) + sub(x["body_text"]) + [cite(x["book"], x["first"], x["last"]), ""]
+                out += ([f"## {head_of[x['book']]}", ""] if deep else []) + sub(x["body_text"]) + [cite(x["book"], x["first"], x["last"]), ""]
                 continue
-            out += ([f"## {LINE_NAMES[meta[x['book']]['line']]}", ""] if deep else []) + [f"{deep}## {'Profile' if x['body_prof'] else 'Rules'}", ""] + x["body_prof"]
+            out += ([f"## {head_of[x['book']]}", ""] if deep else []) + [f"{deep}## {'Profile' if x['body_prof'] else 'Rules'}", ""] + [link_creatures(y, title, by_title) if y.startswith("**Retinue:") else link_powers(y, meta[x["book"]]["line"]) for y in x["body_prof"]]
             if x["body_rules"]:
-                out += sub(["### Special rules", ""]) + x["body_rules"]
+                out += sub(["### Special rules", ""]) + [link_powers(link_creatures(y, title, by_title), meta[x["book"]]["line"]) for y in x["body_rules"]]
             out += sub(x.get("body_tables", [])) + [cite(x["book"], x["at"], x["at"]), ""] + ([f"{deep}## Description", ""] + sub(x["body_text"]) + [cite(x["book"], x["first"], x["last"]), ""] if x["body_text"] else [])
         pages[d / f"{slug}.md"] = out
 
@@ -783,7 +892,7 @@ def main() -> int:
         write_page(f_, re.sub(r"\n{3,}", "\n\n", "\n".join(x)).rstrip() + "\n", previous.get(f_))
     review += [f"category pages, p. {p}: joined {a!r} + {b!r}" for p, a, b in creature_categories.joined]
     args.review.write_text("\n".join(review) + "\n")
-    print(f"{sum(es[0]['kind'] == 'creature' for es in by_title.values())} creatures, {sum(es[0]['kind'] == 'npc' for es in by_title.values())} named characters, {sum(len(es) > 1 for es in by_title.values())} in several game lines, 2 index pages; {len(review)} remarks -> {args.review}")
+    print(f"{sum(es[0]['kind'] == 'creature' for es in by_title.values())} creatures, {sum(es[0]['kind'] == 'npc' for es in by_title.values())} named characters, {sum(len({meta[x['book']]['line'] for x in es}) > 1 for es in by_title.values())} in several game lines, 2 index pages; {len(review)} remarks -> {args.review}")
     return 0
 
 

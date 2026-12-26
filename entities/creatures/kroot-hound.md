@@ -4,17 +4,30 @@ slug: kroot-hound
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dw]
-tags: [creature, tau-empire, line-dw]
+lines: [dw, bc]
+tags: [creature, tau-empire, line-dw, line-bc]
 sources:
   - "dw/dw-markofthexenos p29"
+  - "bc/bc-tome-of-blood p79"
+  - "bc/bc-tome-of-blood p80"
 ---
 
 # Kroot Hound
 
 **Group:** [Tau Empire](../creature-categories/tau-empire.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW | 40 | — | 40 (8) | 30 | 40 | 18 | 45 | 30 | — | 18 | 8/16/24/48 | — | Troop |
+| BC | 40 | — | 45 | 30 | 50 | 15 | 40 | 30 | 02 | 10 | 10/20/30/60 | None | Troop |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Deathwatch
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -36,13 +49,13 @@ sources:
 |---|---|---|
 | Beak | 1d10+8 R | 0 |
 
-### Special rules
+#### Special rules
 
 **Horde:** Kroot Hounds can be used as a Horde (see page 359 of the Deathwatch Rulebook).
 
 _Source: DW Mark of the Xenos, p. 29_
 
-## Description
+### Description
 
 “Recon Lead in position, Kroot encampment in sight. Recon Two, commence infiltration, over. Recon Two? Recon Two, report status, over…”
 
@@ -50,10 +63,48 @@ _Source: DW Mark of the Xenos, p. 29_
 
 As the name suggests, Kroot Hounds are dog-like creatures of the Kroot genus, evolved to a standstill as savage and agile attack beasts. Kroot Hounds are highly intelligent in a bestial sort of way, and well able to understand the instructions of their handlers. They are also highly temperamental, and prone to attacking their keepers should they get the opportunity. Those Kroot tasked with keeping the Kroot Hounds in line are often covered in scars, but they develop a close bond with their charges over time and act as one in the field. The beasts are the size of a large dog, with a series of sensory ganglia running along their spine with which they are able to detect the presence of enemies and prey even within very dense terrain. They are wiry of frame, yet just like the Kroot themselves, possessed of a toughness that belies their apparent fragility. Facially, Kroot Hounds are ugly beasts, and they share the underbite beak of the Carnivores. Kroot Hounds serve many functions within Kroot society. They serve as watch-beasts in Kroot settlements, both the permanent ones on Pech and the other Kroot worlds, as well as the temporary encampments that spring up wherever the Kroot travel. In this role, they are able to detect the approach of even the stealthiest foe, through a combination of sensory input gathered by the ganglia along their backs. Should any creature other than one of the Kroot genus approach, the Kroot Hounds emit a fearful shrieking and snarling sufficient to deter most infiltrators from pressing on. When accompanied by a handler, the Kroot Hounds can be trained to emit low sounds that do not alert the intruder to discovery, allowing the Kroot to set up and spring an ambush on their foolhardy foe, who soon after is likely to become the Kroot’s next meal. Kroot Hounds are often used to patrol the area around a Kroot camp. If there are no Tau around, the Kroot sometimes set the hounds free in the knowledge that they will hunt as a pack as they do in the forests of Pech, ambushing any they encounter and bringing them down with ruthless efficiency. If there are Tau or other allies in the vicinity, the pack is accompanied by one or more Kroot handlers in order to avoid any unpleasant incidents.
 
-### Adventure Seed
+#### Adventure Seed
 
 A great way to make use of Kroot Hounds is to have savage packs of them ranging the area in which the Killteam is operating, hunting down intruders and launching vicious ambushes at the worst possible moment. The player characters will have to keep their eyes, ears and auspexes on high alert if there are Kroot Hounds in the area, for the beasts are well able to track even the most stealthy and cunning of enemies. They also have the intelligence to strike when their prey is most vulnerable, a fact that makes them ideal for use by the GM when he wants to add an additional layer of challenge to a mission.
 
 The beasts are also employed on the field of battle, serving as guards for high-ranking Kroot such as Shapers and Master Shapers, and in packs controlled by handlers. The handlers must be fleet of foot indeed to keep up with their charges once their blood is up, for the Kroot Hounds are used to move swiftly around the flanks of the enemy and launch lightning-fast attacks upon exposed units. When attacked by large numbers of Kroot Hounds, even the largest of foes can be dragged down and gored to death by their beak-like maws, a fate many Imperial Guardsmen have been executed for running away from.
 
 _Source: DW Mark of the Xenos, p. 29_
+
+## Black Crusade
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 40 | — | 45 | 30 | 50 | 15 | 40 | 30 | 02 |
+
+**Movement:** 10/20/30/60
+
+**Wounds:** 10
+
+**Armour:** None
+
+**Total TB:** 3
+
+**Skills:** Athletics (S) +10, Awareness (Per) +10, Dodge (Ag), Intimidate (S), Stealth (Ag)
+
+**Talents:** [Double Team](../talents/double-team.md), [Hard Target](../talents/hard-target.md), [Heightened Senses](../talents/heightened-senses.md) (Smell), [Rapid Reaction](../talents/rapid-reaction.md), [Takedown](../talents/takedown.md)
+
+**Traits:** [Bestial](../traits/bestial.md), [Natural Weapons](../traits/natural-weapons.md), [Quadruped](../traits/quadruped.md)
+
+**Gear:** None
+
+**Threat Rating:** Troop
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Jaws | Melee | 1d10+4 R | 1 | Primitive [7] |
+
+_Source: BC Tome of Blood, p. 79_
+
+### Description
+
+Slender, swift, and deadly, this divergent species has earned its place in Kroot society as trackers and hunting beasts almost without peer. They resemble quadrupedal Kroot warriors, but have longer and narrower heads, with a more pronounced beak and extended nasal cavity granting the hound a prodigious sense of smell. Their clawed legs have developed long, knifelike claws for ripping at a downed foe. Kroot Hounds possess simple minds, little higher than most primitive beasts of the swamp. They are an evolutionary dead end, however, devolved to a state that no Shaper can breed back to sentience. They are capable of learning simple commands and fighting with basic tactics to best aid hunting parties. It is a rare warband that ventures into the swamps without several of these skilled killers leading the chase.
+
+_Source: BC Tome of Blood, p. 79–80_

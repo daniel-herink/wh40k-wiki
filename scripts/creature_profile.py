@@ -10,13 +10,13 @@ start of a rule and then dropped: a rule is found again by its name.
 """
 import re
 
-SAME = {"Move": "Movement", "Speed": "Movement", "Weapon": "Weapons", "Amour": "Armour", "Armour (Machine)": "Armour", "Equipment": "Gear", "Pyschic Techniques": "Psychic Techniques", "Important Skills": "Skills"}
-LABELS = ["Psychic Powers", "Psy Rating", "Corruption Points", "Insanity Points", "Movement", "Move", "Speed", "Wounds", "Armour", "Amour", "Total TB", "Skills", "Talents", "Traits", "Mutations", "Malignancies",
+SAME = {"Tactical Speed": "Movement", "Traits and Gifts": "Traits", "Total Armour": "Armour", "Move": "Movement", "Speed": "Movement", "Weapon": "Weapons", "Amour": "Armour", "Armour (Machine)": "Armour", "Equipment": "Gear", "Pyschic Techniques": "Psychic Techniques", "Important Skills": "Skills"}
+LABELS = ["Gifts of the Gods", "Crew", "Passenger Capacity", "Tactical Speed", "Traits and Gifts", "Availability", "Total Armour", "Psychic Powers", "Psy Rating", "Corruption Points", "Insanity Points", "Movement", "Move", "Speed", "Wounds", "Armour", "Amour", "Total TB", "Skills", "Talents", "Traits", "Mutations", "Malignancies",
           "Disorders", "Weapons", "Weapon", "Gear", "Threat Rating", "Retinue", "Loyalty", "Fate Points", "Infamy Points", "Cybernetics", "Magnitude", "Implants", "Disciplines", "Psychic Techniques", "Pyschic Techniques", "Equipment", "Important Skills"]
 BARE = ["Networked Machine Intelligence", "Stealth Field Generator", "Daemonic Presence", "Horde", "Biomorphs", "Mob Rule"]           # rules printed without a dagger
 MARK = r"(?:†+ ?)"
-FIELD = re.compile(rf"(?:^|(?<=\s)){MARK}*(?P<label>{'|'.join(LABELS)})(?: \((?:(?P<extra>Psy Rating \d+(?:; \w+)?|Telepathy|Primitive)|Machine)\))? ?: ?"
-                   rf"|(?:^|(?<=\s)){MARK}+(?P<rule>(?!(?:{'|'.join(LABELS)}) ?:)[A-Z][^:†.;()]{{2,45}}): "
+FIELD = re.compile(rf"(?:^|(?<=\s))(?<!following ){MARK}*(?P<label>{'|'.join(LABELS)})(?: \((?:(?P<extra>Psy Rating \d+(?:; \w+)?|Telepathy|Primitive)|Machine)\))? ?: ?"
+                   rf"|(?:^|(?<=\s)){MARK}+(?P<rule>(?!(?:{'|'.join(LABELS)}) ?:)[A-Z‘][^:†.;()]{{2,45}}): "
                    rf"|(?:^|(?<=[.)] )){MARK}*(?P<bare>{'|'.join(BARE)}): ")
 NOTE = re.compile(r"†+ ?(Includes? Strength (?:and Augmetic )?Bonus|See page [^.]*)\.?")
 
@@ -41,7 +41,7 @@ def parse(text, loose=False):
             notes.append(clean(m[1]))
             text = text[:m.start()]
         names = "|".join(LABELS)
-        text = re.sub(rf"(?<=[.)\]] )†* ?(?!(?:{names}|Possible Traits are) ?:)([A-Z‘][^.:;()†]{{2,45}}): (?=[A-Z])", r"† \1: ", text)
+        text = re.sub(rf"(?<=[.)\]] )†* ?(?!(?:{names}|Possible Traits are) ?:|(?:Finally|If|When|Standard|These|This|The following|Table)\b[^:]*:)([A-Z‘][^.:;()†]{{2,45}}): (?=[A-Z])", r"† \1: ", text)
     text = re.sub(r"Armour, Weapons (?:&|and) Gear: None\.?", "Armour: None. Weapons: None. Gear: None.", text)
     t = re.search(r"(?:^|\s)Traits ?: ?", text)
     if t:                                                    # "Traits: ..., Lesser Contagion. ... Lesser Contagion: Touching ..."
@@ -73,6 +73,9 @@ OPEN = re.compile(r"[^.!?:”\"…)]$")
 GOES_ON = re.compile(rf"[a-z(†]|(?:{'|'.join(LABELS)}) ?: ")
 
 
+RULE_ROW = re.compile(r"†* ?(?!Table )([A-Z‘][^.:;()†]{2,45}): (?=[A-Z])")
+
+
 def assemble(rows, line):
     """rows: [(page, paragraph)] after the row of characteristics, up to the end of the entry.
     -> (text of the profile, the other rows). A box or page break can put the rest of a profile behind other paragraphs."""
@@ -86,6 +89,10 @@ def assemble(rows, line):
                 break
             continue
         near = all(k in used for k in range(n))
+        if near and line in ("bc", "ow") and (r := RULE_ROW.match(x)) and r[1] not in LABELS:      # the rules stand in a paragraph of their own
+            text += " " + x
+            used.add(n)
+            continue
         if GOES_ON.match(x) and (line == "dh1" or near) or near and OPEN.search(text) and len(x) > 80:
             text += " " + x
             used.add(n)

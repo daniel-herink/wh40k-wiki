@@ -4,8 +4,8 @@ slug: beasts-and-monsters
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, rt, dw, ow]
-tags: [creature-category, line-dh1, line-rt, line-dw, line-ow]
+lines: [dh1, rt, dw, bc, ow]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "dh1/dh1-core-rulebook p347"
   - "dh1/dh1-core-rulebook p350"
@@ -22,38 +22,66 @@ sources:
 
 ## Creatures
 
+- [Acid-Spitting Leach](../creatures/acid-spitting-leach.md) (BC)
+- [Alchimera](../creatures/alchimera.md) (BC)
 - [Ambull](../creatures/ambull.md) (DH1)
 - [Beast of Burden](../creatures/beast-of-burden.md) (DH1)
+- [Bile-Mite Swarm](../creatures/bile-mite-swarm.md) (BC)
+- [Bloated Sabre Lion](../creatures/bloated-sabre-lion.md) (BC)
 - [Brain Leaf](../creatures/brain-leaf.md) (DH1)
+- [Carrion Hunter](../creatures/carrion-hunter.md) (BC)
 - [Creeping Stalker](../creatures/creeping-stalker.md) (RT)
 - [Crotalid](../creatures/crotalid.md) (DW)
 - [Cruorian War Beast](../creatures/cruorian-war-beast.md) (DH1)
 - [Diablodon](../creatures/diablodon.md) (DW)
 - [Dusk Stalker](../creatures/dusk-stalker.md) (DH1)
 - [Dustdog](../creatures/dustdog.md) (DH1)
+- [Faetopiary](../creatures/faetopiary.md) (BC)
 - [Fenksworld Pit Thing](../creatures/fenksworld-pit-thing.md) (DH1)
 - [Ferocious Creature](../creatures/ferocious-creature.md) (DH1)
 - [Flying Creature](../creatures/flying-creature.md) (DH1)
+- [Flying Saurian](../creatures/flying-saurian.md) (BC)
+- [Frostwyrm](../creatures/frostwyrm.md) (BC)
+- [Giant Bottle-Fly Swarm](../creatures/giant-bottle-fly-swarm.md) (BC)
+- [Glimmerclaw](../creatures/glimmerclaw.md) (BC)
+- [Glimmerwing](../creatures/glimmerwing.md) (BC)
 - [Gloomhaunt](../creatures/gloomhaunt.md) (DH1)
 - [Grox](../creatures/grox.md) (DH1)
+- [Haemodryad](../creatures/haemodryad.md) (BC)
+- [Harrowhound](../creatures/harrowhound.md) (BC)
 - [Killian’s Bane](../creatures/killians-bane.md) (RT)
+- [Kursian Warp Hound](../creatures/kursian-warp-hound.md) (BC)
+- [Lamprey-Rats Swarm](../creatures/lamprey-rats-swarm.md) (BC)
+- [Large Saurian](../creatures/large-saurian.md) (BC)
+- [Leviathan](../creatures/leviathan.md) (BC)
+- [Magna-Louse](../creatures/magna-louse.md) (BC)
 - [Maw-fluke](../creatures/maw-fluke.md) (DH1)
 - [Medusae](../creatures/medusae.md) (RT)
+- [Mirrorfiend](../creatures/mirrorfiend.md) (BC)
 - [Mukaali](../creatures/mukaali.md) (RT)
 - [Nightwing](../creatures/nightwing.md) (DH1)
 - [Osedex](../creatures/osedex.md) (DH1)
 - [Phyrr Cat](../creatures/phyrr-cat.md) (DH1)
+- [Pounder Beast](../creatures/pounder-beast.md) (BC)
+- [Pryfed Stalker](../creatures/pryfed-stalker.md) (BC)
+- [Ravenous Maw](../creatures/ravenous-maw.md) (BC)
 - [Razorwing](../creatures/razorwing.md) (RT)
 - [Ripper Whip](../creatures/ripper-whip.md) (DH1)
 - [Sabre-Wolf](../creatures/sabre-wolf.md) (DH1)
 - [Sand Tiger](../creatures/sand-tiger.md) (RT)
 - [Saurian Carnosaur](../creatures/saurian-carnosaur.md) (DH1)
+- [Scale-Drake](../creatures/scale-drake.md) (BC)
+- [Scarlet Creeper](../creatures/scarlet-creeper.md) (BC)
+- [Shade Mauler](../creatures/shade-mauler.md) (BC)
 - [Shadowkith](../creatures/shadowkith.md) (RT)
 - [Sinophian Bore Worm](../creatures/sinophian-bore-worm.md) (DH1)
 - [Sisk Cur](../creatures/sisk-cur.md) (OW)
 - [Skin Taker (Mantid Beast)](../creatures/skin-taker-mantid-beast.md) (DH1)
 - [Slithering Creature](../creatures/slithering-creature.md) (DH1)
+- [Small Saurian](../creatures/small-saurian.md) (BC)
+- [Sorcerer-King’s Writhing Swarm](../creatures/sorcerer-kings-writhing-swarm.md) (BC)
 - [Species x-10198.rk](../creatures/species-x-10198-rk.md) (RT)
+- [Spine-Hound](../creatures/spine-hound.md) (BC)
 - [Stenchbeast](../creatures/stenchbeast.md) (DH1)
 - [Terror Cat](../creatures/terror-cat.md) (OW)
 - [Terrorax](../creatures/terrorax.md) (RT)
@@ -64,6 +92,7 @@ sources:
 - [Vore-Weapon](../creatures/vore-weapon.md) (DH1)
 - [Walking Creature](../creatures/walking-creature.md) (DH1)
 - [Xothic Blood Locust Swarm](../creatures/xothic-blood-locust-swarm.md) (DH1)
+- [Æther Ray](../creatures/aether-ray.md) (BC)
 
 ## Dark Heresy (1st ed.)
 

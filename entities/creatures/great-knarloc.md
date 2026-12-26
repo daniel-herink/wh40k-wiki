@@ -33,11 +33,11 @@ sources:
 
 **Weapons:** Beak. If equipped with a howdah, then a Kroot Bolt Thrower or a twin-linked Kroot Gun will be mounted
 
-| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
-|---|---|---|---|---|---|---|---|
-| Beak | — | — | 1d10+18 R | 2 | — | — | — |
-| [Kroot Bolt Thrower](../weapons/kroot-bolt-thrower.md) | 60m | S/–/– | 2d10+10 X | 2 | 20 | Full | Blast [3], Mounted |
-| twin-linked [Kroot Gun](../weapons/kroot-gun.md) | 150m | S/2/– | 3d10+8 I | 6 | 10 | Full | Twin-linked |
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| Beak | — | — | — | 1d10+18 R | 2 | — | — | — |
+| [Kroot Bolt Thrower](../weapons/kroot-bolt-thrower.md) | Mounted | 60m | S/–/– | 2d10+10 X | 2 | 20 | Full | Blast [3] |
+| twin-linked [Kroot Gun](../weapons/kroot-gun.md) | — | 150m | S/2/– | 3d10+8 I | 6 | 10 | Full | Twin-linked |
 
 ### Special rules
 

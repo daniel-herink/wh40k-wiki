@@ -49,7 +49,7 @@ _The Grey Knight’s Strength includes the +30 Strength from the Grey Knight’s
 
 ### Special rules
 
-**Astartes Enhancements:** Space Marines have all the organs and other enhancements of Chaos Space Marines found on page 49.
+**Astartes Enhancements:** [Space Marines](../creatures/space-marine.md) have all the organs and other enhancements of [Chaos Space Marines](../creatures/chaos-space-marine.md) found on page 49.
 
 **Grey Knight Psyker:** Grey Knights are psykers, and have access to Psychic Powers from the Divination and Telepathy Disciplines as the GM sees fit. In general they do not use offensive Psychic Powers from these Disciplines, relying on their Force Weapons and Nemesis Hammer Hand.
 

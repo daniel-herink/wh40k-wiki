@@ -4,8 +4,8 @@ slug: orks
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, rt, dw, ow]
-tags: [creature-category, line-dh1, line-rt, line-dw, line-ow]
+lines: [dh1, rt, dw, bc, ow]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "dh1/dh1-creatures-anathema p97"
   - "dh1/dh1-creatures-anathema p98"
@@ -28,11 +28,12 @@ sources:
 ## Creatures
 
 - [Attack Squig](../creatures/attack-squig.md) (DH1, RT)
+- [Berin Ork Boy](../creatures/berin-ork-boy.md) (BC)
 - [Bomb Squig](../creatures/bomb-squig.md) (RT)
 - [Gretchin](../creatures/gretchin.md) (DH1, RT, OW)
 - [Guard Squig](../creatures/guard-squig.md) (RT)
 - [Mad Dok](../creatures/mad-dok.md) (RT, OW)
-- [Mekboy](../creatures/mekboy.md) (RT)
+- [Mekboy](../creatures/mekboy.md) (RT, BC)
 - [Ork Boy](../creatures/ork-boy.md) (DH1, RT, DW, OW)
 - [Ork Freebooter](../creatures/ork-freebooter.md) (RT)
 - [Ork Kaptin](../creatures/ork-kaptin.md) (RT)
@@ -46,7 +47,7 @@ sources:
 - [Snotling Swarm](../creatures/snotling-swarm.md) (OW)
 - [Squig](../creatures/squig.md) (OW)
 - [Stormboy](../creatures/stormboy.md) (OW)
-- [Weirdboy](../creatures/weirdboy.md) (OW)
+- [Weirdboy](../creatures/weirdboy.md) (BC, OW)
 
 ## Named characters
 

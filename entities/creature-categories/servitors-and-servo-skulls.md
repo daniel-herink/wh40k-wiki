@@ -7,7 +7,10 @@ updated: 2026-12-25
 lines: [dh1, rt, dw, bc, ow]
 tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
+  - "bc/bc-broken-chains-high-res"
   - "bc/bc-core-rulebook"
+  - "bc/bc-hand-of-corruption"
+  - "bc/bc-tome-of-blood"
   - "dh1/dh1-core-rulebook"
   - "dw/dw-corerulebook"
   - "ow/ow-core-rulebook"
@@ -23,7 +26,10 @@ sources:
 - [Grapplehawk](../creatures/grapplehawk.md) (RT)
 - [Gun Servitor](../creatures/gun-servitor.md) (DH1)
 - [Industrial/Mining Servitor](../creatures/industrial-mining-servitor.md) (DW)
+- [Medicae Servitor](../creatures/medicae-servitor.md) (BC)
 - [Monotask Servitor](../creatures/monotask-servitor.md) (DW)
+- [Murder Servitor](../creatures/murder-servitor.md) (BC)
+- [Ore Corps 358 Gun-Thrall](../creatures/ore-corps-358-gun-thrall.md) (BC)
 - [Repair Servitor](../creatures/repair-servitor.md) (DH1)
 - [Servitor](../creatures/servitor.md) (OW)
 - [Servitor Drone](../creatures/servitor-drone.md) (DH1, RT)

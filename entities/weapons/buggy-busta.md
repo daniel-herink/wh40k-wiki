@@ -3,7 +3,7 @@ title: "Buggy Busta"
 slug: buggy-busta
 type: weapon
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-25
 lines: [bc]
 tags: [weapon, line-bc, no-description]
 sources:
@@ -22,3 +22,7 @@ class: ["Thrown"]
 ## Description
 
 _No description in source._
+
+## Table notes
+
+- †Any Ork weapons in the hands of a non-Ork also gains the Unreliable Quality. (BC Tome of Blood, p. 84)

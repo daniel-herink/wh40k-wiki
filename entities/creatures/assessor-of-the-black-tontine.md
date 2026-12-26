@@ -31,7 +31,7 @@ sources:
 
 **Traits:** [Daemonic](../traits/daemonic.md) (TB 8), Daemonic Presence, [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Natural Weapons](../traits/natural-weapons.md) (Claws), [Warp Instability](../traits/warp-instability.md)
 
-**Psychic Powers:** (Psy Rating 3) Compel.
+**Psychic Powers:** (Psy Rating 3) [Compel](../psychic-powers/compel.md).
 
 **Armour:** None
 

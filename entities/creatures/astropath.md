@@ -28,7 +28,7 @@ sources:
 
 **Talents:** [Meditation](../talents/meditation.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive), [Minor Psychic Power](../talents/minor-psychic-power.md), [Power Well](../talents/power-well.md), [Psy Rating](../talents/psy-rating.md) 1, [Psy Rating](../talents/psy-rating.md) 2, [Psy Rating](../talents/psy-rating.md) 3
 
-**Psychic Powers:** (Telepathy) Enhance Phenomena, Precognitition, Projection, Resist Possession, Sense Presence, Telepathy.
+**Psychic Powers:** ([Telepathy](../psychic-powers/telepathy-power.md)) Enhance Phenomena, Precognitition, [Projection](../psychic-powers/projection.md), [Resist Possession](../psychic-powers/resist-possession.md), [Sense Presence](../psychic-powers/sense-presence.md), [Telepathy](../psychic-powers/telepathy-power.md).
 
 **Traits:** [Blind](../traits/blind.md), [Soul-bound](../traits/soul-bound.md)
 

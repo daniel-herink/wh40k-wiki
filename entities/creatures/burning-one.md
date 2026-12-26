@@ -31,7 +31,7 @@ sources:
 
 **Traits:** [Daemonic](../traits/daemonic.md) (TB 8), [Fear](../traits/fear.md) 4, [Flyer](../traits/flyer.md) 2, [From Beyond](../traits/from-beyond.md), [Unnatural Intelligence](../traits/unnatural-characteristic.md) (x2), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), Warp Stepping
 
-**Psychic Powers:** (Psy Rating 5) All minor Psychic Powers plus Call Flame, Fire Bolt, Fire Storm, Holocaust, Incinerate, Regenerate, Telekinesis.
+**Psychic Powers:** (Psy Rating 5) All minor Psychic Powers plus [Call Flame](../psychic-powers/call-flame.md), [Fire Bolt](../psychic-powers/fire-bolt.md), [Fire Storm](../psychic-powers/fire-storm.md), [Holocaust](../psychic-powers/holocaust.md), [Incinerate](../psychic-powers/incinerate.md), [Regenerate](../psychic-powers/regenerate.md), [Telekinesis](../psychic-powers/telekinesis-power.md).
 
 **Armour:** None
 

@@ -30,7 +30,7 @@ sources:
 
 **Traits:** [Daemonic](../traits/daemonic.md) (TB 8), [Dark Sight](../traits/dark-sight.md), Daemonic Presence, [Fear](../traits/fear.md) 3, Fire of Tzeentch, [From Beyond](../traits/from-beyond.md), [Natural Weapon](../traits/natural-weapons.md) (Teeth or Claws), [Regeneration](../traits/regeneration.md), [Warp Instability](../traits/warp-instability.md)
 
-**Psychic Powers:** (Psy Rating 3) Fire Bolt, Float, Psychic Shriek.
+**Psychic Powers:** (Psy Rating 3) [Fire Bolt](../psychic-powers/fire-bolt.md), [Float](../psychic-powers/float.md), [Psychic Shriek](../psychic-powers/psychic-shriek.md).
 
 **Threat Rating:** Malleus Minoris
 

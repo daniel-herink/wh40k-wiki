@@ -31,7 +31,7 @@ sources:
 
 **Traits:** [Fear](../traits/fear.md) 2, [From Beyond](../traits/from-beyond.md), Creature of the Warp, [Hoverer](../traits/hoverer.md) 3, [Multiple Arms](../traits/multiple-arms.md), [Size](../traits/size.md) (Hulking), [Strange Physiology](../traits/strange-physiology.md), [Unnatural Senses](../traits/unnatural-senses.md) (15m), Warp Gate
 
-**Psychic Powers:** (Psy Rating 6) All Minor Psychic Powers plus Enslavement, Mind Scan, Psychic Shriek, Terrify.
+**Psychic Powers:** (Psy Rating 6) All Minor Psychic Powers plus Enslavement, [Mind Scan](../psychic-powers/mind-scan.md), [Psychic Shriek](../psychic-powers/psychic-shriek.md), [Terrify](../psychic-powers/terrify.md).
 
 **Armour:** None
 

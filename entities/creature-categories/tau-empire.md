@@ -4,8 +4,8 @@ slug: tau-empire
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [rt, dw]
-tags: [creature-category, line-rt, line-dw]
+lines: [rt, dw, bc]
+tags: [creature-category, line-rt, line-dw, line-bc]
 sources:
   - "dw/dw-corerulebook p366"
   - "dw/dw-markofthexenos p9"
@@ -18,14 +18,16 @@ sources:
 
 ## Creatures
 
+- [Asphodel Kroot Warrior](../creatures/asphodel-kroot-warrior.md) (BC)
 - [Broadside Battlesuit](../creatures/broadside-battlesuit.md) (DW)
 - [Great Knarloc](../creatures/great-knarloc.md) (DW)
 - [Knarloc](../creatures/knarloc.md) (DW)
 - [Kroot Carnivore](../creatures/kroot-carnivore.md) (DW)
-- [Kroot Hound](../creatures/kroot-hound.md) (DW)
+- [Kroot Hound](../creatures/kroot-hound.md) (DW, BC)
 - [Kroot Mercenary](../creatures/kroot-mercenary.md) (RT)
-- [Kroot Shaper](../creatures/kroot-shaper.md) (DW)
-- [Krootox](../creatures/krootox.md) (DW)
+- [Kroot Shaper](../creatures/kroot-shaper.md) (DW, BC)
+- [Krootor](../creatures/krootor.md) (BC)
+- [Krootox](../creatures/krootox.md) (DW, BC)
 - [Tau Commander](../creatures/tau-commander.md) (DW)
 - [Tau Ethereal](../creatures/tau-ethereal.md) (DW)
 - [Tau Fire Warrior](../creatures/tau-fire-warrior.md) (DW)

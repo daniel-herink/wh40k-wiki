@@ -14,6 +14,7 @@ import re
 from pathlib import Path
 
 from dev_helpers import *  # noqa: F401,F403
+from build_item_pages import source_label
 from dev_helpers import PYB, man, run
 
 F, J = "scripts/build_creature_pages.py", "data/creature_entries.json"
@@ -44,6 +45,10 @@ def tb(title, rx, width=330):
             print("  ", x[:width])
 
 
+def book_name(b):
+    return source_label({"slug": b, "line": man[b]["line"]}, man).split(" ", 1)[1]
+
+
 def verify(books, measured=SCRATCH + "profiles.json"):
     measured, n, bad = json.loads(Path(measured).read_text()), 0, []
     norm = lambda x: re.sub(r"[^a-z0-9]", "", x.replace("ﬁ", "fi").replace("ﬃ", "ffi").replace("ﬀ", "ff").lower())    # noqa: E731
@@ -51,6 +56,10 @@ def verify(books, measured=SCRATCH + "profiles.json"):
         if e["book"] not in books or not e["profile"]:
             continue
         t, head = Path(pg(e["title"])).read_text(), f"\n## {LINE[man[e['book']]['line']]}\n"
+        more = f"{head.rstrip()} – "                          # two books of one game line: the source under the profile tells them apart
+        if more in t:
+            parts = re.split(r"(?=\n## )", t)
+            t = next(x for x in parts if x.startswith(more) and re.search(r"(?m)^_Source: .*p\. ", x) and book_name(e["book"]) in x.split("\n")[1])
         t = t[t.index(head):] if head in t else t
         row = re.search(r"\| WS \| BS .*\n\|[-|]+\n\|(.*)\|", t)[1].split("|")
         page = [re.sub(r" ?\(.*?\)", "", v).strip() for v in row][:9]

@@ -48,9 +48,9 @@ _See page 153 in the Deathwatch Rulebook for Conversion Beamer’s Damage and Pe
 
 ### Special rules
 
-**Hunter of Angels:** The Magos has spared no effort in studying his prey, and has absorbed many memories through his vile addiction. His ill-gained knowledge provides him insight into Astartes attack patterns and tactics. When facing Space Marines, Phayzarus gains the Step Aside and Wall of Steel Talents.
+**Hunter of Angels:** The Magos has spared no effort in studying his prey, and has absorbed many memories through his vile addiction. His ill-gained knowledge provides him insight into Astartes attack patterns and tactics. When facing [Space Marines](../creatures/space-marine.md), Phayzarus gains the Step Aside and Wall of Steel Talents.
 
-**Adeptus Astartes Anathema:** Space Marines who know the deeds of Magos Phayzarus automatically count as having the Hatred Talent against him.
+**Adeptus Astartes Anathema:** [Space Marines](../creatures/space-marine.md) who know the deeds of Magos Phayzarus automatically count as having the Hatred Talent against him.
 
 **Profane Imitation:** Phayzarus’s profile is depicted while he is sustained by stolen Progenoid glands. Every 10d10 days Phayzarus must perform his debased sustenance rituals, and in doing so consume an intact Progenoid gland. If he fails to do so, he enters withdrawal and loses his Unnatural Traits. As long as he is not in withdrawal, Phayzarus may consume genetic material to absorb knowledge; this functions identically to the Omophagea organ on page 17 of the Deathwatch Rulebook. †† Teleportation Net: This dangerous fusion of archeotech and empyrean directors flings the wearer through the warp without the need for a teleportarium. A small homing marker is still employed, and must be activated at the target location ahead of time. By spending a Half Action, the wearer instantly disappears into the warp, emerging 1d10 Rounds later near the marker. The device may be activated as a Reaction by passing a Difficult (–10) Agility Test. Every time the bearer uses the Teleportation Net, he must make a Challenging (+0) Willpower Test or gain 1d5 Corruption Points. The net may also be activated without preparing the homing marker, but this is an act of desperation as it gives the wearer no control over where he re-emerges.
 

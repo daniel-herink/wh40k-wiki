@@ -23,11 +23,19 @@ def draft(book, rows, measured):
         if not rows[n - 1][1].startswith("#"):
             check.append("name is no heading")
         heads = [(p, x.lstrip("# ")) for p, x in rows[floor + 1:n - 1] if x.startswith("#")]
+        stem = lambda x: {re.sub(r"(men|man|s)$", "", w) for w in re.findall(r"[a-z’']{4,}", x.lower())}           # noqa: E731
         same = [h for h in heads if norm(h[1]) and (norm(h[1]) in norm(name) or norm(name) in norm(h[1]))]
+        same = same or [h for h in heads[-1:] if stem(re.sub(r"\(.*", "", name)) & stem(h[1])]
         start = same[0] if same else (page, name)
-        if not same:
+        if not same and not heads and k:
+            pass                                             # follows directly on another profile: starts at its own heading
+        elif not same:
             check.append(f"no section heading; headings before it: {[h[1][:40] for h in heads[-3:]]}")
         hit = [r for r in mine if r["page"] == page and norm(name) and norm(name) in norm(r["title"])]
+        text_row = re.sub(r"\D", "", rows[n + 1][1]) if n + 1 < len(rows) else ""
+        digits_of = lambda r: "".join(re.sub(r"\D", "", v) for v in [*r["bon"], *r["val"]])                       # noqa: E731
+        if len(hit) > 1:                                     # two profiles side by side share a title: the row in the text decides
+            hit = [r for r in hit if text_row.startswith(digits_of(r))] or hit
         if len(hit) != 1:
             check.append(f"{len(hit)} measured rows")
         e = {"title": re.sub(r"(?i)\s*(\([^)]*\)|profile)", "", name).strip(), "book": book, "page": start[0], "start": start[1], "profile": re.sub(r"(?i)\s*(\([^)]*\)|profile)", "", name).strip()}

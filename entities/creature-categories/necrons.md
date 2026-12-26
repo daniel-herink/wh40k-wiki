@@ -16,11 +16,27 @@ sources:
 
 ## Creatures
 
+- [Canoptek Locust](../creatures/canoptek-locust.md) (BC)
+- [Canoptek Spyder](../creatures/canoptek-spyder.md) (BC)
+- [Canoptek Wraith](../creatures/canoptek-wraith.md) (BC)
+- [C’tan Shard of Kalugura](../creatures/ctan-shard-of-kalugura.md) (BC)
+- [Deathmark](../creatures/deathmark.md) (BC)
+- [Destroyer (Necron)](../creatures/destroyer-necron.md) (BC)
 - [Flayed One](../creatures/flayed-one.md) (BC)
-- [Immortal](../creatures/immortal.md) (BC)
-- [Necron Warrior](../creatures/necron-warrior.md) (BC)
-- [Scarab](../creatures/scarab.md) (BC)
-- [Tomb Stalker](../creatures/tomb-stalker.md) (BC)
+- [Immortal](../creatures/immortal.md) (BC, BC)
+- [Lychguard](../creatures/lychguard.md) (BC, BC)
+- [Necron Lord](../creatures/necron-lord.md) (BC)
+- [Necron Warrior](../creatures/necron-warrior.md) (BC, BC)
+- [Scarab](../creatures/scarab.md) (BC, BC)
+- [Tomb Blade](../creatures/tomb-blade.md) (BC)
+- [Tomb Stalker](../creatures/tomb-stalker.md) (BC, BC)
+- [Triarch Praetorian](../creatures/triarch-praetorian.md) (BC)
+
+## Named characters
+
+- [Aetehk the Watcher](../npcs/aetehk-the-watcher.md) (BC)
+- [Osiskor the Cryptek](../npcs/osiskor-the-cryptek.md) (BC)
+- [Raunek Ka, The Holder of Keys](../npcs/raunek-ka-the-holder-of-keys.md) (BC)
 
 ## Black Crusade
 

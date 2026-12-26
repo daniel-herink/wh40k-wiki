@@ -21,7 +21,7 @@ from pathlib import Path
 
 import yaml
 
-JUNK = [(re.compile(r"(?<!\bon)(?<!\bconsult)(?<!\bsee)(?<!\bin)(?<!\bfrom)(?<!\bto)(?<!\buse)(?<!\buses)(?<!\bof)(?<!\bor)(?<!\band)(?<!\bthe)(?<!\bboth)(?<!\beither)(?<!\bhelp you along,)\s\bTable \d+\s*[–—-]\s*\d+:"), "table caption"),  # not cross-refs
+JUNK = [(re.compile(r"(?<!\bon)(?<!\bconsult)(?<!\bsee)(?<!\bin)(?<!\bfrom)(?<!\bto)(?<!\bby)(?<!\buse)(?<!\buses)(?<!\bof)(?<!\bor)(?<!\band)(?<!\bthe)(?<!\bboth)(?<!\beither)(?<!\bhelp you along,)\s\bTable \d+\s*[–—-]\s*\d+:"), "table caption"),  # not cross-refs
         # running page footer ("Chapter V: armoury" / "V: Armoury"), not in-text cross references ("see Chapter VII:")
         (re.compile(r"(?<!see )(?<!in )(?<!from )\bChapter [IVXL]+:\s*[Aa]rmou?ry\b"), "chapter footer"),
         (re.compile(r"\b(Name|Item|Upgrade|Service|Drug|Consumable) (Class|Cost|Wt\.?|Location\(s\)|Locations|Availability|Can Upgrade)"

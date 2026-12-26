@@ -121,7 +121,7 @@ _Source: DW Mark of the Xenos, p. 107–108_
 
 **Weaver of Fates:** Lord of Change can turn its gaze upon a mortal and alter their fate. Once per round, as a Reaction, the Lord of Change may force a target to pass a Challenging (+0) Agility or Challenging (+0) Willpower Test. If the target fails, it must immediately spend an Infamy Point as the Lord of Change sees fit. The target may be forced to heal themselves, reroll a failed Test or any other use they could normally make.
 
-**Daemonic Presence:** All enemies within 20 metres of a Great Unclean One suffer –20 penalty to Willpower Tests.
+**Daemonic Presence:** All enemies within 20 metres of a [Great Unclean One](../creatures/great-unclean-one.md) suffer –20 penalty to Willpower Tests.
 
 _Source: BC Core Rulebook, p. 359_
 

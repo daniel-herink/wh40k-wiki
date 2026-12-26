@@ -10,6 +10,7 @@ sources:
   - "dw/dw-corerulebook p376"
   - "dw/dw-corerulebook p377"
   - "bc/bc-core-rulebook p365"
+  - "bc/bc-hand-of-corruption p131"
   - "ow/ow-core-rulebook p372"
   - "ow/ow-core-rulebook p373"
 ---
@@ -23,7 +24,8 @@ sources:
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW | 30 | 30 | 30 | 35 | 30 | 20 | 30 | 35 | 20 | 10 | 3/6/9/18 | Flak Armour (All 4, Horde 4) | — |
-| BC | 35 | 35 | 35 | 35 | 35 | 28 | 31 | 25 | 25 | 10 | 3/6/9/18 | Guard Flak Armour (4 All) | Troop |
+| BC Core Rulebook | 35 | 35 | 35 | 35 | 35 | 28 | 31 | 25 | 25 | 10 | 3/6/9/18 | Guard Flak Armour (4 All) | Troop |
+| BC Hand of Corruption | 35 | 35 | 35 | 35 | 35 | 28 | 31 | 25 | 25 | 10 | 3/6/9/18 | Guard Flak (4 All) | Troop |
 | OW | 35 | 35 | 35 | 35 | 35 | 28 | 31 | 25 | 25 | 10 | 3/6/9/18 | Guard Flak Armour (4 All) | Troop |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
@@ -63,7 +65,7 @@ The Imperium is protected and expanded chiefly by the lives and disciplined acti
 
 _Source: DW Core Rulebook, p. 376–377_
 
-## Black Crusade
+## Black Crusade – Core Rulebook
 
 ### Profile
 
@@ -102,6 +104,58 @@ _Source: BC Core Rulebook, p. 365_
 The largest military force in the Imperium, spanning the breadth of human-space, is the Imperial Guard. This behemoth of manpower and military might is responsible for countless military victories throughout the centuries. Employing massed infantry, armoured companies of battle tanks, and barrages of artillery, the Imperial Guard is deployed to grind the enemies of man out of existence. The Imperial Guard is not a precision military instrument; it is a blunt hammer with which the Adeptus Terra crushes its foes. The sheer numbers involved in an Imperial Guard engagement are often staggering, hundreds of thousands of soldiers and support personnel directed to one purpose in any given theatre of war. Most Guardsmen are soldiers trained with a baseline of combat skills, though veterans of even a single campaign are treated with incredible respect by their peers. Many Guardsman platoons are made up of citizen-conscripts or even penal world inmates sentenced to years of service for their crimes. All told, the average Guardsman is a mediocre soldier at best, armed with the common lasgun or autogun and armoured in inexpensive flak armour. Their training affords them the bare minimum in battlefield manoeuvres and coordination, though when faced en masse, this is usually all that is needed for victory.
 
 _Source: BC Core Rulebook, p. 365_
+
+## Black Crusade – Hand of Corruption
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 35 | 35 | 35 | 35 | 35 | 28 | 31 | 25 | 25 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 10
+
+**Armour:** Guard Flak (4 All)
+
+**Total TB:** 3
+
+**Skills:** Awareness (Per), Athletics (S), Common Lore (Imperium, War) (Int), Dodge (Ag), Operate (Ground) (Ag), Speak Language (Low Gothic) (Int), Stealth (Ag)
+
+**Talents:** [Nerves of Steel](../talents/nerves-of-steel.md), [Rapid Reload](../talents/rapid-reload.md), [Takedown](../talents/takedown.md)
+
+**Gear:** Guard Uniform, micro-bead, respirator, 4 clips for lasgun, Imperial Infantryman’s Uplifting Primer
+
+**Threat Rating:** Troop
+
+**Weapons:** Guard Issue Lasgun, Combat Knife, 3 Frag Grenades
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| Guard Issue [Lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Variable Setting |
+| [Combat Knife](../weapons/combat-knife.md) | — | — | — | 1d5+3 | 0 | — | — | — |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
+
+_Source: BC Hand of Corruption, p. 131_
+
+### Description
+
+The Imperial Guard stationed on Saint Annard’s Penance are actually from several different regiments from throughout the Calixis Sector. This profile is reprinted from the Black Crusade Core Rulebook for ease of use. Following the basic profile are modifiers for this profile. Each modifier represents one of the specific Guard regiments on Saint Annard’s Penance. These individuals feature in Chapters II and III.
+
+#### 81st Malfi Light Infantry
+
+Hailing from the fractious hive world of Malfi, the 81st Light Infantry makes up the bulk of Imperial Guard forces stationed at Fort Saint Annard. Commanded by Major Barl Felthan, the 81st is a light, highly mobile infantry force specialising in skirmishing and urban combat. Guardsmen of the 81st use the Imperial Guardsman stats presented previously without modifiers. However, one in 10 Guardsmen may be armed with a Grenade Launcher loaded with Frag Grenades (Basic; 60m; S/–/–; 2d10 X; Pen 0; Clip 6; Rld 2 Full; Blast [3]), a Flamer (Basic; 20m; S/–/–; 1d10+4 E; Pen 2; Clip 6; Rld 2 Full; Flame, Spray), or a Long-Las (Basic; 150m; S/–/–; 1d10+3 E; Pen 1; Clip 40; Rld Full; Accurate, Felling [4]; Reliable). Two in 10 Guardsmen may form a Heavy Weapons Team armed with a Heavy Stubber (Heavy; 100m; –/–/8; 1d10+5 I; Pen 3; Clip 75; Rld 2 Full), or Heavy Flamer (Heavy; 30m; S/–/–; 1d10+8 E; Pen 5; Clip 10; Rld 2 Full; Flame, Spray).
+
+#### Drusus’ Own Hussars
+
+The Hussars are a mechanised infantry unit from the hive world Laskin, under the command of Captain Althea Harskin. Specialising in lightning attacks mounted on armoured fighting vehicles, the Hussars make heavy use of the Chimera APC and its numerous variants. Guardsmen of the Hussars use the Imperial Guardsman stats found previously with the following alterations: replace the standard Lasgun with a Las Carbine (75m; S/2/–; 1d10+3 E; Pen 0; Clip 40; Rld Half; Reliable), add the skill Tech–Use, and add +20 to the Operate (Surface) Skill. One in 10 Hussars can be armed with a Grenade Launcher loaded with Frag Grenades (Basic; 60m; S/–/–; 2d10 X; Pen 0; Clip 6; Rld 2 Full; Blast [3]), a Flamer (Basic; 20m; S/–/–; 1d10+4 E; Pen 2; Clip 6; Rld 2 Full; Flame, Spray), or a Meltagun (Basic; 20m; S/–/–; 2d10+10E; Pen 12; Clip 5; Rld 2 Full; Melta).
+
+#### 9th Canopus Engineers
+
+The Engineers of the Canopus Heavy Foot Regiment are a highly trained body of veteran Imperial Guardsmen hailing from the bustling hive world of Canopus. Led by the dashing Captain Bail Ordh, the Engineers are masters of fortification and siege warfare with a reputation for professionalism and coolness under fire. Guardsmen of the 9th Canopus Engineers use the Imperial Guardsman stats found previously with the following alterations: add the Tech–Use Skill at +20, the Trade (Building) Skill at +20, and equip them with Demolition Charges and Demolition Kits found on page 184 of the Black Crusade Core Rulebook. One in five Guardsmen may be armed with a Meltagun (Basic; 20m; S/–/–; 2d10+10E; Pen 12; Clip 5; Rld 2 Full; Melta), or a Plasma Gun (Basic; 90m; S/2/–; 1d10+8 E; Pen 10; Clip 20; Rld 5 Full; Maximal, Overheats). Two in 10 Guardsmen may form a Heavy Weapons Team armed with a Heavy Flamer (Heavy; 30m; S/–/–; 1d10+8 E; Pen 5; Clip 10; Rld 2 Full; Flame, Spray), a Heavy Bolter (Heavy; 150m; –/–/6; 1d10+8 X; Pen 5; Clip 60; Rld Full; Tearing), or a Missile Launcher armed with Krak Missiles (Heavy; 300m; S/–/–; 3d10+8 X; Pen 8; Clip 1; Rld Full; Concussive [3], Proven [2]).
+
+_Source: BC Hand of Corruption, p. 131_
 
 ## Only War
 

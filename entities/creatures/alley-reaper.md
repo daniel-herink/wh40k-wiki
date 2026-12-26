@@ -29,7 +29,7 @@ sources:
 
 **Talents:** [Exotic Weapon Training](../talents/exotic-weapon-training.md) (Industrial Shears)
 
-**Psychic Powers:** (Psy Rating 3) Enhance Phenomena, Inflict Pain, Psychic Blade, Spectral Hands, Telekinesis, Warp Howl, Wither.
+**Psychic Powers:** (Psy Rating 3) Enhance Phenomena, [Inflict Pain](../psychic-powers/inflict-pain.md), [Psychic Blade](../psychic-powers/psychic-blade.md), Spectral Hands, [Telekinesis](../psychic-powers/telekinesis-power.md), [Warp Howl](../psychic-powers/warp-howl.md), [Wither](../psychic-powers/wither.md).
 
 **Traits:** [Daemonic](../traits/daemonic.md) (TB 8), Daemonic Presence, [Fear](../traits/fear.md) 3, [From Beyond](../traits/from-beyond.md), [Incorporeal](../traits/incorporeal.md), [Possession](../traits/possession.md), [The Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Warp Instability](../traits/warp-instability.md)
 

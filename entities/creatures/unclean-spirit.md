@@ -30,7 +30,7 @@ sources:
 
 **Traits:** [Daemonic](../traits/daemonic.md) (TB 4), [Fear](../traits/fear.md) 1, [Flyer](../traits/flyer.md) 6, [From Beyond](../traits/from-beyond.md), [Incorporeal](../traits/incorporeal.md), [Possession](../traits/possession.md), Spirit Form, [Warp Instability](../traits/warp-instability.md)
 
-**Psychic Powers:** (Psy Rating 1) Sense Presence, Spectral Hands, Warp Howl.
+**Psychic Powers:** (Psy Rating 1) [Sense Presence](../psychic-powers/sense-presence.md), Spectral Hands, [Warp Howl](../psychic-powers/warp-howl.md).
 
 **Threat Rating:** Malleus Minima
 

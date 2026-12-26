@@ -45,7 +45,7 @@ sources:
 
 ### Special rules
 
-**Blood God’s Favour:** The Disciple is protected by the Lord of Skulls against Psychic Attacks. Any Focus Power Tests made to target him with Psychic Powers suffer a –30 penalty. If the challenger is a Chaos Space Marine, the GM can improve the Disciple by giving him Unnatural Strength (+3) and Unnatural Toughness (+3), and increasing the AP provided by his armour by +2. This makes the challenge more reasonable for a Chaos Space Marine.
+**Blood God’s Favour:** The Disciple is protected by the Lord of Skulls against Psychic Attacks. Any Focus Power Tests made to target him with Psychic Powers suffer a –30 penalty. If the challenger is a [Chaos Space Marine](../creatures/chaos-space-marine.md), the GM can improve the Disciple by giving him Unnatural Strength (+3) and Unnatural Toughness (+3), and increasing the AP provided by his armour by +2. This makes the challenge more reasonable for a Chaos Space Marine.
 
 _Source: BC Core Rulebook, p. 391_
 

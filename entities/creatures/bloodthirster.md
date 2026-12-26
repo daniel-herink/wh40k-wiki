@@ -4,18 +4,31 @@ slug: bloodthirster
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dw]
-tags: [creature, daemons-of-khorne, line-dw]
+lines: [dw, bc]
+tags: [creature, daemons-of-khorne, line-dw, line-bc]
 sources:
   - "dw/dw-markofthexenos p101"
   - "dw/dw-markofthexenos p102"
+  - "bc/bc-tome-of-blood p87"
+  - "bc/bc-tome-of-blood p88"
 ---
 
 # Bloodthirster
 
 **Group:** [Daemons of Khorne](../creature-categories/daemons-of-khorne.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW | 99 | 40 | 75 (21) | 65 (18) | 50 | 48 | 60 | 75 | 25 | 192 | 7/14/21/42 | Iron Hide (All 13) | Master |
+| BC | 99 | 40 | 75 (21) | 65 (18) | 50 | 48 | 60 | 75 | 25 | 195 | 8/16/24/48 | Iron Hide (All 13) | Master |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Deathwatch
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -40,13 +53,13 @@ sources:
 | Axe of Khorne | — | 3d10+21 R | 10 | Felling (2), Devastating (3), Razor Sharp, Unbalanced |
 | Whip of Khorne | 10m | 1d10+21 R | 8 | Snare, Tearing |
 
-### Special rules
+#### Special rules
 
 **Daemonic Presence:** All enemies within 25 metres of a Bloodthirster suffer a –20 penalty to Willpower Tests in the area. Emissary for the Skull Throne: Unless the GM determines otherwise, a Bloodthirster is always accompanied by 2d10 lesser Khornate daemons, such as Bloodletters.
 
 _Source: DW Mark of the Xenos, p. 102_
 
-## Description
+### Description
 
 “Khorne, we beseech thee. We offer you our very lifeblood! Send unto your faithful servants the means of this world’s deliverance!”
 
@@ -58,11 +71,11 @@ But the Bloodthirsters of Khorne are not simply mindless berserker engines of wa
 
 To date, no solid, verifiable accounts have been found that confirm the manifestation of a Bloodthirster upon any battlefield within the Jericho Reach. That is not to say that such manifestations have not taken place, for if they had there would be few surviving witnesses left to give such accounts. Yet, the Deathwatch know that while Chaos has such a grip upon the worlds at the heart of the Jericho Reach, while Lesser Daemons stalk its worlds and while the mortal hosts of Chaos sing the praises of the Ruinous Powers, it is just a matter of time. Surely, upon some blasted battle ground such as Khazant or Vanity, the air will fill with the stench of brimstone and spilled blood and the ground will tremble with the tread of burning, cloven hooves. Then, a Bloodthirster of Khorne shall stride forth, and the slaughter begin.
 
-### Adventure Seed
+#### Adventure Seed
 
 Uncertain Allies: The Kill-team is serving alongside a group of veteran Imperial Guardsmen belong to the elite Mortressan Highlanders. These stone cold killers are bloody handed indeed, but the Battle-Brothers have reason to suspect something is awry. Throughout the course of the joint mission the Highlanders become ever more savage and frenzied with each passing battle. While the Kill-team does not know it as yet, the Mortressans have established a warrior lodge dedicated to Khorne, and sold their souls to the Blood God in return for his blessings on the field of battle. How will the Battle-Brothers deal with this revelation when it is discovered? Will they be forced to face both their original foe and their erstwhile allies at once?
 
-### Using Bloodthirsters
+#### Using Bloodthirsters
 
 Bloodthirsters are such horrific adversaries that they should only be used against a Kill-team truly ready to face one. This is not simply a matter of the power level of the Battle-Brothers, but of relative rarity. A Bloodthirster should only be encountered at the climax of a campaign, and only after the Battle-Brothers and faced and overcome every other servant of the Blood God. To make things even more dramatic, the Greater Daemon could be fielded as part of a huge, climactic battle and its minions given the Fanatical Devotion or Spawn Horde Trait (see page 136). While entire regiments of Imperial troops might be taking part in this grand battle, ultimate victory or defeat should rest with the Kill-team, and the fate of worlds should be held in their hands. If they defeat the Bloodthirster, its legions will be banished and the world saved. If they do not, they may never live to see the planet transformed into a Daemon World of Chaos.
 
@@ -71,3 +84,52 @@ All Khornate daemons who can see the Bloodthirster gain the Blademaster Talent a
 I have witnessed the aftermath of a battle in which a Bloodthirster was said to have taken part, long before my service in the Deathwatch. While serving with the Death Spectres on the lost world of New Muin, my company received pleas for aid from the local defence forces and made haste to intervene. We were too late, for upon making planetfall we found only a plain of blood-soaked bones so vast it stretched from horizon to horizon. Not a single living soul walked the surface, every one having been offered up to the Blood God. Being gifted of the psyker’s art, I could hear their screams upon the ether, countless millions calling out for deliverance that would never come. In truth, I know that a single company could not have altered the fate of New Muin and an attempt to have done so would have been a grave waste. Yet, those screams still come to me, upon the field of battle when the stink of blood is in the air and cries of rage come unbidden to men’s lips…
 
 _Source: DW Mark of the Xenos, p. 101–102_
+
+## Black Crusade
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 99 | 40 | 75 (21) | 65 (18) | 50 | 48 | 60 | 75 | 25 |
+
+**Infamy:** 50
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 195
+
+**Armour:** Iron Hide (All 13)
+
+**Total TB:** 18
+
+**Skills:** Awareness (Per), Command +20 (Fel), Dodge (Ag), Forbidden Lore (Daemons, Warp) (Int), Intimidate +20 (WP), Linguistics (All known languages) (Int), Parry +20 (WS)
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Berserk Charge](../talents/berserk-charge.md), [Combat Master](../talents/combat-master.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Hammer Blow](../talents/hammer-blow.md), [Heightened Senses](../talents/heightened-senses.md) (All), [Inspire Wrath](../talents/inspire-wrath.md), [Preternatural Speed](../talents/preternatural-speed.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Strong Minded](../talents/strong-minded.md), [Swift Attack](../talents/swift-attack.md), [Thunder Charge](../talents/thunder-charge.md), [Two Weapon Wielder](../talents/two-weapon-wielder.md) (Melee)
+
+**Traits:** Blood for the Blood God, [Brutal Charge](../traits/brutal-charge.md), [Daemonic](../traits/daemonic.md) (+6), [Fear](../traits/fear.md) (4), Daemonic Presence, [Dark-sight](../traits/dark-sight.md), [Flyer](../traits/flyer.md) (10), [From Beyond](../traits/from-beyond.md), [Size](../traits/size.md) (Massive), [The Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (+14), [Unnatural Toughness](../traits/unnatural-characteristic.md) (+6), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (3), [Warp Instability](../traits/warp-instability.md), [Warp Weapons](../traits/warp-weapons.md)
+
+**Threat Rating:** Master
+
+| Weapon | Class | Range | Damage | Pen | Special |
+|---|---|---|---|---|---|
+| Axe of Khorne | Melee | — | 3d10+25 R | 10 | Felling [2], Devastating [3], Razor Sharp, Unbalanced |
+| Whip of Khorne | Melee | 10m | 1d10+25 R | 8 | Snare [3], Tearing |
+
+#### Special rules
+
+**Blood for the Blood God:** Creatures of Khorne suffer no penalties from gore and blood—all Critical Effects involving gore and blood (such as requiring an Agility Test not to fall over) do not apply to creatures of Khorne.
+
+**Daemonic Presence:** All enemies within 25 metres of a Bloodthirster suffer a –20 penalty to Willpower Tests.
+
+**Emissary for the Skull Throne:** Unless the GM determines otherwise, a Bloodthirster is always accompanied with 1d10 lesser Khornate Daemons, such as Bloodletters (see page 351 of the Black Crusade Core Rulebook). All Khornate Daemons who can see the Bloodthirster gain the Blademaster Talent and Brutal Charge Trait, if they do not already have them.
+
+**Supreme Warrior:** When using the All Out Attack Action, Bloodthirsters may make a single Melee Attack that cannot be Dodged or Parried. A Bloodthirster can perform this attack a number of times per combat equal to his Intelligence Bonus (normally 4).
+
+_Source: BC Tome of Blood, p. 88_
+
+### Description
+
+Perhaps the most powerful physical manifestations of warfare within the galaxy—and maybe beyond—each Bloodthirster represents the very essence of brutality. These Greater Daemons of Khorne are avatars of the Lord of Blood, and fully demonstrate his lust for battle, rage, and blood. Every sinew of their massive form is solely devoted to constructing a symphony of destructive force in the name of the Lord of Rage. As each manifestation of a Bloodthirster has its own characteristics, any physical description is prone to be inaccurate in some way. Most appear massive, standing nearly twice the height of a Land Raider. While humanoid, they are characteristically hunched, so have a much longer reach than even this height might indicate. Wide bat-like wings extend from their upper back, adorned with skulls and chains; their legs end in cloven hooves, and their faces typically have a distinctly canine appearance. Their flesh is the deep red of encrusted blood and interspersed with iron-tipped barbs, and tales speak of a massive axe in one hand and a great whip in the other. Their very presence is an assault on reality; blood weeps from the ground where they stride, and each heavy, panting breath issues red-tinged smoke that burns terrible marks into the surrounding air.
+
+_Source: BC Tome of Blood, p. 87–88_
