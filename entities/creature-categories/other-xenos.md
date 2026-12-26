@@ -19,7 +19,7 @@ sources:
 
 - [Bruul Parasite](../creatures/bruul-parasite.md) (DW)
 - [Enoulian Warrior](../creatures/enoulian-warrior.md) (DH1)
-- [Enslaver](../creatures/enslaver.md) (DH1)
+- [Enslaver](../creatures/enslaver.md) (DH1, DW)
 - [Lacrymole](../creatures/lacrymole.md) (DW)
 - [Loxatl Mercenary](../creatures/loxatl-mercenary.md) (DW)
 - [Simulacrum](../creatures/simulacrum.md) (DH1)

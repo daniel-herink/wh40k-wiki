@@ -13,6 +13,7 @@ sources:
   - "bc/bc-tome-of-fate"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
+  - "dw/dw-arkoflostsouls"
   - "dw/dw-corerulebook"
   - "ow/ow-enemies-of-the-imperium"
   - "rt/rt-corerulebook"
@@ -39,7 +40,7 @@ sources:
 - [Dispayre](../creatures/dispayre.md) (DH1)
 - [Ebon Geist](../creatures/ebon-geist.md) (RT)
 - [Forgefiend/Maulerfiend](../creatures/forgefiend-maulerfiend.md) (BC)
-- [Fury of Chaos](../creatures/fury-of-chaos.md) (DH1, RT, BC)
+- [Fury of Chaos](../creatures/fury-of-chaos.md) (DH1, RT, DW, BC)
 - [Gibbering Mass](../creatures/gibbering-mass.md) (BC)
 - [Heldrake](../creatures/heldrake.md) (BC)
 - [Hollowkynd](../creatures/hollowkynd.md) (BC)

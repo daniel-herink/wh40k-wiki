@@ -4,9 +4,10 @@ slug: necron-warrior
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [bc]
-tags: [creature, necrons, line-bc]
+lines: [dw, bc]
+tags: [creature, necrons, line-dw, line-bc]
 sources:
+  - "dw/dw-outerreach p129"
   - "bc/bc-core-rulebook p370"
   - "bc/bc-core-rulebook p371"
   - "bc/bc-hand-of-corruption p139"
@@ -21,10 +22,52 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW | 35 | 40 | 45 (8) | 45 (8) | 22 | 20 | 20 | 35 | 15 | 20 | 2/4/6/12 | All 6, Horde 6 | Troop |
 | BC Core Rulebook | 30 | 45 | 45 (8) | 45 (8) | 25 | 25 | 30 | 40 | 15 | 20 | 3/6/9/18 | Machine Trait (6 All) | Elite |
 | BC Hand of Corruption | 30 | 45 | 45 (8) | 45 (8) | 25 | 25 | 30 | 40 | 15 | 20 | 3/6/9/18 | 6 (All) | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Deathwatch
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 35 | 40 | 45 (8) | 45 (8) | 22 | 20 | 20 | 35 | 15 |
+
+**Movement:** 2/4/6/12
+
+**Wounds:** 20
+
+**Skills:** Logic (Int) +20, Tech-Use (Int) +20
+
+**Talents:** [Crack Shot](../talents/crack-shot.md), Exotic Weapon Proficiency (Gauss)
+
+**Traits:** [Fire Drill](../traits/fire-drill.md) (Horde), [From Beyond](../traits/from-beyond.md), [Machine](../traits/machine.md) (6), [Necron](../traits/necron.md), [Regeneration](../traits/regeneration.md) (5), [Undying](../traits/undying.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+**Armour:** All 6, Horde 6
+
+**Threat Rating:** Troop
+
+**Weapons:** Gauss Flayer (Ranged) or (Melee)
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| Gauss Flayer (Ranged) | Basic | 100m | S/2/– | 1d10+8 E | 5 | — | — | Gauss |
+| (Melee) | Melee | — | — | 1d10+8 R | 2 | — | — | Unwieldy |
+
+#### Special rules
+
+**Horde:** Necron Warriors can be used as a Horde (see page 359 of the DEATHWATCH Core Rulebook). A Horde of Necron Warriors gains the Fear (2) Trait. New Trait, see sidebar on page 119.
+
+_Source: DW The Outer Reach, p. 129_
+
+### Description
+
+The rank and file of the Suhbekhar Dynasty are the Necron Warriors. Silent as the grave, Necron Warriors move with slow, erratic, yet exacting movements. Despite this sluggishness, Warriors are capable of great accuracy at range and devastating blows up close. Like all Necrons, a Warrior’s living metal body is incredibly durable, capable of absorbing truly horrendous amounts of fire with hardly a scratch to show for it. When enough punishment is heaped on a Warrior to actually damage it, advanced selfrepair protocols undo all but the most severe damage in moments. These seemingly indestructible machines carry weapons the Mechanicus has dubbed “gauss flayers.” To date, no reliable sightings have been made of a Necron Warrior equipped with any other weapon. While an Imperial Guard commander may expect such uniformity and lack of specialised weaponry to be a weakness, this is far from the case for the Necrons. Gauss flayers utilise theoretically impossible science to strip their target apart on a molecular level. These potent weapons can strip the adamantium from a battle tank’s hull as surely as they strip the flesh from a man. Even power armour and the enhanced constitution of a Space Marine provide limited defence. While the Necron nobility retained their personalities and intellects intact, Necron Warriors did not come through bio-transference so fortunate. Warriors possess but a dim spark of life, relying in battle on instinctual reactions and programmed attack patterns rather than any self-direction or intellect. In fact, Warriors deprived of leadership will simply continue carrying out the last order received, or even cease all activity other than firing on any enemies who happen too close. Likewise, Necron Warriors display not an inkling of personality. The billions of Necrontyr citizens who were transformed into Warriors, at one time each an individual with hopes, fears, and ideas, now form ranks of faceless, emotionless automatons. If any shred of their former selves remains, it is trapped behind walls of encoded subservience. After initial encounters, Watch Captain Matthias made it a priority to capture a Necron, operational or otherwise, for study. This goal has thus far proved elusive, as a disabled Necron Warrior teleports away from battle in a blaze of green light. Certain, unconfirmed reports indicate that a disabled Necron prevented from phasing out in this manner actually self-destructs. If this is true, then the destruction is so complete that not a scrap remains for study, just as the Necrons surely intend. Some members of the Dead Cabal theorise that it may in fact be more feasible to take a Necron “alive,” and have begun investigating the possibilities for achieving this feat. Forge Master Xerill has been deeply involved in these efforts, though his work has been performed in considerable isolation, even for the reclusive Iron Hands Battle-Brother.
+
+_Source: DW The Outer Reach, p. 129_
 
 ## Black Crusade – Core Rulebook
 

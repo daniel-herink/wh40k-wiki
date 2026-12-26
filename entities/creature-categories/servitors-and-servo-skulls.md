@@ -12,7 +12,10 @@ sources:
   - "bc/bc-hand-of-corruption"
   - "bc/bc-tome-of-blood"
   - "dh1/dh1-core-rulebook"
+  - "dw/dw-achilusassault"
   - "dw/dw-corerulebook"
+  - "dw/dw-emperorprotects"
+  - "dw/dw-risingtempest"
   - "ow/ow-core-rulebook"
   - "ow/ow-no-surrender"
   - "rt/rt-corerulebook"
@@ -24,9 +27,13 @@ sources:
 
 - [Battle Servitor](../creatures/battle-servitor.md) (RT, DW)
 - [Combat Servitor](../creatures/combat-servitor.md) (DH1)
+- [Corrupted Servitor](../creatures/corrupted-servitor.md) (DW)
+- [Erioch-Pattern Fire Wasp](../creatures/erioch-pattern-fire-wasp.md) (DW)
 - [Grapplehawk](../creatures/grapplehawk.md) (RT)
 - [Gun Servitor](../creatures/gun-servitor.md) (DH1)
+- [Imbru-Pattern Battle Servitor](../creatures/imbru-pattern-battle-servitor.md) (DW)
 - [Industrial/Mining Servitor](../creatures/industrial-mining-servitor.md) (DW)
+- [Kill-Protocol Servitor](../creatures/kill-protocol-servitor.md) (DW)
 - [Medicae Servitor](../creatures/medicae-servitor.md) (BC)
 - [Monotask Servitor](../creatures/monotask-servitor.md) (DW)
 - [Murder Servitor](../creatures/murder-servitor.md) (BC, OW)

@@ -4,12 +4,13 @@ slug: genestealer
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, ow]
-tags: [creature, tyranids, line-dh1, line-ow]
+lines: [dh1, dw, ow]
+tags: [creature, tyranids, line-dh1, line-dw, line-ow]
 sources:
   - "dh1/dh1-creatures-anathema p91"
   - "dh1/dh1-creatures-anathema p92"
   - "dh1/dh1-creatures-anathema p93"
+  - "dw/dw-fallingstar p16"
   - "ow/ow-salvaging-solace p17"
 ---
 
@@ -22,6 +23,7 @@ sources:
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 65 | — | 55 | 60 | 60 (12) | 27 | 56 | 45 | — | 16 | 12/24/36/72 | None (All 4) | Xenos Majoris |
+| DW | 65 | — | 45 (8) | 40 (8) | 45 (8) | 35 | 60 | 45 | — | 20 | 8/16/24/48 | Reinforced Chitin (All 4) | Elite |
 | OW | 65 | — | 45 (8) | 40 (8) | 40 (8) | 35 | 60 | 45 | — | 20 | 8/16/24/48 | Reinforced Chitin (All 4) | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
@@ -91,6 +93,46 @@ Sendethian and his men encountered an infestation there of Xenos predators—vil
 After parting ways with Inquisitor Vogen, I bent my full efforts to the task of tracking down these Genestealers. The Beast House is a canny and wealthy opponent, but in the end my acolytes and I cleansed their fighting pits with promethium, bolter, and hellgun. We had been fortunate in that when we had arrived, the Genestealers were not yet fully unleashed—the flamers burned them to cinders in their cells, even as one of my vat–psykers boiled and thrashed at the xenos’s psychic death screams. Our victory, however, was incomplete—one cell stood empty, one Genestealer unaccounted for. If the Emperor is merciful, that xenos is long dead, a victim of the Beast House’s thirst for gladiatorial combat. In the long hours of the night, I pray it is so.
 
 _Source: DH1 Creatures Anathema, p. 91–93_
+
+## Deathwatch
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 65 | — | 45 (8) | 40 (8) | 45 (8) | 35 | 60 | 45 | — |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 20
+
+**Armour:** Reinforced Chitin (All 4)
+
+**Total TB:** 8
+
+**Skills:** Awareness (Per) +10, Climb (S) +10, Dodge (Ag) +10, Swim (S) +10
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Fearless](../talents/fearless.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** Brood Telepathy, [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 2 (Frightening), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Rending Claws), [Multiple Arms](../traits/multiple-arms.md), [Natural Armour](../traits/natural-armour.md) (Reinforced Chitin), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2), [Unnatural Speed](../traits/unnatural-speed.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Tyranid](../traits/tyranid.md)
+
+**Threat Rating:** Elite
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| [Rending Claws](../weapons/rending-claws.md) | 1d10+12 R | 5 | Razor Sharp |
+
+#### Special rules
+
+**Brood Telepathy:** Genestealers have a constant telepathic link with each other that can function clearly and without restriction (such as from intervening objects or other forms of shielding) up to one kilometre. This allows them to communicate with each other and pass information to nearby Genestealers quickly and quietly.
+
+_Source: DW Falling Star, p. 16_
+
+### Description
+
+Renowned for their ability to fell even a veteran warrior of the Adeptus Astartes wearing Tactical Dreadnought Armour in a single blow, Genestealers are deadly Tyranid vanguard organisms. These monsters are a challenge even for the mightiest heroes and are especially dangerous in restricted quarters— such as aboard a warship adrift in the gulf between stars.
+
+_Source: DW Falling Star, p. 16_
 
 ## Only War
 

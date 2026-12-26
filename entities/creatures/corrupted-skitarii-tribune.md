@@ -1,0 +1,52 @@
+---
+title: "Corrupted Skitarii Tribune"
+slug: corrupted-skitarii-tribune
+type: creature
+created: 2026-12-25
+updated: 2026-12-25
+lines: [dw]
+tags: [creature, tech-heresy-and-constructs, line-dw]
+sources:
+  - "dw/dw-emperorprotects p136"
+---
+
+# Corrupted Skitarii Tribune
+
+**Group:** [Tech-heresy and constructs](../creature-categories/tech-heresy-and-constructs.md)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 50 | 40 | 45 (8) | 35 | 30 | 35 | 35 | 40 | 35 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 14
+
+**Skills:** Awareness (Per) +10, Climb (S), Command +20 (Fel), Common Lore (Machine Cult, Tech) (Int), Dodge, Search +10 (Per), Speak Language (Low Gothic, Techna–Lingua) (Int), Tech–Use (Int)
+
+**Talents:** [Air of Authority](../talents/air-of-authority.md), [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Binary Chatter](../talents/binary-chatter.md), [Bulging Biceps](../talents/bulging-biceps.md), [Chem Geld](../talents/chem-geld.md), [Heavy Weapon Training](../talents/heavy-weapon-training.md) (Choose One), [Jaded](../talents/jaded.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Universal), [Nerves of Steel](../talents/nerves-of-steel.md), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal), [Resistance](../talents/resistance.md) (Heat, Fear), [Swift Attack](../talents/swift-attack.md)
+
+**Armour:** Skitarii Flak and Subskin Armour (All 6)
+
+**Traits:** [Size](../traits/size.md) (Hulking)
+
+**Weapons:** Hellpistol and Power Glaive
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Hellpistol](../weapons/hellpistol.md) | Pistol | 35m | S/2/– | 1d10+4 E | 7 | 40 | 2Full | — |
+| Power Glaive | — | — | — | 1d10+13 E | 7 | — | — | Power Field |
+
+### Special rules
+
+**Augmentations:** Best-craftsmanship Synthetic Muscle Grafts, Augmented Senses (Eyes and Hearing), Subskin Armour, Vox Implant.
+
+_Source: DW The Emperor Protects, p. 136_
+
+## Description
+
+Tribunes are minor officers in the Skitarii ranks. Samech has kept this traditional structure.
+
+_Source: DW The Emperor Protects, p. 136_

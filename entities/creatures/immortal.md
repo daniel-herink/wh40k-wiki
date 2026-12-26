@@ -4,9 +4,10 @@ slug: immortal
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [bc]
-tags: [creature, necrons, line-bc]
+lines: [dw, bc]
+tags: [creature, necrons, line-dw, line-bc]
 sources:
+  - "dw/dw-outerreach p130"
   - "bc/bc-core-rulebook p370"
   - "bc/bc-hand-of-corruption p137"
 ---
@@ -19,10 +20,53 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW | 40 | 45 | 55 (10) | 55 (10) | 32 | 35 | 35 | 40 | 15 | 30 | 4/8/12/24 | All 8 | Elite |
 | BC Core Rulebook | 30 | 45 | 55 (10) | 55 (10) | 35 | 40 | 30 | 40 | 15 | 30 | 5/10/15/30 | Machine Trait (8 All) | Elite |
 | BC Hand of Corruption | 30 | 45 | 55 (10) | 55 (10) | 35 | 40 | 30 | 40 | 15 | 30 | 5/10/15/30 | 8 (All) | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Deathwatch
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 40 | 45 | 55 (10) | 55 (10) | 32 | 35 | 35 | 40 | 15 |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 30
+
+**Skills:** Intimidate (S) +10, Logic (Int) +20, Speak Language (Necrontyr), Tech-Use (Int) +20
+
+**Talents:** [Crack Shot](../talents/crack-shot.md), Exotic Weapon Proficiency (Gauss, Tesla), [Mighty Shot](../talents/mighty-shot.md)
+
+**Traits:** [From Beyond](../traits/from-beyond.md), [Machine](../traits/machine.md) (8), Necrons, [Regeneration](../traits/regeneration.md) (6), [Size](../traits/size.md) (Hulking), [Undying](../traits/undying.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+**Armour:** All 8
+
+**Threat Rating:** Elite
+
+**Weapons:** Gauss Blaster or Tesla Carbine, Combat Attachment
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Gauss Blaster](../weapons/gauss-blaster.md) | Basic | 100m | S/4/– | 2d10+5 E | 5 | — | — | Gauss |
+| [Tesla Carbine](../weapons/tesla-carbine.md) | Basic | 75m | S/–/– | 2d10+3 E | 3 | — | — | Shocking, Tesla |
+| Combat Attachment | Melee | — | — | 1d10+10 R | 2 | — | — | Unwieldy |
+
+#### Special rules
+
+**Eternal Veteran:** Once per combat as a Half Action, a Necron Immortal may attempt a Challenging (+0) Logic Test. On a success, all [Necron Warriors](../creatures/necron-warrior.md) within 50m gain +10 to BS for one Turn. If the test is failed by three or more degrees, they suffer –10 to BS instead. New Trait, see sidebar on page 119.
+
+_Source: DW The Outer Reach, p. 130_
+
+### Description
+
+In life, Immortals were the professional soldiery of the Necrontyr empire. In death, they surpass the Warriors in nearly every way. Possessed of even more resilient frames, Necron Immortals prove almost impervious to small arms. Their training and experience in combat survived the process of bio-transference undiminished, and Immortals seem to have retained a brighter spark of intellect than their less favoured brethren—although only in regard to the practice of war. Outside of combat, Immortals display about as much personality as a monotask servitor. Immortals are typically armed with gauss blasters, weapons even deadlier than the gauss flayers used by Warriors. In one recent incident, however, Brother Janos of the Crimson Fists reported his Kill-team having encountered Immortals armed with an entirely different sort of weapon, one that emits crackling electrical blasts hot enough to melt ceramite, and capable of arcing between multiple targets. These weapons caught the Kill-team entirely off-guard, as a single glancing hit on one Battle-Brother could prove lethal to another. This unexpected development nearly cost the mission, and it was only through the noble sacrifice of Brother Lars that the Immortals were defeated. Immortals are similar in appearance to Warriors, but with larger, broader bodies, and spines that jut grotesquely upward from their backs. These living metal bodies are stronger and more heavily armoured than those of Necron Warriors, and even feature superior self-repair protocols. Yet, Immortals also possess faster reflexes, and their movements are not so ungainly as Warriors. When combined with their potent skill in combat, this makes for a foe that can pose a grave threat to even a Deathwatch Kill-team. Unlike Necron Warriors, Immortals are capable of independently reacting to shifts in battle, adapting their tactics accordingly. This means Immortals are much better suited to countering the unconventional tactics often employed by Deathwatch Kill-teams. It even seems that Immortals are capable of issuing orders to Warriors, allowing a combined force to present a potent threat even when deprived of proper leadership. Still, Immortals must rely on ancient tactics and stratagems, and are little capable of true innovation. As dangerous a foe as a single Immortal is, the Deathwatch would surely find cause for alarm were it to even suspect the vast numbers that slumber across the length of the Jericho Reach. Even now, with but a fraction of their number active, the ranks of Necron Immortals represent a dire threat. While Immortals are utterly loyal, as are all Necrons not of royal stature, different legions serve as vassals to different Lords and Overlords. Fortunately for the Achilus Crusade, these armies are unlikely to operate as a cohesive force until Ahhotekh has further solidified his control over the awaking Suhbekhar dynasty.
+
+_Source: DW The Outer Reach, p. 130_
 
 ## Black Crusade – Core Rulebook
 

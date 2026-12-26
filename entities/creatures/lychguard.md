@@ -4,9 +4,10 @@ slug: lychguard
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [bc]
-tags: [creature, necrons, line-bc]
+lines: [dw, bc]
+tags: [creature, necrons, line-dw, line-bc]
 sources:
+  - "dw/dw-outerreach p132"
   - "bc/bc-hand-of-corruption p138"
   - "bc/bc-tome-of-fate p116"
 ---
@@ -19,10 +20,55 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW | 50 | 45 | 65 (12) | 68 (12) | 33 | 42 | 35 | 50 | 25 | 35 | 4/8/12/24 | All 10 | Elite |
 | BC Hand of Corruption | 45 | 45 | 55 (9) | 55 (9) | 35 | 30 | 40 | 40 | 15 | 30 | 4/8/12/24 | 8 (All) | Elite |
 | BC Tome of Fate | 50 | 45 | 55 (11) | 55 (11) | 35 | 45 | 35 | 50 | 25 | 35 | 4/8/12/24 | Machine Trait (9 All) | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Deathwatch
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 50 | 45 | 65 (12) | 68 (12) | 33 | 42 | 35 | 50 | 25 |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 35
+
+**Skills:** Intimidate (S) +10, Logic (Int) +20, Speak Language (High Gothic, Low Gothic, Necrontyr) (Int), Tech-Use (Int) +20
+
+**Talents:** [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), Exotic Weapon Proficiency (All Necron Weapons), [Furious Assault](../talents/furious-assault.md), [Precise Blow](../talents/precise-blow.md), [Sure Strike](../talents/sure-strike.md)
+
+**Traits:** [From Beyond](../traits/from-beyond.md), [Machine](../traits/machine.md) (10), [Necron](../traits/necron.md), [Regeneration](../traits/regeneration.md) (7), [Size](../traits/size.md) (Hulking), [Undying](../traits/undying.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+**Armour:** All 10
+
+**Threat Rating:** Elite
+
+**Weapons:** Warscythe, or Hyperphase Sword and Dispersion Shield
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| [Warscythe](../weapons/warscythe.md) | 2d10+20 E | 9 | Felling [1], Power Field, Unwieldy |
+| [Hyperphase Sword](../weapons/hyperphase-sword.md) | 1d10+20 E | 6 | Balanced, Power Field |
+| [Dispersion Shield](../weapons/dispersion-shield.md) | 1d10+14 I | 0 | Defensive, Special |
+
+#### Special rules
+
+**Dispersion Shield:** A Dispersion Shield generates a Force Field with a Protection Rating of 65 and an Overload Roll of 01-05. When a Dispersion Shield successfully stops a Ranged Attack, the Lychguard may immediately redirect the shot at an enemy within 25m. This is treated as a Ranged Standard Attack requiring a Hard (–20) Ballistic Skill Test.
+
+_Source: DW The Outer Reach, p. 132_
+
+### Description
+
+The Lychguards are the elite protectors and emissaries of the Necron nobility. In order to serve as a bulwark against those who would harm their charge, Lychguards were gifted with the highest quality of living metal bodies, equal in resilience and power to those inhabited by the Lords and Overlords they protect. In addition to serving as wardens, Lychguards often act as messengers and envoys for their masters. In order to better serve in this capacity, the personality and intellect of the Lychguards was preserved through the process of bio-transference to a much greater extent than the rank and file. As with other Necrons, Lychguards fulfil the same roles in undeath as they did in life, and, as with other Necrons, the capability for disobedience has been removed. The Necron Lords and Overlords of the 41st millennium need never worry about a treacherous knife in the back from a supposedly loyal guardian, making the Lychguards the last defence against the machinations of rival nobles. Owing to their powerful frames, Lychguards are taller and broader than Necron Warriors, with broad shoulder blades and a pronounced spine that extends above their heads. Reflecting their status and, perhaps, their individual preferences, Lychguards are often adorned with decorative headgear and segmented metal tabards. Lychguards are typically armed with warscythes, massive polearms with blades sheathed in a highly advanced and devastating power field. Backed up by the formidable strength of a Lychguard, a warscythe can split even an armoured warrior of the Adeptus Astartes nearly in two. The Suhbekhar dynasty possesses a more limited number of dispersion shields with which the most powerful Lords and Overlords might equip their Lychguard servants. Almost invariably paired with a hyperphase sword, a dispersion shield produces a powerful force field capable of even redirecting projectiles and energy blasts back upon those who would attack the Lychguard’s charge. Lychguards have a well earned reputation among the Necron royal courts as consummate warriors, and seek always to meet these expectations. In keeping with the logical efficiency that drives many Necron activities, Lychguards make it a point to slay their enemies in a single, powerful blow. To this end, Lychguards often allow their nighindestructible form to weather the blows of their enemies until ready to strike a fatal blow.
+
+Without a doubt, Lychguards present one of the greatest Necron threats a Kill-team might face. Even the mighty weapons of the Adeptus Astartes are hard-pressed to damage the living metal frame of a Lychguard, while a Lychguard’s weaponry and abilities can fell even a Space Marine in a single blow. Perhaps what makes Lychguards even more dangerous is a capacity for independent thought not seen among the ranks of the dynastic armies. Like all Necrons, Lychguards have an unerring recollection of the most effective combat tactics ever devised. Unlike lesser Necrons, however, Lychguards are perfectly capable of deviating from these tactics and stratagems when necessary, adapting more quickly and effectively to new situations. Kill-teams combating Lychguards must contend with a foe that is more than a match for nearly any Space Marine in single combat, and can form an effective response to even the most unexpected route of attack.
+
+_Source: DW The Outer Reach, p. 132_
 
 ## Black Crusade – Hand of Corruption
 

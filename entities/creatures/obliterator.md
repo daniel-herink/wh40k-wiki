@@ -9,6 +9,7 @@ tags: [creature, chaos-space-marines, line-dw, line-bc]
 sources:
   - "dw/dw-markofthexenos p120"
   - "dw/dw-markofthexenos p121"
+  - "dw/dw-emperorprotects p140"
   - "bc/bc-tome-of-decay p93"
   - "bc/bc-tome-of-decay p94"
 ---
@@ -21,12 +22,13 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW | 45 | 50 | 50 (10) | 55 (10) | 35 | 30 | 40 | 45 | — | 40 | 4/8/12/24 | Warped Mechanical Flesh (12 All) | Elite |
+| DW Mark of the Xenos | 45 | 50 | 50 (10) | 55 (10) | 35 | 30 | 40 | 45 | — | 40 | 4/8/12/24 | Warped Mechanical Flesh (12 All) | Elite |
+| DW The Emperor Protects | 45 | 50 | 50 (10) | 55 (10) | 35 | 30 | 40 | 45 | — | 40 | 4/8/12/24 | Warped Mechanical Flesh (12 All) | — |
 | BC | 38 | 54 | 50 (10) | 55 (12) | 23 | 36 | 39 | 48 | 10 | 44 | 3/6/9/18 | Fleshmetal (14 All) | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
-## Deathwatch
+## Deathwatch – Mark of the Xenos
 
 ### Profile
 
@@ -92,6 +94,51 @@ Addendum by Codicier Taelon
 Obliterators are the foul amalgamation of the techno-arcane processes of the Adeptus Mechanicus and the warping power of Chaos. These once-loyal Techmarines have become something else entirely. I have only ever encountered one in my time as a Space Marine. During that encounter, the creature went to extraordinary depths in order to secure a carved stone chest that was said to contain the remnants of a xenos ruler. Having slaughtered the investigating archeo-team, it was then confronted by a dozen soldiers of the Mechanicus: the Skitarii. I noted with some interest that there seemed to be some manner of hatred or rivalry between the Skitarii and the Obliterator. The nature of this animosity can only be guessed at—perhaps it stems from their connection to their mysterious Machine God. However, eventually the Obliterator had broken and killed the last warrior and turned to walk off from the dig site. That was when my Battle-Brothers and I intervened. Had we known that this foul corruption had planted a series of melta charges in the ruins, we would have been more expedient in our attack. As my eyes cleared from the flash that overloaded my suit’s auto-senses, I saw the Obliterator’s black form disappearing into a waiting shuttle hidden in the brush.
 
 _Source: DW Mark of the Xenos, p. 120–121_
+
+## Deathwatch – The Emperor Protects
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 45 | 50 | 50 (10) | 55 (10) | 35 | 30 | 40 | 45 | — |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 40
+
+**Skills:** Awareness (Per), Forbidden Lore (Archeotech, Warp, Daemonology, Traitor Legions) (Int), Intimidate (S), Tech-Use (Int) +20
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Independent Targeting](../talents/independent-targeting.md), [Mighty Shot](../talents/mighty-shot.md), [Swift Attack](../talents/swift-attack.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee and Ranged)
+
+**Traits:** [Auto Stabilised](../traits/auto-stabilised.md), [Daemonic](../traits/daemonic.md), [Fear](../traits/fear.md) (2), [Natural Armour](../traits/natural-armour.md) (Warped Mechanical Flesh), [Regeneration](../traits/regeneration.md) (2), [Size](../traits/size.md) (Hulking), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), Walking Arsenal
+
+**Armour:** Warped Mechanical Flesh (12 All)
+
+**Gear:** None
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Power Fist](../weapons/power-fist.md) | — | — | 2d10+22 E | 9 | — | — | Power Field, Unwieldy |
+| [Eviscerator Chainblade](../weapons/eviscerator.md) | — | — | 1d10+22 R | 5 | — | — | Tearing, Unbalanced |
+| [Lascannon](../weapons/lascannon.md) | 300m | S/–/– | 6d10+12 E | 10 | X | X | — |
+| [Multi-Melta](../weapons/multi-melta.md) | 60m | S/–/– | 4d10+8 E | 13 | X | X | Blast (1) |
+| [Plasma Cannon](../weapons/plasma-cannon.md) | 150m | S/–/– | 2d10+13 E | 10 | X | X | Volatile, Blast (1) |
+| Twin-Linked [Plasma Gun](../weapons/plasma-gun.md) | 100m | S/2/– | 1d10+11 E | 8 | X | X | Volatile, Twin-Linked |
+| Twin-Linked [Meltagun](../weapons/meltagun.md) | 20m | S/–/– | 2d10+10 E | 13 | X | X | Twin-Linked |
+| Twin-Linked [Flamer](../weapons/flamer.md) | 20m | S/–/– | 2d10+4 E | 3 | X | X | Flame, Twin-Linked |
+
+#### Special rules
+
+**Walking Arsenal:** Obliterators can form a number of weapons from their bizarre flesh, which is an unholy fusion of the organic, the mechanical, and the daemonic. As a half action, an Obliterator may manifest a ranged weapon or melee weapon from the selection listed above. It is assumed to possess the necessary training to use any weapon it can create and its weapons have no need to be reloaded. The Obliterator may have 2 weapons formed at any given time and can fire a heavy weapon single-handed.
+
+_Source: DW The Emperor Protects, p. 140_
+
+### Description
+
+For more information on Obliterators see page 121.
+
+_Source: DW The Emperor Protects, p. 140_
 
 ## Black Crusade
 

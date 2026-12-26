@@ -15,24 +15,39 @@ sources:
 
 ## Creatures
 
+- [Apostate Mechanicus](../creatures/apostate-mechanicus.md) (DW)
 - [Bronze Malifect](../creatures/bronze-malifect.md) (DH1)
+- [Corrupt Skitarii](../creatures/corrupt-skitarii.md) (DW)
+- [Corrupted Skitarii Tribune](../creatures/corrupted-skitarii-tribune.md) (DW)
 - [Dreaming Dead](../creatures/dreaming-dead.md) (DH1)
 - [False-Man of Nomen Ryne](../creatures/false-man-of-nomen-ryne.md) (DH1)
+- [Fleshless Magos](../creatures/fleshless-magos.md) (DW)
+- [Guardian of the Tomb](../creatures/guardian-of-the-tomb.md) (DW)
 - [Irradial Cogitator](../creatures/irradial-cogitator.md) (DW)
 - [Logos Daemonis](../creatures/logos-daemonis.md) (DH1)
 - [Obliviate](../creatures/obliviate.md) (DH1)
+- [Samech Corrupted Skitarii](../creatures/samech-corrupted-skitarii.md) (DW)
+- [Samech Praetorian](../creatures/samech-praetorian.md) (DW)
 - [Samech Redemption Servitor](../creatures/samech-redemption-servitor.md) (DW)
 - [Schismatical Convert](../creatures/schismatical-convert.md) (DH1)
 - [Slinnar War Machine](../creatures/slinnar-war-machine.md) (DW)
 - [Spire Slayer](../creatures/spire-slayer.md) (DW)
 - [Tech-Assassin](../creatures/tech-assassin.md) (BC)
 - [Velocireaper](../creatures/velocireaper.md) (BC)
+- [Warp-Animated Statue](../creatures/warp-animated-statue.md) (DW)
 - [Warp-tainted Servitor](../creatures/warp-tainted-servitor.md) (DH1)
 
 ## Named characters
 
+- [Cyluk](../npcs/cyluk.md) (DW)
+- [Explorator-Magos O’nico Benezek](../npcs/explorator-magos-onico-benezek.md) (DW)
 - [Lysee the Murderess](../npcs/lysee-the-murderess.md) (DH1)
 - [Magos Phayzarus](../npcs/magos-phayzarus.md) (DW)
+- [Magos Vayze](../npcs/magos-vayze.md) (DW)
+- [Myrlaine](../npcs/myrlaine.md) (DW)
+- [Sethahar](../npcs/sethahar.md) (DW)
+- [The Black Engine](../npcs/the-black-engine.md) (DW)
+- [The Paragelle](../npcs/the-paragelle.md) (DW)
 
 ## Dark Heresy (1st ed.)
 

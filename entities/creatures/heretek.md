@@ -4,17 +4,29 @@ slug: heretek
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1]
-tags: [creature, heretics-and-cultists, line-dh1]
+lines: [dh1, dw]
+tags: [creature, heretics-and-cultists, line-dh1, line-dw]
 sources:
   - "dh1/dh1-core-rulebook p341"
+  - "dw/dw-risingtempest p139"
 ---
 
 # Heretek
 
 **Group:** [Heretics and cultists](../creature-categories/heretics-and-cultists.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 28 | 28 | 35 | 30 | 30 | 40 | 35 | 30 | 30 | 10 | 3/6/9/18 | — | Hereticus Minima |
+| DW | 40 | 35 | 40 | 50 (10) | 40 | 50 (10) | 50 | 50 | 30 | 12 | 4/8/12/24 | None (5 All) | — |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.)
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -39,8 +51,47 @@ sources:
 
 _Source: DH1 Core Rulebook, p. 341_
 
-## Description
+### Description
 
 Technology is little understood and rightly feared. Hereteks are criminals who specialise in the dark arts of tech-reclamation, science and salvage outside the rightful purview of the Cult Mechanicus, and risk “recycling” into a more productive life as a servitor if the Priesthood of Mars gets hold of them. Some hereteks are little more than scavengers, others are dangerous renegades that supply the underworld with proscribed drugs or arms, and the worst delve into matters best left alone.
 
 _Source: DH1 Core Rulebook, p. 341_
+
+## Deathwatch
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 40 | 35 | 40 | 50 (10) | 40 | 50 (10) | 50 | 50 | 30 |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 12
+
+**Armour:** None (5 All)
+
+**Skills:** Awareness (Per), Command (Fel) +20, Lore: Common (Adeptus Mechanicus, Tech) (Int), Logic (Int) +20, Scrutiny (Per) +10, Tech-Use (Int) +20
+
+**Talents:** [Autosanguine](../talents/autosanguine.md), [Disturbing Voice](../talents/disturbing-voice.md), [Feedback Screech](../talents/feedback-screech.md), [Ferric Lure](../talents/ferric-lure.md), [Ferric Summons](../talents/ferric-summons.md), [Logis Implant](../talents/logis-implant.md), [Luminen Blast](../talents/luminen-blast.md), [Luminen Shock](../talents/luminen-shock.md), [Machinator Array](../talents/machinator-array.md), [Master Enginseer](../talents/master-enginseer.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (Weapon, Utility), [Orthoproxy](../talents/orthoproxy.md), [Prosanguine](../talents/prosanguine.md), [Resistance](../talents/resistance.md) (Psychic Techniques), [Rite of Fear](../talents/rite-of-fear.md), [Talented](../talents/talented.md) (Tech-Use), [The Flesh is Weak](../talents/the-flesh-is-weak.md), [Technical Knock](../talents/technical-knock.md), [True Grit](../talents/true-grit.md), [Weapon-Tech](../talents/weapon-tech.md)
+
+**Traits:** [Machine](../traits/machine.md) (5), [Mechanicus Implants](../traits/mechanicus-implants.md), [Strange Physiology](../traits/strange-physiology.md), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Unnatural Intelligence](../traits/unnatural-characteristic.md) (x2)
+
+**Gear:** Data-slate, combi-tool, blasphemous oils
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| Corrupt [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+8 E | 8 | 12 | 3 Full | Volatile |
+| Defaced Omnissian Axe | — | — | 2d10+4 E | 6 | — | — | Power Field, Unbalanced |
+
+#### Special rules
+
+**Bionics:** Auspex, Bionic Arms, Bionic Legs, Bionic Respiratory System, Cybernetic Eyes (Telescopic Vision, Photo-Visor), Cybernetic Ears (Micro-Bead), Mind Impulse Unit, Manipulator Mechadendrite, Servo-Arm, Utility Mechadendrite.
+
+_Source: DW Rising Tempest, p. 139_
+
+### Description
+
+Twisted Tech-Priests and Tech Adepts in the service of Warsmith Zhorisch, these blasphemous technologists are an abomination to the cult of the Machine God.
+
+_Source: DW Rising Tempest, p. 139_

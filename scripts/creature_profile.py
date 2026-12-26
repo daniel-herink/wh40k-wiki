@@ -12,7 +12,7 @@ import re
 
 SAME = {"Tactical Speed": "Movement", "Traits and Gifts": "Traits", "Total Armour": "Armour", "Move": "Movement", "Speed": "Movement", "Weapon": "Weapons", "Amour": "Armour", "Armour (Machine)": "Armour", "Equipment": "Gear", "Pyschic Techniques": "Psychic Techniques", "Important Skills": "Skills"}
 LABELS = ["Gifts of the Gods", "Crew", "Passenger Capacity", "Tactical Speed", "Traits and Gifts", "Availability", "Total Armour", "Psychic Powers", "Psy Rating", "Corruption Points", "Insanity Points", "Movement", "Move", "Speed", "Wounds", "Armour", "Amour", "Total TB", "Skills", "Talents", "Traits", "Mutations", "Malignancies",
-          "Disorders", "Weapons", "Weapon", "Gear", "Threat Rating", "Retinue", "Loyalty", "Fate Points", "Infamy Points", "Cybernetics", "Magnitude", "Implants", "Disciplines", "Psychic Techniques", "Pyschic Techniques", "Equipment", "Important Skills"]
+          "Disorders", "Weapons", "Weapon", "Gear", "Threat Rating", "Retinue", "Distinctions", "Loyalty", "Fate Points", "Infamy Points", "Cybernetics", "Magnitude", "Implants", "Disciplines", "Psychic Techniques", "Pyschic Techniques", "Equipment", "Important Skills"]
 BARE = ["Networked Machine Intelligence", "Stealth Field Generator", "Daemonic Presence", "Horde", "Biomorphs", "Mob Rule"]           # rules printed without a dagger
 MARK = r"(?:†+ ?)"
 FIELD = re.compile(rf"(?:^|(?<=\s))(?<!following ){MARK}*(?P<label>{'|'.join(LABELS)})(?: \((?:(?P<extra>Psy Rating \d+(?:; \w+)?|Telepathy|Primitive)|Machine)\))? ?: ?"
@@ -35,6 +35,9 @@ def parse(text, loose=False):
         return " "
     text = re.sub(r"[‡¥]", "†", text)                       # second and third footnote signs
     text = NOTE.sub(note, text)
+    if loose == "dw":                                        # "*Name: ...", "Special Rules Name: ...", "Special† New Trait"
+        text = re.sub(r"\*+(?=[A-Z])", "† ", text)
+        text = re.sub(r"(?<!† )\bSpecial Rules:? (?=[A-Z“])", "† ", text)
     if loose:
         text = re.sub(r"\b(Talents|Skills|Traits): \1:", r"\1:", text)
         if m := re.search(r"† ?((?:The|This|Note|Strength) [^†]*)$", text):

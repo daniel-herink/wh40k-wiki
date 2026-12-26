@@ -8,6 +8,7 @@ lines: [dw, bc, ow]
 tags: [creature, tau-empire, line-dw, line-bc, line-ow]
 sources:
   - "dw/dw-markofthexenos p29"
+  - "dw/dw-risingtempest p131"
   - "bc/bc-tome-of-blood p79"
   - "bc/bc-tome-of-blood p80"
   - "ow/ow-enemies-of-the-imperium p102"
@@ -21,13 +22,14 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW | 40 | — | 40 (8) | 30 | 40 | 18 | 45 | 30 | — | 18 | 8/16/24/48 | — | Troop |
+| DW Mark of the Xenos | 40 | — | 40 (8) | 30 | 40 | 18 | 45 | 30 | — | 18 | 8/16/24/48 | — | Troop |
+| DW Rising Tempest | 40 | — | 40 (8) | 30 | 40 | 18 | 45 | 30 | — | 18 | 8/16/24/48 | None | — |
 | BC | 40 | — | 45 | 30 | 50 | 15 | 40 | 30 | 02 | 10 | 10/20/30/60 | None | Troop |
 | OW | 44 | — | 41 | 34 | 40 | 18 | 45 | 30 | 06 | 16 | 8/16/24/48 | None | Minion |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
-## Deathwatch
+## Deathwatch – Mark of the Xenos
 
 ### Profile
 
@@ -72,6 +74,38 @@ A great way to make use of Kroot Hounds is to have savage packs of them ranging 
 The beasts are also employed on the field of battle, serving as guards for high-ranking Kroot such as Shapers and Master Shapers, and in packs controlled by handlers. The handlers must be fleet of foot indeed to keep up with their charges once their blood is up, for the Kroot Hounds are used to move swiftly around the flanks of the enemy and launch lightning-fast attacks upon exposed units. When attacked by large numbers of Kroot Hounds, even the largest of foes can be dragged down and gored to death by their beak-like maws, a fate many Imperial Guardsmen have been executed for running away from.
 
 _Source: DW Mark of the Xenos, p. 29_
+
+## Deathwatch – Rising Tempest
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 40 | — | 40 (8) | 30 | 40 | 18 | 45 | 30 | — |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 18
+
+**Armour:** None
+
+**Skills:** Awareness (Per) +20, Concealment (Ag) +20, Silent Move (Ag), Tracking (Int) +20
+
+**Talents:** [Heightened Senses](../talents/heightened-senses.md) (Hearing, Smell), [Sprint](../talents/sprint.md), [Takedown](../talents/takedown.md)
+
+**Traits:** [Bestial](../traits/bestial.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Natural Weapon](../traits/natural-weapons.md) (Kroot Beak), [Quadruped](../traits/quadruped.md)
+
+| Weapon | Damage | Pen |
+|---|---|---|
+| Beak | 1d10+8 R | 0 |
+
+_Source: DW Rising Tempest, p. 131_
+
+### Description
+
+These hound–like Kroot are an evolutionary dead end, but are extremely loyal and dangerous in packs.
+
+_Source: DW Rising Tempest, p. 131_
 
 ## Black Crusade
 

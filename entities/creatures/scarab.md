@@ -4,9 +4,10 @@ slug: scarab
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [bc]
-tags: [creature, necrons, line-bc]
+lines: [dw, bc]
+tags: [creature, necrons, line-dw, line-bc]
 sources:
+  - "dw/dw-outerreach p135"
   - "bc/bc-core-rulebook p369"
   - "bc/bc-hand-of-corruption p136"
   - "bc/bc-hand-of-corruption p137"
@@ -20,10 +21,51 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW | 25 | 05 | 25 | 35 | 35 | 10 | 25 | 35 | — | 8 | 6/12/18/36 (Flyer) | All 4, Horde 4 | Troop |
 | BC Core Rulebook | 35 | 05 | 10 | 20 | 35 | 05 | 20 | 20 | 05 | 40 | 4/8/16/32 | Machine Trait (4 All) | Troop |
 | BC Hand of Corruption | 35 | 05 | 10 | 20 | 35 | 05 | 20 | 20 | 05 | 40 | 4/8/16/32 | 4 (All) | Troop |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Deathwatch
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 25 | 05 | 25 | 35 | 35 | 10 | 25 | 35 | — |
+
+**Movement:** 6/12/18/36 (Flyer)
+
+**Wounds:** 8
+
+**Skills:** Concealment (Ag) +10, Tech-Use (Int) +20
+
+**Talents:** [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Burrower](../traits/burrower.md), [Dark Sight](../traits/dark-sight.md), [Flyer](../traits/flyer.md) (6), [From Beyond](../traits/from-beyond.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Claws and Particle Slicers), [Machine](../traits/machine.md) (4), [Necron](../traits/necron.md), [Overwhelming](../traits/overwhelming.md) (Horde), [Size](../traits/size.md) (Puny), [Strange Physiology](../traits/strange-physiology.md), [Undying](../traits/undying.md)
+
+**Armour:** All 4, Horde 4
+
+**Threat Rating:** Troop
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Claws and Particle Slicers | Melee | 1d10+2 R | 2 | Razor Sharp, Tearing |
+
+#### Special rules
+
+**Horde:** Canoptek Scarabs can (and usually should) be used as a Horde (see page 359 of the DEATHWATCH Core Rulebook).
+
+**Ravenous:** Whenever a melee weapon that does not have the Power Field Quality hits a Horde of Canoptek Scarabs, there is a 25% chance the weapon is destroyed. New Trait, see sidebar on page 119.
+
+_Source: DW The Outer Reach, p. 135_
+
+### Description
+
+Canoptek Scarabs patrol the Necron tombs in great swarms, seeking both systems in need of repair and intruders in need of termination. Scarabs possess terrifying ability to consume nearly any material, living or dead, natural or artificial, and convert this material to energy for storage and later use. Even more impressively, Canoptek Scarabs can use such stored energy to fabricate nearly any device known to Necron science. Scarabs display no sign of intelligence, yet highly sophisticated auto-routines and construct-patterns allow them to build weapons and vehicles of immense power in a surprisingly brief time. Scarabs resemble metal insects, somewhat larger than an armoured Space Marine’s fist, with a single, glowing eye and multiple clawed appendages. Scarabs are equipped with versatile anti-grav engines, allowing them to move rapidly and unhindered. The slight humming sound produced by this antigrav motor is amplified a thousandfold in large Scarab swarms, producing a deafening, droning buzz like a plague of locusts, which can have a terrifying effect for the Necrons’ enemies. Individually, Canoptek Scarabs pose little threat. Given enough time, an unmolested Scarab could inflict great damage, but its rate of consumption is relatively slow, affording ample time for it to be destroyed. Scarabs’ machine nature gives them a degree of resistance to damage, but they lack the real armour or the self-repair protocols employed by the Necrons. Nevertheless, Scarabs are almost never encountered alone, and the presence of a single Canoptek Scarab signals that dozens, if not hundreds more are close. In large swarms, Canoptek Scarabs can pose a significant threat to an unsupported Space Marine. For a Killteam, the Scarabs themselves may not be a serious threat so much as an obstacle, but every round of ammunition fired against a Scarab swarm is one less round available for when their deathless masters are encountered. In addition to overwhelming their opponents, Canoptek Scarabs have a nasty habit of “eating” weapons, even as they slice through the swarm.
+
+_Source: DW The Outer Reach, p. 135_
 
 ## Black Crusade – Core Rulebook
 

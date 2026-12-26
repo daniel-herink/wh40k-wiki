@@ -4,11 +4,12 @@ slug: fury-of-chaos
 type: creature
 created: 2026-12-24
 updated: 2026-12-25
-lines: [dh1, rt, bc]
-tags: [creature, daemons-unaligned, line-dh1, line-rt, line-bc]
+lines: [dh1, rt, dw, bc]
+tags: [creature, daemons-unaligned, line-dh1, line-rt, line-dw, line-bc]
 sources:
   - "dh1/dh1-core-rulebook p353"
   - "rt/rt-thekoronusbestiary p121"
+  - "dw/dw-arkoflostsouls p134"
   - "bc/bc-tome-of-decay p109"
   - "bc/bc-tome-of-decay p110"
 ---
@@ -23,6 +24,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 45 | 25 | 45 | 40 | 40 | 20 | 45 | 40 | 10 | 15 | 4/8/12/24 | — | Malleus Minoris |
 | RT | 45 | — | 45 | 40 (8) | 40 | 25 | 45 | 40 | 10 | 15 | 4/8/12/24 | None (All 1) | — |
+| DW | 42 | — | 39 (6) | 39 (6) | 35 | 19 | 40 | 29 | 10 | 13 | 3/6/9/18 (Flying 12) | — | Troop |
 | BC | 37 | 15 | 32 | 35 (4) | 30 | 11 | 38 | 27 | 09 | 15 | 5/10/15/30 | None | Troop |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
@@ -102,6 +104,44 @@ Unlike many of the daemons studied by the Ordo Malleus, Furies do not belong to 
 Mortal servants of Chaos also attempt to summon and enslave Furies. Their great mobility, horrifying visage, and relative weakness make them a popular summoning choice for heretical worshippers seeking power. Various cults in the Koronus Expanse are known to have used Furies for a variety of purposes, the most common being simply sending the daemon out to cause death and destruction, be that on a planet or inside a vessel. Most of these sad practitioners find, to their dismay, that even the weakest of daemons is more than a match for a deluded mortal.
 
 _Source: RT The Koronus Bestiary, p. 121_
+
+## Deathwatch
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 42 | — | 39 (6) | 39 (6) | 35 | 19 | 40 | 29 | 10 |
+
+**Movement:** 3/6/9/18 (Flying 12)
+
+**Wounds:** 13
+
+**Skills:** Awareness (Per), Intimidate (S), Dodge (Ag), Psyniscience (Per)
+
+**Talents:** [Berserk Charge](../talents/berserk-charge.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md)
+
+**Traits:** [Daemonic](../traits/daemonic.md) (TB 6), Daemonic Presence, [Fear](../traits/fear.md) (1), [Flyer](../traits/flyer.md) (12), [From Beyond](../traits/from-beyond.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Strange Physiology](../traits/strange-physiology.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Warp Instability](../traits/warp-instability.md)
+
+**Threat Rating:** Troop
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Vicious Talons | Melee | 1d10+6 R | — | Tearing |
+
+#### Special rules
+
+**Horde:** Furies can be used as a Horde (see the Horde rules on page 359 of the DEATHWATCH Core Rulebook). A Horde of Furies has the Blood Soaked Tide and Overwhelming Traits. Should the Horde be subjected to Warp Instability, it will lose 1 Magnitude, plus 1 Magnitude per Degree of Failure on the Willpower Test.
+
+**Daemonic Presence:** All enemies within 10 metres of a Fury suffer a –10 penalty on all Willpower Tests.
+
+_Source: DW Ark of Lost Souls, p. 134_
+
+### Description
+
+Counted amongst the weaker of the common breeds of lesser Daemons, Furies are little more than savage animals, shrieking hell-beasts that blot out the sky in great swarms. Driven by crude intellect and predatory instinct, they exist primarily to slay and devour mortal prey. Furies are said to be the souls of those who devoted themselves to Chaos but found no bond to any one Chaos God, cursed by their indecision. They crave opportunities to escape their aimless existence and torment the living. In the warp-tainted environs of a Space Hulk, great flocks of Furies can lurk in the darkest places, conserving their unnatural vitality until potential prey is detected. Should mortal souls cross their path, they emerge in great numbers and descend swiftly to engage in savage combat.
+
+_Source: DW Ark of Lost Souls, p. 134_
 
 ## Black Crusade
 

@@ -4,8 +4,8 @@ slug: mutants
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, rt, bc, ow]
-tags: [creature-category, line-dh1, line-rt, line-bc, line-ow]
+lines: [dh1, rt, dw, bc, ow]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "dh1/dh1-creatures-anathema p7"
 ---
@@ -19,16 +19,18 @@ sources:
 - [Dayside Mutant](../creatures/dayside-mutant.md) (BC)
 - [Feral Mutated Cherub](../creatures/feral-mutated-cherub.md) (BC)
 - [Hulking Chaos Mutant](../creatures/hulking-chaos-mutant.md) (OW)
-- [Hullghast](../creatures/hullghast.md) (DH1)
+- [Hullghast](../creatures/hullghast.md) (DH1, DW)
 - [Korvaskan Mutant](../creatures/korvaskan-mutant.md) (BC)
-- [Mutant](../creatures/mutant.md) (DH1)
+- [Mutant](../creatures/mutant.md) (DH1, DW)
 - [Mutant Abomination](../creatures/mutant-abomination.md) (DH1)
+- [Mutant Combat Servitor](../creatures/mutant-combat-servitor.md) (DW)
 - [Mutant Devotee](../creatures/mutant-devotee.md) (BC)
 - [Mutant Outcast](../creatures/mutant-outcast.md) (RT)
 - [Nightside Mutant](../creatures/nightside-mutant.md) (BC)
 - [Pit Brute](../creatures/pit-brute.md) (BC)
 - [Plague Ogryn of Pyurultide](../creatures/plague-ogryn-of-pyurultide.md) (BC)
 - [Proteyan Strain Mutant](../creatures/proteyan-strain-mutant.md) (BC)
+- [Pyre Mutant](../creatures/pyre-mutant.md) (DW)
 - [The Vexed](../creatures/the-vexed.md) (BC)
 - [Transfigured](../creatures/transfigured.md) (DH1)
 

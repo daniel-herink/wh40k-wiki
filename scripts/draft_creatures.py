@@ -33,6 +33,9 @@ def draft(book, rows, measured):
             check.append(f"no section heading; headings before it: {[h[1][:40] for h in heads[-3:]]}")
         hit = [r for r in mine if r["page"] == page and norm(name) and norm(name) in norm(r["title"])]
         text_row = re.sub(r"\D", "", rows[n + 1][1]) if n + 1 < len(rows) else ""
+        # Deathwatch prints the Wounds in a box beside the table: a "bonus" above Fel that the row in the text does not have
+        lead = re.findall(r"\d+", rows[n + 1][1])[:-9] if n + 1 < len(rows) and len(re.findall(r"\d+|[–—-]+", rows[n + 1][1])) > 9 else []
+        hit = [{**r, "bon": [*r["bon"][:8], ""]} if re.sub(r"\D", "", r["bon"][8]) and re.sub(r"\D", "", r["bon"][8]) not in lead else r for r in hit]
         digits_of = lambda r: "".join(re.sub(r"\D", "", v) for v in [*r["bon"], *r["val"]])                       # noqa: E731
         if len(hit) > 1:                                     # two profiles side by side share a title: the row in the text decides
             hit = [r for r in hit if text_row.startswith(digits_of(r))] or hit

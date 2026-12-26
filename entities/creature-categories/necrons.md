@@ -4,8 +4,8 @@ slug: necrons
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [bc]
-tags: [creature-category, line-bc]
+lines: [dw, bc]
+tags: [creature-category, line-dw, line-bc]
 sources:
   - "bc/bc-core-rulebook p369"
 ---
@@ -17,17 +17,20 @@ sources:
 ## Creatures
 
 - [Canoptek Locust](../creatures/canoptek-locust.md) (BC)
-- [Canoptek Spyder](../creatures/canoptek-spyder.md) (BC)
-- [Canoptek Wraith](../creatures/canoptek-wraith.md) (BC)
+- [Canoptek Spyder](../creatures/canoptek-spyder.md) (DW, BC)
+- [Canoptek Wraith](../creatures/canoptek-wraith.md) (DW, BC)
+- [Cryptek](../creatures/cryptek.md) (DW)
 - [C’tan Shard of Kalugura](../creatures/ctan-shard-of-kalugura.md) (BC)
-- [Deathmark](../creatures/deathmark.md) (BC)
-- [Destroyer (Necron)](../creatures/destroyer-necron.md) (BC)
-- [Flayed One](../creatures/flayed-one.md) (BC)
-- [Immortal](../creatures/immortal.md) (BC, BC)
-- [Lychguard](../creatures/lychguard.md) (BC, BC)
-- [Necron Lord](../creatures/necron-lord.md) (BC)
-- [Necron Warrior](../creatures/necron-warrior.md) (BC, BC)
-- [Scarab](../creatures/scarab.md) (BC, BC)
+- [Deathmark](../creatures/deathmark.md) (DW, BC)
+- [Destroyer (Necron)](../creatures/destroyer-necron.md) (DW, BC)
+- [Destroyer Lord](../creatures/destroyer-lord.md) (DW)
+- [Flayed One](../creatures/flayed-one.md) (DW, BC)
+- [Immortal](../creatures/immortal.md) (DW, BC, BC)
+- [Lychguard](../creatures/lychguard.md) (DW, BC, BC)
+- [Necron Lord](../creatures/necron-lord.md) (DW, BC)
+- [Necron Overlord](../creatures/necron-overlord.md) (DW)
+- [Necron Warrior](../creatures/necron-warrior.md) (DW, BC, BC)
+- [Scarab](../creatures/scarab.md) (DW, BC, BC)
 - [Tomb Blade](../creatures/tomb-blade.md) (BC)
 - [Tomb Stalker](../creatures/tomb-stalker.md) (BC, BC)
 - [Triarch Praetorian](../creatures/triarch-praetorian.md) (BC)
@@ -35,7 +38,12 @@ sources:
 ## Named characters
 
 - [Aetehk the Watcher](../npcs/aetehk-the-watcher.md) (BC)
+- [Cryptek Ozkan](../npcs/cryptek-ozkan.md) (DW)
+- [Cryptek Rahkoz](../npcs/cryptek-rahkoz.md) (DW)
+- [Destroyer Lord Thulekh](../npcs/destroyer-lord-thulekh.md) (DW)
+- [Lord Illmahnokh](../npcs/lord-illmahnokh.md) (DW)
 - [Osiskor the Cryptek](../npcs/osiskor-the-cryptek.md) (BC)
+- [Overlord-Regent Ahhotekh](../npcs/overlord-regent-ahhotekh.md) (DW)
 - [Raunek Ka, The Holder of Keys](../npcs/raunek-ka-the-holder-of-keys.md) (BC)
 
 ## Black Crusade

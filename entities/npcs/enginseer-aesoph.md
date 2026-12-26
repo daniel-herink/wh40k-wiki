@@ -1,0 +1,52 @@
+---
+title: "Enginseer Aesoph"
+slug: enginseer-aesoph
+type: npc
+created: 2026-12-25
+updated: 2026-12-25
+lines: [dw]
+tags: [npc, people-of-the-imperium, line-dw]
+sources:
+  - "dw/dw-risingtempest p121"
+---
+
+# Enginseer Aesoph
+
+**Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 35 | 48 | 40 | 55 | 35 | 65 | 40 | 45 | 20 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 23
+
+**Armour:** [Flak Armour](../armour/flak-armour.md) and Armoured Flesh (All 7)
+
+**Skills:** Ciphers (Imperial Code) (Int), Command (Fel), Dodge (Ag), Evaluate (Int), Literacy (Int), Lore: Common (Imperium, Machine Cult) (Int) +20, Lore: Forbidden (Archaeotech, Adeptus Mechanicus) (Int) +10, Lore: Scholastic (Bureaucracy, Chymistry) +20; Scrutiny (Per), Speak Language (Low Gothic, High Gothic, Techna-Lingua) (Int) +20, Tech-Use (Int) +20
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Autosanguine](../talents/autosanguine.md), [Binary Chatter](../talents/binary-chatter.md), [Chem Geld](../talents/chem-geld.md), [Cleanse and Purify](../talents/cleanse-and-purify.md), [Electrical Succour](../talents/electrical-succour.md), [Electro Graft Use](../talents/electro-graft-use.md), [Fearless](../talents/fearless.md), [Feedback Screech](../talents/feedback-screech.md), [Ferric Lure](../talents/ferric-lure.md), [Ferric Summons](../talents/ferric-summons.md), [Foresight](../talents/foresight.md), [Infused Knowledge](../talents/infused-knowledge.md), [Logis Implant](../talents/logis-implant.md), [Luminen Charge](../talents/luminen-charge.md), [Master Enginseer](../talents/master-enginseer.md), [Mechadendrite Use](../talents/mechadendrite-use.md) (all), [Swift Attack](../talents/swift-attack.md), [Talented](../talents/talented.md) (Tech-Use), [The Flesh is Weak](../talents/the-flesh-is-weak.md) (2), [Total Recall](../talents/total-recall.md)
+
+**Traits:** [Mechanicus Implants](../traits/mechanicus-implants.md), Tech-Specialist
+
+**Gear:** Auspex, Combi-tool, numerous cybernetic implants, tattered robes of office, utility mechadendrites
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Overheats |
+| [Flamer](../weapons/flamer.md) | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame |
+
+### Special rules
+
+**Tech-Specialist:** As a Full Action, the Magos may increase the functionality of one piece of technology that is not a weapon or protective device by 50%.
+
+_Source: DW Rising Tempest, p. 121_
+
+## Description
+
+This overworked and under-appreciated Tech-Priest oversees the majority of the Machine-God’s purview in Javar Prime.
+
+_Source: DW Rising Tempest, p. 121_

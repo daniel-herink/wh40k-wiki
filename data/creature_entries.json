@@ -1,5 +1,5 @@
 {
- "_comment": "Entries of all books but The Koronus Bestiary (data/creatures.json), read by scripts/build_creature_pages.py. Entries with the same title share a page. start = section heading, profile = heading of the profile, stop = heading that ends the entry where the next entry does not, shared = the section holds several profiles, bonus = raised numbers by measured position. maxims = one-line sayings at the foot of pages, which belong to no entry and are left out. moves = [book, page, paragraph, paragraph it continues]: sentence ends the layout put into another section. profile null = the creature has no characteristics of its own. also = [page, heading]: a section about it printed elsewhere in the book. stages = [[name, heading of the profile], ...]: several profiles of one creature; common = heading for what is printed once for all of them. rating = Threat Rating of an entry without a profile. chars, infamy = characteristics measured by position or read from the page, for books whose text layer damages the row. until = paragraph that ends the entry. skip = headings of boxes about something else. no_skills = the book gives none. from = paragraph where the entry's own text starts. split = rules and fields run together in the description get a paragraph each.",
+ "_comment": "Entries of all books but The Koronus Bestiary (data/creatures.json), read by scripts/build_creature_pages.py. Entries with the same title share a page. start = section heading, profile = heading of the profile, stop = heading that ends the entry where the next entry does not, shared = the section holds several profiles, bonus = raised numbers by measured position. maxims = one-line sayings at the foot of pages, which belong to no entry and are left out. moves = [book, page, paragraph, paragraph it continues]: sentence ends the layout put into another section. profile null = the creature has no characteristics of its own. also = [page, heading]: a section about it printed elsewhere in the book. stages = [[name, heading of the profile], ...]: several profiles of one creature; common = heading for what is printed once for all of them. rating = Threat Rating of an entry without a profile. chars, infamy = characteristics measured by position or read from the page, for books whose text layer damages the row. until = paragraph that ends the entry. skip = headings of boxes about something else. no_skills = the book gives none. from = paragraph where the entry's own text starts. split = rules and fields run together in the description get a paragraph each. lacks = fields the book does not give.",
  "open_questions": [],
  "creatures": [
   {
@@ -12565,6 +12565,5881 @@
    "kind": "creature",
    "tier": "Elite",
    "stop": "MUKAALI"
+  },
+  {
+   "title": "Space Hulk Survivor",
+   "book": "dw-arkoflostsouls",
+   "page": 118,
+   "start": "Surivivor (Troop) Profile",
+   "profile": "Surivivor",
+   "tier": "Troop",
+   "chars": [
+    "25",
+    "20",
+    "30",
+    "30",
+    "30",
+    "25",
+    "25",
+    "25",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "edit": [
+    [
+     "Unbalanced). One in five is armed with a Naval Pistol (Ranged; 20m, S/3/–, 1d10+4 I, Pen 0, Clip 6, Full, Tearing). †Survival",
+     "Unbalanced) or Naval Pistol (Pistol; 20m; S/3/–; 1d10+4 I; Pen 0; Clip 6; Rld Full; Tearing). † Naval Pistol: One in five is armed with a Naval Pistol. † Space Hulk Survival"
+    ],
+    [
+     "Space Hulk Survival (Space Hulk):",
+     "Survival in the Space Hulk:"
+    ]
+   ]
+  },
+  {
+   "title": "Mutant",
+   "book": "dw-arkoflostsouls",
+   "page": 118,
+   "start": "MUTANT HORDE",
+   "profile": "Mutant",
+   "tier": "Troop",
+   "chars": [
+    "25",
+    "25",
+    "30",
+    "30",
+    "25",
+    "30",
+    "25",
+    "25",
+    "20"
+   ],
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Ghilliam",
+   "book": "dw-arkoflostsouls",
+   "page": 119,
+   "start": "GHILLIAM",
+   "profile": "Ghilliam",
+   "tier": "Troop",
+   "chars": [
+    "33",
+    "18",
+    "34",
+    "30",
+    "30",
+    "18",
+    "24",
+    "20",
+    "10"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Hullghast",
+   "book": "dw-arkoflostsouls",
+   "page": 119,
+   "start": "HULLGHAST",
+   "profile": "Hullghast",
+   "tier": "Elite",
+   "chars": [
+    "44",
+    "10",
+    "37",
+    "40",
+    "38",
+    "16",
+    "39",
+    "34",
+    "04"
+   ],
+   "stop": "Orks",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Gretchin Slave",
+   "book": "dw-arkoflostsouls",
+   "page": 121,
+   "start": "GRETCHIN SLAVE",
+   "profile": "Gretchin Slave",
+   "tier": "Troop",
+   "chars": [
+    "20",
+    "35",
+    "15",
+    "18",
+    "44",
+    "33",
+    "35",
+    "16",
+    "24"
+   ],
+   "bonus": {
+    "T": 2
+   },
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Ork Wrekka",
+   "book": "dw-arkoflostsouls",
+   "page": 121,
+   "start": "ORK WREKKA",
+   "profile": "Ork Wrekka",
+   "tier": "Troop",
+   "chars": [
+    "40",
+    "20",
+    "46",
+    "48",
+    "30",
+    "26",
+    "25",
+    "25",
+    "20"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Ork Loota",
+   "book": "dw-arkoflostsouls",
+   "page": 122,
+   "start": "ORK LOOTA",
+   "profile": "Ork Loota",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "28",
+    "46",
+    "45",
+    "30",
+    "28",
+    "25",
+    "31",
+    "20"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Ork Flash Git",
+   "book": "dw-arkoflostsouls",
+   "page": 122,
+   "start": "ORK FLASH GIT",
+   "profile": "Ork Flash Git",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "29",
+    "49",
+    "49",
+    "33",
+    "28",
+    "29",
+    "28",
+    "20"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Ork Big Mek",
+   "book": "dw-arkoflostsouls",
+   "page": 123,
+   "start": "ORK BIG MEK",
+   "profile": "Ork Big Mek",
+   "tier": "Master",
+   "chars": [
+    "45",
+    "33",
+    "52",
+    "48",
+    "41",
+    "41",
+    "35",
+    "40",
+    "22"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 8
+   },
+   "stop": "Tau",
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Exploratory Drone",
+   "book": "dw-arkoflostsouls",
+   "page": 124,
+   "start": "EXPLORATORY DRONE",
+   "profile": "Exploratory Drone",
+   "tier": "Troop",
+   "chars": [
+    "20",
+    "20",
+    "20",
+    "40",
+    "40",
+    "15",
+    "35",
+    "20",
+    "10"
+   ],
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Vanguard Battlesuit",
+   "book": "dw-arkoflostsouls",
+   "page": 124,
+   "start": "XV-46 VANGUARD VOID BATTLESUIT",
+   "profile": "Vanguard Battlesuit",
+   "tier": "Elite",
+   "chars": [
+    "26",
+    "45",
+    "50",
+    "50",
+    "30",
+    "40",
+    "40",
+    "40",
+    "35"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Vanguard Commander",
+   "book": "dw-arkoflostsouls",
+   "page": 125,
+   "start": "XV-46-4 VANGUARD COMMANDER VARIANT VOID BATTLESUIT",
+   "profile": "Vanguard Commander",
+   "tier": "Master",
+   "chars": [
+    "35",
+    "55",
+    "50",
+    "50",
+    "35",
+    "50",
+    "50",
+    "40",
+    "45"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Eldar Corsair",
+   "book": "dw-arkoflostsouls",
+   "page": 126,
+   "start": "Eldar",
+   "profile": "Eldar Corsair",
+   "tier": "Troop",
+   "chars": [
+    "46",
+    "43",
+    "35",
+    "36",
+    "49",
+    "38",
+    "41",
+    "36",
+    "33"
+   ],
+   "bonus": {
+    "Ag": 8
+   },
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Void Dreamer",
+   "book": "dw-arkoflostsouls",
+   "page": 127,
+   "start": "VOID DREAMER",
+   "profile": "Eldar Void Dreamer",
+   "tier": "Elite",
+   "chars": [
+    "51",
+    "48",
+    "35",
+    "36",
+    "54",
+    "52",
+    "51",
+    "55",
+    "43"
+   ],
+   "bonus": {
+    "Ag": 10
+   },
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Warp Spider",
+   "book": "dw-arkoflostsouls",
+   "page": 128,
+   "start": "WARP SPIDER",
+   "profile": "Warp Spider",
+   "tier": "Elite",
+   "chars": [
+    "52",
+    "56",
+    "38",
+    "37",
+    "52",
+    "44",
+    "46",
+    "51",
+    "28"
+   ],
+   "bonus": {
+    "Ag": 10,
+    "Per": 8
+   },
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Warp Spider Exarch",
+   "book": "dw-arkoflostsouls",
+   "page": 128,
+   "start": "WARP SPIDER EXARCH",
+   "profile": "Warp Spider Exarch",
+   "tier": "Master",
+   "chars": [
+    "62",
+    "66",
+    "48",
+    "47",
+    "58",
+    "54",
+    "56",
+    "61",
+    "38"
+   ],
+   "bonus": {
+    "Ag": 15,
+    "Per": 8
+   },
+   "stop": "Chaos Space Marines, Cultists, and Renegades",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Renegade Reaver",
+   "book": "dw-arkoflostsouls",
+   "page": 129,
+   "start": "RENEGADE REAVER",
+   "profile": "Renegade Reaver",
+   "tier": "Troop",
+   "chars": [
+    "32",
+    "32",
+    "35",
+    "35",
+    "32",
+    "28",
+    "30",
+    "27",
+    "26"
+   ],
+   "group": "Chaos Space Marines",
+   "kind": "creature"
+  },
+  {
+   "title": "Reaver Champion",
+   "book": "dw-arkoflostsouls",
+   "page": 130,
+   "start": "REAVER CHAMPION",
+   "profile": "Reaver Champion",
+   "tier": "Elite",
+   "chars": [
+    "52",
+    "32",
+    "52",
+    "48",
+    "41",
+    "28",
+    "30",
+    "35",
+    "35"
+   ],
+   "group": "Chaos Space Marines",
+   "kind": "creature"
+  },
+  {
+   "title": "Chaos Terminator",
+   "book": "dw-arkoflostsouls",
+   "page": 130,
+   "start": "CHAOS TERMINATOR",
+   "profile": "Chaos Terminator",
+   "tier": "Elite",
+   "chars": [
+    "55",
+    "55",
+    "80",
+    "50",
+    "25",
+    "40",
+    "45",
+    "48",
+    "30"
+   ],
+   "bonus": {
+    "S": 16,
+    "T": 10
+   },
+   "group": "Chaos Space Marines",
+   "kind": "creature"
+  },
+  {
+   "title": "Exalted Champion",
+   "book": "dw-arkoflostsouls",
+   "page": 131,
+   "start": "EXALTED CHAMPION",
+   "profile": "Exalted Champion",
+   "tier": "Master",
+   "chars": [
+    "70",
+    "60",
+    "70",
+    "50",
+    "50",
+    "45",
+    "50",
+    "53",
+    "45"
+   ],
+   "bonus": {
+    "S": 14,
+    "T": 10
+   },
+   "stop": "Tyranids",
+   "group": "Chaos Space Marines",
+   "kind": "creature"
+  },
+  {
+   "title": "Ripper Swarm",
+   "book": "dw-arkoflostsouls",
+   "page": 131,
+   "start": "RIPPER SWARM",
+   "profile": "Ripper Swarm",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "–",
+    "25",
+    "30",
+    "40",
+    "10",
+    "30",
+    "30",
+    "–"
+   ],
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Vectori-Strain Genestealer",
+   "book": "dw-arkoflostsouls",
+   "page": 132,
+   "start": "VECTORI-STRAIN GENESTEALERS",
+   "profile": "Vectori-Strain Genestealer",
+   "tier": "Elite",
+   "chars": [
+    "65",
+    "–",
+    "42",
+    "45",
+    "55",
+    "38",
+    "60",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 8,
+    "Ag": 10
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Vectori-Strain Broodlord",
+   "book": "dw-arkoflostsouls",
+   "page": 133,
+   "start": "VECTORI-STRAIN GENESTEALER BROODLORD",
+   "profile": "Vectori-Strain Broodlord",
+   "tier": "Master",
+   "chars": [
+    "75",
+    "–",
+    "42",
+    "45",
+    "65",
+    "48",
+    "60",
+    "55",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 8,
+    "Ag": 12
+   },
+   "stop": "Chaos Daemons F",
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Fury of Chaos",
+   "book": "dw-arkoflostsouls",
+   "page": 134,
+   "start": "FURY",
+   "profile": "Fury",
+   "tier": "Troop",
+   "chars": [
+    "42",
+    "–",
+    "39",
+    "39",
+    "35",
+    "19",
+    "40",
+    "29",
+    "10"
+   ],
+   "bonus": {
+    "S": 6,
+    "T": 6
+   },
+   "group": "Daemons, unaligned",
+   "kind": "creature"
+  },
+  {
+   "title": "Screamer of Tzeentch",
+   "book": "dw-arkoflostsouls",
+   "page": 134,
+   "start": "SCREAMER OF TZEENTCH",
+   "profile": "Screamer",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "02",
+    "45",
+    "45",
+    "50",
+    "15",
+    "43",
+    "40",
+    "03"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "Daemons of Tzeentch",
+   "kind": "creature"
+  },
+  {
+   "title": "Uhlevorix",
+   "book": "dw-arkoflostsouls",
+   "page": 135,
+   "start": "UHLEVORIX",
+   "profile": "Uhlevorix",
+   "tier": "Master",
+   "chars": [
+    "43",
+    "–",
+    "38",
+    "56",
+    "52",
+    "49",
+    "50",
+    "68",
+    "22"
+   ],
+   "bonus": {
+    "T": 15,
+    "Ag": 10,
+    "WP": 12
+   },
+   "stop": "Luctos-Strain Psychneuein A",
+   "group": "Daemons of Tzeentch",
+   "kind": "npc"
+  },
+  {
+   "title": "Psychneuein Grub",
+   "book": "dw-arkoflostsouls",
+   "page": 136,
+   "start": "PSYCHNEUEIN GRUBS",
+   "profile": "Psychneuein Grub",
+   "tier": "Troop",
+   "chars": [
+    "15",
+    "–",
+    "20",
+    "20",
+    "30",
+    "–",
+    "10",
+    "70",
+    "–"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Psychneuein Drone",
+   "book": "dw-arkoflostsouls",
+   "page": 137,
+   "start": "PSYCHNEUEIN DRONE",
+   "profile": "Psychneuein Drone",
+   "tier": "Elite",
+   "chars": [
+    "38",
+    "–",
+    "40",
+    "56",
+    "32",
+    "16",
+    "66",
+    "70",
+    "–"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 10,
+    "Ag": 6
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Psychneuein Queen",
+   "book": "dw-arkoflostsouls",
+   "page": 137,
+   "start": "PSYCHNEUEIN QUEEN",
+   "profile": "Psychneuein Queen",
+   "tier": "Master",
+   "chars": [
+    "38",
+    "–",
+    "40",
+    "86",
+    "22",
+    "16",
+    "66",
+    "70",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 16
+   },
+   "stop": "Enslavers",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Mind Slave",
+   "book": "dw-arkoflostsouls",
+   "page": 138,
+   "start": "MIND SLAVES (TROOPS)",
+   "profile": "Mind Slave",
+   "tier": "Troop",
+   "chars": [
+    "25",
+    "25",
+    "34",
+    "33",
+    "35",
+    "51",
+    "49",
+    "67",
+    "03"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Enslaved Psyker",
+   "book": "dw-arkoflostsouls",
+   "page": 139,
+   "start": "ENSLAVED PSYKER (ELITE)",
+   "profile": "Enslaved Psyker",
+   "tier": "Elite",
+   "chars": [
+    "25",
+    "25",
+    "40",
+    "40",
+    "35",
+    "51",
+    "49",
+    "67",
+    "03"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Enslaver",
+   "book": "dw-arkoflostsouls",
+   "page": 139,
+   "start": "ENSLAVER (MASTER)",
+   "profile": "Enslaver",
+   "tier": "Master",
+   "chars": [
+    "12",
+    "–",
+    "53",
+    "51",
+    "40",
+    "51",
+    "49",
+    "67",
+    "03"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "stop": "Mortis Thule Non-Player Characters",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Watch Captain Esteban de Dominova",
+   "book": "dw-arkoflostsouls",
+   "page": 140,
+   "start": "WATCH CAPTAIN ESTEBAN DE DOMINOVA",
+   "profile": "Watch Captain De Dominova",
+   "chars": [
+    "55",
+    "60",
+    "60",
+    "60",
+    "40",
+    "60",
+    "50",
+    "45",
+    "50"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "The Beast of Thule",
+   "book": "dw-arkoflostsouls",
+   "page": 140,
+   "start": "THE BEAST OF THULE",
+   "profile": "Beast of Thule",
+   "chars": [
+    "65",
+    "–",
+    "75",
+    "60",
+    "55",
+    "25",
+    "45",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 14,
+    "T": 12,
+    "Ag": 10,
+    "Per": 8
+   },
+   "group": "Beasts and monsters",
+   "kind": "npc"
+  },
+  {
+   "title": "Navigator Tarakon Ortellius",
+   "book": "dw-arkoflostsouls",
+   "page": 141,
+   "start": "NAVIGATOR ORTELLIUS",
+   "profile": "Tarakon Ortellius",
+   "chars": [
+    "15",
+    "20",
+    "25",
+    "25",
+    "25",
+    "45",
+    "60",
+    "50",
+    "20"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Diplomatic Envoy Arno Stak",
+   "book": "dw-arkoflostsouls",
+   "page": 142,
+   "start": "DIPLOMATIC ENVOY ARNO STAK",
+   "profile": "Arno Stak",
+   "chars": [
+    "25",
+    "20",
+    "30",
+    "30",
+    "30",
+    "35",
+    "30",
+    "35",
+    "45"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Sergeant-at-Arms Noto Corinthi",
+   "book": "dw-arkoflostsouls",
+   "page": 142,
+   "start": "SERGEANT-AT-ARMS NOTO CORINTHI",
+   "profile": "Noto Corinthi",
+   "chars": [
+    "40",
+    "35",
+    "34",
+    "38",
+    "34",
+    "34",
+    "33",
+    "42",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Chief Killick",
+   "book": "dw-arkoflostsouls",
+   "page": 142,
+   "start": "CHIEF KILLICK",
+   "profile": "Chief Killick",
+   "chars": [
+    "38",
+    "28",
+    "35",
+    "40",
+    "30",
+    "25",
+    "33",
+    "35",
+    "22"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Medicae Dhunn",
+   "book": "dw-arkoflostsouls",
+   "page": 143,
+   "start": "MEDICAE DHUNN",
+   "profile": "Medicae Dhunn",
+   "chars": [
+    "30",
+    "30",
+    "30",
+    "35",
+    "30",
+    "30",
+    "30",
+    "30",
+    "20"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Lay-Technician Ridu Kam",
+   "book": "dw-arkoflostsouls",
+   "page": 143,
+   "start": "LAY-TECHNICIAN RIDU KAM",
+   "profile": "Ridu Kam",
+   "chars": [
+    "25",
+    "20",
+    "38",
+    "38",
+    "30",
+    "30",
+    "25",
+    "25",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Interrogator Thirl",
+   "book": "dw-arkoflostsouls",
+   "page": 143,
+   "start": "INTERROGATOR THIRL",
+   "profile": "Interrogator Thirl",
+   "chars": [
+    "58",
+    "58",
+    "45",
+    "45",
+    "31",
+    "56",
+    "57",
+    "54",
+    "42"
+   ],
+   "group": "Inquisition",
+   "kind": "npc"
+  },
+  {
+   "title": "Death Cult Assassin Clorr",
+   "book": "dw-arkoflostsouls",
+   "page": 144,
+   "start": "DEATH CULTIST CLORR",
+   "profile": "Death Cult Assassin Clorr",
+   "chars": [
+    "60",
+    "60",
+    "45",
+    "45",
+    "58",
+    "40",
+    "52",
+    "50",
+    "40"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Warlord Geargut ThrottleKlaw",
+   "book": "dw-arkoflostsouls",
+   "page": 144,
+   "start": "WARLORD GEARGUT THROTTLEKLAW",
+   "profile": "Geargut ThrottleKlaw",
+   "chars": [
+    "60",
+    "25",
+    "55",
+    "55",
+    "43",
+    "33",
+    "35",
+    "40",
+    "25"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "stop": "Peril on the Horizon—",
+   "group": "Orks",
+   "kind": "npc"
+  },
+  {
+   "title": "Alkedre Firestalker",
+   "book": "dw-emperorprotects",
+   "page": 47,
+   "start": "alkedre fireStalker",
+   "profile": "Alkedre Firestalker",
+   "chars": [
+    "55",
+    "32",
+    "50",
+    "45",
+    "48",
+    "46",
+    "52",
+    "45",
+    "44"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     21,
+     "alkedre fireStalker"
+    ]
+   ]
+  },
+  {
+   "title": "Argrax",
+   "book": "dw-emperorprotects",
+   "page": 47,
+   "start": "argrax",
+   "profile": "Argrax",
+   "chars": [
+    "25",
+    "–",
+    "65",
+    "68",
+    "12",
+    "12",
+    "42",
+    "35",
+    "14"
+   ],
+   "group": "Chaos Space Marines",
+   "kind": "npc"
+  },
+  {
+   "title": "Auran Broodlord",
+   "book": "dw-emperorprotects",
+   "page": 47,
+   "start": "auran Broodlord",
+   "profile": "Auran Broodlord",
+   "chars": [
+    "76",
+    "–",
+    "75",
+    "74",
+    "65",
+    "48",
+    "60",
+    "64",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 14,
+    "Ag": 12
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Auran Genestealer",
+   "book": "dw-emperorprotects",
+   "page": 48,
+   "start": "auran geneStealer",
+   "profile": "Auran Genestealer",
+   "chars": [
+    "65",
+    "–",
+    "60",
+    "60",
+    "60",
+    "30",
+    "55",
+    "40",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "Ag": 12
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Auran Quarantine Perimeter Guard",
+   "book": "dw-emperorprotects",
+   "page": 48,
+   "start": "auran quarantine periMeter guard",
+   "profile": "Auran quarantine Perimeter Guard",
+   "chars": [
+    "50",
+    "41",
+    "52",
+    "48",
+    "45",
+    "35",
+    "46",
+    "32",
+    "35"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Auran Warrior",
+   "book": "dw-emperorprotects",
+   "page": 48,
+   "start": "auran warrior",
+   "profile": "Auran warrior",
+   "chars": [
+    "45",
+    "41",
+    "46",
+    "48",
+    "45",
+    "35",
+    "38",
+    "32",
+    "35"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Caele Rylus Darkscourge",
+   "book": "dw-emperorprotects",
+   "page": 48,
+   "start": "Caele ryluS darkSCourge",
+   "profile": "caele Rylus Darkscourge",
+   "chars": [
+    "68",
+    "48",
+    "66",
+    "65",
+    "55",
+    "48",
+    "45",
+    "52",
+    "50"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Corrupted Servitor",
+   "book": "dw-emperorprotects",
+   "page": 49,
+   "start": "Corrupted Servitor",
+   "profile": "corrupted Servitor",
+   "chars": [
+    "38",
+    "35",
+    "50",
+    "40",
+    "10",
+    "10",
+    "30",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 8
+   },
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Diablodon",
+   "book": "dw-emperorprotects",
+   "page": 49,
+   "start": "diaBlodon",
+   "profile": "Diablodon",
+   "chars": [
+    "45",
+    "–",
+    "59",
+    "55",
+    "35",
+    "15",
+    "40",
+    "36",
+    "01"
+   ],
+   "bonus": {
+    "S": 15,
+    "T": 10
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Rogue Trader Diaz Lan",
+   "book": "dw-emperorprotects",
+   "page": 50,
+   "start": "rogue trader diaz lan",
+   "profile": "Rogue Trader Diaz Lan",
+   "chars": [
+    "38",
+    "52",
+    "35",
+    "41",
+    "44",
+    "52",
+    "43",
+    "39",
+    "47"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Father Marius",
+   "book": "dw-emperorprotects",
+   "page": 50,
+   "start": "father MariuS",
+   "profile": "Father Marius",
+   "chars": [
+    "38",
+    "28",
+    "40",
+    "35",
+    "42",
+    "31",
+    "45",
+    "48",
+    "50"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Infected Auran Warrior",
+   "book": "dw-emperorprotects",
+   "page": 51,
+   "start": "infeCted auran warrior",
+   "profile": "Infected Auran warrior",
+   "chars": [
+    "48",
+    "41",
+    "58",
+    "48",
+    "42",
+    "35",
+    "40",
+    "32",
+    "35"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Sky Reaver",
+   "book": "dw-emperorprotects",
+   "page": 51,
+   "start": "Sky reaver",
+   "profile": "Sky Reaver",
+   "chars": [
+    "30",
+    "–",
+    "35",
+    "42",
+    "55",
+    "15",
+    "45",
+    "35",
+    "10"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Theratryx",
+   "book": "dw-emperorprotects",
+   "page": 51,
+   "start": "theratryx",
+   "profile": "Theratryx",
+   "chars": [
+    "40",
+    "–",
+    "55",
+    "42",
+    "44",
+    "15",
+    "45",
+    "35",
+    "10"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Zayr",
+   "book": "dw-emperorprotects",
+   "page": 51,
+   "start": "zayr",
+   "profile": "zayr",
+   "chars": [
+    "55",
+    "41",
+    "55",
+    "50",
+    "45",
+    "37",
+    "46",
+    "45",
+    "46"
+   ],
+   "stop": "A Stony Sleep",
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     21,
+     "zayr"
+    ]
+   ]
+  },
+  {
+   "title": "Prince-Prefect Allewis LXXXIII",
+   "book": "dw-emperorprotects",
+   "page": 89,
+   "start": "prinCe-prefeCt allewiS",
+   "profile": "Prince-Prefect Allewis",
+   "chars": [
+    "46",
+    "34",
+    "33",
+    "41",
+    "35",
+    "50",
+    "52",
+    "45",
+    "44"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     60,
+     "prinCe-prefeCt allewiS lxxxiii"
+    ]
+   ]
+  },
+  {
+   "title": "Alexei Drahj",
+   "book": "dw-emperorprotects",
+   "page": 89,
+   "start": "alexei drahj",
+   "profile": "Alexei Drahj",
+   "chars": [
+    "55",
+    "50",
+    "58",
+    "65",
+    "47",
+    "52",
+    "48",
+    "60",
+    "50"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 12,
+    "Ag": 8
+   },
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "Drahj’s Thug",
+   "book": "dw-emperorprotects",
+   "page": 89,
+   "start": "alexei’S thug",
+   "profile": "Thug",
+   "chars": [
+    "40",
+    "35",
+    "35",
+    "40",
+    "38",
+    "30",
+    "36",
+    "38",
+    "24"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Mediator Lazel Dyne",
+   "book": "dw-emperorprotects",
+   "page": 89,
+   "start": "Mediator lazel dyne",
+   "profile": "Mediator Lazel Dyne",
+   "chars": [
+    "40",
+    "45",
+    "45",
+    "48",
+    "44",
+    "60",
+    "55",
+    "50",
+    "36"
+   ],
+   "bonus": {
+    "Int": 12
+   },
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Lamdus Rize",
+   "book": "dw-emperorprotects",
+   "page": 90,
+   "start": "laMduS rize",
+   "profile": "Lamdus Rize",
+   "chars": [
+    "60",
+    "55",
+    "68",
+    "50",
+    "56",
+    "52",
+    "45",
+    "48",
+    "46"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "Alpha Legion Chaos Space Marine",
+   "book": "dw-emperorprotects",
+   "page": 90,
+   "start": "alpha legion ChaoS SpaCe Marine",
+   "profile": "Alpha Legion chaos Space Marine",
+   "chars": [
+    "55",
+    "58",
+    "66",
+    "46",
+    "55",
+    "40",
+    "45",
+    "48",
+    "30"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 8
+   },
+   "group": "Chaos Space Marines",
+   "kind": "creature"
+  },
+  {
+   "title": "Feynir Surbryte",
+   "book": "dw-emperorprotects",
+   "page": 91,
+   "start": "feynir SurBryte",
+   "profile": "Feynir Surbryte",
+   "chars": [
+    "46",
+    "45",
+    "38",
+    "40",
+    "42",
+    "38",
+    "35",
+    "45",
+    "48"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "edit": [
+    [
+     "(200m S/2/–",
+     "(200m; S/2/–"
+    ],
+    [
+     "Unlimited; † Recharge",
+     "Unlimited; Recharge"
+    ],
+    [
+     "Pen †† Special ;",
+     "Pen Special;"
+    ],
+    [
+     "† In addition to normal",
+     "† Flayer Rifle: In addition to normal"
+    ],
+    [
+     "†† Attacks from a Wraithblade",
+     "† Wraithblade: Attacks from a Wraithblade"
+    ],
+    [
+     "Trait. ††† Gear",
+     "Trait. Gear"
+    ]
+   ]
+  },
+  {
+   "title": "Militant Rebel Cultist",
+   "book": "dw-emperorprotects",
+   "page": 91,
+   "start": "Militant reBel CultiSt",
+   "profile": "Militant Rebel cultist",
+   "chars": [
+    "38",
+    "38",
+    "35",
+    "35",
+    "35",
+    "25",
+    "35",
+    "38",
+    "25"
+   ],
+   "stop": "SonS of taeg",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Apostate Mechanicus",
+   "book": "dw-emperorprotects",
+   "page": 92,
+   "start": "apoState MeChaniCuS",
+   "profile": "Apostate Mechanicus",
+   "chars": [
+    "46",
+    "55",
+    "50",
+    "52",
+    "35",
+    "55",
+    "45",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Inquisitor Adrielle Quist",
+   "book": "dw-emperorprotects",
+   "page": 92,
+   "start": "inquiSitor adrielle quiSt",
+   "profile": "Adrielle quist",
+   "chars": [
+    "46",
+    "41",
+    "35",
+    "40",
+    "51",
+    "52",
+    "43",
+    "59",
+    "47"
+   ],
+   "group": "Inquisition",
+   "kind": "npc"
+  },
+  {
+   "title": "Inquisitor Zaer Vincent",
+   "book": "dw-emperorprotects",
+   "page": 92,
+   "start": "inquiSitor zaer vinCent",
+   "profile": "Inquisitor zaer Vincent",
+   "chars": [
+    "28",
+    "34",
+    "22",
+    "30",
+    "25",
+    "51",
+    "22",
+    "20",
+    "18"
+   ],
+   "group": "Inquisition",
+   "kind": "npc"
+  },
+  {
+   "title": "Nihl Zee",
+   "book": "dw-emperorprotects",
+   "page": 93,
+   "start": "nihl zee",
+   "profile": "Nihl zee",
+   "chars": [
+    "60",
+    "75",
+    "45",
+    "45",
+    "51",
+    "33",
+    "58",
+    "55",
+    "25"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8,
+    "Ag": 10
+   },
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Lord General Castus Iacton",
+   "book": "dw-emperorprotects",
+   "page": 93,
+   "start": "lord general CaStuS iaCton",
+   "profile": "Lord General castus Iacton",
+   "chars": [
+    "40",
+    "48",
+    "32",
+    "45",
+    "40",
+    "48",
+    "35",
+    "42",
+    "50"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Magos Geomancer Quezalt",
+   "book": "dw-emperorprotects",
+   "page": 94,
+   "start": "MagoS geoManCer quezalt",
+   "profile": "Magos Geomancer quezalt",
+   "chars": [
+    "38",
+    "50",
+    "46",
+    "58",
+    "35",
+    "68",
+    "55",
+    "44",
+    "12"
+   ],
+   "bonus": {
+    "S": 8
+   },
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Grave Robber",
+   "book": "dw-emperorprotects",
+   "page": 94,
+   "start": "grave roBBer",
+   "profile": "Grave Robber",
+   "chars": [
+    "25",
+    "22",
+    "30",
+    "30",
+    "25",
+    "22",
+    "30",
+    "28",
+    "20"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Reborn Cultist",
+   "book": "dw-emperorprotects",
+   "page": 94,
+   "start": "reBorn CultiSt",
+   "profile": "Reborn cultist",
+   "chars": [
+    "25",
+    "33",
+    "30",
+    "30",
+    "35",
+    "25",
+    "35",
+    "38",
+    "25"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Guardian of the Tomb",
+   "book": "dw-emperorprotects",
+   "page": 95,
+   "start": "guardian of the toMB",
+   "profile": "Guardian of the Tomb",
+   "chars": [
+    "35",
+    "35",
+    "55",
+    "58",
+    "26",
+    "20",
+    "35",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 15,
+    "T": 15
+   },
+   "group": "Tech-heresy and constructs",
+   "kind": "creature",
+   "edit": [
+    [
+     "(45m S/2/5",
+     "(45m; S/2/5"
+    ]
+   ]
+  },
+  {
+   "title": "Spectral Harbinger",
+   "book": "dw-emperorprotects",
+   "page": 95,
+   "start": "SpeCtral harBinger",
+   "profile": "Spectral Harbinger",
+   "chars": [
+    "55",
+    "48",
+    "50",
+    "55",
+    "45",
+    "30",
+    "45",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10,
+    "Ag": 8
+   },
+   "stop": "The Vigilant Sword",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Arcus Dyre",
+   "book": "dw-emperorprotects",
+   "page": 134,
+   "start": "arCuS dyre",
+   "profile": "Arcus Dyre",
+   "chars": [
+    "40",
+    "35",
+    "32",
+    "40",
+    "44",
+    "50",
+    "35",
+    "55",
+    "45"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "also": [
+    [
+     117,
+     "arCuS dyre"
+    ]
+   ]
+  },
+  {
+   "title": "Psychic Rabble",
+   "book": "dw-emperorprotects",
+   "page": 134,
+   "start": "pSyChiC raBBle",
+   "profile": "Psychic Rabble",
+   "chars": [
+    "25",
+    "25",
+    "30",
+    "30",
+    "25",
+    "30",
+    "25",
+    "25",
+    "20"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Mutant Combat Servitor",
+   "book": "dw-emperorprotects",
+   "page": 135,
+   "start": "Mutant CoMBat Servitor",
+   "profile": "Mutant combat Servitor",
+   "chars": [
+    "40",
+    "35",
+    "50",
+    "40",
+    "10",
+    "10",
+    "30",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 8
+   },
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Samech Corrupted Skitarii",
+   "book": "dw-emperorprotects",
+   "page": 135,
+   "start": "SaMeCh Corrupted Skitarii",
+   "profile": "Samech corrupted Skitarii",
+   "chars": [
+    "40",
+    "40",
+    "40",
+    "40",
+    "30",
+    "30",
+    "35",
+    "30",
+    "30"
+   ],
+   "bonus": {
+    "S": 5
+   },
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Corrupted Skitarii Tribune",
+   "book": "dw-emperorprotects",
+   "page": 136,
+   "start": "Corrupted Skitarii triBune",
+   "profile": "corrupted Skitarii Tribune",
+   "chars": [
+    "50",
+    "40",
+    "45",
+    "35",
+    "30",
+    "35",
+    "35",
+    "40",
+    "35"
+   ],
+   "bonus": {
+    "S": 8
+   },
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Samech Praetorian",
+   "book": "dw-emperorprotects",
+   "page": 136,
+   "start": "SaMeCh praetorian",
+   "profile": "Samech Praetorian",
+   "chars": [
+    "45",
+    "45",
+    "55",
+    "55",
+    "30",
+    "20",
+    "30",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Cyluk",
+   "book": "dw-emperorprotects",
+   "page": 136,
+   "start": "Cyluk",
+   "profile": "cyluk",
+   "chars": [
+    "44",
+    "20",
+    "55",
+    "50",
+    "20",
+    "18",
+    "30",
+    "25",
+    "20"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Tech-heresy and constructs",
+   "kind": "npc"
+  },
+  {
+   "title": "Samech Imperial Sympathiser",
+   "book": "dw-emperorprotects",
+   "page": 136,
+   "start": "SaMeCh iMperial SyMpathiSerS",
+   "profile": "Samech Imperial Sympathisers",
+   "chars": [
+    "25",
+    "25",
+    "30",
+    "30",
+    "30",
+    "30",
+    "25",
+    "25",
+    "20"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Myrlaine",
+   "book": "dw-emperorprotects",
+   "page": 137,
+   "start": "Myrlaine",
+   "profile": "Myrlaine",
+   "chars": [
+    "25",
+    "25",
+    "30",
+    "30",
+    "30",
+    "38",
+    "30",
+    "35",
+    "32"
+   ],
+   "group": "Tech-heresy and constructs",
+   "kind": "npc"
+  },
+  {
+   "title": "The Black Engine",
+   "book": "dw-emperorprotects",
+   "page": 137,
+   "start": "the BlaCk engine",
+   "profile": "The Black Engine",
+   "chars": [
+    "38",
+    "–",
+    "65",
+    "65",
+    "10",
+    "15",
+    "25",
+    "50",
+    "–"
+   ],
+   "bonus": {
+    "S": 18,
+    "T": 18
+   },
+   "group": "Tech-heresy and constructs",
+   "kind": "npc"
+  },
+  {
+   "title": "The Paragelle",
+   "book": "dw-emperorprotects",
+   "page": 137,
+   "start": "the paragelle",
+   "profile": "The Paragelle",
+   "chars": [
+    "38",
+    "–",
+    "65",
+    "65",
+    "10",
+    "15",
+    "25",
+    "50",
+    "–"
+   ],
+   "bonus": {
+    "S": 18,
+    "T": 18
+   },
+   "group": "Tech-heresy and constructs",
+   "kind": "npc"
+  },
+  {
+   "title": "Rust Decapod Swarm",
+   "book": "dw-emperorprotects",
+   "page": 138,
+   "start": "ruSt deCapod SwarM",
+   "profile": "Rust Decapod Swarm",
+   "chars": [
+    "35",
+    "–",
+    "10",
+    "20",
+    "50",
+    "10",
+    "25",
+    "20",
+    "–"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Sethahar",
+   "book": "dw-emperorprotects",
+   "page": 138,
+   "start": "Sethahar",
+   "profile": "Sethahar",
+   "chars": [
+    "50",
+    "55",
+    "62",
+    "45",
+    "50",
+    "48",
+    "42",
+    "55",
+    "35"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12,
+    "WP": 10
+   },
+   "group": "Tech-heresy and constructs",
+   "kind": "npc"
+  },
+  {
+   "title": "Toxic Dweller",
+   "book": "dw-emperorprotects",
+   "page": 138,
+   "start": "toxiC dweller",
+   "profile": "Toxic Dweller",
+   "chars": [
+    "40",
+    "–",
+    "50",
+    "40",
+    "40",
+    "10",
+    "45",
+    "20",
+    "–"
+   ],
+   "bonus": {
+    "S": 10
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Fleshless Magos",
+   "book": "dw-emperorprotects",
+   "page": 139,
+   "start": "fleShleSS MagoS",
+   "profile": "Fleshless Magos",
+   "chars": [
+    "45",
+    "55",
+    "50",
+    "65",
+    "15",
+    "55",
+    "45",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 12
+   },
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Magos Vayze",
+   "book": "dw-emperorprotects",
+   "page": 139,
+   "start": "Magos Vayze Profile",
+   "profile": "Magos Vayze",
+   "chars": [
+    "44",
+    "58",
+    "50",
+    "65",
+    "18",
+    "60",
+    "45",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 12,
+    "Int": 12
+   },
+   "group": "Tech-heresy and constructs",
+   "kind": "npc"
+  },
+  {
+   "title": "Obliterator",
+   "book": "dw-emperorprotects",
+   "page": 140,
+   "start": "oBliterator",
+   "profile": "Obliterator",
+   "chars": [
+    "45",
+    "50",
+    "50",
+    "55",
+    "35",
+    "30",
+    "40",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Chaos Space Marines",
+   "kind": "creature"
+  },
+  {
+   "title": "Captive Venomthrope",
+   "book": "dw-emperorprotects",
+   "page": 140,
+   "start": "Captive venoMthrope",
+   "profile": "captive Venomthrope",
+   "chars": [
+    "48",
+    "–",
+    "55",
+    "55",
+    "40",
+    "20",
+    "35",
+    "40",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Dahzak",
+   "book": "dw-emperorprotects",
+   "page": 141,
+   "start": "dahzak",
+   "profile": "Dahzak",
+   "chars": [
+    "55",
+    "58",
+    "65",
+    "50",
+    "53",
+    "60",
+    "55",
+    "65",
+    "45"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 15
+   },
+   "stop": "Appendix i: encounter circumstAnces Quick reference tAbles",
+   "group": "Heretics and cultists",
+   "kind": "npc"
+  },
+  {
+   "title": "Genestealer",
+   "book": "dw-fallingstar",
+   "page": 16,
+   "start": "GENESTEALER",
+   "profile": "Genestealer",
+   "tier": "Elite",
+   "chars": [
+    "65",
+    "–",
+    "45",
+    "40",
+    "45",
+    "35",
+    "60",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8,
+    "Ag": 8
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Warp Spider",
+   "book": "dw-fallingstar",
+   "page": 16,
+   "start": "WARP SPIDER ASPECT WARRIOR",
+   "profile": "Warp Spider Aspect Warrior",
+   "tier": "Elite",
+   "chars": [
+    "52",
+    "56",
+    "38",
+    "36",
+    "52",
+    "44",
+    "46",
+    "51",
+    "28"
+   ],
+   "bonus": {
+    "Ag": 10
+   },
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Warp Spider Exarch",
+   "book": "dw-fallingstar",
+   "page": 17,
+   "start": "WARP SPIDER EXARCH",
+   "profile": "Warp Spider Exarch",
+   "tier": "Master",
+   "chars": [
+    "62",
+    "66",
+    "48",
+    "47",
+    "58",
+    "54",
+    "56",
+    "61",
+    "38"
+   ],
+   "bonus": {
+    "Ag": 15
+   },
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Farseer",
+   "book": "dw-fallingstar",
+   "page": 18,
+   "start": "Farseer (Master)",
+   "profile": "Farseer",
+   "tier": "Master",
+   "chars": [
+    "50",
+    "45",
+    "35",
+    "40",
+    "57",
+    "64",
+    "76",
+    "61",
+    "48"
+   ],
+   "bonus": {
+    "Ag": 10,
+    "WP": 11
+   },
+   "stop": "Brother alastayr",
+   "group": "Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "PDF Guardsman",
+   "book": "dw-finalsanction",
+   "page": 28,
+   "start": "PDF Guardsman Horde Profile",
+   "profile": "PDF Guardsman Horde",
+   "chars": [
+    "35",
+    "35",
+    "30",
+    "30",
+    "30",
+    "20",
+    "30",
+    "30",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "no_skills": true
+  },
+  {
+   "title": "Lordsholm Rebel",
+   "book": "dw-finalsanction",
+   "page": 28,
+   "start": "Rebels",
+   "profile": "Rebel Horde",
+   "chars": [
+    "25",
+    "25",
+    "30",
+    "30",
+    "30",
+    "20",
+    "30",
+    "40",
+    "30"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "no_skills": true
+  },
+  {
+   "title": "Lordsholm Rebel Leader",
+   "book": "dw-finalsanction",
+   "page": 29,
+   "start": "Rebel Leader Profile",
+   "profile": "Rebel Leader",
+   "chars": [
+    "45",
+    "35",
+    "40",
+    "40",
+    "30",
+    "20",
+    "30",
+    "40",
+    "30"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "no_skills": true
+  },
+  {
+   "title": "Lordsholm Rebel General",
+   "book": "dw-finalsanction",
+   "page": 29,
+   "start": "Rebel General Profile",
+   "profile": "Rebel General",
+   "chars": [
+    "55",
+    "35",
+    "40",
+    "40",
+    "30",
+    "20",
+    "30",
+    "40",
+    "30"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "no_skills": true
+  },
+  {
+   "title": "Lordsholm Genestealer",
+   "book": "dw-finalsanction",
+   "page": 29,
+   "start": "Landsholm Genestealer",
+   "profile": "Landsholm Genestealer",
+   "chars": [
+    "65",
+    "–",
+    "60",
+    "60",
+    "60",
+    "30",
+    "55",
+    "40",
+    "–"
+   ],
+   "bonus": {
+    "S": 12
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Lordsholm Broodlord",
+   "book": "dw-finalsanction",
+   "page": 29,
+   "start": "Landsholm Broodlord",
+   "profile": "Landsholm Broodlord",
+   "chars": [
+    "67",
+    "–",
+    "60",
+    "60",
+    "60",
+    "45",
+    "55",
+    "50",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "stop": "Part 1: Baptism by Fire",
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Captain Grayson",
+   "book": "dw-oblivionsedge",
+   "page": 6,
+   "start": "Captain Grayson",
+   "profile": "Captain Grayson",
+   "chars": [
+    "45",
+    "45",
+    "40",
+    "40",
+    "40",
+    "40",
+    "40",
+    "40",
+    "45"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Storm Trooper Detachment",
+   "book": "dw-oblivionsedge",
+   "page": 6,
+   "start": "Storm Trooper Detachment",
+   "profile": "Storm Trooper Detachment",
+   "chars": [
+    "35",
+    "45",
+    "35",
+    "40",
+    "40",
+    "30",
+    "35",
+    "30",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Tyranid Warrior",
+   "book": "dw-oblivionsedge",
+   "page": 6,
+   "start": "Tyranid Warrior",
+   "profile": "Tyranid Warrior",
+   "chars": [
+    "55",
+    "30",
+    "60",
+    "50",
+    "44",
+    "20",
+    "35",
+    "50",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 10
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Hormagaunt",
+   "book": "dw-oblivionsedge",
+   "page": 7,
+   "start": "Hormagaunt Horde",
+   "profile": "Hormagaunt Horde",
+   "chars": [
+    "45",
+    "20",
+    "35",
+    "30",
+    "55",
+    "10",
+    "40",
+    "30",
+    "–"
+   ],
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Termagant",
+   "book": "dw-oblivionsedge",
+   "page": 7,
+   "start": "Termagant Horde",
+   "profile": "Termagant Horde",
+   "chars": [
+    "30",
+    "33",
+    "32",
+    "30",
+    "40",
+    "10",
+    "40",
+    "30",
+    "–"
+   ],
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Gargoyle",
+   "book": "dw-oblivionsedge",
+   "page": 8,
+   "start": "Gargoyle Horde",
+   "profile": "Gargoyle Horde",
+   "chars": [
+    "30",
+    "33",
+    "32",
+    "30",
+    "40",
+    "10",
+    "40",
+    "30",
+    "–"
+   ],
+   "stop": "Tyranid Profiles",
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Lord Commander Ebongrave",
+   "book": "dw-risingtempest",
+   "page": 118,
+   "start": "LORD COMMANDER EBONGRAVE",
+   "profile": "Lord Commander Ebongrave",
+   "chars": [
+    "35",
+    "35",
+    "30",
+    "35",
+    "35",
+    "45",
+    "45",
+    "40",
+    "40"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "also": [
+    [
+     11,
+     "LORD COMMANDER EBONGRAVE"
+    ]
+   ]
+  },
+  {
+   "title": "General Maltius Othram",
+   "book": "dw-risingtempest",
+   "page": 118,
+   "start": "GENERAL MALTIUS OTHRAM",
+   "profile": "General Maltuis Othram",
+   "chars": [
+    "35",
+    "35",
+    "30",
+    "35",
+    "35",
+    "45",
+    "45",
+    "40",
+    "40"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Lord General Reila Vann",
+   "book": "dw-risingtempest",
+   "page": 119,
+   "start": "LORD GENERAL REILA VANN",
+   "profile": "Lord General Reila Vann",
+   "chars": [
+    "35",
+    "35",
+    "30",
+    "35",
+    "35",
+    "45",
+    "45",
+    "40",
+    "50"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Ebon Cosh Detail Soldier",
+   "book": "dw-risingtempest",
+   "page": 119,
+   "start": "EBON COSH DETAIL SOLDIERS",
+   "profile": "Ebon Cosh Detail Soldiers",
+   "chars": [
+    "45",
+    "40",
+    "40",
+    "40",
+    "35",
+    "40",
+    "35",
+    "40",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Kroot of the Syal Kindred",
+   "book": "dw-risingtempest",
+   "page": 119,
+   "start": "KROOT OF THE SYAL KINDRED",
+   "profile": "Kroot of the Syal Kindred",
+   "chars": [
+    "50",
+    "40",
+    "50",
+    "45",
+    "60",
+    "30",
+    "40",
+    "40",
+    "30"
+   ],
+   "bonus": {
+    "S": 10,
+    "Per": 8
+   },
+   "group": "Tau Empire",
+   "kind": "creature",
+   "edit": [
+    [
+     "Kroot beak (1d5+10 R; Pen 0) Needle Rifle (",
+     "Kroot beak (1d5+10 R; Pen 0), Needle Rifle with Laser Sight ("
+    ],
+    [
+     "Toxic) with Laser Sight (provides +10 BS on Single fire).",
+     "Toxic). † Laser Sight: Provides +10 BS on Single fire."
+    ]
+   ]
+  },
+  {
+   "title": "Prey Stalker Khart",
+   "book": "dw-risingtempest",
+   "page": 120,
+   "start": "PREY STALKER KHART",
+   "profile": "Prey Stalker Khart",
+   "chars": [
+    "60",
+    "40",
+    "55",
+    "50",
+    "60",
+    "40",
+    "45",
+    "50",
+    "40"
+   ],
+   "bonus": {
+    "S": 10,
+    "Per": 8
+   },
+   "group": "Tau Empire",
+   "kind": "npc"
+  },
+  {
+   "title": "Colonel Septimus Straine",
+   "book": "dw-risingtempest",
+   "page": 120,
+   "start": "COLONEL SEPTIMUS STRAINE",
+   "profile": "Colonel Septimus Strain",
+   "chars": [
+    "35",
+    "35",
+    "30",
+    "35",
+    "35",
+    "40",
+    "35",
+    "40",
+    "45"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Four Pillars Deserter",
+   "book": "dw-risingtempest",
+   "page": 121,
+   "start": "FOUR PILLARS DESERTER",
+   "profile": "Four Pillars Deserter",
+   "chars": [
+    "30",
+    "30",
+    "30",
+    "35",
+    "30",
+    "20",
+    "30",
+    "35",
+    "20"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Martch Wirth",
+   "book": "dw-risingtempest",
+   "page": 121,
+   "start": "MARTCH WIRTH",
+   "profile": "Martch Wirth",
+   "chars": [
+    "29",
+    "31",
+    "25",
+    "28",
+    "25",
+    "35",
+    "35",
+    "40",
+    "18"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "Enginseer Aesoph",
+   "book": "dw-risingtempest",
+   "page": 121,
+   "start": "ENGINSEER AESOPH",
+   "profile": "Enginseer Aesoph",
+   "chars": [
+    "35",
+    "48",
+    "40",
+    "55",
+    "35",
+    "65",
+    "40",
+    "45",
+    "20"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Kill-Protocol Servitor",
+   "book": "dw-risingtempest",
+   "page": 121,
+   "start": "KILL-PROTOCOL SERVITOR†",
+   "profile": "Kill-Protocol Servitor",
+   "chars": [
+    "45",
+    "40",
+    "50",
+    "50",
+    "20",
+    "10",
+    "25",
+    "–",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Sepulchre Guard",
+   "book": "dw-risingtempest",
+   "page": 122,
+   "start": "SEPULCHRE GUARD",
+   "profile": "Sepulchre Guards",
+   "chars": [
+    "45",
+    "40",
+    "40",
+    "40",
+    "35",
+    "40",
+    "35",
+    "40",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Sepulchre Sigma Warden",
+   "book": "dw-risingtempest",
+   "page": 122,
+   "start": "SEPULCHRE SIGMA WARDEN",
+   "profile": "Sepulchre Sigma Warden",
+   "chars": [
+    "45",
+    "40",
+    "40",
+    "40",
+    "35",
+    "40",
+    "40",
+    "45",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Spite Tau Sympathiser",
+   "book": "dw-risingtempest",
+   "page": 122,
+   "start": "SPITE TAU SYMPATHISER",
+   "profile": "Spite Tau Sympathiser",
+   "chars": [
+    "25",
+    "25",
+    "30",
+    "30",
+    "30",
+    "30",
+    "20",
+    "30",
+    "30"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Drem",
+   "book": "dw-risingtempest",
+   "page": 123,
+   "start": "DREM",
+   "profile": "Drem",
+   "chars": [
+    "35",
+    "35",
+    "30",
+    "35",
+    "35",
+    "40",
+    "40",
+    "35",
+    "40"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "Carrion Feeder Swarm",
+   "book": "dw-risingtempest",
+   "page": 123,
+   "start": "CARRION FEEDER SWARM",
+   "profile": "Carrion Feeder Swarm",
+   "chars": [
+    "25",
+    "–",
+    "20",
+    "20",
+    "30",
+    "15",
+    "35",
+    "20",
+    "–"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Crazed Mob",
+   "book": "dw-risingtempest",
+   "page": 123,
+   "start": "CRAZED MOB",
+   "profile": "Crazed Mob",
+   "chars": [
+    "25",
+    "20",
+    "30",
+    "30",
+    "30",
+    "20",
+    "20",
+    "10",
+    "10"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Warp-Animated Statue",
+   "book": "dw-risingtempest",
+   "page": 123,
+   "start": "WARP-ANIMATED STATUE",
+   "profile": "Warp-Animated Statue",
+   "chars": [
+    "55",
+    "–",
+    "50",
+    "55",
+    "50",
+    "15",
+    "30",
+    "10",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Great Knarloc",
+   "book": "dw-risingtempest",
+   "page": 124,
+   "start": "GREAT KNARLOC",
+   "profile": "Great Knarloc",
+   "chars": [
+    "40",
+    "–",
+    "65",
+    "60",
+    "30",
+    "15",
+    "40",
+    "35",
+    "25"
+   ],
+   "bonus": {
+    "S": 18,
+    "T": 12
+   },
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Great Knarloc Handler",
+   "book": "dw-risingtempest",
+   "page": 124,
+   "start": "GREAT KNARLOC HANDLER",
+   "profile": "Great Knarloc Handler",
+   "chars": [
+    "50",
+    "35",
+    "35",
+    "40",
+    "45",
+    "25",
+    "45",
+    "30",
+    "20"
+   ],
+   "bonus": {
+    "S": 6
+   },
+   "stop": "CHAPTER II: ASSAULT ON JAVAR NIL",
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Cardinal Llorus",
+   "book": "dw-risingtempest",
+   "page": 125,
+   "start": "CARDINAL LLORUS",
+   "profile": "Cardinal Llorus",
+   "chars": [
+    "35",
+    "35",
+    "35",
+    "35",
+    "35",
+    "50",
+    "40",
+    "60",
+    "65"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "lacks": [
+    "Movement",
+    "Wounds"
+   ]
+  },
+  {
+   "title": "Palatine Ariel",
+   "book": "dw-risingtempest",
+   "page": 125,
+   "start": "PALATINE ARIEL",
+   "profile": "Palatine Ariel",
+   "chars": [
+    "50",
+    "55",
+    "40",
+    "50",
+    "40",
+    "32",
+    "31",
+    "60",
+    "55"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Sister Piety, Ward Sentinel",
+   "book": "dw-risingtempest",
+   "page": 125,
+   "start": "SISTER PIETY, WARD SENTINEL",
+   "profile": "Sister Piety, Ward Sentinel",
+   "chars": [
+    "35",
+    "48",
+    "35",
+    "35",
+    "44",
+    "36",
+    "40",
+    "63",
+    "45"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Battle Sister of Our Martyred Lady",
+   "book": "dw-risingtempest",
+   "page": 126,
+   "start": "Battle Sister of Our Martyred Lady Profile",
+   "profile": "Battle Sister of Our Martyred Lady",
+   "chars": [
+    "35",
+    "45",
+    "35",
+    "35",
+    "40",
+    "30",
+    "30",
+    "55",
+    "45"
+   ],
+   "stop": "ADEPTA SORORITAS SERAPHIM",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Inquisitor Solace Deschaine",
+   "book": "dw-risingtempest",
+   "page": 127,
+   "start": "INQUISITOR SOLACE DESCHAINE",
+   "profile": "Inquisitor Solace Deschaine",
+   "chars": [
+    "40",
+    "52",
+    "40",
+    "41",
+    "47",
+    "63",
+    "43",
+    "55",
+    "50"
+   ],
+   "group": "Inquisition",
+   "kind": "npc"
+  },
+  {
+   "title": "Mahir Leaper",
+   "book": "dw-risingtempest",
+   "page": 127,
+   "start": "MAHIR LEAPER",
+   "profile": "Mahir Leaper",
+   "chars": [
+    "45",
+    "20",
+    "35",
+    "30",
+    "55",
+    "10",
+    "40",
+    "30",
+    "–"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Lictor",
+   "book": "dw-risingtempest",
+   "page": 128,
+   "start": "LICTOR",
+   "profile": "Lictor",
+   "chars": [
+    "65",
+    "–",
+    "65",
+    "60",
+    "50",
+    "25",
+    "45",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12,
+    "Ag": 10,
+    "Per": 8
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Shas’Vre Tsu’Malor Ren’A",
+   "book": "dw-risingtempest",
+   "page": 129,
+   "start": "SHAS’VRE TSU’MALOR REN’A",
+   "profile": "Shas’Vre Tsu’Malor Ren’A",
+   "chars": [
+    "25",
+    "40",
+    "50",
+    "55",
+    "20",
+    "30",
+    "40",
+    "40",
+    "40"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Tau Empire",
+   "kind": "npc"
+  },
+  {
+   "title": "Kroot Carnivore",
+   "book": "dw-risingtempest",
+   "page": 129,
+   "start": "Kroot Carnivore Profile",
+   "profile": "Kroot Carnivore",
+   "chars": [
+    "42",
+    "33",
+    "45",
+    "40",
+    "45",
+    "25",
+    "44",
+    "30",
+    "18"
+   ],
+   "bonus": {
+    "S": 8,
+    "Per": 8
+   },
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Ghanathaar",
+   "book": "dw-risingtempest",
+   "page": 129,
+   "start": "GHANATHAAR PROFILE",
+   "profile": "Ghanathaar",
+   "chars": [
+    "35",
+    "30",
+    "35",
+    "40",
+    "45",
+    "50",
+    "40",
+    "60",
+    "55"
+   ],
+   "bonus": {
+    "WP": 12
+   },
+   "stop": "CHAPTER III: EXTERMINATUS",
+   "group": "Tau Empire",
+   "kind": "npc"
+  },
+  {
+   "title": "Watch Captain Esteban de Dominova",
+   "book": "dw-risingtempest",
+   "page": 130,
+   "start": "WATCH CAPTAIN ESTEBAN DE DOMINOVA",
+   "profile": "Watch Captain de Dominova",
+   "chars": [
+    "55",
+    "60",
+    "65",
+    "60",
+    "40",
+    "60",
+    "50",
+    "45",
+    "50"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Inquisitor Vils Andarion",
+   "book": "dw-risingtempest",
+   "page": 130,
+   "start": "INQUISITOR VILS ANDARION",
+   "profile": "Inquisitor Vils Andarion",
+   "chars": [
+    "45",
+    "40",
+    "35",
+    "40",
+    "40",
+    "50",
+    "50",
+    "55",
+    "40"
+   ],
+   "group": "Inquisition",
+   "kind": "npc"
+  },
+  {
+   "title": "Senior Techmarine MacKrentan",
+   "book": "dw-risingtempest",
+   "page": 130,
+   "start": "SENIOR TECHMARINE MACKRENTAN",
+   "profile": "Senior Techmarine MacKrentan",
+   "chars": [
+    "50",
+    "50",
+    "60",
+    "55",
+    "45",
+    "55",
+    "50",
+    "40",
+    "40"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 10
+   },
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Kroot Shaper",
+   "book": "dw-risingtempest",
+   "page": 131,
+   "start": "KROOT SHAPER",
+   "profile": "Kroot Shaper",
+   "chars": [
+    "45",
+    "35",
+    "45",
+    "45",
+    "50",
+    "30",
+    "45",
+    "40",
+    "25"
+   ],
+   "bonus": {
+    "S": 8,
+    "Per": 8
+   },
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Kroot Hound",
+   "book": "dw-risingtempest",
+   "page": 131,
+   "start": "KROOT HOUND",
+   "profile": "Kroot Hound",
+   "chars": [
+    "40",
+    "–",
+    "40",
+    "30",
+    "40",
+    "18",
+    "45",
+    "30",
+    "–"
+   ],
+   "bonus": {
+    "S": 8
+   },
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Shas’Vre Vior’la Ahu Maau",
+   "book": "dw-risingtempest",
+   "page": 132,
+   "start": "SHAS’VRE VIOR’LA AHU MAAU",
+   "profile": "Shas’Vre Vior’la Ahu Maau",
+   "chars": [
+    "40",
+    "45",
+    "42",
+    "50",
+    "40",
+    "40",
+    "45",
+    "40",
+    "40"
+   ],
+   "bonus": {
+    "S": 8
+   },
+   "group": "Tau Empire",
+   "kind": "npc"
+  },
+  {
+   "title": "Brother Aleksandr",
+   "book": "dw-risingtempest",
+   "page": 132,
+   "start": "BROTHER ALEKSANDR",
+   "profile": "Brother Aleksandr",
+   "chars": [
+    "65",
+    "50",
+    "65",
+    "45",
+    "45",
+    "45",
+    "60",
+    "50",
+    "40"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 8
+   },
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Armed Chapter Serf",
+   "book": "dw-risingtempest",
+   "page": 132,
+   "start": "ARMED CHAPTER SERF",
+   "profile": "Armed Chapter Serf",
+   "chars": [
+    "35",
+    "40",
+    "40",
+    "40",
+    "40",
+    "35",
+    "30",
+    "35",
+    "45"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Brother Szobczak",
+   "book": "dw-risingtempest",
+   "page": 133,
+   "start": "BROTHER SZOBCZAK",
+   "profile": "Brother Szobczak",
+   "chars": [
+    "65",
+    "65",
+    "75",
+    "–",
+    "10",
+    "55",
+    "60",
+    "70",
+    "25"
+   ],
+   "bonus": {
+    "S": 14
+   },
+   "stop": "IRONCLAD DREADNOUGHT",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Plaguebearer",
+   "book": "dw-risingtempest",
+   "page": 135,
+   "start": "PLAGUEBEARER",
+   "profile": "Plaguebearer",
+   "chars": [
+    "45",
+    "40",
+    "40",
+    "50",
+    "40",
+    "30",
+    "45",
+    "40",
+    "10"
+   ],
+   "bonus": {
+    "S": 8
+   },
+   "group": "Daemons of Nurgle",
+   "kind": "creature"
+  },
+  {
+   "title": "Nurgling",
+   "book": "dw-risingtempest",
+   "page": 135,
+   "start": "NURGLING",
+   "profile": "Nurgling",
+   "chars": [
+    "35",
+    "–",
+    "20",
+    "25",
+    "30",
+    "15",
+    "15",
+    "40",
+    "–"
+   ],
+   "bonus": {
+    "T": 4
+   },
+   "group": "Daemons of Nurgle",
+   "kind": "creature"
+  },
+  {
+   "title": "Ghulroth the Slaverer",
+   "book": "dw-risingtempest",
+   "page": 135,
+   "start": "GHULROTH THE SLAVERER",
+   "profile": "Ghulroth the Slaverer",
+   "chars": [
+    "50",
+    "–",
+    "50",
+    "50",
+    "30",
+    "10",
+    "40",
+    "40",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Daemons of Nurgle",
+   "kind": "npc",
+   "stop": "KEEPER OF THE MAZE"
+  },
+  {
+   "title": "Manzanar the Elder",
+   "book": "dw-risingtempest",
+   "page": 136,
+   "start": "MANZANAR THE ELDER",
+   "profile": "Manzanar the Elder",
+   "chars": [
+    "50",
+    "60",
+    "70",
+    "–",
+    "25",
+    "25",
+    "35",
+    "30",
+    "10"
+   ],
+   "bonus": {
+    "S": 14
+   },
+   "stop": "Chaos Space Marine Dreadnought",
+   "group": "Chaos Space Marines",
+   "kind": "npc"
+  },
+  {
+   "title": "Iron Warrior",
+   "book": "dw-risingtempest",
+   "page": 137,
+   "start": "IRON WARRIOR",
+   "profile": "Iron Warrior",
+   "chars": [
+    "55",
+    "50",
+    "65",
+    "45",
+    "40",
+    "45",
+    "40",
+    "40",
+    "15"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 8
+   },
+   "group": "Chaos Space Marines",
+   "kind": "creature"
+  },
+  {
+   "title": "Flesh Hound of Khorne",
+   "book": "dw-risingtempest",
+   "page": 137,
+   "start": "FLESHOUND OF KHORNE",
+   "profile": "Fleshhound of Khorne",
+   "chars": [
+    "45",
+    "–",
+    "45",
+    "40",
+    "40",
+    "15",
+    "60",
+    "40",
+    "10"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "group": "Daemons of Khorne",
+   "kind": "creature"
+  },
+  {
+   "title": "Flamer of Tzeentch",
+   "book": "dw-risingtempest",
+   "page": 138,
+   "start": "FLAMER OF TZEENTCH",
+   "profile": "Flamer of Tzeentch",
+   "chars": [
+    "31",
+    "45",
+    "41",
+    "46",
+    "44",
+    "20",
+    "20",
+    "40",
+    "10"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "Daemons of Tzeentch",
+   "kind": "creature"
+  },
+  {
+   "title": "Horror of Tzeentch",
+   "book": "dw-risingtempest",
+   "page": 138,
+   "start": "HORROR",
+   "profile": "Horror",
+   "chars": [
+    "35",
+    "25",
+    "35",
+    "40",
+    "30",
+    "30",
+    "45",
+    "50",
+    "10"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "Daemons of Tzeentch",
+   "kind": "creature"
+  },
+  {
+   "title": "Heretek",
+   "book": "dw-risingtempest",
+   "page": 139,
+   "start": "HERETEK",
+   "profile": "Heretek",
+   "chars": [
+    "40",
+    "35",
+    "40",
+    "50",
+    "40",
+    "50",
+    "50",
+    "50",
+    "30"
+   ],
+   "bonus": {
+    "T": 10,
+    "Int": 10
+   },
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Corrupt Skitarii",
+   "book": "dw-risingtempest",
+   "page": 139,
+   "start": "CORRUPT SKITARII",
+   "profile": "Corrupt Skitarii",
+   "chars": [
+    "40",
+    "40",
+    "45",
+    "40",
+    "40",
+    "40",
+    "45",
+    "30",
+    "20"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "Tech-heresy and constructs",
+   "kind": "creature"
+  },
+  {
+   "title": "Imbru-Pattern Battle Servitor",
+   "book": "dw-risingtempest",
+   "page": 139,
+   "start": "IMBRU-PATTERN BATTLE SERVITOR",
+   "profile": "Imbru-Pattern Battle Servitor",
+   "chars": [
+    "35",
+    "45",
+    "50",
+    "45",
+    "30",
+    "20",
+    "30",
+    "35",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 8
+   },
+   "stop": "THE ATOMIZER",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Warsmith Zhorisch",
+   "book": "dw-risingtempest",
+   "page": 140,
+   "start": "WARSMITH ZHORISCH",
+   "profile": "Warsmith Zhorisch",
+   "chars": [
+    "65",
+    "65",
+    "60",
+    "55",
+    "40",
+    "65",
+    "55",
+    "55",
+    "20"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 10
+   },
+   "group": "Chaos Space Marines",
+   "kind": "npc",
+   "edit": [
+    [
+     "EMP Grenades (5) (S/–/–; Pen 0; Haywire (4))",
+     "5 EMP Grenades (Thrown; S/–/–; Pen 0; Haywire (4))"
+    ]
+   ]
+  },
+  {
+   "title": "Shas’O Vior’La Aisulu Mai",
+   "book": "dw-risingtempest",
+   "page": 140,
+   "start": "SHAS’O VIOR’LA AISULU MAI",
+   "profile": "Shas’O Vior’La Aisulu Mai",
+   "chars": [
+    "55",
+    "65",
+    "50",
+    "60",
+    "50",
+    "45",
+    "55",
+    "55",
+    "50"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 12
+   },
+   "group": "Tau Empire",
+   "kind": "npc"
+  },
+  {
+   "title": "Broadside Battlesuit",
+   "book": "dw-risingtempest",
+   "page": 141,
+   "start": "BROADSIDE BATTLESUIT",
+   "profile": "Broadside Battlesuit",
+   "chars": [
+    "25",
+    "45",
+    "50",
+    "55",
+    "20",
+    "30",
+    "40",
+    "40",
+    "30"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Tau Shield Drone",
+   "book": "dw-risingtempest",
+   "page": 141,
+   "start": "SHIELD DRONE",
+   "profile": "Shield Drone",
+   "chars": [
+    "20",
+    "20",
+    "20",
+    "40",
+    "40",
+    "15",
+    "25",
+    "20",
+    "10"
+   ],
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Tau Marker Drone",
+   "book": "dw-risingtempest",
+   "page": 141,
+   "start": "MARKER DRONE",
+   "profile": "Marker Drone",
+   "chars": [
+    "20",
+    "20",
+    "20",
+    "40",
+    "40",
+    "15",
+    "25",
+    "20",
+    "10"
+   ],
+   "stop": "A MYSterIouS foe IMPerILS the heArt of the JerIcho reAch!",
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "The Mist Reaper",
+   "book": "dw-achilusassault",
+   "page": 56,
+   "start": "ORPHEUS SALIENT NPC: THE MIST REAPER",
+   "profile": "The Mist Reaper",
+   "tier": "Master",
+   "chars": [
+    "70",
+    "35",
+    "70",
+    "60",
+    "60",
+    "25",
+    "55",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 14,
+    "T": 12,
+    "Ag": 12,
+    "Per": 10
+   },
+   "stop": "THE SLINNAR DRIFT",
+   "group": "Tyranids",
+   "kind": "npc"
+  },
+  {
+   "title": "Erioch-Pattern Fire Wasp",
+   "book": "dw-achilusassault",
+   "page": 67,
+   "start": "ORPHEUS SALIENT NPC: ERIOCH-PATTERN FIRE WASP",
+   "profile": "Erioch-Pattern Fire Wasp",
+   "chars": [
+    "25",
+    "25",
+    "35",
+    "40",
+    "15",
+    "15",
+    "25",
+    "20",
+    "10"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "stop": "Chapter IV: The Acheros Salient",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Stigmartus Infantry",
+   "book": "dw-achilusassault",
+   "page": 72,
+   "start": "STIGMARTUS INFANTRY",
+   "profile": "Stigmartus Infantry",
+   "tier": "Troops",
+   "chars": [
+    "35",
+    "35",
+    "35",
+    "40",
+    "30",
+    "20",
+    "30",
+    "35",
+    "15"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Stigmartus Officer-Bishop",
+   "book": "dw-achilusassault",
+   "page": 73,
+   "start": "STIGMARTUS OFFICER-BISHOP",
+   "profile": "Stigmartus Officer-Bishop",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "45",
+    "37",
+    "40",
+    "39",
+    "35",
+    "45",
+    "45",
+    "40"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Stigmartus Ogryn Brute",
+   "book": "dw-achilusassault",
+   "page": 74,
+   "start": "STIGMARTUS OGRYN BRUTE",
+   "profile": "Stigmartus Ogryn Brute",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "25",
+    "60",
+    "50",
+    "30",
+    "20",
+    "25",
+    "30",
+    "15"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 10
+   },
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "The Undying",
+   "book": "dw-achilusassault",
+   "page": 74,
+   "start": "SARDA’S UNDYING",
+   "profile": "The Undying",
+   "tier": "Troops",
+   "chars": [
+    "40",
+    "45",
+    "35",
+    "55",
+    "30",
+    "30",
+    "30",
+    "40",
+    "20"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "The Defaced",
+   "book": "dw-achilusassault",
+   "page": 75,
+   "start": "THE DEFACED",
+   "profile": "The Defaced",
+   "tier": "Elite",
+   "chars": [
+    "35",
+    "35",
+    "35",
+    "40",
+    "30",
+    "20",
+    "30",
+    "35",
+    "15"
+   ],
+   "stop": "The Charon Stars",
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Dark Apostle",
+   "book": "dw-achilusassault",
+   "page": 80,
+   "start": "ACHEROS SALIENT NPC: DARK APOSTLE",
+   "profile": "Dark Apostle",
+   "tier": "Master",
+   "chars": [
+    "65",
+    "55",
+    "58",
+    "55",
+    "50",
+    "50",
+    "55",
+    "65",
+    "60"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "stop": "The Hadex Anomaly",
+   "group": "Chaos Space Marines",
+   "kind": "creature"
+  },
+  {
+   "title": "Simuloptera Hive",
+   "book": "dw-achilusassault",
+   "page": 91,
+   "start": "SIMULOPTERA",
+   "profile": "Simuloptera Hive",
+   "chars": [
+    "40",
+    "45",
+    "50",
+    "70",
+    "50",
+    "40",
+    "50",
+    "50",
+    "25"
+   ],
+   "stop": "THE WAY OF THE IRON PIT",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "skip": [
+    "THE IRRADIAL FORGE"
+   ]
+  },
+  {
+   "title": "Explorator-Magos O’nico Benezek",
+   "book": "dw-achilusassault",
+   "page": 94,
+   "start": "Explorator-Magos O’nico Benezek",
+   "profile": "Magos Benezek",
+   "chars": [
+    "36",
+    "44",
+    "37",
+    "43",
+    "39",
+    "51",
+    "49",
+    "51",
+    "40"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "stop": "SAMECH ADVENTURE SEEDS",
+   "group": "Tech-heresy and constructs",
+   "kind": "npc"
+  },
+  {
+   "title": "Mephidast the Plaguereaver",
+   "book": "dw-achilusassault",
+   "page": 96,
+   "start": "Daemon Prince Mephidast the Plaguereaver",
+   "profile": "Mephidast the Plaguereaver",
+   "chars": [
+    "47",
+    "50",
+    "65",
+    "87",
+    "32",
+    "52",
+    "44",
+    "71",
+    "66"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 16
+   },
+   "stop": "Unholy Waters",
+   "group": "Daemons of Nurgle",
+   "kind": "npc"
+  },
+  {
+   "title": "Tau Water Caste Envoy",
+   "book": "dw-achilusassault",
+   "page": 112,
+   "start": "CANIS SALIENT NPC: WATER CASTE ENVOY",
+   "profile": "Water Caste Envoy",
+   "chars": [
+    "20",
+    "20",
+    "25",
+    "30",
+    "35",
+    "30",
+    "35",
+    "25",
+    "40"
+   ],
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Tau Heavy Gun Drone",
+   "book": "dw-achilusassault",
+   "page": 112,
+   "start": "CANIS SALIENT NPC: HEAVY GUN DRONE",
+   "profile": "Heavy Gun Drone",
+   "chars": [
+    "20",
+    "25",
+    "35",
+    "40",
+    "40",
+    "15",
+    "25",
+    "20",
+    "10"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "stop": "THE WAY OF WAR",
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Watch Captain Kail Vibius",
+   "book": "dw-jerichoreach",
+   "page": 19,
+   "start": "WatCh CaPtaIn KaIL VIBIus (MarInes errant)",
+   "profile": "Watch Captain Kail Vibius",
+   "chars": [
+    "65",
+    "40",
+    "62",
+    "45",
+    "47",
+    "50",
+    "51",
+    "55",
+    "60"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 8
+   },
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "edit": [
+    [
+     "(10 body, 8 arms, legs, head) Storm",
+     "(10 body, 8 arms, legs, head), Storm"
+    ],
+    [
+     "Guarded attack at half action Special",
+     "Guarded attack at half action). Special"
+    ]
+   ]
+  },
+  {
+   "title": "Epistolary Zadkiel",
+   "book": "dw-jerichoreach",
+   "page": 21,
+   "start": "ePIstOLary ZadKIeL (darK anGeLs)",
+   "profile": "epistolary Zadkiel",
+   "chars": [
+    "49",
+    "56",
+    "46",
+    "42",
+    "34",
+    "52",
+    "47",
+    "67",
+    "42"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "stop": "Acheros Salient Special Abilities",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Watch Captain Andar Scarion",
+   "book": "dw-jerichoreach",
+   "page": 77,
+   "start": "Watch caPtain anDar scariOn",
+   "profile": "Watch captain andar scarion",
+   "chars": [
+    "63",
+    "51",
+    "71",
+    "59",
+    "52",
+    "59",
+    "46",
+    "50",
+    "57"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 10
+   },
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "edit": [
+    [
+     "Tearing; [Meltagun] 20m;",
+     "Tearing), Meltagun of the Combi-Weapon (20m;"
+    ]
+   ]
+  },
+  {
+   "title": "Brother Vigilant",
+   "book": "dw-jerichoreach",
+   "page": 79,
+   "start": "BrOther vigilant, DeathWatch chaPlain",
+   "profile": "Brother vigilant",
+   "chars": [
+    "55",
+    "47",
+    "82",
+    "46",
+    "49",
+    "54",
+    "46",
+    "52",
+    "50"
+   ],
+   "bonus": {
+    "S": 14,
+    "T": 8
+   },
+   "stop": "Titus Valdi us –– Ultramarines Personal Reflec tions ++ 817.M 41",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Hollow Land Revenant",
+   "book": "dw-jerichoreach",
+   "page": 131,
+   "start": "Hollow land revenants (elite)",
+   "profile": "Hollow land revenant",
+   "chars": [
+    "43",
+    "–",
+    "58",
+    "11",
+    "40",
+    "05",
+    "51",
+    "60",
+    "–"
+   ],
+   "stop": "WatCH statIon arKHas",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Watch Captain Marius Avincus",
+   "book": "dw-jerichoreach",
+   "page": 139,
+   "start": "WatCH CaPtaIn MarIus aVInCus",
+   "profile": "Watch Captain Marius avincus",
+   "chars": [
+    "56",
+    "52",
+    "77",
+    "54",
+    "47",
+    "55",
+    "46",
+    "50",
+    "61"
+   ],
+   "bonus": {
+    "S": 14,
+    "T": 10
+   },
+   "stop": "Master aPotHeCary Kregor tHann",
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "edit": [
+    [
+     "Tearing, and 20m;",
+     "Tearing), Flamer of the Combi-Weapon (20m;"
+    ]
+   ]
+  },
+  {
+   "title": "Master Apothecary Kregor Thann",
+   "book": "dw-jerichoreach",
+   "page": 141,
+   "start": "Master aPotHeCary Kregor tHann",
+   "profile": "Watch Captain Kail Vibius",
+   "chars": [
+    "51",
+    "47",
+    "63",
+    "52",
+    "44",
+    "61",
+    "56",
+    "51",
+    "53"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 10
+   },
+   "stop": "Orpheus Salient Special Abilities",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Harpy",
+   "book": "dw-jerichoreach",
+   "page": 175,
+   "start": "HarPy",
+   "profile": "Harpy",
+   "tier": "Master",
+   "chars": [
+    "32",
+    "55",
+    "50",
+    "50",
+    "42",
+    "15",
+    "42",
+    "30",
+    "–"
+   ],
+   "bonus": {
+    "T": 10
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Harridan",
+   "book": "dw-jerichoreach",
+   "page": 178,
+   "start": "HarrIdan",
+   "profile": "Harridan",
+   "tier": "Master",
+   "chars": [
+    "60",
+    "32",
+    "68",
+    "70",
+    "45",
+    "35",
+    "42",
+    "50",
+    "–"
+   ],
+   "bonus": {
+    "S": 18,
+    "T": 21
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Hive Guard",
+   "book": "dw-jerichoreach",
+   "page": 180,
+   "start": "HIVe guard",
+   "profile": "Hive guard",
+   "chars": [
+    "40",
+    "52",
+    "62",
+    "64",
+    "25",
+    "25",
+    "45",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "T": 18
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Tyrannofex",
+   "book": "dw-jerichoreach",
+   "page": 182,
+   "start": "tyrannoFex",
+   "profile": "tyrannofex",
+   "tier": "Master",
+   "chars": [
+    "35",
+    "37",
+    "65",
+    "64",
+    "25",
+    "28",
+    "35",
+    "48",
+    "–"
+   ],
+   "bonus": {
+    "S": 24,
+    "T": 24
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Biovore",
+   "book": "dw-jerichoreach",
+   "page": 185,
+   "start": "BIoVore",
+   "profile": "Biovore",
+   "chars": [
+    "35",
+    "40",
+    "40",
+    "45",
+    "15",
+    "10",
+    "40",
+    "35",
+    "–"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Pyrovore",
+   "book": "dw-jerichoreach",
+   "page": 187,
+   "start": "PyroVore",
+   "profile": "Pyrovore",
+   "chars": [
+    "40",
+    "30",
+    "45",
+    "45",
+    "15",
+    "10",
+    "35",
+    "35",
+    "–"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Mawloc",
+   "book": "dw-jerichoreach",
+   "page": 188,
+   "start": "MaWloC",
+   "profile": "Mawloc",
+   "tier": "Master",
+   "chars": [
+    "38",
+    "–",
+    "60",
+    "60",
+    "40",
+    "15",
+    "25",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 18,
+    "T": 12
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Tervigon",
+   "book": "dw-jerichoreach",
+   "page": 191,
+   "start": "terVIgon",
+   "profile": "tervigon",
+   "tier": "Master",
+   "chars": [
+    "38",
+    "38",
+    "60",
+    "65",
+    "15",
+    "40",
+    "35",
+    "65",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 18,
+    "WP": 12
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Mycetic Spore",
+   "book": "dw-jerichoreach",
+   "page": 193,
+   "start": "MyCetIC sPore",
+   "profile": "Mycetic spore",
+   "chars": [
+    "22",
+    "24",
+    "60",
+    "60",
+    "10",
+    "10",
+    "40",
+    "30",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Malanthrope",
+   "book": "dw-jerichoreach",
+   "page": 195,
+   "start": "MalantHroPe",
+   "profile": "Malanthrope",
+   "tier": "Master",
+   "chars": [
+    "62",
+    "36",
+    "62",
+    "64",
+    "35",
+    "38",
+    "42",
+    "54",
+    "–"
+   ],
+   "bonus": {
+    "S": 18,
+    "T": 18
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Hierophant",
+   "book": "dw-jerichoreach",
+   "page": 199,
+   "start": "HIeroPHant",
+   "profile": "Hierophant",
+   "tier": "Master",
+   "chars": [
+    "66",
+    "34",
+    "90",
+    "84",
+    "35",
+    "20",
+    "35",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 36,
+    "T": 32
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Hierodule",
+   "book": "dw-jerichoreach",
+   "page": 203,
+   "start": "HIerodule",
+   "profile": "Hierodule",
+   "tier": "Master",
+   "chars": [
+    "64",
+    "23",
+    "82",
+    "81",
+    "35",
+    "20",
+    "35",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 24,
+    "T": 24
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "What Lies Beneath",
+   "book": "dw-jerichoreach",
+   "page": 205,
+   "start": "“WHat lIes BeneatH”",
+   "profile": "“What lies Beneath”",
+   "tier": "Master",
+   "chars": [
+    "55",
+    "35",
+    "64",
+    "62",
+    "40",
+    "32",
+    "43",
+    "52",
+    "–"
+   ],
+   "bonus": {
+    "S": 18,
+    "T": 18
+   },
+   "stop": "GM’s Brief • KhnuM–World of death • ruins of a World • What lurKs Beneath • Bad Medicine",
+   "group": "Tyranids",
+   "kind": "npc"
+  },
+  {
+   "title": "Magos Xenologis Erlan Klute",
+   "book": "dw-jerichoreach",
+   "page": 236,
+   "start": "Magos xenologis erlan klute",
+   "profile": "Magos xenologis klute",
+   "chars": [
+    "42",
+    "45",
+    "40",
+    "45",
+    "31",
+    "49",
+    "47",
+    "51",
+    "21"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Adept Bhrawk",
+   "book": "dw-jerichoreach",
+   "page": 236,
+   "start": "adePt BhraWk",
+   "profile": "adept Bhrawk",
+   "chars": [
+    "30",
+    "38",
+    "33",
+    "36",
+    "28",
+    "46",
+    "43",
+    "45",
+    "10"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Astropath Xhenek",
+   "book": "dw-jerichoreach",
+   "page": 236,
+   "start": "astroPath xhenek",
+   "profile": "astropath xhenek",
+   "chars": [
+    "25",
+    "25",
+    "22",
+    "30",
+    "40",
+    "43",
+    "39",
+    "50",
+    "40"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Native Warrior",
+   "book": "dw-jerichoreach",
+   "page": 237,
+   "start": "native Warriors",
+   "profile": "native Warrior",
+   "chars": [
+    "42",
+    "42",
+    "35",
+    "38",
+    "38",
+    "20",
+    "32",
+    "40",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Tech-Priest",
+   "book": "dw-jerichoreach",
+   "page": 237,
+   "start": "tech-Priests",
+   "profile": "tech-Priest",
+   "chars": [
+    "32",
+    "31",
+    "32",
+    "37",
+    "30",
+    "41",
+    "33",
+    "35",
+    "21"
+   ],
+   "stop": "Menials",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Ripper Swarm",
+   "book": "dw-jerichoreach",
+   "page": 237,
+   "start": "riPPer sWarM",
+   "profile": "ripper swarm",
+   "chars": [
+    "35",
+    "–",
+    "25",
+    "30",
+    "40",
+    "10",
+    "30",
+    "30",
+    "–"
+   ],
+   "stop": "relentless trait (horde)",
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Gargoyle",
+   "book": "dw-jerichoreach",
+   "page": 238,
+   "start": "gargoyles",
+   "profile": "gargoyle",
+   "chars": [
+    "30",
+    "33",
+    "32",
+    "30",
+    "40",
+    "10",
+    "40",
+    "30",
+    "–"
+   ],
+   "stop": "www.cubicle7games.com",
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Watch Captain Mathias",
+   "book": "dw-outerreach",
+   "page": 19,
+   "start": "Watch Captain Mathias",
+   "profile": "Watch Captain Mathias",
+   "chars": [
+    "60",
+    "45",
+    "62",
+    "47",
+    "41",
+    "53",
+    "55",
+    "51",
+    "60"
+   ],
+   "bonus": {
+    "S": 14,
+    "T": 8
+   },
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Master of the Forge Xerill",
+   "book": "dw-outerreach",
+   "page": 21,
+   "start": "Master of the Forge Xerill",
+   "profile": "Master of the Forge Xerill",
+   "chars": [
+    "40",
+    "45",
+    "55",
+    "47",
+    "38",
+    "60",
+    "55",
+    "52",
+    "46"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 8
+   },
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "edit": [
+    [
+     "Tearing, and 20m;",
+     "Tearing), Flamer of the Combi-flamer (20m;"
+    ]
+   ]
+  },
+  {
+   "title": "Prognosticator Rennin Tri’el",
+   "book": "dw-outerreach",
+   "page": 23,
+   "start": "Prognosticator Rennin Tri’el",
+   "profile": "Prognosticator Rennin Tri’el",
+   "chars": [
+    "48",
+    "55",
+    "48",
+    "47",
+    "41",
+    "60",
+    "48",
+    "59",
+    "45"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 8
+   },
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Knight-Warden Alric",
+   "book": "dw-outerreach",
+   "page": 25,
+   "start": "Knight-Warden Alric",
+   "profile": "Knight-Warden Alric",
+   "chars": [
+    "53",
+    "46",
+    "54",
+    "45",
+    "47",
+    "52",
+    "48",
+    "49",
+    "46"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 8
+   },
+   "stop": "Inquisitor Velayne Ramaeus",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Erandel Voidsinger",
+   "book": "dw-outerreach",
+   "page": 60,
+   "start": "Erandel Voidsinger",
+   "profile": "Erandel Voidsinger",
+   "chars": [
+    "65",
+    "47",
+    "42",
+    "49",
+    "65",
+    "67",
+    "72",
+    "69",
+    "55"
+   ],
+   "bonus": {
+    "Ag": 12,
+    "WP": 12
+   },
+   "group": "Eldar",
+   "kind": "npc"
+  },
+  {
+   "title": "Vakillar U’riss",
+   "book": "dw-outerreach",
+   "page": 62,
+   "start": "Vakillar U’riss",
+   "profile": "Vakillar U’riss",
+   "chars": [
+    "69",
+    "72",
+    "66",
+    "77",
+    "55",
+    "70",
+    "55",
+    "59",
+    "50"
+   ],
+   "bonus": {
+    "Ag": 10,
+    "Per": 10
+   },
+   "group": "Dark Eldar",
+   "kind": "npc"
+  },
+  {
+   "title": "Ailill Nuada",
+   "book": "dw-outerreach",
+   "page": 63,
+   "start": "Ailill Nuada",
+   "profile": "Ailill Nuada",
+   "chars": [
+    "67",
+    "50",
+    "46",
+    "46",
+    "67",
+    "60",
+    "69",
+    "67",
+    "69"
+   ],
+   "bonus": {
+    "Ag": 12,
+    "WP": 12
+   },
+   "group": "Eldar",
+   "kind": "npc"
+  },
+  {
+   "title": "Ebahn Lauma",
+   "book": "dw-outerreach",
+   "page": 65,
+   "start": "Ebahn Lauma",
+   "profile": "Ebahn Lauma",
+   "chars": [
+    "65",
+    "67",
+    "45",
+    "43",
+    "59",
+    "50",
+    "53",
+    "49",
+    "60"
+   ],
+   "bonus": {
+    "Ag": 10,
+    "Per": 10
+   },
+   "group": "Dark Eldar",
+   "kind": "npc",
+   "edit": [
+    [
+     "Storm) Fragarach",
+     "Storm), Fragarach"
+    ]
+   ]
+  },
+  {
+   "title": "Khoren’shai",
+   "book": "dw-outerreach",
+   "page": 65,
+   "start": "KHOREN’SHAI (GATOREX)",
+   "profile": "Khoren’shai",
+   "chars": [
+    "46",
+    "–",
+    "45",
+    "43",
+    "42",
+    "20",
+    "46",
+    "41",
+    "–"
+   ],
+   "stop": "The Lost Worlds",
+   "group": "Dark Eldar",
+   "kind": "npc"
+  },
+  {
+   "title": "Overlord-Regent Ahhotekh",
+   "book": "dw-outerreach",
+   "page": 111,
+   "start": "Overlord-Regent Ahhotekh",
+   "profile": "Overlord-Regent Ahhotekh",
+   "tier": "Master",
+   "chars": [
+    "50",
+    "52",
+    "65",
+    "65",
+    "35",
+    "53",
+    "42",
+    "60",
+    "55"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "group": "Necrons",
+   "kind": "npc"
+  },
+  {
+   "title": "Lord Illmahnokh",
+   "book": "dw-outerreach",
+   "page": 112,
+   "start": "Lord Illmahnokh",
+   "profile": "Lord Illmahnokh",
+   "tier": "Master",
+   "chars": [
+    "50",
+    "52",
+    "65",
+    "65",
+    "35",
+    "53",
+    "51",
+    "60",
+    "48"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "group": "Necrons",
+   "kind": "npc"
+  },
+  {
+   "title": "Destroyer Lord Thulekh",
+   "book": "dw-outerreach",
+   "page": 114,
+   "start": "Destroyer Lord Thulekh",
+   "profile": "Destroyer Lord Thulekh",
+   "tier": "Master",
+   "chars": [
+    "62",
+    "50",
+    "65",
+    "72",
+    "52",
+    "50",
+    "45",
+    "60",
+    "36"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 14
+   },
+   "stop": "Phaeron Ahmontekh THE CRIMSON SCYTHE, THE STAR-SLAYER",
+   "group": "Necrons",
+   "kind": "npc"
+  },
+  {
+   "title": "Cryptek Ozkan",
+   "book": "dw-outerreach",
+   "page": 117,
+   "start": "Cryptek Ozkan the Codifier",
+   "profile": "Cryptek Ozkan",
+   "tier": "Master",
+   "chars": [
+    "51",
+    "38",
+    "53",
+    "65",
+    "30",
+    "65",
+    "45",
+    "60",
+    "25"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 12
+   },
+   "group": "Necrons",
+   "kind": "npc"
+  },
+  {
+   "title": "Cryptek Rahkoz",
+   "book": "dw-outerreach",
+   "page": 118,
+   "start": "Cryptek Rahkoz",
+   "profile": "Cryptek Rahkoz",
+   "tier": "Master",
+   "chars": [
+    "45",
+    "43",
+    "48",
+    "55",
+    "25",
+    "70",
+    "50",
+    "55",
+    "25"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 10
+   },
+   "stop": "REGENERATION AND HORDES",
+   "group": "Necrons",
+   "kind": "npc"
+  },
+  {
+   "title": "Necron Overlord",
+   "book": "dw-outerreach",
+   "page": 121,
+   "start": "NECRON LORDS AND OVERLORDS",
+   "profile": "Necron Overlord",
+   "tier": "Master",
+   "chars": [
+    "55",
+    "52",
+    "65",
+    "65",
+    "35",
+    "55",
+    "48",
+    "65",
+    "40"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Necron Lord",
+   "book": "dw-outerreach",
+   "page": 122,
+   "start": "Necron Lord (Master) Profile",
+   "profile": "Necron Lord",
+   "tier": "Master",
+   "chars": [
+    "50",
+    "52",
+    "65",
+    "65",
+    "35",
+    "53",
+    "42",
+    "60",
+    "35"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Cryptek",
+   "book": "dw-outerreach",
+   "page": 123,
+   "start": "CRYPTEKS",
+   "profile": "Cryptek",
+   "tier": "Master",
+   "chars": [
+    "45",
+    "43",
+    "48",
+    "55",
+    "30",
+    "65",
+    "40",
+    "55",
+    "25"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 10
+   },
+   "stop": "C’TAN SHARDS",
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Necron Warrior",
+   "book": "dw-outerreach",
+   "page": 129,
+   "start": "NECRON WARRIORS",
+   "profile": "Necron Warrior",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "40",
+    "45",
+    "45",
+    "22",
+    "20",
+    "20",
+    "35",
+    "15"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Immortal",
+   "book": "dw-outerreach",
+   "page": 130,
+   "start": "NECRON IMMORTALS",
+   "profile": "Necron Immortal",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "45",
+    "55",
+    "55",
+    "32",
+    "35",
+    "35",
+    "40",
+    "15"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Deathmark",
+   "book": "dw-outerreach",
+   "page": 131,
+   "start": "DEATHMARKS",
+   "profile": "Deathmark",
+   "tier": "Elite",
+   "chars": [
+    "30",
+    "50",
+    "50",
+    "50",
+    "35",
+    "35",
+    "40",
+    "40",
+    "15"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Lychguard",
+   "book": "dw-outerreach",
+   "page": 132,
+   "start": "LYCHGUARDS",
+   "profile": "Lychguard",
+   "tier": "Elite",
+   "chars": [
+    "50",
+    "45",
+    "65",
+    "68",
+    "33",
+    "42",
+    "35",
+    "50",
+    "25"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "stop": "THE GUARDIANS OF THE TOMBS",
+   "group": "Necrons",
+   "kind": "creature",
+   "edit": [
+    [
+     "Special††) †New Trait, see sidebar on page 119. ††A Dispersion",
+     "Special). † Dispersion Shield: A Dispersion"
+    ]
+   ]
+  },
+  {
+   "title": "Canoptek Spyder",
+   "book": "dw-outerreach",
+   "page": 133,
+   "start": "CANOPTEK SPYDERS",
+   "profile": "Canoptek Spyder",
+   "tier": "Master",
+   "chars": [
+    "55",
+    "45",
+    "55",
+    "58",
+    "30",
+    "25",
+    "35",
+    "41",
+    "–"
+   ],
+   "bonus": {
+    "S": 15,
+    "T": 15
+   },
+   "group": "Necrons",
+   "kind": "creature",
+   "edit": [
+    [
+     "Tearing). Some Canoptek Spyders’ mandibles also house a Twinlinked Particle Beamer",
+     "Tearing) or Twin-linked Particle Beamer"
+    ],
+    [
+     "Reliable, Twin-linked). Gear",
+     "Reliable, Twin-linked). † Particle Beamer: Some Canoptek Spyders’ mandibles also house a Twin-linked Particle Beamer. Gear"
+    ],
+    [
+     "or Gloom Prism Fabricator Array:",
+     "or Gloom Prism. † Fabricator Array:"
+    ]
+   ]
+  },
+  {
+   "title": "Canoptek Wraith",
+   "book": "dw-outerreach",
+   "page": 134,
+   "start": "CANOPTEK WRAITHS",
+   "profile": "Canoptek Wraith",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "35",
+    "65",
+    "55",
+    "45",
+    "20",
+    "45",
+    "45",
+    "–"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 10,
+    "Ag": 8
+   },
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Scarab",
+   "book": "dw-outerreach",
+   "page": 135,
+   "start": "CANOPTEK SCARABS",
+   "profile": "Canoptek Scarab",
+   "tier": "Troops",
+   "chars": [
+    "25",
+    "05",
+    "25",
+    "35",
+    "35",
+    "10",
+    "25",
+    "35",
+    "–"
+   ],
+   "stop": "THE HERALDS OF OBLIVION",
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Destroyer (Necron)",
+   "book": "dw-outerreach",
+   "page": 136,
+   "start": "DESTROYERS",
+   "profile": "Destroyer",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "45",
+    "55",
+    "68",
+    "35",
+    "35",
+    "35",
+    "50",
+    "10"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 12,
+    "Per": 6
+   },
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Destroyer Lord",
+   "book": "dw-outerreach",
+   "page": 136,
+   "start": "DESTROYER LORDS",
+   "profile": "Destroyer Lord",
+   "tier": "Master",
+   "chars": [
+    "55",
+    "50",
+    "65",
+    "72",
+    "40",
+    "50",
+    "45",
+    "60",
+    "30"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 14,
+    "Per": 8
+   },
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Flayed One",
+   "book": "dw-outerreach",
+   "page": 137,
+   "start": "FLAYED ONES",
+   "profile": "Flayed One",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "15",
+    "45",
+    "45",
+    "25",
+    "15",
+    "32",
+    "37",
+    "01"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8,
+    "Ag": 4
+   },
+   "stop": "THE ENGINES OF WAR",
+   "group": "Necrons",
+   "kind": "creature"
+  },
+  {
+   "title": "Inquisitor Ghent",
+   "book": "dw-emperorschosen",
+   "page": 139,
+   "start": "INQUISITOR GHENT",
+   "profile": "Inquisitor Ghent",
+   "tier": "Master",
+   "chars": [
+    "56",
+    "53",
+    "32",
+    "35",
+    "30",
+    "50",
+    "46",
+    "42",
+    "35"
+   ],
+   "group": "Inquisition",
+   "kind": "npc",
+   "also": [
+    [
+     115,
+     "INQUISITOR GHENT"
+    ]
+   ]
+  },
+  {
+   "title": "Maccabian Deserter",
+   "book": "dw-emperorschosen",
+   "page": 139,
+   "start": "MACCABIAN DESERTER",
+   "profile": "Maccabian Deserter",
+   "tier": "Troop",
+   "chars": [
+    "30",
+    "32",
+    "30",
+    "33",
+    "30",
+    "20",
+    "32",
+    "30",
+    "18"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Major Dzhorski",
+   "book": "dw-emperorschosen",
+   "page": 140,
+   "start": "MAJOR DZHORSKI",
+   "profile": "Major Dzhorski",
+   "tier": "Elite",
+   "chars": [
+    "32",
+    "38",
+    "30",
+    "32",
+    "35",
+    "47",
+    "43",
+    "42",
+    "40"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Ravener",
+   "book": "dw-emperorschosen",
+   "page": 140,
+   "start": "TYRANID RAVENERS",
+   "profile": "Ravener",
+   "tier": "Elite",
+   "chars": [
+    "58",
+    "21",
+    "43",
+    "42",
+    "52",
+    "16",
+    "45",
+    "32",
+    "–"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Pyre Mutant",
+   "book": "dw-emperorschosen",
+   "page": 141,
+   "start": "PYRE MUTANTS",
+   "profile": "Pyre Mutant",
+   "tier": "Troop",
+   "chars": [
+    "40",
+    "22",
+    "35",
+    "42",
+    "25",
+    "15",
+    "18",
+    "14",
+    "15"
+   ],
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Lord Goethe Darkflame",
+   "book": "dw-emperorschosen",
+   "page": 141,
+   "start": "LORD GOETHE DARKFLAME",
+   "profile": "Goethe Darkflame",
+   "tier": "Master",
+   "chars": [
+    "55",
+    "54",
+    "65",
+    "45",
+    "45",
+    "42",
+    "42",
+    "45",
+    "22"
+   ],
+   "bonus": {
+    "S": 15,
+    "T": 8
+   },
+   "group": "Chaos Space Marines",
+   "kind": "npc"
+  },
+  {
+   "title": "Flamer of Tzeentch",
+   "book": "dw-emperorschosen",
+   "page": 141,
+   "start": "FLAMERS OF TZEENTCH",
+   "profile": "Flamer of Tzeentch",
+   "tier": "Elite",
+   "chars": [
+    "22",
+    "38",
+    "34",
+    "35",
+    "34",
+    "32",
+    "30",
+    "34",
+    "15"
+   ],
+   "bonus": {
+    "T": 9
+   },
+   "group": "Daemons of Tzeentch",
+   "kind": "creature"
+  },
+  {
+   "title": "Sorcerer Kole Soulfire",
+   "book": "dw-emperorschosen",
+   "page": 142,
+   "start": "SORCERER KOLE SOULFIRE",
+   "profile": "Kole Soulfire",
+   "tier": "Master",
+   "chars": [
+    "55",
+    "58",
+    "55",
+    "50",
+    "53",
+    "60",
+    "55",
+    "65",
+    "45"
+   ],
+   "bonus": {
+    "T": 10
+   },
+   "stop": "teMPered BY BAttLe, Bound BY Brotherhood",
+   "group": "Chaos Space Marines",
+   "kind": "npc",
+   "edit": [
+    [
+     "††Psychic Powers: The following powers",
+     "†† Doombolt and Warptime: The following powers"
+    ]
+   ]
+  },
+  {
+   "title": "The Headsman of Cellebos",
+   "book": "dw-firstfounding",
+   "page": 84,
+   "start": "the heAdsmAn of cellebos",
+   "profile": "the headsman of cellebos",
+   "chars": [
+    "65",
+    "45",
+    "50",
+    "50",
+    "52",
+    "32",
+    "45",
+    "48",
+    "22"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "stop": "Death Guard",
+   "group": "Chaos Space Marines",
+   "kind": "npc"
+  },
+  {
+   "title": "Blight-Master Ussax",
+   "book": "dw-firstfounding",
+   "page": 86,
+   "start": "blight-mAster ussAx of the deAth guArd",
+   "profile": "blight-master ussax",
+   "chars": [
+    "45",
+    "43",
+    "45",
+    "60",
+    "42",
+    "40",
+    "38",
+    "52",
+    "28"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 18
+   },
+   "stop": "Thousand Sons",
+   "group": "Chaos Space Marines",
+   "kind": "npc"
+  },
+  {
+   "title": "Atum Sum",
+   "book": "dw-firstfounding",
+   "page": 89,
+   "start": "Atum sum of the thousAnd sons",
+   "profile": "Atum sum",
+   "chars": [
+    "48",
+    "48",
+    "45",
+    "45",
+    "45",
+    "45",
+    "47",
+    "55",
+    "32"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "stop": "Word Bearers",
+   "group": "Chaos Space Marines",
+   "kind": "npc"
+  },
+  {
+   "title": "Warsmith Koros",
+   "book": "dw-firstfounding",
+   "page": 95,
+   "start": "WArsmith koros of the iron WArriors",
+   "profile": "Warsmith koros",
+   "chars": [
+    "55",
+    "48",
+    "53",
+    "55",
+    "43",
+    "62",
+    "50",
+    "55",
+    "45"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "stop": "Ranged Weapons • Melee Weapons • aRMouR • WaRgeaR • ChapteR tRappings • FolloWeRs",
+   "group": "Chaos Space Marines",
+   "kind": "npc"
+  },
+  {
+   "title": "Fenrisian Wolf",
+   "book": "dw-firstfounding",
+   "page": 109,
+   "start": "FenRisian WolF (gReateR 1500Xp)",
+   "profile": "Fenrisian Wolf",
+   "chars": [
+    "50",
+    "–",
+    "50",
+    "50",
+    "50",
+    "20",
+    "50",
+    "30",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "stop": "aCquiRing FolloWeRs",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Chapter Serf",
+   "book": "dw-firstfounding",
+   "page": 112,
+   "start": "ChapteR seRF",
+   "profile": "Chapter serf",
+   "chars": [
+    "25",
+    "25",
+    "30",
+    "30",
+    "30",
+    "20",
+    "40",
+    "20",
+    "20"
+   ],
+   "stop": "eXaMple",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "edit": [
+    [
+     "(Range 90m, RoF S/3/10, Dam",
+     "(90m; S/3/10; Dam"
+    ]
+   ]
+  },
+  {
+   "title": "Psyber-raven",
+   "book": "dw-ritesofbattle",
+   "page": 147,
+   "start": "PSYBER-RAVEN",
+   "profile": "Psyber-raven",
+   "chars": [
+    "40",
+    "–",
+    "16",
+    "35",
+    "48",
+    "20",
+    "45",
+    "30",
+    "–"
+   ],
+   "stop": "Mk7 “Aquila” Pattern Power Armour",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Tau Air Caste Pilot",
+   "book": "dw-ritesofbattle",
+   "page": 198,
+   "start": "Air Caste Pilot Profile",
+   "profile": "Air Caste Pilot",
+   "chars": [
+    "25",
+    "35",
+    "20",
+    "30",
+    "35",
+    "30",
+    "30",
+    "30",
+    "30"
+   ],
+   "stop": "The Lingering Reaper",
+   "group": "Tau Empire",
+   "kind": "creature"
   }
  ],
  "maxims": [
@@ -12662,6 +18537,36 @@
    ],
    "expenditures go towards",
    "The majority of a Kabal"
+  ],
+  [
+   "dw-jerichoreach",
+   205,
+   "energy core",
+   "Confirmed reports"
+  ],
+  [
+   "dw-jerichoreach",
+   [
+    206,
+    205
+   ],
+   "units. Hundreds",
+   "Confirmed reports"
+  ],
+  [
+   "dw-jerichoreach",
+   [
+    206,
+    205
+   ],
+   "as anomalous",
+   "Confirmed reports"
+  ],
+  [
+   "dw-firstfounding",
+   89,
+   "(Low Gothic)",
+   "Speed: 5/10"
   ]
  ]
 }

@@ -4,9 +4,10 @@ slug: ork-loota
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [ow]
-tags: [creature, orks, line-ow]
+lines: [dw, ow]
+tags: [creature, orks, line-dw, line-ow]
 sources:
+  - "dw/dw-arkoflostsouls p122"
   - "ow/ow-final-testament p141"
   - "ow/ow-final-testament p142"
 ---
@@ -15,7 +16,55 @@ sources:
 
 **Group:** [Orks](../creature-categories/orks.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW | 40 | 28 | 46 | 45 (8) | 30 | 28 | 25 | 31 | 20 | 17 | 3/6/9/18 | Crude Voidsuit with extra armour plates (All 5, Horde 5) | Elite |
+| OW | 31 | 26 | 42 | 44 (6) | 30 | 25 | 33 | 24 | 21 | 12 | 3/6/9/18 | Scavenged armour (1d5 All) | Troop |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Deathwatch
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 40 | 28 | 46 | 45 (8) | 30 | 28 | 25 | 31 | 20 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 17
+
+**Armour:** Crude Voidsuit with extra armour plates (All 5, Horde 5)
+
+**Skills:** Awareness (Per), Barter (Fel), Dodge (Ag), Intimidate (S), Lore: Common (Ork) (Int), Sleight of Hand (Ag), Speak Language (Ork) (Int), Tech-Use (Int)
+
+**Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Paranoia](../talents/paranoia.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
+
+**Traits:** [Brutal Charge](../traits/brutal-charge.md), [Give it Sum Dakka!](../talents/give-it-sum-dakka.md), [Make it Work](../traits/make-it-work.md), [Might Makes Right](../traits/might-makes-right.md), [Mob Rule](../traits/mob-rule.md), [Sturdy](../traits/sturdy.md), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Waaagh!](../traits/waaagh-trait.md)
+
+**Gear:** Breather mask, bag of bullets, gretchin slave carrying spare ammo. Give It Sum Dakka! Lootas rejoice in the size and brutality of their Deffgunz, and care for little but the opportunity to show off their prize possessions. Lootas may count the Suppressive Fire action as a Half Action instead of a Full Action
+
+**Threat Rating:** Elite
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Deffgun](../weapons/deffgun.md) | Heavy | 90m | S/4/8 | 1d10+10 I | 2 | 50 | 2 Full | Innacurate, Storm |
+| [choppa](../weapons/choppa.md) | Melee | — | — | 1d10+7 R | 2 | — | — | Tearing, Unbalanced |
+
+_Source: DW Ark of Lost Souls, p. 122_
+
+### Description
+
+In such a technology-rich environment as a Space Hulk, it should come as little surprise that the Ork sub-caste known as “Lootas” would be commonplace. Through barter and brute force, Lootas obtain the largest, most powerful Ork-portable firearms possible, and revel in the noise and devastation they can inflict. Lootas tend to operate singly or in small groups, the wealth and prestige demonstrated by their massive guns making them paranoid of other Orks’ intentions.
+
+_Source: DW Ark of Lost Souls, p. 122_
+
+## Only War
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -45,7 +94,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | [Deffgun](../weapons/deffgun.md) | Heavy | 90m | Special | 1d5 | 50 | 1d5 Full | Inaccurate, Special |
 
-### Special rules
+#### Special rules
 
 **Other weapons:** Any single weapon of the GM’s choice gains the Unreliable Quality if it does not already possess it.
 
@@ -53,11 +102,11 @@ sources:
 
 _Source: OW Final Testament, p. 141_
 
-## Description
+### Description
 
 Lootas are irrepressible scavengers and thieves, accumulating as much gear as they can from any sources available. Other Orks know to watch their stuff when Lootas are about, and Lootas are invariably the first to pick through the gear of defeated enemies. One unusual trait of Lootas is their preference for using weapons of non-Orky construction, although they never object when a Mekaniak offers “improvements.” Some Lootas use their scavenged weaponry with only minor adjustments, while others prefer to use deffguns—shoulder-carried heavy weapons, constructed by Meks from numerous weapons the Loota has acquired. Depending on the weapons it incorporates and the whims of the Mek, deffguns display all manner of abilities, often changing with each pull of the trigger, as different barrels open fire and ammunition hoppers cycle.
 
-### More Dakka!
+#### More Dakka!
 
 GMs who desire an additional level of unpredictably can use the following additional rules for deffguns. Before making an Attack roll with a deffgun, roll on Table 4–1: Deffgun Qualities to determine what Quality the deffgun gains for that Attack. Obviously, these rules could add a considerable number of extra dice rolls to a prolonged combat, so Game Masters might find it more expedient to roll only at the beginning of combat, after a certain number of Rounds have elapsed, or whenever the deffguns are reloaded.
 

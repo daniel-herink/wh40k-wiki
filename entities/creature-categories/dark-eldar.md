@@ -4,8 +4,8 @@ slug: dark-eldar
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [rt, bc, ow]
-tags: [creature-category, line-rt, line-bc, line-ow]
+lines: [rt, dw, bc, ow]
+tags: [creature-category, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "bc/bc-core-rulebook p374"
   - "ow/ow-core-rulebook p357"
@@ -47,8 +47,11 @@ sources:
 ## Named characters
 
 - [Beylix Ireshor](../npcs/beylix-ireshor.md) (BC)
+- [Ebahn Lauma](../npcs/ebahn-lauma.md) (DW)
 - [El’Leth](../npcs/elleth.md) (BC)
+- [Khoren’shai](../npcs/khorenshai.md) (DW)
 - [Lord Kalkus Veth](../npcs/lord-kalkus-veth.md) (OW)
+- [Vakillar U’riss](../npcs/vakillar-uriss.md) (DW)
 
 ## Black Crusade
 

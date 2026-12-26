@@ -1,0 +1,46 @@
+---
+title: "Battle Sister of Our Martyred Lady"
+slug: battle-sister-of-our-martyred-lady
+type: creature
+created: 2026-12-25
+updated: 2026-12-25
+lines: [dw]
+tags: [creature, people-of-the-imperium, line-dw]
+sources:
+  - "dw/dw-risingtempest p126"
+---
+
+# Battle Sister of Our Martyred Lady
+
+**Group:** [People of the Imperium](../creature-categories/people-of-the-imperium.md)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 35 | 45 | 35 | 35 | 40 | 30 | 30 | 55 | 45 |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 19
+
+**Armour:** Sororitas Power Armour (Head, Arms, Legs: 7; Body: 8)
+
+**Skills:** Awareness (Per) +10, Dodge (Ag), Literacy (Int), Lore: Common (Ecclesiarchy +20, Imperial Creed +20, Jericho Reach) (Int), Lore: Forbidden (Heresy), Lore: Scholastic (Imperial Creed +10), Performer (Singer) +10, Scrutiny (Per), Search (Per), Secret Tongue (Sororitas War Cant) (Int), Speak Language (High Gothic, Low Gothic) (Int)
+
+**Talents:** [Hatred](../talents/hatred.md) (Psykers), [Hip Shooting](../talents/hip-shooting.md), [Holy Light](../talents/holy-light.md), [Mighty Shot](../talents/mighty-shot.md), [Pure Faith](../talents/pure-faith.md), [Unshakeable Faith](../talents/unshakeable-faith.md), [Wrath of the Righteous](../talents/wrath-of-the-righteous.md)
+
+**Traits:** Touched by Fates (3)
+
+**Gear:** Chaplet Ecclesiasticus, Ring of Suffrage (Charm), Rule of the Sororitas, Writing Kit
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| Godwyn De’Az Pattern Bolter | 90m | S/2/– | 1d10+7 X | 4 | 30 | Full | Reliable, Tearing |
+| Sarissa | — | — | 1d10+6 R | 0 | — | — | Unbalanced |
+
+### Special rules
+
+**Sororitas Power Armour:** Adds +10 to Strength, +5 to BS. Does not increase Size. Heavy Weapons count as Braced.
+
+_Source: DW Rising Tempest, p. 126_

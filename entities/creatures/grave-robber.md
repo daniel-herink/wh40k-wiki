@@ -1,0 +1,42 @@
+---
+title: "Grave Robber"
+slug: grave-robber
+type: creature
+created: 2026-12-25
+updated: 2026-12-25
+lines: [dw]
+tags: [creature, outlaws-and-renegades, line-dw]
+sources:
+  - "dw/dw-emperorprotects p94"
+---
+
+# Grave Robber
+
+**Group:** [Outlaws and renegades](../creature-categories/outlaws-and-renegades.md)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 25 | 22 | 30 | 30 | 25 | 22 | 30 | 28 | 20 |
+
+**Movement:** 2/4/6/12
+
+**Wounds:** 10
+
+**Skills:** Awareness (Per), Climb (S), Concealment (Ag), Dodge (Ag), Silent Move (Ag), Survival (Int), Swim (S)
+
+**Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive), [Melee Weapon Training](../talents/melee-weapon-training.md) (Primitive)
+
+**Armour:** None
+
+**Gear:** Ragged clothing, ill-gotten valuables, rotten odour
+
+**Weapons:** Shovel or Thrown Shovel
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Shovel | — | 1d10+1 I | — | Primitive, Unbalanced |
+| Thrown Shovel | Thrown | 1d10+1 I | — | SBx3m, Primitive |
+
+_Source: DW The Emperor Protects, p. 94_

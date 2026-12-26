@@ -11,6 +11,7 @@ sources:
   - "dw/dw-markofthexenos p21"
   - "dw/dw-markofthexenos p22"
   - "dw/dw-markofthexenos p23"
+  - "dw/dw-risingtempest p131"
   - "bc/bc-tome-of-blood p79"
   - "ow/ow-enemies-of-the-imperium p99"
   - "ow/ow-enemies-of-the-imperium p100"
@@ -24,13 +25,14 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW | 45 | 35 | 45 (8) | 45 | 50 | 30 | 45 (8) | 40 | 25 | 35 | 5/10/15/30 | Hide Armour (Body 2; Primitive) | Master |
+| DW Mark of the Xenos | 45 | 35 | 45 (8) | 45 | 50 | 30 | 45 (8) | 40 | 25 | 35 | 5/10/15/30 | Hide Armour (Body 2; Primitive) | Master |
+| DW Rising Tempest | 45 | 35 | 45 (8) | 45 | 50 | 30 | 45 (8) | 40 | 25 | 35 | 5/10/15/30 | Hide Armour (Body 2; Primitive) | — |
 | BC | 45 | 30 | 48 (6) | 40 | 55 (8) | 35 | 46 (6) | 40 | 35 | 18 | 8/16/24/48 | Beast Furs (Body 2) | Elite |
 | OW | 50 | 36 | 45 (6) | 44 | 52 | 35 | 54 (7) | 40 | 28 | 18 | 5/10/15/30 | Hide armour (Body 2) | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
-## Deathwatch
+## Deathwatch – Mark of the Xenos
 
 ### Profile
 
@@ -141,6 +143,42 @@ Shapers are quite capable adversaries in battle, and able field commanders of th
 > I have further noted in various writings the attitudes of the Kroot towards technology. They are not great innovators, but despite this display an innate, instinctual affinity towards certain forms of technology, generally those with a military application. This must surely have been inherited from the Orks, perhaps by way of the Kroot eating a number of the Orkoid “Mek” class and acquiring something of the greenskins’ almost genetic understanding of machinery. I have noted some Kroot warriors discarding acquired weapons that have become unserviceable through simple lack of maintenance, but never those of their own manufacture. It appears that their affinity with their own weapons is instinctual, and does not extend to items constructed by others. This much surely be of use in the ongoing war against the Tau Empire.
 
 _Source: DW Mark of the Xenos, p. 20–23_
+
+## Deathwatch – Rising Tempest
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 45 | 35 | 45 (8) | 45 | 50 | 30 | 45 (8) | 40 | 25 |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 35
+
+**Armour:** Hide Armour (Body 2; Primitive)
+
+**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Barter (Fel), Climb (S) +10, Command (Fel) +10, Concealment (Ag) +20, Dodge (Ag) +10, Silent Move (Ag) +20, Scrutiny (Per), Speak Language (Low Gothic, Kroot, Tau) (Int), Tracking (Int) +10, Survival (Int) +20
+
+**Talents:** [Combat Sense](../talents/combat-sense.md), [Furious Assault](../talents/furious-assault.md), [Hyperactive Nymune Organ](../talents/hyperactive-nymune-organ.md), [Kroot Leap](../talents/kroot-leap.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Resistance](../talents/resistance.md) (Fear), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Eater of the Dead](../traits/eaters-of-the-dead.md), [Fieldcraft](../traits/fieldcraft-trait.md), [Natural Weapon](../traits/natural-weapons.md) (Beak), Shamanic Power (choose one), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (2), [Unnatural Perception](../traits/unnatural-characteristic.md) (x2), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2)
+
+**Gear:** Fetishes and talismans, 3 clips of Pulse Rifle ammunition
+
+| Weapon | Range | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|
+| Kroot Beak | — | 1d5+8 R | 0 | — | — | Primitive |
+| [Tau Pulse Rifle](../weapons/pulse-rifle.md) | 150m | 1d10+12 E | 4 | 36 | Half | Gryo-Stabiised |
+| xenos-crafted hunting knife | — | 1d10+8 R | 2 | — | — | Balanced |
+
+_Source: DW Rising Tempest, p. 131_
+
+### Description
+
+Spiritual and military leaders of the Kroot, these powerful xenos control their Kindreds’ evolution. For Kroot-specific Traits, see the Kroot Traits sidebar on page 119.
+
+_Source: DW Rising Tempest, p. 131_
 
 ## Black Crusade
 

@@ -11,7 +11,10 @@ sources:
   - "bc/bc-tome-of-fate"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
+  - "dw/dw-arkoflostsouls"
+  - "dw/dw-emperorschosen"
   - "dw/dw-markofthexenos"
+  - "dw/dw-risingtempest"
   - "rt/rt-thekoronusbestiary"
 ---
 
@@ -22,13 +25,14 @@ sources:
 ## Creatures
 
 - [Disc of Tzeentch](../creatures/disc-of-tzeentch.md) (BC)
-- [Flamer of Tzeentch](../creatures/flamer-of-tzeentch.md) (DH1, BC)
-- [Horror of Tzeentch](../creatures/horror-of-tzeentch.md) (DH1)
+- [Flamer of Tzeentch](../creatures/flamer-of-tzeentch.md) (DH1, DW, DW, BC)
+- [Horror of Tzeentch](../creatures/horror-of-tzeentch.md) (DH1, DW)
 - [Lord of Change](../creatures/lord-of-change.md) (DW, BC)
 - [Mutating Tide](../creatures/mutating-tide.md) (BC)
 - [Pink Horror](../creatures/pink-horror.md) (DW, BC)
-- [Screamer of Tzeentch](../creatures/screamer-of-tzeentch.md) (RT, BC)
+- [Screamer of Tzeentch](../creatures/screamer-of-tzeentch.md) (RT, DW, BC)
 
 ## Named characters
 
 - [Phokulozortis](../npcs/phokulozortis.md) (BC)
+- [Uhlevorix](../npcs/uhlevorix.md) (DW)

@@ -12,6 +12,7 @@ sources:
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
   - "dw/dw-markofthexenos"
+  - "dw/dw-risingtempest"
   - "ow/ow-core-rulebook"
   - "rt/rt-thekoronusbestiary"
 ---
@@ -32,7 +33,7 @@ sources:
 - [Charnel Daemon](../creatures/charnel-daemon.md) (DH1)
 - [Defiler](../creatures/defiler.md) (BC)
 - [Doom Blaster](../creatures/doom-blaster.md) (BC)
-- [Flesh Hound of Khorne](../creatures/flesh-hound-of-khorne.md) (DH1, RT, BC)
+- [Flesh Hound of Khorne](../creatures/flesh-hound-of-khorne.md) (DH1, RT, DW, BC)
 - [Juggernaut of Khorne](../creatures/juggernaut-of-khorne.md) (DH1, BC)
 - [Kinslayer](../creatures/kinslayer.md) (BC)
 - [Skull Reaper](../creatures/skull-reaper.md) (BC)

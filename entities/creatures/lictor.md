@@ -12,6 +12,7 @@ sources:
   - "dh1/dh1-creatures-anathema p96"
   - "dw/dw-markofthexenos p43"
   - "dw/dw-markofthexenos p44"
+  - "dw/dw-risingtempest p128"
 ---
 
 # Lictor
@@ -23,7 +24,8 @@ sources:
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 65 | — | 63 (12) | 60 | 50 (10) | 25 | 45 (8) | 45 | — | 25 | 6/12/18/36 | None (Head 2, Arms 2, Body 2, Legs 2) | Xenos Terminus |
-| DW | 65 | — | 65 (12) | 40 (8) | 40 (8) | 25 | 45 (8) | 45 | — | 40 | 6/12/18/36 | Reinforced Chitin (All 6) | Elite |
+| DW Mark of the Xenos | 65 | — | 65 (12) | 40 (8) | 40 (8) | 25 | 45 (8) | 45 | — | 40 | 6/12/18/36 | Reinforced Chitin (All 6) | Elite |
+| DW Rising Tempest | 65 | — | 65 (12) | 60 (12) | 50 (10) | 25 | 45 (8) | 45 | — | 35 | 6/12/18/36 | Reinforced Chitin (All 6) | — |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -85,7 +87,7 @@ I am sending this information as a preventative measure and as a warning. The Ea
 
 _Source: DH1 Creatures Anathema, p. 94–96_
 
-## Deathwatch
+## Deathwatch – Mark of the Xenos
 
 ### Profile
 
@@ -149,3 +151,47 @@ As with most questions about the Tyranids, I imagine the answers will remain a m
 –Codicier Taelon
 
 _Source: DW Mark of the Xenos, p. 43–44_
+
+## Deathwatch – Rising Tempest
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 65 | — | 65 (12) | 60 (12) | 50 (10) | 25 | 45 (8) | 45 | — |
+
+**Movement:** 6/12/18/36
+
+**Wounds:** 35
+
+**Armour:** Reinforced Chitin (All 6)
+
+**Skills:** Acrobatics (Ag), Awareness (Per) +10, Climb (S) +20, Concealment (Ag) +20, Contortionist (Ag) +10, Dodge (Ag) +10, Shadowing (Ag) +20, Silent Move (Ag) +20, Survival (Int) +20, Swim (S), Tracking (Int) +20
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Assassin Strike](../talents/assassin-strike.md), [Berserk Charge](../talents/berserk-charge.md), [Blind Fighting](../talents/blind-fighting.md), [Catfall](../talents/catfall.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Fearless](../talents/fearless.md), [Furious Assault](../talents/furious-assault.md), [Hard Target](../talents/hard-target.md), [Heightened Sense](../talents/heightened-senses.md) (Hearing, Sight, Smell, Taste, Touch), [Leap Up](../talents/leap-up.md), Lightening Attack, [Sprint](../talents/sprint.md), [Step Aside](../talents/step-aside.md), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** Chameleonic Scales, [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 3 (Horrifying), [Instinctive Behaviour](../traits/instinctive-behaviour.md) (Stalk), [Natural Armour](../traits/natural-armour.md) (Reinforced Chitin), Memory Devourer, [Multiple Arms](../traits/multiple-arms.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (x2), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Perception](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Scything Talons), [Size](../traits/size.md) (Hulking), [Tyranid](../traits/tyranid.md)
+
+**Gear:** None
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| [Scything Talons](../weapons/scything-talons.md) | 1d10+14 R | 3 | — |
+| [Rending Claws](../weapons/rending-claws.md) | 1d10+12 | 5 | Razor Sharp |
+| Flesh Hooks | — | — | — |
+
+#### Special rules
+
+**Chameleonic Scales:** A Lictor’s chameleonic scales can make it practically invisible to the naked eye, and most other methods of visual detections such as infrared and ultraviolet scopes. Whenever a Lictor uses Concealment, all tests to detect it visually suffer a –30 penalty. In addition the scales allow the Lictor to make Concealment tests as a half action rather than a Full Action and it may even do so when being observed or when there is no nearby cover.
+
+**Memory Devourer:** When a Lictor devours the brain of its prey it gains access to all of the victim’s recent most distinct memories (usually the location of friendly troops or defences). If the Lictor wishes to learn something very specific from the victim, such as an old memory or one the victim does not remember well, it must make an Easy (+20) Intelligence Test.
+
+**Flesh Hooks:** Lictors have dozens of tiny hooks which they can fire from their chests to snare their prey and draw victims toward them. These allow it to initiate a Grapple (see page 246 of the DEATHWATCH Core Rulebook) with a target up to 10m away. With every successful Opposed Strength Test the Lictor makes as part of the Grapple action, the target is pulled 1m closer plus a further 1m for each degree of success.
+
+_Source: DW Rising Tempest, p. 128_
+
+### Description
+
+Lictors serve as harbinger organisms for the Hive Fleet. They are cunning hunters and masters of stealth.
+
+_Source: DW Rising Tempest, p. 128_

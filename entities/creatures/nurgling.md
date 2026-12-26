@@ -4,11 +4,12 @@ slug: nurgling
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, bc]
-tags: [creature, daemons-of-nurgle, line-dh1, line-bc]
+lines: [dh1, dw, bc]
+tags: [creature, daemons-of-nurgle, line-dh1, line-dw, line-bc]
 sources:
   - "dh1/dh1-creatures-anathema p125"
   - "dh1/dh1-creatures-anathema p126"
+  - "dw/dw-risingtempest p135"
   - "bc/bc-tome-of-decay p116"
 ---
 
@@ -21,6 +22,7 @@ sources:
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 25 | — | 10 | 21 (4) | 25 | 15 | 15 | 40 | — | 6 | 1/2/4/8 | None | Malleus Minima |
+| DW | 35 | — | 20 | 25 (4) | 30 | 15 | 15 | 40 | — | 12 | 4/8/12/24 | None | — |
 | BC | 25 | 07 | 16 | 25 (4) | 25 | 16 | 16 | 43 | 25 | 70 | 2/4/6/12 | None | Troop |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
@@ -76,6 +78,42 @@ In my pride, I decided it would be best to capture Charyn alive, and to that end
 A score of whispering, sniggering voices chorused a greeting, and then my kill–troopers and I were under attack. Tiny servants of Nurgle, these daemons capered and jeered, cackling with sly japes throughout the battle. Jayn was of no use, her sanity fractured, sobbing brokenly in the corner. With hellgun and flamer we fought them, even as the tiny daemons battled viciously from every corner. Nurglings dropped onto kill–troopers from above, yanked them down into the disease–ridden sludge covering the floor, and swarmed over us outnumbering us at ten–to–one odds. One of the kill–troopers kept his head and triggered a burst of frag grenades to sweep a path clear to the exit. He paid for that bravery with his life, but it enabled us to drag Jayn out of that room and re–group. I choked on self–recrimination and shame for having waited so long, for having given the monster Charyn the one thing he needed most: time. The Schola was purged with fire, and its site reconsecrated with holy wafers and the blessing of a high–ranking Cleric. But the stain of that battle remained on my soul for decades to follow. ined. , determ , strong eadfast elt—st r G membe er to re I pref is how This all. n to us a lesso uld be fate sho His W. — R.
 
 _Source: DH1 Creatures Anathema, p. 125–126_
+
+## Deathwatch
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 35 | — | 20 | 25 (4) | 30 | 15 | 15 | 40 | — |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 12
+
+**Armour:** None
+
+**Skills:** Awareness (Per) +20
+
+**Talents:** [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Blood Soaked Tide](../traits/blood-soaked-tide.md) (Horde), [Daemonic](../traits/daemonic.md) (2), [Fear](../traits/fear.md) (1), [From Beyond](../traits/from-beyond.md), [Improved Natural Weapon](../traits/improved-natural-weapons.md) (Teeth), [Overwhelming](../traits/overwhelming.md) (Horde), [Size](../traits/size.md) (Scrawny), [Toxic](../traits/toxic.md), [Unnatural Speed](../traits/unnatural-speed.md), [Warp Instability](../traits/warp-instability.md)
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Teeth | 1d10+2 R | — | Infected Wounds, Toxic |
+
+#### Special rules
+
+**Infected Wounds:** Any injuries inflicted by Nurglings, whether by blade or teeth, become immediately infected. These wounds take twice as long as normal to heal naturally, and a Battle-Brother with an infected wound suffers 1d5 Toughness Damage per day until the wounds are healed. Healing infected wounds requires a Very Hard (–30) Medicae Test and access to a well-stocked medicae facility.
+
+_Source: DW Rising Tempest, p. 135_
+
+### Description
+
+The mischievous little daemons burble happily as they spread their vile pestilence.
+
+_Source: DW Rising Tempest, p. 135_
 
 ## Black Crusade
 

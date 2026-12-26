@@ -11,7 +11,9 @@ sources:
   - "bc/bc-tome-of-decay"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
+  - "dw/dw-achilusassault"
   - "dw/dw-markofthexenos"
+  - "dw/dw-risingtempest"
   - "rt/rt-thekoronusbestiary"
 ---
 
@@ -24,14 +26,16 @@ sources:
 - [Beast of Nurgle](../creatures/beast-of-nurgle.md) (RT, BC)
 - [Blight Drone](../creatures/blight-drone.md) (BC)
 - [Great Unclean One](../creatures/great-unclean-one.md) (DW, BC)
-- [Nurgling](../creatures/nurgling.md) (DH1, BC)
+- [Nurgling](../creatures/nurgling.md) (DH1, DW, BC)
 - [Plague Drone](../creatures/plague-drone.md) (BC)
 - [Plague Tower](../creatures/plague-tower.md) (BC)
-- [Plaguebearer](../creatures/plaguebearer.md) (DH1, DW, BC)
+- [Plaguebearer](../creatures/plaguebearer.md) (DH1, DW, DW, BC)
 - [Priornite](../creatures/priornite.md) (BC)
 
 ## Named characters
 
 - [Abcellyoth, Herald of Nurgle](../npcs/abcellyoth-herald-of-nurgle.md) (BC)
+- [Ghulroth the Slaverer](../npcs/ghulroth-the-slaverer.md) (DW)
 - [Lutomorbus](../npcs/lutomorbus.md) (BC)
+- [Mephidast the Plaguereaver](../npcs/mephidast-the-plaguereaver.md) (DW)
 - [Priornite Thanator](../npcs/priornite-thanator.md) (BC)

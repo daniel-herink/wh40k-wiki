@@ -125,6 +125,52 @@ def dh1_core_rows(rows):
     return out
 
 
+DW_LOOSE = ["dw-achilusassault", "dw-arkoflostsouls", "dw-emperorprotects", "dw-emperorschosen", "dw-fallingstar", "dw-finalsanction", "dw-firstfounding", "dw-jerichoreach", "dw-oblivionsedge", "dw-outerreach", "dw-risingtempest", "dw-ritesofbattle"]           # these print special rules without a dagger
+
+
+def dw_repairs(b, rows):
+    """Deathwatch supplements: text that the layout put in the wrong order."""
+    rows = list(rows)
+
+    def at(page, start):
+        return next(n for n, (p, x) in enumerate(rows) if p == page and x.startswith(start))
+    if b == "dw-emperorprotects":
+        for start in ("tosses him into", "who makes flesh contact"):           # the end of an encounter with a Toxic Dweller
+            del rows[at(117, start)]
+        i = at(134, "Weapon Training (Las, SP), Psy Rating (6)")
+        j = at(134, "Movement: 4/8/12/24")
+        rows[j] = (134, rows[j][1] + " " + rows[i][1])
+        del rows[i]
+        i = at(134, "#### MiSSion failed")
+        del rows[i:i + 2]
+        i, j = at(91, "Movement: 3/6/9/18"), at(92, "Weapons: Flayer Rifle")
+        cult = rows[j][1].removeprefix("Weapons: ").replace("(200m S", "(200m; S").replace("; † Clip", "; Clip").replace("(45m S", "(45m; S").replace("Recharge, †† Tearing", "Recharge, Tearing").replace("); ", "), or ")
+        cult = cult.replace("† In addition", "† Flayer Rifle: In addition").replace("†† Attacks", "† Wraithblade: Attacks")
+        k_ = next(n for n, (p, x) in enumerate(rows) if p == 135 and "Weapons: The Skitarii has a single" in x)      # a list to choose from
+        x = rows[k_][1]
+        a, z = x.index("Weapons: The Skitarii"), x.index("Gear: Skitarii flak")
+        w = x[a:z].replace("Weapons: The Skitarii has a single Basic or Heavy ranged weapon built into his arm or body. Choose: • ", "Weapons: One of ").replace(" • ", ", or ").replace("2Full", "2 Full").replace("3Full", "3 Full").replace("Unblanaced", "Unbalanced")
+        w = w.replace("Automatic Grenade Launcher (Heavy; 60m; S/2/–; Fires either Frag or Krak Grenades; 2d10 X; Pen 0; Blast (4) or 2d10+4 X; Pen 6; Clip 20 of each type; Rld 3 Full)", "Automatic Grenade Launcher with Frag Grenades (Heavy; 60m; S/2/–; 2d10 X; Pen 0; Clip 20; Rld 3 Full; Blast (4)) or with Krak Grenades (Heavy; 60m; S/2/–; 2d10+4 X; Pen 6; Clip 20; Rld 3 Full)")
+        w = w.replace(" In addition, the Skitarii each have a personal sidearm—either a ", ", and either Hellpistol".removesuffix("Hellpistol")).replace("or a Shotpistol (Pistol 10m", "or Shotpistol (Pistol; 10m").replace(", and one melee weapon. This is either a ", ", and either ").rstrip() + ". "
+        note = "† Built-in weapons: The Skitarii has a single Basic or Heavy ranged weapon built into his arm or body. In addition, the Skitarii each have a personal sidearm and one melee weapon. The Automatic Grenade Launcher fires either Frag or Krak Grenades and has a clip of 20 of each type."
+        rows[k_] = (135, x[:a] + w + x[z:].rstrip() + " " + note)
+        rows[i] = (91, rows[i][1].replace("S/3/10 1d10", "S/3/10; 1d10").replace("S/3/– 1d10", "S/3/–; 1d10").replace("). A select few cultists are gifted with the eldritch cult weapons listed below.", "), or ") + cult + " † Cult weapons: A select few cultists are gifted with the eldritch cult weapons (Flayer Rifle, Particle Emitter and Wraithblade).")
+        del rows[j]
+    elif b == "dw-outerreach":
+        i, j = at(124, "Table 3–1: Cryptek Disciplines"), at(124, "#### Harbinger of Destruction")
+        found = [x.split(": ", 1) for _, x in rows[i:j] if x.startswith("Harbinger")]
+        rolls = {"Despair": "01–15", "Destruction": "16–40", "Eternity": "41–55", "Storm": "56–80", "Transmogrification": "81–00"}      # read off the page
+        table = [["d100 roll", "Discipline"]] + [[rolls[n.split()[-1]], f"{n}: {v}"] for n, v in found]
+        rows[i:j] = [(124, "#### Cryptek Disciplines (Table 3–1)"), (124, TABLE + json.dumps(table, ensure_ascii=False) + ".")]
+        i = at(125, "Table 3–2: Cryptek Weapons")
+        del rows[i]
+        rows.insert(at(125, "| Name"), (125, "#### Cryptek Weapons (Table 3–2)"))
+        for start, end_ in (("## Dreams of the darkness", "more rekin dled"), ("## When the empty star", "## the edge of night")):       # a prophecy, set line by line
+            i, j = at(20, start), at(20, end_)
+            rows[i:j + 1] = [(20, "“" + " ".join(x.lstrip("# ") for _, x in rows[i:j + 1]).replace("rekin dled", "rekindled") + "”")]
+    return rows
+
+
 def ow_repairs(b, rows):
     """Only War supplements: headings, profiles and lines that the layout put in the wrong order."""
     rows = list(rows)
@@ -309,13 +355,19 @@ def link_powers(text, line):
 
 
 def power_block(name, text, line):
-    """A psychic power printed with a creature, laid out like the powers on their own pages."""
-    m = re.fullmatch(r"Action: (.*?) Focus Power: (.*?) Range: (.*?) Sustained: (.*?) Description: (.*)", text, re.S)
+    """A psychic power printed with a creature, laid out like the powers on their own pages. The fields differ between the game lines."""
+    m = re.fullmatch(r"Action: (?P<Action>.*?)(?: Focus Power: (?P<Focus>.*?))?(?: Opposed: (?P<Opposed>.*?))? Range: (?P<Range>.*?) Sustain(?:ed)?: (?P<Sustained>.*?) Description: (?P<body>.*)", text, re.S)
     if not m:
         return None
-    body = re.sub(r"\bPsychic (Bolt|Barrage|Blast|Storm)\b", lambda k: f"[{k[0]}](../psychic-rules/psychic-attacks.md#psychic-{k[1].lower()}-{line})", m[5], count=1)
+    cells = [("Focus Power" if k == "Focus" else k, v) for k, v in m.groupdict().items() if k != "body" and v]
+    body = m["body"]
+    if m["Focus"]:
+        body = re.sub(r"\bPsychic (Bolt|Barrage|Blast|Storm)\b", lambda k: f"[{k[0]}](../psychic-rules/psychic-attacks.md#psychic-{k[1].lower()}-{line})", body, count=1)
+    name = re.sub(r"(?i)^psychic power: ", "", name)
     to = POWERS.get(name.replace("'", "’").lower())
-    return [f"### {name}", "", "| Action | Focus Power | Range | Sustained |", "|---|---|---|---|", "| " + " | ".join(m.groups()[:4]) + " |", "", body, ""] + ([f"Power page: [{name}]({to})", ""] if to else [])
+    if to and "disciplines" not in to and line not in POWER_LINES[to]:
+        to = None                                            # that page has no rules for this game line
+    return [f"### {name}", "", "| " + " | ".join(k for k, _ in cells) + " |", "|" + "---|" * len(cells), "| " + " | ".join(v for _, v in cells) + " |", "", body, ""] + ([f"Power page: [{name}]({to})", ""] if to else [])
 
 
 def split_rules(text):
@@ -512,6 +564,8 @@ def main() -> int:
         rows = load(args.raw_dir, meta[b])
         if meta[b]["line"] in ("bc", "ow"):
             return bc_ow_rows(ow_repairs(b, rows))
+        if meta[b]["line"] == "dw":
+            return dw_repairs(b, rows)
         return dh1_core_rows(rows) if b == "dh1-core-rulebook" else rows
 
     notes = {(n["book"], n["page"]): n["text"] for n in raw_notes}
@@ -612,8 +666,9 @@ def main() -> int:
             if t.lower() not in have and t not in ("Reload", "Rld", "Clip", "Shots", "Damage", "Range") and not (t in ("Ranged", "and") and "(Ranged: " in f["Weapons"]) and not (t == "or" and " or Melee; " in f["Weapons"]):
                 raise SystemExit(f"{where}: lost from the weapons: {t!r}")
         out += w
-        sizes[e["name"]] = (f["Wounds"], f["Movement"])
-        e["row"] = cells + [f["Wounds"].rstrip("."), f["Movement"].rstrip("."), f.get("Armour", "—").rstrip(". ")]
+        f_ = {"Wounds": "—", "Movement": "—", **f}
+        sizes[e["name"]] = (f_["Wounds"], f_["Movement"])
+        e["row"] = cells + [f_["Wounds"].rstrip("."), f_["Movement"].rstrip("."), f.get("Armour", "—").rstrip(". ")]
         rules = [y for mark, n, v in own for y in [f"**{mark}{n}:** " + v.split(" • ")[0].split(" •")[0], ""] + ([*("- " + b for b in re.split(r" ?• ?", v)[1:]), ""] if "•" in v else [])]
         return out, rules
 
@@ -772,10 +827,10 @@ def main() -> int:
                     if not own_part:
                         text_rows.append(r)
                 continue
-            f, own, foot, pre = parse(t, loose=line in ("bc", "ow"))
+            f, own, foot, pre = parse(t, loose="dw" if b in DW_LOOSE else line in ("bc", "ow"))
             if "Wounds" not in f and "Magnitude" in f:        # a Horde: its Magnitude stands in the place of the Wounds
                 f = {("Wounds" if h == "Magnitude" else h): (f"Magnitude {v}" if h == "Magnitude" else v) for h, v in f.items()}
-            if pre or {"Movement", "Wounds", *([] if stage or e.get("no_skills") else ["Skills"])} - set(f):
+            if pre or {"Movement", "Wounds", *([] if stage or e.get("no_skills") else ["Skills"])} - set(f) - set(e.get("lacks", [])):
                 raise SystemExit(f"{where}: fields not read: {list(f)} {pre[:60]!r}")
             for h in ("Talents", "Traits"):                  # "(x2) Unnatural Toughness": the comma is missing in the book
                 if h in f:
@@ -913,8 +968,10 @@ def main() -> int:
             continue
         b, text = e["book"], []
         for h, ps in parts:
-            if h and len(ps) == 1 and (block := power_block(h, ps[0], meta[b]["line"])):
-                text += block
+            if h and ps and (block := power_block(h, ps[0], meta[b]["line"])):
+                more = [y for x in ps[1:] for y in (x, "")]       # the rest of the text, in front of the link to the power page
+                k = len(block) - (2 if block[-2].startswith("Power page: ") else 0)
+                text += block[:k] + more + block[k:]
                 continue
             if e.get("split") or re.search(r"(?i)adventure seeds?$", h or ""):                               # rules and fields run together in the description
                 ps = [y for x in ps for y in split_rules(x)]
@@ -922,6 +979,8 @@ def main() -> int:
         used = [p for p in range(e["page"], last + 1) if (b, p) in notes]
         for p in used:
             text += [f"### Note printed on p. {p}", ""] + [y for x in notes[b, p] for y in ("> " + x, ">")][:-1] + [""]
+        if b in DW_LOOSE:                                    # small capitals come out as mixed case: "WArsmith koros"
+            text = [f"### {nice(y[4:].rstrip(':').lstrip('+ ').upper())}".replace("Lxxxiii", "LXXXIII") if y.startswith("### ") and re.search(r"[a-z][A-Z]|^### [a-z+]|:$|Lxxxiii", y) else y for y in text]
         text = [z for y in text for z in (table_lines(y) if y.startswith(TABLE) else [y])]
         e.update(slug=slugify(e["title"]), first=e["page"], last=last, at=at, body_prof=prof, body_rules=rules, body_text=text)
         done.append(e)

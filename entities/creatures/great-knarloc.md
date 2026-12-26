@@ -9,6 +9,7 @@ tags: [creature, tau-empire, line-dw, line-ow]
 sources:
   - "dw/dw-markofthexenos p27"
   - "dw/dw-markofthexenos p28"
+  - "dw/dw-risingtempest p124"
   - "ow/ow-enemies-of-the-imperium p105"
   - "ow/ow-enemies-of-the-imperium p106"
 ---
@@ -21,12 +22,13 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW | 40 | — | 65 (18) | 50 (10) | 30 | 15 | 45 | 35 | — | 120 | 6/12/18/36 | — | Elite |
+| DW Mark of the Xenos | 40 | — | 65 (18) | 50 (10) | 30 | 15 | 45 | 35 | — | 120 | 6/12/18/36 | — | Elite |
+| DW Rising Tempest | 40 | — | 65 (18) | 60 (12) | 30 | 15 | 40 | 35 | 25 | 60 | 6/12/24/48 | None | — |
 | OW | 55 | — | 62 (10) | 50 (8) | 30 | 14 | 32 | 44 | 03 | 95 | 6/12/18/36 | Tough hide (6 All) | Minion |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
-## Deathwatch
+## Deathwatch – Mark of the Xenos
 
 ### Profile
 
@@ -75,6 +77,40 @@ Knarlocs and cause them to stampede. A handler equipped with a goad, who is ridi
 To Codicier Taelon, by the hand of Watch Captain Ǽthan, 406817.M41 It is both my sad duty and my great honour to report to you the death of our brother Tariaq, and to commit to the archive the manner in which he gave his life. Tariaq was serving under me on a mission to Veren, a reconnaissance intended to penetrate the furthest reaches of the coral tunnels that run northwards beneath the Umbra Sea. Remote prognost rituals had raised the possibility that the Tau were using previously unknown technology to move troops around the contested world, a disturbing possibility that had to be investigated as matter of urgency. Three days out of Cavern Sub–223, we picked up the auspex spoor of a large enemy force, and followed it for another two days before coming upon its source. The spoor was that of a Kroot supply column consisting of a dozen of the beasts known as “Great Knarlocs” and around a hundred Kroot. We observed the column entering a massive cavern three kilometres beneath the sea bed, and followed. What we saw within was astounding. The mighty, naturally formed cavern was aglow with bioluminescence cast from hundreds of rearing fungal forms growing from the cavern’s floor and walls. Furthermore, we soon saw that these flora were being used by the Kroot as the basis for a substantial settlement. Crude dwellings constructed of hide, wood and metal clung to the side of the huge fungi, connected by way of hundreds of precarious walkways. Seeing an opportunity to disrupt the enemy’s operations in this region of Veren, we set a series of demolition charges designed to bring down as much of the cavern as possible. The charges were set and Tariaq was the last of the team to return to our position, when our presence was betrayed. The Kroot exploded into action, unleashing the Greater Knarlocs and goading them towards us. Tariaq was cut off and faced with the charge of three of the beasts. To my utter amazement, he killed two of them and wounded the third before he was overrun, and in so doing afforded the remainder of the team the time we needed to withdraw and detonate the charges. The first beast he slew by hauling himself up onto its back, cleaving a deep wound in its side and planting a melta bomb within. The second he brought down by way of hamstringing its huge rear legs with his power sword, and beheading it once it was down. The third he blinded with pinpoint bolt pistol shots to its eyes, but not before it had him in its terrible grip. I did not see how Tariaq fared in the last seconds of his life, for I was forced to detonate the charges that brought a vast section of the cavern down upon him and the beast, and many more of our enemies. I commit his memory to the archives that he shall live on forever in the annals of glory.
 
 _Source: DW Mark of the Xenos, p. 27–28_
+
+## Deathwatch – Rising Tempest
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 40 | — | 65 (18) | 60 (12) | 30 | 15 | 40 | 35 | 25 |
+
+**Movement:** 6/12/24/48
+
+**Wounds:** 60
+
+**Armour:** None
+
+**Skills:** Awareness (Per)
+
+**Traits:** [Fieldcraft](../traits/fieldcraft-trait.md), Irascible, [Size](../traits/size.md) (Enormous), [Stampede](../traits/stampede.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Massive Kroot Beak | 1d10+18 R | 2). (Also see Handlers | below. |
+
+#### Special rules
+
+**Irascible:** Every time a Great Knarloc takes Damage it must take a Challenging (+0) Willpower Test as per the Stampede Trait rules. If the test is failed by one Degree of Failure or more it will charge the nearest target, friend or foe. Otherwise, a failed test results in the beast charging straight forward.
+
+_Source: DW Rising Tempest, p. 124_
+
+### Description
+
+This massive strain of Kroot is used as a living weapon. Its handlers prod the aggressive animals into trampling mansized foes and ramming vehicles.
+
+_Source: DW Rising Tempest, p. 124_
 
 ## Only War
 

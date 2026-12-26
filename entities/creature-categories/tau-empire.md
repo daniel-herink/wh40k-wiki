@@ -23,27 +23,41 @@ sources:
 ## Creatures
 
 - [Asphodel Kroot Warrior](../creatures/asphodel-kroot-warrior.md) (BC)
-- [Broadside Battlesuit](../creatures/broadside-battlesuit.md) (DW)
-- [Great Knarloc](../creatures/great-knarloc.md) (DW, OW)
+- [Broadside Battlesuit](../creatures/broadside-battlesuit.md) (DW, DW)
+- [Exploratory Drone](../creatures/exploratory-drone.md) (DW)
+- [Great Knarloc](../creatures/great-knarloc.md) (DW, DW, OW)
+- [Great Knarloc Handler](../creatures/great-knarloc-handler.md) (DW)
 - [Knarloc](../creatures/knarloc.md) (DW, OW)
-- [Kroot Carnivore](../creatures/kroot-carnivore.md) (DW)
-- [Kroot Hound](../creatures/kroot-hound.md) (DW, BC, OW)
+- [Kroot Carnivore](../creatures/kroot-carnivore.md) (DW, DW)
+- [Kroot Hound](../creatures/kroot-hound.md) (DW, DW, BC, OW)
 - [Kroot Mercenary](../creatures/kroot-mercenary.md) (RT, OW)
-- [Kroot Shaper](../creatures/kroot-shaper.md) (DW, BC, OW)
+- [Kroot Shaper](../creatures/kroot-shaper.md) (DW, DW, BC, OW)
+- [Kroot of the Syal Kindred](../creatures/kroot-of-the-syal-kindred.md) (DW)
 - [Krootor](../creatures/krootor.md) (BC)
 - [Krootox](../creatures/krootox.md) (DW, BC, OW)
+- [Tau Air Caste Pilot](../creatures/tau-air-caste-pilot.md) (DW)
 - [Tau Commander](../creatures/tau-commander.md) (DW)
 - [Tau Ethereal](../creatures/tau-ethereal.md) (DW)
 - [Tau Fire Warrior](../creatures/tau-fire-warrior.md) (DW)
 - [Tau Gun Drone](../creatures/tau-gun-drone.md) (DW)
+- [Tau Heavy Gun Drone](../creatures/tau-heavy-gun-drone.md) (DW)
+- [Tau Marker Drone](../creatures/tau-marker-drone.md) (DW)
 - [Tau Pathfinder](../creatures/tau-pathfinder.md) (DW)
-- [Tau Shield Drone](../creatures/tau-shield-drone.md) (DW)
+- [Tau Shield Drone](../creatures/tau-shield-drone.md) (DW, DW)
 - [Tau Stealth Suit](../creatures/tau-stealth-suit.md) (DW)
+- [Tau Water Caste Envoy](../creatures/tau-water-caste-envoy.md) (DW)
+- [Vanguard Battlesuit](../creatures/vanguard-battlesuit.md) (DW)
+- [Vanguard Commander](../creatures/vanguard-commander.md) (DW)
 - [Vespid Stingwing](../creatures/vespid-stingwing.md) (DW)
 
 ## Named characters
 
 - [Commander Flamewing](../npcs/commander-flamewing.md) (DW)
+- [Ghanathaar](../npcs/ghanathaar.md) (DW)
+- [Prey Stalker Khart](../npcs/prey-stalker-khart.md) (DW)
+- [Shas’O Vior’La Aisulu Mai](../npcs/shaso-viorla-aisulu-mai.md) (DW)
+- [Shas’Vre Tsu’Malor Ren’A](../npcs/shasvre-tsumalor-rena.md) (DW)
+- [Shas’Vre Vior’la Ahu Maau](../npcs/shasvre-viorla-ahu-maau.md) (DW)
 
 ## Deathwatch
 

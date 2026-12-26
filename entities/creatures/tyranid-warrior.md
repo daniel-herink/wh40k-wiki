@@ -9,6 +9,8 @@ tags: [creature, tyranids, line-dw, line-bc, line-ow]
 sources:
   - "dw/dw-corerulebook p371"
   - "dw/dw-corerulebook p372"
+  - "dw/dw-oblivionsedge p6"
+  - "dw/dw-oblivionsedge p7"
   - "bc/bc-binding-contacts p18"
   - "bc/bc-binding-contacts p19"
   - "ow/ow-salvaging-solace p17"
@@ -22,13 +24,14 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW | 55 | 30 | 60 (12) | 50 (10) | 44 | 20 | 35 | 50 | — | 48 | 6/12/18/36 | Reinforced Chitin (All 8) | Elite |
+| DW Core Rulebook | 55 | 30 | 60 (12) | 50 (10) | 44 | 20 | 35 | 50 | — | 48 | 6/12/18/36 | Reinforced Chitin (All 8) | Elite |
+| DW Oblivion's Edge | 55 | 30 | 60 (12) | 50 (10) | 44 | 20 | 35 | 50 | — | 38 | 6/12/18/36 | Reinforced Chitin (All 8) | — |
 | BC | 55 | 30 | 60 (11) | 50 | 44 | 20 | 35 | 50 | 01 | 48 | 6/12/18/36 | Chitin (All 8) | Elite |
 | OW | 55 | 30 | 60 (11) | 50 (10) | 44 | 20 | 35 | 50 | — | 48 | 6/12/18/36 | Reinforced Chitin (All 8) | Master |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
-## Deathwatch
+## Deathwatch – Core Rulebook
 
 ### Profile
 
@@ -82,6 +85,46 @@ The Tyranid Warrior is death incarnate; a biological engine designed for murder,
 Shrikes are a common variation of the Tyranid Warrior genus—winged predators that often precede the main force of a Tyranid swarm scouting out points of resistance and concentrations of prey, often attacking the vulnerable and exposed, shredding and devouring, ever restless, ever hungry. Shrikes use the Tyranid Warrior profile as found on page 371, but in addition have the Flyer (10) trait. They are somewhat clumsy when forced onto the ground, and so halve their ground movement speeds.
 
 _Source: DW Core Rulebook, p. 371–372_
+
+## Deathwatch – Oblivion's Edge
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 55 | 30 | 60 (12) | 50 (10) | 44 | 20 | 35 | 50 | — |
+
+**Movement:** 6/12/18/36
+
+**Wounds:** 38
+
+**Skills:** Awareness (Per), Dodge (Ag)
+
+**Traits:** [Unnatural Strength](../traits/unnatural-characteristic.md) (×2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (×2)
+
+**Armour:** Reinforced Chitin (All 8)
+
+**Weapons:** Scything talons, or rending claws, Deathspitter
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Scything talons](../weapons/scything-talons.md) | — | — | 1d10+14 R | 3 | — | — | — |
+| [rending claws](../weapons/rending-claws.md) | — | — | 1d10+12 | 5 | — | — | — |
+| [Deathspitter](../weapons/deathspitter.md) | 40m | S/3/– | 1d10+6 E | 4 | na | na | Living Ammunition, Tearing |
+
+#### Special rules
+
+**Living Ammunition:** The ranged weapons of the Tyranids use ammunition that is grown, gestated or excreted by the creature or weapon. As such, ranged Tyranid weapons do not have a Clip value (they are considered to have infinite ammunition), and do not need to be reloaded. Such weapons also never Jam nor do they ever suffer a Misfire.
+
+**Xenos Horror:** Tyranid Warriors are towering monsters with multiple limbs and blinding speed in combat. To reflect these bio-engineered advantages, a Tyranid Warrior may attack three times in a single round with a Full Action. These attacks may be made against separate targets.
+
+_Source: DW Oblivion's Edge, p. 7_
+
+### Description
+
+Standing almost three metres tall, the Tyranid Warrior is among the most fearsome of the hive fleet’s foot soldiers. Covered in diamond-hard chitin, with multiple arms (each ending in a fearsome living weapon or curving talon) and a maw filled with razor sharp teeth, it is a perfect killing machine. In addition to its range of deadly bio-weapons, the Tyranid Warrior is also a focal point for the hive mind, and its presence on the battlefield ensures that the lesser Tyranid creatures attack relentlessly, without mercy and without regard for their own lives.
+
+_Source: DW Oblivion's Edge, p. 6–7_
 
 ## Black Crusade
 

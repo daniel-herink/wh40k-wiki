@@ -4,11 +4,13 @@ slug: flamer-of-tzeentch
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, bc]
-tags: [creature, daemons-of-tzeentch, line-dh1, line-bc]
+lines: [dh1, dw, bc]
+tags: [creature, daemons-of-tzeentch, line-dh1, line-dw, line-bc]
 sources:
   - "dh1/dh1-creatures-anathema p118"
   - "dh1/dh1-creatures-anathema p119"
+  - "dw/dw-risingtempest p138"
+  - "dw/dw-emperorschosen p141"
   - "bc/bc-tome-of-fate p105"
 ---
 
@@ -21,6 +23,8 @@ sources:
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 31 | 45 | 41 | 46 (8) | 44 | 20 | 20 | 40 | 10 | 11 | 8/16/24/48 | None | Malleus Minoris |
+| DW Rising Tempest | 31 | 45 | 41 | 46 (8) | 44 | 20 | 20 | 40 | 10 | 20 | 8/16/32/64 | None | — |
+| DW The Emperor's Chosen | 22 | 38 | 34 | 35 (9) | 34 | 32 | 30 | 34 | 15 | 20 | 4/8/12/24 | None | Elite |
 | BC | 22 | 38 | 34 | 35 (9) | 34 | 32 | 30 | 34 | 15 | 20 | 4/8/12/24 | None | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
@@ -80,6 +84,91 @@ The Ecclesiarchy has called in some favors with the Inquisition. It seems there�
 > The bitumen continued to burn and so did the creature, but as the pitch began to be consumed, the creature became more and more insubstantial with the loss of the physical fuel for its manifestation. I began to search around for more combustible material when suddenly, contrary to Hurian’s words, the creature slipped the confines of its binding entirely, leaping from the waning fire to nearby papers, setting the room ablaze! It was all I could do to incant the Rite of Banishment before the whole place went up, and then the room was still, if smouldering, a moment later. Next time, I shall redouble the bindings.
 
 _Source: DH1 Creatures Anathema, p. 118–119_
+
+## Deathwatch – Rising Tempest
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 31 | 45 | 41 | 46 (8) | 44 | 20 | 20 | 40 | 10 |
+
+**Movement:** 8/16/32/64
+
+**Wounds:** 20
+
+**Armour:** None
+
+**Skills:** Awareness (Per), Psyniscience (Per)
+
+**Talents:** [Psy Rating](../talents/psy-rating.md) (3)
+
+**Traits:** Creature of the Warp, [Daemonic](../traits/daemonic.md), Daemonic Presence, [Dark Sight](../traits/dark-sight.md), Flames of Change, [Fear](../traits/fear.md) (3), [From Beyond](../traits/from-beyond.md), [Hoverer](../traits/hoverer.md) (5), [Natural Weapons](../traits/natural-weapons.md) (Teeth), [Strange Physiology](../traits/strange-physiology.md), [Unnatural Speed](../traits/unnatural-speed.md), [Warp Instability](../traits/warp-instability.md)
+
+**Psychic Powers:** [Hellfire](../psychic-powers/hellfire.md).
+
+| Weapon | Damage | Pen |
+|---|---|---|
+| Teeth | 1d10+4 R | — |
+
+#### Special rules
+
+**Creature of the Warp:** Flamers of Tzeentch never invoke psychic phenomena.
+
+**Daemonic Presence:** All creatures within 20 metres of the Horror suffer –10 to all Willpower Tests.
+
+**Flames of Change:** Any creature wounded by a Flamer’s psychic attacks must make an Ordinary (+0) Willpower Test or gain 1d10 Corruption Points.
+
+_Source: DW Rising Tempest, p. 138_
+
+### Description
+
+Flamers, dangerous daemons of Tzeentch, are incredibly dim–witted monsters that spit warpflame and noxious gasses. Moving about by floating in the air, their multi-hued flames twist and change all they touch.
+
+_Source: DW Rising Tempest, p. 138_
+
+## Deathwatch – The Emperor's Chosen
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 22 | 38 | 34 | 35 (9) | 34 | 32 | 30 | 34 | 15 |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 20
+
+**Armour:** None
+
+**Skills:** Awareness (Per), Dodge (Ag), Psyniscience (Per), Speak Language (High Gothic, Unholy Tongue) (Int)
+
+**Talents:** [Strong Minded](../talents/strong-minded.md), [Warp Sense](../talents/warp-sense.md)
+
+**Traits:** [Daemonic](../traits/daemonic.md) (TB 9), [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md), [Hoverer](../traits/hoverer.md) (4), [Strange Physiology](../traits/strange-physiology.md), [Warp Instability](../traits/warp-instability.md)
+
+**Gear:** None
+
+**Threat Rating:** Elite
+
+| Weapon | Class | Range | RoF | Damage | Pen | Special |
+|---|---|---|---|---|---|---|
+| Bolts of Tzeentch | Basic | 100m | –/–/6 | 1d10+6 E | 6 | Flaming |
+| Grasping Claws | Melee | — | — | 1d10+6 E | 6 | Flaming |
+
+#### Special rules
+
+**Daemonic Presence:** All enemies within 10 metres of a Flamer of Tzeentch suffer a –10 penalty to Willpower Tests.
+
+**Blessing of Tzeentch:** Flamers of Tzeentch are blessed by their patron. This has the same effect as a Force Field with a Strength of 20 that does not overload.
+
+_Source: DW The Emperor's Chosen, p. 141_
+
+### Description
+
+Bounding and bumping across the battlefield, these Daemonic manifestations of Empyrean flame appear almost comical save for the impossibly horrific changes their fires cause in anything they touch. Believed to hold countless secrets from mortals, some suggest that the flames they radiate may contain visions of these hidden truths. Though their true purpose is beyond understanding, it is clear that they are drawn to interact with humanity at some level—particularly with those individuals who seek to plumb the ultimate secrets contained within the Warp. The favoured weapons of the Flamers of Tzeentch are bolts of polychromatic aether, pouring from the gaping, gibbering mouths that form at the end of the Daemons’ sinuous, multifarious arms. This eldritch flame coalesces into coherent balls of Warp energy. Their countless maws may spew this assault one moment, and then attempt to devour their freshly burned prey in the next instant.
+
+_Source: DW The Emperor's Chosen, p. 141_
 
 ## Black Crusade
 

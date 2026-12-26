@@ -9,6 +9,7 @@ tags: [creature, daemons-of-nurgle, line-dh1, line-dw, line-bc]
 sources:
   - "dh1/dh1-core-rulebook p355"
   - "dw/dw-markofthexenos p113"
+  - "dw/dw-risingtempest p135"
   - "bc/bc-core-rulebook p356"
   - "bc/bc-core-rulebook p357"
 ---
@@ -22,7 +23,8 @@ sources:
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 35 | 25 | 35 | 50 | 30 | 30 | 45 | 40 | 10 | 20 | 3/6/9/18 | — | Malleus Minoris |
-| DW | 45 | 30 | 43 (8) | 55 (15) | 30 | 30 | 30 | 30 | 10 | 30 | 3/6/9/18 | — | Elite |
+| DW Mark of the Xenos | 45 | 30 | 43 (8) | 55 (15) | 30 | 30 | 30 | 30 | 10 | 30 | 3/6/9/18 | — | Elite |
+| DW Rising Tempest | 45 | 40 | 40 (8) | 50 | 40 | 30 | 45 | 40 | 10 | 30 | 4/8/12/24 | Plated Hide Butcher’s Apron (4 Body, 4 Legs) | — |
 | BC | 35 | 21 | 43 (5) | 56 (10) | 30 | 28 | 31 | 35 | 11 | 20 | 3/6/9/18 | None | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
@@ -70,7 +72,7 @@ Bloated and malformed, clutching rusted butcher blades and glaring out with a si
 
 _Source: DH1 Core Rulebook, p. 355_
 
-## Deathwatch
+## Deathwatch – Mark of the Xenos
 
 ### Profile
 
@@ -112,6 +114,45 @@ The Lesser Daemons of Nurgle are shambling, pustulent creatures known as Plagueb
 Brother Librarian, When you asked me to share anything I knew about the enemies we regularly confront in the Reach, one incident in particular came to mind. I led a Kill-team on a mission for Inquisitor Quist, the details of which I am not at liberty to discuss. The course of our mission took us to an orbital station above a world in the Acheros Salient—we found the station to be dead in space, with only silence answering our vox-hails. My Battle-Brothers and I scoured the station starting from the uppermost decks, but we found nothing... only empty cells and eerily quiet corridors. In the lower decks our auto-senses registered movement, and my Kill-team’s Apothecary warned us of rapidly increasing toxin levels. We discovered the crew of the station jammed into a relatively small chamber, their bodies bloated with pestilence, all having been slain by a particularly virulent virus. Not long after this discovery, we faced a group of daemons, each with a single rheumy eye and a black, twisted horn. These daemons were extremely difficult to destroy, and massed bolter fire was needed to take them down one by one, with the last falling to a blow from my powerfist... although it nearly seemed as if more than one swing would be necessary, for these daemons are seemingly immune to any pain or discomfort, even from missing limbs or wounds that would otherwise despatch an enemy. Eventually, we purged the station by opening that chamber to vacuum, then re-sealing it and cleansing each room with flamers.
 
 _Source: DW Mark of the Xenos, p. 113_
+
+## Deathwatch – Rising Tempest
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 45 | 40 | 40 (8) | 50 | 40 | 30 | 45 | 40 | 10 |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 30
+
+**Armour:** Plated Hide Butcher’s Apron (4 Body, 4 Legs)
+
+**Skills:** Awareness (Per), Psyniscience (Per)
+
+**Talents:** [Blademaster](../talents/blademaster.md), [Counter Attack](../talents/counter-attack.md), [Crushing Blow](../talents/crushing-blow.md), [Precise Blow](../talents/precise-blow.md), [Sure Strike](../talents/sure-strike.md), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Daemonic](../traits/daemonic.md) (2), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (3), [From Beyond](../traits/from-beyond.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Teeth), Infected Wounds, Vomit, [Toxic](../traits/toxic.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Warp Instability](../traits/warp-instability.md)
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Teeth | 1d10+10 R | — | Tearing, Toxic |
+| [Plague Sword](../weapons/plague-sword.md) | 1d10+12 R | — | Balanced, Tearing, Toxic |
+
+#### Special rules
+
+**Infected Wounds:** Any injuries inflicted by a Plaguebearer, whether by blade or teeth, become immediately infected. These wounds take twice as long as normal to heal naturally, and a Battle-Brother with an infected wound suffers 1d5 Toughness Damage per day until the wounds are healed. Healing Plaguebearer infected wounds requires a Very Hard (–30) Medicae Test and access to a well-stocked medicae facility.
+
+**Vomit:** As a Half Action, a Plaguebearer can vomit a thick, stinking, caustic ichor on any adjacent target with a successful Ballistic Skill Test. The vomit deals 1d10+10 points of Energy Damage.
+
+_Source: DW Rising Tempest, p. 135_
+
+### Description
+
+These vile daemons of Nurgle cleave through enemies with their rusted blades, leaving plague and death in their wake.
+
+_Source: DW Rising Tempest, p. 135_
 
 ## Black Crusade
 

@@ -9,6 +9,7 @@ tags: [creature, tyranids, line-dw, line-bc, line-ow]
 sources:
   - "dw/dw-corerulebook p372"
   - "dw/dw-corerulebook p373"
+  - "dw/dw-oblivionsedge p7"
   - "bc/bc-binding-contacts p17"
   - "ow/ow-salvaging-solace p16"
 ---
@@ -21,13 +22,14 @@ sources:
 
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW | 30 | 33 | 32 | 30 | 40 | 10 | 40 | 30 | — | 9 | 4/8/12/24 | Chitinous Carapace (Arms 3, Head 3, Body 3, Legs 3, Horde 3) | Troop |
+| DW Core Rulebook | 30 | 33 | 32 | 30 | 40 | 10 | 40 | 30 | — | 9 | 4/8/12/24 | Chitinous Carapace (Arms 3, Head 3, Body 3, Legs 3, Horde 3) | Troop |
+| DW Oblivion's Edge | 30 | 33 | 32 | 30 | 40 | 10 | 40 | 30 | — | Magnitude 30 | 4/8/12/24 | Chitinous carapace (All 3) | — |
 | BC | 30 | 33 | 32 | 30 | 40 | 10 | 40 | 30 | 01 | 9 | 4/8/12/16 | Chitinous Carapace (All 3) | Troop |
 | OW | 30 | 33 | 32 | 30 | 40 | 10 | 40 | 30 | — | 9 | 4/8/12/16 | Chitinous Carapace (All 3) | Troop |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
-## Deathwatch
+## Deathwatch – Core Rulebook
 
 ### Profile
 
@@ -73,6 +75,39 @@ _Source: DW Core Rulebook, p. 373_
 The Termagant is one of the basic warrior units of the Tyranid Swarm, and one of the most commonly encountered creatures on the battlefield. They are bred and unleashed in their thousands by the hive fleets in great waves to blunt the fire of their enemies and overwhelm them in an unstoppable tide of flesh and fang. Man-sized, but low and hunched in appearance, they are agile, fast, and extremely deadly. Termagants are usually armed with a variety of symbiotic weapon-creatures of various forms, as well as needle-teeth and ripping claws with which to rend and devour their prey.
 
 _Source: DW Core Rulebook, p. 372–373_
+
+## Deathwatch – Oblivion's Edge
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 30 | 33 | 32 | 30 | 40 | 10 | 40 | 30 | — |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** Magnitude 30
+
+**Skills:** Awareness (Per)
+
+**Armour:** Chitinous carapace (All 3)
+
+| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|
+| [Fleshborer](../weapons/fleshborer.md) | 20m | S/–/– | 1d10+5 R | 3 | na | na | Living Ammunition, Tearing |
+| teeth and claws | — | — | 1d10+3 R | 3 | — | — | Primitive |
+
+#### Special rules
+
+**Living Ammunition:** The ranged weapons of the Tyranids use ammunition that is grown, gestated or excreted by the creature or weapon. As such, ranged Tyranid weapons do not have a Clip value (they are considered to have infinite ammunition), and do not need to be reloaded. Such weapons also never Jam nor do they ever suffer a Misfire.
+
+_Source: DW Oblivion's Edge, p. 7_
+
+### Description
+
+One of the most common of the Tyranid foot soldiers, the Termagant, like the Hormagaunt, is always encountered in vast hordes. Running on four legs, it carries a bio-weapon in its fore limbs. Unlike the Hormagaunt, the Termagant will often close to weapon range and rain down fire upon its foes, retreating out of range if pursued, only to return again harassing and peppering its targets with living ammunition.
+
+_Source: DW Oblivion's Edge, p. 7_
 
 ## Black Crusade
 

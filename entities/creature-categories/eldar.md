@@ -4,8 +4,8 @@ slug: eldar
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, rt, bc]
-tags: [creature-category, line-dh1, line-rt, line-bc]
+lines: [dh1, rt, dw, bc]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc]
 sources:
   - "dh1/dh1-creatures-anathema p78"
   - "rt/rt-thekoronusbestiary p44"
@@ -30,9 +30,10 @@ sources:
 - [Death Jester](../creatures/death-jester.md) (BC)
 - [Death-Masque](../creatures/death-masque.md) (BC)
 - [Dire Avenger](../creatures/dire-avenger.md) (DH1)
-- [Eldar Corsair](../creatures/eldar-corsair.md) (RT)
+- [Eldar Corsair](../creatures/eldar-corsair.md) (RT, DW)
 - [Eldar Guardian/Corsair](../creatures/eldar-guardian-corsair.md) (RT)
 - [Eldar Ranger](../creatures/eldar-ranger.md) (DH1)
+- [Farseer](../creatures/farseer.md) (DW)
 - [Fire Dragon](../creatures/fire-dragon.md) (RT)
 - [Harlequin](../creatures/harlequin.md) (BC)
 - [Howling Banshee](../creatures/howling-banshee.md) (RT)
@@ -41,12 +42,16 @@ sources:
 - [Striking Scorpion](../creatures/striking-scorpion.md) (RT)
 - [Swooping Hawk](../creatures/swooping-hawk.md) (RT)
 - [Troupe Master](../creatures/troupe-master.md) (BC)
-- [Warp Spider](../creatures/warp-spider.md) (RT)
+- [Void Dreamer](../creatures/void-dreamer.md) (DW)
+- [Warp Spider](../creatures/warp-spider.md) (RT, DW, DW)
+- [Warp Spider Exarch](../creatures/warp-spider-exarch.md) (DW, DW)
 - [Wraithguard](../creatures/wraithguard.md) (RT)
 - [Wraithlord](../creatures/wraithlord.md) (RT)
 
 ## Named characters
 
+- [Ailill Nuada](../npcs/ailill-nuada.md) (DW)
+- [Erandel Voidsinger](../npcs/erandel-voidsinger.md) (DW)
 - [Ulthyr Ellarion](../npcs/ulthyr-ellarion.md) (DH1)
 
 ## Dark Heresy (1st ed.)

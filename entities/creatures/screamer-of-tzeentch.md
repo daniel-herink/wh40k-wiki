@@ -4,10 +4,11 @@ slug: screamer-of-tzeentch
 type: creature
 created: 2026-12-24
 updated: 2026-12-25
-lines: [rt, bc]
-tags: [creature, daemons-of-tzeentch, line-rt, line-bc]
+lines: [rt, dw, bc]
+tags: [creature, daemons-of-tzeentch, line-rt, line-dw, line-bc]
 sources:
   - "rt/rt-thekoronusbestiary p122"
+  - "dw/dw-arkoflostsouls p134"
   - "bc/bc-core-rulebook p357"
 ---
 
@@ -20,6 +21,7 @@ sources:
 | Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT | 35 | 35 | 40 | 40 (8) | 50 (10) | 15 | 35 | 40 | 10 | 15 | 8/16/24/48 | None | — |
+| DW | 40 | 02 | 45 | 45 (8) | 50 | 15 | 43 | 40 | 03 | 18 | – (Flying 12) | None | Elite |
 | BC | 30 | 02 | 45 | 45 (8) | 50 | 15 | 43 | 40 | 03 | 15 | 8/16/24/48 | None | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
@@ -65,6 +67,44 @@ _Source: RT The Koronus Bestiary, p. 122_
 Also known as sky sharks, Screamers normally dwell in the Immaterium, where they seek the souls of those foolish enough to enter the warp unprotected. They also gather in immense flocks wherever the walls between real space and the warp have grown thin, such as amid the warp storms that bracket the Maw. Void ships traversing such sections of space are often shadowed by vast numbers of Screamers, as the daemons probe for weak spots in the Gellar Fields. If a gap is found, the always-ravenous sky sharks swarm through, ripping apart the ship’s outer hull with their powerful jaws. Once inside, the Screamers race from deck to deck, slaughtering all they encounter as an offering to the Great Schemer. Attacks such as this are thought to be but one explanation for the occasional appearance of empty ghost ships within the Expanse. Screamers are strangely shaped creatures, appearing more akin to ocean life than any other mortal being. They swim through the air on broad, fleshy wings and flattened bodies, and their long tails end in clusters of thick blades. Huge tusks bracket the mouth, while short spikes run along the spine. As creatures of Tzeentch, though, no two are ever alike, and many even change shape multiple times whilst manifested. Lacking limbs, Screamers arc though the sky with unnatural speed. They emit constant series of piercing, shrieking cries, thus giving them their name. Often the daemons are heard long before they appear. When manifesting in the Materium, Screamers hunt with a cunning that belies their rather base intellect. Streaking across the sky, leaving sparkling multi-coloured trails behind them, Screamers generally keep to a lofty altitude. From this vantage point they search the ground below for worthy sacrifices to their master. Once they have located suitable prey, the Screamers dive down from on high, emitting unnatural arcs of warp lightning. Anything left standing after their initial slashing attack is snatched up in the Screamer’s jaws, to be either devoured on the wing or dropped from great heights to smash into the ground far below. As they possess only a modicum of intelligence, Screamers are often used as scouts and skirmishers by other, more powerful daemons or ambitious sorcerers. However, if control ever lapses, the Screamers return to their more instinctive behaviour and are likely to turn on their former master. At times, the Lord of Change sees fit to grant one of his favoured daemonic heralds—or a mortal champion—the use of a Screamer as a steed. Binding the Screamer with bands of metal and blades of gold and silver, the Screamer is transformed into a Disk of Tzeentch. In even rarer instances, a herald or champion is given a flying chariot pulled by two Screamers. In either case, the steed is capable of carrying its rider not only across real space, but into the warp as well. Such creations are usually seen at the head of vast hosts of daemons and have announced the doom of several planets in the Expanse.
 
 _Source: RT The Koronus Bestiary, p. 122_
+
+## Deathwatch
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 40 | 02 | 45 | 45 (8) | 50 | 15 | 43 | 40 | 03 |
+
+**Movement:** – (Flying 12)
+
+**Wounds:** 18
+
+**Armour:** None
+
+**Skills:** Awareness (Per) +20
+
+**Talents:** None
+
+**Traits:** [Daemonic](../traits/daemonic.md) (TB 8), [Fear](../traits/fear.md) (2), [Flyer](../traits/flyer.md) (12), [From Beyond](../traits/from-beyond.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Warp Maw), [Warp Instability](../traits/warp-instability.md)
+
+**Threat Rating:** Elite
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Warp maw | Melee | 1d10+5 E | 12 | Felling [3], Razor Sharp, Tearing |
+
+#### Special rules
+
+**Daemonic Presence:** All creatures within 20 metres take a –10 penalty to Willpower Tests.
+
+_Source: DW Ark of Lost Souls, p. 134_
+
+### Description
+
+These graceful monstrosities sail through the sholes of the Empyrean and are drawn to the incandescent souls of those traversing the Warp. Their super-natural Warp maw is capable of rending the hull of a voidship into useless scrap as they tear their way into the heart of a ship in search for prey.
+
+_Source: DW Ark of Lost Souls, p. 134_
 
 ## Black Crusade
 

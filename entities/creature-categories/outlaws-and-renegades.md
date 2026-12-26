@@ -4,8 +4,8 @@ slug: outlaws-and-renegades
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, rt, bc, ow]
-tags: [creature-category, line-dh1, line-rt, line-bc, line-ow]
+lines: [dh1, rt, dw, bc, ow]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "ow/ow-final-testament p125"
 ---
@@ -16,11 +16,16 @@ sources:
 
 - [Ashleen Rider](../creatures/ashleen-rider.md) (DH1)
 - [Ashleen Thug](../creatures/ashleen-thug.md) (DH1)
+- [Crazed Mob](../creatures/crazed-mob.md) (DW)
+- [Drahj’s Thug](../creatures/drahjs-thug.md) (DW)
 - [Dreg](../creatures/dreg.md) (DH1)
 - [Ducal Legate](../creatures/ducal-legate.md) (OW, OW)
 - [Flesh Broker](../creatures/flesh-broker.md) (BC)
+- [Four Pillars Deserter](../creatures/four-pillars-deserter.md) (DW)
+- [Grave Robber](../creatures/grave-robber.md) (DW)
 - [Heavy](../creatures/heavy.md) (DH1)
 - [Liberated Pirate Scum](../creatures/liberated-pirate-scum.md) (BC)
+- [Maccabian Deserter](../creatures/maccabian-deserter.md) (DW)
 - [Pirate Prince Seneschal](../creatures/pirate-prince-seneschal.md) (BC)
 - [Prisoner](../creatures/prisoner.md) (BC)
 - [Recidivist](../creatures/recidivist.md) (DH1)
@@ -37,13 +42,17 @@ sources:
 
 ## Named characters
 
+- [Alexei Drahj](../npcs/alexei-drahj.md) (DW)
 - [Dannard Klee](../npcs/dannard-klee.md) (BC)
+- [Drem](../npcs/drem.md) (DW)
 - [General Frederique Constantine](../npcs/general-frederique-constantine.md) (OW)
 - [General Harvax Scarus](../npcs/general-harvax-scarus.md) (OW)
 - [Hadarak Fel](../npcs/hadarak-fel.md) (RT)
 - [Lady Ash](../npcs/lady-ash.md) (RT)
+- [Lamdus Rize](../npcs/lamdus-rize.md) (DW)
 - [Lieutenant Roderick Kraig](../npcs/lieutenant-roderick-kraig.md) (OW)
 - [Lord Balthazar Oglanov](../npcs/lord-balthazar-oglanov.md) (BC)
+- [Martch Wirth](../npcs/martch-wirth.md) (DW)
 - [Pyrexia](../npcs/pyrexia.md) (RT)
 - [Ramla Yang](../npcs/ramla-yang.md) (BC)
 - [Warchief Kos’ke](../npcs/warchief-koske.md) (DH1)
