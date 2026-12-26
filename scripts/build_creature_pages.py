@@ -125,6 +125,77 @@ def dh1_core_rows(rows):
     return out
 
 
+def ow_repairs(b, rows):
+    """Only War supplements: headings, profiles and lines that the layout put in the wrong order."""
+    rows = list(rows)
+
+    def at(page, start, nth=0):
+        return [n for n, (p, x) in enumerate(rows) if p == page and x.startswith(start)][nth]
+
+    def move(page, start, before, count=1, nth=0):
+        i = at(page, start)
+        block = rows[i:i + count]
+        del rows[i:i + count]
+        j = at(page, before, nth)
+        rows[j:j] = block
+    if b == "ow-eleventh-hour":
+        move(30, "Weapons: Slugga (Pistol; 20m; S/3/-; 1d10+4; Clip 18; Reload Full) and Big", "#### Bonespite Ork Boy", nth=1)
+        i = at(30, "The core of the Ork")
+        intro = rows.pop(i)
+        rows.insert(at(30, "#### Bonespite Ork Boy", 1), (30, "#### Bonespite Ork Boyz (introduction)"))
+        rows.insert(at(30, "#### Bonespite Ork Boyz (introduction)") + 1, intro)
+    elif b == "ow-game-master-s-kit":
+        i, j = at(25, "9 50 50"), at(25, "Move: 9/18")
+        veth = [(25, "WS BS S T Ag Int Per WP Fel"), rows[i], rows[j]]
+        del rows[j], rows[i]
+        k = at(25, "#### Lord Kalkus Veth")
+        rows[k + 1:k + 1] = veth
+        i = at(25, "#### General Harvax")
+        scarus = [(25, "#### General Harvax Scarus (Master)")] + rows[i + 1:i + 4]
+        del rows[i:i + 4]
+        k = at(25, "## Lord Kalkus Veth")
+        rows[k:k] = scarus                                   # behind the text about him
+    elif b == "ow-salvaging-solace":
+        move(17, "#### Using Tyranid", "Tyranid Warriors are not", 2)
+        i = at(17, "#### WS BS")
+        rows[i] = (17, "WS BS S T Ag Int Per WP Fel")
+        rows.insert(at(17, "WS BS", 1), (17, "#### Tyranid Warrior (Master)"))
+        i = at(17, "#### Using Tyranid")                      # behind the introduction of the Tyranid Warrior
+        box = rows[i:i + 2]
+        del rows[i:i + 2]
+        k = at(17, "—; Living Ammunition") + 1
+        rows[k:k] = box
+    elif b == "ow-no-surrender":
+        i = at(123, "Severan Dominate Shock Trooper (Troop)")
+        rows[i] = (123, "#### Severan Dominate Shock Trooper (Troop)")
+        rows[i + 1] = (123, "WS BS S T Ag Int Per WP Fel")
+    elif b == "ow-enemies-of-the-imperium":
+        move(79, "†Ghostplate Armour", "#### GM Advice: Using an Archon")
+        move(79, "Thanks to years", "## KABALITE TRUEBORN", 4)     # the Archon's tactics stand behind the next heading
+        for page, start in ((80, "• Good Craftsmanship splinter pistol"), (89, "• Shredder"), (90, "• Shredder")):      # the weapons to choose from
+            hit = [n for n, (p, x) in enumerate(rows) if p == page and x.startswith(start)]
+            if hit:
+                i = hit[0]
+                options = re.sub(r"\) (?=Gear: )", "). ", re.sub(r",? ?• ", ", or ", rows[i][1].removeprefix("• ")))
+                rows[i - 1] = (rows[i - 1][0], rows[i - 1][1] + " " + options)
+                del rows[i]
+        move(50, "Bosses are judged", "#### GM Advice: Using a Warboss", 3)
+        move(54, "#### GM Advice: Using Nobz", "Nobz are able to rule")
+    out = []
+    for p, x in rows:
+        tail = re.search(r"(?<=[.!?”)]) (Engagement|Combat Tactics|Tactics|Strategy|Strategies|Nightmarish Power|Swifter than Thought|Slaughterer’s Contempt|Unnatur\w+ [A-Z]\w+)$", x) if b == "ow-enemies-of-the-imperium" else None
+        if b == "ow-enemies-of-the-imperium" and x in ("Engagement", "Combat Tactics", "Tactics", "Strategy", "Strategies"):
+            x = "#### " + x
+        if tail:
+            x = x[:tail.start()]
+        # "Armour: Mega-armour Total TB: 9 (Body 14, ...)": the second line of the armour stands behind the next field
+        x = re.sub(r"Armour: ([^:]*?),? Total TB: (\d+) (\([A-Z][^)]*\d\)|(?:chest plate|and Flak Kilt) \([^)]*\))\.?", lambda m: f"Armour: {m[1]}{', ' if m[3].startswith('and ') else ' '}{m[3]}. Total TB: {m[2]}.", x)
+        out.append((p, x))
+        if tail:
+            out.append((p, "#### " + tail[1]))
+    return out
+
+
 def bc_ow_rows(rows):
     """Black Crusade and Only War core rulebooks: the row of characteristics is no heading, and may carry the name of the next creature."""
     out, waiting = [], None
@@ -343,6 +414,9 @@ LEAD = re.compile(r"^(?:(?:and|or|plus|either|an?|a pair of|pair of|one|two|\d+|
 def weapon_choice(text, link):
     """Where the book lets one choose: its own list first, without the numbers, then the numbers of every weapon by name."""
     plain = re.sub(r"\s+([,.;])", r"\1", STATS.sub("", text)).strip()
+    # "Kroot rifle (Basic; 110m; ... or Melee; 1d10+6 R; ...)": one weapon, two rows
+    text = re.sub(r"([A-Za-z][\w’ -]*?) \(((?:Basic|Pistol|Heavy);[^()]*?) or Melee; ([^()]*)\)", r"\1 (\2), \1 in melee (Melee; \3)", text)
+    text = text.replace("one of the following choices: ", "")
     if "(Ranged: " in text:                                  # "Staff of Light (Ranged: ...) and (Melee: ...)": one weapon, two rows
         plain = re.sub(r" and(?=[,.;]|$| or\b)", "", plain)
         text = re.sub(r"([A-Z][\w’ -]*?) \(Ranged: ((?:[^()]|\([^()]*\))*)\),? and \(Melee: ", r"\1 (\2), \1 in melee (Melee; ", text)
@@ -352,7 +426,7 @@ def weapon_choice(text, link):
         return new if new == old else [f"**Weapons:** {plain.rstrip('. ')}", ""] + new           # the number carried stands in the list only
     rows = []
     for x in weapon_block(text, link, one_table=True):
-        if x.startswith("| Varies |"):
+        if x.startswith("| Varies |") or re.fullmatch(r"\| (?:or )?any single weapon [^|]*\|(?: — \|)+", x):
             continue
         x = COUNT.sub("| ", x)
         cell = x.split(" | ")[0].removeprefix("| ")
@@ -437,7 +511,7 @@ def main() -> int:
     def load_rows(b):
         rows = load(args.raw_dir, meta[b])
         if meta[b]["line"] in ("bc", "ow"):
-            return bc_ow_rows(rows)
+            return bc_ow_rows(ow_repairs(b, rows))
         return dh1_core_rows(rows) if b == "dh1-core-rulebook" else rows
 
     notes = {(n["book"], n["page"]): n["text"] for n in raw_notes}
@@ -535,7 +609,7 @@ def main() -> int:
         w = weapon_choice(f["Weapons"], weapon_link) if f.get("Weapons") else []
         have = re.sub(r"[^a-z0-9]", "", re.sub(r"\]\([^)]*\)", "]", " ".join(w)).lower())
         for t in re.findall(r"[A-Za-z0-9]+", f.get("Weapons", "")):
-            if t.lower() not in have and t not in ("Reload", "Rld", "Clip", "Shots", "Damage", "Range") and not (t in ("Ranged", "and") and "(Ranged: " in f["Weapons"]):
+            if t.lower() not in have and t not in ("Reload", "Rld", "Clip", "Shots", "Damage", "Range") and not (t in ("Ranged", "and") and "(Ranged: " in f["Weapons"]) and not (t == "or" and " or Melee; " in f["Weapons"]):
                 raise SystemExit(f"{where}: lost from the weapons: {t!r}")
         out += w
         sizes[e["name"]] = (f["Wounds"], f["Movement"])

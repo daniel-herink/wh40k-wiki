@@ -4,11 +4,13 @@ slug: mekboy
 type: creature
 created: 2026-12-24
 updated: 2026-12-25
-lines: [rt, bc]
-tags: [creature, orks, line-rt, line-bc]
+lines: [rt, bc, ow]
+tags: [creature, orks, line-rt, line-bc, line-ow]
 sources:
   - "rt/rt-thekoronusbestiary p77"
   - "bc/bc-tome-of-blood p83"
+  - "ow/ow-enemies-of-the-imperium p51"
+  - "ow/ow-enemies-of-the-imperium p52"
 ---
 
 # Mekboy
@@ -21,6 +23,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | RT | 35 | 19 | 40 (8) | 46 (8) | 30 | 39 | 34 | 34 | 25 | 22 | 3/6/9/18 | Kustom Flak (Body 3) | — |
 | BC | 40 | 25 | 45 (7) | 45 (7) | 20 | 35 | 30 | 30 | 30 | 16 | 3/6/9/18 | Metal Plated Hide (All 3) | Elite |
+| OW | 40 | 20 | 45 (8) | 40 (8) | 35 | 35 | 35 | 35 | 25 | 35 | 4/8/12/24 | Flak armour (Body 3, Arms and Legs 3, Head 1) | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -135,3 +138,90 @@ _Source: BC Tome of Blood, p. 83_
 The erstwhile leaders and providers for the Orks of Berin, Mekboyz fill a vital role in Ork Kulture. They are similar in appearance to other Orks, although tend to wear better armour and carry bizarre looking, and often very dangerous, weapons. They are larger than Ork Boyz; the confidence their position has given them and constant need to establish their authority over other Orks has resulted in a number of Mekboyz on Berin developing into a warlord role. These Orks are referred to as Big Meks, and their exploits have created both mythic legends in Ork Kulture and mythic craters on the planet. Orks possess a little-understood form of genetic memory, and are born with pre-learned, instinctive knowledge. This is most prevalent in the Mekboyz ability to design and construct weapons, armour, and vehicles despite having no training or contact with other Orks. Mekboyz far removed from each other are also somehow create remarkably similar devices. Those of Berin are particularly adept at creating explosives, perhaps as there are few metals to make more elaborate items. Where other Orks are content use whatever slab of metal or random Squig they can find to make war, the Mekboyz are constantly inventing new ways to make things explode. These explosives are now used in everything they construct, from highly volatile fuels to their rokkit launchas and buggy busta grenades. Another important task that the Mekboyz complete is the construction of transport, without which survival on Berin would not be possible. Many Berin tribes become obsessed with speed, and their Mekboyz are often found tinkering with sleds and buggies. There is little that Mekboyz love more than trying to coax more and more performance out of their beloved creations, all the while muttering about how much Squig-power a new engine has or how quickly it can reach “Waaagh!” velocity.
 
 _Source: BC Tome of Blood, p. 83_
+
+## Only War
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 40 | 20 | 45 (8) | 40 (8) | 35 | 35 | 35 | 35 | 25 |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 35
+
+**Armour:** [Flak armour](../armour/flak-armour.md) (Body 3, Arms and Legs 3, Head 1)
+
+**Total TB:** 8
+
+**Skills:** Awareness (Per), Common Lore (Tech), Intimidate (S), Operate (Surface), Tech-Use (Int) +10, Trade (Armourer) +10
+
+**Talents:** Bodgin’, [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hammer Blow](../talents/hammer-blow.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Master Enginseer](../talents/master-enginseer.md), [Technical Knock](../talents/technical-knock.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md), [Weapon-Tech](../talents/weapon-tech.md)
+
+**Traits:** [Brutal Charge](../traits/brutal-charge.md) (3), [Fear](../traits/fear.md) (1), [Make it Work](../traits/make-it-work.md), [Mob Rule](../traits/mob-rule.md), [Size](../traits/size.md) (Hulking), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (4), [Unnatural Toughness](../traits/unnatural-characteristic.md) (4)
+
+**Gear:** Mek’s tools, 2d10+5 Ork teeth (“teef ”), Grot oiler, shiny bitz, tek gubbinz (assorted springs, gears, wires, circuits, valves, etc), kustom force field
+
+**Threat Rating:** Elite
+
+**Weapons:** Slugga or shoota or shokk attack gun, big wrench
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Slugga](../weapons/slugga.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
+| [shoota](../weapons/shoota.md) | Basic | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
+| [shokk attack gun](../weapons/shokk-attack-gun.md) | Heavy | 200m | S/–/– | 3d10 X | — | — | — | Blast [3], Inaccurate, Overheats |
+| big wrench | — | — | — | 1d10+10 I | 0 | — | — | Primitive [7], Unwieldy |
+
+#### Special rules
+
+**Bodgin’:** Before battle, a Mekboy can modify a number of Ork weapons up to his Intelligence Bonus (3). These weapons gain the Shocking Quality and increase their Damage by +1d5 until the end of the combat encounter.
+
+**Kustom Force Field:** A kustom force field is a Force Field (see page 196 of the Only War Core Rulebook) with a Protection Rating of 50 that Overloads on a roll of 15 or lower. Instead of the usual effects, when this Force Field Overloads, it ceases to function for 1d5 Rounds and immediately inflicts 1d10+5 Energy Damage with a Penetration of 0 and the Shocking Quality upon everything within 2d10 metres of the Mekboy (including the Mekboy himself, naturally).
+
+_Source: OW Enemies of the Imperium, p. 52_
+
+### Description
+
+“‘Ere, pass me ‘dat wossname, ‘dat welda. Yeah, ‘dat’s ‘da one. Now, watch ‘dis!”
+
+–Last words of Golmak Spannabreaka, Mekboy
+
+Orks grasp the rudiments of their technology on an instinctual level. How exactly this works remains largely a mystery, although some studies performed by the Magos Biologis suggest that this may be a result of the latent psychic potential possessed by all Greenskins. Whatever the case might be, whether Orks understand technology due to psychic powers, from hard-coded genetic memory, or simply by rote or inclination, every Ork in the galaxy can design, build, and maintain the basic weapons and vehicles used by their race. This general basic mechanical aptitude possessed by the Greenskins means each boy in a mob can easily build and repair their own weapons, armour, and assorted wargear without having to rely on any kind of maintenance or supply infrastructure. In turn, this mobility and adaptability makes them an incredibly adaptable and frightfully efficient species.
+
+While all Orks can turn a spanner or swing a hammer to some degree, there is a group of mechanically inclined Greenskins called Mekboys. These Orks show more than the usual basic understanding of building, jury-rigging, and bodging.
+
+Also colloquially called Mekaniaks, or simply Meks,
+
+Mekboys are blessed a greater ability to modify machinery than other Orks the a willingness to put these skills to use regardless of personal risks.
+
+Strange amalgams of engineers and mad scientists, Mekboys are the jovially imprecise craftsmen responsible for producing the bulk of Orkish wargear. They enjoy a privileged place in Orkish society thanks to their unique talent, and, along with other Oddboyz like Painboyz and Weirdboyz, make up an important part of any Warboss’ retinue. Along with their mechanical and engineering prowess, Mekboys also have a knack for assessing the nature, use, and value of a given piece of scrap or hardware at a glance. Thanks to their keen eye for, and discerning tastes in the industrial and mechanical detritus of the galaxy, they excel at using these salvaged and recycled materials to create the improbable devices clamoured for by Boyz, Nobz, and Warbosses alike.
+
+As it is among Ork society at large, within the disparate ranks of Mekboys, the bigger a Mek is, the more powerful he is. While it is difficult to categorize any parts of chaotic Orkish society, there are a few general divisions among Mekboyz, determined by size, cunning, and the amount of “kustom” bits and mechanical ephemera they possess. The most common (and therefore least potent) among these are the Mekboyz. These are the Meks who work by themselves or in small groups assisted by Gretchin, who operate in support of smaller Ork formations like mobs and warbands.
+
+As Mekboyz grow in size and experience, many become Big Meks. Big Meks command squads of lower ranked Mekboys and countless Gretchin in battle, and devise the more potent kinds of wargear fielded by Orks, such as mega-armour and kustom-blastas. Some of these Big Meks, occasionally called “Mek Bosses,” become so powerful that they command entire warbands or tribes and have thousands of Boyz at their command. Clans run by Big Meks are more technology-oriented, and tend to have a higher than normal concentration of “kustom” gear and combi-weapons among the ranks. They also have more cyborks and advanced war machines like Deff Dreads, Mega-Dreads, Stompas, and even the highly volatile and destructive Gargants, as well.
+
+The tools of the Mek’s trade—his massive spanners, rivet guns, welders, cutting torches, hammers, and the like—are crude and hand-made. Each one fits the calloused hand of their creator, and withstands his constant use and abuse. In their motor pools, workshops, and foundries, Meks gleefully toil away in a cloud of cigar smoke, oily mist, exhaust fumes, and fine metal dust, attended by a small army of Gretchin attendants tasked with fetching tools, holding parts, and applying lubricants and adhesives.
+
+In these clamourous and noisome environments, Mekboys and their assistants churn out the countless shootas, sluggas, stikkbombs, bits of armour, and other wargear required to feed the ravenous Ork war machine. Mekboys are also constantly tinkering with and “kustomizin’” their wargear, and that of other Orks, to improve its performance. Mekboys also create kustom weapons and vehicles for Warbosses, Nobz, and any boy with enough teef to pay for their services. Some Mekboys even exhibit a strong inclination toward invention, and from these demented minds have sprung some of the most terrifying and dangerous war machines (both to their enemies and their users) that the galaxy has ever seen.
+
+Ork technology captured in battle and examined by the Adeptus Mechanicus defies all description and classification. Guided by each individual Mekboy’s particular, for lack of a better term, “design vision,” no two pieces of Ork equipment are alike. They show no signs of standardisation or mass production, and vary so widely in their construction, design, and make-up as to make each piece of equipment essentially unique. The only commonality among Ork technology is that, as far as any learned Magos of the Priesthood of Mars can determine, every shoota, trukk, lobba, and suit of megaarmour seems to be nothing more than a random collection of scrap parts, gubbins, and metal plates bashed together in random fashion that simply should not function.
+
+Somehow, their ramshackle vehicles run, their terrifyingly crude flyers stay in the air despite lacking any kind of aerodynamic qualities, and their weapons to fire chattering bursts of slugs or to disgorge gouts of flame, plasma, or other types of energy, despite seeming nothing more than collections of flammable junk. For this to work, however, a Mekboy must have an idea of what it is that he wants to build. He cannot simply build a basic item that resembles a firearm, and then dictate what kind of ammunition it fires or what effects it inflicts on its enemies at a whim. If, for example, a Mekboy needs to build a plasma pistol, he begins to construct what he imagines a plasma pistol to be. Sometime during this process (assuming that it is not cut short in an explosive fashion), it occasionally begins to function as such, even if Imperial scholars and tech-adepts cannot determine how this occurred.
+
+Orks also hold numerous related and seemingly bizarre beliefs regarding the importance of colour and how it affects their wargear. Perhaps the most well-known is the widespread belief, especially among Evil Sunz and members of the Kult of Speed, that “red onez go fasta.” The fact that this actually seems to have any bearing on reality continues to confound the Adeptus Mechanicus. The beliefs and superstitions of the Orks, and the gestalt phenomena that accompanies them, added to each Ork’s ability to carry out basic construction and maintenance of his wargear, is one of the factors that makes the Greenskins so potent and successful a species, despite their predisposition toward shortsighted violence.
+
+#### GM Advice: Using a Mekboy
+
+Mekboyz are clever and fiendishly inventive, driven ever onward by their instincts to ceaselessly tinker with any and all machines in their general vicinity. Given how dangerous some of these strange items can be, Mekboyz and their insane inventions can cause considerable harm to anyone unfortunate enough to be nearby even if they are not directly engaged in battle.
+
+#### Engagement
+
+Mekboyz tend to be extremely focused on modifying the machines around them, even once combat breaks out around them. This distraction can make it easier for careful and enterprising Guardsmen to gain the initiative during battle with them.
+
+#### Tactics
+
+Mekboyz often lead from the middle of the pack, surrounded by warriors, strange machines, and various Grot assistants. Mekboyz often continue to tinker with their devices during battle, enhancing the weapons used by the Boyz who follow them even as shots fly from their barrels. As such, any Boyz in a formation led by a Mekboy are likely to have customised weapons (see the Bodgin’ Talent). If directly threatened, Mekboyz often defend themselves with powerful melee attacks. Occasionally, Mekboyz equip bizarre and potent ranged weapons such as the fabled shock attack gun and wreak havoc upon anyone unfortunate enough to be in their line of sight when they decide to experiment with these terrifying devices.
+
+_Source: OW Enemies of the Imperium, p. 51–52_

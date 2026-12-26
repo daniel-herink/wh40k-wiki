@@ -4,14 +4,10 @@ slug: outlaws-and-renegades
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, rt, bc]
-tags: [creature-category, line-dh1, line-rt, line-bc]
+lines: [dh1, rt, bc, ow]
+tags: [creature-category, line-dh1, line-rt, line-bc, line-ow]
 sources:
-  - "bc/bc-hand-of-corruption"
-  - "bc/bc-tome-of-decay"
-  - "bc/bc-tome-of-excess"
-  - "dh1/dh1-core-rulebook"
-  - "rt/rt-corerulebook"
+  - "ow/ow-final-testament p125"
 ---
 
 # Outlaws and renegades
@@ -21,6 +17,7 @@ sources:
 - [Ashleen Rider](../creatures/ashleen-rider.md) (DH1)
 - [Ashleen Thug](../creatures/ashleen-thug.md) (DH1)
 - [Dreg](../creatures/dreg.md) (DH1)
+- [Ducal Legate](../creatures/ducal-legate.md) (OW, OW)
 - [Flesh Broker](../creatures/flesh-broker.md) (BC)
 - [Heavy](../creatures/heavy.md) (DH1)
 - [Liberated Pirate Scum](../creatures/liberated-pirate-scum.md) (BC)
@@ -29,15 +26,36 @@ sources:
 - [Recidivist](../creatures/recidivist.md) (DH1)
 - [Renegade (Opponent)](../creatures/renegade-opponent.md) (RT)
 - [Scum](../creatures/scum.md) (DH1)
+- [Severan Dominate Commander](../creatures/severan-dominate-commander.md) (OW)
+- [Severan Dominate Lieutenant](../creatures/severan-dominate-lieutenant.md) (OW, OW)
+- [Severan Dominate Sergeant](../creatures/severan-dominate-sergeant.md) (OW, OW)
+- [Severan Dominate Shock Trooper](../creatures/severan-dominate-shock-trooper.md) (OW)
+- [Severan Dominate Soldier](../creatures/severan-dominate-soldier.md) (OW, OW, OW)
+- [Severan Dominate Storm Trooper](../creatures/severan-dominate-storm-trooper.md) (OW)
 - [Skulker](../creatures/skulker.md) (DH1)
 - [Void Pirate Captain](../creatures/void-pirate-captain.md) (RT)
 
 ## Named characters
 
 - [Dannard Klee](../npcs/dannard-klee.md) (BC)
+- [General Frederique Constantine](../npcs/general-frederique-constantine.md) (OW)
+- [General Harvax Scarus](../npcs/general-harvax-scarus.md) (OW)
 - [Hadarak Fel](../npcs/hadarak-fel.md) (RT)
 - [Lady Ash](../npcs/lady-ash.md) (RT)
+- [Lieutenant Roderick Kraig](../npcs/lieutenant-roderick-kraig.md) (OW)
 - [Lord Balthazar Oglanov](../npcs/lord-balthazar-oglanov.md) (BC)
 - [Pyrexia](../npcs/pyrexia.md) (RT)
 - [Ramla Yang](../npcs/ramla-yang.md) (BC)
 - [Warchief Kos’ke](../npcs/warchief-koske.md) (DH1)
+
+## Only War
+
+### Hervara Excavatory Warriors and Severan Dominate
+
+“If the forces of the so-called Emperor conquer your world, they won’t stop at executing your leaders and generals. No, they will round up your families, your sons, your daughters, and they will make examples of them all. No, better that generations of Hervara’s warriors die in noble battle, than that we surrender to those butchers.”
+
+–Sir Inigo Kleibel, Ducal Legate
+
+As a key source of raw materials, the mining world of Hervara is crucial to the Severan Dominate cause. The unexpected arrival of the Orks—and their even more surprising air superiority— have ensured that Hervara is primarily garrisoned by its own Excavatory Warriors. These soldiers have lived most of their lives underground, some having never seen the sun before volunteering or being drafted. As such, they are capable of laying fiendishly effective ambushes for Imperial forces in the extensive tunnels and caverns below Hervara’s surface. Equipped with the same Departmento Munitorum gear as the Imperial Guard and tasked with the defence of their home world, the Hervara Excavatory Warriors can be a formidable foe. Due to its importance, the Severan Dominate has deployed a number of its officers and agents to oversee and direct the defence of Luggnum. Even more would likely have been posted were it not for the Ork blockade of the planet. The game Characteristics for Hervara Excavatory Warriors Soldiers, Sergeants, and Lieutenants below can be used to represent local Severan Dominate forces, as well as Hervara Excavatory Warriors assisting the Imperial Guard. After all, as many Guardsmen have found, it is often impossible to tell the difference until it is far too late.
+
+_Source: OW Final Testament, p. 125_

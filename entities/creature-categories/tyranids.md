@@ -4,8 +4,8 @@ slug: tyranids
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, dw, bc]
-tags: [creature-category, line-dh1, line-dw, line-bc]
+lines: [dh1, dw, bc, ow]
+tags: [creature-category, line-dh1, line-dw, line-bc, line-ow]
 sources:
   - "dw/dw-corerulebook p370"
   - "dw/dw-markofthexenos p34"
@@ -20,16 +20,16 @@ sources:
 - [Carnifex](../creatures/carnifex.md) (DW)
 - [Dagon Overlord](../creatures/dagon-overlord.md) (DW)
 - [Gargoyle](../creatures/gargoyle.md) (DW)
-- [Genestealer](../creatures/genestealer.md) (DH1)
+- [Genestealer](../creatures/genestealer.md) (DH1, OW)
 - [Hive Tyrant](../creatures/hive-tyrant.md) (DW)
 - [Hormagaunt](../creatures/hormagaunt.md) (DW)
 - [Lictor](../creatures/lictor.md) (DH1, DW)
 - [Purestrain Genestealer](../creatures/purestrain-genestealer.md) (DW)
 - [Ravener](../creatures/ravener.md) (DW)
 - [Ripper Swarm](../creatures/ripper-swarm.md) (DW)
-- [Termagant](../creatures/termagant.md) (DW, BC)
+- [Termagant](../creatures/termagant.md) (DW, BC, OW)
 - [Trygon](../creatures/trygon.md) (DW)
-- [Tyranid Warrior](../creatures/tyranid-warrior.md) (DW, BC)
+- [Tyranid Warrior](../creatures/tyranid-warrior.md) (DW, BC, OW)
 - [Tyranid Warrior Prime](../creatures/tyranid-warrior-prime.md) (DW)
 - [Tyrant Guard](../creatures/tyrant-guard.md) (DW)
 - [Venomthrope](../creatures/venomthrope.md) (DW)

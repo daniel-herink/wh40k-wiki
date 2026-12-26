@@ -14,6 +14,7 @@ sources:
   - "dh1/dh1-core-rulebook"
   - "dw/dw-corerulebook"
   - "ow/ow-core-rulebook"
+  - "ow/ow-no-surrender"
   - "rt/rt-corerulebook"
 ---
 
@@ -28,7 +29,7 @@ sources:
 - [Industrial/Mining Servitor](../creatures/industrial-mining-servitor.md) (DW)
 - [Medicae Servitor](../creatures/medicae-servitor.md) (BC)
 - [Monotask Servitor](../creatures/monotask-servitor.md) (DW)
-- [Murder Servitor](../creatures/murder-servitor.md) (BC)
+- [Murder Servitor](../creatures/murder-servitor.md) (BC, OW)
 - [Ore Corps 358 Gun-Thrall](../creatures/ore-corps-358-gun-thrall.md) (BC)
 - [Repair Servitor](../creatures/repair-servitor.md) (DH1)
 - [Servitor](../creatures/servitor.md) (OW)

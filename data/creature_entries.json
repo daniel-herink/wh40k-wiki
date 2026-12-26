@@ -9837,6 +9837,2734 @@
    "stop": "UNRAVEL THE SECRETS OF THE MASTER OF LIES!",
    "group": "Heretics and cultists",
    "kind": "creature"
+  },
+  {
+   "title": "Nezgit Slymoon",
+   "book": "ow-eleventh-hour",
+   "page": 30,
+   "start": "Nezgit Slymoon",
+   "profile": "Nezgit Slymoon",
+   "chars": [
+    "59",
+    "28",
+    "56",
+    "48",
+    "37",
+    "38",
+    "32",
+    "32",
+    "29"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "stop": "Bonespite Ork Boy",
+   "group": "Orks",
+   "kind": "npc"
+  },
+  {
+   "title": "Bonespite Ork Kommando",
+   "book": "ow-eleventh-hour",
+   "page": 30,
+   "start": "Bonespite Ork Kommando",
+   "profile": "Bonespite Ork Kommando",
+   "chars": [
+    "43",
+    "23",
+    "46",
+    "44",
+    "32",
+    "24",
+    "32",
+    "32",
+    "29"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "group": "Orks",
+   "kind": "creature",
+   "edit": [
+    [
+     "(Ag) +10 Unnatural",
+     "(Ag) +10. Unnatural"
+    ]
+   ]
+  },
+  {
+   "title": "Imperial Guardsman",
+   "book": "ow-eleventh-hour",
+   "page": 31,
+   "start": "Imperial Guardsman",
+   "profile": "Imperial Guardsman",
+   "chars": [
+    "28",
+    "38",
+    "32",
+    "31",
+    "25",
+    "28",
+    "33",
+    "22",
+    "27"
+   ],
+   "stop": "Sergeant Dryak",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Hervara Trooper",
+   "book": "ow-final-testament",
+   "page": 125,
+   "start": "HERVARA EXCAVATORY WARRIORS SOLDIER",
+   "profile": "Hervara Trooper",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "35",
+    "35",
+    "37",
+    "30",
+    "27",
+    "36",
+    "23",
+    "25"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Hervara Sergeant",
+   "book": "ow-final-testament",
+   "page": 126,
+   "start": "HERVARA EXCAVATORY WARRIORS SERGEANT",
+   "profile": "Hervara Sergeant",
+   "tier": "Elite",
+   "chars": [
+    "37",
+    "37",
+    "38",
+    "40",
+    "35",
+    "30",
+    "37",
+    "28",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Hervara Lieutenant",
+   "book": "ow-final-testament",
+   "page": 126,
+   "start": "HERVARA EXCAVATORY WARRIORS LIEUTENANT",
+   "profile": "Hervara Lieutenant",
+   "tier": "Elite",
+   "chars": [
+    "39",
+    "39",
+    "41",
+    "45",
+    "35",
+    "35",
+    "38",
+    "31",
+    "35"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Ducal Legate",
+   "book": "ow-final-testament",
+   "page": 127,
+   "start": "DUCAL LEGATE",
+   "profile": "Ducal Legate",
+   "tier": "Elite",
+   "chars": [
+    "43",
+    "43",
+    "39",
+    "42",
+    "40",
+    "45",
+    "41",
+    "45",
+    "47"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Imperial Guard Sergeant",
+   "book": "ow-final-testament",
+   "page": 127,
+   "start": "IMPERIAL GUARD",
+   "profile": "Imperial Guard Sergeant",
+   "tier": "Elite",
+   "chars": [
+    "37",
+    "37",
+    "35",
+    "35",
+    "32",
+    "30",
+    "35",
+    "30",
+    "35"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Imperial Guard Lieutenant",
+   "book": "ow-final-testament",
+   "page": 128,
+   "start": "IMPERIAL GUARD LIEUTENANT",
+   "profile": "Imperial Guard Lieutenant",
+   "tier": "Elite",
+   "chars": [
+    "38",
+    "42",
+    "35",
+    "35",
+    "32",
+    "35",
+    "38",
+    "38",
+    "40"
+   ],
+   "stop": "LUGGNUM SEWER RATS 3RD LIGHT INFANTRY",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Luggnum Guardsman",
+   "book": "ow-final-testament",
+   "page": 129,
+   "start": "LUGGNUM GUARDSMAN",
+   "profile": "Luggnum Guardsman",
+   "tier": "Troop",
+   "chars": [
+    "37",
+    "32",
+    "35",
+    "33",
+    "39",
+    "28",
+    "34",
+    "25",
+    "22"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Luggnum Sergeant",
+   "book": "ow-final-testament",
+   "page": 129,
+   "start": "LUGGNUM SERGEANT",
+   "profile": "Luggnum Sergeant",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "35",
+    "37",
+    "33",
+    "39",
+    "30",
+    "34",
+    "30",
+    "25"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "edit": [
+    [
+     "Street Fighting Two-Weapon",
+     "Street Fighting, Two-Weapon"
+    ]
+   ]
+  },
+  {
+   "title": "Luggnum Lieutenant",
+   "book": "ow-final-testament",
+   "page": 130,
+   "start": "LUGGNUM LIEUTENANT",
+   "profile": "Luggnum Lieutenant",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "35",
+    "41",
+    "36",
+    "39",
+    "27",
+    "34",
+    "32",
+    "32"
+   ],
+   "stop": "DEATH KORPS OF KRIEG 138TH",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Death Korps Guardsman",
+   "book": "ow-final-testament",
+   "page": 130,
+   "start": "DEATH KORPS GUARDSMAN",
+   "profile": "Death Korps Guardsman",
+   "tier": "Troop",
+   "chars": [
+    "32",
+    "35",
+    "35",
+    "40",
+    "32",
+    "28",
+    "30",
+    "25",
+    "25"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Death Korps Sergeant",
+   "book": "ow-final-testament",
+   "page": 130,
+   "start": "DEATH KORPS SERGEANT",
+   "profile": "Death Korps Sergeant",
+   "tier": "Elite",
+   "chars": [
+    "35",
+    "38",
+    "35",
+    "42",
+    "32",
+    "29",
+    "30",
+    "30",
+    "30"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Death Korps Lieutenant",
+   "book": "ow-final-testament",
+   "page": 131,
+   "start": "DEATH KORPS LIEUTENANT",
+   "profile": "Death Korps Lieutenant",
+   "tier": "Elite",
+   "chars": [
+    "38",
+    "41",
+    "35",
+    "40",
+    "32",
+    "30",
+    "30",
+    "35",
+    "35"
+   ],
+   "stop": "TALLARN 35TH",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "edit": [
+    [
+     "Sidearm Swift",
+     "Sidearm, Swift"
+    ]
+   ]
+  },
+  {
+   "title": "Tallarn Guardsman",
+   "book": "ow-final-testament",
+   "page": 132,
+   "start": "TALLARN GUARDSMAN",
+   "profile": "Tallarn Guardsman",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "35",
+    "35",
+    "35",
+    "38",
+    "28",
+    "34",
+    "25",
+    "22"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Tallarn Sergeant",
+   "book": "ow-final-testament",
+   "page": 132,
+   "start": "TALLARN SERGEANT",
+   "profile": "Tallarn Sergeant",
+   "tier": "Elite",
+   "chars": [
+    "36",
+    "37",
+    "35",
+    "35",
+    "38",
+    "30",
+    "36",
+    "30",
+    "27"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Tallarn Lieutenant",
+   "book": "ow-final-testament",
+   "page": 132,
+   "start": "TALLARN LIEUTENANT",
+   "profile": "Tallarn Lieutenant",
+   "tier": "Elite",
+   "chars": [
+    "38",
+    "38",
+    "35",
+    "35",
+    "38",
+    "32",
+    "38",
+    "35",
+    "32"
+   ],
+   "stop": "TALLARN ROUGH RIDER",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Mukaali",
+   "book": "ow-final-testament",
+   "page": 133,
+   "start": "MUKAALI",
+   "profile": "Mukaali",
+   "tier": "Minion",
+   "chars": [
+    "21",
+    "–",
+    "55",
+    "45",
+    "22",
+    "10",
+    "35",
+    "10",
+    "12"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 6
+   },
+   "stop": "Key Dramatis Personae",
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Captain Rupert Fordham",
+   "book": "ow-final-testament",
+   "page": 134,
+   "start": "CAPTAIN RUPERT FORDHAM",
+   "profile": "Captain Rupert Fordham",
+   "tier": "Master",
+   "chars": [
+    "45",
+    "42",
+    "37",
+    "42",
+    "35",
+    "41",
+    "42",
+    "39",
+    "45"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Commander Li Jacoby",
+   "book": "ow-final-testament",
+   "page": 135,
+   "start": "COMMANDER LI JACOBY",
+   "profile": "Commander Li Jacoby",
+   "tier": "Elite",
+   "chars": [
+    "36",
+    "38",
+    "33",
+    "38",
+    "41",
+    "37",
+    "38",
+    "35",
+    "37"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Corporal Kousenk",
+   "book": "ow-final-testament",
+   "page": 135,
+   "start": "CORPORAL KOUSENK",
+   "profile": "Corporal Kousenk",
+   "tier": "Elite",
+   "chars": [
+    "38",
+    "40",
+    "41",
+    "37",
+    "38",
+    "35",
+    "41",
+    "35",
+    "39"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Enginseer Ohara",
+   "book": "ow-final-testament",
+   "page": 135,
+   "start": "ENGINSEER OHARA",
+   "profile": "Enginseer Ohara",
+   "chars": [
+    "19",
+    "15",
+    "28",
+    "31",
+    "18",
+    "31",
+    "21",
+    "19",
+    "15"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Ensign Siobhan Mason",
+   "book": "ow-final-testament",
+   "page": 136,
+   "start": "ENSIGN SIOBHAN MASON",
+   "profile": "Ensign Siobhan Mason",
+   "chars": [
+    "31",
+    "31",
+    "35",
+    "35",
+    "37",
+    "38",
+    "31",
+    "29",
+    "38"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Lieutenant Avery Fitzsimmons",
+   "book": "ow-final-testament",
+   "page": 136,
+   "start": "LIEUTENANT AVERY FITZSIMMONS",
+   "profile": "Lieutenant Fitzsimmons",
+   "tier": "Elite",
+   "chars": [
+    "41",
+    "47",
+    "33",
+    "38",
+    "41",
+    "38",
+    "41",
+    "36",
+    "36"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "edit": [
+    [
+     "whenever he gets the chance",
+     "whenever he gets the chance."
+    ]
+   ]
+  },
+  {
+   "title": "Major Natalia Foudrang",
+   "book": "ow-final-testament",
+   "page": 136,
+   "start": "MAJOR NATALIA FOUDRANG",
+   "profile": "Major Natalia Foudrang",
+   "tier": "Master",
+   "chars": [
+    "51",
+    "42",
+    "41",
+    "42",
+    "37",
+    "41",
+    "46",
+    "36",
+    "47"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Mech-Deacon Epsil Klax",
+   "book": "ow-final-testament",
+   "page": 137,
+   "start": "MECH-DEACON EPSIL KLAX",
+   "profile": "Mech-Deacon Klax",
+   "tier": "Master",
+   "chars": [
+    "38",
+    "38",
+    "42",
+    "47",
+    "28",
+    "61",
+    "45",
+    "52",
+    "19"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Lord Commissar Salieri",
+   "book": "ow-final-testament",
+   "page": 137,
+   "start": "LORD COMMISSAR SALIERI",
+   "profile": "Lord Commissar Salieri",
+   "tier": "Master",
+   "chars": [
+    "47",
+    "45",
+    "35",
+    "46",
+    "36",
+    "39",
+    "43",
+    "51",
+    "51"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Primaris Psyker Cauldwelle",
+   "book": "ow-final-testament",
+   "page": 138,
+   "start": "PRIMARIS PSYKER CAULDWELLE",
+   "profile": "Primaris Psyker Cauldwelle",
+   "tier": "Master",
+   "chars": [
+    "35",
+    "35",
+    "32",
+    "32",
+    "41",
+    "45",
+    "39",
+    "51",
+    "29"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Supply Officer Von Meering",
+   "book": "ow-final-testament",
+   "page": 139,
+   "start": "SUPPLY OFFICER VON MEERING",
+   "profile": "Supply Officer Von Meering",
+   "chars": [
+    "38",
+    "41",
+    "36",
+    "34",
+    "38",
+    "27",
+    "39",
+    "35",
+    "24"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Tech-Priest Hexon",
+   "book": "ow-final-testament",
+   "page": 139,
+   "start": "TECH-PRIEST HEXON",
+   "profile": "Tech-Priest Hexon",
+   "chars": [
+    "35",
+    "38",
+    "41",
+    "48",
+    "26",
+    "51",
+    "33",
+    "45",
+    "18"
+   ],
+   "stop": "IMPERIAL VEHICLES",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Ork Kommando",
+   "book": "ow-final-testament",
+   "page": 141,
+   "start": "KOMMANDOS",
+   "profile": "Kommando",
+   "tier": "Elite",
+   "chars": [
+    "38",
+    "22",
+    "46",
+    "45",
+    "38",
+    "28",
+    "35",
+    "26",
+    "21"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Ork Loota",
+   "book": "ow-final-testament",
+   "page": 141,
+   "start": "LOOTAS",
+   "profile": "Loota",
+   "tier": "Troop",
+   "chars": [
+    "31",
+    "26",
+    "42",
+    "44",
+    "30",
+    "25",
+    "33",
+    "24",
+    "21"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "group": "Orks",
+   "kind": "creature",
+   "edit": [
+    [
+     "(Heavy; 90m; Special†; Special†; Pen 1d5; Clip 50; Reload 1d5 Full; Inaccurate)",
+     "(Heavy; 90m; Damage Special; Pen 1d5; Clip 50; Reload 1d5 Full; Inaccurate, Special)"
+    ],
+    [
+     "of the GM’s choice, adding the Unreliable Quality if the weapon does not already possess it. Gear",
+     "of the GM’s choice. † Other weapons: Any single weapon of the GM’s choice gains the Unreliable Quality if it does not already possess it. Gear"
+    ],
+    [
+     "†Deffguns are unique",
+     "† Deffgun: Deffguns are unique"
+    ]
+   ]
+  },
+  {
+   "title": "Ork Meganob",
+   "book": "ow-final-testament",
+   "page": 142,
+   "start": "MEGANOBZ",
+   "profile": "Meganob",
+   "tier": "Elite",
+   "chars": [
+    "46",
+    "19",
+    "79",
+    "47",
+    "39",
+    "29",
+    "34",
+    "32",
+    "33"
+   ],
+   "bonus": {
+    "S": 11,
+    "T": 9
+   },
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Ork Speed Freak",
+   "book": "ow-final-testament",
+   "page": 142,
+   "start": "SPEED FREEK",
+   "profile": "Speed Freek",
+   "tier": "Troop",
+   "chars": [
+    "37",
+    "22",
+    "43",
+    "42",
+    "43",
+    "25",
+    "34",
+    "25",
+    "22"
+   ],
+   "bonus": {
+    "S": 6,
+    "T": 6
+   },
+   "stop": "USING ORKS IN FINAL TESTAMENT",
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Nob Guzzmasha",
+   "book": "ow-final-testament",
+   "page": 143,
+   "start": "NOB GUZZMASHA",
+   "profile": "Nob Guzzmasha",
+   "tier": "Elite",
+   "chars": [
+    "48",
+    "19",
+    "80",
+    "49",
+    "37",
+    "29",
+    "37",
+    "35",
+    "33"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 9
+   },
+   "group": "Orks",
+   "kind": "npc"
+  },
+  {
+   "title": "Boss Garbark",
+   "book": "ow-final-testament",
+   "page": 143,
+   "start": "BOSS GARBARK",
+   "profile": "Boss Garbark",
+   "tier": "Master",
+   "chars": [
+    "54",
+    "20",
+    "55",
+    "53",
+    "39",
+    "32",
+    "35",
+    "45",
+    "36"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "group": "Orks",
+   "kind": "npc"
+  },
+  {
+   "title": "Big Mek Noshdakka",
+   "book": "ow-final-testament",
+   "page": 144,
+   "start": "BIG MEK NOSHDAKKA",
+   "profile": "Big Mek Noshdakka",
+   "tier": "Master",
+   "chars": [
+    "45",
+    "27",
+    "45",
+    "45",
+    "34",
+    "38",
+    "37",
+    "41",
+    "29"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "stop": "ORK VEHICLES",
+   "group": "Orks",
+   "kind": "npc",
+   "edit": [
+    [
+     "Clip10;",
+     "Clip 10;"
+    ]
+   ]
+  },
+  {
+   "title": "Severan Dominate Soldier",
+   "book": "ow-no-surrender",
+   "page": 121,
+   "start": "SEVERAN DOMINATE",
+   "profile": "Severan Dominate Soldier",
+   "tier": "Troop",
+   "chars": [
+    "36",
+    "34",
+    "35",
+    "35",
+    "37",
+    "28",
+    "34",
+    "26",
+    "33"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Severan Dominate Sergeant",
+   "book": "ow-no-surrender",
+   "page": 122,
+   "start": "Severan Dominate Sergeant",
+   "profile": "Severan Dominate Sergeant",
+   "tier": "Elite",
+   "chars": [
+    "37",
+    "36",
+    "35",
+    "35",
+    "37",
+    "30",
+    "35",
+    "30",
+    "39"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Severan Dominate Lieutenant",
+   "book": "ow-no-surrender",
+   "page": 122,
+   "start": "Severan Dominate Lieutenant",
+   "profile": "Severan Dominate Lieutenant",
+   "tier": "Elite",
+   "chars": [
+    "38",
+    "40",
+    "35",
+    "35",
+    "35",
+    "35",
+    "37",
+    "39",
+    "40"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Imperial Guard Sergeant",
+   "book": "ow-no-surrender",
+   "page": 124,
+   "start": "Imperial Guard Sergeant",
+   "profile": "Imperial Guard Sergeant",
+   "tier": "Elite",
+   "chars": [
+    "37",
+    "37",
+    "35",
+    "35",
+    "32",
+    "30",
+    "35",
+    "30",
+    "35"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Imperial Guard Lieutenant",
+   "book": "ow-no-surrender",
+   "page": 125,
+   "start": "Imperial Guard Lieutenant",
+   "profile": "Imperial Guard Lieutenant",
+   "tier": "Elite",
+   "chars": [
+    "38",
+    "42",
+    "35",
+    "35",
+    "32",
+    "35",
+    "38",
+    "38",
+    "40"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Naval Armsman",
+   "book": "ow-no-surrender",
+   "page": 125,
+   "start": "Naval Armsman",
+   "profile": "Naval Armsman",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "37",
+    "35",
+    "35",
+    "35",
+    "28",
+    "35",
+    "30",
+    "25"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Tech-Priest Enginseer",
+   "book": "ow-no-surrender",
+   "page": 126,
+   "start": "Tech-Priest Enginseer",
+   "profile": "Tech-Priest Enginseer",
+   "tier": "Elite",
+   "chars": [
+    "35",
+    "35",
+    "45",
+    "45",
+    "27",
+    "45",
+    "35",
+    "40",
+    "10"
+   ],
+   "stop": "1054TH VOSTROYAN VOID SHRIKES",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Void Shrikes Trooper",
+   "book": "ow-no-surrender",
+   "page": 127,
+   "start": "Void Shrikes Trooper",
+   "profile": "Void Shrikes Trooper",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "35",
+    "35",
+    "41",
+    "35",
+    "25",
+    "31",
+    "28",
+    "25"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Void Shrikes Sergeant",
+   "book": "ow-no-surrender",
+   "page": 128,
+   "start": "Void Shrikes Sergeant",
+   "profile": "Void Shrikes Sergeant",
+   "tier": "Elite",
+   "chars": [
+    "37",
+    "37",
+    "35",
+    "41",
+    "35",
+    "27",
+    "31",
+    "33",
+    "32"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Void Shrikes Lieutenant",
+   "book": "ow-no-surrender",
+   "page": 128,
+   "start": "Void Shrikes Lieutenant",
+   "profile": "Void Shrikes Lieutenant",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "40",
+    "35",
+    "41",
+    "35",
+    "31",
+    "36",
+    "38",
+    "40"
+   ],
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Void Shrikes Veteran",
+   "book": "ow-no-surrender",
+   "page": 129,
+   "start": "Void Shrikes Veteran",
+   "profile": "Void Shrikes Veteran",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "37",
+    "35",
+    "41",
+    "35",
+    "26",
+    "31",
+    "28",
+    "25"
+   ],
+   "stop": "Dramatis Personae",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Captain Mordecai Horatio",
+   "book": "ow-no-surrender",
+   "page": 130,
+   "start": "Captain Mordecai Horatio",
+   "profile": "Mordecai Horatio",
+   "tier": "Elite",
+   "chars": [
+    "35",
+    "45",
+    "38",
+    "35",
+    "45",
+    "35",
+    "41",
+    "42",
+    "39"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Company Commander Grigory Kulikov",
+   "book": "ow-no-surrender",
+   "page": 131,
+   "start": "Company Commander Grigory Kulikov",
+   "profile": "Grigory Kulikov",
+   "tier": "Master",
+   "chars": [
+    "41",
+    "45",
+    "35",
+    "41",
+    "35",
+    "37",
+    "38",
+    "45",
+    "47"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Ensign Violetta Jorgens",
+   "book": "ow-no-surrender",
+   "page": 131,
+   "start": "Ensign Violetta Jorgens",
+   "profile": "Violetta Jorgens",
+   "tier": "Elite",
+   "chars": [
+    "37",
+    "38",
+    "38",
+    "35",
+    "33",
+    "37",
+    "38",
+    "40",
+    "39"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Enginseer Didactus",
+   "book": "ow-no-surrender",
+   "page": 132,
+   "start": "Enginseer Didactus",
+   "profile": "Enginseer Didactus",
+   "tier": "Elite",
+   "chars": [
+    "30",
+    "30",
+    "35",
+    "41",
+    "25",
+    "51",
+    "31",
+    "45",
+    "20"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Lieutenant Sava Nikishin",
+   "book": "ow-no-surrender",
+   "page": 133,
+   "start": "Lieutenant Sava Nikishin",
+   "profile": "Sava Nikishin",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "42",
+    "35",
+    "41",
+    "35",
+    "39",
+    "36",
+    "40",
+    "42"
+   ],
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Supply Officer Adeline Gaspar",
+   "book": "ow-no-surrender",
+   "page": 133,
+   "start": "Supply Officer Adeline Gaspar",
+   "profile": "Adeline Gaspar",
+   "tier": "Elite",
+   "chars": [
+    "30",
+    "34",
+    "35",
+    "35",
+    "35",
+    "34",
+    "38",
+    "33",
+    "37"
+   ],
+   "stop": "SEVERAN DOMINATE",
+   "group": "People of the Imperium",
+   "kind": "npc"
+  },
+  {
+   "title": "Lieutenant Roderick Kraig",
+   "book": "ow-no-surrender",
+   "page": 134,
+   "start": "Lieutenant Roderick Kraig",
+   "profile": "Roderick Kraig",
+   "tier": "Elite",
+   "chars": [
+    "38",
+    "42",
+    "38",
+    "41",
+    "41",
+    "38",
+    "38",
+    "36",
+    "39"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "General Frederique Constantine",
+   "book": "ow-no-surrender",
+   "page": 134,
+   "start": "General Frederique Constantine",
+   "profile": "Frederique Constantine",
+   "tier": "Master",
+   "chars": [
+    "41",
+    "43",
+    "35",
+    "42",
+    "35",
+    "51",
+    "42",
+    "45",
+    "47"
+   ],
+   "stop": "Imperial and Severan Dominate",
+   "group": "Outlaws and renegades",
+   "kind": "npc"
+  },
+  {
+   "title": "Warpsmith Arkturian",
+   "book": "ow-no-surrender",
+   "page": 137,
+   "start": "Warpsmith Arkturian",
+   "profile": "Warpsmith Arkturian",
+   "tier": "Master",
+   "chars": [
+    "55",
+    "65",
+    "55",
+    "65",
+    "51",
+    "70",
+    "55",
+    "65",
+    "45"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 11
+   },
+   "group": "Chaos Space Marines",
+   "kind": "npc"
+  },
+  {
+   "title": "Chaos Cultist",
+   "book": "ow-no-surrender",
+   "page": 138,
+   "start": "Chaos Cultist",
+   "profile": "Chaos Cultist",
+   "tier": "Troop",
+   "chars": [
+    "25",
+    "25",
+    "32",
+    "33",
+    "32",
+    "25",
+    "31",
+    "26",
+    "20"
+   ],
+   "group": "Heretics and cultists",
+   "kind": "creature"
+  },
+  {
+   "title": "Murder Servitor",
+   "book": "ow-no-surrender",
+   "page": 139,
+   "start": "Murder Servitor",
+   "profile": "Murder Servitor",
+   "tier": "Troop",
+   "chars": [
+    "40",
+    "15",
+    "55",
+    "45",
+    "37",
+    "15",
+    "39",
+    "35",
+    "05"
+   ],
+   "bonus": {
+    "S": 7
+   },
+   "stop": "DAEMON ENGINES",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature"
+  },
+  {
+   "title": "Termagant",
+   "book": "ow-salvaging-solace",
+   "page": 16,
+   "start": "TERMAGANT",
+   "profile": "Termagant",
+   "tier": "Troop",
+   "chars": [
+    "30",
+    "33",
+    "32",
+    "30",
+    "40",
+    "10",
+    "40",
+    "30",
+    "–"
+   ],
+   "stop": "GENESTEALER",
+   "group": "Tyranids",
+   "kind": "creature"
+  },
+  {
+   "title": "Cuyavale Drakon",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 16,
+   "start": "Adult Cuyavale Drakon (Master)",
+   "profile": "Adult Cuyavale Drakon",
+   "tier": "Master",
+   "chars": [
+    "55",
+    "–",
+    "52",
+    "58",
+    "45",
+    "12",
+    "37",
+    "30",
+    "–"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   },
+   "stop": "Severan Diplomacy",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "also": [
+    [
+     16,
+     "Adventures on Cuyavale"
+    ]
+   ]
+  },
+  {
+   "title": "Severan Dominate Soldier",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 29,
+   "start": "Dominate",
+   "profile": "Severan Dominate Soldier",
+   "tier": "Troop",
+   "chars": [
+    "36",
+    "34",
+    "35",
+    "35",
+    "37",
+    "28",
+    "34",
+    "26",
+    "33"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature",
+   "edit": [
+    [
+     "Reload 2 Full; combat knife",
+     "Reload 2 Full), combat knife"
+    ]
+   ]
+  },
+  {
+   "title": "Severan Dominate Sergeant",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 30,
+   "start": "SEVERAN DOMINATE SERGEANT",
+   "profile": "Severan Dominate Sergeant",
+   "tier": "Elite",
+   "chars": [
+    "37",
+    "36",
+    "35",
+    "35",
+    "37",
+    "30",
+    "35",
+    "30",
+    "39"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Severan Dominate Lieutenant",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 31,
+   "start": "SEVERAN DOMINATE LIEUTENANT",
+   "profile": "Severan Dominate Lieutenant",
+   "tier": "Elite",
+   "chars": [
+    "38",
+    "40",
+    "35",
+    "35",
+    "35",
+    "35",
+    "37",
+    "39",
+    "40"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Severan Dominate Commander",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 31,
+   "start": "SEVERAN DOMINATE COMMANDER",
+   "profile": "Severan Commander",
+   "tier": "Master",
+   "chars": [
+    "40",
+    "40",
+    "33",
+    "36",
+    "39",
+    "37",
+    "38",
+    "40",
+    "38"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Ducal Legate",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 32,
+   "start": "DUCAL LEGATE",
+   "profile": "Ducal Legate",
+   "tier": "Elite",
+   "chars": [
+    "43",
+    "43",
+    "39",
+    "42",
+    "40",
+    "45",
+    "41",
+    "45",
+    "47"
+   ],
+   "stop": "Areas of",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Ork Warboss",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 49,
+   "start": "WARBOSS",
+   "profile": "Warboss",
+   "tier": "Master",
+   "chars": [
+    "60",
+    "30",
+    "60",
+    "60",
+    "40",
+    "30",
+    "35",
+    "40",
+    "30"
+   ],
+   "bonus": {
+    "S": 11,
+    "T": 11
+   },
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Mekboy",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 51,
+   "start": "MEKBOY",
+   "profile": "Mekboy",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "20",
+    "45",
+    "40",
+    "35",
+    "35",
+    "35",
+    "35",
+    "25"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Ork Nob",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 53,
+   "start": "NOBZ",
+   "profile": "Nob",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "20",
+    "50",
+    "47",
+    "39",
+    "30",
+    "30",
+    "35",
+    "35"
+   ],
+   "bonus": {
+    "S": 9,
+    "T": 9
+   },
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Ork Meganob",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 54,
+   "start": "Meganob (Elite)",
+   "profile": "Meganob",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "20",
+    "80",
+    "49",
+    "39",
+    "30",
+    "30",
+    "35",
+    "35"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 9
+   },
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "stop": "KILLA KAN"
+  },
+  {
+   "title": "Squiggoth",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 59,
+   "start": "SQUIGGOTH",
+   "profile": "Squiggoth",
+   "tier": "Master",
+   "chars": [
+    "55",
+    "–",
+    "90",
+    "90",
+    "25",
+    "10",
+    "25",
+    "30",
+    "05"
+   ],
+   "bonus": {
+    "S": 20,
+    "T": 16
+   },
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Gargantuan Squiggoth",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 60,
+   "start": "Gargantuan Squiggoth (Master)",
+   "profile": "Gargantuan Squiggoth",
+   "tier": "Master",
+   "chars": [
+    "55",
+    "–",
+    "90",
+    "90",
+    "25",
+    "10",
+    "25",
+    "30",
+    "05"
+   ],
+   "bonus": {
+    "S": 28,
+    "T": 20
+   },
+   "stop": "Ork Clans",
+   "group": "Orks",
+   "kind": "creature"
+  },
+  {
+   "title": "Archon",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 78,
+   "start": "ARCHONS",
+   "profile": "Archon",
+   "tier": "Master",
+   "chars": [
+    "68",
+    "68",
+    "48",
+    "44",
+    "66",
+    "58",
+    "58",
+    "59",
+    "57"
+   ],
+   "bonus": {
+    "Ag": 9
+   },
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Kabalite Trueborn",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 79,
+   "start": "KABALITE TRUEBORN",
+   "profile": "Kabalite Trueborn",
+   "tier": "Elite",
+   "chars": [
+    "47",
+    "51",
+    "37",
+    "41",
+    "59",
+    "41",
+    "49",
+    "39",
+    "49"
+   ],
+   "bonus": {
+    "Ag": 8
+   },
+   "stop": "THE ARCHON’S COURT",
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Medusae",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 81,
+   "start": "Medusae",
+   "profile": "Medusae",
+   "tier": "Elite",
+   "chars": [
+    "33",
+    "33",
+    "35",
+    "35",
+    "55",
+    "28",
+    "36",
+    "58",
+    "11"
+   ],
+   "bonus": {
+    "Ag": 8
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Ur-Ghul",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 82,
+   "start": "Ur-Ghul",
+   "profile": "Ur-Ghul",
+   "tier": "Elite",
+   "chars": [
+    "48",
+    "11",
+    "55",
+    "36",
+    "54",
+    "24",
+    "48",
+    "29",
+    "14"
+   ],
+   "bonus": {
+    "S": 7,
+    "Ag": 7
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Lhamaean",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 83,
+   "start": "Lhamaean",
+   "profile": "Lhamaean",
+   "tier": "Elite",
+   "chars": [
+    "49",
+    "44",
+    "33",
+    "33",
+    "58",
+    "52",
+    "44",
+    "39",
+    "51"
+   ],
+   "bonus": {
+    "Ag": 8
+   },
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Sslyth (Dark Eldar)",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 83,
+   "start": "Sslyth",
+   "profile": "Sslyth",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "45",
+    "55",
+    "52",
+    "48",
+    "31",
+    "38",
+    "23",
+    "32"
+   ],
+   "bonus": {
+    "S": 9,
+    "T": 9
+   },
+   "group": "Sslyth",
+   "kind": "creature"
+  },
+  {
+   "title": "Succubus",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 85,
+   "start": "SUCCUBUS",
+   "profile": "Succubus",
+   "tier": "Master",
+   "chars": [
+    "75",
+    "55",
+    "44",
+    "43",
+    "72",
+    "44",
+    "56",
+    "54",
+    "51"
+   ],
+   "bonus": {
+    "Ag": 10
+   },
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Hekatrix Bloodbride",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 86,
+   "start": "HEKATRIX BLOODBRIDE",
+   "profile": "Hekatrix Bloodbride",
+   "tier": "Elite",
+   "chars": [
+    "52",
+    "46",
+    "41",
+    "41",
+    "61",
+    "38",
+    "49",
+    "39",
+    "48"
+   ],
+   "bonus": {
+    "Ag": 9
+   },
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Haemonculus",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 87,
+   "start": "HAEMONCULUS",
+   "profile": "Haemonculus",
+   "tier": "Master",
+   "chars": [
+    "54",
+    "57",
+    "36",
+    "45",
+    "48",
+    "59",
+    "54",
+    "48",
+    "39"
+   ],
+   "bonus": {
+    "Ag": 7
+   },
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Scourge",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 89,
+   "start": "SCOURGE",
+   "profile": "Scourge",
+   "tier": "Elite",
+   "chars": [
+    "46",
+    "51",
+    "45",
+    "42",
+    "58",
+    "36",
+    "52",
+    "37",
+    "41"
+   ],
+   "bonus": {
+    "Ag": 8
+   },
+   "group": "Dark Eldar",
+   "kind": "creature",
+   "edit": [
+    [
+     "Particularly successful Scourges often acquire heavier weaponry, and can replace their Shardcarbine with one of the following options:",
+     "Particularly successful Scourges may replace their Shardcarbine with one of the following options:"
+    ]
+   ]
+  },
+  {
+   "title": "Hellion",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 90,
+   "start": "HELLION",
+   "profile": "Hellion",
+   "tier": "Troop",
+   "chars": [
+    "48",
+    "48",
+    "38",
+    "36",
+    "61",
+    "31",
+    "34",
+    "31",
+    "44"
+   ],
+   "bonus": {
+    "Ag": 9
+   },
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Incubus",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 91,
+   "start": "INCUBUS",
+   "profile": "Incubus",
+   "tier": "Elite",
+   "chars": [
+    "59",
+    "44",
+    "45",
+    "45",
+    "57",
+    "35",
+    "37",
+    "39",
+    "30"
+   ],
+   "bonus": {
+    "Ag": 8
+   },
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Reaver",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 92,
+   "start": "REAVER",
+   "profile": "Reaver",
+   "tier": "Troop",
+   "chars": [
+    "47",
+    "49",
+    "35",
+    "37",
+    "66",
+    "33",
+    "34",
+    "33",
+    "39"
+   ],
+   "bonus": {
+    "Ag": 9
+   },
+   "group": "Dark Eldar",
+   "kind": "creature"
+  },
+  {
+   "title": "Mandrake",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 93,
+   "start": "MANDRAKE",
+   "profile": "Mandrake",
+   "tier": "Elite",
+   "chars": [
+    "48",
+    "46",
+    "51",
+    "41",
+    "58",
+    "33",
+    "33",
+    "40",
+    "35"
+   ],
+   "bonus": {
+    "S": 7,
+    "T": 6,
+    "Ag": 8
+   },
+   "stop": "DARK ELDAR VEHICLES",
+   "group": "Dark Eldar",
+   "kind": "creature",
+   "edit": [
+    [
+     "Assaassin",
+     "Assassin"
+    ]
+   ]
+  },
+  {
+   "title": "Kroot Shaper",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 99,
+   "start": "KROOT SHAPER",
+   "profile": "Kroot Shaper",
+   "tier": "Elite",
+   "chars": [
+    "50",
+    "36",
+    "45",
+    "44",
+    "52",
+    "35",
+    "54",
+    "40",
+    "28"
+   ],
+   "bonus": {
+    "S": 6,
+    "Per": 7
+   },
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Kroot Mercenary",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 101,
+   "start": "KROOT MERCENARY",
+   "profile": "Kroot Mercenary",
+   "tier": "Troop",
+   "chars": [
+    "42",
+    "33",
+    "40",
+    "41",
+    "52",
+    "26",
+    "44",
+    "30",
+    "19"
+   ],
+   "bonus": {
+    "S": 6,
+    "Per": 6
+   },
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Kroot Hound",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 102,
+   "start": "Kroot Hound (Minion)",
+   "profile": "Kroot Hound",
+   "tier": "Minion",
+   "chars": [
+    "44",
+    "–",
+    "41",
+    "34",
+    "40",
+    "18",
+    "45",
+    "30",
+    "06"
+   ],
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Krootox",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 103,
+   "start": "KROOTOX",
+   "profile": "Krootox",
+   "tier": "Minion",
+   "chars": [
+    "40",
+    "–",
+    "60",
+    "55",
+    "30",
+    "10",
+    "25",
+    "25",
+    "08"
+   ],
+   "bonus": {
+    "S": 9,
+    "T": 7
+   },
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Knarloc",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 104,
+   "start": "KNARLOC",
+   "profile": "Knarloc",
+   "tier": "Minion",
+   "chars": [
+    "46",
+    "–",
+    "52",
+    "47",
+    "46",
+    "15",
+    "36",
+    "40",
+    "04"
+   ],
+   "bonus": {
+    "S": 7
+   },
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Great Knarloc",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 105,
+   "start": "GREAT KNARLOC",
+   "profile": "Great Knarloc",
+   "tier": "Minion",
+   "chars": [
+    "55",
+    "–",
+    "62",
+    "50",
+    "30",
+    "14",
+    "32",
+    "44",
+    "03"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 8
+   },
+   "stop": "Kroot Kindreds of",
+   "group": "Tau Empire",
+   "kind": "creature"
+  },
+  {
+   "title": "Dark Apostle",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 113,
+   "start": "DARK APOSTLES",
+   "profile": "Dark Apostle",
+   "tier": "Master",
+   "chars": [
+    "65",
+    "55",
+    "53",
+    "61",
+    "51",
+    "67",
+    "55",
+    "60",
+    "66"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 11
+   },
+   "group": "Chaos Space Marines",
+   "kind": "creature"
+  },
+  {
+   "title": "Chaos Space Marine",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 115,
+   "start": "CHAOS SPACE MARINE",
+   "profile": "Chaos Space Marine",
+   "tier": "Elite",
+   "chars": [
+    "56",
+    "55",
+    "51",
+    "48",
+    "45",
+    "42",
+    "45",
+    "50",
+    "29"
+   ],
+   "bonus": {
+    "S": 9,
+    "T": 8
+   },
+   "group": "Chaos Space Marines",
+   "kind": "creature",
+   "stop": "HELLBRUTE"
+  },
+  {
+   "title": "Chaos Spawn",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 119,
+   "start": "CHAOS SPAWN",
+   "profile": "Chaos Spawn",
+   "tier": "Minion",
+   "chars": [
+    "35",
+    "–",
+    "66",
+    "63",
+    "22",
+    "03",
+    "16",
+    "25",
+    "01"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "group": "Mutants",
+   "kind": "creature"
+  },
+  {
+   "title": "Daemon Prince",
+   "book": "ow-enemies-of-the-imperium",
+   "page": 119,
+   "start": "DAEMON PRINCE",
+   "profile": "Daemon Prince",
+   "tier": "Master",
+   "chars": [
+    "75",
+    "60",
+    "67",
+    "65",
+    "48",
+    "54",
+    "43",
+    "75",
+    "31"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 12
+   },
+   "stop": "MARKS OF CHAOS",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "edit": [
+    [
+     "Movement (Size 5): 5/10/15/30 Movement (Size 6): 6/12/18/36 Movement (Flight): 9/18/27/54",
+     "Movement: 5/10/15/30 (Size 5), 6/12/18/36 (Size 6), 9/18/27/54 (Flight)"
+    ],
+    [
+     "2d10+16 I, R, or E;",
+     "2d10+16 I/R/E;"
+    ]
+   ]
+  },
+  {
+   "title": "Virbian Combat Biker",
+   "book": "ow-game-master-s-kit",
+   "page": 23,
+   "start": "Virbian Combat-Biker (Troop)",
+   "profile": "Virbian Combat Biker",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "25",
+    "35",
+    "35",
+    "35",
+    "25",
+    "30",
+    "30",
+    "25"
+   ],
+   "stop": "Future Hooks",
+   "group": "People of the Imperium",
+   "kind": "creature"
+  },
+  {
+   "title": "Severan Dominate Soldier",
+   "book": "ow-game-master-s-kit",
+   "page": 24,
+   "start": "Severan Dominate Soldier (Troop)",
+   "profile": "Severan Dominate Soldier",
+   "tier": "Troop",
+   "chars": [
+    "30",
+    "30",
+    "35",
+    "35",
+    "35",
+    "28",
+    "31",
+    "25",
+    "25"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Severan Dominate Storm Trooper",
+   "book": "ow-game-master-s-kit",
+   "page": 24,
+   "start": "Severan Dominate Storm Trooper (Troop)",
+   "profile": "Severan Dominate Storm Trooper",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "40",
+    "35",
+    "35",
+    "35",
+    "28",
+    "38",
+    "30",
+    "30"
+   ],
+   "stop": "Dominate General Harvax Scarus (Master)",
+   "group": "Outlaws and renegades",
+   "kind": "creature"
+  },
+  {
+   "title": "Aethexe",
+   "book": "ow-hammer-of-the-emperor",
+   "page": 139,
+   "start": "AETHEXE",
+   "profile": "Aethexe",
+   "tier": "Minion",
+   "chars": [
+    "40",
+    "01",
+    "50",
+    "44",
+    "29",
+    "13",
+    "28",
+    "22",
+    "09"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Grox",
+   "book": "ow-hammer-of-the-emperor",
+   "page": 139,
+   "start": "GROX",
+   "profile": "Grox",
+   "tier": "Minion",
+   "chars": [
+    "24",
+    "01",
+    "61",
+    "60",
+    "19",
+    "11",
+    "26",
+    "33",
+    "08"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Horse",
+   "book": "ow-hammer-of-the-emperor",
+   "page": 140,
+   "start": "HORSE",
+   "profile": "Horse",
+   "tier": "Minion",
+   "chars": [
+    "25",
+    "01",
+    "51",
+    "44",
+    "36",
+    "14",
+    "30",
+    "25",
+    "10"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Krieg Death Rider Horse",
+   "book": "ow-hammer-of-the-emperor",
+   "page": 140,
+   "start": "KRIEG DEATH RIDER HORSE",
+   "profile": "Krieg Death Rider Horse",
+   "tier": "Minion",
+   "chars": [
+    "30",
+    "01",
+    "50",
+    "48",
+    "32",
+    "10",
+    "25",
+    "34",
+    "06"
+   ],
+   "bonus": {
+    "S": 7,
+    "T": 6
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Marru",
+   "book": "ow-hammer-of-the-emperor",
+   "page": 141,
+   "start": "MARRU",
+   "profile": "Marru",
+   "tier": "Minion",
+   "chars": [
+    "40",
+    "01",
+    "45",
+    "34",
+    "39",
+    "15",
+    "42",
+    "23",
+    "15"
+   ],
+   "bonus": {
+    "Per": 6
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Mukaali",
+   "book": "ow-hammer-of-the-emperor",
+   "page": 141,
+   "start": "MUKAALI",
+   "profile": "Mukaali",
+   "tier": "Minion",
+   "chars": [
+    "21",
+    "01",
+    "54",
+    "46",
+    "22",
+    "10",
+    "35",
+    "10",
+    "14"
+   ],
+   "bonus": {
+    "S": 7,
+    "T": 6
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Venumex",
+   "book": "ow-hammer-of-the-emperor",
+   "page": 142,
+   "start": "VENUMEX",
+   "profile": "Venumex",
+   "tier": "Minion",
+   "chars": [
+    "29",
+    "15",
+    "32",
+    "44",
+    "40",
+    "18",
+    "28",
+    "21",
+    "09"
+   ],
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Ursir",
+   "book": "ow-hammer-of-the-emperor",
+   "page": 142,
+   "start": "URSIR",
+   "profile": "Ursir",
+   "tier": "Minion",
+   "chars": [
+    "30",
+    "01",
+    "51",
+    "41",
+    "23",
+    "14",
+    "31",
+    "29",
+    "16"
+   ],
+   "bonus": {
+    "S": 7,
+    "T": 6
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature"
+  },
+  {
+   "title": "Ucernox",
+   "book": "ow-hammer-of-the-emperor",
+   "page": 142,
+   "start": "UCERNOX",
+   "profile": "Ucernox",
+   "tier": "Minion",
+   "chars": [
+    "21",
+    "01",
+    "60",
+    "60",
+    "25",
+    "11",
+    "18",
+    "31",
+    "09"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "stop": "CREATING NEW MOUNTS"
+  },
+  {
+   "title": "Bonespite Ork Boy",
+   "book": "ow-eleventh-hour",
+   "page": 30,
+   "start": "Bonespite Ork Boyz (introduction)",
+   "profile": "Bonespite Ork Boy",
+   "chars": [
+    "37",
+    "19",
+    "46",
+    "44",
+    "30",
+    "24",
+    "32",
+    "26",
+    "21"
+   ],
+   "group": "Orks",
+   "kind": "creature",
+   "bonus": {
+    "T": 6
+   }
+  },
+  {
+   "title": "Sergeant Dryak",
+   "book": "ow-eleventh-hour",
+   "page": 31,
+   "start": "Sergeant Dryak",
+   "profile": null,
+   "group": "People of the Imperium",
+   "kind": "npc",
+   "stop": "RETAKE THE STARS FOR THE GLORY OF THE GOD-EMPEROR!",
+   "tier": "Elite"
+  },
+  {
+   "title": "Severan Dominate Shock Trooper",
+   "book": "ow-no-surrender",
+   "page": 123,
+   "start": "Severan Dominate Shock Troopers",
+   "profile": "Severan Dominate Shock Trooper",
+   "chars": [
+    "38",
+    "40",
+    "36",
+    "38",
+    "38",
+    "30",
+    "36",
+    "31",
+    "32"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "creature",
+   "tier": "Troop",
+   "stop": "IMPERIAL GUARD AND ALLIES"
+  },
+  {
+   "title": "Genestealer",
+   "book": "ow-salvaging-solace",
+   "page": 17,
+   "start": "GENESTEALER",
+   "profile": "Genestealer",
+   "chars": [
+    "65",
+    "–",
+    "45",
+    "40",
+    "40",
+    "35",
+    "60",
+    "45",
+    "–"
+   ],
+   "group": "Tyranids",
+   "kind": "creature",
+   "tier": "Elite",
+   "bonus": {
+    "S": 8,
+    "T": 8,
+    "Ag": 8
+   }
+  },
+  {
+   "title": "Tyranid Warrior",
+   "book": "ow-salvaging-solace",
+   "page": 17,
+   "start": "TYRANID WARRIOR",
+   "profile": "Tyranid Warrior",
+   "chars": [
+    "55",
+    "30",
+    "60",
+    "50",
+    "44",
+    "20",
+    "35",
+    "50",
+    "–"
+   ],
+   "group": "Tyranids",
+   "kind": "creature",
+   "tier": "Master",
+   "bonus": {
+    "S": 11,
+    "T": 10
+   },
+   "last": 17
+  },
+  {
+   "title": "General Harvax Scarus",
+   "book": "ow-game-master-s-kit",
+   "page": 25,
+   "start": "Dominate General Harvax Scarus (Master)",
+   "profile": "General Harvax Scarus",
+   "chars": [
+    "40",
+    "45",
+    "35",
+    "40",
+    "40",
+    "35",
+    "38",
+    "45",
+    "45"
+   ],
+   "group": "Outlaws and renegades",
+   "kind": "npc",
+   "tier": "Master",
+   "stop": "Dominate Supply Truck"
+  },
+  {
+   "title": "Lord Kalkus Veth",
+   "book": "ow-game-master-s-kit",
+   "page": 25,
+   "start": "Lord Kalkus Veth (Master)",
+   "profile": "Lord Kalkus Veth",
+   "chars": [
+    "50",
+    "50",
+    "34",
+    "39",
+    "62",
+    "37",
+    "48",
+    "36",
+    "40"
+   ],
+   "group": "Dark Eldar",
+   "kind": "npc",
+   "tier": "Master",
+   "stop": "Dominate Supply Truck",
+   "bonus": {
+    "Ag": 9
+   }
+  },
+  {
+   "title": "Tallarn Rough Rider",
+   "book": "ow-final-testament",
+   "page": 133,
+   "start": "TALLARN ROUGH RIDER",
+   "profile": null,
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "tier": "Elite",
+   "stop": "MUKAALI"
   }
  ],
  "maxims": [
@@ -9913,6 +12641,27 @@
    365,
    "Weapons: See below",
    "Movement: 3/6/12/18 Wounds: 12"
+  ],
+  [
+   "ow-enemies-of-the-imperium",
+   102,
+   "will emit an awful",
+   "As watch-beasts, Kroot Hounds"
+  ],
+  [
+   "ow-enemies-of-the-imperium",
+   102,
+   "The Kroot also bring their hounds",
+   "As watch-beasts, Kroot Hounds"
+  ],
+  [
+   "ow-enemies-of-the-imperium",
+   [
+    80,
+    79
+   ],
+   "expenditures go towards",
+   "The majority of a Kabal"
   ]
  ]
 }

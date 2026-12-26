@@ -4,14 +4,16 @@ slug: kroot-shaper
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dw, bc]
-tags: [creature, tau-empire, line-dw, line-bc]
+lines: [dw, bc, ow]
+tags: [creature, tau-empire, line-dw, line-bc, line-ow]
 sources:
   - "dw/dw-markofthexenos p20"
   - "dw/dw-markofthexenos p21"
   - "dw/dw-markofthexenos p22"
   - "dw/dw-markofthexenos p23"
   - "bc/bc-tome-of-blood p79"
+  - "ow/ow-enemies-of-the-imperium p99"
+  - "ow/ow-enemies-of-the-imperium p100"
 ---
 
 # Kroot Shaper
@@ -24,6 +26,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW | 45 | 35 | 45 (8) | 45 | 50 | 30 | 45 (8) | 40 | 25 | 35 | 5/10/15/30 | Hide Armour (Body 2; Primitive) | Master |
 | BC | 45 | 30 | 48 (6) | 40 | 55 (8) | 35 | 46 (6) | 40 | 35 | 18 | 8/16/24/48 | Beast Furs (Body 2) | Elite |
+| OW | 50 | 36 | 45 (6) | 44 | 52 | 35 | 54 (7) | 40 | 28 | 18 | 5/10/15/30 | Hide armour (Body 2) | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -178,3 +181,68 @@ _Source: BC Tome of Blood, p. 79_
 Larger and more intelligent than their Warrior brethren, Shapers act as the spiritual and martial leaders of the Kroot on Asphodel. Living on the mountains of Lun, away from the swamp and keeping to themselves for the most part, the Shapers have managed to retain a little of their heritage and have not regressed into the same barbaric state as the rest of the inhabitants of the planet. On other worlds, Shapers have an instinctive understanding of the remarkable Kroot digestive and evolutionary systems, and direct the development of their species through the careful selection of prey. On Asphodel, this function has become secondary to their spiritual guidance and religious beliefs. The Shapers believe that the world of Berin is actually their form of heaven, or paradise, and the time they spend on Asphodel is but one of the many stages of life they must endure in order to prove themselves worthy to ascend. Where this belief springs from is matter of debate. Some lore-thieves of the Vortex believe it is some semblance of the Kroot’s racial memory of the time before they came to Asphodel and is indicative of their desire to leave. Others think it is simply a primitive myth born from the Kroot’s inability to grasp their current, mad existence. Whatever the truth of it, the overriding belief held by all Shapers on Asphodel is in order to attain heaven and leave, they must be strong, and such strength is born from conflict. To this end, they set rival Septs against each other in a neverending war, promising the secrets of black powder and a place in heaven to those who prove themselves the strongest. The Shapers not only gene-shape the great beasts used to ascend to heaven, but hunt them as the Conjunction draws near, using traditional methods such as tempting the beasts to land with the promise of food (often in the form of an unwitting volunteer or herd of Krootox). They then lead their brethren, both actual Kroot and the lesser species-variants of Krootox and other beasts, into the skies for battle. Each is doomed to soon die, either in the void or on the harsh surface of Berin, but for that short time their war cries echo across the Vortex and they are truly in heaven.
 
 _Source: BC Tome of Blood, p. 79_
+
+## Only War
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 50 | 36 | 45 (6) | 44 | 52 | 35 | 54 (7) | 40 | 28 |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 18
+
+**Armour:** Hide armour (Body 2)
+
+**Total TB:** 4
+
+**Skills:** Acrobatics (Ag), Athletics (S) +10, Awareness (Per) +10, Command (Fel) +10, Commerce (Int), Dodge (Ag) +10, Linguistics (Kroot, Tau, Low Gothic) (Int), Logic (Int), Stealth (Ag) +20, Survival (Int) +30
+
+**Talents:** [Crippling Strike](../talents/crippling-strike.md), [Exotic Weapons Training](../talents/exotic-weapon-training.md) (Kroot Rifle), [Foresight](../talents/foresight.md), [Furious Assault](../talents/furious-assault.md), [Leap Up](../talents/leap-up.md), [Lightning Attack](../talents/lightning-attack.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Resistance](../talents/resistance.md) (Fear), [Sprint](../talents/sprint.md), [Weapon Training](../talents/weapon-training.md) (Low Tech)
+
+**Traits:** [Eater of the Dead](../traits/eaters-of-the-dead.md), [Hyperactive Nymune Organ](../traits/hyperactive-nymune-organ-trait.md), [Kroot Leap](../traits/kroot-leap-trait.md), [Natural Weapons](../traits/natural-weapons.md) (Beak), [Unnatural Perception](../traits/unnatural-characteristic.md) (2), [Unnatural Strength](../traits/unnatural-characteristic.md) (2)
+
+**Gear:** Fetishes and talismans, bandolier of 30 spare charges for rifle
+
+**Threat Rating:** Elite
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| Good Craftsmanship Kroot rifle | Basic | 110m | S/–/– | 1d10+5 E | 1 | 6 | 2 Full | — |
+| Good Craftsmanship Kroot rifle in melee | Melee | — | — | 1d10+6 R | 2 | — | — | Balanced |
+| beak | Melee | — | — | 1d5+6 R | 0 | — | — | — |
+| [bolas](../weapons/bolas.md) | Thrown | 10m | S/–/– | — | 0 | 1 | — | Dmg –, Primitive [1], Snare [1], Inaccurate |
+
+_Source: OW Enemies of the Imperium, p. 100_
+
+### Description
+
+Chance and circumstance have, in many ways, guided the development of the Kroot, but it is the job of the Shapers to judiciously pilot their brethren through the dangerous currents of unchecked evolution. For most of their history, the evolution of the species (including the mutation that allowed the Kroot to absorb the genetic characteristics of their prey) was largely random, determined only by factors such as accident and environment. The swiftness with which the Kroot began to evolve and change led several lines of the genus to become so highly specialised as to be evolutionary dead ends, unable to survive outside of very specific environmental conditions.
+
+At some point, some Kroot developed the innate ability to isolate and determine the suitability (or lack thereof ) of the genetic traits of a creature’s flesh before actually absorbing it. By instinctively isolating and analysing the DNA contained with the flesh of potential food sources, these exceptional Kroot, known as Shapers, can determine whether the prey’s characteristics are favourable or detrimental to the genetic advancement of their Kindred, and can thereby guide the development of the other Kroot. They are the wardens and caretakers of their Kindred’s genetic inheritance, and they guard it against regression, corruption, and unwanted mutation.
+
+#### GM Advice: Using a Kroot Shaper
+
+Kroot Shapers guide their people, both leading them in battle and subtly shepherding their genetic destiny to favour the strongest traits. Many Shapers are cunning and highly adaptable leaders, shifting their combat tactics as the learn the weaknesses of their foes.
+
+#### Engagement
+
+Kroot Shapers are very patient, and prepare their ambushes in intuitive ways. Though many Kroot Mercenaries respond to ambushes by launching themselves into the fray, Shapers often temper the blood-hunger of their charges. A group of Kroot lead by a Shaper is more cautious and cunning than one without such guidance.
+
+#### Strategy
+
+Many Kroot Shapers are cautious leaders, and often counsel patience when leading the hunt. As such, more conservative Shapers are extremely careful in committing their forces, only engaging in earnest if their prey displays a worthy set of traits from which the Kindred could benefit. If a Shaper is present, he might make probing attacks first, testing the strength and weakness of his foe rather than committing to a more aggressive attack. Further, such a Shaper would likely avoid engaging his enemy outside of his warriors’ favoured terrain, perhaps luring his foes into his chosen field of battle with a feigned retreat or a trail of dead sentries. Some Shapers are even whispered to have the ability to see future events and predict the actions and reactions of their foes.
+
+#### Combat Tactics
+
+Different Shapers favour different tactics in battle, but all Shapers are master hunters and excellent warriors in hand-to-hand combat. Further, some Shapers grant spiritual blessings to their warriors in battle. Though the Adeptus Ministorum would likely deny the efficacy of these xenos superstitions, it is certain that, at the very least, the Kroot themselves take such boons very seriously. Shapers often anoint their chosen cadre during battle, bolstering their resolve and making them even more lethal.
+
+Since their fellow Kroot would indiscriminately consume the corpses of those they have slain in battle (an urge that is an almost overwhelming biological imperative for the species), it is the Shaper’s task to restrain their fellow Kroot, if necessary. Through some unknown physiological or cultural mechanism, the Shapers can exert an absolute control over their fellow Kroot, and with a single hiss, they can prevent their subordinates from consuming the flesh of undesirable prey. Once a particular prey creature has been deemed suitable and safe for consumption, the Shapers will allow their kin to indulge their primal urges and devour the flesh of the fallen. Most humans and other creatures the Shapers have already determined to be edible will be consumed almost immediately by the Kroot, especially if they haven’t eaten recently.
+
+The genesis of the Kroot Shapers stemmed the wild rampage of their species’ unrestrained and random evolution, which, if left unchecked, would most certainly have brought the Kroot to the brink of extinction. Their role in Kroot society naturally places them in leadership positions, and they tend to guide their race in matters beyond their normal duty of determining what can and cannot be consumed. Shapers act as commanders on the battlefield, elders and patriarchs of their Kindreds, and diplomats to other races (they are often the only Kroot capable of communicating in anything other than their native language). Contract negotiations are also undertaken by the Shapers, and it is they who determine the course of Kroot activities in the wider galaxy. Within larger mercenary bands and communities, elder Shapers will form ruling councils, led by particularly respected and wise Kroot referred to as Master Shapers, and their word is law among the Kindred.
+
+Though physically similar to other Kroot, Shapers tend to be slightly larger and stronger than their underlings, and often adorn themselves by dying their quills brilliant colours and wearing trophies, talismans, and magical amulets that display their status among the Kindred. Such is the respect and awe afforded most Shapers that other Kroot would willingly give their lives to protect them, and any who slay a Shaper can expect violent retribution from the fallen Kroot’s kin.
+
+_Source: OW Enemies of the Imperium, p. 99–100_

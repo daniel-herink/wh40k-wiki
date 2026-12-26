@@ -20,6 +20,10 @@ sources:
   - "dw/dw-corerulebook"
   - "dw/dw-markofthexenos"
   - "ow/ow-core-rulebook"
+  - "ow/ow-eleventh-hour"
+  - "ow/ow-final-testament"
+  - "ow/ow-game-master-s-kit"
+  - "ow/ow-no-surrender"
   - "rt/rt-corerulebook"
 ---
 
@@ -68,6 +72,10 @@ About this group: [Orks](../creature-categories/orks.md)
 |---|---|---|---|---|---|
 | [Big Mek Wurrzog](big-mek-wurrzog.md) | DW | Master | 45 | 3/6/9/18 | DW Mark of the Xenos, p. 65 |
 | [Big Mek Gargmek Zagwizza](big-mek-gargmek-zagwizza.md) | OW | Master | 20 | 3/6/9/18 | OW Core Rulebook, p. 394 |
+| [Nezgit Slymoon](nezgit-slymoon.md) | OW | — | 25 | 3/6/12/18 | OW Eleventh Hour, p. 30 |
+| [Nob Guzzmasha](nob-guzzmasha.md) | OW | Elite | 26 | 4/8/12/24 | OW Final Testament, p. 143 |
+| [Boss Garbark](boss-garbark.md) | OW | Master | 17 | 5/10/15/30 | OW Final Testament, p. 143 |
+| [Big Mek Noshdakka](big-mek-noshdakka.md) | OW | Master | 34 | 4/8/12/24 | OW Final Testament, p. 144 |
 
 ## Inquisition
 
@@ -88,6 +96,7 @@ About this group: [Chaos Space Marines](../creature-categories/chaos-space-marin
 | [Kyrus the Chantleader](kyrus-the-chantleader.md) | DW | Master | 41 | 5/10/15/30 | DW Mark of the Xenos, p. 109 |
 | [Karnak Zul](karnak-zul.md) | BC | — | 10 | 3/6/9/18 | BC Broken Chains, p. 30 |
 | [Corbin Worldsbane](corbin-worldsbane.md) | BC | Elite | 16 | 3/6/9/12 | BC Hand of Corruption, p. 123 |
+| [Warpsmith Arkturian](warpsmith-arkturian.md) | OW | Master | 55 | 6/12/18/36 | OW No Surrender, p. 137 |
 
 ## Outlaws and renegades
 
@@ -102,6 +111,9 @@ About this group: [Outlaws and renegades](../creature-categories/outlaws-and-ren
 | [Lord Balthazar Oglanov](lord-balthazar-oglanov.md) | BC | Master | 30 | 5/10/15/30 | BC Hand of Corruption, p. 122 |
 | [Dannard Klee](dannard-klee.md) | BC | Elite | 12 | 4/8/12/24 | BC Hand of Corruption, p. 124 |
 | [Ramla Yang](ramla-yang.md) | BC | Elite | 15 | 4/8/12/24 | BC Hand of Corruption, p. 127 |
+| [Lieutenant Roderick Kraig](lieutenant-roderick-kraig.md) | OW | Elite | 18 | 4/8/12/24 | OW No Surrender, p. 134 |
+| [General Frederique Constantine](general-frederique-constantine.md) | OW | Master | 22 | 3/6/9/18 | OW No Surrender, p. 134 |
+| [General Harvax Scarus](general-harvax-scarus.md) | OW | Master | 19 | 4/8/12/24 | OW Game Master's Kit, p. 25 |
 
 ## People of the Imperium
 
@@ -133,6 +145,25 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Yuriy Malkovic](yuriy-malkovic.md) | BC | Elite | 15 | 3/6/9/18 | BC Hand of Corruption, p. 127 |
 | [Warden Phineas Morn](warden-phineas-morn.md) | BC | Master | 16 | 3/6/9/18 | BC Hand of Corruption, p. 128 |
 | [Zenobia Pike](zenobia-pike.md) | BC | Master | 25 | 4/8/12/16 | BC Hand of Corruption, p. 128 |
+| [Captain Rupert Fordham](captain-rupert-fordham.md) | OW | Master | 20 | 3/6/9/18 | OW Final Testament, p. 134 |
+| [Commander Li Jacoby](commander-li-jacoby.md) | OW | Elite | 18 | 3/6/9/18 | OW Final Testament, p. 135 |
+| [Corporal Kousenk](corporal-kousenk.md) | OW | Elite | 18 | 4/8/12/24 | OW Final Testament, p. 135 |
+| [Enginseer Ohara](enginseer-ohara.md) | OW | — | 6 | 1/2/4/8 | OW Final Testament, p. 135 |
+| [Ensign Siobhan Mason](ensign-siobhan-mason.md) | OW | — | 10 | 3/6/9/18 | OW Final Testament, p. 136 |
+| [Lieutenant Avery Fitzsimmons](lieutenant-avery-fitzsimmons.md) | OW | Elite | 18 | 3/6/9/18 | OW Final Testament, p. 136 |
+| [Major Natalia Foudrang](major-natalia-foudrang.md) | OW | Master | 21 | 3/6/9/18 | OW Final Testament, p. 136 |
+| [Mech-Deacon Epsil Klax](mech-deacon-epsil-klax.md) | OW | Master | 22 | 2/4/6/12 | OW Final Testament, p. 137 |
+| [Lord Commissar Salieri](lord-commissar-salieri.md) | OW | Master | 24 | 3/6/9/18 | OW Final Testament, p. 137 |
+| [Primaris Psyker Cauldwelle](primaris-psyker-cauldwelle.md) | OW | Master | 15 | 4/8/12/24 | OW Final Testament, p. 138 |
+| [Supply Officer Von Meering](supply-officer-von-meering.md) | OW | — | 14 | 3/6/9/18 | OW Final Testament, p. 139 |
+| [Tech-Priest Hexon](tech-priest-hexon.md) | OW | — | 15 | 2/4/6/12 | OW Final Testament, p. 139 |
+| [Captain Mordecai Horatio](captain-mordecai-horatio.md) | OW | Elite | 13 | 4/8/12/24 | OW No Surrender, p. 130 |
+| [Company Commander Grigory Kulikov](company-commander-grigory-kulikov.md) | OW | Master | 19 | 3/6/9/18 | OW No Surrender, p. 131 |
+| [Ensign Violetta Jorgens](ensign-violetta-jorgens.md) | OW | Elite | 14 | 3/6/9/18 | OW No Surrender, p. 131 |
+| [Enginseer Didactus](enginseer-didactus.md) | OW | Elite | 16 | 2/4/6/12 | OW No Surrender, p. 132 |
+| [Lieutenant Sava Nikishin](lieutenant-sava-nikishin.md) | OW | Elite | 17 | 3/6/9/18 | OW No Surrender, p. 133 |
+| [Supply Officer Adeline Gaspar](supply-officer-adeline-gaspar.md) | OW | Elite | 11 | 3/6/9/18 | OW No Surrender, p. 133 |
+| [Sergeant Dryak](sergeant-dryak.md) | OW | Elite | — | — | OW Eleventh Hour, p. 31 |
 
 ## Daemons, unaligned
 
@@ -190,6 +221,7 @@ About this group: [Dark Eldar](../creature-categories/dark-eldar.md)
 |---|---|---|---|---|---|
 | [Beylix Ireshor](beylix-ireshor.md) | BC | Elite | 15 | 9/18/27/56 | BC Game Master's Kit, p. 24 |
 | [El’Leth](elleth.md) | BC | Elite | 20 | 5/10/15/30 | BC Hand of Corruption, p. 124 |
+| [Lord Kalkus Veth](lord-kalkus-veth.md) | OW | Master | 21 | 9/18/27/54 | OW Game Master's Kit, p. 25 |
 
 ## Necrons
 

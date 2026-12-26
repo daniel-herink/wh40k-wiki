@@ -15,7 +15,7 @@ sources:
 ## Creatures
 
 - [Chaos Mutant](../creatures/chaos-mutant.md) (OW)
-- [Chaos Spawn](../creatures/chaos-spawn.md) (BC)
+- [Chaos Spawn](../creatures/chaos-spawn.md) (BC, OW)
 - [Dayside Mutant](../creatures/dayside-mutant.md) (BC)
 - [Feral Mutated Cherub](../creatures/feral-mutated-cherub.md) (BC)
 - [Hulking Chaos Mutant](../creatures/hulking-chaos-mutant.md) (OW)

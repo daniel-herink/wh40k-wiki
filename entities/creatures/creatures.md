@@ -21,6 +21,13 @@ sources:
   - "dw/dw-corerulebook"
   - "dw/dw-markofthexenos"
   - "ow/ow-core-rulebook"
+  - "ow/ow-eleventh-hour"
+  - "ow/ow-enemies-of-the-imperium"
+  - "ow/ow-final-testament"
+  - "ow/ow-game-master-s-kit"
+  - "ow/ow-hammer-of-the-emperor"
+  - "ow/ow-no-surrender"
+  - "ow/ow-salvaging-solace"
   - "rt/rt-corerulebook"
   - "rt/rt-thekoronusbestiary"
 ---
@@ -42,7 +49,9 @@ About this group: [Dark Eldar](../creature-categories/dark-eldar.md)
 | [Kabalite Warrior](kabalite-warrior.md) | BC | Troop | 12 | 8/16/24/48 | BC Core Rulebook, p. 374 |
 | [Kabalite Warrior](kabalite-warrior.md) | OW | Troop | 12 | 8/16/24/48 | OW Core Rulebook, p. 358 |
 | [Mandrake](mandrake.md) | BC | Elite | 18 | 8/16/24/48 | BC Core Rulebook, p. 374 |
+| [Mandrake](mandrake.md) | OW | Elite | 14 | 8/16/24/48 | OW Enemies of the Imperium, p. 93 |
 | [Incubus](incubus.md) | BC | Elite | 23 | 8/16/24/48 | BC Core Rulebook, p. 375 |
+| [Incubus](incubus.md) | OW | Elite | 16 | 8/16/24/48 | OW Enemies of the Imperium, p. 91 |
 | [Wych](wych.md) | BC | Troop | 14 | 8/16/24/48 | BC Tome of Excess, p. 97 |
 | [Wych](wych.md) | OW | Troop | 12 | 8/16/24/48 | OW Core Rulebook, p. 357 |
 | [Beastmaster (Dark Eldar)](beastmaster-dark-eldar.md) | OW | Handler | 12 | 8/16/24/48 | OW Core Rulebook, p. 358 |
@@ -52,6 +61,15 @@ About this group: [Dark Eldar](../creature-categories/dark-eldar.md)
 | [Talos Pain Engine](talos-pain-engine.md) | OW | Elite | 45 | 4/8/12/24 | OW Core Rulebook, p. 361 |
 | [Chronos Parasite Engine](chronos-parasite-engine.md) | OW | Elite | 45 | 4/8/12/24 | OW Core Rulebook, p. 361 |
 | [Beastmaster Hunter](beastmaster-hunter.md) | BC | Troop | 12 | 7/14/21/42 | BC Tome of Excess, p. 96 |
+| [Archon](archon.md) | OW | Master | 25 | 9/18/27/54 | OW Enemies of the Imperium, p. 78 |
+| [Kabalite Trueborn](kabalite-trueborn.md) | OW | Elite | 13 | 8/16/24/48 | OW Enemies of the Imperium, p. 79 |
+| [Lhamaean](lhamaean.md) | OW | Elite | 13 | 8/16/24/48 | OW Enemies of the Imperium, p. 83 |
+| [Succubus](succubus.md) | OW | Master | 23 | 10/20/60/60 | OW Enemies of the Imperium, p. 85 |
+| [Hekatrix Bloodbride](hekatrix-bloodbride.md) | OW | Elite | 13 | 9/18/27/54 | OW Enemies of the Imperium, p. 86 |
+| [Haemonculus](haemonculus.md) | OW | Master | 27 | 7/14/21/42 | OW Enemies of the Imperium, p. 87 |
+| [Scourge](scourge.md) | OW | Elite | 13 | 8/16/24/48 | OW Enemies of the Imperium, p. 89 |
+| [Hellion](hellion.md) | OW | Troop | 12 | 9/18/27/54 | OW Enemies of the Imperium, p. 90 |
+| [Reaver](reaver.md) | OW | Troop | 12 | 9/18/27/54 | OW Enemies of the Imperium, p. 92 |
 
 ## Beasts and monsters
 
@@ -62,7 +80,10 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | [Creeping Stalker](creeping-stalker.md) | RT | — | 12 | 1/1/1/1 | RT The Koronus Bestiary, p. 11 |
 | [Killian’s Bane](killians-bane.md) | RT | — | 41 | 6/12/18/32 | RT The Koronus Bestiary, p. 15 |
 | [Medusae](medusae.md) | RT | — | 6 | 4/8/12/24 | RT The Koronus Bestiary, p. 17 |
+| [Medusae](medusae.md) | OW | Elite | 14 | 8/16/24/48 | OW Enemies of the Imperium, p. 81 |
 | [Mukaali](mukaali.md) | RT | — | 21 | 8/16/24/48 | RT The Koronus Bestiary, p. 19 |
+| [Mukaali](mukaali.md) | OW | Minion | 20 | 8/16/24/48 | OW Final Testament, p. 133 |
+| [Mukaali](mukaali.md) | OW | Minion | 20 | 8/16/24/48 | OW Hammer of the Emperor, p. 141 |
 | [Razorwing](razorwing.md) | RT | — | 10 | 4/8/12/24 | RT The Koronus Bestiary, p. 21 |
 | [Sand Tiger](sand-tiger.md) | RT | — | 18 | 3/6/9/18 | RT The Koronus Bestiary, p. 23 |
 | [Shadowkith](shadowkith.md) | RT | — | 9 | 3/6/9/18 | RT The Koronus Bestiary, p. 25 |
@@ -71,6 +92,7 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | [Thornmaw](thornmaw.md) | RT | — | 12 | 1/2/3/6 | RT The Koronus Bestiary, p. 31 |
 | [Unquenched](unquenched.md) | RT | — | 20 | 4/8/12/24 | RT The Koronus Bestiary, p. 33 |
 | [Ur-Ghul](ur-ghul.md) | RT | — | 16 | 4/8/12/24 | RT The Koronus Bestiary, p. 35 |
+| [Ur-Ghul](ur-ghul.md) | OW | Elite | 15 | 7/14/42/42 | OW Enemies of the Imperium, p. 82 |
 | [Void Kraken](void-kraken.md) | RT | — | 50 hull integrity | ship rules | RT The Koronus Bestiary, p. 37 |
 | [Vore-Weapon](vore-weapon.md) | DH1 | Xenos Minoris | 5 | 5/10/15/30 | DH1 Creatures Anathema, p. 36 |
 | [Ripper Whip](ripper-whip.md) | DH1 | Xenos Minoris | 40 | 1/1/1/1 | DH1 Creatures Anathema, p. 40 |
@@ -89,6 +111,7 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | [Diablodon](diablodon.md) | DW | Elite | 75 | 6/12/18/36 | DW Mark of the Xenos, p. 70 |
 | [Dusk Stalker](dusk-stalker.md) | DH1 | Obscuro Majoris | 20 | 5/10/15/30 | DH1 Core Rulebook, p. 348 |
 | [Grox](grox.md) | DH1 | Xenos Minima | 22 | 4/8/12/24 | DH1 Core Rulebook, p. 348 |
+| [Grox](grox.md) | OW | Minion | 18 | 6/12/18/36 | OW Hammer of the Emperor, p. 139 |
 | [Nightwing](nightwing.md) | DH1 | Xenos Minima | 5 | 3/6/9/18 | DH1 Core Rulebook, p. 349 |
 | [Sabre-Wolf](sabre-wolf.md) | DH1 | Xenos Minoris | 18 | 8/16/24/48 | DH1 Core Rulebook, p. 349 |
 | [Saurian Carnosaur](saurian-carnosaur.md) | DH1 | Xenos Majoris | 40 | 6/12/18/36 | DH1 Core Rulebook, p. 349 |
@@ -130,6 +153,14 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | [Æther Ray](aether-ray.md) | BC | — | 54 | 5/10/15/30 (Flying) | BC Tome of Fate, p. 82 |
 | [Mirrorfiend](mirrorfiend.md) | BC | — | 36 | (Ground) 14/28/42/84 (Flying) 10/20/30/60 | BC Tome of Fate, p. 83 |
 | [Harrowhound](harrowhound.md) | BC | Elite | 30 | 10/20/20/60 | BC Tome of Fate, p. 92 |
+| [Cuyavale Drakon](cuyavale-drakon.md) | OW | Master | 95 | 7/14/21/42 | OW Enemies of the Imperium, p. 16 |
+| [Aethexe](aethexe.md) | OW | Minion | 16 | 6/12/18/36 | OW Hammer of the Emperor, p. 139 |
+| [Horse](horse.md) | OW | Minion | 18 | 8/16/24/48 | OW Hammer of the Emperor, p. 140 |
+| [Krieg Death Rider Horse](krieg-death-rider-horse.md) | OW | Minion | 18 | 8/16/24/48 | OW Hammer of the Emperor, p. 140 |
+| [Marru](marru.md) | OW | Minion | 12 | 8/16/24/48 | OW Hammer of the Emperor, p. 141 |
+| [Venumex](venumex.md) | OW | Minion | 12 | 7/14/21/42 | OW Hammer of the Emperor, p. 142 |
+| [Ursir](ursir.md) | OW | Minion | 16 | 8/16/24/48 | OW Hammer of the Emperor, p. 142 |
+| [Ucernox](ucernox.md) | OW | Minion | 18 | 8/16/24/48 | OW Hammer of the Emperor, p. 142 |
 
 ## Eldar
 
@@ -167,13 +198,17 @@ About this group: [Orks](../creature-categories/orks.md)
 | [Ork Nob](ork-nob.md) | DH1 | Xenos Majoris | 21 | 3/6/9/18 | DH1 Creatures Anathema, p. 100 |
 | [Ork Nob](ork-nob.md) | RT | — | 21 | 3/6/9/18 | RT The Koronus Bestiary, p. 72 |
 | [Ork Nob](ork-nob.md) | OW | Elite | 25 | 4/8/12/24 | OW Core Rulebook, p. 364 |
+| [Ork Nob](ork-nob.md) | OW | Elite | 25 | 4/8/12/24 | OW Enemies of the Imperium, p. 53 |
 | [Ork Kaptin](ork-kaptin.md) | RT | — | 50 | 4/8/12/24 | RT The Koronus Bestiary, p. 73 |
 | [Ork Kommando](ork-kommando.md) | RT | — | 15 | 3/6/12/18 | RT The Koronus Bestiary, p. 75 |
+| [Ork Kommando](ork-kommando.md) | OW | Elite | 12 | 3/6/9/18 | OW Final Testament, p. 141 |
 | [Mad Dok](mad-dok.md) | RT | — | 25 | 3/6/9/18 | RT The Koronus Bestiary, p. 76 |
 | [Mad Dok](mad-dok.md) | OW | Elite | 30 | 4/8/12/24 | OW Core Rulebook, p. 368 |
 | [Mekboy](mekboy.md) | RT | — | 22 | 3/6/9/18 | RT The Koronus Bestiary, p. 77 |
 | [Mekboy](mekboy.md) | BC | Elite | 16 | 3/6/9/18 | BC Tome of Blood, p. 83 |
+| [Mekboy](mekboy.md) | OW | Elite | 35 | 4/8/12/24 | OW Enemies of the Imperium, p. 51 |
 | [Ork Speed Freak](ork-speed-freak.md) | RT | — | 15 | 3/6/12/18 | RT The Koronus Bestiary, p. 78 |
+| [Ork Speed Freak](ork-speed-freak.md) | OW | Troop | 12 | 4/8/12/24 | OW Final Testament, p. 142 |
 | [Ork Boy](ork-boy.md) | DH1 | Xenos Minoris | 12 | 3/6/12/18 | DH1 Creatures Anathema, p. 99 |
 | [Ork Boy](ork-boy.md) | RT | — | 12 | 3/6/12/18 | RT The Koronus Bestiary, p. 80 |
 | [Ork Boy](ork-boy.md) | DW | Troop | 15 | 3/6/9/18 | DW Mark of the Xenos, p. 63 |
@@ -189,7 +224,10 @@ About this group: [Orks](../creature-categories/orks.md)
 | [Guard Squig](guard-squig.md) | RT | — | 15 | 3/6/9/24 | RT The Koronus Bestiary, p. 83 |
 | [Snotling Mob](snotling-mob.md) | RT | — | 50 | 4/8/12/24 | RT The Koronus Bestiary, p. 84 |
 | [Ork Meganob](ork-meganob.md) | DW | Elite | 35 | 3/6/9/18 | DW Mark of the Xenos, p. 63 |
+| [Ork Meganob](ork-meganob.md) | OW | Elite | 7 | 4/8/12/24 | OW Final Testament, p. 142 |
+| [Ork Meganob](ork-meganob.md) | OW | Elite | 25 | 4/8/12/– | OW Enemies of the Imperium, p. 54 |
 | [Ork Warboss](ork-warboss.md) | DW | Master | 55 | 4/8/12/24 | DW Mark of the Xenos, p. 64 |
+| [Ork Warboss](ork-warboss.md) | OW | Master | 45 | 5/10/15/30 | OW Enemies of the Imperium, p. 49 |
 | [Ork Freebooter](ork-freebooter.md) | RT | — | 16 | 3/6/9/18 | RT Core Rulebook, p. 377 |
 | [Stormboy](stormboy.md) | OW | Elite | 14 | 3/6/12/18 | OW Core Rulebook, p. 366 |
 | [Snotling Swarm](snotling-swarm.md) | OW | Minion | 5 | 1/2/3/6 | OW Core Rulebook, p. 367 |
@@ -197,6 +235,11 @@ About this group: [Orks](../creature-categories/orks.md)
 | [Weirdboy](weirdboy.md) | BC | Elite | 14 | 2/4/6/12 | BC Tome of Blood, p. 83 |
 | [Weirdboy](weirdboy.md) | OW | Master | 34 | 4/8/12/24 | OW Core Rulebook, p. 369 |
 | [Berin Ork Boy](berin-ork-boy.md) | BC | Troop | 14 | 2/4/6/12 | BC Tome of Blood, p. 82 |
+| [Bonespite Ork Kommando](bonespite-ork-kommando.md) | OW | — | 14 | 3/6/12/18 | OW Eleventh Hour, p. 30 |
+| [Ork Loota](ork-loota.md) | OW | Troop | 12 | 3/6/9/18 | OW Final Testament, p. 141 |
+| [Squiggoth](squiggoth.md) | OW | Master | 90 | 14/28/42/84 | OW Enemies of the Imperium, p. 59 |
+| [Gargantuan Squiggoth](gargantuan-squiggoth.md) | OW | Master | 125 | 16/32/48/96 | OW Enemies of the Imperium, p. 60 |
+| [Bonespite Ork Boy](bonespite-ork-boy.md) | OW | — | 12 | 3/6/12/18 | OW Eleventh Hour, p. 30 |
 
 ## Rak’Gol
 
@@ -214,6 +257,7 @@ About this group: [Sslyth](../creature-categories/sslyth.md)
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Sslyth Mercenary](sslyth-mercenary.md) | RT | — | 25 | 4/8/12/24 | RT The Koronus Bestiary, p. 93 |
+| [Sslyth (Dark Eldar)](sslyth-dark-eldar.md) | OW | Elite | 28 | 5/10/15/30 | OW Enemies of the Imperium, p. 83 |
 
 ## Stryxis
 
@@ -302,6 +346,7 @@ About this group: [Daemons, unaligned](../creature-categories/daemons-unaligned.
 | [Praedatoris of the Starry Order](praedatoris-of-the-starry-order.md) | DH1 | Malleus Majoris | 20 | 4/8/12/24 | DH1 Creatures Anathema, p. 127 |
 | [Ebon Geist](ebon-geist.md) | RT | — | 18 | 8/16/24/48 | RT Core Rulebook, p. 379 |
 | [Daemon Prince](daemon-prince.md) | DW | Master | 80 | 7/14/21/42 | DW Core Rulebook, p. 363 |
+| [Daemon Prince](daemon-prince.md) | OW | Master | 80 | 5/10/15/30 (Size 5), 6/12/18/36 (Size 6), 9/18/27/54 (Flight) | OW Enemies of the Imperium, p. 119 |
 | [Astral Spectre](astral-spectre.md) | DH1 | Malleus Minoris | 10 | 4/8/12/24 | DH1 Core Rulebook, p. 351 |
 | [Incarnate Lesser Daemon](incarnate-lesser-daemon.md) | DH1 | Malleus Minoris | 15 | 3/6/9/18 | DH1 Core Rulebook, p. 352 |
 | [Unclean Spirit](unclean-spirit.md) | DH1 | Malleus Minima | 8 | 3/6/9/18 | DH1 Core Rulebook, p. 355 |
@@ -361,6 +406,7 @@ About this group: [Mutants](../creature-categories/mutants.md)
 | [Nightside Mutant](nightside-mutant.md) | BC | Troop | 14 | 2/4/6/12 | BC Tome of Blood, p. 105 |
 | [Plague Ogryn of Pyurultide](plague-ogryn-of-pyurultide.md) | BC | Elite | 32 | 5/10/15/30 | BC Tome of Decay, p. 91 |
 | [Chaos Spawn](chaos-spawn.md) | BC | Elite | 35 | 9/18/27/54 | BC Tome of Decay, p. 121 |
+| [Chaos Spawn](chaos-spawn.md) | OW | Minion | 35 | 9/18/27/54 | OW Enemies of the Imperium, p. 119 |
 | [Korvaskan Mutant](korvaskan-mutant.md) | BC | Troop | 14 | 8/16/24/48 | BC Tome of Fate, p. 99 |
 | [Proteyan Strain Mutant](proteyan-strain-mutant.md) | BC | Elite | 18 | 6/12/18/36 | BC Tome of Fate, p. 100 |
 
@@ -404,6 +450,7 @@ About this group: [Tyranids](../creature-categories/tyranids.md)
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Genestealer](genestealer.md) | DH1 | Xenos Majoris | 16 | 12/24/36/72 | DH1 Creatures Anathema, p. 91 |
+| [Genestealer](genestealer.md) | OW | Elite | 20 | 8/16/24/48 | OW Salvaging Solace, p. 17 |
 | [Lictor](lictor.md) | DH1 | Xenos Terminus | 25 | 6/12/18/36 | DH1 Creatures Anathema, p. 94 |
 | [Lictor](lictor.md) | DW | Elite | 40 | 6/12/18/36 | DW Mark of the Xenos, p. 43 |
 | [Carnifex](carnifex.md) | DW | Elite | 100 | 5/10/15/30 | DW Mark of the Xenos, p. 36 |
@@ -420,9 +467,11 @@ About this group: [Tyranids](../creature-categories/tyranids.md)
 | [Hive Tyrant](hive-tyrant.md) | DW | Master | 120 | 7/14/21/42 | DW Core Rulebook, p. 370 |
 | [Tyranid Warrior](tyranid-warrior.md) | DW | Elite | 48 | 6/12/18/36 | DW Core Rulebook, p. 371 |
 | [Tyranid Warrior](tyranid-warrior.md) | BC | Elite | 48 | 6/12/18/36 | BC Binding Contacts, p. 18 |
+| [Tyranid Warrior](tyranid-warrior.md) | OW | Master | 48 | 6/12/18/36 | OW Salvaging Solace, p. 17 |
 | [Hormagaunt](hormagaunt.md) | DW | Troop | 9 | 10/20/30/60 | DW Core Rulebook, p. 372 |
 | [Termagant](termagant.md) | DW | Troop | 9 | 4/8/12/24 | DW Core Rulebook, p. 372 |
 | [Termagant](termagant.md) | BC | Troop | 9 | 4/8/12/16 | BC Binding Contacts, p. 17 |
+| [Termagant](termagant.md) | OW | Troop | 9 | 4/8/12/16 | OW Salvaging Solace, p. 16 |
 
 ## Heretics and cultists
 
@@ -486,6 +535,7 @@ About this group: [Heretics and cultists](../creature-categories/heretics-and-cu
 | [Sorcerer-Technocrat Bodyguard](sorcerer-technocrat-bodyguard.md) | BC | Troop | 10 | 3/6/9/18 | BC Tome of Fate, p. 144 |
 | [Mortal Subject of Surgub](mortal-subject-of-surgub.md) | BC | Troop | 5 | 2/4/6/12 | BC Tome of Fate, p. 144 |
 | [Frenzied Mob](frenzied-mob.md) | BC | — | Magnitude 30 | 2/4/6/12 | BC Tome of Fate, p. 144 |
+| [Chaos Cultist](chaos-cultist.md) | OW | Troop | 10 | 3/6/9/18 | OW No Surrender, p. 138 |
 
 ## Daemons of Slaanesh
 
@@ -516,15 +566,21 @@ About this group: [Tau Empire](../creature-categories/tau-empire.md)
 | [Kroot Carnivore](kroot-carnivore.md) | DW | Troop | 12 | 4/8/12/24 | DW Mark of the Xenos, p. 20 |
 | [Kroot Shaper](kroot-shaper.md) | DW | Master | 35 | 5/10/15/30 | DW Mark of the Xenos, p. 20 |
 | [Kroot Shaper](kroot-shaper.md) | BC | Elite | 18 | 8/16/24/48 | BC Tome of Blood, p. 79 |
+| [Kroot Shaper](kroot-shaper.md) | OW | Elite | 18 | 5/10/15/30 | OW Enemies of the Imperium, p. 99 |
 | [Krootox](krootox.md) | DW | Elite | 80 | 3/6/9/18 | DW Mark of the Xenos, p. 24 |
 | [Krootox](krootox.md) | BC | Elite | 56 | 8/16/24/48 | BC Tome of Blood, p. 80 |
+| [Krootox](krootox.md) | OW | Minion | 65 | 8/16/24/48 | OW Enemies of the Imperium, p. 103 |
 | [Knarloc](knarloc.md) | DW | Elite | 50 | 8/16/24/48 | DW Mark of the Xenos, p. 26 |
+| [Knarloc](knarloc.md) | OW | Minion | 50 | 8/16/32/48 | OW Enemies of the Imperium, p. 104 |
 | [Great Knarloc](great-knarloc.md) | DW | Elite | 120 | 6/12/18/36 | DW Mark of the Xenos, p. 27 |
+| [Great Knarloc](great-knarloc.md) | OW | Minion | 95 | 6/12/18/36 | OW Enemies of the Imperium, p. 105 |
 | [Kroot Hound](kroot-hound.md) | DW | Troop | 18 | 8/16/24/48 | DW Mark of the Xenos, p. 29 |
 | [Kroot Hound](kroot-hound.md) | BC | Troop | 10 | 10/20/30/60 | BC Tome of Blood, p. 79 |
+| [Kroot Hound](kroot-hound.md) | OW | Minion | 16 | 8/16/24/48 | OW Enemies of the Imperium, p. 102 |
 | [Tau Pathfinder](tau-pathfinder.md) | DW | Troop | 12 | 3/6/9/18 | DW Mark of the Xenos, p. 30 |
 | [Vespid Stingwing](vespid-stingwing.md) | DW | Troop | 15 | 4/8/12/28 | DW Mark of the Xenos, p. 32 |
 | [Kroot Mercenary](kroot-mercenary.md) | RT | — | 12 | 4/8/16/32 | RT Core Rulebook, p. 378 |
+| [Kroot Mercenary](kroot-mercenary.md) | OW | Troop | 12 | 5/10/15/30 | OW Enemies of the Imperium, p. 101 |
 | [Tau Commander](tau-commander.md) | DW | Master | 90 | 12/24/36/72 | DW Core Rulebook, p. 366 |
 | [Tau Stealth Suit](tau-stealth-suit.md) | DW | Elite | 30 | 4/8/12/28 | DW Core Rulebook, p. 367 |
 | [Tau Gun Drone](tau-gun-drone.md) | DW | Troop | 15 | — | DW Core Rulebook, p. 368 |
@@ -546,6 +602,7 @@ About this group: [Chaos Space Marines](../creature-categories/chaos-space-marin
 | [Plague Marine](plague-marine.md) | DW | Elite | 36 | 5/10/15/30 | DW Mark of the Xenos, p. 122 |
 | [Possessed Chaos Space Marine](possessed-chaos-space-marine.md) | DW | Elite | 40 | 5/10/15/30 | DW Mark of the Xenos, p. 124 |
 | [Chaos Space Marine](chaos-space-marine.md) | DW | Elite | 29 | 5/10/15/30 | DW Core Rulebook, p. 364 |
+| [Chaos Space Marine](chaos-space-marine.md) | OW | Elite | 29 | 5/10/15/30 | OW Enemies of the Imperium, p. 115 |
 | [Apostate Paragon](apostate-paragon.md) | BC | Master | 35 | 4/8/12/24 | BC Core Rulebook, p. 362 |
 | [Defender of the Sybaritic Host](defender-of-the-sybaritic-host.md) | BC | Troop | 10 | 3/6/9/18 | BC Hand of Corruption, p. 130 |
 | [Sorcerer of the Sybaritic Host](sorcerer-of-the-sybaritic-host.md) | BC | Elite | 9 | 3/6/9/18 | BC Hand of Corruption, p. 133 |
@@ -553,6 +610,7 @@ About this group: [Chaos Space Marines](../creature-categories/chaos-space-marin
 | [Helbrute](helbrute.md) | BC | Master | 32 | 6/12/18/36 | BC Tome of Excess, p. 109 |
 | [Warp Talon](warp-talon.md) | BC | Elite | 22 | 8/16/24/48 | BC Tome of Excess, p. 110 |
 | [Rubric Marine](rubric-marine.md) | BC | Elite | 30 | 4/8/12/– | BC Tome of Fate, p. 44 |
+| [Dark Apostle](dark-apostle.md) | OW | Master | 45 | 6/12/18/36 | OW Enemies of the Imperium, p. 113 |
 
 ## People of the Imperium
 
@@ -573,6 +631,7 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Imperial Guardsman](imperial-guardsman.md) | BC | Troop | 10 | 3/6/9/18 | BC Core Rulebook, p. 365 |
 | [Imperial Guardsman](imperial-guardsman.md) | BC | Troop | 10 | 3/6/9/18 | BC Hand of Corruption, p. 131 |
 | [Imperial Guardsman](imperial-guardsman.md) | OW | Troop | 10 | 3/6/9/18 | OW Core Rulebook, p. 372 |
+| [Imperial Guardsman](imperial-guardsman.md) | OW | — | 10 | 3/6/9/18 | OW Eleventh Hour, p. 31 |
 | [Arbitrator](arbitrator.md) | DH1 | Hereticus Minoris | 15 | 3/6/9/18 | DH1 Core Rulebook, p. 337 |
 | [Arbitrator](arbitrator.md) | BC | Troop | 11 | 4/8/12/24 | BC Hand of Corruption, p. 129 |
 | [Astropath](astropath.md) | DH1 | Hereticus Minoris | 8 | 2/4/6/12 | DH1 Core Rulebook, p. 337 |
@@ -606,6 +665,30 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Manufactoria Skitarii](manufactoria-skitarii.md) | BC | Troop | 15 | 3/6/9/18 | BC Hand of Corruption, p. 131 |
 | [Sister of the Order of Serenity](sister-of-the-order-of-serenity.md) | BC | Troop | 12 | 4/8/12/24 | BC Hand of Corruption, p. 133 |
 | [Tech Priest Overseer](tech-priest-overseer.md) | BC | Elite | 18 | 2/4/6/12 | BC Hand of Corruption, p. 133 |
+| [Hervara Trooper](hervara-trooper.md) | OW | Troop | 10 | 3/6/9/18 | OW Final Testament, p. 125 |
+| [Hervara Sergeant](hervara-sergeant.md) | OW | Elite | 12 | 3/6/9/18 | OW Final Testament, p. 126 |
+| [Hervara Lieutenant](hervara-lieutenant.md) | OW | Elite | 15 | 3/6/9/18 | OW Final Testament, p. 126 |
+| [Imperial Guard Sergeant](imperial-guard-sergeant.md) | OW | Elite | 12 | 3/6/9/18 | OW Final Testament, p. 127 |
+| [Imperial Guard Sergeant](imperial-guard-sergeant.md) | OW | Elite | 12 | 3/6/9/18 | OW No Surrender, p. 124 |
+| [Imperial Guard Lieutenant](imperial-guard-lieutenant.md) | OW | Elite | 16 | 3/6/9/18 | OW Final Testament, p. 128 |
+| [Imperial Guard Lieutenant](imperial-guard-lieutenant.md) | OW | Elite | 16 | 3/6/9/18 | OW No Surrender, p. 125 |
+| [Luggnum Guardsman](luggnum-guardsman.md) | OW | Troop | 10 | 3/6/9/18 | OW Final Testament, p. 129 |
+| [Luggnum Sergeant](luggnum-sergeant.md) | OW | Elite | 12 | 3/6/9/18 | OW Final Testament, p. 129 |
+| [Luggnum Lieutenant](luggnum-lieutenant.md) | OW | Elite | 16 | 3/6/9/18 | OW Final Testament, p. 130 |
+| [Death Korps Guardsman](death-korps-guardsman.md) | OW | Troop | 10 | 3/6/9/18 | OW Final Testament, p. 130 |
+| [Death Korps Sergeant](death-korps-sergeant.md) | OW | Elite | 12 | 3/6/9/18 | OW Final Testament, p. 130 |
+| [Death Korps Lieutenant](death-korps-lieutenant.md) | OW | Elite | 15 | 3/6/9/18 | OW Final Testament, p. 131 |
+| [Tallarn Guardsman](tallarn-guardsman.md) | OW | Troop | 11 | 3/6/9/18 | OW Final Testament, p. 132 |
+| [Tallarn Sergeant](tallarn-sergeant.md) | OW | Elite | 13 | 3/6/9/18 | OW Final Testament, p. 132 |
+| [Tallarn Lieutenant](tallarn-lieutenant.md) | OW | Elite | 17 | 3/6/9/18 | OW Final Testament, p. 132 |
+| [Naval Armsman](naval-armsman.md) | OW | Troop | 10 | 3/6/9/18 | OW No Surrender, p. 125 |
+| [Tech-Priest Enginseer](tech-priest-enginseer.md) | OW | Elite | 14 | 2/4/6/12 | OW No Surrender, p. 126 |
+| [Void Shrikes Trooper](void-shrikes-trooper.md) | OW | Troop | 10 | 3/6/9/18 | OW No Surrender, p. 127 |
+| [Void Shrikes Sergeant](void-shrikes-sergeant.md) | OW | Elite | 12 | 3/6/9/18 | OW No Surrender, p. 128 |
+| [Void Shrikes Lieutenant](void-shrikes-lieutenant.md) | OW | Elite | 16 | 3/6/9/18 | OW No Surrender, p. 128 |
+| [Void Shrikes Veteran](void-shrikes-veteran.md) | OW | Troop | 11 | 3/6/9/18 | OW No Surrender, p. 129 |
+| [Virbian Combat Biker](virbian-combat-biker.md) | OW | Troop | 10 | 3/6/9/18 | OW Game Master's Kit, p. 23 |
+| [Tallarn Rough Rider](tallarn-rough-rider.md) | OW | Elite | — | — | OW Final Testament, p. 133 |
 
 ## Outlaws and renegades
 
@@ -626,6 +709,18 @@ About this group: [Outlaws and renegades](../creature-categories/outlaws-and-ren
 | [Flesh Broker](flesh-broker.md) | BC | Elite | 12 | 4/8/12/24 | BC Tome of Decay, p. 124 |
 | [Pirate Prince Seneschal](pirate-prince-seneschal.md) | BC | Elite | 15 | 4/8/12/24 | BC Tome of Excess, p. 121 |
 | [Liberated Pirate Scum](liberated-pirate-scum.md) | BC | Troop | 9 | 2/4/6/12 | BC Tome of Excess, p. 143 |
+| [Ducal Legate](ducal-legate.md) | OW | Elite | 20 | 3/6/9/18 | OW Final Testament, p. 127 |
+| [Ducal Legate](ducal-legate.md) | OW | Elite | 20 | 4/8/12/24 | OW Enemies of the Imperium, p. 32 |
+| [Severan Dominate Soldier](severan-dominate-soldier.md) | OW | Troop | 10 | 3/6/9/18 | OW No Surrender, p. 121 |
+| [Severan Dominate Soldier](severan-dominate-soldier.md) | OW | Troop | 10 | 3/6/9/18 | OW Enemies of the Imperium, p. 29 |
+| [Severan Dominate Soldier](severan-dominate-soldier.md) | OW | Troop | 10 | 3/6/9/18 | OW Game Master's Kit, p. 24 |
+| [Severan Dominate Sergeant](severan-dominate-sergeant.md) | OW | Elite | 12 | 3/6/9/18 | OW No Surrender, p. 122 |
+| [Severan Dominate Sergeant](severan-dominate-sergeant.md) | OW | Elite | 12 | 3/6/9/18 | OW Enemies of the Imperium, p. 30 |
+| [Severan Dominate Lieutenant](severan-dominate-lieutenant.md) | OW | Elite | 16 | 3/6/9/18 | OW No Surrender, p. 122 |
+| [Severan Dominate Lieutenant](severan-dominate-lieutenant.md) | OW | Elite | 16 | 3/6/9/18 | OW Enemies of the Imperium, p. 31 |
+| [Severan Dominate Commander](severan-dominate-commander.md) | OW | Master | 18 | 3/6/9/18 | OW Enemies of the Imperium, p. 31 |
+| [Severan Dominate Storm Trooper](severan-dominate-storm-trooper.md) | OW | Elite | 10 | 3/6/9/18 | OW Game Master's Kit, p. 24 |
+| [Severan Dominate Shock Trooper](severan-dominate-shock-trooper.md) | OW | Troop | 12 | 3/6/9/18 | OW No Surrender, p. 123 |
 
 ## Servitors and servo-skulls
 
@@ -648,6 +743,7 @@ About this group: [Servitors and servo-skulls](../creature-categories/servitors-
 | [Servitor](servitor.md) | OW | Troop | 10 | 2/4/6/12 | OW Core Rulebook, p. 373 |
 | [Tainted Servitor](tainted-servitor.md) | BC | — | 13 | 2/4/6/12 | BC Core Rulebook, p. 139 |
 | [Murder Servitor](murder-servitor.md) | BC | — | 10 | 3/6/9/18 | BC Broken Chains, p. 31 |
+| [Murder Servitor](murder-servitor.md) | OW | Troop | 12 | 3/6/9/18 | OW No Surrender, p. 139 |
 | [Medicae Servitor](medicae-servitor.md) | BC | Elite | 20 | 5/10/15/30 | BC Hand of Corruption, p. 132 |
 | [Ore Corps 358 Gun-Thrall](ore-corps-358-gun-thrall.md) | BC | Troop | 30 | 4/8/12/24 | BC Tome of Blood, p. 143 |
 

@@ -4,17 +4,30 @@ slug: grox
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1]
-tags: [creature, beasts-and-monsters, line-dh1]
+lines: [dh1, ow]
+tags: [creature, beasts-and-monsters, line-dh1, line-ow]
 sources:
   - "dh1/dh1-core-rulebook p348"
+  - "ow/ow-hammer-of-the-emperor p139"
+  - "ow/ow-hammer-of-the-emperor p140"
 ---
 
 # Grox
 
 **Group:** [Beasts and monsters](../creature-categories/beasts-and-monsters.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 25 | 0 | 62 | 65 | 11 | 12 | 41 | 38 | 10 | 22 | 4/8/12/24 | None (Head 4, Body 4, Legs 2) | Xenos Minima |
+| OW | 24 | 01 | 61 (8) | 60 (8) | 19 | 11 | 26 | 33 | 08 | 18 | 6/12/18/36 | Thick hide (3) | Minion |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.)
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -38,8 +51,54 @@ sources:
 
 _Source: DH1 Core Rulebook, p. 348_
 
-## Description
+### Description
 
 The demand for meat and livestock to feed the Imperium’s countless mouths is immense, and while dozens of other (and far more palatable) species such as spiralhorns, demi-pach and tusk bison are common, it is the Grox that has become the Imperium’s widest used staple.
 
 _Source: DH1 Core Rulebook, p. 348_
+
+## Only War
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 24 | 01 | 61 (8) | 60 (8) | 19 | 11 | 26 | 33 | 08 |
+
+**Movement:** 6/12/18/36
+
+**Wounds:** 18
+
+**Armour:** Thick hide (3)
+
+**Total TB:** 8
+
+**Skills:** Awareness (Per)
+
+**Talents:** [Frenzy](../talents/frenzy.md)
+
+**Traits:** [Bestial](../traits/bestial.md), [Irritable](../traits/irritable.md), [Natural Armour](../traits/natural-armour.md) (3), [Natural Weapons](../traits/natural-weapons.md), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (6), [Stampede](../traits/stampede.md), Surprisingly Palatable, [Unnatural Strength](../traits/unnatural-characteristic.md) (2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (2)
+
+**Availability:** Scarce.
+
+**Threat Rating:** Minion
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Crushing feet | Melee | 1d10+8 I | 0 | Primitive [7] |
+
+#### Special rules
+
+**Surprisingly Palatable:** A dead Grox still has its uses, and the simplest is to turn it into a highly nutritious and unexpectedly palatable foodstuff. Grox meat is preferable to standard issue rations, and thus a dead Grox that is reasonably intact (and was not killed by poisonous or Warp-based weaponry) can be harvested for food. A fully-grown Grox usually has enough meat to feed a Squad of 10 Guardsmen for 3 days.
+
+_Source: OW Hammer of the Emperor, p. 140_
+
+### Description
+
+Easily one of the most common and well-known creatures within the Imperium, a Grox is an enormous reptilian beast used for everything from farming to food. Given their role as livestock, the creatures are overly aggressive and excessively territorial. However, it is these very traits that mean that, when properly motivated, Grox make for adequate—if dangerous and difficult to control—steeds. Groxwhips are said to have been named for herding these creatures, but few are willing to attempt using such an instrument on a Grox lest they provoke its considerable ire.
+
+When enraged, the creatures become nigh-impossible to control. However, they also have a tendency of running rampant across anything in the proximity—including one’s foes—causing considerable havoc and devastation as their riders desperate cling to their backs and wait for the storm to subside. As such, certain regiments in the Spinward Front have been known to use these creatures as pack-beasts and occasional mounts.
+
+The presence of Grox on a battlefront can have a positive impact on morale despite the creatures’ nature, however, as their cooked flesh is, if nothing else, better than field rations. Further, given their massive stature, only a few Grox need to fall in any each engagement to keep their meat in steady supply. Of course, eating one’s steed might seem a bit macabre to some Guardsmen, while others take to it with considerable gusto.
+
+_Source: OW Hammer of the Emperor, p. 139–140_

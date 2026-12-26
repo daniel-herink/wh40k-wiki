@@ -21,6 +21,7 @@ sources:
   - "bc/bc-core-rulebook p359"
   - "ow/ow-core-rulebook p351"
   - "ow/ow-core-rulebook p352"
+  - "ow/ow-enemies-of-the-imperium p113"
 ---
 
 # Chaos
@@ -176,3 +177,13 @@ _Source: BC Core Rulebook, p. 359_
 Man has long faced temptation and damnation from the things which lurk in the darkness. The majority of Mankind has either never faced such horrors or only just survived the encounter. A few worthy men and women of the Imperium have faced that darkness and crushed it by strength of will alone, but most who look into the abyss are overcome by its madness and seduction. Others are lured to the will of Chaos by much subtler means; slowly turned from righteousness to utter corruption by delicate manipulation, ever certain that, truly, theirs is a path of unflinching virtue. The servants of the Chaos Gods are often devoted and possessed of a fanatic’s willingness to die for his goals. Indeed, many carry the taint of the Warp, bearing its mutation and corruption upon their very flesh. Many traitors to the Imperium simply abandon their duties and disappear among the teaming hordes of their new fellows, while others seek to corrupt their fellows and collapse the titanic institutions of Mankind. Some, such as the Traitor Space Marines, build armies of ignorant followers and wield them as a weapon against their former comrades. Most terrifying of all is the prospect that an Admiral of the Imperial Navy or a General of the Imperial Guard would be tempted by the offers of the Dark Powers and could utilize the vast resources at his command to cripple an entire swathe of the Galaxy. In the actions of Severus the Thirteenth, the Spinward Front has seen what base treachery and rebellion can cost, and that without the added corruption of Chaos. Now the intrepid soldiers sent to combat the evils there find themselves facing the results of those who would turn from the Imperium for their own gain. But had Severus the Thirteenth’s secession come on daemonic wings, the Front would be in even greater peril.
 
 _Source: OW Core Rulebook, p. 351–352_
+
+### Forces of Chaos
+
+“As terrifying as a galaxy full of horrific xenos monsters and deadly new species might seem, there are things that chill me even more. The worst terrors are those we make of ourselves.”
+
+–Inquisitor Schuld
+
+The Imperium of Mankind’s intervention in the Spinward Front has created an incalculable array of opportunities for marauders to strike at unguarded targets, and the servants of Chaos have not been sitting idle during this time. A number of warbands have made their way to the Spinward Front seeking to uncover lost artefacts, pillage valuable supplies, ruin the works of the Imperium of Mankind, or simply spill blood in the name of their unspeakable gods.
+
+_Source: OW Enemies of the Imperium, p. 113_

@@ -93,7 +93,7 @@ def assemble(rows, line):
             text += " " + x
             used.add(n)
             continue
-        if GOES_ON.match(x) and (line == "dh1" or near) or near and OPEN.search(text) and len(x) > 80:
+        if GOES_ON.match(x) and (line == "dh1" or near) or near and OPEN.search(text) and (len(x) > 80 or line == "ow"):
             text += " " + x
             used.add(n)
     if line == "dh1" and not END.search(text):               # the end stands behind other text and starts with a capital: "Rending damage ..."

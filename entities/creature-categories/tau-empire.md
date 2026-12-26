@@ -4,12 +4,16 @@ slug: tau-empire
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [rt, dw, bc]
-tags: [creature-category, line-rt, line-dw, line-bc]
+lines: [rt, dw, bc, ow]
+tags: [creature-category, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "dw/dw-corerulebook p366"
   - "dw/dw-markofthexenos p9"
   - "dw/dw-markofthexenos p10"
+  - "ow/ow-enemies-of-the-imperium p98"
+  - "ow/ow-enemies-of-the-imperium p99"
+  - "ow/ow-enemies-of-the-imperium p106"
+  - "ow/ow-enemies-of-the-imperium p107"
 ---
 
 # Tau Empire
@@ -20,14 +24,14 @@ sources:
 
 - [Asphodel Kroot Warrior](../creatures/asphodel-kroot-warrior.md) (BC)
 - [Broadside Battlesuit](../creatures/broadside-battlesuit.md) (DW)
-- [Great Knarloc](../creatures/great-knarloc.md) (DW)
-- [Knarloc](../creatures/knarloc.md) (DW)
+- [Great Knarloc](../creatures/great-knarloc.md) (DW, OW)
+- [Knarloc](../creatures/knarloc.md) (DW, OW)
 - [Kroot Carnivore](../creatures/kroot-carnivore.md) (DW)
-- [Kroot Hound](../creatures/kroot-hound.md) (DW, BC)
-- [Kroot Mercenary](../creatures/kroot-mercenary.md) (RT)
-- [Kroot Shaper](../creatures/kroot-shaper.md) (DW, BC)
+- [Kroot Hound](../creatures/kroot-hound.md) (DW, BC, OW)
+- [Kroot Mercenary](../creatures/kroot-mercenary.md) (RT, OW)
+- [Kroot Shaper](../creatures/kroot-shaper.md) (DW, BC, OW)
 - [Krootor](../creatures/krootor.md) (BC)
-- [Krootox](../creatures/krootox.md) (DW, BC)
+- [Krootox](../creatures/krootox.md) (DW, BC, OW)
 - [Tau Commander](../creatures/tau-commander.md) (DW)
 - [Tau Ethereal](../creatures/tau-ethereal.md) (DW)
 - [Tau Fire Warrior](../creatures/tau-fire-warrior.md) (DW)
@@ -76,3 +80,67 @@ Yours in faith,
 –Dhagon Ark
 
 _Source: DW Mark of the Xenos, p. 9–10_
+
+## Only War
+
+### Kroot Kindreds of the Spinward Front
+
+Various Kroot mercenary groups have come to the Spinward Front from the Koronus Expanse and other areas of Kroot activity, but most Kroot fighting in this region of space hail from one of four major Kindreds.
+
+#### The Bonegnashers
+
+The first Kroot known to have entered the fray on the Spinward Front were the Bonegnashers, an adventurous and violent Kindred, so called for their propensity to consume the flesh of their enemies completely, leaving nothing but bone. Enlisted by the Severan Dominate to help thwart the advance of Waaagh! Grimtoof, they were thrown into the grinder of Lukius. There, the Bonegnashers quickly proved their mettle, preying on Orks more used to fighting the disorganised and motley natives of the war-torn world than cunning, disciplined hunters. Having fought Orks on Pech and in the Koronus Expanse, the Bonegnashers anticipated the Greenskins’ mad assaults, and drew them into large-scale ambushes that cost Grimtoof ’s Orks dearly. For the Severan Dominate, desperate to halt the inexorable tide of the Ork Waaagh!, the Kroot mercenaries proved an inestimable boon. Moreover, the Kroot were largely self-sufficient, putting little strain on the Dominate’s overburdened supply lines. While the rumours of the native Lukians eating the flesh of their foes might be mere campfire chatter, there is no doubt that the Bonegnashers regularly subsist on the Orks who fall beneath their blades.
+
+#### The Oathbreakers
+
+Eager to capitalise on the success of the Bonegnashers, Duke Severus’s agents sought out other Kroot Kindreds to bolster their overstretched forces. Among the Kroot to heed the call for mercenaries were the Kindred known as the Oathbreakers. Kroot of this Kindred have a particular abhorrence of machines, and generally disdain the use of advanced weaponry and technology in favour of a more primal existence. Known to have been among the first to have pledged support for the Tau on the Oathstone of Pech, the Kindred seems to have subsequently rebelled against the changes to Kroot culture brought about by the alliance, especially what they view as the enfeeblement of their species. Abandoning Tau space, the Oathbreakers made their way to the wilds of the Koronus Expanse before being drawn into the conflict on the Spinward Front. The Oathbreakers live for the thrill of the hunt and the bounty of the kill, seeking out the strongest, fiercest prey to consume, and cultivate their genetic inheritance.
+
+Though the Oathbreakers have little use for gold or other trade goods, on the death world of Cuyavale they have found prizes worth having—the Drakons. The massive rain forests and arid mountains of Cuyavale—not too dissimilar from those of Pech, but on a larger scale—appeal to the arboreal Kroot like few other planets in the sector, and the massive flying reptilian beasts are the ultimate prey for these consummate hunters. The native fauna of Cuyavale have given the Severan Dominate something with which to bargain with the Oathbreakers. To the Oathbreakers, the human population of the world is utterly inconsequential, but the invading Orks are perceived as competition to the Kindred, threatening their access to their newfound hunting ground.
+
+#### The Coldfire Kindred
+
+Unlike the Oathbreakers, the Coldfire Kindred makes extensive use of hi-tech weaponry, often going to battle in scavenged bits of armour and wielding the pulse weapons of their Tau allies. While the Kroot are known to adapt and use the technology of other races, particularly weaponry, the Coldfire Kindred has a genuine affinity for advanced technology. Other Kroot look on the Coldfire Kindred as somewhat eccentric and perverse, putting too much reliance on technology, but the Kindred pays them little heed. Though not a particularly large or numerous Kindred, the Coldfire Kindred has earned a reputation in the Periphery as reliable and effective mercenaries, willing to work for anyone willing to meet their price. They have been known to hire themselves out as mercenaries in exchange for bits of archeotech and Dark Age technology, and it is rumoured that their Warsphere, the Avar, is fitted with some of the most sophisticated and powerful weaponry in the sector—a rumour borne out by the reported destruction of an Imperial squadron led by the Dauntless-class cruiser Warspite, which attempted to interdict the Warsphere en route to Ohmsworld.
+
+#### The Fleshtakers
+
+Stranger still is the Kindred known as the Fleshtakers. Among the Kroot, it is considered an almost inviolable taboo to consume the flesh of the Warp-tainted, which has been declared by most Shapers to be “inedible” (a term that has far darker implications to a Kroot than to a human). For the Fleshtakers, this prohibition holds little application, however. It is believed that the Kindred only recently entered the Periphery, but they quickly came to the attention of the Dark Apostle known as Sektoth the False Whisper. To the Kroot, one human seems very much the same as another, and whether a man worships the God-Emperor or the Ruinous Powers makes little difference to them. However, the strength and resilience of Sektoth’s followers impressed the Kindred’s Shapers, and they readily agreed to fight beside the forces of Chaos on the Spinward Front. How long this peculiar alliance can be sustained is uncertain, but the terror of the ravenous Kroot waging war alongside the ravening hordes of Chaos has brought ruin and untold misery to several worlds in the Periphery.
+
+_Source: OW Enemies of the Imperium, p. 98_
+
+### Kroot Forces
+
+“They say they’ll eat anything. Me, I haven’t asked ‘em. Don’t want to find out too late that they’ve got a taste for Guardsmen who ask questions.”
+
+–Private Wouldrin Adevitr, 59th Brontian Longknives
+
+Kroot are a rare sight in the Spinward Front, but Imperial Guard High Command has nonetheless watched their emergence in this battlefield with considerable concern. Although few in number, the Kroot currently present in the Spinward Front have already had a sizeable impact in several warzones, such as on Lukius.
+
+Further, the longer the conflict with the Severan Dominate drags on, the more mercenaries flock to the region to win their share from the fighting, whether that be paid in coin or in blood. Some in High Command even fear that if the Kroot are seeking out these combat zones, other xenos might have also begun to suspect the growing vulnerability of the Calixis Sector. As the number of Kroot mercenaries doing battle in the sector grows, such concerns—whether valid or not—begin to look all the more plausible.
+
+#### Kroot Traits
+
+Many Kroot and related creatures possess one or more of the following Traits.
+
+Eater of the Dead
+
+Kroot have an astounding metabolism, and can quickly recover from even grievous injuries—provided that they can find sufficient meat to sate their voracious appetites.
+
+Once per encounter, as a Full Action, this creature may devour a large quantity of raw flesh (such as that from a corpse) to remove 1d10 Damage (removing Critical Damage first). Hyperactive Nymune Organ The Kroot’s nymune organs are hyperactive, storing great amounts of energy. The Kroot’s metabolism is sped up, improving his raw muscle speed, reflexes, and reactions.
+
+Once per Round, a creature with this Trait may gain one level of Fatigue to make an additional Reaction. Kroot Leap Kroot are adept at using their long legs to jump, hop, and leap long distances. The Kroot have learned to use this to their advantage whilst rushing enemies in close combat.
+
+When making a Charge action, the Kroot can ignore obstacles between him and his target by making a Running Vertical Jump (see page 34 of the Only War Core Rulebook). This Talent can only be used if there is room for the Kroot to land next to his target, and if there is enough overhead space for the Kroot to leap over the intervening obstacles. If the Kroot successfully strikes his target whilst using this Talent, the Kroot may make a Knock-Down Action against the target (see page 246 of the Only War Core Rulebook) as a Free Action.
+
+_Source: OW Enemies of the Imperium, p. 99_
+
+### Kroot Kindreds of the Spinward Front: profile changes
+
+The four major Kroot Kindreds active in the Spinward Front all have different characteristics and preferences in combat style. To create Kroot from one of these Kindreds, apply the listed bonuses to the standard profiles in this chapter. Bonegnashers Kroot of this Kindred gain +5 to their Toughness and the Hatred (Orks) Talent. Their Shapers and beasts also gain the Die Hard Talent. Coldfire Kindred Kroot of this Kindred gain a +5 to their Ballistic Skill Characteristic and tend to wear scavenged, modified Tau armour (Body 5, Arms, Legs 2) and use the Tau pulse rifle (150m; S/2/4; 2d10+3 E; Pen 4; Clip 36; Reload Full; Reliable) or Tau pulse carbine (60m; S/–/3; 2d10+2 E; Pen 4; Clip 24; Reload Half; Reliable). Additionally, they gain the Tech-Use Skill and Weapon Training (Plasma) Talent. Their Shapers also gain the Deadeye Shot Talent. Oathbreakers Kroot of this Kindred gain +5 to their Weapon Skill Characteristic and generally eschew the use of the Kroot rifle in favour of the Krootbow (40m; S/4/8; 1d10+3 R; Pen 3; Clip 20; Reload 2 Full; Tearing, Toxic) and Krootblade (1d10+2 R; Pen 0; Balanced, Tearing). Their Shapers and beasts also gain the Frenzy Talent. Fleshtakers Kroot of this Kindred gain +5 to their Strength Characteristic and the Regeneration (1) Trait. Their Shapers also gain the Skill Intimidate (S) and the Disturbing Voice Talent.
+
+Front uide to the Spinward The Infantryman’s G sies), (Sundry Here , Section I Chapter VII
+
+Mutants) nd Wretched d Traitors a III (Twiste Sub-Section the Spinward Front: CVII to Troopers in Commissariat Memo M ’t? What isn heresy. ment to a Commissar is neself listed in this docu cies in squad mates or o f the signs or malignan Failing to report any o at The Moral Thre that of man can face is Imperial Guards ubtle dangers an ernicious and s One of the most p d treachery aft, heresy, an utation, witchcr d corruption. M at of heresy an a moral thre opers must eril. Loyal tro d unspeakable p st loathsome an toms of this mo are all symp hatred in s of righteous d stoke the fire r of contempt an ls in the armou gird their sou foe. us against this stand victorio their hearts to a moral or any hint of be vigilant f uard must always the Imperial G The soldiers of rning signs To ignore the wa their regiment. s, but also to nly to themselve threat not o recognize rnity. Learn to omrades, for ete hose of one’s c e’s soul, and t is to damn on signs of to identify the t. By learning a moral threa aracteristics of the common ch mperor’s len from the E rs who have fal and in traito the environment corruption in heresy. eatest danger: against the gr ect their souls oopers can prot light, loyal tr side of the cially those out dividuals, espe er unfamiliar in tsiders and oth Beware of ou e, either. m one’s vigilanc be allowed to di iliarity cannot d. However, fam Imperial Guar rades and ose of your com heart, even th an lurk in any that apostasy c Never forget piritual he Emperor as s se anointed by t (except for tho ield of battle allies on the f ives of um, representat deptus Ministor riests of the A as Commissars, p guardians such ers). superior offic anicus, and any the Adeptus Mech utant Mark of the M ir bodies. mpurity upon the hibit signs of i ith corruption ex le their souls w Those who defifeatures number of facial e than the usual y may possess mor be twisted, the Their flesh may exhibit to hide. Mutants hat they attempt apen body part t y may have a missh or limbs, or the unnatural horrid, frenzied hungers and Imperial hatred of Watch iconography. ingers for clumsy f to when attempting gn of the make the si fty or Aquila, shi and the watery eyes, smell unmistakable h, as of rotting fles signs of these can be heresy. mutation and I’ve never seen a mutant that looks like this. Most of them are a lot uglier. You’ll know them when you see them.
+
+Witch Signs of the e of Unsanctioned us bilities, psychic a y, and foul sorcer eresies other such h uls of threaten the so dealt all, and must be hly and with hars the help swiftly with imental of one’s reg agent Commissar or an rchy. of the Ecclesia following Any of the te the can indica witch: presence of a frost, spontaneous the nasal bleeding, f strange appearance o sleep, glyphs, poor malies, gravitic ano ersion paranoia, av s or to holy symbol mens, and fire, evil o uoyancy. implausible b
+
+_Source: OW Enemies of the Imperium, p. 106–107_

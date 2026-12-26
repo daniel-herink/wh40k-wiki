@@ -4,12 +4,13 @@ slug: termagant
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dw, bc]
-tags: [creature, tyranids, line-dw, line-bc]
+lines: [dw, bc, ow]
+tags: [creature, tyranids, line-dw, line-bc, line-ow]
 sources:
   - "dw/dw-corerulebook p372"
   - "dw/dw-corerulebook p373"
   - "bc/bc-binding-contacts p17"
+  - "ow/ow-salvaging-solace p16"
 ---
 
 # Termagant
@@ -22,6 +23,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW | 30 | 33 | 32 | 30 | 40 | 10 | 40 | 30 | — | 9 | 4/8/12/24 | Chitinous Carapace (Arms 3, Head 3, Body 3, Legs 3, Horde 3) | Troop |
 | BC | 30 | 33 | 32 | 30 | 40 | 10 | 40 | 30 | 01 | 9 | 4/8/12/16 | Chitinous Carapace (All 3) | Troop |
+| OW | 30 | 33 | 32 | 30 | 40 | 10 | 40 | 30 | — | 9 | 4/8/12/16 | Chitinous Carapace (All 3) | Troop |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -122,3 +124,54 @@ The creature is a species of Tyranid, the all-consuming alien race ruled by the 
 The ranged weapons of the Tyranids use ammunition that is grown, gestated, or excreted by the creature or weapon. As such, ranged Tyranid weapons do not have a Clip value (it is considered to be infinite) and do not need to be Reloaded. These weapons also never Jam.
 
 _Source: BC Binding Contacts, p. 17_
+
+## Only War
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 30 | 33 | 32 | 30 | 40 | 10 | 40 | 30 | — |
+
+**Movement:** 4/8/12/16
+
+**Wounds:** 9
+
+**Armour:** Chitinous Carapace (All 3)
+
+**Total TB:** 6
+
+**Skills:** Athletics (S) +10, Awareness (Per), Dodge (Ag), Stealth (Ag)
+
+**Traits:** [Dark Sight](../traits/dark-sight.md), [Improved Natural Weapons](../traits/improved-natural-weapons.md) (Teeth and Claws), [Instinctive Behaviour](../traits/instinctive-behaviour.md) (Lurk), [Natural Armour](../traits/natural-armour.md) (3), [Size](../traits/size.md) (4), [Tyranid](../traits/tyranid.md)
+
+**Threat Rating:** Troop
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Fleshborer](../weapons/fleshborer.md) | Basic | 20m | S/–/– | 1d10+5 R | 3 | — | — | Living Ammunition, Tearing |
+| teeth and claws | Melee | — | — | 1d10+3 R | 3 | — | — | — |
+
+_Source: OW Salvaging Solace, p. 16_
+
+### Description
+
+Termagants are small Tyranid organisms that act as rankand-file troops. Though they are far less dangerous than the massive Tyranid Warriors that lord over them, a single Termagant is still extremely dangerous to an Imperial Guard trooper—and Termagants almost never travel alone...
+
+#### New Traits and Weapon Qualities
+
+Many Tyranid creatures use the following Traits and weapon Qualities in their profiles: Instinctive Behaviour (New Trait)
+
+A Tyranid creature with this Trait is reduced to acting according to its instincts if separated from the controlling presence of the Hive Mind. In effect, this means that for any encounter in which creatures with this Trait are not accompanied by a Tyranid creature with the Synapse Creature Trait within 20 metres, they cannot think tactically and behave according to their instincts. The creature’s instinctive behaviour is noted in parentheses and has the following effects: Lurk: The creature’s instincts are to find shelter from attack, to hide and survive. It will try to flee and find shelter in whatever way the situation allows. In a starship, for example, it might scuttle into the ducting system. When confronted, the creature’s aim is to try to escape, and only attacks if left no avenue for escape or in order to survive. Shadow in the Warp (New Trait)
+
+The Tyranid creature floods the Warp around it with the all-enveloping cloud of interference that is the signature of the Hive Mind. Each non-Tyranid psyker within a range equal to the creature’s Willpower in metres suffer a –20 penalty to his Tests to use Psychic Powers.
+
+Synapse Creature (New Trait)
+
+A Tyranid creature with this Trait is a node from which the controlling and unifying presence of the Hive Mind guides the actions of other Tyranids. The presence of a synapse creature in an encounter grants the Fearless Talent to all other Tyranid creatures within 20 metres and allows them to ignore their Instinctive Behaviour Trait when in range. Tyranid (New Trait)
+
+The creature is a species of Tyranid; the all-consuming alien race ruled by the will of the Hive Mind that links and controls all Tyranids. Tyranids are immune to all of the effects of the following: Pinning, mind-affecting Psychic Powers, Warpbased powers that affect the mind, cold, heat, diseases, and poisons, including the effects of weapons with the Toxic Quality. Living Ammunition (New Weapon Quality)
+
+The ranged weapons of the Tyranids use ammunition that is grown, gestated, or excreted by the creature or weapon. Weapons with this Quality have no Clip value (it is considered to be infinite), do not need to be Reloaded, and never Jam.
+
+_Source: OW Salvaging Solace, p. 16_

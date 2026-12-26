@@ -125,6 +125,13 @@
      "page": 351,
      "start": "Chaos",
      "stop": "CHAOS RENEGADE MILITIA"
+    },
+    {
+     "book": "ow-enemies-of-the-imperium",
+     "page": 113,
+     "start": "Chaos",
+     "title": "Forces of Chaos",
+     "stop": "DARK APOSTLES"
     }
    ]
   },
@@ -255,6 +262,24 @@
      "page": 364,
      "start": "Orks",
      "stop": "BOYZ"
+    },
+    {
+     "book": "ow-enemies-of-the-imperium",
+     "page": 49,
+     "start": "Ork Forces",
+     "stop": "WARBOSS"
+    },
+    {
+     "book": "ow-final-testament",
+     "page": 141,
+     "start": "Da Boyz",
+     "stop": "KOMMANDOS"
+    },
+    {
+     "book": "ow-final-testament",
+     "page": 143,
+     "start": "USING ORKS IN FINAL TESTAMENT",
+     "stop": "NOB GUZZMASHA"
     }
    ]
   },
@@ -271,6 +296,25 @@
      "page": 9,
      "start": "The Tau Empire",
      "stop": "tau MarkerlIghts"
+    },
+    {
+     "book": "ow-enemies-of-the-imperium",
+     "page": 98,
+     "start": "KROOT KINDREDS OF THE SPINWARD FRONT",
+     "stop": "Kroot Forces"
+    },
+    {
+     "book": "ow-enemies-of-the-imperium",
+     "page": 99,
+     "start": "Kroot Forces",
+     "stop": "KROOT SHAPER"
+    },
+    {
+     "book": "ow-enemies-of-the-imperium",
+     "page": 106,
+     "start": "the Spinward Front",
+     "title": "Kroot Kindreds of the Spinward Front: profile changes",
+     "stop": "Traitors and Heretics"
     }
    ]
   },
@@ -408,6 +452,36 @@
      "page": 372,
      "start": "NPCs",
      "stop": "IMPERIAL GUARDSMAN"
+    },
+    {
+     "book": "ow-final-testament",
+     "page": 129,
+     "start": "LUGGNUM SEWER RATS 3RD LIGHT INFANTRY",
+     "stop": "LUGGNUM GUARDSMAN"
+    },
+    {
+     "book": "ow-final-testament",
+     "page": 130,
+     "start": "DEATH KORPS OF KRIEG 138TH",
+     "stop": "DEATH KORPS GUARDSMAN"
+    },
+    {
+     "book": "ow-final-testament",
+     "page": 131,
+     "start": "TALLARN 35TH",
+     "stop": "TALLARN GUARDSMAN"
+    },
+    {
+     "book": "ow-no-surrender",
+     "page": 124,
+     "start": "IMPERIAL GUARD AND ALLIES",
+     "stop": "Imperial Guard Sergeant"
+    },
+    {
+     "book": "ow-no-surrender",
+     "page": 127,
+     "start": "1054TH VOSTROYAN VOID SHRIKES",
+     "stop": "Void Shrikes Trooper"
     }
    ]
   },
@@ -434,6 +508,28 @@
      "page": 357,
      "start": "Dark Eldar",
      "stop": "WYCH"
+    },
+    {
+     "book": "ow-enemies-of-the-imperium",
+     "page": 78,
+     "start": "Forces of the Kabal",
+     "stop": "ARCHONS"
+    },
+    {
+     "book": "ow-enemies-of-the-imperium",
+     "page": 81,
+     "start": "THE ARCHON’S COURT",
+     "stop": "Medusae"
+    }
+   ]
+  },
+  "Outlaws and renegades": {
+   "sections": [
+    {
+     "book": "ow-final-testament",
+     "page": 125,
+     "start": "HERVARA EXCAVATORY WARRIORS AND SEVERAN DOMINATE",
+     "stop": "HERVARA EXCAVATORY WARRIORS SOLDIER"
     }
    ]
   }

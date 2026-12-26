@@ -4,8 +4,8 @@ slug: daemons-unaligned
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, rt, dw, bc]
-tags: [creature-category, line-dh1, line-rt, line-dw, line-bc]
+lines: [dh1, rt, dw, bc, ow]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "bc/bc-core-rulebook"
   - "bc/bc-tome-of-decay"
@@ -14,6 +14,7 @@ sources:
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
   - "dw/dw-corerulebook"
+  - "ow/ow-enemies-of-the-imperium"
   - "rt/rt-corerulebook"
   - "rt/rt-thekoronusbestiary"
 ---
@@ -31,7 +32,7 @@ sources:
 - [Burning One](../creatures/burning-one.md) (DH1)
 - [Cackling Abomination](../creatures/cackling-abomination.md) (BC)
 - [Corrupted Hexalid](../creatures/corrupted-hexalid.md) (DH1)
-- [Daemon Prince](../creatures/daemon-prince.md) (DW)
+- [Daemon Prince](../creatures/daemon-prince.md) (DW, OW)
 - [Daemonhost](../creatures/daemonhost.md) (DH1)
 - [Daemonic Ammunition](../creatures/daemonic-ammunition.md) (DH1)
 - [Decimator](../creatures/decimator.md) (BC)

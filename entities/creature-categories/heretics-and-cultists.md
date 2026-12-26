@@ -23,6 +23,7 @@ sources:
 - [Aposticator](../creatures/aposticator.md) (BC)
 - [Assessor of the Black Tontine](../creatures/assessor-of-the-black-tontine.md) (DH1)
 - [Battle Clansman of Talax](../creatures/battle-clansman-of-talax.md) (BC)
+- [Chaos Cultist](../creatures/chaos-cultist.md) (OW)
 - [Chaos Heretic](../creatures/chaos-heretic.md) (DW)
 - [Chaos Renegade Militia](../creatures/chaos-renegade-militia.md) (OW)
 - [Chaos Renegade Psyker](../creatures/chaos-renegade-psyker.md) (OW)

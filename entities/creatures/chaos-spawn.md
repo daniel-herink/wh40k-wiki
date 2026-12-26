@@ -4,18 +4,30 @@ slug: chaos-spawn
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [bc]
-tags: [creature, mutants, line-bc]
+lines: [bc, ow]
+tags: [creature, mutants, line-bc, line-ow]
 sources:
   - "bc/bc-tome-of-decay p121"
   - "bc/bc-tome-of-decay p122"
+  - "ow/ow-enemies-of-the-imperium p119"
 ---
 
 # Chaos Spawn
 
 **Group:** [Mutants](../creature-categories/mutants.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC | 35 | 01 | 66 (12) | 63 (12) | 22 | 03 | 16 | 25 | 01 | 35 | 9/18/27/54 | None | Elite |
+| OW | 35 | — | 66 (12) | 63 (12) | 22 | 03 | 16 | 25 | 01 | 35 | 9/18/27/54 | None | Minion |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Black Crusade
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -41,17 +53,17 @@ sources:
 |---|---|---|---|---|
 | Claws, pincers, beaks, vicious maws, etc. | Melee | 1d10+12 R | 0 | Tearing |
 
-### Special rules
+#### Special rules
 
 **Touched by the Gods:** The profile above represents a fairly typical Unaligned Chaos Spawn. However some Spawn retain their identity as servants to a particular Chaos God, ensuring servitude even in their final moments. The GM can modified the Spawn to match one of the following four types of Spawn, adding the rules listed below to the base profile. In any instance where the same rule repeats, take the higher value. A Spawn’s Movement values change depending on its Size, Agility Bonus, and other modifiers.
 
 _Source: BC Tome of Decay, p. 121_
 
-## Description
+### Description
 
 Mindless and insane, Spawn gallop, slide, burrow, and glide across the pole, devouring one another not out of hunger but simply the unconscious need to survive. In most places, Spawn exist for a brief moment, the energies of their transformation quickly burning out, but upon the blasted planes of the northern pole, these wretches thrive. Once servants caught in the incessant daily ruin of the Frozen Heart, these Spawn know nothing but the torture of their existence and the scorn of the Ruinous Ones.
 
-### Bloodbeast (Khorne)
+#### Bloodbeast (Khorne)
 
 Enraged creatures of pure muscle and sinew, Bloodbeasts seek only to devour and destroy; anything to please the god that abandoned them.
 
@@ -59,7 +71,7 @@ Enraged creatures of pure muscle and sinew, Bloodbeasts seek only to devour and 
 
 **Traits:** Brutal Charge (6), Natural Armour (6).
 
-### Painleech (Slaanesh)
+#### Painleech (Slaanesh)
 
 A gift for foolish champions that experience too many sensations at once, the Painleech perceives anything and everything around them to an excruciating level, filling the Spawn’s last moments with an agony beyond reason.
 
@@ -67,7 +79,7 @@ A gift for foolish champions that experience too many sensations at once, the Pa
 
 **Traits:** Fear (4), Unnatural Agility (6), Unnatural Perception (6).
 
-### Foulspawn (Nurgle)
+#### Foulspawn (Nurgle)
 
 Followers of Nurgle reduced to Spawndom seem to survive far longer than other Spawn, almost as if the Plague Father takes some unnatural joy in their existence.
 
@@ -75,7 +87,7 @@ Followers of Nurgle reduced to Spawndom seem to survive far longer than other Sp
 
 **Enveloping Abominations:** Most Foulspawn attempt to envelop those around them, drawing unfortunate victims into their sticky disease-ridden mass. Foulspawn gain a +30 bonus to Tests to Grapple enemies and inflict an additional 2d5 Damage when using the Damage Opponent option of the Grapple Action. A Foulspawn that kills an adversary while Grappling it increases its Regeneration Trait to Regeneration (2d10) and removes all levels of Fatigue it is currently suffering.
 
-### Firewyrm (Tzeentch)
+#### Firewyrm (Tzeentch)
 
 The most pitiable of Spawn, Firewyrms seek nothing but an end to their malformed existence. The playthings of Tzeentch, Firewyrms mutate endlessly, taking on whatever aspects the Weaver of Fates desires until the Spawn’s hideous form explodes from the strain. This ever-shifting torture makes Firewyrms virtually impossible to destroy, as injuries fade or morph in a matter of moments.
 
@@ -87,7 +99,7 @@ The most pitiable of Spawn, Firewyrms seek nothing but an end to their malformed
 
 **Fiery Demise:** 1d5 Rounds after a Firewyrm dies, its corpse detonates in a pillar of shimmering flame; it inflicts a single hit for 6d10 Damage with a Penetration of 24 and the Flame Quality upon each target within 3 metres.
 
-### Chaos Spawn as Minions
+#### Chaos Spawn as Minions
 
 Heretics may take a single Chaos Spawn as a Minion of Chaos. Heretics may take Spawn dedicated to Chaos Gods even if they remain Unaligned, and may even take Spawn opposed to their own Alignment (so, a Heretic dedicated to Slaanesh can take a Bloodbeast, for instance). Spawn are not easily acquired, however, and must either be found or created.
 
@@ -104,3 +116,51 @@ Brief Candle
 The life of a Chaos Spawn is usually very short. It takes great care to maintain a Spawn for any length of time, making them temporary Minions at best. Every Round (or minute, outside of combat) that a Chaos Spawn fails to attack an adversary, it gains 1 level of Fatigue. Once it reaches a number of levels of Fatigue equal to its Toughness Bonus, the Spawn dies automatically. Spawn cannot rest to reduce Fatigue, although a Spawn’s master (if it has one) can reduce the Spawn’s levels of Fatigue by sating its hunger (drenching it in fresh blood for a Bloodbeast, administering electric shocks to a Painleech, and so on) and passing a Hard (–20) Willpower Test, reducing the Spawn’s current levels of Fatigue by 1 for every Degree of Success. The GM has final say on what constitutes “feeding” the Spawn. Spawn do not gain levels of Fatigue this way within the Lower Vortex.
 
 _Source: BC Tome of Decay, p. 121–122_
+
+## Only War
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 35 | — | 66 (12) | 63 (12) | 22 | 03 | 16 | 25 | 01 |
+
+**Movement:** 9/18/27/54
+
+**Wounds:** 35
+
+**Armour:** None
+
+**Total TB:** 12
+
+**Skills:** Athletics (S) +20, Awareness (Per)
+
+**Talents:** [Furious Assault](../talents/furious-assault.md), [Die Hard](../talents/die-hard.md), [Swift Attack](../talents/swift-attack.md), [True Grit](../talents/true-grit.md)
+
+**Traits:** [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Multiple Arms](../traits/multiple-arms.md) (1d10), [Regeneration](../traits/regeneration.md) (1d5), [Size](../traits/size.md) (1d5+3), [Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (6), [Unnatural Toughness](../traits/unnatural-characteristic.md) (6)
+
+**Threat Rating:** Minion
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Claws, pincers, beaks, vicious maws, etc. | Melee | 1d10+12 R | 0 | Tearing |
+
+_Source: OW Enemies of the Imperium, p. 119_
+
+### Description
+
+“Keep firing, trooper! Don’t stop even if you think you’ve killed it! Keep shooting until you’re out of ammo, then throw your grenades!”
+
+–Sergeant Graflak, Malfian 585th Infantry
+
+Chaos promises only one thing: power. It does not, however, make any guarantees about the form in which strength arrives. While some who prove themselves worthy are blessed with potent gifts from their patron deities that grant them incredible new abilities and a rare few mortals even transcend their flesh, the vast majority of worshippers of Chaos suffer fates too horrible to contemplate.
+
+Some of these unfortunates are transformed into Chaos Spawn. These mindless masses of voracious appendages are the wretched counterpoint to Daemon Princes. While the latter have surpassed their bodies through the might of Chaos, those who are condemned to spawndom are consumed by its power entirely. While Daemon Princes bask in their newfound glory, Chaos Spawn serve as a warning to all who treat with the Ruinous Ones.
+
+Some Chaos Warbands keep Chaos Spawn as beasts of war, herding them to battle and letting them run rampant on the field. Mercifully for any Guardsman, such occurrences are rare.
+
+#### GM Advice: Using Chaos Spawn
+
+Chaos Spawn are mindless killers, shambling forward to rip at all around them with their horrifying maws and flailing limbs; they devour anything they can catch.
+
+_Source: OW Enemies of the Imperium, p. 119_

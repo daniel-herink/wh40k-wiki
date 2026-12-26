@@ -4,13 +4,15 @@ slug: krootox
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dw, bc]
-tags: [creature, tau-empire, line-dw, line-bc]
+lines: [dw, bc, ow]
+tags: [creature, tau-empire, line-dw, line-bc, line-ow]
 sources:
   - "dw/dw-markofthexenos p24"
   - "dw/dw-markofthexenos p25"
   - "dw/dw-markofthexenos p26"
   - "bc/bc-tome-of-blood p80"
+  - "ow/ow-enemies-of-the-imperium p103"
+  - "ow/ow-enemies-of-the-imperium p104"
 ---
 
 # Krootox
@@ -23,6 +25,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DW | 40 | — | 60 (18) | 55 (10) | 30 | 10 | 25 | 25 | — | 80 | 3/6/9/18 | — | Elite |
 | BC | 40 | — | 60 (18) | 55 (10) | 20 | 15 | 30 | 30 | 04 | 56 | 8/16/24/48 | Thick Hide (All 2) | Elite |
+| OW | 40 | — | 60 (9) | 55 (7) | 30 | 10 | 25 | 25 | 08 | 65 | 8/16/24/48 | Resilient hide (2 All) | Minion |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -122,3 +125,70 @@ _Source: BC Tome of Blood, p. 80_
 Another evolutionary dead end, this massive beast possibly evolved from an animal no longer in existence on Asphodel (perhaps totally consumed by the carnivorous Kroot), or perhaps was already with the Kroot when they arrived on the planet. Whatever the truth of it, Krootox now lumber through the swamps in great herds. Krootox are huge animals, four-legged and possessing the beaked, bird-like face of all Kroot sub-species. They are heavily muscled with massive shoulders and thick, powerful forelegs. Asphodel Kroot use the Krootox as beasts of burden, fetching and carrying or occasionally helping with construction, but more often they are put to use as living weapons of war. In addition to their enormous strength, Krootox are famed for their notoriously short tempers. When threatened or goaded, a Krootox becomes a frenzied monster, smashing through foliage and crushing everything before it. Often, a Kroot warband does not bring these beasts with them, instead preferring to locate a herd near to their intended target. Once a suitable herd has been found, the warband attacks, driving Krootox before them. Many Kroot villages are utterly destroyed, unable to withstand the stampede of dozens of frenzied creatures. With the defences levelled and the remaining inhabitants still reeling from the shock of the stampede, the warband descends, mercilessly butchering the survivors.
 
 _Source: BC Tome of Blood, p. 80_
+
+## Only War
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 40 | — | 60 (9) | 55 (7) | 30 | 10 | 25 | 25 | 08 |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 65
+
+**Armour:** Resilient hide (2 All)
+
+**Total TB:** 7
+
+**Skills:** Athletics (S) +10, Stealth (Ag) +10
+
+**Talents:** [Furious Assault](../talents/furious-assault.md), [Leap Up](../talents/leap-up.md), [Resistance](../talents/resistance.md) (Fear)
+
+**Traits:** [Auto-Stabilised](../traits/auto-stabilised.md), [Bestial](../traits/bestial.md) (without its rider or handler, a single Kroot Mercenary or Shaper), [Brutal Charge](../traits/brutal-charge.md), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Natural Weapons](../traits/natural-weapons.md) (Beak, Fists), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (5), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (2), Warbeast, Weapons Platform
+
+**Threat Rating:** Minion
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Beak | Melee | 1d10+18 R | 2 | — |
+| fists | Melee | 2d10+18 I | 0 | Unwieldy |
+
+#### Special rules
+
+**Warbeast:** When an attack hits a Krootox with a rider, use the percentile dice result from the attack and reverse the digits (e.g. a result of 32 becomes a 23). On a result of 01–70, the attack hits the Krootox; if it is a 71 or higher, it hits the rider.
+
+**Weapons Platform:** The following weapon can mounted on a Krootox’s back, to be fired by the rider:
+
+_Source: OW Enemies of the Imperium, p. 104_
+
+### Description
+
+“I’ve heard some officers tell their men to hold their fire until they see their beady black eyes. Of course, they’re all dead now.”
+
+–Sergeant Lochnaw Gridley, 21st Laskin Fusiliers
+
+A brutish, monstrous member of the Kroot genus, the Krootox is a prime example of an evolutionary dead-end. After consuming the flesh of some particularly strong and barbarous creature, these unfortunate Kindreds devolved into bestial, unthinking brutes, incapable of rational, independent thought. Muscular, ape-like beasts, the Krootox would likely have been hunted to extinction did the other Kroot not find them useful as beasts of burden and war.
+
+After taming these creatures, the Kroot saddle them and lashed large, unwieldy guns— essentially oversized Kroot rifles. These weapons are affixed to the broad, powerful shoulders of the Krootox. Incredibly strong and sturdy, the Krootox serve as mobile gun platforms for the Kindreds, providing both invaluable fire support, as well as living battering rams, capable of smashing through lines of enemy soldiers with contemptuous ease. While relatively docile when under the control of their riders, the Krootox can be spurred into a blind, raging frenzy, pummelling enemy soldiers with massive fists able to crush skulls and power armour alike.
+
+Krootox are most commonly seen individually accompanying a small group of Kroot warriors on the frontline, providing cover fire for the Kroot to advance under and close with the enemy. Once engaged, the Krootox and rider will either hold back and provide heavy fire support, or charge into the fray, scattering any foes unfortunate enough to stand in the way. On occasion, the Kroot mass several Krootox together to form a nighunstoppable vanguard of muscle and sinew, laying down a withering hail of gunfire and smashing through even the most heavily fortified positions.
+
+When confronted with Krootox, the most effective tactic thus devised by the Imperial Guard has been to direct sniper fire against the rider, in hopes of leaving the beast without direction and causing it to revert to its bestial nature. This is, however, easier said than done, as very little of the rider is usually exposed behind the massive bulk of the Krootox, unless the sniper manages to flank the beast. More commonly, Imperial Guard commanders resort to the massed firepower of their venerable autocannons to bring the beasts down. Among the Ogryn assigned to the Spinward Front, it has become something of a fundamental test of strength to attempt to overpower a Krootox in the heat of combat, a quirk that has cost more than one Ogryn a limb or two.
+
+Kroot gun (Heavy; 150m; S/2/–; 2d10+14 I; Pen 6; Clip 10; Rld Full).
+
+#### GM Advice: Using Krootox
+
+Krootox are bad-tempered and respond to all provocation with overwhelming violence. The heavy guns that their Kroot riders strap to their backs serve only to make them more dangerous.
+
+#### Engagement
+
+Krootox are lumbering beasts, less well-suited to the stealthy ambushes that their smaller relatives prefer. Instead, Krootox riders often keep their mounts within cover, slowly advancing before opening fire with the heavy weaponry they carry. If caught off-guard, Krootox respond to most threats by smashing them apart, while their riders sometimes prefer to have the beasts slowly retreat to better positions as they lay down withering hails of suppressive fire with the mounted guns.
+
+#### Combat Tactics
+
+Krootox riders frequently use their mounts to smash open fortifications, having them lumber forward while firing upon massed foes or bunkers with their heavy weapons. In the absence of a rider, a Krootox responds to most threats by charging them and pounding them over and over again with their muscular limbs.
+
+_Source: OW Enemies of the Imperium, p. 103–104_

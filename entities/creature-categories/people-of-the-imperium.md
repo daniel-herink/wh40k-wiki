@@ -12,6 +12,11 @@ sources:
   - "dw/dw-corerulebook p375"
   - "bc/bc-core-rulebook p364"
   - "ow/ow-core-rulebook p372"
+  - "ow/ow-final-testament p129"
+  - "ow/ow-final-testament p130"
+  - "ow/ow-final-testament p131"
+  - "ow/ow-no-surrender p124"
+  - "ow/ow-no-surrender p127"
 ---
 
 # People of the Imperium
@@ -28,21 +33,33 @@ sources:
 - [Colonist](../creatures/colonist.md) (RT)
 - [Commissar](../creatures/commissar.md) (OW)
 - [Cyber-Mastiff](../creatures/cyber-mastiff.md) (BC)
+- [Death Korps Guardsman](../creatures/death-korps-guardsman.md) (OW)
+- [Death Korps Lieutenant](../creatures/death-korps-lieutenant.md) (OW)
+- [Death Korps Sergeant](../creatures/death-korps-sergeant.md) (OW)
 - [Dissolute Noble](../creatures/dissolute-noble.md) (DH1)
 - [Enforcer (Opponent)](../creatures/enforcer-opponent.md) (DH1)
 - [Entertainer](../creatures/entertainer.md) (DH1)
 - [Free Trader Captain](../creatures/free-trader-captain.md) (RT)
 - [Furnace Worker](../creatures/furnace-worker.md) (DH1)
 - [Grey Knight](../creatures/grey-knight.md) (BC)
+- [Hervara Lieutenant](../creatures/hervara-lieutenant.md) (OW)
+- [Hervara Sergeant](../creatures/hervara-sergeant.md) (OW)
+- [Hervara Trooper](../creatures/hervara-trooper.md) (OW)
 - [Imperial Agent](../creatures/imperial-agent.md) (DW)
 - [Imperial Guard Field Officer](../creatures/imperial-guard-field-officer.md) (DW)
+- [Imperial Guard Lieutenant](../creatures/imperial-guard-lieutenant.md) (OW, OW)
 - [Imperial Guard Senior Officer](../creatures/imperial-guard-senior-officer.md) (DW)
-- [Imperial Guardsman](../creatures/imperial-guardsman.md) (DW, BC, BC, OW)
+- [Imperial Guard Sergeant](../creatures/imperial-guard-sergeant.md) (OW, OW)
+- [Imperial Guardsman](../creatures/imperial-guardsman.md) (DW, BC, BC, OW, OW)
 - [Kill Squad Trooper](../creatures/kill-squad-trooper.md) (DH1)
+- [Luggnum Guardsman](../creatures/luggnum-guardsman.md) (OW)
+- [Luggnum Lieutenant](../creatures/luggnum-lieutenant.md) (OW)
+- [Luggnum Sergeant](../creatures/luggnum-sergeant.md) (OW)
 - [Manufactoria Skitarii](../creatures/manufactoria-skitarii.md) (BC)
 - [Merchant Magnate](../creatures/merchant-magnate.md) (DH1)
 - [Ministorum Cleric](../creatures/ministorum-cleric.md) (BC)
 - [Ministorum Preacher](../creatures/ministorum-preacher.md) (DH1)
+- [Naval Armsman](../creatures/naval-armsman.md) (OW)
 - [Navy Officer](../creatures/navy-officer.md) (RT)
 - [Oathsworn Bodyguard](../creatures/oathsworn-bodyguard.md) (RT)
 - [Ogryn](../creatures/ogryn.md) (OW)
@@ -57,8 +74,18 @@ sources:
 - [Space Marine](../creatures/space-marine.md) (BC)
 - [Stern Hope Pilgrim](../creatures/stern-hope-pilgrim.md) (DH1)
 - [Storm Trooper](../creatures/storm-trooper.md) (OW)
+- [Tallarn Guardsman](../creatures/tallarn-guardsman.md) (OW)
+- [Tallarn Lieutenant](../creatures/tallarn-lieutenant.md) (OW)
+- [Tallarn Rough Rider](../creatures/tallarn-rough-rider.md) (OW)
+- [Tallarn Sergeant](../creatures/tallarn-sergeant.md) (OW)
 - [Tech Adept](../creatures/tech-adept.md) (DH1)
 - [Tech Priest Overseer](../creatures/tech-priest-overseer.md) (BC)
+- [Tech-Priest Enginseer](../creatures/tech-priest-enginseer.md) (OW)
+- [Virbian Combat Biker](../creatures/virbian-combat-biker.md) (OW)
+- [Void Shrikes Lieutenant](../creatures/void-shrikes-lieutenant.md) (OW)
+- [Void Shrikes Sergeant](../creatures/void-shrikes-sergeant.md) (OW)
+- [Void Shrikes Trooper](../creatures/void-shrikes-trooper.md) (OW)
+- [Void Shrikes Veteran](../creatures/void-shrikes-veteran.md) (OW)
 
 ## Named characters
 
@@ -67,21 +94,40 @@ sources:
 - [Brother Lamark](../npcs/brother-lamark.md) (DH1)
 - [Brother Severus](../npcs/brother-severus.md) (DH1)
 - [Canoness Leona Rak](../npcs/canoness-leona-rak.md) (BC)
+- [Captain Mordecai Horatio](../npcs/captain-mordecai-horatio.md) (OW)
+- [Captain Rupert Fordham](../npcs/captain-rupert-fordham.md) (OW)
 - [Cardinal Morgan Falconer](../npcs/cardinal-morgan-falconer.md) (BC)
+- [Commander Li Jacoby](../npcs/commander-li-jacoby.md) (OW)
 - [Commissar Falco Sander](../npcs/commissar-falco-sander.md) (DW)
+- [Company Commander Grigory Kulikov](../npcs/company-commander-grigory-kulikov.md) (OW)
+- [Corporal Kousenk](../npcs/corporal-kousenk.md) (OW)
+- [Enginseer Didactus](../npcs/enginseer-didactus.md) (OW)
+- [Enginseer Ohara](../npcs/enginseer-ohara.md) (OW)
+- [Ensign Siobhan Mason](../npcs/ensign-siobhan-mason.md) (OW)
+- [Ensign Violetta Jorgens](../npcs/ensign-violetta-jorgens.md) (OW)
 - [Esha Raine](../npcs/esha-raine.md) (DH1)
 - [General Helena Tarsian](../npcs/general-helena-tarsian.md) (BC)
 - [Jake Stovner](../npcs/jake-stovner.md) (BC)
 - [Jarvis Helliman](../npcs/jarvis-helliman.md) (BC)
 - [Kahli Corus](../npcs/kahli-corus.md) (BC)
 - [Kerred Smyk](../npcs/kerred-smyk.md) (DH1)
+- [Lieutenant Avery Fitzsimmons](../npcs/lieutenant-avery-fitzsimmons.md) (OW)
+- [Lieutenant Sava Nikishin](../npcs/lieutenant-sava-nikishin.md) (OW)
+- [Lord Commissar Salieri](../npcs/lord-commissar-salieri.md) (OW)
 - [Magos Vyakai](../npcs/magos-vyakai.md) (DW)
+- [Major Natalia Foudrang](../npcs/major-natalia-foudrang.md) (OW)
 - [Mao Fredericks](../npcs/mao-fredericks.md) (BC)
+- [Mech-Deacon Epsil Klax](../npcs/mech-deacon-epsil-klax.md) (OW)
 - [Missionary-Abbot Orland Skae](../npcs/missionary-abbot-orland-skae.md) (DH1)
 - [Nadine Hollum](../npcs/nadine-hollum.md) (BC)
 - [Philani Barrett](../npcs/philani-barrett.md) (BC)
+- [Primaris Psyker Cauldwelle](../npcs/primaris-psyker-cauldwelle.md) (OW)
 - [Sebek the Purser](../npcs/sebek-the-purser.md) (DH1)
+- [Sergeant Dryak](../npcs/sergeant-dryak.md) (OW)
 - [Sister Bahli](../npcs/sister-bahli.md) (BC)
+- [Supply Officer Adeline Gaspar](../npcs/supply-officer-adeline-gaspar.md) (OW)
+- [Supply Officer Von Meering](../npcs/supply-officer-von-meering.md) (OW)
+- [Tech-Priest Hexon](../npcs/tech-priest-hexon.md) (OW)
 - [Twanleigh Kohler](../npcs/twanleigh-kohler.md) (BC)
 - [Warden Phineas Morn](../npcs/warden-phineas-morn.md) (BC)
 - [Yuriy Malkovic](../npcs/yuriy-malkovic.md) (BC)
@@ -158,3 +204,41 @@ _Source: BC Core Rulebook, p. 364_
 Below are listed a handful of the sorts of soldiers and officers that are likely to fight alongside the Player Characters in an ONLY WAR campaign. Game Masters are encouraged to modify the information contained in the entries below to appropriately reflect the regiment, armament, and assignment of the troops and officers in his campaign.
 
 _Source: OW Core Rulebook, p. 372_
+
+### Luggnum Sewer Rats 3rd Light Infantry
+
+Hailing from a not-so-dissimilar mining world, the Luggnum Sewer Rats were a natural choice for the Imperial action on Hervara. The Sewer Rats’ experience in tunnel-fighting has proved highly effective against the Severan Dominate forces, despite their encounters taking place on the Hervara Excavatory Warriors’s home turf. While the Hervara Excavatory Warriors are also experienced in such environs—indeed, these are the tunnels of their own home world—Luggnum training places a higher emphasis on close-quarters combat. As is the case with most Imperial Guard Regiments, the basic Luggnum infantry squad consists often men, led by a Sergeant, and usually including one weapon specialist with a melta gun— the preferred special weapon of the Luggnum 3rd.
+
+_Source: OW Final Testament, p. 129_
+
+### Death Korps of Krieg 138th
+
+The Death Korps of Krieg seemed ill-suited to the initial mission on Hervara, as it was expected to be a brief engagement. Once the war on Hervara began to drag on, the Death Korps’ talent for long-term siege warfare came into play, proving to be a valuable asset for the Imperial forces. Some of the more paranoid individuals among the other Imperial forces on Hervara wonder if the unexpected direction taken by the fighting is the result of deliberate sabotage by the Death Korps, that they might have a better opportunity to martyr themselves. Others suspect that the Departmento Munitorum’s decision to deploy the Death Korps to Hervara in the first place speaks of a broader conspiracy. While most regiments find the Krieg to be off-putting, many Luggnum Sewer Rats find the Death Korps’ dour outlook amusing, using them as a sounding board for their brand of grim humour. This relationship often puzzles both the Commissars and Tallarn.
+
+When encountered in the field, the basic Death Korps infantry squad comprises ten Guardsmen, including a Sergeant and one Korpsman armed with a melta gun. In addition, two Guardsmen may work together to man a heavy bolter. Due to the demands of keeping the Drury-Cobhan line secure, Death Korps squads encountered by the Player Characters are usually under-equipped or under strength. Krieg Guardsmen on patrol duty make their rounds in pairs.
+
+_Source: OW Final Testament, p. 130_
+
+### Tallarn 35th
+
+The 35th Tallarn Desert Raiders have been stationed on Hervara for years, and the difficulties of resupplying their forces have taken a toll. Nevertheless, the hit-and-run tactics employed by the 35th Light Infantry have been extremely successful, largely due to strong support in the form of Sentinel Scout walkers and Rough Riders mounted on hardy Mukaali. Scarcity of materiel has had an unavoidable impact on the regiment’s combat effectiveness, but in true Tallarn fashion, the 35th has refused to acknowledge this hardship. Many of the Tallarn’s skills have translated well to the environs of Hervara. The caustic atmosphere helps conceal ambushes, just like the sandstorms of Tallarn. Tallarn Desert Raiders are also expert tunnel fighters, and they must rely on these skills more and more as losses mount. The basic Tallarn Desert Raiders grouping is the ten-man infantry squad. Squads are led by a Tallarn Sergeant, and usually one Tallarn Guardsman is equipped with a plasma gun. Two Tallarn Guardsman can form a heavy weapons team armed with a missile launcher. As the 35th was under strength when deployed to Hervara, many squads do not match this configuration.
+
+_Source: OW Final Testament, p. 131_
+
+### Imperial Guard and Allies
+
+Countless numbers of Imperial Guardsmen defend the Imperium from every conceivable threat. Whether responding to an Inquisitor’s summons or holding the line until the Adeptus Astartes can arrive, the Imperial Guard often forms the first and primary defence against aliens, heretics, and worse. Each Imperial Guard regiment is unique, reflecting the culture of its home world. These differences are often subtle or cosmetic, and the following profiles can represent Guardsmen from most regiments, including that of the Player Characters. Particularly in this latter case, GMs might wish to modify the NPCs’ gear, Characteristics, or Skills and Talents to better reflect the particular regiment.
+
+#### The Player Characters’ Company
+
+Throughout the events of No Surrender, the Player Characters are supported by a host of additional Guardsmen from their platoon. While the bulk of the Guardsmen can be consigned to the background, the field leaders deserve closer attention. Whether they go by “exalted sergeant,” “battle-chief,” or one of myriad other titles, these squad and company leaders rightfully expect to be included in any discussions and decisions regarding the actions of the company. The profiles below represent “typical” Imperial Guard officers, but can and should be modified to reflect the Player Characters’ regiment. The Imperial Guard Sergeant and Lieutenant profiles presented here assume a Line Infantry regiment, the most common type amongst the countless numbers of Imperial Guard regiments. At the very least, GMs should swap the gear listed below for equipment appropriate to the Player Character’s regiment where applicable. If the regiment is built using a different doctrine, GMs can modify the officers’ Characteristics, Skills, and Talents appropriately. Most importantly, however, the GM should portray any sergeants or lieutenants present in a manner corresponding to the culture of the regiment. For many groups, the game experience can be enhanced by further individualising key NPCs amongst the Player Characters’ company through personality traits, quirks, distinguishing features and, of course, names. See Personalising NPCs on page 119 for more on this subject.
+
+For Guardsmen below the rank of sergeant, use the Imperial Guardsman profile on page 371 of the Only War Core Rulebook.
+
+_Source: OW No Surrender, p. 124_
+
+### 1054th Vostroyan Void Shrikes
+
+The 1054th Vostroyan Void Shrikes are similar in overall appearance to other Firstborn regiments, but certain unique aspects of their gear identify the regiment’s unusual specialisation. A typical Void Shrikes squad consists of one sergeant and nine troopers, one of whom carries a meltagun. Two additional troopers sometimes form a heavy weapons team with a single heavy weapon, most commonly a missile launcher. However, the inclusion of a heavy weapon is less common than for many regiments, as the enclosed spaces and safety concerns of void-craft combat outweigh the benefits much of the time. Many Void Shrikes officers prefer for their squads to stay mobile, relying on lighter special weapons for added firepower.
+
+_Source: OW No Surrender, p. 127_

@@ -13,6 +13,7 @@ sources:
   - "bc/bc-hand-of-corruption p131"
   - "ow/ow-core-rulebook p372"
   - "ow/ow-core-rulebook p373"
+  - "ow/ow-eleventh-hour p31"
 ---
 
 # Imperial Guardsman
@@ -26,7 +27,8 @@ sources:
 | DW | 30 | 30 | 30 | 35 | 30 | 20 | 30 | 35 | 20 | 10 | 3/6/9/18 | Flak Armour (All 4, Horde 4) | — |
 | BC Core Rulebook | 35 | 35 | 35 | 35 | 35 | 28 | 31 | 25 | 25 | 10 | 3/6/9/18 | Guard Flak Armour (4 All) | Troop |
 | BC Hand of Corruption | 35 | 35 | 35 | 35 | 35 | 28 | 31 | 25 | 25 | 10 | 3/6/9/18 | Guard Flak (4 All) | Troop |
-| OW | 35 | 35 | 35 | 35 | 35 | 28 | 31 | 25 | 25 | 10 | 3/6/9/18 | Guard Flak Armour (4 All) | Troop |
+| OW Core Rulebook | 35 | 35 | 35 | 35 | 35 | 28 | 31 | 25 | 25 | 10 | 3/6/9/18 | Guard Flak Armour (4 All) | Troop |
+| OW Eleventh Hour | 28 | 38 | 32 | 31 | 25 | 28 | 33 | 22 | 27 | 10 | 3/6/9/18 | Guard Flak Armour (AP 4) | — |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -157,7 +159,7 @@ The Engineers of the Canopus Heavy Foot Regiment are a highly trained body of ve
 
 _Source: BC Hand of Corruption, p. 131_
 
-## Only War
+## Only War – Core Rulebook
 
 ### Profile
 
@@ -202,3 +204,39 @@ The treachery of Severus the Thirteenth has put the Imperium at odds with those 
 Given the disparate and nearly countless cultures from which the men and women of the Imperial Guard are drawn, each regiment bears a history and traditions which make them utterly unique. Often this uniqueness is most apparent in the specifics of a regiment’s combat doctrines. Some prefer guerrilla tactics, others heavy-artillery sieges; some prefer offensive hit-and-run engagements, others defensive takeand-hold strategies. Despite their varied histories and traditions, the soldiers of the Imperial Guard all share certain uniformities of equipment and structure. The Guardsmen themselves are, most often, equipped with the ubiquitous lasgun. Crafted on forge worlds beyond counting, the lasgun is the perfect weapon for a Guardsman—reliable, durable, simple and direct. The Departmento Munitorum outfits their soldiers with lightweight flak armour designed to protect the wearer from small arms fire and shrapnel. Whether participating in a specific operational mission or acting as support for their unit, Guardsmen are often given mission-specific special issue wargear and weaponry. From man-portable flamers and grenade launchers to tripod-mounted lascannons and heavy bolters, each unit is equipped as befits their orders.
 
 _Source: OW Core Rulebook, p. 372–373_
+
+## Only War – Eleventh Hour
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 28 | 38 | 32 | 31 | 25 | 28 | 33 | 22 | 27 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 10
+
+**Armour:** Guard [Flak Armour](../armour/flak-armour.md) (AP 4)
+
+**Total TB:** 3
+
+**Skills:** Athletics (S), Awareness (Per), Evasion (Ag)
+
+**Gear:** Imperial Guard Uniform, micro-bead, respirator, 4 clips for Lasgun, Imperial Infantryman’s Uplifting Primer
+
+**Weapons:** M36 Lasgun, Combat Knife, 3 Frag Grenades
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload |
+|---|---|---|---|---|---|---|---|
+| M36 [Lasgun](../weapons/lasgun.md) | Basic | 100m | S/3/– | 1d10+3 | — | 60 | Full |
+| [Combat Knife](../weapons/combat-knife.md) | Melee | — | — | 1d5+3 | — | — | — |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 | — | — | — |
+
+_Source: OW Eleventh Hour, p. 31_
+
+### Description
+
+There are thousands of Guardsmen on Aeyras just like the PCs, most simply trying to do their duty to the God-Emperor.
+
+_Source: OW Eleventh Hour, p. 31_

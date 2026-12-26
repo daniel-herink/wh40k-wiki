@@ -71,7 +71,7 @@ def pages(root, out, books, load_book, meta, by_title, maxims, drops, tools):
     front, spaced, nice, key, slugify, cite, lines_names, order, today = tools
 
     def name_case(h):
-        return re.sub(r"\bIv\b|\bNpcs\b", lambda m: {"Iv": "IV", "Npcs": "NPCs"}[m[0]], re.sub(r"(?<=[’'])(?:gol|vath)\b", lambda m: m[0].capitalize(), nice(h)))
+        return re.sub(r"\bIv\b|\bNpcs\b|(?<=\d)(?:St|Nd|Rd|Th)\b", lambda m: {"Iv": "IV", "Npcs": "NPCs"}.get(m[0], m[0].lower()), re.sub(r"(?<=[’'])(?:gol|vath)\b", lambda m: m[0].capitalize(), nice(h)))
     data = json.loads((root / "data/creature_categories.json").read_text())
     cats = data["categories"]
     known = [SQUASH(p.read_text()) for d in ("weapons", "gear", "armour") for p in (out / d).glob("*.md")]

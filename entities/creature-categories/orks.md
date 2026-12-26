@@ -19,6 +19,9 @@ sources:
   - "dw/dw-markofthexenos p61"
   - "dw/dw-markofthexenos p62"
   - "ow/ow-core-rulebook p364"
+  - "ow/ow-enemies-of-the-imperium p49"
+  - "ow/ow-final-testament p141"
+  - "ow/ow-final-testament p143"
 ---
 
 # Orks
@@ -30,29 +33,38 @@ sources:
 - [Attack Squig](../creatures/attack-squig.md) (DH1, RT)
 - [Berin Ork Boy](../creatures/berin-ork-boy.md) (BC)
 - [Bomb Squig](../creatures/bomb-squig.md) (RT)
+- [Bonespite Ork Boy](../creatures/bonespite-ork-boy.md) (OW)
+- [Bonespite Ork Kommando](../creatures/bonespite-ork-kommando.md) (OW)
+- [Gargantuan Squiggoth](../creatures/gargantuan-squiggoth.md) (OW)
 - [Gretchin](../creatures/gretchin.md) (DH1, RT, OW)
 - [Guard Squig](../creatures/guard-squig.md) (RT)
 - [Mad Dok](../creatures/mad-dok.md) (RT, OW)
-- [Mekboy](../creatures/mekboy.md) (RT, BC)
+- [Mekboy](../creatures/mekboy.md) (RT, BC, OW)
 - [Ork Boy](../creatures/ork-boy.md) (DH1, RT, DW, OW)
 - [Ork Freebooter](../creatures/ork-freebooter.md) (RT)
 - [Ork Kaptin](../creatures/ork-kaptin.md) (RT)
-- [Ork Kommando](../creatures/ork-kommando.md) (RT)
-- [Ork Meganob](../creatures/ork-meganob.md) (DW)
-- [Ork Nob](../creatures/ork-nob.md) (DH1, RT, OW)
-- [Ork Speed Freak](../creatures/ork-speed-freak.md) (RT)
-- [Ork Warboss](../creatures/ork-warboss.md) (DW)
+- [Ork Kommando](../creatures/ork-kommando.md) (RT, OW)
+- [Ork Loota](../creatures/ork-loota.md) (OW)
+- [Ork Meganob](../creatures/ork-meganob.md) (DW, OW, OW)
+- [Ork Nob](../creatures/ork-nob.md) (DH1, RT, OW, OW)
+- [Ork Speed Freak](../creatures/ork-speed-freak.md) (RT, OW)
+- [Ork Warboss](../creatures/ork-warboss.md) (DW, OW)
 - [Runtherd](../creatures/runtherd.md) (RT, OW)
 - [Snotling Mob](../creatures/snotling-mob.md) (RT)
 - [Snotling Swarm](../creatures/snotling-swarm.md) (OW)
 - [Squig](../creatures/squig.md) (OW)
+- [Squiggoth](../creatures/squiggoth.md) (OW)
 - [Stormboy](../creatures/stormboy.md) (OW)
 - [Weirdboy](../creatures/weirdboy.md) (BC, OW)
 
 ## Named characters
 
 - [Big Mek Gargmek Zagwizza](../npcs/big-mek-gargmek-zagwizza.md) (OW)
+- [Big Mek Noshdakka](../npcs/big-mek-noshdakka.md) (OW)
 - [Big Mek Wurrzog](../npcs/big-mek-wurrzog.md) (DW)
+- [Boss Garbark](../npcs/boss-garbark.md) (OW)
+- [Nezgit Slymoon](../npcs/nezgit-slymoon.md) (OW)
+- [Nob Guzzmasha](../npcs/nob-guzzmasha.md) (OW)
 
 ## Dark Heresy (1st ed.)
 
@@ -229,3 +241,29 @@ _Source: DW Mark of the Xenos, p. 61–62_
 Few beings pose a greater threat to Mankind than the Orks. While each Ork is a dangerous combatant is its own right, they are rarely encountered alone. Orks gravitate toward one another, gathering in tribes and clans under the brutal leadership of the strongest Ork present, the Boss. These smaller mobs of “Greenskins” are dangerous enough, quite capable of threatening an Imperial planetary defence force, but it is the collected might of a true Waaagh! that Mankind must truly fear. When a particularly savage Boss unites several clans together under his Waaagh! banner, the resulting mass of Orks is a nearly unstoppable threat, a surging tide of green-skinned warriors desiring only battle, bloodshed and war. The Orks of the Spinward Front possess infinite variety, though they all share one common trait: an unquenchable thirst for violence.
 
 _Source: OW Core Rulebook, p. 364_
+
+### Ork Forces
+
+“Well, yer gots yer Boyz, ‘den you gots yer Oddboyz, see? ‘Dey’s called ‘dat ‘cause dey’s, well, a little off in ‘der head if you knows wot I mean. Dey can still loot an’ krump wit’ ‘da best uv ‘em, tho.”
+
+–Jezza, Blood Axe Stormboy, speaking to a clan yoof
+
+The elite Ork warriors listed in this section are some of the most dangerous foes the Greenskins can throw at soldiers of the Imperial Guard. These powerful Orks can be used to lead the Ork forces found in Chapter XI: Adversaries and NPCs of the Only War Core Rulebook (see pages 363–371), or as powerful lone threats to any Squad.
+
+_Source: OW Enemies of the Imperium, p. 49_
+
+### Da Boyz
+
+“I donno why da ‘umies is klobberin’ each otha, but if da gitz was as smart wot they finks they is, they’d be more worried ‘bout da Boyz. Dozzent matter ta’ me none. We’z can just klobber ‘em while dey’z klobberin’ each otha jus’ fine, but it doz seem kinda unsportin’.”
+
+–Boss Garbark
+
+The arrival of Orks from Waaagh! Grimtoof was unexpected and disastrous for both the Severan Dominate and Imperial forces on Hervara. While the Hervara Excavatory Warriors pride themselves on their ability to push back the incursions of Hervara’s feral Ork population, Hervara’s defenders were unprepared for the numerous vehicles of the Speed Freeks and for the preposterous weapons cobbled together by Big Mek Noshdakka and his subordinate Mekaniaks. The native Orks have quickly taken to this new technological base, as few Orks grasp the finer points of operating machines, such as braking or steering, anyway. For information on the unique Ork Traits such as Might Makes Right, Make it Work, and Mob Rule, see page 364 of the ONLY WAR Core Rulebook.
+
+_Source: OW Final Testament, p. 141_
+
+### Using Orks in Final Testament
+
+At first glance, the Orks might look like an impossible foe for Imperial Guardsmen. After all, the average Ork is tough as nails. Fortunately, the average Ork is also about as tactically aware, insightful, and intelligent as said nails. While some of the higher ranking Orks such as Nobz or Bosses are more intelligent and cunning than the mobs of Boyz, they still lack the training, expertise, and knowledge of Imperial Guard officers. The average Ork is stronger and tougher than a Guardsman, and often equipped with deadlier weaponry. This is not a bad thing! The situation forces Guardsmen, and players, to approach combat more inventively, trying out new tactics and combinations. Not only is this more challenging and interesting than simple, “stand and shoot” combat, but it also keeps combat fresh, even when facing similar mobs of Boyz. Conversely, with a few exceptions, Orks are extremely predictable in combat. Even the more evolved Orks are likely to revert to their savage, animalistic instincts when provoked—a trait that clever Guardsmen can use to their advantage.
+
+_Source: OW Final Testament, p. 143_

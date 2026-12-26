@@ -11,6 +11,7 @@ sources:
   - "rt/rt-thekoronusbestiary p72"
   - "ow/ow-core-rulebook p364"
   - "ow/ow-core-rulebook p365"
+  - "ow/ow-enemies-of-the-imperium p53"
 ---
 
 # Ork Nob
@@ -23,7 +24,8 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 46 | 19 | 49 (8) | 47 (8) | 39 | 29 | 34 | 32 | 34 | 21 | 3/6/9/18 | Flak armour (Body 2) | Xenos Majoris |
 | RT | 46 | 19 | 49 (8) | 47 (8) | 39 | 29 | 34 | 32 | 34 | 21 | 3/6/9/18 | Flak armour (Body 2) | — |
-| OW | 46 | 19 | 49 (8) | 47 (9) | 39 | 29 | 34 | 32 | 34 | 25 | 4/8/12/24 | Flak armour (Body 2) | Elite |
+| OW Core Rulebook | 46 | 19 | 49 (8) | 47 (9) | 39 | 29 | 34 | 32 | 34 | 25 | 4/8/12/24 | Flak armour (Body 2) | Elite |
+| OW Enemies of the Imperium | 45 | 20 | 50 (9) | 47 (9) | 39 | 30 | 30 | 35 | 35 | 25 | 4/8/12/24 | ‘Ard armour (All 5) | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -125,7 +127,7 @@ After untold years of battle throughout the Expanse, especially on the outskirts
 
 _Source: RT The Koronus Bestiary, p. 72_
 
-## Only War
+## Only War – Core Rulebook
 
 ### Profile
 
@@ -189,3 +191,52 @@ All Orks and Gretchin are latently psychic—an ability which increases in stren
 Waaagh! Grimtoof has swept through the Spinward Front, leaving whole systems as no more than desolate, smouldering battlefields in its wake. As the hordes of Orks that make up Grimtoof’s forces rage their bloody war across the front, they inadvertently release their spores into the air, “seeding” planets with the Ork-taint as they carve their warpath across the stars. After the Waaagh! moves on, these seeded planets begin to spawn new populations of Orks. Not part of the thrumming energy of the Waaagh!, these tribes of “Feral” Orks develop only rudimentary technology and fight for control over small sections of these ravaged worlds. To represent Feral Orks, use the profiles presented for Ork Boys, Nobs, and Runtherds, but only equip them with the most basic of weaponry such as Choppas and the occasional Slugga.
 
 _Source: OW Core Rulebook, p. 364–365_
+
+## Only War – Enemies of the Imperium
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 45 | 20 | 50 (9) | 47 (9) | 39 | 30 | 30 | 35 | 35 |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 25
+
+**Armour:** ‘Ard armour (All 5)
+
+**Total TB:** 9
+
+**Skills:** Athletics (S), Command (Fel) +10, Intimidate (S) +10
+
+**Talents:** [Air of Authority](../talents/air-of-authority.md), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
+
+**Traits:** [Auto-Stabilised](../traits/auto-stabilised.md), [Brutal Charge](../traits/brutal-charge.md) (3), [Fear](../traits/fear.md) (1), [Make it Work](../traits/make-it-work.md), [Mob Rule](../traits/mob-rule.md), [Size](../traits/size.md) (5), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (4), [Unnatural Toughness](../traits/unnatural-characteristic.md) (5)
+
+**Gear:** 1d10 Ork teeth (“teef ”), shiny gubbinz, spiky bitz
+
+**Threat Rating:** Elite
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Power klaw](../weapons/power-klaw.md) | Melee | — | — | 2d10+19 R | 7 | — | — | Power Field, Unwieldy |
+| twin-linked big [shoota](../weapons/shoota.md) | Heavy | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 2 Full | Inaccurate, Twin-linked, Unreliable |
+
+_Source: OW Enemies of the Imperium, p. 53_
+
+### Description
+
+“I’se got ‘da teef, I’se got ‘da loot, I’se got ‘da dakka, an’ I’se got ‘dis ‘ere mega-armour. ‘Dat’s why wot I sez goes aroun’ ‘ere, ya runty Grots. Try me any time ya’z feelin like a beatin’!”
+
+–Bawbag Gitstompa, Meganob
+
+The undisputed ruling class in the strangely egalitarian Ork hierarchy, Nobz are among the largest and most dangerous Orks in a warband. Indeed, only the Warboss or Warlord is larger. Like the Warboss, Nobz rise to their station through martial prowess and killing challengers. A Nob that fights and wins quickly gains the respect, and often fear, of a warband’s Boyz, which allows the Nob to gain power and status. Nobz are typically found in the retinue of a Warboss or Warlord, assisting their superior in the day-to-day running of the tribe and constantly vying for power with his fellows. Should a Warboss fall or be otherwise neutralised, his Nobz quickly fall upon one another in a savage and bloody fight until one stands victorious and takes the mantle of Warboss for himself. Occasionally, Nobz lead small bands of Ork Boyz themselves, preferring to have their own Boyz to kick around and lord their superiority over, as opposed to sucking up to a Warboss. In battle, much like Warbosses and Warlords, Nobz lead from the front, inspiring their Boyz in combat by example of their ruthlessness and brutality.
+
+Taking every excuse to lord their power over their inferiors, Nobz revel in making life a living hell for those around them. Casual brutality is only to be expected when in the company of Nobz. They consider their subordinates disposable, especially the snivelling Gretchin, and go out of their way to make that fact perfectly clear to all and sundry. Aside from their brutality, Nobz also flaunt their wealth and station by using only the finest arms and armour. Flashy suits of mega-armour, complicated snazzguns, and garishly decorated trukks are all the hallmarks of rank for a Nob.
+
+No other Ork in a warband (save the Warboss) is allowed to have better gear than the Nobz, and anything that even remotely strikes a Nob’s fancy is immediately confiscated. All of a Nob’s disposable wealth goes toward purchasing better and fancier gear and “shootier” guns. Many a prolific Mekboy has made his fortune by catering to the expensive tastes of his warband’s Nobz and Warboss (or done so simply under the threat of extreme violence).
+
+Dangerous in the extreme and thoughtlessly cruel, Nobz embody the Orkish mindset better than any other Greenskin, save perhaps the Warboss. Their avarice and savagery is nearly unmatched, and wherever they go, murder and strife is sure to follow. A single Nob can easily endanger whole squads of Imperial Guardsmen, and in the Spinward Front, there are even many regimental medals for bringing down a Nob in battle. Defeating a Nob might mark a squad for greatness in the eyes of the Imperial Guard, but it can also bring them to the attention of a Warboss. After all, if a squad is capable of vanquishing one of his Nobz, then they can likely put up a worthy and enjoyable fight if he faces them on his own.
+
+_Source: OW Enemies of the Imperium, p. 53_

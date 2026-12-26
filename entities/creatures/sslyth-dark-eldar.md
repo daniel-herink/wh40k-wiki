@@ -1,0 +1,74 @@
+---
+title: "Sslyth (Dark Eldar)"
+slug: sslyth-dark-eldar
+type: creature
+created: 2026-12-25
+updated: 2026-12-25
+lines: [ow]
+tags: [creature, sslyth, line-ow]
+sources:
+  - "ow/ow-enemies-of-the-imperium p83"
+  - "ow/ow-enemies-of-the-imperium p84"
+---
+
+# Sslyth (Dark Eldar)
+
+**Group:** [Sslyth](../creature-categories/sslyth.md)
+
+## Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 45 | 45 | 55 (9) | 52 (9) | 48 | 31 | 38 | 23 | 32 |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 28
+
+**Armour:** Scales and Kabalite armour (All 7)
+
+**Total TB:** 9
+
+**Skills:** Awareness (Per) +10, Dodge (Ag), Deceive (Fel) +20, Intimidate (S), Parry (WS) +10, Stealth (Ag) +10, Survival (Per)
+
+**Talents:** [Ambidextrous](../talents/ambidextrous.md), [Cold Hearted](../talents/cold-hearted.md), [Combat Master](../talents/combat-master.md), [Dual Shot](../talents/dual-shot.md), [Dual Strike](../talents/dual-strike.md), [Heightened Senses](../talents/heightened-senses.md) (Smell), [Jaded](../talents/jaded.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Sprint](../talents/sprint.md), [Two-Weapon Wielder](../talents/two-weapon-wielder.md) (Melee, Ranged)
+
+**Traits:** [Auto-Stabilised](../traits/auto-stabilised.md), [Fear](../traits/fear.md) (1), [Multiple Arms](../traits/multiple-arms.md) (4), [Size](../traits/size.md) (5), [Unnatural Strength](../traits/unnatural-characteristic.md) (4), [Unnatural Toughness](../traits/unnatural-characteristic.md) (4)
+
+**Gear:** 2 ammo clips for weapon, decadent xenos charms
+
+**Threat Rating:** Elite
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Shardcarbine](../weapons/shardcarbine.md) | Basic | 60m | S/3/5 | 1d10+2 R | — | 50 | 2 Full | Storm, Toxic [1] |
+| [splinter pistol](../weapons/splinter-pistol.md) | Pistol | 30m | S/3/5 | 1d10+2 R | 3 | 50 | 2 Full | Toxic [1] |
+| xenos blade | Melee | — | — | 1d10+9 R | 2 | — | — | Balanced, Razor Sharp |
+
+_Source: OW Enemies of the Imperium, p. 84_
+
+## Description
+
+“Forget it, trooper. I can’t tell you what that creature was. There are more horrors in this galaxy than anyone can explain. There are more terrors than anyone can imagine. Just focus on surviving the next battle. Don’t let the monsters in your mind distract you from the ones in front of you.”
+
+–Lieutenant Shaima Dreko to Private Kshir Ebb, last survivor of Squad Theta
+
+Kabalite politics are mercurial and shifting, to the point that even their enemies on the battlefield often bear witness to the deadly intrigue and grand betrayals. Many Dark Eldar raids have been undone by the xenos’ love of treachery and their disdain for their comrades. Dark Eldar who survive for any length of time learn not merely to anticipate betrayal, but to assume treachery as the default state. Even an Archon must sometimes depend on others, but none reach such a position without realising that their own kin are dependable only in their duplicity.
+
+The ophidian, many-armed Sslyth are particularly favoured by Archons in need of truly reliable warriors. All remnants of the original Sslyth culture are believed to be extinct, and their race’s remnants exist primarily as a sort of client species to the Dark Eldar. It is believed that the Sslyth serve so loyally out of a sort of existential lethargy, having been long shorn of any notion of self-direction or purpose beyond what is given to them. Not even their employers can draw them forth on the topic, and most Archons are not inclined to prompt them towards thinking about such matters too closely.
+
+Soldiers of the Imperial Guard who survive confronting these serpentine fiends on the battlefield are often found dogging the heels of their regimental chaplains. These veterans speak in haunted tones of the hollow-eyed, reptilian stares that looked at the battlefield as if from a great distance or the vantage of a longlost era. This dispassionate gaze is considered by many to be even more unnerving than the gleeful malice of the Kabalite assault, for it does not acknowledge life of any sort, including its own.
+
+### GM Advice: Using Sslyth
+
+Sslyth are almost always found accompanying Dark Eldar nobles such as Archons. They seek to protect the Archon, staying close to him and slaying those who draw too close—or would otherwise pose a threat— to their employer. They remain dispassionately alert at all times, taking in the details of their surroundings with a cold-blooded stare.
+
+### Engagement
+
+Thanks to their physical prowess and abundance of arms, Sslyth are extremely dangerous both at range and in melee combat and adapt to combat situations as necessary, firing to keep approaching (or fleeing) enemies suppressed as they and their charge reach an advantageous position at range or in melee combat.
+
+### Combat Tactics
+
+The Sslyth uses its four arms and keen senses to engage multiple foes at once, prioritising those who approach their Archon. Otherwise, a Sslyth dutifully follows its employer’s lead, killing efficiently, advancing, and retreating as its master sees fit.
+
+_Source: OW Enemies of the Imperium, p. 83–84_
