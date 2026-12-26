@@ -75,7 +75,9 @@ Their appearance, however, is yet another ruse: Lords of Change are fearsome fig
 
 #### Adventure Seeds
 
-Long-term Plan: A Lord of Change has slowly, patiently lured the Kill-team to a world of his choosing, subtly manipulating events in order to further its own mysterious agenda. Last-minute rescues, inexplicable delays, and even friendships and rivalries have all been twisted to serve the Greater Daemon’s own ends. All that remains is for the Lord of Change to tip the final domino—the Kill-team itself. Will the player characters fall victim to the plan, or will they figure out that their mission is a sham before it’s too late? Archenemy: The Kill-team’s current mission (unbeknownst to them) threatens one of the best-laid plans of a vicious and vindictive Lord of Change. The daemon will stop at nothing to prevent the Killteam from succeeding, and as allies desert them and unexpected problems pile up with alarming rapidity, the player characters begin to suspect that all is not as it seems…
+**Long-term Plan:** A Lord of Change has slowly, patiently lured the Kill-team to a world of his choosing, subtly manipulating events in order to further its own mysterious agenda. Last-minute rescues, inexplicable delays, and even friendships and rivalries have all been twisted to serve the Greater Daemon’s own ends. All that remains is for the Lord of Change to tip the final domino—the Kill-team itself. Will the player characters fall victim to the plan, or will they figure out that their mission is a sham before it’s too late?
+
+**Archenemy:** The Kill-team’s current mission (unbeknownst to them) threatens one of the best-laid plans of a vicious and vindictive Lord of Change. The daemon will stop at nothing to prevent the Killteam from succeeding, and as allies desert them and unexpected problems pile up with alarming rapidity, the player characters begin to suspect that all is not as it seems…
 
 Addendum by Codicier Taelon
 

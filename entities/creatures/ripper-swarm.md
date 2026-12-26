@@ -59,7 +59,9 @@ One of the most terrifying aspects of a Tyranid hive fleet is the speed and scal
 
 ### Adventure Seeds
 
-Lurking Death: After a failed Tyranid attack, tens of thousands of Rippers have gone to ground on a planet by digging themselves into the surface over hundreds of square kilometres of forbidding wilderness. The Kill-team must locate and eliminate the Ripper concentrations before they have a chance to metamorphose into higher Tyranid organisms and renew the attack all over again. Collection: Rippers are so close to the core Tyranid genome that fresh samples of them can give key indicators about a hive fleet’s composition and status. If the Kill-team can visit a succession of different battlefields and collect Rippers from each one, the Tech-adepts can index the hive fleet’s most recent mutations. Such invaluable information will allow the Deathwatch to devise new defences and stratagems against the alien menace.
+**Lurking Death:** After a failed Tyranid attack, tens of thousands of Rippers have gone to ground on a planet by digging themselves into the surface over hundreds of square kilometres of forbidding wilderness. The Kill-team must locate and eliminate the Ripper concentrations before they have a chance to metamorphose into higher Tyranid organisms and renew the attack all over again.
+
+**Collection:** Rippers are so close to the core Tyranid genome that fresh samples of them can give key indicators about a hive fleet’s composition and status. If the Kill-team can visit a succession of different battlefields and collect Rippers from each one, the Tech-adepts can index the hive fleet’s most recent mutations. Such invaluable information will allow the Deathwatch to devise new defences and stratagems against the alien menace.
 
 From the annals of Codicier Taelon
 

@@ -46,7 +46,9 @@ sources:
 
 ### Special rules
 
-**Cloud of Flies:** All those within 5 metres take a –10 penalty to Weapon Skill and Ballistic Skill Tests as choking clouds of buzzing, biting flies attack every exposed inch of flesh. † Toxic (1d10): This Trait applies to all Plague Marine attacks including ranged ones.
+**Cloud of Flies:** All those within 5 metres take a –10 penalty to Weapon Skill and Ballistic Skill Tests as choking clouds of buzzing, biting flies attack every exposed inch of flesh.
+
+**Toxic (1d10):** This Trait applies to all Plague Marine attacks including ranged ones.
 
 _Source: DW Mark of the Xenos, p. 122_
 
@@ -56,7 +58,11 @@ A Space Marine’s body is hardened against every conceivable form of attack, no
 
 ### Adventure Seeds
 
-Ritual: Epidemics have been ravaging a hive world, killing billions and turning millions more into plague zombies. Adepts have narrowed the source of the diseases to a region of the underhive previously thought too toxic to sustain life. A warband of Plague Marines and their disease riddled supplicants are holding court there, preparing a ritual to summon a Great Unclean One, a Greater Daemon of Nurgle, to complete the ruin of the world. Plague Raid: A pious gathering of Imperial faithful on a Shrine world is being targeted by Plague Marines determined to shame the false Emperor and show His followers how poorly they are protected. They plan to attack in a sudden raid and unleash horrifying diseases into the multitudes of pilgrims before they can be stopped. Once the blessings of Nurgle have been duly dispensed, the Plague Marines can then withdraw and let the epidemic do its work. If the Plague Marines can’t be intercepted, untold thousands will be consigned to grisly deaths. Epidemic: Outbreaks of a deadly and virulent disease that is wiping out crews on ships and way stations can be traced back to xenos traders. The traders are selling artefacts which have no ill effect on xenos, but carry a contagion lethal to humans. Tracing the artefacts to their source reveals them to be manufactured by a Plague Marine coven in wilderness space. Eliminating the xenos traders is essential of course, but tracking down the Traitor Space Marines has an even higher priority. Can the Kill-team conquer their natural instincts long enough to pursue the true threat?
+**Ritual:** Epidemics have been ravaging a hive world, killing billions and turning millions more into plague zombies. Adepts have narrowed the source of the diseases to a region of the underhive previously thought too toxic to sustain life. A warband of Plague Marines and their disease riddled supplicants are holding court there, preparing a ritual to summon a Great Unclean One, a Greater Daemon of Nurgle, to complete the ruin of the world.
+
+**Plague Raid:** A pious gathering of Imperial faithful on a Shrine world is being targeted by Plague Marines determined to shame the false Emperor and show His followers how poorly they are protected. They plan to attack in a sudden raid and unleash horrifying diseases into the multitudes of pilgrims before they can be stopped. Once the blessings of Nurgle have been duly dispensed, the Plague Marines can then withdraw and let the epidemic do its work. If the Plague Marines can’t be intercepted, untold thousands will be consigned to grisly deaths.
+
+**Epidemic:** Outbreaks of a deadly and virulent disease that is wiping out crews on ships and way stations can be traced back to xenos traders. The traders are selling artefacts which have no ill effect on xenos, but carry a contagion lethal to humans. Tracing the artefacts to their source reveals them to be manufactured by a Plague Marine coven in wilderness space. Eliminating the xenos traders is essential of course, but tracking down the Traitor Space Marines has an even higher priority. Can the Kill-team conquer their natural instincts long enough to pursue the true threat?
 
 ### Addendum by Codicier Taelon
 

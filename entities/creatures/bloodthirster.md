@@ -73,7 +73,7 @@ To date, no solid, verifiable accounts have been found that confirm the manifest
 
 #### Adventure Seed
 
-Uncertain Allies: The Kill-team is serving alongside a group of veteran Imperial Guardsmen belong to the elite Mortressan Highlanders. These stone cold killers are bloody handed indeed, but the Battle-Brothers have reason to suspect something is awry. Throughout the course of the joint mission the Highlanders become ever more savage and frenzied with each passing battle. While the Kill-team does not know it as yet, the Mortressans have established a warrior lodge dedicated to Khorne, and sold their souls to the Blood God in return for his blessings on the field of battle. How will the Battle-Brothers deal with this revelation when it is discovered? Will they be forced to face both their original foe and their erstwhile allies at once?
+**Uncertain Allies:** The Kill-team is serving alongside a group of veteran Imperial Guardsmen belong to the elite Mortressan Highlanders. These stone cold killers are bloody handed indeed, but the Battle-Brothers have reason to suspect something is awry. Throughout the course of the joint mission the Highlanders become ever more savage and frenzied with each passing battle. While the Kill-team does not know it as yet, the Mortressans have established a warrior lodge dedicated to Khorne, and sold their souls to the Blood God in return for his blessings on the field of battle. How will the Battle-Brothers deal with this revelation when it is discovered? Will they be forced to face both their original foe and their erstwhile allies at once?
 
 #### Using Bloodthirsters
 

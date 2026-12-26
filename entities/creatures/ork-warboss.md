@@ -53,6 +53,8 @@ Additional Ork profiles, rules, and equipment can be found in Creatures Anathema
 
 ### Adventure Seeds
 
-Lightning Strike: Warboss Gobklaw has begun lightning strikes against both sides of an Imperial / Tau conflict. Initial attacks greatly weakened the Imperial Guard who are desperately holding a line against the advancing armies of the Tau. There is a brief respite, for now, as the Warboss lashes out against the enemy. Can the Kill-Team assassinate the Warboss while his forces are still deep within Tau territory so that his forces continue to attack the Tau blindly? Ominous Silence: Astropathic communication with Watch Station Cosel has fallen silent. The Killteam arrives to find the station infested with Orks as the remaining Adeptus Astartes forces are trapped defending the lower decks. In a desperate maneuver the Kill-team’s Strike Cruiser disables the Ork Kroozer and they board the Watch Station to defeat the Warboss and reclaim what is rightfully theirs.
+**Lightning Strike:** Warboss Gobklaw has begun lightning strikes against both sides of an Imperial / Tau conflict. Initial attacks greatly weakened the Imperial Guard who are desperately holding a line against the advancing armies of the Tau. There is a brief respite, for now, as the Warboss lashes out against the enemy. Can the Kill-Team assassinate the Warboss while his forces are still deep within Tau territory so that his forces continue to attack the Tau blindly?
+
+**Ominous Silence:** Astropathic communication with Watch Station Cosel has fallen silent. The Killteam arrives to find the station infested with Orks as the remaining Adeptus Astartes forces are trapped defending the lower decks. In a desperate maneuver the Kill-team’s Strike Cruiser disables the Ork Kroozer and they board the Watch Station to defeat the Warboss and reclaim what is rightfully theirs.
 
 _Source: DW Mark of the Xenos, p. 64_

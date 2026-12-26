@@ -61,7 +61,17 @@ The Miracle of Cavarri was lost to the warp decades ago, but its hulk has been d
 
 ### Warp-Enraptured
 
-For those who fall under the sway of the Lady of the Void’s enrapturing song, modify the standard NPC templates by adding the following where applicable: Characteristics: Increase Strength and Toughness by +5. Skills: Awareness (Per). Talents: Fearless, Melee Weapon Training (Unarmed, Primitive). † Traits: Pulled From the Brink. † Pulled From the Brink: An enraptured victim can be recovered by covering his ears or otherwise removing the sound of the warp–song. He will return to sanity in 1d5 Rounds.
+For those who fall under the sway of the Lady of the Void’s enrapturing song, modify the standard NPC templates by adding the following where applicable:
+
+**Characteristics:** Increase Strength and Toughness by +5.
+
+**Skills:** Awareness (Per).
+
+**Talents:** Fearless, Melee Weapon Training (Unarmed, Primitive).
+
+**Traits:** Pulled From the Brink.
+
+**Pulled From the Brink:** An enraptured victim can be recovered by covering his ears or otherwise removing the sound of the warp–song. He will return to sanity in 1d5 Rounds.
 
 Vox-record // Skull-drone Tricorn-Chamber 54-Omega—563/a17 Subject // Jagamar Elste Transcriptor // Scribe Onomin // 3.237.795.M41 Long afore I was brought back to the low decks for my sins, I commanded security details upon the Bequest of Holy Terra: we bore shotguns and were black–clad and black of heart, every last one of us. There was an end to that assignment, mind, and this is that tale. Five weeks in the warp toward the Almiarch Candles, and the first I knew of what was to come was whilst hunting deserter scum deep in the vaults ‘neath fore–cannon Secondus. The voxset began a fearsome, seductive moaning, honeyed claws plucking at our hearts. Rellis, who carried the vox, bled from his ears before we smashed the thing, and then turned our shotguns on the voxmouth grills of the Secondus cannonvault above. Cannonmen threw fits as though possessed, but we beat it from them with club and shouted prayer to the Emperor.
 

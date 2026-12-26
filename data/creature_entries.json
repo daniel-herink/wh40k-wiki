@@ -535,7 +535,18 @@
    "profile": "Lady of the Voids",
    "bonus": {
     "T": 8
-   }
+   },
+   "edit": [
+    [
+     "applicable: Characteristics:",
+     "applicable:\nCharacteristics:"
+    ],
+    [
+     "Primitive). † Traits: Pulled From the Brink. † Pulled",
+     "Primitive). Traits: Pulled From the Brink. Pulled"
+    ]
+   ],
+   "split": true
   },
   {
    "title": "Nurgling",
@@ -755,7 +766,37 @@
    "bonus": {
     "S": 21,
     "T": 18
-   }
+   },
+   "edit": [
+    [
+     "Special Rules Living Battering Ram:",
+     "#### Special Rules\nLiving Battering Ram:"
+    ],
+    [
+     "(Sight). †† Add",
+     "(Sight). Add"
+    ],
+    [
+     "(melee). †† ††† Add",
+     "(melee). Add"
+    ],
+    [
+     "Chimneys . Replace",
+     "Chimneys. Replace"
+    ],
+    [
+     "armour. ††† Dorsal",
+     "armour.\n††† Dorsal"
+    ],
+    [
+     "### Addendum by Codicier Taelon",
+     ""
+    ],
+    [
+     "Through extensive examination",
+     "### Addendum by Codicier Taelon\nThrough extensive examination"
+    ]
+   ]
   },
   {
    "title": "Dagon Overlord",
@@ -1088,7 +1129,14 @@
    "bonus": {
     "S": 8,
     "T": 8
-   }
+   },
+   "edit": [
+    [
+     "Addendum from Codicier Taelon Nothing",
+     "#### Addendum from Codicier Taelon\nNothing"
+    ]
+   ],
+   "split": true
   },
   {
    "title": "Slinnar War Machine",
@@ -1114,7 +1162,25 @@
     "S": 12,
     "T": 10,
     "Ag": 12
-   }
+   },
+   "edit": [
+    [
+     "## –Inqu isitor B arnaba s",
+     ""
+    ],
+    [
+     "To: Codicier Taelon From: Lexographer Raffe",
+     ""
+    ],
+    [
+     "## The Fate of Sagacity",
+     "## The Fate of Sagacity\nTo: Codicier Taelon. From: Lexographer Raffe."
+    ],
+    [
+     "### urbing light. in a new and dist sphemy on Spite tion casts the Bla This informa",
+     "This information casts the Blasphemy on Spite in a new and disturbing light."
+    ]
+   ]
   },
   {
    "title": "Bloodthirster",
@@ -1357,7 +1423,8 @@
    "book": "rt-corerulebook",
    "page": 371,
    "start": "coloNIst",
-   "profile": "coloNIst"
+   "profile": "coloNIst",
+   "split": true
   },
   {
    "title": "Free Trader Captain",
@@ -1375,7 +1442,14 @@
    "book": "rt-corerulebook",
    "page": 372,
    "start": "mutaNt outcast",
-   "profile": "mutaNt outcast"
+   "profile": "mutaNt outcast",
+   "split": true,
+   "edit": [
+    [
+     "Traits: roll 1d5 times",
+     "Traits: Roll 1d5 times"
+    ]
+   ]
   },
   {
    "title": "Navy Officer",
@@ -1591,7 +1665,8 @@
    "bonus": {
     "S": 18,
     "T": 12
-   }
+   },
+   "split": true
   },
   {
    "title": "Chaos Space Marine",
@@ -2080,7 +2155,8 @@
    "page": 346,
    "start": "Witch",
    "profile": "Witch",
-   "stop": "The Bestial"
+   "stop": "The Bestial",
+   "split": true
   },
   {
    "title": "Combat Servitor",
@@ -2591,7 +2667,8 @@
    "start": "Daemonhosts",
    "profile": null,
    "stop": ": Example Daemonhost",
-   "rating": "Malleus Extremis or Terminus"
+   "rating": "Malleus Extremis or Terminus",
+   "split": true
   },
   {
    "title": "Nether Swarm",

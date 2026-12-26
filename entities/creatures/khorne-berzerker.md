@@ -54,7 +54,7 @@ The blasphemies of those Space Marines that turned their back upon the Emperor r
 
 ### Adventure Seed
 
-Slaughter: A Kill-team arrives at their mission to find a band of Khorne Berzerkers already engaged in slaughtering their target. If the Deathwatch intervene the Berzerkers will turn on them immediately, and logic dictates they let the two sides fight it out and then finish off the survivors. But can the Kill-team really stand by while the followers of the Blood God do their work for them? Some Inquisitors would certainly interpret inaction as aiding and abetting the enemy.
+**Slaughter:** A Kill-team arrives at their mission to find a band of Khorne Berzerkers already engaged in slaughtering their target. If the Deathwatch intervene the Berzerkers will turn on them immediately, and logic dictates they let the two sides fight it out and then finish off the survivors. But can the Kill-team really stand by while the followers of the Blood God do their work for them? Some Inquisitors would certainly interpret inaction as aiding and abetting the enemy.
 
 ### Addendum by Codicier Taelon
 

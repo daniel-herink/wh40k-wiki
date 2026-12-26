@@ -250,8 +250,9 @@ def power_block(name, text, line):
 def split_rules(text):
     """"... text. Traits: a, b. Some Rule: ..." -> one paragraph each, the names in bold"""
     rx = re.compile(r"(?:^|(?<=[.!?”)] ))([A-Z‘][\w’'!-]+(?: (?:of|the|as|and|[A-Z‘][\w’'!-]+)){0,5}(?: \(X\))?): (?=[A-Z]|\dd\d)")
+    text = re.sub(r"(Char: [^.:]*?) (?=(?:Skills|Traits): )", r"\1. ", text)
     hits = list(rx.finditer(text))
-    if not hits:
+    if not hits or len({m[1] for m in hits}) < len(hits):     # the same name twice: speakers of a dialogue
         return [text]
     return [y for y in [text[:hits[0].start()].strip()] if y] + [f"**{m[1]}:** {text[m.end():z.start() if z else len(text)].strip()}" for m, z in zip(hits, hits[1:] + [None])]
 
@@ -638,6 +639,8 @@ def main() -> int:
             text += ([f"### {h}", ""] if h else []) + spaced([y for x in ps for y in re.split(r"(?<=”) (?=[–—])", x)])
         for p in used:
             text += [f"### Note printed on p. {p}", ""] + [y for x in notes[b, p] for y in ("> " + x, ">")][:-1] + [""]
+        if e.get("split"):                                   # rules and fields run together
+            prof, rules, text = ([z for y in ys for z in ([y] if not y or y.startswith(("|", "#", ">", "_")) else [w for v in split_rules(y) for w in (v, "")][:-1])] for ys in (prof, rules, text))
         e.update(first=first, last=last, at=at, body_prof=prof, body_rules=rules, body_tables=tables, body_text=text)
         done.append(e)
 
@@ -738,6 +741,22 @@ def main() -> int:
                 if not skip:
                     keep.append(r)
             text_rows = keep
+        behind = []
+        marked, text_rows = text_rows, []                    # "... text. † Frenzy: A Crotalid ..." and "... text. † As normal, ...": footnotes behind other text
+        for p, x in marked:
+            if x.startswith(("#", "|")) or not re.search("[†‡¥]", x):
+                text_rows.append((p, x))
+                continue
+            for y in re.split(r"(?<=[.!?)]) (?=†+ ?[A-Z])", re.sub("[‡¥]", "†", x)):
+                own = y.startswith("†")
+                y = re.sub(r"\s+([,.;)])", r"\1", re.sub(r"\s*†+\s*", " ", y)).strip()
+                m = re.match(r"([A-Z][^.:;]{2,45}): (.*)$", y, re.S) if own else None
+                if m:
+                    behind.append([m[1], m[2]])
+                elif own and y:                              # a footnote without a name stands under the profile
+                    prof += [f"_{y}_", ""]
+                elif y:
+                    text_rows.append((p, y))
         parts, special = [["", []]], False
         for p, x in text_rows:
             if re.match(r"#+ [–-]", x):                      # a signature set as a heading
@@ -766,7 +785,7 @@ def main() -> int:
             special = False
             to = parts[-1][1]
             if re.match(r"[a-z(]", x):
-                spots = [(q[1], len(q[1]) - 1) for q in reversed(parts) if q[1]] + [(r, 1) for r in reversed(rules)]
+                spots = [(q[1], len(q[1]) - 1) for q in reversed(parts) if q[1]] + [(r, 1) for r in reversed(rules + behind)]
                 hit = next(((c, k) for c, k in spots if UNFINISHED.search(c[k])), None)
                 if not hit:
                     raise SystemExit(f"{where}: loose end on p. {p}: {x[:80]!r}")
@@ -775,6 +794,14 @@ def main() -> int:
                 to[-1] += " " + x
             else:
                 to.append(x)
+        rules += behind
+        if line in ("dh1", "rt", "dw"):                      # rules run together
+            apart = []
+            for a, v in rules:
+                hits = [m for m in re.finditer(RULE.pattern.replace("(?=[A-Z])", r"(?=[A-Z]|\+\d)"), v) if m.start() and m[1] not in LABELS.split("|")]
+                apart.append([a, v[:hits[0].start()].strip() if hits else v])
+                apart += [[m[1], v[m.end():z.start() if z else len(v)].strip()] for m, z in zip(hits, hits[1:] + [None])]
+            rules = apart
         empty = [h for h, ps in parts if h and not ps]
         if empty:
             review.append(f"{where}: headings without text left out: {empty}")
@@ -814,7 +841,7 @@ def main() -> int:
             if h and len(ps) == 1 and (block := power_block(h, ps[0], meta[b]["line"])):
                 text += block
                 continue
-            if e.get("split"):                               # rules and fields run together in the description
+            if e.get("split") or re.search(r"(?i)adventure seeds?$", h or ""):                               # rules and fields run together in the description
                 ps = [y for x in ps for y in split_rules(x)]
             text += ([f"### {h}", ""] if h else []) + spaced([y for x in ps for y in re.split(r"(?<=”) (?=[–—])", x)])
         used = [p for p in range(e["page"], last + 1) if (b, p) in notes]

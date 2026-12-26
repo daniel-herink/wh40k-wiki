@@ -77,7 +77,7 @@ Perhaps one of the most strange, and certainly amongst the most powerful of foes
 
 #### Adventure Seed
 
-Cult: Agents of the Inquisition have reported that a small cult of Obliterators has been sighted on a nearby planet. They appear to be combing through some ancient xenos ruins. The Watch Commander assigns the Kill-team the mission to capture one or more Obliterators alive. They are then to transport them to a secret Inquisitorial outpost where a team of Tech-Adepts await. It is their hope that they can study one of these creatures up close. However, no one has ever managed to capture a living Obliterator before. Complications ensue during transport to the facility as a Chaos warband strikes at the Battle-Brothers in an attempt to free the Obliterator (in the hope that it will be grateful and assist them at a later time).
+**Cult:** Agents of the Inquisition have reported that a small cult of Obliterators has been sighted on a nearby planet. They appear to be combing through some ancient xenos ruins. The Watch Commander assigns the Kill-team the mission to capture one or more Obliterators alive. They are then to transport them to a secret Inquisitorial outpost where a team of Tech-Adepts await. It is their hope that they can study one of these creatures up close. However, no one has ever managed to capture a living Obliterator before. Complications ensue during transport to the facility as a Chaos warband strikes at the Battle-Brothers in an attempt to free the Obliterator (in the hope that it will be grateful and assist them at a later time).
 
 #### New Trait: the Protection of Chaos
 

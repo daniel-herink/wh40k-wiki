@@ -45,6 +45,12 @@ Mutation is a fact of human existence in the 41st Millennium. On many worlds, pa
 
 ### Mutant Abomination
 
-Far worse than the abhuman dregs are those lost and damned souls whose bodies bear the corrupting stigmata of Chaos and who have embraced insanity and the favour of the Dark Gods. Use the Mutant Outcast profile modified as follows to represent them. Char: WS 35, S 45, Wounds 22 Traits: roll 1d5 times on Table 14–3 Mutations on page 369, re-rolling any duplicate results. Gear: Warhammer (1d10+6 I; Primitive) or great weapon (2d10+4 I; Primitive, Unbalanced).
+Far worse than the abhuman dregs are those lost and damned souls whose bodies bear the corrupting stigmata of Chaos and who have embraced insanity and the favour of the Dark Gods. Use the Mutant Outcast profile modified as follows to represent them.
+
+**Char:** WS 35, S 45, Wounds 22.
+
+**Traits:** Roll 1d5 times on Table 14–3 Mutations on page 369, re-rolling any duplicate results.
+
+**Gear:** Warhammer (1d10+6 I; Primitive) or great weapon (2d10+4 I; Primitive, Unbalanced).
 
 _Source: RT Core Rulebook, p. 372–373_

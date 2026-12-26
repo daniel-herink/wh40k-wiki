@@ -46,7 +46,11 @@ sources:
 
 **†Cloud of Corpses:** Because the Bone Conqueror is a collection of dead animated flesh and bone, it can spread itself across a large area by sending bodies spinning and writhing through the air. Typically, a Conqueror is comprised of more than a dozen bodies spread over an area of up to a fifteen-metre radius from its crown. Anyone in or next to this area may be attacked by the Conqueror. As a Full Action, the Conqueror can make a single melee attack against every target in this area. A flamer or similar area-effect weapon inflicts double Damage upon the Bone Conqueror.
 
-**††Warp-Shard Crown:** At any time, a Bone Conqueror can spend a Full Action to regenerate 1d5 wounds for every corpse within twenty metres as its shards burrow into their dead flesh and they are dragged into to the creature’s mass. Once a corpse is used in this way, it becomes part of the Bone Conqueror and cannot be used again. The Warp-Shard Crown also has a secondary power to disrupt energy attacks and fields in its presence as the crystals sap their power. Power weapons thus only do half Damage against the Conqueror. Disciplines: Telekinesis. Psychic Techniques: Force Shards, Storm of Force.
+**††Warp-Shard Crown:** At any time, a Bone Conqueror can spend a Full Action to regenerate 1d5 wounds for every corpse within twenty metres as its shards burrow into their dead flesh and they are dragged into to the creature’s mass. Once a corpse is used in this way, it becomes part of the Bone Conqueror and cannot be used again. The Warp-Shard Crown also has a secondary power to disrupt energy attacks and fields in its presence as the crystals sap their power. Power weapons thus only do half Damage against the Conqueror.
+
+**Disciplines:** Telekinesis.
+
+**Psychic Techniques:** [Force Shards](../psychic-powers/force-shards.md), [Storm of Force](../psychic-powers/storm-of-force.md).
 
 **†††Warp Blast:** The Bone Conqueror draws the power for its Warp Blast from the warp and so its ammunition is functionally limitless. These attacks also count as having the Warp Weapon Trait.
 

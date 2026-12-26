@@ -42,7 +42,11 @@ sources:
 
 ### Special rules
 
-**Biomorphs:** At the GM’s discretion, a Trygon may be given the following changes to represent a Trygon Prime. Trygon Prime: +10 Int, +15 Per, +5 WP. Replace the Trait Instinctive Behaviour (Feed) with Synapse Creature and Shadow in the Warp. Upgrade Bio-Electric pulse to (Basic; 60m; –/–/12; 2d10+6 E; Pen 4; Clip —; Rld —; Storm, Living Ammunition).
+**Biomorphs:** At the GM’s discretion, a Trygon may be given the following changes to represent a Trygon Prime.
+
+**Trygon Prime:** +10 Int, +15 Per, +5 WP. Replace the Trait Instinctive Behaviour (Feed) with Synapse Creature and Shadow in the Warp. Upgrade Bio-Electric pulse to (Basic; 60m; –/–/12; 2d10+6 E; Pen 4; Clip —; Rld —; Storm, Living Ammunition).
+
+**Ground Sense:** A Trygon can detect enemies while burrowed, through the vibrations they make. It can easily detect anything in contact with the ground within 15 metres and receives a +10 bonus to tracking prey in constant motion. Large vehicles and similar give greater bonuses.
 
 _Source: DW Mark of the Xenos, p. 52_
 
@@ -56,9 +60,11 @@ The largest Tyranid creatures can become hard to accurately categorise as they i
 
 ### Adventure Seeds
 
-Tunnel Hunt: The Kill-team must enter a network of Trygon tunnels and carry seismic charges down to its deepest points to collapse them. As well as the Trygons themselves, the Kill-team will also have to deal with broods of Tyranid Hormagaunts and Rippers that make their lair within the twisting underground passages. Capture: A Trygon Prime is spotted alone and apparently injured in the aftermath of a battle. A live sample of a Trygon Prime would be of incomparable value for study and this represents the best opportunity to date to procure one. The Kill-team must find a way to capture the gigantic creature, relatively unharmed, and transport it back to their Watch Fortress. Of course the “injured” Trygon Prime might also be setting itself as bait to lure the Kill-team into a trap. Caravan: A convoy of ground crawlers carrying vital supplies has to get through an area known to be frequented by Trygons. The Kill-team must take point to draw out any Trygons and locate their deadfall traps before the ground crawlers blunder into them.
+**Tunnel Hunt:** The Kill-team must enter a network of Trygon tunnels and carry seismic charges down to its deepest points to collapse them. As well as the Trygons themselves, the Kill-team will also have to deal with broods of Tyranid Hormagaunts and Rippers that make their lair within the twisting underground passages.
 
-† Ground Sense: A Trygon can detect enemies while burrowed, through the vibrations they make. It can easily detect anything in contact with the ground within 15 metres and receives a +10 bonus to tracking prey in constant motion. Large vehicles and similar give greater bonuses.
+**Capture:** A Trygon Prime is spotted alone and apparently injured in the aftermath of a battle. A live sample of a Trygon Prime would be of incomparable value for study and this represents the best opportunity to date to procure one. The Kill-team must find a way to capture the gigantic creature, relatively unharmed, and transport it back to their Watch Fortress. Of course the “injured” Trygon Prime might also be setting itself as bait to lure the Kill-team into a trap.
+
+**Caravan:** A convoy of ground crawlers carrying vital supplies has to get through an area known to be frequented by Trygons. The Kill-team must take point to draw out any Trygons and locate their deadfall traps before the ground crawlers blunder into them.
 
 ### Note printed on p. 52
 

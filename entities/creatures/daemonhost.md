@@ -147,20 +147,24 @@ The very presence of a Daemonhost has an effect on its surroundings. The diamete
 
 Daemonhosts do not suffer Perils of the Warp. When a Daemonhost is using a Psychic Power and an 9 is rolled on the power dice, the Daemonhost takes a Wound for each 9 rolled. In addition, Daemonhosts do not suffer any negative effects of Psychic Phenomena, although those around the Daemonhost will be affected as normal by any that occur.
 
-Minor Psychic Powers: Daemonhosts possess all Minor Psychic Powers described in Chapter VI: Psychic Powers. Psychic Powers: An unbound Daemonhost has 1d5+4 Psychic Powers, a once-bound Daemonhost has 1d5+2 Psychic Powers, a twice-bound Daemonhost has 1d5+1 Psychic Powers, and a thrice-bound Daemonhost has 1d5 Psychic Powers. Select any Psychic Powers you like from those found in Chapter VI: Psychic Powers.
+**Minor Psychic Powers:** Daemonhosts possess all Minor Psychic Powers described in Chapter VI: Psychic Powers.
+
+**Psychic Powers:** An unbound Daemonhost has 1d5+4 Psychic Powers, a once-bound Daemonhost has 1d5+2 Psychic Powers, a twice-bound Daemonhost has 1d5+1 Psychic Powers, and a thrice-bound Daemonhost has 1d5 Psychic Powers. Select any Psychic Powers you like from those found in Chapter VI: Psychic Powers.
 
 ### Stage Six: Skills, Talents and Traits
 
 All Daemonhosts have the following Skills, Talents and Traits:
 
-Skills: Awareness (Per) +10, Deceive (Fel) +20, Forbidden Lore (Daemonology, Heresy, Warp, plus any others you like) (Int) +20, Psyniscience (Per) +20, Secret Tongue (any you like) (Int) +20, Speak Language (all) (Int) +20.
+**Skills:** Awareness (Per) +10, Deceive (Fel) +20, Forbidden Lore (Daemonology, Heresy, Warp, plus any others you like) (Int) +20, Psyniscience (Per) +20, Secret Tongue (any you like) (Int) +20, Speak Language (all) (Int) +20.
 
-Talents: None. Traits: Daemonic, Dark Sight, Fear 4, Flyer (AB), From Beyond, Natural Weapon (Claws or Fangs). Unbound and oncebound Daemonhosts have Unnatural Strength (×3), and twice and thrice-bound have Unnatural Strength (×2).
+**Talents:** None.
+
+**Traits:** Daemonic, Dark Sight, Fear 4, Flyer (AB), From Beyond, Natural Weapon (Claws or Fangs). Unbound and oncebound Daemonhosts have Unnatural Strength (×3), and twice and thrice-bound have Unnatural Strength (×2).
 
 ### Stage Seven: Finishing Touches
 
 Its now time to pull together all of the randomly generated factors, add in your own details such as a name, and unify it into a consistent whole.
 
-Threat Rating: Thrice-bound and twice-bound are rated as Malleus Extremis, while once-bound and unbound are rated as Malleus Terminus.
+**Threat Rating:** Thrice-bound and twice-bound are rated as Malleus Extremis, while once-bound and unbound are rated as Malleus Terminus.
 
 _Source: DH1 Core Rulebook, p. 356–358_

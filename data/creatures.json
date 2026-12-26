@@ -1,5 +1,5 @@
 {
- "_comment": "What scripts/build_creature_pages.py reads. page/start/stop = where the entry begins and the heading that ends it (start = the name unless given); profile = heading of the profile; without = other profiles inside the range; common = [from, to) headings of text shared with the neighbours; tables = printed as pictures or lost by the extraction, read off the page image; notes = pages from data/ow_notes.json; ship = printed with a starship profile. bonus = the raised numbers and the characteristic each is printed above, measured on the page. edit = changes to the printed text, such as where a table stands on the page.",
+ "_comment": "What scripts/build_creature_pages.py reads. page/start/stop = where the entry begins and the heading that ends it (start = the name unless given); profile = heading of the profile; without = other profiles inside the range; common = [from, to) headings of text shared with the neighbours; tables = printed as pictures or lost by the extraction, read off the page image; notes = pages from data/ow_notes.json; ship = printed with a starship profile. bonus = the raised numbers and the characteristic each is printed above, measured on the page. edit = changes to the printed text, such as where a table stands on the page. split = rules and fields run together get a paragraph each.",
  "creatures": [
   {
    "name": "Clawed Fiend",
@@ -78,7 +78,8 @@
    "group": "Beasts and monsters",
    "book": "rt-thekoronusbestiary",
    "page": 25,
-   "stop": "Species x-10198.rk"
+   "stop": "Species x-10198.rk",
+   "split": true
   },
   {
    "name": "Species x-10198.rk",
@@ -572,7 +573,8 @@
    "stop": "Vat-Labourer",
    "bonus": {
     "Per": 6
-   }
+   },
+   "split": true
   },
   {
    "name": "Vat-Labourer",
@@ -590,7 +592,8 @@
    "stop": "Crystalwisp",
    "bonus": {
     "S": 10
-   }
+   },
+   "split": true
   },
   {
    "name": "Crystalwisp",

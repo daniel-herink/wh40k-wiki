@@ -55,20 +55,42 @@ To the Stryxis, few things are as important as knowledge, for knowledge leads to
 
 ### Master Raider
 
-Those humans who have encountered a Stryxis raiding armada have almost universally been the target of their cripple-andloot tactics. These tactics are employed to great effect by the underhanded Master Raiders within Stryxis society. A common scheme employed by these leaders of the more piratical of the Stryxis Pacts is said to use several phase-shifted, or otherwise hidden, assault craft lurking near a star system’s entry point. A more docile-looking caravan then proceeds to hail and attempt to trade with ships as they drop back into real space. Once the target is deemed distracted or weak enough to attack, the assault crafts reveal themselves and quickly batter the unsuspecting vessel with crippling fire. The Raiders then swoop in and proceed to assault the decks of the now-crippled target with massive groups of slaves or Vat-Born at the fore, taking as many prisoners and valuables as they can escape with. Stryxis Master Raiders are more combat-oriented Stryxis are exceptional in ship-to-ship combat as well as savvy with long-range firearms and Aether weapons. Seldom, if ever, do they engage targets that can put up a significant fight, however. Skills: Add any two of the following: Demolition, Dodge, or Tracking (Int) +20. Talents: Add Void Tactician. Weapons and Gear: Add Xeno Mesh Combat Cloak (All 4); Light Rifle or Æther Rifle.
+Those humans who have encountered a Stryxis raiding armada have almost universally been the target of their cripple-andloot tactics. These tactics are employed to great effect by the underhanded Master Raiders within Stryxis society. A common scheme employed by these leaders of the more piratical of the Stryxis Pacts is said to use several phase-shifted, or otherwise hidden, assault craft lurking near a star system’s entry point. A more docile-looking caravan then proceeds to hail and attempt to trade with ships as they drop back into real space. Once the target is deemed distracted or weak enough to attack, the assault crafts reveal themselves and quickly batter the unsuspecting vessel with crippling fire. The Raiders then swoop in and proceed to assault the decks of the now-crippled target with massive groups of slaves or Vat-Born at the fore, taking as many prisoners and valuables as they can escape with. Stryxis Master Raiders are more combat-oriented Stryxis are exceptional in ship-to-ship combat as well as savvy with long-range firearms and Aether weapons. Seldom, if ever, do they engage targets that can put up a significant fight, however.
+
+**Skills:** Add any two of the following: Demolition, Dodge, or Tracking (Int) +20.
+
+**Talents:** Add Void Tactician.
+
+**Weapons and Gear:** Add Xeno Mesh Combat Cloak (All 4); Light Rifle or Æther Rifle.
 
 ### Vat Master
 
-The creation of the Vat-Born is overseen by these incredibly knowledgeable genetic manipulators. They are thought to experiment endlessly with different designs and have quite possibly amassed small fortunes selling armies of Vat-Born to the highest bidder. Their exposure to all manner of chemicals has created in them a resistance to most intoxicants and poisons. Most Vat Masters are said to reside in Asteroid Hives although there are rumours that report large Xebec’s that have been fully modified to carry out genetic growth experiments and Vat-Born production. These vile bio-engineers are some of the most revered individuals in Stryxis Pacts; this is most likely due to their control over the Vat-Born themselves which make up over half of most Pacts population. Skills: Add Medicae (Int) +20, Trade (Chymist) (Int) +20. Talents: Add Decadence, Resistance (Poisons), Master Chirugeon, Talented (Medicae). Weapons and Gear: Add Vat-Born controller devices.
+The creation of the Vat-Born is overseen by these incredibly knowledgeable genetic manipulators. They are thought to experiment endlessly with different designs and have quite possibly amassed small fortunes selling armies of Vat-Born to the highest bidder. Their exposure to all manner of chemicals has created in them a resistance to most intoxicants and poisons. Most Vat Masters are said to reside in Asteroid Hives although there are rumours that report large Xebec’s that have been fully modified to carry out genetic growth experiments and Vat-Born production. These vile bio-engineers are some of the most revered individuals in Stryxis Pacts; this is most likely due to their control over the Vat-Born themselves which make up over half of most Pacts population.
+
+**Skills:** Add Medicae (Int) +20, Trade (Chymist) (Int) +20.
+
+**Talents:** Add Decadence, Resistance (Poisons), Master Chirugeon, Talented (Medicae).
+
+**Weapons and Gear:** Add Vat-Born controller devices.
 
 ### Techsight Master
 
-Stryxis technology is closely guarded and the TechSight Masters are rumoured to be in possession of the secrets of this mysterious science. Although they are amongst the rarest of Stryxis, TechSight Masters have been reported to be capable of repairing and rigging almost any technology that is found in the Expanse. These masters of Stryxis technology are said to speak their own secret language and it is assumed that this language contains the intricacies of Stryxian technology. Agents of the Ordo Xenos are reportedly scouring the region to locate and capture one of these high ranking Stryxis, believing that their knowledge of Stryxis technological design is integral in the destruction of that foul xenos once and for all. No expeditions have been successful in this endeavour, at least none that have been reported. Skills: Add Secret Language (TechSight) (Int), TechUse (Int) +20, Trade (Technomat) (Int)+20. Talents: Add Infused Knowledge, Rapid Reload, Talented (Tech Use). Weapons and Gear: Add any single additional melee Æther weapon or Stryxis ranged weapon; multi-tools, magnifiers.
+Stryxis technology is closely guarded and the TechSight Masters are rumoured to be in possession of the secrets of this mysterious science. Although they are amongst the rarest of Stryxis, TechSight Masters have been reported to be capable of repairing and rigging almost any technology that is found in the Expanse. These masters of Stryxis technology are said to speak their own secret language and it is assumed that this language contains the intricacies of Stryxian technology. Agents of the Ordo Xenos are reportedly scouring the region to locate and capture one of these high ranking Stryxis, believing that their knowledge of Stryxis technological design is integral in the destruction of that foul xenos once and for all. No expeditions have been successful in this endeavour, at least none that have been reported.
+
+**Skills:** Add Secret Language (TechSight) (Int), TechUse (Int) +20, Trade (Technomat) (Int)+20.
+
+**Talents:** Add Infused Knowledge, Rapid Reload, Talented (Tech Use).
+
+**Weapons and Gear:** Add any single additional melee Æther weapon or Stryxis ranged weapon; multi-tools, magnifiers.
 
 ### Slave Master
 
 A Slave Master is exceptionally adept at creating fear and compliance in the slaves and nomads that serve it. It is rare that a Slave Master is ever encountered alone, as they are almost always accompanied by large groups of slaves. The names of some of the more infamous Stryxis Slave Masters are whispered in primitive areas of the Koronus Expanse; almost as if these beings were daemons. Their capture and flee tactics have left many worlds stripped of large populations of inhabitants. When a Stryxis Slave Master is in the vicinity, one can almost be guaranteed that some form of slave exchange is attempted, either by trade or by force. These foul and unforgiving beings seem to universally carry Æther whips; which, those that have encountered them and survived to tell the tale—or escaped the bitter slavery of these unforgiving beings—speculate is a symbol of their station. These fearsome weapons are said to rend one’s very soul when they strike, moving through armour, flesh, and bone with impossible ease.
 
-Skills: Add Awareness +10 (Per), Evaluate +10 (Int), Commerce (Int), Command +10 (Fel), Trade (Slaver) +20. Talents: Add Air of Authority, Infused Knowledge, Whispers, Talented (Command). Weapons and Gear: Add Xeno Mesh Combat Cloak (All 4), Æther Whip, Obedience Device trigger consoles, large amount of exotic and obscure trinkets.
+**Skills:** Add Awareness +10 (Per), Evaluate +10 (Int), Commerce (Int), Command +10 (Fel), Trade (Slaver) +20.
+
+**Talents:** Add Air of Authority, Infused Knowledge, Whispers, Talented (Command).
+
+**Weapons and Gear:** Add Xeno Mesh Combat Cloak (All 4), Æther Whip, Obedience Device trigger consoles, large amount of exotic and obscure trinkets.
 
 _Source: RT The Koronus Bestiary, p. 99–100_

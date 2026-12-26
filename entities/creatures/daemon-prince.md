@@ -61,19 +61,27 @@ A Champion of Chaos who has shown exceptional devotion to one of the four great 
 
 ### Mark of Khorne
 
-Khorne is the murderous God of blood and battle. Those marked by Khorne are savage warriors who lust for spilt blood and slaughter. Effects: Bearers of the Mark of Khorne gain the Berserk Charge, Frenzy, Furious Assault, Resistance (Psychic Powers), Swift Attack, and Whirlwind of Death Talents. If they already have the Swift Attack Talent, they gain the Lightning Attack Talent.
+Khorne is the murderous God of blood and battle. Those marked by Khorne are savage warriors who lust for spilt blood and slaughter.
+
+**Effects:** Bearers of the Mark of Khorne gain the Berserk Charge, Frenzy, Furious Assault, Resistance (Psychic Powers), Swift Attack, and Whirlwind of Death Talents. If they already have the Swift Attack Talent, they gain the Lightning Attack Talent.
 
 ### Mark of Tzeentch
 
-Tzeentch is the Great Sorcerer, the God of magic, conspiracy, and fate. Those Marked by Tzeentch are subtle manipulators and powerful sorcerers. Effects: Bearers of the Mark of Tzeentch gain the Unnatural Willpower (x2) Trait, and the effects of the Daemonic Trait. Many are also granted sorcerous powers represented by a Psy Rating and a selection of Psychic Powers. Appropriate powers to consider are powers such as Augury, Possibility Shield, Lifting the Veil, Compel, and Dominate.
+Tzeentch is the Great Sorcerer, the God of magic, conspiracy, and fate. Those Marked by Tzeentch are subtle manipulators and powerful sorcerers.
+
+**Effects:** Bearers of the Mark of Tzeentch gain the Unnatural Willpower (x2) Trait, and the effects of the Daemonic Trait. Many are also granted sorcerous powers represented by a Psy Rating and a selection of Psychic Powers. Appropriate powers to consider are powers such as Augury, Possibility Shield, Lifting the Veil, Compel, and Dominate.
 
 ### Mark of Nurgle
 
-Nurgle is the Lord of Decay who presides over physical corruption, decay and dissolution. Those marked by Nurgle are swollen by corruption, their bodies dead to pain as they rot and gestate the scared plagues of the Lord of Decay. Effects: Bearers of the Mark of Nurgle increase their wounds by 25% and Gain the Stuff of Nightmares and Unnatural Toughness (x2) Traits. If the creature already possesses Unnatural Toughness, increase the multiplier by 1 instead.
+Nurgle is the Lord of Decay who presides over physical corruption, decay and dissolution. Those marked by Nurgle are swollen by corruption, their bodies dead to pain as they rot and gestate the scared plagues of the Lord of Decay.
+
+**Effects:** Bearers of the Mark of Nurgle increase their wounds by 25% and Gain the Stuff of Nightmares and Unnatural Toughness (x2) Traits. If the creature already possesses Unnatural Toughness, increase the multiplier by 1 instead.
 
 ### Mark of Slaanesh
 
-Slaanesh is the Prince of Pleasure, a God of unholy beauty whose domain is every secret pleasure and delight. Those marked by Slaanesh take perverse pleasure in all experience, have a deeply seductive aura, and move with an unnatural fluidity and grace. Effects: Bearers of the Mark of Slaanesh gain the Heightened Senses (All) Talent, and the Unnatural Agility (x2) and Unnatural Fellowship (x2) Traits.
+Slaanesh is the Prince of Pleasure, a God of unholy beauty whose domain is every secret pleasure and delight. Those marked by Slaanesh take perverse pleasure in all experience, have a deeply seductive aura, and move with an unnatural fluidity and grace.
+
+**Effects:** Bearers of the Mark of Slaanesh gain the Heightened Senses (All) Talent, and the Unnatural Agility (x2) and Unnatural Fellowship (x2) Traits.
 
 Slaves to Darkness: Those lesser beings who serve a Daemon Prince in war are enslaved by fear and bound by terrible oaths to do the Prince’s bidding. They would slay themselves at his command and fear him more than the weapons of the enemy. Any Horde that accompanies the Daemon Prince regains 1d5 Magnitude at the start of their turn as the places of the dead are taken by fresh fanatics.
 

@@ -63,7 +63,11 @@ The location of the Loxatl home world remains unknown, as are any higher aspirat
 
 ### Loxatl Adventure Seeds
 
-Patrol: In order to reach their objective, the Kill-team must pass through an area of broken ruins patrolled by Loxatl mercenaries. Stalking or evading the Loxatl through their own hunting grounds without raising the alarm is likely to be a challenging experience. Some outstanding stealth skills or a well-planned distraction will be needed. Choice: Several groups of Loxatl mercenaries are converging on the trail of the Kill-team as they make their way through dense jungle to their extraction point. The Kill-team must decide whether to find a defensible position to stave off the gathering horde, push on to the extraction point, or turn and ambush the individual broods that are on their trail. Surprise Attack: A horde of Loxatl has gathered to launch a surprise attack on a vital defensive position. As the mass of reptilian xenos wriggles forth, some groups split off to hunt down and assassinate leaders while others concentrate on overrunning the garrison itself. Keeping the garrison’s leaders alive to rally their men for what follows maybe vital, but without some support the garrison could swiftly fall.
+**Patrol:** In order to reach their objective, the Kill-team must pass through an area of broken ruins patrolled by Loxatl mercenaries. Stalking or evading the Loxatl through their own hunting grounds without raising the alarm is likely to be a challenging experience. Some outstanding stealth skills or a well-planned distraction will be needed.
+
+**Choice:** Several groups of Loxatl mercenaries are converging on the trail of the Kill-team as they make their way through dense jungle to their extraction point. The Kill-team must decide whether to find a defensible position to stave off the gathering horde, push on to the extraction point, or turn and ambush the individual broods that are on their trail.
+
+**Surprise Attack:** A horde of Loxatl has gathered to launch a surprise attack on a vital defensive position. As the mass of reptilian xenos wriggles forth, some groups split off to hunt down and assassinate leaders while others concentrate on overrunning the garrison itself. Keeping the garrison’s leaders alive to rally their men for what follows maybe vital, but without some support the garrison could swiftly fall.
 
 ### From the Annals of Codicier Taelon
 

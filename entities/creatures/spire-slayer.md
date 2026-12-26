@@ -42,11 +42,11 @@ sources:
 |---|---|---|---|
 | Empyrean-forged pinions | 1d10+14 R | — | Warp Weapon |
 
+_As normal, the Minoris Spire Slayer can only benefit from one field at a time. However, its twin projectors mean that it continues to be protected if one field overloads._
+
 ### Special rules
 
-**Rain of Desolation:** As a Full Action, the Spire Slayer calls down a torrent of toxic, corrosive rain. It lasts for as long as the Slayer retains concentration, plus 1d10 Rounds. Each Round, all creatures and objects exposed to the rain take 1d10+5 E Damage. Armour and cover protect normally, but the corrosion eats away at such protections at the rate of 1 AP every 2 Rounds. Anyone who takes Damage from the rain must also pass a Difficult (–10) Toughness Test or take an additional 1d10 E Damage, ignoring Toughness and Armour. The base area for this ability is a radius of 1d100 metres. However, that radius grows with the number of lives the Slayer has taken in the last month (exact effects are at the GM’s discretion). † As normal, the Minoris Spire Slayer can only benefit from one field at a time. However, its twin projectors mean that it continues to be protected if one field overloads. –Inqu isitor B arnaba s
-
-**To:** Codicier Taelon From: Lexographer Raffe
+**Rain of Desolation:** As a Full Action, the Spire Slayer calls down a torrent of toxic, corrosive rain. It lasts for as long as the Slayer retains concentration, plus 1d10 Rounds. Each Round, all creatures and objects exposed to the rain take 1d10+5 E Damage. Armour and cover protect normally, but the corrosion eats away at such protections at the rate of 1 AP every 2 Rounds. Anyone who takes Damage from the rain must also pass a Difficult (–10) Toughness Test or take an additional 1d10 E Damage, ignoring Toughness and Armour. The base area for this ability is a radius of 1d100 metres. However, that radius grows with the number of lives the Slayer has taken in the last month (exact effects are at the GM’s discretion).
 
 _Source: DW Mark of the Xenos, p. 96_
 
@@ -58,13 +58,17 @@ A Spire Slayer is an animated doomsday device. These aptly named weapons have bu
 
 ### Adventure Seeds
 
-Stigmartus: The Chaos-pledged Stigmartus forces have divined a dormant Spire Slayer beneath a populated world in the Acheros Salient. Believing these heretics are searching for alien ruins, the planetary authorities beseech the Deathwatch for aid. By the time the Killteam arrives, the Stigmartus army has large portions of a hive under their cruel control as they excavate beneath it. It is up to the Kill-team to free the victimised people and stop the Spire Slayer from rising. If they fail, the daemon has no loyalty to the forces that woke it, and begins an indiscriminate reign of death. Unwanted Guest: The Deathwatch receives news of a Spire Slayer upon one of the Jericho Reach’s rare pleasure worlds. The planet does not discriminate in its clientele, and deliberately keeps no records of visitors or their whereabouts. The Kill-team is a most unwelcome presence in this decadent garden of vice, and the ruling elite stalwartly refuse to believe a word about a daemonic killer in their paradise. However, the working class who clean and serve in the world’s luxurious palaces are disappearing at an alarming rate.
+**Stigmartus:** The Chaos-pledged Stigmartus forces have divined a dormant Spire Slayer beneath a populated world in the Acheros Salient. Believing these heretics are searching for alien ruins, the planetary authorities beseech the Deathwatch for aid. By the time the Killteam arrives, the Stigmartus army has large portions of a hive under their cruel control as they excavate beneath it. It is up to the Kill-team to free the victimised people and stop the Spire Slayer from rising. If they fail, the daemon has no loyalty to the forces that woke it, and begins an indiscriminate reign of death.
+
+**Unwanted Guest:** The Deathwatch receives news of a Spire Slayer upon one of the Jericho Reach’s rare pleasure worlds. The planet does not discriminate in its clientele, and deliberately keeps no records of visitors or their whereabouts. The Kill-team is a most unwelcome presence in this decadent garden of vice, and the ruling elite stalwartly refuse to believe a word about a daemonic killer in their paradise. However, the working class who clean and serve in the world’s luxurious palaces are disappearing at an alarming rate.
 
 ### Spire Slayer Varieties
 
 There is a great deal of variety in Spire Slayers’ abilities, as each one is unique to the creator’s artistry and the whims of the daemon within. The profile on this page is representative of some of one such creature. The GM should feel free to substitute other weapons, Traits, and Talents as appropriate. Although the Slayer presented here does not possess Psychic Powers, such abilities would also be appropriate.
 
 ### The Fate of Sagacity
+
+To: Codicier Taelon. From: Lexographer Raffe.
 
 My Lord, by your request I have compiled what fragments my archive contained on the former Hive world, Sagacity:
 
@@ -76,12 +80,14 @@ This case bears comparison to records of the lost world Minoris. Accounts of Min
 
 Similar to Sagacity, from this point, legends ensue of a terrible creature hunting the dying population of Minoris until the planet fell into total obscurity. I have found no documents detailing the location of this world; in all likelihood it is lost for all time to the void. However, a chance exists that one of the worlds charted and named by the Crusade is in fact Minoris, and that the instrument of its doom waits to be re-discovered.
 
-### urbing light. in a new and dist sphemy on Spite tion casts the Bla This informa
+This information casts the Blasphemy on Spite in a new and disturbing light.
 
 –Taelon
 
 ### Note printed on p. 96
 
 > One of the few well-documented encounters with a Spire Slayer involved the 105th Brontian Longknives Regiment during the first Blood Trinity encounter in 812.M41. Inquisitional reports from the survivors of the assault document that the enemy was armed with crackling power-halberds and pistols that fired daemonically-charged shells able to puncture even the toughest armour. This indicates that Samech may have manufactured a number of variants of the core design, each individually equipped with particular tools for its grisly trade.
+>
+> –Inquisitor Barnabas
 
 _Source: DW Mark of the Xenos, p. 95–97_

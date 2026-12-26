@@ -1,13 +1,13 @@
 # Status
 
-Last updated: 2026-12-24
+Last updated: 2026-12-25
 
 What is built, what is open and what comes next. Decisions and page layouts are in docs/PLAN.md; the December 17-18 overnight log is docs/OVERNIGHT.md.
 
 ## At a glance
 
 - 302 files in the collection, 125 included (104 official, 6 errata, 15 fan).
-- 3817 pages in entities/. Lint: 3817 pages checked, 0 problems, 57 possible description bleeds.
+- 4297 pages in entities/. Lint: 4297 pages checked, 0 problems.
 - Nothing is waiting for the user's review.
 
 ## Pages
@@ -57,7 +57,7 @@ For the errata phase: DW Living Errata p7 adds to Psychic Scream that its damage
 ## Next
 
 1. The Nemesis Path (Hostile Acquisitions p111 on) is a GM tool.
-2. Creatures and NPCs: surveyed (about 1,800 profiles); layout approved (decisions in docs/PLAN.md). The Koronus Bestiary (approved by the user), Creatures Anathema, Mark of the Xenos and the DH1, RT, DW, BC and OW core rulebooks are built. The eight Black Crusade supplements and adventures with profiles are built too (drafts from scripts/draft_creatures.py). Next: the supplements and adventures of OW, DW, RT and DH1, then DH2. Open: loose footnote signs and run-on rules on some DW, DH1 and RT creature pages (Carnifex, Crotalid, Lady of the Voids, Plague Marine, Samech Redemption Servitor, Tau Shield Drone, Trygon, Magos Phayzarus and others). Vehicles get their own folder and layout after the creatures (approved; OW core rulebook p. 355-356, 362-363, 371-372: Blood Slaughterer, Defiler, Soul Grinder, Dark Eldar and Ork vehicles); Open: the general Tyranid psychic powers (Mark of the Xenos p. 36) are not on the creature pages. scripts/survey_profiles.py is the first reader for the five older lines; DH2 boxes need their own.
+2. Creatures and NPCs: surveyed (about 1,800 profiles); layout approved (decisions in docs/PLAN.md). The Koronus Bestiary (approved by the user), Creatures Anathema, Mark of the Xenos and the DH1, RT, DW, BC and OW core rulebooks are built. The eight Black Crusade supplements and adventures with profiles are built too (drafts from scripts/draft_creatures.py). Next: the supplements and adventures of OW, DW, RT and DH1, then DH2. Vehicles get their own folder and layout after the creatures (approved; OW core rulebook p. 355-356, 362-363, 371-372: Blood Slaughterer, Defiler, Soul Grinder, Dark Eldar and Ork vehicles); Open: the general Tyranid psychic powers (Mark of the Xenos p. 36) are not on the creature pages. scripts/survey_profiles.py is the first reader for the five older lines; DH2 boxes need their own.
 3. Skills, weapon-quality glossary, general psychic rules, starships.
 4. Errata overlay.
 5. Clean-up and beautify pass, at the very end. Review the lore paragraphs then: remove or improve set dressing such as the notes under "Note printed on p. N" on the Only War pages (kept for now, user is ambivalent).

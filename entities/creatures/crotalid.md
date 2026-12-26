@@ -42,7 +42,11 @@ sources:
 
 ### Special rules
 
-**Horde:** Crotalids can be used as a Horde (see the Horde rules on page 359 of the Deathwatch Rulebook). While in a Horde, †† Crotalids gain the Warp Swimmers and Rampage Traits. A Horde of Crotalids also has the Fear 1 (Disturbing) Trait. Alter the Size Trait upward as appropriate for Horde magnitude. † Frenzy: A Crotalid can enter Frenzy automatically without taking an action if it is wounded or able to taste blood within 30 metres. †† Warp Swimmers: When in a Horde, Crotalids are capable of travelling through warp space under the right conditions. A minimum sized group of four or more Crotalids is required to make the transition, with increasing numbers adding to the range of the migration. Time and distance are mutable within the warp, thus the distance that a group of Crotalids can traverse whilst migrating is at the GM’s discretion. The Horde will instinctively find a world within range to emerge on, but there’s no guarantee that it will be suitable for them. The Horde of Crotalid phase in or out together from the warp, taking one Full Action to do so. Succeeding at a Challenging (+0) Psyniscience Test will be able to detect the arrival of Crotalids a turn before their emergence from the warp.
+**Horde:** Crotalids can be used as a Horde (see the Horde rules on page 359 of the Deathwatch Rulebook). While in a Horde, Crotalids gain the Warp Swimmers and Rampage Traits. A Horde of Crotalids also has the Fear 1 (Disturbing) Trait. Alter the Size Trait upward as appropriate for Horde magnitude.
+
+**Frenzy:** A Crotalid can enter Frenzy automatically without taking an action if it is wounded or able to taste blood within 30 metres.
+
+**Warp Swimmers:** When in a Horde, Crotalids are capable of travelling through warp space under the right conditions. A minimum sized group of four or more Crotalids is required to make the transition, with increasing numbers adding to the range of the migration. Time and distance are mutable within the warp, thus the distance that a group of Crotalids can traverse whilst migrating is at the GM’s discretion. The Horde will instinctively find a world within range to emerge on, but there’s no guarantee that it will be suitable for them. The Horde of Crotalid phase in or out together from the warp, taking one Full Action to do so. Succeeding at a Challenging (+0) Psyniscience Test will be able to detect the arrival of Crotalids a turn before their emergence from the warp.
 
 _Source: DW Mark of the Xenos, p. 69_
 
@@ -54,7 +58,11 @@ A typical migratory pack comprises anywhere up to a hundred or more fully-grown 
 
 ### Crotalid Adventure Seeds
 
-Hunting Expedition: A hunting expedition packed with planetary nobles has gone deep into Crotalid infested territory in search of some fine trophies. Enemy agents among their multitude of servants do everything they can to isolate the nobles and get them killed, before leaving them to their fate with sunken boats and useless weapons. Finding and rescuing the hapless nobles will have a tight time limit imposed by the hungry Crotalids. Strange Visitors: A migratory pack of Crotalids arrive somewhere acutely embarrassing and potentially dangerous for the current occupants—the governor’s fountain park, a fusion reactor’s cooling ponds, the sewers under a cathedral. Mass panic and extravagant over-reactions may well cause more damage than the Crotalids ever could before the emergency is over. Dangerous Pets: A Heretek Techno-savant has wired a number of Crotalids for mind impulse control to harness their warp swimming abilities. If his experiments bear fruit he could control a small army of phasing carnivorous lizards able to strike across light years. The hybridised horrors guarding the Heretek’s labs include all manner of “enhanced” Crotalid monstrosities.
+**Hunting Expedition:** A hunting expedition packed with planetary nobles has gone deep into Crotalid infested territory in search of some fine trophies. Enemy agents among their multitude of servants do everything they can to isolate the nobles and get them killed, before leaving them to their fate with sunken boats and useless weapons. Finding and rescuing the hapless nobles will have a tight time limit imposed by the hungry Crotalids.
+
+**Strange Visitors:** A migratory pack of Crotalids arrive somewhere acutely embarrassing and potentially dangerous for the current occupants—the governor’s fountain park, a fusion reactor’s cooling ponds, the sewers under a cathedral. Mass panic and extravagant over-reactions may well cause more damage than the Crotalids ever could before the emergency is over.
+
+**Dangerous Pets:** A Heretek Techno-savant has wired a number of Crotalids for mind impulse control to harness their warp swimming abilities. If his experiments bear fruit he could control a small army of phasing carnivorous lizards able to strike across light years. The hybridised horrors guarding the Heretek’s labs include all manner of “enhanced” Crotalid monstrosities.
 
 From the annals of Codicier Taelon
 

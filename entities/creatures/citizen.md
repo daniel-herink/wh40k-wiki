@@ -42,6 +42,4 @@ _Source: DH1 Core Rulebook, p. 339_
 
 The Imperium contains countless billions of men and women, from the hab-workers trudging to and from the manufactora day after day, to the ratings that bloody their feet treading the wheels of magazine hoists on the Emperor’s warships, to the ore miners whose short lives feed the Imperium’s iron heat.
 
-‡
-
 _Source: DH1 Core Rulebook, p. 339_

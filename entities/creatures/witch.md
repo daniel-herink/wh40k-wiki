@@ -49,6 +49,12 @@ Witches are a breed of rogue psykers and mystics who have rejected the Imperium 
 
 Witches have the Sense Presence and White Noise Psychic Powers. Also select one of the following packages:
 
-Puppeteer: Distort Vision, Forget Me, Detect Minds, Compel, Dominate. Seer: Inflict Delusion, Precognition, Psychometry, Visions. Pyrokine: Flash-Bang, Wither, Call Flame, Fire Bolt, Sculpt Flame. Giest: Spectral Hands, Spasm, Float, Force Bolt, Telekinesis, Telekinetic Shield.
+**Puppeteer:** Distort Vision, Forget Me, Detect Minds, Compel, Dominate.
+
+**Seer:** Inflict Delusion, Precognition, Psychometry, Visions.
+
+**Pyrokine:** Flash-Bang, Wither, Call Flame, Fire Bolt, Sculpt Flame.
+
+**Giest:** Spectral Hands, Spasm, Float, Force Bolt, Telekinesis, Telekinetic Shield.
 
 _Source: DH1 Core Rulebook, p. 346_

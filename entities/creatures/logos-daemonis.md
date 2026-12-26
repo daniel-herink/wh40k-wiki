@@ -73,11 +73,11 @@ Administrator Prell of Sibellus has long been a friend to the Machine Cult, a co
 
 From activation to vanishment, a manifestation might last less than 10 minutes, leaving the building in flames, and all who did not flee, dead or carried into the warp. Unless quickly controlled, rumour, fear, and panic will spread through the populace. Whatever the result, the area will bear a disturbing, inhuman warp-taint evident to psykers for decades.
 
-Definition: Tech-heresy, Daemon, Malleus Majoris.
+**Definition:** Tech-heresy, Daemon, Malleus Majoris.
 
-Explication: The Logos Daemonis is a device of complex form that calls forth ferocious daemons of the warp at the hands of either witch or innocent.
+**Explication:** The Logos Daemonis is a device of complex form that calls forth ferocious daemons of the warp at the hands of either witch or innocent.
 
-Admonition: Record most carefully the form of the Logos for your lord Inquisitor, and then destroy it utterly. Should the warp be unleashed, no man can stand before it: ensure that the manifestation is contained, the victims interrogated and martyred, and that silence smothers all possibility of fear and uprising.
+**Admonition:** Record most carefully the form of the Logos for your lord Inquisitor, and then destroy it utterly. Should the warp be unleashed, no man can stand before it: ensure that the manifestation is contained, the victims interrogated and martyred, and that silence smothers all possibility of fear and uprising.
 
 ### Note printed on p. 25
 

@@ -60,7 +60,11 @@ A Space Marine’s senses are vastly more acute than an ordinary human’s, thei
 
 ### Adventure Seeds
 
-Relay: A band of Noise Marines have seized control of an Imperial communications relay and are using it to pump out their corrupting babble across the air waves. The command disruption being caused is bad enough but the weak-willed are being reduced to little more than zombies by the attack. The communications relay must be recaptured if possible, failing that it must be destroyed. Sirens: On a water planet, the prevailing winds play sonorous notes across a gigantic array of natural rock formations that rise above the waves. An insane band of cultists are working to modify the formations to craft sounds that will resonate through reality and create a breach into the warp. Ceremony: Noise Marines have rounded up tens of thousands of victims for a mass sacrifice to the greater glory of Slaanesh. These poor wretches will be tortured and starved over many days before they are finally massacred in an orgiastic festival to sate the Prince of Pleasure. Mass casualties among the prisoners will serve the Ruinous Powers just as readily as the ceremony going ahead, so the Kill-team must devise a way to destroy the Noise Marines with a minimum of collateral damage.
+**Relay:** A band of Noise Marines have seized control of an Imperial communications relay and are using it to pump out their corrupting babble across the air waves. The command disruption being caused is bad enough but the weak-willed are being reduced to little more than zombies by the attack. The communications relay must be recaptured if possible, failing that it must be destroyed.
+
+**Sirens:** On a water planet, the prevailing winds play sonorous notes across a gigantic array of natural rock formations that rise above the waves. An insane band of cultists are working to modify the formations to craft sounds that will resonate through reality and create a breach into the warp.
+
+**Ceremony:** Noise Marines have rounded up tens of thousands of victims for a mass sacrifice to the greater glory of Slaanesh. These poor wretches will be tortured and starved over many days before they are finally massacred in an orgiastic festival to sate the Prince of Pleasure. Mass casualties among the prisoners will serve the Ruinous Powers just as readily as the ceremony going ahead, so the Kill-team must devise a way to destroy the Noise Marines with a minimum of collateral damage.
 
 ### Addendum by Codicier Taelon
 

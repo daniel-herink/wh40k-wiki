@@ -35,7 +35,9 @@ sources:
 
 **Traits:** [Fear](../traits/fear.md) (1), Wretch†
 
-**Gear:** Assorted trinkets and mementoes, most worthless and broken but some perhaps priceless in nature. GM Note: Unlike many of the beasts presented in this chapter, the Shadowkith may exhibit a wide range of behaviours and intelligence levels. The profile above represents an average Shadowkith, but the Bestial Trait can be added for an even more animalistic specimen. At the other end, those who have kept their faculties can be better represented by adopting elements from the Renegade profile (see page 373 of the ROGUE TRADER Core Rulebook). These latter might only appear as mindless as their lesser kin, perhaps through deliberate subterfuge, but are possibly as dangerously cunning as even the finest Rogue Trader
+**Gear:** Assorted trinkets and mementoes, most worthless and broken but some perhaps priceless in nature.
+
+**GM Note:** Unlike many of the beasts presented in this chapter, the Shadowkith may exhibit a wide range of behaviours and intelligence levels. The profile above represents an average Shadowkith, but the Bestial Trait can be added for an even more animalistic specimen. At the other end, those who have kept their faculties can be better represented by adopting elements from the Renegade profile (see page 373 of the ROGUE TRADER Core Rulebook). These latter might only appear as mindless as their lesser kin, perhaps through deliberate subterfuge, but are possibly as dangerously cunning as even the finest Rogue Trader
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|

@@ -59,6 +59,8 @@ Inquisitional Record 9956FG–X, under the authority of the Tricorn and Lord Inq
 
 7.334.763.M41: Nominal function, no anomalies reported. 7.337.763.M41: Anomaly noted, auspex system reporting errors. Mechanicus representative assigned to perform repair rituals. 3 hours after anomaly’s appearance: Further auspex readings indicate presence of xenos vessel in–system. 6 hours after anomaly’s appearance: Xenos vessel confirmed. Orbital defences under fire. 8 hours after anomaly’s appearance: Vessel confirmed as matching records of Eldar vessels in databanks [[Code Reference 08099–EX: Twilight’s End]]. Orbital defences suffered massive damage, casualties extensive. Groundside spotters report multiple unidentified landing craft within 50 kilometres of main facility.
 
-10 hours after anomaly’s appearance: Astropathic distress call sent. 11 hours after anomaly’s appearance: All contact lost. Addendum: Battlefleet Calixis confirms destruction of outpost Xeiros XXI on 355.763.M41, no survivors discovered. Battlefleet Calixis declared the xenos vessel Twilight’s End an Indigo-piority threat in 802.M41. All Imperial vessels passing through the Port Wander checkpoint have been warned about the incident on Xeiros XXI and have been instructed to report any further contact with the xenos ship.
+10 hours after anomaly’s appearance: Astropathic distress call sent. 11 hours after anomaly’s appearance: All contact lost.
+
+**Addendum:** Battlefleet Calixis confirms destruction of outpost Xeiros XXI on 355.763.M41, no survivors discovered. Battlefleet Calixis declared the xenos vessel Twilight’s End an Indigo-piority threat in 802.M41. All Imperial vessels passing through the Port Wander checkpoint have been warned about the incident on Xeiros XXI and have been instructed to report any further contact with the xenos ship.
 
 _Source: DH1 Creatures Anathema, p. 81–82_

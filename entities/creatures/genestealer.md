@@ -62,9 +62,11 @@ The Adeptus Arbites come to the Acolytes’ Inquisitor with a request for help�
 
 The Acolytes are investigating one of the Calixis Sector’s Beast Houses when they receive a report from a local Arbities Precinct House. The Arbitrators have arrested a team of hunters as they were trying to smuggle an ‘unknown xenos organism’ onto the planet. The Arbitrators have sealed the organism’s cryo-tube in their coded vault. When the Acolytes arrive, they find the Precinct House’s personnel slaughtered to a man, but with gunfire, not teeth and claws. Worse, the vault has been opened and the organism gone. A few evidence picts show a frozen creature with four arms, each tipped with razor claws. Now the Acolytes have two problems. The first is that the Arbities rapid response teams arriving on the scene are convinced the Acolytes are responsible for the slaughter. The second is that only someone with considerable authority could have opened the vault...
 
-Definition: Alien Predator, Carnivore/ Necrovore, Xenos Majoris. Explication: A lightning-swift, incredibly strong alien, Genestealers have six limbs and talons that can shear through the toughest hull plating. They are stealthy and cunning, so rely upon your auspex’s readings, particularly in close quarters or areas of heavy cover.
+**Definition:** Alien Predator, Carnivore/ Necrovore, Xenos Majoris.
 
-Admonition: Drive them back with flamers, and engage with the blessed boltgun. Exterminate them at range, or prepare to sell your life dearly if they close to melee.
+**Explication:** A lightning-swift, incredibly strong alien, Genestealers have six limbs and talons that can shear through the toughest hull plating. They are stealthy and cunning, so rely upon your auspex’s readings, particularly in close quarters or areas of heavy cover.
+
+**Admonition:** Drive them back with flamers, and engage with the blessed boltgun. Exterminate them at range, or prepare to sell your life dearly if they close to melee.
 
 ### From the journals of Inquisitor Felroth Gelt: 806.M41
 

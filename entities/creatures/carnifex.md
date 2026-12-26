@@ -41,6 +41,24 @@ sources:
 | [Scything Talons](../weapons/scything-talons.md) | — | — | 1d10+23 R | 3 | — | — | — |
 | Bio-Plasma | 30m | S/–/– | 3d10+10 E | 9 | — | — | Blast (5) |
 
+### Special rules
+
+**Living Battering Ram:** During a Turn in which it charged, the Carnifex’s melee attacks gain the Concussive Quality.
+
+**Biomorphs:** At the GM’s discretion, a Carnifex may be given the following changes to represent a different Carnifex variant.
+
+**Thornback:** +10 BS, +5 Per. Replace the Talents Two-weapon wielder (melee) and Swift Attack with Two-weapon wielder (ballistic). Add the Trait Toxic (1d10). Replace Scything Talons and Bio-Plasma with Devourer (Basic; 30m; –/–/6; 1d10+6 R; Pen 0; Clip —; Rld —; Twin-linked, Living Ammunition, Storm, Tearing) and Stranglethorn Cannon (Heavy; 80m; S/–/–; 2d10+10 I; Pen 3; Clip —; Rld —; Blast (10), Deadly Snare, Devastating [2], Living Ammunition, Tearing).
+
+**Venomspitter:** +15BS, +10Per. Replace the Talents Twoweapon wielder (melee) and Swift Attack with Two-weapon wielder (ballistic). Add the Talent Heightened Senses (Sight). Add the Trait Spore Cysts. Replace Scything Talons and Bio-Plasma with two Heavy Venom Cannon (Heavy; 100m; S/–/–; 4d10+10 I; Pen 6; Clip —; Rld —; Blast (6), Living Ammunition, Toxic 1d10).
+
+**Bile-Beast:** Remove the Talent Two-weapon wielder (melee). Add the Traits Spore Cysts and Dorsal Chimneys. Replace Scything Talons and Bio-Plasma with Deathspitters (Basic; 40m; S/3/–; 1d10+6 E; Pen 4; Clip —; Rld —; Living Ammunition, Twin-linked, Tearing), Rending claws (1d10+ 18 R; Pen 3; Razor Sharp) and Prehensile tongue (count as Lash Whip (1d10+21 R; Pen 3; Flexible, Snare).
+
+**Other Options:** At the GM’s Discretion, the Carnifex can lose the Swift Attack Talent and gain one ranged weapon from the Tyranid Weapons list in this chapter or from page 373 in the Deathwatch Rulebook.
+
+**Spore Cysts:** Fat spores bloated with vile pathogens develop in the creature’s carapace before breaking free and floating away. On any turn the Carnifex can take a Challenging (+0) Toughness Test as a Free Action to create a Virus grenade (3D10 I; Pen 0; Blast (2), Toxic) that drifts 1d5 metres per turn towards the loudest noise in the vicinity (randomly if indeterminate). If the Toughness Test is failed, the Carnifex suffers 1d10 damage per degree of failure with no reduction for Toughness Bonus or armour.
+
+**Dorsal Chimneys:** Non-Tyranid creatures within 60 metres of a Bile-Beast must pass a Challenging (+0) Toughness Test each turn or suffer one level of fatigue even if in fully sealed armour. Characters and NPC’s in unsealed armour take a Hard (–20) Toughness Test instead. The belching dorsal chimneys also generate a smoke cloud that covers everything within 15 metres of the Bile-Beast.
+
 _Source: DW Mark of the Xenos, p. 37_
 
 ## Description
@@ -49,11 +67,15 @@ Carnifexes are giant creatures that can be found at the forefront of Tyranid ass
 
 Some great heroes have successfully pitted their speed and agility against a Carnifex to overcome it in close combat, but many more have died trying.
 
-Special Rules Living Battering Ram: During a Turn in which it charged, the Carnifex’s melee attacks gain the Concussive Quality. Biomorphs: At the GM’s discretion, a Carnifex may be given the following changes to represent a different Carnifex variant. Thornback: +10 BS, +5 Per. Replace the Talents Two-weapon wielder (melee) and Swift Attack with Two-weapon wielder (ballistic). Add the Trait Toxic (1d10). Replace Scything Talons and Bio-Plasma with Devourer (Basic; 30m; –/–/6; 1d10+6 R; Pen 0; Clip —; Rld —; Twin-linked, Living Ammunition, Storm, Tearing) and Stranglethorn Cannon (Heavy; 80m; S/–/– ; 2d10+10 I; Pen 3; Clip —; Rld —; Blast (10), Deadly Snare, Devastating [2], Living Ammunition, Tearing). Venomspitter: +15BS, +10Per. Replace the Talents Twoweapon wielder (melee) and Swift Attack with Two-weapon wielder (ballistic). Add the Talent Heightened Senses (Sight). †† Add the Trait Spore Cysts. Replace Scything Talons and Bio-Plasma with two Heavy Venom Cannon (Heavy; 100m; S/–/–; 4d10+10 I; Pen 6; Clip —; Rld —; Blast (6), Living Ammunition, Toxic 1d10). Bile-Beast: Remove the Talent Two-weapon wielder (melee). †† ††† Add the Traits Spore Cysts and Dorsal Chimneys . Replace Scything Talons and Bio-Plasma with Deathspitters (Basic; 40m; S/3/–; 1d10+6 E; Pen 4; Clip —; Rld —; Living Ammunition, Twin-linked, Tearing), Rending claws (1d10+ 18 R; Pen 3; Razor Sharp) and Prehensile tongue (count as Lash Whip (1d10+21 R; Pen 3; Flexible, Snare). Other Options: At the GM’s Discretion, the Carnifex can lose the Swift Attack Talent and gain one ranged weapon from the Tyranid Weapons list in this chapter or from page 373 in the Deathwatch Rulebook. †† Spore Cysts: Fat spores bloated with vile pathogens develop in the creature’s carapace before breaking free and floating away. On any turn the Carnifex can take a Challenging (+0) Toughness Test as a Free Action to create a Virus grenade (3D10 I; Pen 0; Blast (2), Toxic) that drifts 1d5 metres per turn towards the loudest noise in the vicinity (randomly if indeterminate). If the Toughness Test is failed, the Carnifex suffers 1d10 damage per degree of failure with no reduction for Toughness Bonus or armour. ††† Dorsal Chimneys: Non-Tyranid creatures within 60 metres of a Bile-Beast must pass a Challenging (+0) Toughness Test each turn or suffer one level of fatigue even if in fully sealed armour. Characters and NPC’s in unsealed armour take a Hard (–20) Toughness Test instead. The belching dorsal chimneys also generate a smoke cloud that covers everything within 15 metres of the Bile-Beast.
-
 ### Adventure Seeds
 
-Hunt the Alien: Reports from a Watch Station monitoring a feudal world indicate that peasants have accidentally released a Carnifex that was trapped in ice during an attempted Tyranid invasion centuries ago. The locals have sent out several ‘heroes’ to slay the beast but none have returned and now they’re terrified. The Kill-team must hunt down and destroy the Carnifex before the people turn to human sacrifice as a way to appease the monster. Venom: A Bile-Beast has broken through the lines and is heading for the water supply of an important city. If the creature survives long enough to reach the reservoir, or even dies in close enough proximity, the death toll will be catastrophic. Gatecrasher: Tyranid forces besieging a vital installation have brought up a Carnifex to batter down the front gate. Unless the Kill-team can find a way to stop the Carnifex the defences will be fatally compromised.
+**Hunt the Alien:** Reports from a Watch Station monitoring a feudal world indicate that peasants have accidentally released a Carnifex that was trapped in ice during an attempted Tyranid invasion centuries ago. The locals have sent out several ‘heroes’ to slay the beast but none have returned and now they’re terrified. The Kill-team must hunt down and destroy the Carnifex before the people turn to human sacrifice as a way to appease the monster.
+
+**Venom:** A Bile-Beast has broken through the lines and is heading for the water supply of an important city. If the creature survives long enough to reach the reservoir, or even dies in close enough proximity, the death toll will be catastrophic.
+
+**Gatecrasher:** Tyranid forces besieging a vital installation have brought up a Carnifex to batter down the front gate. Unless the Kill-team can find a way to stop the Carnifex the defences will be fatally compromised.
+
+### Addendum by Codicier Taelon
 
 Through extensive examination of the data crypts I have identified three core sub-variants of the Carnifex genus in Hive Fleet Dagon that appear to be stable enough to warrant examination.
 

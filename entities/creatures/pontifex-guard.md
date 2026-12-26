@@ -57,7 +57,9 @@ While Pontifex Guards are still just men, they are often gifted not only with ra
 
 ### Adventure Seeds
 
-Bodyguard: Pontifex Guard make ideal high-level minions for Apostate Cardinals, and the GM should generally use both adversary types together. The guards should be used as a final obstacle which the player characters must overcome before facing down the Apostate Cardinal himself, rather than as a nemesis in themselves. Individually, neither the Apostate Cardinal nor the Pontifex Guard are a huge challenge for even a single Battle-Brother, but given the combination of wargear, numbers, the Cardinal’s leadership and an advantage if fighting on their “home turf,” they should certainly present a significant threat. Surprise!: Aside from their combat abilities, the Pontifex Guard can also be used to provide a twist at the very conclusion of a mission. Perhaps the Apostate Cardinal and his most trusted guard swap places in a pre-arranged bid for escape, or maybe one of them harbours prodigious psychic powers or carries a devastating exotic weapon, of which the Kill-team had no prior knowledge.
+**Bodyguard:** Pontifex Guard make ideal high-level minions for Apostate Cardinals, and the GM should generally use both adversary types together. The guards should be used as a final obstacle which the player characters must overcome before facing down the Apostate Cardinal himself, rather than as a nemesis in themselves. Individually, neither the Apostate Cardinal nor the Pontifex Guard are a huge challenge for even a single Battle-Brother, but given the combination of wargear, numbers, the Cardinal’s leadership and an advantage if fighting on their “home turf,” they should certainly present a significant threat.
+
+**Surprise!:** Aside from their combat abilities, the Pontifex Guard can also be used to provide a twist at the very conclusion of a mission. Perhaps the Apostate Cardinal and his most trusted guard swap places in a pre-arranged bid for escape, or maybe one of them harbours prodigious psychic powers or carries a devastating exotic weapon, of which the Kill-team had no prior knowledge.
 
 Addendum by Codicier Taelon
 
