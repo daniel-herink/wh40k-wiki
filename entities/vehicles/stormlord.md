@@ -41,7 +41,7 @@ sources:
 | [Lascannons](../weapons/lascannon.md) | Turret | — | 300m | S/–/– | 5d10+10 E | 10 | 80 | 2 Full | Proven [3] |
 | Left and right twin-linked heavy flamers | Sponson | Front/Side | 30m | S/–/– | 1d10+5 E | 4 | 80 | 2 Full | Flame, Spray, Twin-Linked |
 | Left and right passenger-fired heavy stubbers | — | Side | 100m | –/–/8 | 1d10+4 I | 3 | 200 | 2 Full | — |
-| [Heavy stubber](../weapons/heavy-stubber.md) | Pintle | — | 100m | –/–/8 | 1d10+4 I | 3 | 80 | 2 Full | — |
+| [Heavy stubber](../weapons/heavy-stubber.md) † | Pintle | — | 100m | –/–/8 | 1d10+4 I | 3 | 80 | 2 Full | — |
 | [Storm bolter](../weapons/storm-bolter.md) † | — | — | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing |
 
 † One of the weapons joined by “or”.

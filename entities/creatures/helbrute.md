@@ -4,10 +4,11 @@ slug: helbrute
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [bc]
-tags: [creature, chaos-space-marines, line-bc]
+lines: [bc, ow]
+tags: [creature, chaos-space-marines, line-bc, line-ow]
 sources:
   - "bc/bc-tome-of-excess p109"
+  - "ow/ow-enemies-of-the-imperium p118"
 ---
 
 # Helbrute
@@ -65,3 +66,63 @@ _Source: BC Tome of Excess, p. 109_
 How the Gates of Moment became home to so many Helbrutes is a mystery. Caged beasts of unrelenting fury, Helbrutes usually march to war under the banners of the Chaos Legions, but here these hulking monsters run wild, killing everything they see. Although once proud and noble Space Marine Dreadnoughts, all Helbrutes despise their existence and yearn for the time when they could still directly experience the thrill of a fresh kill and savour the taste of victory. They gather in small packs and wander erratically across the moon’s surface, free from the Legions that would enslave them, and ready to destroy any who challenge them.
 
 _Source: BC Tome of Excess, p. 109_
+
+## Vehicle profiles
+
+The same engine or mount under the rules for vehicles.
+
+### Hellbrute (OW Enemies of the Imperium)
+
+#### Profile
+
+**Type:** Walker
+
+| Tactical Speed | Cruising Speed | Manoeuvrability | Structural Integrity | Size |
+|---|---|---|---|---|
+| 7m | 20kph | +0 | 35 | Enormous |
+
+| Facing | Front | Side | Rear |
+|---|---|---|---|
+| Armour | 37 | 37 | 20 |
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 50 | 50 | 71 (14) | — | 25 | 34 | 33 | 40 | 02 |
+
+**Vehicle traits:** [Enclosed](../vehicle-rules/vehicle-traits.md#enclosed-ow), [Reinforced Armour](../vehicle-rules/vehicle-traits.md#reinforced-armour-ow), [Walker](../vehicle-rules/vehicle-traits.md#walker-ow)
+
+**Crew:** One insane Chaos Space Marine
+
+**Carrying Capacity:** None
+
+##### Weapons
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Crushing stomp | Melee | 1d10+14 I | 4 | Unwieldy |
+
+Note that a Hellbrute cannot reload its own ranged weapons, which must be resupplied after the Hellbrute exhausts its ammunition.
+
+##### Options
+
+| Weapon | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|---|
+| Hellbrute Power Scourge † | — | Melee | — | — | 2d10+22 E | 6 | — | — | Flexible, Power Field, Unbalanced |
+| Hellbrute Power Fist † | — | Melee | — | — | 2d10+24 R | 10 | — | — | Power Field, Tearing, Unwieldy |
+| Hellbrute Thunder Hammer † | — | Melee | — | — | 2d10+24 R | 10 | — | — | Concussive (2), Power Field, Unwieldy |
+| [Twin-linked Heavy Bolter](../weapons/heavy-bolter.md) † | Front | — | 150m | –/–/6 | 1d10+12 X | 5 | 60 | Full | Tearing, Twin-linked |
+| [Twin-linked Autocannon](../weapons/autocannon.md) † | Front | — | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Reliable, Twin-linked |
+| [Twin-linked Lascannon](../weapons/lascannon.md) † | Front | — | 300m | S/–/– | 5d10+10 E | 10 | 5 | 2 Full | Proven [3], Twin-linked |
+| [Plasma Cannon](../weapons/plasma-cannon.md) † | Front | — | 150m | S/–/– | 2d10+12 E | 10 | 16 | 5 Full | Blast [3], Maximal, Overheats |
+| [Missile Launcher](../weapons/missile-launcher.md) † | — | Heavy | 300m | S/–/– | — | — | 10 | Full | damage and penetration by missile: any of the missiles listed on page 182–183 of the Only War Core Rulebook |
+| [Multi-melta](../weapons/multi-melta.md) † | Front | — | 60m | S/–/– | 2d10+16 E | 12 | 12 | 2 Full | Blast [1], Melta |
+
+† A Hellbrute has any two of the following weapons.
+
+##### Special rules
+
+A Hellbrute has the Fear (3), Mindless Fury†, and Unnatural Strength (7) Traits. Additionally, it has the Lightning Attack, Swift Attack, and Two-Weapon Wielder (Melee, Ranged) Talents.
+
+**Mindless Fury:** A Hellbrute is an insane, howling killing machine that bellows out unintelligible roars of hatred and gunfire alike, smashing anything that comes within reach. It is nearly impossible to guide or control such a creature; one can merely unleash it and then hope that its fury carries it elsewhere. At the beginning of each of its Turns, a the maddened Space Marine locked within the Hellbrute makes a Challenging (+0) Willpower Test. If it succeeds, it gains a +5 bonus to its Ballistic Skill and Weapon Skill Characteristics until the end of the Turn for every Degree of Success it scores. If it fails by an odd number of Degrees of Failure, it gains a +10 bonus to its Weapon Skill Characteristic, increases its Tactical Speed to 10m, and cannot make Ranged Attacks until the end of the Turn. If it fails by an even number of Degrees of Failure, it gains a +10 bonus to its Ballistic Skill Characteristic and cannot make Melee Attacks or Movement Actions until the end of the Turn. If a Hellbrute fails its Willpower Test this way but cannot reach any foes, it settles for venting its rage upon the nearest target—whether or not that target is nominally an ally or even a living creature, as its hatred knows no sanity nor bounds.
+
+_Source: OW Enemies of the Imperium, p. 118_

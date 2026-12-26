@@ -93,6 +93,7 @@ def read(seg):
     text = re.sub(r"\bWeapons? (?=(?:Pintle|Turret|Hull|Fixed|One|Two|Selected)[^:]*\()", "Weapons: ", text)
     text = re.sub(r"\bWeapon: ", "Weapons: ", re.sub(r"\bSpecial Rules (?=[A-Z])", "Special Rules: ", text))
     before, f = parse(text)
+    before = re.sub(r"^(?:Movement:|Wounds:|[–—-]|\s)+$", "", before)
     w = " ".join([f.pop("Weapons", ""), *seg["body"].get("Weapons", [])]).strip()
     o = " ".join([f.pop("Options", ""), *seg["body"].get("Options", [])]).strip()
     r = " ".join([f.pop("Special Rules", ""), *seg["body"].get("Special Rules", [])]).strip()
@@ -173,7 +174,7 @@ def main() -> int:
             if not e:
                 problems.append(f"{where}: no entry, number {seg['nth']} on the page")
                 continue
-            if e.get("creature"):
+            if e.get("creature") is True:      # nothing to add: the creature page has the whole profile
                 continue
             if e.get("stop"):                                # text of another entry behind the profile
                 for k, xs in seg["body"].items():
@@ -188,12 +189,12 @@ def main() -> int:
             for parts in [seg["text"], *seg["body"].values()]:
                 parts[:] = [x for x in parts if not CHARACTERISTICS.match(x)]
                 for x in list(parts):
-                    if re.fullmatch(r"(?:\(\d+\) )*(?:(?:\d\d|[–—*-]{1,2}) ?){9}", x):
+                    if re.fullmatch(r"(?:\(?\d+\)? )?(?:(?:\d\d|[–—*-]{1,2}) ?){9}", x):
                         chars = x
                         parts.remove(x)
             for k in [k for k in seg["body"] if CHARACTERISTICS.match(k) or k.lower().endswith(" profile")]:
                 for x in seg["body"].pop(k):
-                    if re.fullmatch(r"(?:\(\d+\) )*(?:(?:\d\d|[–—*-]{1,2}) ?){9}", x):
+                    if re.fullmatch(r"(?:\(?\d+\)? )?(?:(?:\d\d|[–—*-]{1,2}) ?){9}", x):
                         chars = x
                     else:
                         seg["body"][""].append(x)
@@ -224,8 +225,9 @@ def main() -> int:
         print("\n".join(problems))
     done += dh2(meta, data, link)
     done += variants(args, meta, data, link)
+    engines, done = [e for e in done if e.get("creature")], [e for e in done if not e.get("creature")]
     pages = trait_page(args, meta, today)
-    traits = {re.sub(r"[^a-z]", "", h.lower()): f"../vehicle-rules/vehicle-traits.md#{anchor(h)}" for h in re.findall(r"(?m)^### (.+)$", "\n".join(pages[args.out / RULES / "vehicle-traits.md"]))}
+    traits = {re.sub(r"[^a-z0-9]", "", h.lower()): f"../vehicle-rules/vehicle-traits.md#{anchor(h)}" for h in re.findall(r"(?m)^### (.+)$", "\n".join(pages[args.out / RULES / "vehicle-traits.md"]))}
     by = {}
     for e in done:
         by.setdefault(e["title"], []).append(e)
@@ -282,10 +284,14 @@ def main() -> int:
         out += [f"## {g}", "", "| Vehicle | Game line | Type | Structural integrity | Source |", "|---|---|---|---|---|"]
         out += [f"| [{n}]({slug[n]}.md) | {SHORT[e['line']]} | {e['f'].get('Type') or (f'variant of {e['base']}' if e.get('base') else '—')} | {e['f'].get('Structural Integrity') or '—'} | {source_label({'slug': e['book'], 'line': e['line']})}, p. {e['page']} |" for n, es in sorted(by.items()) if es[0]["group"] == g for e in es] + [""]
     pages[args.out / FOLDER / f"{FOLDER}.md"] = out
+    out += ["## Daemon engines and mounts", "", "Their vehicle profiles stand on their creature pages.", ""] + [f"- [{n}](../creatures/{slugify(n)}.md)" for n in sorted({e["creature"] for e in engines})] + [""]
     old = snapshot([args.out / FOLDER, args.out / RULES])
     shutil.rmtree(args.out / FOLDER, ignore_errors=True)
     for p, x in pages.items():
         write_page(p, re.sub(r"\n{3,}", "\n\n", "\n".join(x)).rstrip() + "\n", old.get(p))
+    for n in sorted({e["creature"] for e in engines}):
+        on_creature_page(args.out / f"creatures/{slugify(n)}.md", sorted((e for e in engines if e["creature"] == n), key=lambda e: (order.index(e["line"]), "core" not in e["book"])), traits)
+    print(f"{len(engines)} vehicle profiles on creature pages")
     print(f"{len(by)} vehicles from {len(done)} profiles, {len(hulls)} hull pages: {', '.join(f'{h} {len(ns)}' for h, ns in hulls.items())}")
     print("renamed files:", [s for n, s in slug.items() if s != slugify(n)])
     return 0
@@ -332,9 +338,9 @@ def section(e, deep, line, many, traits, by, slug, fan):
     elif f.get("Armour"):
         out += [f"**Armour:** {f['Armour']}", ""]
     if e.get("chars"):
-        v = re.sub(r"^(?:\(\d+\) )*", "", e["chars"]).split()
+        v = e["chars"].split()[-9:]
         v = ["—" if re.fullmatch("[–—-]+", x) else x for x in v]
-        b = re.findall(r"\((\d+)\)", e["chars"])
+        b = [x.strip("()") for x in e["chars"].split()[:-9]]
         if len(b) == 1:                                      # the one raised number stands over the Strength
             v[2] += f" ({b[0]})"
         out += ["| WS | BS | S | T | Ag | Int | Per | WP | Fel |", "|" + "---|" * 9, "| " + " | ".join(x.replace("*", "\\*") for x in v) + " |", ""]
@@ -363,6 +369,30 @@ def section(e, deep, line, many, traits, by, slug, fan):
     return out + [f"_Source: {source_label({'slug': e['book'], 'line': e['line']})}, {pages}_", ""]
 
 
+MARK = "## Vehicle profiles"
+
+
+def on_creature_page(path, es, traits):
+    """Adds the vehicle profiles behind the text of build_creature_pages.py, which has to run first. Can be repeated."""
+    if not path.exists():
+        raise SystemExit(f"{path}: no such creature page")
+    old = path.read_text()
+    text = old.split(f"\n{MARK}\n")[0].rstrip()
+    out = ["", MARK, "", "The same engine or mount under the rules for vehicles.", ""]
+    for e in es:
+        out += [f"### {e['title']} ({source_label({'slug': e['book'], 'line': e['line']})})", ""] + section(e, "##", "", False, traits, {}, {}, False)
+    front_, body = text.split("\n---\n", 1)
+    have = re.search(r"(?m)^lines: \[(.*)\]$", front_)[1].split(", ")
+    more = [x for x in dict.fromkeys(e["line"] for e in es) if x not in have]
+    front_ = front_.replace(f"lines: [{', '.join(have)}]", f"lines: [{', '.join(have + more)}]")
+    front_ = re.sub(r"(?m)^(tags: \[.*)\]$", lambda m: m[1] + "".join(f", line-{x}" for x in more) + "]", front_)
+    for e in es:
+        for p in range(e["first"], e["last"] + 1):
+            s = f'  - "{e["line"]}/{e["book"]} p{p}"'
+            front_ += "" if s in front_ else "\n" + s
+    write_page(path, front_ + "\n---\n" + body + "\n" + re.sub(r"\n{3,}", "\n\n", "\n".join(out)).rstrip() + "\n", old)
+
+
 ABBR = {"UB": "Ubiquitous", "AB": "Abundant", "PL": "Plentiful", "CM": "Common", "AV": "Average", "SC": "Scarce", "RA": "Rare", "VR": "Very Rare", "ER": "Extremely Rare", "NU": "Near Unique", "UN": "Unique"}
 
 
@@ -376,7 +406,7 @@ def dh2(meta, data, link):
             if it[0] != "vehicle" or (b, it[1]["title"]) not in given:
                 continue
             e, v = given[b, it[1]["title"]], it[1]
-            if e.get("creature"):
+            if e.get("creature") is True:
                 continue
             h = next(m for m in range(n - 1, -1, -1) if S[m][1][0] == "h")
             joined_ = lambda x: re.sub(r"\s+", " ", re.sub(r"(?<=[a-z])-\n(?=[a-z])", "", x)).strip()          # noqa: E731

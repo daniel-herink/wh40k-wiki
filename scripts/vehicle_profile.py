@@ -116,6 +116,8 @@ def weapons(text):
         short = re.sub(r"\s+", " ", CREW.sub("", MOUNT.sub("", name))).strip(" ,:-–")
         short = re.sub(r"(?i)^(?:\d+(?:–\d+)?|one|two|three|four|six)\s+", "", short)
         short = re.sub(r"(?i)^(?:forward|on an?|one)\s+| on an?$", "", short)
+        if joined and joined[1].lower() == "or" and rows and not lead and not rows[-1]["choice"]:
+            rows[-1]["choice"] = "or"                        # the first of "X or Y"
         rows.append({"Weapon": short[:1].upper() + short[1:], "Mounting": ", ".join([m.capitalize() for m in mounts] + [f"{x.capitalize()}-operated" for x in crew]), **c,
                      "Special": ", ".join(special), "choice": lead or ("or" if joined and joined[1].lower() == "or" else None)})
     tail = text[at:].strip(" ,;.•")

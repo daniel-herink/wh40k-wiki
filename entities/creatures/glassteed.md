@@ -43,3 +43,43 @@ _Source: DH2 Core Rulebook, p. 191_
 Found in the wastelands outside the Desoleum hives, glassteeds are tall, elegant quadrupeds that appear more crystalline than organic. Many scholars assume them to be mutated remainders of the ancient wars on the planet. They are well-adapted to the irradiated plains, and can survive for long periods with little or no food or water through unknown means. Though not as durable as other mounts, they are sure-footed and fast, and many archaeotech explorers favour them ahead of mechanical vehicles. Some can even be found in the hive itself, where they are ridden as part of elaborate bond-renewal rituals or serve as display creatures in exotic collections.
 
 _Source: DH2 Core Rulebook, p. 191_
+
+## Vehicle profiles
+
+The same engine or mount under the rules for vehicles.
+
+### Glassteed (DH2 Core Rulebook)
+
+#### Profile
+
+**Type:** Walker
+
+| Tactical Speed | Cruising Speed | Manoeuvrability | Structural Integrity | Size |
+|---|---|---|---|---|
+| 5 m | 30 kph | +25 | 20 | Enormous |
+
+| Facing | Front | Side | Rear |
+|---|---|---|---|
+| Armour | 8 | 8 | 8 |
+
+**Vehicle traits:** [Living](../vehicle-rules/vehicle-traits.md#living-dh2), [Open-Topped](../vehicle-rules/vehicle-traits.md#open-topped-dh2), [Walker](../vehicle-rules/vehicle-traits.md#walker-dh2)
+
+**Crew:** Driver
+
+**Carrying Capacity:** 0
+
+**Availability:** Rare
+
+**Threat:** 3
+
+##### Weapons
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| Dagger Teeth | Melee | — | — | 1d10+4 (R) | 1 | — | — | — |
+
+#### Description
+
+Found in the wastelands outside the Desoleum hives, glassteeds are tall, elegant quadrupeds that appear more crystalline than organic. Many scholars assume them to be mutated remainders of the ancient wars on the planet. They are well-adapted to the irradiated plains, and can survive for long periods with little or no food or water through unknown means. Though not as durable as other mounts, they are sure-footed and fast, and many archaeotech explorers favour them ahead of mechanical vehicles. Some can even be found in the hive itself, where they are ridden as part of elaborate bond-renewal rituals or serve as display creatures in exotic collections.
+
+_Source: DH2 Core Rulebook, p. 191_

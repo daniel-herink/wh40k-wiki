@@ -124,7 +124,7 @@ _Source: OW Core Rulebook, p. 220_
 |---|---|---|---|
 | Armour | 15 | 15 | 15 |
 
-**Vehicle traits:** Enhanced Motive Systems, Open-Topped, Walker
+**Vehicle traits:** [Enhanced Motive Systems](../vehicle-rules/vehicle-traits.md#enhanced-motive-systems-dh2), [Open-Topped](../vehicle-rules/vehicle-traits.md#open-topped-dh2), [Walker](../vehicle-rules/vehicle-traits.md#walker-dh2)
 
 **Crew:** Driver
 

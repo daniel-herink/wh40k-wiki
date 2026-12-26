@@ -39,9 +39,9 @@ sources:
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
 | Melta cannon | Turret | — | 75m | S/–/– | 2d10+18 E | 12 | 20 | 2 Full | Blast [6], Melta |
-| [Multi-melta](../weapons/multi-melta.md) | Hull | Front | 60m | S/–/– | 2d10+16 E | 12 | 12 | Full | Blast [1], Melta |
+| [Multi-melta](../weapons/multi-melta.md) † | Hull | Front | 60m | S/–/– | 2d10+16 E | 12 | 12 | Full | Blast [1], Melta |
 | [Heavy flamer](../weapons/heavy-flamer.md) † | — | Front | 30m | S/–/– | 1d10+5 E | 4 | 20 | 2 Full | Flame, Spray |
-| [Heavy stubber](../weapons/heavy-stubber.md) | Pintle | — | 100m | –/–/8 | 1d10+4 I | 3 | 80 | 2 Full | — |
+| [Heavy stubber](../weapons/heavy-stubber.md) † | Pintle | — | 100m | –/–/8 | 1d10+4 I | 3 | 80 | 2 Full | — |
 | [Storm bolter](../weapons/storm-bolter.md) † | — | — | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Storm, Tearing |
 
 † One of the weapons joined by “or”.

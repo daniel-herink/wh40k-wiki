@@ -1,5 +1,5 @@
 {
- "_comment": "One entry per profile: book, page, nth profile on that page; title, group and hull of the page; creature = the profile goes on a creature page. repairs: old -> new text in one paragraph of the book (a line break makes two paragraphs).",
+ "_comment": "One entry per profile: book, page, nth profile on that page; title, group and hull of the page; creature = the creature page the profile goes on (true: it is there already). repairs: old -> new text in one paragraph of the book (a line break makes two paragraphs).",
  "entries": [
   {
    "book": "bc-tome-of-blood",
@@ -65,7 +65,7 @@
    "nth": 1,
    "title": "Keeper of the Maze",
    "group": "Space Marines",
-   "creature": true
+   "creature": "Defiler"
   },
   {
    "book": "dw-risingtempest",
@@ -278,7 +278,7 @@
    "nth": 1,
    "title": "Defiler",
    "group": "Space Marines",
-   "creature": true
+   "creature": "Defiler"
   },
   {
    "book": "dw-ritesofbattle",
@@ -399,73 +399,73 @@
    "book": "ow-no-surrender",
    "page": 141,
    "nth": 1,
-   "title": "Heldrake (Vehicle)",
+   "title": "Heldrake",
    "group": "Imperial Guard",
-   "creature": true
+   "creature": "Heldrake"
   },
   {
    "book": "ow-no-surrender",
    "page": 141,
    "nth": 2,
-   "title": "Newly-Created Heldrake (Vehicle)",
+   "title": "Newly-created Heldrake",
    "group": "Imperial Guard",
-   "creature": true
+   "creature": "Heldrake"
   },
   {
    "book": "ow-no-surrender",
    "page": 142,
    "nth": 1,
-   "title": "Defiler (Vehicle)",
+   "title": "Defiler",
    "group": "Imperial Guard",
-   "creature": true
+   "creature": "Defiler"
   },
   {
    "book": "ow-no-surrender",
    "page": 142,
    "nth": 2,
-   "title": "Newly-Created Defiler (Vehicle)",
+   "title": "Newly-created Defiler",
    "group": "Imperial Guard",
-   "creature": true
+   "creature": "Defiler"
   },
   {
    "book": "ow-no-surrender",
    "page": 143,
    "nth": 1,
-   "title": "Forgefiend (Vehicle)",
+   "title": "Forgefiend",
    "group": "Imperial Guard",
-   "creature": true
+   "creature": "Forgefiend"
   },
   {
    "book": "ow-no-surrender",
    "page": 144,
    "nth": 1,
-   "title": "Newly-Created Forgefiend (Vehicle)",
+   "title": "Newly-created Forgefiend",
    "group": "Imperial Guard",
-   "creature": true
+   "creature": "Forgefiend"
   },
   {
    "book": "ow-no-surrender",
    "page": 144,
    "nth": 2,
-   "title": "Maulerfiend (Vehicle)",
+   "title": "Maulerfiend",
    "group": "Imperial Guard",
-   "creature": true
+   "creature": "Maulerfiend"
   },
   {
    "book": "ow-no-surrender",
    "page": 145,
    "nth": 1,
-   "title": "Newly-Created Maulerfiend (Vehicle)",
+   "title": "Newly-created Maulerfiend",
    "group": "Imperial Guard",
-   "creature": true
+   "creature": "Maulerfiend"
   },
   {
    "book": "ow-no-surrender",
    "page": 145,
    "nth": 2,
-   "title": "Soul Grinder (Vehicle)",
+   "title": "Soul Grinder",
    "group": "Imperial Guard",
-   "creature": true
+   "creature": "Soul Grinder"
   },
   {
    "book": "ow-core-rulebook",
@@ -532,25 +532,25 @@
    "book": "ow-core-rulebook",
    "page": 355,
    "nth": 1,
-   "title": "Blood Slaughterer (Vehicle)",
+   "title": "Blood Slaughterer",
    "group": "Imperial Guard",
-   "creature": true
+   "creature": "Blood Slaughterer"
   },
   {
    "book": "ow-core-rulebook",
    "page": 356,
    "nth": 1,
-   "title": "Defiler (Vehicle)",
+   "title": "Defiler",
    "group": "Imperial Guard",
-   "creature": true
+   "creature": "Defiler"
   },
   {
    "book": "ow-core-rulebook",
    "page": 356,
    "nth": 2,
-   "title": "Soul Grinder (Vehicle)",
+   "title": "Soul Grinder",
    "group": "Imperial Guard",
-   "creature": true
+   "creature": "Soul Grinder"
   },
   {
    "book": "ow-core-rulebook",
@@ -643,7 +643,7 @@
    "nth": 1,
    "title": "Hellbrute",
    "group": "Imperial Guard",
-   "creature": true
+   "creature": "Helbrute"
   },
   {
    "book": "ow-game-master-s-kit",
@@ -1378,6 +1378,24 @@
    "page": 183,
    "old": "Clip 20, Flame) Hurricane Bolters (",
    "new": "Clip 20, Flame) A Dreadnought must equip its right arm with any of the following options: Hurricane Bolters ("
+  },
+  {
+   "book": "ow-no-surrender",
+   "page": 143,
+   "old": "Armour: 35, Side 30",
+   "new": "Armour: Front 35, Side 30"
+  },
+  {
+   "book": "ow-enemies-of-the-imperium",
+   "page": 118,
+   "old": "Arm Weapon Options: A Hellbrute has any two of the following weapons. Note that a Hellbrute cannot reload its own ranged weapons, which must be resupplied after the Hellbrute exhausts its ammunition:",
+   "new": "Options: Note that a Hellbrute cannot reload its own ranged weapons, which must be resupplied after the Hellbrute exhausts its ammunition. A Hellbrute has any two of the following weapons:"
+  },
+  {
+   "book": "ow-enemies-of-the-imperium",
+   "page": 118,
+   "old": "by missile; by missile; Clip 10; Reload Full) (This missile launcher may fire any of the missiles listed on page 182–183 of the Only War Core Rulebook).",
+   "new": "Clip 10; Reload Full; damage and penetration by missile: any of the missiles listed on page 182–183 of the Only War Core Rulebook)."
   }
  ],
  "variants": [
@@ -1637,7 +1655,7 @@
    "figure": "Glassteed",
    "title": "Glassteed",
    "group": "Civilian and utility vehicles",
-   "creature": true
+   "creature": "Glassteed"
   },
   {
    "book": "dh2-core-rulebook",

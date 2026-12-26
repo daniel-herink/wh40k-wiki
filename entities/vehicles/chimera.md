@@ -92,7 +92,7 @@ _Source: OW Core Rulebook, p. 218–219_
 |---|---|---|---|
 | Armour | 30 | 22 | 16 |
 
-**Vehicle traits:** Amphibious, Enclosed, Rugged, Tracked
+**Vehicle traits:** [Amphibious](../vehicle-rules/vehicle-traits.md#amphibious-dh2), [Enclosed](../vehicle-rules/vehicle-traits.md#enclosed-dh2), [Rugged](../vehicle-rules/vehicle-traits.md#rugged-dh2), [Tracked](../vehicle-rules/vehicle-traits.md#tracked-vehicle-dh2)
 
 **Crew:** Commander (Turret), Driver, gunner (Hull Weapon)
 

@@ -26,7 +26,7 @@ sources:
 |---|---|---|---|
 | Armour | 18 | 12 | 10 |
 
-**Vehicle traits:** Enclosed, Rugged, Wheeled
+**Vehicle traits:** [Enclosed](../vehicle-rules/vehicle-traits.md#enclosed-dh2), [Rugged](../vehicle-rules/vehicle-traits.md#rugged-dh2), [Wheeled](../vehicle-rules/vehicle-traits.md#wheeled-vehicle-dh2)
 
 **Crew:** Driver/Commander
 

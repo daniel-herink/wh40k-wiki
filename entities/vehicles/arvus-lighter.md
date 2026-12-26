@@ -104,7 +104,7 @@ _Source: RT Into the Storm, p. 181_
 |---|---|---|---|
 | Armour | 22 | 20 | 20 |
 
-**Vehicle traits:** Enclosed, Environmentally Sealed, Flyer, Rugged
+**Vehicle traits:** [Enclosed](../vehicle-rules/vehicle-traits.md#enclosed-dh2), [Environmentally Sealed](../vehicle-rules/vehicle-traits.md#environmentally-sealed-dh2), Flyer, [Rugged](../vehicle-rules/vehicle-traits.md#rugged-dh2)
 
 **Crew:** Pilot
 

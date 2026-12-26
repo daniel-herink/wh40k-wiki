@@ -286,3 +286,16 @@ Vehicles by group. Rules: [Vehicle traits](../vehicle-rules/vehicle-traits.md).
 | [Moirax Knight Frame](moirax-knight-frame.md) | RT | Walker | 40 | RT The Fringe is Yours, p. 89 |
 | [Questoris Knight Frame](questoris-knight-frame.md) | RT | Walker | 60 | RT The Fringe is Yours, p. 87 |
 | [Warhound Titan Lupus Tempestus](warhound-titan-lupus-tempestus.md) | DW | Walker | 90 | DW Rites of Battle, p. 187 |
+
+## Daemon engines and mounts
+
+Their vehicle profiles stand on their creature pages.
+
+- [Blood Slaughterer](../creatures/blood-slaughterer.md)
+- [Defiler](../creatures/defiler.md)
+- [Forgefiend](../creatures/forgefiend.md)
+- [Glassteed](../creatures/glassteed.md)
+- [Helbrute](../creatures/helbrute.md)
+- [Heldrake](../creatures/heldrake.md)
+- [Maulerfiend](../creatures/maulerfiend.md)
+- [Soul Grinder](../creatures/soul-grinder.md)

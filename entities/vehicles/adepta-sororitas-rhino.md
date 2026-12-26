@@ -28,7 +28,7 @@ sources:
 |---|---|---|---|
 | Armour | 25 | 22 | 16 |
 
-**Vehicle traits:** Enclosed, Reinforced Armour, Rugged, Tracked
+**Vehicle traits:** [Enclosed](../vehicle-rules/vehicle-traits.md#enclosed-dh2), [Reinforced Armour](../vehicle-rules/vehicle-traits.md#reinforced-armour-dh2), [Rugged](../vehicle-rules/vehicle-traits.md#rugged-dh2), [Tracked](../vehicle-rules/vehicle-traits.md#tracked-vehicle-dh2)
 
 **Crew:** Driver
 

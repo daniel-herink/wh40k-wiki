@@ -4,10 +4,12 @@ slug: soul-grinder
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [bc]
-tags: [creature, daemons-unaligned, line-bc]
+lines: [bc, ow]
+tags: [creature, daemons-unaligned, line-bc, line-ow]
 sources:
   - "bc/bc-tome-of-excess p89"
+  - "ow/ow-core-rulebook p356"
+  - "ow/ow-no-surrender p145"
 ---
 
 # Soul Grinder
@@ -51,3 +53,83 @@ _Source: BC Tome of Excess, p. 89_
 Soul Grinders are true personifications of the term Daemon Engine, a literal melding of the machine and the daemonic. Daemons fight across the ash plains outside the Forge of Souls, competing for the chance to become fused into the metal forms, where they can exist longer on the material realms. Looking like a Warp-spawned centaur, they share a common chassis with the mechanical Defiler, but incorporate the fleshy upper torso of a powerful Daemon. The visual presence of the Daemon presents the fearful visage of wrathful gods while harvester cannons and giant claws remove any obstacles in their path.
 
 _Source: BC Tome of Excess, p. 89_
+
+## Vehicle profiles
+
+The same engine or mount under the rules for vehicles.
+
+### Soul Grinder (OW Core Rulebook)
+
+#### Profile
+
+**Type:** Walker
+
+| Tactical Speed | Cruising Speed | Manoeuvrability | Structural Integrity | Size |
+|---|---|---|---|---|
+| 15m | 25kph | N/A | 50 | Enormous |
+
+| Facing | Front | Side | Rear |
+|---|---|---|---|
+| Armour | 35 | 32 | 22 |
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 35 | 15 | 75 (14) | — | 35 | 10 | 40 | 40 | 01 |
+
+**Vehicle traits:** [Daemonic Possession](../vehicle-rules/vehicle-traits.md#daemonic-possession-ow), [Enclosed](../vehicle-rules/vehicle-traits.md#enclosed-ow), [Reinforced Armour](../vehicle-rules/vehicle-traits.md#reinforced-armour-ow), [Walker](../vehicle-rules/vehicle-traits.md#walker-ow)
+
+**Crew:** Daemonic Essence
+
+**Carrying Capacity:** None
+
+##### Weapons
+
+| Weapon | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|---|
+| Crushing claws (2) | — | Melee | — | — | 2d10+10 R | 8 | — | — | Tearing, Unwieldy |
+| [Harvester](../weapons/harvester.md) | Front | — | 75m | –/–/15 | 1d10+6 I | 4 | — | — | Storm |
+| Mawcannon | Front | — | 20m | S/–/– | 2d10+10 E | 6 | — | — | Corrosive, Spray |
+
+##### Special rules
+
+Soul Grinders have the Fear (3) trait. Additionally Soul Grinders have the Lightning Attack and Two-Weapon Wielder (Melee) talents, as well as the Unnatural Strength (7) Trait.
+
+_Source: OW Core Rulebook, p. 356_
+
+### Soul Grinder (OW No Surrender)
+
+#### Profile
+
+**Type:** Walker
+
+| Tactical Speed | Cruising Speed | Manoeuvrability | Structural Integrity | Size |
+|---|---|---|---|---|
+| 15m | 25kph | N/A | 50 | Enormous |
+
+| Facing | Front | Side | Rear |
+|---|---|---|---|
+| Armour | 35 | 32 | 22 |
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 35 | 15 | 75 (14) | — | 35 | 10 | 40 | 40 | 01 |
+
+**Vehicle traits:** [Daemonic Possession](../vehicle-rules/vehicle-traits.md#daemonic-possession-ow), [Enclosed](../vehicle-rules/vehicle-traits.md#enclosed-ow), [Reinforced Armour](../vehicle-rules/vehicle-traits.md#reinforced-armour-ow), [Walker](../vehicle-rules/vehicle-traits.md#walker-ow)
+
+**Crew:** Daemonic Essence
+
+**Carrying Capacity:** None
+
+##### Weapons
+
+| Weapon | Facing | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|---|
+| Crushing Claws (2) | — | Melee | — | — | 2d10+10 R | 8 | — | — | Tearing, Unwieldy |
+| [Harvester](../weapons/harvester.md) | Front | — | 75m | –/–/15 | 1d10+6 I | 4 | — | — | Storm |
+| Mawcannon | Front | — | 20m | S/–/– | 2d10+10 E | 6 | — | — | Corrosive, Spray |
+
+##### Special rules
+
+Soul Grinders have the Fear (3) Trait. Additionally, Soul Grinders have the Lightning Attack and Two-Weapon Wielder (Melee) Talent as well as the Unnatural Strength (7) Trait.
+
+_Source: OW No Surrender, p. 145_

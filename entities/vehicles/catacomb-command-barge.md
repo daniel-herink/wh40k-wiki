@@ -47,7 +47,7 @@ _Fan-made material._
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Special |
 |---|---|---|---|---|---|---|---|
-| Tesla Cannon | Pilot-operated | Front/Sides | 90m | S/3/– | 2d10+5 E | 3 | Shocking, Tesla |
+| Tesla Cannon † | Pilot-operated | Front/Sides | 90m | S/3/– | 2d10+5 E | 3 | Shocking, Tesla |
 | [Gauss Cannon](../weapons/gauss-cannon.md) † | — | Front/Sides | 100m | S/4/6 | 1d10+12 E | 5 | Gauss |
 
 † One of the weapons joined by “or”.
@@ -88,7 +88,7 @@ _Source: RT Fear and Loathing 1.5.2, p. 95_
 
 | Weapon | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Tesla Cannon | Front/Sides | 90m | S/3/– | 2d10+5 E | 2 | — | — | Shocking, Tesla |
+| Tesla Cannon † | Front/Sides | 90m | S/3/– | 2d10+5 E | 2 | — | — | Shocking, Tesla |
 | [Gauss Cannon](../weapons/gauss-cannon.md) † | Front/Sides | 100m | S/4/6 | 1d10+12 E | 5 | — | — | Gauss |
 
 † One of the weapons joined by “or”.

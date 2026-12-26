@@ -26,7 +26,7 @@ sources:
 |---|---|---|---|
 | Armour | 30 | 20 | 10 |
 
-**Vehicle traits:** Open Topped, Reinforced, Rugged, Wheeled
+**Vehicle traits:** [Open Topped](../vehicle-rules/vehicle-traits.md#open-topped-dh2), Reinforced, [Rugged](../vehicle-rules/vehicle-traits.md#rugged-dh2), [Wheeled](../vehicle-rules/vehicle-traits.md#wheeled-vehicle-dh2)
 
 **Crew:** Commander, Driver, Gunners, Riggers (20 in all)
 

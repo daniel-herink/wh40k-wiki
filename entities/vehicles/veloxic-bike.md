@@ -26,7 +26,7 @@ sources:
 |---|---|---|---|
 | Armour | 8 | 8 | 8 |
 
-**Vehicle traits:** Bike, Wheeled
+**Vehicle traits:** [Bike](../vehicle-rules/vehicle-traits.md#bike-dh2), [Wheeled](../vehicle-rules/vehicle-traits.md#wheeled-vehicle-dh2)
 
 **Crew:** Driver
 

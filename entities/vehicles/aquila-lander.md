@@ -73,7 +73,7 @@ _Source: RT Into the Storm, p. 181_
 |---|---|---|---|
 | Armour | 24 | 24 | 20 |
 
-**Vehicle traits:** Enclosed, Environmentally Sealed, Flyer, Skimmer
+**Vehicle traits:** [Enclosed](../vehicle-rules/vehicle-traits.md#enclosed-dh2), [Environmentally Sealed](../vehicle-rules/vehicle-traits.md#environmentally-sealed-dh2), Flyer, [Skimmer](../vehicle-rules/vehicle-traits.md#skimmer-dh2)
 
 **Crew:** Pilot
 

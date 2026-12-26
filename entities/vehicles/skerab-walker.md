@@ -26,7 +26,7 @@ sources:
 |---|---|---|---|
 | Armour | 35 | 35 | 35 |
 
-**Vehicle traits:** Damage Control, Walker
+**Vehicle traits:** [Damage Control](../vehicle-rules/vehicle-traits.md#damage-control-dh2), [Walker](../vehicle-rules/vehicle-traits.md#walker-dh2)
 
 **Crew:** Drivers (3), Combine Operators (10+), Enginseer, Tech- Adepts (3), attendant and implanted servitors (10+)
 

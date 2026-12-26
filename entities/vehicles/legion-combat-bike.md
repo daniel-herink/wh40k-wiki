@@ -40,7 +40,7 @@ Slash and Run: Covered in blades, spikes and other devilish attachments, Legion 
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Integral Legion Plasma Gun | Basic | 100m | S/2/– | 1d10+12 E | 10 | 30 | 5 Full | Maximal Overheats |
+| Integral Legion Plasma Gun † | Basic | 100m | S/2/– | 1d10+12 E | 10 | 30 | 5 Full | Maximal Overheats |
 | Integral Legion Meltagun † | Basic | 20m | S/–/– | 2d10+13 E | 12 | 12 | 2 Full | Melta |
 
 † One of the weapons joined by “or”.

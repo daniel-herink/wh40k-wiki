@@ -4,11 +4,12 @@ slug: blood-slaughterer
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [bc]
-tags: [creature, daemons-of-khorne, line-bc]
+lines: [bc, ow]
+tags: [creature, daemons-of-khorne, line-bc, line-ow]
 sources:
   - "bc/bc-tome-of-blood p117"
   - "bc/bc-tome-of-blood p118"
+  - "ow/ow-core-rulebook p355"
 ---
 
 # Blood Slaughterer
@@ -55,3 +56,43 @@ _Source: BC Tome of Blood, p. 118_
 Among the most dangerous and plentiful of the Daemon Engines aligned with Khorne, the Blood Slaughterer is a machine devoid of any purpose other than to hunt down and gorge on the blood of those it slays. Housing the spirits of powerful Charnel Daemons, these engines resemble brass and ceramite ticks larger in size than a battle tank and infinitely more lethal. The vast majority of them have two massive glaive-like blades capable of punching holes through heavy armour, but other variants replace one blade with a massive spear thrower called an impaler, a weapon the Talax delight in seeing used against those craven enough to flee from combat. Slaughterers generally patrol in small packs of two to three and are very capable of sniffing out hidden dens of resistance. They are one of the most bloodthirsty Daemon Engines ever created, revelling in the shedding of blood and the rending of flesh. As a result, it holds the reputation of being one of the toughest to control while on the battlefield, and has occasionally broken free of its handlers in a frenzy of blood and torn flesh.
 
 _Source: BC Tome of Blood, p. 117–118_
+
+## Vehicle profiles
+
+The same engine or mount under the rules for vehicles.
+
+### Blood Slaughterer (OW Core Rulebook)
+
+#### Profile
+
+**Type:** Walker
+
+| Tactical Speed | Cruising Speed | Manoeuvrability | Structural Integrity | Size |
+|---|---|---|---|---|
+| 15m | 35kph | +0 | 40 | Enormous |
+
+| Facing | Front | Side | Rear |
+|---|---|---|---|
+| Armour | 32 | 26 | 20 |
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 35 | 15 | 65 (12) | — | 35 | 10 | 40 | 40 | 01 |
+
+**Vehicle traits:** [Daemonic Possession](../vehicle-rules/vehicle-traits.md#daemonic-possession-ow), [Enclosed](../vehicle-rules/vehicle-traits.md#enclosed-ow), [Extremely Volatile](../vehicle-rules/vehicle-traits.md#extremely-volatile-ow), [Walker](../vehicle-rules/vehicle-traits.md#walker-ow)
+
+**Crew:** Daemonic Essence
+
+**Carrying Capacity:** None
+
+##### Weapons
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Thrashing claws | Melee | 2d10+12 R | 8 | Tearing, Unwieldy |
+
+##### Special rules
+
+The Blood Slaughterer has the Berserk Charge and Lightning Attack Talents, as well as the Sturdy and Unnatural Strength (6) Traits.
+
+_Source: OW Core Rulebook, p. 355_

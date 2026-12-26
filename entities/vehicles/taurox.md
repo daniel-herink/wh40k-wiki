@@ -27,7 +27,7 @@ sources:
 |---|---|---|---|
 | Armour | 25 | 20 | 14 |
 
-**Vehicle traits:** Enclosed, Rugged, Tracked
+**Vehicle traits:** [Enclosed](../vehicle-rules/vehicle-traits.md#enclosed-dh2), [Rugged](../vehicle-rules/vehicle-traits.md#rugged-dh2), [Tracked](../vehicle-rules/vehicle-traits.md#tracked-vehicle-dh2)
 
 **Crew:** Commander (Turret), Driver, Gunner
 

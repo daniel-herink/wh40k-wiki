@@ -26,7 +26,7 @@ sources:
 |---|---|---|---|
 | Armour | 18 | 15 | 15 |
 
-**Vehicle traits:** Enhanced Motive Systems, Open-Topped, Wheeled
+**Vehicle traits:** [Enhanced Motive Systems](../vehicle-rules/vehicle-traits.md#enhanced-motive-systems-dh2), [Open-Topped](../vehicle-rules/vehicle-traits.md#open-topped-dh2), [Wheeled](../vehicle-rules/vehicle-traits.md#wheeled-vehicle-dh2)
 
 **Crew:** Driver, Gunner
 

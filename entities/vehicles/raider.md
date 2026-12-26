@@ -49,7 +49,7 @@ sources:
 
 | Weapon | Mounting | Facing | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| [Dark lance](../weapons/dark-lance.md) | Gunner-operated | Front | 160m | S/–/– | 3d10+10 X | 20 | 50 | 3 Full | Felling, Proven [4] |
+| [Dark lance](../weapons/dark-lance.md) † | Gunner-operated | Front | 160m | S/–/– | 3d10+10 X | 20 | 50 | 3 Full | Felling, Proven [4] |
 | [Disintegrator cannon](../weapons/disintegrator-cannon.md) † | — | Front | 150m | –/–/5 | 1d10+12 E | 12 | 150 | 3 Full | — |
 
 † One of the weapons joined by “or”.
@@ -121,7 +121,7 @@ _Source: OW Core Rulebook, p. 363_
 |---|---|---|---|
 | Armour | 24 | 24 | 20 |
 
-**Vehicle traits:** Enhanced Motive Systems, Open-Topped, Skimmer
+**Vehicle traits:** [Enhanced Motive Systems](../vehicle-rules/vehicle-traits.md#enhanced-motive-systems-dh2), [Open-Topped](../vehicle-rules/vehicle-traits.md#open-topped-dh2), [Skimmer](../vehicle-rules/vehicle-traits.md#skimmer-dh2)
 
 **Crew:** Pilot, Gunner
 

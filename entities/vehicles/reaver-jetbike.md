@@ -119,7 +119,7 @@ _Source: OW Core Rulebook, p. 362–363_
 |---|---|---|---|
 | Armour | 16 | 16 | 12 |
 
-**Vehicle traits:** Bike, Enhanced Motive Systems, Skimmer
+**Vehicle traits:** [Bike](../vehicle-rules/vehicle-traits.md#bike-dh2), [Enhanced Motive Systems](../vehicle-rules/vehicle-traits.md#enhanced-motive-systems-dh2), [Skimmer](../vehicle-rules/vehicle-traits.md#skimmer-dh2)
 
 **Crew:** Pilot
 

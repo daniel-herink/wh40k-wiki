@@ -26,7 +26,7 @@ sources:
 |---|---|---|---|
 | Armour | 8 | 8 | 8 |
 
-**Vehicle traits:** Amphibious, Enclosed, Rugged, Wheeled
+**Vehicle traits:** [Amphibious](../vehicle-rules/vehicle-traits.md#amphibious-dh2), [Enclosed](../vehicle-rules/vehicle-traits.md#enclosed-dh2), [Rugged](../vehicle-rules/vehicle-traits.md#rugged-dh2), [Wheeled](../vehicle-rules/vehicle-traits.md#wheeled-vehicle-dh2)
 
 **Crew:** Driver
 
