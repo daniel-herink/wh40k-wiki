@@ -4,8 +4,8 @@ slug: chaos
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, rt, dw]
-tags: [creature-category, line-dh1, line-rt, line-dw]
+lines: [dh1, rt, dw, bc, ow]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "dh1/dh1-core-rulebook p351"
   - "dh1/dh1-creatures-anathema p109"
@@ -17,6 +17,10 @@ sources:
   - "dw/dw-corerulebook p363"
   - "dw/dw-markofthexenos p99"
   - "dw/dw-markofthexenos p100"
+  - "bc/bc-core-rulebook p352"
+  - "bc/bc-core-rulebook p359"
+  - "ow/ow-core-rulebook p351"
+  - "ow/ow-core-rulebook p352"
 ---
 
 # Chaos
@@ -136,3 +140,39 @@ Chaos is the ancient enemy of Mankind, the force that hungers from the Warp beyo
 Wherever Mankind has gone in the galaxy, there too has Chaos accompanied him, festering in his heart and just a word away from manifestation. While the void may once have been the domain of alien civilisations, and might one day be again, while Mankind rules the stars, Chaos is there too. At the beginning of the history of the Jericho Reach, the expeditionary fleets of the Great Crusade pushed back the darkness at great cost and planted the flag of the Emperor in the soil of a hundred worlds. Xenos empires were put to the flame, and entire species were consigned to the forbidden histories. Worlds once the crucible of alien life now lent their sustenance to human populations, and soon the fact of the aliens’ existence was forgotten entirely. Having established his new realm, Mankind turned his hand to exercising his authority over his domains, of waging war against those in his ranks who refused to follow his ways. The Jericho Reach was subdued, but the Ruinous Powers were ever present. When the Jericho Reach slipped from the grasp of the Imperium and entered its Long Night, Chaos burgeoned. Without centralised authority, isolated worlds descended into anarchy and barbarism, fuelled by the machinations of the Ruinous Powers. Despots and warlords bereft of outside sources of arms and reinforcements implored the unseen powers of the universe for aid, and it was the Gods of Chaos that in many cases answered. At first, only the inner circles of these foolhardy warlords knew of the true power behind their strength. In time, whole armies were raised in the glory of Chaos, bearing the fell icons and banners of unholy patrons and bellowing their praises openly. At length, Sorcerers appeared in the ranks, men and women able to exert some control over the raw power of the Immaterium and turn it upon their foes. At the last, the Chaos Gods granted men the ability to call forth the Daemons of the Warp themselves. Man and monster marched to war side by side, and entire worlds knew damnation. Nowhere in the Jericho Reach is this damnation more apparent than the worlds of the Charon Stars. At one time, the greatest of the regions’ planets was the mighty Hive world of Verronus. But during the Age of Shadow, Verronus devoted itself mind, body, and soul to the devotion of the Ruinous Powers. With the Imperium a distant, all but forgotten presence, Verronus and the Charon Stars churned with the fell energies brought into being by an entire planetary population offering praises, and sacrifices, to the malefic beings that dwell in the Warp. Much later, the phenomena known as the Hadex Anomaly came into being, swallowing the Charon Stars and surrounding space, and turning vast reaches of the void into a seething ocean of warping energies through which no truly living being can pass. Some say that Verronus has been transformed into a Daemon world and sits at the heart of the Anomaly, the seat of power not of the long-lost lords of the Jericho Reach, but of Daemon Princes and the greater servants of the Ruinous Powers. It is not known if the Hadex Anomaly is the product of the Warp or something else entirely. Certainly, the phenomenon provides a breeding ground for Daemons of Chaos and some manner of staging ground for the mortal warrior warbands of the Traitor Legions. Where, or indeed when these warbands hail from is a dire mystery, and an entire conclave of the Inquisition is said to have disappeared whilst probing the Anomaly’s weirdling depths. The mission of the Deathwatch is focused upon others than the mortal followers of Chaos, yet the threat can hardly be ignored. The elite alien hunters of the Ordo Xenos are frequently drawn into the battle against the dread powers, for to ignore them is to invite utter ruin. Some servants of Chaos are highly adept at sowing discord and seek to manipulate the efforts of the Crusade to their own ends. Thus Tetrarchus is forced to fight a war on multiple fronts, and even in the face of the dire threat of Hive Fleet Dagon, he must commit ever greater forces to the Acheros Salient and in particular the Cellebos Warzone, simply to hold the hordes of Chaos at bay. Before the Tyranids came to the Jericho Reach, the task of conquering its rebellious worlds was a vast undertaking indeed, especially when that rebellion was fuelled by the worship of Chaos. Now, with the Tyranids devouring world after world, the Crusade is forced to divert vital forces to the battle against the servants of Chaos, forces that would be far better utilised against the inexorable encroachments of the hive fleet. It is tragic indeed that a region that has suffered so greatly since slipping away from the Imperium should now be lost because its own peoples refuse to submit to the will of the Emperor and unite against the far greater threat. Yet, it is said that the Ruinous Powers care not from whence the blood flows, so long as it flows. Of all the myriad and twisted fates that await the war-torn Jericho Reach, that blood shall be spilled is perhaps the only certainty.
 
 _Source: DW Mark of the Xenos, p. 99–100_
+
+## Black Crusade
+
+### Servants of the Dark Gods
+
+“The creatures I have seen are glorious and vile in their own measure. Their form is a perfect vision of the Gods’ dark will. None can match the majesty of these vicious beasts.”
+
+–Vexal Tav, Wyrd
+
+The gods of Chaos are not forgiving masters, nor are they caring or generous. Despite this, the power they offer their supplicants is an enticing gift; a gift for which many willingly flock to the servitude of Chaos. Those who strive to earn these gifts are a dangerous lot, both to their victims in real space and to their supposed comrades in service. Few beings are as ambitious as those who throw in their lot with the destructive powers of Chaos and for the sake of their ambition they can be terrifying enemies.
+
+_Source: BC Core Rulebook, p. 352_
+
+### Daemons & Warp Entities
+
+The warp is a twisted place of pure emotion and passion, existing beyond the logic and reason of realspace. The beings spawned in the warp are twisted and illogical creatures, devoid of compassion or mercy and existing only to serve the whims of their dark masters, the gods of Chaos. These beings, or daemons as they are called by mortals, are nearly all shaped by the whims of the Dark Gods, given forms to suit their master’s dark desires and wicked plans. However, there are those few daemons shaped by the violent and unpredictable winds of the warp itself. These are often the souls of mortals, lost in the depths of the warp thanks to the vile actions of the mortal being in life. Daemons are creatures of the warp, only able to exist in realspace in rare circumstances, such as when summoned by supplicants of the dark gods through aeons-old arcane rituals or by tearing their way through the minds of unstable psykers. In these cases, the daemons wreak havoc on the universe around them, seeing nothing but stifling order and unchecked regularity about them and needing, by their very nature, to impose their own chaotic natures on their surroundings. The sheer malevolence of daemonic creatures is astounding to most mortals and such monsters are rightly feared.
+
+_Source: BC Core Rulebook, p. 352_
+
+### Daemon Princes
+
+While the majority of daemons are created from nothingness by one of the gods of Chaos, or spring forth from the chaosstuff of the warp unbidden, there are rare instances when a mortal is granted the gift of infernal immortality and formed into the vilest of abominations. These terrifying entities, examples of the worst mankind is capable of, are raised above the more common daemons and placed in positions of power by their patron deity. Earning the favour of the Dark Powers is no small task and the rewards for such deeds are rarely pleasant and are deadly as often as not. With each heinous act the mortal is granted a single gift. In time, these blessings either elevate the devotee to power or crush him under the weight of mutation and madness. Few have the willpower to withstand the overwhelming blessings of the Chaos gods, but those who do are horrors beyond mortal understanding. Some daemon princes rise to power through military might, laying waste to the forces of the Imperium one planet at a time. Others are master corruptors, twisting entire systems to the sway of the dark gods. Still others spread malignant corruption, both physical and spiritual, to topple the most hardy souls. The most well known of the daemon princes are the Primarchs of the traitor legions from the time of the Horus Heresy. These god-like beings were the best of mankind and yet they turned to the will of Chaos. Those that remain lord over daemon worlds in the Eye of Terror to this day and their power is feared by all and jealously coveted by only the foolish. Whatever their methods, these masterminds, generals, and butchers represent the greatest achievement of the supplicants of Chaos, the highest form to which a devotee can aspire. There is no standard form of a daemon prince, as each is a monster truly and thankfully unique to the Galaxy.
+
+_Source: BC Core Rulebook, p. 359_
+
+## Only War
+
+### Chaos
+
+“It is the folly of the tattered Imperium of Man that has led you here. Your generals and armourers provide you with only a weapon and a fragile carapace to guard you against the horrors of the galaxy. I offer you another option. Wield those same horrors against the lords who so willingly cast you against the darkness and take your first step toward your own apotheosis!”
+
+–Sektoth the False Whisperer
+
+Man has long faced temptation and damnation from the things which lurk in the darkness. The majority of Mankind has either never faced such horrors or only just survived the encounter. A few worthy men and women of the Imperium have faced that darkness and crushed it by strength of will alone, but most who look into the abyss are overcome by its madness and seduction. Others are lured to the will of Chaos by much subtler means; slowly turned from righteousness to utter corruption by delicate manipulation, ever certain that, truly, theirs is a path of unflinching virtue. The servants of the Chaos Gods are often devoted and possessed of a fanatic’s willingness to die for his goals. Indeed, many carry the taint of the Warp, bearing its mutation and corruption upon their very flesh. Many traitors to the Imperium simply abandon their duties and disappear among the teaming hordes of their new fellows, while others seek to corrupt their fellows and collapse the titanic institutions of Mankind. Some, such as the Traitor Space Marines, build armies of ignorant followers and wield them as a weapon against their former comrades. Most terrifying of all is the prospect that an Admiral of the Imperial Navy or a General of the Imperial Guard would be tempted by the offers of the Dark Powers and could utilize the vast resources at his command to cripple an entire swathe of the Galaxy. In the actions of Severus the Thirteenth, the Spinward Front has seen what base treachery and rebellion can cost, and that without the added corruption of Chaos. Now the intrepid soldiers sent to combat the evils there find themselves facing the results of those who would turn from the Imperium for their own gain. But had Severus the Thirteenth’s secession come on daemonic wings, the Front would be in even greater peril.
+
+_Source: OW Core Rulebook, p. 351–352_

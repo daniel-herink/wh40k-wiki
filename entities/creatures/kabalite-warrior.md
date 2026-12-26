@@ -1,0 +1,105 @@
+---
+title: "Kabalite Warrior"
+slug: kabalite-warrior
+type: creature
+created: 2026-12-25
+updated: 2026-12-25
+lines: [bc, ow]
+tags: [creature, dark-eldar, line-bc, line-ow]
+sources:
+  - "bc/bc-core-rulebook p374"
+  - "ow/ow-core-rulebook p358"
+---
+
+# Kabalite Warrior
+
+**Group:** [Dark Eldar](../creature-categories/dark-eldar.md)
+
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC | 46 | 41 | 34 | 39 | 57 (8) | 33 | 45 | 31 | 44 | 12 | 8/16/24/48 | Kabalite Armour (4 All) | Troop |
+| OW | 41 | 46 | 34 | 39 | 57 (8) | 33 | 45 | 31 | 44 | 12 | 8/16/24/48 | Kabalite Armour (4 All) | Troop |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Black Crusade
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 46 | 41 | 34 | 39 | 57 (8) | 33 | 45 | 31 | 44 |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 12
+
+**Armour:** Kabalite Armour (4 All)
+
+**Total TB:** 3
+
+**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Command (Fel), Deceive (Fel), Dodge (Ag)+10, Intimidate (S) +20, Parry (WS), Scrutiny (Per), Slight of Hand (Ag), Stealth (Ag)
+
+**Talents:** [Combat Master](../talents/combat-master.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Pity the Weak](../talents/pity-the-weak.md)
+
+**Traits:** [Unnatural Agility](../traits/unnatural-characteristic.md) (+3)
+
+**Threat Rating:** Troop
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Splinter Rifle](../weapons/splinter-rifle.md) | Basic | 100m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic [4] |
+| Poisoned Blade | — | — | — | 1d5+3 R | 2 | — | — | Toxic [0] |
+
+_Source: BC Core Rulebook, p. 374_
+
+### Description
+
+Dark Eldar society is made up of clans of fierce warriors, known as Kabals. These Kabals gather together around an Archon, a particularly cruel and heartless marauder who can promise his followers frequent slaughter and the continuous spread of misery and pain. Given their desperate need for such sadism, those warlords most able to live up to this promise often gather about them enormous fleets of piratical Eldar. Within these Kabals, the bulk of the forces are made up of vicious Eldar raiders. These warriors prefer armaments which enhance their already supernatural speed and grace. They wear lightweight, flexible armor, leaving them unhindered in their lightning raids. The majority carry a cruel weapon known as the splinter rifle. Utilising anti-grav technology, this sadistic weapon fires thin shards of poisoned crystal at phenomenal speeds, piercing armour with ease and inflicting horrifically painful wounds on their targets. Many splinter rifles bear wicked monoblades at the end of their long barrels, making them useful for close-quarters fighting. For raids on starships or hive-cities, where combat is likely to take place in tight corridors, many Warriors carry mono-knives and splinter pistols, miniaturised versions of the common splinter rifle. Kabalite Warriors are also known to carry specialist weaponry in certain circumstances. Through a process unknown to any outside their own, the Dark Eldar have mastered a volatile and dangerous substance known as dark matter. When necessary, warriors use large weapons known as dark lances, which fire a massive, focused stream of dark matter that rips through even the most heavily-armoured target. To clear massed infantry, the Dark Eldar employ a weapon called the disintegrator, which hurls large globs of impure dark matter into the air, engulfing entire formations with the devastating material.
+
+_Source: BC Core Rulebook, p. 374_
+
+## Only War
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 41 | 46 | 34 | 39 | 57 (8) | 33 | 45 | 31 | 44 |
+
+**Movement:** 8/16/24/48
+
+**Wounds:** 12
+
+**Armour:** Kabalite Armour (4 All)
+
+**Total TB:** 3
+
+**Skills:** Acrobatics (Ag) +10, Awareness (Per) +10, Command (Fel), Deceive (Fel), Dodge (Ag)+10, Intimidate (S) +20, Parry (WS), Scrutiny (Per), Sleight of Hand (Ag), Stealth (Ag)
+
+**Talents:** [Combat Master](../talents/combat-master.md), [Hard Target](../talents/hard-target.md), [Leap Up](../talents/leap-up.md), [Lightning Reflexes](../talents/lightning-reflexes.md)
+
+**Traits:** [Dark-Sight](../traits/dark-sight.md), [Unnatural Agility](../traits/unnatural-characteristic.md) (3)
+
+**Gear:** Grisly trophies, 4 clips for splinter rifle
+
+**Threat Rating:** Troop
+
+**Weapons:** Splinter rifle, poisoned blade, or splinter cannon, or dark lance
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Splinter rifle](../weapons/splinter-rifle.md) | Basic | 100m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic [2] |
+| poisoned blade | Melee | — | — | 1d5+3 R | 2 | — | — | Toxic [2] |
+| [splinter cannon](../weapons/splinter-cannon.md) | Heavy | 150m | –/5/10 | 2d10+2 R | 4 | 300 | 2 Full | Toxic [4] |
+| [dark lance](../weapons/dark-lance.md) | Heavy | 200m | S/–/– | 4d10+7 E | 5 | 9 | 2 Full | Lance |
+
+_Source: OW Core Rulebook, p. 358_
+
+### Description
+
+The nature of Dark Eldar existence is one of pain, suffering, and debased pleasures. That the denizens of the Dark City of Commorragh actually require the torment of others to survive has had drastic effects on their culture. Prior to the Fall they had long been a cruel and violent people, but their base desires were little more than play and certainly not necessary. Now that the Dark Eldar cannot survive without the sustaining energy of mortal souls in the throes of agony, their use for mortal victims has become much more than merely a decadent whim. Now the Dark Eldar send raids from the depths of the Webway into real space, so that they might return with hundreds of captives; grist for their spiritual mill. The chief soldiers of these raids are the Warriors of the Kabals. Few beings can boast the sheer breadth of experience a Dark Eldar Warrior can; few can match the martial prowess accumulated over millennia of murder, enslavement, and torture. The Kabalite Warriors supplement their prowess with some of the most nefarious weapons of war known in the galaxy. The splinter rifle is the weapon of choice for most Warriors, firing shards of envenomed crystal, potent enough to kill a grox in seconds. They gird themselves in lightweight, flexible armour made from barbed, bladed plates, held in place with sharp hooks which tear into the flesh of the wearer himself. Oftentimes, Kabals will equip their Warriors with extra weapons necessary for upcoming raids. Heavy splinter cannons are quite common, while dark-light weapons are used when necessary, to cut through heavily armoured tanks or bunkers or to consume enemy warriors whole in stygian blasts of un-light.
+
+_Source: OW Core Rulebook, p. 358_

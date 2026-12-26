@@ -32,7 +32,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Unarmed | — | — | 1d10–3, Primitive |
+| Unarmed | 1d10–3 | — | Primitive |
 
 _Source: DH1 Core Rulebook, p. 350_
 

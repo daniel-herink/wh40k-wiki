@@ -40,7 +40,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload |
 |---|---|---|---|---|---|---|
 | Claws and Fists | — | — | 2d10+10 I | 4 | — | — |
-| Warp Blast††† | 10m | S/–/– | 2d10+8 R | 12 | – | – |
+| Warp Blast††† | 10m | S/–/– | 2d10+8 R | 12 | — | — |
 
 ### Special rules
 

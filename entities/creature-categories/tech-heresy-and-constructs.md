@@ -4,8 +4,8 @@ slug: tech-heresy-and-constructs
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, dw]
-tags: [creature-category, line-dh1, line-dw]
+lines: [dh1, dw, bc]
+tags: [creature-category, line-dh1, line-dw, line-bc]
 sources:
   - "dh1/dh1-creatures-anathema p16"
   - "dh1/dh1-creatures-anathema p15"
@@ -25,6 +25,8 @@ sources:
 - [Schismatical Convert](../creatures/schismatical-convert.md) (DH1)
 - [Slinnar War Machine](../creatures/slinnar-war-machine.md) (DW)
 - [Spire Slayer](../creatures/spire-slayer.md) (DW)
+- [Tech-Assassin](../creatures/tech-assassin.md) (BC)
+- [Velocireaper](../creatures/velocireaper.md) (BC)
 - [Warp-tainted Servitor](../creatures/warp-tainted-servitor.md) (DH1)
 
 ## Named characters

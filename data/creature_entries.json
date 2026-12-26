@@ -1,5 +1,5 @@
 {
- "_comment": "Entries of all books but The Koronus Bestiary (data/creatures.json), read by scripts/build_creature_pages.py. Entries with the same title share a page. start = section heading, profile = heading of the profile, stop = heading that ends the entry where the next entry does not, shared = the section holds several profiles, bonus = raised numbers by measured position. maxims = one-line sayings at the foot of pages, which belong to no entry and are left out. moves = [book, page, paragraph, paragraph it continues]: sentence ends the layout put into another section. profile null = the creature has no characteristics of its own. also = [page, heading]: a section about it printed elsewhere in the book. stages = [[name, heading of the profile], ...]: several profiles of one creature; common = heading for what is printed once for all of them. rating = Threat Rating of an entry without a profile.",
+ "_comment": "Entries of all books but The Koronus Bestiary (data/creatures.json), read by scripts/build_creature_pages.py. Entries with the same title share a page. start = section heading, profile = heading of the profile, stop = heading that ends the entry where the next entry does not, shared = the section holds several profiles, bonus = raised numbers by measured position. maxims = one-line sayings at the foot of pages, which belong to no entry and are left out. moves = [book, page, paragraph, paragraph it continues]: sentence ends the layout put into another section. profile null = the creature has no characteristics of its own. also = [page, heading]: a section about it printed elsewhere in the book. stages = [[name, heading of the profile], ...]: several profiles of one creature; common = heading for what is printed once for all of them. rating = Threat Rating of an entry without a profile. chars, infamy = characteristics measured by position or read from the page, for books whose text layer damages the row. until = paragraph that ends the entry. skip = headings of boxes about something else.",
  "open_questions": [],
  "creatures": [
   {
@@ -2592,6 +2592,1952 @@
    "profile": null,
    "stop": ": Example Daemonhost",
    "rating": "Malleus Extremis or Terminus"
+  },
+  {
+   "title": "Nether Swarm",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 352,
+   "start": "NETHER SWARM",
+   "profile": "Nether Swarm",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "11",
+    "16",
+    "22",
+    "52",
+    "11",
+    "38",
+    "21",
+    "09"
+   ],
+   "bonus": {
+    "T": 3
+   }
+  },
+  {
+   "title": "Bloodletter",
+   "group": "Daemons of Khorne",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 352,
+   "start": "BLOODLETTER",
+   "profile": "Bloodletter",
+   "tier": "Elite",
+   "chars": [
+    "50",
+    "12",
+    "42",
+    "42",
+    "40",
+    "30",
+    "30",
+    "34",
+    "14"
+   ],
+   "bonus": {
+    "S": 7,
+    "T": 8
+   },
+   "edit": [
+    [
+     "weapon deals +2 damage for every foe it kills",
+     "Special"
+    ]
+   ]
+  },
+  {
+   "title": "Brazen Myrmidon",
+   "group": "Daemons of Khorne",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 353,
+   "start": "BRAZEN MYRMIDON",
+   "profile": "Brazen Myrmidon",
+   "tier": "Elite",
+   "chars": [
+    "50",
+    "12",
+    "42",
+    "52",
+    "30",
+    "26",
+    "33",
+    "20",
+    "14"
+   ],
+   "bonus": {
+    "T": 9
+   }
+  },
+  {
+   "title": "Cackling Abomination",
+   "group": "Daemons, unaligned",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 354,
+   "start": "CACKLING ABOMINATION",
+   "profile": "Cackling Abomination",
+   "tier": "Elite",
+   "chars": [
+    "56",
+    "12",
+    "34",
+    "53",
+    "51",
+    "13",
+    "14",
+    "28",
+    "08"
+   ],
+   "bonus": {
+    "T": 10,
+    "Ag": 7
+   }
+  },
+  {
+   "title": "Daemonette",
+   "group": "Daemons of Slaanesh",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 354,
+   "start": "DAEMONETTES OF SLAANESH",
+   "profile": "Daemonette",
+   "tier": "Elite",
+   "chars": [
+    "37",
+    "22",
+    "38",
+    "44",
+    "51",
+    "13",
+    "14",
+    "28",
+    "08"
+   ],
+   "bonus": {
+    "T": 8
+   }
+  },
+  {
+   "title": "Pink Horror",
+   "group": "Daemons of Tzeentch",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 355,
+   "start": "HORROR",
+   "profile": "Pink Horror",
+   "tier": "Elite",
+   "chars": [
+    "23",
+    "35",
+    "35",
+    "33",
+    "30",
+    "30",
+    "30",
+    "32",
+    "10"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "edit": [
+    [
+     "Natural † Weapons Multiple Arms",
+     "Natural Weapons, Multiple Arms"
+    ]
+   ]
+  },
+  {
+   "title": "Juggernaut of Khorne",
+   "group": "Daemons of Khorne",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 356,
+   "start": "JUGGERNAUT",
+   "profile": "Juggernaut",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "01",
+    "55",
+    "55",
+    "22",
+    "15",
+    "18",
+    "40",
+    "15"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   }
+  },
+  {
+   "title": "Plaguebearer",
+   "group": "Daemons of Nurgle",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 356,
+   "start": "PLAGUEBEARER",
+   "profile": "Plaguebearer",
+   "tier": "Elite",
+   "chars": [
+    "35",
+    "21",
+    "43",
+    "56",
+    "30",
+    "28",
+    "31",
+    "35",
+    "11"
+   ],
+   "bonus": {
+    "S": 5,
+    "T": 10
+   }
+  },
+  {
+   "title": "Screamer of Tzeentch",
+   "group": "Daemons of Tzeentch",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 357,
+   "start": "SCREAMER OF TZEENTCH",
+   "profile": "Screamer",
+   "tier": "Elite",
+   "chars": [
+    "30",
+    "02",
+    "45",
+    "45",
+    "50",
+    "15",
+    "43",
+    "40",
+    "03"
+   ],
+   "bonus": {
+    "T": 8
+   }
+  },
+  {
+   "title": "Great Unclean One",
+   "group": "Daemons of Nurgle",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 358,
+   "start": "GREAT UNCLEAN ONE",
+   "profile": "Great Unclean One",
+   "tier": "Master",
+   "chars": [
+    "49",
+    "42",
+    "56",
+    "77",
+    "21",
+    "56",
+    "43",
+    "70",
+    "28"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 22
+   },
+   "infamy": "50"
+  },
+  {
+   "title": "Lord of Change",
+   "group": "Daemons of Tzeentch",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 358,
+   "start": "LORD OF CHANGE",
+   "profile": "Great Unclean One",
+   "tier": "Master",
+   "chars": [
+    "54",
+    "63",
+    "45",
+    "63",
+    "54",
+    "99",
+    "72",
+    "81",
+    "45"
+   ],
+   "bonus": {
+    "S": 16,
+    "T": 16
+   },
+   "infamy": "50",
+   "stop": "DAEMON PRINCES"
+  },
+  {
+   "title": "Cult Zealot",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 361,
+   "start": "CULT ZEALOT",
+   "profile": "Cult Zealot",
+   "tier": "Troop",
+   "chars": [
+    "26",
+    "24",
+    "28",
+    "31",
+    "27",
+    "22",
+    "31",
+    "24",
+    "22"
+   ],
+   "edit": [
+    [
+     "(Psitol;",
+     "(Pistol;"
+    ]
+   ]
+  },
+  {
+   "title": "Mutant Devotee",
+   "group": "Mutants",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 361,
+   "start": "MUTANT DEVOTEE",
+   "profile": "Mutant Devotee",
+   "tier": "Troop",
+   "chars": [
+    "36",
+    "22",
+    "42",
+    "34",
+    "21",
+    "18",
+    "23",
+    "22",
+    "13"
+   ],
+   "bonus": {
+    "T": 5
+   }
+  },
+  {
+   "title": "Cursed Oracle",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 361,
+   "start": "CURSED ORACLE",
+   "profile": "Cursed Oracle",
+   "tier": "Elite",
+   "chars": [
+    "28",
+    "34",
+    "38",
+    "36",
+    "35",
+    "45",
+    "38",
+    "49",
+    "33"
+   ],
+   "infamy": "07"
+  },
+  {
+   "title": "Fallen Demagogue",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 362,
+   "start": "FALLEN DEMAGOGUE",
+   "profile": "Fallen Demagogue",
+   "tier": "Master",
+   "chars": [
+    "32",
+    "41",
+    "40",
+    "40",
+    "36",
+    "45",
+    "33",
+    "47",
+    "58"
+   ],
+   "bonus": {
+    "Fel": 8
+   },
+   "infamy": "23",
+   "edit": [
+    [
+     "Air of Authority. Demagogue",
+     "Air of Authority, Demagogue"
+    ]
+   ]
+  },
+  {
+   "title": "Apostate Paragon",
+   "group": "Chaos Space Marines",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 362,
+   "start": "APOSTATE PARAGON",
+   "profile": "Apostate Paragon",
+   "tier": "Master",
+   "chars": [
+    "48",
+    "48",
+    "53",
+    "42",
+    "40",
+    "34",
+    "38",
+    "50",
+    "40"
+   ],
+   "bonus": {
+    "WS": 2,
+    "S": 7,
+    "T": 5
+   },
+   "infamy": "40"
+  },
+  {
+   "title": "Tech-Assassin",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 363,
+   "start": "TECH-ASSASSINS",
+   "profile": "Tech-Assassin",
+   "tier": "Master",
+   "chars": [
+    "50",
+    "50",
+    "42",
+    "42",
+    "41",
+    "35",
+    "43",
+    "36",
+    "10"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   },
+   "infamy": "10",
+   "shared": true,
+   "stop": "Forces of the Imperium",
+   "skip": [
+    "INFAMY, FATE POINTS, AND NON-HERETICS"
+   ]
+  },
+  {
+   "title": "Velocireaper",
+   "group": "Tech-heresy and constructs",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 363,
+   "start": "TECH-ASSASSINS",
+   "profile": "Velocireaper",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "–",
+    "50",
+    "45",
+    "50",
+    "14",
+    "31",
+    "18",
+    "–"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "shared": true,
+   "stop": "Forces of the Imperium",
+   "skip": [
+    "INFAMY, FATE POINTS, AND NON-HERETICS"
+   ]
+  },
+  {
+   "title": "Administratum Adept",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 364,
+   "start": "ADMINISTRATUM ADEPT",
+   "profile": "Administratum Adept",
+   "tier": "Troop",
+   "chars": [
+    "22",
+    "23",
+    "24",
+    "34",
+    "26",
+    "29",
+    "25",
+    "22",
+    "23"
+   ]
+  },
+  {
+   "title": "Imperial Guardsman",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 365,
+   "start": "IMPERIAL GUARDSMAN",
+   "profile": "Imperial Guardsman",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "35",
+    "35",
+    "35",
+    "35",
+    "28",
+    "31",
+    "25",
+    "25"
+   ]
+  },
+  {
+   "title": "Bounty Hunter",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 365,
+   "start": "BOUNTY HUNTER",
+   "profile": "Bounty Hunter",
+   "tier": "Elite",
+   "chars": [
+    "41",
+    "48",
+    "41",
+    "41",
+    "45",
+    "36",
+    "39",
+    "38",
+    "36"
+   ]
+  },
+  {
+   "title": "Grey Knight",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 366,
+   "start": "GREY KNIGHT",
+   "profile": "Grey Knight Space Marine",
+   "tier": "Elite",
+   "chars": [
+    "55",
+    "45",
+    "75",
+    "45",
+    "40",
+    "43",
+    "42",
+    "56",
+    "40"
+   ],
+   "bonus": {
+    "S": 11,
+    "T": 8
+   }
+  },
+  {
+   "title": "Ministorum Cleric",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 367,
+   "start": "MINISTORUM CLERIC",
+   "profile": "Ministorum Cleric",
+   "tier": "Elite",
+   "chars": [
+    "38",
+    "24",
+    "30",
+    "41",
+    "29",
+    "29",
+    "25",
+    "22",
+    "40"
+   ],
+   "edit": [
+    [
+     "Xenos [All], Unshakable",
+     "Xenos [All]), Unshakable"
+    ]
+   ]
+  },
+  {
+   "title": "Space Marine",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 367,
+   "start": "SPACE MARINE",
+   "profile": "Space Marine",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "45",
+    "65",
+    "45",
+    "40",
+    "40",
+    "42",
+    "44",
+    "40"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 8
+   }
+  },
+  {
+   "title": "Scarab",
+   "group": "Necrons",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 369,
+   "start": "SCARAB",
+   "profile": "Scarab",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "05",
+    "10",
+    "20",
+    "35",
+    "05",
+    "20",
+    "20",
+    "05"
+   ]
+  },
+  {
+   "title": "Flayed One",
+   "group": "Necrons",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 370,
+   "start": "FLAYED ONE",
+   "profile": "Flayed One",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "30",
+    "45",
+    "45",
+    "25",
+    "15",
+    "30",
+    "40",
+    "15"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8,
+    "Ag": 4
+   }
+  },
+  {
+   "title": "Immortal",
+   "group": "Necrons",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 370,
+   "start": "IMMORTAL",
+   "profile": "Immortal",
+   "tier": "Elite",
+   "chars": [
+    "30",
+    "45",
+    "55",
+    "55",
+    "35",
+    "40",
+    "30",
+    "40",
+    "15"
+   ],
+   "bonus": {
+    "S": 10,
+    "T": 10
+   }
+  },
+  {
+   "title": "Necron Warrior",
+   "group": "Necrons",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 370,
+   "start": "WARRIOR",
+   "profile": "Necron Warrior",
+   "tier": "Elite",
+   "chars": [
+    "30",
+    "45",
+    "45",
+    "45",
+    "25",
+    "25",
+    "30",
+    "40",
+    "15"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   }
+  },
+  {
+   "title": "Tomb Stalker",
+   "group": "Necrons",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 371,
+   "start": "TOMB STALKER",
+   "profile": "Tomb Stalker",
+   "tier": "Master",
+   "chars": [
+    "55",
+    "30",
+    "60",
+    "60",
+    "55",
+    "30",
+    "30",
+    "30",
+    "05"
+   ],
+   "bonus": {
+    "S": 12,
+    "T": 14
+   },
+   "stop": "ELDAR HARLEQUINS"
+  },
+  {
+   "title": "Harlequin",
+   "group": "Eldar",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 372,
+   "start": "HARLEQUINS",
+   "profile": "Harlequin",
+   "tier": "Elite",
+   "chars": [
+    "60",
+    "45",
+    "38",
+    "36",
+    "57",
+    "42",
+    "54",
+    "59",
+    "56"
+   ],
+   "bonus": {
+    "Ag": 8
+   }
+  },
+  {
+   "title": "Shadowseer",
+   "group": "Eldar",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 373,
+   "start": "SHADOWSEER",
+   "profile": "Shadowseer",
+   "tier": "Master",
+   "chars": [
+    "62",
+    "47",
+    "42",
+    "41",
+    "59",
+    "55",
+    "59",
+    "62",
+    "61"
+   ],
+   "bonus": {
+    "Ag": 9
+   },
+   "stop": "DARK ELDAR",
+   "edit": [
+    [
+     "gains Pen equal to Shadowseer’s base Psy Rating",
+     "Special"
+    ],
+    [
+     "as noted below. Veil of Tears:",
+     "as noted below. Witchblade: The Witchblade gains Pen equal to Shadowseer’s base Psy Rating. Veil of Tears:"
+    ]
+   ]
+  },
+  {
+   "title": "Kabalite Warrior",
+   "group": "Dark Eldar",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 374,
+   "start": "KABALITE WARRIOR",
+   "profile": "Kabalite Warrior",
+   "tier": "Troop",
+   "chars": [
+    "46",
+    "41",
+    "34",
+    "39",
+    "57",
+    "33",
+    "45",
+    "31",
+    "44"
+   ],
+   "bonus": {
+    "Ag": 8
+   }
+  },
+  {
+   "title": "Mandrake",
+   "group": "Dark Eldar",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 374,
+   "start": "MANDRAKE",
+   "profile": "Mandrake",
+   "tier": "Elite",
+   "chars": [
+    "52",
+    "32",
+    "45",
+    "32",
+    "58",
+    "31",
+    "32",
+    "36",
+    "28"
+   ],
+   "bonus": {
+    "S": 6,
+    "Ag": 8
+   }
+  },
+  {
+   "title": "Incubus",
+   "group": "Dark Eldar",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 375,
+   "start": "INCUBUS",
+   "profile": "Incubus",
+   "tier": "Elite",
+   "chars": [
+    "53",
+    "32",
+    "40",
+    "42",
+    "58",
+    "31",
+    "32",
+    "36",
+    "28"
+   ],
+   "bonus": {
+    "Ag": 8
+   },
+   "last": 375,
+   "edit": [
+    [
+     "If one of the Incubi is the Klaivex",
+     "† Klaivex: If one of the Incubi is the Klaivex"
+    ]
+   ]
+  },
+  {
+   "title": "Disciple of Crox",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 391,
+   "start": "DISCIPLE OF CROX",
+   "profile": "Disciple of Crox",
+   "tier": "Elite",
+   "chars": [
+    "50",
+    "03",
+    "56",
+    "53",
+    "38",
+    "17",
+    "46",
+    "60",
+    "08"
+   ],
+   "bonus": {
+    "T": 8
+   },
+   "infamy": "05"
+  },
+  {
+   "title": "Feral Mutated Cherub",
+   "group": "Mutants",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 392,
+   "start": "FERAL MUTATED CHERUB",
+   "profile": "Feral Mutated Cherub",
+   "tier": "Troop",
+   "chars": [
+    "25",
+    "05",
+    "12",
+    "20",
+    "30",
+    "03",
+    "24",
+    "11",
+    "07"
+   ]
+  },
+  {
+   "title": "Inevitable Guard",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 392,
+   "start": "INEVITABLE GUARD",
+   "profile": "Inevitable Guard",
+   "tier": "Troop",
+   "chars": [
+    "45",
+    "35",
+    "44",
+    "46",
+    "30",
+    "20",
+    "35",
+    "35",
+    "20"
+   ]
+  },
+  {
+   "title": "Phase-Assassin",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 393,
+   "start": "PHASE-ASSASSIN",
+   "profile": "Phase-Assassin",
+   "tier": "Elite",
+   "chars": [
+    "55",
+    "55",
+    "35",
+    "35",
+    "50",
+    "40",
+    "40",
+    "52",
+    "21"
+   ],
+   "until": "TEMPLE PSYKER"
+  },
+  {
+   "title": "Ax’senaea the Thrice-Possessed",
+   "group": "Daemons of Slaanesh",
+   "kind": "npc",
+   "book": "bc-core-rulebook",
+   "page": 360,
+   "start": "AX’SENAEA THE THRICE-POSSESSED, THE EXECUTRIX PRIMARIS OF LAODOMIDA",
+   "profile": "Ax’senaea",
+   "tier": "Master",
+   "chars": [
+    "74",
+    "67",
+    "59",
+    "62",
+    "81",
+    "57",
+    "64",
+    "69",
+    "76"
+   ],
+   "bonus": {
+    "S": 11,
+    "T": 14,
+    "Ag": 12
+   },
+   "infamy": "95",
+   "stop": "HERETICS"
+  },
+  {
+   "title": "Inquisitor Victoria Aldrich",
+   "group": "Inquisition",
+   "kind": "npc",
+   "book": "bc-core-rulebook",
+   "page": 368,
+   "start": "INQUISITOR VICTORIA ALDRICH",
+   "profile": "Victoria Aldrich",
+   "tier": "Master",
+   "chars": [
+    "58",
+    "58",
+    "45",
+    "45",
+    "31",
+    "56",
+    "57",
+    "54",
+    "42"
+   ],
+   "stop": "Xenos"
+  },
+  {
+   "title": "Mendacious Oracle Renkard Copax",
+   "group": "Heretics and cultists",
+   "kind": "npc",
+   "book": "bc-core-rulebook",
+   "page": 392,
+   "start": "MENDACIOUS ORACLE RENKARD COPAX",
+   "profile": "Renkard Copax",
+   "tier": "Master",
+   "chars": [
+    "22",
+    "29",
+    "21",
+    "34",
+    "23",
+    "54",
+    "45",
+    "56",
+    "37"
+   ],
+   "infamy": "35"
+  },
+  {
+   "title": "Chaos Renegade Militia",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 352,
+   "start": "CHAOS RENEGADE MILITIA",
+   "profile": "Chaos Renegade Militia",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "35",
+    "35",
+    "35",
+    "35",
+    "28",
+    "31",
+    "25",
+    "25"
+   ]
+  },
+  {
+   "title": "Sisk Cur",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 352,
+   "start": "SISK CUR",
+   "profile": "Sisk Cur",
+   "tier": "Troop",
+   "chars": [
+    "40",
+    "–",
+    "42",
+    "33",
+    "44",
+    "18",
+    "45",
+    "30",
+    "–"
+   ],
+   "bonus": {
+    "S": 6
+   }
+  },
+  {
+   "title": "Chaos Renegade Psyker",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 352,
+   "start": "CHAOS RENEGADE PSYKER",
+   "profile": "Chaos Renegade Psyker",
+   "tier": "Handler",
+   "chars": [
+    "30",
+    "36",
+    "35",
+    "37",
+    "37",
+    "43",
+    "36",
+    "48",
+    "36"
+   ]
+  },
+  {
+   "title": "Sorcerous Pawn",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 353,
+   "start": "Sorcerous Pawn (Minion)",
+   "profile": "Sorcerous Pawn",
+   "tier": "Minion",
+   "chars": [
+    "30",
+    "30",
+    "30",
+    "35",
+    "30",
+    "30",
+    "30",
+    "25",
+    "35"
+   ]
+  },
+  {
+   "title": "Subjugate Cherubim",
+   "group": "Heretics and cultists",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 353,
+   "start": "Subjugate Cherubim (Minion)",
+   "profile": "Subjugate Cherubim",
+   "tier": "Minion",
+   "chars": [
+    "25",
+    "05",
+    "12",
+    "20",
+    "30",
+    "03",
+    "24",
+    "11",
+    "07"
+   ]
+  },
+  {
+   "title": "Chaos Mutant",
+   "group": "Mutants",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 354,
+   "start": "CHAOS MUTANT",
+   "profile": "Chaos Mutant",
+   "tier": "Troop",
+   "chars": [
+    "36",
+    "33",
+    "36",
+    "34",
+    "21",
+    "18",
+    "23",
+    "22",
+    "13"
+   ],
+   "bonus": {
+    "T": 5
+   }
+  },
+  {
+   "title": "Hulking Chaos Mutant",
+   "group": "Mutants",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 354,
+   "start": "HULKING CHAOS MUTANT",
+   "profile": "Hulking Chaos Mutant",
+   "tier": "Elite",
+   "chars": [
+    "44",
+    "21",
+    "52",
+    "53",
+    "31",
+    "22",
+    "27",
+    "25",
+    "15"
+   ],
+   "bonus": {
+    "S": 7,
+    "T": 7
+   }
+  },
+  {
+   "title": "Bloodletter",
+   "group": "Daemons of Khorne",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 355,
+   "start": "BLOODLETTER",
+   "profile": "Bloodletter",
+   "tier": "Elite",
+   "chars": [
+    "50",
+    "12",
+    "42",
+    "42",
+    "40",
+    "30",
+    "30",
+    "34",
+    "14"
+   ],
+   "bonus": {
+    "S": 7,
+    "T": 8
+   },
+   "stop": "CHAOS VEHICLES",
+   "edit": [
+    [
+     "weapon deals +2 Damage for every foe it kills",
+     "Special"
+    ]
+   ]
+  },
+  {
+   "title": "Wych",
+   "group": "Dark Eldar",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 357,
+   "start": "WYCH",
+   "profile": "Wych",
+   "tier": "Troop",
+   "chars": [
+    "46",
+    "41",
+    "33",
+    "38",
+    "59",
+    "34",
+    "46",
+    "32",
+    "45"
+   ],
+   "bonus": {
+    "Ag": 8
+   }
+  },
+  {
+   "title": "Kabalite Warrior",
+   "group": "Dark Eldar",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 358,
+   "start": "KABALITE WARRIOR",
+   "profile": "Kabalite Warrior",
+   "tier": "Troop",
+   "chars": [
+    "41",
+    "46",
+    "34",
+    "39",
+    "57",
+    "33",
+    "45",
+    "31",
+    "44"
+   ],
+   "bonus": {
+    "Ag": 8
+   }
+  },
+  {
+   "title": "Beastmaster (Dark Eldar)",
+   "group": "Dark Eldar",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 358,
+   "start": "BEASTMASTER",
+   "profile": "Beastmaster",
+   "tier": "Handler",
+   "chars": [
+    "43",
+    "41",
+    "38",
+    "36",
+    "55",
+    "44",
+    "44",
+    "32",
+    "35"
+   ],
+   "bonus": {
+    "Ag": 8
+   }
+  },
+  {
+   "title": "Clawed Fiend",
+   "group": "Dark Eldar",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 359,
+   "start": "Clawed Fiend",
+   "profile": "Clawed Fiend",
+   "tier": "Minion",
+   "chars": [
+    "38",
+    "–",
+    "35",
+    "43",
+    "47",
+    "20",
+    "28",
+    "23",
+    "–"
+   ],
+   "bonus": {
+    "S": 6,
+    "T": 8
+   }
+  },
+  {
+   "title": "Khymera",
+   "group": "Dark Eldar",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 359,
+   "start": "Khymera",
+   "profile": "Khymera",
+   "tier": "Minion",
+   "chars": [
+    "45",
+    "–",
+    "40",
+    "35",
+    "50",
+    "15",
+    "40",
+    "35",
+    "10"
+   ],
+   "bonus": {
+    "T": 6,
+    "Ag": 7
+   }
+  },
+  {
+   "title": "Razorwing Flock",
+   "group": "Dark Eldar",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 359,
+   "start": "Razorwing Flock",
+   "profile": "Razorwing Flock",
+   "tier": "Minion",
+   "chars": [
+    "47",
+    "–",
+    "31",
+    "33",
+    "52",
+    "22",
+    "38",
+    "23",
+    "–"
+   ]
+  },
+  {
+   "title": "Wrack",
+   "group": "Dark Eldar",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 360,
+   "start": "WRACK",
+   "profile": "Wrack",
+   "tier": "Elite",
+   "chars": [
+    "43",
+    "40",
+    "36",
+    "44",
+    "41",
+    "33",
+    "36",
+    "40",
+    "24"
+   ]
+  },
+  {
+   "title": "Grotesque",
+   "group": "Dark Eldar",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 360,
+   "start": "GROTESQUE",
+   "profile": "Grotesque",
+   "tier": "Elite",
+   "chars": [
+    "46",
+    "31",
+    "52",
+    "54",
+    "41",
+    "32",
+    "34",
+    "24",
+    "18"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 8
+   }
+  },
+  {
+   "title": "Talos Pain Engine",
+   "group": "Dark Eldar",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 361,
+   "start": "TALOS PAIN ENGINE AND CRONOS PARASITE ENGINE",
+   "profile": "Talos Pain Engine",
+   "tier": "Elite",
+   "chars": [
+    "52",
+    "34",
+    "56",
+    "55",
+    "41",
+    "22",
+    "35",
+    "29",
+    "18"
+   ],
+   "bonus": {
+    "S": 9,
+    "T": 9
+   },
+   "shared": true,
+   "stop": "DARK ELDAR VEHICLES"
+  },
+  {
+   "title": "Chronos Parasite Engine",
+   "group": "Dark Eldar",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 361,
+   "start": "TALOS PAIN ENGINE AND CRONOS PARASITE ENGINE",
+   "profile": "Chronos Parasite Engine",
+   "tier": "Elite",
+   "chars": [
+    "32",
+    "34",
+    "56",
+    "55",
+    "41",
+    "22",
+    "35",
+    "29",
+    "18"
+   ],
+   "bonus": {
+    "T": 9
+   },
+   "shared": true,
+   "stop": "DARK ELDAR VEHICLES"
+  },
+  {
+   "title": "Ork Boy",
+   "group": "Orks",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 364,
+   "start": "BOYZ",
+   "profile": "Ork Boy",
+   "tier": "Troop",
+   "chars": [
+    "37",
+    "24",
+    "46",
+    "44",
+    "30",
+    "24",
+    "32",
+    "26",
+    "21"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "shared": true,
+   "edit": [
+    [
+     "Deffgun (Heavy 200m",
+     "Deffgun (Heavy; 200m"
+    ]
+   ]
+  },
+  {
+   "title": "Ork Nob",
+   "group": "Orks",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 364,
+   "start": "BOYZ",
+   "profile": "Ork Nob",
+   "tier": "Elite",
+   "chars": [
+    "46",
+    "19",
+    "49",
+    "47",
+    "39",
+    "29",
+    "34",
+    "32",
+    "34"
+   ],
+   "bonus": {
+    "S": 8,
+    "T": 9
+   },
+   "shared": true
+  },
+  {
+   "title": "Stormboy",
+   "group": "Orks",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 366,
+   "start": "STORMBOY",
+   "profile": "Stormboy",
+   "tier": "Elite",
+   "chars": [
+    "43",
+    "23",
+    "46",
+    "44",
+    "30",
+    "24",
+    "32",
+    "32",
+    "29"
+   ],
+   "bonus": {
+    "T": 6
+   }
+  },
+  {
+   "title": "Runtherd",
+   "group": "Orks",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 366,
+   "start": "RUNTHERD",
+   "profile": "Runtherd",
+   "tier": "Handler",
+   "chars": [
+    "37",
+    "19",
+    "46",
+    "44",
+    "30",
+    "24",
+    "32",
+    "26",
+    "21"
+   ],
+   "bonus": {
+    "T": 7
+   }
+  },
+  {
+   "title": "Gretchin",
+   "group": "Orks",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 367,
+   "start": "Gretchin",
+   "profile": "Gretchin",
+   "tier": "Minion",
+   "chars": [
+    "18",
+    "34",
+    "18",
+    "19",
+    "36",
+    "33",
+    "37",
+    "22",
+    "24"
+   ],
+   "bonus": {
+    "T": 2
+   }
+  },
+  {
+   "title": "Snotling Swarm",
+   "group": "Orks",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 367,
+   "start": "Snotling Swarm",
+   "profile": "Snotling",
+   "tier": "Minion",
+   "chars": [
+    "15",
+    "–",
+    "08",
+    "12",
+    "35",
+    "10",
+    "20",
+    "25",
+    "–"
+   ],
+   "bonus": {
+    "T": 2
+   }
+  },
+  {
+   "title": "Squig",
+   "group": "Orks",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 368,
+   "start": "Squig",
+   "profile": "Squig",
+   "tier": "Minion",
+   "chars": [
+    "35",
+    "–",
+    "34",
+    "22",
+    "43",
+    "10",
+    "32",
+    "28",
+    "–"
+   ],
+   "bonus": {
+    "T": 4
+   }
+  },
+  {
+   "title": "Mad Dok",
+   "group": "Orks",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 368,
+   "start": "MAD DOK AND CYBORK",
+   "profile": "Mad Dok",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "19",
+    "49",
+    "50",
+    "39",
+    "29",
+    "34",
+    "32",
+    "34"
+   ],
+   "bonus": {
+    "S": 9,
+    "T": 9
+   }
+  },
+  {
+   "title": "Weirdboy",
+   "group": "Orks",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 369,
+   "start": "WEIRDBOY",
+   "profile": "Weirdboy",
+   "tier": "Master",
+   "chars": [
+    "42",
+    "23",
+    "45",
+    "48",
+    "36",
+    "29",
+    "34",
+    "39",
+    "33"
+   ],
+   "bonus": {
+    "S": 7,
+    "T": 8
+   },
+   "stop": "ORK VEHICLES"
+  },
+  {
+   "title": "Imperial Guardsman",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 372,
+   "start": "IMPERIAL GUARDSMAN",
+   "profile": "Imperial Guardsman",
+   "tier": "Troop",
+   "chars": [
+    "35",
+    "35",
+    "35",
+    "35",
+    "35",
+    "28",
+    "31",
+    "25",
+    "25"
+   ]
+  },
+  {
+   "title": "Servitor",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 373,
+   "start": "SERVITOR",
+   "profile": "Servitor",
+   "tier": "Troop",
+   "chars": [
+    "15",
+    "15",
+    "50",
+    "40",
+    "20",
+    "10",
+    "20",
+    "30",
+    "05"
+   ],
+   "bonus": {
+    "S": 7
+   }
+  },
+  {
+   "title": "Ogryn",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 373,
+   "start": "OGRYN",
+   "profile": "Ogryn",
+   "tier": "Elite",
+   "chars": [
+    "40",
+    "25",
+    "52",
+    "53",
+    "33",
+    "22",
+    "28",
+    "25",
+    "25"
+   ],
+   "bonus": {
+    "S": 7,
+    "T": 7
+   },
+   "edit": [
+    [
+     "ripper gun (melee) (Melee;",
+     "ripper gun used in melee (Melee;"
+    ]
+   ]
+  },
+  {
+   "title": "Ratling",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 374,
+   "start": "RATLING",
+   "profile": "Ratling",
+   "tier": "Troop",
+   "chars": [
+    "20",
+    "40",
+    "29",
+    "20",
+    "40",
+    "32",
+    "33",
+    "28",
+    "30"
+   ]
+  },
+  {
+   "title": "Storm Trooper",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 374,
+   "start": "STORM TROOPER",
+   "profile": "Storm Trooper",
+   "tier": "Elite",
+   "chars": [
+    "39",
+    "44",
+    "35",
+    "35",
+    "35",
+    "28",
+    "38",
+    "32",
+    "30"
+   ]
+  },
+  {
+   "title": "Commissar",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 375,
+   "start": "COMMISSAR",
+   "profile": "Commissar",
+   "tier": "Elite",
+   "chars": [
+    "35",
+    "35",
+    "30",
+    "35",
+    "35",
+    "40",
+    "40",
+    "45",
+    "45"
+   ],
+   "last": 375,
+   "edit": [
+    [
+     "Cold Hearted Nerves of Steel",
+     "Cold Hearted, Nerves of Steel"
+    ]
+   ]
+  },
+  {
+   "title": "Skrynne Autochthon",
+   "group": "People of the Imperium",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 394,
+   "start": "SKRYNNE AUTOCHTHON",
+   "profile": "Skrynn Autochthon",
+   "tier": "Troop",
+   "chars": [
+    "25",
+    "20",
+    "25",
+    "25",
+    "22",
+    "20",
+    "30",
+    "20",
+    "20"
+   ]
+  },
+  {
+   "title": "Terror Cat",
+   "group": "Beasts and monsters",
+   "kind": "creature",
+   "book": "ow-core-rulebook",
+   "page": 394,
+   "start": "TERROR CAT",
+   "profile": "Terror Cat",
+   "tier": "Elite",
+   "chars": [
+    "45",
+    "–",
+    "32",
+    "40",
+    "30",
+    "15",
+    "37",
+    "10",
+    "–"
+   ],
+   "bonus": {
+    "S": 6,
+    "T": 6
+   }
+  },
+  {
+   "title": "Big Mek Gargmek Zagwizza",
+   "group": "Orks",
+   "kind": "npc",
+   "book": "ow-core-rulebook",
+   "page": 394,
+   "start": "BIG MEK GARGMEK ZAGWIZZA",
+   "profile": "Big Mek Garmek Zagwizza",
+   "tier": "Master",
+   "chars": [
+    "45",
+    "25",
+    "45",
+    "35",
+    "30",
+    "34",
+    "30",
+    "28",
+    "25"
+   ],
+   "bonus": {
+    "T": 6
+   },
+   "last": 394
+  },
+  {
+   "title": "Tainted Servitor",
+   "group": "Servitors and servo-skulls",
+   "kind": "creature",
+   "book": "bc-core-rulebook",
+   "page": 139,
+   "start": "TAINTED SERVITOR",
+   "profile": "Tainted Servitor",
+   "chars": [
+    "35",
+    "01",
+    "35",
+    "35",
+    "24",
+    "10",
+    "24",
+    "10",
+    "01"
+   ],
+   "bonus": {
+    "S": 6,
+    "T": 6
+   },
+   "until": "Lesser Minion which became",
+   "edit": [
+    [
+     "(+3) and Unnatural Toughness",
+     "(+3), Unnatural Toughness"
+    ]
+   ]
   }
  ],
  "maxims": [
@@ -2653,6 +4599,21 @@
    ],
    "causing damage against foes",
    "Command and Control Node:"
+  ],
+  [
+   "bc-core-rulebook",
+   [
+    364,
+    363
+   ],
+   "Weapons: Two Implanted",
+   "Movement: 6/12/18/36"
+  ],
+  [
+   "ow-core-rulebook",
+   365,
+   "Weapons: See below",
+   "Movement: 3/6/12/18 Wounds: 12"
   ]
  ]
 }

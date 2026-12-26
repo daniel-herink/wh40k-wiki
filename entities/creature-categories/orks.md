@@ -4,8 +4,8 @@ slug: orks
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, rt, dw]
-tags: [creature-category, line-dh1, line-rt, line-dw]
+lines: [dh1, rt, dw, ow]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-ow]
 sources:
   - "dh1/dh1-creatures-anathema p97"
   - "dh1/dh1-creatures-anathema p98"
@@ -18,6 +18,7 @@ sources:
   - "rt/rt-thekoronusbestiary p85"
   - "dw/dw-markofthexenos p61"
   - "dw/dw-markofthexenos p62"
+  - "ow/ow-core-rulebook p364"
 ---
 
 # Orks
@@ -28,23 +29,28 @@ sources:
 
 - [Attack Squig](../creatures/attack-squig.md) (DH1, RT)
 - [Bomb Squig](../creatures/bomb-squig.md) (RT)
-- [Gretchin](../creatures/gretchin.md) (DH1, RT)
+- [Gretchin](../creatures/gretchin.md) (DH1, RT, OW)
 - [Guard Squig](../creatures/guard-squig.md) (RT)
-- [Mad Dok](../creatures/mad-dok.md) (RT)
+- [Mad Dok](../creatures/mad-dok.md) (RT, OW)
 - [Mekboy](../creatures/mekboy.md) (RT)
-- [Ork Boy](../creatures/ork-boy.md) (DH1, RT, DW)
+- [Ork Boy](../creatures/ork-boy.md) (DH1, RT, DW, OW)
 - [Ork Freebooter](../creatures/ork-freebooter.md) (RT)
 - [Ork Kaptin](../creatures/ork-kaptin.md) (RT)
 - [Ork Kommando](../creatures/ork-kommando.md) (RT)
 - [Ork Meganob](../creatures/ork-meganob.md) (DW)
-- [Ork Nob](../creatures/ork-nob.md) (DH1, RT)
+- [Ork Nob](../creatures/ork-nob.md) (DH1, RT, OW)
 - [Ork Speed Freak](../creatures/ork-speed-freak.md) (RT)
 - [Ork Warboss](../creatures/ork-warboss.md) (DW)
-- [Runtherd](../creatures/runtherd.md) (RT)
+- [Runtherd](../creatures/runtherd.md) (RT, OW)
 - [Snotling Mob](../creatures/snotling-mob.md) (RT)
+- [Snotling Swarm](../creatures/snotling-swarm.md) (OW)
+- [Squig](../creatures/squig.md) (OW)
+- [Stormboy](../creatures/stormboy.md) (OW)
+- [Weirdboy](../creatures/weirdboy.md) (OW)
 
 ## Named characters
 
+- [Big Mek Gargmek Zagwizza](../npcs/big-mek-gargmek-zagwizza.md) (OW)
 - [Big Mek Wurrzog](../npcs/big-mek-wurrzog.md) (DW)
 
 ## Dark Heresy (1st ed.)
@@ -210,3 +216,15 @@ The basis of Ork economics is teeth (known in the parlance of the alien as “te
 Not every Ork belongs to a warband or tribe. Some are misfits from Ork society, Orks who take more of an interest in looting and pillaging than in fighting. Outcasts amongst their own kind, these Flash Gitz and Freebooters are pirates, bandits, and mercenaries of ill-repute, selling their services to the highest bidder whether Ork or human (‘umie, to use the Ork’s parlance). Violence is always a major part of an Ork’s life, no matter how much he may yearn after booty and adventure, and a Freebooter’s agreement is fickle, lasting until the money runs out or he gets a fancy for bashing.
 
 _Source: DW Mark of the Xenos, p. 61–62_
+
+## Only War
+
+### Orks
+
+“Waaaaaagh!”
+
+–Opening statement and closing remarks of Grimtoof Git-Slaver’s negotiations for peace
+
+Few beings pose a greater threat to Mankind than the Orks. While each Ork is a dangerous combatant is its own right, they are rarely encountered alone. Orks gravitate toward one another, gathering in tribes and clans under the brutal leadership of the strongest Ork present, the Boss. These smaller mobs of “Greenskins” are dangerous enough, quite capable of threatening an Imperial planetary defence force, but it is the collected might of a true Waaagh! that Mankind must truly fear. When a particularly savage Boss unites several clans together under his Waaagh! banner, the resulting mass of Orks is a nearly unstoppable threat, a surging tide of green-skinned warriors desiring only battle, bloodshed and war. The Orks of the Spinward Front possess infinite variety, though they all share one common trait: an unquenchable thirst for violence.
+
+_Source: OW Core Rulebook, p. 364_

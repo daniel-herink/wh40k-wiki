@@ -4,43 +4,54 @@ slug: people-of-the-imperium
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, rt, dw]
-tags: [creature-category, line-dh1, line-rt, line-dw]
+lines: [dh1, rt, dw, bc, ow]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "dh1/dh1-core-rulebook p337"
   - "rt/rt-corerulebook p371"
   - "dw/dw-corerulebook p375"
+  - "bc/bc-core-rulebook p364"
+  - "ow/ow-core-rulebook p372"
 ---
 
 # People of the Imperium
 
 ## Creatures
 
+- [Administratum Adept](../creatures/administratum-adept.md) (BC)
 - [Arbitrator](../creatures/arbitrator.md) (DH1)
 - [Astropath](../creatures/astropath.md) (DH1)
-- [Bounty Hunter](../creatures/bounty-hunter.md) (DH1)
+- [Bounty Hunter](../creatures/bounty-hunter.md) (DH1, BC)
 - [Chapter Serf](../creatures/chapter-serf.md) (DW)
 - [Citizen](../creatures/citizen.md) (DH1)
 - [Civilian](../creatures/civilian.md) (DW)
 - [Colonist](../creatures/colonist.md) (RT)
+- [Commissar](../creatures/commissar.md) (OW)
 - [Dissolute Noble](../creatures/dissolute-noble.md) (DH1)
 - [Enforcer (Opponent)](../creatures/enforcer-opponent.md) (DH1)
 - [Entertainer](../creatures/entertainer.md) (DH1)
 - [Free Trader Captain](../creatures/free-trader-captain.md) (RT)
 - [Furnace Worker](../creatures/furnace-worker.md) (DH1)
+- [Grey Knight](../creatures/grey-knight.md) (BC)
 - [Imperial Agent](../creatures/imperial-agent.md) (DW)
 - [Imperial Guard Field Officer](../creatures/imperial-guard-field-officer.md) (DW)
 - [Imperial Guard Senior Officer](../creatures/imperial-guard-senior-officer.md) (DW)
-- [Imperial Guardsman](../creatures/imperial-guardsman.md) (DW)
+- [Imperial Guardsman](../creatures/imperial-guardsman.md) (DW, BC, OW)
 - [Kill Squad Trooper](../creatures/kill-squad-trooper.md) (DH1)
 - [Merchant Magnate](../creatures/merchant-magnate.md) (DH1)
+- [Ministorum Cleric](../creatures/ministorum-cleric.md) (BC)
 - [Ministorum Preacher](../creatures/ministorum-preacher.md) (DH1)
 - [Navy Officer](../creatures/navy-officer.md) (RT)
 - [Oathsworn Bodyguard](../creatures/oathsworn-bodyguard.md) (RT)
+- [Ogryn](../creatures/ogryn.md) (OW)
 - [Rating](../creatures/rating.md) (DH1)
+- [Ratling](../creatures/ratling.md) (OW)
 - [Scribe](../creatures/scribe.md) (DH1)
+- [Skrynne Autochthon](../creatures/skrynne-autochthon.md) (OW)
 - [Slaughterman](../creatures/slaughterman.md) (DH1)
+- [Space Marine](../creatures/space-marine.md) (BC)
 - [Stern Hope Pilgrim](../creatures/stern-hope-pilgrim.md) (DH1)
+- [Storm Trooper](../creatures/storm-trooper.md) (OW)
 - [Tech Adept](../creatures/tech-adept.md) (DH1)
 
 ## Named characters
@@ -93,3 +104,37 @@ _Source: RT Core Rulebook, p. 371_
 The entries presented in this section are intended to provide a Game Master with profiles for non-player characters that may be encountered by Battle-Brothers in the course of a game of DEATHWATCH.
 
 _Source: DW Core Rulebook, p. 375_
+
+## Black Crusade
+
+### Forces of the Imperium
+
+“Long have the snivelling masses of mankind confounded our plans. Not today, my friends. Today the teeming billions of this world will be our instrument of victory!”
+
+–Greval Truchalt, Cult Magos.
+
+The Imperium of man is a behemoth of human achievement. The teeming hordes of mankind are so vast that it can appear that the xenos races and devotees of Chaos border extinction by comparison. Due to their numbers alone, mankind is a grave threat to the plots of the denizens of the warp. The forces arrayed against the acolytes of Chaos run the gamut from lowly civilian to mighty Grey Knight and the agents of the Dark Powers are beset on all sides within the Imperium.
+
+_Source: BC Core Rulebook, p. 364_
+
+### Infamy, Fate Points, and Non-Heretics
+
+In previous Warhammer 40,000 Roleplay games, the role of Infamy Points was taken by a similar mechanic called Fate Points. In BLACK CRUSADE, certain Imperial Characters do possess Infamy Characteristics (they are infamous to the Heretics, if nothing else!). However, instead of Infamy Points, they have Fate Points, signs of the God-Emperor’s blessing. These work mechanically the same as Infamy Points, and may be used as if they were Infamy Points at level 2 (providing the +1 Degree of Success, 1d5+1 wounds, or re-roll failed Tests). In addition, NPCs with Fate Points may permanently lose one Fate Point (rather than burn Infamy) to survive otherwise deadly situations—although GMs should be wary of using this if it doesn’t fit the plot!
+
+#### Infamy for NPCs
+
+Certain powerful NPCs possess Infamy, representing their particularly potent abilities and dread reputations. An NPC with Infamy has Infamy Points equal to his Infamy Bonus, and may be used as if they were Infamy Points at Level 2.
+
+_Source: BC Core Rulebook, p. 364_
+
+## Only War
+
+### NPCs
+
+“Just have to hold the line a little longer, men! We’ve got reinforcements en route.”
+
+–Captain Holmes of the 21st Mordian Artillery
+
+Below are listed a handful of the sorts of soldiers and officers that are likely to fight alongside the Player Characters in an ONLY WAR campaign. Game Masters are encouraged to modify the information contained in the entries below to appropriately reflect the regiment, armament, and assignment of the troops and officers in his campaign.
+
+_Source: OW Core Rulebook, p. 372_

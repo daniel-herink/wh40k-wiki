@@ -11,7 +11,9 @@
     "Sslyth",
     "Stryxis",
     "Yu’Vath",
-    "Other xenos"
+    "Other xenos",
+    "Dark Eldar",
+    "Necrons"
    ],
    "sections": [
     {
@@ -37,6 +39,12 @@
      "page": 9,
      "start": "CHAPTER I: The Alien Threat",
      "stop": "The Tau Empire"
+    },
+    {
+     "book": "bc-core-rulebook",
+     "page": 369,
+     "start": "Xenos",
+     "stop": "NECRONS"
     }
    ]
   },
@@ -93,6 +101,30 @@
      "page": 99,
      "start": "CHAPTER III: THE FORCES OF CHAOS",
      "last": 100
+    },
+    {
+     "book": "bc-core-rulebook",
+     "page": 352,
+     "start": "Servants of the Dark Gods",
+     "stop": "DAEMONS & WARP ENTITIES"
+    },
+    {
+     "book": "bc-core-rulebook",
+     "page": 352,
+     "start": "DAEMONS & WARP ENTITIES",
+     "stop": "NETHER SWARM"
+    },
+    {
+     "book": "bc-core-rulebook",
+     "page": 359,
+     "start": "DAEMON PRINCES",
+     "last": 359
+    },
+    {
+     "book": "ow-core-rulebook",
+     "page": 351,
+     "start": "Chaos",
+     "stop": "CHAOS RENEGADE MILITIA"
     }
    ]
   },
@@ -182,6 +214,12 @@
      "page": 65,
      "start": "ELDAR ADVENTURE SEEDS",
      "last": 65
+    },
+    {
+     "book": "bc-core-rulebook",
+     "page": 372,
+     "start": "ELDAR HARLEQUINS",
+     "stop": "HARLEQUINS"
     }
    ]
   },
@@ -211,6 +249,12 @@
      "start": "Orks",
      "last": 62,
      "stop": "ORK TRAITS"
+    },
+    {
+     "book": "ow-core-rulebook",
+     "page": 364,
+     "start": "Orks",
+     "stop": "BOYZ"
     }
    ]
   },
@@ -317,6 +361,12 @@
      "page": 77,
      "start": "CHAPTER II: RADICALS AND HERETICS",
      "last": 77
+    },
+    {
+     "book": "bc-core-rulebook",
+     "page": 361,
+     "start": "HERETICS",
+     "stop": "CULT ZEALOT"
     }
    ]
   },
@@ -340,6 +390,50 @@
      "page": 375,
      "start": "Non-player Characters",
      "stop": "CHAPTER SERF"
+    },
+    {
+     "book": "bc-core-rulebook",
+     "page": 364,
+     "start": "Forces of the Imperium",
+     "stop": "ADMINISTRATUM ADEPT"
+    },
+    {
+     "book": "bc-core-rulebook",
+     "page": 364,
+     "start": "INFAMY, FATE POINTS, AND NON-HERETICS",
+     "stop": "Velocireaper (Elite)"
+    },
+    {
+     "book": "ow-core-rulebook",
+     "page": 372,
+     "start": "NPCs",
+     "stop": "IMPERIAL GUARDSMAN"
+    }
+   ]
+  },
+  "Necrons": {
+   "sections": [
+    {
+     "book": "bc-core-rulebook",
+     "page": 369,
+     "start": "NECRONS",
+     "stop": "SCARAB"
+    }
+   ]
+  },
+  "Dark Eldar": {
+   "sections": [
+    {
+     "book": "bc-core-rulebook",
+     "page": 374,
+     "start": "DARK ELDAR",
+     "stop": "KABALITE WARRIOR"
+    },
+    {
+     "book": "ow-core-rulebook",
+     "page": 357,
+     "start": "Dark Eldar",
+     "stop": "WYCH"
     }
    ]
   }

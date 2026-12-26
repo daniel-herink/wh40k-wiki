@@ -4,10 +4,11 @@ slug: heretics-and-cultists
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, rt, dw]
-tags: [creature-category, line-dh1, line-rt, line-dw]
+lines: [dh1, rt, dw, bc, ow]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
   - "dw/dw-markofthexenos p77"
+  - "bc/bc-core-rulebook p361"
 ---
 
 # Heretics and cultists
@@ -19,15 +20,29 @@ sources:
 - [Apostate Cardinal](../creatures/apostate-cardinal.md) (DW)
 - [Assessor of the Black Tontine](../creatures/assessor-of-the-black-tontine.md) (DH1)
 - [Chaos Heretic](../creatures/chaos-heretic.md) (DW)
+- [Chaos Renegade Militia](../creatures/chaos-renegade-militia.md) (OW)
+- [Chaos Renegade Psyker](../creatures/chaos-renegade-psyker.md) (OW)
 - [Cult Fanatic](../creatures/cult-fanatic.md) (DH1)
 - [Cult Initiate](../creatures/cult-initiate.md) (DH1)
 - [Cult Magus](../creatures/cult-magus.md) (DH1)
+- [Cult Zealot](../creatures/cult-zealot.md) (BC)
+- [Cursed Oracle](../creatures/cursed-oracle.md) (BC)
+- [Disciple of Crox](../creatures/disciple-of-crox.md) (BC)
+- [Fallen Demagogue](../creatures/fallen-demagogue.md) (BC)
 - [Fanatic Voicer](../creatures/fanatic-voicer.md) (DH1)
 - [Heretek](../creatures/heretek.md) (DH1)
+- [Inevitable Guard](../creatures/inevitable-guard.md) (BC)
+- [Phase-Assassin](../creatures/phase-assassin.md) (BC)
 - [Pontifex Guard](../creatures/pontifex-guard.md) (DW)
 - [Renegade Militia](../creatures/renegade-militia.md) (DW)
+- [Sorcerous Pawn](../creatures/sorcerous-pawn.md) (OW)
+- [Subjugate Cherubim](../creatures/subjugate-cherubim.md) (OW)
 - [Warp Witch](../creatures/warp-witch.md) (RT)
 - [Witch](../creatures/witch.md) (DH1)
+
+## Named characters
+
+- [Mendacious Oracle Renkard Copax](../npcs/mendacious-oracle-renkard-copax.md) (BC)
 
 ## Deathwatch
 
@@ -40,3 +55,11 @@ sources:
 Despite the harsh but vital despotism of its rulers, the Imperium of Man seethes with anarchy, rebellion and murder, the Pax Imperialis little more than an unattainable ideal on many worlds ostensibly under the sway of the Adeptus Terra. Imagine then the situation in the Jericho Reach, a vast region of populated space, hidden from the Light of Terra for thousands of years. Without the ministrations of the Ecclesiarchy, billions of souls have wandered far from the salvation only attainable at the bequest of the God-Emperor of Mankind. Free of the cruel attentions of the League of Black Ships, populations have borne entire generations of witchspawn. Without the psychic-choirs of the Astropaths, worlds are both deaf and mute, screaming into the echoing silence of the cold void, never to be heard. Unprotected by the might of the Imperium’s armed forces, planets are defenceless against the predations of rebels, heretics and far, far worse. Before the coming of the Achilus Crusade, the Jericho Reach was a seething mass of violence and heresy. Each world was alone, and while some cleaved to half-remembered impressions of a long lost, “Imperial way,” most had long surrendered to their fate. Petty tyrants ruled what small fiefdoms they could wrest from their rivals and those populations forced to suffer under the yoke of their rule knew endless misery and lawlessness. The space lanes were ruled by those few with the means to travel between stars, and none knew whether the coming of such a vessel meant trade or invasion. False doctrines swept the region and untold billions died at the word of one megalomaniac demagogue after another. Sinners did as they pleased, with no recourse to the lores that hold decent men upon the only true path leading to the Golden Throne. Mutation ran rife. In short, the Jericho Reach was a living hell of rebellion and anarchy. And then, all-out war came. First the Achilus Crusade and then the predations of Hive Fleet Dagon pitched the entire region into total, all-encompassing conflict. Entire worlds were transformed into warzones and the cold void was torn apart as the firepower of whole battlefleets was unleashed. Those worlds subdued by the Crusade’s hosts became fortified bastions, while those it battles still to possess are cratered wastelands, carpeted with the dead and the dying. Planets still beyond the Crusade’s reach are the mustering places for rebels, heretics and aliens. On both sides, untold hordes are gathered up and fed wholemeal into the endless meatgrinder of war. On either side of the divide between the Crusade and the enemy, there are those who would see the Jericho Reach submerged beneath a star-spanning tide of blood and anarchy. Human populations under the yoke of both the Imperium and its many foes cleave yet to beliefs declared heretical by their new masters. Many factions look only to their own interests, resenting that any should seek to rule over them. Others beg unclean gods for deliverance from conquerors both human and alien. Some seek only to drown the Jericho Reach in a bloody mire of their own making, giving vent to a hatred and bitterness that would see billions die if they themselves cannot live free. Radicals are those within the upper echelons of the Imperium’s command structure who espouse methods so extreme that they appear more like some twisted plot of the enemy than a sane policy for the advancement of the Imperium’s ideals. Some declare that the cyclopean edifice of Imperial rule must be torn down and rebuilt anew, that ten thousand years of the rule of the Senatorum Imperialis have led only to decay and stagnation. Others seek to utilise the tools of the enemy, turning their weapons against them. Though few openly declare themselves of such a mind, these Radicals lurk at every level of the Imperial machine. The Inquisition is especially prone to such creeds, for the servants of the throne are answerable to no man and able to explore any method, creed or philosophy without fear of judgement from anyone but their peers. When grand endeavours like the Achilus Crusade are launched, it is inevitable that men of a Radical mindset are swept along, utilising the mass carnage to further their own ends and enact their own plans. When such Crusades grind to a halt, then such men dare to step forward from out of the shadows, emboldened by the misfortunes of others. Heretics are those who have renounced faith in the God-Emperor of Mankind, or else perverted the Ministorum’s teachings to such a terrible degree that they have been cast out by all of their peers. Some have turned to old gods, those worshipped in ignorance before the Great Crusade united the worlds of Man in adoration of the Emperor. Others have turned to the Ruinous Powers or to alien overlords, practicing unspeakable rituals in veneration of their masters. A few reject all belief as superstition, all gods as falsehood. They claim that the universe is neutral and Mankind has no special place amongst the stars. These last are held in special contempt. Cells of radicals and cults of heretics exist across the length and breadth of the Jericho Reach. Even within the Inquisition and the highest councils of Warmaster Tetrarchus, there are those who secretly believe that only the most extreme of policies will lead to the Crusade’s ultimate victory. Even amongst the multitudes of the faithful, herded daily into the great cathedrals, there are those who merely mouth the holy verses, nurturing the seed of heresy that grows within their heart. Such individuals, wherever they are to be found, are ever watchful for the moment when they can reveal themselves and assume the power promised to them by whatever creed, calling or philosophy they adhere to.
 
 _Source: DW Mark of the Xenos, p. 77_
+
+## Black Crusade
+
+### Heretics
+
+Among the masses of mankind there are those desperate enough, power hungry enough, or hopeless enough to turn away from all they are taught and beseech the Dark Powers for aid and succour. Many do so without ever realising the import of their actions, knowing little to nothing of the forces with which they truck. Others face the darkness with open eyes, fully aware of what they do and embracing their corruption. Indeed, there are even those who were touched by Chaos before they were even born, brought into the galaxy bearing the malignant mark of the warp. Mankind as a whole fears these men and women and declares them traitors and heretics. Hunted by the Imperium and reviled by the masses of humanity, many of those who embrace Chaos shroud themselves in secrecy and deceit while others rise up against the forces of the Imperium and lead great rebellions and revolutions throughout human controlled space. Still others seek out the maddening tumult of the warp, so they might serve their gods directly. Only a rare few achieve greatness in the service of the Chaos gods, but those who do are beings to be feared. These power-hungry individuals are willing to do anything or sacrifice anyone to attain their goals and please their dark masters.
+
+_Source: BC Core Rulebook, p. 361_

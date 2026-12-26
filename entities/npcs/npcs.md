@@ -4,13 +4,15 @@ slug: npcs
 type: index
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, dw, rt]
-tags: [npc, index, line-dh1, line-dw, line-rt]
+lines: [bc, dh1, dw, ow, rt]
+tags: [npc, index, line-bc, line-dh1, line-dw, line-ow, line-rt]
 sources:
+  - "bc/bc-core-rulebook"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
   - "dw/dw-corerulebook"
   - "dw/dw-markofthexenos"
+  - "ow/ow-core-rulebook"
   - "rt/rt-corerulebook"
 ---
 
@@ -58,6 +60,7 @@ About this group: [Orks](../creature-categories/orks.md)
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Big Mek Wurrzog](big-mek-wurrzog.md) | DW | Master | 45 | 3/6/9/18 | DW Mark of the Xenos, p. 65 |
+| [Big Mek Gargmek Zagwizza](big-mek-gargmek-zagwizza.md) | OW | Master | 20 | 3/6/9/18 | OW Core Rulebook, p. 394 |
 
 ## Inquisition
 
@@ -66,6 +69,7 @@ About this group: [Inquisition](../creature-categories/inquisition.md)
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Inquisitor Thaddeus Hakk](inquisitor-thaddeus-hakk.md) | DW | Master | 18 | 3/6/9/18 | DW Mark of the Xenos, p. 78 |
+| [Inquisitor Victoria Aldrich](inquisitor-victoria-aldrich.md) | BC | Master | 35 | 3/6/9/18 | BC Core Rulebook, p. 368 |
 
 ## Chaos Space Marines
 
@@ -111,3 +115,19 @@ About this group: [Daemons, unaligned](../creature-categories/daemons-unaligned.
 |---|---|---|---|---|---|
 | [Hedrodal](hedrodal.md) | DH1 | Malleus Extremis | 30 | 1/2/3/6 | DH1 Core Rulebook, p. 359 |
 | [The Skae-Thing](the-skae-thing.md) | DH1 | — | 37 | 5/10/15/30 | DH1 Core Rulebook, p. 392 |
+
+## Daemons of Slaanesh
+
+About this group: [Daemons of Slaanesh](../creature-categories/daemons-of-slaanesh.md)
+
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Ax’senaea the Thrice-Possessed](axsenaea-the-thrice-possessed.md) | BC | Master | 105 | 14/28/56/112 | BC Core Rulebook, p. 360 |
+
+## Heretics and cultists
+
+About this group: [Heretics and cultists](../creature-categories/heretics-and-cultists.md)
+
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Mendacious Oracle Renkard Copax](mendacious-oracle-renkard-copax.md) | BC | Master | 40 | 3/6/9/18 | BC Core Rulebook, p. 392 |

@@ -33,7 +33,7 @@ sources:
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
-| Bite | — | — | 1d10–2 R, Primitive |
+| Bite | 1d10–2 R | — | Primitive |
 
 _Source: DH1 Core Rulebook, p. 350_
 

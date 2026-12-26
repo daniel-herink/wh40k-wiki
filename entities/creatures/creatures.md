@@ -4,13 +4,15 @@ slug: creatures
 type: index
 created: 2026-12-24
 updated: 2026-12-25
-lines: [dh1, dw, rt]
-tags: [creature, index, line-dh1, line-dw, line-rt]
+lines: [bc, dh1, dw, ow, rt]
+tags: [creature, index, line-bc, line-dh1, line-dw, line-ow, line-rt]
 sources:
+  - "bc/bc-core-rulebook"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-creatures-anathema"
   - "dw/dw-corerulebook"
   - "dw/dw-markofthexenos"
+  - "ow/ow-core-rulebook"
   - "rt/rt-corerulebook"
   - "rt/rt-thekoronusbestiary"
 ---
@@ -26,8 +28,10 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Clawed Fiend](clawed-fiend.md) | RT | — | 48 | 5/10/15/30 | RT The Koronus Bestiary, p. 9 |
+| [Clawed Fiend](clawed-fiend.md) | OW | Minion | 38 | 5/10/15/30 | OW Core Rulebook, p. 359 |
 | [Creeping Stalker](creeping-stalker.md) | RT | — | 12 | 1/1/1/1 | RT The Koronus Bestiary, p. 11 |
 | [Khymera](khymera.md) | RT | — | 21 | 12/24/36/72 | RT The Koronus Bestiary, p. 13 |
+| [Khymera](khymera.md) | OW | Minion | 12 | 15/30/45/90 | OW Core Rulebook, p. 359 |
 | [Killian’s Bane](killians-bane.md) | RT | — | 41 | 6/12/18/32 | RT The Koronus Bestiary, p. 15 |
 | [Medusae](medusae.md) | RT | — | 6 | 4/8/12/24 | RT The Koronus Bestiary, p. 17 |
 | [Mukaali](mukaali.md) | RT | — | 21 | 8/16/24/48 | RT The Koronus Bestiary, p. 19 |
@@ -67,6 +71,8 @@ About this group: [Beasts and monsters](../creature-categories/beasts-and-monste
 | [Walking Creature](walking-creature.md) | DH1 | — | 6 | 4/8/12/24 | DH1 Core Rulebook, p. 350 |
 | [Dustdog](dustdog.md) | DH1 | — | 18 | 5/10/15/30 | DH1 Core Rulebook, p. 392 |
 | [Brain Leaf](brain-leaf.md) | DH1 | Xenos Minoris | 6 / 20 / 40 | — | DH1 Core Rulebook, p. 347 |
+| [Sisk Cur](sisk-cur.md) | OW | Troop | 12 | 8/16/24/48 | OW Core Rulebook, p. 352 |
+| [Terror Cat](terror-cat.md) | OW | Elite | 20 | 16/32/64/128 | OW Core Rulebook, p. 394 |
 
 ## Eldar
 
@@ -89,6 +95,8 @@ About this group: [Eldar](../creature-categories/eldar.md)
 | [Dire Avenger](dire-avenger.md) | DH1 | Xenos Minoris | 15 | 5/10/15/30 | DH1 Creatures Anathema, p. 79 |
 | [Eldar Ranger](eldar-ranger.md) | DH1 | Xenos Minoris | 11 | 5/10/15/30 | DH1 Creatures Anathema, p. 81 |
 | [Eldar Corsair](eldar-corsair.md) | RT | — | 12 | 5/10/15/30 | RT Core Rulebook, p. 377 |
+| [Harlequin](harlequin.md) | BC | Elite | 15 | 8/16/24/48 | BC Core Rulebook, p. 372 |
+| [Shadowseer](shadowseer.md) | BC | Master | 28 | 9/18/27/52 | BC Core Rulebook, p. 373 |
 
 ## Orks
 
@@ -98,17 +106,22 @@ About this group: [Orks](../creature-categories/orks.md)
 |---|---|---|---|---|---|
 | [Ork Nob](ork-nob.md) | DH1 | Xenos Majoris | 21 | 3/6/9/18 | DH1 Creatures Anathema, p. 100 |
 | [Ork Nob](ork-nob.md) | RT | — | 21 | 3/6/9/18 | RT The Koronus Bestiary, p. 72 |
+| [Ork Nob](ork-nob.md) | OW | Elite | 25 | 4/8/12/24 | OW Core Rulebook, p. 364 |
 | [Ork Kaptin](ork-kaptin.md) | RT | — | 50 | 4/8/12/24 | RT The Koronus Bestiary, p. 73 |
 | [Ork Kommando](ork-kommando.md) | RT | — | 15 | 3/6/12/18 | RT The Koronus Bestiary, p. 75 |
 | [Mad Dok](mad-dok.md) | RT | — | 25 | 3/6/9/18 | RT The Koronus Bestiary, p. 76 |
+| [Mad Dok](mad-dok.md) | OW | Elite | 30 | 4/8/12/24 | OW Core Rulebook, p. 368 |
 | [Mekboy](mekboy.md) | RT | — | 22 | 3/6/9/18 | RT The Koronus Bestiary, p. 77 |
 | [Ork Speed Freak](ork-speed-freak.md) | RT | — | 15 | 3/6/12/18 | RT The Koronus Bestiary, p. 78 |
 | [Ork Boy](ork-boy.md) | DH1 | Xenos Minoris | 12 | 3/6/12/18 | DH1 Creatures Anathema, p. 99 |
 | [Ork Boy](ork-boy.md) | RT | — | 12 | 3/6/12/18 | RT The Koronus Bestiary, p. 80 |
 | [Ork Boy](ork-boy.md) | DW | Troop | 15 | 3/6/9/18 | DW Mark of the Xenos, p. 63 |
+| [Ork Boy](ork-boy.md) | OW | Troop | 12 | 3/6/12/18 | OW Core Rulebook, p. 364 |
 | [Gretchin](gretchin.md) | DH1 | Xenos Minima | 7 | 4/8/12/24 | DH1 Creatures Anathema, p. 101 |
 | [Gretchin](gretchin.md) | RT | — | 7 | 3/6/12/18 | RT The Koronus Bestiary, p. 82 |
+| [Gretchin](gretchin.md) | OW | Minion | 7 | 2/4/6/12 | OW Core Rulebook, p. 367 |
 | [Runtherd](runtherd.md) | RT | — | 15 | 3/6/12/18 | RT The Koronus Bestiary, p. 82 |
+| [Runtherd](runtherd.md) | OW | Handler | 15 | 3/6/12/18 | OW Core Rulebook, p. 366 |
 | [Attack Squig](attack-squig.md) | DH1 | Xenos Minima | 12 | 3/6/9/24 | DH1 Creatures Anathema, p. 102 |
 | [Attack Squig](attack-squig.md) | RT | — | 12 | 3/6/9/24 | RT The Koronus Bestiary, p. 83 |
 | [Bomb Squig](bomb-squig.md) | RT | — | 10 | 3/6/9/24 | RT The Koronus Bestiary, p. 83 |
@@ -117,6 +130,10 @@ About this group: [Orks](../creature-categories/orks.md)
 | [Ork Meganob](ork-meganob.md) | DW | Elite | 35 | 3/6/9/18 | DW Mark of the Xenos, p. 63 |
 | [Ork Warboss](ork-warboss.md) | DW | Master | 55 | 4/8/12/24 | DW Mark of the Xenos, p. 64 |
 | [Ork Freebooter](ork-freebooter.md) | RT | — | 16 | 3/6/9/18 | RT Core Rulebook, p. 377 |
+| [Stormboy](stormboy.md) | OW | Elite | 14 | 3/6/12/18 | OW Core Rulebook, p. 366 |
+| [Snotling Swarm](snotling-swarm.md) | OW | Minion | 5 | 1/2/3/6 | OW Core Rulebook, p. 367 |
+| [Squig](squig.md) | OW | Minion | 8 | 3/6/9/18 | OW Core Rulebook, p. 368 |
+| [Weirdboy](weirdboy.md) | OW | Master | 34 | 4/8/12/24 | OW Core Rulebook, p. 369 |
 
 ## Rak’Gol
 
@@ -165,8 +182,10 @@ About this group: [Daemons of Nurgle](../creature-categories/daemons-of-nurgle.m
 | [Beast of Nurgle](beast-of-nurgle.md) | RT | — | 25 | 2/4/6/12 | RT The Koronus Bestiary, p. 119 |
 | [Nurgling](nurgling.md) | DH1 | Malleus Minima | 6 | 1/2/4/8 | DH1 Creatures Anathema, p. 125 |
 | [Great Unclean One](great-unclean-one.md) | DW | Master | 273 | 4/8/12/24 | DW Mark of the Xenos, p. 103 |
+| [Great Unclean One](great-unclean-one.md) | BC | Master | 232 | 6/12/18/32 | BC Core Rulebook, p. 358 |
 | [Plaguebearer](plaguebearer.md) | DH1 | Malleus Minoris | 20 | 3/6/9/18 | DH1 Core Rulebook, p. 355 |
 | [Plaguebearer](plaguebearer.md) | DW | Elite | 30 | 3/6/9/18 | DW Mark of the Xenos, p. 113 |
+| [Plaguebearer](plaguebearer.md) | BC | Elite | 20 | 3/6/9/18 | BC Core Rulebook, p. 356 |
 
 ## Daemons of Khorne
 
@@ -177,10 +196,14 @@ About this group: [Daemons of Khorne](../creature-categories/daemons-of-khorne.m
 | [Flesh Hound of Khorne](flesh-hound-of-khorne.md) | DH1 | Malleus Minoris | 15 | 7/14/28/56 | DH1 Creatures Anathema, p. 120 |
 | [Flesh Hound of Khorne](flesh-hound-of-khorne.md) | RT | — | 15 | 8/16/24/48 | RT The Koronus Bestiary, p. 120 |
 | [Juggernaut of Khorne](juggernaut-of-khorne.md) | DH1 | Malleus Majoris | 20 | 6/12/18/36 | DH1 Creatures Anathema, p. 121 |
+| [Juggernaut of Khorne](juggernaut-of-khorne.md) | BC | Elite | 20 | 6/12/18/36 | BC Core Rulebook, p. 356 |
 | [Bloodthirster](bloodthirster.md) | DW | Master | 192 | 7/14/21/42 | DW Mark of the Xenos, p. 101 |
 | [Bloodletter](bloodletter.md) | DH1 | Malleus Majoris | 15 | 3/6/9/18 | DH1 Core Rulebook, p. 352 |
 | [Bloodletter](bloodletter.md) | DW | Elite | 25 | 4/8/12/24 | DW Mark of the Xenos, p. 110 |
+| [Bloodletter](bloodletter.md) | BC | Elite | 22 | 4/8/12/24 | BC Core Rulebook, p. 352 |
+| [Bloodletter](bloodletter.md) | OW | Elite | 22 | 5/10/15/30 | OW Core Rulebook, p. 355 |
 | [Charnel Daemon](charnel-daemon.md) | DH1 | Malleus Majoris | 30 | 5/10/15/30 | DH1 Core Rulebook, p. 351 |
+| [Brazen Myrmidon](brazen-myrmidon.md) | BC | Elite | 30 | 3/6/9/18 | BC Core Rulebook, p. 353 |
 
 ## Daemons, unaligned
 
@@ -207,6 +230,8 @@ About this group: [Daemons, unaligned](../creature-categories/daemons-unaligned.
 | [Shale Crows](shale-crows.md) | DH1 | — | 15 per flock | 2/4/6/12 | DH1 Core Rulebook, p. 392 |
 | [Psychneuein](psychneuein.md) | DH1 | Malleus Extremis | 6 / 20 | 1 / 5/10/15/30 | DH1 Core Rulebook, p. 354 |
 | [Daemonhost](daemonhost.md) | DH1 | Malleus Extremis or Terminus | — | — | DH1 Core Rulebook, p. 356 |
+| [Nether Swarm](nether-swarm.md) | BC | Troop | 60 | 5/10/15/30 | BC Core Rulebook, p. 352 |
+| [Cackling Abomination](cackling-abomination.md) | BC | Elite | 35 | 7/14/21/42 | BC Core Rulebook, p. 354 |
 
 ## Daemons of Tzeentch
 
@@ -215,9 +240,12 @@ About this group: [Daemons of Tzeentch](../creature-categories/daemons-of-tzeent
 | Name | Game line | Threat Rating | Wounds | Movement | Source |
 |---|---|---|---|---|---|
 | [Screamer of Tzeentch](screamer-of-tzeentch.md) | RT | — | 15 | 8/16/24/48 | RT The Koronus Bestiary, p. 122 |
+| [Screamer of Tzeentch](screamer-of-tzeentch.md) | BC | Elite | 15 | 8/16/24/48 | BC Core Rulebook, p. 357 |
 | [Flamer of Tzeentch](flamer-of-tzeentch.md) | DH1 | Malleus Minoris | 11 | 8/16/24/48 | DH1 Creatures Anathema, p. 118 |
 | [Lord of Change](lord-of-change.md) | DW | Master | 180 | 8/16/24/48 | DW Mark of the Xenos, p. 107 |
+| [Lord of Change](lord-of-change.md) | BC | Master | 180 | 5/10/15/30 | BC Core Rulebook, p. 358 |
 | [Pink Horror](pink-horror.md) | DW | Elite | 18 | 3/6/9/18 | DW Mark of the Xenos, p. 112 |
+| [Pink Horror](pink-horror.md) | BC | Elite | 18 | 3/6/9/18 | BC Core Rulebook, p. 355 |
 | [Horror of Tzeentch](horror-of-tzeentch.md) | DH1 | Malleus Minoris | 20 | 3/6/9/18 | DH1 Core Rulebook, p. 353 |
 
 ## Mutants
@@ -231,6 +259,10 @@ About this group: [Mutants](../creature-categories/mutants.md)
 | [Mutant Outcast](mutant-outcast.md) | RT | — | 12 | 2/4/6/12 | RT Core Rulebook, p. 372 |
 | [Mutant](mutant.md) | DH1 | Hereticus Minima | 12 | 2/4/6/12 | DH1 Core Rulebook, p. 343 |
 | [Mutant Abomination](mutant-abomination.md) | DH1 | Hereticus Minoris | 17 | 2/4/6/12 | DH1 Core Rulebook, p. 343 |
+| [Mutant Devotee](mutant-devotee.md) | BC | Troop | 12 | 2/4/6/12 | BC Core Rulebook, p. 361 |
+| [Feral Mutated Cherub](feral-mutated-cherub.md) | BC | Troop | 5 (Magnitude 40) | 6/12/18/36 | BC Core Rulebook, p. 392 |
+| [Chaos Mutant](chaos-mutant.md) | OW | Troop | 12 | 2/4/6/12 | OW Core Rulebook, p. 354 |
+| [Hulking Chaos Mutant](hulking-chaos-mutant.md) | OW | Elite | 26 | 4/8/12/24 | OW Core Rulebook, p. 354 |
 
 ## Tech-heresy and constructs
 
@@ -249,6 +281,8 @@ About this group: [Tech-heresy and constructs](../creature-categories/tech-heres
 | [Samech Redemption Servitor](samech-redemption-servitor.md) | DW | Elite | 25 | 5/10/15/30 | DW Mark of the Xenos, p. 91 |
 | [Slinnar War Machine](slinnar-war-machine.md) | DW | Elite | 30 | 5/10/15/30 | DW Mark of the Xenos, p. 93 |
 | [Spire Slayer](spire-slayer.md) | DW | Master | 80 | 12/24/36/72 | DW Mark of the Xenos, p. 95 |
+| [Tech-Assassin](tech-assassin.md) | BC | Master | 35 | 6/12/18/36 | BC Core Rulebook, p. 363 |
+| [Velocireaper](velocireaper.md) | BC | Elite | 20 | 10/20/30/60 | BC Core Rulebook, p. 363 |
 
 ## Other xenos
 
@@ -306,6 +340,16 @@ About this group: [Heretics and cultists](../creature-categories/heretics-and-cu
 | [Heretek](heretek.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 341 |
 | [Witch](witch.md) | DH1 | Hereticus Majoris | 15 | 3/6/9/18 | DH1 Core Rulebook, p. 346 |
 | [Fanatic Voicer](fanatic-voicer.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 392 |
+| [Cult Zealot](cult-zealot.md) | BC | Troop | 8 | 2/4/6/12 | BC Core Rulebook, p. 361 |
+| [Cursed Oracle](cursed-oracle.md) | BC | Elite | 12 | 2/4/6/12 | BC Core Rulebook, p. 361 |
+| [Fallen Demagogue](fallen-demagogue.md) | BC | Master | 35 | 3/6/9/18 | BC Core Rulebook, p. 362 |
+| [Disciple of Crox](disciple-of-crox.md) | BC | Elite | 20 | 3/6/9/18 | BC Core Rulebook, p. 391 |
+| [Inevitable Guard](inevitable-guard.md) | BC | Troop | 10 | 3/6/9/18 | BC Core Rulebook, p. 392 |
+| [Phase-Assassin](phase-assassin.md) | BC | Elite | 18 | 5/10/15/30 | BC Core Rulebook, p. 393 |
+| [Chaos Renegade Militia](chaos-renegade-militia.md) | OW | Troop | 10 | 3/6/9/18 | OW Core Rulebook, p. 352 |
+| [Chaos Renegade Psyker](chaos-renegade-psyker.md) | OW | Handler | 16 | 3/6/9/18 | OW Core Rulebook, p. 352 |
+| [Sorcerous Pawn](sorcerous-pawn.md) | OW | Minion | 10 | 3/6/9/18 | OW Core Rulebook, p. 353 |
+| [Subjugate Cherubim](subjugate-cherubim.md) | OW | Minion | 5 | 6/12/18/36 | OW Core Rulebook, p. 353 |
 
 ## Daemons of Slaanesh
 
@@ -317,6 +361,7 @@ About this group: [Daemons of Slaanesh](../creature-categories/daemons-of-slaane
 | [Keeper of Secrets](keeper-of-secrets.md) | DW | Master | 180 | 8/16/24/48 | DW Mark of the Xenos, p. 105 |
 | [Daemonette](daemonette.md) | DH1 | Malleus Minoris | 15 | 5/10/15/30 | DH1 Core Rulebook, p. 352 |
 | [Daemonette](daemonette.md) | DW | Elite | 20 | 5/10/15/30 | DW Mark of the Xenos, p. 111 |
+| [Daemonette](daemonette.md) | BC | Elite | 18 | 5/10/15/30 | BC Core Rulebook, p. 354 |
 
 ## Tau Empire
 
@@ -354,6 +399,7 @@ About this group: [Chaos Space Marines](../creature-categories/chaos-space-marin
 | [Plague Marine](plague-marine.md) | DW | Elite | 36 | 5/10/15/30 | DW Mark of the Xenos, p. 122 |
 | [Possessed Chaos Space Marine](possessed-chaos-space-marine.md) | DW | Elite | 40 | 5/10/15/30 | DW Mark of the Xenos, p. 124 |
 | [Chaos Space Marine](chaos-space-marine.md) | DW | Elite | 29 | 5/10/15/30 | DW Core Rulebook, p. 364 |
+| [Apostate Paragon](apostate-paragon.md) | BC | Master | 35 | 4/8/12/24 | BC Core Rulebook, p. 362 |
 
 ## People of the Imperium
 
@@ -371,9 +417,12 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Imperial Guard Senior Officer](imperial-guard-senior-officer.md) | DW | — | 18 | 3/6/9/18 | DW Core Rulebook, p. 376 |
 | [Imperial Guard Field Officer](imperial-guard-field-officer.md) | DW | — | 15 | 4/8/12/24 | DW Core Rulebook, p. 376 |
 | [Imperial Guardsman](imperial-guardsman.md) | DW | — | 10 | 3/6/9/18 | DW Core Rulebook, p. 376 |
+| [Imperial Guardsman](imperial-guardsman.md) | BC | Troop | 10 | 3/6/9/18 | BC Core Rulebook, p. 365 |
+| [Imperial Guardsman](imperial-guardsman.md) | OW | Troop | 10 | 3/6/9/18 | OW Core Rulebook, p. 372 |
 | [Arbitrator](arbitrator.md) | DH1 | Hereticus Minoris | 15 | 3/6/9/18 | DH1 Core Rulebook, p. 337 |
 | [Astropath](astropath.md) | DH1 | Hereticus Minoris | 8 | 2/4/6/12 | DH1 Core Rulebook, p. 337 |
 | [Bounty Hunter](bounty-hunter.md) | DH1 | Hereticus Minoris | 15 | 4/8/12/24 | DH1 Core Rulebook, p. 337 |
+| [Bounty Hunter](bounty-hunter.md) | BC | Elite | 18 | 4/8/12/24 | BC Core Rulebook, p. 365 |
 | [Citizen](citizen.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 339 |
 | [Dissolute Noble](dissolute-noble.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 340 |
 | [Entertainer](entertainer.md) | DH1 | Hereticus Minima | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 340 |
@@ -387,6 +436,15 @@ About this group: [People of the Imperium](../creature-categories/people-of-the-
 | [Tech Adept](tech-adept.md) | DH1 | Hereticus Minoris | 12 | 3/6/9/18 | DH1 Core Rulebook, p. 346 |
 | [Enforcer (Opponent)](enforcer-opponent.md) | DH1 | Hereticus Minoris | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 340 |
 | [Stern Hope Pilgrim](stern-hope-pilgrim.md) | DH1 | — | 10 | 3/6/9/18 | DH1 Core Rulebook, p. 391 |
+| [Administratum Adept](administratum-adept.md) | BC | Troop | 5 | 2/4/6/12 | BC Core Rulebook, p. 364 |
+| [Grey Knight](grey-knight.md) | BC | Elite | 25 | 3/6/9/18 | BC Core Rulebook, p. 366 |
+| [Ministorum Cleric](ministorum-cleric.md) | BC | Elite | 14 | 2/4/6/12 | BC Core Rulebook, p. 367 |
+| [Space Marine](space-marine.md) | BC | Elite | 20 | 5/10/15/30 | BC Core Rulebook, p. 367 |
+| [Ogryn](ogryn.md) | OW | Elite | 26 | 4/8/12/24 | OW Core Rulebook, p. 373 |
+| [Ratling](ratling.md) | OW | Troop | 8 | 3/6/9/18 | OW Core Rulebook, p. 374 |
+| [Storm Trooper](storm-trooper.md) | OW | Elite | 10 | 3/6/9/18 | OW Core Rulebook, p. 374 |
+| [Commissar](commissar.md) | OW | Elite | 18 | 3/6/9/18 | OW Core Rulebook, p. 375 |
+| [Skrynne Autochthon](skrynne-autochthon.md) | OW | Troop | 10 | 3/6/9/18 | OW Core Rulebook, p. 394 |
 
 ## Outlaws and renegades
 
@@ -422,3 +480,35 @@ About this group: [Servitors and servo-skulls](../creature-categories/servitors-
 | [Combat Servitor](combat-servitor.md) | DH1 | Hereticus Minoris | 10 | 1/2/3/6 | DH1 Core Rulebook, p. 339 |
 | [Gun Servitor](gun-servitor.md) | DH1 | Hereticus Minoris | 10 | 1/2/3/6 | DH1 Core Rulebook, p. 341 |
 | [Repair Servitor](repair-servitor.md) | DH1 | Hereticus Minima | 10 | 1/2/3/6 | DH1 Core Rulebook, p. 342 |
+| [Servitor](servitor.md) | OW | Troop | 10 | 2/4/6/12 | OW Core Rulebook, p. 373 |
+| [Tainted Servitor](tainted-servitor.md) | BC | — | 13 | 2/4/6/12 | BC Core Rulebook, p. 139 |
+
+## Necrons
+
+About this group: [Necrons](../creature-categories/necrons.md)
+
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Scarab](scarab.md) | BC | Troop | 40 | 4/8/16/32 | BC Core Rulebook, p. 369 |
+| [Flayed One](flayed-one.md) | BC | Elite | 20 | 5/10/15/30 | BC Core Rulebook, p. 370 |
+| [Immortal](immortal.md) | BC | Elite | 30 | 5/10/15/30 | BC Core Rulebook, p. 370 |
+| [Necron Warrior](necron-warrior.md) | BC | Elite | 20 | 3/6/9/18 | BC Core Rulebook, p. 370 |
+| [Tomb Stalker](tomb-stalker.md) | BC | Master | 90 | 4/8/16/32 | BC Core Rulebook, p. 371 |
+
+## Dark Eldar
+
+About this group: [Dark Eldar](../creature-categories/dark-eldar.md)
+
+| Name | Game line | Threat Rating | Wounds | Movement | Source |
+|---|---|---|---|---|---|
+| [Kabalite Warrior](kabalite-warrior.md) | BC | Troop | 12 | 8/16/24/48 | BC Core Rulebook, p. 374 |
+| [Kabalite Warrior](kabalite-warrior.md) | OW | Troop | 12 | 8/16/24/48 | OW Core Rulebook, p. 358 |
+| [Mandrake](mandrake.md) | BC | Elite | 18 | 8/16/24/48 | BC Core Rulebook, p. 374 |
+| [Incubus](incubus.md) | BC | Elite | 23 | 8/16/24/48 | BC Core Rulebook, p. 375 |
+| [Wych](wych.md) | OW | Troop | 12 | 8/16/24/48 | OW Core Rulebook, p. 357 |
+| [Beastmaster (Dark Eldar)](beastmaster-dark-eldar.md) | OW | Handler | 12 | 8/16/24/48 | OW Core Rulebook, p. 358 |
+| [Razorwing Flock](razorwing-flock.md) | OW | Minion | 32 | 8/16/24/48 (Flyer) | OW Core Rulebook, p. 359 |
+| [Wrack](wrack.md) | OW | Elite | 16 | 4/8/12/24 | OW Core Rulebook, p. 360 |
+| [Grotesque](grotesque.md) | OW | Elite | 40 | 5/10/15/30 | OW Core Rulebook, p. 360 |
+| [Talos Pain Engine](talos-pain-engine.md) | OW | Elite | 45 | 4/8/12/24 | OW Core Rulebook, p. 361 |
+| [Chronos Parasite Engine](chronos-parasite-engine.md) | OW | Elite | 45 | 4/8/12/24 | OW Core Rulebook, p. 361 |

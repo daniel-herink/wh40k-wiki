@@ -12,7 +12,7 @@ import re
 
 SAME = {"Move": "Movement", "Speed": "Movement", "Weapon": "Weapons", "Amour": "Armour", "Armour (Machine)": "Armour", "Equipment": "Gear", "Pyschic Techniques": "Psychic Techniques", "Important Skills": "Skills"}
 LABELS = ["Psychic Powers", "Psy Rating", "Corruption Points", "Insanity Points", "Movement", "Move", "Speed", "Wounds", "Armour", "Amour", "Total TB", "Skills", "Talents", "Traits", "Mutations", "Malignancies",
-          "Disorders", "Weapons", "Weapon", "Gear", "Threat Rating", "Retinue", "Magnitude", "Implants", "Disciplines", "Psychic Techniques", "Pyschic Techniques", "Equipment", "Important Skills"]
+          "Disorders", "Weapons", "Weapon", "Gear", "Threat Rating", "Retinue", "Loyalty", "Fate Points", "Infamy Points", "Cybernetics", "Magnitude", "Implants", "Disciplines", "Psychic Techniques", "Pyschic Techniques", "Equipment", "Important Skills"]
 BARE = ["Networked Machine Intelligence", "Stealth Field Generator", "Daemonic Presence", "Horde", "Biomorphs", "Mob Rule"]           # rules printed without a dagger
 MARK = r"(?:†+ ?)"
 FIELD = re.compile(rf"(?:^|(?<=\s)){MARK}*(?P<label>{'|'.join(LABELS)})(?: \((?:(?P<extra>Psy Rating \d+(?:; \w+)?|Telepathy|Primitive)|Machine)\))? ?: ?"
@@ -26,7 +26,8 @@ def clean(x):
     return re.sub(r"\s+([,.;)])", r"\1", re.sub(r"\s+", " ", x)).strip()
 
 
-def parse(text):
+def parse(text, loose=False):
+    """loose: Black Crusade and Only War, where rules have no dagger and footnotes no name."""
     notes = []
 
     def note(m):
@@ -34,6 +35,13 @@ def parse(text):
         return " "
     text = re.sub(r"[‡¥]", "†", text)                       # second and third footnote signs
     text = NOTE.sub(note, text)
+    if loose:
+        text = re.sub(r"\b(Talents|Skills|Traits): \1:", r"\1:", text)
+        if m := re.search(r"† ?((?:The|This|Note|Strength) [^†]*)$", text):
+            notes.append(clean(m[1]))
+            text = text[:m.start()]
+        names = "|".join(LABELS)
+        text = re.sub(rf"(?<=[.)\]] )†* ?(?!(?:{names}|Possible Traits are) ?:)([A-Z‘][^.:;()†]{{2,45}}): (?=[A-Z])", r"† \1: ", text)
     text = re.sub(r"Armour, Weapons (?:&|and) Gear: None\.?", "Armour: None. Weapons: None. Gear: None.", text)
     t = re.search(r"(?:^|\s)Traits ?: ?", text)
     if t:                                                    # "Traits: ..., Lesser Contagion. ... Lesser Contagion: Touching ..."
@@ -48,6 +56,10 @@ def parse(text):
         v = clean(text[m.end():z.start() if z else len(text)]).rstrip(";")
         if m["label"]:
             h = SAME.get(m["label"], m["label"])
+            if h == "Armour" and h in fields:                # "6 All" in the first line, "Blood-caked plate (6 All)" at the end
+                if not v.startswith("None"):
+                    fields[h] = v
+                continue
             if h in fields and v.rstrip(".") != "None":
                 raise ValueError(f"{h} twice")
             fields.setdefault(h, f"({m['extra']}) {v}" if m["extra"] else v)

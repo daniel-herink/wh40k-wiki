@@ -4,8 +4,8 @@ slug: eldar
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, rt]
-tags: [creature-category, line-dh1, line-rt]
+lines: [dh1, rt, bc]
+tags: [creature-category, line-dh1, line-rt, line-bc]
 sources:
   - "dh1/dh1-creatures-anathema p78"
   - "rt/rt-thekoronusbestiary p44"
@@ -15,6 +15,7 @@ sources:
   - "rt/rt-thekoronusbestiary p48"
   - "rt/rt-thekoronusbestiary p49"
   - "rt/rt-thekoronusbestiary p65"
+  - "bc/bc-core-rulebook p372"
 ---
 
 # Eldar
@@ -31,8 +32,10 @@ sources:
 - [Eldar Guardian/Corsair](../creatures/eldar-guardian-corsair.md) (RT)
 - [Eldar Ranger](../creatures/eldar-ranger.md) (DH1)
 - [Fire Dragon](../creatures/fire-dragon.md) (RT)
+- [Harlequin](../creatures/harlequin.md) (BC)
 - [Howling Banshee](../creatures/howling-banshee.md) (RT)
 - [Shadow Spectre](../creatures/shadow-spectre.md) (RT)
+- [Shadowseer](../creatures/shadowseer.md) (BC)
 - [Striking Scorpion](../creatures/striking-scorpion.md) (RT)
 - [Swooping Hawk](../creatures/swooping-hawk.md) (RT)
 - [Warp Spider](../creatures/warp-spider.md) (RT)
@@ -188,3 +191,11 @@ Deep within the treasure hold of a derelict ship, the Explorers find the remains
 The Explorers are approached by a mysterious woman willing to pay a vast amount for passage to Port Wander. Before departure, though, they are intercepted by an Eldar representative demanding the surrender of the woman, accused of assassinating a prominent Eldar leader. The xenos is willing to pay handsomely for her return, if he can be convinced that the Explorers were not involved. If they refuse he swears they shall regret their action. Surrendering a human over to the xenos may harm their reputation, but the Explorers may be able to work both sides of the deal and come out doubly ahead, should they live through it.
 
 _Source: RT The Koronus Bestiary, p. 65_
+
+## Black Crusade
+
+### Eldar Harlequins
+
+Among the inscrutable Eldar race there exists a troupe of masked warrior-dancers called the Harlequins, devotees of their Laughing God and driven foes of Chaos. These mysterious entertainers travel the Webway between the folds of space, constantly moving from craftworld to fleet among the Eldar people. They bring with them the epic tales of their race, passing them on to each dwindling generation of the Eldar with their exquisite dance and evocative mummery. Of these stories the greatest, though most rarely repeated, is the Dance Without End, the story of the Fall. In this dark morality tale, the Harlequins re-enact the Fall of the Eldar Empire and the creation of Slaanesh—the dark result of their own decadence. With their dance, the Harlequins aim to keep the moral fresh in the minds of their audience and by so doing, combat the darker influences on the Eldar soul. Few beings in the galaxy are as single-minded in their opposition to Chaos as the Harlequins. Fierce combatants all, their performances turn to death-dances on the field of battle. Seeming to appear from nowhere, troupes of these enigmatic warriors bring only terror and death to the servants of the Dark Powers.
+
+_Source: BC Core Rulebook, p. 372_

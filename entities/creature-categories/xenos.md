@@ -4,13 +4,14 @@ slug: xenos
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, rt, dw]
-tags: [creature-category, line-dh1, line-rt, line-dw]
+lines: [dh1, rt, dw, bc]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc]
 sources:
   - "dh1/dh1-creatures-anathema p77"
   - "rt/rt-corerulebook p377"
   - "rt/rt-thekoronusbestiary p43"
   - "dw/dw-markofthexenos p9"
+  - "bc/bc-core-rulebook p369"
 ---
 
 # Xenos
@@ -26,6 +27,8 @@ sources:
 - [Stryxis](stryxis.md)
 - [Yu’Vath](yuvath.md)
 - [Other xenos](other-xenos.md)
+- [Dark Eldar](dark-eldar.md)
+- [Necrons](necrons.md)
 
 ## Dark Heresy (1st ed.)
 
@@ -76,3 +79,15 @@ _Source: RT The Koronus Bestiary, p. 43_
 No enemy is more central to the purpose of the Deathwatch than the numerous hostile alien races scattered throughout the galaxy and beyond. From the encroaching, remorseless hive fleets of the Tyranids to the technological and ideological danger represented by the Tau, the Deathwatch faces some of the deadliest foes in existence. They stand as a bulwark between the Imperium and the teeming hordes of aggressive xenos organisms. This Chapter details some of the better-known aliens in the Jericho Reach, often hunted by relentless Kill-teams of Deathwatch Space Marines.
 
 _Source: DW Mark of the Xenos, p. 9_
+
+## Black Crusade
+
+### Xenos
+
+“Something slumbered in the darkness of that world, something abhorrent, something anathema. That something has stirred; that something has arisen...”
+
+–Harda’al, of the Prophets of the Blighted Path
+
+The galaxy is vast, and filled with far more life than simply humans. Strange races walk beneath alien suns, and terrible xenos assault the Imperium from all sides. One might think that those who have forsake the Imperium may make common cause with the xenos that oppose it, however they would be wrong more often than not. Capricious and unknowable are the ways of the xenos.
+
+_Source: BC Core Rulebook, p. 369_

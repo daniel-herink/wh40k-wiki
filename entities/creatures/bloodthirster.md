@@ -35,10 +35,10 @@ sources:
 
 **Threat Rating:** Master
 
-| Weapon | Damage | Pen | Special |
-|---|---|---|---|
-| Axe of Khorne | 3d10+21 R | 10 | Felling (2), Devastating (3), Razor Sharp, Unbalanced |
-| Whip of Khorne | 1d10+21 R | 8 | Range 10m, Snare, Tearing |
+| Weapon | Range | Damage | Pen | Special |
+|---|---|---|---|---|
+| Axe of Khorne | — | 3d10+21 R | 10 | Felling (2), Devastating (3), Razor Sharp, Unbalanced |
+| Whip of Khorne | 10m | 1d10+21 R | 8 | Snare, Tearing |
 
 ### Special rules
 

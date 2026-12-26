@@ -4,11 +4,13 @@ slug: ork-nob
 type: creature
 created: 2026-12-24
 updated: 2026-12-25
-lines: [dh1, rt]
-tags: [creature, orks, line-dh1, line-rt]
+lines: [dh1, rt, ow]
+tags: [creature, orks, line-dh1, line-rt, line-ow]
 sources:
   - "dh1/dh1-creatures-anathema p100"
   - "rt/rt-thekoronusbestiary p72"
+  - "ow/ow-core-rulebook p364"
+  - "ow/ow-core-rulebook p365"
 ---
 
 # Ork Nob
@@ -21,6 +23,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 46 | 19 | 49 (8) | 47 (8) | 39 | 29 | 34 | 32 | 34 | 21 | 3/6/9/18 | Flak armour (Body 2) | Xenos Majoris |
 | RT | 46 | 19 | 49 (8) | 47 (8) | 39 | 29 | 34 | 32 | 34 | 21 | 3/6/9/18 | Flak armour (Body 2) | — |
+| OW | 46 | 19 | 49 (8) | 47 (9) | 39 | 29 | 34 | 32 | 34 | 25 | 4/8/12/24 | Flak armour (Body 2) | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -121,3 +124,68 @@ The Nobz that are found on the voidships of the Freebooterz are a different bree
 After untold years of battle throughout the Expanse, especially on the outskirts of the Rifts of Hecaton, some Freebooter Nobz found themselves affected by the nearby warp rifts in strange ways. The powerful and unusual energies began to alter their brains, bringing on madness and overwhelming battle lust even beyond that normally found in Orks. Cunning Kaptins restrain these crazed Nobz below decks, bound in chains where they scream their war cries and chants to Gork and Mork to sate their thirst for battle. These Krushas fight without tiring when unleashed into battle. Many Kaptins in the Expanse fill a Ramship with these insane killers and launch them into an enemy vessel. Once the hull has been breached, the Krushas do not stop until they have slaughtered everyone in their path or they meet their own end in battle. Krusha Attack!: A Krusha loses himself in his battle frenzy, to the delight of many Kaptins (and detriment of any nearby Boyz). In this battle-crazed state, a Krusha lashes out mindlessly, his attacks clouded by his bloodlust and directed against friend and foe alike. If a Krusha Nob successfully hits his target when using the Charge Action, he immediately makes an additional attack against each target in range using the same bonuses and penalties as the original attack.
 
 _Source: RT The Koronus Bestiary, p. 72_
+
+## Only War
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 46 | 19 | 49 (8) | 47 (9) | 39 | 29 | 34 | 32 | 34 |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 25
+
+**Armour:** [Flak armour](../armour/flak-armour.md) (Body 2)
+
+**Total TB:** 9
+
+**Skills:** Athletics (S), Command (Fel) +10, Intimidate +10 (S)
+
+**Talents:** [Air of Authority](../talents/air-of-authority.md), [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Discipline](../talents/iron-discipline.md), [Iron Jaw](../talents/iron-jaw.md), [Lightning Reflexes](../talents/lightning-reflexes.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
+
+**Traits:** [Brutal Charge](../traits/brutal-charge.md) (3), [Fear](../traits/fear.md) (1), [Size](../traits/size.md) (Hulking), [Make it Work](../traits/make-it-work.md), [Might Makes Right](../traits/might-makes-right.md), [Mob Rule](../traits/mob-rule.md), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (4), [Unnatural Toughness](../traits/unnatural-characteristic.md) (5)
+
+**Gear:** Ork teeth (“teef ”), shiny bitz, pet attack Squig
+
+**Threat Rating:** Elite
+
+**Weapons:** Snazzgun or slugga or shoota, choppa
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Snazzgun](../weapons/snazzgun.md) | — | 100m | S/2/– | 2d10 I or E | 1d10 | — | — | Inaccurate, Overheats, Unreliable |
+| [slugga](../weapons/slugga.md) | — | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
+| [shoota](../weapons/shoota.md) | — | 60m | S/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
+| [choppa](../weapons/choppa.md) | Melee | — | — | 1d10+11 R | 2 | — | — | Tearing, Unbalanced |
+
+_Source: OW Core Rulebook, p. 365_
+
+### Description
+
+Orks are an unruly, savage, and generally witless bunch, but there is one thing that they do exceedingly well—wage war. An Ork by himself is a dangerous foe, but fifteen, sixty, or ten-score is a truly terrifying force. Orks “Boyz” have a natural instinct to mob up, to gather into massive gangs and strike out violently at whoever or whatever happens to get in their way. These mobs tend to consist of likeminded Orks, and in time each mob begins to reflect the character of its members. As all Orks have a great drive to inflict harm on other sentient beings and to crush, destroy and conquer the foundations of civilization wherever they find them, each Mob is a testament to a particular way in which Orks wage war. By far, the most numerous Orks are those who delight in the pure ferocity and savagery of hand-to-hand combat, wielding their heavy-bladed choppas and thick-barrelled sluggas in the frenzy of melee. These Slugga Boyz exalt in the feeling of the hot blood of their foes spraying across their green skin and the satisfying crunch of bones with each swing. While all Orks appreciate the press of melee and the fury of hand-to-hand combat, there are those who crave the thunder of gunfire, who wholly embrace the simple pleasure of watching their foes fall to a hail of shells. These Shoota Boyz wield the firearm that is their namesake with glorious abandon, bellowing wordless roars of pleasure as they unleash hell in the form of large-bore shells. The shoota they carry is an effective, yet fiendishly simple weapon, little more than a barrel, a trigger and a shoddy, yet strangely reliable firing mechanism. Some Shoota Boyz may add embellishments like sights and scopes, but they are largely for show, as Orks have little to no understanding of their actual purpose or function.
+
+Similar to Shoota Boyz are the Lootaz, though these Orks take a much larger approach to their preferred tools of war. Lootaz possess a truly remarkable talent for machinery and mek-craft. With their skills they fashion their own weapons from the discarded technology of their fallen foes. Cobbling together the broken pieces of Imperial, traitor, and alien weaponry, Lootaz craft enormous weapons built onto fullbody harnesses. It is unknown just how they are able to meld these technologies into a working whole, but the resulting firearms are truly terrifying, transforming the wielder into a walking artillery platform. Or course, as one might expect from a species obsessed with war and devastation, there are those Orks who delight in fire. The pure, unfocused destruction of an inferno is too great a temptation for many Orks. These sorts of Orks form up into great mobs of Burna Boyz. Bearing their smokebelching, dirty-fuelled flame-throwers, Burna Boyz carve out huge swathes of the battlefield with their gouts of greasy fire. On the field of battle, or off, Burna Boyz are never without some source of fire and smoke. Smoking thick, acrid cigars or simply leaving the pilots lit on their burnas, one can always smell when a Burna Boy is close. Since they are, at heart, a competitive species, Orks can be counted on to spur each other on to greater feats of villainy and violence, each competing with the next, all striving to be the Ork with the loudest Shoota, the most scars, or to simply be the biggest, meanest, and greenest Ork in their mob. When a clear winner of this constant competition is made apparent, he inflicts his will on the rest of the mob, holding true the Orkish notion, that might makes right and the biggest Ork is da boss. These leaders, who, by definition, are the largest and most brutal of their kind, are known as Nobz. Most often Nobz force their way into a command position among their mob, but, every so often, a gang of Nobz will band together into a mob of their own. These Nobz mobs are unparalleled in their lust for war and their skill at bloodshed. It is not uncommon for a mob of Nobz to form the elite bodyguard of their Warboss, accompanying their leader into the thickest, heart of battle, crushing all before them and leaving a wake of bloody foes and battered machinery.
+
+#### Ork Traits
+
+Many Orks benefit from a number of unique abilities, listed below.
+
+#### Make It Work (Trait)
+
+Unreliable Ork weapons are not Unreliable in an Ork’s hands.
+
+#### Might Makes Right (Trait)
+
+An Ork may use the Intimidate Skill to perform the actions listed under the Command Skill, when commanding other Orks, Gretchin, Squigs, or Snotlings.
+
+#### Mob Rule (Trait)
+
+All Orks and Gretchin are latently psychic—an ability which increases in strength the more of them there are in one place. This bolsters their confidence and courage to near-fearless levels when they gather en masse. For every additional Ork within 10m, an Ork gains a +10 bonus to Willpower Tests to resist the effects of Fear and Pinning. This Trait works identically for Gretchin, thought they gain the bonus from other nearby Gretchin, not Orks.
+
+#### “Feral” Orks
+
+Waaagh! Grimtoof has swept through the Spinward Front, leaving whole systems as no more than desolate, smouldering battlefields in its wake. As the hordes of Orks that make up Grimtoof’s forces rage their bloody war across the front, they inadvertently release their spores into the air, “seeding” planets with the Ork-taint as they carve their warpath across the stars. After the Waaagh! moves on, these seeded planets begin to spawn new populations of Orks. Not part of the thrumming energy of the Waaagh!, these tribes of “Feral” Orks develop only rudimentary technology and fight for control over small sections of these ravaged worlds. To represent Feral Orks, use the profiles presented for Ork Boys, Nobs, and Runtherds, but only equip them with the most basic of weaponry such as Choppas and the occasional Slugga.
+
+_Source: OW Core Rulebook, p. 364–365_

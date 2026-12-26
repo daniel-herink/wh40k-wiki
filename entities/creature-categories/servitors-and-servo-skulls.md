@@ -4,11 +4,13 @@ slug: servitors-and-servo-skulls
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, rt, dw]
-tags: [creature-category, line-dh1, line-rt, line-dw]
+lines: [dh1, rt, dw, bc, ow]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-bc, line-ow]
 sources:
+  - "bc/bc-core-rulebook"
   - "dh1/dh1-core-rulebook"
   - "dw/dw-corerulebook"
+  - "ow/ow-core-rulebook"
   - "rt/rt-corerulebook"
 ---
 
@@ -23,5 +25,7 @@ sources:
 - [Industrial/Mining Servitor](../creatures/industrial-mining-servitor.md) (DW)
 - [Monotask Servitor](../creatures/monotask-servitor.md) (DW)
 - [Repair Servitor](../creatures/repair-servitor.md) (DH1)
+- [Servitor](../creatures/servitor.md) (OW)
 - [Servitor Drone](../creatures/servitor-drone.md) (DH1, RT)
 - [Servo-skull](../creatures/servo-skull.md) (RT, DW)
+- [Tainted Servitor](../creatures/tainted-servitor.md) (BC)

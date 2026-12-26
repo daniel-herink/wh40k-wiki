@@ -4,8 +4,8 @@ slug: beasts-and-monsters
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, rt, dw]
-tags: [creature-category, line-dh1, line-rt, line-dw]
+lines: [dh1, rt, dw, ow]
+tags: [creature-category, line-dh1, line-rt, line-dw, line-ow]
 sources:
   - "dh1/dh1-core-rulebook p347"
   - "dh1/dh1-core-rulebook p350"
@@ -25,7 +25,7 @@ sources:
 - [Ambull](../creatures/ambull.md) (DH1)
 - [Beast of Burden](../creatures/beast-of-burden.md) (DH1)
 - [Brain Leaf](../creatures/brain-leaf.md) (DH1)
-- [Clawed Fiend](../creatures/clawed-fiend.md) (RT)
+- [Clawed Fiend](../creatures/clawed-fiend.md) (RT, OW)
 - [Creeping Stalker](../creatures/creeping-stalker.md) (RT)
 - [Crotalid](../creatures/crotalid.md) (DW)
 - [Cruorian War Beast](../creatures/cruorian-war-beast.md) (DH1)
@@ -37,7 +37,7 @@ sources:
 - [Flying Creature](../creatures/flying-creature.md) (DH1)
 - [Gloomhaunt](../creatures/gloomhaunt.md) (DH1)
 - [Grox](../creatures/grox.md) (DH1)
-- [Khymera](../creatures/khymera.md) (RT)
+- [Khymera](../creatures/khymera.md) (RT, OW)
 - [Killian’s Bane](../creatures/killians-bane.md) (RT)
 - [Maw-fluke](../creatures/maw-fluke.md) (DH1)
 - [Medusae](../creatures/medusae.md) (RT)
@@ -52,10 +52,12 @@ sources:
 - [Saurian Carnosaur](../creatures/saurian-carnosaur.md) (DH1)
 - [Shadowkith](../creatures/shadowkith.md) (RT)
 - [Sinophian Bore Worm](../creatures/sinophian-bore-worm.md) (DH1)
+- [Sisk Cur](../creatures/sisk-cur.md) (OW)
 - [Skin Taker (Mantid Beast)](../creatures/skin-taker-mantid-beast.md) (DH1)
 - [Slithering Creature](../creatures/slithering-creature.md) (DH1)
 - [Species x-10198.rk](../creatures/species-x-10198-rk.md) (RT)
 - [Stenchbeast](../creatures/stenchbeast.md) (DH1)
+- [Terror Cat](../creatures/terror-cat.md) (OW)
 - [Terrorax](../creatures/terrorax.md) (RT)
 - [Thornmaw](../creatures/thornmaw.md) (RT)
 - [Unquenched](../creatures/unquenched.md) (RT)

@@ -4,18 +4,30 @@ slug: clawed-fiend
 type: creature
 created: 2026-12-24
 updated: 2026-12-25
-lines: [rt]
-tags: [creature, beasts-and-monsters, line-rt]
+lines: [rt, ow]
+tags: [creature, beasts-and-monsters, line-rt, line-ow]
 sources:
   - "rt/rt-thekoronusbestiary p9"
   - "rt/rt-thekoronusbestiary p10"
+  - "ow/ow-core-rulebook p359"
 ---
 
 # Clawed Fiend
 
 **Group:** [Beasts and monsters](../creature-categories/beasts-and-monsters.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT | 43 | — | 59 (10) | 53 (10) | 47 | 16 | 54 (10) | 23 | 04 | 48 | 5/10/15/30 | Toughened Skin (All 4) | — |
+| OW | 38 | — | 35 (6) | 43 (8) | 47 | 20 | 28 | 23 | — | 38 | 5/10/15/30 | Toughened Skin (All 4) | Minion |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Rogue Trader
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -40,13 +52,13 @@ sources:
 | Claws | 1d10+10 R | 1 | Razor Sharp, Tearing |
 | Tail Spike | 1d10+2 R | 0 | Tearing |
 
-### Special rules
+#### Special rules
 
 **†Bestial Fury:** If the Fiend suffers one or more Wounds in a previous Round, it automatically gains the Frenzy and Lightning Attack Talents for the remainder of the combat.
 
 _Source: RT The Koronus Bestiary, p. 10_
 
-## Description
+### Description
 
 “Each time I think I have seen the worst predator on any Death World, that is when I know I am about to see something even more horrific.”
 
@@ -56,10 +68,51 @@ Damage to the Aureus from the greenskin ambush was worse than we originally thou
 
 After we returned to the ship, Alberse had it cleaned, stuffed, and placed on display in his state room. It is quite impressive, and certainly didn’t hurt his negotiations with those Calixian fops a week later. There are even rumours saying it comes back to life during the evening watches and stalks the halls looking for lazy crewmen to devour. Just stories, but remembering how many it killed when you’re looking at the beast makes it hard to dismiss them quite so easily.
 
-### Unstoppable Fury
+#### Unstoppable Fury
 
 The body of a Clawed Fiend is an amalgamation of the most predatory aspects of nature. Its size is tremendous and it can move that bulk of muscle and claw at almost preternatural speeds. The arms are long and muscular, giving it a tremendous reach. It also sports a long corded tail of bone and sinew, ending with a deadly spike of bone. The Fiend gets its name from the ferocious tips on each of its fingers and toes. Each claw is larger than an Ork’s finger and is cruelly shaped. The curved mass of chitin that forms each talon comes to a dangerous point and the edge is almost as sharp as a mono blade. The head of the Fiend is frightening yet also perfect for its predatory role. The creature’s face is flat and bereft of hair, and protective leathery skin stretches thickly over its skull. Long fur surrounds the rest of the head, trailing to lengths along the back, arms, and legs. Its multiple eyes can see in several spectrums and its large ears can pick up the slightest of sounds no matter its environment. Beast House hunting reports (as well as recordings taken from pit fights) seem to indicate that it prefers a moving target, but these also show it is not fooled by a creature keeping absolutely still. Even apart from its heightened senses, the Clawed Fiend’s combat prowess is truly remarkable. Stories of the creature’s strength amaze even the most jaded of xenologists and savants of the Expanse’s myriad fauna. Reports abound of the creature tearing through the largest of herd animals and slaying even the best-armoured of opponents. It is rumoured that a Fiend can even claw through ship bulkheads given time. A single swipe from this xenos has been known to literally take the head from a man’s shoulders. While the exact reasons are as yet unknown, it has been proven that after a Clawed Fiend is wounded (no easy feat on its own) it enters an even more furious state. This has become a feature highlight in many a pit fight, with some gamblers wagering not only on when it makes its kill but also when it enters this condition of supreme frenzy. Some xenos researchers believe this is nothing more than a physical reaction to the creature’s injury as it strives to defend itself from attack, though most dismiss this as few other creatures display this behaviour to this extent.
 
 Another theory is that a Clawed Fiend enters a hyper-aware state when injured, releasing extreme amounts of endorphins, adrenaline, and other chemicals to course through its body and initiating such terrifying carnage. Some studies of recovered corpses suggest that the creature is actually angered by the scent of its own blood, which contains a series of pheromones that enrage the creature. More disquieting studies go so far as to wonder if this behaviour is even due to natural evolution, or perhaps the result of careful breeding or gene-engineering. Veterans of encounters with a Fiend know simply to strive to kill it with the first shot and, if that fails, be prepared for fury beyond imagining. The beast’s habitat is a matter of some dispute to those in the Expanse. While many assume that it originally came from Burnscour, given the famously deadly nature of both the beast and that world, variants of the xenos have also been found on several other planets including Gallant and Vaporius. A whitefurred Fiend was even killed on Lucin’s Breath and its pelt sold for a small fortune. There are numerous theories as to how this might have happened, such as the creatures being left on various worlds accidently during transport to Carnivoriums throughout the sector, or perhaps an unknown xenos menace has been using the creature to pacify targeted planets by killing off any native threats, be they sentient or bestial. There is even talk of them being able to warp-walk to other planets, although this theory is given no credit by any serious Biologis. Few know the truth, that the creature actually hails from the remote Donorian sector, far away from the Expanse or even the Calixis Sector. This secret is known only to a handful of xenologists, senior Rogue Traders, and others who guard the deepest mysteries of the Expanse for their own hidden reasons. What is known about the Clawed Fiend and its role in its ecology is certain. This creature, no matter where it is, rapidly rises to the position of an alpha predator. It eats anything when it is hungry, and it kills or destroys whatever gets in between it and its chosen prey.
 
 _Source: RT The Koronus Bestiary, p. 9–10_
+
+## Only War
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 38 | — | 35 (6) | 43 (8) | 47 | 20 | 28 | 23 | — |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 38
+
+**Armour:** Toughened Skin (All 4)
+
+**Total TB:** 8
+
+**Skills:** Athletics (Str) +10
+
+**Talents:** [Berserk Charge](../talents/berserk-charge.md), [Blind Fighting](../talents/blind-fighting.md), [Combat Master](../talents/combat-master.md), [Crushing Blow](../talents/crushing-blow.md), [Iron Jaw](../talents/iron-jaw.md), [Nerves of Steel](../talents/nerves-of-steel.md), [Swift Attack](../talents/swift-attack.md), [Takedown](../talents/takedown.md)
+
+**Traits:** [Bestial](../traits/bestial.md), [Brutal Charge](../traits/brutal-charge.md) (3), [Dark-Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (2), [Natural Armour](../traits/natural-armour.md), [Natural Weapons](../traits/natural-weapons.md), [Size](../traits/size.md) (Hulking), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (4), Unnatural Sight (25 metres)
+
+**Threat Rating:** Minion
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| Claws | Melee | 1d10+7 R | 1 | Tearing |
+| tail claw | Melee | 1d10+6 R | — | Tearing |
+
+#### Special rules
+
+**Blood Fury:** If injured in a previous Round, the Fiend gains the Frenzy and Furious Assault Talents.
+
+_Source: OW Core Rulebook, p. 359_
+
+### Description
+
+Well over two metres tall, and with enough muscle to rip an Ogryn limb from limb, the Claw Fiends are the highlight of most Commorrite beast hunts. Their long arms and powerfully muscled legs grant them a loping charge that can overtake a Chimera APC at full throttle. Clawed Fiends possess the ability to see in several spectrums at once, giving them unparalleled capacities for tracking and ferreting out prey. A sign of their predatory nature, they react with a bestial fury to the scent of their own blood, plunging into a mindless frenzy whenever they are injured. This, combined with their long reach, incredible speed, and hearty resilience makes them a fearsome foe, in and out of the arenas.
+
+_Source: OW Core Rulebook, p. 359_

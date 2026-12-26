@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload |
 |---|---|---|---|---|---|---|
-| Energy Lash†† | 5m | S/–/5 | 2d10+4 R | 5 | – | – |
+| Energy Lash†† | 5m | S/–/5 | 2d10+4 R | 5 | — | — |
 
 ### Special rules
 

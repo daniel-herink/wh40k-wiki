@@ -4,11 +4,12 @@ slug: gretchin
 type: creature
 created: 2026-12-24
 updated: 2026-12-25
-lines: [dh1, rt]
-tags: [creature, orks, line-dh1, line-rt]
+lines: [dh1, rt, ow]
+tags: [creature, orks, line-dh1, line-rt, line-ow]
 sources:
   - "dh1/dh1-creatures-anathema p101"
   - "rt/rt-thekoronusbestiary p82"
+  - "ow/ow-core-rulebook p367"
 ---
 
 # Gretchin
@@ -21,6 +22,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 18 | 34 | 18 | 19 (2) | 36 | 33 | 37 | 22 | 24 | 7 | 4/8/12/24 | None | Xenos Minima |
 | RT | 18 | 34 | 18 | 19 (2) | 44 | 33 | 37 | 22 | 24 | 7 | 3/6/12/18 | None | — |
+| OW | 18 | 34 | 18 | 19 (2) | 36 | 33 | 37 | 22 | 24 | 7 | 2/4/6/12 | None | Minion |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -110,3 +112,43 @@ _Source: RT The Koronus Bestiary, p. 82_
 Gretchin, or Grots as they are often known, are the most numerous of all the greenskins. These short, conniving, scheming, wretched creatures live only to be bullied and tortured by their larger masters. The Orks love nothing more than to kick, punch, punt, and generally abuse Gretchin at any chance they get. For all the pain and punishment they endure, Gretchin still seem to carry out what they are told to do with a mixture of fear and awe of the Orks, or at least until they can successfully scamper away to safety. These small greenskins are similar in physiology to an Ork but stand less than half their height. Gretchin are bald with large pointed ears and sharp teeth (instead of tusks), with long gangly limbs and a hardy constitution for their small size. They also have a well-developed sense of self-preservation. Gretchin are commonly found alongside Orks in any fighting, and are often used as a first wave of attack in combat so that the Orks can roughly gauge the strength and firepower of their enemy. Orks have no reservations about sending wave after wave of Grots to their death while they come up with “Da Kunnin Plan” based on the casualties, or more often simply for their own amusement. Orks also utilise Gretchin to be their weapon carriers, ammo porters, footstools, mine detectors, emergency victuals, and for other less appealing jobs not related to actually fighting the enemy. Some Orks even use specially-trained Gretchin as assistants in repairing vehicles or conducting medical operations. Ork Runtherds specialise in corralling and training Grots, primarily to drive them forward into enemy fire. Needless to say, many Gretchin would rather avoid this, so the Runtherd applies encouragement involving weapons fire and application of their Grot Prods or grabba-sticks. Some Runtherds, realising that the Grots are more willing should they actually have a chance of surviving, outfit their herdz with ramshackle, blunderbuss-style weapons. In reality, this rarely helps them, but for a Grot in combat it is better than nothing. Despite what would appear as an odious chore at best, Runtherds are proud of their occupation and know they contribute greatly to the wellbeing of their tribe or ship. Maintaining a well-trained population of Gretchin is a respectable position for an Ork, and Runtherds do their best to keep the little Grots properly in line. There are some Gretchin that can only take their downtrodden lifestyle for so long and eventually rise up and rebel against their cruel masters; the Ork Kroozer Kill ‘Em All is a tale of one of these uprisings. According to legends and tales whispered amongst Grots to keep their spirits up, the Gretchin crew of the ship plotted for many months to take control of the vessel. When the Orks were about to undertake an attack on a seemingly crippled Eldar ship, the Grots managed to arrange for most of the Boyz to be loaded onto the Ramships while they remained behind. Once the attack began, the Grots stormed the bridge and killed the few remaining Orks there, while firing the thrusters and catapulting the ship far from the battle. Without the fire support of their Kroozer, the Eldar made quick work of the Ork raiders and the Gretchin had secured a ship. This voidship was the first (and only) ship of the Rebel Grot Armada in the Expanse.
 
 _Source: RT The Koronus Bestiary, p. 82_
+
+## Only War
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 18 | 34 | 18 | 19 (2) | 36 | 33 | 37 | 22 | 24 |
+
+**Movement:** 2/4/6/12
+
+**Wounds:** 7
+
+**Armour:** None
+
+**Total TB:** 2
+
+**Skills:** Awareness (Per), Dodge (Ag), Stealth (Ag)
+
+**Talents:** [Heightened Senses](../talents/heightened-senses.md) (Hearing)
+
+**Traits:** [Mob Rule](../traits/mob-rule.md), [Size](../traits/size.md) (Weedy), [Unnatural Toughness](../traits/unnatural-characteristic.md) (1)
+
+**Gear:** Shiny bitz, Ork teeth (“teef ”)
+
+**Threat Rating:** Minion
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Grot blasta](../weapons/grot-blasta.md) | — | 30m | S/–/– | 1d10+2 I | 0 | 5 | 2 Full | Inaccurate, Unreliable |
+| [slugga](../weapons/slugga.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
+| sneaky boot knife | Melee | — | — | 1d5+1 R | — | — | — | Primitive |
+
+_Source: OW Core Rulebook, p. 367_
+
+### Description
+
+Save for the stupid little Snotlings, Gretchin truly are the lowest form of life amongst the Ork hordes of the galaxy. Even the mindless eating machines known as Squigs receive more respect from their Orkish masters on account of their ferocity. Also known as Grots, Gretchin possess a cruel sense of mischief and a clever notion of self-preservation, collectively known as cunnin’, but these talents are entirely lost on their massive green-skinned cousins. Utter cowards, Grots never enter combat willingly, but they fight like cornered underhive rats when caught unawares or forced into battle. To this end, Orks will often gather the little blighters into huge mobs, kept in line by the lash of a skilled Runtherd. They are often sent into combat entirely unarmed, though the foraging skills possessed by the Gretchin are not a thing to be overlooked, and it is quite common for them to be armed with small slugthrowers and energy weapons. Individually these weapons are nearly harmless, but in numbers they can fill the air with enough projectiles to find chinks in even the finest suits of armour.
+
+_Source: OW Core Rulebook, p. 367_

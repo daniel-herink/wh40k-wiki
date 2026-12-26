@@ -4,14 +4,16 @@ slug: ork-boy
 type: creature
 created: 2026-12-24
 updated: 2026-12-25
-lines: [dh1, rt, dw]
-tags: [creature, orks, line-dh1, line-rt, line-dw]
+lines: [dh1, rt, dw, ow]
+tags: [creature, orks, line-dh1, line-rt, line-dw, line-ow]
 sources:
   - "dh1/dh1-creatures-anathema p99"
   - "rt/rt-thekoronusbestiary p79"
   - "rt/rt-thekoronusbestiary p80"
   - "rt/rt-thekoronusbestiary p81"
   - "dw/dw-markofthexenos p63"
+  - "ow/ow-core-rulebook p364"
+  - "ow/ow-core-rulebook p365"
 ---
 
 # Ork Boy
@@ -25,6 +27,7 @@ sources:
 | DH1 | 37 | 19 | 46 | 44 (8) | 30 | 24 | 32 | 26 | 21 | 12 | 3/6/12/18 | Flak armour (Body 2) | Xenos Minoris |
 | RT | 37 | 19 | 46 | 44 (8) | 30 | 24 | 32 | 26 | 21 | 12 | 3/6/12/18 | Flak armour (Body 2) | — |
 | DW | 40 | 20 | 46 | 45 (8) | 30 | 20 | 25 | 25 | 20 | 15 | 3/6/9/18 | Flak armour (Body 2) | Troop |
+| OW | 37 | 24 | 46 | 44 (6) | 30 | 24 | 32 | 26 | 21 | 12 | 3/6/12/18 | Flak armour (Body 2) | Troop |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -188,3 +191,94 @@ _Source: DW Mark of the Xenos, p. 63_
 The majority of Orks encountered throughout the galaxy are Ork Boyz, the common, foot-slogging warriors that make up the bulk of the greenskin horde. They are neither rulers nor leaders, for that role belongs to the Nobz, but nor are they servants or slaves, for the Gretchin fulfil that role. They exist for one purpose, and one purpose alone—to wage war. Orks care not where war is waged or against whom, and in the absence of a worthy foe, they happily fight amongst themselves. Ork Boyz are tough, hulking brutes with thick, gnarly green hides. Fully erect they stand somewhere between six and seven feet tall, but most stand hunched over. Their bestial, almost porcine faces have beady little red eyes and a jutting jaw brimming with long tusks. Their skulls are thick, their arms long and ape-like, and their torsos extremely wellmuscled. They typically wear battered and worn clothing and armour, cobbled together from whatever scraps they can find, take, or steal, and wield crude weaponry ranging from loud slug-firing pistols to even louder rifles.
 
 _Source: DW Mark of the Xenos, p. 63_
+
+## Only War
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 37 | 24 | 46 | 44 (6) | 30 | 24 | 32 | 26 | 21 |
+
+**Movement:** 3/6/12/18
+
+**Wounds:** 12
+
+**Armour:** [Flak armour](../armour/flak-armour.md) (Body 2)
+
+**Total TB:** 6
+
+**Skills:** Athletics (S), Intimidate (S)
+
+**Talents:** [Bulging Biceps](../talents/bulging-biceps.md), [Crushing Blow](../talents/crushing-blow.md), [Furious Assault](../talents/furious-assault.md), [Hardy](../talents/hardy.md), [Iron Jaw](../talents/iron-jaw.md), [Street Fighting](../talents/street-fighting.md), [True Grit](../talents/true-grit.md)
+
+**Traits:** [Brutal Charge](../traits/brutal-charge.md) (1), [Make it Work](../traits/make-it-work.md), [Mob Rule](../traits/mob-rule.md), [Sturdy](../traits/sturdy.md), [Unnatural Toughness](../traits/unnatural-characteristic.md) (2)
+
+**Gear:** Shiny bitz, Ork teeth, used as currency (“teef ”)
+
+**Threat Rating:** Troop
+
+**Weapons:** See below
+
+#### Special rules
+
+**Slugga Boy**
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Slugga](../weapons/slugga.md) | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
+| [choppa](../weapons/choppa.md) | Melee | — | — | 1d10+6 R | 2 | — | — | Tearing, Unbalanced |
+
+**Shoota Boy**
+
+**Weapons:** Shoota or big shoota
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Shoota](../weapons/shoota.md) | Basic | 60m | –/3/10 | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable |
+| [big shoota](../weapons/big-shoota.md) | Heavy | 120m | –/–/10 | 2d10+5 I | 2 | 120 | Full | Inaccurate, Unreliable |
+
+**Loota Boy**
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Deffgun](../weapons/deffgun.md) | Heavy | 200m | –/–/10 | 2d10+3 X | 6 | 80 | Full | Tearing, Inaccurate |
+
+**Burna Boy**
+
+**Weapons:** Burna, or burna
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Burna](../weapons/burna.md) | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | Full | Flame, Spray, Unreliable |
+| [burna](../weapons/burna.md) | Melee | — | — | 1d10+5 E | 5 | — | — | Power Field, Unwieldy |
+
+_Source: OW Core Rulebook, p. 365_
+
+### Description
+
+Orks are an unruly, savage, and generally witless bunch, but there is one thing that they do exceedingly well—wage war. An Ork by himself is a dangerous foe, but fifteen, sixty, or ten-score is a truly terrifying force. Orks “Boyz” have a natural instinct to mob up, to gather into massive gangs and strike out violently at whoever or whatever happens to get in their way. These mobs tend to consist of likeminded Orks, and in time each mob begins to reflect the character of its members. As all Orks have a great drive to inflict harm on other sentient beings and to crush, destroy and conquer the foundations of civilization wherever they find them, each Mob is a testament to a particular way in which Orks wage war. By far, the most numerous Orks are those who delight in the pure ferocity and savagery of hand-to-hand combat, wielding their heavy-bladed choppas and thick-barrelled sluggas in the frenzy of melee. These Slugga Boyz exalt in the feeling of the hot blood of their foes spraying across their green skin and the satisfying crunch of bones with each swing. While all Orks appreciate the press of melee and the fury of hand-to-hand combat, there are those who crave the thunder of gunfire, who wholly embrace the simple pleasure of watching their foes fall to a hail of shells. These Shoota Boyz wield the firearm that is their namesake with glorious abandon, bellowing wordless roars of pleasure as they unleash hell in the form of large-bore shells. The shoota they carry is an effective, yet fiendishly simple weapon, little more than a barrel, a trigger and a shoddy, yet strangely reliable firing mechanism. Some Shoota Boyz may add embellishments like sights and scopes, but they are largely for show, as Orks have little to no understanding of their actual purpose or function.
+
+Similar to Shoota Boyz are the Lootaz, though these Orks take a much larger approach to their preferred tools of war. Lootaz possess a truly remarkable talent for machinery and mek-craft. With their skills they fashion their own weapons from the discarded technology of their fallen foes. Cobbling together the broken pieces of Imperial, traitor, and alien weaponry, Lootaz craft enormous weapons built onto fullbody harnesses. It is unknown just how they are able to meld these technologies into a working whole, but the resulting firearms are truly terrifying, transforming the wielder into a walking artillery platform. Or course, as one might expect from a species obsessed with war and devastation, there are those Orks who delight in fire. The pure, unfocused destruction of an inferno is too great a temptation for many Orks. These sorts of Orks form up into great mobs of Burna Boyz. Bearing their smokebelching, dirty-fuelled flame-throwers, Burna Boyz carve out huge swathes of the battlefield with their gouts of greasy fire. On the field of battle, or off, Burna Boyz are never without some source of fire and smoke. Smoking thick, acrid cigars or simply leaving the pilots lit on their burnas, one can always smell when a Burna Boy is close. Since they are, at heart, a competitive species, Orks can be counted on to spur each other on to greater feats of villainy and violence, each competing with the next, all striving to be the Ork with the loudest Shoota, the most scars, or to simply be the biggest, meanest, and greenest Ork in their mob. When a clear winner of this constant competition is made apparent, he inflicts his will on the rest of the mob, holding true the Orkish notion, that might makes right and the biggest Ork is da boss. These leaders, who, by definition, are the largest and most brutal of their kind, are known as Nobz. Most often Nobz force their way into a command position among their mob, but, every so often, a gang of Nobz will band together into a mob of their own. These Nobz mobs are unparalleled in their lust for war and their skill at bloodshed. It is not uncommon for a mob of Nobz to form the elite bodyguard of their Warboss, accompanying their leader into the thickest, heart of battle, crushing all before them and leaving a wake of bloody foes and battered machinery.
+
+#### Ork Traits
+
+Many Orks benefit from a number of unique abilities, listed below.
+
+#### Make It Work (Trait)
+
+Unreliable Ork weapons are not Unreliable in an Ork’s hands.
+
+#### Might Makes Right (Trait)
+
+An Ork may use the Intimidate Skill to perform the actions listed under the Command Skill, when commanding other Orks, Gretchin, Squigs, or Snotlings.
+
+#### Mob Rule (Trait)
+
+All Orks and Gretchin are latently psychic—an ability which increases in strength the more of them there are in one place. This bolsters their confidence and courage to near-fearless levels when they gather en masse. For every additional Ork within 10m, an Ork gains a +10 bonus to Willpower Tests to resist the effects of Fear and Pinning. This Trait works identically for Gretchin, thought they gain the bonus from other nearby Gretchin, not Orks.
+
+#### “Feral” Orks
+
+Waaagh! Grimtoof has swept through the Spinward Front, leaving whole systems as no more than desolate, smouldering battlefields in its wake. As the hordes of Orks that make up Grimtoof’s forces rage their bloody war across the front, they inadvertently release their spores into the air, “seeding” planets with the Ork-taint as they carve their warpath across the stars. After the Waaagh! moves on, these seeded planets begin to spawn new populations of Orks. Not part of the thrumming energy of the Waaagh!, these tribes of “Feral” Orks develop only rudimentary technology and fight for control over small sections of these ravaged worlds. To represent Feral Orks, use the profiles presented for Ork Boys, Nobs, and Runtherds, but only equip them with the most basic of weaponry such as Choppas and the occasional Slugga.
+
+_Source: OW Core Rulebook, p. 364–365_

@@ -4,11 +4,14 @@ slug: bloodletter
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, dw]
-tags: [creature, daemons-of-khorne, line-dh1, line-dw]
+lines: [dh1, dw, bc, ow]
+tags: [creature, daemons-of-khorne, line-dh1, line-dw, line-bc, line-ow]
 sources:
   - "dh1/dh1-core-rulebook p352"
   - "dw/dw-markofthexenos p110"
+  - "bc/bc-core-rulebook p352"
+  - "bc/bc-core-rulebook p353"
+  - "ow/ow-core-rulebook p355"
 ---
 
 # Bloodletter
@@ -21,6 +24,8 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 55 | 25 | 55 | 40 | 30 | 30 | 45 | 40 | 10 | 15 | 3/6/9/18 | Bronze plate (Head 6, Arms 6, Body 6, Legs 6) | Malleus Majoris |
 | DW | 55 | 30 | 45 (8) | 45 (8) | 40 | 30 | 30 | 30 | 10 | 25 | 4/8/12/24 | — | Elite |
+| BC | 50 | 12 | 42 (7) | 42 (8) | 40 | 30 | 30 | 34 | 14 | 22 | 4/8/12/24 | None | Elite |
+| OW | 50 | 12 | 42 (7) | 42 (8) | 40 | 30 | 30 | 34 | 14 | 22 | 5/10/15/30 | None | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -109,3 +114,87 @@ It remains unclear as to the nature of the presence of that daemon horde upon su
 Bloodletters are armed with great two-handed weapons known as hellblades. Legends claim that the souls of angry daemons form the core of the hellblades, and that each razored edge is sharpened by pure hatred. No mortal-forged armour can withstand the assault of a hellblade, and the carnage wrought by these wicked weapons has broken the wills of uncounted mortal foes over the millennia.
 
 _Source: DW Mark of the Xenos, p. 110_
+
+## Black Crusade
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 50 | 12 | 42 (7) | 42 (8) | 40 | 30 | 30 | 34 | 14 |
+
+**Movement:** 4/8/12/24
+
+**Wounds:** 22
+
+**Armour:** None
+
+**Total TB:** 8
+
+**Skills:** Athletics (S), Awareness (Per), Dodge (Ag), Forbidden Lore (Daemonology) (Int), Intimidate (S) +10, Parry (WS) +20, Survival (Per)
+
+**Talents:** [Battle Rage](../talents/battle-rage.md), [Berserk Charge](../talents/berserk-charge.md), [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Daemonic](../traits/daemonic.md) (4), [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Size](../traits/size.md) (Hulking), [Unnatural Strength](../traits/unnatural-characteristic.md) (+3), [Warp Instability](../traits/warp-instability.md)
+
+**Threat Rating:** Elite
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| [Hellblade](../weapons/hellblade.md) | 1d10+13 R | 10 | Balanced, Power Field, Special |
+
+#### Special rules
+
+**Daemonic Presence:** All enemies within 10 metres of a Bloodletter suffer –10 penalty to Willpower Tests.
+
+**Blood for the Blood God:** Creatures of Khorne suffer no penalties from gore and blood—all critical hit effects involving gore and blood (such as requiring an Agility Test not to fall over) do not apply to creatures of Khorne.
+
+_Source: BC Core Rulebook, p. 353_
+
+### Description
+
+Bloodletters are the lesser servants of the Blood God, forming the core of his vast Daemonic Legions. Peerless and deadly warriors, they are amongst the most skilled warriors in the galaxy. Armed with dreaded Hellblades, great two-handed weapons said to be as sharp as Khorne’s own hatred, the can hew apart the stroutest adversary in a shower of steaming gore. The body of a Bloodletter is a deep gore-red and their humanoid bodies are topped with bestial snarling faces, burning pupil-less eyes, and horned elongated craniums that seem reminiscent of great war-helms. Their long, sinewy limbs possess an infamous strength, as renowned as the ferocity of their charges and the grim battle lust with which they tear apart anyone who opposes them. Everywhere they go, they are surrounded by the stench of blood. Unlike other Daemons, Bloodletters march to war in regimented formations, for their creator is the Lord of Battle. Lines of the Daemons manoeuvre in ranks with supernatural precision, advancing in disciplined maniples. However, these echelons quickly break up after contact with the enemy, as each Bloodletter competes to slay as many of the foe as possible.
+
+_Source: BC Core Rulebook, p. 352–353_
+
+## Only War
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 50 | 12 | 42 (7) | 42 (8) | 40 | 30 | 30 | 34 | 14 |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 22
+
+**Armour:** None
+
+**Total TB:** 8
+
+**Skills:** Athletics (S), Awareness (Per), Dodge (Ag), Forbidden Lore (Daemonology) (Int), Intimidate (S) +10, Parry (WS) +20, Survival (Per)
+
+**Talents:** [Battle Rage](../talents/battle-rage.md), [Berserk Charge](../talents/berserk-charge.md), [Blademaster](../talents/blademaster.md), [Combat Master](../talents/combat-master.md), [Crippling Strike](../talents/crippling-strike.md), [Crushing Blow](../talents/crushing-blow.md), [Frenzy](../talents/frenzy.md), [Furious Assault](../talents/furious-assault.md), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Daemonic](../traits/daemonic.md) (4), [Fear](../traits/fear.md) (2), [From Beyond](../traits/from-beyond.md), [Size](../traits/size.md) (Hulking), [Unnatural Strength](../traits/unnatural-characteristic.md) (3), [Warp Instability](../traits/warp-instability.md)
+
+**Threat Rating:** Elite
+
+| Weapon | Class | Damage | Pen | Special |
+|---|---|---|---|---|
+| [Hellblade](../weapons/hellblade.md) | Melee | 1d10+15 R | 10 | Balanced, Power Field, Special |
+
+#### Special rules
+
+**Daemonic Presence:** All enemies within 10 metres of a Bloodletter suffer –10 penalty to Willpower Tests.
+
+**Blood for the Blood God:** Creatures of Khorne suffer no penalties from gore and blood—all critical hit effects involving gore and blood (such as requiring an Agility Test not to fall over) do not apply to creatures of Khorne.
+
+_Source: OW Core Rulebook, p. 355_
+
+### Description
+
+Bloodletters are the servants of the Blood God, forming the core of his vast Daemonic Legions. Peerless and deadly fighters, they are amongst the most skilled warriors in the galaxy. Armed with dreaded Hellblades, great two-handed weapons said to be as sharp as Khorne’s own hatred, they can hew apart the stroutest adversary in a shower of steaming gore. Bloodletters are stained a deep gore-red and their humanoid bodies are topped with bestial snarling faces, burning pupil-less eyes, and horned elongated craniums that seem reminiscent of great war-helms. Their long, sinewy limbs possess an infamous strength, as renowned as the ferocity of their charges and the grim battle lust with which they tear apart anyone who opposes them. Everywhere they go, the stench of blood surrounds them. Unlike other daemons, Bloodletters march to war in regimented formations, for their creator is the Lord of Battle. Lines of the daemons manoeuvre in ranks with supernatural precision, advancing in disciplined maniples. However, these echelons quickly break up after contact with the enemy, as each Bloodletter competes to slay as many of the foe as possible.
+
+_Source: OW Core Rulebook, p. 355_

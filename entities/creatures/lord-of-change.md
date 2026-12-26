@@ -4,18 +4,31 @@ slug: lord-of-change
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dw]
-tags: [creature, daemons-of-tzeentch, line-dw]
+lines: [dw, bc]
+tags: [creature, daemons-of-tzeentch, line-dw, line-bc]
 sources:
   - "dw/dw-markofthexenos p107"
   - "dw/dw-markofthexenos p108"
+  - "bc/bc-core-rulebook p358"
+  - "bc/bc-core-rulebook p359"
 ---
 
 # Lord of Change
 
 **Group:** [Daemons of Tzeentch](../creature-categories/daemons-of-tzeentch.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW | 54 | 53 | 65 (18) | 65 (12) | 54 | 78 (21) | 65 (12) | 81 (16) | 54 | 180 | 8/16/24/48 | — | Master |
+| BC | 54 | 63 | 45 (16) | 63 (16) | 54 | 99 | 72 | 81 | 45 | 180 | 5/10/15/30 | None | Master |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Deathwatch
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -38,7 +51,7 @@ sources:
 | Claws and Beak | 1d10+12 R | — | Natural Weapons, Tearing |
 | Staff of Tzeentch | 2d10+14 I | — | Tearing, Warp Weapon |
 
-### Special rules
+#### Special rules
 
 **Daemonic Presence:** All those within 25 metres of a Lord of Change realise that they are merely the playthings of capricious gods, beginning to doubt their every conviction. All characters suffer a –20 penalty to Willpower Tests in the area.
 
@@ -50,7 +63,7 @@ sources:
 
 _Source: DW Mark of the Xenos, p. 108_
 
-## Description
+### Description
 
 “Yesss! Just as planned!”
 
@@ -60,7 +73,7 @@ Lords of Change are creatures borne from some impossible nightmare, immense bird
 
 Their appearance, however, is yet another ruse: Lords of Change are fearsome fighters, serpent-quick with skin like iron. They are also lore-masters, and possess a thorough knowledge of the great feints and fighting techniques of the galaxy. To fence with a Lord of Change is to invite one’s own ruin; many overzealous warriors have been felled by their vicious claws, cruel curved beaks and terrible, reaping staves, disemboweled before they could even lift their blades. Though a Lord of Change boasts many human slaves among his infernal retinue, it can also call upon a dreadful menagerie of Lesser Daemons when its back is up against the wall. The amorphous, spindle-limbed Pink and Blue horrors writhe with the boundless, ever-shifting energy of unbridled Chaos, warping the world around them as they gibber and shriek. The tubular Flamers of Tzeentch resemble hideous living columns, studded with still-melting mouths and faces and festooned with long, spindly arms. The gouts of magical, multi-coloured fire they spew from their mouth-like hands burn, freeze, blister, mutate and vaporize their enemies. High above, drifting on the currents of the aethyr, sail the manta-like Screamers of Tzeentch, twisted rays that trail slashing tendrils below their long, flat, strangely sinuous bodies. These tentacles are razor sharp, capable of flaying the flesh from even the most heavily-armoured foe.
 
-### Adventure Seeds
+#### Adventure Seeds
 
 Long-term Plan: A Lord of Change has slowly, patiently lured the Kill-team to a world of his choosing, subtly manipulating events in order to further its own mysterious agenda. Last-minute rescues, inexplicable delays, and even friendships and rivalries have all been twisted to serve the Greater Daemon’s own ends. All that remains is for the Lord of Change to tip the final domino—the Kill-team itself. Will the player characters fall victim to the plan, or will they figure out that their mission is a sham before it’s too late? Archenemy: The Kill-team’s current mission (unbeknownst to them) threatens one of the best-laid plans of a vicious and vindictive Lord of Change. The daemon will stop at nothing to prevent the Killteam from succeeding, and as allies desert them and unexpected problems pile up with alarming rapidity, the player characters begin to suspect that all is not as it seems…
 
@@ -73,3 +86,47 @@ Finally, we were forced to set down on a lifeless world in order to gather enoug
 What its purpose may have been in stranding us there I may never know, but I shudder to think we played any part in advancing its vile schemes.
 
 _Source: DW Mark of the Xenos, p. 107–108_
+
+## Black Crusade
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 54 | 63 | 45 (16) | 63 (16) | 54 | 99 | 72 | 81 | 45 |
+
+**Infamy:** 50
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 180
+
+**Armour:** None
+
+**Total TB:** 16
+
+**Skills:** Awareness (Per), Command (Fel)+20, Commerce (Int), Common Lore (All) (Int) +20, Deceive (Fel)+20, Dodge (Ag), Forbidden Lore (All) (Int)+20, Inquiry (Fel)+10, Interrogation (WP)+10, Intimidate (S), Logic (Int)+20, Linguistics (Int)+20, Medicae (Int), Parry (WS), Psyniscience (Per), Scholastic Lore (All) (Int)+20, Scrutiny (Per)+20
+
+**Talents:** [Combat Master](../talents/combat-master.md), [Resistance](../talents/resistance.md) (Psychic Powers), [Swift Attack](../talents/swift-attack.md), [Strong Minded](../talents/strong-minded.md)
+
+**Traits:** [Daemonic](../traits/daemonic.md) (+5), [Dark-sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (4), [Flyer](../traits/flyer.md) (5), [From Beyond](../traits/from-beyond.md), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (+12), [Unnatural Toughness](../traits/unnatural-characteristic.md) (+5), [The Stuff of Nightmares](../traits/the-stuff-of-nightmares.md)
+
+**Threat Rating:** Master
+
+#### Special rules
+
+**Master of Plotters:** All Daemons of Tzeentch are master schemers, their very essence a primal form of deceit and treachery, and the Lords of Change are the greatest masterminds of all. No matter the circumstances, a Lord of Change always has a plan. Once per session, the Lord of Change may add a number of Degrees of Success equal to his Intelligence Bonus to any one Test.
+
+**Supreme Sorcerer:** The Lord of Change may activate any Tzeentch or Unaligned Power; he passes the Focus Power Test automatically with 1d5 Degrees of Success. He counts as having a Psy Rating of 9.
+
+**Weaver of Fates:** Lord of Change can turn its gaze upon a mortal and alter their fate. Once per round, as a Reaction, the Lord of Change may force a target to pass a Challenging (+0) Agility or Challenging (+0) Willpower Test. If the target fails, it must immediately spend an Infamy Point as the Lord of Change sees fit. The target may be forced to heal themselves, reroll a failed Test or any other use they could normally make.
+
+**Daemonic Presence:** All enemies within 20 metres of a Great Unclean One suffer –20 penalty to Willpower Tests.
+
+_Source: BC Core Rulebook, p. 359_
+
+### Description
+
+Constant change, mutation, and evolution are the physical hallmarks of the servants of Tzeentch. These beings, beholden to the God of ambition, magic and knowledge, rarely rest in any single form for long. They exist in an eternal struggle for perfection through change. For most, it is a material perfection they seek. For those truly devoted to the ways of Tzeentch, physical perfection comes as a distant second to mental and metaphysical perfection. Among all his servants, the Lords of Change have most closely attained this wholly unattainable notion of perfection. Beings of overwhelming mental acumen, commanding awe-inspiring magical powers and possessed of peerless skills of manipulation and deceit, the Lords of Change are rightly feared throughout the galaxy. Their reputation for twisting the ambitions of men and alien into contorted monuments of perversion is enough to drive even the most humble agent to paranoia and suspicion. In realspace, these creatures appear as towering beings with gangling limbs, vast feathered wings, and a hook-beaked head resting on a long, crooked neck. Their hunched shoulders are often draped with what looks like the robes of a high priest or a court wizard from ages long-past. Their bent, bird-like legs are scaly and end in vicious talons; their lank arms terminate in broad, clawed hands. Their enormous wings sprout from their shoulders and are of an indeterminate colour, seeming to change their hue and tone with each passing second. Most Lords of Change carry long ceremonial staves, which they use to channel their considerable psychic power. These powerful daemonic servants of Tzeentch carry themselves with a regal grace, though when driven to action their savagery is remarkable. Few beings in the galaxy can claim to possess greater stores of knowledge than a Lord of Change, and this holds true on the battlefield as well. The greater daemons of Tzeentch craft strategies and tactics as though battles were game-boards and their forces were merely pieces. They utilise their great magic to steer the flow of battle and bolster their own forces as well as to annihilate their enemies. The battle plans of these beings of supernatural genius seem to script the engagements as much as anticipate possible events. Should a Lord of Change be confronted with a being with psychic powers comparable to its own, it is not unheard of for the greater daemons of Tzeentch to wade into close-quarters combat. Their incredible reach and sharp talons are the match of most mortals should these powerful psykers ever resort to such a confrontation.
+
+_Source: BC Core Rulebook, p. 358–359_

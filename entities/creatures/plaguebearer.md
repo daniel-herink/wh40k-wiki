@@ -4,11 +4,13 @@ slug: plaguebearer
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, dw]
-tags: [creature, daemons-of-nurgle, line-dh1, line-dw]
+lines: [dh1, dw, bc]
+tags: [creature, daemons-of-nurgle, line-dh1, line-dw, line-bc]
 sources:
   - "dh1/dh1-core-rulebook p355"
   - "dw/dw-markofthexenos p113"
+  - "bc/bc-core-rulebook p356"
+  - "bc/bc-core-rulebook p357"
 ---
 
 # Plaguebearer
@@ -21,6 +23,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 35 | 25 | 35 | 50 | 30 | 30 | 45 | 40 | 10 | 20 | 3/6/9/18 | — | Malleus Minoris |
 | DW | 45 | 30 | 43 (8) | 55 (15) | 30 | 30 | 30 | 30 | 10 | 30 | 3/6/9/18 | — | Elite |
+| BC | 35 | 21 | 43 (5) | 56 (10) | 30 | 28 | 31 | 35 | 11 | 20 | 3/6/9/18 | None | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -109,3 +112,50 @@ The Lesser Daemons of Nurgle are shambling, pustulent creatures known as Plagueb
 Brother Librarian, When you asked me to share anything I knew about the enemies we regularly confront in the Reach, one incident in particular came to mind. I led a Kill-team on a mission for Inquisitor Quist, the details of which I am not at liberty to discuss. The course of our mission took us to an orbital station above a world in the Acheros Salient—we found the station to be dead in space, with only silence answering our vox-hails. My Battle-Brothers and I scoured the station starting from the uppermost decks, but we found nothing... only empty cells and eerily quiet corridors. In the lower decks our auto-senses registered movement, and my Kill-team’s Apothecary warned us of rapidly increasing toxin levels. We discovered the crew of the station jammed into a relatively small chamber, their bodies bloated with pestilence, all having been slain by a particularly virulent virus. Not long after this discovery, we faced a group of daemons, each with a single rheumy eye and a black, twisted horn. These daemons were extremely difficult to destroy, and massed bolter fire was needed to take them down one by one, with the last falling to a blow from my powerfist... although it nearly seemed as if more than one swing would be necessary, for these daemons are seemingly immune to any pain or discomfort, even from missing limbs or wounds that would otherwise despatch an enemy. Eventually, we purged the station by opening that chamber to vacuum, then re-sealing it and cleansing each room with flamers.
 
 _Source: DW Mark of the Xenos, p. 113_
+
+## Black Crusade
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 35 | 21 | 43 (5) | 56 (10) | 30 | 28 | 31 | 35 | 11 |
+
+**Movement:** 3/6/9/18
+
+**Wounds:** 20
+
+**Armour:** None
+
+**Total TB:** 10
+
+**Skills:** Awareness (Per), Psyniscience (Per), Scholastic Lore (Numerology) (Int), Speak Language (any one) (Int)
+
+**Talents:** [Crippling Strike](../talents/crippling-strike.md)
+
+**Traits:** [Daemonic](../traits/daemonic.md) (+5), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 3, [From Beyond](../traits/from-beyond.md), [Natural Weapons](../traits/natural-weapons.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (+1), [Warp Instability](../traits/warp-instability.md)
+
+**Threat Rating:** Elite
+
+**Weapons:** Claws and teeth or Plague Sword
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Claws and teeth | 1d10+7 R | — | Primitive (6), Tearing, Toxic |
+| [Plague Sword](../weapons/plague-sword.md) | 1d10+8 R | 4 | Balanced, Toxic [2] |
+
+#### Special rules
+
+**Infected Wounds:** Whenever a target fails the Toxic Test from a Plaguebearer’s attacks they also suffer 1d5 Toughness Damage. This takes into account the Plague Sword’s rules.
+
+**Vomit:** As a Half Action, a Plaguebearer can vomit on one victim within five metres. It must succeed on a Ballistic Skill Test to hit its foe. The target may Dodge the spew but may not Parry it. On a successful hit, the vomit deals 1d10+5 Damage. If the attack would deal Critical Damage, the vomit deals 2d10 points of Toughness Damage.
+
+**Daemonic Presence:** All enemies within 10 metres of a Juggernaut suffer –10 penalty to Willpower Tests.
+
+_Source: BC Core Rulebook, p. 357_
+
+### Description
+
+For some, the greatest terror is the failure of the mortal shell. Decay, pestilence, and rot are constants in a galaxy populated with an uncountable number of living souls. Life begets filth and plague, and in a twisted mockery of this fact, it is human life which begets the lesser daemons of the Lord of Flies. When Nurgle’s ubiquitous Rot consumes the body of a human victim, the soul is likewise consumed. This process brings into being the wretched Plaguebearers. These one-eyed daemons appear as frail, wasted human bodies with bloated stomachs, long gangling arms, and broad mouths full of broken fangs and dripping with infectious spittle. Their foreheads are peaked with a single ivory horn, crusted with dried blood, mucus and pus. In their gnarled hands, they carry thick, rusty cleavers and broad slashing blades which they use on the battlefield to spread their virulent infections. Surrounded by a thick cloud of enormous black flies, they are a horrific foe, even from across the field of battle, as their host buzzes with the wings of the flies and rumbling with a dolorous dirge. The body of a Plaguebearer appears weak and fragile, but their constant exposure to the vilest concoctions of Nurgle’s cauldron has made them unnaturally resilient. Inured to pain, ignorant of the idea of injury, they fight on, even laughing at the sight of their own dismemberment. The attitude of a Plaguebearer is often more frightening to mortals than their appearance. They solemnly drudge along, steady in the suffering and despair they cause. This is not some sadistic pleasure, like that of Slaanesh, but rather a determined appreciation of Nurgle’s genius, a devotion of his art and an acknowledgment of eventual disintegration of all things. Their wish to spread disease is driven by their wish to share their Father’s gifts with the galaxy. As they march, they chant out the list of poxes, plagues, and pestilence their Father has created, ever certain in their growing number and increasing virulence.
+
+_Source: BC Core Rulebook, p. 356–357_

@@ -4,17 +4,29 @@ slug: juggernaut-of-khorne
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1]
-tags: [creature, daemons-of-khorne, line-dh1]
+lines: [dh1, bc]
+tags: [creature, daemons-of-khorne, line-dh1, line-bc]
 sources:
   - "dh1/dh1-creatures-anathema p121"
+  - "bc/bc-core-rulebook p356"
 ---
 
 # Juggernaut of Khorne
 
 **Group:** [Daemons of Khorne](../creature-categories/daemons-of-khorne.md)
 
-## Profile
+## At a glance
+
+| Game line | WS | BS | S | T | Ag | Int | Per | WP | Fel | Wounds | Movement | Armour | Threat Rating |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 | 45 | — | 55 (10) | 55 (10) | 22 | 15 | 15 | 40 | 15 | 20 | 6/12/18/36 | None (All 6) | Malleus Majoris |
+| BC | 45 | 01 | 55 (10) | 55 (10) | 22 | 15 | 18 | 40 | 15 | 20 | 6/12/18/36 | Natural Armour (6 All) | Elite |
+
+A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
+
+## Dark Heresy (1st ed.)
+
+### Profile
 
 | WS | BS | S | T | Ag | Int | Per | WP | Fel |
 |---|---|---|---|---|---|---|---|---|
@@ -40,7 +52,7 @@ sources:
 
 _Includes Strength Bonus._
 
-### Special rules
+#### Special rules
 
 **Blood for the Blood God:** Creatures of Khorne suffer no penalties from gore and blood—all critical hit effects involving gore and blood (such as requiring an Agility test not to fall over) do not apply to creatures of Khorne.
 
@@ -48,14 +60,60 @@ _Includes Strength Bonus._
 
 _Source: DH1 Creatures Anathema, p. 121_
 
-## Description
+### Description
 
 Massive daemonic beasts of brass and iron, Juggernauts are nigh-unstoppable brutes covered in metal plates. They crush foes beneath their brazen hooves and can shrug off direct blows from all but the strongest of blows. In combat, the Juggernaut charges headlong into the fray, lashing out with its iron horns. Bulky and slow, Juggernauts use their size and strength to smash into enemy formations, send foes flying with a toss of their huge horns, and flatten entire ranks of mortal soldiers with ease. Stinging return fire bounces without effect from the armoured flanks of a Juggernaut, such pinpricks serving only to antagonize the already-belligerent nature of these rampaging beasts. Far more massive than any normal steed, Juggernauts resemble a rhinoceros, their hides plated in thick riveted sheets of brass. Its armour is bedecked with spikes and the eye-wrenching symbols of Khorne. The most lethal of all the Blood God’s war-mounts, Juggernaughts sometimes serve as steeds for powerful mortals favoured by Khorne or particularly bold or battle-hungry Bloodletter daemons.
 
-### Adventure Seeds
+#### Adventure Seeds
 
 A foe that the Acolytes vanquished long ago has returned. Long believed dead, he is now more daemon than man, and he is mounted on a daemonic Juggernaut of Khorne. Worse yet, he is not coming after the Acolytes directly. Instead, he is working his way down a list of the Acolytes’ friends, allies, contacts, and informants who helped to defeat him the first time, slaughtering them one by one. If the Acolytes do not find and stop this madman quickly, they will find their hard won system of contacts destroyed and everything that they have built cast down. This time, the threat is personal.
 
 A favorite ghost-story in the quiet ranching community Agri-Station 720-SX on Tsade II is the ‘Brass Bull,’ a bloodthirsty creature that crushes lone ranchers under its fiery, metal hooves. But it’s always been a story...until a ranching camp in the nearby hills is found slaughtered to a man. The victims appear to have been gored and trampled by a bull far larger than any other. As the killings continue and the town descends into panic, a group of Acolytes rides in on a land train. They’ve come to Agri-Station 720-SX to stop the Brass Bull, and if it’s what they think it is, find the creature’s master as well.
 
 _Source: DH1 Creatures Anathema, p. 121_
+
+## Black Crusade
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 45 | 01 | 55 (10) | 55 (10) | 22 | 15 | 18 | 40 | 15 |
+
+**Movement:** 6/12/18/36
+
+**Wounds:** 20
+
+**Armour:** Natural Armour (6 All)
+
+**Total TB:** 10
+
+**Skills:** Awareness (Per) +20
+
+**Talents:** [Berserk Charge](../talents/berserk-charge.md), [Frenzy](../talents/frenzy.md)
+
+**Traits:** [Bestial](../traits/bestial.md), [Brutal Charge](../traits/brutal-charge.md), [Daemonic](../traits/daemonic.md) (+5), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) (3), [From Beyond](../traits/from-beyond.md), [Deadly Natural Weapons](../traits/deadly-natural-weapons.md), [Natural Armour](../traits/natural-armour.md) (6), [Quadruped](../traits/quadruped.md), [Size](../traits/size.md) (Enormous), [Unnatural Strength](../traits/unnatural-characteristic.md) (+5), [Warp Instability](../traits/warp-instability.md)
+
+**Threat Rating:** Elite
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Horn and Hoof | 1d10+10 I | 2 | Concussive [2] |
+
+#### Special rules
+
+**Daemonic Presence:** All enemies within 10 metres of a Juggernaut suffer –10 penalty to Willpower Tests.
+
+**Blood for the Blood God:** Creatures of Khorne suffer no penalties from gore and blood—all critical hit effects involving gore and blood (such as requiring an Agility Test not to fall over) do not apply to creatures of Khorne.
+
+**Furious Impact:** Instead of performing a normal charge, the Juggernaut may use Furious Impact. When using Furious Impact, the Juggernaut moves its normal charge distance in a straight line towards a single target. If the Juggernaut engages the target, that target and anyone, friend or foe, within one metre of the original target suffers 1d10+10 Impact Damage with the Concussive (2) Quality. The target and any other targets hit by this attack may make a Dodge Reaction as normal to avoid the damage. The Juggernaut does not need to roll to hit in order to use Furious Impact. Furious Impact may only be used once per combat.
+
+_Source: BC Core Rulebook, p. 356_
+
+### Description
+
+The warforges of Khorne are hellish places of toil and flame, blood and death. These dread foundries have produced many of the vilest artefacts in the galaxy. The warp-gifted artisans who lay hammer to anvil and pump the brass bellows forge twisted mechanical augmentations and heavy armoured plates for the servants of Khorne’s realm. These wicked artificers long ago mastered the binding of daemons to their creations, shackling warp-spawned beasts to new forms, creating powerful steeds and living engines of Khorne’s fury. The Juggernaut of Khorne is one such artefact. These brass behemoths pump burning blood and breathe ash and flame. Shaped in the vague form of a rhinoceros and a bull, these beasts stand over two metres tall at the shoulder and their daemonfused brass bodies are so heavy that they are capable of smashing through buildings in unstoppable charges. Thickly armoured, Juggernauts can withstand even the most concentrated small-arms fire and are all but invulnerable to mundane melee weaponry. Their bulk is useful for more than just protection, as a charge from a Juggernaut has been known to topple tanks and decimate lines of infantry. Juggernauts are fierce melee combatants, goring with their horns, throwing their massive bodies violently to pulverise those around them, and devouring the enemy with their wickedly toothy maw. As constructs of Khorne, these beasts of the Blood God have been inscribed with runes to nullify magic and, as such, are even more resilient to the attacks of psykers and xenos witches. Many a devotee of the Lord of the Skull Throne has sought to master a Juggernaut and to make it their daemonic steed.
+
+To master a Juggernaut is no small task, as the rider must possess undeniable martial prowess. Some have chosen to subdue the beast in single combat so that they might reforge the armoured backs of the Juggernaut to form the saddle. The devotee of the Blood God must constantly overcome the insatiable lust for violence possessed by the behemoth. It is the greatest of Khorne’s soldiers who know when and where to unleash this beast’s violent hate. Matched together, rider and steed, their capacity for destruction is staggering.
+
+_Source: BC Core Rulebook, p. 356_

@@ -4,8 +4,8 @@ slug: mutants
 type: creature-category
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, rt]
-tags: [creature-category, line-dh1, line-rt]
+lines: [dh1, rt, bc, ow]
+tags: [creature-category, line-dh1, line-rt, line-bc, line-ow]
 sources:
   - "dh1/dh1-creatures-anathema p7"
 ---
@@ -14,9 +14,13 @@ sources:
 
 ## Creatures
 
+- [Chaos Mutant](../creatures/chaos-mutant.md) (OW)
+- [Feral Mutated Cherub](../creatures/feral-mutated-cherub.md) (BC)
+- [Hulking Chaos Mutant](../creatures/hulking-chaos-mutant.md) (OW)
 - [Hullghast](../creatures/hullghast.md) (DH1)
 - [Mutant](../creatures/mutant.md) (DH1)
 - [Mutant Abomination](../creatures/mutant-abomination.md) (DH1)
+- [Mutant Devotee](../creatures/mutant-devotee.md) (BC)
 - [Mutant Outcast](../creatures/mutant-outcast.md) (RT)
 - [Transfigured](../creatures/transfigured.md) (DH1)
 

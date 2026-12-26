@@ -4,11 +4,13 @@ slug: daemonette
 type: creature
 created: 2026-12-25
 updated: 2026-12-25
-lines: [dh1, dw]
-tags: [creature, daemons-of-slaanesh, line-dh1, line-dw]
+lines: [dh1, dw, bc]
+tags: [creature, daemons-of-slaanesh, line-dh1, line-dw, line-bc]
 sources:
   - "dh1/dh1-core-rulebook p352"
   - "dw/dw-markofthexenos p111"
+  - "bc/bc-core-rulebook p354"
+  - "bc/bc-core-rulebook p355"
 ---
 
 # Daemonette
@@ -21,6 +23,7 @@ sources:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 | 35 | 25 | 35 | 40 | 50 | 30 | 45 | 40 | 30 | 15 | 5/10/15/30 | — | Malleus Minoris |
 | DW | 45 | 30 | 43 | 35 (6) | 50 (10) | 30 | 30 | 30 | 50 | 20 | 5/10/15/30 | — | Elite |
+| BC | 37 | 22 | 38 | 44 (8) | 51 | 13 | 14 | 28 | 08 | 18 | 5/10/15/30 | None | Elite |
 
 A number in brackets is the characteristic bonus printed in the book, where it is not simply the tens digit.
 
@@ -103,3 +106,45 @@ The lesser daemons of Slaanesh are a particularly insidious threat to the Imperi
 I have learned many things in my career with the Ordo Malleus, but the most important lesson I have learned is that all things related to a daemon are false; place no trust in any daemon’s words, no matter how alluring it may seem.
 
 _Source: DW Mark of the Xenos, p. 111_
+
+## Black Crusade
+
+### Profile
+
+| WS | BS | S | T | Ag | Int | Per | WP | Fel |
+|---|---|---|---|---|---|---|---|---|
+| 37 | 22 | 38 | 44 (8) | 51 | 13 | 14 | 28 | 08 |
+
+**Movement:** 5/10/15/30
+
+**Wounds:** 18
+
+**Armour:** None
+
+**Total TB:** 8
+
+**Skills:** Acrobatics (Ag), Athletics (S), Awareness (Per), Dodge (Ag), Parry (WS), Psyniscience (Per)
+
+**Talents:** [Heightened Senses](../talents/heightened-senses.md) (All), [Swift Attack](../talents/swift-attack.md)
+
+**Traits:** [Daemonic](../traits/daemonic.md) (4), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 2, [From Beyond](../traits/from-beyond.md), [Natural Weapon](../traits/natural-weapons.md) (Pincer Claw), [Warp Instability](../traits/warp-instability.md)
+
+**Threat Rating:** Elite
+
+| Weapon | Damage | Pen | Special |
+|---|---|---|---|
+| Pincer Claw | 1d10+3 R | 3 | Razor Sharp, Tearing |
+
+#### Special rules
+
+**Soporific Musk:** The tantalising allure of the Daemonette entrances and beguiles victims. Dodge and Parry Tests made against attacks made by a Daemonette suffer a –10 penalty.
+
+**Daemonic Presence:** All enemies within 10 metres of a Daemonette suffer –10 penalty to Willpower Tests.
+
+_Source: BC Core Rulebook, p. 355_
+
+### Description
+
+Desire is universal. Desire is the single thing which drives every soul in the Galaxy—desire for position, for favour, for power, for glory, for physical gratification, for slaughter. The Lord of Dark Delights knows this and his power is bolstered by each and every greedy soul. Slaanesh is made stronger by each gluttonous excess, by each narcissistic perfection, by every pleasure experienced at the expense of one’s soul. To this end, the Prince of Pleasure created the Daemonettes, beings of pure desire and temptation. Daemonettes are twisted mockeries of both male and female forms, combined into a hermaphroditic whole which is both alluring and revolting. Their large, opaline eyes burn with malicious lust and their cruel, fanged mouths water at the thought of another corrupted soul. Despite their obviously daemonic visage, mortals cannot help but be drawn to Daemonettes, whose unearthly features always appear irresistibly attractive to the viewer. Clouded by the heady musk which these beguiling daemons exude, mortals find themselves enthralled and driven mad by desire and passion. Such is the allure of the Daemonettes that their victims find themselves overcome with longing, even in the midst of combat. Beings of Chaos and violence as much as passion and seduction, the Daemonettes fight with otherworldly grace and murderous bloodlust. The daemonic nature of these creatures becomes unmistakable when provoked, as their faces twist into terrifying snarls and cackling grins, their arms form wicked claws and their enticing voices become shrieks of sadistic glee. Dancing from foe to foe, packs of Daemonettes scythe through the battlefield, their enemies defenceless as stalks of wheat, entranced by their seductive movements and intoxicating musk.
+
+_Source: BC Core Rulebook, p. 354–355_

@@ -1,0 +1,33 @@
+---
+title: "Necrons"
+slug: necrons
+type: creature-category
+created: 2026-12-25
+updated: 2026-12-25
+lines: [bc]
+tags: [creature-category, line-bc]
+sources:
+  - "bc/bc-core-rulebook p369"
+---
+
+# Necrons
+
+**Part of:** [Xenos](xenos.md)
+
+## Creatures
+
+- [Flayed One](../creatures/flayed-one.md) (BC)
+- [Immortal](../creatures/immortal.md) (BC)
+- [Necron Warrior](../creatures/necron-warrior.md) (BC)
+- [Scarab](../creatures/scarab.md) (BC)
+- [Tomb Stalker](../creatures/tomb-stalker.md) (BC)
+
+## Black Crusade
+
+### Necrons
+
+The Necrons are an immortal legion of metal soldiers, the result of the vilest betrayal and a force of unmitigated destruction. The Imperium as a whole is still ignorant to the threat that looms beneath the surface of worlds dotting the galaxy. These abominations have existed since before mankind and even before the Eldar Empire; it is possible that the Necrons predate any race living today. It is thought that these metal soldiers act under the guidance of more powerful forces and vague reports and pict-recordings have shown enormous ethereal beings of godlike power or tall, stern Necrons bearing long staffs or wearing ragged cloaks.
+
+Stories tell of an ancient race, desperate and dying, which made pacts with these god-beings to ensure their immortality. It is said that among the god-beings there was a peerless trickster, and through his machinations the dying people were trapped in their immortal shells. Since that time, the race lay dormant on their tomb worlds, awaiting a time when they might once again rise to eminence. The few reports which have circulated of attacks by these grave-silent legions depict a foe entirely without mercy or morality. They kill without hesitation and few know the fate of the unfortunate victims who are taken alive. The Disciples of Chaos have long suspected a forgotten force slumbered beneath the surface of worlds scattered throughout the galaxy. To gain command over the secrets of these ancient terrors, some Champions have delved into the silent tombs. None of these ambitious warriors have ever returned.
+
+_Source: BC Core Rulebook, p. 369_
