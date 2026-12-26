@@ -3,7 +3,7 @@ title: "Proteyan Strain Mutant"
 slug: proteyan-strain-mutant
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [bc]
 tags: [creature, mutants, line-bc]
 sources:
@@ -43,7 +43,6 @@ sources:
 | Weapon | Damage | Pen |
 |---|---|---|
 | Natural Weapons (claws/spines) | 1d10+6 R | 2 |
-| weapons the victim used | — | — |
 
 ### Special rules
 

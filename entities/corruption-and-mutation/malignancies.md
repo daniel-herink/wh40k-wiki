@@ -24,7 +24,7 @@ Scars of body and soul, rolled when a character fails a Malignancy Test.
 
 ### The Malignancy Test
 
-For every 10 Corruption Points a character gains, he must Test Willpower to see if his corruption has manifested as literal damage to his body and soul. This roll is modified depending on the number of CPs the character already possesses as noted on Table 8-7: The Corruption Track. If the Test is failed, the character’s corruption of spirit is given form. These metaphysical and psychosomatic scars are called Malignancies, and are randomly rolled on Table 8-8: Malignancies. If a player rolls a result that he has previously suffered for failing a previous Malignancy Test, he must roll again.
+For every 10 Corruption Points a character gains, he must Test Willpower to see if his corruption has manifested as literal damage to his body and soul. This roll is modified depending on the number of CPs the character already possesses as noted on Table 8-7: The Corruption Track. If the Test is failed, the character’s corruption of spirit is given form. These metaphysical and psychosomatic scars are called Malignancies, and are randomly rolled on [Table 8-8: Malignancies](#malignancies-dh1). If a player rolls a result that he has previously suffered for failing a previous Malignancy Test, he must roll again.
 
 ### Malignancies (DH1)
 
@@ -58,7 +58,7 @@ _Source: DH1 Core Rulebook, p. 239–240_
 
 ### The Malignancy Test
 
-For every 10 Corruption Points a character gains, he must Test Willpower to see if his Corruption has manifested as literal damage to his body and soul. This roll is modified depending on the number of CP the character already possesses as noted on Table 10–7: The Corruption Track. If the Test is failed, the character’s Corruption of spirit is given form. These metaphysical and psychosomatic scars are called Malignancies, and are randomly rolled on Table 10–8: Malignancies. If a player rolls a result that he has previously suffered for failing a previous Malignancy Test, he must roll again.
+For every 10 Corruption Points a character gains, he must Test Willpower to see if his Corruption has manifested as literal damage to his body and soul. This roll is modified depending on the number of CP the character already possesses as noted on Table 10–7: The Corruption Track. If the Test is failed, the character’s Corruption of spirit is given form. These metaphysical and psychosomatic scars are called Malignancies, and are randomly rolled on [Table 10–8: Malignancies](#malignancies-rt). If a player rolls a result that he has previously suffered for failing a previous Malignancy Test, he must roll again.
 
 ### Malignancies (RT)
 
@@ -92,7 +92,7 @@ _Source: RT Core Rulebook, p. 300–301_
 
 ### The Malignancy Test
 
-For every 10 total Corruption Points a character gains, he must make a Willpower Test to see if his Corruption has manifested as literal damage to his body and soul. This roll is modified depending on the number of CP the character already possesses as noted on Table 9–10: Corruption Track. If the Test is failed, the character’s Corruption is given form. These metaphysical and psychosomatic scars are called Malignancies, and are randomly rolled on Table 9–9: Malignancies. If a player rolls a result that he has previously suffered for failing a previous Malignancy Test, he must roll again.
+For every 10 total Corruption Points a character gains, he must make a Willpower Test to see if his Corruption has manifested as literal damage to his body and soul. This roll is modified depending on the number of CP the character already possesses as noted on Table 9–10: Corruption Track. If the Test is failed, the character’s Corruption is given form. These metaphysical and psychosomatic scars are called Malignancies, and are randomly rolled on [Table 9–9: Malignancies](#malignancies-ow). If a player rolls a result that he has previously suffered for failing a previous Malignancy Test, he must roll again.
 
 ### Malignancies (OW)
 
@@ -127,7 +127,7 @@ _Source: OW Core Rulebook, p. 309–310_
 
 ### The Malignancy Test
 
-For every 10 total Corruption points a character gains, he must make a Willpower test to see if his Corruption has manifested as literal damage to his body and soul. This roll is modified depending on the number of CP the character already possesses as noted on Table 8–14: The Corruption Track. If the character fails the test, his spiritual Corruption is given form. These metaphysical and psychosomatic scars are called Malignancies, and are randomly rolled on Table 8–15: Malignancies. If a player rolls a result that he has previously suffered for failing a previous Malignancy test, he must roll again until he receives a new result.
+For every 10 total Corruption points a character gains, he must make a Willpower test to see if his Corruption has manifested as literal damage to his body and soul. This roll is modified depending on the number of CP the character already possesses as noted on Table 8–14: The Corruption Track. If the character fails the test, his spiritual Corruption is given form. These metaphysical and psychosomatic scars are called Malignancies, and are randomly rolled on [Table 8–15: Malignancies](#malignancies-dh2). If a player rolls a result that he has previously suffered for failing a previous Malignancy test, he must roll again until he receives a new result.
 
 ### Malignancies (DH2)
 

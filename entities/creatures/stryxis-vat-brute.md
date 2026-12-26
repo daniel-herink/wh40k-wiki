@@ -34,10 +34,12 @@ sources:
 
 **Gear:** Internal micro-bead, Stryxis controller rig
 
+**Weapons:** Brute fist, combat equipped variants also have heavy stubber
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|
 | Brute fist | — | — | 1d10+6 I | 0 | — | Unbalanced |
-| combat equipped variants also have heavy stubber | 120m | –/–/10 | 1d10+5 I | 3 | 40 | Full |
+| [heavy stubber](../weapons/heavy-stubber.md) | 120m | –/–/10 | 1d10+5 I | 3 | 40 | Full |
 
 _Source: RT Edge of the Abyss, p. 79_
 

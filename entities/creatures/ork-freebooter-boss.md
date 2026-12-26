@@ -3,7 +3,7 @@ title: "Ork Freebooter Boss"
 slug: ork-freebooter-boss
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, orks, line-rt]
 sources:
@@ -35,11 +35,13 @@ sources:
 
 **Gear:** 2d10 Ork Teeth (“Teef ”), shiny bitz, snazzy boss hat, trophies, 3 spare clips for any ranged weapon, pet attack squig
 
+**Weapons:** Slugga, Choppa. Some Boss’ have Snazzguns instead
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Slugga](../weapons/slugga.md) | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable |
 | [Choppa](../weapons/choppa.md) | — | — | 1d10+8 R | 2 | — | — | Tearing, Unbalanced |
-| Some Boss’ have [Snazzguns](../weapons/snazzgun.md) instead | 100m | S/2/– | 2d10 I or E | 1d10 | 20 | 2 Full | Inaccurate, Overheats, Unreliable |
+| [Snazzguns](../weapons/snazzgun.md) | 100m | S/2/– | 2d10 I or E | 1d10 | 20 | 2 Full | Inaccurate, Overheats, Unreliable |
 
 _Source: RT Warpstorm 1: The Frozen Reaches, p. 61_
 

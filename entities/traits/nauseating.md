@@ -3,7 +3,7 @@ title: "Nauseating"
 slug: nauseating
 type: trait
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh2]
 tags: [trait, creature-trait, line-dh2]
 sources:
@@ -22,7 +22,7 @@ sources:
 
 ## Rules text
 
-A character who fails a Fear test against a Nauseating foe does not roll on Table 8–11: Shock. Instead, the character is Stunned for one round per degree of failure, as he doubles over and retches uncontrollably. The character still suffers all other effects of failing a Fear test, such as possibly gaining Insanity points. If the character succeeds on the Fear test, he suffers one level of Fatigue as he contends with the bile rising in his throat.
+A character who fails a Fear test against a Nauseating foe does not roll on [Table 8–11: Shock](../corruption-and-mutation/fear-tests.md#the-shock-table-dh2). Instead, the character is Stunned for one round per degree of failure, as he doubles over and retches uncontrollably. The character still suffers all other effects of failing a Fear test, such as possibly gaining Insanity points. If the character succeeds on the Fear test, he suffers one level of Fatigue as he contends with the bile rising in his throat.
 
 _Source: DH2 Core Rulebook, p. 416_
 

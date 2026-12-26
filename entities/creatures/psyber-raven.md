@@ -1,15 +1,14 @@
 ---
 title: "Psyber-raven"
 slug: psyber-raven
-type: npc
-created: 2026-12-25
+type: creature
+created: 2026-12-26
 updated: 2026-12-26
 lines: [dw]
-tags: [npc, cyber-and-psyber-animals, line-dw]
+tags: [creature, cyber-and-psyber-animals, line-dw]
 sources:
   - "dw/dw-ritesofbattle p147"
   - "dw/dw-ritesofbattle p148"
-  - "dw/dw-ritesofbattle p149"
 ---
 
 # Psyber-raven
@@ -42,12 +41,4 @@ _Source: DW Rites of Battle, p. 148_
 
 A psyber-raven is a common choice of familiar among the Adeptus Astartes, particularly with Librarians. These darkwinged creatures are excellent for scouting objectives, their keen eyes picking out enemy ambushes and relaying troop positions. The bird’s brooding appearance atop a shoulder pauldron and its occasional muttering of ominous phrases can be useful side effects as well.
 
-*Only vs. plant life
-
-**The Inhalation Grernade can be loaded with any form of gas or toxin the GM feels is appropriate.
-
-*Only vs. plant life ** The Inhalation Grern ade can be loaded with any form of gas or toxin the GM feels is appropriate.
-
-Mk1 “Thunder” Pattern Power Armour
-
-_Source: DW Rites of Battle, p. 147–149_
+_Source: DW Rites of Battle, p. 147–148_

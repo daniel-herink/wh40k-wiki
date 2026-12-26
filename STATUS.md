@@ -7,7 +7,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 ## At a glance
 
 - 302 files in the collection, 122 included (104 official, 6 errata, 12 fan).
-- 5113 pages in entities/. Lint: 5113 pages checked, 0 problems.
+- 5117 pages in entities/. Lint: 5117 pages checked, 0 problems.
 - Nothing is waiting for the user's review.
 
 ## Pages
@@ -27,15 +27,15 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Psychic powers | 562 | build_power_pages.py | done, official and fan books |
 | Psychic disciplines | 58 | build_power_pages.py | done |
 | Psychic rules | 1 | build_power_pages.py | Psychic Attacks only |
-| Corruption and mutation | 3 | build_corruption_pages.py | mutations, malignancies, Corruption Points; Gifts of the Gods (BC) open |
+| Corruption and mutation | 7 | build_corruption_pages.py | mutations, malignancies, Corruption Points, Gifts of the Gods, Path of Damnation, Fear Tests, insanity |
 | Home worlds | 33, plus trait index and DH1 random tables | build_origin_pages.py | done, official and fan books |
 | DH2 backgrounds, roles, elite advances | 13, 12, 5, plus 3 indexes | build_dh2_pages.py | done |
 | Archetypes (BC) | 26, plus an index with the starting abilities | build_archetype_pages.py | done |
 | Regiments (OW) | 23, plus an index | build_regiment_pages.py | done; printed point totals checked against the options |
 | Regiment creation (OW) | 8 pages: 9 officers, 18 regiment types, 39 doctrines, 19 drawbacks, kit, mixed regiments, rules | build_regiment_option_pages.py | done |
 | Specialities (OW) | 12, plus 22 advanced and an index | build_speciality_pages.py | done |
-| Creatures | 880 from The Koronus Bestiary, Creatures Anathema, Mark of the Xenos, the DH1, RT, DW, BC and OW core rulebooks and the Black Crusade, Only War and Deathwatch supplements and adventures, plus an index; 99 span several game lines | build_creature_pages.py | layout approved, other books to follow |
-| Named characters | 448 from the same books, plus an index (entities/npcs/) | build_creature_pages.py | other books to follow |
+| Creatures | 881 from The Koronus Bestiary, Creatures Anathema, Mark of the Xenos, the DH1, RT, DW, BC and OW core rulebooks and the Black Crusade, Only War and Deathwatch supplements and adventures, plus an index; 99 span several game lines | build_creature_pages.py | layout approved, other books to follow |
+| Named characters | 447 from the same books, plus an index (entities/npcs/) | build_creature_pages.py | other books to follow |
 | Creature categories | 27: one per group, plus Xenos and Chaos (entities/creature-categories/) | creature_categories.py, run by build_creature_pages.py | text from the core rulebooks and bestiaries; the Only War supplements are included, the introductions in the Black Crusade supplements are still to be added; add each new book's introductions to data/creature_categories.json |
 | Ship and Warrant Path (RT) | 30 choices, 6 stage pages, 1 rules page | build_ship_path_pages.py | done |
 | Background packages (DH1) | 64, plus an index | build_background_pages.py | done: 49 official, 15 fan |

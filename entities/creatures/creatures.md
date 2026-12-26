@@ -1273,6 +1273,7 @@ About this group: [Cyber- and psyber-animals](../creature-categories/cyber-and-p
 | [Grapplehawk](grapplehawk.md) | RT | — | 8 | 2/4/6/12 | RT Core Rulebook, p. 376 |
 | [Cyber-Mastiff](cyber-mastiff.md) | DH1 | — | 8 | 4/8/12/24 | DH1 The Inquisitor's Handbook, p. 144 |
 | [Cyber-Mastiff](cyber-mastiff.md) | BC | Troop | 6 | 7/14/21/42 | BC Hand of Corruption, p. 130 |
+| [Psyber-raven](psyber-raven.md) | DW | — | 5 | 2/4/6/12 | DW Rites of Battle, p. 147 |
 | [Subrique-Pattern Grapplehawk](subrique-pattern-grapplehawk.md) | DH1 | — | 6 | 2/4/6/12 | DH1 Book of Judgement, p. 74 |
 | [Subrique “Bullpup” Cyber-Mastiff](subrique-bullpup-cyber-mastiff.md) | DH1 | — | 18 | 4/8/12/24 | DH1 Book of Judgement, p. 74 |
 | [Subrique “Bloodhound” Cyber-Mastiff](subrique-bloodhound-cyber-mastiff.md) | DH1 | — | 12 | 3/6/9/18 | DH1 Book of Judgement, p. 75 |

@@ -41,7 +41,6 @@ sources:
   - "dw/dw-oblivionsedge"
   - "dw/dw-outerreach"
   - "dw/dw-risingtempest"
-  - "dw/dw-ritesofbattle"
   - "ow/ow-core-rulebook"
   - "ow/ow-eleventh-hour"
   - "ow/ow-final-testament"
@@ -652,11 +651,3 @@ About this group: [Tyranids](../creature-categories/tyranids.md)
 |---|---|---|---|---|---|
 | [The Mist Reaper](the-mist-reaper.md) | DW | Master | 85 | 6/12/18/36 | DW The Achilus Assault, p. 56 |
 | [What Lies Beneath](what-lies-beneath.md) | DW | Master | 160 | 4/8/16/32 | DW The Jericho Reach, p. 205 |
-
-## Cyber- and psyber-animals
-
-About this group: [Cyber- and psyber-animals](../creature-categories/cyber-and-psyber-animals.md)
-
-| Name | Game line | Threat Rating | Wounds | Movement | Source |
-|---|---|---|---|---|---|
-| [Psyber-raven](psyber-raven.md) | DW | — | 5 | 2/4/6/12 | DW Rites of Battle, p. 147 |

@@ -23,10 +23,7 @@ sources:
 - [Grapplehawk](../creatures/grapplehawk.md) (RT)
 - [Malfi-Pattern Eliminator-Mastiff](../creatures/malfi-pattern-eliminator-mastiff.md) (DH1)
 - [Psyber-Eagle](../creatures/psyber-eagle.md) (DH1)
+- [Psyber-raven](../creatures/psyber-raven.md) (DW)
 - [Subrique “Bloodhound” Cyber-Mastiff](../creatures/subrique-bloodhound-cyber-mastiff.md) (DH1)
 - [Subrique “Bullpup” Cyber-Mastiff](../creatures/subrique-bullpup-cyber-mastiff.md) (DH1)
 - [Subrique-Pattern Grapplehawk](../creatures/subrique-pattern-grapplehawk.md) (DH1)
-
-## Named characters
-
-- [Psyber-raven](../npcs/psyber-raven.md) (DW)

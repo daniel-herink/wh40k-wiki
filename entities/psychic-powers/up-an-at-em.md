@@ -3,7 +3,7 @@ title: "Up an' at 'Em!"
 slug: up-an-at-em
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, weirdboy-waaagh, line-rt]
 sources:
@@ -28,6 +28,6 @@ Discipline: [Weirdboy Waaagh!](../psychic-disciplines/weirdboy-waaagh.md)
 
 ### Rogue Trader
 
-The Weirdboy leads by insane example, psychically (and psychotically) inspiring his comrades to charge along with him even as he rushes towards a certain, grisly end. As long as the Weirdboy sustains this power, all allied Orks within range ignore the effects of Fatigue, gain a bonus equal to the Weirdboy’s Psy Rating times 5 (to a maximum of +30) to all Tests to resist Pinning and Fear, and may re-roll any rolls they must make on Table 10-4: The Shock Table (See ROGUE TRADER Core Rulebook, page 294).
+The Weirdboy leads by insane example, psychically (and psychotically) inspiring his comrades to charge along with him even as he rushes towards a certain, grisly end. As long as the Weirdboy sustains this power, all allied Orks within range ignore the effects of Fatigue, gain a bonus equal to the Weirdboy’s Psy Rating times 5 (to a maximum of +30) to all Tests to resist Pinning and Fear, and may re-roll any rolls they must make on [Table 10-4: The Shock Table](../corruption-and-mutation/fear-tests.md#the-shock-table-rt) (See ROGUE TRADER Core Rulebook, page 294).
 
 _Source: RT The Navis Primer, p. 106_

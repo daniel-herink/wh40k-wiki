@@ -38,7 +38,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | [Club](../weapons/club.md) | — | — | 1d10+3 I | — | — | — | Primitive |
 | [knife](../weapons/knife.md) | 3m | — | 1d5+3 R | — | — | — | Primitive |
-| when armed to repel boarders either stub revolver | 30m | S/–/– | 1d10+3 I | — | 6 | 2Full | Reliable |
+| [stub revolver](../weapons/stub-revolver.md) | 30m | S/–/– | 1d10+3 I | — | 6 | 2Full | Reliable |
 | [lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable |
 
 _Includes Strength Bonus._

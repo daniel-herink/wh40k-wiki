@@ -35,10 +35,11 @@ sources:
 
 **Gear:** Hooded cloaks and rags that smell of rot and caustic chemicals
 
+**Weapons:** Dead hands, may instead use weapons as needed
+
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | Dead hands | 1d10+10 I | — | Primitive |
-| may instead use weapons as needed | — | — | — |
 
 ### Special rules
 

@@ -3,7 +3,7 @@ title: "Iniquity-Pattern Industrial Servitor"
 slug: iniquity-pattern-industrial-servitor
 type: creature
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 lines: [rt]
 tags: [creature, servitors-and-servo-skulls, line-rt]
 sources:
@@ -37,7 +37,7 @@ sources:
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|
 | Fist | 1d10+15 I | — | — |
-| built-in saws, torches, shears, and other industrial tools | 1d10+5 E | — | I, or R depending on the nature of the tool |
+| built-in saws, torches, shears, and other industrial tools | 1d10+5 E or I or R | — | Damage type depends on the nature of the tool |
 
 _Source: RT Warpstorm 2: Citadel of Skulls, p. 61_
 

@@ -44,7 +44,7 @@ sources:
 
 **PDF Officer:** Command (Fel), Common Lore (Military) (Int).
 
-**Brittle Psyche:** The mental conditioning and mimetic programming that make these vessel agents such excellent spies and deceivers are, however, far from perfect. If they are subject to sufficiently powerful trauma, their minds can shatter or regress. If vessel agents fail a Fear Test, are subjected to truth serums or other powerful psychotropic drugs, or fall victim to some other severe mental assault such as a psychic attack on their minds, they must make a roll on Table 8-6: Mental Traumas on page 235 of Dark Heresy.
+**Brittle Psyche:** The mental conditioning and mimetic programming that make these vessel agents such excellent spies and deceivers are, however, far from perfect. If they are subject to sufficiently powerful trauma, their minds can shatter or regress. If vessel agents fail a Fear Test, are subjected to truth serums or other powerful psychotropic drugs, or fall victim to some other severe mental assault such as a psychic attack on their minds, they must make a roll on [Table 8-6: Mental Traumas](../corruption-and-mutation/insanity.md#mental-traumas-dh1) on page 235 of Dark Heresy.
 
 **Cover Identity:** Weapons as appropriate to cover identity, but will always where possible include a concealed weapon such as a compact laspistol.
 

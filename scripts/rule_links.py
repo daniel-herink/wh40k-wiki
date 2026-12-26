@@ -1,21 +1,99 @@
-"""rule_links.py -- links from any page to the rules in entities/corruption-and-mutation/. Used by write_page() in page_io.py.
+"""rule_links.py -- links from any page to the rules in entities/corruption-and-mutation/, and from those rules to talents and traits.
+Used by write_page() in page_io.py.
 
 Linked are the tables a text names ("Table 12-3: Minor Mutations", "Table 8-8: Malignancies") and the words "Minor Mutation" and
 "Major Mutation", which only Dark Heresy (1st ed.) uses. The first mention in a paragraph is enough.
 """
+import json
 import re
+from functools import lru_cache
+from pathlib import Path
 
-TO = "../corruption-and-mutation/"
+ROOT = Path(__file__).resolve().parent.parent
+FOLDER = "corruption-and-mutation"
+TO = f"../{FOLDER}/"
 TABLES = [(r"Table 12[–-] ?3:? ?(?:Minor Mutations?)?", "mutations.md#minor-mutations-dh1"), (r"Table 12[–-] ?4:? ?(?:Major Mutations?)?", "mutations.md#major-mutations-dh1"),
           (r"Table 14[–-] ?3: ?Mutations?", "mutations.md#mutations-rt"), (r"Table 8[–-]16: ?Mutations?", "mutations.md#mutations-dh2"),
           (r"Table 8[–-]8: ?Malignancies", "malignancies.md#malignancies-dh1"), (r"Table 10[–-]8: ?Malignancies", "malignancies.md#malignancies-rt"),
-          (r"Table 9[–-]9: ?Malignancies", "malignancies.md#malignancies-ow"), (r"Table 8[–-]15: ?Malignancies", "malignancies.md#malignancies-dh2")]
-WORDS = [(r"Minor Mutations?(?! Table)", "mutations.md#minor-mutations-dh1"), (r"Major Mutations?(?! Table)", "mutations.md#major-mutations-dh1"),
-         (r"Minor or Major Mutations", "mutations.md#dh1"), (r"random mutation(?= \(see page 33[45] of)", "mutations.md#dh1"), (r"either of the lists in Dark Heresy", "mutations.md#dh1")]
+          (r"Table 9[–-]9: ?Malignancies", "malignancies.md#malignancies-ow"), (r"Table 8[–-]15: ?Malignancies", "malignancies.md#malignancies-dh2"),
+          (r"Table 9[–-]1: ?Gifts of the Gods", "gifts-of-the-gods.md#gifts-of-the-gods-table"),
+          (r"Table 8[–-]4: ?The Shock Table", "fear-tests.md#the-shock-table-dh1"), (r"Table 10[–-]4: ?The Shock Table", "fear-tests.md#the-shock-table-rt"), (r"Table 9[–-]7: ?The Shock Table", "fear-tests.md#the-shock-table-dw"),
+          (r"Table 8[–-]4: ?Shock", "fear-tests.md#the-shock-table-bc"), (r"Table 9[–-]5: ?Shock", "fear-tests.md#the-shock-table-ow"), (r"Table 8[–-]11: ?Shock", "fear-tests.md#the-shock-table-dh2"),
+          (r"Table 8[–-]6: ?Mental Traumas", "insanity.md#mental-traumas-dh1"), (r"Table 10[–-]6: ?Mental Traumas", "insanity.md#mental-traumas-rt"),
+          (r"Table 9[–-]8: ?Mental Traumas", "insanity.md#mental-traumas-ow"), (r"Table 8[–-]13: ?Mental Traumas", "insanity.md#mental-traumas-dh2")]
+WORDS = [(r"Minor or Major Mutations", "mutations.md#dh1"), (r"Minor Mutations?(?! Table)", "mutations.md#minor-mutations-dh1"), (r"Major Mutations?(?! Table)", "mutations.md#major-mutations-dh1"),
+         (r"random mutation(?= \(see page 33[45] of)", "mutations.md#dh1"), (r"either of the lists in Dark Heresy", "mutations.md#dh1")]
+LINK = re.compile(r"(\[[^\]]*\]\([^)]*\))")
+SQ = re.compile(r"[^a-z0-9]")
+
+
+def once(line, rx, to):
+    """Link the first match that does not stand inside a link."""
+    parts = LINK.split(line)
+    for n in range(0, len(parts), 2):
+        parts[n], hit = re.subn(rf"(?<![\w-]){rx}(?!\w)", lambda m: f"[{m[0].rstrip()}]({to})" + m[0][len(m[0].rstrip()):], parts[n], count=1)
+        if hit:
+            break
+    return "".join(parts)
+
+
+@lru_cache(maxsize=None)
+def names(kind):
+    """squeezed name -> page, for "talents" or "traits"."""
+    out = {}
+    for p in (ROOT / "entities" / kind).glob("*.md"):
+        t = p.read_text()
+        if re.search(r"(?m)^type: (?:talent|trait)\b", t):
+            out[SQ.sub("", json.loads(re.search(r"(?m)^title: (.*)$", t)[1]).lower())] = f"../{kind}/{p.name}"
+    for a, b in json.loads((ROOT / f"data/{kind[:-1]}_aliases.json").read_text()).items():
+        if isinstance(b, str) and SQ.sub("", b.lower()) in out:
+            out.setdefault(SQ.sub("", a.lower()), out[SQ.sub("", b.lower())])
+    return out
+
+
+# other forms of a name in these rules
+OTHER = {"naturalweapon": "naturalweapons", "frightening": "fear", "disturbing": "fear", "hulkingsize": "size", "multiplelimbs": "multiplearms", "darksight": "darksight", "incorporeal": "incorporeal"}
+NAME = r"(?!(?:Gain|Gains|These|The|This|It|He|If|Mutations|Trait|Traits|Talent|Talents)\b)[A-Z][\w’-]*!?(?: (?:(?:of|the) )?(?!(?:Trait|Talent)s?\b)[A-Z][\w’-]*!?)*"
+LEAD = re.compile(rf"(?:following (?:[Tt]alents?|[Tt]raits?)(?: or (?:[Tt]alents?|[Tt]raits?))?: )([^.]*)")
+VAL = r"(?: ?\((?:[^()]|\([^)]*\))*\)| \d+(?= |,))"
+ITEM = rf"{NAME}{VAL}?"
+LIST = re.compile(rf"({ITEM}(?:(?:, (?:and |or )?| and | or | plus the ){ITEM})*,?)(?= (?:[Tt]raits?|[Tt]alents?)\b)")
+
+
+def talents_and_traits(line, unlinked=None):
+    """"gains the Unnatural Agility (x2) trait and the Sprint talent": every name in front of the word links, where a page exists."""
+    def group(m):
+        word = "talents" if line[m.end():].lstrip().lower().startswith("talent") else "traits"
+
+        def item(n):
+            full = n[0]
+            name = re.sub(rf"{VAL}$", "", full).strip()
+            k = SQ.sub("", name.lower())
+            k = OTHER.get(k, k)
+            if re.match(r"unnatural(?:weaponskill|ballisticskill|strength|toughness|agility|intelligence|perception|willpower|fellowship|characteristic)", k):
+                k = "unnaturalcharacteristic"
+            to = names(word).get(k) or names("traits" if word == "talents" else "talents").get(k)
+            if not to:
+                if unlinked is not None:
+                    unlinked.append(name)
+                return full
+            return f"[{name}]({to}){full[len(name):]}"
+        return re.sub(rf"{NAME}{VAL}?", item, m[0])
+    def after(m):                                            # "one of the following Traits: Blind, Burrower, ..."
+        def item(n):
+            k = SQ.sub("", n[0].lower())
+            to = names("traits").get(OTHER.get(k, k)) or names("talents").get(k)
+            return f"[{n[0]}]({to})" if to else n[0]
+        return m[0][:m.start(1) - m.start()] + re.sub(NAME, item, m[1])
+    parts = LINK.split(line)
+    parts = LINK.split("".join(x if n % 2 else LIST.sub(group, x) for n, x in enumerate(parts)))
+    return "".join(x if n % 2 else LEAD.sub(after, x) for n, x in enumerate(parts))
 
 
 def add(text, folder):
-    if folder == "corruption-and-mutation" or not re.search(r"(?i)mutation|malignanc|lists in Dark Heresy", text):
+    if folder == FOLDER:
+        return text
+    if not re.search(r"(?i)mutation|malignanc|lists in Dark Heresy|Gifts of the Gods|Shock|Mental Trauma", text):
         return text
     front = re.match(r"---\n.*?\n---\n", text, re.S)
     head, body = (front[0], text[front.end():]) if front else ("", text)
@@ -23,15 +101,8 @@ def add(text, folder):
     out = []
     for line in body.split("\n"):
         if not line.startswith(("#", "_Source")):
-            for rx, to in TABLES + ([(WORDS[2])] + WORDS[:2] + WORDS[3:] if dh1 else []):
-                if to in line:
-                    continue
-                # not inside a link that is there already
-                parts = re.split(r"(\[[^\]]*\]\([^)]*\))", line)
-                for n in range(0, len(parts), 2):
-                    parts[n], hit = re.subn(rf"(?<![\w-]){rx}(?!\w)", lambda m: f"[{m[0].rstrip()}]({TO}{to})" + m[0][len(m[0].rstrip()):], parts[n], count=1)
-                    if hit:
-                        break
-                line = "".join(parts)
+            for rx, to in TABLES + (WORDS if dh1 else []):
+                if to not in line:
+                    line = once(line, rx, TO + to)
         out.append(line)
     return head + "\n".join(out)

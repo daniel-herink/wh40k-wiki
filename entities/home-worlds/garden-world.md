@@ -3,7 +3,7 @@ title: "Garden World"
 slug: garden-world
 type: home-world
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [home-world, line-dh2]
 sources:
@@ -40,7 +40,7 @@ Named worlds that change these rules: [Forraliss](#forraliss-dh2).
 
 #### Serenity of the Green
 
-A garden world character halves the duration (rounded up) of any result from Table 8–11: Shock or Table 8–13: Mental Traumas (see pages 287 and 288 of the Dark Heresy Core Rulebook), and can remove Insanity points for 50xp per point rather than the normal 100xp.
+A garden world character halves the duration (rounded up) of any result from [Table 8–11: Shock](../corruption-and-mutation/fear-tests.md#the-shock-table-dh2) or [Table 8–13: Mental Traumas](../corruption-and-mutation/insanity.md#mental-traumas-dh2) (see pages 287 and 288 of the Dark Heresy Core Rulebook), and can remove Insanity points for 50xp per point rather than the normal 100xp.
 
 ### Life and background
 

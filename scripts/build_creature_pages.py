@@ -198,6 +198,10 @@ def dh1_repairs(b, rows):
                 name = next(x for _, x in reversed(rows[:n]) if x.startswith("#"))
                 rows[n] = (rows[n][0], "#### " + name.lstrip("# ") + " Profile")
         rows = [(p, x.replace("4/6/12; Wounds", "4/6/12 Wounds")) for p, x in rows]
+    if b == "dh1-purge-the-unclean":                         # "K" / "ronis directs the Acolytes": an initial, and the chapter heading between title and text
+        i = at(44, "ronis directs the Acolytes")
+        rows[i] = (44, "K" + rows[i][1])
+        rows = [r for r in rows if r[0] != 44 or r[1] not in ("K", "## its Price", "## ITS RICE P K")]
     if b == "dh1-purge-the-unclean":                         # two profiles side by side: both tables first, then both texts
         i, j = at(89, "#### Lithorg & Marbrosa Profile"), at(89, "Movement: 4/8/12/24 Wounds: 12 Skills: Concealment")
         t = rows[i:j + 1]
@@ -348,6 +352,8 @@ def dw_repairs(b, rows):
 
     def at(page, start):
         return next(n for n, (p, x) in enumerate(rows) if p == page and x.startswith(start))
+    if b == "dw-ritesofbattle":                              # footnotes of the grenade table beside the psyber-raven, and the box behind it
+        rows = [(p, x) for p, x in rows if not (p == 148 and re.match(r"\*+ ?(?:Only vs\. plant|The Inhalation)", x)) and not (p == 149 and x.startswith("Mk1 “Thunder”"))]
     if b == "dw-emperorprotects":
         for start in ("tosses him into", "who makes flesh contact"):           # the end of an encounter with a Toxic Dweller
             del rows[at(117, start)]
@@ -738,6 +744,10 @@ def weapon_choice(text, link):
     text = re.sub(r"^Varies\. (?=[A-Z])", "", text)
     text = re.sub(r",? plus any weapons installed by the servitor’s Master", "", text)
     text = re.sub(r"\. Some Spyders may also wield an? ", ", ", text)
+    text = re.sub(r",? (?:may instead use weapons as needed|or weapons the victim used)(?=[.,]|$)", "", text)      # stands in the list above the table
+    text = re.sub(r"\. Some Boss’ have (Snazzguns) instead \(", r", \1 (", text)
+    text = re.sub(r",? and when armed to repel boarders either ", ", ", text)
+    text = re.sub(r"combat equipped variants also have (?=heavy)", "", text)
     text = re.sub(r"([Rr]ipper gun) used in melee \(", r"\1 (Melee) (", text)
     text = re.sub(r"^[A-Z][^.;:()]*? (?:one of the following|the following|one of these) weapons: ", "", text)
     text = re.sub(r"[.;,] (?:[A-Z][^.;:()]*? (?:one of the following|the following|one of these) weapons: |Either power fist may be replaced with one of the following[:;] )", ", ", text)

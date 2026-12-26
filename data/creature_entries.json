@@ -18466,7 +18466,7 @@
    ],
    "stop": "Mk7 “Aquila” Pattern Power Armour",
    "group": "Cyber- and psyber-animals",
-   "kind": "npc"
+   "kind": "creature"
   },
   {
    "title": "Tau Air Caste Pilot",
@@ -21291,7 +21291,13 @@
     "05"
    ],
    "group": "Servitors and servo-skulls",
-   "kind": "creature"
+   "kind": "creature",
+   "edit": [
+    [
+     "(1d10+5 E, I, or R depending on the nature of the tool)",
+     "(1d10+5 E or I or R; Damage type depends on the nature of the tool)"
+    ]
+   ]
   },
   {
    "title": "Iniquity-Pattern Combat Servitor",
