@@ -63,7 +63,7 @@ As a member of the enigmatic Eldar caste known as the Harlequins, Ailill Nuada i
 
 Ailill Nuada has access to the following psychic power.
 
-### Shroud of Sorrow
+#### Shroud of Sorrow
 
 | Action | Opposed | Range | Sustained |
 |---|---|---|---|

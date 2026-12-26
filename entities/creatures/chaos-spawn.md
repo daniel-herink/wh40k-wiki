@@ -67,23 +67,23 @@ Mindless and insane, Spawn gallop, slide, burrow, and glide across the pole, dev
 
 Enraged creatures of pure muscle and sinew, Bloodbeasts seek only to devour and destroy; anything to please the god that abandoned them.
 
-**Talents:** Flesh Render, Frenzy, Lightning Attack.
+**Talents:** [Flesh Render](../talents/flesh-render.md), [Frenzy](../talents/frenzy.md), [Lightning Attack](../talents/lightning-attack.md).
 
-**Traits:** Brutal Charge (6), Natural Armour (6).
+**Traits:** [Brutal Charge](../traits/brutal-charge.md) (6), [Natural Armour](../traits/natural-armour.md) (6).
 
 #### Painleech (Slaanesh)
 
 A gift for foolish champions that experience too many sensations at once, the Painleech perceives anything and everything around them to an excruciating level, filling the Spawn’s last moments with an agony beyond reason.
 
-**Talents:** Heightened Senses (All), Lightning Reflexes.
+**Talents:** [Heightened Senses](../talents/heightened-senses.md) (All), [Lightning Reflexes](../talents/lightning-reflexes.md).
 
-**Traits:** Fear (4), Unnatural Agility (6), Unnatural Perception (6).
+**Traits:** [Fear](../traits/fear.md) (4), [Unnatural Agility](../traits/unnatural-characteristic.md) (6), [Unnatural Perception](../traits/unnatural-characteristic.md) (6).
 
 #### Foulspawn (Nurgle)
 
 Followers of Nurgle reduced to Spawndom seem to survive far longer than other Spawn, almost as if the Plague Father takes some unnatural joy in their existence.
 
-**Traits:** Crawler, Regeneration (2d5), Toxic (3), Unnatural Toughness (8).
+**Traits:** [Crawler](../traits/crawler.md), [Regeneration](../traits/regeneration.md) (2d5), [Toxic](../traits/toxic.md) (3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (8).
 
 **Enveloping Abominations:** Most Foulspawn attempt to envelop those around them, drawing unfortunate victims into their sticky disease-ridden mass. Foulspawn gain a +30 bonus to Tests to Grapple enemies and inflict an additional 2d5 Damage when using the Damage Opponent option of the Grapple Action. A Foulspawn that kills an adversary while Grappling it increases its Regeneration Trait to Regeneration (2d10) and removes all levels of Fatigue it is currently suffering.
 
@@ -91,7 +91,7 @@ Followers of Nurgle reduced to Spawndom seem to survive far longer than other Sp
 
 The most pitiable of Spawn, Firewyrms seek nothing but an end to their malformed existence. The playthings of Tzeentch, Firewyrms mutate endlessly, taking on whatever aspects the Weaver of Fates desires until the Spawn’s hideous form explodes from the strain. This ever-shifting torture makes Firewyrms virtually impossible to destroy, as injuries fade or morph in a matter of moments.
 
-**Traits:** Fear (3), Hoverer (9), Phase.
+**Traits:** [Fear](../traits/fear.md) (3), [Hoverer](../traits/hoverer.md) (9), [Phase](../traits/phase.md).
 
 **Weapons:** Blazefire (Basic; 30m; S/–/–; 1d10+9 E; Pen 6; Felling [4], Flame, Melta).
 

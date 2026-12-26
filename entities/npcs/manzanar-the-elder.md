@@ -32,9 +32,7 @@ sources:
 
 **Armour:** See Chaos Space Marine Dreadnought profile
 
-| Weapon | Damage | Pen |
-|---|---|---|
-| See Chaos Space Marine Dreadnought profile | — | — |
+**Weapons:** See Chaos Space Marine Dreadnought profile
 
 _Source: DW Rising Tempest, p. 136_
 

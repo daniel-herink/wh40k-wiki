@@ -96,7 +96,7 @@ _Source: BC Core Rulebook, p. 375_
 | [Klaive](../weapons/klaive.md) | Melee | — | 1d10+12 E | 8 | Power Field |
 | If one of the Incubi is the Klaivex | — | — | — | — | a squad leader |
 | he is armed with two demi-klaives | Melee | — | 1d10+8 E | 6 | Power Field |
-| which can be joined together to form a two handed weapon | Melee | — | 1d10+16 E | 8 | Power Field, Unwieldy |
+| demi-klaives joined together | Melee | — | 1d10+16 E | 8 | Power Field, Unwieldy |
 | [bloodstone](../weapons/bloodstone.md) | Basic | 10m | 1d10+3 E | 7 | Spray |
 
 _Source: OW Enemies of the Imperium, p. 92_

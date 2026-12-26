@@ -32,7 +32,7 @@ sources:
 
 **Traits:** [Auto-Stabilised](../traits/auto-stabilised.md), [Dark Sight](../traits/dark-sight.md), [Size](../traits/size.md) (Hulking), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
-**Cybernetics:** Bionic Arm, Cybernetic Eyes (Photo Visor), Cybernetic Hearing (Internal Micro-Bead), Mind Impulse Unit.
+**Cybernetics:** [Bionic Arm](../gear/cybernetics.md#bionic-arm), Cybernetic Eyes (Photo Visor), Cybernetic Hearing (Internal Micro-Bead), Mind Impulse Unit.
 
 **Gear:** Combi tool, Demolition Charge
 

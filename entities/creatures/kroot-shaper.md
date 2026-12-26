@@ -246,10 +246,12 @@ _Source: BC Tome of Blood, p. 79_
 
 **Threat Rating:** Elite
 
+**Weapons:** Good Craftsmanship Kroot rifle, beak, bolas
+
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Good Craftsmanship Kroot rifle | Basic | 110m | S/–/– | 1d10+5 E | 1 | 6 | 2 Full | — |
-| Good Craftsmanship Kroot rifle in melee | Melee | — | — | 1d10+6 R | 2 | — | — | Balanced |
+| Good Craftsmanship Kroot rifle (Ranged) | Basic | 110m | S/–/– | 1d10+5 E | 1 | 6 | 2 Full | — |
+| Good Craftsmanship Kroot rifle (Melee) | Melee | — | — | 1d10+6 R | 2 | — | — | Balanced |
 | beak | Melee | — | — | 1d5+6 R | 0 | — | — | — |
 | [bolas](../weapons/bolas.md) | Thrown | 10m | S/–/– | — | 0 | 1 | — | Dmg –, Primitive [1], Snare [1], Inaccurate |
 

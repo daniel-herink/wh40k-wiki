@@ -41,9 +41,7 @@ sources:
 
 **Threat Rating:** Elite
 
-| Weapon | Damage | Pen |
-|---|---|---|
-| Sivia’s nails are coated in a Hallucinogenic (3) poison | — | — |
+**Weapons:** Sivia’s nails are coated in a Hallucinogenic (3) poison
 
 _Source: BC Tome of Excess, p. 142_
 

@@ -57,7 +57,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Phase Shifter:** In addition to possessing the Phase trait, Canoptek Wraiths count as possessing a Force Field with a protection rating of 45 that never Overloads. Additionally, if a Canoptek Wraith scores three or more Degrees of Success when rolling to hit with a melee attack, the attack cannot be Parried, and Damage from the attack is not reduced by the target’s Armour.
 
-**Wraithflight:** Canoptek Wraiths may use their Phase Trait during a Movement Action, effectively allowing them to pass through solid barriers without slowing their speed. New Trait, see sidebar on page 119.
+**Wraithflight:** Canoptek Wraiths may use their Phase Trait during a Movement Action, effectively allowing them to pass through solid barriers without slowing their speed.
 
 _Source: DW The Outer Reach, p. 134_
 

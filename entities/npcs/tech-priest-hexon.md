@@ -34,7 +34,7 @@ sources:
 
 **Traits:** [Mechanicus Implants](../traits/mechanicus-implants.md), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (2)
 
-**Cybernetics:** Good Craftsmanship Bionic Left and Right Arms, Good Craftsmanship Bionic Legs, Ferric Lure Implants, Luminen Capacitors, Utility Mechadendrite.
+**Cybernetics:** Good Craftsmanship Bionic Left and Right Arms, Good Craftsmanship [Bionic Legs](../gear/cybernetics.md#bionic-legs), [Ferric Lure Implants](../gear/cybernetics.md#ferric-lure-implants), [Luminen Capacitors](../gear/cybernetics.md#luminen-capacitor), [Utility Mechadendrite](../gear/cybernetics.md#utility-mechadendrite).
 
 **Gear:** Mechanicus robes, sacred unguents, dataslate, combi-tool
 

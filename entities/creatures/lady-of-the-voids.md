@@ -67,7 +67,7 @@ For those who fall under the sway of the Lady of the Void’s enrapturing song, 
 
 **Skills:** Awareness (Per).
 
-**Talents:** Fearless, Melee Weapon Training (Unarmed, Primitive).
+**Talents:** [Fearless](../talents/fearless.md), [Melee Weapon Training](../talents/melee-weapon-training.md) (Unarmed, Primitive).
 
 **Traits:** Pulled From the Brink.
 

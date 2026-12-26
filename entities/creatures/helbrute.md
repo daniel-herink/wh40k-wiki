@@ -41,7 +41,7 @@ sources:
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | power fists | Melee | — | — | 2d10+30 E | 9 | — | — | Power Field, Unwieldy |
-| each of which can contain either a heavy [flamer](../weapons/flamer.md) | Heavy | 30m | S/–/– | 1d10+12 E | 6 | 15 | 2 Full | Flame, Spray |
+| [heavy flamer](../weapons/heavy-flamer.md) | Heavy | 30m | S/–/– | 1d10+12 E | 6 | 15 | 2 Full | Flame, Spray |
 | [combi-bolter](../weapons/combi-bolter.md) | Basic | 80m | S/3/– | 1d10+5 X | 4 | 32 | 2 Full | Tearing, Twin-linked |
 | Missile launcher with frag and krak missiles | Heavy | 300m | S/–/– | — | — | 12 | 4 Full | — |
 | [multi-melta](../weapons/multi-melta.md) | Heavy | 60m | S/–/– | 2d10+16 E | 12 | 36 | 2 Full | Blast [1], Melta |

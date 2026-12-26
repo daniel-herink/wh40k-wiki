@@ -69,3 +69,7 @@ Goal: extract everything usable: weapons and armour (priority 1), then talents/t
 - Walkers (user, 2026-12-26): vehicles (Killa Kan, Deff Dread and the like). Daemon engines are both creature and vehicle; they stay in creatures, also where a book gives them a vehicle profile. The Only War vehicle profiles of the Defiler, Heldrake, Soul Grinder, Hellbrute, Forgefiend and Maulerfiend go on their creature pages once the vehicle profile layout exists.
 - Medusae and Ur-Ghul belong to the Dark Eldar group (user, 2026-12-26).
 - A special rule that introduces a list of variants or options has the list indented under it, as on the Carnifex (user, 2026-12-26).
+- Weapons with two modes (user, 2026-12-26): one row per mode, the name repeated with the mode in brackets: "Staff of Light (Ranged)", "Staff of Light (Melee)". The same for ammunition: "Automatic Grenade Launcher with Krak Grenades". No rules text and no lead-in words in a table of weapons.
+- Sections inside a description (user, 2026-12-26): table first, then the entries, headings one level deeper for each step (Cryptek: disciplines, then their gear). Characteristics, Skills, Talents and Traits of a variant stand on lines of their own; talents and traits link. Skills link once they have pages.
+- Augmentations in Gear and Cybernetics link to entities/gear/cybernetics.md where that entry has the game line.
+- Named Dreadnoughts (user, 2026-12-26) stay named characters and link to the Dreadnought's vehicle page.

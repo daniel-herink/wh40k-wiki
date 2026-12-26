@@ -43,8 +43,8 @@ sources:
 | [Laspistol](../weapons/laspistol.md) | Pistol | 30m | S/2/– | 1d10+2 E | 0 | 30 | Full | Reliable |
 | [chainsword](../weapons/chainsword.md) | Melee | — | — | 1d10+5 R | 2 | — | — | Balanced, Tearing |
 | [combat knife](../weapons/combat-knife.md) | Melee | — | — | 1d5+3 R | 0 | — | — | — |
-| photon flash grenades (9m; S/–/–; Blast [10]) | — | — | — | — | — | — | — | — |
-| smoke grenades (9m; S/–/–; Smoke [6]) | — | — | — | — | — | — | — | — |
+| photon flash grenades | — | 9m | S/–/– | — | — | — | — | Blast [10] |
+| smoke grenades | — | 9m | S/–/– | — | — | — | — | Smoke [6] |
 
 ### Special rules
 

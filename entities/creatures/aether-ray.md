@@ -54,7 +54,9 @@ The Æther Ray is a relatively new construct, designed after the Pact of R’Sul
 
 **Warp Shroud:** Much like the Void Shields of the Imperium, the Sorcerers of Q’Sal have found ways to protect their larger creations from damage. The Shroud manifests as a thin nimbus of flame around the construct and protects it from all harm save that from Blessed, Sanctified, or Force weaponry or Psychic Powers. It acts as an additional 2d10 points of armour, but can be possibly brought down when the daemon engine takes Critical Damage.
 
-Creating Æther Rays of Larger Sizes To create Æther Rays for the larger Group and Team sizes, apply the following modifiers and rules: Group: +5 to Weapon Skill, Strength, and Toughness, –2 to Agility, +1 to Flyer and Size. Passenger Capacity grows to 9. Team: +10 to Weapon Skill, Strength, and Toughness, –5 to Agility, +2 to Flyer and Size. Passenger Capacity grows to 18 and the Daemon Engine Trait is now 6 (and thus the Toughness Bonus is now 11).
+Creating Æther Rays of Larger Sizes To create Æther Rays for the larger Group and Team sizes, apply the following modifiers and rules: Group: +5 to Weapon Skill, Strength, and Toughness, –2 to Agility, +1 to Flyer and Size. Passenger Capacity grows to 9.
+
+**Team:** +10 to Weapon Skill, Strength, and Toughness, –5 to Agility, +2 to Flyer and Size. Passenger Capacity grows to 18 and the Daemon Engine Trait is now 6 (and thus the Toughness Bonus is now 11).
 
 Roll Result
 

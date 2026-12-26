@@ -37,11 +37,13 @@ sources:
 
 **Psychic Powers:** Erandel Voidsinger knows all Psychic Powers from the Telepathy and [Divination](../psychic-powers/divination-power.md) Disciplines, as well as the [Crystal Prophet](../psychic-powers/crystal-prophet.md), [Decree of Doom](../psychic-powers/decree-of-doom.md), and [Twist Fate](../psychic-powers/twist-fate.md) Powers.
 
+**Weapons:** Best-Craftsmanship custom shuriken pistol, Best-Craftsmanship singing spear
+
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | Best-Craftsmanship custom [shuriken pistol](../weapons/shuriken-pistol.md) | Pistol | 30m | S/3/5 | 1d10+6 R | 6 | 40 | 2 Full | Reliable |
 | Best-Craftsmanship singing spear (Melee) | Melee | — | — | 1d10+17 R | 14 | — | — | Power Field |
-| and (Ranged) | Thrown | 16m | — | 1d10+17 R | — | — | — | Power Field, Returns after being Thrown |
+| Best-Craftsmanship singing spear (Ranged) | Thrown | 16m | — | 1d10+17 R | — | — | — | Power Field, Returns after being Thrown |
 
 ### Special rules
 
@@ -59,7 +61,7 @@ _Source: DW The Outer Reach, p. 60_
 
 Erandel Voidsinger has access to the following unique psychic powers.
 
-### Crystal Prophet
+#### Crystal Prophet
 
 | Action | Opposed | Range | Sustained |
 |---|---|---|---|
@@ -69,7 +71,7 @@ Voidsinger calls upon her vast experience and the spirits of her ancient predece
 
 Power page: [Crystal Prophet](../psychic-powers/crystal-prophet.md)
 
-### Decree of Doom
+#### Decree of Doom
 
 | Action | Opposed | Range | Sustained |
 |---|---|---|---|
@@ -79,7 +81,7 @@ Channeling her ability to peer through the skeins of destiny and find the string
 
 Power page: [Decree of Doom](../psychic-powers/decree-of-doom.md)
 
-### Twist Fate
+#### Twist Fate
 
 | Action | Opposed | Range | Sustained |
 |---|---|---|---|

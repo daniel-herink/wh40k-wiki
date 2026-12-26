@@ -58,7 +58,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**Eternal Veteran:** Once per combat as a Half Action, a Necron Immortal may attempt a Challenging (+0) Logic Test. On a success, all [Necron Warriors](../creatures/necron-warrior.md) within 50m gain +10 to BS for one Turn. If the test is failed by three or more degrees, they suffer –10 to BS instead. New Trait, see sidebar on page 119.
+**Eternal Veteran:** Once per combat as a Half Action, a Necron Immortal may attempt a Challenging (+0) Logic Test. On a success, all [Necron Warriors](../creatures/necron-warrior.md) within 50m gain +10 to BS for one Turn. If the test is failed by three or more degrees, they suffer –10 to BS instead.
 
 _Source: DW The Outer Reach, p. 130_
 

@@ -44,11 +44,17 @@ _A Tervigon may have Scything Talons or Crushing Claws, not both. Note that thes
 
 ### Special rules
 
-**Biomorphs:** At the GM’s discretion, a Tervigon may have any of the following biomorphs: Scything Talons : The Tervigon gains the Lightning Attack Talent and the Improved Natural Weapon (Scything Talons) Trait. Replace the profile of its attacks with the following: Scything Talons (1d10+16 R, Pen 3). Crushing Claws : The Tervigon gains the Flesh Render Talent and the Improved Natural Weapon (Crushing Claws) Trait. Replace the profile of its attacks with the following: Scything Talons (1d10+18 R, Pen 6, Tearing).
+**Biomorphs:** At the GM’s discretion, a Tervigon may have any of the following biomorphs:
 
-**Adrenal Glands:** The Tervigon gains the Furious Assault Talent.
+- **Scything Talons:** The Tervigon gains the Lightning Attack Talent and the Improved Natural Weapon (Scything Talons) Trait. Replace the profile of its attacks with the following: Scything Talons (1d10+16 R, Pen 3).
 
-**Toxin Sacs:** The Tervigon gains the Toxic (1d10) Trait. Regeneration (5): The Tervigon gains the Regeneration Trait.
+- **Crushing Claws:** The Tervigon gains the Flesh Render Talent and the Improved Natural Weapon (Crushing Claws) Trait. Replace the profile of its attacks with the following: Scything Talons (1d10+18 R, Pen 6, Tearing).
+
+- **Adrenal Glands:** The Tervigon gains the Furious Assault Talent.
+
+- **Toxin Sacs:** The Tervigon gains the Toxic (1d10) Trait.
+
+- **Regeneration (5):** The Tervigon gains the Regeneration Trait.
 
 _Source: DW The Jericho Reach, p. 191_
 
@@ -76,7 +82,7 @@ Mostly Dead is Insufficient: Reports have reached Erioch of a heavily wounded Hi
 
 Tervigons are Tyranid Psykers, and have access to the three Tyranid Psychic Powers listed below.
 
-### Dominion
+#### Dominion
 
 | Action | Opposed | Range | Sustained |
 |---|---|---|---|
@@ -86,7 +92,7 @@ The Tyranid creature reaches into the depths of the Hive Mind and strengthens it
 
 Power page: [Dominion](../psychic-powers/dominion.md)
 
-### Onslaught
+#### Onslaught
 
 | Action | Opposed | Range | Sustained |
 |---|---|---|---|
@@ -96,7 +102,7 @@ The Tyranid creature infuses a nearby brood with burning energy and the pitiless
 
 Power page: [Onslaught](../psychic-powers/onslaught.md)
 
-### Catalyst
+#### Catalyst
 
 | Action | Opposed | Range | Sustained |
 |---|---|---|---|

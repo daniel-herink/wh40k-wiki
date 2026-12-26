@@ -30,7 +30,7 @@ sources:
 
 **Armour:** [Flak cloak](../armour/flak-armour.md#flak-cloak) (Arms 3, Body 3, Legs 3)
 
-**Gear:** MIU Interface, auspex, mechadentrite (type appropriate to role), combi-tool, respirator, data-slate, personal cogitator, 2 laspistol clips, micro-bead
+**Gear:** [MIU](../gear/cybernetics.md#miu) Interface, auspex, mechadentrite (type appropriate to role), combi-tool, respirator, data-slate, personal cogitator, 2 laspistol clips, micro-bead
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

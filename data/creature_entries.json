@@ -1,5 +1,5 @@
 {
- "_comment": "Entries of all books but The Koronus Bestiary (data/creatures.json), read by scripts/build_creature_pages.py. Entries with the same title share a page. start = section heading, profile = heading of the profile, stop = heading that ends the entry where the next entry does not, shared = the section holds several profiles, bonus = raised numbers by measured position. maxims = one-line sayings at the foot of pages, which belong to no entry and are left out. moves = [book, page, paragraph, paragraph it continues]: sentence ends the layout put into another section. profile null = the creature has no characteristics of its own. also = [page, heading]: a section about it printed elsewhere in the book. stages = [[name, heading of the profile], ...]: several profiles of one creature; common = heading for what is printed once for all of them. rating = Threat Rating of an entry without a profile. chars, infamy = characteristics measured by position or read from the page, for books whose text layer damages the row. until = paragraph that ends the entry. skip = headings of boxes about something else. no_skills = the book gives none. from = paragraph where the entry's own text starts. split = rules and fields run together in the description get a paragraph each. lacks = fields the book does not give.",
+ "_comment": "Entries of all books but The Koronus Bestiary (data/creatures.json), read by scripts/build_creature_pages.py. Entries with the same title share a page. start = section heading, profile = heading of the profile, stop = heading that ends the entry where the next entry does not, shared = the section holds several profiles, bonus = raised numbers by measured position. maxims = one-line sayings at the foot of pages, which belong to no entry and are left out. moves = [book, page, paragraph, paragraph it continues]: sentence ends the layout put into another section. profile null = the creature has no characteristics of its own. also = [page, heading]: a section about it printed elsewhere in the book. stages = [[name, heading of the profile], ...]: several profiles of one creature; common = heading for what is printed once for all of them. rating = Threat Rating of an entry without a profile. chars, infamy = characteristics measured by position or read from the page, for books whose text layer damages the row. until = paragraph that ends the entry. skip = headings of boxes about something else. no_skills = the book gives none. from = paragraph where the entry's own text starts. split = rules and fields run together in the description get a paragraph each. lacks = fields the book does not give. nest = {levels: [headings]}: headings that stand that many levels below the section in front of them.",
  "open_questions": [],
  "creatures": [
   {
@@ -876,7 +876,13 @@
    "page": 49,
    "start": "RIPPER SWARM",
    "profile": "Ripper Swarm",
-   "tier": "Troops"
+   "tier": "Troops",
+   "edit": [
+    [
+     "Unnatural Toughness (x2) Spinespitter:",
+     "Unnatural Toughness (x2) • Spinespitter:"
+    ]
+   ]
   },
   {
    "title": "Trygon",
@@ -13091,7 +13097,8 @@
     "Ag": 10
    },
    "group": "Tyranids",
-   "kind": "creature"
+   "kind": "creature",
+   "split": true
   },
   {
    "title": "Vectori-Strain Broodlord",
@@ -16600,6 +16607,12 @@
    "kind": "creature",
    "skip": [
     "THE IRRADIAL FORGE"
+   ],
+   "edit": [
+    [
+     "Gear: As fused or equipped †Move varies",
+     "Gear: As fused or equipped. † Size of the Hive: Move varies"
+    ]
    ]
   },
   {
@@ -17327,7 +17340,13 @@
    ],
    "stop": "relentless trait (horde)",
    "group": "Tyranids",
-   "kind": "creature"
+   "kind": "creature",
+   "edit": [
+    [
+     "Toxic (1d10); Flyer (3); Unnatural Toughness (x2). Spinespitter:",
+     "• Toxic (1d10) • Flyer (3) • Unnatural Toughness (x2) • Spinespitter:"
+    ]
+   ]
   },
   {
    "title": "Gargoyle",
@@ -17777,7 +17796,36 @@
    },
    "stop": "C’TAN SHARDS",
    "group": "Necrons",
-   "kind": "creature"
+   "kind": "creature",
+   "split": true,
+   "nest": {
+    "1": [
+     "Disciplines (Table 3–1)",
+     "Cryptek Weapons (Table 3–2)",
+     "Harbinger of Despair",
+     "Harbinger of Destruction",
+     "Harbinger of Eternity",
+     "Harbinger of the Storm",
+     "Harbinger of Transmogrification"
+    ],
+    "2": [
+     "Abyssal Staff",
+     "Nightmare Shroud",
+     "Veil of Darkness",
+     "Eldritch Lance",
+     "Gaze of Flame",
+     "Solar Pulse",
+     "Aeonstave",
+     "Chronometron",
+     "Timesplinter Cloak",
+     "Ether Crystal",
+     "Lightning Field",
+     "Voltaic Staff",
+     "Harp of Dissonance",
+     "Seismic Crucible",
+     "Tremorstave"
+    ]
+   }
   },
   {
    "title": "Necron Warrior",

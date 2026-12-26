@@ -33,7 +33,9 @@ sources:
 
 **Armour:** Artificer Armour and The Flesh is Weak (2) (Head 14, Body 14, Arms 14, Legs 14)
 
-**Gear:** Back Banner, Codex Astartes, Master-Crafted Bionic Left Arm, Master-Crafted Bionic Locomotion, Master-Crafted Bionic Respiratory System, Master-Crafted Bionic Heart
+**Gear:** Back Banner, Codex Astartes, Master-Crafted Bionic Left Arm, Master-Crafted Bionic Locomotion, Master-Crafted [Bionic Respiratory System](../gear/cybernetics.md#bionic-respiratory-system), Master-Crafted [Bionic Heart](../gear/cybernetics.md#bionic-heart)
+
+**Weapons:** Exceptional Astartes Bolter/Flamer Combi-Weapon with Fire Selector, Flamer of the Combi-Weapon, Astartes Master-Crafted Plasma Pistol, Master-Crafted Power Sword, Combat Blade, 3x Frag Grenades, 3x Krak Grenades
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
@@ -42,8 +44,8 @@ sources:
 | Astartes Master-Crafted [Plasma Pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+12 E | 8 | 12 | 3 Full | Never Jams, Volatile |
 | Master-Crafted Power Sword | — | — | 1d10+20 E | 6 | — | — | Balanced, Power Field |
 | Combat Blade | — | — | 1d10+14 R | 2 | — | — | Balanced |
-| 3x [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | — | — | — | — | — |
-| 3x [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | — | — | — | — | — | — | — |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | — | — | — | — | — |
+| [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | — | — | — | — | — | — | — |
 
 _Source: DW The Jericho Reach, p. 140_
 

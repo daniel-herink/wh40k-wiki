@@ -50,16 +50,16 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Threat Rating:** Troop
 
-**Weapons:** Gauss Flayer (Ranged) or (Melee)
+**Weapons:** Gauss Flayer
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Gauss Flayer (Ranged) | Basic | 100m | S/2/– | 1d10+8 E | 5 | — | — | Gauss |
-| (Melee) | Melee | — | — | 1d10+8 R | 2 | — | — | Unwieldy |
+| [Gauss Flayer](../weapons/gauss-flayer.md) (Ranged) | Basic | 100m | S/2/– | 1d10+8 E | 5 | — | — | Gauss |
+| [Gauss Flayer](../weapons/gauss-flayer.md) (Melee) | Melee | — | — | 1d10+8 R | 2 | — | — | Unwieldy |
 
 #### Special rules
 
-**Horde:** Necron Warriors can be used as a Horde (see page 359 of the DEATHWATCH Core Rulebook). A Horde of Necron Warriors gains the Fear (2) Trait. New Trait, see sidebar on page 119.
+**Horde:** Necron Warriors can be used as a Horde (see page 359 of the DEATHWATCH Core Rulebook). A Horde of Necron Warriors gains the Fear (2) Trait.
 
 _Source: DW The Outer Reach, p. 129_
 

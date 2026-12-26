@@ -34,7 +34,7 @@ sources:
 
 **Armour:** [Flak cloak](../armour/flak-armour.md#flak-cloak) (Arms 3, Body 3, Head 3, Legs 3)
 
-**Gear:** Basic MIU interface, optical mechadendrite, manipulator mechadendrite, schismatical cogitator, microbead data communicator, dataline cables, 2 laspistol clips
+**Gear:** Basic MIU interface, [optical mechadendrite](../gear/cybernetics.md#optical-mechadendrite), [manipulator mechadendrite](../gear/cybernetics.md#manipulator-mechadendrite), schismatical cogitator, microbead data communicator, dataline cables, 2 laspistol clips
 
 **Threat Rating:** Hereticus Terminus
 

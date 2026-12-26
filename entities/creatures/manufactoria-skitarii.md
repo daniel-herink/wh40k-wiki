@@ -45,7 +45,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | Hotshot [Lasgun](../weapons/lasgun.md) | 70m | S/3/– | 1d10+4 | 7 | 30 | 2 Full | — |
 | Cog-Halberd | — | — | 1d10+6 R | 2 | — | — | Unbalanced |
-| in ten Skitarrii can carry a [Plasma Gun](../weapons/plasma-gun.md) | 90m | S/2/– | 1d10+8 E | 10 | 20 | 5 Full | Maximal, Overheats |
+| [Plasma Gun](../weapons/plasma-gun.md) | 90m | S/2/– | 1d10+8 E | 10 | 20 | 5 Full | Maximal, Overheats |
 | [Power Sword](../weapons/power-sword.md) | — | — | 1d10+9 E | 5 | — | — | Power Field, Balanced |
 
 ### Special rules

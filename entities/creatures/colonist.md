@@ -55,7 +55,7 @@ Many worlds on the frontier are dependant of a steady supply of butchered meat, 
 
 **Skills:** Navigation (Surface) (Int), Survival (Int), Tracking (Int), Wrangling (Int).
 
-**Talents:** Basic Weapon Training (Primitive), Melee Weapon Training (Chain, Primitive).
+**Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Primitive), [Melee Weapon Training](../talents/melee-weapon-training.md) (Chain, Primitive).
 
 **Armour:** Leather and hide armour (All 2, Primitive).
 
@@ -79,7 +79,7 @@ Hired guns of moderate skill and expendable nature can be found across the Koron
 
 **Skills:** Climb (S), Intimidate (S).
 
-**Talents:** Basic Weapon Training (Universal), Pistol Weapon Training (Universal).
+**Talents:** [Basic Weapon Training](../talents/basic-weapon-training.md) (Universal), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal).
 
 **Armour:** Light flak coat (Arms 2, Body 2, Legs 2).
 
@@ -93,7 +93,7 @@ The frontier, no less that the underbelly of the Imperium, is rife with all mann
 
 **Skills:** Carouse (T), Chem-Use (Int), Deceive (Fel), Gamble (Int) Silent Move (Ag).
 
-**Talents:** Jaded, Pistol Weapon Training (Universal).
+**Talents:** [Jaded](../talents/jaded.md), [Pistol Weapon Training](../talents/pistol-weapon-training.md) (Universal).
 
 **Gear:** Stub revolver (30m; S/–/–; 1d10+3 I; Pen 0; Clip 6; Reload 2Full; Reliable), spare reload, knife (1d5+3 R, Primitive), 1d5 doses of assorted chems, stolen goods.
 

@@ -62,7 +62,8 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 - Toxic (1d10)
 - Flyer (3)
-- Unnatural Toughness (x2) Spinespitter: +30 BS and gain ranged weapon (Pistol; 20m; –/3/–; 1d10+1 I; Pen 0; Clip —; Rld —; Living Ammunition).
+- Unnatural Toughness (x2)
+- Spinespitter: +30 BS and gain ranged weapon (Pistol; 20m; –/3/–; 1d10+1 I; Pen 0; Clip —; Rld —; Living Ammunition).
 
 **Tenacious Grappler:** Rippers drag down their prey by grappling with it so that others can latch on more easily. When attempting to grapple an opponent armed with a melee weapon, Rippers suffer a –10 to their WS instead of the normal –20.
 
@@ -171,9 +172,12 @@ _Source: DW Ark of Lost Souls, p. 131–132_
 
 **Horde:** Rippers can be used as a Horde (see page 359 of the Deathwatch rulebook for the rules for Hordes). While in a Horde, Rippers gain the Rampage, Relentless and Overwhelming Traits, the Swift Attack Talent, and their attacks gain the Tearing quality. A Horde of Rippers has the Fear 1 (Disturbing) Trait. Alter the Size Trait as appropriate for Horde magnitude.
 
-**Biomorphs:** At the GM’s discretion, Rippers may be given any of the following Traits: Toxic (1d10); Flyer (3); Unnatural Toughness (x2).
+**Biomorphs:** At the GM’s discretion, Rippers may be given any of the following Traits:
 
-**Spinespitter:** +30 BS and gain ranged weapon (Pistol; 20m; –/3/–; 1d10+1 I; Pen 0; Clip –; Rld –; Living Ammunition).
+- Toxic (1d10)
+- Flyer (3)
+- Unnatural Toughness (x2)
+- Spinespitter: +30 BS and gain ranged weapon (Pistol; 20m; –/3/–; 1d10+1 I; Pen 0; Clip –; Rld –; Living Ammunition).
 
 **Tenacious Grappler:** Rippers drag down their prey by grappling with it so that others can latch on more easily. When attempting to grapple an opponent armed with a melee weapon, Rippers suffer –10 to their WS instead of the normal –20.
 

@@ -48,12 +48,14 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Gear:** Cut meat, bandolier of 30 spare charges for rifle, fetish pouch
 
-| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
-|---|---|---|---|---|---|---|---|
-| [Kroot rifle](../weapons/kroot-rifle.md) | 110m | S/–/– | 1d10+5 E | 1 | 6 | 2Full | — |
-| or, in melee | — | — | 1d10+6 R | — | — | — | Balanced |
-| beak | — | — | 1d5+6 R | — | — | — | Primitive |
-| [bolas](../weapons/bolas.md) | — | — | — | — | — | — | — |
+**Weapons:** Kroot rifle, beak, bolas
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Kroot rifle](../weapons/kroot-rifle.md) (Ranged) | — | 110m | S/–/– | 1d10+5 E | 1 | 6 | 2Full | — |
+| [Kroot rifle](../weapons/kroot-rifle.md) (Melee) | Melee | — | — | 1d10+6 R | — | — | — | Balanced |
+| beak | — | — | — | 1d5+6 R | — | — | — | Primitive |
+| [bolas](../weapons/bolas.md) | — | — | — | — | — | — | — | — |
 
 #### Special rules
 
@@ -93,10 +95,12 @@ _Source: RT Core Rulebook, p. 378–379_
 
 **Threat Rating:** Troop
 
+**Weapons:** Kroot rifle, beak, bolas
+
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Kroot rifle](../weapons/kroot-rifle.md) | Basic | 110m | S/–/– | 1d10+5 E | 1 | 6 | 2 Full | — |
-| Kroot rifle in melee | Melee | — | — | 1d10+6 R | 2 | — | — | Balanced |
+| [Kroot rifle](../weapons/kroot-rifle.md) (Ranged) | Basic | 110m | S/–/– | 1d10+5 E | 1 | 6 | 2 Full | — |
+| [Kroot rifle](../weapons/kroot-rifle.md) (Melee) | Melee | — | — | 1d10+6 R | 2 | — | — | Balanced |
 | beak | Melee | — | — | 1d5+6 R | 0 | — | — | — |
 | [bolas](../weapons/bolas.md) | Thrown | 10m | S/–/– | — | 0 | 1 | — | Dmg –, Primitive [4], Snare [1], Inaccurate |
 

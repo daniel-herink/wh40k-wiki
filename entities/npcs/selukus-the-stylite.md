@@ -42,9 +42,7 @@ sources:
 
 **Threat Rating:** Master
 
-| Weapon | Damage | Pen |
-|---|---|---|
-| Selukus fights unarmed | — | — |
+**Weapons:** Selukus fights unarmed
 
 _Source: BC Tome of Fate, p. 142_
 

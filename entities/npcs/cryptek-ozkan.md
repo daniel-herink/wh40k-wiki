@@ -33,14 +33,16 @@ sources:
 
 **Armour:** All 8
 
-**Gear:** Seismic Crucible. New Trait, see sidebar on page 119. See entry under Cryptek Disciplines on page 122
+**Gear:** Seismic Crucible. See entry under Cryptek Disciplines on page 122
 
 **Threat Rating:** Master
+
+**Weapons:** Tremorstave
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
 | Tremorstave (Ranged) | — | — | — | Special |
-| and (Melee) | Melee | 1d10+9 I | 4 | Balanced, Power Field |
+| Tremorstave (Melee) | Melee | 1d10+9 I | 4 | Balanced, Power Field |
 
 _Source: DW The Outer Reach, p. 117_
 

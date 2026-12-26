@@ -38,6 +38,8 @@ def parse(text, loose=False):
     if loose == "dw":                                        # "*Name: ...", "Special Rules Name: ...", "Special† New Trait"
         text = re.sub(r"\*+(?=[A-Z])", "† ", text)
         text = re.sub(r"(?<!† )\bSpecial Rules:? (?=[A-Z“])", "† ", text)
+    text = re.sub(r" ?†+ ?New Trait, see sidebar on page ?\d+\.", "", text)       # the trait links to its page
+    text = re.sub(r"Gifts of the Gods \(([^()]*)\): ", r"Gifts of the Gods: \1. ", text)
     if loose:
         text = re.sub(r"\b(Talents|Skills|Traits): \1:", r"\1:", text)
         if m := re.search(r"† ?((?:The|This|Note|Strength) [^†]*)$", text):

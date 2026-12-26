@@ -40,7 +40,7 @@ sources:
 |---|---|---|---|---|---|---|---|
 | Servo-fist | — | — | 1d10+10 | 6 | — | — | — |
 | Servo Arm mounted Inferno Pistol | 10m | S/–/– | 2d10+5 E | 9 | 4 | Full | — |
-| of the following Heavy Bolter | 150m | –/–/10 | 2d10+10 X | 6 | 60 | Full | Tearing |
+| [Heavy Bolter](../weapons/heavy-bolter.md) | 150m | –/–/10 | 2d10+10 X | 6 | 60 | Full | Tearing |
 | [Plasma Cannon](../weapons/plasma-cannon.md) | 150m | S/–/– | 2d10+11 E | 10 | 16 | 5 Full | Blast (1), Volatile |
 | [Heavy Flamer](../weapons/heavy-flamer.md) | 30m | S/–/– | 2d10+6 E | 6 | 10 | 2 Full | Flame |
 

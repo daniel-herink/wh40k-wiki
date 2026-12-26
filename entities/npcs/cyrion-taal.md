@@ -41,7 +41,9 @@ sources:
 
 **Psychic Powers:** [Foul Cage](../psychic-powers/foul-cage.md), [Telekinetic Shield](../psychic-powers/telekinetic-shield.md), Warptime, Winds of Chaos (Taal is an unaligned Psyker with a Corruption of 35 for this power)
 
-**Gear:** Psy-focus, dataslate. Gifts of the Gods (Eye of Choas): Taal’s eye constantly glows with an etherial green light, as he sees the currents of the warp. He gains +10 to Psyniscience (included in the Skills Section). seiyr’s Agent: KrAyth Krayth is quiet and reserved, a silent berserker
+**Gear:** Psy-focus, dataslate
+
+**Gifts of the Gods:** Eye of Choas. Taal’s eye constantly glows with an etherial green light, as he sees the currents of the warp. He gains +10 to Psyniscience (included in the Skills Section). seiyr’s Agent: KrAyth Krayth is quiet and reserved, a silent berserker.
 
 **Threat Rating:** Elite
 

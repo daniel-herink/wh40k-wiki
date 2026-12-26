@@ -38,9 +38,11 @@ sources:
 
 **Traits:** [Amphibious](../traits/amphibious.md), Space Marine Implants, [Unnatural Strength](../traits/unnatural-characteristic.md) (+4), [Unnatural Toughness](../traits/unnatural-characteristic.md) (+4)
 
+**Gifts of the Gods:** None. Thus far, Krayth has not received any gifts of the Ruinous Powers.
+
 **Threat Rating:** Elite
 
-**Weapons:** Legion Power Sword, Legion Bolt Pistol, Legion Combat Knife, 4 Legion Frag Grenades. Gifts of the Gods (None): Thus far, Krayth has not received any gifts of the Ruinous Powers
+**Weapons:** Legion Power Sword, Legion Bolt Pistol, Legion Combat Knife, 4 Legion Frag Grenades
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
@@ -48,7 +50,5 @@ sources:
 | Legion [Bolt Pistol](../weapons/bolt-pistol.md) | Pistol | 100m | S/2/– | 1d10+9 X | 4 | 8 | Full | Reliable, Tearing |
 | Legion Combat Knife | Melee | — | — | 1d10+9 | 0 | — | — | — |
 | Legion [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 27m | S/–/– | 2d10+2 X | 0 | — | — | Blast [4] |
-| Gifts of the Gods (None): Thus far | — | — | — | — | — | — | — | — |
-| Krayth has not received any gifts of the Ruinous Powers | — | — | — | — | — | — | — | — |
 
 _Source: BC Game Master's Kit, p. 25_

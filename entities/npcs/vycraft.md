@@ -38,7 +38,9 @@ sources:
 
 **Traits:** [Unnatural Toughness](../traits/unnatural-characteristic.md) (+1)
 
-**Gear:** Glass Talisman. Gifts of the Gods (Chaos Organ, Eye of Chaos): Vycraft’s gifts have given him an unnatural resilience (listed in Traits), and the Psyniscience Skill
+**Gear:** Glass Talisman
+
+**Gifts of the Gods:** Chaos Organ, Eye of Chaos. Vycraft’s gifts have given him an unnatural resilience (listed in Traits), and the Psyniscience Skill.
 
 **Threat Rating:** Master
 

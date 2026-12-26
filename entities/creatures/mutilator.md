@@ -41,9 +41,7 @@ sources:
 
 **Threat Rating:** Elite
 
-| Weapon | Damage | Pen |
-|---|---|---|
-| Any two of the weapons listed under the Violent Metamorphosis special rule below | — | — |
+**Weapons:** Any two of the weapons listed under the Violent Metamorphosis special rule below
 
 ### Special rules
 

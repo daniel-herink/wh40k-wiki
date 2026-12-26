@@ -32,12 +32,14 @@ sources:
 
 **Gear:** 2 laspistol charge packs, 12 stub rounds, 24 shotgun Shells, Dustdog mount, 30 Thrones (Soules)
 
+**Weapons:** Sabre, laspistol, pump shotgun, knife, 2x stub revolvers
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Sabre](../weapons/sabre.md) | — | — | 1d10+4 R | 0 | — | — | Balance, Primitive |
 | [laspistol](../weapons/laspistol.md) | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable |
 | pump shotgun | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter, Reliable |
 | [knife](../weapons/knife.md) | 3m | — | 1d5+4 R | — | — | — | Primitive |
-| 2x stub revolvers | 30m | S/3/– | 1d10+3 I | — | 6 | Full | Reliable |
+| stub revolvers | 30m | S/3/– | 1d10+3 I | — | 6 | Full | Reliable |
 
 _Source: DH1 Core Rulebook, p. 391_

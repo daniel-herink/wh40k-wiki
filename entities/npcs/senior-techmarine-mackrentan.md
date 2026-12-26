@@ -33,7 +33,7 @@ sources:
 
 **Traits:** [Auto-stabilised](../traits/auto-stabilised.md), [Machine](../traits/machine.md) (5), [Mechanicus Implants](../traits/mechanicus-implants.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
-**Cybernetics:** Astartes Servo-harness (2x Servo-arms, Combitool, Fyclene Torch, Plasma Cutter), Augur Array, Bionic Arms (2), Bionic Legs (2), Bionic Respiratory System, Cybernetic Eyes (Photo Visor), Cybernetic Hearing (Internal Micro-Bead).
+**Cybernetics:** [Astartes Servo-harness](../gear/cybernetics.md#astartes-servo-harness) (2x Servo-arms, Combitool, Fyclene Torch, Plasma Cutter), [Augur Array](../gear/cybernetics.md#augur-array), [Bionic Arms](../gear/cybernetics.md#bionic-arm) (2), Bionic Legs (2), [Bionic Respiratory System](../gear/cybernetics.md#bionic-respiratory-system), Cybernetic Eyes (Photo Visor), Cybernetic Hearing (Internal Micro-Bead).
 
 **Gear:** Data-Slate
 

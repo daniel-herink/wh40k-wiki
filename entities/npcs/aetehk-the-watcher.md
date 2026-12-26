@@ -46,8 +46,8 @@ sources:
 |---|---|---|---|---|---|---|---|---|
 | [Rod of Night](../weapons/rod-of-night.md) | Basic | 50m | — | — | 0 | — | — | S/3/– E, Haywire (1), Special |
 | [Hyperphase Sword](../weapons/hyperphase-sword.md) | — | — | — | 1d10+28 E | 6 | — | — | Balanced, Power Field |
-| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | Flame, Spray |
-| Gauntlet of Fire in melee | Melee | — | — | 1d10+17 E | 5 | — | — | Flame, Tearing |
+| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Ranged) | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | Flame, Spray |
+| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Melee) | Melee | — | — | 1d10+17 E | 5 | — | — | Flame, Tearing |
 
 _Source: BC Tome of Fate, p. 118_
 

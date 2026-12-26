@@ -53,7 +53,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**Stench of the Grave:** Flayed Ones indicate no awareness of the odours given off by the bloody skins and fleshy trophies with which they adorn themselves, typically keeping such scraps until completely decayed. Unless the GM rules that conditions mean otherwise (such as on a bloody battlefield), Awareness Tests to detect the presence of Flayed Ones may always be attempted using smell, and Tests based on this sense are considered one step easier than normal. Obviously, this does not apply to characters in environmentally sealed armour or wearing respirators. New Trait, see sidebar on page 119.
+**Stench of the Grave:** Flayed Ones indicate no awareness of the odours given off by the bloody skins and fleshy trophies with which they adorn themselves, typically keeping such scraps until completely decayed. Unless the GM rules that conditions mean otherwise (such as on a bloody battlefield), Awareness Tests to detect the presence of Flayed Ones may always be attempted using smell, and Tests based on this sense are considered one step easier than normal. Obviously, this does not apply to characters in environmentally sealed armour or wearing respirators.
 
 _Source: DW The Outer Reach, p. 138_
 

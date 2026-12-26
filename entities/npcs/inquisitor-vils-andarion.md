@@ -30,7 +30,7 @@ sources:
 
 **Talents:** [Foresight](../talents/foresight.md), [Jaded](../talents/jaded.md), [Master Orator](../talents/master-orator.md), [Peer](../talents/peer.md) (Inquisition, Deathwatch), [Resistance](../talents/resistance.md) (Psychic Powers), [Strong Minded](../talents/strong-minded.md), [Total Recall](../talents/total-recall.md)
 
-**Cybernetics:** Exceptional Craftsmanship Bionic Arm (Left), Mind Impulse Unit.
+**Cybernetics:** Exceptional Craftsmanship [Bionic Arm](../gear/cybernetics.md#bionic-arm) (Left), Mind Impulse Unit.
 
 **Gear:** Data-slate, Inquisitorial tools
 

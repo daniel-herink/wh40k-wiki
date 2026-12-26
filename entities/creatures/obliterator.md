@@ -166,9 +166,7 @@ _Source: DW The Emperor Protects, p. 140_
 
 **Threat Rating:** Elite
 
-| Weapon | Damage | Pen |
-|---|---|---|
-| See Violent Metamorphosis | — | — |
+**Weapons:** See Violent Metamorphosis
 
 #### Special rules
 

@@ -159,7 +159,7 @@ All Daemonhosts have the following Skills, Talents and Traits:
 
 **Talents:** None.
 
-**Traits:** Daemonic, Dark Sight, Fear 4, Flyer (AB), From Beyond, Natural Weapon (Claws or Fangs). Unbound and oncebound Daemonhosts have Unnatural Strength (×3), and twice and thrice-bound have Unnatural Strength (×2).
+**Traits:** [Daemonic](../traits/daemonic.md), [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 4, [Flyer](../traits/flyer.md) (AB), [From Beyond](../traits/from-beyond.md), [Natural Weapon](../traits/natural-weapons.md) (Claws or Fangs). Unbound and oncebound Daemonhosts have Unnatural Strength (×3), and twice and thrice-bound have Unnatural Strength (×2).
 
 ### Stage Seven: Finishing Touches
 

@@ -57,7 +57,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Horde:** Canoptek Scarabs can (and usually should) be used as a Horde (see page 359 of the DEATHWATCH Core Rulebook).
 
-**Ravenous:** Whenever a melee weapon that does not have the Power Field Quality hits a Horde of Canoptek Scarabs, there is a 25% chance the weapon is destroyed. New Trait, see sidebar on page 119.
+**Ravenous:** Whenever a melee weapon that does not have the Power Field Quality hits a Horde of Canoptek Scarabs, there is a 25% chance the weapon is destroyed.
 
 _Source: DW The Outer Reach, p. 135_
 

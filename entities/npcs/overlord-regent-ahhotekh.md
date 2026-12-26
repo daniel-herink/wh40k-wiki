@@ -33,14 +33,16 @@ sources:
 
 **Armour:** All 10
 
-**Gear:** Resurrection Orb. New Trait, see sidebar on page 119. See entry under Necron Overlord on page 121
+**Gear:** Resurrection Orb. See entry under Necron Overlord on page 121
 
 **Threat Rating:** Master
 
+**Weapons:** Staff of Light
+
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Staff of Light (Ranged) | Basic | 25m | S/4/– | 1d10+8 E | 7 | — | — | Volatile |
-| and (Melee) | Melee | — | — | 1d10+13 E | 4 | — | — | Balanced, Power Field |
+| [Staff of Light](../weapons/staff-of-light.md) (Ranged) | Basic | 25m | S/4/– | 1d10+8 E | 7 | — | — | Volatile |
+| [Staff of Light](../weapons/staff-of-light.md) (Melee) | Melee | — | — | 1d10+13 E | 4 | — | — | Balanced, Power Field |
 
 _Source: DW The Outer Reach, p. 111_
 

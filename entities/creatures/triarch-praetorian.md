@@ -43,8 +43,8 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Rod of Covenant](../weapons/rod-of-covenant.md) | Basic | 15m | S/–/– | 1d10+12 E | 10 | — | — | Proven (5), Reliable |
-| Rod of Covenant in melee | Melee | — | — | 1d10+28 E | 8 | — | — | Concussive (1), Power Field |
+| [Rod of Covenant](../weapons/rod-of-covenant.md) (Ranged) | Basic | 15m | S/–/– | 1d10+12 E | 10 | — | — | Proven (5), Reliable |
+| [Rod of Covenant](../weapons/rod-of-covenant.md) (Melee) | Melee | — | — | 1d10+28 E | 8 | — | — | Concussive (1), Power Field |
 | [Void Blade](../weapons/void-blade.md) | — | — | — | 1d10+22 R | 5 | — | — | Crippling (5), Felling (2) |
 | [Particle Caster](../weapons/particle-caster.md) | Pistol | 30m | S/3/– | 2d10+5 X | 4 | — | — | Concussive (1), Reliable |
 

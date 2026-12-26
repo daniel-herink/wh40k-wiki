@@ -34,7 +34,7 @@ sources:
 
 **Traits:** [Mechanicus Implants](../traits/mechanicus-implants.md)
 
-**Cybernetics:** Manipulator Mechadendrite, Utility Mechadendrite, Ferric Lure Implants, Luminen Capacitors, 1d5+1 additional cybernetic limbs or implants.
+**Cybernetics:** [Manipulator Mechadendrite](../gear/cybernetics.md#manipulator-mechadendrite), [Utility Mechadendrite](../gear/cybernetics.md#utility-mechadendrite), [Ferric Lure Implants](../gear/cybernetics.md#ferric-lure-implants), [Luminen Capacitors](../gear/cybernetics.md#luminen-capacitor), 1d5+1 additional cybernetic limbs or implants.
 
 **Gear:** Tech-Priest robes, 4 reloads for laspistol, micro-bead, sacred unguents, dataslate, combi-tool
 

@@ -38,7 +38,7 @@ sources:
 
 **Psychic Powers:** Kharulan has access to all of the Tzeentch Powers presented on pages 218 to 220 of the Black Crusade Core Rulebook, as well as the additional ones presented in this book.
 
-**Gear:** Auspex, combi-tool, dataslate, Mechanicus Assimilation (3), Mechanicus Implants, Luminen Capacitors, power field (embedded in throne), heavy and ornate robes
+**Gear:** Auspex, combi-tool, dataslate, [Mechanicus Assimilation](../gear/cybernetics.md#mechanicus-assimilation) (3), Mechanicus Implants, [Luminen Capacitors](../gear/cybernetics.md#luminen-capacitor), power field (embedded in throne), heavy and ornate robes
 
 **Threat Rating:** Master
 

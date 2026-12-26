@@ -128,7 +128,7 @@ Anyone who has seen the living tide of greenskins that is an Ork horde in battle
 
 Ork Weirdboyz manifest hugely destructive psychic powers as they channel the Waaagh! energy which courses through them. Oftentimes, their Psychic Powers are simply the violent energy pouring through them into their enemies like lightning grounding out onto the surface of a planet.
 
-#### Frazzle
+##### Frazzle
 
 | Action | Focus Power | Range | Sustained |
 |---|---|---|---|
@@ -138,7 +138,7 @@ Thunderbolts of crackling green energy arc into the ranks of the Weirdboy’s en
 
 Power page: [Frazzle](../psychic-powers/frazzle.md)
 
-#### Warpath
+##### Warpath
 
 | Action | Focus Power | Range | Sustained |
 |---|---|---|---|
@@ -148,7 +148,7 @@ Brilliant bolts of green lightning arc from the Weirdboy to the Orks around him,
 
 Power page: [Warpath](../psychic-powers/warpath.md)
 
-#### Zzap
+##### Zzap
 
 | Action | Focus Power | Range | Sustained |
 |---|---|---|---|

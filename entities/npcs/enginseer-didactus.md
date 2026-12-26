@@ -34,7 +34,7 @@ sources:
 
 **Traits:** [Mechanicus Implants](../traits/mechanicus-implants.md), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (1)
 
-**Cybernetics:** Manipulator Mechadendrite, Utility Mechadendrite, Ferric Lure Implants, Luminen Capacitors, Bionic Legs, Bionic Right Arm, Bionic Eyes.
+**Cybernetics:** [Manipulator Mechadendrite](../gear/cybernetics.md#manipulator-mechadendrite), [Utility Mechadendrite](../gear/cybernetics.md#utility-mechadendrite), [Ferric Lure Implants](../gear/cybernetics.md#ferric-lure-implants), [Luminen Capacitors](../gear/cybernetics.md#luminen-capacitor), [Bionic Legs](../gear/cybernetics.md#bionic-legs), Bionic Right Arm, Bionic Eyes.
 
 **Gear:** Tech-Priest robes, 2 reloads for laspistol, micro-bead, sacred unguents, several dataslates, combi-tool
 

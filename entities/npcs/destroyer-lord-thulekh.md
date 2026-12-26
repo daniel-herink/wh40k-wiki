@@ -33,7 +33,7 @@ sources:
 
 **Armour:** Sempiternal Weave and Machine (10) Trait (All 10)
 
-**Gear:** Resurrection Orb. New Trait, see sidebar on page 119. See entry under Necron Overlord on page 121
+**Gear:** Resurrection Orb. See entry under Necron Overlord on page 121
 
 **Threat Rating:** Master
 

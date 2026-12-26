@@ -51,11 +51,13 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Threat Rating:** Troop
 
-| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
-|---|---|---|---|---|---|---|---|
-| Kroot Beak | — | — | 1d5+8 R | 0 | — | — | Primitive |
-| [Kroot Rifle](../weapons/kroot-rifle.md) | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2Full | — |
-| or, in melee | — | — | 1d10+8 R | 2 | — | — | Balanced |
+**Weapons:** Kroot Beak, Kroot Rifle
+
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| Kroot Beak | — | — | — | 1d5+8 R | 0 | — | — | Primitive |
+| [Kroot Rifle](../weapons/kroot-rifle.md) (Ranged) | — | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2Full | — |
+| [Kroot Rifle](../weapons/kroot-rifle.md) (Melee) | Melee | — | — | 1d10+8 R | 2 | — | — | Balanced |
 
 _Source: DW Mark of the Xenos, p. 21_
 

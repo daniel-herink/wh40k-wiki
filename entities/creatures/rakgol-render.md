@@ -34,7 +34,7 @@ sources:
 
 **Traits:** [Fear](../traits/fear.md) (2), [Multiple Arms](../traits/multiple-arms.md), [Size](../traits/size.md) (Hulking), [Quadruped](../traits/quadruped.md), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x3), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
-**Gear:** Bionic respiratory system (Good Craftsmanship), implanted vox, photovisor, and suicide device (as bomb collar, self-detonated)
+**Gear:** [Bionic respiratory system](../gear/cybernetics.md#bionic-respiratory-system) (Good Craftsmanship), implanted vox, photovisor, and suicide device (as bomb collar, self-detonated)
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

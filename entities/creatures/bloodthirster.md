@@ -55,7 +55,9 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**Daemonic Presence:** All enemies within 25 metres of a Bloodthirster suffer a –20 penalty to Willpower Tests in the area. Emissary for the Skull Throne: Unless the GM determines otherwise, a Bloodthirster is always accompanied by 2d10 lesser Khornate daemons, such as Bloodletters.
+**Daemonic Presence:** All enemies within 25 metres of a Bloodthirster suffer a –20 penalty to Willpower Tests in the area.
+
+**Emissary for the Skull Throne:** Unless the GM determines otherwise, a Bloodthirster is always accompanied by 2d10 lesser Khornate daemons, such as Bloodletters.
 
 _Source: DW Mark of the Xenos, p. 102_
 

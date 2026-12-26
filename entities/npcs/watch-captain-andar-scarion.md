@@ -35,6 +35,8 @@ sources:
 
 **Gear:** 4 Bolter magazines, 2 Bolt Pistol magazines, assorted encrypted data-slates containing intelligence about Deathwatch missions, staff of Deathwatch Serfs and Adjutants, Bionic Eye
 
+**Weapons:** Exceptional Astartes Bolter-Meltagun Combi-Weapon, Meltagun of the Combi-Weapon, Astartes Bolt Pistol, Tiger’s Claw Relic Lightning Claw, Astartes Combat Blade, 3x Frag Grenades, 3x Krak Grenades
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Exceptional [Astartes Bolter](../weapons/astartes-bolter-godwyn.md)-Meltagun Combi-Weapon | 100m | S/3/5 | 2d10+9 X | 5 | 28 | Full | Reliable, Tearing |
@@ -42,8 +44,8 @@ sources:
 | [Astartes Bolt Pistol](../weapons/astartes-bolt-pistol.md) | 30m | S/4/– | 2d10+7 X | 5 | 14 | Full | Tearing |
 | Tiger’s Claw Relic Lightning Claw | — | — | 1d10+25 E | 8 | — | — | Power Field, Razor-Sharp, Special, Tearing |
 | Astartes Combat Blade | — | — | 1d10+16 R | 2 | — | — | — |
-| 3x [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | — | — | — | — | — |
-| 3x [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | — | — | — | — | — | — | — |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | — | — | — | — | — |
+| [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | — | — | — | — | — | — | — |
 
 _Source: DW The Jericho Reach, p. 78_
 

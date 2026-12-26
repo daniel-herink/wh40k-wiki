@@ -34,7 +34,7 @@ sources:
 
 **Gear:** Auspex, comm-link, 2 melta bombs, 3 photon flash grenades, respirator, utility mechadendrite, 3 hellpistol reloads. She is usually accompanied by a retinue of 3 Battle Servitors and 3 Monotask Servitors
 
-**Cybernetics:** Augur Array, Bionic Arm, Bionic Heart, Bionic Locomotion, Bionic Respiratory System, MIU (all Exceptional quality)—due to her cybernetics, Benezek’s Toughness Bonus is equal to 6 in all locations.
+**Cybernetics:** [Augur Array](../gear/cybernetics.md#augur-array), [Bionic Arm](../gear/cybernetics.md#bionic-arm), [Bionic Heart](../gear/cybernetics.md#bionic-heart), Bionic Locomotion, [Bionic Respiratory System](../gear/cybernetics.md#bionic-respiratory-system), [MIU](../gear/cybernetics.md#miu) (all Exceptional quality)—due to her cybernetics, Benezek’s Toughness Bonus is equal to 6 in all locations.
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

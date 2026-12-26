@@ -34,17 +34,17 @@ sources:
 
 **Gear:** Skitarii [flak armour](../armour/flak-armour.md) and robes, red–dot laser sight, extensive cybernetics, ammunition reloads
 
-**Weapons:** One of Augmented Las-weapon, or Precision Boltgun, or Heat Lance, or Flamer, or Rotary Cannon, or Automatic Grenade Launcher with Frag Grenades or with Krak Grenades, and either Hellpistol or Shotpistol, and either Chainblade or Mono-Great Axe
+**Weapons:** One of Augmented Las-weapon, or Precision Boltgun, or Heat Lance, or Flamer, or Rotary Cannon, or Automatic Grenade Launcher with Frag Grenades or Automatic Grenade Launcher with Krak Grenades, and either Hellpistol or Shotpistol, and either Chainblade or Mono-Great Axe
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| of Augmented Las-weapon | Basic | 75m | S/3/5 | 1d10+4 E | 1 | 100 | 2 Full | — |
+| Augmented Las-weapon | Basic | 75m | S/3/5 | 1d10+4 E | 1 | 100 | 2 Full | — |
 | Precision Boltgun | Basic | 120m | S/2/– | 1d10+5 X | 4 | 30 | Full | Accurate, Reliable, Tearing |
 | [Heat Lance](../weapons/heat-lance.md) | Basic | 30m | S/–/– | 2d10+4 E | 10 | 10 | 2 Full | Recharge |
 | [Flamer](../weapons/flamer.md) | Basic | 15m | S/–/– | 1d10+5 E | 2 | 10 | 2 Full | Flame |
 | Rotary Cannon | Heavy | 40m | –/–/6 | 1d10+5 I | 3 | 240 | 3 Full | Storm |
 | Automatic Grenade Launcher with [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | Heavy | 60m | S/2/– | 2d10 X | 0 | 20 | 3 Full | Blast (4) |
-| with [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | Heavy | 60m | S/2/– | 2d10+4 X | 6 | 20 | 3 Full | — |
+| Automatic Grenade Launcher with [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | Heavy | 60m | S/2/– | 2d10+4 X | 6 | 20 | 3 Full | — |
 | [Hellpistol](../weapons/hellpistol.md) | Pistol | 35m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | — |
 | Shotpistol | Pistol | 10m | S/–/– | 1d10+4 I | 0 | 8 | Full | Reliable, Scatter |
 | [Chainblade](../weapons/chainblade.md) | — | — | — | 1d10+7 R | 2 | — | — | Tearing, Balanced |

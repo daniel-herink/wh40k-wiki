@@ -137,7 +137,9 @@ _Source: DW Oblivion's Edge, p. 8_
 
 #### Special rules
 
-**Biomorphs:** At the GM’s discretion, a Gargoyle may have Adrenal Glands (gaining the Furious Assault Talent) and/or Toxin Sacs (gaining the Toxic (1d10) Trait on all melee and ranged attacks.) Blinding Venom: Attacks in melee from a Gargoyle have a chance of blinding its foe. If a blow from a Gargoyle with its teeth and claws strikes an opponent’s head, he must make an Easy (+20) Toughness Test or become Blinded for 1d5 turns. Enclosed helmets (such as those on a suit of power armour) negate this ability.
+**Biomorphs:** At the GM’s discretion, a Gargoyle may have Adrenal Glands (gaining the Furious Assault Talent) and/or Toxin Sacs (gaining the Toxic (1d10) Trait on all melee and ranged attacks.)
+
+**Blinding Venom:** Attacks in melee from a Gargoyle have a chance of blinding its foe. If a blow from a Gargoyle with its teeth and claws strikes an opponent’s head, he must make an Easy (+20) Toughness Test or become Blinded for 1d5 turns. Enclosed helmets (such as those on a suit of power armour) negate this ability.
 
 **Enclosed Space:** Gargoyles are feral creatures and sometimes become trapped in places where they cannot fly, becoming crazed if their efforts to escape. A Gargoyle that becomes trapped in an enclosed space (i.e., where it cannot spread its wings or use its Flyer movement) gains the Frenzy and Furious Assault Talents until it escapes.
 

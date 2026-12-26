@@ -32,7 +32,7 @@ sources:
 
 **Traits:** [Auto-stabilised](../traits/auto-stabilised.md), [Dark Sight](../traits/dark-sight.md), [From Beyond](../traits/from-beyond.md), [Mechanicus Implants](../traits/mechanicus-implants.md), [Size](../traits/size.md) (Hulking), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (3), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
-**Cybernetics:** Chaos Space Marine Servo Harness (2x Servo-arms, Combi-tool, Fyclene Torch, Plasma Cutter), Augur Array, Bionic Arms (2), Bionic Legs (2), Bionic Respiratory System, Cybernetic Eyes (Photo Visor), Cybernetic Hearing (Internal Micro-Bead).
+**Cybernetics:** Chaos Space Marine Servo Harness (2x Servo-arms, Combi-tool, Fyclene Torch, Plasma Cutter), [Augur Array](../gear/cybernetics.md#augur-array), [Bionic Arms](../gear/cybernetics.md#bionic-arm) (2), Bionic Legs (2), [Bionic Respiratory System](../gear/cybernetics.md#bionic-respiratory-system), Cybernetic Eyes (Photo Visor), Cybernetic Hearing (Internal Micro-Bead).
 
 **Gear:** Targeter, Dilation Field
 

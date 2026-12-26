@@ -95,10 +95,11 @@ _Source: RT Core Rulebook, p. 375–376_
 
 **Gear:** Internal vox
 
+**Weapons:** Servo-fist, plus any weapons installed by the servitor’s Master
+
 | Weapon | Damage | Pen |
 |---|---|---|
 | Servo-fist | 1d10+10 | 6 |
-| plus any weapons installed by the servitor’s Master | — | — |
 
 _Source: DW Core Rulebook, p. 377_
 

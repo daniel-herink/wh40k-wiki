@@ -59,7 +59,7 @@ Those humans who have encountered a Stryxis raiding armada have almost universal
 
 **Skills:** Add any two of the following: Demolition, Dodge, or Tracking (Int) +20.
 
-**Talents:** Add Void Tactician.
+**Talents:** Add [Void Tactician](../talents/void-tactician.md).
 
 **Weapons and Gear:** Add Xeno Mesh Combat Cloak (All 4); Light Rifle or Æther Rifle.
 
@@ -69,7 +69,7 @@ The creation of the Vat-Born is overseen by these incredibly knowledgeable genet
 
 **Skills:** Add Medicae (Int) +20, Trade (Chymist) (Int) +20.
 
-**Talents:** Add Decadence, Resistance (Poisons), Master Chirugeon, Talented (Medicae).
+**Talents:** Add [Decadence](../talents/decadence.md), [Resistance](../talents/resistance.md) (Poisons), [Master Chirugeon](../talents/master-chirurgeon.md), [Talented](../talents/talented.md) (Medicae).
 
 **Weapons and Gear:** Add Vat-Born controller devices.
 
@@ -79,7 +79,7 @@ Stryxis technology is closely guarded and the TechSight Masters are rumoured to 
 
 **Skills:** Add Secret Language (TechSight) (Int), TechUse (Int) +20, Trade (Technomat) (Int)+20.
 
-**Talents:** Add Infused Knowledge, Rapid Reload, Talented (Tech Use).
+**Talents:** Add [Infused Knowledge](../talents/infused-knowledge.md), [Rapid Reload](../talents/rapid-reload.md), [Talented](../talents/talented.md) (Tech Use).
 
 **Weapons and Gear:** Add any single additional melee Æther weapon or Stryxis ranged weapon; multi-tools, magnifiers.
 
@@ -89,7 +89,7 @@ A Slave Master is exceptionally adept at creating fear and compliance in the sla
 
 **Skills:** Add Awareness +10 (Per), Evaluate +10 (Int), Commerce (Int), Command +10 (Fel), Trade (Slaver) +20.
 
-**Talents:** Add Air of Authority, Infused Knowledge, Whispers, Talented (Command).
+**Talents:** Add [Air of Authority](../talents/air-of-authority.md), [Infused Knowledge](../talents/infused-knowledge.md), [Whispers](../talents/whispers.md), [Talented](../talents/talented.md) (Command).
 
 **Weapons and Gear:** Add Xeno Mesh Combat Cloak (All 4), Æther Whip, Obedience Device trigger consoles, large amount of exotic and obscure trinkets.
 

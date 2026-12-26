@@ -39,8 +39,8 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Special |
 |---|---|---|---|---|---|---|
-| The Wailing Doom† | — | — | 3d10+20 R | 9 | — | Power Field |
-| or, as a ranged attack | 20m | S/–/– | 5d10+8 R | 13 | unlimited | — |
+| The Wailing Doom† (Melee) | — | — | 3d10+20 R | 9 | — | Power Field |
+| The Wailing Doom† (Ranged) | 20m | S/–/– | 5d10+8 R | 13 | unlimited | — |
 
 ### Special rules
 

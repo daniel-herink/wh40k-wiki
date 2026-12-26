@@ -34,7 +34,7 @@ sources:
 
 **Traits:** [Fear](../traits/fear.md) (3), Hunting Frenzy†, [Multiple Arms](../traits/multiple-arms.md), [Size](../traits/size.md) (Hulking), [Quadruped](../traits/quadruped.md), [Sturdy](../traits/sturdy.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (x2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (x2)
 
-**Gear:** Bionic respiratory system (Good Craftsmanship), implanted vox, photovisor, suicide device (as bomb collar, self-detonated), bomb-collar remote detonation system (for underlings)
+**Gear:** [Bionic respiratory system](../gear/cybernetics.md#bionic-respiratory-system) (Good Craftsmanship), implanted vox, photovisor, suicide device (as bomb collar, self-detonated), bomb-collar remote detonation system (for underlings)
 
 **Weapons:** Rak’Gol Intimidator or Rak’Gol Rad Axe, Rak’Gol Howler Rifle or Rak’Gol Razor Gun, 3 frag grenades, 1 krak grenade
 

@@ -44,8 +44,8 @@ sources:
 | [meltagun](../weapons/meltagun.md) | Basic | 20m | S/–/– | 2d10+10 E | 12 | 5 | Full | Melta |
 | [knife](../weapons/knife.md) | Melee | — | — | 1d5+3 R | 0 | — | — | — |
 | [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | Thrown | 9m | S/–/– | 2d10 X | 0 | 1 | — | Blast [3] |
-| photon flash grenades (9m; S/–/–; Blast [10]) | — | — | — | — | — | — | — | — |
-| smoke grenades (9m; S/–/–; Smoke [6]) | — | — | — | — | — | — | — | — |
+| photon flash grenades | — | 9m | S/–/– | — | — | — | — | Blast [10] |
+| smoke grenades | — | 9m | S/–/– | — | — | — | — | Smoke [6] |
 
 ### Special rules
 

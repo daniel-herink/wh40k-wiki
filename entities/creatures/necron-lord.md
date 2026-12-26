@@ -44,21 +44,21 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Armour:** All 10
 
-**Gear:** A Necron Lord may carry a Resurrection Orb (see Necron Overlord on page 121). New Trait, see sidebar on page 119. Melee attacks made with a Gauntlet of Fire can set enemies on fire. Damage suffered in subsequent rounds for being on fire is treated as possessing the Felling (1) Quality. All WS tests made with a Gauntlet of Fire have their difficulty reduced one step
+**Gear:** A Necron Lord may carry a Resurrection Orb (see Necron Overlord on page 121). Melee attacks made with a Gauntlet of Fire can set enemies on fire. Damage suffered in subsequent rounds for being on fire is treated as possessing the Felling (1) Quality. All WS tests made with a Gauntlet of Fire have their difficulty reduced one step
 
 **Threat Rating:** Master
 
-**Weapons:** Staff of Light (Ranged) and (Melee), or Warscythe, or Hyperphase Sword, or Voidblade, or Gauntlet of Fire (Ranged) and (Melee)
+**Weapons:** Staff of Light, or Warscythe, or Hyperphase Sword, or Voidblade, or Gauntlet of Fire
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Staff of Light (Ranged) | Basic | 25m | S/4/– | 1d10+12 E | 7 | — | — | Volatile |
-| (Melee) | Melee | — | — | 1d10+13 I | 6 | — | — | Balanced, Power Field |
+| [Staff of Light](../weapons/staff-of-light.md) (Ranged) | Basic | 25m | S/4/– | 1d10+12 E | 7 | — | — | Volatile |
+| [Staff of Light](../weapons/staff-of-light.md) (Melee) | Melee | — | — | 1d10+13 I | 6 | — | — | Balanced, Power Field |
 | [Warscythe](../weapons/warscythe.md) | — | — | — | 2d10+18 E | 9 | — | — | Felling [2], Power Field, Unwieldy |
 | [Hyperphase Sword](../weapons/hyperphase-sword.md) | — | — | — | 1d10+18 E | 6 | — | — | Balanced, Power Field |
 | [Voidblade](../weapons/void-blade.md) | — | — | — | 1d10+12 R | 4 | — | — | Felling [1], Razor Sharp, Tearing, Unbalanced |
-| Gauntlet of Fire (Ranged) | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | Flame, Special |
-| (Melee) | Melee | — | — | 1d10+17 E | 5 | — | — | Tearing, Special |
+| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Ranged) | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | Flame, Special |
+| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Melee) | Melee | — | — | 1d10+17 E | 5 | — | — | Tearing, Special |
 
 _Source: DW The Outer Reach, p. 122_
 
@@ -92,13 +92,13 @@ _Source: DW The Outer Reach, p. 122_
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| [Staff of Light](../weapons/staff-of-light.md) | Basic | 25m | S/3/– | 1d10+8 E | 7 | — | — | — |
-| Staff of Light in melee | Melee | — | — | 1d10+12 I | 1 | — | — | Balanced, Shocking |
+| [Staff of Light](../weapons/staff-of-light.md) (Ranged) | Basic | 25m | S/3/– | 1d10+8 E | 7 | — | — | — |
+| [Staff of Light](../weapons/staff-of-light.md) (Melee) | Melee | — | — | 1d10+12 I | 1 | — | — | Balanced, Shocking |
 | [Warscythe](../weapons/warscythe.md) | — | — | — | 2d10+28 E | 9 | — | — | Felling (3), Power Field, Unbalanced |
 | [Hyperphase Sword](../weapons/hyperphase-sword.md) | — | — | — | 1d10+28 E | 6 | — | — | Balanced, Power Field |
 | [Voidblade](../weapons/void-blade.md) | — | — | — | 1d10+22 R | 5 | — | — | Crippling (5), Felling (2) |
-| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | Flame, Spray |
-| Gauntlet of Fire in melee | Melee | — | — | 1d10+17 E | 5 | — | — | Flame, Tearing |
+| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Ranged) | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | Flame, Spray |
+| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Melee) | Melee | — | — | 1d10+17 E | 5 | — | — | Flame, Tearing |
 
 _Source: BC Tome of Fate, p. 115_
 
@@ -112,6 +112,6 @@ Necron Lords are easily marked out through the elaborate decorations with which 
 
 To create a Destroyer Lord, adapt the Necron Lord profile by removing the Movement values and adding the following: Talents: Furious Assault, Hatred (All), Heightened Senses (Hearing, Sight).
 
-**Traits:** Hoverer (6), Unnatural Perception (2), Unnatural Toughness (7).
+**Traits:** [Hoverer](../traits/hoverer.md) (6), [Unnatural Perception](../traits/unnatural-characteristic.md) (2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (7).
 
 _Source: BC Tome of Fate, p. 115_

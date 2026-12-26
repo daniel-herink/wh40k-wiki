@@ -65,7 +65,7 @@ _Source: DW Falling Star, p. 18_
 
 The Farseer has access to the following Psychic Powers in addition to the powers she possesses from the Deathwatch Core Rulebook.
 
-### Mind War
+#### Mind War
 
 | Action | Opposed | Range | Sustained |
 |---|---|---|---|
@@ -75,7 +75,7 @@ The Farseer must target a single creature within Range and line of sight. Both t
 
 Power page: [Mind War](../psychic-powers/mind-war.md)
 
-### Veil
+#### Veil
 
 | Action | Opposed | Range | Sustained |
 |---|---|---|---|

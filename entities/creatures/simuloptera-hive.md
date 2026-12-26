@@ -33,15 +33,13 @@ sources:
 
 **Armour:** Machine (2)
 
-**Gear:** As fused or equipped Move varies with the size of the form taken. Wounds and Regeneration potency vary proportionately with the mass of the hive. Profile given is for a colony with an approximate mass of 200 kg in a humanoid form
+**Gear:** As fused or equipped
 
 **Weapons:** As fused or equipped
 
-| Weapon | Damage | Pen |
-|---|---|---|
-| As fused or equipped | — | — |
-
 ### Special rules
+
+**Size of the Hive:** Move varies with the size of the form taken. Wounds and Regeneration potency vary proportionately with the mass of the hive. Profile given is for a colony with an approximate mass of 200 kg in a humanoid form.
 
 **Malleable:** A simuloptera colony can take on the appearance of creatures and objects hundreds of times larger (or smaller) than its actual mass, by changing its density. The colony’s shape determines some of its physical properties. Add +10 to any two Characteristics in this profile. Choose one Unnatural Characteristic or the Multiple Arms Trait. These bonuses may be re-assigned to different characteristics whenever the colony changes shape.
 

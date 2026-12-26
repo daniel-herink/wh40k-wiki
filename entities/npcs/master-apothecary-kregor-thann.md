@@ -35,14 +35,16 @@ sources:
 
 **Gear:** Narthecium, Needle Precipitator, Reductor, 3 doses of Deadlock, 3 doses of Delay Agent, 3 doses of Genophage
 
+**Weapons:** Astartes Bolter with Fire Selector, Bolt Pistol, Exceptional Chainsword, Combat Blade, 3x Frag Grenades, 3x Krak Grenades
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | [Astartes Bolter](../weapons/astartes-bolter-godwyn.md) with Fire Selector | 100m | S/2/4 | 2d10+5 X | 5 | 28 | Full | Tearing, Toxic |
 | [Bolt Pistol](../weapons/bolt-pistol.md) | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | Tearing, Toxic |
 | Exceptional [Chainsword](../weapons/chainsword.md) | — | — | 1d10+14 R | 4 | — | — | Balanced, Tearing, Toxic |
 | Combat Blade | — | — | 1d10+12 R | 2 | — | — | Balanced, Toxic |
-| 3x [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | — | — | — | — | — |
-| 3x [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | — | — | — | — | — | — | — |
+| [Frag Grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | — | — | — | — | — |
+| [Krak Grenades](../gear/grenades-and-missiles.md#krak-grenade) | — | — | — | — | — | — | — |
 
 ### Special rules
 

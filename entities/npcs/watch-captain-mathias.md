@@ -35,13 +35,15 @@ sources:
 
 **Armour:** Artificer Armour (12 All)
 
+**Weapons:** Master-crafted Astartes plasma pistol, Master-Crafted Astartes power sword, Astartes combat blade, 3x frag grenades, 3x krak grenades
+
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Master-crafted Astartes [plasma pistol](../weapons/plasma-pistol.md) | 30m | S/2/– | 1d10+12 E | 8 | 12 | 3 Full | Volatile |
 | Master-Crafted Astartes power sword | — | — | 1d10+20 E | 6 | — | — | Balanced, Power Field |
 | Astartes combat blade | — | — | 1d10+16 R | 2 | — | — | Balanced |
-| 3x [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | — | — | — | — | — |
-| 3x [krak grenades](../gear/grenades-and-missiles.md#krak-grenade) | — | — | — | — | — | — | — |
+| [frag grenades](../gear/grenades-and-missiles.md#frag-grenade) | — | — | — | — | — | — | — |
+| [krak grenades](../gear/grenades-and-missiles.md#krak-grenade) | — | — | — | — | — | — | — |
 
 _Source: DW The Outer Reach, p. 19_
 

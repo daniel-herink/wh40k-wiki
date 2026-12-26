@@ -36,14 +36,14 @@ sources:
 
 **Threat Rating:** Troop
 
-**Weapons:** Shoota and buzzsaw, or burna (Ranged) or (Melee), stikkbombz
+**Weapons:** Shoota and buzzsaw, or burna, stikkbombz
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Shoota](../weapons/shoota.md) | Basic | 60m | S/3/10 | 1d10+8 I | 2 | 30 | Full | Inaccurate |
 | buzzsaw | Melee | — | — | 2d10+6 R | 3 | — | — | Tearing, Razor-Sharp, Unwieldy |
-| burna (Ranged) | Basic | 15m | S/–/– | 1d10+5 E | 3 | 8 | 2 Full | Flame |
-| (Melee) | Melee | — | — | 1d10+11 E | 4 | — | — | Power Field, Unwieldy |
+| [burna](../weapons/burna.md) (Ranged) | Basic | 15m | S/–/– | 1d10+5 E | 3 | 8 | 2 Full | Flame |
+| [burna](../weapons/burna.md) (Melee) | Melee | — | — | 1d10+11 E | 4 | — | — | Power Field, Unwieldy |
 | stikkbombz | — | 12m | S/–/– | 2d10+2 X | 1 | — | — | Grenade, Blast [3] |
 
 ### Special rules

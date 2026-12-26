@@ -36,7 +36,7 @@ sources:
 
 **Traits:** [Mechanicus Implants](../traits/mechanicus-implants.md), Master of the Machine Hive, [Unnatural Toughness](../traits/unnatural-characteristic.md) (2)
 
-**Gear:** Ballistic Mechadendrite (Bolt), Bionic Respiratory System, Black Blood, Blade Tines, Good Quality Cybernetic Eyes, Ferric Lure Implants, Luminen Capacitor, Manipulator Mechadendrite, Medicae Mechadendrite, Optical Mechadendrite, Utility Mechandendrite
+**Gear:** [Ballistic Mechadendrite](../gear/cybernetics.md#ballistic-mechadendrite) (Bolt), [Bionic Respiratory System](../gear/cybernetics.md#bionic-respiratory-system), [Black Blood](../gear/cybernetics.md#black-blood), Blade Tines, Good Quality Cybernetic Eyes, [Ferric Lure Implants](../gear/cybernetics.md#ferric-lure-implants), [Luminen Capacitor](../gear/cybernetics.md#luminen-capacitor), [Manipulator Mechadendrite](../gear/cybernetics.md#manipulator-mechadendrite), Medicae Mechadendrite, [Optical Mechadendrite](../gear/cybernetics.md#optical-mechadendrite), Utility Mechandendrite
 
 **Threat Rating:** Master
 

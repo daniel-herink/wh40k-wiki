@@ -39,7 +39,9 @@ sources:
 
 **Traits:** [Dark Sight](../traits/dark-sight.md), [Machine](../traits/machine.md) (4), [Mechanicus Implants](../traits/mechanicus-implants.md)
 
-**Gear:** Auspex, combi-tool, dataslate, Mechanicus Assimilation (3), Mechanicus Implants, Luminen Capacitors, multikey, unholy unguents, several treasure hunting maps. Gifts of the Gods (Mehanoid): Rubis’s body has merged obscenely with her cybernetics. She gains +1 to her Machine Trait (included in her profile), and as a devotee to Tzeentch, gains +10 to Awareness Tests
+**Gear:** Auspex, combi-tool, dataslate, [Mechanicus Assimilation](../gear/cybernetics.md#mechanicus-assimilation) (3), Mechanicus Implants, [Luminen Capacitors](../gear/cybernetics.md#luminen-capacitor), multikey, unholy unguents, several treasure hunting maps
+
+**Gifts of the Gods:** Mehanoid. Rubis’s body has merged obscenely with her cybernetics. She gains +1 to her Machine Trait (included in her profile), and as a devotee to Tzeentch, gains +10 to Awareness Tests.
 
 **Threat Rating:** Elite
 

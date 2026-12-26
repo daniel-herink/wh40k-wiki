@@ -30,6 +30,7 @@ FOLDER = "creatures"
 CHARS = ["WS", "BS", "S", "T", "Ag", "Int", "Per", "WP", "Fel"]
 LONG = {"Strength": "S", "Toughness": "T", "Agility": "Ag", "Intelligence": "Int", "Perception": "Per", "Willpower": "WP", "Fellowship": "Fel"}
 STAT = re.compile(r"(?i)#+ WS BS S T Ag Int Per WP Fel$")
+VARIANT = re.compile(r"(?:(?<=[.!?:] )|(?<=[.!?][)”] ))([A-Z][\w’'-]*!?(?: (?:[A-Z][\w’'-]*!?|of|and|the|to|for|in|Nor)){0,5}(?: \(\d+\))?): (?=[A-Z]|\+\d)")
 LABELS = r"Movement|Move|Wounds|Armour|Total TB|Skills|Talents|Psychic Powers \(Psy Rating \d+\)|Traits|Weapons|Gear"
 FIELD = re.compile(rf"(?:^|(?<=\s))(?:(?P<label>{LABELS}) ?: ?|(?P<mark>†+) ?(?!(?:{LABELS}) ?:)(?P<note>[A-Z][^:†]{{2,45}}): )")
 RULE = re.compile(r"(?:^|(?<=[.!?] ))((?:[A-Z][\w’'-]*!?)(?: (?:[A-Z][\w’'-]*!?|of|and|the|to|Nor)){0,5}): (?=[A-Z])")
@@ -150,21 +151,45 @@ def dw_repairs(b, rows):
         x = rows[k_][1]
         a, z = x.index("Weapons: The Skitarii"), x.index("Gear: Skitarii flak")
         w = x[a:z].replace("Weapons: The Skitarii has a single Basic or Heavy ranged weapon built into his arm or body. Choose: • ", "Weapons: One of ").replace(" • ", ", or ").replace("2Full", "2 Full").replace("3Full", "3 Full").replace("Unblanaced", "Unbalanced")
-        w = w.replace("Automatic Grenade Launcher (Heavy; 60m; S/2/–; Fires either Frag or Krak Grenades; 2d10 X; Pen 0; Blast (4) or 2d10+4 X; Pen 6; Clip 20 of each type; Rld 3 Full)", "Automatic Grenade Launcher with Frag Grenades (Heavy; 60m; S/2/–; 2d10 X; Pen 0; Clip 20; Rld 3 Full; Blast (4)) or with Krak Grenades (Heavy; 60m; S/2/–; 2d10+4 X; Pen 6; Clip 20; Rld 3 Full)")
+        w = w.replace("Automatic Grenade Launcher (Heavy; 60m; S/2/–; Fires either Frag or Krak Grenades; 2d10 X; Pen 0; Blast (4) or 2d10+4 X; Pen 6; Clip 20 of each type; Rld 3 Full)", "Automatic Grenade Launcher with Frag Grenades (Heavy; 60m; S/2/–; 2d10 X; Pen 0; Clip 20; Rld 3 Full; Blast (4)) or Automatic Grenade Launcher with Krak Grenades (Heavy; 60m; S/2/–; 2d10+4 X; Pen 6; Clip 20; Rld 3 Full)")
         w = w.replace(" In addition, the Skitarii each have a personal sidearm—either a ", ", and either Hellpistol".removesuffix("Hellpistol")).replace("or a Shotpistol (Pistol 10m", "or Shotpistol (Pistol; 10m").replace(", and one melee weapon. This is either a ", ", and either ").rstrip() + ". "
         note = "† Built-in weapons: The Skitarii has a single Basic or Heavy ranged weapon built into his arm or body. In addition, the Skitarii each have a personal sidearm and one melee weapon. The Automatic Grenade Launcher fires either Frag or Krak Grenades and has a clip of 20 of each type."
         rows[k_] = (135, x[:a] + w + x[z:].rstrip() + " " + note)
         rows[i] = (91, rows[i][1].replace("S/3/10 1d10", "S/3/10; 1d10").replace("S/3/– 1d10", "S/3/–; 1d10").replace("). A select few cultists are gifted with the eldritch cult weapons listed below.", "), or ") + cult + " † Cult weapons: A select few cultists are gifted with the eldritch cult weapons (Flayer Rifle, Particle Emitter and Wraithblade).")
         del rows[j]
+    elif b == "dw-jerichoreach":                             # letters printed beside the special rules
+        i, j = at(202, "Distress Call: Jove"), at(202, "attack. This attack damage")
+        letter = rows[i][1].split(" ATT: ")
+        rows[i:j + 1] = [rows[j], (202, "#### " + letter[0]), (202, "ATT: " + letter[1])]
+        i, j = at(194, "Classification: Achilus Crusade Code Scarlet"), at(194, "they impact with the ground")
+        rows[i:j + 1] = [rows[j], (194, "#### Xenos Landing Pods"), rows[i]]
+        i = at(181, "Personal Log Author")
+        rows[i:i] = [(181, "#### The Last Days of Prandium")]
+        i = at(204, "Status Report: Unidentified")
+        letter = rows[i][1].split(" ATT: ")
+        rows[i:i + 1] = [(204, "#### " + letter[0]), (204, "ATT: " + letter[1])]
     elif b == "dw-outerreach":
         i, j = at(124, "Table 3–1: Cryptek Disciplines"), at(124, "#### Harbinger of Destruction")
-        found = [x.split(": ", 1) for _, x in rows[i:j] if x.startswith("Harbinger")]
+        found = [x.replace("56-80 heads", "heads").split(": ", 1) for _, x in rows[i:j] if x.startswith("Harbinger")]
         rolls = {"Despair": "01–15", "Destruction": "16–40", "Eternity": "41–55", "Storm": "56–80", "Transmogrification": "81–00"}      # read off the page
         table = [["d100 roll", "Discipline"]] + [[rolls[n.split()[-1]], f"{n}: {v}"] for n, v in found]
-        rows[i:j] = [(124, "#### Cryptek Disciplines (Table 3–1)"), (124, TABLE + json.dumps(table, ensure_ascii=False) + ".")]
-        i = at(125, "Table 3–2: Cryptek Weapons")
-        del rows[i]
-        rows.insert(at(125, "| Name"), (125, "#### Cryptek Weapons (Table 3–2)"))
+        del rows[i:j]
+        k = at(123, "#### Harbinger of Despair")             # the table first, then the disciplines
+        rows[k:k] = [(123, "#### Disciplines (Table 3–1)"), (123, TABLE + json.dumps(table, ensure_ascii=False) + ".")]
+        del rows[at(125, "Table 3–2: Cryptek Weapons")]
+        k = at(125, "| Name")
+        weapons = [["Name", "Class", "Range", "RoF", "Dam", "Pen", "Clip", "Rld", "Special"]]
+        cells = [x.strip() for x in rows[k][1].strip().strip("|").split("|")]
+        cells = [cells[n:n + 9] for n in range(0, len(cells), 10)]                      # nine cells and the gap between two rows
+        for c in cells[2:]:
+            if len(c) == 9 and "**" not in c[0]:
+                page = slugify(re.sub(r" \(.*", "", c[0]))
+                weapons.append([re.sub(r"^[^(]*[^( ]", lambda m: f"[{m[0]}](../weapons/{page}.md)", c[0])] + [re.sub(r"(?<=\d)(?=[RIEX]$)", " ", x) if x not in ("", "–") else "—" for x in c[1:]])
+        if len(weapons) != 8:
+            raise SystemExit(f"Cryptek Weapons: {len(weapons) - 1} rows read")
+        del rows[k]
+        k = at(126, "A large staff enclosing") + 1
+        rows[k:k] = [(126, "#### Cryptek Weapons (Table 3–2)"), (126, TABLE + json.dumps(weapons, ensure_ascii=False) + ".")]
         for start, end_ in (("## Dreams of the darkness", "more rekin dled"), ("## When the empty star", "## the edge of night")):       # a prophecy, set line by line
             i, j = at(20, start), at(20, end_)
             rows[i:j + 1] = [(20, "“" + " ".join(x.lstrip("# ") for _, x in rows[i:j + 1]).replace("rekin dled", "rekindled") + "”")]
@@ -323,6 +348,16 @@ def link_names(text, table, folder):
 POWER_LINES = {}                                             # page of a power -> its game lines
 
 
+def cybernetics():
+    """name of an augmentation -> (its entry on the page of cybernetics, its game lines)"""
+    out = {}
+    for x in re.split(r"(?m)^## ", (ROOT / "entities/gear/cybernetics.md").read_text())[1:]:
+        name = x.split("\n")[0].strip()
+        for n in (name, name + "s"):
+            out.setdefault(n, (f"gear/cybernetics.md#{slugify(name)}", {y.lower() for y in re.findall(r"(?m)^\| (DH1|DH2|RT|DW|BC|OW) ", x)}))
+    return out
+
+
 def power_pages():
     """name of a psychic power (or, failing that, of a discipline) -> its page"""
     out = {}
@@ -339,6 +374,7 @@ def power_pages():
 
 
 POWERS = power_pages()
+CYBER = cybernetics()
 POWER_NAME = re.compile(r"(?<![\w’-])(?:" + "|".join(re.escape(k) for k in sorted(POWERS, key=len, reverse=True)) + r")(?![\w’-])(?! (?!Powers?\b|Disciplines?\b|Psychic\b)[A-Z])", re.I)
 
 
@@ -372,7 +408,7 @@ def power_block(name, text, line):
 
 def split_rules(text):
     """"... text. Traits: a, b. Some Rule: ..." -> one paragraph each, the names in bold"""
-    rx = re.compile(r"(?:^|(?<=[.!?”)] ))([A-Z‘][\w’'!-]+(?: (?:of|the|as|and|[A-Z‘][\w’'!-]+)){0,5}(?: \(X\))?): (?=[A-Z]|\dd\d)")
+    rx = re.compile(r"(?:^|(?<=[.!?”)] ))([A-Z‘][\w’'!-]*(?: (?:of|the|as|and|in|for|to|on|[A-Z‘][\w’'!-]*)){0,5}(?: \(X\))?): (?=[A-Z]|\dd\d|\+\d)")
     text = re.sub(r"(Char: [^.:]*?) (?=(?:Skills|Traits): )", r"\1. ", text)
     hits = list(rx.finditer(text))
     if not hits or len({m[1] for m in hits}) < len(hits):     # the same name twice: speakers of a dialogue
@@ -458,31 +494,53 @@ def weapon_cells(name, inside):
 CHOICE = re.compile(r"\b(?:either|or|one of)\b")
 STATS = re.compile(r" ?\((?=[^()]*(?:\d[dD]\d|Pen\b|\d+m\b|Special\b))(?:[^()]|\([^()]*\))*\)")
 EXTRA = re.compile(r"^If equipped with a howdah, then (?=a )|^Particularly flash Nobz might have (?=.* instead)| will be mounted$|(?<=\)) instead$")
-COUNT = re.compile(r"^\| (?:\d+d\d+|\d+|one|two|three|four|brace of) (?:linked )?(?=[\[A-Za-z])", re.I)
+COUNT = re.compile(r"^\| (?:\d+d\d+|\d+x?|one|two|three|four|brace of) (?:linked )?(?=[\[A-Za-z])", re.I)
 DRONE = "counts as one Tau Pulse Carbine with the twin-linked Quality"
 LEAD = re.compile(r"^(?:(?:and|or|plus|either|an?|a pair of|pair of|one|two|\d+|may replace their .*? with)\b ?)+(?=[\[A-Za-z(])")
 
 
+INSIDE = r"\(((?:[^()]|\([^()]*\))*)\)"
+NAME = r"([A-Za-z][\w’'†-]*(?: [\w’'†-]+)*?)"
+
+
+def modes(text):
+    """A weapon with two modes becomes two entries, each with its name and the mode: "Staff of Light (Ranged) (...), Staff of Light (Melee) (...)"."""
+    bare = lambda n: re.sub(r"^(?:(?:or|and|either|an?) )+", "", n)                                             # noqa: E731
+    text = re.sub(rf"{NAME} \((Ranged|Melee)\) {INSIDE},? (?:and|or) \((Ranged|Melee)\) {INSIDE}", lambda m: f"{m[1]} ({m[2]}) ({m[3]}), {bare(m[1])} ({m[4]}) ({m[5]})", text)
+    text = re.sub(rf"{NAME} \(Ranged: ((?:[^()]|\([^()]*\))*)\),? and \(Melee: ((?:[^()]|\([^()]*\))*)\)", lambda m: f"{m[1]} (Ranged) ({m[2]}), {bare(m[1])} (Melee) (Melee; {m[3]})", text)
+    text = re.sub(rf"{NAME} \(((?:Basic|Pistol|Heavy);[^()]*?) or Melee; ([^()]*)\)", lambda m: f"{m[1]} (Ranged) ({m[2]}), {bare(m[1])} (Melee) (Melee; {m[3]})", text)
+    return re.sub(rf"{NAME} \(([^()]*?), \[Melee\] ([^()]*)\)", lambda m: f"{m[1]} (Ranged) ({m[2]}), {bare(m[1])} (Melee) (Melee; {m[3]})", text)
+
+
 def weapon_choice(text, link):
     """Where the book lets one choose: its own list first, without the numbers, then the numbers of every weapon by name."""
+    if re.match(r"(?:See|As|Any two of the weapons)\b|[^(]* (?:are|fights)\b", text) and not STATS.search(text):
+        return [f"**Weapons:** {text.rstrip('. ')}", ""]                                                        # a sentence, no weapon
+    printed, text = text, modes(text)
     plain = re.sub(r"\s+([,.;])", r"\1", STATS.sub("", text)).strip()
-    # "Kroot rifle (Basic; 110m; ... or Melee; 1d10+6 R; ...)": one weapon, two rows
-    text = re.sub(r"([A-Za-z][\w’ -]*?) \(((?:Basic|Pistol|Heavy);[^()]*?) or Melee; ([^()]*)\)", r"\1 (\2), \1 in melee (Melee; \3)", text)
+    plain = re.sub(r" \((?:Ranged|Melee)\), [^,.;()]+ \((?:Ranged|Melee)\)", "", plain)
+    # words that belong to the list, not to the name of a weapon
     text = text.replace("one of the following choices: ", "")
-    if "(Ranged: " in text:                                  # "Staff of Light (Ranged: ...) and (Melee: ...)": one weapon, two rows
-        plain = re.sub(r" and(?=[,.;]|$| or\b)", "", plain)
-        text = re.sub(r"([A-Z][\w’ -]*?) \(Ranged: ((?:[^()]|\([^()]*\))*)\),? and \(Melee: ", r"\1 (\2), \1 in melee (Melee; ", text)
+    text = re.sub(r"^Varies\. (?=[A-Z])", "", text)
+    text = re.sub(r",? plus any weapons installed by the servitor’s Master", "", text)
+    text = re.sub(r"\. Some Spyders may also wield an? ", ", ", text)
+    text = re.sub(r"([Rr]ipper gun) used in melee \(", r"\1 (Melee) (", text)
+    text = re.sub(r"^[A-Z][^.;:()]*? (?:one of the following|the following|one of these) weapons: ", "", text)
+    text = re.sub(r"[.;,] (?:[A-Z][^.;:()]*? (?:one of the following|the following|one of these) weapons: |Either power fist may be replaced with one of the following[:;] )", ", ", text)
+    text = re.sub(r"\b(?:[Oo]ne|[Aa]ny two) of the following:? |\b[Oo]ne of (?=[A-Z])|\beach of which can contain ", "", text)
+    text = re.sub(r"\. One in (?:five|ten)\b[^().]*? (?:equipped with|armed with|can carry) an? ", ", ", text)
+    text = re.sub(r"\bwhich can be joined together to form a two[- ]handed weapon", "demi-klaives, joined together", text).replace("demi-klaives, joined", "demi-klaives joined")
     if not CHOICE.search(re.sub(r"\([^()]*\)", "", plain)):
         old = weapon_block(text, link)
         new = [COUNT.sub("| ", re.sub(r"^\| and (?=[\[A-Za-z])", "| ", x)).replace(DRONE, "Twin-linked") for x in old]
-        return new if new == old else [f"**Weapons:** {plain.rstrip('. ')}", ""] + new           # the number carried stands in the list only
+        return new if new == old and text == printed else [f"**Weapons:** {plain.rstrip('. ')}", ""] + new      # the number carried stands in the list only
     rows = []
     for x in weapon_block(text, link, one_table=True):
         if x.startswith("| Varies |") or re.fullmatch(r"\| (?:or )?any single weapon [^|]*\|(?: — \|)+", x):
             continue
         x = COUNT.sub("| ", x)
         cell = x.split(" | ")[0].removeprefix("| ")
-        if x.startswith("| ") and not cell.startswith("or, "):
+        if x.startswith("| "):
             x = "| " + LEAD.sub("", EXTRA.sub("", cell)) + x[len(cell) + 2:]
         rows.append(x)
     return [f"**Weapons:** {plain.rstrip('. ')}", ""] + rows
@@ -533,12 +591,12 @@ def weapon_block(text, link, one_table=False):
             if only:
                 rows.append(weapon_cells(f"{only[1]} {link(only[2])}", only[3]))
             elif m and (two := re.fullmatch(r"(.*\d*d\d.*?) or (\d+m; .*)", m[2])):         # one weapon, struck or shot with
-                rows.append(weapon_cells(link(m[1]), two[1]))
-                rows.append(weapon_cells("or, as a ranged attack", two[2]))
+                rows.append(weapon_cells(link(m[1]) + " (Melee)", two[1]))
+                rows.append(weapon_cells(link(m[1]) + " (Ranged)", two[2]))
             elif m and (two := re.fullmatch(r"(.*), \[Melee\] (.*)", m[2])):              # a rifle with blades
                 rows.append(weapon_cells(link(m[1]), two[1]))
                 rows.append(weapon_cells("or, in melee", two[2]))
-            elif m and re.search(r"\d[dD]\d|Special|d|^Thrown;", m[2]):
+            elif m and re.search(r"\d[dD]\d|Special|d|^Thrown;|^\d+m;", m[2]):
                 rows.append(weapon_cells(link(m[1]), m[2]))
             else:
                 rows.append([link(one)] + [""] * 8)
@@ -599,7 +657,17 @@ def main() -> int:
                 out.append(x)
         return ", ".join(out)
 
+    def fields_linked(x, where):
+        """"**Talents:** Add Foresight, Step Aside." inside a description: the names link like those of a profile."""
+        m = re.match(r"\*\*(Talents|Traits):\*\* ((?:Add )?)(.*)$", x)
+        if not m:
+            return x
+        first, second = (talents, traits) if m[1] == "Talents" else (traits, talents)
+        return f"**{m[1]}:** {m[2]}{listed(m[3], first, second, set(), where)}."
+
     def weapon_link(name):
+        if m := re.fullmatch(r"(.*?)(†*) (\((?:Ranged|Melee)\))", name):
+            return f"{weapon_link(m[1])}{m[2]} {m[3]}"
         m = re.fullmatch(r"((?:or |and |one |two |an? |either |brace of |\d )*)(.*?)(†*)", name)
         if key(m[2]) in NATURAL:
             return name                                      # the creature's own claws, not the weapon of that name
@@ -656,6 +724,8 @@ def main() -> int:
                 v = v.rstrip(". ")
                 if h != "Threat Rating":
                     v = link_names(v, ARMOUR_PAGES, "armour")
+            if h in ("Gear", "Cybernetics"):
+                v = link_names(v, {n: to for n, (to, ls) in CYBER.items() if meta[e["book"]]["line"] in ls}, "gear")
             out += [f"**{h}:** {v.rstrip('. ') if h == 'Skills' else v}", ""]
         if (v := f.get("Weapons", "").rstrip(". ")) in ("None", "See below"):
             out += [f"**Weapons:** {v}", ""]
@@ -663,7 +733,7 @@ def main() -> int:
         w = weapon_choice(f["Weapons"], weapon_link) if f.get("Weapons") else []
         have = re.sub(r"[^a-z0-9]", "", re.sub(r"\]\([^)]*\)", "]", " ".join(w)).lower())
         for t in re.findall(r"[A-Za-z0-9]+", f.get("Weapons", "")):
-            if t.lower() not in have and t not in ("Reload", "Rld", "Clip", "Shots", "Damage", "Range") and not (t in ("Ranged", "and") and "(Ranged: " in f["Weapons"]) and not (t == "or" and " or Melee; " in f["Weapons"]):
+            if t.lower() not in have and t not in ("Reload", "Rld", "Clip", "Shots", "Damage", "Range") and not (t in ("Ranged", "Melee", "and", "or") and modes(f["Weapons"]) != f["Weapons"]) and not (t == "or" and re.search(r"d\d[^()]* or \d+m; ", f["Weapons"])):
                 raise SystemExit(f"{where}: lost from the weapons: {t!r}")
         out += w
         f_ = {"Wounds": "—", "Movement": "—", **f}
@@ -769,7 +839,7 @@ def main() -> int:
         for p in used:
             text += [f"### Note printed on p. {p}", ""] + [y for x in notes[b, p] for y in ("> " + x, ">")][:-1] + [""]
         if e.get("split"):                                   # rules and fields run together
-            prof, rules, text = ([z for y in ys for z in ([y] if not y or y.startswith(("|", "#", ">", "_")) else [w for v in split_rules(y) for w in (v, "")][:-1])] for ys in (prof, rules, text))
+            prof, rules, text = ([z for y in ys for z in ([y] if not y or y.startswith(("|", "#", ">", "_")) else [w for v in split_rules(y) for w in (v if y in prof else fields_linked(v, where), "")][:-1])] for ys in (prof, rules, text))
         e.update(first=first, last=last, at=at, body_prof=prof, body_rules=rules, body_tables=tables, body_text=text)
         done.append(e)
 
@@ -927,10 +997,14 @@ def main() -> int:
         if line in ("dh1", "rt", "dw"):                      # rules run together
             apart = []
             for a, v in rules:
-                hits = [m for m in re.finditer(RULE.pattern.replace("(?=[A-Z])", r"(?=[A-Z]|\+\d)"), v) if m.start() and m[1] not in LABELS.split("|")]
+                v = re.sub(r"(?<=\w) :", ":", v)
+                hits = [m for m in VARIANT.finditer(v) if m.start() and m[1] not in LABELS.split("|") and (v[m.start() - 2] != ":" or re.search(r"\bfollowing\b[^.:]*: $", v[:m.start()]))]
                 apart.append([a, v[:hits[0].start()].strip() if hits else v])
-                item = "- " if hits and re.search(r"following changes\b[^.:]*[.:]$", apart[-1][1]) else ""      # variants: a list under the rule that introduces them
+                item = "- " if hits and re.search(r"\bfollowing\b[^.:]*:$|following changes\b[^.:]*\.$", apart[-1][1]) else ""      # variants: a list under the rule that introduces them
                 apart += [[item + m[1], v[m.end():z.start() if z else len(v)].strip()] for m, z in zip(hits, hits[1:] + [None])]
+            for n in range(1, len(apart)):
+                if apart[n - 1][0].startswith("- ") and re.fullmatch(r"Adrenal Glands|Toxin Sacs|Regeneration \(\d+\)|Poison", apart[n][0]):
+                    apart[n][0] = "- " + apart[n][0]
             rules = apart
         empty = [h for h, ps in parts if h and not ps]
         if empty:
@@ -967,15 +1041,20 @@ def main() -> int:
             problems.append(f"PROBLEM {e['title']} | {e['book']} p. {e['page']} | {type(err).__name__} {str(err)[:300]}")
             continue
         b, text = e["book"], []
+        nest = {key(h): n for n, hs in e.get("nest", {}).items() for h in hs}
+        powers = False                                       # powers stand one level below the heading "Psychic Powers"
         for h, ps in parts:
+            more = int(nest.get(key(h or ""), 0))
             if h and ps and (block := power_block(h, ps[0], meta[b]["line"])):
-                more = [y for x in ps[1:] for y in (x, "")]       # the rest of the text, in front of the link to the power page
+                rest = [y for x in ps[1:] for y in (x, "")]  # the rest of the text, in front of the link to the power page
                 k = len(block) - (2 if block[-2].startswith("Power page: ") else 0)
-                text += block[:k] + more + block[k:]
-                continue
-            if e.get("split") or re.search(r"(?i)adventure seeds?$", h or ""):                               # rules and fields run together in the description
-                ps = [y for x in ps for y in split_rules(x)]
-            text += ([f"### {h}", ""] if h else []) + spaced([y for x in ps for y in re.split(r"(?<=”) (?=[–—])", x)])
+                seg, more = block[:k] + rest + block[k:], more or int(powers)
+            else:
+                powers = bool(re.search(r"(?i)psychic powers?$", h or ""))
+                if e.get("split") or re.search(r"(?i)adventure seeds?$", h or ""):      # rules and fields run together in the description
+                    ps = [fields_linked(y, f"{e['title']}, {b} p. {e['page']}") for x in ps for y in split_rules(x)]
+                seg = ([f"### {h}", ""] if h else []) + spaced([y for x in ps for y in re.split(r"(?<=”) (?=[–—])", x)])
+            text += [re.sub(r"^(?=### )", "#" * more, y) for y in seg]
         used = [p for p in range(e["page"], last + 1) if (b, p) in notes]
         for p in used:
             text += [f"### Note printed on p. {p}", ""] + [y for x in notes[b, p] for y in ("> " + x, ">")][:-1] + [""]

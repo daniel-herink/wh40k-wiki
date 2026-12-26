@@ -33,7 +33,7 @@ sources:
 
 **Armour:** All 10
 
-**Gear:** Phylactery. New Trait, see sidebar on page119. See entry under Necron Overlord on page 121
+**Gear:** Phylactery. See entry under Necron Overlord on page 121
 
 **Threat Rating:** Master
 

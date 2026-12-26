@@ -33,7 +33,7 @@ sources:
 
 **Armour:** Artificer armour and The Flesh is Weak (4) (16 All)
 
-**Gear:** Astartes servo-harness, bionic brm, bionic legs, cybernetic censes, MIU, Battle Servitor, 2 Servo Skulls
+**Gear:** [Astartes servo-harness](../gear/cybernetics.md#astartes-servo-harness), bionic brm, bionic legs, cybernetic censes, [MIU](../gear/cybernetics.md#miu), Battle Servitor, 2 Servo Skulls
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

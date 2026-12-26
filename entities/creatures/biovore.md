@@ -41,9 +41,11 @@ sources:
 
 ### Special rules
 
-**Biomorphs:** At the GM’s discretion, the Biovore may be “loaded” with a variant species of Spore Mine, providing the following alternate profiles for the Spore Mine Launcher: Bio-acid: These Spore Mines are filled with caustic fluids capable of melting through even adamantine and ceramite plates, but their viscous payload provides a smaller spread than the more standard fragmenting variety. (Heavy; 300m; S/–/–; 2d10+10 E, Pen 12; Clip –; Reload –; Blast (4/ Special), Devastating (1), Tearing).
+**Biomorphs:** At the GM’s discretion, the Biovore may be “loaded” with a variant species of Spore Mine, providing the following alternate profiles for the Spore Mine Launcher:
 
-**Poison:** A spray of deadly toxins is released when a Poison Spore Mine detonates, of such potency that even the slightest trace penetrating through an air-filtration system can spell a man’s death. (Heavy; 300m; S/–/–; 2d10+2 X, Pen 10; Clip –; Reload –; Blast (6/Special), Devastating (1), Toxic).
+- **Bio-acid:** These Spore Mines are filled with caustic fluids capable of melting through even adamantine and ceramite plates, but their viscous payload provides a smaller spread than the more standard fragmenting variety. (Heavy; 300m; S/–/–; 2d10+10 E, Pen 12; Clip –; Reload –; Blast (4/ Special), Devastating (1), Tearing).
+
+- **Poison:** A spray of deadly toxins is released when a Poison Spore Mine detonates, of such potency that even the slightest trace penetrating through an air-filtration system can spell a man’s death. (Heavy; 300m; S/–/–; 2d10+2 X, Pen 10; Clip –; Reload –; Blast (6/Special), Devastating (1), Toxic).
 
 **Living Bombs:** When the Spore Mine Launcher fires and misses its target, the shot may release an unexploded Spore Mine onto the battlefield. Consult the Scattering diagram on page 248 of the DeAThwATch rulebook, but roll 2d10 for the number of metres scattered. If there would be a non-Tyranid creature within the Blast radius of the Spore Mine at this new point, the shot resolves normally. Otherwise, the Spore Mine land and begins to drift about. It will move 1d5 metres in a random direction each turn until a non-Tyranid creature is within its blast radius, then detonate as if resolving a direct hit. Spore Mines can be detonated prematurely by making a Challenging (+0) ranged attack against them with any weapon. Fields of Spore Mines function identically, except that the Mines drift in clustered groups of three to six at a time, which always detonate simultaneously.
 

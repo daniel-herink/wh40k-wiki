@@ -96,7 +96,7 @@ Slaanesh is the Prince of Pleasure, a God of unholy beauty whose domain is every
 
 **Effects:** Bearers of the Mark of Slaanesh gain the Heightened Senses (All) Talent, and the Unnatural Agility (x2) and Unnatural Fellowship (x2) Traits.
 
-Slaves to Darkness: Those lesser beings who serve a Daemon Prince in war are enslaved by fear and bound by terrible oaths to do the Prince’s bidding. They would slay themselves at his command and fear him more than the weapons of the enemy. Any Horde that accompanies the Daemon Prince regains 1d5 Magnitude at the start of their turn as the places of the dead are taken by fresh fanatics.
+**Slaves to Darkness:** Those lesser beings who serve a Daemon Prince in war are enslaved by fear and bound by terrible oaths to do the Prince’s bidding. They would slay themselves at his command and fear him more than the weapons of the enemy. Any Horde that accompanies the Daemon Prince regains 1d5 Magnitude at the start of their turn as the places of the dead are taken by fresh fanatics.
 
 _Source: DW Core Rulebook, p. 363–364_
 

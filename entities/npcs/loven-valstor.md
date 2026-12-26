@@ -40,7 +40,9 @@ sources:
 
 **Psychic Powers:** [Doombolt](../psychic-powers/doombolt.md), [Mind Probe](../psychic-powers/mind-probe.md).
 
-**Gear:** Psy Focus, trinkets. Gifts of the Gods (Steel-Hearted): Valstor is unnaturally fearless, imbued by a warp-born bravery. He counts all sources of Fear as being one less than normal (and if Fear 1 he is unaffected). As a devotee of Tzeentch, he ignores Fear from psychic sources completely
+**Gear:** Psy Focus, trinkets
+
+**Gifts of the Gods:** Steel-Hearted. Valstor is unnaturally fearless, imbued by a warp-born bravery. He counts all sources of Fear as being one less than normal (and if Fear 1 he is unaffected). As a devotee of Tzeentch, he ignores Fear from psychic sources completely.
 
 **Threat Rating:** Elite
 

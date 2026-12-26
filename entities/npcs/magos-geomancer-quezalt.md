@@ -32,7 +32,7 @@ sources:
 
 **Armour:** Carapace Armour and Armoured Flesh (All 9),
 
-**Gear:** Numerous cybernetic implants (including Augur Array and Bionic Heart), Advanced bionic arms, Robes of office, Auspex, 3 Servo-skulls, Vox-caster, Combi-tool, Utility mechadendrites
+**Gear:** Numerous cybernetic implants (including [Augur Array](../gear/cybernetics.md#augur-array) and [Bionic Heart](../gear/cybernetics.md#bionic-heart)), Advanced [bionic arms](../gear/cybernetics.md#bionic-arm), Robes of office, Auspex, 3 Servo-skulls, Vox-caster, Combi-tool, Utility mechadendrites
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|

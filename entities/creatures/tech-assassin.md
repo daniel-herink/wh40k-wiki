@@ -37,7 +37,7 @@ sources:
 
 **Traits:** [Dark-sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 1 (Disturbing), [Hoverer](../traits/hoverer.md) (6), [Machine](../traits/machine.md) (6), [Mechanicus Implants](../traits/mechanicus-implants.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (+4), [Unnatural Toughness](../traits/unnatural-characteristic.md) (+4)
 
-**Cybernetics:** Black blood, blade-tines, embedded auspex, interface port, flesh replenishment.
+**Cybernetics:** [Black blood](../gear/cybernetics.md#black-blood), [blade-tines](../gear/cybernetics.md#blade-tines), [embedded auspex](../gear/cybernetics.md#embedded-auspex), [interface port](../gear/cybernetics.md#interface-port), [flesh replenishment](../gear/cybernetics.md#flesh-replenishment).
 
 **Gear:** Ragged robes, multi-key, bandolier with three tesseract bombs, 1d5+2 Velocireapers, 4 clips for Hellgun
 

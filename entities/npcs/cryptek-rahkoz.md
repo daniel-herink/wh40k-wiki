@@ -33,7 +33,7 @@ sources:
 
 **Armour:** All 8
 
-**Gear:** Chronometron, Timesplinter Cloak. New Trait, see sidebar on page 119. See entry under Cryptek Disciplines on page 122
+**Gear:** Chronometron, Timesplinter Cloak. See entry under Cryptek Disciplines on page 122
 
 **Threat Rating:** Master
 

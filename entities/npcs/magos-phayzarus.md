@@ -74,7 +74,7 @@ Several picts from the site showed an unidentified red-robed figure near the fie
 
 ### Adventure Seeds
 
-A Lost Brother: The unnatural powers of Magos Phayzarus began with a single Adeptus Astartes victim. His great theft of the Emperor’s gift was less than two centuries ago, so the name of the dishonoured warrior he robbed could be discovered. It may even have been a member of the Deathwatch. Making the progenitor of Phayzarus someone connected to the Kill-team heightens their personal stake in bringing him to justice.
+**A Lost Brother:** The unnatural powers of Magos Phayzarus began with a single Adeptus Astartes victim. His great theft of the Emperor’s gift was less than two centuries ago, so the name of the dishonoured warrior he robbed could be discovered. It may even have been a member of the Deathwatch. Making the progenitor of Phayzarus someone connected to the Kill-team heightens their personal stake in bringing him to justice.
 
 **Trapped:** The Deathwatch responds to the distress signal of a group of high-ranking Imperial Naval officers. Their Naval transport has crashed-landed on a Tau-controlled world populated with xenos auxiliaries. When the Kill-team arrives, they find the officers longdead. No sooner do they realise someone else has lured them to the planet with the distress signal, than their own transport is crippled. They are the latest quarry in a trap laid by Magos Phayzarus. He subtly reveals the Kill-team’s presence to the hostile aliens, turning the hunters into the hunted. Can the Kill-team find a way off-planet while staying ahead of the Sept forces and Phayzarus? Will they recognize the hand of the mastermind sabotaging their efforts and locate him?
 

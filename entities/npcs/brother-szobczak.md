@@ -34,9 +34,7 @@ sources:
 
 **Gear:** Siege Auspex
 
-| Weapon | Damage | Pen |
-|---|---|---|
-| See Dreadnought profile | — | — |
+**Weapons:** See Dreadnought profile
 
 ### Special rules
 

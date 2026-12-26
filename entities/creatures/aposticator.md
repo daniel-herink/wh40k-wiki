@@ -43,7 +43,7 @@ sources:
 | Ballistic Mechadendrites | — | 30m | S/2/– | 1d10+5 E | 2 | — | — | Reliable, Storm |
 | Manipulator Mechadendrites | — | — | — | 1d10+12 I | 0 | — | — | — |
 | in-built Powerblades | — | — | — | 1d10+10 E | 6 | — | — | Power Field |
-| of the following: [Meltagun](../weapons/meltagun.md) | Basic | 20m | S/–/– | 2d10+13 E | 12 | 6 | 2Full | Melta |
+| [Meltagun](../weapons/meltagun.md) | Basic | 20m | S/–/– | 2d10+13 E | 12 | 6 | 2Full | Melta |
 | [Plasma Gun](../weapons/plasma-gun.md) | Basic | 100m | S/2/– | 1d10+12 E | 10 | 24 | 5 Full | Maximal, Overheats |
 | Warp-Render Cannon | Heavy | 100m | S/–/– | 3d10 E | 0 | 8 | 4 Full | Blast (3), Recharge, Warp Weapon |
 

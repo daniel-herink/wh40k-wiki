@@ -39,7 +39,7 @@ sources:
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Servo-Fist | — | — | 1d10+10 I | 6 | — | — | — |
-| any two of the following: Industrial Chainblade | — | — | 1d10+14 R | 2 | — | — | Tearing |
+| Industrial Chainblade | — | — | 1d10+14 R | 2 | — | — | Tearing |
 | [Heavy Bolter](../weapons/heavy-bolter.md) | 120m | –/–/10 | 2d10 X | 5 | 180 | X | Tearing |
 | [Lascannon](../weapons/lascannon.md) | 300m | S/–/– | 5d10+10 E | 10 | 15 | X | — |
 | [Multi-Melta](../weapons/multi-melta.md) | 60m | S/–/– | 4d10+12 E | 12 | 30 | X | Blast (1) |

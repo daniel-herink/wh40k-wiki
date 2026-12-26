@@ -34,7 +34,7 @@ sources:
 
 **Traits:** [Machine](../traits/machine.md) (2), [Mechanicus Implants](../traits/mechanicus-implants.md), [Touched by the Fates](../traits/touched-by-the-fates-trait.md) (2)
 
-**Cybernetics:** Good Craftsmanship bionic left arm, ballistic mechadendrite (Compact plasma pistol), Good Craftsmanship bionic eyes incorporating preysense goggles, ferric lure implants, Good Craftsmanship bionic legs, luminen capacitors, two manipulator mechadendrites, optical mechadendrite.
+**Cybernetics:** Good Craftsmanship bionic left arm, [ballistic mechadendrite](../gear/cybernetics.md#ballistic-mechadendrite) (Compact plasma pistol), Good Craftsmanship bionic eyes incorporating preysense goggles, [ferric lure implants](../gear/cybernetics.md#ferric-lure-implants), Good Craftsmanship [bionic legs](../gear/cybernetics.md#bionic-legs), [luminen capacitors](../gear/cybernetics.md#luminen-capacitor), two [manipulator mechadendrites](../gear/cybernetics.md#manipulator-mechadendrite), [optical mechadendrite](../gear/cybernetics.md#optical-mechadendrite).
 
 **Gear:** Robes of station, sacred unguents, dataslate, combi-tool, research materials on the Ordinatus, modified servitors
 

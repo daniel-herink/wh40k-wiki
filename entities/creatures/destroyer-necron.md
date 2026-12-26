@@ -47,14 +47,12 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Threat Rating:** Elite
 
-**Weapons:** Gauss Cannon or Heavy Gauss Cannon. New Trait, see sidebar on page 119
+**Weapons:** Gauss Cannon or Heavy Gauss Cannon
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
 | [Gauss Cannon](../weapons/gauss-cannon.md) | Heavy | 100m | S/4/6 | 1d10+12 E | 5 | — | — | Gauss |
 | [Heavy Gauss Cannon](../weapons/heavy-gauss-cannon.md) | Heavy | 200m | S/2/– | 4d10+10 E | 10 | — | — | Gauss, Proven [4] |
-| New Trait | — | — | — | — | — | — | — | — |
-| see sidebar on page 119 | — | — | — | — | — | — | — | — |
 
 _Source: DW The Outer Reach, p. 136_
 

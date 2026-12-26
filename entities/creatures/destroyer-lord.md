@@ -33,21 +33,21 @@ sources:
 
 **Armour:** All 10
 
-**Gear:** A Destroyer Lord may carry a Resurrection Orb (see Necron Lord, page 121). New Trait, see sidebar on page 119. Melee attacks made with a Gauntlet of Fire can set enemies on fire. Whether caused by a Ranged or Melee Attack, the damage suffered in subsequent rounds for being on fire is treated as possessing the Felling (1) Quality. All WS tests made with a Gauntlet of Fire receive a +10 bonus
+**Gear:** A Destroyer Lord may carry a Resurrection Orb (see Necron Lord, page 121). Melee attacks made with a Gauntlet of Fire can set enemies on fire. Whether caused by a Ranged or Melee Attack, the damage suffered in subsequent rounds for being on fire is treated as possessing the Felling (1) Quality. All WS tests made with a Gauntlet of Fire receive a +10 bonus
 
 **Threat Rating:** Master
 
-**Weapons:** Staff of Light (Ranged) and (Melee), or Warscythe, or Hyperphase Sword, or Voidblade, or Gauntlet of Fire (Ranged) and (Melee)
+**Weapons:** Staff of Light, or Warscythe, or Hyperphase Sword, or Voidblade, or Gauntlet of Fire
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Staff of Light (Ranged) | Basic | 25m | S/4/– | 1d10+8 E | 7 | — | — | Volatile |
-| (Melee) | Melee | — | — | 1d10+15 I | 4 | — | — | Balanced, Power Field |
+| [Staff of Light](../weapons/staff-of-light.md) (Ranged) | Basic | 25m | S/4/– | 1d10+8 E | 7 | — | — | Volatile |
+| [Staff of Light](../weapons/staff-of-light.md) (Melee) | Melee | — | — | 1d10+15 I | 4 | — | — | Balanced, Power Field |
 | [Warscythe](../weapons/warscythe.md) | — | — | — | 2d10+20 E | 9 | — | — | Felling [2], Power Field, Unwieldy |
 | [Hyperphase Sword](../weapons/hyperphase-sword.md) | — | — | — | 1d10+20 E | 6 | — | — | Balanced, Power Field |
 | [Voidblade](../weapons/void-blade.md) | — | — | — | 1d10+14 R | 4 | — | — | Felling [1], Razor Sharp, Tearing, Unbalanced |
-| Gauntlet of Fire (Ranged) | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | Flame, Special |
-| (Melee) | Melee | — | — | 1d10+19 E | 5 | — | — | Tearing, Special |
+| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Ranged) | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | Flame, Special |
+| [Gauntlet of Fire](../weapons/gauntlet-of-fire.md) (Melee) | Melee | — | — | 1d10+19 E | 5 | — | — | Tearing, Special |
 
 _Source: DW The Outer Reach, p. 137_
 
