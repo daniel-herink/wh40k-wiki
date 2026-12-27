@@ -97,7 +97,7 @@ def correct(text, c, cite):
         if cols[0] == "Source":
             book, page = re.match(r"_Source: (.*), p\. (.*)_$", cite).groups()
             shown[:3] = [f"{old[0]}, corrected by {book}", page, "errata"]
-        elif cols[0] in ("Weapon", "Game line", "Hit location", "Action", "Critical Damage"):
+        elif cols[0] in ("Weapon", "Game line", "Hit location", "Action", "Critical Damage", "d5 Roll"):
             shown[0] = f"{raw[0] if old[0] == new[0] else new[0]} (errata)"
         else:                                                # characteristics, vehicle speeds: no column for a name
             end = n

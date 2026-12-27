@@ -13,6 +13,8 @@ sources:
 
 # Salamanders Solo and Squad Mode Abilities (DW)
 
+**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Salamanders](../chapter-trappings/chapter-trappings.md#salamanders)
+
 Special to Battle-Brothers of the Salamanders. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 
 See also: [Salamanders Chapter Advances](../alternate-ranks/salamanders-chapter-advances-dw.md).

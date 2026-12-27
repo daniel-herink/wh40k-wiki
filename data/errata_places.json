@@ -1227,14 +1227,18 @@
 "dw p3 Astartes Thunder Hammer (page 155): Add the following to the end of th": [
 "weapons/astartes-thunder-hammer"
 ],
-"dw p3 Special Issue Ammunition (page 159): The last sentence of the descript": [],
+"dw p3 Special Issue Ammunition (page 159): The last sentence of the descript": [
+"weapons/astartes-heavy-bolter"
+],
 "dw p3 Special Issue Ammunition (page 159): The correct requisition cost for ": [
 "gear/ammunition#Kraken Rounds"
 ],
 "dw p3 Astartes Power Armour (pages 160-161): Add the following sentence to t": [
 "armour/astartes-power-armour"
 ],
-"dw p3 Golden Icons (Blood Angels) (page 170: The Purity Focus entry should b": [],
+"dw p3 Golden Icons (Blood Angels) (page 170: The Purity Focus entry should b": [
+"chapter-trappings/chapter-trappings#Golden Icons"
+],
 "dw p3 Cybernetics (page 176): add the following sentence: “If two or more im": [
 "gear/cybernetics"
 ],
@@ -1422,15 +1426,33 @@
 "dw p7 The Golden Son (page 50): The last sentence of the description should ": [
 "psychic-powers/the-golden-son"
 ],
-"dw p7 Initiate of Secrets (page 75-76): Forbidden Lore (Dark Angels) should ": [],
-"dw p7 Table 2-1: Ritual Duel Results (page 77): Entry 5 should be changed to": [],
-"dw p7 Crusade Reinforcement (page 79): Change the Effects of the Deed to: “T": [],
-"dw p8 Acheros Salient: The Spectre of Vanity (page 79-80): Forbidden Lore (W": [],
-"dw p8 Return to Duty (page 81): Forbidden Lore (Deathwatch) should be change": [],
-"dw p8 Price of Victory (page 81): Change the Effects of the Deed to: “Gear: ": [],
-"dw p8 Second-in-Command (page 82): The Skills effect should read: “You gain ": [],
-"dw p8 Right Gear for the Job (page 85): Replace “Bestcraftsmanship Astartes ": [],
-"dw p8 Omnissiah’s Calling (page 85): Change the Effects of the Deed to: “Eff": [],
+"dw p7 Initiate of Secrets (page 75-76): Forbidden Lore (Dark Angels) should ": [
+"deeds/initiate-of-secrets-deed"
+],
+"dw p7 Table 2-1: Ritual Duel Results (page 77): Entry 5 should be changed to": [
+"deeds/ritual-duel-fighter-deed"
+],
+"dw p7 Crusade Reinforcement (page 79): Change the Effects of the Deed to: “T": [
+"deeds/crusade-reinforcement-deed"
+],
+"dw p8 Acheros Salient: The Spectre of Vanity (page 79-80): Forbidden Lore (W": [
+"deeds/acheros-salient-the-spectre-of-vanity-deed"
+],
+"dw p8 Return to Duty (page 81): Forbidden Lore (Deathwatch) should be change": [
+"deeds/return-to-duty-deed"
+],
+"dw p8 Price of Victory (page 81): Change the Effects of the Deed to: “Gear: ": [
+"deeds/price-of-victory-deed"
+],
+"dw p8 Second-in-Command (page 82): The Skills effect should read: “You gain ": [
+"deeds/second-in-command-deed"
+],
+"dw p8 Right Gear for the Job (page 85): Replace “Bestcraftsmanship Astartes ": [
+"deeds/right-gear-for-the-job-deed"
+],
+"dw p8 Omnissiah’s Calling (page 85): Change the Effects of the Deed to: “Eff": [
+"deeds/omnissiahs-calling-deed"
+],
 "dw p8 Deathwing (page 97): Forbidden Lore (Dark Angels) should be changed to": [],
 "dw p8 Table 2-2: Black Shield Advanced (page 101): The cost of Awareness sho": [
 "alternate-ranks/black-shield-dw"
@@ -1507,7 +1529,9 @@
 "dw p9 Question: Do Fate Points remove Damage treated by Medicae or only Dama": [
 "rules/fate-points#Using Fate Points (DW)"
 ],
-"dw p9 Question: Can a Battle-Brother bear more than one Chapter Trapping? An": [],
+"dw p9 Question: Can a Battle-Brother bear more than one Chapter Trapping? An": [
+"chapter-trappings/chapter-trappings"
+],
 "dw p9 Question: How much ammunition does each Space Marine receive for each ": [
 "rules/missions#Arming (DW)"
 ],

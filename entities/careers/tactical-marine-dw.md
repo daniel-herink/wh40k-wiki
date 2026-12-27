@@ -3,7 +3,7 @@ title: "Tactical Marine (DW)"
 slug: tactical-marine-dw
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [career, speciality, line-dw]
 sources:
@@ -17,6 +17,8 @@ sources:
 # Tactical Marine (DW)
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
+
+**Deeds:** [Right Gear for the Job](../deeds/right-gear-for-the-job-deed.md)
 
 ## Description
 

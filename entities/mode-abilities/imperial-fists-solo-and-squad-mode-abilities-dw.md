@@ -3,7 +3,7 @@ title: "Imperial Fists Solo and Squad Mode Abilities (DW)"
 slug: imperial-fists-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -16,6 +16,10 @@ sources:
 # Imperial Fists Solo and Squad Mode Abilities (DW)
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
+
+**Deeds:** [Feast of Blades Participant](../deeds/feast-of-blades-participant-deed.md), [Pain Glove Mastery](../deeds/pain-glove-mastery-deed.md)<br>**Chapter Trappings:** [Imperial Fists](../chapter-trappings/chapter-trappings.md#imperial-fists)
+
+**Deeds:** [Feast of Blades Participant](../deeds/feast-of-blades-participant-deed.md), [Pain Glove Mastery](../deeds/pain-glove-mastery-deed.md)<br>**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Imperial Fists](../chapter-trappings/chapter-trappings.md#imperial-fists)
 
 Special to Battle-Brothers of the Imperial Fists. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

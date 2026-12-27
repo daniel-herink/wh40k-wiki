@@ -13,6 +13,8 @@ sources:
 
 # White Scars Solo and Squad Mode Abilities (DW)
 
+**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [White Scars](../chapter-trappings/chapter-trappings.md#white-scars)
+
 Special to Battle-Brothers of the White Scars. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 
 See also: [White Scars Chapter Advances](../alternate-ranks/white-scars-chapter-advances-dw.md).

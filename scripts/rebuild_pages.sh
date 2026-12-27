@@ -25,6 +25,7 @@ step build_item_pages.py $IN --out entities --clean
 for s in battlesuit talent trait quality skill career rank mode rank power psychic_rules origin background ship_path dh2 archetype regiment_option regiment speciality corruption creature vehicle; do
   step build_${s}_pages.py $IN --out entities
 done
+step build_deed_pages.py $IN --out entities
 step build_rules_pages.py $IN --out entities
 step build_errata.py $IN --out entities
 step lint_item_pages.py --entities entities --bleed-report logs/description_bleed_review.txt

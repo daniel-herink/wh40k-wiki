@@ -13,6 +13,8 @@ sources:
 
 # Raven Guard Solo and Squad Mode Abilities (DW)
 
+**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Raven Guard](../chapter-trappings/chapter-trappings.md#raven-guard)
+
 Special to Battle-Brothers of the Raven Guard. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 
 See also: [Raven Guard Chapter Advances](../alternate-ranks/raven-guard-chapter-advances-dw.md).

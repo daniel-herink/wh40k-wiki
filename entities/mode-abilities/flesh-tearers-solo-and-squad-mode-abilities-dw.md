@@ -3,7 +3,7 @@ title: "Flesh Tearers Solo and Squad Mode Abilities (DW)"
 slug: flesh-tearers-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -12,6 +12,8 @@ sources:
 ---
 
 # Flesh Tearers Solo and Squad Mode Abilities (DW)
+
+**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Flesh Tearers](../chapter-trappings/chapter-trappings.md#flesh-tearers)
 
 Special to Battle-Brothers of the Flesh Tearers. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

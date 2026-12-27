@@ -3,7 +3,7 @@ title: "Storm Wardens Solo and Squad Mode Abilities (DW)"
 slug: storm-wardens-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -17,6 +17,10 @@ sources:
 # Storm Wardens Solo and Squad Mode Abilities (DW)
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
+
+**Deeds:** [Purger of Vigil](../deeds/purger-of-vigil-deed.md)<br>**Chapter Trappings:** [Storm Wardens](../chapter-trappings/chapter-trappings.md#storm-wardens)
+
+**Deeds:** [Purger of Vigil](../deeds/purger-of-vigil-deed.md)<br>**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Storm Wardens](../chapter-trappings/chapter-trappings.md#storm-wardens)
 
 Special to Battle-Brothers of the Storm Wardens. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

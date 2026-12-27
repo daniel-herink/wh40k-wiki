@@ -3,7 +3,7 @@ title: "Assault Marine (DW)"
 slug: assault-marine-dw
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [career, speciality, line-dw]
 sources:
@@ -16,6 +16,8 @@ sources:
 # Assault Marine (DW)
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
+
+**Deeds:** [Right Place, Right Time](../deeds/right-place-right-time-deed.md)
 
 ## Description
 

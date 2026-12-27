@@ -138,6 +138,7 @@ GENERAL = [
     (r"(?:Pinning|Pinned)", "combat-circumstances.md", {"dh1": "@attacks.md#pinning-dh1", **{x: f"pinning-{x}" for x in ("rt", "dw", "bc", "ow", "dh2")}}),
     (r"Hordes?", "hordes.md", {"dw": "hordes-dw", "bc": "hordes-bc"}),
     (r"(?:Full Auto Burst|Semi-Auto Burst|Suppressing Fire|Overwatch|All Out Attack|Called Shot|Grapple)", "combat-actions.md", {x: f"combat-actions-table-{x}" for x in ("dh1", "rt", "dw", "bc", "ow", "dh2")}),
+    (r"Chapter Trappings?", "=../chapter-trappings/chapter-trappings.md", {"dw": ""}),
     (r"Cohesion", "cohesion-and-modes.md", {"dw": "cohesion-dw"}), (r"Requisition", "missions.md", {"dw": "setting-requisition-dw"}), (r"Renown", "missions.md", {"dw": "renown-dw"}),
     (r"Profit Factor", "profit-factor-and-acquisition.md", {"rt": "profit-factor-rt"}), (r"Acquisition Tests?", "profit-factor-and-acquisition.md", {"rt": "acquisition-tests-rt"}), (r"Achievement Points?", "endeavours.md", {"rt": "achievement-points-rt"}),
     (r"Infamy", "infamy.md", {"bc": "infamy-bc"}), (r"Logistics Tests?", "logistics.md", {"ow": "the-logistics-test-ow"}), (r"Comrades?", "comrades.md", {"ow": "comrades-in-combat-ow"}),
@@ -159,7 +160,7 @@ def general(text, folder):
         if not mine or len(at) < 5 and len(lines) > 1 or RULES + page in body and len(at) < 5:      # a word of one game line is only sure on a page of that line
             continue
         to = at[mine[0]] if len(lines) == 1 else ""
-        to = RULES + (to[1:] if to.startswith("@") else page + (f"#{to}" if to else ""))
+        to = page[1:] if page[0] == "=" else RULES + (to[1:] if to.startswith("@") else page + (f"#{to}" if to else ""))       # "=": a page in another folder
         if any(f"]({to})" in x and re.search(rf"\[{rx}\]\({re.escape(to)}\)", x) for x in ls):
             continue
         for n, line in enumerate(ls):

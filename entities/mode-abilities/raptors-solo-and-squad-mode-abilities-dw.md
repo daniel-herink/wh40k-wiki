@@ -3,7 +3,7 @@ title: "Raptors Solo and Squad Mode Abilities (DW)"
 slug: raptors-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -11,6 +11,8 @@ sources:
 ---
 
 # Raptors Solo and Squad Mode Abilities (DW)
+
+**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Raptors](../chapter-trappings/chapter-trappings.md#raptors)
 
 Special to Battle-Brothers of the Raptors. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

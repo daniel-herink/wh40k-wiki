@@ -3,7 +3,7 @@ title: "Techmarine (DW)"
 slug: techmarine-dw
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [career, speciality, line-dw]
 sources:
@@ -13,6 +13,8 @@ sources:
 ---
 
 # Techmarine (DW)
+
+**Deeds:** [Omnissiah’s Calling](../deeds/omnissiahs-calling-deed.md)
 
 ## Description
 

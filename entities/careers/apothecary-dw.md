@@ -3,7 +3,7 @@ title: "Apothecary (DW)"
 slug: apothecary-dw
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [career, speciality, line-dw]
 sources:
@@ -16,6 +16,8 @@ sources:
 # Apothecary (DW)
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
+
+**Deeds:** [Protector of the Chapter](../deeds/protector-of-the-chapter-deed.md)
 
 ## Description
 

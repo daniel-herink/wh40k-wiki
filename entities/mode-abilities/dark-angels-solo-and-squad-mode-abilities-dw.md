@@ -3,7 +3,7 @@ title: "Dark Angels Solo and Squad Mode Abilities (DW)"
 slug: dark-angels-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -19,6 +19,10 @@ sources:
 # Dark Angels Solo and Squad Mode Abilities (DW)
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
+
+**Deeds:** [Initiate of Secrets](../deeds/initiate-of-secrets-deed.md), [Ritual Duel Fighter](../deeds/ritual-duel-fighter-deed.md)<br>**Chapter Trappings:** [Dark Angels](../chapter-trappings/chapter-trappings.md#dark-angels)
+
+**Deeds:** [Initiate of Secrets](../deeds/initiate-of-secrets-deed.md), [Ritual Duel Fighter](../deeds/ritual-duel-fighter-deed.md)<br>**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Dark Angels](../chapter-trappings/chapter-trappings.md#dark-angels)
 
 Special to Battle-Brothers of the Dark Angels. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

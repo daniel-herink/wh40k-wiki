@@ -60,10 +60,19 @@ def tidy_lists(text: str, slug: str) -> str:
     return "\n".join(out)
 
 
+DEEDS = Path(__file__).resolve().parent.parent / "data/deed_links.json"                      # written by build_deed_pages.py
+
+
+def add_deeds(text: str, path: Path) -> str:
+    """Deathwatch Specialities and Chapters: a line under the title with their Deeds and Chapter Trappings."""
+    line = json.loads(DEEDS.read_text()).get(f"{path.parent.name}/{path.stem}") if DEEDS.exists() else None
+    return re.sub(r"(?m)^(# .+)$", lambda m: f"{m[1]}\n\n{line}", text, count=1) if line and line not in text else text
+
+
 def write_page(path: Path, text: str, old: str | None = None) -> bool:
     """Write text to path, preserving dates from `old` (the page's previous content; read from path if None).
     Returns True if the content (ignoring dates) changed."""
-    text = errata_overlay.add(text, path)
+    text = errata_overlay.add(add_deeds(text, path), path)
     text = skill_links.add(quality_links.add(rule_links.add(tidy_lists(text, path.stem), path.parent.name), path), path)
     if old is None and path.exists():
         old = path.read_text()

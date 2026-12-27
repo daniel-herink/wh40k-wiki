@@ -3,13 +3,14 @@ title: "Astartes Heavy Bolter"
 slug: astartes-heavy-bolter
 type: weapon
 created: 2026-12-18
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw, bc]
 tags: [weapon, line-dw, line-bc]
 sources:
   - "dw/dw-corerulebook p146"
   - "dw/dw-finalsanction p20"
   - "bc/bc-core-rulebook p155"
+  - "dw/dw-living-errata-v1-1 p3"
   - "dw/dw-living-errata-v1-1 p10"
 aliases: ["Heavy Bolter", "Legion Heavy Bolter"]
 class: ["Heavy"]
@@ -68,6 +69,10 @@ _Source: BC Core Rulebook, p. 167_
 <!-- errata -->
 
 ## Errata and FAQ
+
+Special Issue Ammunition (page 159): The last sentence of the description of Special Issue Ammunition should be changed to read: “Special issue ammunition for Heavy Bolters adds +5 to the Requisition for a regular clip or +15 if an Astartes Backpack Ammo supply is used.”
+
+_Source: DW Living Errata v1.1, p. 3_
 
 **Optional profile with fewer dice** (the GM decides whether to use this set):
 

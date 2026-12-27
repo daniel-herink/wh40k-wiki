@@ -16,6 +16,8 @@ sources:
 
 # Space Wolves Solo and Squad Mode Abilities (DW)
 
+**Deeds:** [Ritual Duel Fighter](../deeds/ritual-duel-fighter-deed.md)<br>**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Space Wolves](../chapter-trappings/chapter-trappings.md#space-wolves)
+
 Special to Battle-Brothers of the Space Wolves. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 
 See also: [Space Wolves Chapter Advances](../alternate-ranks/space-wolves-chapter-advances-dw.md).

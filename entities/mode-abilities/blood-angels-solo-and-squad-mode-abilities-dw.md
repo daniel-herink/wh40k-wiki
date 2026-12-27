@@ -3,7 +3,7 @@ title: "Blood Angels Solo and Squad Mode Abilities (DW)"
 slug: blood-angels-solo-and-squad-mode-abilities-dw
 type: mode-abilities
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-27
 lines: [dw]
 tags: [solo-mode, squad-mode, chapter, line-dw]
 sources:
@@ -18,6 +18,10 @@ sources:
 # Blood Angels Solo and Squad Mode Abilities (DW)
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
+
+**Deeds:** [Assault on Baal Veteran](../deeds/assault-on-baal-veteran-deed.md)<br>**Chapter Trappings:** [Blood Angels](../chapter-trappings/chapter-trappings.md#blood-angels)
+
+**Deeds:** [Assault on Baal Veteran](../deeds/assault-on-baal-veteran-deed.md)<br>**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Blood Angels](../chapter-trappings/chapter-trappings.md#blood-angels)
 
 Special to Battle-Brothers of the Blood Angels. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 

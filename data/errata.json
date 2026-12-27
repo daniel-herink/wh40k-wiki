@@ -4683,6 +4683,24 @@
    "source": "dw/dw-living-errata-v1-1 p11"
   }
  ],
+ "weapons/astartes-heavy-bolter": [
+  {
+   "item": "",
+   "line": "dw",
+   "key": "Special Issue Ammunition (page 159): The last sentence of the description of Special Issue Ammunition should b",
+   "text": "Special Issue Ammunition (page 159): The last sentence of the description of Special Issue Ammunition should be changed to read: “Special issue ammunition for Heavy Bolters adds +5 to the Requisition for a regular clip or +15 if an Astartes Backpack Ammo supply is used.”",
+   "cite": "_Source: DW Living Errata v1.1, p. 3_",
+   "source": "dw/dw-living-errata-v1-1 p3"
+  },
+  {
+   "item": "",
+   "line": "dw",
+   "key": "Astartes Heavy Bolter Heavy 150m –/–/6 1d10+12 X 5 60 Full Tearing 68 20 –",
+   "text": "**Optional profile with fewer dice** (the GM decides whether to use this set):\n\n| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Astartes Heavy Bolter | Heavy | 150m | –/–/6 | 1d10+12 X | 5 | 60 | Full | Tearing | 68 | 20 | – |",
+   "cite": "_Source: DW Living Errata v1.1, p. 10_",
+   "source": "dw/dw-living-errata-v1-1 p10"
+  }
+ ],
  "gear/ammunition": [
   {
    "item": "Kraken Rounds",
@@ -4709,6 +4727,24 @@
    "text": "Astartes Power Armour (pages 160-161): Add the following sentence to the Poor Manual Dexterity section: “The power armour helmet can be donned or removed as a half-action.”",
    "cite": "_Source: DW Living Errata v1.1, p. 3_",
    "source": "dw/dw-living-errata-v1-1 p3"
+  }
+ ],
+ "chapter-trappings/chapter-trappings": [
+  {
+   "item": "Golden Icons",
+   "line": "dw",
+   "key": "Golden Icons (Blood Angels) (page 170: The Purity Focus entry should be changed to: “Whenever the Battle-Broth",
+   "text": "Golden Icons (Blood Angels) (page 170: The Purity Focus entry should be changed to: “Whenever the Battle-Brother gains Corruption Points, reduce the total by 1 to a minimum of 1.”",
+   "cite": "_Source: DW Living Errata v1.1, p. 3_",
+   "source": "dw/dw-living-errata-v1-1 p3"
+  },
+  {
+   "item": "",
+   "line": "dw",
+   "key": "Question: Can a Battle-Brother bear more than one Chapter Trapping? Answer: No. While the GM may allow the pla",
+   "text": "**Question:** Can a Battle-Brother bear more than one Chapter Trapping?\n\n**Answer:** No. While the GM may allow the player to swap Chapter Trappings between Missions, the character is limited to one Chapter Trapping at any given time due to the restrictions placed on the Battle-Brothers by the Deathwatch.",
+   "cite": "_Source: DW Living Errata v1.1, p. 9_",
+   "source": "dw/dw-living-errata-v1-1 p9"
   }
  ],
  "psychic-powers/avenger": [
@@ -5219,6 +5255,96 @@
    "text": "The Golden Son (page 50): The last sentence of the description should read: “If the quad currently has its full normal amount of Cohesion, the squad gains 1 bonus point of Cohesion beyond the regular maximum instead.”",
    "cite": "_Source: DW Living Errata v1.1, p. 7_",
    "source": "dw/dw-living-errata-v1-1 p7"
+  }
+ ],
+ "deeds/initiate-of-secrets-deed": [
+  {
+   "item": "",
+   "line": "dw",
+   "key": "Initiate of Secrets (page 75-76): Forbidden Lore (Dark Angels) should be changed to Forbidden Lore (Adeptus As",
+   "text": "Initiate of Secrets (page 75-76): Forbidden Lore (Dark Angels) should be changed to Forbidden Lore (Adeptus Astartes).",
+   "cite": "_Source: DW Living Errata v1.1, p. 7_",
+   "source": "dw/dw-living-errata-v1-1 p7"
+  }
+ ],
+ "deeds/ritual-duel-fighter-deed": [
+  {
+   "item": "",
+   "line": "dw",
+   "key": "Table 2-1: Ritual Duel Results (page 77): Entry 5 should be changed to: “When the duel began, you charged your",
+   "text": "Table 2-1: Ritual Duel Results (page 77): Entry 5 should be changed to: “When the duel began, you charged your opponent and overwhelmed him in a matter of moments. You gain Rival (Dark Angels or Space Wolves) and Swift Attack Talents. If you already possess the Swift Attack Talent, you gain Lightning Attack Talent instead.”",
+   "cite": "_Source: DW Living Errata v1.1, p. 7_",
+   "source": "dw/dw-living-errata-v1-1 p7"
+  }
+ ],
+ "deeds/crusade-reinforcement-deed": [
+  {
+   "item": "",
+   "line": "dw",
+   "key": "Crusade Reinforcement (page 79): Change the Effects of the Deed to: “Talents: You gain the Talented (Forbidden",
+   "text": "Crusade Reinforcement (page 79): Change the Effects of the Deed to: “Talents: You gain the Talented (Forbidden Lore) for Xenos or Daemons (player’s choice).”",
+   "cite": "_Source: DW Living Errata v1.1, p. 7_",
+   "source": "dw/dw-living-errata-v1-1 p7"
+  }
+ ],
+ "deeds/acheros-salient-the-spectre-of-vanity-deed": [
+  {
+   "item": "",
+   "line": "dw",
+   "key": "Acheros Salient: The Spectre of Vanity (page 79-80): Forbidden Lore (Witches) should be changed to Forbidden L",
+   "text": "Acheros Salient: The Spectre of Vanity (page 79-80): Forbidden Lore (Witches) should be changed to Forbidden Lore (Psykers), and Hatred (Renegade Marines) should be changed to Hatred (Chaos Space Marines).",
+   "cite": "_Source: DW Living Errata v1.1, p. 8_",
+   "source": "dw/dw-living-errata-v1-1 p8"
+  }
+ ],
+ "deeds/return-to-duty-deed": [
+  {
+   "item": "",
+   "line": "dw",
+   "key": "Return to Duty (page 81): Forbidden Lore (Deathwatch) should be changed to Forbidden Lore (Deathwatch) +10.",
+   "text": "Return to Duty (page 81): Forbidden Lore (Deathwatch) should be changed to Forbidden Lore (Deathwatch) +10.",
+   "cite": "_Source: DW Living Errata v1.1, p. 8_",
+   "source": "dw/dw-living-errata-v1-1 p8"
+  }
+ ],
+ "deeds/price-of-victory-deed": [
+  {
+   "item": "",
+   "line": "dw",
+   "key": "Price of Victory (page 81): Change the Effects of the Deed to: “Gear: The character starts with two Master cra",
+   "text": "Price of Victory (page 81): Change the Effects of the Deed to: “Gear: The character starts with two Master craftsmanship cybernetic implants. These may not be a Servo Arm, Servo Harness, MIU, or Auger Array.”",
+   "cite": "_Source: DW Living Errata v1.1, p. 8_",
+   "source": "dw/dw-living-errata-v1-1 p8"
+  }
+ ],
+ "deeds/second-in-command-deed": [
+  {
+   "item": "",
+   "line": "dw",
+   "key": "Second-in-Command (page 82): The Skills effect should read: “You gain Command as a Trained Basic Skill”.",
+   "text": "Second-in-Command (page 82): The Skills effect should read: “You gain Command as a Trained Basic Skill”.",
+   "cite": "_Source: DW Living Errata v1.1, p. 8_",
+   "source": "dw/dw-living-errata-v1-1 p8"
+  }
+ ],
+ "deeds/right-gear-for-the-job-deed": [
+  {
+   "item": "",
+   "line": "dw",
+   "key": "Right Gear for the Job (page 85): Replace “Bestcraftsmanship Astartes Scout Armour” with “Master-craftsmanship",
+   "text": "Right Gear for the Job (page 85): Replace “Bestcraftsmanship Astartes Scout Armour” with “Master-craftsmanship Astartes Scout Armour”.",
+   "cite": "_Source: DW Living Errata v1.1, p. 8_",
+   "source": "dw/dw-living-errata-v1-1 p8"
+  }
+ ],
+ "deeds/omnissiahs-calling-deed": [
+  {
+   "item": "",
+   "line": "dw",
+   "key": "Omnissiah’s Calling (page 85): Change the Effects of the Deed to: “Effects: Apply all of the following to your",
+   "text": "Omnissiah’s Calling (page 85): Change the Effects of the Deed to: “Effects: Apply all of the following to your character: Talents: You gain the Talented (Tech-Use) Talent. Bionics: You gain one Exceptional-craftsmanship bionic implant of choice.”",
+   "cite": "_Source: DW Living Errata v1.1, p. 8_",
+   "source": "dw/dw-living-errata-v1-1 p8"
   }
  ],
  "alternate-ranks/black-shield-dw": [
@@ -7143,16 +7269,6 @@
    "line": "dw",
    "key": "Astartes Combi-Weapon†† Basic 100m S/4/– 1d10+9 X 4 28 Full Tearing 25 15 Respected",
    "text": "**Optional profile with fewer dice** (the GM decides whether to use this set):\n\n| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Astartes Combi-Weapon†† | Basic | 100m | S/4/– | 1d10+9 X | 4 | 28 | Full | Tearing | 25 | 15 | Respected |\n\n†† Profile is for the primary bolter. Secondary weapon has RoF: S/–/– and Clip: 1, with all other statistics as per the weapon’s entry.",
-   "cite": "_Source: DW Living Errata v1.1, p. 10_",
-   "source": "dw/dw-living-errata-v1-1 p10"
-  }
- ],
- "weapons/astartes-heavy-bolter": [
-  {
-   "item": "",
-   "line": "dw",
-   "key": "Astartes Heavy Bolter Heavy 150m –/–/6 1d10+12 X 5 60 Full Tearing 68 20 –",
-   "text": "**Optional profile with fewer dice** (the GM decides whether to use this set):\n\n| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Astartes Heavy Bolter | Heavy | 150m | –/–/6 | 1d10+12 X | 5 | 60 | Full | Tearing | 68 | 20 | – |",
    "cite": "_Source: DW Living Errata v1.1, p. 10_",
    "source": "dw/dw-living-errata-v1-1 p10"
   }

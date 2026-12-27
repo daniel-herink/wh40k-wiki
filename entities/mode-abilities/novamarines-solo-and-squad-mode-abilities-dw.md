@@ -12,6 +12,8 @@ sources:
 
 # Novamarines Solo and Squad Mode Abilities (DW)
 
+**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Novamarines](../chapter-trappings/chapter-trappings.md#novamarines)
+
 Special to Battle-Brothers of the Novamarines. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 
 See also: [Novamarines Chapter Advances](../alternate-ranks/novamarines-chapter-advances-dw.md).

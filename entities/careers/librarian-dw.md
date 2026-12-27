@@ -3,7 +3,7 @@ title: "Librarian (DW)"
 slug: librarian-dw
 type: career
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [career, speciality, line-dw]
 sources:
@@ -16,6 +16,8 @@ sources:
 # Librarian (DW)
 
 **Errata:** official corrections or answers for this page stand [at its end](#errata-and-faq).
+
+**Deeds:** [We Are All One](../deeds/we-are-all-one-deed.md)
 
 ## Description
 

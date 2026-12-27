@@ -3,7 +3,7 @@ title: "Sword Brother (DW)"
 slug: sword-brother-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-26
+updated: 2026-12-27
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -27,7 +27,7 @@ Talents and traits introduced here: [Detestation](../talents/detestation.md).
 
 ## Sword brethren wargear
 
-Sword Brethren gain a chainsword and either a second Chapter Trapping or a Charm as standard issue wargear (see page 28 of the DEATHWATCH Core Rulebook).
+Sword Brethren gain a chainsword and either a second [Chapter Trapping](../chapter-trappings/chapter-trappings.md) or a Charm as standard issue wargear (see page 28 of the DEATHWATCH Core Rulebook).
 
 ## Sword brethren special ability: veteran of the endless crusade
 

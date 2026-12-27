@@ -13,6 +13,8 @@ sources:
 
 # Blood Ravens Solo and Squad Mode Abilities (DW)
 
+**[Chapter Trappings](../chapter-trappings/chapter-trappings.md):** [Blood Ravens](../chapter-trappings/chapter-trappings.md#blood-ravens)
+
 Special to Battle-Brothers of the Blood Ravens. The abilities open to every Chapter are on [Codex](codex-solo-and-squad-mode-abilities-dw.md).
 
 See also: [Blood Ravens Chapter Advances](../alternate-ranks/blood-ravens-chapter-advances-dw.md).

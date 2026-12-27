@@ -122,6 +122,8 @@ Astartes Thunder Hammer (page 155): Add the following to the end of the descript
 
 Special Issue Ammunition (page 159): The last sentence of the description of Special Issue Ammunition should be changed to read: “Special issue ammunition for Heavy Bolters adds +5 to the Requisition for a regular clip or +15 if an Astartes Backpack Ammo supply is used.”
 
+**On:** [Astartes Heavy Bolter](../weapons/astartes-heavy-bolter.md)
+
 Special Issue Ammunition (page 159): The correct requisition cost for Kraken rounds is 15, not 5.
 
 **On:** [Kraken Rounds](../gear/ammunition.md)
@@ -131,6 +133,8 @@ Astartes Power Armour (pages 160-161): Add the following sentence to the Poor Ma
 **On:** [Astartes Power Armour](../armour/astartes-power-armour.md)
 
 Golden Icons (Blood Angels) (page 170: The Purity Focus entry should be changed to: “Whenever the Battle-Brother gains Corruption Points, reduce the total by 1 to a minimum of 1.”
+
+**On:** [Golden Icons](../chapter-trappings/chapter-trappings.md)
 
 Cybernetics (page 176): add the following sentence: “If two or more implants are installed in the same location (such as the Body location), the +2 Toughness Bonus applies only once.” after: “The robust construction of cybernetics adds 2 to the owner’s Toughness Bonus (after Unnatural Toughness) in the relevant location”
 
@@ -401,21 +405,39 @@ The Golden Son (page 50): The last sentence of the description should read: “I
 
 Initiate of Secrets (page 75-76): Forbidden Lore (Dark Angels) should be changed to Forbidden Lore (Adeptus Astartes).
 
+**On:** [Initiate of Secrets](../deeds/initiate-of-secrets-deed.md)
+
 Table 2-1: Ritual Duel Results (page 77): Entry 5 should be changed to: “When the duel began, you charged your opponent and overwhelmed him in a matter of moments. You gain Rival (Dark Angels or Space Wolves) and Swift Attack Talents. If you already possess the Swift Attack Talent, you gain Lightning Attack Talent instead.”
+
+**On:** [Ritual Duel Fighter](../deeds/ritual-duel-fighter-deed.md)
 
 Crusade Reinforcement (page 79): Change the Effects of the Deed to: “Talents: You gain the Talented (Forbidden Lore) for Xenos or Daemons (player’s choice).”
 
+**On:** [Crusade Reinforcement](../deeds/crusade-reinforcement-deed.md)
+
 Acheros Salient: The Spectre of Vanity (page 79-80): Forbidden Lore (Witches) should be changed to Forbidden Lore (Psykers), and Hatred (Renegade Marines) should be changed to Hatred (Chaos Space Marines).
+
+**On:** [Acheros Salient: The Spectre of Vanity](../deeds/acheros-salient-the-spectre-of-vanity-deed.md)
 
 Return to Duty (page 81): Forbidden Lore (Deathwatch) should be changed to Forbidden Lore (Deathwatch) +10.
 
+**On:** [Return to Duty](../deeds/return-to-duty-deed.md)
+
 Price of Victory (page 81): Change the Effects of the Deed to: “Gear: The character starts with two [Master craftsmanship](../qualities/craftsmanship.md) cybernetic implants. These may not be a Servo Arm, Servo Harness, MIU, or Auger Array.”
+
+**On:** [Price of Victory](../deeds/price-of-victory-deed.md)
 
 Second-in-Command (page 82): The Skills effect should read: “You gain Command as a Trained Basic Skill”.
 
+**On:** [Second-in-Command](../deeds/second-in-command-deed.md)
+
 Right Gear for the Job (page 85): Replace “Bestcraftsmanship Astartes Scout Armour” with “[Master-craftsmanship](../qualities/craftsmanship.md) Astartes Scout Armour”.
 
+**On:** [Right Gear for the Job](../deeds/right-gear-for-the-job-deed.md)
+
 Omnissiah’s Calling (page 85): Change the Effects of the Deed to: “Effects: Apply all of the following to your character: Talents: You gain the Talented (Tech-Use) Talent. Bionics: You gain one [Exceptional-craftsmanship](../qualities/craftsmanship.md) bionic implant of choice.”
+
+**On:** [Omnissiah’s Calling](../deeds/omnissiahs-calling-deed.md)
 
 Deathwing (page 97): Forbidden Lore (Dark Angels) should be changed to Forbidden Lore (Traitor Legions).
 
@@ -548,6 +570,8 @@ Answer: The Fire Selector holds 3 standard size clips for the weapon it is used 
 **Question:** Can a Battle-Brother bear more than one Chapter Trapping?
 
 **Answer:** No. While the GM may allow the player to swap Chapter Trappings between Missions, the character is limited to one Chapter Trapping at any given time due to the restrictions placed on the Battle-Brothers by the Deathwatch.
+
+**On:** [Chapter Trappings](../chapter-trappings/chapter-trappings.md)
 
 **Question:** How much ammunition does each Space Marine receive for each mission?
 
