@@ -44,7 +44,7 @@ _Fan-made material._
 
 ### Special rules
 
-**Named without text:** Galvanic Traction Drive, Flare Shield, Blessed Autosimulacra, Environmentally Sealed, Reinforced Hull
+**Named without text:** Galvanic Traction Drive, [Flare Shield](../gear/vehicle-upgrades.md#flare-shield-vehicle), [Blessed Autosimulacra](../gear/vehicle-upgrades.md#blessed-autosimulacra-vehicle), Environmentally Sealed, Reinforced Hull
 
 **Shock Ram:** Employing an anbaric ram akin to a giant power weapon, the Shock Ram destroys all it comes in contact with. When executing the Ram Full Action, the Triaros counts its armor value as 50, and the Ram attack has the [Haywire](../qualities/haywire-quality.md) quality. When executing the Ram Full action against non-vehicle targets, the Shock Ram inflicts 1d5 hits (allocated to the closest enemy first, one hit per enemy) for 2d10+8E Pen 4 with the [Shocking](../qualities/shocking-quality.md) Quality. If buying from a Forge World, the availability becomes Extremely Rare.
 

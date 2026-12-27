@@ -23,7 +23,6 @@ sources:
   - "rt/rt-faithandcoin"
   - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
-  - "rt/rt-the-fringe-is-yours"
 ---
 
 # Weapon Upgrades
@@ -32,11 +31,8 @@ sources:
 |---|---|
 | [Adamantine Hilt Guard](#adamantine-hilt-guard) | RT |
 | [Ammo Glutton](#ammo-glutton) | BC |
-| [Anbaric Claw](#anbaric-claw) | RT |
-| [Armored Ceramite](#armored-ceramite) | RT |
 | [Astartes Melee Attachment (Chain)](#astartes-melee-attachment-chain) | DW |
 | [Astartes Melee Attachment (Mono)](#astartes-melee-attachment-mono) | DW |
-| [Auxiliary Drive](#auxiliary-drive) | RT |
 | [Auxiliary Grenade Launcher](#auxiliary-grenade-launcher) | DH2, OW |
 | [Auxiliary Shotgun](#auxiliary-shotgun) | OW |
 | [Backpack Ammo Supply](#backpack-ammo-supply) | DH2 |
@@ -57,8 +53,6 @@ sources:
 | [Discharge Pack](#discharge-pack) | RT |
 | [Duellist's Grip](#duellists-grip) | BC |
 | [Duplus Ammo Clips](#duplus-ammo-clips) | DH1 |
-| [Explorator Adaptions](#explorator-adaptions) | RT |
-| [Explorator Augury Web](#explorator-augury-web) | RT |
 | [Extended Barrel](#extended-barrel) | DH1 |
 | [Extended Magazine](#extended-magazine) | DH2, BC, OW |
 | [Exterminator](#exterminator) | DH1, DH2, OW |
@@ -100,7 +94,6 @@ sources:
 | [Preysense-scope](#preysense-scope) | RT |
 | [Pyre-lance Nozzle](#pyre-lance-nozzle) | RT |
 | [Quick-Release](#quick-release) | DH1, DH2 |
-| [Ramjet Diffraction Grid](#ramjet-diffraction-grid) | RT |
 | [Rangefinder](#rangefinder) | RT |
 | [Recoil Baffling](#recoil-baffling) | DW, BC |
 | [Red Dot Laser Sight](#red-dot-laser-sight) | DH1, DH2, RT, DW, BC, OW |
@@ -156,34 +149,6 @@ Due to poor design or an erratic rate of fire, the weapon uses up more ammunitio
 
 _Source: BC Core Rulebook, p. 172_
 
-## Anbaric Claw
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
-
-| Source | Page | Authority | Availability |
-|---|---|---|---|
-| RT The Fringe is Yours | 148 | fan | Extremely Rare |
-
-### Description
-
-A defensive system mounted on high priority vehicles, the Anbaric Claw offers an added layer of defense against enemy assaults. As a Reaction, the Driver may trigger the Anbaric Claw when subject to the Charge action or attacked in Melee. The claw discharges a storm of energy, inflicting a single hit on all enemies within 2m, dealing 2d10+3E Pen 6 with the [Shocking](../qualities/shocking-quality.md) and [Haywire](../qualities/haywire-quality.md) qualities.
-
-_Source: RT The Fringe is Yours, p. 148 (fan)_
-
-## Armored Ceramite
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
-
-| Source | Page | Authority | Availability |
-|---|---|---|---|
-| RT The Fringe is Yours | 148 | fan | Rare |
-
-### Description
-
-Additional ceramite plates allow a vehicle to survive blasts of intense heat and radiation. Vehicles with Armored Ceramite ignore the [Melta](../qualities/melta-quality.md) Quality from Melta weapons.
-
-_Source: RT The Fringe is Yours, p. 148 (fan)_
-
 ## Astartes Melee Attachment (Chain)
 
 | Source | Page | Authority | Wt | Req | Renown |
@@ -207,20 +172,6 @@ _Source: DW Core Rulebook, p. 157 (described under “Astartes Melee Attachment�
 The value of a bayonet or similar combat attachment on a ranged weapon is unquestioned, giving the wielder versatility to deal with enemies close-up without having to change weapons. However, the common spear-like attachments made for normal human weapons would be an insult to both a Space Marine and his weapon. The Adeptus Astartes utilize fine, mono-edged blades and whirring chain attachments that are almost as effective in melee combat as a dedicated sword. Melee attachments are available that allow the weapon to count as either a Combat Knife or a Chainsword in close combat, although in the latter case it lacks the [Balanced](../qualities/balanced-quality.md) Quality. Upgrades: Any Basic ranged weapon
 
 _Source: DW Core Rulebook, p. 157 (described under “Astartes Melee Attachment”)_
-
-## Auxiliary Drive
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
-
-| Source | Page | Authority | Availability |
-|---|---|---|---|
-| RT The Fringe is Yours | 148 | fan | Rare |
-
-### Description
-
-Some vehicles contain extra drive motors in the event of malfunction or difficult terrain. Tech Use tests to repair this vehicle gain a +20 bonus. When attempting to specifically restore a Drive Damaged result, the Tech Use test is considered two steps easier in addition.
-
-_Source: RT The Fringe is Yours, p. 148 (fan)_
 
 ## Auxiliary Grenade Launcher
 
@@ -501,34 +452,6 @@ _Source: BC Core Rulebook, p. 170_
 Double-ended ammunition clips designed to shorten reloading time. Users simply flip the clip over when one side is exhausted. The clip is effectively two clips attached to each other and requires two clips worth of ammo to fill. A weapon with these special clips reduces their loading time by half (thus a weapon that takes two Full Actions to reload becomes a single Full Action). Normally only utilised by officers—troopers finding tape just as effective to holding to clips together, and a lot cheaper! Upgrades: Any Basic, Pistol, Solid Projectile or Las weapon with a removable clip.
 
 _Source: DH1 The Inquisitor's Handbook, p. 179 (described under “Duplus Ammo Clips”)_
-
-## Explorator Adaptions
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
-
-| Source | Page | Authority | Availability |
-|---|---|---|---|
-| RT The Fringe is Yours | 148 | fan | Very Rare |
-
-### Description
-
-By hermetically sealing the vehicle, it can operate in a wide variety of battlefield and exotic conditions. The vehicle has a PR20 defensive “field” against weapons with the [Blast](../qualities/blast-quality.md), [Spray](../qualities/spray-quality.md), or [Flame](../qualities/flame-quality.md) Quality. This field, being a representation of sealed spaces, does not overload. The vehicle is capable of operating in the void or lack of atmosphere, containing 6 hours of air. The crew and passengers are protected from toxic gas or other environmental effects. The vehicle treats all terrain as open terrain. However, the vehicle is incapable of mounting sponsons.
-
-_Source: RT The Fringe is Yours, p. 148 (fan)_
-
-## Explorator Augury Web
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
-
-| Source | Page | Authority | Availability |
-|---|---|---|---|
-| RT The Fringe is Yours | 148 | fan | Near Unique |
-
-### Description
-
-A set of augurs built into a number of Mechanicum vehicles, most predate the Imperium itself, which makes their use rare and preservation important. Attendant Techpriests can uses them to scan enemy positions and coordinate allies. The Explorator Augury Web allows the vehicle to move up to double its Tactical Speed as a free action before initiative is rolled in an encounter. The vehicle moves normally afterwards. It may function in two modes, switched by the driver as a Half Action. In Relay Mode, any character using this equipment also gains a +20 to Command Skill tests and may reroll any failed Command Skill tests. The character may use his Command skill to affect a number of squads, units, or other teams equal to his Fellowship bonus. This effect combines with Fellowship-based Talents such as Iron Discipline, Master Orator, and the like. In Disruption mode, any enemy within 5km suffers a -20 to Command tests, and must reroll successful Command tests. This upgrade may only be mounted on the Macrocarid Explorator, and reduces its transport capacity to 8 Armsmen and supporting gear.
-
-_Source: RT The Fringe is Yours, p. 148 (fan)_
 
 ## Extended Barrel
 
@@ -1242,20 +1165,6 @@ _Source: DH2 Core Rulebook, p. 165_
 The mechanism for removing a magazine is carefully modified so that it may be ejected forcibly and rapidly, reducing the amount of time required for inserting fresh ammunition. The mechanism could be more thoroughly lubricated, might have springs or magnets installed, or might use some more sophisticated system. As a consequence of these changes, the weapon’s Reload time is reduced by a Half Action, down to a minimum of a Half Action. For example, a weapon that normally took 2 Full Actions to reload can be reloaded with one Full and one Half Action. Applies to: Any ranged weapon.
 
 _Source: DH1 Humanity's Shield (5-6-17), p. 61 (fan)_
-
-## Ramjet Diffraction Grid
-
-> **Fan-made:** this item is not from an official rulebook. It appears only in RT The Fringe is Yours.
-
-| Source | Page | Authority | Availability |
-|---|---|---|---|
-| RT The Fringe is Yours | 148 | fan | Near Unique |
-
-### Description
-
-The Ramjet Diffraction Grid uses the same principles of a Flare Shield to weaken enemy attacks before they reach the vehicle’s armor. Enemy ranged attacks against the vehicle’s Side and Rear facings roll one less damage die for damage. Enemy ranged attacks with the Blast or Spray rule are reduced by a further damage die. For example, a Lascannon shot against a Flare Shield would be reduced from 5d10+10 Pen 10 to 4d10+10 Pen 10. This has no effect on attacks made in melee, point blank explosives such as melta bombs, Haywire attacks, or extremely powerful destroyer weapons such as the Volcano Cannon. This may only be applied to Flyers and Spacecraft.
-
-_Source: RT The Fringe is Yours, p. 149 (fan)_
 
 ## Rangefinder
 

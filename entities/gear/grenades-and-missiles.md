@@ -129,6 +129,7 @@ sources:
 | [Scatter Round](#scatter-round) | RT, OW |
 | [Smoke Grenade](#smoke-grenade) | DH2, RT, BC, OW |
 | [Smoke Round](#smoke-round) | OW |
+| [‘Sploding Squig](#sploding-squig) | RT |
 | [Spore Bomb](#spore-bomb) | DH2 |
 | [Standard Torpedo](#standard-torpedo) | DH1 |
 | [Starflare](#starflare) | RT |
@@ -150,7 +151,6 @@ sources:
 | [Web Grenade](#web-grenade) | DH2, BC |
 | [Web Missile](#web-missile) | RT |
 | [Whitefire Grenade](#whitefire-grenade) | DH2 |
-| [‘Sploding Squig](#sploding-squig) | RT |
 | [“Ironfaith” Incense Grenade](#ironfaith-incense-grenade) | DH2 |
 
 ## Abyssal Charge
@@ -1772,6 +1772,18 @@ _Source: OW Core Rulebook, p. 184 (described under “Smoke”)_
 
 - †† Unlike blind, this only interferes with visual sight. (OW Core Rulebook, p. 184)
 
+## ‘Sploding Squig
+
+| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| RT Into the Storm | 144 | official | Thrown | SBx3 | 2d10 R | 0 | [Blast](../qualities/blast-quality.md) (2) | 1 kg | Extremely Rare/Rare |
+
+### Description
+
+This unusual subspecies of legless Squig possesses multiple stomachs, each containing a thick broth of unstable digestive chemicals. When agitated, usually though violent shaking, the ‘sploding squig’s digestive juices combine into a combustible liquid, causing the squig to explode in a shower of meat, teeth, and bone fragments. While typically thrown in combat, ‘sploding squigs are also often buried and used as mines. Orks are known to force-feed ‘sploding squigs a meal of scrap metal before battle in an effort to enhance their lethality. On a successful Challenging (+0) Wrangling Test, a force-fed ‘sploding squig gains Penetration 3.
+
+_Source: RT Into the Storm, p. 144_
+
 ## Spore Bomb
 
 | Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -2099,18 +2111,6 @@ _Source: RT Hostile Acquisitions, p. 53 (described under “Web”)_
 Whitefire is a terrifying substance that burns exposed flesh more quickly than promethium. It also creates a caustic smoke that both obscures vision and poisons the air. Used throughout the Askellon Sector for both crowd control and to quickly eliminate massed hordes of foul mutants, this grenade has built up a reputation as a weapon of divine retribution. Whenever a character begins his turn in the cloud of smoke created by the [Smoke](../qualities/smoke-quality.md) quality of the grenade, he suffers a single automatic hit that inflicts 1d10 Impact damage with the [Corrosive](../qualities/corrosive-quality.md) and [Toxic](../qualities/toxic-quality.md) (2) qualities and must test for suffocation (see page 243 of the DARK HERESY Core Rulebook).
 
 _Source: DH2 Enemies Within, p. 46_
-
-## ‘Sploding Squig
-
-| Source | Page | Authority | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| RT Into the Storm | 144 | official | Thrown | SBx3 | 2d10 R | 0 | [Blast](../qualities/blast-quality.md) (2) | 1 kg | Extremely Rare/Rare |
-
-### Description
-
-This unusual subspecies of legless Squig possesses multiple stomachs, each containing a thick broth of unstable digestive chemicals. When agitated, usually though violent shaking, the ‘sploding squig’s digestive juices combine into a combustible liquid, causing the squig to explode in a shower of meat, teeth, and bone fragments. While typically thrown in combat, ‘sploding squigs are also often buried and used as mines. Orks are known to force-feed ‘sploding squigs a meal of scrap metal before battle in an effort to enhance their lethality. On a successful Challenging (+0) Wrangling Test, a force-fed ‘sploding squig gains Penetration 3.
-
-_Source: RT Into the Storm, p. 144_
 
 ## “Ironfaith” Incense Grenade
 

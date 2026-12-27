@@ -29,6 +29,12 @@ _Fan-made material._
 - 1 Arm-Mounted [Cerastus-Pattern Tempest Warblade](../weapons/cerastus-pattern-tempest-warblade.md)
 - 1 Arm-Mounted [Twin-Linked Castigator Boltcannon](../weapons/castigator-boltcannon.md)
 
+### Special rules
+
+The rules of every Knight stand under [General rules](knight-frame-patterns.md#general-rules).
+
+**Rules of the Cerastus Knight Frame:** [Super-heavy Walker](knight-frame-patterns.md#super-heavy-walker), [Enhanced Auspex Arrays](knight-frame-patterns.md#enhanced-auspex-arrays), [Reinforced Hull](knight-frame-patterns.md#reinforced-hull), [Fear](knight-frame-patterns.md#fear), [Strikedown](knight-frame-patterns.md#strikedown), [Invincible Behemoth](knight-frame-patterns.md#invincible-behemoth)
+
 ## Description
 
 The Knight Castigator, based off the Cerastus Chassis, is a crowd control platform for the Knight Houses that excels in crowded melee combat. Its Castigator Boltcannon, while lacking the power and armor penetration of the Shock Lance blasts, has a superior rate of fire and horde-clearing potential.

@@ -30,6 +30,12 @@ _Fan-made material._
 - 2 [Volkite Culverin](../weapons/volkite-culverin.md)
 - 1 Carapace [Karacnos Mortar Battery](../weapons/karacnos-mortar-battery.md)
 
+### Special rules
+
+The rules of every Knight stand under [General rules](knight-frame-patterns.md#general-rules).
+
+**Rules of the Acastus Knight Frame:** [Super-heavy Walker](knight-frame-patterns.md#super-heavy-walker), [Enhanced Auspex Arrays](knight-frame-patterns.md#enhanced-auspex-arrays), [Reinforced Hull](knight-frame-patterns.md#reinforced-hull), [Fear](knight-frame-patterns.md#fear), [Strikedown](knight-frame-patterns.md#strikedown), [Invincible Behemoth](knight-frame-patterns.md#invincible-behemoth), [Ion Shield](knight-frame-patterns.md#ion-shield)
+
 ## Description
 
 Boasting an armored hide typical of the Acastus class, the Knight Asterius strides the battlefield like an angry giant beset by insects, turning its twin conversion beam cannons on anything that happens to catch its ire at that moment.

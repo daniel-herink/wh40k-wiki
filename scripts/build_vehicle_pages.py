@@ -226,7 +226,12 @@ def main() -> int:
         print("\n".join(problems))
     done += dh2(meta, data, link)
     done += variants(args, meta, data, link)
-    engines, done = [e for e in done if e.get("creature")], [e for e in done if not e.get("creature")]
+    engines = [e for e in done if e.get("creature")]         # also a creature page: the two link to each other
+    for c in dict.fromkeys(e["creature"] for e in engines):
+        es = [e for e in engines if e["creature"] == c]
+        page = c if any(e["title"] == c for e in es) else es[0]["title"]
+        for e in es:
+            e["variant"], e["title"] = e["title"] if e["title"] != page else "", page
     pages = trait_page(args, meta, today)
     body, src = vehicle_rules.rules_page(lambda b: paragraphs(args.raw_dir, meta[b]), LINES, SHORT, lambda b, line, p: f"_Source: {source_label({'slug': b, 'line': line})}, p. {p}_")
     pages[args.out / RULES / "driving-and-vehicle-combat.md"] = front("Driving and vehicle combat", "driving-and-vehicle-combat", "vehicle-rules", ["vehicle-rules"], ["rt", "dw", "bc", "ow", "dh2"], src, today) + ["# Driving and vehicle combat", ""] + body
@@ -244,57 +249,72 @@ def main() -> int:
     hull_slug = {h: slugify(h) + "-patterns" for h in hulls}
     order = list(LINES)
     fan = lambda b: meta[b]["authority"] not in ("official", "errata")                                         # noqa: E731
+    general = {h: general_rules(args, meta, x) for h, x in data["hull_text"].items()}
+    upgrades = upgrade_links(args.out / "gear/vehicle-upgrades.md")
+    named = {}                                               # rules a profile names without their text, as links where the text is known
+    for e in done:
+        for k, (a, x) in enumerate(e["rules"]):
+            if a == "Named without text":
+                known = {r: f"{hull_slug[e['hull']]}.md#{anchor(r)}" for r, _ in general[e["hull"]][0] if r} if e.get("hull") in general else {}
+                known |= {u: to for (line, u), to in upgrades.items() if line == SHORT[e["line"]]}
+                if e.get("hull") == "Knight Frame":          # the Knights have a version of their own (The Fringe is Yours p. 103)
+                    known["Blessed Autosimulacra"] = "../gear/other-gear.md#blessed-autosimulacra"
+                named[e["title"]] = ", ".join(f"[{r}]({known[r]})" if r in known else r for r in x.split(", "))
+                e["rules"][k] = ("General rules" if e.get("hull") in general and not e.get("base") else "Named without text", named[e["title"]])
+    for e in done:
+        if e.get("hull") in general:
+            if e.get("base"):
+                e["rules"].insert(0, (f"Rules of the {e['base']}", named[e["base"]]))
+            e["rules"].insert(0, ("", f"The rules of every {e['hull'].removesuffix(' Frame')} stand under [General rules]({hull_slug[e['hull']]}.md#general-rules)."))
     for n, es in by.items():
-        es.sort(key=lambda e: (order.index(e["line"]), "core" not in e["book"]))
+        es.sort(key=lambda e: (order.index(e["line"]), "core" not in e["book"], bool(e.get("variant"))))
         ls = [e["line"] for e in es]
         many = len(es) > 1
-        name = lambda e: SHORT[e["line"]] if ls.count(e["line"]) == 1 else source_label({"slug": e["book"], "line": e["line"]})  # noqa: E731
+        name = lambda e: (SHORT[e["line"]] if ls.count(e["line"]) == 1 else source_label({"slug": e["book"], "line": e["line"]})) + (f", {e['variant']}" if e.get("variant") else "")  # noqa: E731
         src = [f"{e['line']}/{e['book']} p{p}" for e in es for p in range(e["first"], e["last"] + 1)]
         tags = ["vehicle", slugify(es[0]["group"])] + (["fan-made"] if any(fan(e["book"]) for e in es) else [])
         out = front(n, slug[n], "vehicle", tags, sorted(set(ls), key=order.index), src, today) + [f"# {n}", "", f"**Group:** {es[0]['group']}", ""]
         hull = next((h for h, ns in hulls.items() if n in ns), None)
         if hull:
             out += [f"**Patterns and variants:** [{hull}]({hull_slug[hull]}.md)", ""]
+        if es[0].get("creature"):
+            c = es[0]["creature"]
+            out += [f"**See also:** [{c}](../creatures/{slugify(c)}.md), its profile as a creature", ""]
         full = [e for e in es if e["f"].get("Tactical Speed")]
         if len(full) > 1:
             out += ["## At a glance", "", "| Game line | Type | " + " | ".join(SPEEDS) + " | Armour (front / side / rear) |", "|" + "---|" * 8]
             out += ["| " + " | ".join([name(e), e["f"].get("Type") or "—"] + [e["f"].get(k) or "—" for k in SPEEDS] + [" / ".join(facings(e["f"]).values()) or e["f"].get("Armour", "—")]) + " |" for e in full] + [""]
         for e in es:
-            out += section(e, "#" if many else "", LINES[e["line"]] + ("" if ls.count(e["line"]) == 1 else f" – {name(e).split(' ', 1)[1]}"), many, traits, by, slug, fan(e["book"]))
+            out += section(e, "#" if many else "", LINES[e["line"]] + (f" – {e['variant']}" if e.get("variant") and ls.count(e["line"]) == 1 else "" if ls.count(e["line"]) == 1 else f" – {name(e).split(' ', 1)[1]}"), many, traits, by, slug, fan(e["book"]))
         pages[args.out / FOLDER / f"{slug[n]}.md"] = out
     for h, ns in hulls.items():
         es = [e for n in ns for e in by[n]]
         out = front(f"{h} patterns", hull_slug[h], "vehicle-hull", ["vehicle", "vehicle-hull"], sorted({e["line"] for e in es}, key=order.index), sorted({f"{e['line']}/{e['book']}" for e in es}), today)
         out += [f"# {h} patterns", "", f"Every pattern and variant of the {h} in the books. Each has a page of its own.", "", "| Vehicle | Game lines | Main weapons | Armour (front / side / rear) | Structural integrity |", "|---|---|---|---|---|"]
-        intro = data["hull_text"].get(h)
         for n in ns:
             e = next((x for x in by[n] if x["f"].get("Tactical Speed")), by[n][0])
             w = list(dict.fromkeys(re.sub(r" †+$", "", r.split(" | ")[0].strip("| ")) for r in e["table"][2:] if r.startswith("|")) or (re.sub(r"^- (?:\d )?(?:Arm-Mounted )?", "", r) for r in e["table"] if r.startswith("- ") and " from the following" not in r))[:3]
             f = e["f"] if e["f"].get("Tactical Speed") else {}
             out.append(f"| [{n}]({slug[n]}.md) | {', '.join(dict.fromkeys(SHORT[x['line']] for x in by[n]))} | {', '.join(w) or '—'} | {' / '.join(facings(f).values()) or (f'as {e['base']}' if e.get('base') else '—')} | {f.get('Structural Integrity', '—')} |")
-        if intro:
-            rows = paragraphs(args.raw_dir, meta[intro["book"]])
-            a = next(i for i, (p, x) in enumerate(rows) if x.lstrip("# ") == intro["from"])
-            z = next(i for i, (p, x) in enumerate(rows) if i > a and x.lstrip("# ") == intro["to"])
-            xs = whole([x for _, x in rows[a + 1:z] if not x.startswith(("#", "“", "-", "–"))])
-            out += ["", "## General rules", ""] + (["_Fan-made material._", ""] if fan(intro["book"]) else [])
-            out += [y for x in xs for k, v in (split_rules(x) if RULE.match(x) else [("", x)]) for y in (f"**{k}:** {v}" if k else v, "")]
-            out += [f"_Source: {source_label({'slug': intro['book'], 'line': meta[intro['book']]['line']})}, p. {rows[a][0]}–{rows[z][0]}_"]
+        if h in general:
+            rules, cite, b = general[h]
+            out += ["", "## General rules", ""] + (["_Fan-made material._", ""] if fan(b) else [])
+            out += [y for k, v in rules for y in ([f"### {k}", ""] if k else []) + [v, ""]] + [cite]
         pages[args.out / FOLDER / f"{hull_slug[h]}.md"] = out + [""]
     out = front("Vehicles", FOLDER, "index", ["vehicle", "index"], [x for x in order if any(e["line"] == x for e in done)], sorted({f"{e['line']}/{e['book']}" for e in done}), today)
     out += ["# Vehicles", "", "Vehicles by group. Rules: [Vehicle traits](../vehicle-rules/vehicle-traits.md), [Driving and vehicle combat](../vehicle-rules/driving-and-vehicle-combat.md).", "", "**Hulls with several patterns:** " + ", ".join(f"[{h}]({hull_slug[h]}.md)" for h in sorted(hulls)), ""]
     for g in sorted({es[0]["group"] for es in by.values()}):
         out += [f"## {g}", "", "| Vehicle | Game line | Type | Structural integrity | Source |", "|---|---|---|---|---|"]
-        out += [f"| [{n}]({slug[n]}.md) | {SHORT[e['line']]} | {e['f'].get('Type') or (f'variant of {e['base']}' if e.get('base') else '—')} | {e['f'].get('Structural Integrity') or '—'} | {source_label({'slug': e['book'], 'line': e['line']})}, p. {e['page']} |" for n, es in sorted(by.items()) if es[0]["group"] == g for e in es] + [""]
+        out += [f"| [{n}]({slug[n]}.md){', ' + e['variant'] if e.get('variant') else ''} | {SHORT[e['line']]} | {e['f'].get('Type') or (f'variant of {e['base']}' if e.get('base') else '—')} | {e['f'].get('Structural Integrity') or '—'} | {source_label({'slug': e['book'], 'line': e['line']})}, p. {e['page']} |" for n, es in sorted(by.items()) if es[0]["group"] == g for e in es] + [""]
     pages[args.out / FOLDER / f"{FOLDER}.md"] = out
-    out += ["## Daemon engines and mounts", "", "Their vehicle profiles stand on their creature pages.", ""] + [f"- [{n}](../creatures/{slugify(n)}.md)" for n in sorted({e["creature"] for e in engines})] + [""]
     old = snapshot([args.out / FOLDER, args.out / RULES])
     shutil.rmtree(args.out / FOLDER, ignore_errors=True)
     for p, x in pages.items():
         write_page(p, re.sub(r"\n{3,}", "\n\n", "\n".join(x)).rstrip() + "\n", old.get(p))
     for n in sorted({e["creature"] for e in engines}):
-        on_creature_page(args.out / f"creatures/{slugify(n)}.md", sorted((e for e in engines if e["creature"] == n), key=lambda e: (order.index(e["line"]), "core" not in e["book"])), traits)
-    print(f"{len(engines)} vehicle profiles on creature pages")
+        to = next(e["title"] for e in engines if e["creature"] == n)
+        on_creature_page(args.out / f"creatures/{slugify(n)}.md", f"[{to}](../{FOLDER}/{slug[to]}.md), its {"profile" if sum(e["creature"] == n for e in engines) == 1 else "profiles"} as a vehicle")
+    print(f"{len({e['creature'] for e in engines})} vehicles linked with their creature pages")
     print(f"{len(by)} vehicles from {len(done)} profiles, {len(hulls)} hull pages: {', '.join(f'{h} {len(ns)}' for h, ns in hulls.items())}")
     print("renamed files:", [s for n, s in slug.items() if s != slugify(n)])
     return 0
@@ -372,28 +392,34 @@ def section(e, deep, line, many, traits, by, slug, fan):
     return out + [f"_Source: {source_label({'slug': e['book'], 'line': e['line']})}, {pages}_", ""]
 
 
-MARK = "## Vehicle profiles"
+def general_rules(args, meta, spec):
+    """The rules every pattern of a hull has -> ([(name, text)], source line, book)"""
+    b = spec["book"]
+    rows = paragraphs(args.raw_dir, meta[b])
+    a = next(i for i, (p, x) in enumerate(rows) if x.lstrip("# ") == spec["from"])
+    z = next(i for i, (p, x) in enumerate(rows) if i > a and x.lstrip("# ") == spec["to"])
+    xs = whole([x for _, x in rows[a + 1:z] if not x.startswith(("#", "“", "-", "–"))])
+    return [y for x in xs for y in (split_rules(x) if RULE.match(x) else [("", x)])], f"_Source: {source_label({'slug': b, 'line': meta[b]['line']})}, p. {rows[a][0]}–{rows[z][0]}_", b
 
 
-def on_creature_page(path, es, traits):
-    """Adds the vehicle profiles behind the text of build_creature_pages.py, which has to run first. Can be repeated."""
+def upgrade_links(path):
+    """{(game line, name): link} from the page of vehicle upgrades (build_item_pages.py)."""
+    return {(m[2], m[1].removesuffix(" (Vehicle)")): f"../gear/{path.name}#{slugify(m[1])}" for x in re.split(r"(?m)^(?=## )", path.read_text())[1:] if (m := re.match(r"## (.+)\n[\s\S]*?\n\|---.*\n\| (\w+) ", x))}
+
+
+SEE = "**See also:** "
+
+
+def on_creature_page(path, link):
+    """Puts a link to the vehicle page under the group of the creature. Can be repeated."""
     if not path.exists():
         raise SystemExit(f"{path}: no such creature page")
     old = path.read_text()
-    text = old.split(f"\n{MARK}\n")[0].rstrip()
-    out = ["", MARK, "", "The same engine or mount under the rules for vehicles.", ""]
-    for e in es:
-        out += [f"### {e['title']} ({source_label({'slug': e['book'], 'line': e['line']})})", ""] + section(e, "##", "", False, traits, {}, {}, False)
-    front_, body = text.split("\n---\n", 1)
-    have = re.search(r"(?m)^lines: \[(.*)\]$", front_)[1].split(", ")
-    more = [x for x in dict.fromkeys(e["line"] for e in es) if x not in have]
-    front_ = front_.replace(f"lines: [{', '.join(have)}]", f"lines: [{', '.join(have + more)}]")
-    front_ = re.sub(r"(?m)^(tags: \[.*)\]$", lambda m: m[1] + "".join(f", line-{x}" for x in more) + "]", front_)
-    for e in es:
-        for p in range(e["first"], e["last"] + 1):
-            s = f'  - "{e["line"]}/{e["book"]} p{p}"'
-            front_ += "" if s in front_ else "\n" + s
-    write_page(path, front_ + "\n---\n" + body + "\n" + re.sub(r"\n{3,}", "\n\n", "\n".join(out)).rstrip() + "\n", old)
+    text = re.sub(rf"(?m)^{re.escape(SEE)}\[[^\]]*\]\(\.\./{FOLDER}/.*\n\n", "", old)
+    new, n = re.subn(r"(?m)^(\*\*Group:\*\* .*\n\n)", lambda m: f"{m[1]}{SEE}{link}\n\n", text, count=1)
+    if n != 1:
+        raise SystemExit(f"{path}: no group line")
+    write_page(path, new, old)
 
 
 ABBR = {"UB": "Ubiquitous", "AB": "Abundant", "PL": "Plentiful", "CM": "Common", "AV": "Average", "SC": "Scarce", "RA": "Rare", "VR": "Very Rare", "ER": "Extremely Rare", "NU": "Near Unique", "UN": "Unique"}

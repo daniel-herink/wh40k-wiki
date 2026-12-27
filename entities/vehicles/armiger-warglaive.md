@@ -30,6 +30,12 @@ _Fan-made material._
 - 1 [Thermal Spear](../weapons/thermal-spear.md)
 - 1 [Heavy Stubber](../weapons/heavy-stubber.md) or [Meltagun](../weapons/meltagun.md)
 
+### Special rules
+
+The rules of every Knight stand under [General rules](knight-frame-patterns.md#general-rules).
+
+**Rules of the Armiger Knight Frame:** Walker, [Enhanced Auspex Arrays](knight-frame-patterns.md#enhanced-auspex-arrays), [Reinforced Hull](knight-frame-patterns.md#reinforced-hull)
+
 ## Description
 
 A nimble and responsive frame used to support larger frames, Armiger Warglaives lope forward, charging to support their lord. A Warglaive is a close-range loadout, possessing melee capability as well as shortrange anti-vehicle defense.

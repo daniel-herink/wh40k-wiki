@@ -45,5 +45,18 @@
       "weapon"
     ],
     "applies_to": "Astartes plasma weapons (Deathwatch)"
+  },
+  {
+    "slug": "ow-shield-of-humanity",
+    "line": "ow",
+    "page": 132,
+    "title": "Installing Vehicle Upgrades",
+    "starts_with": "There are two types of vehicle upgrades",
+    "name": "",
+    "kinds": [
+      "gear"
+    ],
+    "category": "vehicle-upgrades",
+    "applies_to": "the vehicle upgrades of Only War"
   }
 ]

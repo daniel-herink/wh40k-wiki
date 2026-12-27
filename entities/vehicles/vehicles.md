@@ -88,20 +88,36 @@ Vehicles by group. Rules: [Vehicle traits](../vehicle-rules/vehicle-traits.md), 
 
 | Vehicle | Game line | Type | Structural integrity | Source |
 |---|---|---|---|---|
+| [Blood Slaughterer](blood-slaughterer-vehicle.md) | OW | Walker | 40 | OW Core Rulebook, p. 355 |
 | [Chaos Space Marine Dreadnought](chaos-space-marine-dreadnought.md) | DW | Walker | 35 | DW Rising Tempest, p. 136 |
 | [Chaos Space Marine Dreadnought](chaos-space-marine-dreadnought.md) | DW | Walker | 35 | DW Rites of Battle, p. 191 |
+| [Defiler](defiler-vehicle.md) | DW | Walker | 28 | DW Rites of Battle, p. 192 |
+| [Defiler](defiler-vehicle.md), Keeper of the Maze | DW | Walker | 28 | DW Rising Tempest, p. 136 |
+| [Defiler](defiler-vehicle.md) | OW | Walker | 50 | OW Core Rulebook, p. 356 |
+| [Defiler](defiler-vehicle.md) | OW | Walker | 50 | OW No Surrender, p. 142 |
+| [Defiler](defiler-vehicle.md), Newly-created Defiler | OW | Walker | 30 | OW No Surrender, p. 142 |
+| [Forgefiend](forgefiend-vehicle.md) | OW | Walker | 40 | OW No Surrender, p. 143 |
+| [Forgefiend](forgefiend-vehicle.md), Newly-created Forgefiend | OW | Walker | 28 | OW No Surrender, p. 144 |
 | [Furian Sea-Skimmer](furian-sea-skimmer.md) | BC | — | 10 | BC Tome of Blood, p. 50 |
 | [Goredriver](goredriver.md) | BC | — | 13 | BC Tome of Blood, p. 50 |
+| [Heldrake](heldrake-vehicle.md) | OW | Special | 30 | OW No Surrender, p. 141 |
+| [Heldrake](heldrake-vehicle.md), Newly-created Heldrake | OW | Special | 30 | OW No Surrender, p. 141 |
+| [Hellbrute](hellbrute.md) | OW | Walker | 35 | OW Enemies of the Imperium, p. 118 |
 | [Hellflayer](hellflayer.md) | BC | — | 17 | BC Tome of Excess, p. 84 |
 | [Legion Combat Bike](legion-combat-bike.md) | BC | — | 15 | BC Tome of Blood, p. 50 |
+| [Maulerfiend](maulerfiend-vehicle.md) | OW | Walker | 40 | OW No Surrender, p. 144 |
+| [Maulerfiend](maulerfiend-vehicle.md), Newly-created Maulerfiend | OW | Walker | 28 | OW No Surrender, p. 145 |
 | [Messian Outrider](messian-outrider.md) | BC | — | 12 | BC Tome of Blood, p. 50 |
 | [Seeker Chariot of Slaanesh](seeker-chariot-of-slaanesh.md) | BC | — | 17 | BC Tome of Excess, p. 84 |
+| [Soul Grinder](soul-grinder-vehicle.md) | OW | Walker | 50 | OW Core Rulebook, p. 356 |
+| [Soul Grinder](soul-grinder-vehicle.md) | OW | Walker | 50 | OW No Surrender, p. 145 |
 
 ## Civilian and utility vehicles
 
 | Vehicle | Game line | Type | Structural integrity | Source |
 |---|---|---|---|---|
 | [Aelurus Heavy Trike](aelurus-heavy-trike.md) | DH2 | Wheeled | 12 | DH2 Enemies Without, p. 56 |
+| [Glassteed](glassteed-vehicle.md) | DH2 | Walker | 20 | DH2 Core Rulebook, p. 191 |
 | [Hectin Autocarriage](hectin-autocarriage.md) | DH2 | Wheeled | 20 | DH2 Core Rulebook, p. 191 |
 | [Hephaestus Ore Seeker](hephaestus-ore-seeker.md) | RT | Ground Vehicle | 65 | RT Into the Storm, p. 185 |
 | [Krios Battle Tank](krios-battle-tank.md) | RT | Ground Vehicle (Tracked) | 50 | RT The Fringe is Yours, p. 145 |
@@ -286,16 +302,3 @@ Vehicles by group. Rules: [Vehicle traits](../vehicle-rules/vehicle-traits.md), 
 | [Moirax Knight Frame](moirax-knight-frame.md) | RT | Walker | 40 | RT The Fringe is Yours, p. 89 |
 | [Questoris Knight Frame](questoris-knight-frame.md) | RT | Walker | 60 | RT The Fringe is Yours, p. 87 |
 | [Warhound Titan Lupus Tempestus](warhound-titan-lupus-tempestus.md) | DW | Walker | 90 | DW Rites of Battle, p. 187 |
-
-## Daemon engines and mounts
-
-Their vehicle profiles stand on their creature pages.
-
-- [Blood Slaughterer](../creatures/blood-slaughterer.md)
-- [Defiler](../creatures/defiler.md)
-- [Forgefiend](../creatures/forgefiend.md)
-- [Glassteed](../creatures/glassteed.md)
-- [Helbrute](../creatures/helbrute.md)
-- [Heldrake](../creatures/heldrake.md)
-- [Maulerfiend](../creatures/maulerfiend.md)
-- [Soul Grinder](../creatures/soul-grinder.md)

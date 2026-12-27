@@ -206,7 +206,7 @@ sources:
 | [Fetish Pouch](#fetish-pouch) | RT |
 | [Feudal Healer's Kit](#feudal-healers-kit) | DH1 |
 | [First Company Relic](#first-company-relic) | DW |
-| [Flare Shield](#flare-shield) | DH2, RT |
+| [Flare Shield](#flare-shield) | DH2 |
 | [Flensing Scarabs](#flensing-scarabs) | RT |
 | [Fra'al Glass Knife](#fraal-glass-knife) | DH1 |
 | [Frostheart's Brass Tears](#frosthearts-brass-tears) | DW |
@@ -1097,19 +1097,12 @@ _Source: DH1 The Inquisitor's Handbook, p. 165 (described under “Blazer Shells
 | Source | Page | Authority | Availability |
 |---|---|---|---|
 | RT The Fringe is Yours | 103 | fan | Near Unique |
-| RT The Fringe is Yours | 148 | fan | Near Unique |
 
 ### Description
 
 Knights belonging to houses of the Mechanicum or who work closely with the maniples and taghmatas are often gifted additional defensive systems for their knights, allowing the walkers to recover and selfrepair minor damage. At the end of the character’s turn, roll a 1d10. On a 9+, the character’s Knight recovers a number of lost structural integrity equal to the character’s unmodified Intelligence bonus.
 
 _Source: RT The Fringe is Yours, p. 103 (fan)_
-
-#### Rogue Trader – The Fringe is Yours (fan)
-
-Automated repair systems keep a vehicle functioning, repairing the damage of the battle slowly but surely. At the end of the driver’s turn, roll a 1d10. On a 9+, the vehicle recovers a number of lost structural integrity equal to the character’s unmodified Intelligence bonus.
-
-_Source: RT The Fringe is Yours, p. 148 (fan)_
 
 ## Blessing A Melee Weapon
 
@@ -2542,19 +2535,12 @@ _Source: DW First Founding, p. 103 (described under “First Company Relic (Ultr
 | Source | Page | Authority | Wt | Availability |
 |---|---|---|---|---|
 | DH2 Enemies Without | 46 | official | 3 kg | Extremely Rare |
-| RT The Fringe is Yours | 148 | fan | — | Near Unique |
 
 ### Description
 
 Well known for its force fields, Cerix Magnus retains many templates from before the Compliance. The flare shield, originally designed to protect the forge world’s vehicles, is one such device, and Inquisitors with strong ties to the Tech-Magi of that planet sometimes gain access to this excellent form of protection. A flare shield has a protection rating of 25, which is doubled against weapons with the [Blast](../qualities/blast-quality.md) or [Spray](../qualities/spray-quality.md) qualities. If the shield overloads, it inflicts 1d10 Energy damage to the wearer that ignores Toughness bonus and Armour.
 
 _Source: DH2 Enemies Without, p. 45 (described under “Flare Shield (Magnus-Pattern)”)_
-
-#### Rogue Trader – The Fringe is Yours (fan)
-
-The Flare Shield is a special protective field that, instead of offering a protection rating, weakens enemy attacks before they reach the vehicle’s armor. Enemy ranged attacks against the vehicle’s Front facing roll one less damage die for damage. Enemy ranged attacks with the Blast or Spray rule are reduced by a further damage die. For example, a Lascannon shot against a Flare Shield would be reduced from 5d10+10 Pen 10 to 4d10+10 Pen 10. This has no effect on attacks made in melee, point blank explosives such as melta bombs, Haywire attacks, or extremely powerful destroyer weapons such as the Volcano Cannon.
-
-_Source: RT The Fringe is Yours, p. 148 (fan)_
 
 ## Flensing Scarabs
 

@@ -36,7 +36,9 @@ _Fan-made material._
 
 ### Special rules
 
-**Named without text:** Walker, Enhanced Auspex Arrays, Reinforced Hull
+The rules of every Knight stand under [General rules](knight-frame-patterns.md#general-rules).
+
+**General rules:** Walker, [Enhanced Auspex Arrays](knight-frame-patterns.md#enhanced-auspex-arrays), [Reinforced Hull](knight-frame-patterns.md#reinforced-hull)
 
 **Ion Buckler:** The Armiger Frame possesses a smaller, less power-hungry shield that, while providing omnidirectional protection, cannot match the protection of a full knight. The Ion Buckler provides a PR35 Defensive Field that does not overload in normal conditions. This field may be used against ranged attacks, but grants no benefit against melee attacks.
 

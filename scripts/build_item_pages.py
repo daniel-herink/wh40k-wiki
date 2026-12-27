@@ -57,12 +57,13 @@ COLUMNS = {
                "Req", "Renown", "Rank"],
     "armour": ["Locations", "AP", "Wt", "Cost", "Availability", "Req", "Renown", "Rank", "Notes"],
     "force-field": ["Protection", "Overload", "Wt", "Cost", "Availability", "Req", "Renown"],
-    "gear": ["Upgrades", "Dam", "Pen", "Special", "Wt", "Cost", "Availability", "Req", "Renown", "Notes"],   # Dam/Pen/Special: special-issue ammunition (OW Shield of Humanity)
+    "gear": ["Upgrade Type", "Upgrades", "Install/Repair", "Dam", "Pen", "Special", "Wt", "Cost", "Availability", "Req", "Renown", "Notes"],   # Dam/Pen/Special: special-issue ammunition (OW Shield of Humanity)
     "grenade": ["Class", "Range", "Dam", "Pen", "Special", "Wt", "Cost", "Availability", "Req", "Renown"],
 }
 
 # Gear category from the table title; first match wins
 GEAR_CATEGORIES = [
+    (r"vehicle upgrade", "vehicle-upgrades", "Vehicle Upgrades"),
     (r"grenade|missile|explosive", "grenades-and-missiles", "Grenades, Missiles and Explosives"),
     (r"ammunition|ammo|rounds", "ammunition", "Ammunition"),
     # "Armour and Weapon Upgrades" tables hold both: they count as weapon upgrades, and data/row_overrides.json
@@ -244,7 +245,7 @@ def page_kind(table_kind: str, name: str, title: str, cells: dict | None = None)
 
 def gear_category(title: str, name: str, kind: str) -> tuple[str, str]:
     if kind == "grenade":
-        return GEAR_CATEGORIES[0][1], GEAR_CATEGORIES[0][2]
+        return next((s, l) for _, s, l in GEAR_CATEGORIES if s == "grenades-and-missiles")
     for pat, slug, label in GEAR_CATEGORIES:
         if re.search(pat, title, re.I):
             return slug, label
@@ -351,7 +352,8 @@ def collect(manifest, raw_dir: Path, only, aliases, skip_pages=None, overrides=N
                     "table_title": row_title, "section": r.get("section"), "cells": {**norm_cells(r["cells"], t["header"]),
                               **({"Mode": mode.group(2).capitalize()} if mode else {})},
                     "name_in_book": printed_base if mode else printed, "footnotes": t.get("footnotes", []), "corrected": r.get("corrected", {}),
-                    "desc": e.get("text") if e.get("match") else None, "desc_page": e.get("page"),
+                    "desc": re.sub(r"^Type: \w+ Upgrades: .+? Install/Repair Base Difficulty: \S+ ", "", e["text"]) if e.get("match") else None,
+                    "desc_page": e.get("page"),
                     "desc_match": e.get("match"), "desc_heading": e.get("heading"),
                     "categories": e.get("categories", []), "kind": kind,
                 })
@@ -499,6 +501,8 @@ def rule_boxes(items, book_meta) -> list[str]:
     Weapons"), printed on each page that has such a weapon from that game."""
     out = []
     for b in RULE_BOXES:
+        if b.get("category") and not any(it["category"] and it["category"][0] == b["category"] for it in items):
+            continue
         if any(a["kind"] in b["kinds"] and (a["line"] == b["line"] and b["name"] in a["name_in_book"] or any(
                    a["slug"] == x["slug"] and a["page"] >= x["min_page"] for x in b.get("also", [])))
                for it in items for a in it["appearances"]):
@@ -776,7 +780,7 @@ def main() -> int:
         write_page(path, render_item_page(it, slug, page_type, book_meta, today), previous.get(path))
         counts[group] += 1
     for (cat_slug, label), members in sorted(by_cat.items()):
-        members.sort(key=lambda it: it["name"].lower())
+        members.sort(key=lambda it: it["name"].lower().lstrip("‘'"))
         path = args.out / "gear" / f"{cat_slug}.md"
         write_page(path, render_category_page(cat_slug, label, members, book_meta, today), previous.get(path))
         counts[f"gear/{cat_slug}"] = len(members)

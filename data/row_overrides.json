@@ -796,5 +796,28 @@
         }
       ]
     }
+  },
+  "rt-the-fringe-is-yours": {
+    "148": {
+      "Blessed Autosimulacra": [
+        {
+          "name": "Blessed Autosimulacra (Vehicle)"
+        }
+      ],
+      "Flare Shield": [
+        {
+          "name": "Flare Shield (Vehicle)"
+        }
+      ]
+    }
+  },
+  "ow-shield-of-humanity": {
+    "134": {
+      "Searchlight": [
+        {
+          "name": "Searchlight (Vehicle)"
+        }
+      ]
+    }
   }
 }

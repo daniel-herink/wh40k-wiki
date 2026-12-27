@@ -7,7 +7,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 ## At a glance
 
 - 302 files in the collection, 122 included (104 official, 6 errata, 12 fan).
-- 5538 pages in entities/. Lint: 5538 pages checked, 0 problems.
+- 5547 pages in entities/. Lint: 5547 pages checked, 0 problems.
 - Nothing is waiting for the user's review. Vehicles: done (pages, hull pages, rules).
 
 ## Pages
@@ -37,7 +37,7 @@ What is built, what is open and what comes next. Decisions and page layouts are 
 | Creatures | 1002 from The Koronus Bestiary, Creatures Anathema, Mark of the Xenos, the DH1, RT, DW, BC and OW core rulebooks and the Black Crusade, Only War and Deathwatch supplements and adventures, plus an index; 129 span several game lines | build_creature_pages.py | layout approved, other books to follow |
 | Named characters | 482 from the same books, plus an index (entities/npcs/) | build_creature_pages.py | other books to follow |
 | Creature categories | 27: one per group, plus Xenos and Chaos (entities/creature-categories/) | creature_categories.py, run by build_creature_pages.py | text from the core rulebooks and bestiaries; the Only War supplements are included, the introductions in the Black Crusade supplements are still to be added; add each new book's introductions to data/creature_categories.json |
-| Vehicles | 167, plus 10 hull pages and an index | build_vehicle_pages.py | six game lines, official and fan books; 16 more profiles of daemon engines and the Glassteed stand on 8 creature pages (run after build_creature_pages.py) |
+| Vehicles | 175, plus 10 hull pages and an index | build_vehicle_pages.py | six game lines, official and fan books; 8 daemon engines and mounts have a creature page too, linked both ways (run after build_creature_pages.py) |
 | Weapon and armour qualities | 80, plus craftsmanship and an index | build_quality_pages.py, quality_links.py | six game lines, official and fan books; linked from Special columns and from text |
 | Vehicle rules | 2 | build_vehicle_pages.py, vehicle_rules.py | vehicle traits (BC, OW, DH2); driving, vehicle combat, critical damage and repair (RT, DW, BC, OW, DH2) |
 | Ship and Warrant Path (RT) | 30 choices, 6 stage pages, 1 rules page | build_ship_path_pages.py | done |

@@ -31,6 +31,12 @@ _Fan-made material._
 
 The Knight Lancer does NOT possess the Ion Shield Special Rule.
 
+### Special rules
+
+The rules of every Knight stand under [General rules](knight-frame-patterns.md#general-rules).
+
+**Rules of the Cerastus Knight Frame:** [Super-heavy Walker](knight-frame-patterns.md#super-heavy-walker), [Enhanced Auspex Arrays](knight-frame-patterns.md#enhanced-auspex-arrays), [Reinforced Hull](knight-frame-patterns.md#reinforced-hull), [Fear](knight-frame-patterns.md#fear), [Strikedown](knight-frame-patterns.md#strikedown), [Invincible Behemoth](knight-frame-patterns.md#invincible-behemoth)
+
 ## Description
 
 The Knight Lancer is a shock weapon, half again as tall as an Errant or Paladin, and armed with a Shock Lance and Ion Gauntlet Shield of ancient provenance. Faster than its brethren, it acts as a linebreaker on the battlefield. Speed, power, and the absence of caution are all hallmarks of the Knight Lancer.

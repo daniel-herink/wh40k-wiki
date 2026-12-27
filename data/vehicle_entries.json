@@ -1,5 +1,5 @@
 {
- "_comment": "One entry per profile: book, page, nth profile on that page; title, group and hull of the page; creature = the creature page the profile goes on (true: it is there already). repairs: old -> new text in one paragraph of the book (a line break makes two paragraphs).",
+ "_comment": "One entry per profile: book, page, nth profile on that page; title, group and hull of the page; creature = the creature page of the same engine or mount, linked both ways (true: the creature page has the whole profile, no vehicle page). repairs: old -> new text in one paragraph of the book (a line break makes two paragraphs).",
  "entries": [
   {
    "book": "bc-tome-of-blood",
@@ -64,7 +64,7 @@
    "page": 136,
    "nth": 1,
    "title": "Keeper of the Maze",
-   "group": "Space Marines",
+   "group": "Chaos",
    "creature": "Defiler"
   },
   {
@@ -277,7 +277,7 @@
    "page": 192,
    "nth": 1,
    "title": "Defiler",
-   "group": "Space Marines",
+   "group": "Chaos",
    "creature": "Defiler"
   },
   {
@@ -400,7 +400,7 @@
    "page": 141,
    "nth": 1,
    "title": "Heldrake",
-   "group": "Imperial Guard",
+   "group": "Chaos",
    "creature": "Heldrake"
   },
   {
@@ -408,7 +408,7 @@
    "page": 141,
    "nth": 2,
    "title": "Newly-created Heldrake",
-   "group": "Imperial Guard",
+   "group": "Chaos",
    "creature": "Heldrake"
   },
   {
@@ -416,7 +416,7 @@
    "page": 142,
    "nth": 1,
    "title": "Defiler",
-   "group": "Imperial Guard",
+   "group": "Chaos",
    "creature": "Defiler"
   },
   {
@@ -424,7 +424,7 @@
    "page": 142,
    "nth": 2,
    "title": "Newly-created Defiler",
-   "group": "Imperial Guard",
+   "group": "Chaos",
    "creature": "Defiler"
   },
   {
@@ -432,7 +432,7 @@
    "page": 143,
    "nth": 1,
    "title": "Forgefiend",
-   "group": "Imperial Guard",
+   "group": "Chaos",
    "creature": "Forgefiend"
   },
   {
@@ -440,7 +440,7 @@
    "page": 144,
    "nth": 1,
    "title": "Newly-created Forgefiend",
-   "group": "Imperial Guard",
+   "group": "Chaos",
    "creature": "Forgefiend"
   },
   {
@@ -448,7 +448,7 @@
    "page": 144,
    "nth": 2,
    "title": "Maulerfiend",
-   "group": "Imperial Guard",
+   "group": "Chaos",
    "creature": "Maulerfiend"
   },
   {
@@ -456,7 +456,7 @@
    "page": 145,
    "nth": 1,
    "title": "Newly-created Maulerfiend",
-   "group": "Imperial Guard",
+   "group": "Chaos",
    "creature": "Maulerfiend"
   },
   {
@@ -464,7 +464,7 @@
    "page": 145,
    "nth": 2,
    "title": "Soul Grinder",
-   "group": "Imperial Guard",
+   "group": "Chaos",
    "creature": "Soul Grinder"
   },
   {
@@ -533,7 +533,7 @@
    "page": 355,
    "nth": 1,
    "title": "Blood Slaughterer",
-   "group": "Imperial Guard",
+   "group": "Chaos",
    "creature": "Blood Slaughterer"
   },
   {
@@ -541,7 +541,7 @@
    "page": 356,
    "nth": 1,
    "title": "Defiler",
-   "group": "Imperial Guard",
+   "group": "Chaos",
    "creature": "Defiler"
   },
   {
@@ -549,7 +549,7 @@
    "page": 356,
    "nth": 2,
    "title": "Soul Grinder",
-   "group": "Imperial Guard",
+   "group": "Chaos",
    "creature": "Soul Grinder"
   },
   {
@@ -642,7 +642,7 @@
    "page": 118,
    "nth": 1,
    "title": "Hellbrute",
-   "group": "Imperial Guard",
+   "group": "Chaos",
    "creature": "Helbrute"
   },
   {

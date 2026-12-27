@@ -36,7 +36,9 @@ _Fan-made material._
 
 ### Special rules
 
-**Named without text:** Super-heavy Walker, Enhanced Auspex Arrays, Reinforced Hull, Fear, Strikedown, Invincible Behemoth
+The rules of every Knight stand under [General rules](knight-frame-patterns.md#general-rules).
+
+**General rules:** [Super-heavy Walker](knight-frame-patterns.md#super-heavy-walker), [Enhanced Auspex Arrays](knight-frame-patterns.md#enhanced-auspex-arrays), [Reinforced Hull](knight-frame-patterns.md#reinforced-hull), [Fear](knight-frame-patterns.md#fear), [Strikedown](knight-frame-patterns.md#strikedown), [Invincible Behemoth](knight-frame-patterns.md#invincible-behemoth)
 
 **Flank Speed:** When performing the Tactical Maneuver Full Action, the Knight may move an additional 4d10+20m. Ion Shield
 

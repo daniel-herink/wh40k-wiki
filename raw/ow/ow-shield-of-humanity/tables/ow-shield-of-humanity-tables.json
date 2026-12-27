@@ -708,6 +708,153 @@
      201.0
     ]
    }
+  },
+  {
+   "page": 133,
+   "kind": "gear",
+   "title": "Vehicle Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Upgrade Type",
+    "Upgrades",
+    "Install/Repair"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Ablative Armour",
+      "Upgrade Type": "Standard",
+      "Upgrades": "Any Vehicle",
+      "Install/Repair": "–10"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Anti-Grenade Mesh",
+      "Upgrade Type": "Standard",
+      "Upgrades": "Any Vehicle",
+      "Install/Repair": "+10"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Artificer Hull",
+      "Upgrade Type": "Integral",
+      "Upgrades": "Any Vehicle",
+      "Install/Repair": "–40"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Camo-Netting",
+      "Upgrade Type": "Standard",
+      "Upgrades": "Any Vehicle",
+      "Install/Repair": "+20"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "‘Dozer Blade",
+      "Upgrade Type": "Standard",
+      "Upgrades": "Any Tracked Vehicle",
+      "Install/Repair": "–10"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Distributed Ammunition Storage System",
+      "Upgrade Type": "Integral",
+      "Upgrades": "Any Vehicle with the Enclosed Trait",
+      "Install/Repair": "–30"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
+  },
+  {
+   "page": 134,
+   "kind": "gear",
+   "title": "Vehicle Upgrades",
+   "transcribed": true,
+   "header": [
+    "Name",
+    "Upgrade Type",
+    "Upgrades",
+    "Install/Repair"
+   ],
+   "rows": [
+    {
+     "cells": {
+      "Name": "Frag Defender",
+      "Upgrade Type": "Standard",
+      "Upgrades": "Any Vehicle with the Enclosed Trait",
+      "Install/Repair": "–10"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Mine Sweeper",
+      "Upgrade Type": "Standard",
+      "Upgrades": "Any Vehicle with the Tracked Trait",
+      "Install/Repair": "–10"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Rough Terrain Modifications",
+      "Upgrade Type": "Integral",
+      "Upgrades": "Any Vehicle",
+      "Install/Repair": "–20"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Searchlight",
+      "Upgrade Type": "Standard",
+      "Upgrades": "Any Vehicle",
+      "Install/Repair": "+30"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Smoke Launcher",
+      "Upgrade Type": "Standard",
+      "Upgrades": "Any Vehicle",
+      "Install/Repair": "+10"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Superior Plating",
+      "Upgrade Type": "Integral",
+      "Upgrades": "Any Vehicle",
+      "Install/Repair": "–30"
+     },
+     "section": null
+    },
+    {
+     "cells": {
+      "Name": "Track Guards",
+      "Upgrade Type": "Standard",
+      "Upgrades": "Any Vehicle with the Tracked Trait",
+      "Install/Repair": "+0"
+     },
+     "section": null
+    }
+   ],
+   "footnotes": []
   }
  ]
 }

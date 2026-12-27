@@ -29,6 +29,12 @@ _Fan-made material._
 - 1 Arm-Mounted [Reaper Chainfist](../weapons/reaper-chainfist.md) with built in Twin-Linked Heavy Bolter
 - 1 Arm-Mounted [Acheron Flame Cannon](../weapons/acheron-flame-cannon.md)
 
+### Special rules
+
+The rules of every Knight stand under [General rules](knight-frame-patterns.md#general-rules).
+
+**Rules of the Cerastus Knight Frame:** [Super-heavy Walker](knight-frame-patterns.md#super-heavy-walker), [Enhanced Auspex Arrays](knight-frame-patterns.md#enhanced-auspex-arrays), [Reinforced Hull](knight-frame-patterns.md#reinforced-hull), [Fear](knight-frame-patterns.md#fear), [Strikedown](knight-frame-patterns.md#strikedown), [Invincible Behemoth](knight-frame-patterns.md#invincible-behemoth)
+
 ## Description
 
 The Knight Acheron’s machine spirit is held in fear as well as reverence, for the brutality and destruction their machine spirits possessed is unmatched, especially when the Flame Cannon is engaged.

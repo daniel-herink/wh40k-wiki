@@ -58,7 +58,7 @@ _Fan-made material._
 
 ### Special rules
 
-**Named without text:** Reinforced Hull, Environmentally Sealed, Searchlight, Smoke Launchers, Blessed Autosimulacra
+**Named without text:** Reinforced Hull, Environmentally Sealed, Searchlight, Smoke Launchers, [Blessed Autosimulacra](../gear/vehicle-upgrades.md#blessed-autosimulacra-vehicle)
 
 **Augury Scanner:** The driver of a Macrocarid Explorator may make a Challenging (+0) Awareness test as a Free Action to identify the exact location of any nearby enemies and allies. This Awareness test does not identify what the enemy is, nor remove any cover bonuses they have.
 

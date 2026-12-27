@@ -30,6 +30,12 @@ _Fan-made material._
 - 1 Arm-Mounted [Thunderstrike Gauntlet](../weapons/thunderstrike-gauntlet.md)
 - 1 [Heavy Stubber](../weapons/heavy-stubber.md) or [Meltagun](../weapons/meltagun.md)
 
+### Special rules
+
+The rules of every Knight stand under [General rules](knight-frame-patterns.md#general-rules).
+
+**Rules of the Questoris Knight Frame:** [Super-heavy Walker](knight-frame-patterns.md#super-heavy-walker), [Enhanced Auspex Arrays](knight-frame-patterns.md#enhanced-auspex-arrays), [Reinforced Hull](knight-frame-patterns.md#reinforced-hull), [Fear](knight-frame-patterns.md#fear), [Strikedown](knight-frame-patterns.md#strikedown), [Invincible Behemoth](knight-frame-patterns.md#invincible-behemoth), [Ion Shield](knight-frame-patterns.md#ion-shield)
+
 ## Description
 
 A close combat model based on the Questoris Frame, the Knight Gallant will rip and tear the huge guts of anything in front of it. Only the foolhardiest knights would ride such a model, for its only ranged defense is a pitiful Heavy Stubber.

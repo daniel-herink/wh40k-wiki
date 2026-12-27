@@ -36,7 +36,9 @@ _Fan-made material._
 
 ### Special rules
 
-**Named without text:** Walker, Enhanced Auspex Arrays, Reinforced Hull
+The rules of every Knight stand under [General rules](knight-frame-patterns.md#general-rules).
+
+**General rules:** Walker, [Enhanced Auspex Arrays](knight-frame-patterns.md#enhanced-auspex-arrays), [Reinforced Hull](knight-frame-patterns.md#reinforced-hull)
 
 **Ionic Flare Buckler:** The Moirax Frame’s Ionic Flare Buckler is a smaller variant of the Ionic Flare Shield that, while providing similar protection, cannot match the abilities of its larger cousin. The Ion Buckler provides a PR35 Defensive Field that does not overload in normal conditions. This field may be used against ranged attacks, but grants no benefit against melee attacks. In addition, enemy ranged attacks with the [Blast](../qualities/blast-quality.md) or [Spray](../qualities/spray-quality.md) quality against the shield roll one less damage die for damage. For example, a Krak Missile shot (Blast 1) against an Ionic Flare Buckler would be reduced from 3d10+10 Pen 10 to 2d10+10 Pen 10. This has no effect on attacks made in melee, point blank explosives such as melta bombs, Haywire attacks, or extremely powerful destroyer weapons such as the Volcano Cannon.
 
