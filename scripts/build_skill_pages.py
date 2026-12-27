@@ -277,6 +277,78 @@ def mastered(rows):
     return out
 
 
+CRAFT = {                                                    # heading the table goes under: (first words of its paragraph, title, rows)
+    "Difficulty": ("Difficulty Modifier Examples", "Table 9–4: Crafting Difficulties", [("Difficulty", "Modifier", "Examples"), ("Easy", "+30", "Engraving a name onto a weapon; copying the text of a pamphlet."),
+        ("Routine", "+20", "Fitting armour to a specific individual; demolishing an internal wall."), ("Ordinary", "+10", "Composing a map from pictrecords; preparing a meal from a stocked larder."), ("Challenging", "0", "Repairing a stone doorway; razing a small structure."),
+        ("Difficult", "–10", "Painting a portrait; repairing an engine; creating a tailored piece of clothing from animal hide."), ("Hard", "–20", "Repairing a data-slate; designing a small vehicle; adding vision enhancement to a helmet visor."),
+        ("Very Hard", "–30", "Repairing a cogitator; designing a building; improving upon an STC design.")]),
+    "Duration": ("Duration Time Range Time Interval", "Table 9–5: Crafting Durations", [("Duration", "Time Range", "Time Interval", "Examples"), ("Minutes", "2d10 × 5 minutes", "5 minutes", "A quick sketch; cooking a meal."),
+        ("Hours", "2d10 × 1 hour", "1 hour", "Repairing a security system; repairing minor damage."), ("Shifts", "2d10 × 6 hours", "6 hours", "Adding a fire selector to a weapon; designing a jacket."), ("Days", "2d10 × 1 day", "1 day", "Creating a custom set of armour; repairing major damage."),
+        ("Weeks", "2d10 × 1 week", "1 week", "Complex improvements to a basic item; sculpting a small statue."), ("Months", "2d10 × 1 month", "1 month", "Duplicating an illuminated text; complex item designs."), ("Years", "2d10 × 1 year", "1 year", "Erecting a structure; vehicle designs and improvements.")]),
+    "Cost": ("Material Cost in Thrones Examples", "Table 9–6: Material Costs", [("Material", "Cost in Thrones", "Examples"), ("Stone", "10 per block", "Rockcrete, granite, common stone."), ("Exotic Stone", "50 per block", "Marble, slate, veined ouslite."),
+        ("Basic Metals", "30 per plate/beam", "Iron, steel, crude armour, building structure."), ("Average Metals", "50 per plate/beam", "Plasteel, basic alloys, building structure."), ("Exotic Metals", "100 per plate/beam", "Adamantine, crysteel, complex alloys."),
+        ("Composites", "75 per plate", "Ceramite, composite armour."), ("Simple Components", "20 per item", "Gears, simple mechanisms."), ("Average Components", "50 per item", "Weapon parts, vehicle parts."), ("Complex Components", "75 per item", "Auspex parts, explosive collars."),
+        ("Exotic Components", "150 per item", "Cogitator parts, photo-goggles."), ("Wood", "5 per sheet/plank", "Barrels, planking, mining supports."), ("Exotic Wood", "15 per sheet/plank", "Nalwood, steelbark."), ("Simple Bio Components", "250 per organism", "Basic tissue, muscle."),
+        ("Complex Bio Components", "1000+ per organism", "Complex tissues, nerves, brain.")]),
+    "Step Five: Complete the Task": ("Degrees Overall Craftsmanship of Success", "Table 9–7: Determining Craftsmanship", [("Degrees of Success", "Overall Craftsmanship"), ("–5 or less", "Failure: The project fails and all materials lost."),
+        ("–1 to –4", "Poor: Though functional, this item will not perform reliably."), ("0 to 4", "Common: The finished result is of average quality."), ("5 to 14", "Good."), ("15+", "Best.")]),
+}
+
+
+def crafting(rows):
+    """The Inquisitor's Handbook p. 246-249 -> markdown lines"""
+    parts, seen = [("", [])], set()
+    for p, x in rows:
+        if not 246 <= p <= 249 or re.match(r"(?:#* ?Table 9[–-]\d: |“|— ?Arch)", x):
+            continue
+        if x.startswith("#"):
+            h = x.lstrip("# ")
+            if h not in ("Crafting Rules", "rafting ules C R", "Using Crafting Rules"):
+                parts.append((h, []))
+            continue
+        k = next((k for k, t in CRAFT.items() if x.startswith(t[0])), None)
+        if k:
+            words = lambda s: sorted(re.findall(r"[a-z]+|\d+", s.lower()))                                      # noqa: E731
+            if words(x) != words(" ".join(c for r in CRAFT[k][2] for c in r)):
+                raise SystemExit(f"{IH} p. {p}: {CRAFT[k][1]} differs from the page")
+            seen.add(k)
+            continue
+        parts[-1][1].append(re.sub(r"(?<=[.]) 24\d$", "", x))
+    if seen != set(CRAFT):
+        raise SystemExit(f"crafting tables not found: {set(CRAFT) - seen}")
+    out = []
+    for h, xs in parts:
+        xs = mended(xs)
+        if h == "Example":
+            xs[0] = "**Example:** " + xs[0]
+        elif h:
+            out += [("## " if h.startswith(("Step", "Using")) else "### ") + h, ""]
+        for x in xs:
+            a, b, c = x.partition(" Dividing Tasks: ")
+            out += [a.rstrip(":") + ("." if b else ""), ""] + (["**Dividing tasks:** " + c, ""] if b else [])
+        if h in CRAFT:
+            _, title, t = CRAFT[h]
+            out += [f"**{title}**", "", "| " + " | ".join(t[0]) + " |", "|" + "---|" * len(t[0]), *("| " + " | ".join(r) + " |" for r in t[1:]), ""]
+    return out
+
+
+def pursuits(rows):
+    """The sidebar on p. 225 -> markdown lines"""
+    a = next(n for n, (p, x) in enumerate(rows) if p == 225 and x == "#### Pursuits")
+    z = next(n for n, (p, x) in enumerate(rows) if n > a and p == 226)
+    out = []
+    for _, x in rows[a + 1:z]:
+        if x == "#### Example":
+            out.append("**Example:**")
+        elif x.startswith("#"):
+            out += ["## " + x.lstrip("# "), ""]
+        elif out and out[-1] == "**Example:**":
+            out[-1:] = ["**Example:** " + x, ""]
+        else:
+            out += [x, ""]
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--manifest", type=Path, required=True)
@@ -319,6 +391,8 @@ def main() -> int:
             out += [f"**In later game lines:** part of {link(SUCCESSORS[name])}", ""]
         if former := [n for n, s in SUCCESSORS.items() if s == name]:
             out += [f"**Covers these skills of earlier game lines:** {', '.join(map(link, former))}", ""]
+        if name in ("Trade", "Acrobatics"):
+            out += ["**See also:** " + ("[Crafting](crafting.md), the rules for making and improving items (DH1)" if name == "Trade" else "[Pursuits](pursuits.md), the rules for chases (DH1)"), ""]
         cols = [("Characteristic", "characteristic"), ("Type", "kind"), ("Aptitudes", "aptitudes"), ("Skill use", "use")]
         cols = [c for c in cols if any(e[c[1]] for e in es)]
         out += ["## At a glance", "", "| Game line | " + " | ".join(h for h, _ in cols) + " |", "|" + "---|" * (len(cols) + 1)]
@@ -363,9 +437,13 @@ def main() -> int:
             out += [x, ""]
     out += [cite("dh1-ascension", 102, 104)]
     pages["mastered-skills.md"] = "\n".join(out)
+    ih = paragraphs(args.raw_dir, meta[IH])
+    for s, title, body, a, z, see in (("crafting", "Crafting", crafting(ih), 246, 249, "Trade"), ("pursuits", "Pursuits", pursuits(ih), 225, 225, "Acrobatics")):
+        pages[f"{s}.md"] = "\n".join(["---", f"title: {title}", f"slug: {s}", "type: skill-rules", f"created: {today}", f"updated: {today}", "lines: [dh1]", "tags: [skill, line-dh1]", "sources:", *(f'  - "dh1/{IH} p{p}"' for p in range(a, z + 1)), "---", "",
+                                       f"# {title}", "", f"**See also:** {link(see)}", "", *body, cite(IH, a, z)])
     lines = [x for x in LINE_ORDER if any(e["line"] == x for es in skills.values() for e in es)]
     out = ["---", "title: Skills", f"slug: {FOLDER}", "type: index", f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]", "tags: [skill, index]", "sources:", *(f'  - "{meta[b]["line"]}/{b}"' for b in skill_reader.RANGE), "---", "", "# Skills", "",
-           "Black Crusade, Only War and Dark Heresy (2nd ed.) merged many skills of the earlier game lines; the last column names the later skill. Ascension (DH1) joins several skills into one: [Mastered Skills](mastered-skills.md).", "", "| Skill | Game lines | Characteristic | Later skill |", "|---|---|---|---|"]
+           "Black Crusade, Only War and Dark Heresy (2nd ed.) merged many skills of the earlier game lines; the last column names the later skill. Ascension (DH1) joins several skills into one: [Mastered Skills](mastered-skills.md). Rules for DH1: [Crafting](crafting.md), [Pursuits](pursuits.md).", "", "| Skill | Game lines | Characteristic | Later skill |", "|---|---|---|---|"]
     out += [f"| {link(n)} | {', '.join(e['line'].upper() for e in es)} | {', '.join(dict.fromkeys(e['characteristic'] for e in es))} | {link(SUCCESSORS[n]) if n in SUCCESSORS else '—'} |" for n, es in sorted(skills.items())]
     pages[f"{FOLDER}.md"] = "\n".join(out)
     if args.check:

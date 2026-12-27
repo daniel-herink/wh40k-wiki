@@ -24,6 +24,8 @@ sources:
 
 # Trade
 
+**See also:** [Crafting](crafting.md), the rules for making and improving items (DH1)
+
 ## At a glance
 
 | Game line | Characteristic | Type | Aptitudes | Skill use |

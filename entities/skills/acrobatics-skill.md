@@ -23,6 +23,8 @@ sources:
 
 **Covers these skills of earlier game lines:** [Contortionist](contortionist-skill.md)
 
+**See also:** [Pursuits](pursuits.md), the rules for chases (DH1)
+
 ## At a glance
 
 | Game line | Characteristic | Type | Aptitudes | Skill use |
