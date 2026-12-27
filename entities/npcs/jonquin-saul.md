@@ -35,14 +35,12 @@ sources:
 
 **Armour:** [Best-Craftsmanship](../qualities/craftsmanship.md) Enforcer Light Carapace (Arms 6, Body 6, Legs 6)
 
-**Gear:** Micro-bead, Voidsuit, Wardrobe of fine clothing, Dress Uniform, Working Uniform, Charm, Filtration Plugs, Auto quill, Data-Slate, Multicompass
-
-**Weapons:** Reliant—[Best Craftsmanship](../qualities/craftsmanship.md) Archeotech Laspistol, two spare clips, Best Craftsmanship Power Maul
+**Gear:** Two spare clips for Reliant, Micro-bead, Voidsuit, Wardrobe of fine clothing, Dress Uniform, Working Uniform, Charm, Filtration Plugs, Auto quill, Data-Slate, Multicompass
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
 | Reliant—Best Craftsmanship Archeotech [Laspistol](../weapons/laspistol.md) | 90m | S/3/– | 1d10+3 E | 2 | 70 | Full | [Accurate](../qualities/accurate-quality.md), [Reliable](../qualities/reliable-quality.md), Never Jams |
-| spare clips, Best Craftsmanship Power Maul | — | — | — | 2 or Pen 6 | — | — | 1d10+5 E or 1d10+9 E, Shocking or Shocking and Power Field |
+| Best Craftsmanship Power Maul | — | — | 1d10+5 E or 1d10+9 E | 2 or 6 | — | — | Shocking or Shocking and Power Field |
 
 ### Special rules
 

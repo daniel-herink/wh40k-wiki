@@ -43,7 +43,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Scalpel-claws | — | — | — | — | 6 | — | — | counts as power blades: 1d10+7 E, [Power Field](../qualities/power-field-quality.md) |
+| Scalpel-claws | — | — | — | 1d10+7 E | 6 | — | — | counts as power blades, [Power Field](../qualities/power-field-quality.md) |
 | [Ripper Autopistol](../weapons/ripper-autopistol.md) | Pistol | 25m | 1/–/6 | 1d10+2 | 3 | 50 | 2 Full | [Twin-linked](../qualities/twin-linked-quality.md), [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
 
 ### Special rules

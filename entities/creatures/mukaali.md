@@ -111,7 +111,7 @@ _Source: RT The Koronus Bestiary, p. 19–20_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Hooves | Melee | — | 0 | 1d10+ I, [Primitive](../qualities/primitive-quality.md) [7] |
+| Hooves | Melee | 1d10+ I | 0 | [Primitive](../qualities/primitive-quality.md) [7] |
 
 #### Special rules
 

@@ -41,7 +41,7 @@ sources:
 
 | Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|---|
-| Improved Natural Weapons | — | — | — | — | 0 | — | — | Writhing tentacles: 1d10+4 I, [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
+| Improved Natural Weapons | — | — | — | 1d10+4 I | 0 | — | — | Writhing tentacles, [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
 | [Chainsword](../weapons/chainsword.md) | — | — | — | 1d10+6 R | 2 | — | — | [Balanced](../qualities/balanced-quality.md), [Tearing](../qualities/tearing-quality.md) |
 | [Ripper Autopistol](../weapons/ripper-autopistol.md) | Pistol | 25m | S/–/6 | 1d10+2 | 3 | 50 | 2 Full | [Twin-linked](../qualities/twin-linked-quality.md), [Tearing](../qualities/tearing-quality.md), [Toxic](../qualities/toxic-quality.md) |
 | [Hand Flamer](../weapons/hand-flamer.md) | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | [Flame](../qualities/flame-quality.md) |

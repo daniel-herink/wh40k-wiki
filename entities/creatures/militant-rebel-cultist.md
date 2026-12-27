@@ -41,7 +41,7 @@ sources:
 | [Lasgun](../weapons/lasgun.md) | 100m | S/3/– | 1d10+3 I | 0 | 60 | Full | — |
 | Flayer Rifle | 200m | S/2/– | 2d10+5 E | 8 | Unlimited | — | [Recharge](../qualities/recharge-quality.md), [Volatile](../qualities/volatile-quality.md), Special |
 | Particle Emitter | 45m | S/2/5 | 3d10+8 E | 12 | Unlimited | — | [Recharge](../qualities/recharge-quality.md), [Tearing](../qualities/tearing-quality.md) |
-| Wraithblade | — | — | — | Special | — | — | 1d10+5+SB R, [Tearing](../qualities/tearing-quality.md) |
+| Wraithblade | — | — | 1d10+5+SB R | Special | — | — | [Tearing](../qualities/tearing-quality.md) |
 
 ### Special rules
 

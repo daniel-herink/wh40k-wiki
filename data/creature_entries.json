@@ -23545,7 +23545,21 @@
    ],
    "stop": "NECESSARY EXPENDITURE—FLAGSHIP OF THE HOUSE OF SAUL",
    "group": "People of the Imperium",
-   "kind": "npc"
+   "kind": "npc",
+   "edit": [
+    [
+     "Never Jams), two spare clips, Best",
+     "Never Jams), Best"
+    ],
+    [
+     "Gear: Micro-bead, Voidsuit, Wardrobe",
+     "Gear: Two spare clips for Reliant, Micro-bead, Voidsuit, Wardrobe"
+    ],
+    [
+     "Pen 2 or Pen 6;",
+     "Pen 2 or 6;"
+    ]
+   ]
   },
   {
    "title": "Aoife Armengarde",
@@ -24563,6 +24577,12 @@
     [
      57,
      "Shrouded Mutations (Table 2–5)"
+    ]
+   ],
+   "edit": [
+    [
+     "Balanced—for other rules",
+     "Balanced, for other rules"
     ]
    ]
   },

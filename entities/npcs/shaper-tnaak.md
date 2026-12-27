@@ -36,9 +36,9 @@ sources:
 
 **Gear:** 1 reload for Kroot rifle, ritual carving knife, various bone charms and talismans
 
-| Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
-|---|---|---|---|---|---|---|---|
-| [Kroot rifle](../weapons/kroot-rifle.md) | 110m | S/2/– | — | 1/0 | 6 | 2 Full | Basic/Melee, 1d10+5 E/1d10+6 R, [Balanced](../qualities/balanced-quality.md) |
+| Weapon | Class | Range | RoF | Damage | Pen | Clip | Reload | Special |
+|---|---|---|---|---|---|---|---|---|
+| [Kroot rifle](../weapons/kroot-rifle.md) | Basic/Melee | 110m | S/2/– | 1d10+5 E/1d10+6 R | 1/0 | 6 | 2 Full | [Balanced](../qualities/balanced-quality.md) |
 
 _Source: RT Twilight Crusade, p. 106_
 

@@ -130,7 +130,7 @@ _Source: DW Core Rulebook, p. 363–364_
 
 | Weapon | Class | Damage | Pen | Special |
 |---|---|---|---|---|
-| Chaos-forged sword, rune-wrought claws, fanged flail, or other suitably unholy and devastating melee weapon | Melee | — | 12 | 2d10+16 I/R/E, [Felling](../qualities/felling-quality.md) [6], [Unwieldy](../qualities/unwieldy-quality.md) |
+| Chaos-forged sword, rune-wrought claws, fanged flail, or other suitably unholy and devastating melee weapon | Melee | 2d10+16 I/R/E | 12 | [Felling](../qualities/felling-quality.md) [6], [Unwieldy](../qualities/unwieldy-quality.md) |
 
 #### Special rules
 

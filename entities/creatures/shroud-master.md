@@ -39,7 +39,7 @@ sources:
 
 | Weapon | Range | RoF | Damage | Pen | Clip | Reload | Special |
 |---|---|---|---|---|---|---|---|
-| [Force staff](../weapons/force-staff.md) | — | — | — | 2+ Psy Rating | — | — | 1d10+3+Psy Rating I, Balanced—for other rules see page 187 in the Inquisitor’s Handbook |
+| [Force staff](../weapons/force-staff.md) | — | — | 1d10+3+Psy Rating I | 2+ Psy Rating | — | — | [Balanced](../qualities/balanced-quality.md), for other rules see page 187 in the Inquisitor’s Handbook |
 | [stub automatic](../weapons/stub-automatic.md) | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — |
 
 _Includes Strength Bonus._

@@ -697,6 +697,16 @@ def loose_cells(x, c):
                 v = re.sub(r" ?([+–-]) ?(?=\d)", lambda s: s[1].replace("-", "–"), re.sub(r"[\[\]]", "", v))
             c[k] = "—" if v in ("–", "-") else v
             return []
+    one = r"\d*d\d+(?: ?[+–-] ?\d*)?(?:\+(?:SB|Psy Rating))? ?[RIEX](?:/[RIEX])*"
+    if not c["dam"] and re.fullmatch(rf"{one}(?:(?: or |/){one})*", x):      # "1d10+5+SB R", "1d10+5 E or 1d10+9 E", "2d10+16 I/R/E"
+        c["dam"] = x
+        return []
+    if not c["dam"] and (m := re.fullmatch(rf"([A-Za-z][A-Za-z ]+): ({one})", x)):      # "counts as power blades: 1d10+7 E"
+        c["dam"] = m[2]
+        return [m[1]]
+    if not c["class"] and x == "Basic/Melee":
+        c["class"] = x
+        return []
     return [x]
 
 
