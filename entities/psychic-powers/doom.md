@@ -3,7 +3,7 @@ title: "Doom"
 slug: doom
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, eldar-farseer, line-rt]
 sources:
@@ -37,7 +37,7 @@ Discipline: [Eldar Farseer](../psychic-disciplines/eldar-farseer.md)
 
 ### Rogue Trader: The Navis Primer
 
-The psyker chooses a foe and, focusing his mind, delves into the myriad threads of causality to find the ones in which blows strike true against this enemy no matter how robust its defences. Some of the few who have survived being the target of this technique describe feeling as if the psyker’s blows had landed before he even attacked and that his strikes wove in and around their defences of their own accord. The psyker selects a target within range and makes a Focus Power Test. If he succeeds, as long as the psyker sustains this power, all attacks made against the target hit, regardless of the results of Weapon Skill and Ballistic Skill Tests, and the target suffers a –5 penalty to Dodge and Parry, with an additional –5 for each Degree of Success by which the psyker won the Opposed Test. The affected character may spend a Fate Point at any time to end this effect; if he does so, he becomes immune to this power for the remainder of the encounter.
+The psyker chooses a foe and, focusing his mind, delves into the myriad threads of causality to find the ones in which blows strike true against this enemy no matter how robust its defences. Some of the few who have survived being the target of this technique describe feeling as if the psyker’s blows had landed before he even attacked and that his strikes wove in and around their defences of their own accord. The psyker selects a target within range and makes a [Focus Power Test](../psychic-rules/using-psychic-powers.md). If he succeeds, as long as the psyker sustains this power, all attacks made against the target hit, regardless of the results of Weapon Skill and Ballistic Skill Tests, and the target suffers a –5 penalty to Dodge and Parry, with an additional –5 for each Degree of Success by which the psyker won the Opposed Test. The affected character may spend a Fate Point at any time to end this effect; if he does so, he becomes immune to this power for the remainder of the encounter.
 
 _Source: RT The Navis Primer, p. 128_
 

@@ -145,7 +145,7 @@ The very presence of a Daemonhost has an effect on its surroundings. The diamete
 
 ### Stage Five: Psychic Powers
 
-Daemonhosts do not suffer Perils of the Warp. When a Daemonhost is using a Psychic Power and an 9 is rolled on the power dice, the Daemonhost takes a Wound for each 9 rolled. In addition, Daemonhosts do not suffer any negative effects of Psychic Phenomena, although those around the Daemonhost will be affected as normal by any that occur.
+Daemonhosts do not suffer [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh1). When a Daemonhost is using a Psychic Power and an 9 is rolled on the power dice, the Daemonhost takes a Wound for each 9 rolled. In addition, Daemonhosts do not suffer any negative effects of [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh1), although those around the Daemonhost will be affected as normal by any that occur.
 
 **Minor Psychic Powers:** Daemonhosts possess all Minor Psychic Powers described in Chapter VI: Psychic Powers.
 

@@ -50,7 +50,7 @@ sources:
 
 **Talents:** None
 
-**Traits:** [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 4, [Flyer](../traits/flyer.md) 10, Immune to the Perils of the Warp, [Natural Weapon](../traits/natural-weapons.md) (Feeding Tube), [Phase](../traits/phase.md), Sense Minds, [The Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (×2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (×2)
+**Traits:** [Dark Sight](../traits/dark-sight.md), [Fear](../traits/fear.md) 4, [Flyer](../traits/flyer.md) 10, Immune to the [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh1), [Natural Weapon](../traits/natural-weapons.md) (Feeding Tube), [Phase](../traits/phase.md), Sense Minds, [The Stuff of Nightmares](../traits/the-stuff-of-nightmares.md), [Unnatural Strength](../traits/unnatural-characteristic.md) (×2), [Unnatural Toughness](../traits/unnatural-characteristic.md) (×2)
 
 **Psychic Powers:** (Psy Rating 5) [Blood Boil](../psychic-powers/blood-boil.md), [Compel](../psychic-powers/compel.md), [Regenerate](../psychic-powers/regenerate.md).
 
@@ -85,7 +85,7 @@ The victim can be any creature with a Psy Rating of 1 or more. Apply all of the 
 - Gain Corpus Conversion, Die Hard, Fearless talents.
 - Gain immunity to Stun.
 - Creatures that attempt to establish any form of telepathic contact with the infected creature suffer a psychic backlash and takes a level of Fatigue.
-- If the infected creature attempts a Psychic Power that results in Perils of the Warp, instead of rolling to see what happens, 1d10 adult psychneuein are born, killing the host in the process.
+- If the infected creature attempts a Psychic Power that results in [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh1), instead of rolling to see what happens, 1d10 adult psychneuein are born, killing the host in the process.
 - If the psyker is slain, there is a 25% chance of 1d10 adult Psychneuein appearing. Otherwise, 1d10 larvae erupt instead.
 
 _Source: DH1 Core Rulebook, p. 354_

@@ -3,7 +3,7 @@ title: "Fog of Dreams"
 slug: fog-of-dreams
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, phantasmancy, line-rt, fan-made]
 sources:
@@ -30,6 +30,6 @@ Discipline: [Phantasmancy](../psychic-disciplines/phantasmancy.md)
 
 ### Rogue Trader
 
-The Psyker makes a Focus Power test. If she succeeds, the Psyker targets an enemy within range. The enemy’s Weapon Skill and Ballistic Skill are reduced to 10 for as long as the power is sustained, and they may not benefit from bonuses to Weapon Skill or Ballistic Skill tests.
+The Psyker makes a [Focus Power test](../psychic-rules/using-psychic-powers.md). If she succeeds, the Psyker targets an enemy within range. The enemy’s Weapon Skill and Ballistic Skill are reduced to 10 for as long as the power is sustained, and they may not benefit from bonuses to Weapon Skill or Ballistic Skill tests.
 
 _Source: RT The Fringe is Yours (fan), p. 64_

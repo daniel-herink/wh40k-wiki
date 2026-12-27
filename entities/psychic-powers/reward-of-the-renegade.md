@@ -3,7 +3,7 @@ title: "Reward of the Renegade"
 slug: reward-of-the-renegade
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, soul-ward, line-rt]
 sources:
@@ -28,6 +28,6 @@ Discipline: [Soul Ward](../psychic-disciplines/soul-ward-discipline.md)
 
 ### Rogue Trader
 
-Those who would dare to act against the Imperium do so with the knowledge that they are in opposition to the divinely mandated will of the God Emperor. To undertake such a path is to betray all of Mankind. This treason is a folly of the highest order, and yet there are those who continue to follow this path towards destruction. With this technique, the psyker uses his Soul Binding to punish these offenders, shielding his allies with a luminescent corona and turning the wickedness of his foes back upon them. The psyker may make a Focus Power Test to manifest this Technique as a Reaction against an enemy who attacks an ally (excluding himself ) in range and currently under the effects of a beneficial Technique that the psyker is Sustaining. If the psyker wins the Opposed Test, he returns the attacker’s intended malice back on him, absorbing the blow and preventing all Damage that the triggering attack would deal. If the psyker wins the Opposed Test by two or more Degrees, the attacking foe also suffers an amount of Energy Damage equal to the amount of Damage prevented by this Technique, with a Penetration Value of 0.
+Those who would dare to act against the Imperium do so with the knowledge that they are in opposition to the divinely mandated will of the God Emperor. To undertake such a path is to betray all of Mankind. This treason is a folly of the highest order, and yet there are those who continue to follow this path towards destruction. With this technique, the psyker uses his Soul Binding to punish these offenders, shielding his allies with a luminescent corona and turning the wickedness of his foes back upon them. The psyker may make a [Focus Power Test](../psychic-rules/using-psychic-powers.md) to manifest this Technique as a Reaction against an enemy who attacks an ally (excluding himself ) in range and currently under the effects of a beneficial Technique that the psyker is Sustaining. If the psyker wins the Opposed Test, he returns the attacker’s intended malice back on him, absorbing the blow and preventing all Damage that the triggering attack would deal. If the psyker wins the Opposed Test by two or more Degrees, the attacking foe also suffers an amount of Energy Damage equal to the amount of Damage prevented by this Technique, with a Penetration Value of 0.
 
 _Source: RT The Navis Primer, p. 99_

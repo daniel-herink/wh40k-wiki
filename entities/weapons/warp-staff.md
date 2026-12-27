@@ -23,13 +23,13 @@ class: ["Melee"]
 
 ## Description
 
-This rod of glimmering metal is studded with shining iconography (typically the crescent moon) and engraved with runes that defy sight. The Warp Staff is a powerful tool in the hands of the Changer of Way's followers, allowing them to wield Psychic Powers and Sorcery with reckless abandon. Any daemon or sorcerer wielding the staff does not suffer Psychic Phenomena. Instead, every time the wielder would cause a Psychic Phenomenon, they add their Psy Rating to the damage of the next Psychic Power they manifest. If the next Psychic Power would not deal damage, this bonus is lost until the next Psychic Phenomenon would be caused.
+This rod of glimmering metal is studded with shining iconography (typically the crescent moon) and engraved with runes that defy sight. The Warp Staff is a powerful tool in the hands of the Changer of Way's followers, allowing them to wield Psychic Powers and Sorcery with reckless abandon. Any daemon or sorcerer wielding the staff does not suffer [Psychic Phenomena](../psychic-rules/psychic-phenomena.md). Instead, every time the wielder would cause a Psychic Phenomenon, they add their Psy Rating to the damage of the next Psychic Power they manifest. If the next Psychic Power would not deal damage, this bonus is lost until the next Psychic Phenomenon would be caused.
 
 _Source: DH1 Daemon Hunter, p. 103_
 
 ### Black Crusade
 
-This rod of glimmering metal is studded with shining icons of might and engraved with runes that appear differently to every person that looks upon its length. Any psyker wielding a Staff will only suffer from Psychic Phenomena when they Push. When using psychic powers at the Unfettered level, every time the wielder would cause a Psychic Phenomenon, he adds his Psy Rating to the Damage of the next Psychic Power he uses. If the next Psychic Power would not deal Damage, this bonus is lost until the next Psychic Phenomenon would be caused.
+This rod of glimmering metal is studded with shining icons of might and engraved with runes that appear differently to every person that looks upon its length. Any psyker wielding a Staff will only suffer from [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) when they Push. When using psychic powers at the Unfettered level, every time the wielder would cause a Psychic Phenomenon, he adds his Psy Rating to the Damage of the next Psychic Power he uses. If the next Psychic Power would not deal Damage, this bonus is lost until the next Psychic Phenomenon would be caused.
 
 _Source: BC Tome of Fate, p. 40_
 

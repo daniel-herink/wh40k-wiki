@@ -3,7 +3,7 @@ title: "Weaken Veil"
 slug: weaken-veil
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [psychic-power, minor-psychic-powers, line-dh1]
 sources:
@@ -28,7 +28,7 @@ Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.m
 
 ### Dark Heresy (1st ed.)
 
-You weaken the fabric of space within 30 metres by drawing the immaterium closer. Anyone within Range that uses Psychic Powers gains a +2 bonus on Power Rolls. However, as the veil between worlds is weakened, Psychic Phenomena occur on the roll of an 8, 9 or 10.
+You weaken the fabric of space within 30 metres by drawing the immaterium closer. Anyone within Range that uses Psychic Powers gains a +2 bonus on Power Rolls. However, as the veil between worlds is weakened, [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh1) occur on the roll of an 8, 9 or 10.
 
 **Overbleed:** For every 5 points by which you exceed the Threshold, you extend the Range by an additional 10 metres.
 

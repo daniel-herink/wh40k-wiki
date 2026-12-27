@@ -53,7 +53,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 #### Special rules
 
-**Creature of the Warp:** Enslavers never invoke Psychic Phenomena.
+**Creature of the Warp:** Enslavers never invoke [Psychic Phenomena](../psychic-rules/psychic-phenomena.md).
 
 **Warp Gate:** Enslavers need a warp-gate to enter the material universe from the Warp. First, an Enslaver must succeed at a Very Hard (-30) [Psyniscience](../skills/psyniscience-skill.md) Test in order to locate a suitable Psyker upon a single planet. Next, three Enslavers focus their efforts upon this Psyker. One Enslaver makes a single Hard (-20) Willpower Test, assisted by the other two Enslavers. For every degree of success, the target Psyker gains 1 level of Fatigue which cannot be removed. Once the target lapses into permanent unconsciousness, its flesh begins to transform into an Enslaver Gate, mutating over 1d10 rounds until finally forming a stable entryway for three Enslavers to enter the material realm (note that only those three Enslavers can use that Gate, in the case of multiple Gates in play). The Gate has Toughness 40, 20 Wounds, and no Armour for purposes of destruction. Only by total destruction can its use be stopped.
 
@@ -109,7 +109,7 @@ _Source: DH1 Creatures Anathema, p. 89–90_
 
 #### Special rules
 
-**Creature of the Warp:** Enslavers are inherently psychic creatures, as at home within the depths of the Immaterium as they are in reality. Enslavers always use their psychic powers Unfettered, and never suffer from Psychic Phenomena or Perils of the Warp.
+**Creature of the Warp:** Enslavers are inherently psychic creatures, as at home within the depths of the Immaterium as they are in reality. Enslavers always use their psychic powers Unfettered, and never suffer from [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) or [Perils of the Warp](../psychic-rules/psychic-phenomena.md).
 
 **Enslavement:** Enslavers are skilled at overwhelming the minds of those they wish to dominate. When they use the Dominate psychic power, the target suffers an additional –20 penalty on all Willpower Tests made to resist or break free from the Enslaver’s control. Further, the Enslaver only requires a Free Action to sustain this power and command its slaves, no matter how many it has—it may have a total number of slaves equal to twice its Willpower characteristic, counting psykers as a number equal to their Psy Rating—and it is not required to spend any of its own actions in order to force its slaves to make their normal allowance of actions. Any creature who was under the Enslaver’s control and is suddenly freed from it (either through their own efforts, or because the Enslaver died, or for whatever other reason) is Stunned for 1 round as they recover their wits, and gains 1d10 Insanity Points from the experience.
 

@@ -3,7 +3,7 @@ title: "Warp Bane"
 slug: warp-bane
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, dh2]
 tags: [talent, line-dh1, line-dh2]
 sources:
@@ -24,7 +24,7 @@ sources:
 
 Grey Knights have access to a series of new Talents during their psychic training.
 
-The Grey Knight triggers only a single Psychic Phenomena regardless of the number of 9's rolled on the power dice. If the Grey Knights are using Brotherhood of Psykers to activate a psychic power then the Grey Knight acting as the powers focus triggers the Psychic Phenomena regardless of whose Power Die results in a 9.
+The Grey Knight triggers only a single [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) regardless of the number of 9's rolled on the power dice. If the Grey Knights are using Brotherhood of Psykers to activate a psychic power then the Grey Knight acting as the powers focus triggers the Psychic Phenomena regardless of whose Power Die results in a 9.
 
 _Source: DH1 Daemon Hunter, p. 121_
 

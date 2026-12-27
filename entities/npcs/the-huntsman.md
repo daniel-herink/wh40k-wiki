@@ -47,7 +47,7 @@ sources:
 
 **Thorn:** A unique variant of the Bloodletter’s usual Hellblade wielded by The Huntsman, Thorn has a particular hatred for psykers. It slices through any and all arcane protections, bypassing any psychic defences that its victims might be impudent enough to put in front of it. Further, when Thorn strikes a psyker, it puts an abrupt end to any Techniques the psyker is sustaining. For each Technique terminated this way, the psyker suffers 1d5 Energy Damage that is not reduced by Armour or Toughness Bonus. Finally, whenever Thorn is used to slay a psychic foe, its parching thirst for the blood of psykers grows. Thorn deals an additional +4 Damage for each psyker it has slain during a given encounter.
 
-**Collar Of Khorne:** Whenever a psyker makes a Focus Power Test to affect a creature equipped with a Collar of Khorne, he halves his Psy Rating (rounding up) for the Focus Power Test. Additionally, Damage to the wearer caused by psychic powers and weapons with the [Force](../qualities/force-quality.md) Quality does not ignore the additional Toughness Bonus granted by the Daemonic Trait.
+**Collar Of Khorne:** Whenever a psyker makes a [Focus Power Test](../psychic-rules/using-psychic-powers.md) to affect a creature equipped with a Collar of Khorne, he halves his Psy Rating (rounding up) for the Focus Power Test. Additionally, Damage to the wearer caused by psychic powers and weapons with the [Force](../qualities/force-quality.md) Quality does not ignore the additional Toughness Bonus granted by the Daemonic Trait.
 
 _Source: RT The Navis Primer, p. 140_
 

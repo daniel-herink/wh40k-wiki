@@ -45,7 +45,7 @@ _Source: DH1 Core Rulebook, p. 181_
 
 ### Rogue Trader
 
-By using his psychic abilities to intrude forcefully on another mind, the psyker assails his target with raw fear and horrific imagery. If the psyker succeeds at the Focus Power Test, the target is affected as if the psyker possessed the Fear (1) Trait. The psyker may increase the level of the Fear Trait by 1 for every 3 Psy Rating he uses in the Focus Power Test.
+By using his psychic abilities to intrude forcefully on another mind, the psyker assails his target with raw fear and horrific imagery. If the psyker succeeds at the [Focus Power Test](../psychic-rules/using-psychic-powers.md), the target is affected as if the psyker possessed the Fear (1) Trait. The psyker may increase the level of the Fear Trait by 1 for every 3 Psy Rating he uses in the Focus Power Test.
 
 _Source: RT Core Rulebook, p. 166_
 

@@ -3,7 +3,7 @@ title: "Doombolt"
 slug: doombolt
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw, bc]
 tags: [psychic-power, chaos-psychic-powers, unaligned-powers, line-dw, line-bc]
 sources:
@@ -38,7 +38,7 @@ Discipline: [Chaos Psychic Powers](../psychic-disciplines/chaos-psychic-powers.m
 
 ### Deathwatch
 
-Doombolt is a common destructive power utilised by a great many Sorcerers to strike down their foes. Doombolts are corrosive bolts of dark energy, formed from the coalesced spite and loathing of the Sorcerer. The psyker must nominate a single target within range and line of sight; if the Focus Power Test is successful, then the target has been successfully hit. For every Degree of Success after the first, the psyker scores an additional hit. The number of extra hits scored in this manner may not exceed twice the psyker’s Psy Rating. The first hit must strike the initially-chosen target, while any subsequent hits may strike either the initial target, or any other targets within two metres, providing all of the targets are within range and line of sight. This may be dodged exactly as if it were a Full-Auto Attack. Each bolt has the following profile: 1d10+10 E, Pen 8.
+Doombolt is a common destructive power utilised by a great many Sorcerers to strike down their foes. Doombolts are corrosive bolts of dark energy, formed from the coalesced spite and loathing of the Sorcerer. The psyker must nominate a single target within range and line of sight; if the [Focus Power Test](../psychic-rules/using-psychic-powers.md) is successful, then the target has been successfully hit. For every Degree of Success after the first, the psyker scores an additional hit. The number of extra hits scored in this manner may not exceed twice the psyker’s Psy Rating. The first hit must strike the initially-chosen target, while any subsequent hits may strike either the initial target, or any other targets within two metres, providing all of the targets are within range and line of sight. This may be dodged exactly as if it were a Full-Auto Attack. Each bolt has the following profile: 1d10+10 E, Pen 8.
 
 _Source: DW Mark of the Xenos, p. 128_
 

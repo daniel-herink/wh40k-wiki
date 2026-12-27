@@ -56,7 +56,7 @@ The character is a psyker. In game terms, his power is rated on a scale of 1 to 
 
 **Cost:** 250 xp
 
-The Psyker’s Comrade carefully watches him for any signs that he might be losing control of his powers, ready to step in with any means necessary. As long as his Comrade is in Cohesion, the Sanctioned Psyker may take 1d5 Wounds, ignoring Armour and Toughness, to re-roll any result on Table 7–2: Psychic Phenomena (see page 227).
+The Psyker’s Comrade carefully watches him for any signs that he might be losing control of his powers, ready to step in with any means necessary. As long as his Comrade is in Cohesion, the Sanctioned Psyker may take 1d5 Wounds, ignoring Armour and Toughness, to re-roll any result on Table 7–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-ow) (see page 227).
 
 ### Overseer
 
@@ -91,9 +91,9 @@ _Source: OW Core Rulebook, p. 95–96_
 
 ## Errata and FAQ
 
-**Question:** Can a Sanctioned Psyker use both Favoured of the Warp and Ultimate Sanction when he rolls on Table 7–2: Psychic Phenomena? In what order do these abilities resolve?
+**Question:** Can a Sanctioned Psyker use both Favoured of the Warp and Ultimate Sanction when he rolls on Table 7–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-ow)? In what order do these abilities resolve?
 
-**Answer:** Yes, a psyker can use both of these abilities to reroll a result on Table 7–2: Psychic Phenomena, and they resolve in the order that he chooses to activate them. Note that he can even spend a Fate Point to re-roll a result after using both of these abilities (although to re-roll the maximum number of times, he would have to use the Fate Point last, as the result of a re-roll from a Fate Point is always final).
+**Answer:** Yes, a psyker can use both of these abilities to reroll a result on Table 7–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-ow), and they resolve in the order that he chooses to activate them. Note that he can even spend a Fate Point to re-roll a result after using both of these abilities (although to re-roll the maximum number of times, he would have to use the Fate Point last, as the result of a re-roll from a Fate Point is always final).
 
 _Source: OW Living Errata v1.0 (errata), p. 5_
 

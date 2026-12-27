@@ -3,7 +3,7 @@ title: "Mind Link"
 slug: mind-link
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt, bc]
 tags: [psychic-power, telepathy, line-rt, line-bc]
 sources:
@@ -32,7 +32,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 ### Rogue Trader
 
-A successful Focus Power Test allows the psyker to create a Fettered Strength telepathic communication link for a number of willing minds up to his Willpower Bonus at the same time. This technique does not require line of sight.
+A successful [Focus Power Test](../psychic-rules/using-psychic-powers.md) allows the psyker to create a Fettered Strength telepathic communication link for a number of willing minds up to his Willpower Bonus at the same time. This technique does not require line of sight.
 
 _Source: RT Core Rulebook, p. 164_
 

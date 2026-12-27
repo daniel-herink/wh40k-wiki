@@ -31,7 +31,7 @@ Discipline: [Weirdboy Waaagh!](../psychic-disciplines/weirdboy-waaagh.md)
 
 ### Rogue Trader
 
-The Weirdboy unleashes a burst of ravening green electricity that surges forward, turning organic tissue to ash and the hardest alloys to molten slag. If the psyker succeeds on his Focus Power Test, he strikes his target with a searing beam that deals 1d5 + Psy Rating Energy Damage, with a Penetration of 4, plus an additional 2 Penetration per Degree of Success he scores on the Focus Power Test. If the target is within half of the maximum range for the Technique, double its Penetration value.
+The Weirdboy unleashes a burst of ravening green electricity that surges forward, turning organic tissue to ash and the hardest alloys to molten slag. If the psyker succeeds on his [Focus Power Test](../psychic-rules/using-psychic-powers.md), he strikes his target with a searing beam that deals 1d5 + Psy Rating Energy Damage, with a Penetration of 4, plus an additional 2 Penetration per Degree of Success he scores on the Focus Power Test. If the target is within half of the maximum range for the Technique, double its Penetration value.
 
 _Source: RT The Navis Primer, p. 107_
 

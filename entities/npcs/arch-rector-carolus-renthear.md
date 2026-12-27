@@ -50,7 +50,7 @@ sources:
 
 ### Special rules
 
-**Arsenal of Fate:** Carolus Renthear holds the lion’s share of the Inheritor’s portable relics. He bears upon his person a pouch containing the dust of an ancient xenos king, a diadem with a single purple gem carved into the likeness of an eye, and a vial of the Blood of Izumat. While he has these items, he can chose to gain an additional Half Action that must be used in that turn to perform a Focus Power test or sustain an existing psychic power. Each time he does this, roll 1d10 and add any degrees of failure he scored on tests in that turn. If the result is 9 or higher, one of the items bursts into an obscene light and is destroyed.
+**Arsenal of Fate:** Carolus Renthear holds the lion’s share of the Inheritor’s portable relics. He bears upon his person a pouch containing the dust of an ancient xenos king, a diadem with a single purple gem carved into the likeness of an eye, and a vial of the Blood of Izumat. While he has these items, he can chose to gain an additional Half Action that must be used in that turn to perform a [Focus Power test](../psychic-rules/using-psychic-powers.md) or sustain an existing psychic power. Each time he does this, roll 1d10 and add any degrees of failure he scored on tests in that turn. If the result is 9 or higher, one of the items bursts into an obscene light and is destroyed.
 
 _Source: DH2 Forgotten Gods, p. 141_
 

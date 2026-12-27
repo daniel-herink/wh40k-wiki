@@ -3,7 +3,7 @@ title: "Pyromastery"
 slug: pyromastery
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, pyromancy, line-rt, fan-made]
 sources:
@@ -40,7 +40,7 @@ The Pyromancer is also able to douse existing flames while this technique is act
 - Sculpt crude shapes from a fire that resemble crude shapes, objects, creatures, people, body parts and creatures.
 - Cause a fire to spew smoke, filling three times the area of the fire (treat as fog).
 
-Each turn you sustain this Technique, you may choose only one of these effects to occur as a Free Action during your turn. You may select another beyond the first by spending a Half Action, though this counts as your Focus Power action for that turn. Overbleed 5: Choose one of the following bonuses:
+Each turn you sustain this Technique, you may choose only one of these effects to occur as a Free Action during your turn. You may select another beyond the first by spending a Half Action, though this counts as your [Focus Power action](../psychic-rules/using-psychic-powers.md) for that turn. Overbleed 5: Choose one of the following bonuses:
 
 - Increase the effective Psy Rating of this Technique by 1.
 - Increase the detail of sculpted fire into easily recognizable images.

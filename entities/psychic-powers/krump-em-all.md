@@ -3,7 +3,7 @@ title: "Krump 'Em All"
 slug: krump-em-all
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, weirdboy-waaagh, line-rt]
 sources:
@@ -30,6 +30,6 @@ Discipline: [Weirdboy Waaagh!](../psychic-disciplines/weirdboy-waaagh.md)
 
 The Weirdboy unleashes the fury of the Waaagh! upon his enemies (along with anyone else with the poor luck to be standing nearby), calling upon the primordial gods of the Orks to “Krump all ‘dese gitz good!”
 
-With a savage crash, everything within range (including the Weirdboy) suffers 1d10 Impact Damage with a bonus to Damage and Penetration equal to the Weirdboy’s Psy Rating and is knocked prone. Anyone in the area (including the Weirdboy himself) may make a Challenging (+0) Agility Test with –5 Penalty for each Degree of Success that the Weirdboy scored on his Focus Power Test to drop prone and thus avoid the Damage.
+With a savage crash, everything within range (including the Weirdboy) suffers 1d10 Impact Damage with a bonus to Damage and Penetration equal to the Weirdboy’s Psy Rating and is knocked prone. Anyone in the area (including the Weirdboy himself) may make a Challenging (+0) Agility Test with –5 Penalty for each Degree of Success that the Weirdboy scored on his [Focus Power Test](../psychic-rules/using-psychic-powers.md) to drop prone and thus avoid the Damage.
 
 _Source: RT The Navis Primer, p. 108_

@@ -24,6 +24,6 @@ class: ["Basic"]
 
 ## Description
 
-The sniper weapon of the Deathmarks fries the neural pathways of the brain as it flays the target’s physical form. Mind Burn: Psykers who take damage from a Synaptic Disintegrator suffer a –30 to all Focus Power Tests for one round. Any target that takes Damage to the Head location from a Synaptic Disintegrator must pass a Hard (–20) Toughness Test or suffer 1d10 Intelligence Damage and be Stunned for one Round.
+The sniper weapon of the Deathmarks fries the neural pathways of the brain as it flays the target’s physical form. Mind Burn: Psykers who take damage from a Synaptic Disintegrator suffer a –30 to all [Focus Power Tests](../psychic-rules/using-psychic-powers.md) for one round. Any target that takes Damage to the Head location from a Synaptic Disintegrator must pass a Hard (–20) Toughness Test or suffer 1d10 Intelligence Damage and be Stunned for one Round.
 
 _Source: RT Fear and Loathing 1.5.2, p. 92 (fan)_

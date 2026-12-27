@@ -3,7 +3,7 @@ title: "Apotheosis"
 slug: apotheosis
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, high-psykana, line-rt, fan-made]
 sources:
@@ -30,7 +30,7 @@ Discipline: [High Psykana](../psychic-disciplines/high-psykana.md)
 
 ### Rogue Trader
 
-The Psyker makes a Focus Power test, targeting an ally or himself. If he succeeds, the target heals a number of wounds equal to the Psyker's effective Psy Rating.
+The Psyker makes a [Focus Power test](../psychic-rules/using-psychic-powers.md), targeting an ally or himself. If he succeeds, the target heals a number of wounds equal to the Psyker's effective Psy Rating.
 
 Alternatively, the psyker may choose to perform the Focus Power test at a -10 penalty. If he succeeds, then the target heals a number of wounds equal to 1d10 + effective Psy Rating, and gains the Fear (1) trait until the beginning of the psyker's next turn.
 

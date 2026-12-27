@@ -3,7 +3,7 @@ title: "Aura of Fear"
 slug: aura-of-fear
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh2]
 tags: [psychic-power, minor-psychic-powers, line-dh2]
 sources:
@@ -30,6 +30,6 @@ Discipline: [Minor Psychic Powers](../psychic-disciplines/minor-psychic-powers.m
 
 Summoning his eldritch powers, the psyker projects a fearful aura. All those who witness him see their own deepest fears projected onto the psyker, not with their eyes, but in their minds.
 
-The psyker gains the Fear (1) trait as long as he sustains this power. Psychic Phenomena: Instead of rolling for Psychic Phenomena should the situation call for it, the psyker instead must take a Fear (4) test and also suffer Warp Shock as per page 289 of the DARK HERESY Core Rulebook if he fails.
+The psyker gains the Fear (1) trait as long as he sustains this power. [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh2): Instead of rolling for Psychic Phenomena should the situation call for it, the psyker instead must take a Fear (4) test and also suffer Warp Shock as per page 289 of the DARK HERESY Core Rulebook if he fails.
 
 _Source: DH2 Enemies Within, p. 60_

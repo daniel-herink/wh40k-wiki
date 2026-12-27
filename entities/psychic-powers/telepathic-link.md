@@ -3,7 +3,7 @@ title: "Telepathic Link"
 slug: telepathic-link
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [psychic-power, telepathy, line-dh2]
 sources:
@@ -32,7 +32,7 @@ In this, the simplest yet purest expression of his powers, the telepath establis
 
 The psyker chooses a person in range and line of sight who opposes this power with a Willpower test. If the target fails, the psyker can either read the person’s thoughts or send him a brief mental message.
 
-- **Thought Reading:** The psyker reads the target’s thoughts, with the GM determining the nature of the information gained. The more degrees of success scored on the Focus Power test, the more information is gained overall. The higher the PR of the power, the more secretive the information gained.
+- **Thought Reading:** The psyker reads the target’s thoughts, with the GM determining the nature of the information gained. The more degrees of success scored on the [Focus Power test](../psychic-rules/using-psychic-powers.md), the more information is gained overall. The higher the PR of the power, the more secretive the information gained.
 - **Thought Sending:** The psyker causes a message to appear in the target’s mind as if he has just heard it spoken aloud. The message can be no longer than 5 x PR seconds long. If the target of this power is aware of what the psyker is trying to do, he can voluntarily fail the opposed Willpower test, counting as having rolled a 100.
 
 _Source: DH2 Core Rulebook, p. 215_

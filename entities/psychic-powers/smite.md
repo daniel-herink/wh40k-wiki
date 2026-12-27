@@ -3,7 +3,7 @@ title: "Smite"
 slug: smite
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw, ow, dh2]
 tags: [psychic-power, codex-powers, biomancy, line-dw, line-ow, line-dh2]
 sources:
@@ -34,7 +34,7 @@ Discipline: [Codex Powers](../psychic-disciplines/codex-powers.md), [Biomancy](.
 
 ### Deathwatch
 
-The Librarian conjurers up lethal bolts of lightning that leap from his hands to burn and blast his enemies into ash. Smite must be targeted at a single creature. However, it may effect others nearby depending on its power. The Librarian does not need to make a BS test to hit the target. However, his Focus Power Test is modified as if he was making a ranged attack (using bonuses and penalties for range, lighting, enemy talents, etc.). Smite deals 1d10 Energy Damage x PR with a Penetration equal to his PR. Any creatures within 1 metre x PR of the target will also be affected by Smite.
+The Librarian conjurers up lethal bolts of lightning that leap from his hands to burn and blast his enemies into ash. Smite must be targeted at a single creature. However, it may effect others nearby depending on its power. The Librarian does not need to make a BS test to hit the target. However, his [Focus Power Test](../psychic-rules/using-psychic-powers.md) is modified as if he was making a ranged attack (using bonuses and penalties for range, lighting, enemy talents, etc.). Smite deals 1d10 Energy Damage x PR with a Penetration equal to his PR. Any creatures within 1 metre x PR of the target will also be affected by Smite.
 
 _Source: DW Core Rulebook, p. 196_
 

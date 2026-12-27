@@ -57,7 +57,7 @@ _Source: DH1 Core Rulebook, p. 180_
 
 ### Rogue Trader
 
-The psyker extends his mind to contact and identify other sentient minds within range. This technique does not require line of sight, enabling the psyker to garner impressions and information about the consciousnesses within range. The information the psyker receives from this technique is based on the degrees of success from the Focus Power Test:
+The psyker extends his mind to contact and identify other sentient minds within range. This technique does not require line of sight, enabling the psyker to garner impressions and information about the consciousnesses within range. The information the psyker receives from this technique is based on the degrees of success from the [Focus Power Test](../psychic-rules/using-psychic-powers.md):
 
 - **One Success:** The psyker gains a crude impression of the number of conscious minds in his range and his general position in relation to them.
 - **Two Successes:** The psyker knows the number, general location and relative ‘strength’ of conscious minds within the area of effect, and may determine if those minds are themselves psykers with a successful Challenging (+0) [Psyniscience](../skills/psyniscience-skill.md) Test.

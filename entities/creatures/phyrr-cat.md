@@ -41,7 +41,7 @@ _Includes Strength Bonus._
 
 ### Special rules
 
-**Psychic Hunter:** The Phyrr Cat possesses a low level psychic awareness of its surroundings. It always counts as sustaining the Sense Presence Minor Power within 60 metres. The Phyrr Cat is never required to make a test to manifest this power and is never required to roll on the Psychic Phenomena Table. Psykers may make a Challenging (-10) [Psyniscience](../skills/psyniscience-skill.md) Test at the GM’s discretion to detect the Phyrr Cat’s presence. However, to a Phyrr Cat, the mind of a psyker is immensely irritating, and makes it feel as if it were constantly being poked. Unless there is a good reason to do otherwise (determined by the GM), Phyrr Cats will always choose to attack targets with a Psy Rating over any alternative.
+**Psychic Hunter:** The Phyrr Cat possesses a low level psychic awareness of its surroundings. It always counts as sustaining the Sense Presence Minor Power within 60 metres. The Phyrr Cat is never required to make a test to manifest this power and is never required to roll on the [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh1) Table. Psykers may make a Challenging (-10) [Psyniscience](../skills/psyniscience-skill.md) Test at the GM’s discretion to detect the Phyrr Cat’s presence. However, to a Phyrr Cat, the mind of a psyker is immensely irritating, and makes it feel as if it were constantly being poked. Unless there is a good reason to do otherwise (determined by the GM), Phyrr Cats will always choose to attack targets with a Psy Rating over any alternative.
 
 _Source: DH1 Creatures Anathema, p. 44_
 

@@ -1608,7 +1608,7 @@ _Source: DH2 Enemies Beyond, p. 45_
 
 ### Description
 
-These long stakes are crafted from a silver-adamantium alloy and etched with prayers and invocations that are anathema to the witch and the Daemon alike. The barbed, diamantine tip of the stake breaks open upon impact and releases a well of holy water and sacred oils lethal to creatures bound to the Empyrean. Effects: Purgatus stake-bolts grant the weapon the [Sanctified](../qualities/sanctified-quality.md) Quality. Further, whenever a Psyker or Warp entity is struck by a Purgatus stake-bolt, it must make a Challenging (+0) Willpower Test. If it fails, it immediately rolls on Table 6–3: Perils of the Warp and applies the result to itself (see page 161 of the ROGUE TRADER Core Rulebook). Used With: Crossbows.
+These long stakes are crafted from a silver-adamantium alloy and etched with prayers and invocations that are anathema to the witch and the Daemon alike. The barbed, diamantine tip of the stake breaks open upon impact and releases a well of holy water and sacred oils lethal to creatures bound to the Empyrean. Effects: Purgatus stake-bolts grant the weapon the [Sanctified](../qualities/sanctified-quality.md) Quality. Further, whenever a Psyker or Warp entity is struck by a Purgatus stake-bolt, it must make a Challenging (+0) Willpower Test. If it fails, it immediately rolls on Table 6–3: [Perils of the Warp](../psychic-rules/psychic-phenomena.md) and applies the result to itself (see page 161 of the ROGUE TRADER Core Rulebook). Used With: Crossbows.
 
 _Source: RT Faith and Coin, p. 94_
 
@@ -1620,7 +1620,7 @@ _Source: RT Faith and Coin, p. 94_
 
 ### Description
 
-Designed specifically for the Purgatus Crossbow, each handcrafted stake features runes and wards that affect the Immaterium on a fundamental level. Effect: A weapon using Purgatus stakes gains the [Sanctified](../qualities/sanctified-quality.md) quality. Further, whenever a target with eithe the Psyker or Daemon trait is struck by a Purgatus stake-bolt, it must make a Challenging (+0) Willpower test. If it fails, it must immediately roll on Table 6–2: Psychic Phenomena (see page 197 of the DARK HERESY Core Rulebook). Used With: Purgatus Crossbow only.
+Designed specifically for the Purgatus Crossbow, each handcrafted stake features runes and wards that affect the Immaterium on a fundamental level. Effect: A weapon using Purgatus stakes gains the [Sanctified](../qualities/sanctified-quality.md) quality. Further, whenever a target with eithe the Psyker or Daemon trait is struck by a Purgatus stake-bolt, it must make a Challenging (+0) Willpower test. If it fails, it must immediately roll on Table 6–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) (see page 197 of the DARK HERESY Core Rulebook). Used With: Purgatus Crossbow only.
 
 _Source: DH2 Enemies Within, p. 48_
 

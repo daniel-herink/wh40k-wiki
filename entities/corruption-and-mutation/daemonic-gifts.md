@@ -415,6 +415,6 @@ The Hurled Warpfire attack of a Daemon Prince with this gift gains the [Corrosiv
 
 By far the most common gift of Tzeentch is a mastery of the psyker’s arts. All Daemon Princes serving the Architect of Fate possess an understanding of sorcery that dwarfs that of most rivals, but those who rise in service to Tzeentch consider those secrets but a rudimentary grasp of the basics.
 
-The psy rating of a Daemon Prince with this Gift increases to 10, and it increases its [Unnatural Willpower](../traits/unnatural-characteristic.md) trait by 1. In addition, the Daemon Prince may spend its Reaction to make any Focus Power test made by a visible character into an Opposed test against the Daemon Prince’s Willpower. If the Daemon Prince succeeds, it may choose a new target or area of effect for the power within the power’s limits, or cause the power to fail entirely.
+The psy rating of a Daemon Prince with this Gift increases to 10, and it increases its [Unnatural Willpower](../traits/unnatural-characteristic.md) trait by 1. In addition, the Daemon Prince may spend its Reaction to make any [Focus Power test](../psychic-rules/using-psychic-powers.md) made by a visible character into an Opposed test against the Daemon Prince’s Willpower. If the Daemon Prince succeeds, it may choose a new target or area of effect for the power within the power’s limits, or cause the power to fail entirely.
 
 _Source: DH2 Enemies Beyond, p. 131–132_

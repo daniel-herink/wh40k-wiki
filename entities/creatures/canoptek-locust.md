@@ -42,7 +42,7 @@ sources:
 
 ### Special rules
 
-**Psychic Plague:** Raunek Ka’s Canoptek Locusts are little more than psy-disruptors with wings, and their programming leads them to always engage psykers over any other enemies. Psychic powers used within 10m of a Canoptek Locust are treated as one level higher but only for purposes of causing Psychic Phenomena. Fettered powers cause Psychic Phenomena on a roll of doubles, and Unfettered powers automatically cause a roll. Powers used at the Push level cause two rolls on the Psychic Phenomena table, with the normal modifiers.
+**Psychic Plague:** Raunek Ka’s Canoptek Locusts are little more than psy-disruptors with wings, and their programming leads them to always engage psykers over any other enemies. Psychic powers used within 10m of a Canoptek Locust are treated as one level higher but only for purposes of causing [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-bc). Fettered powers cause Psychic Phenomena on a roll of doubles, and Unfettered powers automatically cause a roll. Powers used at the Push level cause two rolls on the Psychic Phenomena table, with the normal modifiers.
 
 _Source: BC Tome of Fate, p. 119_
 

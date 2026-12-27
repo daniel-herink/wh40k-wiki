@@ -30,7 +30,7 @@ Discipline: [High Psykana](../psychic-disciplines/high-psykana.md)
 
 ### Rogue Trader
 
-The Psyker makes a Focus Power test. If he succeeds, the psyker produces a raging fiery inferno that burns across the battlefield. Fiery Convocation hits as long as the psyker passes his Focus Power test, and targets may Dodge as normal. The blast scatters as normal if the psyker "misses." The Fiery Convocation deals 2d10+Psy Rating E damage with a Pen of Psy Rating, and the [Blast](../qualities/blast-quality.md) (Psy Rating) and [Flame](../qualities/flame-quality.md) qualities.
+The Psyker makes a [Focus Power test](../psychic-rules/using-psychic-powers.md). If he succeeds, the psyker produces a raging fiery inferno that burns across the battlefield. Fiery Convocation hits as long as the psyker passes his Focus Power test, and targets may Dodge as normal. The blast scatters as normal if the psyker "misses." The Fiery Convocation deals 2d10+Psy Rating E damage with a Pen of Psy Rating, and the [Blast](../qualities/blast-quality.md) (Psy Rating) and [Flame](../qualities/flame-quality.md) qualities.
 
 If the Psyker chooses to sustain this power, he may move the blast a number of meters up to his effective Psy Rating in a direction of his choosing. The final location is what is used for the purposes of dodging the attack.
 

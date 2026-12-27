@@ -3,7 +3,7 @@ title: "Banishment"
 slug: banishment
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, dh2]
 tags: [psychic-power, ascended-powers, exorcism, theosophamy, sanctic-daemonology, line-dh1, line-rt, line-dh2]
 sources:
@@ -55,7 +55,7 @@ _Source: DH1 Exorcism Discipline (fan), p. 1_
 
 ### Rogue Trader
 
-By tapping into the ability to sense tenuous connections between the warp and warp–entities, the psyker is able to attack the ties and create a discordant resonance within them. Banishment disrupts the connection between daemons and the warp, and thus only affects target with the Daemonic Trait (or creatures determined to be warp-entities by the GM). To use the power, the psyker makes an Opposed Willpower Test against the target. For every Degree of Success on the Focus Power Test, the target takes 1d10 points of damage, ignoring armour and Toughness. Should the psyker win the Test by 5 or more Degrees of Success, the entity is flung screaming back into the warp, and is utterly destroyed!
+By tapping into the ability to sense tenuous connections between the warp and warp–entities, the psyker is able to attack the ties and create a discordant resonance within them. Banishment disrupts the connection between daemons and the warp, and thus only affects target with the Daemonic Trait (or creatures determined to be warp-entities by the GM). To use the power, the psyker makes an Opposed Willpower Test against the target. For every Degree of Success on the [Focus Power Test](../psychic-rules/using-psychic-powers.md), the target takes 1d10 points of damage, ignoring armour and Toughness. Should the psyker win the Test by 5 or more Degrees of Success, the entity is flung screaming back into the warp, and is utterly destroyed!
 
 _Source: RT Into the Storm, p. 199_
 

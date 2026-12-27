@@ -136,7 +136,7 @@ _Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67_
 
 #### Special rules
 
-**†Creature of the Warp:** Screamers of Tzeentch never invoke Psychic Phenomena.
+**†Creature of the Warp:** Screamers of Tzeentch never invoke [Psychic Phenomena](../psychic-rules/psychic-phenomena.md).
 
 **††Daemonic Presence:** All creatures within 20 metres take a –10 penalty to Willpower Tests.
 

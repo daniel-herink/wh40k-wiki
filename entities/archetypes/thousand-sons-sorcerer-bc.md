@@ -43,7 +43,7 @@ The Heretic gains the Psyker Trait (listed above), a Psy Rating of 3, and 1 Corr
 
 ### Rubric of Ahriman
 
-Long ago, the Sorcerer Ahriman sought to rid his Legion of mutations; though the Legion was destroyed, many of the Legion’s Sorcerers attained greater degrees of power and control over their abilities. Thousand Sons Sorcerers gain Unnatural Willpower (2) (listed above) and may roll an additional die when forced to roll on the Perils of the Warp table, discarding whichever one he chooses to get a more favourable result. This Unnatural Willpower bonus does not count towards the character’s maximum Psy Rating. Thousand Sons Sorcerers begin play aligned to Tzeentch.
+Long ago, the Sorcerer Ahriman sought to rid his Legion of mutations; though the Legion was destroyed, many of the Legion’s Sorcerers attained greater degrees of power and control over their abilities. Thousand Sons Sorcerers gain Unnatural Willpower (2) (listed above) and may roll an additional die when forced to roll on the [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-bc) table, discarding whichever one he chooses to get a more favourable result. This Unnatural Willpower bonus does not count towards the character’s maximum Psy Rating. Thousand Sons Sorcerers begin play aligned to Tzeentch.
 
 _Source: BC Tome of Fate, p. 31–32_
 

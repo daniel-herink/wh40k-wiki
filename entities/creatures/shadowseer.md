@@ -65,7 +65,7 @@ _The Fear Trait only affects those in melee with the Shadowseer, and does not ta
 
 **Witchblade:** The Witchblade gains Pen equal to Shadowseer’s base Psy Rating.
 
-**Veil of Tears:** This is a psychic power with the subtype of Concentration. It requires an Ordinary (+10) Willpower Test to manifest, and may be manifested and sustained as a Free Action. While this power is active, any enemies wishing to make a ranged attack or ranged Psychic Attack at the Shadowseer or any ally within a radius equal to the power’s Psy Rating must pass a Very Hard (–30) [Awareness](../skills/awareness-skill.md) Test. If they fail, they must still attack but their shots go wild and miss completely (they cannot hit no matter what they roll). This power may not be Pushed, but using it never generates Psychic Phenomena.
+**Veil of Tears:** This is a psychic power with the subtype of Concentration. It requires an Ordinary (+10) Willpower Test to manifest, and may be manifested and sustained as a Free Action. While this power is active, any enemies wishing to make a ranged attack or ranged Psychic Attack at the Shadowseer or any ally within a radius equal to the power’s Psy Rating must pass a Very Hard (–30) [Awareness](../skills/awareness-skill.md) Test. If they fail, they must still attack but their shots go wild and miss completely (they cannot hit no matter what they roll). This power may not be Pushed, but using it never generates [Psychic Phenomena](../psychic-rules/psychic-phenomena.md).
 
 **Flip Belt:** The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can reroll failed [Dodge](../skills/dodge-skill.md) Tests.
 

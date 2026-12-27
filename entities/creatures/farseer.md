@@ -109,15 +109,15 @@ _Source: RT The Navis Primer, p. 126_
 
 #### Special rules
 
-**Eldar Rune Armour:** Whenever the Farseer suffers a hit, she may make a Very Hard (–30) Focus Power Test as a Free Action. If she succeeds, reduce the Damage that she would suffer by an amount equal to her PR plus the Degrees of Success she scored. If the numeric result of the Focus Power Test is lower than her PR, she simply negates the hit entirely instead.
+**Eldar Rune Armour:** Whenever the Farseer suffers a hit, she may make a Very Hard (–30) [Focus Power Test](../psychic-rules/using-psychic-powers.md) as a Free Action. If she succeeds, reduce the Damage that she would suffer by an amount equal to her PR plus the Degrees of Success she scored. If the numeric result of the Focus Power Test is lower than her PR, she simply negates the hit entirely instead.
 
 **Spirit Stones:** Once per Combat Encounter, the Farseer may tap into the power of her fallen predecessors to use a Psychic Power as a Free Action.
 
-**Ghosthelm:** Covered in spidery, arcane runes, a ghosthelm is a potent and ancient device worn by Farseers to protect them from the dangers of the Warp. While wearing a ghosthelm, the Farseer may take a Challenging (+0) Willpower Test to remain unaffected by Psychic Phenomena or Perils of the Warp.
+**Ghosthelm:** Covered in spidery, arcane runes, a ghosthelm is a potent and ancient device worn by Farseers to protect them from the dangers of the Warp. While wearing a ghosthelm, the Farseer may take a Challenging (+0) Willpower Test to remain unaffected by [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) or [Perils of the Warp](../psychic-rules/psychic-phenomena.md).
 
-**The effects of the result rolled on Table 6–1:** Psychic Phenomena or Table 6–2: Perils of the Warp (see pages 188-189 of the Deathwatch Core Rulebook) still occur and may affect others or the environment.
+**The effects of the result rolled on Table 6–1:** [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) or Table 6–2: [Perils of the Warp](../psychic-rules/psychic-phenomena.md) (see pages 188-189 of the Deathwatch Core Rulebook) still occur and may affect others or the environment.
 
-**Runes of Warding and Witnessing:** Farseers carry countless trinkets, esoteric devices, and runes, all designed to enhance their psychic abilities and diminish those of their adversaries. All enemy psykers within 20m must add an additional +10 to all rolls they make on both Table 6–1: Psychic Phenomena and Table 6–2: Perils of the Warp (see pages 188–189 of the Deathwatch Core Rulebook). The Farseer subtracts –10 from all rolls she makes on either Table.
+**Runes of Warding and Witnessing:** Farseers carry countless trinkets, esoteric devices, and runes, all designed to enhance their psychic abilities and diminish those of their adversaries. All enemy psykers within 20m must add an additional +10 to all rolls they make on both Table 6–1: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) and Table 6–2: [Perils of the Warp](../psychic-rules/psychic-phenomena.md) (see pages 188–189 of the Deathwatch Core Rulebook). The Farseer subtracts –10 from all rolls she makes on either Table.
 
 _Source: DW Falling Star, p. 18_
 

@@ -43,7 +43,7 @@ The Heretic is a rogue psyker and begins play with the Psyker Trait (listed abov
 
 ### Magus Supremus
 
-The Magister Immaterials of Q’Sal are renowned for their control over the fickle powers of the warp. Rolls on the Psychic Phenomena table do not affect the Magister Immaterial, although those around him may still be affected, unless the roll causes Perils of the Warp. The Magister Immaterial may also spend an Infamy point to either reroll the result on the Psychic Phenomena Table, accepting the new result as final, or decide who (allies, NPCs, and/or enemies) are affected by the result. The Magister Immaterial must be able to see an individual to affect them in this manner. Magister Immaterials begin play aligned to Tzeentch.
+The Magister Immaterials of Q’Sal are renowned for their control over the fickle powers of the warp. Rolls on the [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-bc) table do not affect the Magister Immaterial, although those around him may still be affected, unless the roll causes [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-bc). The Magister Immaterial may also spend an Infamy point to either reroll the result on the Psychic Phenomena Table, accepting the new result as final, or decide who (allies, NPCs, and/or enemies) are affected by the result. The Magister Immaterial must be able to see an individual to affect them in this manner. Magister Immaterials begin play aligned to Tzeentch.
 
 _Source: BC Tome of Fate, p. 35–36_
 

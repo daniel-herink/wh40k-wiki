@@ -3,7 +3,7 @@ title: "Blood Boil"
 slug: blood-boil
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc]
 tags: [psychic-power, biomancy, ascended-powers, blood-angels-powers, line-dh1, line-rt, line-dw, line-bc]
 sources:
@@ -68,6 +68,6 @@ _Source: DW Core Rulebook, p. 197_
 
 ### Black Crusade
 
-The psyker attunes himself to the circulation of blood in his victim, slowly but surely increasing the pressure of the flow. At first, this produces the sensation of having just run a short distance as one’s heart pumps faster and he feels the need to rest. Gradually, the sensation grows to worrying proportions as bruises erupt where capillaries begin to burst and flecks of light race about in his vision. Should the victim’s body fail to resist the psyker’s will, he finally collapses, blood running from his eyes, nose, and mouth. On the turn that the psyker manifests this power, he makes his Focus Power Test opposed by the target’s Challenging (+0) Toughness Test. The target suffers one level of Fatigue plus another level for every two additional degrees of success the psyker attains on his Focus Power Test. On subsequent turns, the psyker may maintain the power repeating the Opposed Test and dealing levels of Fatigue as stated previously. Should the target take levels of Fatigue equal to or greater than twice his Toughness Bonus, the effects of Blood Boil become lethal; on each subsequent turn, should the psyker win the Opposed Test, the target takes 1d10 + Psy Rating Rending Damage. If on any turn the target wins the Opposed Test, the power immediately ends. Daemons, warp entities, constructs, and other beings without a circulatory system or with a circulatory system that defies human understanding are immune to the effects of this power.
+The psyker attunes himself to the circulation of blood in his victim, slowly but surely increasing the pressure of the flow. At first, this produces the sensation of having just run a short distance as one’s heart pumps faster and he feels the need to rest. Gradually, the sensation grows to worrying proportions as bruises erupt where capillaries begin to burst and flecks of light race about in his vision. Should the victim’s body fail to resist the psyker’s will, he finally collapses, blood running from his eyes, nose, and mouth. On the turn that the psyker manifests this power, he makes his [Focus Power Test](../psychic-rules/using-psychic-powers.md) opposed by the target’s Challenging (+0) Toughness Test. The target suffers one level of Fatigue plus another level for every two additional degrees of success the psyker attains on his Focus Power Test. On subsequent turns, the psyker may maintain the power repeating the Opposed Test and dealing levels of Fatigue as stated previously. Should the target take levels of Fatigue equal to or greater than twice his Toughness Bonus, the effects of Blood Boil become lethal; on each subsequent turn, should the psyker win the Opposed Test, the target takes 1d10 + Psy Rating Rending Damage. If on any turn the target wins the Opposed Test, the power immediately ends. Daemons, warp entities, constructs, and other beings without a circulatory system or with a circulatory system that defies human understanding are immune to the effects of this power.
 
 _Source: BC Tome of Fate, p. 58_

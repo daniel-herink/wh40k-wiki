@@ -49,6 +49,6 @@ The higher echelons of many cults venerating the Ruinous Powers are peopled with
 
 ### Sorcery!
 
-Though not a true psyker, a witch can wield the power of the warp through incantation and sorcery. To reflect the eldritch and esoteric methods they employ, all their Psychic Powers need a Full Action to use (regardless of the actual focus time) and their Psychic Powers have a Psychic Threshold of +2. A Cult Magus must be able to speak and gesture freely in order to use Psychic Powers. Also, the practice of the dark arts is far from safe, even compared to the use of a psyker’s abilities, and they must add +20 to the results of any Psychic Phenomena and Perils of the Warp rolls that they incur.
+Though not a true psyker, a witch can wield the power of the warp through incantation and sorcery. To reflect the eldritch and esoteric methods they employ, all their Psychic Powers need a Full Action to use (regardless of the actual focus time) and their Psychic Powers have a Psychic Threshold of +2. A Cult Magus must be able to speak and gesture freely in order to use Psychic Powers. Also, the practice of the dark arts is far from safe, even compared to the use of a psyker’s abilities, and they must add +20 to the results of any [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh1) and [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh1) rolls that they incur.
 
 _Source: DH1 Core Rulebook, p. 338_

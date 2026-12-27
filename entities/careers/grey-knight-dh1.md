@@ -613,7 +613,7 @@ The Grey Knight knows the Cleansing Flame psychic power in addition to his other
 
 ### Pure soul
 
-Purifiers are perfect examples of a Grey Knights’ resistance to the Warp and their inner purity and strength of will protect them from the worst effects of uncontrolled psychic energies. Purifiers are not affected by Perils of the Warp effects triggered by either themselves or others, including damage and possession. Indirect effects such as attacks from creatures summoned by Perils of the Warp may still affect the Purifier.
+Purifiers are perfect examples of a Grey Knights’ resistance to the Warp and their inner purity and strength of will protect them from the worst effects of uncontrolled psychic energies. Purifiers are not affected by [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh1) effects triggered by either themselves or others, including damage and possession. Indirect effects such as attacks from creatures summoned by Perils of the Warp may still affect the Purifier.
 
 ### Too many secrets
 

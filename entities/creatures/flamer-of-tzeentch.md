@@ -65,7 +65,7 @@ _Includes Strength Bonus._
 
 #### Special rules
 
-**Creature of the Warp:** Flamers of Tzeentch never invoke Psychic Phenomena.
+**Creature of the Warp:** Flamers of Tzeentch never invoke [Psychic Phenomena](../psychic-rules/psychic-phenomena.md).
 
 **Flames of Change:** Any creature wounded by one of the Flamer’s psychic attacks must succeed at an Ordinary (+10) Willpower Test or gain 1D5 Corruption Points.
 

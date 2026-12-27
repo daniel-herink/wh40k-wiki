@@ -3,7 +3,7 @@ title: "Divination"
 slug: divination-power
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [psychic-power, divination, line-dw]
 sources:
@@ -28,7 +28,7 @@ Discipline: [Divination](../psychic-disciplines/divination.md)
 
 ### Deathwatch
 
-The psyker can use this power to locate and track down a single object or person in his immediate vicinity. The psyker can find anything, but there must be some degree of familiarity. Touching a lock and trying to find the key to that lock is fine, but just thinking “I want a key” without a corresponding lock won’t work. In the same vein, the psyker must have seen the person he wants to find, or the subject’s true name. The psyker’s Focus Power Test is modified as follows:
+The psyker can use this power to locate and track down a single object or person in his immediate vicinity. The psyker can find anything, but there must be some degree of familiarity. Touching a lock and trying to find the key to that lock is fine, but just thinking “I want a key” without a corresponding lock won’t work. In the same vein, the psyker must have seen the person he wants to find, or the subject’s true name. The psyker’s [Focus Power Test](../psychic-rules/using-psychic-powers.md) is modified as follows:
 
 - The psyker is intimately familiar with target (e.g., he knows the subject well, or has an item that has been with the subject for a long time): +10
 - The psyker possesses a portion of the subject (e.g., a fragment from the item, a lock of hair from a person, etc.): +5

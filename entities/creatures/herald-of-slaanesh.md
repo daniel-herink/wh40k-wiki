@@ -49,7 +49,7 @@ sources:
 
 ### Special rules
 
-**Overwhelming Allure:** For each Daemonette within 6 metres of its target, a Herald of Slaanesh gains a +10 bonus on the Focus Power test to use the Dominate psychic power on that foe.
+**Overwhelming Allure:** For each Daemonette within 6 metres of its target, a Herald of Slaanesh gains a +10 bonus on the [Focus Power test](../psychic-rules/using-psychic-powers.md) to use the Dominate psychic power on that foe.
 
 _Source: DH2 Enemies Beyond, p. 124_
 

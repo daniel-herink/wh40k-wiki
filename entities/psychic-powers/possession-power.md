@@ -3,7 +3,7 @@ title: "Possession"
 slug: possession-power
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh2]
 tags: [psychic-power, malefic-daemonology, line-dh2]
 sources:
@@ -30,6 +30,6 @@ Discipline: [Malefic Daemonology](../psychic-disciplines/malefic-daemonology.md)
 
 For most psykers, the possibility of a Daemon of the Warp possessing their body is their greatest fear, a fear that they must contend with each time they use their unnatural powers. For some, however, it is merely another path to power. Confident in his own strength of will, the psyker allows a minor Warp beast to temporarily enter his flesh, imbuing him with unholy resilience and strength.
 
-While the power is sustained, the psyker gains the Daemonic (X) and Unnatural Strength (X) traits, where X equals half his psy rating, as well as the Deadly Natural Weapons trait. In addition, the psyker must succeed at a Challenging (+0) Willpower test each round the power is sustained or enter a Frenzied state per the Frenzy talent (see page 127 of the Dark Heresy Core Rulebook). While Frenzied, the psyker must continue to sustain the power (in a special exception to the prohibition on using psychic powers while Frenzied). Psychic Phenomena: A result of Psychic Phenomena when using this power means that a more powerful Daemon, as chosen by the GM, has taken the psyker’s invitation. The psyker must succeed in an Opposed Willpower test against the Daemon or become possessed (see page 69).
+While the power is sustained, the psyker gains the Daemonic (X) and Unnatural Strength (X) traits, where X equals half his psy rating, as well as the Deadly Natural Weapons trait. In addition, the psyker must succeed at a Challenging (+0) Willpower test each round the power is sustained or enter a Frenzied state per the Frenzy talent (see page 127 of the Dark Heresy Core Rulebook). While Frenzied, the psyker must continue to sustain the power (in a special exception to the prohibition on using psychic powers while Frenzied). [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh2): A result of Psychic Phenomena when using this power means that a more powerful Daemon, as chosen by the GM, has taken the psyker’s invitation. The psyker must succeed in an Opposed Willpower test against the Daemon or become possessed (see page 69).
 
 _Source: DH2 Enemies Beyond, p. 58_

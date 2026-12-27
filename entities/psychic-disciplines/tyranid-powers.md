@@ -3,7 +3,7 @@ title: "Tyranid Powers"
 slug: tyranid-powers
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [psychic-discipline, line-dw]
 sources:
@@ -47,7 +47,7 @@ _Source: DW The Jericho Reach, p. 192_
 
 ### DW Mark of the Xenos
 
-Many Tyranid bio-forms possess potent psychic powers, manifested not from drawing the power of the warp but by tapping into the vast gestalt will of the Hive Mind itself. Such is the potency of the Hive Mind that a fully fledged Tyranid fleet can blanket entire regions of space with its presence, casting a shadow in the warp and projecting its ancient and terrifying consciousness across the barrier between Materium and Immaterium. When a Tyranid creature with a particularly strong connection to the Hive Mind, or the ability to channel its power, taps into this vast store of will, it can create deadly psychic effects, subverting minds, incinerating flesh or even bending reality to aid the Tyranids’ all consuming hunger. Tyranid creatures with a Psy Rating, such as a Hive Tyrant or Zoanthrope, follow all the normal rules for psykers as detailed in Chapter VI: Psychic Powers of Deathwatch with the exceptions that if a Tyranid psychic creature suffers a Psychic Phenomena or Perils of the Warp, it does not roll on either table. Instead it suffers 1d10 Energy Damage, not reduced by armour or Toughness, as it loses control of the power and the immense strength of the Hive Mind backlashes upon it; otherwise, the power has no effect. Tyranid psykers may possess the powers listed on pages 34-35.
+Many Tyranid bio-forms possess potent psychic powers, manifested not from drawing the power of the warp but by tapping into the vast gestalt will of the Hive Mind itself. Such is the potency of the Hive Mind that a fully fledged Tyranid fleet can blanket entire regions of space with its presence, casting a shadow in the warp and projecting its ancient and terrifying consciousness across the barrier between Materium and Immaterium. When a Tyranid creature with a particularly strong connection to the Hive Mind, or the ability to channel its power, taps into this vast store of will, it can create deadly psychic effects, subverting minds, incinerating flesh or even bending reality to aid the Tyranids’ all consuming hunger. Tyranid creatures with a Psy Rating, such as a Hive Tyrant or Zoanthrope, follow all the normal rules for psykers as detailed in Chapter VI: Psychic Powers of Deathwatch with the exceptions that if a Tyranid psychic creature suffers a [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dw) or [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dw), it does not roll on either table. Instead it suffers 1d10 Energy Damage, not reduced by armour or Toughness, as it loses control of the power and the immense strength of the Hive Mind backlashes upon it; otherwise, the power has no effect. Tyranid psykers may possess the powers listed on pages 34-35.
 
 _Source: DW Mark of the Xenos, p. 35_
 

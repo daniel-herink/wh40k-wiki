@@ -42,7 +42,7 @@ sources:
 
 ### Special rules
 
-**Warp Predator:** Psychneuein drones are inherently psychic creatures, at home within the depths of the Immaterium as they are in the firmament of reality. Psychneuein drones always use their psychic powers Unfettered, and never suffer from Psychic Phenomena or Perils of the Warp.
+**Warp Predator:** Psychneuein drones are inherently psychic creatures, at home within the depths of the Immaterium as they are in the firmament of reality. Psychneuein drones always use their psychic powers Unfettered, and never suffer from [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dw) or [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dw).
 
 _Source: DW Ark of Lost Souls, p. 137_
 

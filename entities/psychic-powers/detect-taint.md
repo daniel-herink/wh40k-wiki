@@ -3,7 +3,7 @@ title: "Detect Taint"
 slug: detect-taint
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, divination, line-rt]
 sources:
@@ -28,7 +28,7 @@ Discipline: [Divination](../psychic-disciplines/divination.md)
 
 ### Rogue Trader
 
-Psykers, by their very nature, are attuned to the warp. They channel the power of that realm in order to make use of their powers. With this power, the psyker is able to detect the tell-tale ‘odour’ of the warp on objects, places, and even people. Depending on the ability of the psyker, it can even be used to detect possession, psychic ability, and more. The psyker makes a Focus Power Test and the degrees of success on that Test determines how well he can discern the touch of the Empyrean on things (see Table 6-2: Detect Taint). This power does not go into great detail (i.e. it will detect Dark Pacts, but not the nature of them), however, it can be useful in determining the location of psykana devices, witches, warp gates, etc.
+Psykers, by their very nature, are attuned to the warp. They channel the power of that realm in order to make use of their powers. With this power, the psyker is able to detect the tell-tale ‘odour’ of the warp on objects, places, and even people. Depending on the ability of the psyker, it can even be used to detect possession, psychic ability, and more. The psyker makes a [Focus Power Test](../psychic-rules/using-psychic-powers.md) and the degrees of success on that Test determines how well he can discern the touch of the Empyrean on things (see Table 6-2: Detect Taint). This power does not go into great detail (i.e. it will detect Dark Pacts, but not the nature of them), however, it can be useful in determining the location of psykana devices, witches, warp gates, etc.
 
 **Table 6–2: Detect Taint**
 

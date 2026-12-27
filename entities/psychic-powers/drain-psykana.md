@@ -3,7 +3,7 @@ title: "Drain Psykana"
 slug: drain-psykana
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, high-psykana, line-rt, fan-made]
 sources:
@@ -30,7 +30,7 @@ Discipline: [High Psykana](../psychic-disciplines/high-psykana.md)
 
 ### Rogue Trader
 
-The Psyker makes a Focus Power test on either an ally or an enemy. If he succeeds, all sustained Psychic Powers affecting that ally or enemy are removed.
+The Psyker makes a [Focus Power test](../psychic-rules/using-psychic-powers.md) on either an ally or an enemy. If he succeeds, all sustained Psychic Powers affecting that ally or enemy are removed.
 
 Alternatively, the Psyker may choose to perform the Focus Power test as a Full Action. If he does so, he may select all allies OR all enemies with the power.
 

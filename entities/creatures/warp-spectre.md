@@ -46,7 +46,7 @@ sources:
 
 **Incorporeal:** Strong consecrated barriers and energy fields designed to hold back the warp (such as a starship’s Geller Field) block the passage of a Warp Spectre, and they are vulnerable to psychically charged or Holy attacks and powers. While incorporeal, the entity may still attack through the use of its lightning and engulfing abilities.
 
-**Psychic Storm:** Reality flexes and buckles at the entity’s passage, the air is whipped up into vortex winds, time shudders, cogitators spit gibberish, and power fluctuates, while psychic energy itself coils and rebels. Within 20 metres of the entity, all rolled Psychic Phenomena are increased by +10 to the rolled result.
+**Psychic Storm:** Reality flexes and buckles at the entity’s passage, the air is whipped up into vortex winds, time shudders, cogitators spit gibberish, and power fluctuates, while psychic energy itself coils and rebels. Within 20 metres of the entity, all rolled [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh1) are increased by +10 to the rolled result.
 
 **Engulf:** Rather than strike in a normal manner, the Warp Spectre may try to physically engulf a victim in its coruscating mass, counting as a Grapple attack (see page 197 of Dark Heresy). However, instead of causing the usual effects of a Grapple, the Warp Spectre may leach the life force from its victim, leaving him a brittle husk (see Weapons below).
 

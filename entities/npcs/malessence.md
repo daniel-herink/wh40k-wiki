@@ -40,7 +40,7 @@ _Includes Strength Bonus._
 
 **True Form:** If violence threatens, she may shift to her “true” form, a charred, rune-branded, half-human carcass with smoky insubstantial wings and bloody, empty eye sockets. In this form, her Characteristics remain unchanged and she gains Fear 2 (Frightening), Daemonic Presence, Flyer 16, Regeneration, and Natural Weapons in the form of long- nailed, blackened claws that inflict 1d5+5 R Damage and have the [Warp Weapon](../qualities/warp-weapon-quality.md) Quality. In this form, she also is immune to the effects of fire and flame weapons.
 
-**Innate Psyker:** Malessence has an effective Psy Rating of 3 and the powers Call Flame (8), Far Sight (17), Fire Bolt (11), See Me Not (14), Sense Presence (7), Suggestion (7), Telepathy (11), Weaken Veil (9) and Whispers of the Warp (13). She is never subject to Psychic Phenomena while using these powers.
+**Innate Psyker:** Malessence has an effective Psy Rating of 3 and the powers Call Flame (8), Far Sight (17), Fire Bolt (11), See Me Not (14), Sense Presence (7), Suggestion (7), Telepathy (11), Weaken Veil (9) and Whispers of the Warp (13). She is never subject to [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh1) while using these powers.
 
 **Soul Joined:** By concentrating and passing a Routine (+10) Willpower Test, Cyran mentally communicates with Malessence and may see and hear what she sees and hears with an unlimited range. Likewise, if her master is harmed in any way, Malessence will immediately know, and she may unerringly locate him at will.
 

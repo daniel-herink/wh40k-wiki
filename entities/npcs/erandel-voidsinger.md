@@ -47,9 +47,9 @@ sources:
 
 ### Special rules
 
-**Eldar Rune Armour:** Whenever the Voidsinger is struck by an attack, she may make a Focus Power Test with a –30 penalty as a Free Action. If she succeeds, reduce the Damage that she would suffer by an amount equal to her PR plus the Degrees of Success she scored. If the result of the Focus Power Test is lower than her PR, she simply negates the attack entirely instead.
+**Eldar Rune Armour:** Whenever the Voidsinger is struck by an attack, she may make a [Focus Power Test](../psychic-rules/using-psychic-powers.md) with a –30 penalty as a Free Action. If she succeeds, reduce the Damage that she would suffer by an amount equal to her PR plus the Degrees of Success she scored. If the result of the Focus Power Test is lower than her PR, she simply negates the attack entirely instead.
 
-**The Voidsinger’s Runes:** The Voidsinger reduces any Psychic Phenomena or Perils of the Warp rolls that she or any ally within 10 metres must make by –10.
+**The Voidsinger’s Runes:** The Voidsinger reduces any [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dw) or [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dw) rolls that she or any ally within 10 metres must make by –10.
 
 **Spirit Stones:** Once per Combat Encounter, the Voidsinger may tap into the power of her fallen processors to use a Psychic Power as a Free Action.
 

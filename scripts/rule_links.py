@@ -97,7 +97,36 @@ def talents_and_traits(line, unlinked=None):
     return "".join(x if n % 2 else LIST.sub(group, x) for n, x in enumerate(parts))
 
 
+PSY = "../psychic-rules/"
+PSYCHIC = [(r"Perils of the Warp", "psychic-phenomena.md", "perils-of-the-warp-table"), (r"Psychic Phenomen(?:a|on)", "psychic-phenomena.md", "psychic-phenomena-table"),
+           (r"Focus Power (?:[Tt]ests?|[Aa]ctions?)", "using-psychic-powers.md", "")]
+
+
+def psychic(text, folder):
+    """Links to the general psychic rules. A page of one game line links to the table of that line; "Focus Power Test" links once per page."""
+    if folder == "psychic-rules" or not re.search(r"Perils of the Warp|Psychic Phenomen|Focus Power (?:[Tt]est|[Aa]ction)", text):
+        return text
+    front = re.match(r"---\n.*?\n---\n", text, re.S)
+    head, body = (front[0], text[front.end():]) if front else ("", text)
+    m = re.search(r"(?m)^lines: \[(\w+)\]", head)
+    out, done = [], PSY + "using-psychic-powers.md" in body
+    for line in body.split("\n"):
+        if not line.startswith(("#", "_Source")):
+            for rx, page, anchor in PSYCHIC:
+                to = PSY + page + (f"#{anchor}-{m[1]}" if m and anchor else "")
+                if anchor and f"]({to})" in line and m or not anchor and done:
+                    continue
+                if anchor and not m and re.search(rf"\[{rx}\]\(", line):
+                    continue
+                new = once(line, rx, to)
+                done = done or not anchor and new != line
+                line = new
+        out.append(line)
+    return head + "\n".join(out)
+
+
 def add(text, folder):
+    text = psychic(text, folder)
     if folder == FOLDER:
         return text
     if not re.search(r"(?i)mutation|malignanc|lists in Dark Heresy|Gifts of the Gods|Daemonic Gifts|Archetype of Power|Shock|Mental Trauma", text):

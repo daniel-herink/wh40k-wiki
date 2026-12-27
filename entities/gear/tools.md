@@ -888,13 +888,13 @@ _Source: DH2 Core Rulebook, p. 176_
 
 ### Description
 
-Blessed with sacred unguents and illuminated with the tenets and scriptures of the God-Emperor, Consecrated Scrolls are commonly carried by psychic Inquisitors and their Acolytes. These scrolls allow the bearer one reroll on the Psychic Phenomena table. Scrolls require time and devotion and must be prepared specifically for the bearer. Once a scroll is used to absorb the taint of the Warp it crumbles to dust and becomes useless.
+Blessed with sacred unguents and illuminated with the tenets and scriptures of the God-Emperor, Consecrated Scrolls are commonly carried by psychic Inquisitors and their Acolytes. These scrolls allow the bearer one reroll on the [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) table. Scrolls require time and devotion and must be prepared specifically for the bearer. Once a scroll is used to absorb the taint of the Warp it crumbles to dust and becomes useless.
 
 _Source: DH1 Daemon Hunter, p. 74_
 
 #### Dark Heresy (2nd ed.)
 
-Soaked in sacred oils and covered in illuminated texts of devotion, consecrated scrolls offer a small measure of protection against the machinations of the Warp. Before making a Focus Power test, a character possessing one of these scrolls may choose to burn a single one as a Free Action; this destroys that scroll. Should the user have to roll on Table 6–2: Psychic Phenomena (see page 196 of the Dark Heresy Core Rulebook) as a result of the subsequent Focus Power test, he may re-roll the result.
+Soaked in sacred oils and covered in illuminated texts of devotion, consecrated scrolls offer a small measure of protection against the machinations of the Warp. Before making a [Focus Power test](../psychic-rules/using-psychic-powers.md), a character possessing one of these scrolls may choose to burn a single one as a Free Action; this destroys that scroll. Should the user have to roll on Table 6–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) (see page 196 of the Dark Heresy Core Rulebook) as a result of the subsequent Focus Power test, he may re-roll the result.
 
 _Source: DH2 Enemies Beyond, p. 48_
 

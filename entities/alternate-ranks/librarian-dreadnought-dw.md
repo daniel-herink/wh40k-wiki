@@ -3,7 +3,7 @@ title: "Librarian Dreadnought (DW)"
 slug: librarian-dreadnought-dw
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dw]
 tags: [advanced-speciality, line-dw]
 sources:
@@ -28,7 +28,7 @@ A Furioso Librarian Dreadnought is armed as standard with the following equipmen
 
 ## Librarian dreadnought advances
 
-Unlike most Dreadnoughts, Librarian Dreadnoughts may continue to purchase advances from their Speciality advance schemes (in this case, the Deathwatch Librarian advance scheme), but such is the Dreadnought’s disconnect between the world of the living and his current state of being that all advances purchased from that advance scheme cost twice the normal amount of xp. In addition, such is the concentration necessary to wield the powers of the warp that the Dreadnought suffers a –20 penalty on all Focus Power Tests, due to the difficulty Dreadnoughts have attempting to focus upon the world.
+Unlike most Dreadnoughts, Librarian Dreadnoughts may continue to purchase advances from their Speciality advance schemes (in this case, the Deathwatch Librarian advance scheme), but such is the Dreadnought’s disconnect between the world of the living and his current state of being that all advances purchased from that advance scheme cost twice the normal amount of xp. In addition, such is the concentration necessary to wield the powers of the warp that the Dreadnought suffers a –20 penalty on all [Focus Power Tests](../psychic-rules/using-psychic-powers.md), due to the difficulty Dreadnoughts have attempting to focus upon the world.
 
 _This package has no advance table of its own._
 

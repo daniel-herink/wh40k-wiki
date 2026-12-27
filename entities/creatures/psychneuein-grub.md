@@ -63,7 +63,7 @@ The final stages last only a few hours, but the victim’s condition changes rap
 - Gain the Die Hard and Fearless Talents
 - The character can no longer be Stunned
 - Any attempts to enter, influence or view the character’s mind telepathically causes psychic feedback inflicting a level of Fatigue on the prying psyker
-- If the infested character attempts a psychic power and suffers from Perils of the Warp, ignore the usual effects. Instead, the character dies immediately, and 1d10 Mature Psychneuein drones claw their way impossibly from his skull.
+- If the infested character attempts a psychic power and suffers from [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dw), ignore the usual effects. Instead, the character dies immediately, and 1d10 Mature Psychneuein drones claw their way impossibly from his skull.
 - If the character is slain, there is a 25% chance that 1d10 Mature Psychneuein drones emerge. Otherwise, 1d10 Psychneuein grubs (or a Horde of twice that Magnitude) emerges instead.
 
 _Source: DW Ark of Lost Souls, p. 136_

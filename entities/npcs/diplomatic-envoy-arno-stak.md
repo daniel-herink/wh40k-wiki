@@ -38,7 +38,7 @@ sources:
 
 ### Special rules
 
-**Favoured by the Warp:** Unknown to the adept, Stak harbours something of the Wyrd deep inside his soul, and it is this fact that allowed him to survive the vessel’s doom. This Talent applies to not just any Psychic Phenomena affecting him directly, but to any within 20m.
+**Favoured by the Warp:** Unknown to the adept, Stak harbours something of the Wyrd deep inside his soul, and it is this fact that allowed him to survive the vessel’s doom. This Talent applies to not just any [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dw) affecting him directly, but to any within 20m.
 
 _Source: DW Ark of Lost Souls, p. 142_
 

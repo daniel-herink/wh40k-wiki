@@ -39,7 +39,7 @@ _Source: OW Core Rulebook, p. 234_
 
 With but a gesture, the psyker summons a wall of shimmering, unnatural fire in the air before him. Any who would strike the pyromancer must contend with fiery retribution, as flames leap outward, travelling in reverse down the path of the bullet or lasbolt to strike the psyker’s assailant.
 
-While this power is in effect, any character in range and line of sight that successfully strikes the psyker with an attack immediately suffers Energy damage equal to the psyker’s psy rating. The degrees of success on this attack are equal to those from the Focus Power test, and the inflicted damage is not reduced by Armour or Toughness bonus.
+While this power is in effect, any character in range and line of sight that successfully strikes the psyker with an attack immediately suffers Energy damage equal to the psyker’s psy rating. The degrees of success on this attack are equal to those from the [Focus Power test](../psychic-rules/using-psychic-powers.md), and the inflicted damage is not reduced by Armour or Toughness bonus.
 
 **Fire Shield**
 

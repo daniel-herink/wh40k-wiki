@@ -16,7 +16,7 @@ sources:
 
 The dangers of pskyers are well documented and according to Imperial doctrine the witch must be hunted and purged with holy promethium at every opportunity. However, the Imperium sanctions some psykers to use towards its divine purpose, their souls tempered into weapons of the Emperor’s will. Many Inquisitors feel that even a sanctioned Imperial Psyker should be monitored at all times and groups of Acolytes capable of this duty accompany the psyker.
 
-Suffer the Witch: If an Imperial Psyker in the Cell rolls on the Perils of the Warp table, any member of the Cell may make a single attack against him as an immediate reaction before the effect is rolled. If at least 1 wound is dealt to the Imperial Psyker, the Perils of the Warp effect is not rolled and the psychic power fails to activate.
+Suffer the Witch: If an Imperial Psyker in the Cell rolls on the [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh1) table, any member of the Cell may make a single attack against him as an immediate reaction before the effect is rolled. If at least 1 wound is dealt to the Imperial Psyker, the Perils of the Warp effect is not rolled and the psychic power fails to activate.
 
 † Information on these faith talents can be found in Chapter 4: Faith and Fury.
 

@@ -3,7 +3,7 @@ title: "Nurgle Powers"
 slug: nurgle-powers
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc, dh2]
 tags: [psychic-discipline, line-bc, line-dh2]
 sources:
@@ -49,7 +49,7 @@ The powers of the Grandfather of Pestilence are insidious, repulsive and debilit
 
 _Source: BC Core Rulebook, p. 213_
 
-These seven powers are linked to Nurgle, and selecting them takes a Sorcerer further down the path of Nurgle worship. All Toughness Tests made to resist an Opposed Focus Power Test for a Nurgle power are considered to be tests to resist a poison or disease, and consequently any Talents, Traits, or special abilities that grant bonuses to resist poisons or diseases grant their usual bonus.
+These seven powers are linked to Nurgle, and selecting them takes a Sorcerer further down the path of Nurgle worship. All Toughness Tests made to resist an Opposed [Focus Power Test](../psychic-rules/using-psychic-powers.md) for a Nurgle power are considered to be tests to resist a poison or disease, and consequently any Talents, Traits, or special abilities that grant bonuses to resist poisons or diseases grant their usual bonus.
 
 _Source: BC Core Rulebook, p. 216_
 

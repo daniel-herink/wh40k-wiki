@@ -44,7 +44,7 @@ sources:
 
 **Lay Eggs:** Psychneuein queens are almost continually producing eggs to lay within the brains of unwilling psykers. Under normal circumstances, a queen will lay its eggs in the mind of a distant and unprotected psyker, spreading the infestation far and wide. However, if threatened with death, it can attempt to lay a clutch of eggs closer to home, in the mind of any psyker nearby. As a Full Action, a heavily injured Psychneuein queen may attempt to lay its eggs in the brain of a single psyker within 100m. This is a Psychic Power, requiring an Opposed Challenging (+0) Willpower Test. If successful, a clutch of Psychneuein eggs is implanted within the target’s brain. For further details on this potentially agonising demise, see the Psychneuein Infestation sidebar on page 135.
 
-**Warp Predator:** Psychneuein queens are inherently psychic creatures, at home within the depths of the Immaterium as they are in the firmament of reality. Psychneuein queens always use their psychic powers Unfettered, and never suffer from Psychic Phenomena or Perils of the Warp.
+**Warp Predator:** Psychneuein queens are inherently psychic creatures, at home within the depths of the Immaterium as they are in the firmament of reality. Psychneuein queens always use their psychic powers Unfettered, and never suffer from [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dw) or [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dw).
 
 _Source: DW Ark of Lost Souls, p. 137_
 

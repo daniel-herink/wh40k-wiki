@@ -3,7 +3,7 @@ title: "Unnatural Obsession"
 slug: unnatural-obsession
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [bc]
 tags: [psychic-power, slaanesh-powers, line-bc]
 sources:
@@ -29,7 +29,7 @@ Discipline: [Slaanesh Powers](../psychic-disciplines/slaanesh-powers.md)
 
 ### Black Crusade
 
-The subject of this power loses all sense of reality and becomes obsessively and irrationally devoted to the psyker. Any who would raise a hand against the psyker can expect to feel the victim’s retributive wrath, even if previously they had considered one another allies. When the psyker is not endangered, the subject lowers his head in deference, awestruck and unable to speak. The targeted creature makes a Challenging (+0) Willpower Test opposed to the psyker’s Focus Power Test. If he fails, he may not attack the psyker and takes a –10 penalty to all Tests as a result of being distracted by the Heretic’s seeming greatness. The target attacks anyone who obviously attempts to harm the psyker and ignores the –10 penalty from this power when doing so. Otherwise, the target may act freely as long as the psyker is not in danger.
+The subject of this power loses all sense of reality and becomes obsessively and irrationally devoted to the psyker. Any who would raise a hand against the psyker can expect to feel the victim’s retributive wrath, even if previously they had considered one another allies. When the psyker is not endangered, the subject lowers his head in deference, awestruck and unable to speak. The targeted creature makes a Challenging (+0) Willpower Test opposed to the psyker’s [Focus Power Test](../psychic-rules/using-psychic-powers.md). If he fails, he may not attack the psyker and takes a –10 penalty to all Tests as a result of being distracted by the Heretic’s seeming greatness. The target attacks anyone who obviously attempts to harm the psyker and ignores the –10 penalty from this power when doing so. Otherwise, the target may act freely as long as the psyker is not in danger.
 
 The book marks this power [Corruption].
 

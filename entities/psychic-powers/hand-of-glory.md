@@ -3,7 +3,7 @@ title: "Hand of Glory"
 slug: hand-of-glory
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, high-psykana, line-rt, fan-made]
 sources:
@@ -30,7 +30,7 @@ Discipline: [High Psykana](../psychic-disciplines/high-psykana.md)
 
 ### Rogue Trader
 
-The Psyker makes a Focus Power test, targeting an ally or himself. If he succeeds, the target gains a bonus of 5x effective Psy Rating to their Weapon Skill, Ballistic Skill, OR Agility.
+The Psyker makes a [Focus Power test](../psychic-rules/using-psychic-powers.md), targeting an ally or himself. If he succeeds, the target gains a bonus of 5x effective Psy Rating to their Weapon Skill, Ballistic Skill, OR Agility.
 
 Alternatively, the psyker may choose to perform the Focus Power test at a -10 penalty. If he succeeds, then the target gains a bonus of 5x effective Psy Rating to their Weapon Skill, Ballistic Skill, AND Agility.
 

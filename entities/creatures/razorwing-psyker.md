@@ -32,7 +32,7 @@ sources:
 
 **Gear:** Lamp Pack, Canteen of "water", 1d10 Thrones
 
-**Psychic Powers:** [Deja Vu](../psychic-powers/deja-vu.md), [Touch of Madness](../psychic-powers/touch-of-madness.md), Psychic Shriek Dei-Phage Servant: This Psyker creates Psychic Phenomenon from the Haematite Manse Phenomenan table. Re-roll any result of 82+, this Psyker does not suffer Perils of the Warp.
+**Psychic Powers:** [Deja Vu](../psychic-powers/deja-vu.md), [Touch of Madness](../psychic-powers/touch-of-madness.md), Psychic Shriek Dei-Phage Servant: This Psyker creates [Psychic Phenomenon](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh1) from the Haematite Manse Phenomenan table. Re-roll any result of 82+, this Psyker does not suffer [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh1).
 
 | Weapon | Damage | Pen | Special |
 |---|---|---|---|

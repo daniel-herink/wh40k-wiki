@@ -3,7 +3,7 @@ title: "Divination"
 slug: divination
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [psychic-discipline, line-dh1, line-rt, line-dw, line-bc, line-ow, line-dh2]
 sources:
@@ -129,7 +129,7 @@ The warp is beyond time and physical dimension, and a cunning psyker can gaze in
 
 _Source: BC Core Rulebook, p. 213_
 
-Diviners seek to discern the hidden past and know the course of future events. Their abilities allow them to look into the Immaterium to find the answers they seek. However, this discipline is not an easy one to master—to look upon the warp is taxing and even dangerous, often leading to insanity for those not fully prepared to embrace the glory of the aethyr. Unlike most powers, some of those in the Divination discipline make Focus Power Tests based on Psyniscience instead of Willpower, as they are far more reliant on the awareness of the psyker than his strength of mind.
+Diviners seek to discern the hidden past and know the course of future events. Their abilities allow them to look into the Immaterium to find the answers they seek. However, this discipline is not an easy one to master—to look upon the warp is taxing and even dangerous, often leading to insanity for those not fully prepared to embrace the glory of the aethyr. Unlike most powers, some of those in the Divination discipline make [Focus Power Tests](../psychic-rules/using-psychic-powers.md) based on Psyniscience instead of Willpower, as they are far more reliant on the awareness of the psyker than his strength of mind.
 
 _Source: BC Core Rulebook, p. 227_
 

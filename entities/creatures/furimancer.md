@@ -49,7 +49,7 @@ sources:
 
 ### Special rules
 
-**Chosen of Charganal:** As a Half Action, a Furimancer can suffer 1d5 Energy damage (ignoring Armour and Toughness bonus) to count his psy rating as double for the next Focus Power test he makes before the end of his next turn. After performing this Half Action, he must immediately roll on Table 6–2: Psychic Phenomena (see page 196 of the DARK HERESY Core Rulebook), adding +10 to the result.
+**Chosen of Charganal:** As a Half Action, a Furimancer can suffer 1d5 Energy damage (ignoring Armour and Toughness bonus) to count his psy rating as double for the next [Focus Power test](../psychic-rules/using-psychic-powers.md) he makes before the end of his next turn. After performing this Half Action, he must immediately roll on Table 6–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh2) (see page 196 of the DARK HERESY Core Rulebook), adding +10 to the result.
 
 _Source: DH2 Enemies Within, p. 82_
 

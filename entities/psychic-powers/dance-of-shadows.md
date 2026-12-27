@@ -30,6 +30,6 @@ Discipline: [Phantasmancy](../psychic-disciplines/phantasmancy.md)
 
 ### Rogue Trader
 
-The Psyker makes a Focus Power test. If she succeeds, the Psyker targets an ally within range. All Ballistic Skill and [Awareness](../skills/awareness-skill.md) tests against the targeted ally suffer a -30 penalty. A Challenging (+0) [Psyniscience](../skills/psyniscience-skill.md) test will alert enemies to the presence of the psychically clouded ally.
+The Psyker makes a [Focus Power test](../psychic-rules/using-psychic-powers.md). If she succeeds, the Psyker targets an ally within range. All Ballistic Skill and [Awareness](../skills/awareness-skill.md) tests against the targeted ally suffer a -30 penalty. A Challenging (+0) [Psyniscience](../skills/psyniscience-skill.md) test will alert enemies to the presence of the psychically clouded ally.
 
 _Source: RT The Fringe is Yours (fan), p. 63_

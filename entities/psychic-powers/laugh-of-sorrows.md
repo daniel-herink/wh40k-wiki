@@ -3,7 +3,7 @@ title: "Laugh of Sorrows"
 slug: laugh-of-sorrows
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, phantasmancy, line-rt, fan-made]
 sources:
@@ -30,6 +30,6 @@ Discipline: [Phantasmancy](../psychic-disciplines/phantasmancy.md)
 
 ### Rogue Trader
 
-The Psyker makes a Focus Power test. If she succeeds, the Psyker targets an enemy, and makes two opposed Willpower tests. For every degree the enemy loses by in either test, they take 1d5 wounds, ignoring armor and toughness. If the Psyker instead loses in either test, the Psyker takes a single wound per degree she loses by, ignoring armor and toughness.
+The Psyker makes a [Focus Power test](../psychic-rules/using-psychic-powers.md). If she succeeds, the Psyker targets an enemy, and makes two opposed Willpower tests. For every degree the enemy loses by in either test, they take 1d5 wounds, ignoring armor and toughness. If the Psyker instead loses in either test, the Psyker takes a single wound per degree she loses by, ignoring armor and toughness.
 
 _Source: RT The Fringe is Yours (fan), p. 64_

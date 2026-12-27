@@ -121,7 +121,7 @@ _Source: DW Mark of the Xenos, p. 107–108_
 
 **Master of Plotters:** All Daemons of Tzeentch are master schemers, their very essence a primal form of deceit and treachery, and the Lords of Change are the greatest masterminds of all. No matter the circumstances, a Lord of Change always has a plan. Once per session, the Lord of Change may add a number of Degrees of Success equal to his Intelligence Bonus to any one Test.
 
-**Supreme Sorcerer:** The Lord of Change may activate any Tzeentch or Unaligned Power; he passes the Focus Power Test automatically with 1d5 Degrees of Success. He counts as having a Psy Rating of 9.
+**Supreme Sorcerer:** The Lord of Change may activate any Tzeentch or Unaligned Power; he passes the [Focus Power Test](../psychic-rules/using-psychic-powers.md) automatically with 1d5 Degrees of Success. He counts as having a Psy Rating of 9.
 
 **Weaver of Fates:** Lord of Change can turn its gaze upon a mortal and alter their fate. Once per round, as a Reaction, the Lord of Change may force a target to pass a Challenging (+0) Agility or Challenging (+0) Willpower Test. If the target fails, it must immediately spend an Infamy Point as the Lord of Change sees fit. The target may be forced to heal themselves, reroll a failed Test or any other use they could normally make.
 

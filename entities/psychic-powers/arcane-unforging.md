@@ -3,7 +3,7 @@ title: "Arcane Unforging"
 slug: arcane-unforging
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, high-psykana, line-rt, fan-made]
 sources:
@@ -30,6 +30,6 @@ Discipline: [High Psykana](../psychic-disciplines/high-psykana.md)
 
 ### Rogue Trader
 
-The Psyker makes a Focus Power test, opposed by the target's Willpower. If he succeeds, the psyker inflicts a number of wounds to the target equal to the target's armor value. These wounds ignore the target's armor and toughness bonus.
+The Psyker makes a [Focus Power test](../psychic-rules/using-psychic-powers.md), opposed by the target's Willpower. If he succeeds, the psyker inflicts a number of wounds to the target equal to the target's armor value. These wounds ignore the target's armor and toughness bonus.
 
 _Source: RT The Fringe is Yours (fan), p. 34_

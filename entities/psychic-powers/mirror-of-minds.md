@@ -3,7 +3,7 @@ title: "Mirror of Minds"
 slug: mirror-of-minds
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, phantasmancy, line-rt, fan-made]
 sources:
@@ -30,6 +30,6 @@ Discipline: [Phantasmancy](../psychic-disciplines/phantasmancy.md)
 
 ### Rogue Trader
 
-The Psyker makes a Focus Power test. If she succeeds, the Psyker targets an enemy, and makes an Opposed Willpower test. If the Psyker succeeds, the enemy immediately takes wounds equal to the power’s effective Psy Rating, ignoring armor and toughness, and must make another opposed Willpower Test. This pattern continues until the enemy is dead, or the Psyker loses the opposed Willpower test.
+The Psyker makes a [Focus Power test](../psychic-rules/using-psychic-powers.md). If she succeeds, the Psyker targets an enemy, and makes an Opposed Willpower test. If the Psyker succeeds, the enemy immediately takes wounds equal to the power’s effective Psy Rating, ignoring armor and toughness, and must make another opposed Willpower Test. This pattern continues until the enemy is dead, or the Psyker loses the opposed Willpower test.
 
 _Source: RT The Fringe is Yours (fan), p. 64_

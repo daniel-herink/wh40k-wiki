@@ -39,6 +39,6 @@ _Source: DH1 Daemon Hunter, p. 102_
 
 ### Rogue Trader
 
-The psyker ignites the very air with the power of the warp, hurling balls of multi-hued flame at his unfortunate target. The psyker makes a Willpower Test (the Focus Power Test) to hurl warpfire at a single target within range. The target may dodge the attack, but suffers a –10 penalty to the [Dodge](../skills/dodge-skill.md) Test for every degree of success the psyker scores on his Focus Power Test. The attack deals 1d10 E damage with +1 Damage per Psy Rating. The target must also make an Agility Test or be set on fire.
+The psyker ignites the very air with the power of the warp, hurling balls of multi-hued flame at his unfortunate target. The psyker makes a Willpower Test (the [Focus Power Test](../psychic-rules/using-psychic-powers.md)) to hurl warpfire at a single target within range. The target may dodge the attack, but suffers a –10 penalty to the [Dodge](../skills/dodge-skill.md) Test for every degree of success the psyker scores on his Focus Power Test. The attack deals 1d10 E damage with +1 Damage per Psy Rating. The target must also make an Agility Test or be set on fire.
 
 _Source: RT Edge of the Abyss, p. 85_

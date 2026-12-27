@@ -49,7 +49,7 @@ sources:
 
 ### Special rules
 
-**Innate Sorcerer:** The Daemon may reroll any failed Focus Power test. However, if the result of either die on the second roll is a 9, it causes Psychic Phenomena. If Psychic Phenomena would be triggered regardless, each 9 instead adds +10 to the result.
+**Innate Sorcerer:** The Daemon may reroll any failed [Focus Power test](../psychic-rules/using-psychic-powers.md). However, if the result of either die on the second roll is a 9, it causes [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh2). If Psychic Phenomena would be triggered regardless, each 9 instead adds +10 to the result.
 
 **Arch Corrupter:** As a Full Action, the Daemon gloats and uses its beatific appearance as a saint to undermine the faith of its foes. The Daemon makes a Challenging (+0) [Deceive](../skills/deceive-skill.md) test. Those who hear the blasphemous sermon oppose it with a Challenging (+0) Willpower test or gain 1 Corruption point for each degree of success on the Daemon’s test.
 

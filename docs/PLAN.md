@@ -109,4 +109,8 @@ Goal: extract everything usable: weapons and armour (priority 1), then talents/t
 - Skills (2026-12-26): entities/skills/, one page per skill with a section per game line, an index and mastered-skills.md (Ascension). scripts/skill_reader.py reads the six skill chapters; its PLACE and MEND lists put paragraphs back that sidebars and page breaks moved. The expanded uses of The Inquisitor's Handbook p. 225-245 are read by expanded() in build_skill_pages.py, every other book through data/skill_supplements.json.
 - Skills that BC, OW and DH2 merged (Climb and Swim into Athletics) keep their own pages; the two sides link to each other (SUCCESSORS in build_skill_pages.py).
 - Links to the skills: scripts/skill_links.py, called by write_page(). Misprints of the books ("Psynisicence", "Imterrogation") stay unlinked.
-- Not on the skill pages: the crafting rules (p. 246-249) and the sidebars on pursuits and Unnatural Characteristics (p. 225-227) of The Inquisitor's Handbook.
+- Crafting and Pursuits (user, 2026-12-26): own pages in entities/skills/, from The Inquisitor's Handbook p. 246-249 and p. 225, linked from Trade and Acrobatics.
+- Not on the skill pages: the sidebar on Unnatural Characteristics (p. 227) of The Inquisitor's Handbook.
+- General psychic rules (user, 2026-12-26): scripts/build_psychic_rules_pages.py, after build_power_pages.py. The Psychic Strength tables were read from the page images and are checked against the page text; the roll ranges are printed as in the books, misprints included (DH1 "3–5", "5–56"). Errata stand below the printed rules.
+- Links to the psychic rules: psychic() in scripts/rule_links.py. A page of one game line links to that line's table.
+- Not on the psychic pages: the astropathic message rules of The Navis Primer (p. 43-47).

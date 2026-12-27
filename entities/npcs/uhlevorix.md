@@ -44,7 +44,7 @@ sources:
 
 **Daemonic Presence:** All enemies within 30 metres of Uhlevorix suffer a –10 penalty on all Willpower Tests.
 
-**Daemonic Psyker:** Uhlevorix may not use its powers at the Fettered or Pushed power levels, and never suffers from Psychic Phenomena or Perils of the Warp.
+**Daemonic Psyker:** Uhlevorix may not use its powers at the Fettered or Pushed power levels, and never suffers from [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dw) or [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dw).
 
 **Eater of Dread:** Whenever a creature fails a Fear Test against Uhlevorix’s Fear, or suffers one or more Insanity points because of it, the Eater of Dread regains 1d10 wounds, up to its normal maximum.
 

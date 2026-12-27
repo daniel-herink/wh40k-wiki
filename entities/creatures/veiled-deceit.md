@@ -43,7 +43,7 @@ sources:
 
 ### Special rules
 
-**†Creature of the Warp:** Veiled Deceits never invoke Psychic Phenomena.
+**†Creature of the Warp:** Veiled Deceits never invoke [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-rt).
 
 **††Daemonic Presence:** When a Veiled Deceit manifests, the local temperature drops to near freezing as frigid winds blow into the rift formed by the Veiled Deceit’s presence. All creatures within 20 metres take a –10 penalty to Willpower Tests and those without appropriate thermal protection within 10 metres must take a Difficult (–10) Toughness Test or suffer one point of Fatigue.
 

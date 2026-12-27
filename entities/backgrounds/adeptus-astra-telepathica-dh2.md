@@ -26,7 +26,7 @@ The ancient and sacred organisation vital to the survival of the Imperium and Ma
 
 **Starting Equipment:** Laspistol, staff or whip, light flak cloak or flak vest, micro-bead or psy focus
 
-**Background Bonuses:** _The Constant Threat:_ When the character or an ally within 10 metres triggers a roll on Table 6–2: Psychic Phenomenon (see page 196), the Adeptus Astra Telepathica character can increase or decrease the result by amount equal to his Willpower bonus.
+**Background Bonuses:** _The Constant Threat:_ When the character or an ally within 10 metres triggers a roll on Table 6–2: [Psychic Phenomenon](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh2) (see page 196), the Adeptus Astra Telepathica character can increase or decrease the result by amount equal to his Willpower bonus.
 
 _Tested on Terra:_ If the character takes the [Psyker](../elite-advances/psyker-dh2.md) elite advance during character creation, he also gains the [Sanctioned](../traits/sanctioned.md) trait (see page 138).
 
@@ -36,7 +36,7 @@ _Tested on Terra:_ If the character takes the [Psyker](../elite-advances/psyker-
 
 ## Errata and FAQ
 
-**Question:** If a character uses Spook (page 174) and has the Adeptus Astra Telepathic background, can he adjust the resulting roll on Table 6–2: Psychic Phenomena as per The Constant Threat background bonus?
+**Question:** If a character uses Spook (page 174) and has the Adeptus Astra Telepathic background, can he adjust the resulting roll on Table 6–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh2) as per The Constant Threat background bonus?
 
 **Answer:** Yes. This is also the case when using the Favoured by the Warp talent (page 127).
 

@@ -3,7 +3,7 @@ title: "Short Range Telepathy"
 slug: short-range-telepathy
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt, dw]
 tags: [psychic-power, telepathy, line-rt, line-dw]
 sources:
@@ -31,7 +31,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 ### Rogue Trader
 
-A successful Focus Power Test allows the psyker to establish and maintain a single telepathic connection to another character at Unfettered Psychic Strength. However, using this ability does not provoke Psychic Phenomena.
+A successful [Focus Power Test](../psychic-rules/using-psychic-powers.md) allows the psyker to establish and maintain a single telepathic connection to another character at Unfettered Psychic Strength. However, using this ability does not provoke [Psychic Phenomena](../psychic-rules/psychic-phenomena.md).
 
 _Source: RT Core Rulebook, p. 166_
 

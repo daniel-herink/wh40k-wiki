@@ -3,7 +3,7 @@ title: "Maletek Stalker (DH1)"
 slug: maletek-stalker-dh1
 type: alternate-rank
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [alternate-rank, line-dh1]
 sources:
@@ -27,7 +27,7 @@ Power Blades Implantation* (Dark Heresy Rulebook page 139)
 
 * These special Advances add one of the specified weapons to the concealed bionic weapons implanted in the Maltek Stalker’s forearms. When these advances are taken, one of these weapon options is fitted to each of the Maltek Stalker’s forearms (a total of two weapons) for the cost of the experience points spent.
 
-The potentia coil powering the Maletek Stalker’s implants is a dark fusion of ancient technology and occult science, engraved with dark runes and suffused with the energies of the warp. As a result, a Stalker’s implants may ‘heal’ on their own if damaged just as normal flesh would, slowly re-knitting and repairing themselves (he still may not be healed by first aid, only by the Stalker’s natural healing and Talents). Additionally, every time the Maletek Stalker personally kills (that is to say strikes the fatal blow) a living sentient creature, he may immediately restore 1D5–2 (with a minimum result of 1) lost Wounds up to the character’s starting total. Damage which has been caused by ‘Holy’ weapons may not be healed in this manner. This baleful regeneration may also heal the effects of Critical Damage, but cannot be used to restore severed limbs. When a Maletek Stalker suffers Critical Damage to his body location, roll on the Psychic Phenomena table (see page 162 of Dark Heresy) and apply –20 to the result. The effects occur just as if the Stalker were a psyker.
+The potentia coil powering the Maletek Stalker’s implants is a dark fusion of ancient technology and occult science, engraved with dark runes and suffused with the energies of the warp. As a result, a Stalker’s implants may ‘heal’ on their own if damaged just as normal flesh would, slowly re-knitting and repairing themselves (he still may not be healed by first aid, only by the Stalker’s natural healing and Talents). Additionally, every time the Maletek Stalker personally kills (that is to say strikes the fatal blow) a living sentient creature, he may immediately restore 1D5–2 (with a minimum result of 1) lost Wounds up to the character’s starting total. Damage which has been caused by ‘Holy’ weapons may not be healed in this manner. This baleful regeneration may also heal the effects of Critical Damage, but cannot be used to restore severed limbs. When a Maletek Stalker suffers Critical Damage to his body location, roll on the [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh1) table (see page 162 of Dark Heresy) and apply –20 to the result. The effects occur just as if the Stalker were a psyker.
 
 ## Requirements
 

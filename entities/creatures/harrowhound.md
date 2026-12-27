@@ -44,7 +44,7 @@ sources:
 
 **Daemonic Presence:** All enemies within 10 metres of a Harrowhound suffer a -10 penalty to Willpower Tests.
 
-**Barely-Contained Warp Entity:** All Rolls on Table 6-2: Psychic Phenomena (see page 210 in the Black Crusade Core Rulebook) are increased by +20 if the Psyker triggering the roll is within 10 metres or less of a Harrowhound. All creatures attacked in melee by a Harrowhound must pass a Challenging (+0) Toughness Test or suffer 1d5 Corruption Points.
+**Barely-Contained Warp Entity:** All Rolls on Table 6-2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-bc) (see page 210 in the Black Crusade Core Rulebook) are increased by +20 if the Psyker triggering the roll is within 10 metres or less of a Harrowhound. All creatures attacked in melee by a Harrowhound must pass a Challenging (+0) Toughness Test or suffer 1d5 Corruption Points.
 
 _Source: BC Tome of Fate, p. 92_
 

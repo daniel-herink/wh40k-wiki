@@ -3,7 +3,7 @@ title: "Phantasmancy"
 slug: phantasmancy
 type: psychic-discipline
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-discipline, line-rt, fan-made]
 sources:
@@ -46,7 +46,7 @@ The Phantasmancy discipline is limited to the Harlequin Shadowseers that practic
 
 _Source: RT The Fringe is Yours (fan), p. 63_
 
-Activation Time: Full Action Maintainable: Yes Range: 5m x Psy Rating Focus Power Test: Willpower Power Scale: At Psy Rating 1-3, the Psyker shows no outward effects, other than the normal weird feeling everybody gets when around one. At Psy Rating 4-6, those around the Psyker begin to feel odd sensations and feelings, be it humor or melancholy, at random times. At Psy Rating 7+, emotions of all types begin to cloud and blend together in a confusing haze, the confusion emanating directly from the Psyker.
+Activation Time: Full Action Maintainable: Yes Range: 5m x Psy Rating [Focus Power Test](../psychic-rules/using-psychic-powers.md): Willpower Power Scale: At Psy Rating 1-3, the Psyker shows no outward effects, other than the normal weird feeling everybody gets when around one. At Psy Rating 4-6, those around the Psyker begin to feel odd sensations and feelings, be it humor or melancholy, at random times. At Psy Rating 7+, emotions of all types begin to cloud and blend together in a confusing haze, the confusion emanating directly from the Psyker.
 
 The High Psykana Discipline contains one Basic technique – Veil of Tears. For a Harlequin, this power is free upon entering the Alternate Rank. For any other character, they are 300 XP.
 

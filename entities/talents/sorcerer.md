@@ -3,7 +3,7 @@ title: "Sorcerer"
 slug: sorcerer
 type: talent
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt]
 tags: [talent, line-dh1, line-rt]
 sources:
@@ -36,6 +36,6 @@ _Source: DH1 The Radical's Handbook, p. 169_
 
 ### Rogue Trader
 
-The Explorer has mastered the basics of Sorcery. He may choose any one Psychic Technique (not Navigator Power) with an xp cost of 200 or less that he may now use as a sorcerous power. He is not required to pay the xp cost of the Psychic Technique, as this is already included in the Sorcerer Talent. However, he must follow any prerequisites for the Psychic Technique. He may use this power as if he was a Psyker with a Psy Rating equal to half his unmodified Intelligence Bonus (no benefits from Unnatural Intelligence, for example). The Focus Power Test for this power becomes Intelligence for the Explorer. If the Test was Opposed Willpower originally, the Explorer will use his Intelligence, although his opponents use Willpower.
+The Explorer has mastered the basics of Sorcery. He may choose any one Psychic Technique (not Navigator Power) with an xp cost of 200 or less that he may now use as a sorcerous power. He is not required to pay the xp cost of the Psychic Technique, as this is already included in the Sorcerer Talent. However, he must follow any prerequisites for the Psychic Technique. He may use this power as if he was a Psyker with a Psy Rating equal to half his unmodified Intelligence Bonus (no benefits from Unnatural Intelligence, for example). The [Focus Power Test](../psychic-rules/using-psychic-powers.md) for this power becomes Intelligence for the Explorer. If the Test was Opposed Willpower originally, the Explorer will use his Intelligence, although his opponents use Willpower.
 
 _Source: RT Edge of the Abyss, p. 86_

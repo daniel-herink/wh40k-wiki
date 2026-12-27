@@ -3,7 +3,7 @@ title: "Incinerate"
 slug: incinerate
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, rt, bc]
 tags: [psychic-power, pyromancy, line-dh1, line-rt, line-bc]
 sources:
@@ -47,7 +47,7 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 9_
 
 ### Black Crusade
 
-Truly one of the most difficult tricks of the pyromantic sorcerer is the ability to call forth the inner flame of another being, incinerating them from within. The primitive fire-callers of nomadic tribes within the Vortex are wont to say that the pyromancer stokes the soul-fires until they burn too hot for the body to contain. Of course the forge-masters of the Hollows laugh at this notion, speaking of exciting the sub-molecules within the body until they generate the plasma fury of a star. Whatever the means, the results are the same: a spectacular self-immolation. The psyker selects a single target (this can be a living being, or a vehicle, or other inanimate object). This power does not require an open flame as per the Open Flame rule. If the Focus Power Test is successful, the target takes 1d10+1 Energy Damage, ignoring Armour. In subsequent Rounds, the power deals the Damage dealt in the previous Round plus 1d10+1 additional Damage, also ignoring Armour. (So in Round 2, the power would deal 2d10+2 damage, while in Round 3, the power would deal 3d10+3 damage, and so forth). The power requires the psyker’s utmost concentration to maintain. If the psyker ever uses a Reaction while sustaining this power, the power immediately ends and must be manifested again.
+Truly one of the most difficult tricks of the pyromantic sorcerer is the ability to call forth the inner flame of another being, incinerating them from within. The primitive fire-callers of nomadic tribes within the Vortex are wont to say that the pyromancer stokes the soul-fires until they burn too hot for the body to contain. Of course the forge-masters of the Hollows laugh at this notion, speaking of exciting the sub-molecules within the body until they generate the plasma fury of a star. Whatever the means, the results are the same: a spectacular self-immolation. The psyker selects a single target (this can be a living being, or a vehicle, or other inanimate object). This power does not require an open flame as per the Open Flame rule. If the [Focus Power Test](../psychic-rules/using-psychic-powers.md) is successful, the target takes 1d10+1 Energy Damage, ignoring Armour. In subsequent Rounds, the power deals the Damage dealt in the previous Round plus 1d10+1 additional Damage, also ignoring Armour. (So in Round 2, the power would deal 2d10+2 damage, while in Round 3, the power would deal 3d10+3 damage, and so forth). The power requires the psyker’s utmost concentration to maintain. If the psyker ever uses a Reaction while sustaining this power, the power immediately ends and must be manifested again.
 
 Also known as: The Final Touch, Roaring Summoner of Destruction.
 

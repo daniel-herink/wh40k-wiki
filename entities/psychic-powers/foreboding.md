@@ -3,7 +3,7 @@ title: "Foreboding"
 slug: foreboding
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [ow, dh2]
 tags: [psychic-power, divination, line-ow, line-dh2]
 sources:
@@ -39,6 +39,6 @@ _Source: OW Core Rulebook, p. 232_
 
 The psyker gains an unnatural sixth sense. With this inexplicable insight, he knows how and where his enemies will attack, dodging blows and lasblasts with contemptuous and frightening ease.
 
-In any situation where the psyker would be called upon to make an Evasion test, he may instead attempt to use this power. If the power is successful, the psyker avoids the attack exactly as if he has passed an Evasion test with the number of degrees of success he scored on the Focus Power test.
+In any situation where the psyker would be called upon to make an Evasion test, he may instead attempt to use this power. If the power is successful, the psyker avoids the attack exactly as if he has passed an Evasion test with the number of degrees of success he scored on the [Focus Power test](../psychic-rules/using-psychic-powers.md).
 
 _Source: DH2 Core Rulebook, p. 204_

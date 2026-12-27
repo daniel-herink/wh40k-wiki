@@ -38,7 +38,7 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md), [Tyranid Powers](.
 
 ### Rogue Trader
 
-By focusing all of his will behind one massive psychic scream, the psyker can injure or stun an opponent out to a range of 5m x Psy Rating. The psyker must pass a Focus Power Test to hit his target, and deals 1d10 Impact Damage (with a bonus of +1 per Psy Rating) with the [Shocking](../qualities/shocking-quality.md) quality (see page 116). The target suffers a penalty to his Toughness Test to resist Stunning equal to –5 times the psyker’s Psy Rating. If the target fails the Toughness Test, he is stunned for a number of rounds equal to half of the psyker’s Psy Rating (rounding up).
+By focusing all of his will behind one massive psychic scream, the psyker can injure or stun an opponent out to a range of 5m x Psy Rating. The psyker must pass a [Focus Power Test](../psychic-rules/using-psychic-powers.md) to hit his target, and deals 1d10 Impact Damage (with a bonus of +1 per Psy Rating) with the [Shocking](../qualities/shocking-quality.md) quality (see page 116). The target suffers a penalty to his Toughness Test to resist Stunning equal to –5 times the psyker’s Psy Rating. If the target fails the Toughness Test, he is stunned for a number of rounds equal to half of the psyker’s Psy Rating (rounding up).
 
 _Source: RT Core Rulebook, p. 165_
 

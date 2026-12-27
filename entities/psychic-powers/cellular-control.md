@@ -3,7 +3,7 @@ title: "Cellular Control"
 slug: cellular-control
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1, bc]
 tags: [psychic-power, biomancy, line-dh1, line-bc]
 sources:
@@ -47,7 +47,7 @@ _Source: DH1 Core Rulebook, p. 170_
 
 ### Black Crusade
 
-There is no telling how often its own limits cause the body to fail in the face of the horrors of the Screaming Vortex. Thus, those biomancers advanced in the mysteries of their study have uncovered the ability to manipulate, control, and even alter their own cellular structure to suit the demands of their environment. This versatile power allows, among other things, the psyker to survive extremes of temperature and pressure, to process oxygen more efficiently, to resist toxins, or to draw on reserves of metabolic energy. The psyker gains one of the following benefits upon succeeding on his Focus Power Test, or two of the following if he scores five or more Degrees of Success on that roll:
+There is no telling how often its own limits cause the body to fail in the face of the horrors of the Screaming Vortex. Thus, those biomancers advanced in the mysteries of their study have uncovered the ability to manipulate, control, and even alter their own cellular structure to suit the demands of their environment. This versatile power allows, among other things, the psyker to survive extremes of temperature and pressure, to process oxygen more efficiently, to resist toxins, or to draw on reserves of metabolic energy. The psyker gains one of the following benefits upon succeeding on his [Focus Power Test](../psychic-rules/using-psychic-powers.md), or two of the following if he scores five or more Degrees of Success on that roll:
 
 - The psyker gains immunity to all poisons.
 - The psyker ignores the effects of either extreme heat or extreme cold. The psyker still suffers damage from fire, although he may reduce that damage by an amount equal to his Toughness Bonus.

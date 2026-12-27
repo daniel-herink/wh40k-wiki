@@ -57,7 +57,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Daemonic Presence:** All enemies within 25 metres of a Keeper of Secrets suffer a –20 penalty to Willpower Tests in the area.
 
-**Aura of Acquiescence:** All Greater Daemons of Slaanesh are enshrouded by a beguiling, soporific aura that renders even the most chaste and devout of the Emperor’s servants into beings of ravening depravity or reduces the strongest men to drooling wrecks. All enemies within 5m suffer a –20 penalty to all Weapon Skill, Ballistic Skill, and Willpower Tests (including Focus Power Tests involving Willpower) against the Keeper of Secrets. This effect stacks with Daemonic Presence.
+**Aura of Acquiescence:** All Greater Daemons of Slaanesh are enshrouded by a beguiling, soporific aura that renders even the most chaste and devout of the Emperor’s servants into beings of ravening depravity or reduces the strongest men to drooling wrecks. All enemies within 5m suffer a –20 penalty to all Weapon Skill, Ballistic Skill, and Willpower Tests (including [Focus Power Tests](../psychic-rules/using-psychic-powers.md) involving Willpower) against the Keeper of Secrets. This effect stacks with Daemonic Presence.
 
 **Spirit Swallower:** Every time the Keeper of Secrets inflicts Damage on a living creature (i.e., not against foes with the Daemonic or Machine Traits), it immediately recovers an amount of Damage equal to one half (rounding up) the Damage it has inflicted. This healing ability may not take the Greater Daemon above its starting number of Wounds. In addition, if the Keeper of Secrets inflicts Damage upon a player character that survives the encounter, the character suffers 3d10 Corruption Points.
 

@@ -58,7 +58,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Daemonic Presence:** All creatures within 20 metres take a –10 penalty to Willpower Tests.
 
-**Fire of Tzeentch:** Horrors are immune to Perils of the Warp.
+**Fire of Tzeentch:** Horrors are immune to [Perils of the Warp](../psychic-rules/psychic-phenomena.md).
 
 _Source: DH1 Core Rulebook, p. 353_
 
@@ -100,7 +100,7 @@ _Includes Strength Bonus._
 
 **Daemonic Presence:** All creatures within 20 metres of the Horror suffer –10 to all Willpower Tests.
 
-**Fire of Tzeentch:** Horrors are immune to Perils of the Warp.
+**Fire of Tzeentch:** Horrors are immune to [Perils of the Warp](../psychic-rules/psychic-phenomena.md).
 
 _Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67_
 
@@ -140,7 +140,7 @@ _Source: DH1 Apostasy Gambit 3: The Chaos Commandment, p. 67_
 
 **Daemonic Presence:** All creatures within 20 metres of the Horror suffer –10 to all Willpower Tests.
 
-**Fire of Tzeentch:** Horrors are immune to Perils of the Warp.
+**Fire of Tzeentch:** Horrors are immune to [Perils of the Warp](../psychic-rules/psychic-phenomena.md).
 
 _Source: DW Rising Tempest, p. 138_
 
@@ -155,7 +155,7 @@ Though rare, it is possible for the players to encounter a Horde that is made up
 - A psychic Horde may attempt to manifest a power instead to making an attack. If the Horde is large enough to gain multiple attacks then it may sacrifice any number of these to manifest the same number of powers (the same power may even be used more than once since there are many individuals who possess it).
 - A psychic Horde uses the first number of its Magnitude as its Psy Rating unless the Psy Rating of an individual member of the Horde would be higher. For example, a Horde of mutants each with a Psy Rating of 2 but with a Magnitude of 40 would have a Psy Rating of 4 until its Magnitude dropped to less than 20, at which time it would use the individual Psy Rating of 2.
 - Psychic effects which would normally only affect psykers will affect every member of the Horde, treating it as if it was an individual entity. In cases where this would create unusual situations or contradictions, the GM has the final say on the outcome of the power.
-- If a psychic Horde triggers Perils of the Warp, determine the results as normal. However any results which would cause damage to the psyker instead reduce the Horde’s magnitude by 1d5+1. Results which have an area of effect are centred in the middle of the Horde.
+- If a psychic Horde triggers [Perils of the Warp](../psychic-rules/psychic-phenomena.md), determine the results as normal. However any results which would cause damage to the psyker instead reduce the Horde’s magnitude by 1d5+1. Results which have an area of effect are centred in the middle of the Horde.
 
 _Source: DW Rising Tempest, p. 138_
 

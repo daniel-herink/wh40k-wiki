@@ -47,9 +47,9 @@ sources:
 
 **Alpha-level psyker:** Lottie knows all minor psychic powers, all major Pyrokinetic powers, Compel, Dominate, Mind Scan, Psychic Shriek, Telepathy, all three abilities of the Primaris Power Burning Apocalypse, and the first and second level abilities of the Primaris Power Psychokinesis. Lottie’ Psy Rating is 14, and possesses the Unnatural Willpower (x2) Trait.
 
-**Unbound Rogue:** Lottie may use any of her powers at a Fettered, Unfettered, or Push level. When using her powers at a Push level, she automatically gains a bonus to her total Power Roll equal to the amount of one level of overbleed for that power, and adds an additional +20 to both her Psychic Phenomena roll and any resulting Perils of the Warp roll.
+**Unbound Rogue:** Lottie may use any of her powers at a Fettered, Unfettered, or Push level. When using her powers at a Push level, she automatically gains a bonus to her total Power Roll equal to the amount of one level of overbleed for that power, and adds an additional +20 to both her [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh1) roll and any resulting [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh1) roll.
 
-**Warp-tainted Destiny:** After being forced to roll on the Perils of the Warp Table, Lottie may spend a Fate Point to avoid suffering any ill affects from the result. If the result would affect others or the environment around her, the effects still apply to to everyone but her. This includes being possessed or consumed by the warp.
+**Warp-tainted Destiny:** After being forced to roll on the [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh1) Table, Lottie may spend a Fate Point to avoid suffering any ill affects from the result. If the result would affect others or the environment around her, the effects still apply to to everyone but her. This includes being possessed or consumed by the warp.
 
 _Source: DH1 Ascension, p. 198_
 

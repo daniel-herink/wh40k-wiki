@@ -3,7 +3,7 @@ title: "Long-Range Telepathy"
 slug: long-range-telepathy
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dw]
 tags: [psychic-power, telepathy, line-dw]
 sources:
@@ -28,6 +28,6 @@ Discipline: [Telepathy](../psychic-disciplines/telepathy.md)
 
 ### Deathwatch
 
-This functions just the same as Short-range Telepathy, but with an extended range. In addition, once the psyker learns this power, such is his mastery of telepathy that he no longer incurs a chance of invoking Psychic Phenomena when using either Short- or Long-range Telepathy unless used at the Push power level. Sustaining this power is a Free Action.
+This functions just the same as Short-range Telepathy, but with an extended range. In addition, once the psyker learns this power, such is his mastery of telepathy that he no longer incurs a chance of invoking [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dw) when using either Short- or Long-range Telepathy unless used at the Push power level. Sustaining this power is a Free Action.
 
 _Source: DW Core Rulebook, p. 192_

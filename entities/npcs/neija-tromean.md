@@ -47,7 +47,7 @@ sources:
 
 **Accursed Presence:** Misfortune, both minor and major, seems to accompany Neija on her travels. When attempting to spend a Fate Point to re-roll a failed Test within 100m of Neija, roll 1d10. On a 1, the Fate Point is spent, but no reroll may be made. Further, should she end up as a passenger on the Explorer’s vessel, there is a cumulative 5% chance that a Misfortune will occur every week she is aboard—roll on Table 9–14: Misfortunes on page 284 of the ROGUE TRADER Core Rulebook to determine what Misfortune, if any, she causes.
 
-**Psychic Suppressor:** While this device is fitted, Neija is considered to have a Psy Rating of 0 and may not attempt Focus Power Tests.
+**Psychic Suppressor:** While this device is fitted, Neija is considered to have a Psy Rating of 0 and may not attempt [Focus Power Tests](../psychic-rules/using-psychic-powers.md).
 
 _Source: RT The Soul Reaver, p. 132_
 

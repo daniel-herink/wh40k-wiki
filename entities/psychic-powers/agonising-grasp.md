@@ -3,7 +3,7 @@ title: "Agonising Grasp"
 slug: agonising-grasp
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, psykana-malifica, line-rt]
 sources:
@@ -28,6 +28,6 @@ Discipline: [Psykana Malifica](../psychic-disciplines/psykana-malifica.md)
 
 ### Rogue Trader
 
-With a simple hand gesture, the psyker seizes the target’s vital organs with his mind, squeezing and twisting to cause agonising pain and bleeding. The psyker selects one target within range and makes an Opposed Willpower Test (the Focus Power Test) with the target. If the target loses the test, it is stunned for one round, plus one additional round for every degree of success the psyker beat it by. If it loses by four degrees or more, it also takes 1d5 R damage not reduced by armour or Toughness Bonus from internal injuries. This power has no affect against non-living creatures or targets with the Machine Trait.
+With a simple hand gesture, the psyker seizes the target’s vital organs with his mind, squeezing and twisting to cause agonising pain and bleeding. The psyker selects one target within range and makes an Opposed Willpower Test (the [Focus Power Test](../psychic-rules/using-psychic-powers.md)) with the target. If the target loses the test, it is stunned for one round, plus one additional round for every degree of success the psyker beat it by. If it loses by four degrees or more, it also takes 1d5 R damage not reduced by armour or Toughness Bonus from internal injuries. This power has no affect against non-living creatures or targets with the Machine Trait.
 
 _Source: RT Edge of the Abyss, p. 83_

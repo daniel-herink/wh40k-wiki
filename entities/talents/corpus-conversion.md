@@ -3,7 +3,7 @@ title: "Corpus Conversion"
 slug: corpus-conversion
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1, bc]
 tags: [talent, line-dh1, line-bc]
 sources:
@@ -28,6 +28,6 @@ _Source: DH1 Core Rulebook, p. 115_
 
 ### Black Crusade
 
-To the truly dedicated Sorcerer, the flesh is a fleeting inconvenience, a transitory shell to contain his glory until he ascends to something greater. Such beings, whether truly blessed by the Dark Gods, or merely insane, are willing to burn his flesh in exchange for power, gathering the corrosive power of the Warp and holding it within muscle, bone, sinew and hair until the time comes to unleash it. A psyker with the Corpus Conversion Talent gains access to this Path to Power, and may elect to use it before he attempts his Focus Power Test. The psyker may gain a number of bonus Degrees of Success no greater than his Toughness Bonus on his Focus Power Test. However, for every Degree of Success gained in this way, the psyker suffers 1d10 Toughness Damage (note, this is not permanent Toughness Damage) and one Corruption Point as the energies of the warp poison his body from within. Traitor Legion characters may not benefit from Corpus Conversion; the taint-resistant metabolism of the Astartes makes them incapable of burning away his flesh to fuel warp-based powers.
+To the truly dedicated Sorcerer, the flesh is a fleeting inconvenience, a transitory shell to contain his glory until he ascends to something greater. Such beings, whether truly blessed by the Dark Gods, or merely insane, are willing to burn his flesh in exchange for power, gathering the corrosive power of the Warp and holding it within muscle, bone, sinew and hair until the time comes to unleash it. A psyker with the Corpus Conversion Talent gains access to this Path to Power, and may elect to use it before he attempts his [Focus Power Test](../psychic-rules/using-psychic-powers.md). The psyker may gain a number of bonus Degrees of Success no greater than his Toughness Bonus on his Focus Power Test. However, for every Degree of Success gained in this way, the psyker suffers 1d10 Toughness Damage (note, this is not permanent Toughness Damage) and one Corruption Point as the energies of the warp poison his body from within. Traitor Legion characters may not benefit from Corpus Conversion; the taint-resistant metabolism of the Astartes makes them incapable of burning away his flesh to fuel warp-based powers.
 
 _Source: BC Core Rulebook, p. 122_

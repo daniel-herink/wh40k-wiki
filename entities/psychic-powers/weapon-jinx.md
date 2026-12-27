@@ -50,6 +50,6 @@ _Source: RT Converted Dark Heresy Psychic Powers (fan), p. 6_
 
 The psyker reaches out with his power, fouling the mechanisms of nearby weapons.
 
-The psyker chooses a number of ranged weapons within range up to the psyker’s psy rating, with each [Best craftsmanship](../qualities/craftsmanship.md) weapon counting as two weapons for the purposes of this power. Affected weapons count as Poor craftsmanship until repaired. If the psyker’s degrees of success on the Focus Power test exceed the psy rating of the power, then the affected weapons also jam immediately. Should the psyker fail the test with 2 or more degrees of failure, his own ranged weapons jam immediately.
+The psyker chooses a number of ranged weapons within range up to the psyker’s psy rating, with each [Best craftsmanship](../qualities/craftsmanship.md) weapon counting as two weapons for the purposes of this power. Affected weapons count as Poor craftsmanship until repaired. If the psyker’s degrees of success on the [Focus Power test](../psychic-rules/using-psychic-powers.md) exceed the psy rating of the power, then the affected weapons also jam immediately. Should the psyker fail the test with 2 or more degrees of failure, his own ranged weapons jam immediately.
 
 _Source: DH2 Enemies Within, p. 62_

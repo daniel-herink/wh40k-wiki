@@ -3,7 +3,7 @@ title: "Walk Between Worlds"
 slug: walk-between-worlds
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, high-psykana, line-rt, fan-made]
 sources:
@@ -30,7 +30,7 @@ Discipline: [High Psykana](../psychic-disciplines/high-psykana.md)
 
 ### Rogue Trader
 
-The Psyker makes a Focus Power test, targeting an ally or himself. If he succeeds, the target gains the Incorporeal Trait until the beginning of the Psyker's next round, and may immediately make a free Full Move.
+The Psyker makes a [Focus Power test](../psychic-rules/using-psychic-powers.md), targeting an ally or himself. If he succeeds, the target gains the Incorporeal Trait until the beginning of the Psyker's next round, and may immediately make a free Full Move.
 
 Alternatively, the psyker may choose to perform the Focus Power test at a -20 penalty. If he succeeds, then the target gains the Phase Trait until the beginning of the Psyker's next round, and may immediately make a free Run move.
 

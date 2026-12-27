@@ -46,7 +46,7 @@ sources:
 
 **Deft Manipulator:** Peering down the threads of the future, Phokulozortis can quickly see the effects of its words and deeds. As a Full Action, Phokulozortis may bandy words with an unwary character, causing an Opposed Willpower Test, in which Phokulozortis receives a bonus equal to the difference in their Intelligence Bonuses x 10 (should the character have a higher INT Bonus, no bonus is awarded). Should the character fail this test, Phokulozortis gains a Twisted Fate token for every 10 points he wins by. Phokulozortis may use Twisted Fate Tokens to affect any test performed by that character later in that adventure whilst in his presence, to either add or subtract 10 to the result.
 
-**Master of Magics:** Phokulozortis is a student of all the wonders of Tzeentch. He may attempt to use any Tzeentch, Unaligned, or Divination Power with the usual Focus Power Test.
+**Master of Magics:** Phokulozortis is a student of all the wonders of Tzeentch. He may attempt to use any Tzeentch, Unaligned, or Divination Power with the usual [Focus Power Test](../psychic-rules/using-psychic-powers.md).
 
 **Blessing of Tzeentch:** Phokulozortis is blessed by its patron. This has the same effect as a Force Field with a Strength of 50 that does not overload.
 

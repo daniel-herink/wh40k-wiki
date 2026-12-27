@@ -52,6 +52,6 @@ The soul and mind of a Pilgrim of Hayte has been so damaged and consumed by bitt
 
 ### Sorcery!
 
-Though not a true psyker, Ghast Priestkiller can wield the power of the Warp through incantation and sorcery. To reflect the eldritch and esoteric methods he employs, all his powers need a full action to employ and have a threshold +2 higher than they would have had for a psyker. Also, the practice of the dark arts is far from safe, even compared to the use of a psyker’s abilities, and he must add +5 to the results of any Psychic Phenomena and Perils of the Warp he incurs.
+Though not a true psyker, Ghast Priestkiller can wield the power of the Warp through incantation and sorcery. To reflect the eldritch and esoteric methods he employs, all his powers need a full action to employ and have a threshold +2 higher than they would have had for a psyker. Also, the practice of the dark arts is far from safe, even compared to the use of a psyker’s abilities, and he must add +5 to the results of any [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh1) and [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh1) he incurs.
 
 _Source: DH1 Haarlock's Legacy 3: Dead Stars, p. 64–65_

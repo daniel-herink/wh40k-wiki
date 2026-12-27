@@ -31,7 +31,7 @@ Dark Heresy 2nd edition [elite advance](elite-advances.md).
 - Gains the [Resistance](../talents/resistance.md) (Psychic Powers) talent.
 - Fellowship characteristic always counts as one-half (rounding up) its value for tests or other game usage. When interacting with anyone who has a psy rating or the [Psyniscience](../skills/psyniscience-skill.md) skill, the Fellowship characteristic counts as 1.
 - Can never gain nor benefit from the positive effects of Psychic Powers or any other related unnatural talents, traits, or abilities that call on the Warp for power.
-- Automatically ignores any effects resulting from Psychic Phenomena (see page 195), and gains a +30 bonus on any tests to resist effects from a Perils of the Warp result (see page 197).
+- Automatically ignores any effects resulting from [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh2) (see page 195), and gains a +30 bonus on any tests to resist effects from a [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh2) result (see page 197).
 
 **Unlocked Advances:** An Untouchable character gains access to a special set of talents. These talents available only to an Untouchable character, and are purchased with experience in the same way as regular talents are purchased.
 

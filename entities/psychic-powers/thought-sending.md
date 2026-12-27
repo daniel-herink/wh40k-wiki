@@ -3,7 +3,7 @@ title: "Thought Sending"
 slug: thought-sending
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt, bc]
 tags: [psychic-power, telepathy, line-rt, line-bc]
 sources:
@@ -40,7 +40,7 @@ _Source: RT Core Rulebook, p. 163_
 
 ### Black Crusade
 
-The psyker can send his thoughts into the minds of those around him. This is the most crude and basic of telepathic techniques, known to vast numbers of psykers of many species and allegiance. The psyker can broadcast a short message—no more than one sentence per Psy Rating—to a number of individuals (no more than two for each Degree of Success scored on the Focus Power Test), or indiscriminately to every single creature within range. Minds who do not wish to be contacted in this way may resist with a Willpower Test, gaining a +20 to their test if they do not share a language with the psyker, as many of the mind’s processes are still linked to the structure of language.
+The psyker can send his thoughts into the minds of those around him. This is the most crude and basic of telepathic techniques, known to vast numbers of psykers of many species and allegiance. The psyker can broadcast a short message—no more than one sentence per Psy Rating—to a number of individuals (no more than two for each Degree of Success scored on the [Focus Power Test](../psychic-rules/using-psychic-powers.md)), or indiscriminately to every single creature within range. Minds who do not wish to be contacted in this way may resist with a Willpower Test, gaining a +20 to their test if they do not share a language with the psyker, as many of the mind’s processes are still linked to the structure of language.
 
 Also known as: Echo of Thought, Whispered Will.
 

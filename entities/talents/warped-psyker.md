@@ -3,7 +3,7 @@ title: "Warped Psyker"
 slug: warped-psyker
 type: talent
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 lines: [dh1]
 tags: [talent, line-dh1]
 sources:
@@ -16,7 +16,7 @@ sources:
 
 | Source | Page | Authority | Prerequisites |
 |---|---|---|---|
-| DH1 The Radical's Handbook | 61 | official | Psy Rating 2, must have suffered Corruption Points because of the Perils of the Warp at least once previously |
+| DH1 The Radical's Handbook | 61 | official | Psy Rating 2, must have suffered Corruption Points because of the [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh1) at least once previously |
 
 ## Rules text
 

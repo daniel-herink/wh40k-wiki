@@ -35,7 +35,7 @@ Psy Rating 4, 30+ Corruption 1+, one or more Psychic Powers that can be used to 
 
 **Alternate Rank:** Rank 5 or higher (3,000 xp)
 
-**Prerequisites:** Psy Rating 2, must have suffered Corruption Points because of the Perils of the Warp at least once previously.
+**Prerequisites:** Psy Rating 2, must have suffered Corruption Points because of the [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh1) at least once previously.
 
 Careers: [Imperial Psyker](../careers/imperial-psyker-dh1.md).
 

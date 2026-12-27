@@ -3,7 +3,7 @@ title: "Mind Probe"
 slug: mind-probe
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt, dw, bc]
 tags: [psychic-power, telepathy, line-rt, line-dw, line-bc]
 sources:
@@ -51,7 +51,7 @@ _Source: RT Core Rulebook, p. 165_
 
 ### Deathwatch
 
-This power allows the psyker to peel back the layers of another’s mind to read the basic surface thoughts and beyond. This power works only against a single target, and if the psyker wants to perform the Probe without the target’s knowledge, then the psyker takes a –20 penalty to his Focus Power Test and cannot Push the power. The amount of information the psyker gains from the probe depends on his PR as detailed on Table 6–4: Mind Probe. The Librarian has the option of using some of his Psy Rating to reduce the number of rounds required to use this power instead (trading speed for force), to a minimum of 1 Round. For instance, a Librarian with a Psy Rating of 8 could use 4 of his Psy Rating to reduce the time required to a single Round, and he would then gain information from Table 6–4 as if his Psy Rating was 4 (8 –4 = 4).
+This power allows the psyker to peel back the layers of another’s mind to read the basic surface thoughts and beyond. This power works only against a single target, and if the psyker wants to perform the Probe without the target’s knowledge, then the psyker takes a –20 penalty to his [Focus Power Test](../psychic-rules/using-psychic-powers.md) and cannot Push the power. The amount of information the psyker gains from the probe depends on his PR as detailed on Table 6–4: Mind Probe. The Librarian has the option of using some of his Psy Rating to reduce the number of rounds required to use this power instead (trading speed for force), to a minimum of 1 Round. For instance, a Librarian with a Psy Rating of 8 could use 4 of his Psy Rating to reduce the time required to a single Round, and he would then gain information from Table 6–4 as if his Psy Rating was 4 (8 –4 = 4).
 
 **Table 6–4: Mind Probe**
 
@@ -69,7 +69,7 @@ _Source: DW Core Rulebook, p. 192_
 
 ### Black Crusade
 
-The psyker reaches into the mind of a single creature, unravelling the layers and defences within it to uncover thoughts both obvious and hidden. The servants of the Inquisition frequently employ such methods to interrogate particularly resistant suspects, and it is for this reason that they are so feared by enemies of the Imperium, but they are far from the only group who employ psykers to steal secrets from the minds of their foes. It takes five rounds of sustained effort to completely probe the mind of an individual. It requires a Focus Power Test, opposed by the target’s Willpower Test, each round the power is sustained, with the same modifiers as the initial test to use the power (though there is no chance of Psychic Phenomena for any round after the first). If the psyker wins the Focus Power Test, he gleans information from the target’s mind, depending on how long he has successfully maintained the power. If the psyker fails the Focus Power Test, he is ejected from the target’s mind, unable to dig any deeper, and the power’s effects end. However, the psyker retains any knowledge he has already gained from the power’s use up until that point. A psyker can attempt to perform this power subtly, preventing the target from knowing that his mind has been infiltrated. This changes the Focus Power Test to a Hard (–20) Opposed Willpower Test, and the power may only be used at the Fettered power level.
+The psyker reaches into the mind of a single creature, unravelling the layers and defences within it to uncover thoughts both obvious and hidden. The servants of the Inquisition frequently employ such methods to interrogate particularly resistant suspects, and it is for this reason that they are so feared by enemies of the Imperium, but they are far from the only group who employ psykers to steal secrets from the minds of their foes. It takes five rounds of sustained effort to completely probe the mind of an individual. It requires a Focus Power Test, opposed by the target’s Willpower Test, each round the power is sustained, with the same modifiers as the initial test to use the power (though there is no chance of [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) for any round after the first). If the psyker wins the Focus Power Test, he gleans information from the target’s mind, depending on how long he has successfully maintained the power. If the psyker fails the Focus Power Test, he is ejected from the target’s mind, unable to dig any deeper, and the power’s effects end. However, the psyker retains any knowledge he has already gained from the power’s use up until that point. A psyker can attempt to perform this power subtly, preventing the target from knowing that his mind has been infiltrated. This changes the Focus Power Test to a Hard (–20) Opposed Willpower Test, and the power may only be used at the Fettered power level.
 
 **Table 6–4: Mind Probe**
 

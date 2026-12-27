@@ -116,7 +116,7 @@ _Source: DW Mark of the Xenos, p. 103–104_
 
 **Daemonic Presence:** All enemies within 20 metres of a Great Unclean One suffer –10 penalty to Willpower Tests and Toughness Tests (not, however, an enemy’s Toughness Characteristic).
 
-**Touched By Nurgle:** The Great Unclean One may use any Nurgle Psychic Power and passes the Focus Power Test automatically with 1d5 Degrees of Success. He counts as having a Psy Rating of 7.
+**Touched By Nurgle:** The Great Unclean One may use any Nurgle Psychic Power and passes the [Focus Power Test](../psychic-rules/using-psychic-powers.md) automatically with 1d5 Degrees of Success. He counts as having a Psy Rating of 7.
 
 _Source: BC Core Rulebook, p. 358_
 

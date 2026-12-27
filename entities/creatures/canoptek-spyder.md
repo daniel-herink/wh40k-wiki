@@ -66,7 +66,7 @@ A number in brackets is the characteristic bonus printed in the book, where it i
 
 **Processor Link:** When Canoptek Spyders operate together, their computerised minds combine to form an aggregate much more powerful than the sum of its parts, coordinating their efforts and those of their subservient robots with startling efficiency. If more than one Canoptek Spyders are within 500m of each other, all Canoptek Spyders, [Canoptek Wraiths](../creatures/canoptek-wraith.md), and Scarabs within this range gain Unnatural Intelligence (x2). In addition, all Canoptek Spyders linked in this manner gain the Combat Formation Talent, the benefits of which can be utilised by any affected Canoptek Wraiths and Scarabs.
 
-**Gloom Prism:** This green crystal, laced with arcane circuitry, creates an anti-psychic field that severs the connection of Daemons and psykers to the Warp. Focus Power Tests and Warp Instability Tests within 50m of a Gloom Prism suffer a –30 penalty.
+**Gloom Prism:** This green crystal, laced with arcane circuitry, creates an anti-psychic field that severs the connection of Daemons and psykers to the Warp. [Focus Power Tests](../psychic-rules/using-psychic-powers.md) and Warp Instability Tests within 50m of a Gloom Prism suffer a –30 penalty.
 
 _Source: DW The Outer Reach, p. 133_
 

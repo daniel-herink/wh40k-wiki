@@ -3,7 +3,7 @@ title: "Hammer of Witches"
 slug: hammer-of-witches
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [dh1]
 tags: [psychic-power, ascended-powers, line-dh1]
 sources:
@@ -28,8 +28,8 @@ Discipline: [Ascended Powers](../psychic-disciplines/ascended-powers.md)
 
 ### Dark Heresy (1st ed.)
 
-The psyker reaches to the strings that connect a psyker to his source of power, the warp. With a swift blow, he overwhelms the psyker’s control of those strings, inviting the dangers of the warp. The psyker selects one target with a Psy Rating within the power’s range. The target may not use psychic powers during his next turn, and must make a Hard (–20) Willpower Test. If he fails, he must immediately roll on the Psychic Phenomena table.
+The psyker reaches to the strings that connect a psyker to his source of power, the warp. With a swift blow, he overwhelms the psyker’s control of those strings, inviting the dangers of the warp. The psyker selects one target with a Psy Rating within the power’s range. The target may not use psychic powers during his next turn, and must make a Hard (–20) Willpower Test. If he fails, he must immediately roll on the [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh1) table.
 
-Overbleed: For every 2 points by which the psyker exceeds the threshold, he may force his target to add 10 to his roll on the Psychic Phenomena and Perils of the Warp Table. For every 6 points by which the psyker exceeds the threshold, he may increase the difficulty of the target’s Willpower Test by one step.
+Overbleed: For every 2 points by which the psyker exceeds the threshold, he may force his target to add 10 to his roll on the [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh1) and [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh1) Table. For every 6 points by which the psyker exceeds the threshold, he may increase the difficulty of the target’s Willpower Test by one step.
 
 _Source: DH1 Ascension, p. 133_

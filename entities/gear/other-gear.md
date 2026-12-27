@@ -790,7 +790,7 @@ _Source: DW First Founding, p. 102 (described under “Astartes Omni-tool (Death
 
 ### Description
 
-The arcane devices known as psychic hoods are lined with psienhancing crystals that amplify the wearer’s psychic powers. Some would say more importantly, they render the wearer capable of nullifying the effects that other psykers have on the warp nearby. A character equipped with a psychic hood may spend his Reaction to attempt to nullify a psychic technique being used by another psyker within a number of metres equal to the character’s Willpower. This attempt should be declared before the enemy psyker makes his Focus Power roll. The psychic hood’s wearer first makes a Focus Power (Willpower) Test. Every degree of success imposes a –10 penalty on the enemy’s Focus Power Test. Alternatively, the wearer may attempt to nullify the effects of a Psychic Technique on himself only, regardless of Range. To do this, the character takes a Focus Power (Willpower) Test. If he succeeds, he is unaffected by the Psychic Technique, but any other targets or areas are affected normally. A nullification Test may trigger psychic phenomena based on Psychic Strength as normal. Additionally, the psychic hood grants the wearer a +5 bonus to all Focus Power Tests, including nullification attempts.
+The arcane devices known as psychic hoods are lined with psienhancing crystals that amplify the wearer’s psychic powers. Some would say more importantly, they render the wearer capable of nullifying the effects that other psykers have on the warp nearby. A character equipped with a psychic hood may spend his Reaction to attempt to nullify a psychic technique being used by another psyker within a number of metres equal to the character’s Willpower. This attempt should be declared before the enemy psyker makes his Focus Power roll. The psychic hood’s wearer first makes a Focus Power (Willpower) Test. Every degree of success imposes a –10 penalty on the enemy’s [Focus Power Test](../psychic-rules/using-psychic-powers.md). Alternatively, the wearer may attempt to nullify the effects of a Psychic Technique on himself only, regardless of Range. To do this, the character takes a Focus Power (Willpower) Test. If he succeeds, he is unaffected by the Psychic Technique, but any other targets or areas are affected normally. A nullification Test may trigger psychic phenomena based on Psychic Strength as normal. Additionally, the psychic hood grants the wearer a +5 bonus to all Focus Power Tests, including nullification attempts.
 
 _Source: DW Core Rulebook, p. 172_
 
@@ -888,7 +888,7 @@ _Source: DH1 Ascension, p. 146_
 
 ### Description
 
-Made of darkened iron slabs enscrolled with hallowed parchment and curled purity seals, banishing rods do not subdue the Warp so much as calm it. When held aloft or even jammed into the ground, they create an area where psychic energy flows sluggishly. In groups, such devices can ward large areas, aiding in exorcisms and impeding the advance of malefic entities. Psykers within 5 metres of one or more banishing rods cannot push psychic powers, and reduce the result of any rolls they make on Table 6–2: Psychic Phenomena (see page 196 of the Dark Heresy Core Rulebook) by –20 (to a minimum of 1). Characters with the Daemonic trait treat this area as a treacherous environment (see page 246 of the Dark Heresy Core Rulebook). When used in an exorcism (see page 70), each rod placed around the target of the exorcism grants a +5 bonus to the Daemonic Mastery test.
+Made of darkened iron slabs enscrolled with hallowed parchment and curled purity seals, banishing rods do not subdue the Warp so much as calm it. When held aloft or even jammed into the ground, they create an area where psychic energy flows sluggishly. In groups, such devices can ward large areas, aiding in exorcisms and impeding the advance of malefic entities. Psykers within 5 metres of one or more banishing rods cannot push psychic powers, and reduce the result of any rolls they make on Table 6–2: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) (see page 196 of the Dark Heresy Core Rulebook) by –20 (to a minimum of 1). Characters with the Daemonic trait treat this area as a treacherous environment (see page 246 of the Dark Heresy Core Rulebook). When used in an exorcism (see page 70), each rod placed around the target of the exorcism grants a +5 bonus to the Daemonic Mastery test.
 
 _Source: DH2 Enemies Beyond, p. 48_
 
@@ -4232,7 +4232,7 @@ _Source: DW First Founding, p. 103 (described under “Pain Glove (Imperial Fist
 
 ### Description
 
-Designed to channel a sorcerer or witch’s dark power, these horrible dolls may be created from wax, flesh, clockwork, bio-plasm, debris, or other unsavoury materials. However, they must include within them blood, hair, or other tissue from their user and their intended victim, and may only be used to affect this specific victim. Mind-effecting powers, rituals, and malefic curses may be cast at the doll rather than directly at the victim (who may be kilometres distant from the event), although the victim may resist the effects of any such malefic attack normally. If the user of the doll suffers Psychic Phenomena while attempting to use the doll, the doll is destroyed. If the doll is destroyed while being used to channel a power, the user suffers a powerful psychic backlash, inflicting upon him either the effects of the power he was attempting to channel or 1d5 R Damage (ignoring armour and Toughness Bonus) as appropriate.
+Designed to channel a sorcerer or witch’s dark power, these horrible dolls may be created from wax, flesh, clockwork, bio-plasm, debris, or other unsavoury materials. However, they must include within them blood, hair, or other tissue from their user and their intended victim, and may only be used to affect this specific victim. Mind-effecting powers, rituals, and malefic curses may be cast at the doll rather than directly at the victim (who may be kilometres distant from the event), although the victim may resist the effects of any such malefic attack normally. If the user of the doll suffers [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) while attempting to use the doll, the doll is destroyed. If the doll is destroyed while being used to channel a power, the user suffers a powerful psychic backlash, inflicting upon him either the effects of the power he was attempting to channel or 1d5 R Damage (ignoring armour and Toughness Bonus) as appropriate.
 
 _Source: DH1 Disciples of the Dark Gods, p. 120_
 
@@ -4554,7 +4554,7 @@ _Source: BC Core Rulebook, p. 189_
 
 #### Only War
 
-Psychic hoods are arcane devices that augment the powers of a psyker. Constructed of rare psy-conductive materials, the psy-lattice frame of a psychic hood must connect to the wearer’s cranium at numerous points, and is often subdermally anchored for greatest effect. A character wearing a psychic hood may spend his Reaction to attempt to nullify another psyker’s use of a power, as long as the opposing psyker is within a number of metres equal to the character’s Willpower Characteristic. Before the other psyker makes his Focus Power Roll, the character may spend his Reaction to make a Focus Power (Willpower) Test. Each Degree of Success he scores imposes a –10 penalty on the opposing psyker’s own Focus Power Test. The psyker may choose the psychic strength at which he makes this Test, which can result in Psychic Phenomena, as usual. Additionally, a psychic hood grants the wearer a +5 bonus to all Focus Power Tests, including nullification attempts. A psychic hood cannot be used by, and provides no benefits to, a character who is not a psyker.
+Psychic hoods are arcane devices that augment the powers of a psyker. Constructed of rare psy-conductive materials, the psy-lattice frame of a psychic hood must connect to the wearer’s cranium at numerous points, and is often subdermally anchored for greatest effect. A character wearing a psychic hood may spend his Reaction to attempt to nullify another psyker’s use of a power, as long as the opposing psyker is within a number of metres equal to the character’s Willpower Characteristic. Before the other psyker makes his Focus Power Roll, the character may spend his Reaction to make a Focus Power (Willpower) Test. Each Degree of Success he scores imposes a –10 penalty on the opposing psyker’s own Focus Power Test. The psyker may choose the psychic strength at which he makes this Test, which can result in [Psychic Phenomena](../psychic-rules/psychic-phenomena.md), as usual. Additionally, a psychic hood grants the wearer a +5 bonus to all Focus Power Tests, including nullification attempts. A psychic hood cannot be used by, and provides no benefits to, a character who is not a psyker.
 
 _Source: OW Hammer of the Emperor, p. 125_
 
@@ -4604,7 +4604,7 @@ _Source: BC Core Rulebook, p. 174_
 
 ### Description
 
-No more than a metre high, a Q’Sal Crystal Spire consists of a pointed shard of flawless blue crystal set in a rune-encrusted mounting. Once activated, for a brief period of time the barrier between the Immaterium and the material universe weakens slightly. Activating a Q’Sal Crystal Spire is a Half-Action and, once active, all Focus Power Tests and all Tests made as part of a Ritual within 20m of the spire are considered to be two levels easier. This increases by one level for every additional active spire within 20m of another active spire. Additionally, all rolls on the Psychic Phenomena Table add +20 to the roll, with a further +10 for every active spire after the first within 20m of another active spire. If this roll causes a Perils of the Warp result, the spire closest to the character that caused this result explodes (D10+5 E; Pen 5; Blast (5)), destroying it completely.
+No more than a metre high, a Q’Sal Crystal Spire consists of a pointed shard of flawless blue crystal set in a rune-encrusted mounting. Once activated, for a brief period of time the barrier between the Immaterium and the material universe weakens slightly. Activating a Q’Sal Crystal Spire is a Half-Action and, once active, all Focus Power Tests and all Tests made as part of a Ritual within 20m of the spire are considered to be two levels easier. This increases by one level for every additional active spire within 20m of another active spire. Additionally, all rolls on the [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) Table add +20 to the roll, with a further +10 for every active spire after the first within 20m of another active spire. If this roll causes a [Perils of the Warp](../psychic-rules/psychic-phenomena.md) result, the spire closest to the character that caused this result explodes (D10+5 E; Pen 5; Blast (5)), destroying it completely.
 
 _Source: BC Tome of Fate, p. 42_
 
@@ -4808,19 +4808,19 @@ _Source: BC Tome of Excess, p. 41_
 
 ### Description
 
-Farseers often embellish their equipment with defensive runes that interfere with the psychic powers of their foes, and thus protect the Farseer from harm. On the field of battle, these baleful runes cast their gaze upon the Farseer’s foes, cursing these adversaries with ill fortune. Enemy psykers within the psyker’s Perception Characteristic in metres add +10 to all rolls they make on both Table 6–3: Psychic Phenomena and
+Farseers often embellish their equipment with defensive runes that interfere with the psychic powers of their foes, and thus protect the Farseer from harm. On the field of battle, these baleful runes cast their gaze upon the Farseer’s foes, cursing these adversaries with ill fortune. Enemy psykers within the psyker’s Perception Characteristic in metres add +10 to all rolls they make on both Table 6–3: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) and
 
 _Source: RT The Navis Primer, p. 125_
 
 #### Rogue Trader – Eldar Character Guide (fan)
 
-Farseers often embellish their equipment with defensive runes that interfere with the psychic powers of their foes, and thus protect the Farseer from harm. On the field of battle, these baleful runes cast their gaze upon the Farseer’s foes, cursing these adversaries with ill fortune. Enemy psykers within the psyker’s Perception Characteristic in metres add +10 to all rolls they make on both Table 6–3: Psychic Phenomena and Table 6–4: Perils of the Warp (see pages 160-161 of the Rogue Trader Core Rulebook).
+Farseers often embellish their equipment with defensive runes that interfere with the psychic powers of their foes, and thus protect the Farseer from harm. On the field of battle, these baleful runes cast their gaze upon the Farseer’s foes, cursing these adversaries with ill fortune. Enemy psykers within the psyker’s Perception Characteristic in metres add +10 to all rolls they make on both Table 6–3: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) and Table 6–4: [Perils of the Warp](../psychic-rules/psychic-phenomena.md) (see pages 160-161 of the Rogue Trader Core Rulebook).
 
 _Source: RT Eldar Character Guide, p. 52 (fan)_
 
 #### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
-Eldar psykers utilize these runes to interfere with enemy psykers. Enemy Psykers within the bearer’s Perception Bonus in meters add +10 to all rolls made on the Psychic Phenomena and Perils of the Warp tables.
+Eldar psykers utilize these runes to interfere with enemy psykers. Enemy Psykers within the bearer’s Perception Bonus in meters add +10 to all rolls made on the [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) and [Perils of the Warp](../psychic-rules/psychic-phenomena.md) tables.
 
 _Source: RT Fear and Loathing 1.5.2, p. 90 (fan)_
 
@@ -4834,19 +4834,19 @@ _Source: RT Fear and Loathing 1.5.2, p. 90 (fan)_
 
 ### Description
 
-Farseers carry countless trinkets, esoteric devices, and runes to assist in their divinations and panoply of other rituals and powers. Runes of witnessing are designed to help lead the Farseer to the destinies he chooses, without becoming lost in the ineffable web of fate. Once per Round, a character with Runes of Witnessing may choose to reduce—or increase—the result of a roll that he has made on either Table 6–3: Psychic Phenomena and
+Farseers carry countless trinkets, esoteric devices, and runes to assist in their divinations and panoply of other rituals and powers. Runes of witnessing are designed to help lead the Farseer to the destinies he chooses, without becoming lost in the ineffable web of fate. Once per Round, a character with Runes of Witnessing may choose to reduce—or increase—the result of a roll that he has made on either Table 6–3: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) and
 
 _Source: RT The Navis Primer, p. 125_
 
 #### Rogue Trader – Eldar Character Guide (fan)
 
-Farseers carry countless trinkets, esoteric devices, and runes to assist in their divinations and panoply of other rituals and powers. Runes of witnessing are designed to help lead the Farseer to the destinies he chooses, without becoming lost in the ineffable web of fate. Once per Round, a character with Runes of Witnessing may choose to reduce—or increase—the result of a roll that he has made on either Table 6–3: Psychic Phenomena and Table 6–4: Perils of the Warp (see pages 160-161 of the Rogue Trader Core Rulebook) by a number equal to his Perception Bonus.
+Farseers carry countless trinkets, esoteric devices, and runes to assist in their divinations and panoply of other rituals and powers. Runes of witnessing are designed to help lead the Farseer to the destinies he chooses, without becoming lost in the ineffable web of fate. Once per Round, a character with Runes of Witnessing may choose to reduce—or increase—the result of a roll that he has made on either Table 6–3: [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) and Table 6–4: [Perils of the Warp](../psychic-rules/psychic-phenomena.md) (see pages 160-161 of the Rogue Trader Core Rulebook) by a number equal to his Perception Bonus.
 
 _Source: RT Eldar Character Guide, p. 53 (fan)_
 
 #### Rogue Trader – Fear and Loathing 1.5.2 (fan)
 
-These runes are used to hopefully guide a seer towards a desired future. Hope is, of course, the first step on the road to disappointment. Once per round, the bearer may choose to reduce (or increase) the result of a roll made on the Psychic Phenomena or Perils of the Warp tables by a number equal to his perception bonus.
+These runes are used to hopefully guide a seer towards a desired future. Hope is, of course, the first step on the road to disappointment. Once per round, the bearer may choose to reduce (or increase) the result of a roll made on the [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) or [Perils of the Warp](../psychic-rules/psychic-phenomena.md) tables by a number equal to his perception bonus.
 
 _Source: RT Fear and Loathing 1.5.2, p. 90 (fan)_
 
@@ -6197,7 +6197,7 @@ _Source: RT Into the Storm, p. 147_
 
 ### Description
 
-The Stormseers are the Librarians of the White Scars – powerful figures within the Chapter which advise its commanders and keep its lore. Across the Jericho Reach, many Stormseers are held in veneration for their heroic acts and the vaults of Watch Fortress Erioch are filled with artefacts from countless Stormseers that have served the Deathwatch in aeons past. One such artefact is the Totem of Subetai—a long staff adorned with a beast skull and a knot of course hair. No records still remain of Subetai or his accomplishments, but his staff has served other Stormseers through the millennia. The staff helps Stormseers in focusing their powers, channelling ancient spirits and casting their auguries for the great khans. A Stormseer carrying the Totem of Subetai gains a small measure of foresight and, whenever he suffers Perils of the Warp, he may adjust the roll by up to 10 (either up or down) after the dice have been rolled. A Stormseer Totem can only be used by a White Scars Librarian.
+The Stormseers are the Librarians of the White Scars – powerful figures within the Chapter which advise its commanders and keep its lore. Across the Jericho Reach, many Stormseers are held in veneration for their heroic acts and the vaults of Watch Fortress Erioch are filled with artefacts from countless Stormseers that have served the Deathwatch in aeons past. One such artefact is the Totem of Subetai—a long staff adorned with a beast skull and a knot of course hair. No records still remain of Subetai or his accomplishments, but his staff has served other Stormseers through the millennia. The staff helps Stormseers in focusing their powers, channelling ancient spirits and casting their auguries for the great khans. A Stormseer carrying the Totem of Subetai gains a small measure of foresight and, whenever he suffers [Perils of the Warp](../psychic-rules/psychic-phenomena.md), he may adjust the roll by up to 10 (either up or down) after the dice have been rolled. A Stormseer Totem can only be used by a White Scars Librarian.
 
 _Source: DW First Founding, p. 104 (described under “Totem of Subetai (White Scars)”)_
 
@@ -6631,7 +6631,7 @@ _Source: DH1 Book of Judgement, p. 70_
 
 ### Description
 
-Warp amulets can take many forms, but most often they are a peculiarly engraved stone, fetish pouch, or sigil-covered talisman or circlet. These are ritually prepared to aid in warpcraft and reek of dark energies. Using a warp amulet takes a Half Action and requires passing a Difficult (–10) [Invocation](../skills/invocation-skill.md) Test. If the Test is successful, the amulet provides a +10 bonus to daemonic summoning rituals or allows a single Power Dice to be re-rolled when using a Sorcery Power. Using these amulets is not without its dangers. If the Invocation Test is failed by three or more degrees, the user must roll for Psychic Phenomena.
+Warp amulets can take many forms, but most often they are a peculiarly engraved stone, fetish pouch, or sigil-covered talisman or circlet. These are ritually prepared to aid in warpcraft and reek of dark energies. Using a warp amulet takes a Half Action and requires passing a Difficult (–10) [Invocation](../skills/invocation-skill.md) Test. If the Test is successful, the amulet provides a +10 bonus to daemonic summoning rituals or allows a single Power Dice to be re-rolled when using a Sorcery Power. Using these amulets is not without its dangers. If the Invocation Test is failed by three or more degrees, the user must roll for [Psychic Phenomena](../psychic-rules/psychic-phenomena.md).
 
 _Source: DH1 Disciples of the Dark Gods, p. 120_
 

@@ -34,7 +34,7 @@ sources:
 
 ### Special rules
 
-**Gift of Tzeentch:** The Dei-Phage does not suffer from the Perils of the Warp.
+**Gift of Tzeentch:** The Dei-Phage does not suffer from the [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh1).
 
 **Note:** If the Acolytes succeeded in the test of the Librarium Nox, lower the Dei-Phage's Fear Rating by 1. If the Acolytes hit the Dei-Phage with the Quake Cannon, reduce its Fear Rating by 1 as well.
 

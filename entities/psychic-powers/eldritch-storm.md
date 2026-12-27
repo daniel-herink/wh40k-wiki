@@ -3,7 +3,7 @@ title: "Eldritch Storm"
 slug: eldritch-storm
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 lines: [rt]
 tags: [psychic-power, eldar-farseer, line-rt]
 sources:
@@ -31,7 +31,7 @@ Discipline: [Eldar Farseer](../psychic-disciplines/eldar-farseer.md)
 
 ### Rogue Trader
 
-Even with their extensive planning and understanding of destiny, there are times when a Farseer must unleash the raw potential of the Warp against his foes. On such occasions, the Farseer may truly exhibit his race’s psychic potential as these exhibitions of raw energy can yield tremendous destructive force. The Farseer selects a target and makes a Focus Power Test to unleash a corona of crackling energy that strikes out with arcs of lightning. His Warp-fuelled anger can hurl his opponents in all directions as the energies of the Immaterium are transformed into raw destructive power. The target and all living beings within 2 metres x Psy Rating immediately suffer 3d10 + Psy Rating Energy Damage with a Pen of 8. Each Degree of Success extends the radius of the attack by 2 metres. Eldritch Storm is considered an area effect weapon for purposes of Dodging. Anyone the Eldritch Storm strikes is knocked prone by the furious blast.
+Even with their extensive planning and understanding of destiny, there are times when a Farseer must unleash the raw potential of the Warp against his foes. On such occasions, the Farseer may truly exhibit his race’s psychic potential as these exhibitions of raw energy can yield tremendous destructive force. The Farseer selects a target and makes a [Focus Power Test](../psychic-rules/using-psychic-powers.md) to unleash a corona of crackling energy that strikes out with arcs of lightning. His Warp-fuelled anger can hurl his opponents in all directions as the energies of the Immaterium are transformed into raw destructive power. The target and all living beings within 2 metres x Psy Rating immediately suffer 3d10 + Psy Rating Energy Damage with a Pen of 8. Each Degree of Success extends the radius of the attack by 2 metres. Eldritch Storm is considered an area effect weapon for purposes of Dodging. Anyone the Eldritch Storm strikes is knocked prone by the furious blast.
 
 _Source: RT The Navis Primer, p. 128_
 

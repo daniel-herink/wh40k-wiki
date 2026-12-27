@@ -782,8 +782,10 @@ def main() -> int:
         p["apps"].sort(key=lambda a: (LINE_ORDER.index(a["line"]), a["priority"], a["page"]))
     if set(facts) - used:
         raise SystemExit(f"power_tables.json facts: no such power: {sorted(set(facts) - used)}")
-    for d in dirs:                                           # only now: a failed check leaves the old pages alone
+    for d in dirs[:2]:                                       # only now: a failed check leaves the old pages alone
         shutil.rmtree(d, ignore_errors=True)
+    for n in ("psychic-attacks", familiar_rules.PAGE):       # the other pages there belong to build_psychic_rules_pages.py
+        (dirs[2] / f"{n}.md").unlink(missing_ok=True)
     link = Linker(args.out, powers)
     lab = lambda a: source_label(a, meta) + not_official(a, meta)                                                   # noqa: E731
     book = lambda t, slug: re.sub(r"\((p\. \d+)\)", lambda m: f"({lab({'slug': slug, 'line': meta[slug]['line']})}, {m[1]})", t)      # noqa: E731

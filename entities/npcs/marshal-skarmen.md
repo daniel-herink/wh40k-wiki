@@ -51,6 +51,6 @@ Precinct Marshal Skarmen is an imposing and distinguished figure whose grey hair
 
 ### Sorcery!
 
-Though not a true psyker, Colchis Skarmen has been corrupted and touched by a powerful daemon of the warp, who has gifted the fallen Marshal with sorcerous power. Each of Skarmen’s psychic powers (regardless of the actual focus time) take at least a full round to employ and have a threshold +2 higher than they would have had for a psyker. Also, the practice of the dark arts is far from safe, even compared to the use of a psyker’s abilities, and he must add +5 to the results of any Psychic Phenomena and Perils of the Warp he incurs.
+Though not a true psyker, Colchis Skarmen has been corrupted and touched by a powerful daemon of the warp, who has gifted the fallen Marshal with sorcerous power. Each of Skarmen’s psychic powers (regardless of the actual focus time) take at least a full round to employ and have a threshold +2 higher than they would have had for a psyker. Also, the practice of the dark arts is far from safe, even compared to the use of a psyker’s abilities, and he must add +5 to the results of any [Psychic Phenomena](../psychic-rules/psychic-phenomena.md#psychic-phenomena-table-dh1) and [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh1) he incurs.
 
 _Source: DH1 Haarlock's Legacy 2: Damned Cities, p. 59_

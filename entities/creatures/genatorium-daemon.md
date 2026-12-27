@@ -40,7 +40,7 @@ sources:
 
 **Daemonic Presence:** All creatures within 20 metres take a –10 penalty to Willpower Tests.
 
-**Fire of Tzeentch:** These daemons are immune to Perils of the Warp.
+**Fire of Tzeentch:** These daemons are immune to [Perils of the Warp](../psychic-rules/psychic-phenomena.md#perils-of-the-warp-table-dh1).
 
 _Source: DH1 Apostasy Gambit 1: The Black Sepulchre, p. 50_
 

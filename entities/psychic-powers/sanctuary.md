@@ -3,7 +3,7 @@ title: "Sanctuary"
 slug: sanctuary
 type: psychic-power
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-26
 lines: [dh1, rt, dh2]
 tags: [psychic-power, grey-knight-powers, ascended-powers, exorcism, theosophamy, sanctic-daemonology, line-dh1, line-rt, line-dh2]
 sources:
@@ -72,7 +72,7 @@ _Source: DH1 Exorcism Discipline (fan), p. 5_
 
 ### Rogue Trader
 
-By tapping into the various breaches and cracks that exist in the real world, the psyker is able to wrap himself within tendrils of warp energy and use them to gird himself against harm. By succeeding on a Focus Power Test and taking a Half Action anyone wishing to target the psyker with a ranged attack or approach within three metres of the psyker must pass a Challenging (+0) Willpower Test or forgo their turn as the energies of the warp hold them at bay. In addition, while this technique is active, any attacks against the psyker with the Warp Weapon Trait that hit the psyker do not ignore armour, and deal only half damage. Should the psyker make any type of ranged attacks while this technique is active, it ends immediately.
+By tapping into the various breaches and cracks that exist in the real world, the psyker is able to wrap himself within tendrils of warp energy and use them to gird himself against harm. By succeeding on a [Focus Power Test](../psychic-rules/using-psychic-powers.md) and taking a Half Action anyone wishing to target the psyker with a ranged attack or approach within three metres of the psyker must pass a Challenging (+0) Willpower Test or forgo their turn as the energies of the warp hold them at bay. In addition, while this technique is active, any attacks against the psyker with the Warp Weapon Trait that hit the psyker do not ignore armour, and deal only half damage. Should the psyker make any type of ranged attacks while this technique is active, it ends immediately.
 
 By spending a Full Action instead of a Half Action, the psyker can extend this protection to any ally they can see (have LOS) within 5 metres. The same restrictions and conditions that applied to the psyker apply to the target instead. The psyker can maintain this technique.
 

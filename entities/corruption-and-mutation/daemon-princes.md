@@ -94,7 +94,7 @@ Daemon Princes of Slaanesh increase their Fellowship by +10. In addition, they c
 Daemon Princes of Tzeentch increase their Willpower by +10. In addition, they choose one of the following abilities:
 
 - **Master of Fate:** Whenever the Daemon Prince spends an Infamy Point, roll 1d10. On a result of a 6+, the Daemon Prince gains the benefit of the Infamy Point, but it does not count as spent. In addition, the Daemon Prince gains an extra 1d5 Infamy Points at the beginning of each game session, which are lost if not used by the end of the session.
-- **Master of Sorcery:** The Daemon Prince may re-roll any failed Focus Power Test (he must accept the second result). However, if the result of either die on the second roll is a 9, it causes Psychic Phenomena (see page 210 of the Black Crusade Core Rulebook). If Psychic Phenomena would be triggered regardless, each 9 he rolls adds +10 to the result on Table 6–2: Psychic Phenomena instead.
+- **Master of Sorcery:** The Daemon Prince may re-roll any failed [Focus Power Test](../psychic-rules/using-psychic-powers.md) (he must accept the second result). However, if the result of either die on the second roll is a 9, it causes [Psychic Phenomena](../psychic-rules/psychic-phenomena.md) (see page 210 of the Black Crusade Core Rulebook). If Psychic Phenomena would be triggered regardless, each 9 he rolls adds +10 to the result on Table 6–2: Psychic Phenomena instead.
 
 #### Daemon Princes and Gear
 
